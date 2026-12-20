@@ -2,7 +2,7 @@
 
 *2026-12-20 17:56｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/793a19b2b7afbaff2995420d7a0a47106b20ece8508f7"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
 
 （吉隆坡20日马新社讯）警方已发出通知，要求连锁金店“斯里士曼丹”（Sri Semantan）私人有限公司的创办人和高层管理人员现身录供，以协助调查涉嫌非法黄金投资案。
 
@@ -32,7 +32,7 @@
 
 *2026-12-20 14:37｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/4d5672b9edfea250111630535d81e1286b277783a6109"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4d5672b9edfea250111630535d81e1286b277783a6109&q=75"></div>
 
 （吉隆坡20日马新社讯）通讯部长拿督斯里法米指出，该部与通讯及多媒体委员会（MCMC）正研究为我国执法机构设立统一官方电话号码或号码前缀，以打击电话诈骗集团。
 
@@ -74,7 +74,7 @@
 
 *2026-12-20 12:39｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/c3c186211d8749928fcd4c89d558a4256b274ae6c4dd2"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2&q=75"></div>
 
 （古晋20日马新社讯）鉴于国外接连发生数宗网络安全事件，包括涉及新加坡樟宜机场的事件，我国已进一步提高应对网络安全威胁的准备水平。
 
@@ -100,7 +100,7 @@
 
 *2026-12-19 16:26｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/3d05ba58ca886e596e520d0403994db06785da5cc8d1c"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c&q=75"></div>
 
 （吉隆坡19日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，国人将在来临斋戒月中旬，获得每人100令吉的慈悯基本援助金（SARA）。
 
@@ -126,7 +126,7 @@
 
 *2026-12-20 17:19｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/e789144626171142909cf1f7ad31b6eb6b2798a944982"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe789144626171142909cf1f7ad31b6eb6b2798a944982&q=75"></div>
 
 （吉隆坡20日马新社讯）国家审计局指出，武装部队基金局（LTAT）拟脱售其在莫实得种植的约75%股权，属于该基金局战略规划的一部分，并非审计局提出的特定建议。
 
@@ -152,7 +152,7 @@
 
 *2026-12-20 12:39｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/a1e8c0595a8fdb3a743a8b60b2dc3bde6b275c0474776"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa1e8c0595a8fdb3a743a8b60b2dc3bde6b275c0474776&q=75"></div>
 
 （高渊20日马新社讯）教育部长兼高渊国会议员拿督斯里法丽娜说，随着昨午一场豪雨导致高渊多个地区发生水灾，她将联同相关机构深入调查水灾肇因，尤其是首次遭遇水灾的地区。
 
@@ -176,7 +176,7 @@
 
 *2026-12-20 09:57｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/d251059a0c040ba034ed7b30231cc357619b1f345e042"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042&q=75"></div>
 
 （吉隆坡20日马新社讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括网络攻击、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
 
@@ -202,7 +202,7 @@
 
 *2026-12-19 17:09｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/ef8b770a2d616e75a0d8c5c0be506fec6b2649a42ac85"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef8b770a2d616e75a0d8c5c0be506fec6b2649a42ac85&q=75"></div>
 
 （古来19日马新社讯）通讯部副部长张念群呼吁民众负责任地使用人工智能（AI）技术，切勿制作违反法律的极端、冒犯性或色情内容。
 
@@ -238,7 +238,7 @@
 
 *2026-12-19 16:33｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/c3d55349eaeea31350a51f32deacbf5d6b263f7a63c99"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99&q=75"></div>
 
 （吉隆坡19日马新社讯）通讯部长拿督斯里法米敦促国会反对党领袖拿督斯里韩沙再努丁，撤回恫言一旦国盟执政，将让涉及敛财者在4小时内入狱的言论，以示尊重司法独立。
 
@@ -276,7 +276,7 @@
 
 14食材列圣诞节统制品·627场昌明促销
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/571326f06d16b1f139fd39463695bc89677209380e27c"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F571326f06d16b1f139fd39463695bc89677209380e27c&q=75"></div>
 
 （吧巴19日马新社讯）配合即临的圣诞节，国内贸易及生活成本部将14种食材列为佳节统制品，从12月23日至27日生效，为期5天。
 
@@ -352,7 +352,7 @@ RelatedNews Recommended
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/5333a6c2fd0515ab6ec15e67c8f883ca6b2608329ae08"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5333a6c2fd0515ab6ec15e67c8f883ca6b2608329ae08&q=75"></div>
 
 （吉隆坡19日马新社讯）工程部副部长拿督斯里阿末马斯兰指出，该部成功将“病态工程”比率降低至2.97%，即目前880项施工中的工程，只有26项属于病态工程，低于此前的4.2%。
 
@@ -386,7 +386,7 @@ RelatedNews Recommended
 
 *2026-12-19 11:55｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/999b5c42684a2f64476e59e7636ca61a6b26001034094"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div>
 
 （布城19日马新社讯）卫生部强调，一些声称在出席12月12及13日举行的演唱会后确诊甲型流感或新冠病毒的人士，未必是在活动期间受到感染。
 

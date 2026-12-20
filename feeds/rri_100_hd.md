@@ -1302,7 +1302,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:22
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -1358,7 +1358,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1380,7 +1380,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1434,7 +1434,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 自由派欧洲议会议员西格弗里德·穆雷尚未能说服罗参众两院233名议员中的多数，使其相信自己的执政纲领和拟任内阁部长值得他们投票支持。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Irina Ivașcu （逸雪） , 03.10.2026, 12:10
 
@@ -1478,7 +1478,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 
@@ -1496,7 +1496,7 @@ Roxana Ribu (洛河) , 19.09.2026, 12:44
 
 本周，罗马尼亚年度外交会议在布加勒斯特举行，与会者包括驻外使团和领事机构负责人、外国驻罗大使及国家高级官员。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
@@ -1528,7 +1528,7 @@ Nora Zainea（小玉） , 29.08.2026, 13:18
 
 由于干旱导致河流流量大幅减少，罗马尼亚八月都处于能源警戒状态，电力产量也因此大幅下降。就在切尔纳沃德核电站1号反应堆因多瑙河水位过低而关闭几天后，当局警告称，2号反应堆也可能因同样的原因而无法运行。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-960x540.jpg"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 

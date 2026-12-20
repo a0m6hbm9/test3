@@ -8,7 +8,7 @@ The Conservatives had called for an investigation after an unnamed government so
 ---
 ### Eisenkot says government 'will not surrender' as Israel protests turn violent
 
-*2026-12-20 09:24*
+*2026-12-20 11:14*
 
 Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
@@ -94,6 +94,14 @@ Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decide
 
 
 ---
+### Jordan executes three men over deadly church shooting
+
+*2026-12-20 10:57*
+
+They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
+
+
+---
 ### Australia's Home Affairs department hit in latest wave of cyber-attacks
 
 *2026-12-20 05:26*
@@ -115,14 +123,6 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 *2026-12-20 09:37*
 
 The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
-
-
----
-### The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
-
-*2026-12-20 05:37*
-
-Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
 
 
 ---

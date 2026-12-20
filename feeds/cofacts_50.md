@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1AGhy8bFGx/
+
+*2026-12-20 10:31｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AGhy8bFGx/
+
+
+---
+### https://youtu.be/Z-iVhyobU1o?si=g_kCyhpC9yG-7QQ9求証
+
+*2026-12-20 10:30｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/Z-iVhyobU1o?si=g_kCyhpC9yG-7QQ9求証
+
+
+---
 ### ⚠️Apple重要通知⚠️
 
 *2026-12-20 10:24｜Cofacts 真的假的（社群查核資料）*
@@ -1001,19 +1017,3 @@ https://www.threads.com/share/EKcs-AiVo
 *2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
-
-
----
-### https://share.google/H3ss463rbvBsSBtBS
-
-*2026-12-19 15:10｜Cofacts 真的假的（社群查核資料）*
-
-https://share.google/H3ss463rbvBsSBtBS
-
-
----
-### 彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisK…
-
-*2026-12-19 15:05｜Cofacts 真的假的（社群查核資料）*
-
-彭博：黃仁勳之女黃敏珊展現親和力 助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ

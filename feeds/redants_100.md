@@ -870,6 +870,12 @@ _“她死于一群人的决定——她不该再活着。”_
 
 *2026-03-24 14:24*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 区域领袖忙煲电话粥？ 谁叫中东局势让大家开火煮饭都可能成问题
 
 许耀泉
@@ -925,6 +931,12 @@ _“陪你熬夜 聊天到爆肝也没关系~~”_
 ### 这场仗打下来　亚洲各国的环保减碳又要走回头路了？
 
 *2026-03-24 14:14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 这场仗打下来 亚洲各国的环保减碳又要走回头路了？
 
@@ -1860,13 +1872,19 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 *2026-03-09 13:18*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 中东局势紧张 迪拜富豪准备把钱转来新加坡？
 
 李国豪
 
-发布:2026年03月09日 21:18
+发布:2026年03月09日 06:18
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/61403eba6e90957d92e6495687591e4efd91677aa29cb4abd7e1efa7efe05e9e?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 14: 迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F61403eba6e90957d92e6495687591e4efd91677aa29cb4abd7e1efa7efe05e9e&q=75"></div><p align="center"><em>Image 14: 迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。</em></p>
 
 迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。（海峡时报）
 
@@ -1894,7 +1912,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 阿联酋央行行长穆罕默德·巴拉马（Khaled Mohamed Balama）则强调，阿联酋仍有能力应对地区局势的变化，当地银行、金融机构及保险公司也都正常运作，未受任何干扰。
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/eb2e36bd5be483625b5476f0ce90531c58aa24992b07bd2c64ea94e7e2746635?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 15: 美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Feb2e36bd5be483625b5476f0ce90531c58aa24992b07bd2c64ea94e7e2746635&q=75"></div><p align="center"><em>Image 15: 美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。</em></p>
 
 美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。（路透社）
 
@@ -1906,7 +1924,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 只不过，如今中东战事爆发，迪拜及阿布达比等阿联酋城市受到伊朗袭击波及，一些投资者或将重新审视他们的全球资产布局。
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/5685ed1f307fbe236d1254ae8780ce22e47455dc55d0a173b79ee10cd5765252?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 16: 美以联军持续加大空袭伊朗的力度。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5685ed1f307fbe236d1254ae8780ce22e47455dc55d0a173b79ee10cd5765252&q=75"></div><p align="center"><em>Image 16: 美以联军持续加大空袭伊朗的力度。</em></p>
 
 美以联军持续加大空袭伊朗的力度。（法新社）
 
@@ -2314,6 +2332,76 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 
 ---
+### Deliveroo退出新加坡市场　网民掀起“可惜不是你”的哀悼？
+
+*2026-02-26 14:36*
+
+<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
+
+送餐平台Deliveroo将在3月初退出本地市场。（联合早报）
+
+送餐平台Deliveroo的母公司DoorDash昨日（25日）宣布，Deliveroo即将于3月4日退出新加坡市场。
+
+在Reddit论坛的讨论串中，不少网民纷纷表达了惋惜。
+
+有人说，Deliveroo的送餐费用相对佛心；也有送餐员称，Deliveroo是本地最厚待旗下送餐员的业者；甚至有网民还留言调侃，他宁愿退出新加坡市场的是“____平台” （请蚁粉自行想象填空） 。
+
+这些怨叹背后，除了有对Deliveroo收费机制及员工待遇的认可，相信也夹杂着人们的担忧，本地送餐市场再折损一家业者后，竞争程度减弱，会不会使消费者、餐饮业者及送餐员的议价能力减弱。
+
+消费者支付的送餐费，以及餐厅付给平台的佣金会不会攀高？送餐员的收入会不会遭进一步压缩？
+
+<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
+
+随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。（联合早报）
+
+Deliveroo在本地市场的衰亡早有预兆。
+
+据本地媒体报道，受访店家及送餐员皆指出，近年来Deliveroo的订单量每况愈下，完全无法和另外两家送餐平台Grab及Foodpanda相比。
+
+Deliveroo叫好不叫座，凸显了一个不中听的现实： 做生意不是请客吃饭，更不是做慈善。
+
+若商业模式无法有效营利，关门大吉只是迟早的事。新创产业更是如此，无论员工待遇，或是面向消费者的定价，终究得在商言商。
+
+过去几年，借助科技涌现的新创企业，包括已成功在本地送餐市场抢下近七成份额的Grab，能在长时间亏损下，仍持续获得投资人注资，靠的是“总有一天”会转亏为盈，并且大赚特赚的一份希望。
+
+但这份希望，不能无限期延后，终究必须有兑现的一天。
+
+在新加坡设立总部的Grab，经过多年亏损后，去年首度获利，总算能给投资人及股东交代。
+
+但转亏为盈的过程，势必少不了商业模式的合理化，用白话文来说，便是降低成本，提高售价，对公司旗下员工及顾客而言，自然并非好消息。
+
+<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
+
+Grab去年首度转亏为盈。（联合早报）
+
+使用送餐及私召车服务时间较长的“资深”消费者应该不难发现，相较当初这类服务开始落户新加坡，福利大放送的时代，如今人们必须支付的价格，已经比过去百花争鸣时期来得更高。
+
+业者不再如过去般慷慨，反映的正是相关业者“将希望兑现成现实”的过程。
+
+一开始，像Grab这样的新创公司送出优惠不手软，以低价抢占市场，借此形塑人们新的消费形态。
+
+随着人们开始习惯用手机应用点餐、叫车，逐渐陷入“再也回不去”的依赖，业者也越来越有“收网”的底气，顺势把价格提高，以获得更高利润。
+
+竞争对手逐一被挤出市场，也导致餐饮业者和送餐员逐渐丧失面对送餐平台业者的议价能力。
+
+<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/aa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
+
+本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。（联合早报）
+
+Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几乎异口同声，认为价格上涨、优惠减少、送餐员待遇受影响，将是无法避免的局面。
+
+以送餐员来说，新加坡接下来仅剩下Grab和Foodpanda两家主要送餐平台后，他们能工作的平台有限，意味着剩下的两家业者可能提供更低的送餐费和奖励，导致送餐员的收入减少。
+
+与此同时，餐饮业者在没有更多送餐平台的选择下，亦可能面临平台收取更高佣金的挑战。
+
+至于消费者，或许也得慢慢习惯送餐费用攀高，打折优惠不再的“新常态”。
+
+对消费者、送餐员和餐饮业者来说，Deliveroo的退场，让人慨叹“可惜不是你”，但也许正是其他业者不讨喜的营运模式，才让它们在战场上笑到了最后。
+
+標籤：送餐平台、Deliveroo、Grab、Foodpanda、竞争、送餐员、消费者
+
+
+---
 ### 冬奥场上的时间管理大师　同时教导13国选手的他有何过人之处？
 
 *2026-02-26 12:35*
@@ -2447,6 +2535,90 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 当然，这也只是听国会辩论听到有点小闷的红蚂蚁在脑补想想而已，但议员们绝不可能只是说说而已。政治考量也好，测试风向也罢，能造福百姓的政治，才会得到人民的强力支持。
 
 国会 财政预算案 毕丹星 财政预测精准度 严燕松 罗守恩
+
+
+---
+### 让红蚂蚁晕头转向的国会辩论：这些比喻到底想说些什么？
+
+*2026-02-24 15:52*
+
+<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/f58141d0f6b0126a8215f162edd27b1443e6c3098aeee0e218227ca45775353c?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>图左的薄脆和上方的酱料，都是七彩鱼生必不可少的配料。</em></p>
+
+图左的薄脆和上方的酱料，都是七彩鱼生必不可少的配料。（联合早报）
+
+2月24日既是大年初八，也是国会辩论财政预算案的第一天。
+
+可能是大家还沉浸在新年气氛的缘故， 七彩鱼生 和 清蒸鲳鱼 这两道美食都在国会大堂中亮相，但它们却令人有些摸不着头脑。
+
+我们从较简单的说起：马西岭—油池集选区议员任梓铭在辩论中，用了大年初七许多人都会“捞起”的七彩鱼生，形容财政预算案如何“描述社会的样子”：
+
+鱼毕竟是鱼生的灵魂，因此任梓铭把鱼比喻作经济基础，“如果鱼不新鲜，其他（配料）再多也无用”
+
+要确保“鱼”的新鲜，就得靠人工智能、企业转型和产业升级等常保新鲜，才能寄望预算案“年年有余”
+
+鱼生中的萝卜和菜丝作为衬底，代表技能和教育，为人们提供安全感
+
+花生和芝麻则代表政府对社会各层面的支持，“不是芝麻小事”
+
+到了这里还算好懂，但接下来就不是这样了：
+
+任梓铭跟着说，酱料代表“我们为先”（按：黄循财总理在预算案演讲和去年的国庆群众大会提到的“以‘我们’为优先（We First）”愿景）的精神。
+
+“每样材料单独是非常普通的，混合在一起，才是年味。财政纪律就是那层薄脆。看似简单，却撑得起整盘结构。”
+
+<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/57eec1e18535c92f0a5ad9a18122dc4672510c7140a11b30cbc475666a7d1232?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>马西岭—油池集选区议员任梓铭。</em></p>
+
+马西岭—油池集选区议员任梓铭。（国会直播视频截图）
+
+人们一般为鱼生淋上酱料和撒上薄脆时，都会扣住酱料的口味和薄脆的金黄色外表，喊出“甜甜蜜蜜”和“黄金满地”这两句吉祥话。
+
+如果说代表“我们为先”的酱料是让社会各界甜蜜相处的润滑剂，大概也说得过去，但通常到最后才“撒满地”的薄脆，能撑起什么结构？
+
+红蚂蚁只好认栽了，想必是自己才疏学浅吧。
+
+任梓铭发言完毕后，另外几名议员起身发言，轮到财政部兼人力部高级政务次长黄伟中发言时，同样一股错愕感又来了。
+
+黄伟中一开始便引述了一句“我们的祖父辈都熟悉的潮州话： ‘卖田卖厝，吃鲳鱼鼻’ ”，借此形容先辈为了让后辈过上更好生活所作出的牺牲。
+
+他跟着指出餐桌上的公鸡碗其实具有双重意义，因为公鸡每天报晓，总是第一个起身，象征 富足源于起早摸黑的辛勤付出 ；而闽南话中，“鸡”（公鸡）与“家”同音，因此 公鸡碗也让人联想到“家” ，提醒人们为家人温饱打拼时，手中握着的，其实是“家”的寄托。
+
+<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/daf6c10319a1c27def1ac933f462d028209650d7c1438b17344d0f2d9c417d40?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>公鸡碗的双重意义，你可曾听说过？</em></p>
+
+公鸡碗的双重意义，你可曾听说过？（联合早报）
+
+但是，公鸡碗却不是本地制造，因为新加坡当年没有制作公鸡碗等瓷器所需的白色瓷土，只有富含铁质的粗糙红土。
+
+然而，正是这片红土，孕育出意志如钢、坚韧不拔的人民。
+
+这里大概是演讲的四分之三了，我们到目前为止可以断定的是： 黄伟中或替他撰写演讲稿的人一定是个接龙游戏的高手，写“串烧”的功力强得很啊！
+
+<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/df18feace29dea79759e9c5d1dc257aa4328fdc2d18b3c993b20609a432919c7?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>财政部兼人力部高级政务次长黄伟中。</em></p>
+
+财政部兼人力部高级政务次长黄伟中。（国会直播视频截图）
+
+他到了此时才进入重点——新加坡人的未雨绸缪，可以从家庭延伸到国家层面：
+
+“我们为一些人口中的‘财政预测精准度不足’（poor fiscal marksmanship）感谢先辈，多亏他们的谨慎和纪律，不将财富挥霍殆尽，我们才得以在冠病疫情期间提取20年的财政盈余。那份谨慎、管理责任和对未雨绸缪的绝对坚持，形成了我国在水井干涸的时候，为我们盛水的龙缸。”
+
+<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/239ada24bd730a6991ccf4b962dda459167f6f186fdeec219fc2d3de559037e3?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>龙缸也称为咸蛋缸，一些新加坡家庭曾用来盛水冲凉，或栽种植物。</em></p>
+
+龙缸也称为咸蛋缸，一些新加坡家庭曾用来盛水冲凉，或栽种植物。（取自脸书）
+
+黄伟中结束演讲时，还以新加坡人的三个“kia”（闽南语的“怕”），点出新加坡成功之道：
+
+“Kia su”（怕输），因为在意“输”，所以事事提前准备
+
+“Kia si”（怕死），因为珍惜生命，所以重视安全
+
+“Kia bo”（怕没），因为担心不够用，所以努力工作
+
+黄伟中为了体现新加坡人乃至新加坡政府未雨绸缪的决心，带着大家从鲳鱼、公鸡碗、餐桌和泥土绕上好大一圈，中间还穿插方言和马来语俗谚，其实是要阐明新加坡政府的财政理念： 前人种树，后人乘凉 。
+
+姑且不论大家是否真的kia bo，政治人物更担心的，或许是自己要传达的信息让公众tia bo（‘听没’，即听不懂），因为在大家集中力越来越短的今天，只要tia bo，看手机的可以顺手滑开，看电视的也能轻易转台。
+
+因此，虽说比喻以通俗为佳，但易懂还更重要，与其让人晕头转向，不如尝试深入浅出，大家说好吗？
+
+標籤：国会、财政预算案、黄伟中、任梓铭、鱼生、鲳鱼、公鸡碗
 
 
 ---
@@ -2679,6 +2851,12 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 ### 这些“大吉利是”的农历新年设计　不是年味满满而是恶意漫漫？
 
 *2026-02-16 06:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 这些“大吉利是”的农历新年设计 不是年味满满而是恶意漫漫？
 
@@ -2938,6 +3116,12 @@ AI潜能无限，却须驾驭得当。（商业时报）
 
 *2026-02-12 13:59*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 将不可能化为可能让梦想成真 新加坡冬奥滑雪选手有总理帮他打Call
 
 陈慧婷
@@ -3037,6 +3221,12 @@ AI潜能无限，却须驾驭得当。（商业时报）
 ### 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
 
 *2026-02-11 06:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
 
@@ -3292,6 +3482,18 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 
 ---
+### Page not found
+
+*2026-11-25 08:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
+
+---
 ### 不是“真急了”就是“玩完了”　把新加坡说得如此不堪的视频你看过几个？
 
 *2026-02-07 04:03*
@@ -3522,6 +3724,12 @@ AI 假视频 黄循财 新加坡
 
 *2026-02-03 16:02*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 拍电影建影视城 搞诈骗就在泰柬边境还原各国警察局
 
 李国豪
@@ -3683,6 +3891,12 @@ AI 假视频 黄循财 新加坡
 ### “钞能力”变弱物价也相近？　新加坡人不再热衷去新山办年货
 
 *2026-02-02 11:33*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 “钞能力”变弱物价也相近？ 新加坡人不再热衷去新山办年货
 
@@ -4160,6 +4374,12 @@ AI 人工智能 黄仁勋 英伟达 新加坡 白领 蓝领
 
 *2026-01-21 11:17*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 越来越多人为情绪价值买单 “反差萌”潮玩如何火出圈？
 
 陈慧婷
@@ -4357,6 +4577,12 @@ AI 人工智能 黄仁勋 英伟达 新加坡 白领 蓝领
 ### 美国一边想买下格陵兰　一边呼吁大家慷慨解囊助大使馆庆祝独立日
 
 *2026-01-19 15:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 美国一边想买下格陵兰 一边呼吁大家慷慨解囊助大使馆庆祝独立日
 
@@ -4582,6 +4808,12 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 
 *2026-01-16 14:55*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 和平无价，奖章平价？ 诺贝尔和平奖章成了送特朗普的见面礼
 
 许耀泉
@@ -4655,6 +4887,12 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 ### 水獭快要断子绝孙？　细数新加坡人与水獭的爱恨情仇
 
 *2026-01-16 02:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 水獭快要断子绝孙？ 细数新加坡人与水獭的爱恨情仇
 
@@ -5056,6 +5294,12 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-09 13:35*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 不少马国人选择移民新加坡 原来是为了爱情？
 
 李国豪
@@ -5216,6 +5460,12 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-08 11:18*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 马来西亚着手对付垃圾虫是好事 但要比新加坡还干净，能吗？
 
 陈慧婷
@@ -5374,9 +5624,97 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 
 ---
+### 新加坡股市“老人味”太重　新交所出招有用吗？
+
+*2026-01-07 12:49*
+
+俗话说“男人不坏，女人不爱”。
+
+在小说或电影情节中，放荡不羁，充满刺激感的浪子，往往比四平八稳的老实人来得受欢迎。
+
+在股市中，似乎也有着这种定律。
+
+新加坡股市面临的，正是前一种处境。
+
+新加坡证券投资者协会（SIAS）和投资者教育平台Beansprout去年进行的一项调查发现，
+
+透过上述落差不难看出，新加坡股市显然对年轻投资者缺乏吸引力。
+
+相较年纪较长者，年轻人更不愿意把钱投资在新加坡股票市场。
+
+“太无聊”是许多年轻投资者给新加坡股市贴上的标签。
+
+实际上，新加坡股市并非不赚钱，只不过走的是细水长流路线。
+
+新加坡股市之所以“无聊”，是因为其主要以银行、房地产投资信托基金（REIT）和工业股为主，因此波动较小，回报稳定。
+
+但对充满冒险精神，欲极大化收益的年轻群体而言，这样的股票市场太慢、太稳。
+
+相较之下，美国股市似乎有更多“发财机会”，近年来掀起的人工智能（AI）热潮，让许多科技股“随便买随便涨”，股价往往能在短时间内一飞冲天，提供极为丰厚的报酬。
+
+即使高报酬，往往意味着高风险，年轻人仍趋之若鹜。
+
+美国股市中也有许多人们耳熟能详的公司，例如谷歌母公司Alphabet、苹果、Meta、微软、英伟达等巨头，这对追求科技与趋势的年轻投资人无疑更有吸引力。
+
+近几年兴起的加密货币等高风险资产，也获得不少想快速积累资本的年轻投资人追捧。
+
+有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。（联合早报）
+
+然而，投资人不买单，也导致活跃度低成为新加坡股市的硬伤。近年来，新加坡股市的上市公司数量持续下滑。
+
+新加坡政府为此在去年推出了50亿新元 证券市场发展计划（EQDP） ，与选定基金经理合作投资新加坡股市，以强化本地股市。
+
+部分措施取得了一定成效。
+
+据国家发展部长、新加坡金融管理局副主席徐芳达透露，新加坡交易所去年全年证券的平均每日成交额为2010年以来最高水平。
+
+以2025年11月为例，平均每日成交额接近18亿新元，比前年同期增长逾20%。
+
+在首次公开售股（IPO）方面，也有回暖迹象，去年全年筹资总额超过24亿新元，是2019年以来最高水平。
+
+年轻散户普遍较倾向于投资美股。（路透社）
+
+此外，金管局去年也宣布，从今年年中开始，符合条件的公司将获准同时在新加坡交易所与美国纳斯达克同步上市。
+
+分析认为，这有望为本地股市注入活水。
+
+过去，部分公司还得纠结于究竟要在美国或新加坡上市，如今则可一举两得。
+
+预料新措施落实后，新加坡股市有望迎来科技新创公司等高成长潜力个股的入驻，这类个股刚好是年轻投资人的心头爱，因此可能发挥吸引年轻投资者参与本地股市的作用。
+
+另一项措施则是 大幅降低入场门槛。
+
+新加坡交易所去年11月建议，未来将把交易价高于10元的股票的最低交易整数（board lot）从100股缩减至10股，以吸引更多散户投资者。
+
+这项措施一旦落实，资本相对有限的年轻人参与本地股市的难度将大幅降低。
+
+以购买星展集团的股票为例，该公司今日（7日）闭市价为58.40新元，在现有规定下，投资人必须至少购买100股，这意味着他们必须掏出5840新元才能入场。
+
+若降低最低交易整数的新措施落实，投资人则只须584新元，就能入场购买10股星展集团的股票。
+
+新交所拟推出新措施，降低散户入场的门槛。（海峡时报）
+
+值得一提的是，海峡时报指数去年可谓闷声发大财，全年涨了22.7%，超越了美国标普500指数的表现。
+
+本地两大银行集团星展银行及华侨银行的股价这两天分别创下新高，似乎也有种宣示“我们不一样了”的气势。
+
+不过，撇开去年令人惊艳的表现，新加坡股市过去其他年份的表现，确实符合其无聊、稳定的“人设”，在全球牛市下，新加坡股市的涨幅往往不及美国股市，但在熊市下，新加坡股市的表现却也相对稳定，波动较小，跌幅不如其他区域股市夸张。
+
+因此，短时间来看，要让新加坡股市成为那个让人心跳加速、捉摸不定，把人迷得团团转的坏男孩，始终有点难度，与其如此，倒不如善用自身优势向年轻投资人喊话：
+
+新加坡 股市 年轻人 投资 新加坡交易所
+
+
+---
 ### 电子烟花样百出　只怪不法商家太有“创意”
 
 *2026-01-07 11:09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 电子烟花样百出 只怪不法商家太有“创意”
 
@@ -5384,7 +5722,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 发布:2026年01月07日 19:09
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/86cc252fc42c2da11a6021001762e931332488f0deb85926c0cc865daaa94f93?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 14: 一些电子烟产品具备蓝牙功能，能充当音乐播放器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F86cc252fc42c2da11a6021001762e931332488f0deb85926c0cc865daaa94f93&q=75"></div><p align="center"><em>Image 14: 一些电子烟产品具备蓝牙功能，能充当音乐播放器。</em></p>
 
 一些电子烟产品具备蓝牙功能，能充当音乐播放器。（海峡时报）
 
@@ -5400,7 +5738,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 昨天（1月6日），卫生科学局发文告指出，一名23岁女子唐玉玲（译音）在2025年9月2日被发现持有电子烟和烟弹而被捕。经检测，她所持有的电子烟中含有依托咪酯。
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/921c2e1e13dd328fcbfde62ffa55fcb8261b8bbcae9e50dbed8d121f625c39d1?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 15: 被告唐玉玲在2025年9月2日被发现持有电子烟和烟弹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F921c2e1e13dd328fcbfde62ffa55fcb8261b8bbcae9e50dbed8d121f625c39d1&q=75"></div><p align="center"><em>Image 15: 被告唐玉玲在2025年9月2日被发现持有电子烟和烟弹。</em></p>
 
 被告唐玉玲在2025年9月2日被发现持有电子烟和烟弹。 （海峡时报）
 
@@ -5416,7 +5754,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 近期，新款电子烟设备外形酷似智能手机，配有蓝牙系统，不仅能播放音乐、玩游戏，每吸一口还会奖励积分或奖品，一些甚至还能连接社交媒体。还有一些设备可以通过触控界面，调节尼古丁的摄入量。
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/cadd251045f7f071ae4652aa7e6a5656ef3239b8e1d78ae9de499e900ea7bfe5?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 16: 功能强大的电子烟，用户可以通过蓝牙连接智能手机，浏览Instagram和Telegram等应用程序。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcadd251045f7f071ae4652aa7e6a5656ef3239b8e1d78ae9de499e900ea7bfe5&q=75"></div><p align="center"><em>Image 16: 功能强大的电子烟，用户可以通过蓝牙连接智能手机，浏览Instagram和Telegram等应用程序。</em></p>
 
 功能强大的电子烟，用户可以通过蓝牙连接智能手机，浏览Instagram和Telegram等应用程序。（海峡时报）
 
@@ -5428,7 +5766,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 “当电子烟看起来像玩具，并且使用后还能给你带来快感时，它就不仅仅是一种产品，而是陷阱。”
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/33f78547a479215f2262dac88219608ab8307eed1896bcdd038894e9298035b9?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 17: “智能电子烟”造型各异，有的像游戏机。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F33f78547a479215f2262dac88219608ab8307eed1896bcdd038894e9298035b9&q=75"></div><p align="center"><em>Image 17: “智能电子烟”造型各异，有的像游戏机。</em></p>
 
 “智能电子烟”造型各异，有的像游戏机。（海峡时报）
 
@@ -5438,19 +5776,19 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 红蚂蚁上网搜索后发现，市面上流通的电子烟设备形形色色，例如：
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/43aa1e7222035283c97311664a2d1ca9d166b56db5925cd9f9afc3f49ee35705?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 18: 看似普通的运动型手表，一拆开居然内有乾坤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F43aa1e7222035283c97311664a2d1ca9d166b56db5925cd9f9afc3f49ee35705&q=75"></div><p align="center"><em>Image 18: 看似普通的运动型手表，一拆开居然内有乾坤。</em></p>
 
 看似普通的运动型手表，一拆开居然内有乾坤。（中国报）
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/dff2a35abc523bcb14d3a4ebac2cab987952e607be90ec7556cd5b36dfbf1212?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 19: 设计成可爱海绵宝宝和小黄人的电子烟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdff2a35abc523bcb14d3a4ebac2cab987952e607be90ec7556cd5b36dfbf1212&q=75"></div><p align="center"><em>Image 19: 设计成可爱海绵宝宝和小黄人的电子烟。</em></p>
 
 设计成可爱海绵宝宝和小黄人的电子烟。（澎湃新闻网）
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/e89e0cdd2b6824eb6cf938d5e69435e3fbaa298954831761904adb70c57ca4a4?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 20: 伪装成知名品牌马克笔、荧光笔或胶水等文具的电子烟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe89e0cdd2b6824eb6cf938d5e69435e3fbaa298954831761904adb70c57ca4a4&q=75"></div><p align="center"><em>Image 20: 伪装成知名品牌马克笔、荧光笔或胶水等文具的电子烟。</em></p>
 
 伪装成知名品牌马克笔、荧光笔或胶水等文具的电子烟。（Public Health Malaysia 脸书专页）
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/c833c4e5779c524f4d6bd1014bd78abbffc6aa3280299cc6a894a2c1ea32dec9?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 21: 奶茶杯造型的电子烟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc833c4e5779c524f4d6bd1014bd78abbffc6aa3280299cc6a894a2c1ea32dec9&q=75"></div><p align="center"><em>Image 21: 奶茶杯造型的电子烟。</em></p>
 
 奶茶杯造型的电子烟。（北京日报）
 
@@ -5623,6 +5961,12 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 ### PSLE为何需要“魔王级”试题？　因为获75分以上的考生其实有这么多！
 
 *2026-01-06 05:52*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 PSLE为何需要“魔王级”试题？ 因为获75分以上的考生其实有这么多！
 
@@ -5845,6 +6189,80 @@ _（希望这类人力需求补足后，地铁的故障频率能变少一些？�
 2026年，是工作找人，还是人找工作，看来依旧混沌未明。
 
 新加坡 人力部 劳动市场 教师 人工智能 白领 蓝领
+
+
+---
+### 猫山王神话不再　实现“榴梿自由”趁现在？
+
+*2025-12-31 10:43*
+
+最近谈到榴梿，可谓有人欢喜有人愁。
+
+喜的是，猫山王价格大跳水—— 老饕们花少少钱，就能实现榴梿自由。
+
+种植榴梿的马来西亚果农却是苦哈哈—— 榴梿身价大跌，让他们血本无归。
+
+近期，马国榴梿市场爆发“榴梿大海啸”，以猫山王为首的名种榴梿每公斤收购价跌至最低10令吉（3.17新元）。
+
+过去价格不菲的猫山王“走下神坛”，新加坡饕客也近水楼台先得月，不必再担心吃个猫山王就要钱包大出血。
+
+据《新明日报》报道，有本地榴梿摊趁机推出超低价榴梿， 一个猫山王能卖到低至2新元。
+
+但饕客的这波“榴梿自由”还能维持多久？
+
+马国此次爆发“榴梿大海啸”的原因，或许能提供一些眉目。
+
+马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。（新明日报）
+
+据马国媒体分析， 天气因素、种植面积扩大及中国市场需求走弱 是猫山王价格暴跌的主要因素。
+
+首先， 马国天气推高了榴梿产量 ，直接导致猫山王数量供过于求，压低了收购价格。
+
+接着是猫山王近年来大受青睐，价格水涨船高，犹如水果界的黄金， 不少人争相投入种植，使榴梿园在马国遍地开花，总面积多达9万公顷。
+
+据估计，今年12月，猫山王收购价较上个月暴跌逾60%。
+
+在猫山王的盛产地彭亨，部分收购价甚至来到每公斤平均在10令吉以下，与过往荣景的80令吉一公斤不可同日而语。
+
+最后，是猫山王的“中国因素”。
+
+猫山王这几年身价大涨，和中国人追捧榴梿脱不了干系，尤其猫山王这一高档货，更犹如高级奢侈品的存在。
+
+但成也中国，败也中国。
+
+中国近年来经济状况不佳，民间消费欲望不高，连带使当地人对榴梿需求减少，尤其对价格偏高的猫山王，更不再像过去那样轻易买单。
+
+中国消费者对名种榴梿的需求不再如过往强劲。（互联网）
+
+中国消费者买不起、不想买，或只买更便宜的榴梿，给猫山王热潮带来沉重打击。
+
+雪上加霜的是，眼见榴梿有利可图，有中国企业开始在老挝种植榴梿，当地土地及人力成本更低，且更靠近中国，能通过铁路或陆路运送榴梿到中国，价格上更有竞争力。
+
+早前曾一度和马国争夺榴梿 “国果” 地位的印尼也开始向中国出口榴梿。
+
+包括泰国及越南等传统榴梿生产大国更以“猫山王”名义出口榴梿至中国。
+
+据分析，泰国和越南生产的猫山王虽是未熟先摘，和马国猫山王的风味有所差异，但由于价格更便宜，精打细算的中国消费者难免会想要尝试，进而冲击马国猫山王在中国的买气。
+
+综上，此次猫山王大跌价，大致可理解为：
+
+但这是否意味着新马一带热爱猫山王的老饕从此享有“榴梿自由”？
+
+那倒未必。
+
+据相关专家及业者估计，马国这一季的榴梿产季将在接下来一两周结束，随着产量减少，猫山王等榴梿品种的价格预料将回扬。
+
+猫山王便宜卖的盛况还能维持多久？（互联网）
+
+从市场供需来看，这波“榴梿大海啸”或许也会将趁榴梿热潮加入种植行业的投机者“洗出场”，届时汰弱留强，供需恢复平衡，猫山王“跳楼大拍卖”的盛况恐怕也会慢慢消散。
+
+马国榴梿相关业者也已经与当地政府合作，来年或将推出认证马国猫山王品牌的溯源机制，借此重新擦亮猫山王的招牌。
+
+这些举措，都有可能让猫山王等名种榴梿重返高价位。
+
+无论如何，就目前而言，无疑仍是轻松入手猫山王大快朵颐的最佳时机，老饕们及时行乐就要趁现在！
+
+榴梿 猫山王 价格 新加坡 马来西亚
 
 
 ---
@@ -6390,6 +6808,12 @@ Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要
 
 *2025-12-11 00:57*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 “我自己做”真的更好？ 又一家咖啡店被摊主接手后咸鱼翻身
 
 许耀泉
@@ -6588,6 +7012,12 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 *2025-12-09 00:00*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
 新闻 投票结果不理想能再来？ 关于中峇鲁组屋HIP得票率不达标的几个问题
 
 许耀泉
@@ -6757,6 +7187,12 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 ### 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲”
 
 *2025-12-05 15:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲”
 

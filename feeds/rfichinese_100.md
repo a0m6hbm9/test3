@@ -6,7 +6,7 @@
 
 发表时间： 20/12/2026 - 11:00 更改时间： 20/12/2026 - 11:00
 
-<div align="center"><img src="https://s.rfi.fr/media/display/f1a2445e-fc5b-11f1-b28f-216aed18483f/w:1024/p:16x9/AP26353717024077.jpg"></div><p align="center"><em>2026年12月19日星期六，在凤凰城举行的“美国转折点”（Turning Point USA）“美国盛会”（AmericaFest 2026）上，副总统JD·万斯在发言时做出手势。（美联社照片/Jae C. Hong）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff1a2445e-fc5b-11f1-b28f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26353717024077.jpg&q=75"></div><p align="center"><em>2026年12月19日星期六，在凤凰城举行的“美国转折点”（Turning Point USA）“美国盛会”（AmericaFest 2026）上，副总统JD·万斯在发言时做出手势。（美联社照片/Jae C. Hong）</em></p>
 
 2026年12月19日星期六，在凤凰城举行的“美国转折点”（Turning Point USA）“美国盛会”（AmericaFest 2026）上，副总统JD·万斯在发言时做出手势。（美联社照片/Jae C. Hong） AP Photo/Jae C. Hong - Jae C. Hong
 
@@ -32,7 +32,7 @@
 
 发表时间： 20/12/2026 - 10:31 更改时间： 20/12/2026 - 11:46
 
-<div align="center"><img src="https://s.rfi.fr/media/display/92cc4c80-fbda-11f1-896a-dda51d11c6f2/w:1024/p:16x9/2026-12-19T160419Z-835419525-RC23BPALD5TS-RTRMADP-3-FRANCE-PROTEST.jpg"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92cc4c80-fbda-11f1-896a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T160419Z-835419525-RC23BPALD5TS-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Gonzalo Fuentes
 
@@ -54,7 +54,7 @@
 
 发表时间： 20/12/2026 - 10:22 更改时间： 20/12/2026 - 10:22
 
-<div align="center"><img src="https://s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -82,7 +82,7 @@
 
 发表时间： 20/12/2026 - 10:10
 
-<div align="center"><img src="https://s.rfi.fr/media/display/c5b4a106-c1ce-11f1-815e-ff8cff4603f0/w:1024/p:16x9/2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc5b4a106-c1ce-11f1-815e-ff8cff4603f0%2Fw%3A1024%2Fp%3A16x9%2F2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg&q=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
 
 一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。 via REUTERS - Vantor
 
@@ -136,7 +136,7 @@
 
 发表时间： 20/12/2026 - 10:08
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6d663eca-fac1-11f1-b9ba-dda51d11c6f2/w:1024/p:16x9/AP26351460403832.jpg"></div><p align="center"><em>配图：2026年12月16日，乌克兰士兵在乌克兰克拉马托尔斯克附近某地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d663eca-fac1-11f1-b9ba-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26351460403832.jpg&q=75"></div><p align="center"><em>配图：2026年12月16日，乌克兰士兵在乌克兰克拉马托尔斯克附近某地。</em></p>
 
 配图：2026年12月16日，乌克兰士兵在乌克兰克拉马托尔斯克附近某地。 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -164,7 +164,7 @@
 
 发表时间： 19/12/2026 - 23:52
 
-<div align="center"><img src="https://s.rfi.fr/media/display/e3c47490-fbfe-11f1-abea-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3c47490-fbfe-11f1-abea-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg&q=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
 
 在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。 via REUTERS - ARSVOM Romanian Agency for Savin
 
@@ -202,7 +202,7 @@
 
 发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
 
-<div align="center"><img src="https://s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -512,7 +512,7 @@ Israeli right wing supporters protest against new PM Eisenkot's government in Te
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -542,7 +542,7 @@ Israeli right wing supporters protest against new PM Eisenkot's government in Te
 
 发表时间： 19/12/2026 - 22:30 更改时间： 19/12/2026 - 22:30
 
-<div align="center"><img src="https://s.rfi.fr/media/display/59342cfe-fbf3-11f1-a2d9-c96e65c7c051/w:1024/p:16x9/2026-12-17T110017Z-1142880166-RC2PXOAXOQTI-RTRMADP-3-AIRLINES-AI.jpg"></div><p align="center"><em>Passengers navigate holiday travel on final day of Thanksgiving holiday weekend, in Chicago</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F59342cfe-fbf3-11f1-a2d9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T110017Z-1142880166-RC2PXOAXOQTI-RTRMADP-3-AIRLINES-AI.jpg&q=75"></div><p align="center"><em>Passengers navigate holiday travel on final day of Thanksgiving holiday weekend, in Chicago</em></p>
 
 Passengers navigate holiday travel on final day of Thanksgiving holiday weekend, in Chicago REUTERS - Kamil Krzaczynski
 
@@ -578,7 +578,7 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 
 发表时间： 19/12/2026 - 22:35
 
-<div align="center"><img src="https://s.rfi.fr/media/display/0aa06d5e-fbf4-11f1-ae71-b345180e84f4/w:1024/p:16x9/2026-12-12T141613Z-87152619-RC276PA2HNXM-RTRMADP-3-SERBIA-BLAST.jpg"></div><p align="center"><em>Explosion at an area housing a chemical industrial compound in Baric</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa06d5e-fbf4-11f1-ae71-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T141613Z-87152619-RC276PA2HNXM-RTRMADP-3-SERBIA-BLAST.jpg&q=75"></div><p align="center"><em>Explosion at an area housing a chemical industrial compound in Baric</em></p>
 
 Explosion at an area housing a chemical industrial compound in Baric REUTERS - Marko Djurica
 
@@ -612,7 +612,7 @@ Explosion at an area housing a chemical industrial compound in Baric REUTERS - M
 
 发表时间： 19/12/2026 - 17:04 更改时间： 19/12/2026 - 17:06
 
-<div align="center"><img src="https://s.rfi.fr/media/display/45aca682-f0ec-11f1-8a6c-6f4f4903fd92/w:1024/p:16x9/2026-11-20T163246Z-320438031-RC22ROALR140-RTRMADP-3-USA-IPO-ANTHROPIC.jpg"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45aca682-f0ec-11f1-8a6c-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-11-20T163246Z-320438031-RC22ROALR140-RTRMADP-3-USA-IPO-ANTHROPIC.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Shannon Stapleton
 
@@ -642,7 +642,7 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 发表时间： 19/12/2026 - 16:24
 
-<div align="center"><img src="https://s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 via REUTERS - Thomas Samson
 
@@ -668,13 +668,13 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 *2026-12-19 17:33｜瑞迪*
 
-<div align="center"><img src="https://s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 18:33
 
 中美两国围绕几天前两国领导人在迈阿密举行的双边会谈中关于台湾议题的不同陈述的争议余音未了，美国总统特朗普18日关于台湾芯片产地的发言又引来台湾外交部的反驳。美国总统当日在佛罗里达州海湖庄园与来访的韩国总统李在明会谈时表示，台湾芯片，准确说是在中国制造……美国总统此番表述，如果仅从外界目前知晓的只言片语来看，显然是在模糊中国大陆与台湾目前本就十分微妙敏感的关系定位。台湾外交部19日发文反驳，强调中华民国与中华人民共和国互不隶属，台湾就是台湾，台湾制造就是台湾制造。台湾国防部下属智库，国防安全研究院副研究员侍建宇先生接受本台电话采访时表示，虽然特朗普此番表述并不十分明确，但从他最近一年来与中国国家主席习近平的互动来看，中期选举后处境被动的特朗普可能确有某种立场修正，但重要的还是美国行政部门的最后定调。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/3bafa714-fbb0-11f1-9a39-216aed18483f/w:1024/p:16x9/AP26352775202731.jpg"></div><p align="center"><em>2026年12月18日，美国总统特朗普在佛罗里达州州海湖庄园与来访的韩国总统李在明会谈时关于台湾芯片在中国制造的表述，引来台湾外交部反驳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3bafa714-fbb0-11f1-9a39-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26352775202731.jpg&q=75"></div><p align="center"><em>2026年12月18日，美国总统特朗普在佛罗里达州州海湖庄园与来访的韩国总统李在明会谈时关于台湾芯片在中国制造的表述，引来台湾外交部反驳。</em></p>
 
 2026年12月18日，美国总统特朗普在佛罗里达州州海湖庄园与来访的韩国总统李在明会谈时关于台湾芯片在中国制造的表述，引来台湾外交部反驳。 © AP - Julia Demaree Nikhinson
 
@@ -718,7 +718,7 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 发表时间： 19/12/2026 - 16:08
 
-<div align="center"><img src="https://s.rfi.fr/media/display/7b3f0fa4-f93b-11f1-89f9-216aed18483f/w:1024/p:16x9/2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg"></div><p align="center"><em>G20东道主特朗普举行了新闻发布会，为峰会画上句号。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7b3f0fa4-f93b-11f1-89f9-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>G20东道主特朗普举行了新闻发布会，为峰会画上句号。</em></p>
 
 G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS - Yves Herman
 
@@ -746,7 +746,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 15:17 更改时间： 19/12/2026 - 16:07
 
-<div align="center"><img src="https://s.rfi.fr/media/display/22b187d4-e1dc-11f1-9b2c-29048b396e03/w:1024/p:16x9/AP2-Mark-Schiefelbein-1.jpg"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F22b187d4-e1dc-11f1-9b2c-29048b396e03%2Fw%3A1024%2Fp%3A16x9%2FAP2-Mark-Schiefelbein-1.jpg&q=75"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
 
 2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因） © AP Photo/Mark Schiefelbein - Mark Schiefelbein
 
@@ -810,7 +810,7 @@ Podcast © FMM
 
 好莱坞大片『沙丘3』本应月底登陆中国，正式公映，这个周末先在北京、上海等地点映，周一周二举行首映礼，一切都安排停当，只因影片服装设计师提了一句：男主角保罗长袍的设计灵感来自达赖喇嘛，点映被撤了，首映礼被一锅端了，12月31日是否公映，许多中国影迷担心他们的希望恐怕要落空了。影片中国发行商传奇东方周六出面道歉，称设计师言论不代表片方立场，也无济于事了。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -1042,7 +1042,7 @@ Podcast © FMM
 
 发表时间： 19/12/2026 - 10:55
 
-<div align="center"><img src="https://s.rfi.fr/media/display/bd3f0c8a-eb01-11f1-8131-1991d4929b54/w:1024/p:16x9/AP26325572482749.jpg"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbd3f0c8a-eb01-11f1-8131-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26325572482749.jpg&q=75"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
 
 2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。 © Thibault Camus / AP Photo
 
@@ -1064,13 +1064,13 @@ Podcast © FMM
 
 *2026-12-17 23:25｜安德烈*
 
-<div align="center"><img src="https://s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:25
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -1080,7 +1080,7 @@ Podcast © FMM
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -1090,7 +1090,7 @@ Podcast © FMM
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -1106,7 +1106,7 @@ Podcast © FMM
 
 电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 
-<div align="center"><img src="https://s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -1130,7 +1130,7 @@ Podcast © FMM
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1154,7 +1154,7 @@ Podcast © FMM
 
 导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 
-<div align="center"><img src="https://s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1170,7 +1170,7 @@ Podcast © FMM
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -1638,7 +1638,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
 
-<div align="center"><img src="https://s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62dfd140-f5dc-11f0-b4ca-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCapture-3289.jpg&q=75"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
 
 民众党籍立委黄国昌资料图片 © 网络图片
 
@@ -1668,7 +1668,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -1700,7 +1700,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -1766,7 +1766,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 
@@ -1794,7 +1794,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -1872,7 +1872,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 17/12/2026 - 23:30
 
-<div align="center"><img src="https://s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
 
 2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
 
@@ -1918,7 +1918,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 17/12/2026 - 22:37
 
-<div align="center"><img src="https://s.rfi.fr/media/display/d43e6342-fa22-11f1-b938-216aed18483f/w:1024/p:16x9/2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
 
 图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
 
@@ -1954,7 +1954,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 22:32
 
-<div align="center"><img src="https://s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
 
 2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。 REUTERS - Marco Bello
 
@@ -1994,13 +1994,13 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -2038,7 +2038,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -2092,7 +2092,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -2114,7 +2114,7 @@ Chine © 网络
 
 发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 
-<div align="center"><img src="https://s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
 
 2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。 Yoan Valat/Pool EPA via AP - Yoan Valat
 
@@ -2406,7 +2406,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 25/10/2026 - 15:58
 
-<div align="center"><img src="https://s.rfi.fr/media/display/4cae1ada-d083-11f1-92d7-5b4a75578ebb/w:1024/p:16x9/000-D4B78YJ.jpg"></div><p align="center"><em>2026年10月24日，法国南部蒙彼利埃的示威活动中，催泪瓦斯烟雾中的人。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4cae1ada-d083-11f1-92d7-5b4a75578ebb%2Fw%3A1024%2Fp%3A16x9%2F000-D4B78YJ.jpg&q=75"></div><p align="center"><em>2026年10月24日，法国南部蒙彼利埃的示威活动中，催泪瓦斯烟雾中的人。</em></p>
 
 2026年10月24日，法国南部蒙彼利埃的示威活动中，催泪瓦斯烟雾中的人。 AFP - SYLVAIN THOMAS
 
@@ -2446,7 +2446,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 24/10/2026 - 23:17
 
-<div align="center"><img src="https://s.rfi.fr/media/display/5b3a979c-cff0-11f1-b1de-4d317af013fd/w:1024/p:16x9/2026-10-24T184228Z-183938630-RC2R9OATNU8N-RTRMADP-3-FRANCE-PROTEST.jpg"></div><p align="center"><em>Second nationwide day of protests against the cost of living in France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b3a979c-cff0-11f1-b1de-4d317af013fd%2Fw%3A1024%2Fp%3A16x9%2F2026-10-24T184228Z-183938630-RC2R9OATNU8N-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Second nationwide day of protests against the cost of living in France</em></p>
 
 Second nationwide day of protests against the cost of living in France REUTERS - Hannah McKay
 
@@ -2498,7 +2498,7 @@ Second nationwide day of protests against the cost of living in France REUTERS -
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2534,7 +2534,7 @@ Second nationwide day of protests against the cost of living in France REUTERS -
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2866,7 +2866,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -2994,7 +2994,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3104,7 +3104,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 

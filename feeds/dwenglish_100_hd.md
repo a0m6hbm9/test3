@@ -1,4 +1,4 @@
-### Germany news: Magdeburg marks two years since market attack
+### Germany news: Magdeburg marks 2 years since Christmas market attack
 
 *2026-12-20 10:16*
 

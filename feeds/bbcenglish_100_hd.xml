@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T09:37:08+00:00</updated>
+  <updated>2026-12-20T11:14:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
     <title>Eisenkot says government 'will not surrender' as Israel protests turn violent</title>
-    <updated>2026-12-20T09:24:29+00:00</updated>
+    <updated>2026-12-20T11:14:22+00:00</updated>
     <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
     <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
-    <published>2026-12-20T09:24:29+00:00</published>
+    <published>2026-12-20T11:14:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
@@ -131,6 +131,16 @@
     <published>2026-12-20T07:27:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
+    <title>Jordan executes three men over deadly church shooting</title>
+    <updated>2026-12-20T10:57:22+00:00</updated>
+    <content type="html"><![CDATA[<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw144zz42exeo"/>
+    <summary>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</summary>
+    <published>2026-12-20T10:57:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp8686d0k52o</id>
     <title>Australia's Home Affairs department hit in latest wave of cyber-attacks</title>
     <updated>2026-12-20T05:26:43+00:00</updated>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckddd77d0769o"/>
     <summary>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.</summary>
     <published>2026-12-20T09:37:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o</id>
-    <title>The Papers: 'Labour's civil war over King' and 'The greatest gift of all'</title>
-    <updated>2026-12-20T05:37:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o"/>
-    <summary>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.</summary>
-    <published>2026-12-20T05:37:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo</id>

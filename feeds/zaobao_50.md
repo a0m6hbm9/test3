@@ -1054,7 +1054,7 @@ AI仍然是重要的增长动力。尽管AI供应链有不少不确定性，不�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe443743c6796f88d9f9d70afccd3387f960e8f8a2c986c7d4db324abefe4df7c&q=75"></div><p align="center"><em>美元走强及晶片出口限制夹击 亚细安股市濒临熊市水平</em></p>
 
-<div align="center"><img src="https://cassette.sphdigital.com.sg/image/zaobao/c2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1&q=75"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
 
 虽然科技股带动大部分盈利增长，但新兴市场的投资机遇远不止于此。中东地缘政治局势紧张推高能源价格，而发达市场持续面对财政赤字，加上须要以较高利率为债务再融资，可能令债券孳息率维持高企。
 

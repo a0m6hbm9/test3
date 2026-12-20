@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1AGhy8bFGx/
+
+*2026-12-20 10:31｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AGhy8bFGx/
+
+
+---
+### https://youtu.be/Z-iVhyobU1o?si=g_kCyhpC9yG-7QQ9求証
+
+*2026-12-20 10:30｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/Z-iVhyobU1o?si=g_kCyhpC9yG-7QQ9求証
+
+
+---
 ### ⚠️Apple重要通知⚠️
 
 *2026-12-20 10:24｜Cofacts 真的假的（社群查核資料）*

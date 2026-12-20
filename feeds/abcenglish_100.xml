@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T08:52:30+00:00</updated>
+  <updated>2026-12-20T10:43:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040</id>
+    <title>Hundreds arrested as France cracks down on cost-of-living protests</title>
+    <updated>2026-12-20T10:43:35+00:00</updated>
+    <author>
+      <name>Rex Siu</name>
+    </author>
+    <content type="html"><![CDATA[<p>French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040"/>
+    <summary>French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.</summary>
+    <category term="Protests and Demonstrations"/>
+    <published>2026-12-20T10:43:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882</id>
     <title>Black Caps deservedly in the box seat against injury-ravaged Australia</title>
@@ -347,20 +361,5 @@
     <category term="State and Territory Parliament"/>
     <category term="Government and Politics"/>
     <published>2026-12-20T00:15:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090</id>
-    <title>Australia with mountain to climb after horror day of injuries in Adelaide</title>
-    <updated>2026-12-20T00:08:01+00:00</updated>
-    <author>
-      <name>Chris De Silva and Dean Bilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"/>
-    <summary>Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-20T00:08:01+00:00</published>
   </entry>
 </feed>

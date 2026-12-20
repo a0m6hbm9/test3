@@ -1,8 +1,186 @@
+### 雅加达暴雨淹热门购物区 恶劣天气料持续至明天
+
+*2026-12-20 19:04｜8world*
+
+摘要：雅加达19日遭强风暴雨侵袭，多区水灾；住宅区积水最深约50公分。
+
+布洛克M、格罗拉蓬卡诺体育场等地道路和商铺受淹，部分积水在雨停后逐渐消退。
+
+气象局预测大雅加达仍可能有中到大雨、雷电和强风，极端天气料持续至21日。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_jakarta_floods.jpg%3Fitok%3DF6pdNskd&q=75"></div>
+
+印尼雅加达暴雨成灾，多条道路被水淹没，当地热门购物餐饮区也遭殃。（图：网络视频截图）
+
+印度尼西亚首都雅加达遭强风暴雨侵袭，多个地区发生水灾，其中一个住宅区积水深达 50 公分，多条道路被水淹没，就连当地热门购物及餐饮区也未能幸免。这场极端天气预料持续至明天（ 21 日）。
+
+综合印尼媒体 DetikNews 和印尼国家通讯社（ ANTARA ）报道，雅加达昨天（ 19 日）中午开始下起暴雨，克芒（ Kemang ）和曼邦普拉帕坦（ Mampang Prapatan ）等地区受到影响。
+
+社交媒体流传的视频显示，当地知名购物及餐饮区布洛克 M （ Blok M ）一带街道被水淹没，积水涌入沿街商铺。当地购物中心 Blok M Square 的停车场、地下卸货区，以及 Blok M Hub 也出现积水。
+
+雅加达地方灾害管理局表示，布洛克 M 一带积水一度深达 30 至 40 公分，中雅加达格罗拉蓬卡诺体育场（ Gelora Bung Karno ）附近道路也出现 20 至 30 公分深的积水。
+
+截至昨天下午 5 点，雅加达仍有一个住宅区和两条道路被水淹没。
+
+其中，西雅加达北苏卡布米（ Sukabumi Utara ）住宅区积水深约 50 公分，克芒拉亚路和北克芒路的积水则深约 30 公分。
+
+雅加达地方灾害管理局昨晚（ 19 日）表示，随着降雨停止，布洛克 M 和格罗拉蓬卡诺体育场一带的积水已逐渐消退。
+
+当局指出，这次积水主要是因为短时间内降雨量过大，雨水无法及时排走。
+
+相关部门已派员到受影响地区监测灾情、抽走积水，并确保排水系统畅通。
+
+不过，印尼气象、气候和地球物理局（ BMKG ）预测，大雅加达地区仍可能出现中到大雨，并伴随雷电和强风。预料，这场极端天气将延续至明天（ 21 日）。
+
+当局呼吁居住在水灾高风险地区的居民密切留意天气及水位变化，并提醒驾驶人士不要贸然驶入积水路段。
+
+標籤：印度尼西亚、Indonesia、雅加达、Jakarta、强风暴雨、水灾、rainstorm、flood
+
+
+---
+### 巴西女记者直播手机突被抢 窃贼逃跑意外拍下自己样貌
+
+*2026-12-20 18:44｜8world*
+
+摘要：巴西女记者19日在里约热内卢街头直播时，手机被骑摩托车男子抢走。
+
+手机逃跑期间仍在拍摄，意外清楚拍下涉案男子样貌，过程也通过电视直播曝光。
+
+里约热内卢州军警已加强事发地区巡逻并追查男子；目前未传出落网消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_reporter_mobile_phone_snatched_during_livestreaming.jpg%3Fitok%3DMmIxElHD&q=75"></div>
+
+巴西一名女记者在街头进行新闻直播时，手机突然被一名骑摩托车的男子抢走。（图：Reddit/@Wellthatsucks）
+
+巴西一名女记者在街头进行新闻直播时，手机突然被一名骑摩托车的男子抢走。没想到手机在男子逃跑期间仍继续拍摄，意外拍下窃贼的样貌，整个过程也通过电视直播曝光。
+
+综合巴西电视台 SBT 和媒体 Notícias da TV 报道，这起事件于昨天（ 19 日）发生在里约热内卢（ Rio de Janeiro ）。
+
+事发时，巴西电视台女记者卡瓦略（ Bruna Carvalho ）在进行直播时，一名男子骑着摩托车突然加速驶近，随后从她身旁抢走正在用于直播的手机。卡瓦略发现手机被抢后，当场惊呼 “ 有小偷 “ 。
+
+不过，男子显然没有立即发现手机仍在拍摄。画面显示，他骑着摩托车逃跑期间，镜头一度对准自己的脸，清楚拍下样貌。
+
+手机之后继续拍摄部分逃跑过程，直到男子停下摩托车并关闭手机，直播才中断。
+
+在电视台目睹整个过程的新闻主播杜特拉（ Darlisson Dutra ）对事件感到震惊和愤怒，除了声援女记者，也敦促警方尽快找到涉案男子，并强调警方须给当地民众一个交代。
+
+里约热内卢州军警部门随后发文告表示，得知事件后已下令加强事发地区的巡逻，并追查涉案男子。
+
+標籤：巴西、Brazil、里约热内卢、Rio de Janeiro、现场直播、livestreaming、记者、reporter、盗窃、snatch theft
+
+
+---
+### 我国体育健儿今年屡创佳绩 新生代蓄势待发再攀高峰
+
+*2026-12-20 18:34｜8world*
+
+摘要：我国体育健儿今年在国际赛场上屡创佳绩，包括短跑名将珊蒂在亚运会成功卫冕，以及击剑队创下历来最佳战绩。
+
+年仅16岁的武术小将黄喆𪥰在青年奥运会上勇夺金牌，结束我国长达12年的青奥运金牌荒。
+
+随着新一代选手逐渐崭露头角，我国体坛未来将着重培养年轻人才，推动我国体育事业再攀高峰。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Ftye_shanti.jpeg%3Fitok%3D8bExAHz3&q=75"></div>
+
+我国体育健儿今年都屡屡取得突破，赢得历史性的胜利，包括在亚运会上成功卫冕的我国短跑名将珊蒂。（图：新加坡全国奥理会/Kong Chong Yew）
+
+无论是亚洲最高水平的体育赛事，还是世界级的青年赛事，我国体育健儿今年都屡屡取得突破，赢得历史性的胜利。随着新一代选手逐渐崭露头角，未来的重点已经转向培养年轻人才，以便他们更好地接过接力棒，推动我国体坛再攀高峰。
+
+从我国短跑名将珊蒂成功卫冕，再到击剑队创下历来最好战绩，新加坡团队的体育健儿在今年的日本名古屋亚运会上，不断突破，写下新的里程碑。
+
+新加坡击剑运动员黄颉歆说：“积累比赛经验对于我们在国际赛场上取得成绩至关重要。而且我觉得，当年轻击剑运动员看到前辈们取得好成绩时，这本身就是一种很好的激励与鼓舞。”
+
+我国体坛的新生代，今年也交出亮眼成绩单。年仅16岁的武术小将黄喆𪥰在塞内加尔举行的青年奥运会上勇夺金牌，结束了我国在青奥运长达12年的金牌荒。
+
+新加坡武术运动员黄喆𪥰表示：“随着我逐步迈向成年组赛事，我还有很大的进步空间。我希望能把这次累积的经验和学到的东西，运用到未来的比赛中。”
+
+无论目标大小，我国新一代选手都已蓄势待发，朝着更快、更高、更强的目标迈进。
+
+標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
+
+
+---
+### 2027年元旦 将迎500万多多头奖
+
+*2026-12-20 18:22｜8world*
+
+摘要：2027年的脚步越来越近，新加坡博彩公司将在元旦当天，开出彩奖金高达500万元的多多头奖。
+
+根据新加坡博彩公司官方网站的信息，元旦多多的头奖奖金为500万元，开彩时间定于2027年1月1日（星期五）晚上9点30分。
+
+除了元旦多多，博彩公司预计之后也会按照惯例，在农历新年前后再次推出头奖高达500万元的团圆多多，以及羊年的千万红包多多。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F02%2F01%2Fsingaporepool.jpg%3Fitok%3DFBsG5Nzo&q=75"></div>
+
+新加坡博彩公司投注站。（图：Kevin Kwang）
+
+2027年的脚步越来越近，新加坡博彩公司将在元旦当天，开出彩奖金高达500万元的多多头奖。
+
+此外，全岛各地的投注站将从12月28日傍晚6时10分起，开始发售10元和20元的元旦多多彩包。
+
+按照惯例，每逢重大节庆，新加坡博彩公司都会推出应节主题多多，为佳节增添喜庆气氛。
+
+不过，500万元的团圆多多和千万红包多多，具体的开彩日期及相关安排，仍有待博彩公司进一步公布。
+
+標籤：元旦多多、新加坡博彩公司、TOTO、Singapore Pools
+
+
+---
+### Kopitiam明起推出年终优惠 顾客0.50元可买热咖啡或茶
+
+*2026-12-20 17:18｜8world*
+
+摘要：平价集团旗下的Kopitiam食阁，将在全岛70家分店再次推出受欢迎的年终优惠，预计可以让公众和职总会员省下至少50万元。
+
+公众可以从明天（21日）起到12月31日，以0.50元的价格购买一杯热咖啡或热茶。职总会员则可以在每天上午特定时段，以1元的价格购买招牌早餐套餐。
+
+另外，Kopitiam食阁14家“想吃面”摊位，也将在优惠活动期间推出鱼圆面优惠。无论干捞或汤面，每碗均可享有2元折扣，售完为止。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fdesign_untitled_30.png%3Fitok%3DoIfJP7vA&q=75"></div>
+
+Kopitiam连锁食阁咖啡店推出为期11天的优惠。（图：Facebook/kopitiam.biz、Facebook/黄志明）
+
+平价集团旗下的Kopitiam食阁，将在全岛70家分店再次推出受欢迎的年终优惠。公众可以从明天（21日）起到12月31日，以0.50元的价格购买一杯热咖啡或热茶。职总会员则可以在每天上午特定时段，以1元的价格购买招牌早餐套餐。 平价集团今天（12日）发文告表示，为期11天的这项年终优惠活动，预计可以让公众和职总会员省下至少50万元。 所有顾客全天候都可以在参加活动的70家Kopitiam食阁，享有每杯只需0.50元的热咖啡（kopi）或热茶（teh）。 职总会员只需出示实体或数码版银色NTUC会员卡，就可以在每天上午7点30分至11点期间，以1元的价格购买一份Kopitiam招牌早餐套餐。 另外，Kopitiam食阁14家“想吃面”摊位，也将在优惠活动期间推出鱼圆面优惠。无论干捞或汤面，每碗均可享有2元折扣，售完为止。 平价集团总裁韦朴（Vipul Chawla）说：“在平价集团，我们致力于让日常生活必需品保持在人人负担得起的水平，而这不仅限于购物篮里的杂货。从早晨的一杯咖啡，到一顿丰盛的餐食，我们希望让新加坡所有人都能以更实惠的价格，享用他们喜爱的日常食品。” 韦朴也表示，平价集团会继续协助家庭节省开销，轻松迎接新年。 职总秘书长黄志明则说：“每天在餐饮开销上省下的每一块钱，都回到家庭口袋里。因此很高兴看到平价集团为新加坡所有人带来年终优惠。我们的工会会员也能通过1元早餐套餐，享有额外优惠。” 黄志明指出，职总将继续与旗下具有社会影响力的企业及伙伴携手合作，寻找更多方法，减轻员工及他们家人的生活成本压力。
+
+標籤：平价集团、Kopitiam、餐饮优惠、FairPrice Group
+
+
+---
 ### 澳门庆祝回归27周年 特区政府金莲花广场举行升旗仪式
 
 *2026-12-20 18:19｜8world*
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--kaOEYz9i--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?itok=xRVxH9La"></div>
+摘要：澳门今天庆祝回归中国大陆27周年，上午在金莲花广场举行升旗仪式。
+
+澳门行政长官岑浩辉表示，将带领澳门更好融入国家发展大局。
+
+岑浩辉下午前往北京述职，汇报澳门经济、政治和社会情况。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -12,13 +190,15 @@
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
 
+標籤：回归中国大陆、升旗仪式、岑浩辉
+
 
 ---
 ### 牛车水年货市场1月8日起开市 腊味商6000元标下两个旺摊
 
 *2026-12-20 17:32｜蔡可涵*
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jb6dwa8H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/chinatown01.jpeg?itok=LT8CEUvf"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fchinatown01.jpeg%3Fitok%3DLT8CEUvf&q=75"></div>
 
 腊味商叶伟强以约6000元成功标下位于史密斯街与丁加奴街交界处的两个“旺摊”。
 
@@ -78,7 +258,7 @@
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zyNlZW1P--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral.jpg?itok=FSBsUKCP"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral.jpg%3Fitok%3DFSBsUKCP&q=75"></div>
 
 柔佛州务大臣翁哈菲兹视察新山拉庆中央车站的卫生及设施维修情况。（图：Facebook/Onn Hafiz Ghazi）
 
@@ -92,17 +272,15 @@
 
 他也强调，定期重访曾经视察的地点十分重要，除了能亲自了解实际情况，也能确保早前发现的问题获得解决，并维持改善成果。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ntRR80R7--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_2.jpg?itok=_05BfODE"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral_2.jpg%3Fitok%3D_05BfODE&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--4LimT_B3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_3.jpg?itok=lG848X-V"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral_3.jpg%3Fitok%3DlG848X-V&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--paxxYV-Z--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_5.jpg?itok=kMudSQVa"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral_5.jpg%3Fitok%3DkMudSQVa&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--h3NKSXgb--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_1.jpg?itok=P4Psj0sp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral_1.jpg%3Fitok%3DP4Psj0sp&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--XmfJ_1gz--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_4.jpg?itok=fgY346tY"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_onn_hafiz_visits_larkin_sentral_4.jpg%3Fitok%3DfgY346tY&q=75"></div>
 
 標籤：马来西亚、Malaysia、柔佛州、Johor、拉庆中央车站、Larkin Terminal、翁哈菲兹、Onn Hafiz Ghazi
 
@@ -122,7 +300,7 @@
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--bs19YfgO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_170808.png?itok=0taM8cAO"></div><p align="center"><em>事发现场。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_170808.png%3Fitok%3D0taM8cAO&q=75"></div><p align="center"><em>事发现场。（图：路透社）</em></p>
 
 印度东部一座煤矿发生爆炸 ，死亡人数升至50人。由于矿井内积水严重影响搜救，印度军方潜水员今天（20日）加入搜救队伍，在矿井内展开搜寻工作。目前约有八名矿工仍下落不明。
 
@@ -137,10 +315,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 此次致命爆炸事故不仅暴露了印度煤矿安全管理的漏洞，也引发了对私营企业参与国有煤矿运营模式的广泛讨论。
 
 据报道，今年印度煤矿事故死亡人数接近100人，几乎是2022年同期的三倍。事故频发引发工会和专家呼吁，要求停止私营企业运营国有煤矿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：煤矿、煤矿爆炸、coal mine
 
@@ -162,7 +336,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--74XT_tNY--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_165638.png?itok=4KE_Q_ql"></div><p align="center"><em>示威者。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_165638.png%3Fitok%3D4KE_Q_ql&q=75"></div><p align="center"><em>示威者。（图：法新社）</em></p>
 
 ，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。
 
@@ -180,21 +354,17 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--nS7-jt1U--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_165638.png?itok=GaGjdoGT"></div>
-
 内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--d7OCzvMX--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/20/2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg?itok=DQZbuRTq"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DDQZbuRTq&q=75"></div>
 
 以色列右翼示威抗议新政府 与警冲突五警伤30人被捕
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--7c-pVx2X--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/14/2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG?itok=v17O7w2p"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG%3Fitok%3Dv17O7w2p&q=75"></div>
 
 【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Uq_b_fyZ--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/29/screenshot_2026-11-29_065712.png?itok=bq91gz_A"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2Fscreenshot_2026-11-29_065712.png%3Fitok%3Dbq91gz_A&q=75"></div>
 
 標籤：内坦亚胡、艾森科特、示威者、protests
 
@@ -214,7 +384,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FcW9B9Xo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_jordan_greek_orthodox_church_shooting.jpg?itok=q60d_zk0"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_jordan_greek_orthodox_church_shooting.jpg%3Fitok%3Dq60d_zk0&q=75"></div>
 
 约旦一座希腊东正教教堂今年10月发生枪击事件后，民众和安全部队人员聚集在教堂外。（图：法新社）
 
@@ -242,6 +412,10 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 当地法院之后虽然继续判处死刑，但多年没有实际执行。直到 2014 年，约旦恢复执行死刑，一次过绞刑处决 11 名谋杀罪犯，当时曾引起人权组织批评。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2mQREZwh--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F27%2Fw_2.jpg%3Fitok%3D-pB6oRlO&q=75"></div><p align="center"><em>约旦打击叙利亚武装分子匿藏点 为教堂遇袭报复</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F2026-10-26_11h52_48.png%3Fitok%3DpKMvZmvN&q=75"></div><p align="center"><em>约旦教堂发生枪击案 安全部队逮捕三名嫌犯</em></p>
+
 標籤：约旦、Jordan、死刑、Death Sentence、恐怖袭击、教堂、terrorist attacks、church
 
 
@@ -260,7 +434,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--k413aB0E--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_163809.png?itok=N7QX_8oj"></div><p align="center"><em>克里米亚大桥。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163809.png%3Fitok%3DN7QX_8oj&q=75"></div><p align="center"><em>克里米亚大桥。（图：法新社）</em></p>
 
 俄罗斯官员表示，乌克兰再次使用无人机和导弹，攻击俄军占领的克里米亚半岛的大桥，导致铁路交通两天内第二度中断。
 
@@ -270,219 +444,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 克里米亚大桥在2018年由俄罗斯总统普京主持开通，是连接俄罗斯本土与克里米亚半岛的重要交通通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 贵州女子结婚八次 三名“前夫”追讨逾41万人民币彩礼
-
-*2026-12-20 16:32｜8world*
-
-摘要：贵州30岁陈姓女子3年多内结婚8次，3名男子向她追讨合计约41万3000元人民币彩礼。
-
-山东张姓男子称9月登记结婚并支付11万5000元后，女方在其家住两晚便离开；湖南、安徽男子也涉彩礼纠纷。
-
-法院审理她与第八任丈夫离婚案时，认为行为涉嫌诈骗，驳回起诉并移交警方调查；女子否认故意骗婚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--iaWRlqmE--/c_crop,h_394,w_701,x_10,y_92/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?itok=85wQXaG5"></div>
-
-中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
-
-中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。法院在审理女子与第八任丈夫的离婚案件时，发现她的行为涉嫌诈骗，已将相关材料移交警方调查。
-
-中国极目新闻报道，山东聊城一名38岁张姓男子早前急于成家，通过网络认识一名媒人，并于今年9月23日在湖南邵东市与这名陈姓女子相亲。
-
-两人见面隔天便签订协议，男方承诺支付14万元人民币（约2万7200新元）的彩礼，并在支付其中7万元人民币（约1万3600新元）后，与女方登记结婚。
-
-由于彩礼尚未付清，陈姓女子没有立即随丈夫返回山东。张姓男子随后趁中国国庆长假前往贵州，再支付4万5000元人民币（约8740新元），妻子这才随他回家。
-
-不过，陈姓女子在男方家中仅住了两晚便离开，此后再也没有回来。
-
-张姓男子说，女方相亲时自称只结过一次婚，他后来才发现，自己竟是她的第八任丈夫。
-
-他透露，自己当初为了结婚，不惜以高息向他人借钱支付彩礼，如今却连一分钱也没有讨回。
-
-张姓男子进一步打听后发现，湖南及安徽也有男子与陈姓女子发生彩礼纠纷。
-
-湖南一名25岁曾姓男子于今年6月26日与陈姓女子相亲，两人当天便登记结婚。男方支付了17万8000元人民币（约3万4600新元）的彩礼，以及5万元人民币（约9710新元）的婚介费。
-
-陈姓女子在男方家中住了四五天后，便以工作为由离开，之后又以各种理由向男方索要钱财。
-
-两人于9月7日签署离婚协议，女方同意退还彩礼，但至今仍未履行承诺。
-
-签署离婚协议仅17天后，她便与张姓男子登记结婚。
-
-另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--7wpCQPcA--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/canva_67.png?itok=JAR3Lb7f"></div>
-
-张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
-
-陈姓女子受访时承认自己结过八次婚，但否认故意骗婚，并声称婚姻破裂并非她的责任。
-
-对于为何未能退还彩礼，她声称自己曾因诈骗罪入狱，加上与朋友合伙经营的店铺出现亏损，因此无力退款。
-
-法院刑事判决书显示，陈姓女子曾伪造房产证，骗取近31万元人民币（约6万新元）的购房款，并于2018年因合同诈骗罪被判监三年。
-
-陈姓女子于今年11月6日向法院提出离婚，并表示愿意退还张姓男子5万元人民币（约9710新元）的彩礼。
-
-不过，山东聊城当地法院经调查发现，陈姓女子在过去三年多内共办理了八次结婚登记手续。
-
-法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
-
-受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：中国、China、结婚、骗婚、marriage、彩礼
-
-
----
-### 新山男子持“枪”逛街头 警方证实并非真枪
-
-*2026-12-20 16:26｜8world*
-
-摘要：新山一名男子持疑似手枪物件在街头行走引关注；警方调查后证实是两把玩具枪。
-
-警方在社媒发现相关贴文后，在至达城苏丽雅路一带找到涉事男子。
-
-初步调查显示男子有健康问题，警方已送他到甘拔士柏迈医院进一步检查，并吁公众勿散播未经证实消息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--akt9tWU5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_bandar_seri_alam_man_found_with_gun.jpg?itok=difzYhlG"></div>
-
-一名男子手持疑似手枪的物件在街头行走，引起民众关注。（图：Threads/@jsnrgn）
-
-马来西亚柔佛州新山一名男子手持疑似手枪的物件在街头行走，引起民众关注。警方展开调查后找到男子，并证实他携带的是两把玩具枪。
-
-马国媒体《中国报》报道，新山至达城（Bandar Seri Alam）警区副主任维克多加内山今天（20日）发布文告表示，警方在社交媒体Facebook一个群组发现一则贴文，画面显示一名男子手持疑似手枪的物件在街头行走。
-
-警方掌握有关消息后展开调查，并在至达城苏丽雅路（Jalan Suria）一带找到涉事男子。
-
-警方检查后，在男子身上发现两把玩具枪，证实并非真正枪械。
-
-初步调查显示，男子患有健康问题，过去曾在甘拔士柏迈医院（Hospital Permai）接受治疗。警方随后将他送往该医院接受进一步检查。
-
-警方呼吁公众不要妄加揣测或散播未经证实的消息，以免引起不必要的恐慌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：马来西亚、柔佛州、新山、Malaysia、Johor、Johor Bahru、手枪、玩具枪、pistol
-
-
----
-### 伊朗下令禁售《GTA 6》 因涉暴力裸露吸毒酗酒内容
-
-*2026-12-20 16:28｜8world*
-
-摘要：伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6）。
-
-监管方称，游戏含暴力、裸露、性内容、吸毒、酗酒和犯罪活动等情节。
-
-伊朗此前也曾因内容问题限制该系列前几部作品。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--PIg_liLo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_162808.png?itok=PZQWNECo"></div><p align="center"><em>《侠盗猎车手6》。（图：路透社）</em></p>
-
-伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6），理由是游戏含有暴力、裸露、色情内容，以及吸毒和酗酒情节。
-
-法新社报道，伊朗国家电脑游戏基金会负责监管的副总监艾哈迈迪（Reza Ahmadi）星期六（19日）表示，“由于这款作品的内容性质和相关审查结果，犯罪内容认定委员会已宣布，禁止通过网站及零售商发行和出版该游戏。”
-
-他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
-
-此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。
-
-標籤：侠盗猎车手6、GTA VI、暴力、裸露、吸毒
-
-
----
-### 中国湖南江西湖北遭强降雪多地结冰 当局加强除冰与交通管制
-
-*2026-12-20 16:16｜8world*
-
-摘要：中国中东部湖南、江西、湖北遭遇强降雪，多地道路和桥梁结冰。
-
-湖南凤凰部分高速路段结冰，交警19日实施临时交通管制。
-
-江西南昌派出400名应急人员除冰；湖北咸宁、荆州部分高速和跨江桥梁也结冰。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--sBoFa1cu--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_161609.png?itok=Bq058kff"></div>
-
-工作人员正在清除桥面上的积雪。（图：新华社）
-
-中国中部和东部的湖南、江西和湖北三个省份遭遇强降雪，多地道路和桥梁出现结冰情况。有关部门加强除雪除冰和交通管制工作，确保道路畅通，保障居民出行安全和农业生产。
-
-其中，湖南省凤凰县昨天（19日）出现中到大雪，导致部分高速公路路段结冰，交警实施临时交通管制。
-
-另外，江西省南昌市也降雪，导致桥梁和山区道路结冰风险增加。当局派出400名应急人员，应对道路结冰情况。
-
-湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
-
-咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：积雪、交通管制、强降雪、heavy snow
-
-
----
-### 胡塞武装无人机袭击沙特液化石油气公司 联军誓言强硬回应
-
-*2026-12-20 15:55｜8world*
-
-摘要：沙特领导的联军称，也门胡塞武装以无人机袭击吉达一家液化石油气公司。
-
-联军表示已立即应对，并誓言强硬回应针对平民和民用基础设施的袭击。
-
-联军未公布伤亡或损毁；胡塞武装此前警告将袭击沙特红海港口，以报复拉斯伊萨港遇袭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--E4bGYmIN--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_155516.png?itok=ki84yNQY"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
-
-沙特阿拉伯领导的联军表示，也门胡塞武装发动无人机袭击，攻击沙特西部城市吉达（Jeddah）的一家液化石油气公司。联军誓言作出强硬回应。
-
-《法新社》报道，沙特领导的联军发言人表示，有关部门已立即展开应对工作。
-
-发言人也说，胡塞武装针对平民和民用基础设施的袭击，将遭到强硬回应。
-
-不过，联军尚未公布这次袭击造成的人员伤亡或设施损毁情况。
-
-胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：阿拉伯联军、无人机袭击、袭击、Houthis
 
 
 ---
@@ -500,7 +462,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--LYno3y2H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/christmas.jpeg?itok=Zk-59X6r"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fchristmas.jpeg%3Fitok%3DZk-59X6r&q=75"></div>
 
 本地未来两周预计将会出现更多雷阵雨，受访户外圣诞市集摊贩表示，生意在下雨天有所减少。
 
@@ -520,8 +482,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 户外圣诞市集主办方林琳丽表示：“我们设有可容纳约80到100人的冷气休息区，每个摊位也都装有防雨帘。我们还增设了一些摊位，让访客在下雨时可以到那里避雨。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
 標籤：圣诞节、圣诞市集、Christmas market、雨天
 
 
@@ -540,15 +500,13 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--mikE29Ef--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/red_cross_charity.jpeg?itok=Ney2IaLq"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fred_cross_charity.jpeg%3Fitok%3DNey2IaLq&q=75"></div>
 
 新加坡红十字会在年底佳节期间，通过为公众包装礼物的方式筹款。
 
 距离2026年结束还有不到两个星期，本地一些慈善机构正加紧筹款，争取在年底前达到筹款目标。面对筹款环境充满挑战，一些机构尝试开拓新的筹款渠道，包括鼓励公众每月定期捐款，以及动员更多年轻人参与筹款活动。 本地慈善机构The Red Pencil趁年底举办义卖会，通过出售各类商品，为有需要的群体筹集善款。不过，由于一些企业削减捐款，机构自2011年成立以来，首次面对捐款额显著下滑的情况。 机构执行董事沈秀青接受访问时说：“我们收到的捐款减少了近50%，这可能同目前的经济环境有关。” 她指出，不少企业和家庭都感受到经济压力，这可能是捐款减少的原因之一。 与此同时，越来越多人希望通过艺术治疗寻求心理健康支援，机构因此正探讨申请政府津贴，以维持服务并应付日益增长的需求。 机构也观察到，越来越多年轻人主动参与筹款，通过举办义跑活动、制作手工贺卡等方式筹集善款。
 
 另一方面，新加坡红十字会今年收到的捐款额与去年大致持平。不过，随着我国人口老龄化，机构的乐龄人士服务需求增加了约一成。 新加坡红十字会资源开发主任邓永胜指出，筹款活动的成效越来越难以预测，捐助者的捐款方式也在改变，因此机构必须尝试更多元化的筹款方式。 为了筹集善款，支持医疗接送和居家安全监测等服务，红十字会也趁年底佳节期间，通过为公众包装礼物的方式筹款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：慈善机构、捐款
 
@@ -568,7 +526,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--InbLVajd--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot1.jpeg?itok=K5Hyvlce"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot1.jpeg%3Fitok%3DK5Hyvlce&q=75"></div>
 
 企业希望借助吉祥物吸引顾客拍照，并通过顾客在社交媒体分享的照片，增加品牌曝光率。
 
@@ -586,11 +544,11 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 有受访家庭认为，吉祥物不仅能同孩子互动，为他们留下美好回忆，也反映酒店在营造节日气氛方面花了不少心思。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--pLe4U4dw--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/christmasmascot_0.jpeg?itok=PfONcJJU"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchristmasmascot_0.jpeg%3Fitok%3DPfONcJJU&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--d26LcgAe--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot2.jpeg?itok=nyveH21R"></div><p align="center"><em>酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot2.jpeg%3Fitok%3DnyveH21R&q=75"></div><p align="center"><em>酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IMC1U1O9--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot.jpeg?itok=ukYTHoY_"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot.jpeg%3Fitok%3DukYTHoY_&q=75"></div>
 
 除了传统吉祥物，人工智能技术也开始融入一些家庭的节日布置。
 
@@ -602,11 +560,11 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 家人也考虑在农历新年为立牌换装，以便在不同节日继续使用。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--f895CR9r--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.13_pm.jpeg?itok=CePAGYdz"></div><p align="center"><em>家人考虑在农历新年为立牌换装，以便在不同节日继续使用。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm.jpeg%3Fitok%3DCePAGYdz&q=75"></div><p align="center"><em>家人考虑在农历新年为立牌换装，以便在不同节日继续使用。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--w13WwWKR--/c_crop,h_900,w_1600,x_0,y_171/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.24_pm.jpeg?itok=y6-DqKNc"></div><p align="center"><em>圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.24_pm.jpeg%3Fitok%3Dy6-DqKNc&q=75"></div><p align="center"><em>圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--q7tpsQnx--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.13_pm_1.jpeg?itok=XXpdQwPn"></div><p align="center"><em>家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm_1.jpeg%3Fitok%3DXXpdQwPn&q=75"></div><p align="center"><em>家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌。（图：黄韵霓）</em></p>
 
 科技公司Evolvex今年开始推出人工智能互动立牌，并由吉祥物租赁公司Ministry of Costumes代理推广。
 
@@ -664,10 +622,6 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 警方表示，已经在案发区域加强巡逻，并部署更多流动监视器系统（Mobicams）。 警方也强调，社区居民的警惕性，对于保障邻里安全至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
 標籤：破门行窃、housebreaking、Theft、武吉知马、Bukit Timah
 
 
@@ -686,7 +640,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IhuTXLvX--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/20260713_cyberattack.jpg?itok=ZrBO73Dx"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着人工智能技术迅速发展，全球金融机构加强网络安全防御能力的步伐恐怕难以跟上。财政部兼人力部高级政务次长黄伟中认为，未来几个月可能会发生更多更复杂的网络攻击，甚至可能出现更大规模的服务中断。 黄伟中在Facebook发文说，一些全球规模最大的金融机构，目前已面对加强网络安全防御能力的巨大压力。他举例说，汇丰银行已重新调配科技资源，加强网络安全，渣打银行早前也暂时停止多个市场的网上银行服务。欧洲央行则透露，近半数接受评估的银行在达到数码韧性要求方面进展不足。
 
@@ -710,7 +664,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Ib3aiGJE--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2024/09/12/istock-458591757.jpg?itok=gbFWEiA3"></div><p align="center"><em>宜家。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2Fistock-458591757.jpg%3Fitok%3DgbFWEiA3&q=75"></div><p align="center"><em>宜家。（图：iStock）</em></p>
 
 再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。 据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。 新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。 外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。 宜家答复《8视界新闻网》询问时表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。 不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。
 
@@ -738,11 +692,11 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ffGwAyie--/c_crop,h_1687,w_3000,x_0,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_8709.jpg?itok=1GNDlhek"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_8709.jpg%3Fitok%3D1GNDlhek&q=75"></div>
 
 李广武（右）和刘轩麟成功在5500米高的峰顶打匹克球，获新加坡纪录大全认证。（图：受访者提供）
 
-<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/8598004e-e3f3-49d9-a2d4-b52500e68351/image.jpg?t=1797689162&size=Medium"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8598004e-e3f3-49d9-a2d4-b52500e68351%2Fimage.jpg%3Ft%3D1797689162%26size%3DMedium&q=75"></div>
 
 本地两名匹克球爱好者登上海拔5千500米的尼泊尔雪山，在严寒中对打匹克球，创下新加坡纪录。
 
@@ -752,7 +706,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 两人返国后接受《8视界新闻网》访问时仍显疲态，但谈起挑战过程，依然眉飞色舞。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HQKi2qBt--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_185803.png?itok=LEpfXkR2"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_185803.png%3Fitok%3DLEpfXkR2&q=75"></div>
 
 两人获得最高海拔匹克球对打的纪录。（图：受访者提供）
 
@@ -766,7 +720,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 李广武笑言，彼此都喜欢挑战自我，每当一人提出新点子，另一人不但不会泼冷水，还会进一步发挥创意，这是两人难得的默契。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ciIzhosx--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/img_7126.jpg?itok=2-SyJRrI"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7126.jpg%3Fitok%3D2-SyJRrI&q=75"></div>
 
 李广武（右）突然提议在亚拉锋上打匹克球，很快获得刘轩麟（前排左）响应。（图：受访者提供）
 
@@ -778,7 +732,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 登山途中，他们在不同海拔高度对打匹克球，顺利在大本营完成挑战后，刘轩麟觉得还可以进一步挑战自己。于是，两人带着球拍和球攻顶，打算在峰顶尝试打球。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--w_Shb4JM--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/unname_6.jpg?itok=gxjqxlrY"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Funname_6.jpg%3Fitok%3DgxjqxlrY&q=75"></div>
 
 在出发前四个月，两人加强体能训练，包括进行低氧模拟训练。（图：受访者提供）
 
@@ -792,11 +746,11 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 看到峰顶标志的那一刻，刘轩麟不禁激动得流下眼泪。 “本来想放弃的我，竟然做得到，所以非常感动，也非常感恩我们的雪巴团队。”
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--EIVjyh22--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_8860.jpg?itok=xfX6-iLS"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_8860.jpg%3Fitok%3DxfX6-iLS&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--GtO2LQ4Y--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_7986.jpg?itok=os_H8ZuA"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7986.jpg%3Fitok%3Dos_H8ZuA&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--SwSPX5FO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_7951.jpg?itok=G55LMXMt"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7951.jpg%3Fitok%3DG55LMXMt&q=55"></div>
 
 顾不上登顶后的疲惫，两人随即拿出球拍和球。由于峰顶空间狭窄，两人不仅无法架设球网，还只能蹲着对打。向导则守在刘轩麟身旁，以防她失去平衡跌下山崖。
 
@@ -812,7 +766,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 下山后，刘轩麟的脸部不知何故肿胀了三天，不断睡觉恢复体力。李广武则没有明显不适，反而胃口大开，不停吃东西。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--lEZcnpXn--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_190819.png?itok=wrjp4b_9"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_190819.png%3Fitok%3Dwrjp4b_9&q=75"></div>
 
 向导们接触匹克球后乐在其中。（图：受访者提供）
 
@@ -824,7 +778,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 一名挑夫告诉他们，这是他从业以来最开心的一次工作经历，不仅能一边工作、一边打球，还能和登山者打成一片。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--YEf2UZ1o--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/img_7554.jpg?itok=OL--6gpr"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7554.jpg%3Fitok%3DOL--6gpr&q=25"></div>
 
 李广武和刘轩麟将继续挑战自我，并鼓励国人抽出时间做自己喜欢的事。（图：受访者提供）
 
@@ -854,7 +808,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--PzwFEBaW--/c_crop,h_1687,w_3000,x_0,y_132/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0927.jpeg?itok=iSN1S7RO"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0927.jpeg%3Fitok%3DiSN1S7RO&q=75"></div>
 
 孩子们在义顺东区圣诞庆祝活动上与圣诞老人互动，现场洋溢着欢乐的佳节气氛。（图：人民协会）
 
@@ -868,7 +822,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 目前受惠孩童人数已从去年的88人增加到今年的125人，未来也计划逐步推广到义顺东的所有幼儿园，让更多孩童受益。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9iEoGvWJ--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0703_0.jpg?itok=wrJATgpB"></div><p align="center"><em>（图：人民协会）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0703_0.jpg%3Fitok%3DwrJATgpB&q=75"></div><p align="center"><em>（图：人民协会）</em></p>
 
 配合这项活动，义顺东基层组织星期六（19日）晚上在该区乐龄中心举办圣诞节庆祝活动，邀请受惠家庭和居民一起参与。
 
@@ -876,21 +830,21 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 发起这项计划的义顺集选区议员林纬量也出席了活动，与居民同欢。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--VBSOS6EE--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_1035_0.jpeg?itok=L0ZGTZh1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1035_0.jpeg%3Fitok%3DL0ZGTZh1&q=30"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gOt5tQN8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0831.jpg?itok=3E9c3ujJ"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0831.jpg%3Fitok%3D3E9c3ujJ&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--DSgXY1-x--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0517_0.jpeg?itok=E1eUiTov"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0517_0.jpeg%3Fitok%3DE1eUiTov&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--X96xjfaw--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0907_0.jpeg?itok=yYlgVTDg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0907_0.jpeg%3Fitok%3DyYlgVTDg&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--St2CxZjj--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0768_0.jpg?itok=1MQ7-lG8"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0768_0.jpg%3Fitok%3D1MQ7-lG8&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gzTTONGT--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0587_0.jpg?itok=5cx589UY"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0587_0.jpg%3Fitok%3D5cx589UY&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--YpwK5KBI--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0854_0.jpg?itok=zchtc_e1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0854_0.jpg%3Fitok%3Dzchtc_e1&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--huMnejwO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_1015_0.jpeg?itok=iqtb3oB9"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1015_0.jpeg%3Fitok%3Diqtb3oB9&q=75"></div>
 
 標籤：义顺东、nee soon east、圣诞、Christmans
 
@@ -910,7 +864,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--8fMKkCpA--/c_crop,h_864,w_1536,x_0,y_543/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/934795958_30756920110564581_8622603558115002960_n.jpg?itok=3TkIK4gD"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F934795958_30756920110564581_8622603558115002960_n.jpg%3Fitok%3D3TkIK4gD&q=75"></div>
 
 男子被撞后一度失去意识，醒来时发现自己躺在草地上，但他记得自己当时才走到行人过道的一半。（图：Facebook/Carmen Pang）
 
@@ -918,7 +872,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有两岁半和六个月大，丈夫是家中唯一的经济支柱，这场车祸彻底扰乱了一家四口的日常生活。她表示，孩子们很想念爸爸抱着他们、陪他们玩耍的时光，而身为妻子和母亲，看着丈夫受伤，自己又必须设法维持家庭生活，让她感到十分心痛。 她指出，虽然他们已掌握涉事车辆的车牌资料，但据她所知，事发地点没有交通监控摄像头，因此希望通过寻找目击者，还原事发经过。 她呼吁在12月17日晚上11点45分到隔天凌晨12点半之间，经过有关路段的驾车人士，以及附近居民和商家，如果有行车记录仪或闭路电视画面，能主动联系她。 Carmen Pang特别感谢一名车牌号码为FBJ 8XXD的摩托车骑士下车协助她的丈夫。不过，她当时未能及时取得对方的联络资料，因此希望对方看到帖文后能同她取得联系。 她强调，家人无意妄下定论或指责任何人，只希望通过目击者提供的资料进一步了解事故的来龙去脉。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OL-p8p1V--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_100223.png?itok=YmRCKYJs"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_100223.png%3Fitok%3DYmRCKYJs&q=75"></div>
 
 一家四口经济支柱遭车撞伤，妻子发文寻目击者。（图：Facebook/Carmen Pang）
 
@@ -926,163 +880,37 @@ Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有
 
 
 ---
-### 【一文看懂】PayNow转错账怎么办？收款人不还钱是否违法？
+### 新山男子持“枪”逛街头 警方证实并非真枪
 
-*2026-12-20 09:54｜8world*
+*2026-12-20 16:26｜8world*
 
-摘要：一女子因手机号码循环使用，通过PayNow误转5000元给陌生账户，3个月仍未追回。
+摘要：新山一名男子持疑似手枪物件在街头行走引关注；警方调查后证实是两把玩具枪。
 
-专家说，银行须合理协助追款，但无须保证追回或赔偿，通常也不能未经收款人同意撤销转账。
+警方在社媒发现相关贴文后，在至达城苏丽雅路一带找到涉事男子。
 
-误收款项者一般有义务归还；若明知误转仍不诚实占用或花掉，可能构成刑事罪行。
-
-转账人可报警或民事索偿，但银行披露收款人资料通常须客户同意、警方调查或庭令。
+初步调查显示男子有健康问题，警方已送他到甘拔士柏迈医院进一步检查，并吁公众勿散播未经证实消息。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jxt-rmNR--/c_crop,h_460,w_818,x_0,y_115/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_095429.png?itok=3z_mIyOG"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_bandar_seri_alam_man_found_with_gun.jpg%3Fitok%3DdifzYhlG&q=75"></div>
 
-本地近日发生一起涉及手机号码被循环使用的错误转账事件，引发网民热议。（图：CNA/Gaya Chandramohan）
+一名男子手持疑似手枪的物件在街头行走，引起民众关注。（图：Threads/@jsnrgn）
 
-本地近日发生一起涉及手机号码被循环使用的错误转账事件，引发网民热议。一名女子原本要通过即时转账服务PayNow转账5000元给朋友的女儿，却因为对方的手机号码仍绑定前一位号码持有者的银行户头，结果钱被转到陌生人的账户。
+马来西亚柔佛州新山一名男子手持疑似手枪的物件在街头行走，引起民众关注。警方展开调查后找到男子，并证实他携带的是两把玩具枪。
 
-据亚洲新闻台CNA报道，女子说，她事后联系银行并报警，但三个月过去仍未能追回款项。据报道，银行也告诉她，基于个人资料保护法令，无法透露收款人的相关资料。
+马国媒体《中国报》报道，新山至达城（Bandar Seri Alam）警区副主任维克多加内山今天（20日）发布文告表示，警方在社交媒体Facebook一个群组发现一则贴文，画面显示一名男子手持疑似手枪的物件在街头行走。
 
-PayNow转账时不慎把钱转给陌生人，银行有责任帮忙追回款项吗？如果对方拒绝归还，又是否触犯法律？
+警方掌握有关消息后展开调查，并在至达城苏丽雅路（Jalan Suria）一带找到涉事男子。
 
-其礼律师事务所法律总监蓝振光表示，转账人一旦发现自己转错账，应立即通知银行，以便让银行尽早展开追讨款项的程序。
+警方检查后，在男子身上发现两把玩具枪，证实并非真正枪械。
 
-根据新加坡金融管理局的电子支付用户保护指导原则，转账人和收款人所属的银行都应尽合理努力，协助追回误转的款项。
+初步调查显示，男子患有健康问题，过去曾在甘拔士柏迈医院（Hospital Permai）接受治疗。警方随后将他送往该医院接受进一步检查。
 
-新加坡社科大学（SUSS）法学讲师钟秉成博士指出，转账人的银行在收到所需资料后的两个工作日内，应通知收款人的银行，再由对方银行联系收款人，协助办理退款。
+警方呼吁公众不要妄加揣测或散播未经证实的消息，以免引起不必要的恐慌。
 
-不过，银行没有义务确保款项能够成功追回，也不意味着银行必须在收款人拒绝还钱的情况下赔偿客户。一般情况下，银行也不会在未经收款人同意的情况下撤销转账交易。
-
-专家表示，收到别人误转的钱，一般来说是有义务需要归还。
-
-蓝振光律师指出，转账人可基于“不当得利”（Unjust Enrichment）的法律原则，要求收款人归还款项。
-
-所谓不当得利，指的是一方以牺牲另一方的利益为代价而获益，而法律上有理由认定该方不应保留有关利益。
-
-钟秉成博士也说，尽管收款人本身没有做错任何事，也有义务归还款项。
-
-他建议，如果发现银行户头突然多了一笔来历不明的钱，应通过银行处理退款，而不是直接把钱转给声称自己转错账的人，以免落入骗局。
-
-钟秉成博士指出，如果收款人在发现转账有误之前，因为以为这笔钱属于自己，而作出原本不会作出的开支，以致要求他全额归还有失公平，就可能在民事诉讼中提出抗辩。
-
-不过，法庭对这类抗辩有严格要求，原本就会发生的日常开销，一般不符合相关条件。
-
-OC Queen Street董事总经理许嘉麟律师表示，误收他人的款项本身并不构成刑事罪行。不过，如果收款人明知款项是他人误转的，却仍不诚实地占为己有或把钱花掉，就可能触犯法律。
-
-钟秉成博士则说，判断收款人是否触犯刑事法律的关键，在于对方是否存有不诚实的意图。
-
-蓝振光指出，如果收款人确实不知道自己误收款项，一般不会仅仅因为收到这笔钱而承担刑事责任。不过，这并不意味着收款人无须归还款项。
-
-根据刑事法典第403节，不诚实盗用财物一旦罪成，可被判入狱最长两年，或罚款，或两者兼施。
-
-如果银行无法协助追回款项，转账人可通过报警或提出民事诉讼两种途径追讨款项。
-
-如果怀疑收款人涉及不诚实盗用财物，转账人可考虑报警。钟秉成博士指出，如果收款人被判罪成，法庭可下令对方作出赔偿。
-
-转账人也可基于不当得利的法律原则提出民事诉讼。索偿金额不超过6万元的案件可由推事庭审理，不超过25万元的案件则可由区域法院审理。
-
-不过，目前小额索偿庭无法受理单纯涉及错误转账的索偿案件。如果涉及的款项较少，诉讼费用可能超过所要追讨的金额。
-
-钟秉成博士指出，根据《银行法令》第47节，银行只能在法令允许的情况下披露客户资料，例如获得客户的书面同意、配合警方调查，或根据特定庭令披露资料。
-
-许嘉麟律师解释，即使转账人打算通过民事诉讼追讨款项，银行一般也不能在没有适当庭令的情况下，向转账人透露收款人的资料。
-
-转账人可尝试向法庭申请庭令，要求银行或电信业者披露收款人的资料。不过，申请能否获准取决于个别情况，相关法律费用也可能超过所要追讨的金额。
-
-此外法律专家也指出，目前没有明确规定要求银行持续核实绑定PayNow的手机号码，是否仍属于原有客户。
-
-也是新加坡金融管理局主席的副总理颜金勇2024年曾在国会书面答复中指出，除非手机号码的新旧持有者通知银行，否则银行不会知道号码的持有者已经更换。
-
-这与客户更换住址或其他联络资料的情况相似，客户有责任主动通知银行。
-
-由于每个手机号码同一时间只能通过PayNow绑定一个银行户头，新号码持有者如果发现号码已被他人注册，应立即通知自己的银行。
-
-银行将联系原有号码持有者所属的银行，启动解除绑定的程序。在问题解决之前，新号码持有者不应使用该号码通过PayNow进行转账或收款。
-
-颜金勇今年1月在另一份国会书面答复中指出，金管局仍认为现有的处理机制足以应对这类情况。
-
-钟秉成博士指出，防止错误转账的关键在于转账前核实收款人的身份。自今年6月6日起，PayNow不再显示收款人的昵称，而是显示注册姓名中的部分字母。公众应在确认转账前，核对收款人的姓名。
-
-他建议，为减少错误转账事件，银行可定期要求客户重新确认绑定PayNow的手机号码。电信业者也可通报已停用的手机号码，让有关号码在重新分配给其他用户之前，暂停与PayNow的绑定。
-
-此外，当局也可考虑扩大小额索偿庭的管辖范围，让索偿金额不超过2万元的错误转账案件，也能通过小额索偿庭处理。
-
-这将为转错账的公众提供费用较低的追讨途径。
-
-標籤：paynow、一文看懂
-
-
----
-### 烟霾及雨季影响马国榴梿收成 本地价格上涨多达四成
-
-*2026-12-17 14:23｜谢伟健*
-
-摘要：受烟霾和雨季影响，马来西亚部分榴梿果园产量锐减多达九成。受访业者透露，本地榴梿售价上涨约15%到40%，部分热门品种每公斤比去年同期贵10多元。
-
-柔佛州麻坡和昔加末等地的榴梿已进入收成期。业者预计，随着柔佛榴梿在未来一两周陆续上市，价格有望回落，降幅预计不超过15%。
-
-受天气变化影响，年底榴梿产季比往年延迟近一个月，各地果园的收成时间也被打乱。业者预计，供应期可能持续到明年农历新年，但整体产量不会明显增加。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--NIULGeXq--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.40.jpeg?itok=hEsJ0WC1"></div><p align="center"><em>烟霾及雨季影响马国榴梿收成。</em></p>
-
-马来西亚这一季的榴梿收成受到烟霾和雨季影响。受访业者透露，部分果园产量锐减多达九成，本地榴梿售价上涨约15%到40%，部分热门品种每公斤比去年同期贵10多元。
-
-受访业者表示，年底的榴梿产季比往年延迟近一个月，供应期可能持续到明年农历新年。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gnSztpIy--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.43_1.jpeg?itok=c1H5NVNt"></div><p align="center"><em>业者表示今年榴梿产量明显减少。</em></p>
-
-Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今年榴梿产量明显减少，主要是因为部分果园在榴梿树开花期间遇上烟霾，影响结果。即使结出果实，也可能因为生长受到影响而提早掉落。
-
-他说，一些果园过去一天可采收约十篮榴梿，如今却只能采收一到两篮，产量锐减八到九成。
-
-他指出，气候变化和雨量过多也会影响榴梿树结果，烟霾和雨季是这一季榴梿减产的两个主要原因。
-
-何启贤的店只售卖来自马国彭亨州劳勿的榴梿，包括猫山王、黑金和黑刺等。他表示，这一季的榴梿从本月11日开始到货，但由于产量偏少，售价上涨约30%到40%。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9c5zpMcR--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.37.jpeg?itok=XM5manGD"></div>
-
-榴梿店业者指出，进货成本上涨约30%到40%。
-
-另一家榴梿店VLACK的业者谢东利也表示，今年年底的榴梿价格比去年同期和今年年中来得高，进货成本上涨约30%到40%，售价因此上调约15%。
-
-他说，受烟霾影响，马国部分榴梿树开花后无法顺利结果，产量偏少，产季也比往年延迟约三个星期到一个月。
-
-往年11月，本地已开始有较多榴梿上市，但今年直到约三个星期前，他的店才迎来第一批年底产季的榴梿。
-
-谢东利指出，柔佛州麻坡和昔加末等地的榴梿已进入收成期，但由于产量偏少，暂时无法大量运往新加坡。
-
-他预计，随着柔佛榴梿在未来一两周陆续上市，价格有望回落，降幅预计不超过15%。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--W3tJbu4R--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/gfx_durian2222222.jpeg?itok=UG-jq_L6"></div>
-
-随着柔佛榴梿在未来一两周陆续上市，价格有望回落。
-
-两名业者都表示，尽管榴梿价格上涨影响部分顾客的购买意愿，但不少熟客更重视品质，即使价格较高，仍愿意购买。
-
-谢东利的店主要售卖老树榴梿，约七成生意来自网络直播和电子商务平台。
-
-他说，目前最畅销的品种仍是猫山王，不过，越来越多消费者也愿意尝试其他品种。
-
-两名业者都预计，尽管这一季榴梿产量减少，但供应期可能比往年更长，甚至持续到明年农历新年。
-
-何启贤解释，受天气变化影响，不同果园的榴梿生长进度不一。部分果园的榴梿已经成熟掉落，其他果园的果实却仍只有乒乓球般大小。
-
-他说，以往各地果园的收成期较为集中，但今年的收成时间被打乱，难以准确预测各个果园何时会有榴梿上市。
-
-不过，他预计，即使产季延长，整体产量仍不会明显增加。
-
-標籤：烟霾、雨季、马来西亚、榴梿、Uncle Sam Durian、VLACK
+標籤：马来西亚、柔佛州、新山、Malaysia、Johor、Johor Bahru、手枪、玩具枪、pistol
 
 
 ---
@@ -1134,7 +962,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1rF7NGrL--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva_64.png?itok=jalOQEtq"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
 
 失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获，也没有被台湾警方扣留。（图：Facebook/Wong Chin Wah）
 
@@ -1162,7 +990,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1RzTEzG2--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-d5327234.jpg?itok=wS2M24Il"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-d5327234.jpg%3Fitok%3DwS2M24Il&q=75"></div>
 
 缉毒犬在吉隆坡国际机场执勤。（图：新海峡时报）
 
@@ -1198,7 +1026,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1SkJVZH4--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/09/01/202608901_bangkok_istock.jpg?itok=5SLrL9L_"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F202608901_bangkok_istock.jpg%3Fitok%3D5SLrL9L_&q=75"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
 
 泰国今年已有56人死于骨痛热症，当地政府加大防控力度，并警告年底假期期间，感染病例可能增加，尤其是在南部和中部地区、以及首都曼谷。
 
@@ -1230,7 +1058,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--sZ8oRl-5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_101921.png?itok=_mjIcLA_"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3D_mjIcLA_&q=75"></div>
 
 新山市区接驳巴士服务已于12月12日投入运作。（图：星洲网）
 
@@ -1262,9 +1090,9 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zqW0tUHK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/cover_image.jpg?itok=PoeBzUlm"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcover_image.jpg%3Fitok%3DPoeBzUlm&q=75"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
 
-<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/ce90cb99-8cf4-445c-91cd-b52500eadb96/image.jpg?t=1797690586&size=Medium"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Fce90cb99-8cf4-445c-91cd-b52500eadb96%2Fimage.jpg%3Ft%3D1797690586%26size%3DMedium&q=65"></div>
 
 烟霾和连日降雨重创马来西亚这一季的榴梿收成，部分果园减产高达九成，有的甚至完全失收，导致榴梿价格明显高于去年同期。
 
@@ -1284,7 +1112,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 他表示，目前只有柔佛和彭亨部分地区有少量榴梿供应，其他产区的产量也难以弥补缺口。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--g3AcKFWk--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?itok=Uo1uDwFf"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DUo1uDwFf&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 产量减少势必将推高价格。陈书贤指出，目前的榴梿价格已明显高于去年同期，消费者恐怕难以买到便宜的榴梿。
 
@@ -1318,23 +1146,23 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--q4bfNtKL--/c_crop,h_1152,w_2048,x_0,y_212/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/932577592_1797117379080473_3130591606894138170_n.jpg?itok=K8Eqzmzk"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932577592_1797117379080473_3130591606894138170_n.jpg%3Fitok%3DK8Eqzmzk&q=75"></div>
 
 柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）
 
 马来西亚柔佛州新山拉庆中央车站经过多项维修及提升工程后，设施和卫生环境已有所改善。柔佛州务大臣翁哈菲兹再次到车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。 翁哈菲兹星期五（18日）在Facebook页面发文指出，他早前曾针对拉庆中央车站的设施状况提出多项意见，这次再次到访是为了亲自了解修复及维修工作的进展。 他说， 与上一次视察相比 ，车站整体情况已有所改善。 已落实的措施包括维修厕所、重新铺设巴士出入通道的路面、改善照明系统，以及提升候车区和巴刹的卫生环境及设施。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FTBWG5o8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938125483_1797117292413815_8430294569868893085_n.jpg?itok=15EPoBsL"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938125483_1797117292413815_8430294569868893085_n.jpg%3Fitok%3D15EPoBsL&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6tQWtCBo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938104289_1797117422413802_3378843887043299095_n.jpg?itok=rCb0YJy1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938104289_1797117422413802_3378843887043299095_n.jpg%3Fitok%3DrCb0YJy1&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--f3-7R9-O--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/932969683_1797117562413788_1803312596406084242_n.jpg?itok=2Mp_81sG"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932969683_1797117562413788_1803312596406084242_n.jpg%3Fitok%3D2Mp_81sG&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hRP4H9cK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/961468007_1797117489080462_4823308221943317767_n.jpg?itok=VzMGXkt0"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F961468007_1797117489080462_4823308221943317767_n.jpg%3Fitok%3DVzMGXkt0&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--UF5zLex6--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938394203_1797117542413790_104702396664218750_n.jpg?itok=UHBjY8gS"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938394203_1797117542413790_104702396664218750_n.jpg%3Fitok%3DUHBjY8gS&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Ijz48XIt--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/937593090_1797117175747160_2701929764590432162_n.jpg?itok=r83Sp_Lm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F937593090_1797117175747160_2701929764590432162_n.jpg%3Fitok%3Dr83Sp_Lm&q=75"></div>
 
 尽管收到的公众反馈相当正面，但翁哈菲兹坦言，车站仍有不少需要改善的地方，相关工作必须持续进行，确保设施及服务水平达到令人满意的标准。 他也强调，亲自到现场了解实际情况十分重要，因此他经常重访早前视察过的地点，确保之前提出的问题得到处理，改善成果也能持续维持。 翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常出行所依赖的公共交通枢纽，也是马国南部主要交通枢纽之一，车站设施及服务水平也反映柔佛州在国内外旅客眼中的形象。 他希望各方继续致力于改善车站设施及服务，履行职责，为柔佛民众提供更舒适的公共交通环境。
 
@@ -1356,7 +1184,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--5ugf0C_Z--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/09/04/4.png?itok=UdofHNT9"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2F4.png%3Fitok%3DUdofHNT9&q=75"></div>
 
 柔佛州摄政王兼王储东姑依斯迈。（图：星报）
 
@@ -1396,7 +1224,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--wU8lek89--/c_crop,h_531,w_944,x_24,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?itok=_k2OA0qz"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3D_k2OA0qz&q=75"></div>
 
 马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
 
@@ -1448,7 +1276,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--L8lKmRJM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?itok=dsQh6RrJ"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
 
 调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
 
@@ -1467,6 +1295,64 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 泰国基层警员的基本起薪为8610泰铢，约相等于327新元；初级警官的基本起薪则为1万2530泰铢，约相等于476新元。
 
 標籤：泰国警察、负债、debts、警务人员
+
+
+---
+### 伊朗下令禁售《GTA 6》 因涉暴力裸露吸毒酗酒内容
+
+*2026-12-20 16:28｜8world*
+
+摘要：伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6）。
+
+监管方称，游戏含暴力、裸露、性内容、吸毒、酗酒和犯罪活动等情节。
+
+伊朗此前也曾因内容问题限制该系列前几部作品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_162808.png%3Fitok%3DPZQWNECo&q=75"></div><p align="center"><em>《侠盗猎车手6》。（图：路透社）</em></p>
+
+伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6），理由是游戏含有暴力、裸露、色情内容，以及吸毒和酗酒情节。
+
+法新社报道，伊朗国家电脑游戏基金会负责监管的副总监艾哈迈迪（Reza Ahmadi）星期六（19日）表示，“由于这款作品的内容性质和相关审查结果，犯罪内容认定委员会已宣布，禁止通过网站及零售商发行和出版该游戏。”
+
+他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
+
+此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。
+
+標籤：侠盗猎车手6、GTA VI、暴力、裸露、吸毒
+
+
+---
+### 胡塞武装无人机袭击沙特液化石油气公司 联军誓言强硬回应
+
+*2026-12-20 15:55｜8world*
+
+摘要：沙特领导的联军称，也门胡塞武装以无人机袭击吉达一家液化石油气公司。
+
+联军表示已立即应对，并誓言强硬回应针对平民和民用基础设施的袭击。
+
+联军未公布伤亡或损毁；胡塞武装此前警告将袭击沙特红海港口，以报复拉斯伊萨港遇袭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_155516.png%3Fitok%3Dki84yNQY&q=75"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
+
+沙特阿拉伯领导的联军表示，也门胡塞武装发动无人机袭击，攻击沙特西部城市吉达（Jeddah）的一家液化石油气公司。联军誓言作出强硬回应。
+
+《法新社》报道，沙特领导的联军发言人表示，有关部门已立即展开应对工作。
+
+发言人也说，胡塞武装针对平民和民用基础设施的袭击，将遭到强硬回应。
+
+不过，联军尚未公布这次袭击造成的人员伤亡或设施损毁情况。
+
+胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
+
+標籤：阿拉伯联军、无人机袭击、袭击、Houthis
 
 
 ---
@@ -1556,7 +1442,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ccUbdInG--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-c4fa8461.jpg?itok=JMPhtn2r"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"></div>
 
 关东甲信地区预计迎来降雪。（图：彭博社）
 
@@ -1670,35 +1556,101 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 
 ---
-### 古巴总统强硬回应特朗普威胁 称仍愿同美国展开对话
+### 贵州女子结婚八次 三名“前夫”追讨逾41万人民币彩礼
 
-*2026-12-20 10:50｜8world*
+*2026-12-20 16:32｜8world*
 
-摘要：古巴总统迪亚斯-卡内尔19日强硬回应特朗普威胁，称任何攻击古巴者将面对“人间地狱”。
+摘要：贵州30岁陈姓女子3年多内结婚8次，3名男子向她追讨合计约41万3000元人民币彩礼。
 
-他同时表示，古巴不希望同美国发生军事冲突，仍愿通过严肃、负责任对话处理分歧。
+山东张姓男子称9月登记结婚并支付11万5000元后，女方在其家住两晚便离开；湖南、安徽男子也涉彩礼纠纷。
 
-特朗普此前称古巴未来两年或出现重大积极变化；据报道，美国军方正拟定可能对古巴采取军事行动的方案。
+法院审理她与第八任丈夫离婚案时，认为行为涉嫌诈骗，驳回起诉并移交警方调查；女子否认故意骗婚。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2Ftrump-cuba.jpg%3Fitok%3D_hK9ThBN&q=75"></div><p align="center"><em>美国持续对古巴施压。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
 
-古巴总统迪亚斯-卡内尔（Miguel Diaz-Canel）强硬回应美国总统特朗普发出的威胁，誓言任何攻击古巴的人都将面对“人间地狱”。
+中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
-卡内尔昨天（19日）在立法会最后一天会议上发表讲话时，发出这项警告。
+中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。法院在审理女子与第八任丈夫的离婚案件时，发现她的行为涉嫌诈骗，已将相关材料移交警方调查。
 
-不过，他同时表示，并不希望同美国发生军事冲突。古巴仍真诚愿意通过严肃和负责任的对话，寻求解决双方部分分歧的办法。
+中国极目新闻报道，山东聊城一名38岁张姓男子早前急于成家，通过网络认识一名媒人，并于今年9月23日在湖南邵东市与这名陈姓女子相亲。
 
-较早前，特朗普预测，未来两年内，古巴将发生一些非常重大且积极的变化。当被问及美国是否可能推翻古巴政权时，特朗普表示，相关变化可能来得更快。
+两人见面隔天便签订协议，男方承诺支付14万元人民币（约2万7200新元）的彩礼，并在支付其中7万元人民币（约1万3600新元）后，与女方登记结婚。
 
-另外，据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
+由于彩礼尚未付清，陈姓女子没有立即随丈夫返回山东。张姓男子随后趁中国国庆长假前往贵州，再支付4万5000元人民币（约8740新元），妻子这才随他回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DMo2Qlpr5&q=75"></div><p align="center"><em>美媒：美军高层正制定古巴军事打击方案</em></p>
+不过，陈姓女子在男方家中仅住了两晚便离开，此后再也没有回来。
 
-標籤：古巴、美国、特朗普
+张姓男子说，女方相亲时自称只结过一次婚，他后来才发现，自己竟是她的第八任丈夫。
+
+他透露，自己当初为了结婚，不惜以高息向他人借钱支付彩礼，如今却连一分钱也没有讨回。
+
+张姓男子进一步打听后发现，湖南及安徽也有男子与陈姓女子发生彩礼纠纷。
+
+湖南一名25岁曾姓男子于今年6月26日与陈姓女子相亲，两人当天便登记结婚。男方支付了17万8000元人民币（约3万4600新元）的彩礼，以及5万元人民币（约9710新元）的婚介费。
+
+陈姓女子在男方家中住了四五天后，便以工作为由离开，之后又以各种理由向男方索要钱财。
+
+两人于9月7日签署离婚协议，女方同意退还彩礼，但至今仍未履行承诺。
+
+签署离婚协议仅17天后，她便与张姓男子登记结婚。
+
+另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+
+张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
+
+陈姓女子受访时承认自己结过八次婚，但否认故意骗婚，并声称婚姻破裂并非她的责任。
+
+对于为何未能退还彩礼，她声称自己曾因诈骗罪入狱，加上与朋友合伙经营的店铺出现亏损，因此无力退款。
+
+法院刑事判决书显示，陈姓女子曾伪造房产证，骗取近31万元人民币（约6万新元）的购房款，并于2018年因合同诈骗罪被判监三年。
+
+陈姓女子于今年11月6日向法院提出离婚，并表示愿意退还张姓男子5万元人民币（约9710新元）的彩礼。
+
+不过，山东聊城当地法院经调查发现，陈姓女子在过去三年多内共办理了八次结婚登记手续。
+
+法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
+
+受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
+
+標籤：中国、China、结婚、骗婚、marriage、彩礼
+
+
+---
+### 中国湖南江西湖北遭强降雪多地结冰 当局加强除冰与交通管制
+
+*2026-12-20 16:16｜8world*
+
+摘要：中国中东部湖南、江西、湖北遭遇强降雪，多地道路和桥梁结冰。
+
+湖南凤凰部分高速路段结冰，交警19日实施临时交通管制。
+
+江西南昌派出400名应急人员除冰；湖北咸宁、荆州部分高速和跨江桥梁也结冰。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_161609.png%3Fitok%3DBq058kff&q=75"></div>
+
+工作人员正在清除桥面上的积雪。（图：新华社）
+
+中国中部和东部的湖南、江西和湖北三个省份遭遇强降雪，多地道路和桥梁出现结冰情况。有关部门加强除雪除冰和交通管制工作，确保道路畅通，保障居民出行安全和农业生产。
+
+其中，湖南省凤凰县昨天（19日）出现中到大雪，导致部分高速公路路段结冰，交警实施临时交通管制。
+
+另外，江西省南昌市也降雪，导致桥梁和山区道路结冰风险增加。当局派出400名应急人员，应对道路结冰情况。
+
+湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
+
+咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
+
+標籤：积雪、交通管制、强降雪、heavy snow
 
 
 ---
@@ -1716,7 +1668,7 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gDNo6NV3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva%20%2865%29.png?itok=_1KP06MM"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1796,7 +1748,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--kZoRxWo0--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-61c8f369.jpg?itok=STUZuplz"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1844,7 +1796,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6rGU2Eh_--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/image.png?itok=rXwXQmi6"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1860,7 +1812,7 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Cl3JgZvq--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/image_1.png?itok=gV_w-IjK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
@@ -1882,7 +1834,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--I3EU1Z35--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?itok=TtXebqze"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1910,7 +1862,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ESeZiwS2--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?itok=uWQxaFwe"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1934,7 +1886,7 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--r2J6wX5N--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/mers.jpg?itok=3kEjCs05"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -1992,7 +1944,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--EDSjD6hq--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?itok=WXDrZ4QF"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -2584,46 +2536,6 @@ English Premier League
 
 
 ---
-### 遗憾未实现奥运金牌梦 马国羽球名将苏伟译宣布退役
-
-*2026-12-12 23:15｜8world*
-
-摘要：马来西亚男双主力苏伟译12日突然宣布退役，称身体已到极限，无法继续职业生涯。
-
-28岁的苏伟译自2017年与谢定峰搭档，曾夺世锦赛、亚锦赛冠军及两届奥运铜牌，组合现世界排名第四。
-
-苏伟译称未夺奥运金牌是最大遗憾，短期内不计划转任教练，将专注康复。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2Fsoh_wooi_yik_xingzhouribao.png%3Fitok%3DvVF4qqFK&q=75"></div>
-
-苏伟译在今天（12日）的新闻发布会上宣布退役。（图：星洲日报）
-
-年仅28岁的马来西亚国家羽毛球队男双主力苏伟译突然宣布退役，震撼马国羽坛。他坦言，自己的身体已达到极限，无法继续职业生涯，而未能夺得奥运金牌是他最大的遗憾。
-
-综合马国媒体《星洲日报》、《中国报》和《东方日报》报道，苏伟译从2017年起与谢定峰成为马国国家羽毛球队的固定搭档，并一起夺得世界冠军、亚洲冠军，以及两届的奥运铜牌。这个“谢苏组合”，长期为马国头号男双。
-
-两人的世界排名最高曾达到世界第二，目前排在第四位。
-
-苏伟译在今天（12日）的新闻发布会上表示，自己是因为身体原因才决定退役，但他拒绝透露他的健康状况，仅称自己认为身体已经到达极限，无法再继续羽毛球的职业生涯。
-
-“我立即将这件事告知羽总以及我的搭档，这是为了大家的未来着想。我也感到欣慰，因为羽总理解并尊重我退出羽球运动的决定。”
-
-他也说，若身体情况允许，他最渴望实现的目标就是奥运金牌。
-
-至于未来去向，苏伟译表示，短期内无任何转任教练重返羽坛的计划，目前想专注于康复。
-
-陪同苏伟译出席发布会的法律顾问坦言，这个决定来的非常突然。
-
-另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
-
-標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
-
-
----
 ### 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
 *2026-12-20 13:00｜vibes by 8world*
@@ -2708,8 +2620,6 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--SiEbLOnK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg?itok=6A37TjCo"></div><p align="center"><em>（图：艺人社媒）</em></p>
-
 由陈澍城、朱厚仁和刘谦益组成的“三健客”（OG Gang），日前在社媒分享一段吃播视频，3人来到黄埔小贩中心，重温记忆中的古早味美食。他们走访的是曾获米其林必比登推荐的新加坡炒福建虾面（Singapore Fried Hokkien Mee）。
 
 对3位资深艺人而言，眼前这盘炒福建虾面，吃的不只是美味，更是昔日拍戏的点滴回忆。“想当年我们一拍完戏，不管是晚上还是半夜，都会跑来这里吃他的炒虾面。”陈澍城忆述并大赞：“他的米粉和面均匀裹上汤汁，吃起来香甜可口！”
@@ -2720,7 +2630,7 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 猪油渣也是一大亮点！朱厚任直赞每一颗都“爆脆”，陈澍城则补充，由于摊位生意好，食材周转快，猪油渣吃起来格外新鲜，丝毫没有油耗味。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ariVZuyL--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_the_og_gang_fried_hokkien_mee_02.jpg?itok=HGj-7t96"></div><p align="center"><em>（图：视频画面）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_02.jpg%3Fitok%3DHGj-7t96&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
 
 视频中，3人也提到，从这摊老字号美食人气高、非常有名，摊位甚至设有两个炒锅，生意好的时候，两位摊主还会同时开炒。
 
@@ -2728,15 +2638,15 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 地址：90 Whampoa Dr, #01-32, Singapore 320090 营业时间：（星期一、二、三、五）3.30pm-11.30pm,（星期六和星期天）2-11.30pm，星期四休息
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jss1wpJA--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/07/20261207_ls_ah_ong_hokkien_mee_01.jpg?itok=rH3LMPl6"></div><p align="center"><em>3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_ah_ong_hokkien_mee_01.jpg%3Fitok%3DrH3LMPl6&q=75"></div><p align="center"><em>3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--D9r8nuyx--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/19/20261019_ls_hawker_the_hokkien_mee_club_01.jpg?itok=L_tKX9L-"></div><p align="center"><em>不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75"></div><p align="center"><em>不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s---ROVvU7q--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/08/07/20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg?itok=UCcxGhvW"></div><p align="center"><em>外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75"></div><p align="center"><em>外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--cTY2N2jT--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/07/21/20260721_ls_hawker_herng_haochi_01.jpg?itok=eMPZgqlK"></div><p align="center"><em>工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75"></div><p align="center"><em>工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--DRMs2Ifo--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/03/20/20260320_ls_capital-958_lunch_gogogo_01.jpg?itok=pGBEOW1M"></div><p align="center"><em>CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75"></div><p align="center"><em>CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！</em></p>
 
 ---
 
@@ -2768,13 +2678,11 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--SJNPbv0Z--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_wu_jiali_01.jpeg?itok=DdzL5SNk"></div>
-
 （综合讯）曾参加第一季《中国好声音》的中国女歌手伍佳丽，昨天（19日）因乳癌病逝，享年40岁。她身高仅148公分，凭藉极具爆发力的嗓音受封“小巨人”，2012年在节目献唱《一想到你呀》获杨坤转身爆红。妹妹伍艺悲痛发布讣告证实死讯，并透露姐姐抗癌6年，临终前意识模糊时，口中仍在轻声哼唱自己创作的歌曲。
 
 根据妹妹伍艺昨天发布的讣告内容写道：“泣告：姐姐伍佳丽，于2026年，12月19号在医学院附二院病逝，享年40岁。灵停灵鼎山殡仪馆3号厅。定于12月21号火化，叩望各位亲朋好友抽出百忙时间送我姐最后一程。”证实她在贵州遵义医科大学第二附属医院离世。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--SqwAbRoR--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_wu_jiali_02.jpg.jpg?itok=wlaiayz3"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_wu_jiali_02.jpg.jpg%3Fitok%3Dwlaiayz3&q=75"></div>
 
 根据中国媒体《极目新闻》报道，伍佳丽约6年前确诊乳癌时已属中晚期，此后癌细胞发生全身多处转移，近期检查显示颅脑、肝脏及胸腰椎均出现转移瘤。尽管饱受病痛折磨，她仍相当坚强且坚持音乐创作，2024年7月还推出专辑《抱紧生命之树》。妹妹回应媒体时悲痛表示，姐姐一生热爱音乐，直到生命最后一刻、意识已经模糊时，仍在轻声哼唱自己写的歌。
 
@@ -2994,7 +2902,7 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--cOrFtuzT--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_andy_lau_o1.jpg?itok=I8t_HGgX"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_andy_lau_o1.jpg%3Fitok%3DI8t_HGgX&q=75"></div>
 
 （综合讯）天王刘德华一连20场《About Life 刘德华巡回演唱会香港站》于18日在香港红馆拉开序幕。向来对家庭生活保持低调的他，罕见在台上 公开与太太朱丽蒨的油画风婚纱照 ，向爱妻表达谢意，还大谈为父心声，笑称：“女儿不要我了。”坐在台下的14岁女儿刘向蕙则报以微笑，难得未戴口罩亮相的她，也成为全场瞩目的焦点之一。
 
@@ -3002,7 +2910,7 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 朱丽蒨也特地带着女儿刘向蕙到场支持，母女俩并排坐在靠近舞台的位置。刘向蕙身穿黑色露肩上衣，一头深色长卷发披肩，罕见大方露出正脸，不时随着音乐节奏轻轻挥动荧光棒。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--bYYKln5z--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_andy_lau_02.jpg.jpeg?itok=KPX58MRE"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_andy_lau_02.jpg.jpeg%3Fitok%3DKPX58MRE&q=75"></div>
 
 面对众人目光，刘向蕙面带甜美微笑，举止温婉大方，颇有母亲朱丽蒨当年的清丽神韵。
 
@@ -3016,17 +2924,17 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 若因功课与女儿发生争执，刘德华通常隔天便会主动“服软”示好，修复父女关系。除了课业，父女俩在音乐上也颇有交流。刘向蕙平时会主动听爸爸的新歌，并提出自己的意见，俨然是刘德华的“御用音乐顾问”。刘德华更笑言女儿很有音乐细胞，未来或许也会创作属于自己的音乐作品。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Eg1tpB2M--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_andy-lau.jpg?itok=0AnrnnHB"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau.jpg%3Fitok%3D0AnrnnHB&q=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--JLafMMOQ--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/11/10/20251110_ent_andy-lau_01.jpg?itok=tSbsikJ9"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F10%2F20251110_ent_andy-lau_01.jpg%3Fitok%3DtSbsikJ9&q=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FfESg5mE--/c_crop,h_1411,w_2510,x_0,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/18/20261118_ent_andylau.png?itok=rhACHwtJ"></div><p align="center"><em>酒店床底惊现陌生男子，刘德华亲揭当年没报警原因！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_andylau.png%3Fitok%3DrhACHwtJ&q=75"></div><p align="center"><em>酒店床底惊现陌生男子，刘德华亲揭当年没报警原因！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--8NVodJyG--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/17/20261117_ent_andy-lau_01.jpg?itok=lY91ch4Q"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_andy-lau_01.jpg%3Fitok%3DlY91ch4Q&q=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--jkllcxJo--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/20/20261020_ent_andy-lau-carol-chu-2.jpg?itok=lVeYXnOT"></div><p align="center"><em>“另类情侣装”闪瞎全网！刘德华、朱丽蒨半岛酒店外被捕获</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F20261020_ent_andy-lau-carol-chu-2.jpg%3Fitok%3DlVeYXnOT&q=75"></div><p align="center"><em>“另类情侣装”闪瞎全网！刘德华、朱丽蒨半岛酒店外被捕获</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--5MQU8V_H--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/07/20260907_ent_aaron-kwok-1.jpg?itok=uCzy-QZ7"></div><p align="center"><em>“国际学校来来去去就那几间”郭富城曝选校考量 两女儿与刘德华爱女同校</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_aaron-kwok-1.jpg%3Fitok%3DuCzy-QZ7&q=75"></div><p align="center"><em>“国际学校来来去去就那几间”郭富城曝选校考量 两女儿与刘德华爱女同校</em></p>
 
 ---
 
@@ -3064,13 +2972,13 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--BboGViXJ--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_kimyoonsik_01.jpg.jpg?itok=pud1S01K"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_01.jpg.jpg%3Fitok%3Dpud1S01K&q=75"></div>
 
 （综合讯）曾演出《机智医生生活2》、《二十五，二十一》等作品的韩国演员金允植，今年凭BL剧《检察官的提案》人气暴涨，收获大批粉丝。他昨天（19日）举行首场个人粉丝见面会，现场却有粉丝爆发肢体冲突，视频在网上疯传，引发热议。经纪公司今天紧急发表声明，表示正在厘清状况当中。
 
 金允植昨天在首尔举行首场个人粉丝见面会，不料活动进行到一半，粉丝之间竟爆发推挤冲突。画面中，一名坐在第一排的粉丝突然冲向另一名粉丝，还挥舞手中的应援物品，其他人见状连忙上前制止，现场一度陷入骚动，冲突画面全被拍下。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_BDoY9sf--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_kimyoonsik_02.jpg.jpg?itok=Xzbmw7Yt"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_02.jpg.jpg%3Fitok%3DXzbmw7Yt&q=75"></div>
 
 对此，经纪公司今天发表声明，表示最近在金允植的多个官方行程中，接连发生令人担忧艺人与粉丝安全的情况，对于首场个人粉丝见面会上的突发状况造成粉丝不便与担忧，深感抱歉。公司强调，目前正与主办及营运单位仔细确认当时情况与现场应对过程，在事实厘清前，难以对特定个人的行为或责任下定论。
 
@@ -3118,7 +3026,7 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--jEHINUcb--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_zhang_linghe_tian_xiwei_01.jpeg?itok=ov3JEgrk"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_zhang_linghe_tian_xiwei_01.jpeg%3Fitok%3Dov3JEgrk&q=75"></div>
 
 （综合讯）中国男星张凌赫外型帅气，近几年凭藉多部剧集声势大涨，尤其跟女星田曦薇主演的《逐玉》，组成的荧幕CP圈粉无数，今天（20日）两人一同参加腾讯星光大赏活动，手挽手一同走在红毯画面曝光，让许多粉丝瞬间暴动，直呼“最强售后”！
 
@@ -3126,7 +3034,7 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 从画面中看到，张凌赫身穿全黑西装搭配亮片点缀，整体看起来充满气势，一旁的田曦薇则是穿着淡绿色礼服亮相，挖空剪裁设计，让她辣露性感雪白肌肤。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--P7oHDMvc--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_zhang_linghe_tian_xiwei_02.jpeg?itok=DEvKkUKz"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_zhang_linghe_tian_xiwei_02.jpeg%3Fitok%3DDEvKkUKz&q=75"></div>
 
 值得注意的是，田曦薇还挽着张凌赫的手臂，除了满足许多
 
@@ -3134,27 +3042,27 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--E_Qr77UE--/c_crop,h_606,w_1079,x_1,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/15/20261215_ent_xiao-zhan-zhang-linghe-dylan-wang_01.jpg?itok=gOJ3HaqN"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_xiao-zhan-zhang-linghe-dylan-wang_01.jpg%3Fitok%3DgOJ3HaqN&q=75"></div>
 
 2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6A18D_SU--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/10/20261210_ent_jensen-huang-zhang-linghe_01.jpg?itok=jXGkgm2H"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-zhang-linghe_01.jpg%3Fitok%3DjXGkgm2H&q=75"></div>
 
 张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ey3aaU8w--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/07/20261207_ent_zhang_linghe_bailu_01.jpg?itok=kyJYO6BB"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_01.jpg%3Fitok%3DkyJYO6BB&q=75"></div>
 
 《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--0rv2qvVq--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/06/20261206_ent_zhang-linghe-tian-xiwei_01.jpg?itok=P2IAuWmV"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75"></div>
 
 张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OSXPplTz--/c_crop,h_399,w_711,x_1,y_38/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/12/20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png?itok=eyv9khRy"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75"></div>
 
 张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--PKB68lBO--/c_crop,h_607,w_1079,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/08/20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg?itok=KePeXsYK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -3194,7 +3102,7 @@ WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IfvFUr4y--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_rong_zishan_li_yuxi_01.jpg?itok=KD9k8R1f"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rong_zishan_li_yuxi_01.jpg%3Fitok%3DKD9k8R1f&q=75"></div>
 
 （综合讯）20岁中国男星荣梓杉， 近日卷入性侵案遭北京警方刑事拘留 ，不仅遭经纪公司解约、各方切割，连待播作品都受到波及。就在荣梓杉出事的消息延烧之际，他的前女友、中国女星李禹熹开直播时，不仅背景播放歌曲《好日子》，回应网友时更直言“不是想踩一脚，就是真的很开心”，同时也说出当年曾指控荣梓杉拿她私密照当微信头贴逼回讯息的背后真相。
 
@@ -3202,7 +3110,7 @@ WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐�
 
 面对指控，当时荣梓杉工作室于2025年10月16日否认恋情，反控李禹熹长期跟踪骚扰、偷拍他，并宣告已经报警；警方隔日也发布通报，证实双方因情感纠纷发生口角拉扯，不过经鉴定，双方均未达轻微伤标准。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OFEOc_-V--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_rong_zishan_li_yuxi_02.jpg.jpeg?itok=NWd2pu0M"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rong_zishan_li_yuxi_02.jpg.jpeg%3Fitok%3DNWd2pu0M&q=75"></div>
 
 如今荣梓杉于17日传出涉嫌性侵、遭刑事拘留，同日消息传开不到几个小时，李禹熹便开启直播。只见她穿着睡衣出镜，背景音乐不断循环播放着歌曲《好日子》，神情轻松，期间多次笑到合不拢嘴，甚至往空中撒出碎纸片，笑称这是“撒花庆祝”。
 
@@ -3210,11 +3118,11 @@ WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐�
 
 此外，李禹熹也在本次直播中谈及当年男方拿她私密照当微信头贴逼回讯息一事，改称当年用作小号头像的照片，其实是荣梓杉健身拍的肌肉照，并非她的私密照，并强调两人间并无任何照片或视频外流。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--pqCdzPXK--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_rong-zishan-4.jpg?itok=qqnQpxSf"></div><p align="center"><em>荣梓杉涉强奸被刑拘 2022年7人车撞孕妇传闻再被翻出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-4.jpg%3Fitok%3DqqnQpxSf&q=75"></div><p align="center"><em>荣梓杉涉强奸被刑拘 2022年7人车撞孕妇传闻再被翻出</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--GZWXJceK--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_rong-zishan-2.jpg?itok=CV40Xekn"></div><p align="center"><em>20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-2.jpg%3Fitok%3DCV40Xekn&q=75"></div><p align="center"><em>20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--J6tzfC9L--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/10/17/20251017_ent_rong-zishan-5.jpg?itok=WfFv9ThS"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
 
 ---
 
@@ -3248,23 +3156,23 @@ Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--aBTKH9Sd--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_01_1.jpg?itok=-l3ThjAQ"></div><p align="center"><em>Green Bazaar传统市集（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_01_1.jpg%3Fitok%3D-l3ThjAQ&q=75"></div><p align="center"><em>Green Bazaar传统市集（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--iSX3_uB7--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_02_1.jpg?itok=djlM0LAs"></div><p align="center"><em>摊主高高地站在摊位后面，招呼客人（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_02_1.jpg%3Fitok%3DdjlM0LAs&q=75"></div><p align="center"><em>摊主高高地站在摊位后面，招呼客人（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--42axjgzc--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_04_1.jpg?itok=NQnVYlnH"></div><p align="center"><em>马肉摊位（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_04_1.jpg%3Fitok%3DNQnVYlnH&q=45"></div><p align="center"><em>马肉摊位（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ac-rXu3q--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_03_1.jpg?itok=iLpos2i4"></div><p align="center"><em>色彩缤纷的摊位（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_03_1.jpg%3Fitok%3DiLpos2i4&q=50"></div><p align="center"><em>色彩缤纷的摊位（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--3Awh8dzv--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_05_1.jpg?itok=J3fn5REw"></div><p align="center"><em>蜂蜜摊位（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_05_1.jpg%3Fitok%3DJ3fn5REw&q=45"></div><p align="center"><em>蜂蜜摊位（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--2xTrt73m--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_06_1.jpg?itok=0kr4DUjI"></div><p align="center"><em>甜点摊位（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_06_1.jpg%3Fitok%3D0kr4DUjI&q=45"></div><p align="center"><em>甜点摊位（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Q69BBdH2--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_07_1.jpg?itok=eC7Lobls"></div><p align="center"><em>服装店（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_07_1.jpg%3Fitok%3DeC7Lobls&q=50"></div><p align="center"><em>服装店（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--vUQu1h3X--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_08_1.jpg?itok=A8X_o7eD"></div><p align="center"><em>礼品店（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_08_1.jpg%3Fitok%3DA8X_o7eD&q=30"></div><p align="center"><em>礼品店（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--XuwQuz4s--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_09_1.jpg?itok=q0NctJD6"></div><p align="center"><em>市集周边的小店面（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_09_1.jpg%3Fitok%3Dq0NctJD6&q=75"></div><p align="center"><em>市集周边的小店面（图：黄匡宁）</em></p>
 
 第一次踏足哈萨克斯坦，阿拉木图（Almaty）是最佳起点。这里曾经是哈萨克斯坦首都，至今仍是全国最大城市，也是重要的航空交通枢纽。阿拉木图坐落在天山山脉北麓，地名本身就带着几分异国色彩。到访前对这个陌生的地方充满想象，真正走进市区后，发现这里既有历史悠久的传统市集、充满特色的建筑，也有现代化的艺术空间与商业新区。街道开阔，市容干净，传统与现代交织出独特的城市风貌。
 
@@ -3276,37 +3184,37 @@ Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井�
 
 走一圈下来，这里不只是购买伴手礼、认识当地食材的好地方，也让人看到阿拉木图寻常的市井生活。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9mII847e--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_11.jpg?itok=f2BU7qfW"></div><p align="center"><em>长明火在寒冷的空气中静静燃烧（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_11.jpg%3Fitok%3Df2BU7qfW&q=70"></div><p align="center"><em>长明火在寒冷的空气中静静燃烧（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--JdNQ44xa--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_10.jpg?itok=SlvfJl8M"></div><p align="center"><em>荣耀纪念碑（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_10.jpg%3Fitok%3DSlvfJl8M&q=75"></div><p align="center"><em>荣耀纪念碑（图：黄匡宁）</em></p>
 
 从绿市集走不远，便来到28 Panfilov Guardsmen Park（28名潘菲洛夫近卫军公园），市中心一座历史悠久的公园，名称源自第二次世界大战时期的潘菲洛夫将军及其部队。潘菲洛夫曾率领第316步兵师参与莫斯科保卫战，部队中28名士兵英勇抵抗德军进攻的故事广为流传，公园因此以“28名潘菲洛夫近卫军”命名纪念。
 
 公园内的荣耀纪念碑（Memorial of Glory）于1975年建成，前方设有长明火，纪念战争中的牺牲者。冬天下午天暗得早，来到纪念碑前已经昏暗，火焰在寒冷的空气中静静燃烧，照亮着纪念碑前的一方空间。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--yr5nfYgH--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_12.jpg?itok=HZw7i5tK"></div><p align="center"><em>升天主教座堂（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_12.jpg%3Fitok%3DHZw7i5tK&q=75"></div><p align="center"><em>升天主教座堂（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--t1cTLkSq--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_13.jpg?itok=F-t_3b0e"></div><p align="center"><em>教堂入口（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_13.jpg%3Fitok%3DF-t_3b0e&q=70"></div><p align="center"><em>教堂入口（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--afMn14rA--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_14.jpg?itok=4vEoUXOi"></div><p align="center"><em>建筑模型（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_14.jpg%3Fitok%3D4vEoUXOi&q=75"></div><p align="center"><em>建筑模型（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--aTrPnpY0--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_15.jpg?itok=1l3z23Hx"></div><p align="center"><em>室内装饰精致（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_15.jpg%3Fitok%3D1l3z23Hx&q=35"></div><p align="center"><em>室内装饰精致（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6xJfetIM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_16.jpg?itok=NTcnnJV4"></div><p align="center"><em>镀金圣像壁（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_16.jpg%3Fitok%3DNTcnnJV4&q=15"></div><p align="center"><em>镀金圣像壁（图：黄匡宁）</em></p>
 
 公园里最吸引人的是升天主教座堂（Ascension Cathedral），建于1904至1907年，是阿拉木图最具代表性的历史建筑之一。整座教堂主要以木材建造，采用鲜艳的色彩和多层塔楼设计，外观相当醒目。1911年当地发生强烈地震，教堂却奇迹般地屹立下来，也成为这座建筑广为人知的历史故事。
 
 教堂内部也开放参观，室内装饰精致，虽然光线昏暗，但绚丽壁画与镀金圣像壁格外吸睛。到访时正好遇上礼拜仪式，参观者不宜随意走动拍照，只能静静驻足，用眼睛记下各个细节，伴着回荡在空间里的诵唱与祈祷声，感受宗教场所特有的肃穆氛围。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--3nRv7GFS--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_21.jpg?itok=OY68NQeR"></div><p align="center"><em>难得一见的图瓦乐器（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_21.jpg%3Fitok%3DOY68NQeR&q=75"></div><p align="center"><em>难得一见的图瓦乐器（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--fYt3CJxD--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_17.jpg?itok=AVjzhUer"></div><p align="center"><em>民俗乐器博物馆（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_17.jpg%3Fitok%3DAVjzhUer&q=75"></div><p align="center"><em>民俗乐器博物馆（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--W84tsZfY--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_18.jpg?itok=wOS1CSEr"></div><p align="center"><em>形形色色的哈萨克传统乐器（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_18.jpg%3Fitok%3DwOS1CSEr&q=75"></div><p align="center"><em>形形色色的哈萨克传统乐器（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OmuIGNo0--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_19.jpg?itok=3kgjmB92"></div><p align="center"><em>知名音乐家用过的冬不拉（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_19.jpg%3Fitok%3D3kgjmB92&q=75"></div><p align="center"><em>知名音乐家用过的冬不拉（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--MCR30lz6--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_20.jpg?itok=Fbnp30QE"></div><p align="center"><em>俄罗斯乐器（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_20.jpg%3Fitok%3DFbnp30QE&q=75"></div><p align="center"><em>俄罗斯乐器（图：黄匡宁）</em></p>
 
 公园里还有一座民俗乐器博物馆（Ykhlas Museum of Folk Musical Instruments），成立于1981年，最初设于一位民间音乐与民俗乐器爱好者的住所，1983年迁入现址。这座木造建筑建于1908年，原为中亚军区军官之家，建筑采用俄罗斯新式风格，同时融入哈萨克传统装饰纹样，外观宛如一座童话中的塔楼。
 
@@ -3314,17 +3222,17 @@ Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井�
 
 另一部分则展示世界各地的乐器，从中亚地区的图瓦、吉尔吉斯斯坦和俄罗斯，到非洲、日本、中国、印尼等地，种类相当丰富。展品数量不少，可惜只有乐器陈列，没有现场演奏，但是能够近距离观赏到许多平时难得一见的乐器，仍然很值得花时间细看。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--j4U0Kc98--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_27.jpg?itok=a4WQAhBf"></div><p align="center"><em>草间弥生的奇幻镜面空间（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_27.jpg%3Fitok%3Da4WQAhBf&q=75"></div><p align="center"><em>草间弥生的奇幻镜面空间（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--f5P1EC_E--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_22.jpg?itok=mJgpu_xp"></div><p align="center"><em>白色少女头像雕塑Nades（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_22.jpg%3Fitok%3DmJgpu_xp&q=75"></div><p align="center"><em>白色少女头像雕塑Nades（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--3Uz2UtFx--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_23.jpg?itok=Iee4lvua"></div><p align="center"><em>建筑本身也极具辨识度（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_23.jpg%3Fitok%3DIee4lvua&q=75"></div><p align="center"><em>建筑本身也极具辨识度（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--5kBzi1MF--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_24.jpg?itok=eWXIqOtD"></div><p align="center"><em>室内空间开阔（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_24.jpg%3Fitok%3DeWXIqOtD&q=75"></div><p align="center"><em>室内空间开阔（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--i-LTVnR5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_25.jpg?itok=Gm2RJzxn"></div><p align="center"><em>哈萨克斯坦雕塑展（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_25.jpg%3Fitok%3DGm2RJzxn&q=75"></div><p align="center"><em>哈萨克斯坦雕塑展（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Njywx-ii--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_26.jpg?itok=CXPm5qXU"></div><p align="center"><em>Junction，可以走进去的雕塑（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_26.jpg%3Fitok%3DCXPm5qXU&q=75"></div><p align="center"><em>Junction，可以走进去的雕塑（图：黄匡宁）</em></p>
 
 从旧区来到新区，阿拉木图艺术博物馆（Almaty Museum of Arts）位于明快宽敞的Al-Farabi Avenue大街，周边是现代玻璃办公楼和商业综合新区，展现新颖现代的都市风貌。
 
@@ -3338,15 +3246,15 @@ Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井�
 
 2楼还有日本艺术家 草间弥生 的“LOVE IS CALLING”（2013），观展时走入一间封闭的镜面空间，布满彩色圆点的软雕塑从地面和天花板延伸出来，配合灯光与镜面反射，创造奇幻的视觉体验。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--oVZT45ln--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_28.jpg?itok=zxkfJMJ4"></div><p align="center"><em>山顶上的摩天轮（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_28.jpg%3Fitok%3DzxkfJMJ4&q=75"></div><p align="center"><em>山顶上的摩天轮（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--2Rj22SFX--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_29.jpg?itok=DbIVCQGA"></div><p align="center"><em>山顶的游乐设施（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_29.jpg%3Fitok%3DDbIVCQGA&q=75"></div><p align="center"><em>山顶的游乐设施（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--e4KllZeQ--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_31.jpg?itok=6YUbkKH_"></div><p align="center"><em>观景台上俯瞰市容，本日视线不佳（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_31.jpg%3Fitok%3D6YUbkKH_&q=75"></div><p align="center"><em>观景台上俯瞰市容，本日视线不佳（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--UyvcXBcf--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_30.jpg?itok=vmZeQzML"></div><p align="center"><em>披头四雕像（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_30.jpg%3Fitok%3DvmZeQzML&q=35"></div><p align="center"><em>披头四雕像（图：黄匡宁）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--GI08zNh8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ls_almaty_32.jpg?itok=DtxDjkSG"></div><p align="center"><em>景观餐厅（图：黄匡宁）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_32.jpg%3Fitok%3DDtxDjkSG&q=75"></div><p align="center"><em>景观餐厅（图：黄匡宁）</em></p>
 
 Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的一座山，也是当地著名的观光休闲景点。山顶设有观景平台和休闲公园，可以俯瞰阿拉木图市区，天气晴朗时还能远眺天山山脉。
 
@@ -3384,7 +3292,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--dEe5gr7M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_cao_tiankai_01.jpg?itok=7mnauHn_"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cao_tiankai_01.jpg%3Fitok%3D7mnauHn_&q=75"></div>
 
 （综合讯）曾演红爆款剧《引她入室》、在红果拥有43万粉丝的中国短剧男神曹天恺，近日在直播中自嘲是“过气演员”，模拟片方询价却只开出人民币300元（约58.28新元）预算，当场转向观众感叹宁愿在家演给粉丝看赚打赏，也不想熬夜20小时拍戏。他日前受访更坦言真人短剧行业“被AI打败”，片约大减，引发网友热烈讨论。
 
@@ -3392,7 +3300,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 而曹天恺日前出席电影活动接受中国媒体《封面新闻》访问时，才坦言：“我们这个行业被AI打败了。”他表示如今AI剧成本低、产量又多，对真人短剧冲击极大。过去巅峰时期他一个月能拍3部、一季约8到9部，现在一季却仅剩“一部以内吧，一两部吧”，虽然片酬也比以前稍微低一点，但有好作品仍会接拍。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--rSMj1AVK--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_cao_tiankai_02.jpg.jpg?itok=AcpaeQlm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cao_tiankai_02.jpg.jpg%3Fitok%3DAcpaeQlm&q=75"></div>
 
 视频曝光後掀起热议，网友直呼心酸，留言“好惨啊，这样不如找个班上了”、“300一天，9000一个月，要不是连轴熬20小时，这个班也上得”。也有人点出“40多万果粉（红果粉丝）在现在看来就是过气演员了，现在很头部的演员果粉都要200万以上”。另有网友对金额存疑，笑称“300一天我有点不信，多加个0吧”，更有人称赞他身材不错，敲碗转行当私教（健身教练）赚更多。
 
@@ -3426,7 +3334,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--iZQFk9Hp--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_bai_jingting_wang_churan_01.jpg.jpg?itok=YC8IPmUH"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bai_jingting_wang_churan_01.jpg.jpg%3Fitok%3DYC8IPmUH&q=75"></div>
 
 （综合讯）中国艺人白敬亭和王楚然看似毫无交集，没想到两人的荧幕初吻，竟然都献给了同一位女演员？更有趣的是，实际上他们的这两场“初吻”戏都是为了救命而进行的人工呼吸。别人拍初吻戏是心动，他们却是满满的“急救现场”，这个巧合也让网友笑翻！
 
@@ -3434,25 +3342,25 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 结果一查才发现，王楚然于2017年出演出道作品《将军在上》时，饰演的角色“柳惜音”曾经与马思纯饰演的女将军“叶昭”有一场人工呼吸戏。当时柳惜音落水昏迷，叶昭为了救她替她进行人工呼吸，而这场戏也正是王楚然的螢幕初吻。她过去受访时更曾亲自证实，自己的螢幕初吻就是献给了马思纯。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6aVqKjrM--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_bai_jingting_wang_churan_02.jpg.jpg?itok=IfzZHcaR"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bai_jingting_wang_churan_02.jpg.jpg%3Fitok%3DIfzZHcaR&q=75"></div>
 
 更巧的是，白敬亭的螢幕初吻对象竟然也是马思纯！白敬亭于2021年主演电视剧《你是我的城池营垒》，与马思纯饰演的医生“米佧”组成荧幕情侣。剧中，白敬亭饰演的特警“邢克垒”在救援时因缺氧昏迷，“米佧”随即为他进行人工呼吸，这场救援戏也成为白敬亭出道以来的螢幕初吻。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--yByG8Fa8--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_ent_bai_jingting_wang_churan_03.jpg.jpg?itok=yi8GTFut"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bai_jingting_wang_churan_03.jpg.jpg%3Fitok%3Dyi8GTFut&q=75"></div>
 
 没想到王楚然与白敬亭看似毫无关联的萤幕初吻，最后竟然都指向同一人马思纯。消息曝光后，不少网友都被这个巧合逗笑，纷纷留言调侃：“别人的初吻是心动，他们的初吻是心肺复苏”、“马思纯根本是演艺圈人工呼吸专业户”、“这缘分也太特别了吧！”
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--peL9xBzT--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/05/31/20260531_ent_bai-jingting-song-yi-cover.jpg?itok=zMULD4Py"></div><p align="center"><em>疑似穿同款衣、上同间健身房，白敬亭和宋轶爆复合！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F31%2F20260531_ent_bai-jingting-song-yi-cover.jpg%3Fitok%3DzMULD4Py&q=75"></div><p align="center"><em>疑似穿同款衣、上同间健身房，白敬亭和宋轶爆复合！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FoJ3bate--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/05/14/20260514_ent_baijingting.jpg?itok=t548vk7M"></div><p align="center"><em>白敬亭片场冷脸挨批耍大牌，网友得知真相后力挺：是我也笑不出来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F20260514_ent_baijingting.jpg%3Fitok%3Dt548vk7M&q=75"></div><p align="center"><em>白敬亭片场冷脸挨批耍大牌，网友得知真相后力挺：是我也笑不出来</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--tSRqtwiS--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/04/05/20260405_ent_the-first-frost-1.jpg?itok=dTNuy6VP"></div><p align="center"><em>《难哄》CP再续前缘？白敬亭、章若楠有望二搭《快把我老板带走》，身份互换甜宠来袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F05%2F20260405_ent_the-first-frost-1.jpg%3Fitok%3DdTNuy6VP&q=75"></div><p align="center"><em>《难哄》CP再续前缘？白敬亭、章若楠有望二搭《快把我老板带走》，身份互换甜宠来袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--cKMC7g1U--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/07/20/20260720_ent_zhanglinghe_wang_churan_01.jpg?itok=MU4aizyL"></div><p align="center"><em>张凌赫、王楚然《这一秒过火》开播掀讨论，戏迷反应两极！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F20260720_ent_zhanglinghe_wang_churan_01.jpg%3Fitok%3DMU4aizyL&q=75"></div><p align="center"><em>张凌赫、王楚然《这一秒过火》开播掀讨论，戏迷反应两极！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--REmVUz63--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/08/15/20260815_ent_ma-si-chun-zhang-zhe-xuan_01.jpg?itok=92PYKqxM"></div><p align="center"><em>马思纯公开分手5个月 张哲轩首度开腔：闭口不谈是最好的保护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_ma-si-chun-zhang-zhe-xuan_01.jpg%3Fitok%3D92PYKqxM&q=75"></div><p align="center"><em>马思纯公开分手5个月 张哲轩首度开腔：闭口不谈是最好的保护</em></p>
 
 ---
 
@@ -3484,7 +3392,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Gc9tqJc9--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ent_bts_01.jpg?itok=805JfpGM"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
 
@@ -3496,17 +3404,17 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--52vAnWxu--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?itok=bZWrRJVG"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HEV5t4hc--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/13/20261213_ent_bts-1.jpg?itok=SSuPeVDB"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9TMIDuKU--/c_crop,h_719,w_1278,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/11/20261211_ent_bts-official-lightsticks.png?itok=4csXVvlf"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zB2lkZ-f--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/19/20261019_ent_bts_01.jpg?itok=DnNk6I4F"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_q_RAsmr--/c_crop,h_607,w_1079,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?itok=AdP6hZIr"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hLxdE50n--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?itok=nAm3J7Xp"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3540,7 +3448,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--xvsLTeAq--/c_crop,h_719,w_1278,x_1,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/11/20261211_ent_bts-official-lightsticks.png?itok=AtH-sDVJ"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
 ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备准备好了吗？还没入手官方荧光棒的粉丝，现在动动手指就能轻松搞定！
 
@@ -3554,19 +3462,19 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 荧光棒数量有限，售完为止。准备和偶像一起点亮狮城紫色海洋的ARMY，手脚要快啦！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Rbl4dDaO--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/11/20261211_ls_pandamart.png?itok=w5YQ-qyS"></div><p align="center"><em>（图：foodpanda）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zB2lkZ-f--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/19/20261019_ent_bts_01.jpg?itok=DnNk6I4F"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_q_RAsmr--/c_crop,h_607,w_1079,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?itok=AdP6hZIr"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1ahF6atX--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?itok=3AH1fshs"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hLxdE50n--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?itok=nAm3J7Xp"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--uKxbjH04--/c_crop,h_828,w_1472,x_0,y_138/c_fill,g_auto,h_360,w_640/fl_relative,g_north_east,l_one-cms:core:watermark:vibes_watermark,w_0.1/f_auto,q_auto/v1/8world/images/2026/12/05/20261205_ent_bts.jpeg?itok=KcHaPb3w"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--eascyZT6--/c_crop,h_1080,w_1920,x_0,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?itok=bCp45H9j"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 ---
 
@@ -3600,9 +3508,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--xO80Vojx--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?itok=GdxeDAlC"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s---Xp3h5qv--/c_crop,h_900,w_1600,x_0,y_0/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg?itok=vMLkvWsL"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
 
 有些重逢，需要岁月的铺垫；有些歌，必须走过一段共同的生命历程，才唱得出其中的深意。
 
@@ -3610,7 +3518,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 这次合作，也让两人重新回望：在这个四面环海的岛国长大，岛——究竟在他们生命里留下了什么？
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--jBl90-iE--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg?itok=A933AHmb"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 在此之前，梁文福也曾受邀为《星期二特写》的《星洲头家》系列谱写主题歌《头家》（张泛主唱）。说起来， 他和新传媒的缘分由来已久。从电视剧《青春123》、《生活歌手》、《悲欢岁月》等，到台歌《看电视》，对他而言，为电视写歌，与当年新谣时期纯粹抒发自我的方式截然不同。
 
@@ -3628,7 +3536,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 因此他懂得，《海岛岁月》呈现的不只是地理上的岛屿，更是一种不同的生活节奏与存在方式。每一座离岛都有自己的历史、生态与角色——有人在岛上生活，有人投身研究、环保与保育，默默维系着海洋的生命力。在梁文福眼中，这些都是珍贵的守护。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gAnbJq-o--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg?itok=hlaJ2U_I"></div><p align="center"><em>（图：梁文福提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75"></div><p align="center"><em>（图：梁文福提供）</em></p>
 
 作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果没有大海，岛会是什么？若不经岁月，我又是什么？”
 
@@ -3642,7 +3550,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 假设《海·岛·岁月》需要的是一把女声，他会想到歌声带有文艺气息的 黄譓赪 。谈及当年唱过自己作品的黄譓赪，他怀有一份温柔的惦念。曾是新谣中坚分子的她，如今淡出公众视野、过着自己选择的生活，梁文福既尊重，也觉得黄譓赪与离岛有种微妙的相似——虽在本岛之外，却依然是新加坡的一部分；虽不再站在聚光灯下，却依然是新谣时代的一部分，也是大家珍惜的朋友。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FhW9Qjwe--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg?itok=Ui--xkTp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75"></div>
 
 如果说梁文福眼中的岛，是大海怀抱里的土地，那么许南盛对岛的感受，则多了一份亲身经历过的距离与归属。
 
@@ -3654,7 +3562,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 这正是他理解的主题曲精神：像一声轻柔的呼唤，邀请忙碌的人们暂时抽离，放慢脚步，重新看清身边的人与风景。离岛与本岛只隔着一片海，时间却仿佛慢了下来，让人在离开喧嚣后，重新发现熟悉的一切有多么珍贵。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--tARpp6d7--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg?itok=5c42r94h"></div><p align="center"><em>（图：许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75"></div><p align="center"><em>（图：许南盛提供）</em></p>
 
 除了演唱主题曲，许南盛也接下了这个纪录片系列的旁白任务。
 
@@ -3680,9 +3588,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FCb5FWAv--/c_crop,h_540,w_960,x_0,y_389/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/03/28/20260328_ent_capital958.jpg?itok=TriQnfAw"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--wjgDfnA3--/c_crop,h_900,w_1600,x_0,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg?itok=8qvIxhby"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
 ---
 
@@ -3706,7 +3614,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--uOmyWi87--/c_crop,h_1080,w_1920,x_0,y_0/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/20261217_ent_tvhighlights_01.jpg?itok=OuSVLA6_"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
 
@@ -3716,7 +3624,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 现已在 Mediacorp Microdrama TikTok 上线；12月24日，星期四，mewatch及 Mediacorp Drama YouTube 上线。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hoNg_aJn--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261217_ent_tvhighlights_04.jpg?itok=JXhkBF9h"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_04.jpg%3Fitok%3DJXhkBF9h&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 从巴黎街头到意大利浪漫之旅，Netflix人气剧集“Emily in Paris”陪伴观众走过多段精彩的爱情与职场故事，如今将迎来第6季最终篇章！Lily Collins再度回归，Emily不仅将与Gabriel在希腊重逢，Mindy的三角恋、Sylvie的职场挑战也将迎来新发展，加上希腊、摩纳哥等梦幻场景与令人期待的时尚造型。
 
@@ -3726,7 +3634,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 12月24日，星期四，Netflix上线。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HPFXu_y0--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261217_ent_tvhighlights_02.jpg?itok=wrKuGw5O"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_02.jpg%3Fitok%3DwrKuGw5O&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全球首播，由Dominic McLaughlin饰演“Harry”、Arabella Stanton饰演“Hermione”，以及Alastair Stout饰演“Ron”。
 
@@ -3736,7 +3644,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月25日，星期五，4pm，HBO频道（Singtel Ch 420；Starhub Ch 601）及HBO Max上线首两集。首两集播出后，剧集将于2027年1月4日至2月8日，每周9am在HBO及HBO Max推出新一集。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--I5nKBkBq--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/18/20261217_ent_tvhighlights_03.jpg?itok=3Ryi1qWw"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_03.jpg%3Fitok%3D3Ryi1qWw&q=75"></div><p align="center"><em>（图：Disney+）</em></p>
 
 改编自日本超人气手游的“Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw”，延续首季的好口碑，全新8集故事正式展开，熟悉角色与全新挑战即将登场，带领观众再度踏入充满魔法与阴谋的神秘仙境。
 
@@ -3792,17 +3700,17 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--jK0Lh-BC--/c_crop,h_843,w_1500,x_0,y_12/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/03/26/20260326_ent_harry-potter3.jpg?itok=MCDIAN0y"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--d_v9tY_7--/c_crop,h_1080,w_1920,x_0,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?itok=CYT4Ofv6"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--feQjrMVD--/c_crop,h_1152,w_2048,x_0,y_213/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/03/10/20260310_ent_harry-potter-series.jpg?itok=ppT7le9r"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_harry-potter-series.jpg%3Fitok%3DppT7le9r&q=75"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_vsJPnVV--/c_crop,h_1080,w_1920,x_0,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/07/16/20250716_ent_harrypotter_01.jpg?itok=03deniVr"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_harrypotter_01.jpg%3Fitok%3D03deniVr&q=75"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--4a6fr8ic--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/06/11/20250611_ent_harrypotter.jpg?itok=uXRDKSuy"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--QkxgZsYQ--/c_crop,h_891,w_1584,x_0,y_166/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?itok=wergqyoy"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
 
 ---
 
@@ -3834,9 +3742,9 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1uWSsL8j--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?itok=6QlNBE6v"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--n8Pk2tqa--/c_crop,h_1687,w_3000,x_0,y_312/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_01.jpg?itok=Iwx8A2tQ"></div><p align="center"><em>20261219 ent bestards 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75"></div><p align="center"><em>20261219 ent bestards 01</em></p>
 
 （图：CK Star Entertainment ）
 
@@ -3854,19 +3762,19 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--yVeT51A8--/c_crop,h_1687,w_3000,x_0,y_157/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_08.jpg?itok=9FeOVdRW"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IgtZooK0--/c_crop,h_1687,w_3000,x_0,y_155/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_07.jpg?itok=0-f1EwSo"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--aSCTnoBD--/c_crop,h_1687,w_3000,x_0,y_157/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_06.jpg?itok=dp2fC1-S"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--UNHDt-Qo--/c_crop,h_1687,w_3000,x_0,y_156/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_10.jpg?itok=hOGRzX9X"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--NKAGeDXw--/c_crop,h_1687,w_3000,x_0,y_156/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_05.jpg?itok=fE6N766d"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--To1ae2Eb--/c_crop,h_1599,w_2843,x_1,y_288/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_04.jpg?itok=xRiEhtau"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Q2W3MyUH--/c_crop,h_1687,w_3000,x_0,y_157/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_09.jpg?itok=A0gi8JUv"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
 
 适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
 
@@ -3878,7 +3786,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--JoC9DFDG--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_03.jpg?itok=T_QmRTrS"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
 
 （图：CK Star Entertainment ）
 
@@ -3890,17 +3798,17 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--UZod_Ffa--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ent_bestards_02.jpg?itok=8_EpnIt2"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
 
 （图：CK Star Entertainment ）
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--TwHJVZYD--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/15/20261216_ent_bestards.jpg?itok=LX2MO2ha"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--q1B0lDum--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/07/20261007_ent_bestards_01.jpg?itok=97rWi3Wb"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FELkGkSm--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/07/16/20250716_ent_groovedriver_01.jpg?itok=muheiB99"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--B76LqyEA--/c_crop,h_1687,w_3000,x_0,y_313/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/03/24/20250324_ent_bestards_01.jpg?itok=VBeqmvii"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
 
 ---
 
@@ -3934,9 +3842,9 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Ys5EuGdZ--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?itok=l5UKt6rn"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--EIDrbitE--/c_crop,h_1687,w_3000,x_0,y_1/c_fill,g_auto,h_780,w_1390/fl_relative,g_north_east,l_one-cms:core:watermark:vibes_watermark,w_0.1/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?itok=NGXaPWYp"></div><p align="center"><em>（摄影：陈秋如）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_01.jpg%3Fitok%3DNGXaPWYp&q=75"></div><p align="center"><em>（摄影：陈秋如）</em></p>
 
 BTS的知名度，早已不限于K-pop圈。
 
@@ -3948,19 +3856,19 @@ BTS的知名度，早已不限于K-pop圈。
 
 成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--me_BXWXz--/c_fill,g_auto/fl_relative,g_north_east,l_one-cms:core:watermark:vibes_watermark,w_0.1/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_bts-arirang_02.jpg?itok=9YQSa8v9"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_02.jpg%3Fitok%3D9YQSa8v9&q=75"></div>
 
 在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
 
 坐在观众席上的我，忽然想起2019年，自己因临时的工作安排，遗憾错过了“Love Yourself”演唱会。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--mk-v_bTZ--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/18/20261218_ent_bts-1.jpg?itok=njeAsDsV"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-1.jpg%3Fitok%3DnjeAsDsV&q=75"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--GDV3983r--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ent_bts_01.jpg?itok=lN9Edz0Q"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HEV5t4hc--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/13/20261213_ent_bts-1.jpg?itok=SSuPeVDB"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Wu_USVqB--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?itok=9xN9e1yF"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
 ---
 
@@ -3994,7 +3902,7 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Oj54rkC6--/c_crop,h_810,w_1440,x_0,y_267/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/16/20261216_ent_jsheon_01.jpg?itok=pfnGlSF_"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
 
@@ -4010,9 +3918,9 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 日期：2027年2月24日（星期三） 时间：7.30pm 地点：滨海艺术中心音乐厅 演出时长：1小时30分钟，无中场休息 票价：$58、$78、$108、$138 购票： www.esplanade.com/huayi
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--mQBQ_7KK--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/25/20261125_ls_chen-liping-mengfm.jpg?itok=jVdNQBms"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--oA_3d3aJ--/c_crop,h_1080,w_1920,x_0,y_0/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2025/12/02/20251202_ent_huayi2026.jpg?itok=BAfLqHty"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 ---
 
@@ -4048,7 +3956,7 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--69V2TTk_--/c_crop,h_1350,w_2400,x_0,y_97/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro1.jpg?itok=UhSeyKUv"></div><p align="center"><em>（图：1910 Bistro）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro1.jpg%3Fitok%3DUhSeyKUv&q=75"></div><p align="center"><em>（图：1910 Bistro）</em></p>
 
 藏身新加坡植物园绿意深处的标志性黑白洋房E.J.H. Corner House迎来新篇章！曾是高级餐饮场所的百年建筑，如今化身休闲餐酒馆1910 Bistro，让食客在葱郁美景中轻松享受美酒佳肴。
 
@@ -4056,15 +3964,15 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 建于1910年的双层黑白洋房，原是植物园副园长的住所，以英国植物学家Edred John Henry Corner命名。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OkDz_3Sp--/c_crop,h_1350,w_2400,x_0,y_76/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro2.jpg?itok=nxoEF3AD"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro2.jpg%3Fitok%3DnxoEF3AD&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--yfB5h6qs--/c_crop,h_1350,w_2400,x_0,y_249/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro4.jpg?itok=OkZXhYam"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro4.jpg%3Fitok%3DOkZXhYam&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--jUwWjTXR--/c_crop,h_1350,w_2400,x_0,y_150/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro3.jpg?itok=RF0YcgXT"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro3.jpg%3Fitok%3DRF0YcgXT&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--2lzNKKOf--/c_crop,h_1350,w_2400,x_0,y_124/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro5.jpg?itok=WoEJnwjm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro5.jpg%3Fitok%3DWoEJnwjm&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--JLmnMlxS--/c_crop,h_1350,w_2400,x_0,y_206/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro6.jpg?itok=HbM97SDI"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro6.jpg%3Fitok%3DHbM97SDI&q=75"></div>
 
 餐厅装潢以一对虚构的多元族裔情侣Rom和Jules为灵感，名字取自罗密欧与朱丽叶。复古藤椅、尼泊尔手工编织地毯及风格各异的艺术藏品，营造温馨居家氛围，还有两个浪漫情侣雅座，营造私密浪漫的用餐氛围。
 
@@ -4074,17 +3982,17 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 餐饮团队特地走访墨尔本和槟城研发菜单，将东南亚饮食特色、殖民时期饮食文化与澳式餐饮创意融为一体，主打适合多人分食的料理。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--k76wYcop--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro-lime-cured-kingfish.jpg?itok=Uy3JCtKV"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-lime-cured-kingfish.jpg%3Fitok%3DUy3JCtKV&q=75"></div>
 
 Lime Cured Kingfish（图：1910 Bistro）
 
 开胃小食有搭配秘制酱汁的鲜虾脆饼（Fresh Shrimp ‘Cracker’, $14）、仁当和牛粒（Rendang Steak Bites, $26），以及佐以椰子青柠酱汁、泰式酸辣酱和膨化米粒的青柠腌鰤鱼（Lime Cured Kingfish, $21）。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--tPt22Zcl--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro-steamed-murray-cod.jpg?itok=uLiOBayv"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-steamed-murray-cod.jpg%3Fitok%3DuLiOBayv&q=75"></div>
 
 主菜包括搭配姜和怡保甜酱油的清蒸澳洲墨瑞鳕鱼（Steamed Murray Cod, $48）、佐以印度风味菠菜泥和薄荷酱的旁遮普式炭烤鸡（Punjabi Charcoal Poulet, $38），以及融入砂拉越胡椒、怡保酱油和蚝油的镬香牛柳炒粿条（Beef Tenderloin Wok Charred Rice Noodles, $35）。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--2cxE3COb--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro-noodles.jpg?itok=BJTWKd76"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-noodles.jpg%3Fitok%3DBJTWKd76&q=75"></div>
 
 Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）
 
@@ -4092,7 +4000,7 @@ Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）
 
 甜品同样精彩，有酒香苏吉蛋糕Suzie’s Boozy Sugee Cake（$15）、焦糖炙烧香蕉配冰淇淋Pisang Brûlée À La Mode（$15），以及搭配太妃糖酱和法式香草冰淇淋的姜味椰枣布丁Ginger & Palm Date Pudding（$15）。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--pqUybOIp--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_1910-bistro-the-1910-negroni.jpg?itok=oX9gCp6V"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-the-1910-negroni.jpg%3Fitok%3DoX9gCp6V&q=75"></div>
 
 The 1910 Negroni（图：1910 Bistro）
 
@@ -4124,7 +4032,7 @@ The 1910 Negroni（图：1910 Bistro）
 
 材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--RhFC9X-i--/c_crop,h_425,w_756,x_0,y_140/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg?itok=bpnFMwFK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg%3Fitok%3DbpnFMwFK&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -4132,15 +4040,15 @@ The 1910 Negroni（图：1910 Bistro）
 
 1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。 2. 番薯去皮，切成适中的滚刀块。 3. 小西米用清水快速冲洗，沥干备用。 4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。 5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。 6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。 7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。 8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--QWxxzFKM--/c_crop,h_607,w_1080,x_0,y_67/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/14/20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg?itok=dyOUMoF8"></div><p align="center"><em>食谱：八宝清补凉糖水</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg%3Fitok%3DdyOUMoF8&q=75"></div><p align="center"><em>食谱：八宝清补凉糖水</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--u2m08tgC--/c_crop,h_475,w_844,x_9,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/11/20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg?itok=UCIL8ghC"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUCIL8ghC&q=75"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9ZZbuJOx--/c_crop,h_607,w_1080,x_0,y_48/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?itok=0XrmTVBx"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1QbUTC81--/c_crop,h_304,w_542,x_0,y_91/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?itok=E91gICKJ"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--imgVZmQM--/c_crop,h_432,w_768,x_0,y_100/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/13/20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg?itok=GIrjlJ8B"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
 
 ---
 
@@ -4178,7 +4086,7 @@ The 1910 Negroni（图：1910 Bistro）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--c7h-mvV9--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_british-hainan-kobi-diam-cover.jpg?itok=UjYXPkuw"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-kobi-diam-cover.jpg%3Fitok%3DUjYXPkuw&q=75"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
 
 怀旧主题餐厅British Hainan回来了！
 
@@ -4194,7 +4102,7 @@ The 1910 Negroni（图：1910 Bistro）
 
 潘得立于2013年创立British Hainan，开店灵感源自父亲。父亲早年曾在本地英国家庭担任厨师，后来在雇主推荐下登上英国轮船掌勺。菜单上许多经典海南菜肴及英式海南西餐，承载着潘得立的童年滋味与回忆。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--AHacVpjZ--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_british-hainan-oxtail-stew.jpg?itok=rvfgS836"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-oxtail-stew.jpg%3Fitok%3DrvfgS836&q=75"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
 
 说到最让他引以为傲的招牌菜，非英式炖牛尾（$34.90）莫属，也是vibes尝过后大力推荐的一道菜！
 
@@ -4202,13 +4110,13 @@ The 1910 Negroni（图：1910 Bistro）
 
 潘得立的父亲当年在英国家庭掌厨时，因雇主患有糖尿病，便巧妙以番薯取代白砂糖为酱汁调味，搭配胡萝卜、马铃薯让浓郁的酱汁带有天然蔬菜甜味。搭配切成厚片、烘烤过的手工法棍面包，蘸着醇厚香浓的炖牛尾酱汁享用，让人一口接一口。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_RxzE2lU--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_british-hainan-hainanese-pork-cutlet.jpg?itok=tNOVEH4L"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-hainanese-pork-cutlet.jpg%3Fitok%3DtNOVEH4L&q=75"></div>
 
 海南炸猪扒（$17.90）也是这里的招牌菜，金黄酥脆的外衣背后，也藏着一段有趣的饮食故事。
 
 当年英国人爱吃Jacob's苏打饼，但铁罐里的方形饼干只要缺了一角，就不会被端上餐桌。海南厨师灵机一动，将这些上不了台面的饼干敲碎，用来取代面包糠制作炸猪扒，成就了别具特色的海南式做法。炸猪扒外层香脆，而酸甜的番茄酱汁恰好平衡炸肉的咸香，也为整道菜解腻。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--yVeF0MHn--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_british-hainan-herbal-mutton-soup.jpg?itok=371RGzmq"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-herbal-mutton-soup.jpg%3Fitok%3D371RGzmq&q=75"></div>
 
 药材羊肉汤（$34/$54/$74）则是一道传统海南菜肴，采用32种食材熬制，制作工序繁琐，药材汤和羊肉须分开烹煮，最后才合二为一。
 
@@ -4238,7 +4146,7 @@ British Hainan坚持多道菜肴从原材料着手、手工自制。比如海南
 
 British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160071 电话：9633 8122 营业时间：11 am –2.30 pm、5.30pm – 9.30pm（星期一休息）
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HUPp3K_2--/c_crop,h_900,w_1600,x_0,y_51/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/07/30/0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg?itok=4s4_PG57"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
 
 ---
 
@@ -4278,15 +4186,15 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--xO80Vojx--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?itok=GdxeDAlC"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--RNauIEC6--/c_crop,h_360,w_640,x_0,y_27/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg?itok=yJ0Tdz41"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg%3Fitok%3DyJ0Tdz41&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 这个小动作，暴露了你对效率、秩序与生活质感的偏好！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--nUc9PSub--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg?itok=lPvDnosi"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg%3Fitok%3DlPvDnosi&q=75"></div>
 
 你讨厌繁琐流程，遇到问题习惯先干起来再慢慢调整，结果比形式重要。
 
@@ -4306,19 +4214,19 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 一盘海南鸡饭，测出你的处事风格和生活节奏！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Qv-KFuV9--/c_crop,h_731,w_1301,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/15/20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png?itok=wy3UpopA"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3Dwy3UpopA&q=75"></div>
 
 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--7dzT9Xlq--/c_crop,h_556,w_990,x_0,y_34/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/07/20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png?itok=I981ZIpj"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DI981ZIpj&q=75"></div>
 
 从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--D0T1fhFH--/c_crop,h_360,w_640,x_0,y_59/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/30/20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg?itok=zvCHJlo9"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75"></div>
 
 买单时，你会看一眼总额就付钱，还是仔细核对明细？
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ulp9cMEt--/c_crop,h_721,w_1282,x_0,y_4/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/03/20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png?itok=hEs1G4Jv"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -4358,15 +4266,15 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--xO80Vojx--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?itok=GdxeDAlC"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--z-Szei2q--/c_crop,h_360,w_640,x_0,y_7/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg?itok=5y6nFc4v"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 你以为吃起来不咸，盐分就低？甜味不明显，糖分就少？
 
 其实，舌头并不是判断钠和糖含量的可靠标准。很多食物明明加了不少调味料，却因味道互相掩盖，让你毫无警觉。长期只靠味觉判断，很容易在不知不觉中摄取超标！
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Gt-YICjN--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_bodysos_never-trusr-your-tongue_on-taste_02.jpg?itok=fs45xsLv"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_02.jpg%3Fitok%3Dfs45xsLv&q=75"></div>
 
 食物的味道并非独立存在。糖、鲜味和酸味同时出现时，会干扰我们对咸味的感知。像红烧肉、卤味、蜜汁叉烧和糖醋料理，都同时用了糖和酱油；甜味让口感更顺滑，却让人忽略了其中的高钠。
 
@@ -4384,13 +4292,13 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 逐步调淡口味：做菜时有意识地减盐、减糖、少放酱料，多用蒜、姜、葱和天然香料提味，帮味觉慢慢找回对清淡食物的敏感度。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--VMEXH7q8--/c_crop,h_360,w_640,x_0,y_66/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg?itok=xi1TJ2SB"></div><p align="center"><em>别认定它有害无益！碳酸饮料其实还有这些特殊用途！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3Dxi1TJ2SB&q=75"></div><p align="center"><em>别认定它有害无益！碳酸饮料其实还有这些特殊用途！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--CZylxLYE--/c_crop,h_360,w_640,x_0,y_61/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/15/20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg?itok=QatyMYRv"></div><p align="center"><em>清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg%3Fitok%3DQatyMYRv&q=75"></div><p align="center"><em>清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--fa6nLdyV--/c_crop,h_360,w_640,x_0,y_45/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/27/20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg?itok=4occDblL"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gix4yunQ--/c_crop,h_610,w_1085,x_1,y_108/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/24/20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png?itok=asZL7SXu"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
 ---
 
@@ -4426,15 +4334,15 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--xO80Vojx--/c_fill,g_auto,h_100,w_100/f_auto,q_auto/v1/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?itok=GdxeDAlC"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--WytXMwvB--/c_crop,h_360,w_640,x_0,y_49/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg?itok=97Itlxws"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg%3Fitok%3D97Itlxws&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？
 
 只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--H_IwmmG6--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg?itok=JTrVrTk5"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg%3Fitok%3DJTrVrTk5&q=75"></div>
 
 随着年龄增长，声带的弹性、厚度及闭合能力可能发生变化，加上呼吸肌肉力量逐渐下降，都会影响发声表现。这也是部分资深歌手需要降低歌曲调性的原因。
 
@@ -4462,9 +4370,9 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 当然，唱歌不能保证预防失智或治疗呼吸系统疾病，但作为一种身心活动，确实值得中老年人尝试。
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--5Y7HALbd--/c_crop,h_618,w_1099,x_1,y_5/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/07/02/20260702_sing-like-jay-chou-is-not-an-excuse_01.png?itok=6me-a4gp"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--390e4euj--/c_crop,h_360,w_640,x_0,y_59/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/05/22/20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg?itok=7sUWjBfL"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
 ---
 
@@ -4479,99 +4387,3 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生
-
-
----
-### 和龙猫等巴士、找无脸男求签！“The Story of Studio Ghibli”沉浸式展5大亮点
-
-*2026-12-19 13:09｜陈诗雨*
-
-摘要：吉卜力沉浸式展览“The Story of Studio Ghibli”已在滨海湾花园开幕，展至2027年7月4日，铃木敏夫到场出席。
-
-展览占地近3500平方米，重现12部经典动画场景，结合机械装置、投影与互动体验。
-
-亮点包括全球首个8m高“油屋”、龙猫雨中巴士站、《幽灵公主》森林、无脸男求签和UNIQLO集章换徽章活动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--K9p9pBa6--/c_crop,h_1424,w_2533,x_1,y_0/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli6.jpg?itok=Gu8MpESb"></div><p align="center"><em>（图：M Experience）</em></p>
-
-想走进《千与千寻》的神隐世界，与龙猫在雨中等巴士，或是到《幽灵公主》的神秘森林寻找可爱的小精灵？吉卜力迷不用飞日本，在新加坡就能开启一场奇幻冒险！
-
-吉卜力沉浸式展览“The Story of Studio Ghibli”昨天（18日）起在滨海湾花园正式登场，展期持续至2027年7月4日。吉卜力工作室联合创办人兼制作人铃木敏夫也亲临新加坡出席开幕仪式。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--AVlU1_3b--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli5.jpg?itok=x_8xe18Z"></div>
-
-占地近3500平方米的展览重现12个吉卜力动画电影世界，结合动态机械装置、多媒体投影及互动体验，让观众不再只是银幕前的旁观者，而是摇身一变，成为动画世界里的主角。
-
-从《千与千寻》、《龙猫》、《幽灵公主》，到《风之谷》、《魔女宅急便》、《哈尔的移动城堡》、《悬崖上的金鱼姬》及《苍鹭与少年》等经典作品，熟悉的角色与场景一一跃出银幕。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--4BKJSaaG--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli.jpg?itok=eyohOwRU"></div>
-
-还记得千寻误闯神灵世界时，那座气势磅礴的汤屋吗？
-
-沿着挂满灯笼的神秘商店街前行，一座高达8m的《千与千寻》经典建筑“油屋”映入眼帘。这是全球首个同等高度的立体油屋复刻装置，壮观程度令人期待。
-
-展区还特别设计了灯光变化效果，重现神隐世界从白昼到黑夜的转变。随着天色渐暗，街道上的灯笼逐渐亮起，油屋的窗户透出光芒，里头还有移动的人影，烟囱也缓缓冒出烟雾。
-
-仿佛下一秒，汤婆婆就会现身，招呼来自四面八方的神灵客人！
-
-圆滚滚的身躯、毛茸茸的肚皮，加上一脸呆萌的表情，谁能抵挡龙猫的魅力？
-
-《龙猫》中最深入民心的雨夜巴士站场景也被搬到展览现场。透过特别设计的水幕装置，观众可以站在龙猫身旁，体验在雨中等待巴士的经典一幕，为自己拍下一张充满童年回忆的照片。
-
-龙猫迷还可探索猫巴士、穿越以小梅邂逅两只小龙猫为灵感打造的森林隧道，以及欣赏细致还原小月和小梅住家的微缩模型，细细寻找电影里的熟悉元素。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ryS4gDg7--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli3.jpg?itok=o3-Hn4-k"></div>
-
-走进《幽灵公主》的神秘杉树林，小心留意树木之间，说不定有一群小精灵正在偷偷观察你！
-
-展区结合动态机械装置、沉浸式投影及互动特效，重现山兽神栖息的森林。一只只长着圆圆脑袋、黑溜溜眼睛的“Kodama”树精灵，不仅会转动脑袋，还会发出电影中标志性的咔嗒声响。
-
-脚下也藏着小惊喜！随着观众迈开脚步，地面会泛起阵阵涟漪，配合大面积投影营造的森林景致，仿佛真的踏入一个万物皆有灵性的奇幻世界。
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--LvXyvlNb--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli4.jpg?itok=143PAMLs"></div>
-
-这回见到无脸男，不必担心被他吞进肚子里，还能向他求个好彩头！
-
-展览特别打造以《千与千寻》电影场景为灵感的神社，观众除了能与无脸男合照，还能体验趣味求签活动。
-
-有兴趣的观众可在网上购票时加购Fortune Coin Bundle祈福金币配套，抵达展览现场后领取金币，再将金币放在无脸男的掌心，抽取一支运势签，看看自己会收到什么样的祝福。
-
-不妨把这份来自吉卜力世界的祝福带回家，作为迎接新一年的特别纪念！
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s---3wXsM58--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli2.jpg?itok=1pnm4C3s"></div>
-
-吉卜力周边收藏控注意！配合展览开幕，主办方特别携手日本服饰品牌UNIQLO推出集章活动，让观众在探索动画世界之余，也能体验寻宝乐趣。
-
-只须在展览内的指定地点收集印章，即可前往参与活动的UNIQLO门店兑换限定纪念徽章。
-
-活动已包含在展览门票内，无须额外消费。徽章数量有限，送完为止，参与及兑换详情可留意展览现场和官方平台公布的信息。
-
-The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am – 7pm 地点： West Lawn, Gardens by the Bay（18 Marina Gardens Drive, Singapore 018953） 票价： • 新加坡公民及永久居民：成人$39，优惠票$29 • 普通门票（非高峰时段）：成人$49，优惠票$43 • 普通门票（高峰时段）：成人$55，优惠票$49 优惠票适用于65岁及以上年长者，以及3岁至12岁儿童。 购票及详情： https://storyofstudioghibli.com
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hKvSol3i--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/12/20260912_ls_travel_studio_ghibli_singapore.jpg?itok=cnppXmcq"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--0nfuc9QI--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/07/16/20260716_ls_japan_main.jpg?itok=0RmNTrhD"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--cCmbm_QI--/c_crop,h_607,w_1079,x_1,y_1/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2024/10/25/20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg?itok=_-Uz-xUB"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--3yg3uE9_--/c_crop,h_607,w_1080,x_0,y_57/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2024/10/03/20241003_ls_the-world-of-studio-ghibli_01_0.jpg?itok=L27cZpFM"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：The Story of Studio Ghibli、吉卜力工作室物语展、吉卜力工作室

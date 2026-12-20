@@ -14,7 +14,7 @@
 
 12月18日，高丽大学召开学生大会，谴责国会弹劾大法院长曹喜大。 韩联社
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -36,7 +36,7 @@
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -54,7 +54,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
@@ -78,7 +78,7 @@
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
@@ -102,7 +102,7 @@
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
@@ -136,7 +136,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -158,7 +158,7 @@
 
 鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -204,7 +204,7 @@
 
 2016年 韩国空军战术航控大队下属空军地面联合作战学校获得“国际公认的联合终端攻击控制员（JTAC）课程”认证。由此，韩国成为全球第17个获得航空火力支援国际认证的国家。
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -242,9 +242,9 @@
 
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -268,7 +268,7 @@
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
@@ -316,7 +316,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -358,7 +358,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 2023年 韩美日三国军方正式启动“朝鲜导弹预警信息实时共享体系”，以实现对朝鲜发射导弹情报的实时共享与协同应对。
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -386,7 +386,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
@@ -416,7 +416,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -436,7 +436,7 @@ zhanglili456@yna.co.kr
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -464,7 +464,7 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -492,7 +492,7 @@ zhanglili456@yna.co.kr
 
 据韩国企划预算处18日发布的《2025会计年度一般政府债务和公共部门债务统计》报告，韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -522,7 +522,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -540,7 +540,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 
 
 ---
@@ -550,7 +550,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
-<div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 

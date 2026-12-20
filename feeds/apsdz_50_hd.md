@@ -326,9 +326,21 @@
 
 
 ---
+### 印度电影周在阿尔及尔开幕
+
+*2026-12-20*
+
+2026年十二月20日 周日 12:04
+
+阿尔及尔——印度电影周于周六晚在阿尔及尔电影资料馆正式开幕。本次活动将持续至12月24日，期间将放映五部具有代表性的印度当代及经典电影长片。
+
+
+---
 ### 死亡人数进一步上升，已达 74,944人遇难，176,651人受伤
 
 *2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F7548e3f30d1a12537e5032417a734047.webp&q=75"></div>
 
 死亡人数进一步上升，已达 74,944人遇难，176,651人受伤
 
@@ -342,7 +354,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/9e6c1467a12f1321ddd3f321b165ff14.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9e6c1467a12f1321ddd3f321b165ff14.webp&q=75"></div>
 
 梅达希女士主持第八届阿德拉尔国际撒哈拉旅游节开幕式
 
@@ -356,7 +368,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/220dbb625532d203aabcbab636f6d3c3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F220dbb625532d203aabcbab636f6d3c3.webp&q=75"></div>
 
 受共和国总统委托，本·穆卢德女士率团赴上海出席世界人工智能合作组织首次会议
 
@@ -370,7 +382,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/65b065776a67cf76cb07c835c2ec5086.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F65b065776a67cf76cb07c835c2ec5086.webp&q=75"></div>
 
 阿尔及利亚跻身2027年六大必游目的地第二名
 
@@ -384,27 +396,13 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/24cdd185eff82fff763ad9477c34d223.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F24cdd185eff82fff763ad9477c34d223.webp&q=75"></div>
 
 阿尔及尔第二大学承办“TESOL Dzair 2026”国际研讨会
 
 2026年十二月19日 周六 17:53
 
 阿尔及尔——“阿布·埃尔·卡西姆·萨达拉”（Abou El Kacem Saâdallah）阿尔及尔第二大学周六承办了第四届“TESOL Dzair 2026”国际研讨会。本届研讨会聚焦英语教学中的人机协同，吸引了阿尔及利亚及外国英语教学与教育技术领域的专家参与。
-
-
----
-### 全国农业互助保险基金签署三项战略协议以推动农业投资
-
-*2026-12-19*
-
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/f0fa85d9594c13edcb78ef39d8cc0dfd.webp"></div>
-
-全国农业互助保险基金签署三项战略协议以推动农业投资
-
-2026年十二月19日 周六 17:00
-
-艾因迪夫拉——全国农业互助保险基金（CNMA）总经理谢里夫·本·哈比勒斯（Cherif Ben Habiles）周六与活跃于农业领域各产业链的经济主体签署了三项保险与合作战略协议。
 
 
 ---

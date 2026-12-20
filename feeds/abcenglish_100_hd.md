@@ -1,3 +1,13 @@
+### Hundreds arrested as France cracks down on cost-of-living protests
+
+*2026-12-20 10:43｜Rex Siu*
+
+French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
+
+標籤：Protests and Demonstrations
+
+
+---
 ### Black Caps deservedly in the box seat against injury-ravaged Australia
 
 *2026-12-20 08:52｜Russell Jackson*
@@ -235,13 +245,3 @@ Jim Woods learned to knit as a young boy. He now uses his needle skills to make 
 Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.
 
 標籤：State and Territory Government、State and Territory Parliament、Government and Politics
-
-
----
-### Australia with mountain to climb after horror day of injuries in Adelaide
-
-*2026-12-20 00:08｜Chris De Silva and Dean Bilton*
-
-Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.
-
-標籤：Cricket、Sport

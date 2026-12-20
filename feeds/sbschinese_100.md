@@ -10,7 +10,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 7 hrs ago, 2:05 pm
+Updated 8 hrs ago, 2:05 pm
 
 Presented by Aaron Wan
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 8 hrs ago, 12:58 pm
+Updated 9 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 
@@ -608,7 +608,7 @@ The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion,
 
 Published 19 December 2026 9:32 am
 
-Updated 1 day ago, 9:44 am
+Updated 2 days ago, 9:44 am
 
 在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
 

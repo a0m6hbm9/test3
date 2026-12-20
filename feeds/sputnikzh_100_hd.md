@@ -18,7 +18,7 @@
 
 2021年年底，乌克兰东部局势加剧。基辅和西方国家对俄罗斯在乌克兰边境附近集结部队表示担忧。2022年初，2014年乌克兰政变后自行宣布成立的顿涅茨克人民共和国和卢甘斯克人民共和国称基辅准备入侵，请求俄罗斯总统普京承认两国。俄罗斯总统普京2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。克宫称行动的目标是将乌克兰去军事化。西方国家随即对俄罗斯实施多项制裁，涉及国债、银行业等多个方面。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/08/09/1066785231_0:218:1938:993_1920x0_80_0_0_24380ad5607cd079367914b2b2c6c18d.jpg"></div><p align="center"><em>俄军在第聂伯罗彼得罗夫斯克州击中两辆为乌军运送货物的机车 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F09%2F1066785231_0%3A218%3A1938%3A993_1920x0_80_0_0_4696e4b5fd3dd552846786e0e2849c53.jpg.webp&q=75"></div><p align="center"><em>俄军在第聂伯罗彼得罗夫斯克州击中两辆为乌军运送货物的机车 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄军在第聂伯罗彼得罗夫斯克州击中两辆为乌军运送货物的机车
 
@@ -40,7 +40,7 @@
 
 作为对敌方袭击的回应，俄军对乌军和北约专家共同使用的决策中心、企业和仓库实施打击。俄军动用了攻击型无人机和远程高精度武器，能够摧毁乌克兰境内任何目标。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/0b/02/1054623266_0:249:3055:1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：克里米亚大桥、袭击、交通
 
@@ -696,7 +696,7 @@
 
 *2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg&q=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
@@ -704,33 +704,33 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg&q=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg&q=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg&q=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg&q=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png&q=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png&q=75"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg&q=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -750,7 +750,7 @@
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -768,7 +768,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Ekaterina Shtukina
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/09/18/1067572175_0:88:2550:1522_1920x0_80_0_0_1e9fcc29a89f47f22f4e56044db836b7.jpg"></div><p align="center"><em>俄联邦安全会议副主席：基辅政权只能被消灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F18%2F1067572175_0%3A88%3A2550%3A1522_1920x0_80_0_0_1e9fcc29a89f47f22f4e56044db836b7.jpg&q=75"></div><p align="center"><em>俄联邦安全会议副主席：基辅政权只能被消灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯联邦安全会议副主席德米特里·梅德韦杰夫周日表示，基辅政权无法改变，只能被消灭。
 
@@ -778,7 +778,7 @@ MIA „Rossiya Segodnya“
 
 梅德韦杰夫指出：“……班德拉主义政权的头目只能是班德拉主义分子，还因为扎卢日内本人就是纳粹政权的产物。”
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/0b/16/1055180828_0:323:2980:1515_1920x0_80_0_0_4c7bb01f4ad9dbddfb7b47a2dc1b923c.jpg"></div><p align="center"><em>俄罗斯总统普京 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F16%2F1055180828_0%3A323%3A2980%3A1515_1920x0_80_0_0_4c7bb01f4ad9dbddfb7b47a2dc1b923c.jpg&q=75"></div><p align="center"><em>俄罗斯总统普京 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄总统新闻秘书：普京曾提醒特朗普其在G20峰会上发言可能引发紧张气氛
 
@@ -800,7 +800,7 @@ MIA „Rossiya Segodnya“
 
 2021年年底，乌克兰东部局势加剧。基辅和西方国家对俄罗斯在乌克兰边境附近集结部队表示担忧。2022年初，2014年乌克兰政变后自行宣布成立的顿涅茨克人民共和国和卢甘斯克人民共和国称基辅准备入侵，请求俄罗斯总统普京承认两国。俄罗斯总统普京2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。克宫称行动的目标是将乌克兰去军事化。西方国家随即对俄罗斯实施多项制裁，涉及国债、银行业等多个方面。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/12/1074725110_0:805:3072:2034_1920x0_80_0_0_65ecc8c4d3aeecff02b32fd214241f14.jpg"></div><p align="center"><em>乌军再次袭击克里米亚大桥，交通暂停 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074725110_0%3A805%3A3072%3A2034_1920x0_80_0_0_65ecc8c4d3aeecff02b32fd214241f14.jpg&q=75"></div><p align="center"><em>乌军再次袭击克里米亚大桥，交通暂停 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄克里米亚共和国行政长官：克里米亚大桥再次遭袭
 
@@ -814,7 +814,7 @@ MIA „Rossiya Segodnya“
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -830,7 +830,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Evgeny Biyatov
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/08/1b/1067079011_0:262:889:762_1920x0_80_0_0_af2c4024347722cd7298ae53786743af.jpg"></div><p align="center"><em>俄国防部：扎波罗热被围乌军面临歼灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1b%2F1067079011_0%3A262%3A889%3A762_1920x0_80_0_0_af2c4024347722cd7298ae53786743af.jpg&q=75"></div><p align="center"><em>俄国防部：扎波罗热被围乌军面临歼灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 在扎波罗热州基洛夫村附近，一支乌军部队被俄军切断并围困。
 
@@ -838,7 +838,7 @@ MIA „Rossiya Segodnya“
 
 乌军损失约1030名士兵，以及5门火炮、13辆装甲车和61辆军用车辆。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e7/0b/02/1054623266_0:249:3055:1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -871,6 +871,28 @@ MIA „Rossiya Segodnya“
 日本国会前爆发近年来最大规模反政府集会，约5万人参加
 
 標籤：日本、美国、防卫
+
+
+---
+### 《沙丘3》中国首映礼取消，发行商就设计师涉藏言论致歉
+
+*2026-12-20 12:05｜俄罗斯卫星通讯社*
+
+好莱坞影片《沙丘3》因服装设计灵感涉及达赖喇嘛，其中国首映礼及多场提前点映已取消。12月19日，影片中国发行商就服装设计师相关言论致歉，并称始终尊重中国文化传统与观众情感。
+
+事件起因于该片服装设计师韦斯特在访谈中称，男主角僧袍式服饰的设计灵感源自达赖喇嘛。达赖喇嘛是被中国政府认定的从事反华分裂活动的政治流亡者。此番言论严重伤害中国人民感情，触碰国家主权与领土完整红线。
+
+原定于12月21日及22日举办的首映礼已因活动安排调整全部取消，导演丹尼维勒纳夫原定赴华行程随之搁置。中国多个城市影院亦取消提前点映场次，正式上映后门票仍可购买。
+
+《沙丘3》中国发行商传奇东方发表声明，对采访引发的误解表示遗憾，称相关说法属“个人艺术诠释”，不代表电影立场，并强调始终尊重中国法律法规、文化传统与观众情感，高度重视中国市场。
+
+传奇东方表示，正积极与有关方面沟通，争取尽快敲定后续安排。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101697%2F16%2F1016971636_0%3A124%3A1025%3A534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg&q=75"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
+
+中国动画电影《燃比娃》获莫斯科大型动画电影节最佳长篇动画电影奖
+
+標籤：美国、电影、中国、政治
 
 
 ---
@@ -910,33 +932,11 @@ MIA „Rossiya Segodnya“
 
 日本的做法引发邻国正当担忧。俄罗斯驻日本大使诺兹德列夫此前向俄罗斯卫星通讯社表示，日本军事化将招致俄罗斯及地区其他国家的反制措施。中方则呼吁所有爱好和平的国家警惕和阻止任何复活日本军国主义的危险动向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101659%2F33%2F1016593381_0%3A138%3A1024%3A548_1920x0_80_0_0_d65c663bca701ae5ce799815f0a97873.jpg&q=75"></div><p align="center"><em>日本社会活动家：东京在无核三原则表述上玩弄手法 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101659%2F33%2F1016593381_0%3A138%3A1024%3A548_1920x0_80_0_0_103496966c10a008635361252eae8e84.jpg.webp&q=75"></div><p align="center"><em>日本社会活动家：东京在无核三原则表述上玩弄手法 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 日本社会活动家：东京在无核三原则表述上玩弄手法
 
 標籤：视频、日本、集会
-
-
----
-### 《沙丘3》中国首映礼取消，发行商就设计师涉藏言论致歉
-
-*2026-12-20 12:05｜俄罗斯卫星通讯社*
-
-好莱坞影片《沙丘3》因服装设计灵感涉及达赖喇嘛，其中国首映礼及多场提前点映已取消。12月19日，影片中国发行商就服装设计师相关言论致歉，并称始终尊重中国文化传统与观众情感。
-
-事件起因于该片服装设计师韦斯特在访谈中称，男主角僧袍式服饰的设计灵感源自达赖喇嘛。达赖喇嘛是被中国政府认定的从事反华分裂活动的政治流亡者。此番言论严重伤害中国人民感情，触碰国家主权与领土完整红线。
-
-原定于12月21日及22日举办的首映礼已因活动安排调整全部取消，导演丹尼维勒纳夫原定赴华行程随之搁置。中国多个城市影院亦取消提前点映场次，正式上映后门票仍可购买。
-
-《沙丘3》中国发行商传奇东方发表声明，对采访引发的误解表示遗憾，称相关说法属“个人艺术诠释”，不代表电影立场，并强调始终尊重中国法律法规、文化传统与观众情感，高度重视中国市场。
-
-传奇东方表示，正积极与有关方面沟通，争取尽快敲定后续安排。
-
-<div align="center"><img src="https://cdn.sputniknews.cn/img/101697/16/1016971636_0:124:1025:534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
-
-中国动画电影《燃比娃》获莫斯科大型动画电影节最佳长篇动画电影奖
-
-標籤：美国、电影、中国、政治
 
 
 ---
@@ -952,11 +952,45 @@ MIA „Rossiya Segodnya“
 
 谈话强调，在朝鲜，保障公民社会政治权利和增进物质文化福祉是最重大的国事，朝鲜将坚决维护国家主权和社会制度。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/0b/1074609672_0:328:2480:1320_1920x0_80_0_0_787998ea71423d28ec985d796f2c89c9.jpg"></div><p align="center"><em>朝鲜称日本正准备成为拥有核动力潜艇的“军事国家” - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0b%2F1074609672_0%3A328%3A2480%3A1320_1920x0_80_0_0_787998ea71423d28ec985d796f2c89c9.jpg&q=75"></div><p align="center"><em>朝鲜称日本正准备成为拥有核动力潜艇的“军事国家” - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 朝鲜称日本正准备成为拥有核动力潜艇的“军事国家”
 
 標籤：国际、朝鲜、联合国大会、联合国、决议、人权
+
+
+---
+### 11月俄罗斯的中国卡车进口增加一倍
+
+*2026-12-20 19:27｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月俄罗斯的中国卡车进口较去年同期增加一倍，达到1.505亿美元。 2026年12月20日, 俄罗斯卫星通讯社
+
+2026-12-20T19:27+0800
+
+该部门记录到，按月计算，也呈现显著的积极增长态势，与11月相比，进口增长了超过三分之一。 11月，俄罗斯成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A160%3A3072%3A1888_1920x0_80_0_0_1f1017d5272dad7e34a6cbcd6fd66c1b.jpg.webp&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月俄罗斯的中国卡车进口较去年同期增加一倍，达到1.505亿美元。
+
+该部门记录到，按月计算，也呈现显著的积极增长态势，与11月相比，进口增长了超过三分之一。
+
+11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_26b8ff2ab9ac053dde09db8dbc451968.jpg.webp&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：俄罗斯、俄中贸易、俄中关系
 
 
 ---
@@ -980,7 +1014,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexey Malgavko
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:151:3103:1896_1920x0_80_0_0_afa840dbb40d860f2ab0f280ffb12722.jpg"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A151%3A3103%3A1896_1920x0_80_0_0_7eecd90de4c671b7271213e66ded2246.jpg.webp&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，按月计算，11月俄罗斯对华猪肉出口额增长两倍，达到750万美元。
 
@@ -990,7 +1024,7 @@ MIA „Rossiya Segodnya“
 
 牛及其他非禽类动物副产品出口额增长了五分之一，达到840万美元。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/103155/94/1031559412_0:410:3072:1639_1920x0_80_0_0_2a08f8572987c8b58903fafd726577f8.jpg"></div><p align="center"><em>俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64% - 俄罗斯卫星通讯社, 1920, 26.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103155%2F94%2F1031559412_0%3A410%3A3072%3A1639_1920x0_80_0_0_af9a13aba9bd2b7bf809f7dc98a2db9a.jpg.webp&q=75"></div><p align="center"><em>俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64% - 俄罗斯卫星通讯社, 1920, 26.10.2026</em></p>
 
 俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64%
 
@@ -1013,24 +1047,6 @@ MIA „Rossiya Segodnya“
 莫尔古洛夫说：“在这种情况下，信任并非凭空产生，而是源于这样一种确信：伙伴将恪守双方达成的协议，愿意通过谈判解决哪怕最为复杂的问题，而不是诉诸西方惯用的施压、讹诈和非法制裁等手段。”
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
-
-普京：2026年俄中贸易额将达约2900亿美元
-
-標籤：俄罗斯、俄中关系、中国
-
-
----
-### 俄驻华大使：俄科研基础和中国生产制造能力结合有望成为保障两国技术主权的支撑
-
-*2026-12-19 17:16｜更新：2026-12-19 17:29｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社北京12月19日电 俄罗斯驻华大使莫尔古洛夫在接受《环球时报》专访时表示，俄罗斯科研基础和中国生产制造能力的有机结合，有望成为保障两国技术主权的重要支撑。
-
-说：“我们由衷地为中国朋友在人工智能、机器人技术、数字经济以及其他高科技和创新领域取得的显著成就感到高兴。这些成就也为两国深化务实合作开辟了新的空间、创造了新的机遇。”
-
-他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
@@ -1199,6 +1215,24 @@ MIA „Rossiya Segodnya“
 媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告
 
 標籤：美国、芯片、中国
+
+
+---
+### 俄驻华大使：俄科研基础和中国生产制造能力结合有望成为保障两国技术主权的支撑
+
+*2026-12-19 17:16｜更新：2026-12-19 17:29｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社北京12月19日电 俄罗斯驻华大使莫尔古洛夫在接受《环球时报》专访时表示，俄罗斯科研基础和中国生产制造能力的有机结合，有望成为保障两国技术主权的重要支撑。
+
+说：“我们由衷地为中国朋友在人工智能、机器人技术、数字经济以及其他高科技和创新领域取得的显著成就感到高兴。这些成就也为两国深化务实合作开辟了新的空间、创造了新的机遇。”
+
+他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+
+普京：2026年俄中贸易额将达约2900亿美元
+
+標籤：俄罗斯、俄中关系、中国
 
 
 ---
@@ -1472,7 +1506,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫补充说：“我们也听到特朗普呼吁各方保持克制、注意礼节。我们看到，就当时的情况而言，各方的表现已经相当得体了。”
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_0:819:3072:2048_1920x0_80_0_0_04cdd23347cdba9e93eb8633257d8bf4.jpg"></div><p align="center"><em>俄总统新闻秘书：俄方对G20峰会最终宣言感到满意 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_0%3A819%3A3072%3A2048_1920x0_80_0_0_04cdd23347cdba9e93eb8633257d8bf4.jpg&q=75"></div><p align="center"><em>俄总统新闻秘书：俄方对G20峰会最终宣言感到满意 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄总统新闻秘书：俄方对G20峰会最终宣言感到满意
 
@@ -1494,7 +1528,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫此前曾指出，俄罗斯需要的是和平，而非停火，莫斯科在这一问题上的立场没有改变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F17%2F1040230488_0%3A346%3A3393%3A1703_1920x0_80_0_0_e238fc6d5e5eaa2c737140f25d87fa3d.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方仅在乌方对黑海船只发起袭击后才开始做出回应 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F17%2F1040230488_0%3A346%3A3393%3A1703_1920x0_80_0_0_f89da0544808eaa9cb50f87c525844a4.jpg&q=75"></div><p align="center"><em>克宫：俄方仅在乌方对黑海船只发起袭击后才开始做出回应 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 克宫：俄方仅在乌方袭击黑海船只后才作出回应
 
@@ -1512,7 +1546,7 @@ MIA „Rossiya Segodnya“
 
 德涅斯特河沿岸地区（德左）是摩尔多瓦境内事实独立但未被国际普遍承认的地方政权‌，首府蒂拉斯波尔，面积约4163平方千米，人口约46.52万。‌‌
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/101431/15/1014311529_0:137:1025:547_1920x0_80_0_0_4a7f14343abb8aebc92d8d712789e43a.jpg"></div><p align="center"><em>德涅斯特河沿岸的首都蒂拉斯波尔 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101431%2F15%2F1014311529_0%3A137%3A1025%3A547_1920x0_80_0_0_4a7f14343abb8aebc92d8d712789e43a.jpg&q=75"></div><p align="center"><em>德涅斯特河沿岸的首都蒂拉斯波尔 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
 
 德涅斯特河沿岸地区领导人：摩尔多瓦正准备摧毁该地区经济
 
@@ -1532,7 +1566,7 @@ MIA „Rossiya Segodnya“
 
 他指出，2026年德涅斯特河沿岸问题的解决局势没有好转。基希讷乌和蒂拉斯波尔面前摆着能源、交通物流、社会等一堆难办的问题，本应促使双方围绕现实往来找共同点，顾及两岸居民的利益，但摩尔多瓦政府却选了破坏性的路线。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/0c/03/1068694343_0:112:1025:522_1920x0_80_0_0_b362efc16410c7cb7ef34eb8a840a54b.jpg"></div><p align="center"><em>摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694343_0%3A112%3A1025%3A522_1920x0_80_0_0_b362efc16410c7cb7ef34eb8a840a54b.jpg&q=75"></div><p align="center"><em>摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
 
 摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划
 
@@ -1558,7 +1592,7 @@ MIA „Rossiya Segodnya“
 
 经补充侦察并确认目标坐标后，数据被传送至指挥所，随后决定以师属炮兵火力实施摧毁。得益于“扎拉”操作员提供的精确目标指示，炮兵成功命中目标，摧毁了该弹药库。俄国防部称，“扎拉”无人机班组实时记录了炮兵的战斗结果。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/08/1b/1067079074_0:147:1024:557_1920x0_80_0_0_453996ea36483ec5f5af4970a9a7735f.jpg"></div><p align="center"><em>Боевая работа группировки войск Центр в зоне СВО - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1b%2F1067079074_0%3A147%3A1024%3A557_1920x0_80_0_0_453996ea36483ec5f5af4970a9a7735f.jpg&q=75"></div><p align="center"><em>Боевая работа группировки войск Центр в зоне СВО - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄国防部：俄军击中向乌军工企业供电的变电站和热电厂
 
@@ -1576,7 +1610,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯总统普京12月11日与美国总统特朗普通电话时，提议俄乌之间进行。换俘于12月15日至16日在白俄罗斯境内进行，成为特别军事行动开始以来双方最大规模的换俘之一。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/10/1074689510_0:132:1024:542_1920x0_80_0_0_7221d9c52684969f0c86f9f2dfca9e2e.jpg"></div><p align="center"><em>美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一步 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074689510_0%3A132%3A1024%3A542_1920x0_80_0_0_7221d9c52684969f0c86f9f2dfca9e2e.jpg&q=75"></div><p align="center"><em>美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一步 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一小步
 
@@ -1596,7 +1630,7 @@ MIA „Rossiya Segodnya“
 
 据日本驻俄罗斯大使馆介绍，武藤已于17日从俄罗斯离任。新大使宇山秀树18日抵达莫斯科。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/12/1074727787_0:14:1281:526_1920x0_80_0_0_ea35569a20ea6ab2620e7d9076224d0b.jpg"></div><p align="center"><em>俄外交部：俄罗斯在构建防御体系时考虑日本当前路线 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074727787_0%3A14%3A1281%3A526_1920x0_80_0_0_ea35569a20ea6ab2620e7d9076224d0b.jpg&q=75"></div><p align="center"><em>俄外交部：俄罗斯在构建防御体系时考虑日本当前路线 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄外交部：俄罗斯在构建防御体系时考虑日本当前路线
 
@@ -1618,7 +1652,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“无论谁想检验我们的承受力，所有此类企图都将得到对等回应。”
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e6/06/0d/1041894675_0:153:3205:1435_1920x0_80_0_0_45f3f5be2ee474cef67420e3663ef597.jpg"></div><p align="center"><em>俄外交部发言人：对俄制裁的本质是纳粹主义立场 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F06%2F0d%2F1041894675_0%3A153%3A3205%3A1435_1920x0_80_0_0_45f3f5be2ee474cef67420e3663ef597.jpg&q=75"></div><p align="center"><em>俄外交部发言人：对俄制裁的本质是纳粹主义立场 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄外交部发言人：对俄制裁的本质是纳粹主义立场
 
@@ -1644,7 +1678,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，俄罗斯一直在通过加强卫星星座和防空系统来弥补其“公认的脆弱点”。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/12/1074730266_0:24:1920:792_1920x0_80_0_0_0913ec2ab814f73ab14c869ec8c5e583.jpg"></div><p align="center"><em>俄总参谋长称北约月内可向俄边境集结30万兵力 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074730266_0%3A24%3A1920%3A792_1920x0_80_0_0_0913ec2ab814f73ab14c869ec8c5e583.jpg&q=75"></div><p align="center"><em>俄总参谋长称北约月内可向俄边境集结30万兵力 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄总参谋长：北约专家直接参与策划对俄打击
 
@@ -1664,7 +1698,7 @@ MIA „Rossiya Segodnya“
 
 消息指出，该决议强调了弥合数字鸿沟、加强技术主权、推进能力建设以及保护文化和语言多样性的紧迫性。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/13/1074736763_0:80:600:320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F13%2F1074736763_0%3A80%3A600%3A320_1920x0_80_0_0_df3d196c3d323f1f381c657566316cc6.png&q=75"></div><p align="center"><em>中共中央政治局委员、外交部长王毅 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：俄罗斯、俄外交部、人工智能
 
@@ -1684,7 +1718,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯外交部发言人扎哈罗娃将爱沙尼亚关闭与俄罗斯交界处边境口岸的决定称为“彻头彻尾的对抗性决定”，这一决定符合其试图将俄爱关系及波罗的海地区局势激化到极限的企图。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/02/0c/1069760318_0:405:3094:1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg"></div><p align="center"><em>克宫：英法部队或部署在爱沙尼亚将引起对抗新一轮升级 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A405%3A3094%3A1643_1920x0_80_0_0_fb7b9ea96ef81995f6c7149766033559.jpg&q=75"></div><p align="center"><em>克宫：英法部队或部署在爱沙尼亚将引起对抗新一轮升级 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 克宫：英法部队或部署在爱沙尼亚将引起对抗新一轮升级
 
@@ -1712,7 +1746,7 @@ MIA „Rossiya Segodnya“
 
 Instagram / Sergey Kud-Sverchkov / Roscosmos
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e5/0c/18/1036810763_0:413:1200:1088_1920x0_80_0_0_8949a4d85f0471244aa12f3e1360d360.jpg"></div><p align="center"><em>专家介绍哪些菜肴将登上俄宇航员的新年餐桌 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F18%2F1036810763_0%3A413%3A1200%3A1088_1920x0_80_0_0_8949a4d85f0471244aa12f3e1360d360.jpg&q=75"></div><p align="center"><em>专家介绍哪些菜肴将登上俄宇航员的新年餐桌 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月19日电 俄罗斯食品浓缩工业与特殊食品技术研究所航天食品部主任安德烈·韦杰尔尼科夫向卫星通讯社表示，奥利维耶沙拉和蜂蜜蛋糕将出现在俄宇航员的新年餐桌上。
 
@@ -1722,7 +1756,7 @@ Instagram / Sergey Kud-Sverchkov / Roscosmos
 
 韦杰尔尼科夫解释道：“宇航员把面包、奶渣和炼乳一层层叠起来，做出来的甜点有点像蜂蜜蛋糕。”
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/0a/1074565851_0:0:2974:1190_1920x0_80_0_0_3df2db25343f283c27a4f958ef080dff.jpg"></div><p align="center"><em>普京在祖国英雄日当天在克里姆林宫向俄罗斯宇航员奥列格·普拉托诺夫颁发了“金星”奖章 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074565851_0%3A0%3A2974%3A1190_1920x0_80_0_0_3df2db25343f283c27a4f958ef080dff.jpg&q=75"></div><p align="center"><em>普京在祖国英雄日当天在克里姆林宫向俄罗斯宇航员奥列格·普拉托诺夫颁发了“金星”奖章 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：俄罗斯轨道站的建设工作正在积极推进
 
@@ -1748,29 +1782,11 @@ Instagram / Sergey Kud-Sverchkov / Roscosmos
 
 今年7月，欣施泰因曾通报将于2026年在库尔斯克安装勃列日涅夫纪念碑。他指出，纪念碑将在勃列日涅夫诞辰120周年之年落成。勃列日涅夫“完全有理由被视为库尔斯克人”，因为他青年时期于1923年至1927年在库尔斯克土地整理技术学校学习，之后又在当地担任了数月土地测量员。州长还通报说，将在勃列日涅夫毕业的学校建筑上安装纪念牌。
 
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07e5/04/1b/1033585617_0:0:2674:1070_1920x0_80_0_0_6498640b92f79d13224e59083b744a75.jpg"></div><p align="center"><em>乌民族主义分子对列宁关于俄罗斯人与乌克兰人团结的语录感到愤怒 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F04%2F1b%2F1033585617_0%3A0%3A2674%3A1070_1920x0_80_0_0_6498640b92f79d13224e59083b744a75.jpg&q=75"></div><p align="center"><em>乌民族主义分子对列宁关于俄罗斯人与乌克兰人团结的语录感到愤怒 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 乌民族主义分子对列宁关于俄罗斯人与乌克兰人团结的语录感到愤怒
 
 標籤：俄罗斯、苏联、纪念碑、历史
-
-
----
-### 乌军过去一昼夜在特别军事行动中损失约1030名军人
-
-*2026-12-19 17:28｜更新：2026-12-20 08:01｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月19日电 据俄罗斯国防部12月19日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1030名军人。
-
-战报显示，过去一昼夜内，乌军在俄军“中部”集团军责任区内损失超340名军人，在“西部”集团责军任区内损失达220名军人，在“东部”集团军责任区内损失超180名军人，在“北部”集团军责任区内损失超80名军人，在“南部”集团军责任区内损失达170名军人，在“第聂伯”集团军责任区内损失达40名军人。
-
-俄防空系统一昼夜内击落582架乌克兰固定翼无人机。
-
-2021年底，乌克兰东部顿巴斯地区局势加剧。基辅和西方国家对俄罗斯在乌克兰边境附近集结部队表示担忧。2022年初，2014年乌克兰政变后自行宣布成立的顿涅茨克人民共和国和卢甘斯克人民共和国称基辅方面准备入侵，请求俄罗斯总统普京承认两国独立。俄罗斯总统普京于2022年2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。克宫称行动的目标是将乌克兰去军事化。西方国家随即对俄罗斯实施多项制裁，涉及国债、银行业等多个方面。
-
-<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/08/05/1072642242_0:79:1025:489_1920x0_80_0_0_bdd20b286324dabc7c09188f173f80a2.jpg"></div><p align="center"><em>俄军击中扎波罗热两座乌军武器运输桥梁 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
-
-標籤：俄罗斯、军事、乌克兰
 
 
 ---
@@ -2101,46 +2117,6 @@ MIA „Rossiya Segodnya“
 俄联盟动画电影制片厂将与中国中央广播电视总台进行合作
 
 標籤：俄中关系、文化、合作、动画
-
-
----
-### 俄旅游运营商协会：今年俄赴华旅游需求增长近50%
-
-*2026-12-15 11:23｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄旅游运营商协会：今年俄赴华旅游需求增长近50%
-
-俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯旅游运营商协会副主席、Russian Express旅行社社长塔拉斯·科比夏诺夫表示，2026年俄罗斯游客赴华旅游需求增长48%。 2026年12月15日, 俄罗斯卫星通讯社
-
-2026-12-15T11:23+0800
-
-科比夏诺夫在年度旅游初步总结记者会上称：“赴华方向增长强劲，已连续增长多年。今年赴华旅游同比增长48%。” 他强调，预计2026年全年出境旅游客流增幅将在3%至4%之间。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-© Sputnik / Anna Ratkoglo
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F05%2F1071097992_0%3A353%3A2939%3A2006_1920x0_80_0_0_2e70dec84e42de7720b3373404def1c7.jpg&q=75"></div><p align="center"><em>俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯旅游运营商协会副主席、Russian Express旅行社社长塔拉斯·科比夏诺夫表示，2026年俄罗斯游客赴华旅游需求增长48%。
-
-科比夏诺夫在年度旅游初步总结记者会上称：“赴华方向增长强劲，已连续增长多年。今年同比增长48%。”
-
-他强调，预计2026年全年出境旅游客流增幅将在3%至4%之间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074007040_0%3A167%3A2048%3A986_1920x0_80_0_0_b4eaea7a99d7e6e00d1b429c96562378.jpg&q=75"></div><p align="center"><em>上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
-
-俄旅游运营商协会：2027年俄将推出赴华旅游新路线
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：俄中关系、财经、旅游、需求
 
 
 ---

@@ -4,33 +4,33 @@
 
 《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發1萬先行動支案通過、央行升息半碼、緊急事後避孕藥擬採雙軌制、中信金併安泰銀、川習四會、美商務部長出席聽證會
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305457/conversions/nPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305457%2Fconversions%2FnPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp&q=75"></div>
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305451/conversions/01MA992JGJEFEG5E0PR6Q67BSS-webp.webp"></div><p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305451%2Fconversions%2F01MA992JGJEFEG5E0PR6Q67BSS-webp.webp&q=75"></div><p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em></p>
 
 明（2027）年度中央政府總預算案中，編列普發現金1萬元經費。國民黨團18日提案，將相關經費先行動支，最終在民眾黨團反對、民進黨立委不投票下，以45票贊成、8票反對、40票棄權的票數通過。
 
 總統賴清德表示，會請行政團隊做好各項準備，確保後續發放作業順利進行；行政院長卓榮泰則再度喊話立法院，應該也要讓總預算案如期通過。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305452/conversions/01MA992JMNABPF7ZB0M4Z9NDDR-webp.webp"></div><p align="center"><em>央行宣布升息半碼。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305452%2F01MA992JMNABPF7ZB0M4Z9NDDR.webp&q=75"></div><p align="center"><em>央行宣布升息半碼。（圖／資料照）</em></p>
 
 為因應國內通膨壓力上升，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，中央銀行17日宣布升息半碼，終結2024年3月迄今的連10季利率凍漲紀錄。
 
 央行強調，這次升息 不代表台灣邁入升息循環 ，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305453/conversions/01MA992JRNYWYTAKBXGK6GHKE1-webp.webp"></div><p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305453%2F01MA992JRNYWYTAKBXGK6GHKE1.webp&q=75"></div><p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em></p>
 
 衛福部食藥署18日晚間公布緊急事後避孕藥試辦計畫，將採「處方藥許可證」、「附帶條件的指示藥許可證」，雙軌制並行。
 
 衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305454/conversions/01MA992JX32M6V4SKDH3W3BY7J-webp.webp"></div><p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305454%2F01MA992JX32M6V4SKDH3W3BY7J.webp&q=75"></div><p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em></p>
 
 中信金16日召開臨時董事會，宣布將以310億元收購安泰銀行所有股權。
 
 若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也將達到210家，全台第2多，總資產規模也將達8.1兆元，成為本國銀行第一。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305455/conversions/01MA992K12G2ZKMFTKZZ01VEH0-webp.webp"></div><p align="center"><em>川普與習近平會晤。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305455%2Fconversions%2F01MA992K12G2ZKMFTKZZ01VEH0-webp.webp&q=75"></div><p align="center"><em>川普與習近平會晤。（圖／美聯社）</em></p>
 
 美國總統川普（Donald Trump）與中國國家主席習近平，在G20峰會期間舉行今年第4度會晤。
 
@@ -38,7 +38,7 @@
 
 中國官媒《新華社》在會後聲稱，川普表示美方不支持台灣地區領導人的想法和舉動；川普本人澄清「幾乎沒有討論到台灣問題」，美國國務院也表示中國外交部的引述不準確，並重申美國對台政策沒有改變。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305456/conversions/01MA992K58JPPF220W7NFV1D33-webp.webp"></div><p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305456%2Fconversions%2F01MA992K58JPPF220W7NFV1D33-webp.webp&q=75"></div><p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em></p>
 
 美國調查晶片出口措施以及是否流入中國，國會舉行「美國出口管制監督」聽證會，邀請美國商務部長盧特尼克（Howard Lutnick）出席。
 
@@ -50,7 +50,7 @@
 
 *2026-12-20 12:38｜更新：2026-12-20 17:36｜林志堅*
 
-鋒面已經通過台灣，但大陸冷氣團影響下，氣溫將一路探底，今（20）日晚上到明日清晨，中部以北及東北部低溫下探12至14℃，沿海空曠及近山地區甚至不排除出現8℃以下低溫。就在下午，合歡山松雪樓也降雪了，轄區警方呼籲上山追雪民眾務必注意安全，也不要違規停車。
+鋒面已經通過台灣，不過在大陸冷氣團影響下，氣溫一路探底，今（20）日晚上到明日清晨，中部以北跟東北部低溫下探12到14℃，沿海空曠跟近山地區不排除出現8℃以下低溫。而今日下午合歡山松雪樓出現下雪。
 
 細雪紛飛，停車場地面已是一片雪白，合歡山松雪樓午後先是細雨夾雜冰霰，之後就開始飄雪。
 
@@ -82,7 +82,7 @@
 
 天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305432%2Fconversions%2FldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp&q=75"></div>
 
 鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
 
@@ -208,7 +208,7 @@ AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次
 ---
 ### 陽明山設5條地下動物通道 鏡頭捕捉山羌低頭穿越畫面
 
-*2026-12-20 12:46｜更新：2026-12-20 13:04｜張梓嘉*
+*2026-12-20 12:46｜更新：2026-12-20 18:34｜張梓嘉*
 
 動物通道是為了讓野生動物、安全穿過馬路等人工障礙的設施，能降低路殺風險，陽明山國家公園記錄到山羌微微低頭、穿越地下動物通道的珍貴畫面。學者分析，動物通道的設計大小、樣態、應該要根據目標物種的體型、移動方式和生活習性；也要評估路殺的熱點、進行科學調查。
 
@@ -388,7 +388,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -410,7 +410,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -460,7 +460,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -714,7 +714,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 *2026-12-19 11:06｜更新：2026-12-19 11:06｜蘇聖文*
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"></div>
 
 日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 
@@ -768,7 +768,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 日新版「安保三文件」修訂通過 暫不修無核三原則
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305394/conversions/GxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305394%2Fconversions%2FGxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp&q=75"></div>
 
 日本高市早苗內閣今（18）日正式通過修改後的新版「安保三文件」，其中，最受矚目的無核三原則，決定暫時不修改。但是將在2027財政年度內，評估是否引進核動力潛艦。
 
@@ -832,7 +832,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 蘇澳軍港「宜陽號」火警 1士官送醫搶救不治
 
-<div align="center"><img src="https://news-data.pts.org.tw/media/305357/conversions/YuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305357%2Fconversions%2FYuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp&q=75"></div>
 
 宜蘭蘇澳軍港，一艘正在維修的宜陽號巡防艦今（18）日下午傳出火警事故，軍艦先是冒出大量白煙，隨後疑似起火燃燒，警消獲報到場搶救。目前已知2人輕傷、1名官兵被救出時已無生命跡象。
 

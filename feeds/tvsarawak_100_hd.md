@@ -2,7 +2,7 @@
 
 *2026-12-20 09:28｜更新：2026-12-20 09:30｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/IBRAHIM-BAKI-2.jpg.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-2.jpg.jpeg&q=75"></div>
 
 （古晋20日讯）针对外界盛传可能升任正部长，以及砂有意成立专属能源事务部门的消息，砂公用事业部副部长（砂能源及砂石油事务）拿督依布拉欣巴基表示，有关决定属于砂总理的职权范围，他不便置评，也不会自行揣测。
 
@@ -26,7 +26,7 @@
 
 *2026-12-20 09:24｜更新：2026-12-20 09:26｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2025/07/WATERMARK-TVS-DO-NOT-DELETE-2025-07-19T183032.516.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FWATERMARK-TVS-DO-NOT-DELETE-2025-07-19T183032.516.png&q=75"></div>
 
 （布城20日讯）政府证实，我国银行系统目前处于安全状态，至今未接获任何因网络攻击导致民众银行存款被盗的投报。
 
@@ -50,7 +50,7 @@
 
 （古晋20日讯）砂公用事业及通讯部副部长（砂能源及砂石油事务）拿督依布拉欣峇基表示，砂石油公司（PETROS）与国家石油公司（PETRONAS）就双方争议展开的谈判，3项主要课题中已有2项达成共识并签署协议，目前仅剩商业条款仍在协商。
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/IBRAHIM-BAKI-1.jpg.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-1.jpg.jpeg&q=75"></div>
 
 （古晋20日讯）砂公用事业及通讯部副部长（砂能源及砂石油事务）拿督依布拉欣巴基表示，砂石油公司（PETROS）与国家石油公司（PETRONAS）就双方争议展开的谈判，3项主要课题中已有2项达成共识并签署协议，目前仅剩商业条款仍在协商。
 
@@ -84,7 +84,7 @@
 
 *2026-12-20 08:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/Lee-Kim-Shin.jpg.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FLee-Kim-Shin.jpg.jpeg&q=75"></div>
 
 （美里20日讯）美里红新月会放眼明年筹集至少1万品脱血液，以确保美里医院血库的供应充足，随时能够满足病患的医疗需求。美里红新月会顾问拿督斯里李景胜指出，截至今年12月，美里的捐血量仍未达到1万品脱的目标，目前累计筹得9000多品脱血液。
 
@@ -130,7 +130,7 @@
 
 *2026-12-19 12:30｜更新：2026-12-20 04:48｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://i.ytimg.com/vi/ZFrTFCJn90w/hqdefault.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZFrTFCJn90w%2Fhqdefault.jpg&q=75"></div>
 
 KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
 
@@ -188,97 +188,91 @@ Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan 
 
 
 ---
-### Lebih 4,000 mohon sertai uji bakat Gerak Khas 2.0
+### NSFC benam Penang FC 3-0
 
-*2026-12-19 10:47｜更新：2026-12-20 04:49｜Ali Toupan Rajalee*
+*2026-12-19 12:07｜Bernama*
 
-<div align="center"><img src="https://i.ytimg.com/vi/XtmhU_SCvyw/hqdefault.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-FB-NSFC-PENANGFC.jpg&q=75"></div>
 
-KUALA LUMPUR, 19 Dis: Lebih 4,000 permohonan diterima bagi sesi uji bakat Gerak Khas 2.0 musim kedua, namun hanya kira-kira 1,400 peserta terpilih untuk menghadiri proses pemilihan berkenaan.
+GEORGE TOWN, 19 Dis: Negeri Sembilan FC (NSFC) mencatat kemenangan bergaya 3-0 ke atas Penang FC pada aksi Liga Super 2026/2027 di Stadium Bandaraya di sini, petang ini.
 
-Pengarah dan penerbit, Datuk Yusof Haslam berkata, penilaian awal mendapati hampir separuh daripada peserta yang hadir mempunyai kebolehan dalam bidang lakonan, malah terdapat beberapa individu yang menunjukkan potensi luar biasa.
+Kemenangan itu sekali gus menjadi permulaan manis buat Nidzam Jamil yang kembali mengemudi skuad The Jangs bagi mengharungi baki saingan musim ini.
 
-“Saya nampak ini perkembangan yang sihat. Ramai sebenarnya yang mahu menjadi pelakon.
+NSFC yang turun selaku pasukan pelawat memulakan aksi dengan agresif menerusi beberapa gerakan berbahaya dalam usaha memburu jaringan pembukaan.
 
-“Saya ucapkan terima kasih kepada TVS kerana membuka peluang kepada anak-anak muda dan pelakon baharu,” katanya kepada TVS pada sesi uji bakat berkenaan yang berlangsung di Pusat Dagangan Dunia Kuala Lumpur, (PWTC) di sini, hari ini.
+Penang FC terpaksa beraksi dengan 10 pemain selepas Muhammad Fahmi Daniel dilayangkan kad merah pada minit ke-39 susulan tindakannya mengasari penyerang NSFC Akhyar Rashid di luar kotak penalti.
 
-Menurutnya, industri seni tempatan memerlukan lebih ramai pelakon baharu sebagai pelapis untuk mengisi pelbagai watak dalam penerbitan drama dan filem.
+Skuad pelawat memanfaatkan kelebihan itu untuk membuka tirai jaringan pada penghujung babak pertama menerusi Jovan Motika yang pantas menyambar bola muntah selepas sepakan percuma Luqman Hakim Shamsudin ditepis penjaga gol Penang FC Mohd Khairulazhan Mohd Khalid.
 
-“Kita perlu ada pelakon baharu untuk mengisi ruang dalam drama-drama televisyen. Kalau tidak, kita akan terus menggunakan wajah yang sama dan keadaan itu boleh menjemukan penonton,” katanya.
+Bersambung babak kedua, NSFC hampir menggandakan kelebihan pada minit ke-49 apabila rembatan Luqman Hakim terkena palang sebelum percubaan susulan Akhyar melambung tinggi melepasi palang gol.
 
-Mengulas pendekatan mencungkil bakat baharu, Yusof berkata, peserta tidak semestinya memerlukan latihan dalam tempoh yang panjang kerana kebolehan mereka boleh digilap menerusi bimbingan di lokasi penggambaran.
+Akhyar bagaimanapun tidak mensia-siakan peluang pada minit ke-60 apabila mempamerkan aksi individu menarik dengan melepasi tiga pemain pertahanan Penang FC sebelum melepaskan rembatan kencang menewaskan Mohd Khairulazhan untuk menjadikan kedudukan 2-0.
 
-Beliau berharap inisiatif itu dapat diteruskan kerana usaha mengenal pasti bakat baharu bukan sahaja membuka peluang kepada generasi muda, malah turut menyumbang kepada perkembangan industri filem dan televisyen tempatan. – TVS
+Perlawanan sedikit tegang pada minit ke-68 apabila Alif Haiqal Lokman dan Kei Oshiro terbabit dalam insiden tarik-menarik sehingga kedua-duanya dilayangkan kad kuning.
 
-
----
-### Malaysia juara keseluruhan AUG 2026, raih 75 pingat emas
-
-*2026-12-19 10:40｜Bernama*
-
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-BERNAMA-AUG2026-JUARA.jpg"></div>
-
-Kuala Lumpur, 19 Dis: Kontinjen negara menutup kempen Sukan Universiti ASEAN (AUG) 2026 dengan cemerlang apabila muncul juara keseluruhan selepas meraih 75 pingat emas sekali gus melepasi sasaran awal 55 emas.
-
-Kejayaan itu turut menyaksikan kontinjen negara mengutip 73 perak dan 49 gangsa, mengatasi pencapaian 38 pingat emas pada edisi 2024 di Surabaya-Malang yang menyaksikan Malaysia menduduki tempat ketiga.
-
-Ketua Setiausaha Kementerian Pendidikan Tinggi Datuk Aminuddin Hassim berkata pencapaian berkenaan tidak hadir dengan mudah, sebaliknya hasil perancangan serta kerjasama erat semua pihak yang terbabit dalam pembangunan atlet.
-
-Beliau berkata sumbangan jurulatih, pengurus pasukan, kakitangan sains sukan dan pihak universiti antara faktor penting yang membantu kontinjen negara mencapai sasaran ditetapkan.
-
-“Kejayaan ini terhasil daripada usaha gigih ramai pihak sejak dari awal lagi. Jurulatih, pengurus pasukan, kakitangan sains sukan dan pihak universiti semuanya memainkan peranan yang sangat penting,” katanya pada ucapan penutupan AUG 2026 di Dewan Tungku Canselor Universiti Malaya di sini hari ini.
-
-Beliau turut mengingatkan atlet supaya tidak berasa selesa dengan pencapaian diraih, sebaliknya terus membaiki kelemahan bagi memastikan prestasi dapat dikekalkan pada kejohanan akan datang.
-
-“Kepada para atlet Malaysia, perjalanan anda tidak terhenti di sini pada hari ini. Manfaatkanlah segala pengajaran ini sebaik mungkin dalam persediaan menghadapi kejohanan-kejohanan akan datang, termasuk Sukan Universiti Dunia 2027 di Korea Selatan,” katanya.
-
-Pada temasya berprestij itu, antara atlet menyerlah ialah perenang negara Khiew Hoe Yean yang mengumpul lima pingat emas antaranya menerusi acara 400 meter (m) dan 1,500m gaya bebas lelaki, selain membantu kuartet negara menjuarai acara 4x200m gaya bebas lelaki.
-
-Lebih manis, Hoe Yean turut memperbaharui rekod kejohanan dalam acara 400m gaya bebas dengan catatan 3 minit 54.45 saat (s), memadam rekod terdahulu 3:55.02s milik rakan senegara Welson Sim Wee Sheng yang dilakukan pada edisi 2018.
-
-Beliau kemudian sekali lagi mencipta rekod kejohanan dalam acara 1,500m gaya bebas lelaki menerusi catatan 15:37.80s, yang memadam rekod 15:40.48s milik Prawira Aflah Fadlan dari Indonesia pada 2018.
-
-Rakan sepasukan, Chong Xin Lin turut mencuri tumpuan apabila memperbaharui rekod kebangsaan acara 50m kuak lentang wanita dengan catatan 29.22s, mengatasi rekod peribadinya 29.32s yang dilakukan di Singapura pada 2024, meskipun terpaksa berpuas hati dengan pingat perak.
-
-Di gelanggang olahraga, Sadat Marzuqi Ajisan meneruskan kecemerlangannya apabila mempertahankan pingat emas lontar tukul besi lelaki dengan catatan 60.99m, memperbaharui rekod kejohanan miliknya sendiri iaitu 56.00m yang dilakukan pada AUG 2022.
-
-Sementara itu, Jonah Chang Rigan turut mencipta sejarah tersendiri apabila memenangi emas lontar peluru lelaki dengan catatan 17.36m seterusnya memadam rekod kejohanan terdahulu milik atlet Thailand, Boonlap Eakkarin.
-
-Danish Iftikhar Muhammad Roslee pula antara bintang olahraga melengkapkan hatrik emas menerusi acara 100m, 200m dan 4x100m lelaki bagi membuktikan potensinya sebagai antara pelari pecut yang perlu diberi perhatian.
-
-Skuad olahraga negara turut menyumbang tujuh pingat emas menerusi beberapa acara lain, termasuk kemenangan Daren Nair dalam acara 3,000m lari berhalangan lelaki serta kejayaan kuartet wanita dalam acara 4x400m. – TVS
+Luqman Hakim melengkapkan kemenangan bergaya skuad The Jangs menerusi jaringan pada minit ke-77, sekali gus memastikan NSFC membawa pulang tiga mata penuh. – TVS
 
 
 ---
-### Jana gambar individu, hasil kandungan melampau guna AI kesalahan di bawah Akta Komunikasi
+### Edu Health dedah belia Mukah kepada peluang kerjaya sektor kesihatan
 
-*2026-12-19 10:54｜Bernama*
+*2026-12-19 13:34｜TVS*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/05/FW1565031_SK05_22052026_TEO_INTERNET-lpr.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MUKAH-HANIFAHHAJARTAIB-PENDIDIKAN.jpg&q=75"></div>
 
-KULAI, 19 Dis: Timbalan Menteri Komunikasi Teo Nie Ching menasihatkan orang ramai supaya menggunakan kecerdasan buatan (AI) dengan bijaksana dan tidak menghasilkan kandungan melampau, menyinggung perasaan atau lucah yang melanggar undang-undang.
+MUKAH, 19 Dis: Program Edu Health Pendidikan Kesihatan Komuniti @ Mukah memberi pendedahan kepada masyarakat setempat, khususnya golongan muda, mengenai peluang melanjutkan pengajian ke institusi pendidikan tinggi serta prospek kerjaya dalam sektor kesihatan.
 
-Beliau berkata penghasilan kandungan seumpama itu dengan menjana gambar seseorang individu menjadi kesalahan di bawah Seksyen 233 Akta Komunikasi dan Multimedia 1998.
+Timbalan Menteri Kesihatan merangkap Ahli Parlimen Mukah, Dato Hanifah Hajar Taib, berkata program itu menyediakan ruang kepada masyarakat mendapatkan maklumat secara langsung mengenai pelbagai program pengajian yang ditawarkan institusi pendidikan tinggi.
 
-“Setakat ini, tiada undang-undang mengatakan tidak boleh menggunakan AI. Tetapi, yang penting, jangan salah guna AI untuk membuat kandungan lucah dan menyinggung kerana itu memang kesalahan (di bawah) undang-undang,” katanya.
+“Antara institusi pengajian tinggi yang mengambil bahagian ialah Universiti Malaya (UM), Universiti Kebangsaan Malaysia (UKM), Universiti Sains Malaysia (USM), Universiti Malaysia Sarawak (UNIMAS), Universiti Teknologi MARA (UiTM) dan Politeknik.
 
-Teo berkata demikian kepada pemberita selepas menghadiri Karnival Kesihatan Dewan Undangan Negeri (DUN) Bukit Batu di Kuil Sri Maha Saraswathy di sini hari ini, semasa diminta mengulas tindakan menghasilkan kandungan AI di media sosial yang dikhuatiri menyentuh sensitiviti dengan menjana gambar seseorang individu.
+“Menerusi pameran pendidikan yang disediakan, pengunjung berpeluang mendapatkan maklumat secara langsung mengenai institusi berkenaan, termasuk program pengajian yang ditawarkan sebagai panduan untuk merancang hala tuju pendidikan masing-masing,” katanya.
 
-Beliau juga menyarankan individu yang menjadi mangsa gambar janaan AI untuk membuat laporan kepada Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC) atau terus memohon kepada platform berkaitan bagi menurunkan kandungan itu.
+Program anjuran Universiti Putra Malaysia (UPM) dengan sokongan Hanifah itu berlangsung selama dua hari bermula semalam di Dataran Pehin Setiaraja, di sini.
 
-Berhubung ancaman keselamatan siber, Teo berkata MCMC sedia membantu mana-mana agensi untuk menjalankan audit keselamatan siber.
+Hanifah berkata, program berkenaan turut menampilkan sesi perkongsian pengalaman dan pengetahuan oleh individu berlatarbelakangkan bidang kesihatan bagi memberi gambaran lebih jelas mengenai prospek kerjaya dalam sektor berkenaan.
 
-“MCMC mengawal selia kandungan dalam talian, tetapi MCMC sedia membantu mana-mana agensi membuat audit keselamatan siber untuk memastikan perisian atau alatan digunakan cukup selamat,” katanya.
+Beliau turut menekankan kepentingan memberi pendedahan awal kepada golongan muda di Mukah supaya mereka dapat mengenal pasti pilihan pengajian serta merancang hala tuju pendidikan dan kerjaya masing-masing.
 
-Teo berkata isu berkaitan ancaman keselamatan siber di bawah tanggungjawab Agensi Keselamatan Siber Negara (NACSA) dan Majlis Keselamatan Negara (MKN).
+“Saya berharap program ini memberi manfaat secara langsung kepada masyarakat, khususnya dalam meningkatkan kesedaran mengenai kepentingan pendidikan dan peluang melanjutkan pengajian ke peringkat lebih tinggi,” katanya.
 
-Semalam MKN memaklumkan bahawa Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
 
-Agensi itu memaklumkan walaupun situasi keselamatan siber negara ketika ini kekal terkawal, keputusan itu susulan insiden keselamatan siber yang dilaporkan di Amerika Syarikat dan Eropah, serta insiden terkini melibatkan Changi Airport Group di Singapura.
+---
+### N.Sembilan lulus Belanjawan 2027 berimbang RM700 juta
 
-Terdahulu, Teo yang juga Ahli Parlimen Kulai berkata pelbagai aktiviti diadakan untuk masyarakat sekitar termasuk saringan kesihatan dan pemeriksaan mata percuma menggunakan dana Unit Transformasi Masyarakat India Malaysia (MITRA).
+*2026-12-19 13:28｜Bernama*
 
-Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 kepada pihak Kuil Sri Maha Saraswathy. – TVS
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-NEGERISEMBILAN-BERNAMA-ISMAILLASIM-01.jpg&q=75"></div>
+
+SEREMBAN, 19 Dis: Dewan Undangan (DUN) Negeri Sembilan hari ini meluluskan Belanjawan Negeri 2027 yang berimbang berjumlah RM700 juta meliputi perbelanjaan pembangunan sebanyak RM169 juta.
+
+Rang Undang-Undang Perbekalan 2027 diluluskan itu terdiri daripada hasil cukai RM238.79 juta, hasil bukan cukai RM387.79 juta dan terimaan bukan hasil RM73.42 juta.
+
+Menteri Besar Datuk Ismail Lasim berkata belanjawan bertemakan “Makmur Bersama, Maju Sejahtera” menumpukan pada sembilan teras meliputi 103 inisiatif diyakini mampu memastikan kebajikan dan kesejahteraan rakyat di negeri ini, melibatkan peruntukan RM152.33 juta.
+
+“Setakat semalam (18 Dis), jumlah kutipan hasil kerajaan negeri telah mencapai RM747.81 juta. Peningkatan kutipan hasil negeri bukan didorong oleh hasil cukai.
+
+“Sebaliknya, 93.7 peratus daripada keseluruhan peningkatan disumbangkan oleh sumber hasil bukan cukai dan terimaan bukan hasil,” katanya ketika sesi penggulunggan Rang Undang-Undang Perbekalan (2027) pada persidangan Dewan Undangan Negeri (DUN) Negeri Sembilan di sini hari ini.
+
+Ismail berkata pertumbuhan hasil tidak ditampung menerusi kenaikan kadar cukai ke atas peniaga kecil atau isi rumah berpendapatan rendah tetapi melalui kecekapan perniagaan, pengoptimuman aset negeri dan agihan pembiayaan persekutuan.
+
+Dalam pada itu, Ismail berkata kerajaan negeri kekal komited meneruskan aspirasi mencapai sasaran kutipan hasil sebanyak RM1.0 bilion menjelang 2030 sebagaimana digariskan dalam Pelan Pengurusan Kewangan MADANI 2025–2030.
+
+Beliau berkata usaha berkenaan dilaksanakan menerusi pengoptimuman sumber sedia ada, penerokaan sumber baharu serta peningkatan kecekapan pengurusan hasil.
+
+“Unjuran hasil negeri ditetap dan dirancang berasaskan trajektori iaitu RM820 juta bagi tahun 2028, RM926 juta (2029), RM1.0 bilion (2030) dibantu oleh anggaran kenaikan hasil daripada pelarasan cukai tahunan pada 2029.
+
+Ketika sesi perbahasan, Ketua Pembangkang J. Arul Kumar (PH-Nilai) mengemukakan beberapa cadangan penambahbaikan belanjawan supaya dapat diperluas lagi kepada rakyat, antaranya meningkatkan semula peruntukan penyelenggaraan pangsapuri swasta kos rendah dan sederhana kepada RM2 juta berbanding RM1 juta manakala peruntukan menaik taraf rumah pangsa kerajaan dikembalikan kepada RM3 juta.
+
+Selain itu, beliau berharap peruntukan Sistem Maklumat Rekod-Rekod Jalan Raya Malaysia (MARRIS) terus dibelanjakan secara berkesan bagi memastikan penyelenggaraan jalan negeri, jalan perbandaran dan jalan kampung dapat dilaksanakan mengikut keperluan.
+
+Menyentuh pengecualian kenaikan cukai taksiran selama lima tahun, beliau mencadangkan kerajaan negeri menyediakan bantuan kewangan mencukupi kepada pihak berkuasa tempatan (PBT) supaya projek pembangunan dan penyediaan kemudahan awam tidak terjejas.
+
+Dalam pada itu, Datuk Mustapha Nagoor (BN-Palong) menyarankan agar kerajaan negeri menubuhkan Dana Pembangunan FELDA Negeri Sembilan dengan peruntukan permulaan sekurang-kurangnya RM5 juta bagi membiayai pembangunan dan penambahbaikan komuniti di 49 rancangan FELDA di negeri ini.
+
+Mustapha turut membangkitkan isu bekalan air di kawasan FELDA dan meminta Syarikat Air Negeri Sembilan (SAINS) memperincikan pelaksanaan peruntukan RM11 juta bagi menangani masalah air tidak berhasil serta meminta penyelesaian bagi gangguan bekalan dan tekanan air rendah di Palong 9, 10, 11, 14, 15 dan 16, selain kawasan Serting Hilir, Raja Alias, Lui dan Pasoh.
+
+Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TVS
 
 
 ---
@@ -286,7 +280,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-20 08:09｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
 
 （古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
 
@@ -332,7 +326,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-20 07:38｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-14.10.21.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-14.10.21.jpeg&q=75"></div>
 
 （古晋20日讯）为应对年终雨季，降低强降雨期间发生水患的风险，砂副总理拿督阿玛沈桂贤今年拨出近50万令吉，清理石角地区超过20条土渠及河道，累计清理长度约50公里，以确保排水系统保持畅通。
 
@@ -354,7 +348,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-20 04:59｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg&q=75"></div>
 
 （古晋20日讯）七哩商联幼儿园园长廖玉樱指出，幼小衔接不应着重于提前学习学术知识，更重要的是培养孩子的独立能力、自信心及学习兴趣，帮助他们适应小学生活。
 
@@ -384,7 +378,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-20 04:57｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg&q=75"></div>
 
 （古晋20日讯）七哩商联幼儿园校董会主席本固鲁赖文麒表示，幼儿教育有赖于校方、家长及社会各界共同努力，为孩子营造安全、快乐且充满关爱的学习与成长环境。
 
@@ -512,7 +506,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
 
 （美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
@@ -538,7 +532,7 @@ Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 ke
 
 *2026-12-19 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
 
 （古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
 
