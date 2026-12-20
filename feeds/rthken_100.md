@@ -1,3 +1,21 @@
+### Evening News on TV32 - Dec 20
+
+*2026-12-20 20:28*
+
+Top stories for Sunday, Dec 20, 2026 &l...
+
+added by RTHK
+
+Evening News on TV32 - Dec 20
+
+2026-12-20 HKT 20:28
+
+- Hong Kong records its lowest temperature this winter. - Experts warn there could be a surge in cyberattacks over the upcoming holiday period. - Officials say work is underway to further inject vibrancy into the city's harbourfront.
+
+Top stories for Sunday, Dec 20, 2026
+
+
+---
 ### Israel PM vows no surrender after violent protests
 
 *2026-12-20 18:36*
@@ -1945,25 +1963,3 @@ Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File ph
 US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the latest economic data kept expectations intact for an interest-rate hike from the Federal Reserve next month. The S&P 500 technology index climbed 2.5 percent, the strongest advance of the 11 major S&P sectors, buoyed by gains in semiconductor stocks. Micron Technology jumped 7.9 percent after signing an US$8.5 billion deal with Apple to produce US-made memory chips. Tech also got a lift from media reports that US leader Donald Trump told President Xi Jinping on Tuesday that the US was willing to export more chips to China. The Philadelphia semiconductor index shot up 6 percent. Nvidia closed 3.4 percent higher after alternating between gains and losses in the initial stages of trading. The Dow Jones Industrial Average rose 202.91 points, or 0.4 percent, to 47,916.42, the S&P 500 gained 80.61 points, or 1.2 percent, to 6,974.07 and the Nasdaq Composite gained 342.07 points, or 1.5 percent, to 23,448.50. The gains were the biggest for the S&P 500 and Nasdaq since November 27. Equity markets have been pressured in recent weeks, with risk appetite dented by concerns about the AI trade and expectations the Fed will hike rates more to fight nagging inflation. Nvidia has retreated about 50 percent from its October record closing high, while the Dow on Tuesday closed below its end-2025 level for the first time this year. The S&P 500 and Nasdaq are barely above breakeven on the year. The outlook for the tech sector has also been clouded by greater scrutiny by US lawmakers of Nvidia's compliance with export controls following revelations of CEO Jensen Huang's multiple affairs. Concerns about a slowing economy have pushed Treasury yields lower, with parts of the yield curve recently inverting and pressuring bank stocks. "It is a bottoming process. What we don't know is whether more news is going to come out that sends it down again," said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York. "There's certainly tax-loss selling by individual investors here, but institutions are sitting there licking their chops at a lot of these names. Institutions are sitting there waiting, waiting for the bottom here, and maybe we've seen it today." On the economic front, US retail sales were unchanged in November, in line with expectations, while S&P Global's surveys showed US business activity expanded at a slower pace in December. On Tuesday, Goldman Sachs moved up its call for the final rate hike of the current cycle to January from March, after New York Fed President John Williams suggested the central bank was less likely to maintain a gradual pace of tightening. On Wednesday, the Fed's Vice Chair for Supervision Michelle Bowman said incoming data will shape her view on the central bank's future approach to interest rates. Traders are pricing in an 82.7 percent chance for a rate hike of at least 25 basis points at the Fed's January meeting, according to CME FedWatch, up from 74.1 percent a week ago. (Reuters)
 
 Edited by Cecil Wong
-
-
----
-### Russia, Ukraine continue largest prisoner swap yet
-
-*2026-12-16 22:26*
-
-added by RTHK
-
-Russia, Ukraine continue largest prisoner swap yet
-
-2026-12-16 HKT 22:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881800_1_20261216222609.jpg&q=75"></div>
-
-Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters
-
-Jamie Clarke reports
-
-Russia and Ukraine exchanged 502 prisoners from each side on Wednesday in a deal overseen by US envoys, officials said, bringing the total released in two days to just over 2,000 – the biggest such swap of the nearly 5-year-old war. Russia’s ambassador to Belarus, Boris Gryzlov, said Moscow and Kyiv plan to conduct another exchange before the end of the year. US mediators Steve Witkoff and Jared Kushner went to a snowy Belarus border crossing for the exchange and depicted it as a sign of progress towards peace. Witkoff told reporters that he hoped that prisoner exchanges will help “build trust” between Russia and Ukraine. However, while this week’s exchanges are one of the few tangible achievements of the peace efforts, the agreement did little to remove major obstacles to a peace settlement as both sides remain far apart in their demands. Russia and Ukraine have been negotiating prisoner exchanges throughout the war, and the main significance of the latest operation is the number of captured soldiers involved. Exchanges are one of the few areas in which the two sides have been able to reach agreement. Unlike more contentious issues, such as territorial concessions, they have never required parties to bridge fundamentally opposing positions. It was the first publicly reported trip to Belarus by Witkoff and Kushner, who are mediating talks between Moscow and Kyiv on behalf of US President Donald Trump. Belarus borders Russia and Ukraine. The envoys disembarked from their plane hours after Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday. “President Trump wanted us to be here today to make sure everything went smoothly,” Kushner said at Homel airport in Belarus. Trump “really believes that this whole region has a very, very bright future if we’re able to end this war, which is why he’s been working so hard,” Kushner told reporters. Witkoff said he hoped the prisoner swap would “change some lives and people's perceptions”. Trump is “pushing relentlessly for peace”, he said. Ukrainian POWs arrived at Homel airport on three aircraft and were then taken in 11 buses and 16 ambulances to the Nova Huta border crossing between Belarus and Ukraine, according to Belarusian authorities. With little progress in the talks, Trump has increasingly soured on Ukrainian President Volodymyr Zelenskyy while recently calling Russian President Vladimir Putin a friend. Trump said on Tuesday that his “gut” tells him that Zelenskyy does not want a deal to end the war with Moscow while he believes Putin does. Zelenskyy, for his part, has complained that the Pentagon is not delivering to Ukraine paid-for Patriot missiles that could stop Russia’s ballistic missiles and that SpaceX’s military-grade version of the Starlink satellite internet service, which is the backbone of Ukraine’s drone operations and communication, isn’t working properly. Zelenskyy met on Wednesday in Paris with French President Emmanuel Macron, aiming to secure backing, financing and industrial know-how for a new missile-defence system to help defend Ukraine. (AP)
-
-Edited by Edmond Fong

@@ -48,121 +48,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fcf%2Fc2%2Fce%2F64cfc2ce91a24ef8ca3f6812b9dfc4f2.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2F75%2F0f%2F97%2F3f750f9703d98cce7e4daadcd1237ccf.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2F75%2F0f%2F97%2F3f750f9703d98cce7e4daadcd1237ccf.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100662.jpg&q=75"></div>
 
 標籤：花蓮、普發、游淑貞
-
-
----
-### 500名額見面會1.5小時搶光　蘇巧慧：繼續一起走 - 政治
-
-*2026-12-20 19:25｜華視新聞網*
-
-500名額見面會1.5小時搶光 蘇巧慧：繼續一起走
-
-兼任民進黨新北市黨部主委的立委蘇巧慧，今(20)日舉辦了黨員見面會，500個名額在開放報名一個小時後就迅速額滿；會中蘇巧慧更感性喊話，這場選戰一路走來並非沒有意義，只要各位不散，就會繼續一起走；這句話，是否代表有望再戰2030？不過蘇巧慧僅表示，這場活動，是為了擴大民進黨的基層實力。
-
-立委蘇巧慧說：「謝謝，謝謝大家。」一邊走向舞台，一邊和支持者擊掌握手比愛心，民進黨立委兼新北市黨部主委蘇巧慧，舉辦黨員見面會，五百個名額開放一個半小時後就迅速額滿。
-
-立委蘇巧慧說：「這個再答錯，我就真的...，我就真的會懷疑，你們到底有沒有認真聽我演講。」除了和大家一起玩快問快答，更現場開放民眾填寫入黨同意書，由蘇巧慧親自簽名，還附帶合照福利，談到這回新北選戰失利，她也特別向支持者喊話。
-
-立委蘇巧慧說：「還沒走出(悲傷)五階段舉手，我看看，真的假的，你們要什麼時候才走出來啊，我們就差一點點，就走到我們的理想，但是這件事情，真的不會沒有意義，只要各位不散，我們就會繼續一起走。」
-
-小水獺不離不棄，更有不少聲音喊話再戰2030，選後蘇巧慧也迅速整合黨員量能持續保溫聲量，四年後是否有可能捲土重來？立委蘇巧慧說：「今天是我們的黨員見面會，那這是我作為新北市黨部主委，在舉辦的地方黨部的活動，目的當然就是希望能夠擴大民進黨的基層實力。」
-
-是否再戰，留伏筆，但蘇巧慧承諾未來還會舉辦更多見面會，以及人才培力營，和新北隊一起，為這座城市繼續加油。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611223103966.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103877.jpg&q=75"></div>
-
-標籤：見面會、新北市、蘇巧慧
-
-
----
-### 拍板！白營推張志豪選副議長　合作藍營陳炳甫 - 政治
-
-*2026-12-20 19:25｜華視新聞網*
-
-拍板！白營推張志豪選副議長 合作藍營陳炳甫
-
-台北市議會正副議長改選25日就要登場，不過這回藍綠席次都沒有過半，要代表國民黨競逐議長的陳炳甫，今(20)日下午為此親自來到民眾黨中央，拜會黨主席黃國昌；不過會後，民眾黨也宣布，將派出黨籍議員張志豪競選副議長，與陳炳甫搭檔參選，若雙方未達共識，民眾黨將自行推出正副議長參選人選；對此，陳炳甫事後透露，會再和黨團討論，但還是希望以國民黨人選為主！
-
-國民黨議員陳炳甫，親自為了北市議長選舉，拜會民眾黨主席黃國昌爭取支持，大約一個小時的閉門會議後，陳炳甫和民眾黨議員陳宥丞，肩並肩走出民眾黨中央，還互相擁抱拍肩，難道是藍白合有譜了嗎？
-
-台北市議員(國)陳炳甫說：「國昌主席有很明確地分享了，他們今天早上的一個決議，那我也有跟他表白我們目前國民黨的一個立場。」台北市議員(眾)陳宥丞說：「台灣民眾黨是推出張志豪議員與陳炳甫議員，來共同搭配議長跟副議長的參選，請陳炳甫議員能夠將這樣的方案，正副議長的搭配方案，帶回去中國國民黨來做協商跟討論。」
-
-民眾黨中央隨後也正式發布新聞稿說明，推出副議長人選張志豪與議長人選陳炳甫搭檔參選，若雙方無法達成合作共識，民眾黨將自行推出人選參選正副議長，但國民黨原定推出現任副議長葉林傳競選連任，如今民眾黨表態角逐，陳炳甫事後透露，會再和黨團討論，但還是希望以國民黨人選為主。
-
-台北市議員(眾)陳宥丞說：「不管是六個議員，還是剛剛的協商討論，是沒有討論到有任何民進黨來協商，或者來致電的這個選項，目前是沒有的。」至於原先也遞出橄欖枝的民進黨，看來並未在民眾黨討論的範圍內，這25日的正副議長選舉，有沒有可能藍白合，仍有變數。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107167.jpg&q=75"></div>
-
-標籤：張志豪、副議長、藍白、陳炳甫
-
-
----
-### 寵物玩具「一咬就碎.掉色」飼主憂　速食店：符安全標準 - 綜合
-
-*2026-12-20 19:20｜華視新聞網*
-
-寵物玩具「一咬就碎.掉色」飼主憂 速食店：符安全標準
-
-知名連鎖速食業者推出套餐加價購，就有寵物玩具。但是有飼主買回去發現，薯條玩具被狗狗一咬就碎掉，另一款炫風球甚至用濕紙巾一擦就掉色。對於這樣的狀況，業者回應，產品符合安全標準，不過考量寵物的咬力不同，只要破損就建議停止使用。但到底寵物玩具該怎麼挑選，帶您來聽專家解析。
-
-超Q的貴賓狗勾，啃著薯條造型玩具，超級卡哇依，讓人看了心融化，但這個玩具，卻讓飼主們心驚驚，小貴賓一咬黃色薯條，幾乎快被扯壞，最後四根全被拔起，甚至碎成好幾塊。
-
-連鎖速食業者，16日推出寵物玩具，把薯條冰炫風漢堡麵包等，通通變成狗狗玩具，主打可以讓寵物啃咬，如今不少寵物，一咬就壞引發疑慮，而另一款炫風球，同樣傳出災情，咖嚓掉色，濕紙巾一擦就掉色，沾了米色痕跡，這樣的品質讓飼主擔憂，確定可以給毛小孩玩嗎？
-
-當事人温先生說：「就看到盒子內部，有一點顏色，我想說這不會是玩具掉的吧，我就嘗試著用不含酒精的濕紙巾，抹一下真的有掉一點顏色，所以我們就沒有再給小孩子(寵物)玩。」
-
-不只會掉色，還有人反映，聞到很重的塑膠味，讓飼主們不敢讓毛孩玩，那寵物玩具到底該如何挑選？動物醫院院長楊靜宇(聲源)說：「毛孩子牠不曉得哪些該吃，哪些不該吃，堅固是最重要，不能有一些有害的物質，乾淨，比較容易清洗，棉質的或什麼的話，如果牠的唾液沾在上面，三天，五天，上面很容易滋生細菌。」
-
-對於玩具破損問題，業者回應，玩具採用TPR塑膠材質製作，不含塑化劑，並取得安全標章，相關安全檢測項目，皆符合標準，考量每隻毛孩的啃咬力道，與習慣不同，玩具的耐用程度，可能有所差異，也提醒如果發現玩具破損，請停止使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114003.jpg&q=75"></div>
-
-標籤：速食店、掉色、寵物玩具
-
-
----
-### 俄重金拍片大內宣　普丁見證首艘鋯石核潛艦 - 國際
-
-*2026-12-20 19:20｜華視新聞網*
-
-俄重金拍片大內宣 普丁見證首艘鋯石核潛艦
-
-俄羅斯指控烏克蘭，在18日轟炸連接俄國與克里米亞半島的克赤大橋，導致交通中斷，而烏克蘭近期成功攻擊到俄國境內，讓克里姆林宮一方面，用電影加大國內宣傳力道，另一邊對黑海周遭國家，展開遊走灰色地帶的軍事行動。同時，俄羅斯近期也接收一艘新的核動力潛艦，並且首度配備鋯石超音速巡弋飛彈，未來將加入北極圈和遠東部署，加大對北約國家地區的施壓力道。
-
-巨大的黑色潛艦，連發三枚飛彈直衝天際，這是俄羅斯海軍近期接收的，新一艘核動力攻擊潛艦「彼爾姆號」，俄羅斯總統普丁，甚至親自前往位於西北部的白海，舉行新艦入列升旗儀式。
-
-俄羅斯總統普丁說：「這些潛艦能夠在世界海域各處，順利執行任務，同時具備隱蔽作戰能力，可使用各種海射巡弋飛彈，包括鋯石高超音速飛彈。」
-
-「彼爾姆號」是俄軍過去6年來，接收的第五艘885型亞森-M級潛艦，也是第一艘將鋯石高超音速飛彈，列為標準武裝的潛艦，最多可搭載32枚，除此之外「彼爾姆號」同樣也能配備，最多32枚時速超過3000公里，打擊範圍可達300公里遠的，P800縞瑪瑙高超音速反艦巡弋飛彈，綜合外媒報導，「彼爾姆號」預計2027年起逐漸加入，俄軍在遠東和北極週邊戰略巡邏行列。
-
-Firstpost 記者說：「這艘潛艦的母港，將設在北摩爾斯克的俄國北部艦隊基地，這個城鎮位於莫曼斯克州，靠近芬蘭，可眺望位於北極圈內重要船運航線。」
-
-重要船運航線，俄軍加大在北極圈軍事部署，就是要持續施壓北約，一方面北約成員國之一的羅馬尼亞，18日還傳出有3艘商船在黑海的領海海域，遭無人機襲擊，昨(19)日軍方的F-16戰機再緊急出動，擊落一架闖進領空的無人機，總統達恩直言兇手就是俄羅斯。
-
-羅馬尼亞總統達恩說：「昨天(12/18)襲擊商船的無人機，是俄羅斯從克里米亞半島發射的，飛行軌跡可以證明這一點。」美國情報還披露近期塞爾維亞，發生炸藥廠大爆炸，也是俄國軍事情報局搞鬼，為了報復塞爾維亞將武器運交歐洲，好軍援烏克蘭。
-
-俄羅斯境內包括被占領的克里米亞半島，基礎建設頻頻遭烏軍轟炸，克里姆林宮選擇砸錢拍，沙皇彼得大帝建立帝國的史詩片，被外界視為藉此宣傳攻擊烏克蘭正當性，繼續對民眾大內宣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114003.jpg&q=75"></div>
-
-標籤：俄羅斯
 
 
 ---
@@ -250,7 +140,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F34%2F28%2Fa5%2F783428a53581c1e0af17a28965110941.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
 
 標籤：美國、轉賣、大麻、採購、非法
 
@@ -320,7 +210,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 強風夜襲宜蘭多處災情！ 鷹架.帳篷.遮雨棚坍塌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=75"></div>
 
 工人爬6樓高鷹架疑沒綁安全繩 雲縣府：最高罰30萬
 
@@ -350,7 +240,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113992.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=75"></div>
 
 標籤：文化節、停辦、陣風
 
@@ -376,7 +266,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106583.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610243093572.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610243093572.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093259.jpg&q=75"></div>
 
@@ -402,7 +292,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 汽車達人黃春林說：「右側在靠近路面的地方比較會積水，那一邊有積水一邊沒有積水的時侯，那會產生磨擦力不一樣，方向盤一定不能打得太大，那打太大的時候會造成失控。」儘管或多或少會受到，路面材質或排水結構影響，但民眾雨天出門，還是得放慢速度以策安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113989.jpg&q=75"></div>
 
@@ -606,31 +496,31 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 
 ---
-### 殺警案改判無期引公憤　網號召「全台鳴笛15秒」抗議 - 社會
+### 寵物玩具「一咬就碎.掉色」飼主憂　速食店：符安全標準 - 綜合
 
-*2026-12-20 18:00｜華視新聞網*
+*2026-12-20 19:20｜華視新聞網*
 
-殺警案改判無期引公憤 網號召「全台鳴笛15秒」抗議
+寵物玩具「一咬就碎.掉色」飼主憂 速食店：符安全標準
 
-台南殺警凶手林信吾二審改判無期徒刑，網友自發號召全台警車在昨(19)日上午11點，同步鳴笛15秒，抗議司法判決，殉職員警凃明誠的二姊也到兩名殉職員警當時任職的第二分局民權派出所響應，她表示至今仍然無法接受無期徒刑這樣的判決結果，更怒喊司法公平到底在哪裡。
+知名連鎖速食業者推出套餐加價購，就有寵物玩具。但是有飼主買回去發現，薯條玩具被狗狗一咬就碎掉，另一款炫風球甚至用濕紙巾一擦就掉色。對於這樣的狀況，業者回應，產品符合安全標準，不過考量寵物的咬力不同，只要破損就建議停止使用。但到底寵物玩具該怎麼挑選，帶您來聽專家解析。
 
-台南殺警命案兇手林信吾二審逆轉逃死，網友號召全台警車同步鳴笛，殉職員警凃明誠二姊，19日上午來到兩名員警當時所屬的民權派出所響應，長按機車喇叭15秒，不只是向兩名員警致敬，也向殺警卻逃死的社會，發出最強烈的譴責。
+超Q的貴賓狗勾，啃著薯條造型玩具，超級卡哇依，讓人看了心融化，但這個玩具，卻讓飼主們心驚驚，小貴賓一咬黃色薯條，幾乎快被扯壞，最後四根全被拔起，甚至碎成好幾塊。
 
-殉職員警凃明誠二姊說：「我們都知道在台灣所謂的無期徒刑，其實根本就是有期徒刑，在我們收到親人死亡通知的那一刻起，就開始服一場沒有期滿日期的刑法了，我們是沒有犯錯，沒有犯罪的人，為什麼這樣子的刑法，是我們要去承擔，而真正做錯事，犯錯的人，他卻有所謂的機會，司法的天秤到底公平在哪裡。」
+連鎖速食業者，16日推出寵物玩具，把薯條冰炫風漢堡麵包等，通通變成狗狗玩具，主打可以讓寵物啃咬，如今不少寵物，一咬就壞引發疑慮，而另一款炫風球，同樣傳出災情，咖嚓掉色，濕紙巾一擦就掉色，沾了米色痕跡，這樣的品質讓飼主擔憂，確定可以給毛小孩玩嗎？
 
-台南殺警凶手林信吾18日二審，改判無期徒刑，凃二姊表示，身為被害家屬對於判決結果無法接受，而另一名殉職員警曹瑞傑的哥哥也發文，當人民的憤怒匯聚成聲浪，期待的不是情緒宣洩，而是一個公平、公正、無愧於社會的司法結果，殺警逃死點燃全民怒火，有議員更發起活動，24日平安夜上午，要到台南高分院靜坐默哀，表達抗議。
+當事人温先生說：「就看到盒子內部，有一點顏色，我想說這不會是玩具掉的吧，我就嘗試著用不含酒精的濕紙巾，抹一下真的有掉一點顏色，所以我們就沒有再給小孩子(寵物)玩。」
 
-台南市議員(國)蔡宗豪說：「邀請所有關心這件事情的國人，一起站出來。」民眾說：「那當然很不公平啊，民眾要自動發起，我覺得我一定會支持。」民眾說：「應該會一起參與，希望一般民眾也可以知道，了解這個案情的過程。」
+不只會掉色，還有人反映，聞到很重的塑膠味，讓飼主們不敢讓毛孩玩，那寵物玩具到底該如何挑選？動物醫院院長楊靜宇(聲源)說：「毛孩子牠不曉得哪些該吃，哪些不該吃，堅固是最重要，不能有一些有害的物質，乾淨，比較容易清洗，棉質的或什麼的話，如果牠的唾液沾在上面，三天，五天，上面很容易滋生細菌。」
 
-針對殺警案二審結果，家屬和民眾都難以接受，透過鳴笛、靜坐表達不滿，盼司法正視質疑聲浪，還給殉職員警一個公道。
+對於玩具破損問題，業者回應，玩具採用TPR塑膠材質製作，不含塑化劑，並取得安全標章，相關安全檢測項目，皆符合標準，考量每隻毛孩的啃咬力道，與習慣不同，玩具的耐用程度，可能有所差異，也提醒如果發現玩具破損，請停止使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113313.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113991.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114003.jpg&q=75"></div>
 
-標籤：抗議、公憤、殺警案、無期
+標籤：速食店、掉色、寵物玩具
 
 
 ---
@@ -770,7 +660,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114015.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

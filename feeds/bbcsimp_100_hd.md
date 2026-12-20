@@ -18,7 +18,7 @@
 
 這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
 
@@ -134,8 +134,6 @@
 
 該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
-
 圖像加註文字， 高市早苗向媒體表示，「日本周邊的安全環境正不斷變化，變得更加複雜和嚴峻。」
 
 日本政府批准創紀錄的國防開支增幅，旨在應對日益增加的「複雜和嚴峻」地區局勢。
@@ -153,6 +151,8 @@
 計劃亦指出，政府將討論購置核動力潛艇，但高市早苗向記者表示，日本在該國「無核三原則」的「基本立場」並無改變。
 
 高市早苗在深夜舉行的記者會上表示：「自戰爭結束以來，我國一直奉行專守防衛政策，作為愛好和平的國家，為國際社會和平與繁榮作出貢獻。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 面對來自俄羅斯、朝鮮及中國日益增長的威脅，以及三國之間不斷加強的軍事合作，日本正進行自第二次世界大戰以來最大規模的軍事擴張。中國的軍事現代化，以及在領土爭端中日益強硬的姿態，令地區緊張局勢升溫。
 
@@ -212,7 +212,7 @@
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
@@ -329,8 +329,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -562,7 +560,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -713,8 +711,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 

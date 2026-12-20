@@ -138,6 +138,46 @@
 
 
 ---
+### 国会常务副主席杜文战走访慰问胡志明市教区总主教座堂
+
+*2026-12-20 19:47｜意玲*
+
+12月20日下午，值2026年圣诞节暨2027年元旦即将来临之际，由党中央政治局委员、国会常务副主席杜文战率领的党、国家、越南祖国阵线及胡志明市代表团已前往胡志明市教区总主教座堂走访慰问并致以节日祝贺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-doan-dai-bieu-cua-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-toa-tong-giam-muc-tphcm-7246-6224.jpg&q=75"></div><p align="center"><em>党、国家、越南祖国阵线及胡志明市代表团走访慰问胡志明市教区总主教座堂。图：越勇</em></p>
+
+随团参加慰问的有：党中央委员、中央民运、阵线和各团体党委副书记阮光德；党中央委员、民族与宗教部常务副部长阮怀英；党中央委员、胡志明市市委副书记、市人民议会主席武文明。
+
+越南主教团主席、胡志明市总教区总主教若瑟·阮能以及胡志明市总教区各位神职人士热情接待代表团一行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-dong-chi-do-van-chien-uy-vien-bo-chinh-tri-pho-chu-tich-thuong-truc-quoc-hoi-tham-chuc-mung-giang-sinh-tai-toa-tong-giam-muc-tphcm-2340-951.jpg&q=75"></div><p align="center"><em>1-Đồng chí Đỗ Văn Chiến, Ủy viên Bộ Chính trị, Phó Chủ tịch Thường trực Quốc hội, thăm, chúc mừng Giáng sinh tại Tòa Tổng Giám mục TPHCM.jpg</em></p>
+
+﻿党中央政治局委员、国会常务副主席杜文战在胡志明市总主教座堂走访并祝贺圣诞节。图：越勇
+
+杜文战同志代表党、国家、越南祖国阵线和胡志明市领导，向若瑟·阮能总主教以及胡志明市总教区全体主教、神父、修士、修女和广大天主教同胞致以亲切问候，祝愿大家度过一个平安、幸福的2026年圣诞佳节。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-hoi-chuc-mung-giang-sinh-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-7859-1016.jpg&q=75"></div><p align="center"><em>2-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM thăm hỏi, chúc mừng Giáng sinh các vị chức sắc thuộc Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团向胡志明市总教区各位神职人士致以圣诞问候与祝福。图：越勇
+
+国会常务副主席杜文战高度评价各位神职人士和天主教同胞在践行“益于道法、利于人世”生活方针方面作出的务实贡献，积极与各级政府和越南祖国阵线携手推进社会民生保障工作。
+
+这种仁爱博爱精神通过关爱贫困群体、帮助困难家庭等诸多具体行动得到了生动体现。
+
+迈向2027年新年，杜文战同志希望各位神职人士及修道人士继续动员广大天主教同胞同心协力，与全国人民一道推动国家可持续发展，为家家户户、人人带来温饱幸福的生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-chup-anh-luu-niem-cung-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-1798-4810.jpg&q=75"></div><p align="center"><em>3-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM chụp ảnh lưu niệm cùng các vị chức sắc thuộc ﻿Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团与胡志明市总教区神职人士合影留念。图：越勇
+
+若瑟·阮能总主教对党、国家、越南祖国阵线及胡志明市领导长期以来给予天主教同胞的关怀表示衷心感谢，并对过去一年国家在社经发展等方面取得的显着成就，以及越南在国际舞台上的地位和威望日益提升深感振奋。
+
+若瑟·阮能总主教肯定，越南天主教同胞始终努力做遵纪守法的好公民，积极为社会发展贡献力量，并携手保护共同的生态环境。
+
+標籤：胡志明市、胡志明市总教区神职人士、若瑟·阮能总主教、天主教同胞、杜文战、国会常务副主席、阮光德、阮怀英、武文明、2026年圣诞节暨2027年元旦
+
+
+---
 ### 中国全国政协主席王沪宁抵达河内 开始对越南进行访问
 
 *2026-12-20 14:49｜更新：2026-12-20 15:01*
@@ -179,40 +219,6 @@
 气象机关发出警报，在从林同至金瓯海域作业的所有船只均有遭受强风大浪影响的风险。广大渔民及海上作业船只需密切关注天气演变，主动采取各项安全防范措施。
 
 標籤：南部地区、金瓯至安江海域、气象机关、林同至金瓯海域、林同至胡志明市海域、海上波涛汹涌、渔民、海上作业船只、酷热天气、南部气象水文台
-
-
----
-### 继续发扬退役军队干部的胆识、智慧与热忱
-
-*2026-12-20 15:38｜秋怀*
-
-12月20日上午，中央军委、国防部在胡志明市与南部地区的退役及离岗军队干部举行会晤。党中央政治局委员、政府副总理、国防部长潘文江大将主持见面会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-dai-tuong-phan-van-giang-gap-go-can-bo-quan-doi-nghi-huu-5405-3357.jpg&q=75"></div><p align="center"><em>潘文江大将与退役军队干部亲切交谈。图：越勇</em></p>
-
-党、国家、中央军委、国防部领导及原领导同志出席见面会。
-
-潘文江大将在会上致辞时对值全国抗战日80周年（1946年12月19日—2026年12月19日）、越南人民军建军节82周年（1944年12月22日—2026年12月22日）暨全民国防日37周年（1989年12月22日—2026年12月22日）纪念之际能与各时期的退役、离岗军队将领及高级干部欢聚一堂表示高兴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-dai-tuong-phan-van-giang-dai-tuong-nguyen-trong-nghia-uy-vien-bo-chinh-tri-bi-thu-trung-uong-dang-chu-nhiem-tong-cuc-chinh-tri-quan-doi-nhan-dan-viet-nam-chup-hinh-luu-niem-cung-can-bo-quan-doi-nghi-huu-nghi-cong-tac-6714-8871.jpg&q=75"></div><p align="center"><em>1-Đại tướng Phan Văn Giang; Đại tướng Nguyễn Trọng Nghĩa, Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Chủ nhiệm Tổng cục Chính trị Quân đội nhân dân Việt Nam chụp hình lưu niệm cùng cán bộ Quân đội nghỉ hưu, nghỉ công tác.jpg</em></p>
-
-﻿潘文江大将，党中央政治局委员、党中央书记处书记、越南人民军总政治局主任阮仲义大将与退役、离岗军队干部合影留念。图：越勇
-
-潘文江大将代表中央军委、国防部及全军干部、战士向居住在胡志明市及南部各省市的退役、离岗军队将领及高级干部同其家属致以健康、幸福与平安的美好祝愿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-cac-dai-bieu-du-buoi-gap-mat-3103-2426.jpg&q=75"></div><p align="center"><em>2-Các đại biểu dự buổi gặp mặt.jpg</em></p>
-
-﻿出席见面会的代表们。图：越勇
-
-会上，潘文江大将简要通报了当前国际、地区及国内时事局势，并介绍了2026年军事、国防及军队党部建设工作取得的突出成果，以及2027年和未来几年的重点工作方向与任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-dai-tuong-phan-van-giang-phat-bieu-tai-buoi-gap-mat-4391-6925.jpg&q=75"></div><p align="center"><em>3-Đại tướng Phan Văn Giang phát biểu tại buổi gặp mặt.jpg</em></p>
-
-﻿潘文江大将在会上致辞。图：越勇
-
-潘文江大将希望各位退役、离岗及待退役军队干部继续发扬优良胆识、深邃智慧、丰富经验、高度责任感与满腔热忱，在日常生活中始终保持并弘扬“胡伯伯部队”的崇高品德。同时积极鼓舞并与中央军委集体、国防部领导以及全军各机关单位党委、指挥员并肩携手，圆满完成党、国家和人民信任交予的各项任务，坚决捍卫祖国独立与主权，把越南建设成为文明、富强、强大的国家。
-
-標籤：潘文江大将、胡志明市、退休、离岗及待退休军队干部、胡伯伯部队、中央军委、国防部、南部各省市、全国抗战80周年、越南人民军建军82周年
 
 
 ---
@@ -309,6 +315,40 @@
 此前，连锁超市凯马特（Kmart）也曾证实，由于为全球数万家零售商提供服务的电子商务公司Yotpo遭遇网络攻击，导致该超市的客户数据被非法窃取。
 
 標籤：澳大利亚、澳大利亚外交和贸易部助理部长、马特·蒂斯特尔思韦特（Matt Thistlethwaite）、连锁超市凯马特（Kmart）、折扣连锁超市阿尔迪（Aldi）、网络安全、澳大利亚内政部、网络攻击
+
+
+---
+### 继续发扬退役军队干部的胆识、智慧与热忱
+
+*2026-12-20 15:38｜秋怀*
+
+12月20日上午，中央军委、国防部在胡志明市与南部地区的退役及离岗军队干部举行会晤。党中央政治局委员、政府副总理、国防部长潘文江大将主持见面会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-dai-tuong-phan-van-giang-gap-go-can-bo-quan-doi-nghi-huu-5405-3357.jpg&q=75"></div><p align="center"><em>潘文江大将与退役军队干部亲切交谈。图：越勇</em></p>
+
+党、国家、中央军委、国防部领导及原领导同志出席见面会。
+
+潘文江大将在会上致辞时对值全国抗战日80周年（1946年12月19日—2026年12月19日）、越南人民军建军节82周年（1944年12月22日—2026年12月22日）暨全民国防日37周年（1989年12月22日—2026年12月22日）纪念之际能与各时期的退役、离岗军队将领及高级干部欢聚一堂表示高兴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-dai-tuong-phan-van-giang-dai-tuong-nguyen-trong-nghia-uy-vien-bo-chinh-tri-bi-thu-trung-uong-dang-chu-nhiem-tong-cuc-chinh-tri-quan-doi-nhan-dan-viet-nam-chup-hinh-luu-niem-cung-can-bo-quan-doi-nghi-huu-nghi-cong-tac-6714-8871.jpg&q=75"></div><p align="center"><em>1-Đại tướng Phan Văn Giang; Đại tướng Nguyễn Trọng Nghĩa, Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Chủ nhiệm Tổng cục Chính trị Quân đội nhân dân Việt Nam chụp hình lưu niệm cùng cán bộ Quân đội nghỉ hưu, nghỉ công tác.jpg</em></p>
+
+﻿潘文江大将，党中央政治局委员、党中央书记处书记、越南人民军总政治局主任阮仲义大将与退役、离岗军队干部合影留念。图：越勇
+
+潘文江大将代表中央军委、国防部及全军干部、战士向居住在胡志明市及南部各省市的退役、离岗军队将领及高级干部同其家属致以健康、幸福与平安的美好祝愿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-cac-dai-bieu-du-buoi-gap-mat-3103-2426.jpg&q=75"></div><p align="center"><em>2-Các đại biểu dự buổi gặp mặt.jpg</em></p>
+
+﻿出席见面会的代表们。图：越勇
+
+会上，潘文江大将简要通报了当前国际、地区及国内时事局势，并介绍了2026年军事、国防及军队党部建设工作取得的突出成果，以及2027年和未来几年的重点工作方向与任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-dai-tuong-phan-van-giang-phat-bieu-tai-buoi-gap-mat-4391-6925.jpg&q=75"></div><p align="center"><em>3-Đại tướng Phan Văn Giang phát biểu tại buổi gặp mặt.jpg</em></p>
+
+﻿潘文江大将在会上致辞。图：越勇
+
+潘文江大将希望各位退役、离岗及待退役军队干部继续发扬优良胆识、深邃智慧、丰富经验、高度责任感与满腔热忱，在日常生活中始终保持并弘扬“胡伯伯部队”的崇高品德。同时积极鼓舞并与中央军委集体、国防部领导以及全军各机关单位党委、指挥员并肩携手，圆满完成党、国家和人民信任交予的各项任务，坚决捍卫祖国独立与主权，把越南建设成为文明、富强、强大的国家。
+
+標籤：潘文江大将、胡志明市、退休、离岗及待退休军队干部、胡伯伯部队、中央军委、国防部、南部各省市、全国抗战80周年、越南人民军建军82周年
 
 
 ---
@@ -423,36 +463,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9309-5479-614.jpeg&q=75"></div><p align="center"><em>IMG_9309.jpeg</em></p>
 
 標籤：郑氏宗祠、荥阳堂、冬至祭祖、敬老赠礼、郑桓公、郑氏宗亲、郑学才、郑学信、郑永铨、胡志明市
-
-
----
-### 探秘林海间的拉赫湖—容溪风光
-
-*2026-12-20 14:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fquang-ce1baa3nh-he1bb93-rc3a0-hc3a1ch-xc3a3-sc6a1n-tc3a2y-he1baa1-nhc3acn-te1bbab-trc3aan-cao-5198-3055.jpg&q=75"></div><p align="center"><em>探秘林海间的拉赫湖—容溪风光</em></p>
-
-据越通社报道，坐落于广义省山西下乡赫婆村（Bà He）的拉赫湖—容溪（Hồ Rà Hách-Suối Ruông）生态旅游景点，至今依然保留着原始纯粹的自然风貌，湖水与溪流常年清澈碧绿、沁凉宜人。依托长山山脉深处的独特生态禀赋，当地在发展社区旅游与生态旅游、同时保护和弘扬加东人（Ca Dong）传统文化特色方面展现出巨大潜力。
-
-山西下乡人委会主席阮氏情表示，经过两个月的建设实施，乡人委会已完成拉赫湖—容溪生态旅游景点首批基础设施项目的投资建设，并正式向当地民众和游客推介。绝大部分项目均依靠社会化筹资建成，凝聚了山西下乡党委、政府及各族群众团结一心、攻坚克难的精神。全乡各机关单位分工负责，每个党支部承建一项工程，广大干部、党员、战士、教师、民间艺人及普通群众齐心协力、共同参与，携手打造出拉赫湖如今秀美崭新的面貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif&q=75"></div><p align="center"><em>保护和弘扬加东人传统文化特色。图自越通社</em></p>
-
-为确保拉赫湖—容溪旅游景点实现高效规范运营，山西下乡人委会已颁布关于成立拉赫湖旅游区自治组的决定。该自治组将作为一线力量，与当地政府直接配合，开展景区管理与运营、景观维护、环境保护、治安与安全保障等工作，并在旅游区开放运营全过程中为游客提供引导与服务支持。
-
-据山西下乡党委书记高国进介绍，将拉赫湖—容溪生态旅游区投入运营，是贯彻落实乡党委关于2025—2030年阶段经济社会发展决议取得的初步成果。其中一项重要任务是充分挖掘自然景观优势与潜力以发展旅游业，推动加东族传统文化特色价值转化为促进经济社会发展的内生资源，同时也是当地具体落实广义省委关于发展可持续旅游的第08号《决议》的实际举措。
-
-当前阶段，全乡已动员各方资源，建成了拉赫湖—容溪驿站及生态旅游区，组建了民间文艺队，并成功复原了加东族同胞独具特色的传统乐器——“水琴”。下一阶段，当地将继续深挖发展潜力，加大对历史遗迹和风景名胜的宣传推广力度，积极开展招商引资，为推动地方经济社会可持续发展作出积极贡献。
-
-拉赫湖的水源发源于海拔逾1000米的阿丁山峰顶，流经风景名胜丝绸瀑布（Thác Lụa），汇聚形成蜿蜒穿行于岩石缝隙与苍翠原始森林浓荫之下的容溪。据加东族长老介绍，“拉赫”意为“山体滑坡”，因为过去该湖泊区域曾发生过多次大规模山体滑坡，进而造就了如今这片天然湖泊，以及历经数百万年大自然鬼斧神工雕琢而成的五彩石滩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ%2Fvnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif&q=75"></div><p align="center"><em>一年四季，拉赫湖—容溪各具独特韵味。图自越通社</em></p>
-
-一年四季，拉赫湖—容溪各具独特韵味。雨季时节，水流充沛、气势磅礴；旱季来临，湖面碧绿清澈、倒映着层峦叠翠，营造出宁静而富有诗意的自然空间，十分适合休闲度假、生态体验与亲近自然。来到这里，游客不仅可以在炎炎夏日尽情畅游于沁凉清澈的碧水之中，还能聆听林海的天籁之音，品尝山区少数民族同胞独具风味的特色美食，并共同参与守护自然生态、保护民族传统文化特色的行动中来。
-
-巴赫村的丁印表示，加东族同胞世代与阿丁山、丝绸瀑布为伴，在山脚下和谐共生。乡亲们在开垦旱地时从不毁坏水源林，正因如此，森林才得以维系生计、涵养水源。如今，乡亲们与当地政府齐心协力推进拉赫湖—容溪的旅游建设与发展，期盼家乡焕发新貌、繁荣发展。当地群众倍感自豪，并希望这些风景名胜与自然地标能够得到妥善保护，沿着生态旅游的方向稳步发展，在留住民族文化特色的同时，为本地社区创造更多就业岗位。
-
-標籤：拉赫湖—容溪、广义省山西下乡、生态与社区旅游、加东族传统文化、传统水琴、社会化筹资、可持续旅游发展
 
 
 ---
@@ -672,6 +682,36 @@
 
 
 ---
+### 探秘林海间的拉赫湖—容溪风光
+
+*2026-12-20 14:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fquang-ce1baa3nh-he1bb93-rc3a0-hc3a1ch-xc3a3-sc6a1n-tc3a2y-he1baa1-nhc3acn-te1bbab-trc3aan-cao-5198-3055.jpg&q=75"></div><p align="center"><em>探秘林海间的拉赫湖—容溪风光</em></p>
+
+据越通社报道，坐落于广义省山西下乡赫婆村（Bà He）的拉赫湖—容溪（Hồ Rà Hách-Suối Ruông）生态旅游景点，至今依然保留着原始纯粹的自然风貌，湖水与溪流常年清澈碧绿、沁凉宜人。依托长山山脉深处的独特生态禀赋，当地在发展社区旅游与生态旅游、同时保护和弘扬加东人（Ca Dong）传统文化特色方面展现出巨大潜力。
+
+山西下乡人委会主席阮氏情表示，经过两个月的建设实施，乡人委会已完成拉赫湖—容溪生态旅游景点首批基础设施项目的投资建设，并正式向当地民众和游客推介。绝大部分项目均依靠社会化筹资建成，凝聚了山西下乡党委、政府及各族群众团结一心、攻坚克难的精神。全乡各机关单位分工负责，每个党支部承建一项工程，广大干部、党员、战士、教师、民间艺人及普通群众齐心协力、共同参与，携手打造出拉赫湖如今秀美崭新的面貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif&q=75"></div><p align="center"><em>保护和弘扬加东人传统文化特色。图自越通社</em></p>
+
+为确保拉赫湖—容溪旅游景点实现高效规范运营，山西下乡人委会已颁布关于成立拉赫湖旅游区自治组的决定。该自治组将作为一线力量，与当地政府直接配合，开展景区管理与运营、景观维护、环境保护、治安与安全保障等工作，并在旅游区开放运营全过程中为游客提供引导与服务支持。
+
+据山西下乡党委书记高国进介绍，将拉赫湖—容溪生态旅游区投入运营，是贯彻落实乡党委关于2025—2030年阶段经济社会发展决议取得的初步成果。其中一项重要任务是充分挖掘自然景观优势与潜力以发展旅游业，推动加东族传统文化特色价值转化为促进经济社会发展的内生资源，同时也是当地具体落实广义省委关于发展可持续旅游的第08号《决议》的实际举措。
+
+当前阶段，全乡已动员各方资源，建成了拉赫湖—容溪驿站及生态旅游区，组建了民间文艺队，并成功复原了加东族同胞独具特色的传统乐器——“水琴”。下一阶段，当地将继续深挖发展潜力，加大对历史遗迹和风景名胜的宣传推广力度，积极开展招商引资，为推动地方经济社会可持续发展作出积极贡献。
+
+拉赫湖的水源发源于海拔逾1000米的阿丁山峰顶，流经风景名胜丝绸瀑布（Thác Lụa），汇聚形成蜿蜒穿行于岩石缝隙与苍翠原始森林浓荫之下的容溪。据加东族长老介绍，“拉赫”意为“山体滑坡”，因为过去该湖泊区域曾发生过多次大规模山体滑坡，进而造就了如今这片天然湖泊，以及历经数百万年大自然鬼斧神工雕琢而成的五彩石滩。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ%2Fvnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif&q=75"></div><p align="center"><em>一年四季，拉赫湖—容溪各具独特韵味。图自越通社</em></p>
+
+一年四季，拉赫湖—容溪各具独特韵味。雨季时节，水流充沛、气势磅礴；旱季来临，湖面碧绿清澈、倒映着层峦叠翠，营造出宁静而富有诗意的自然空间，十分适合休闲度假、生态体验与亲近自然。来到这里，游客不仅可以在炎炎夏日尽情畅游于沁凉清澈的碧水之中，还能聆听林海的天籁之音，品尝山区少数民族同胞独具风味的特色美食，并共同参与守护自然生态、保护民族传统文化特色的行动中来。
+
+巴赫村的丁印表示，加东族同胞世代与阿丁山、丝绸瀑布为伴，在山脚下和谐共生。乡亲们在开垦旱地时从不毁坏水源林，正因如此，森林才得以维系生计、涵养水源。如今，乡亲们与当地政府齐心协力推进拉赫湖—容溪的旅游建设与发展，期盼家乡焕发新貌、繁荣发展。当地群众倍感自豪，并希望这些风景名胜与自然地标能够得到妥善保护，沿着生态旅游的方向稳步发展，在留住民族文化特色的同时，为本地社区创造更多就业岗位。
+
+標籤：拉赫湖—容溪、广义省山西下乡、生态与社区旅游、加东族传统文化、传统水琴、社会化筹资、可持续旅游发展
+
+
+---
 ### 步行筹款逾103亿元 关怀2027年丁未年春节民生
 
 *2026-12-20 14:09｜秋红*
@@ -839,30 +879,6 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 此外，母银行还必须根据有关信贷机构评级的规定，获得越南国家银行评定的A级（良好）或B级（较好）。
 
 標籤：商业银行、VIFC、越南国际金融中心、子银行、VPBank、Vietcombank、MB、Techcombank、HDBank、MSB
-
-
----
-### 12月20日上午谅山省父山和母山出现冰霜
-
-*2026-12-20 10:05｜福文*
-
-12月20日清晨，谅山省母山乡父山（Phja Pò）和母山（Phja Mè）一带出现冰霜，覆盖在树木上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fattys3bybjhbflaqwlgba-y-rp81ekm9nukbainribr9mc-8151-1937-5772-3093.jpeg&q=75"></div><p align="center"><em>12月20日上午，父山（Phja Pò）山顶的树木被冰霜覆盖。图：赵王</em></p>
-
-居民拍摄的画面显示，山坡上覆盖着一层白色冰霜，山顶则笼罩在云雾之中。
-
-接受《西贡解放报》记者采访时，母山乡茶基村居民赵文王表示，出现冰霜的山顶区域位于板庆瀑布附近。山下阳光明媚，而山顶云雾聚集，冰霜覆盖在层层树木上。
-
-不仅海拔1541米的父山出现冰霜，海拔1520米的母山也出现了冰霜。这两座山峰是母山山脉约80座大小山峰中最高的山峰。
-
-赵文王表示：“今天上午8时多，冰霜仍覆盖着片片草木，呈现一片白色。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_20%2Fphoto-5619-2676.jpeg.webp&q=75"></div><p align="center"><em>通往12月20日上午被冰霜覆盖的父山山顶的道路。图：赵王</em></p>
-
-根据国家气象水文预报中心的数据，12月20日凌晨1时，谅山省母山气象站的气温为1.2摄氏度。气象部门警告，北部地区高山区可能出现冰霜和霜冻。
-
-標籤：谅山省、母山乡、父山、母山、冰霜、赵文王、国家气象水文预报中心、西贡解放日报、Phja Pò、Phja Mè
 
 
 ---

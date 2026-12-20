@@ -1,3 +1,23 @@
+### Companies exploit lack of labor rights for remote workers in Pakistan
+
+*2026-12-20 12:52*
+
+International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
+
+標籤：World
+
+
+---
+### JD Vance booed by young conservatives at Turning Point event
+
+*2026-12-20 12:02*
+
+The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but unliked by many in the GOP.
+
+標籤：News
+
+
+---
 ### Germany news: Magdeburg marks 2 years since Christmas market attack
 
 *2026-12-20 10:16*
@@ -175,26 +195,6 @@ Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whit
 The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
 
 標籤：World
-
-
----
-### Trump eyes talks with North Korea's Kim Jong Un 'next year'
-
-*2026-12-19 09:22*
-
-While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.
-
-標籤：News
-
-
----
-### China 'Dune' premiere canceled amid rumored costume furor
-
-*2026-12-19 08:53*
-
-The Chinese premiere of the new "Dune" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.
-
-標籤：News
 
 
 ---

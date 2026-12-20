@@ -126,46 +126,6 @@
 
 
 ---
-### Impian bergelar pelakon dorong orang ramai cuba nasib sertai uji bakat Gerak Khas 2.0
-
-*2026-12-19 12:30｜更新：2026-12-20 04:48｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZFrTFCJn90w%2Fhqdefault.jpg&q=75"></div>
-
-KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
-
-Ada yang hadir dengan pengalaman dalam bidang lakonan, manakala sebahagian lagi melihat peluang itu sebagai platform untuk mencuba sesuatu yang baharu dan membuktikan kemampuan diri.
-
-Bagi Rehan Hamdan, 27, minat terhadap watak antagonis mendorongnya menyertai uji bakat berkenaan selepas mengetahui peluang itu menerusi perkongsian seorang rakan.
-
-Meskipun belum pernah berlakon secara profesional, dia tertarik untuk mencuba watak seperti pencuri dan karakter jahat lain yang ditawarkan pihak produksi.
-
-“Saya memang berminat dengan watak jahat. Saya pun ada perasaan ingin tahu bagaimana hendak membawa watak sebegitu walaupun tidak pernah menjadi pelakon sebelum ini.
-
-“Saya tidak boleh kata yakin 100 peratus akan berjaya, tetapi jika ada rezeki, saya akan teruskan,” katanya ketika ditemui TVS pada sesi ujibakat itu di sini, hari ini.
-
-Sementara itu, Muhammad Azizul Mazlan, 36, berkata dia tertarik menyertai uji bakat itu selepas mengetahui mengenai peluang berkenaan menerusi Instagram.
-
-Menurutnya, dia tidak menetapkan sebarang pilihan watak dan bersedia membawa apa sahaja karakter yang ditawarkan pihak produksi.
-
-“Saya tiada masalah untuk membawa apa-apa watak. Saya yakin, tetapi semuanya bergantung kepada ketentuan Allah. Kalau ada rezeki, saya dapat. Kalau tidak, saya perlu terus berusaha kerana masih banyak peluang lain di luar sana,” katanya.
-
-Bagi Ivory Anne Butlar Madden, 25, pengalaman dalam bidang lakonan sebelum ini menjadi kelebihan untuknya merebut peluang membintangi drama berkenaan.
-
-Dia yang sebelum ini sering membawa watak puteri dan mangsa dan turut berminat untuk mencuba karakter antagonis sekiranya diberikan kesempatan.
-
-“Apa pun keputusannya, perkara paling penting ialah memberikan yang terbaik,” katanya.
-
-Sementara itu, Zuraida Ahmad, 45, berkata, minatnya terhadap drama Gerak Khas sejak zaman kanak-kanak mendorongnya untuk turut mencuba nasib dalam uji bakat berkenaan.
-
-Berpengalaman membintangi beberapa drama dan filem sebagai pelakon pembantu serta cameo, beliau berkata sokongan rakan-rakan dalam kalangan penggiat seni turut mendorongnya menyertai uji bakat itu.
-
-“Saya cuba sehabis baik kerana memang sangat meminati Gerak Khas sejak kecil lagi. Keyakinan itu perlu ada, kalau tidak, kita tidak akan datang untuk menjalani uji bakat,” katanya.
-
-Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi Gerak Khas 2.0, sekali gus memperlihatkan minat orang ramai untuk mencuba nasib dalam industri lakonan tempatan.- TVS
-
-
----
 ### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
 
 *2026-12-19 13:45｜TVS*
@@ -269,6 +229,32 @@ Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TV
 另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
 
 至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
+
+
+---
+### 佳节毒检4人呈阳性 陆交局加强长巴筛检
+
+*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
+
+（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
+
+国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
+
+砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
+
+他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
+
+“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
+
+除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
+
+他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
+
+因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
+
+此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
 
 
 ---
@@ -473,32 +459,6 @@ Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TV
 消拯员随即展开救援行动，成功将受困女子移出车外。然而，经卫生部医护人员现场检查后，证实两人均已不幸身亡。
 
 两名死者的遗体随后交由警方接手，以作进一步处理。
-
-
----
-### 佳节毒检4人呈阳性 陆交局加强长巴筛检
-
-*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
-
-（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
-
-国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
-
-砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
-
-他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
-
-“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
-
-除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
-
-他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
-
-因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
-
-此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
 
 
 ---

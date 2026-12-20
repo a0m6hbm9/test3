@@ -1,3 +1,23 @@
+### Hezbollah supporters in stage biggest anti-government protests in Beirut
+
+*2026-12-20 12:52*
+
+The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### Defence bill fails to pass US Senate, despite last-minute Republican push
+
+*2026-12-20 12:24*
+
+An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.
+
+標籤：World Politics、Unrest, Conflict and War、Defence Forces、US Elections
+
+
+---
 ### Hundreds arrested as France cracks down on cost-of-living protests
 
 *2026-12-20 10:43｜Rex Siu*
@@ -225,23 +245,3 @@ A teenager and a man have been charged after an allegedly targeted shooting in D
 Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
 
 標籤：Surfing、Sport
-
-
----
-### The 89-year-old knitter defying gender roles and using his skills for charity
-
-*2026-12-20 00:33｜Isabella Garrido*
-
-Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.
-
-標籤：Older People、Regional Communities、Support Services、Volunteering
-
-
----
-### Roger Cook eyes rare fourth Labor term despite 'toughest' year in office
-
-*2026-12-20 00:15｜Courtney Withers*
-
-Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.
-
-標籤：State and Territory Government、State and Territory Parliament、Government and Politics

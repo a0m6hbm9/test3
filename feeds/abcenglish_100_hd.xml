@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T10:43:35+00:00</updated>
+  <updated>2026-12-20T12:52:08+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,31 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090</id>
+    <title>Hezbollah supporters in stage biggest anti-government protests in Beirut</title>
+    <updated>2026-12-20T12:52:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"/>
+    <summary>The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-20T12:52:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076</id>
+    <title>Defence bill fails to pass US Senate, despite last-minute Republican push</title>
+    <updated>2026-12-20T12:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076"/>
+    <summary>An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Defence Forces"/>
+    <category term="US Elections"/>
+    <published>2026-12-20T12:24:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040</id>
     <title>Hundreds arrested as France cracks down on cost-of-living protests</title>
@@ -328,38 +353,5 @@
     <category term="Surfing"/>
     <category term="Sport"/>
     <published>2026-12-20T01:04:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026</id>
-    <title>The 89-year-old knitter defying gender roles and using his skills for charity</title>
-    <updated>2026-12-20T00:33:08+00:00</updated>
-    <author>
-      <name>Isabella Garrido</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026"/>
-    <summary>Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.</summary>
-    <category term="Older People"/>
-    <category term="Regional Communities"/>
-    <category term="Support Services"/>
-    <category term="Volunteering"/>
-    <published>2026-12-20T00:33:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530</id>
-    <title>Roger Cook eyes rare fourth Labor term despite 'toughest' year in office</title>
-    <updated>2026-12-20T00:15:20+00:00</updated>
-    <author>
-      <name>Courtney Withers</name>
-    </author>
-    <content type="html"><![CDATA[<p>Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530"/>
-    <summary>Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.</summary>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-20T00:15:20+00:00</published>
   </entry>
 </feed>

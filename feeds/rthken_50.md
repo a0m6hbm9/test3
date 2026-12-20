@@ -1,3 +1,21 @@
+### Evening News on TV32 - Dec 20
+
+*2026-12-20 20:28*
+
+Top stories for Sunday, Dec 20, 2026 &l...
+
+added by RTHK
+
+Evening News on TV32 - Dec 20
+
+2026-12-20 HKT 20:28
+
+- Hong Kong records its lowest temperature this winter. - Experts warn there could be a surge in cyberattacks over the upcoming holiday period. - Officials say work is underway to further inject vibrancy into the city's harbourfront.
+
+Top stories for Sunday, Dec 20, 2026
+
+
+---
 ### Israel PM vows no surrender after violent protests
 
 *2026-12-20 18:36*
@@ -953,25 +971,5 @@ Action stations as MTR on track for Hung Shui Kiu
 2026-12-18 HKT 12:31
 
 The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
-
-Edited by Tony Sabine
-
-
----
-### Bank of Japan hikes rates to 31-year high
-
-*2026-12-18 12:16*
-
-added by RTHK
-
-Bank of Japan hikes rates to 31-year high
-
-2026-12-18 HKT 12:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75"></div>
-
-Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
-
-The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift. The move aligns the BoJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand. In a widely expected move, the bank raised its short-term policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995. The decision was made in a 7-2 vote that saw doveish board members Toichiro Asada and Ayano Sato dissenting to the hike. "Underlying inflation has been at a level that is generally consistent with our two percent target, and is expected to remain at around that level as we adjust the degree of monetary accommodation," the bank said in a statement. The BoJ maintained its view that financial conditions remain loose, signalling scope for more hikes next year. Markets are focusing on governor Kazuo Ueda's post-meeting news briefing for clues on the pace and timing of rate hikes in 2027. Ueda is likely to signal that more rate hikes are to come next year with labour shortages, rising energy costs from the Iran war and a weak yen keeping policymakers focused on minimising inflation risks, analysts say. In a sign of mounting price pressures, Japan's annual core consumer inflation hit 2.6 percent in November, well above the BoJ's target and the fastest pace in a year, data showed on Friday. The latest rate increase followed hikes in June and September, a shorter interval than the roughly twice-a-year hikes seen in 2024 and 2025, reinforcing market bets of another hike around March or April next year. Still, the BoJ's policy rate remains well below the Federal Reserve's four percent to 4.25 percent, leaving the yen vulnerable to selling. Dollar gains driven by prospects of further Fed hikes have pushed down the yen well below the 160 level seen as heightening the chance of yen-buying intervention. (Reuters)
 
 Edited by Tony Sabine

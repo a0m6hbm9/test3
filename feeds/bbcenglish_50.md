@@ -6,7 +6,7 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Eisenkot says government 'will not surrender' as Israel protests turn violent
+### Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
 
 *2026-12-20 11:14*
 
@@ -30,19 +30,19 @@ Serbia says it is not ruling out any cause for the explosion that killed 16 peop
 
 
 ---
-### King's Christmas message to come from Highgrove for first time
-
-*2026-12-19 22:02*
-
-The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
-
-
----
 ### Strictly Come Dancing crowns its latest winner
 
 *2026-12-19 21:49*
 
 The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+
+
+---
+### Seven arrested after teenager injured in suspected shooting
+
+*2026-12-20 12:31*
+
+Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
 
 
 ---
@@ -94,6 +94,22 @@ Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decide
 
 
 ---
+### King's Christmas message to come from Highgrove for first time
+
+*2026-12-19 22:02*
+
+The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+
+
+---
+### Two men held after British man's death in Pakistan
+
+*2026-12-20 12:48*
+
+Police say any formal charges against the two men will depend on the outcome of their investigation.
+
+
+---
 ### Two men die on M6 after lorry hits broken-down van
 
 *2026-12-20 10:57*
@@ -118,27 +134,11 @@ A number of organisations have been impacted by a string of cyber-attacks across
 
 
 ---
-### First Lady Melania Trump calls Republican's Epstein allegations 'lies'
-
-*2026-12-19 20:38*
-
-Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
-
-
----
 ### Iran bans sale of GTA 6 over violence and nudity
 
 *2026-12-20 09:37*
 
 The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
-
-
----
-### When is the 2026 winter solstice, and what does it mean?
-
-*2026-12-20 03:20*
-
-This year the winter solstice occurs on 21 December - but what does it mean?
 
 
 ---
@@ -211,14 +211,6 @@ Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from a
 *2026-12-20 09:05*
 
 New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
-
-
----
-### Pochettino was once his 'protection', now Arteta is the benchmark
-
-*2026-12-19 22:30*
-
-Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?
 
 
 ---

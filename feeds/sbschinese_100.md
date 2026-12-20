@@ -10,7 +10,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 9 hrs ago, 2:05 pm
+Updated 10 hrs ago, 2:05 pm
 
 Presented by Aaron Wan
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 10 hrs ago, 12:58 pm
+Updated 11 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 
@@ -212,7 +212,7 @@ The company apologised to customers affected by the breach. Source: AAP / Mick T
 
 Published 19 December 2026 11:38 am
 
-Updated 1 day ago, 11:43 am
+Updated 2 days ago, 11:43 am
 
 繼澳洲金融服務集團 AMP 旗下的 AMP Bank 周五（12 月 18 日）披露發生網絡安全事故，大型零售商 Kmart 周六（12 月 19 日）早上發電郵通知顧客，指因第三方平台 Yotpo 發生安全事故，部分顧客資料遭到未經授權存取。
 

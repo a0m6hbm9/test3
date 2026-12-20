@@ -630,11 +630,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月19日星期六 15:05
+2026年12月16日星期三 08:48
 
-全国抗战日80周年纪念典礼隆重举行【组图】
+越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议【组图】
 
-12月19日上午，在河内市国家会议中心，越南共产党中央委员会、国会、国家主席、政府、越南祖国阵线中央委员会和河内市隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
+12月15日上午（河内时间当晚），在美国迈阿密举行的二十国集团峰会期间，越共中央总书记、国家主席苏林出席了以“能源”为主题的第二阶段全体会议。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 

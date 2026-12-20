@@ -1,3 +1,77 @@
+### https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
+
+*2026-12-20 13:00｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
+
+
+---
+### https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
+
+*2026-12-20 12:54｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
+
+
+---
+### https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr
+
+*2026-12-20 12:45｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr
+
+
+---
+### 您的 Apple ID 帳戶近日發生了一件令人在意的事。系統在 2026/12/20 偵測到一筆不尋常的訂單：數量 30 張、單價 3000元的 Apple S…
+
+*2026-12-20 12:35｜Cofacts 真的假的（社群查核資料）*
+
+您的 Apple ID 帳戶近日發生了一件令人在意的事。系統在 2026/12/20 偵測到一筆不尋常的訂單：數量 30 張、單價 3000元的 Apple Store 禮品卡，總金額達 NT$ 90,000。由於付款失敗，目前該筆交易仍處於等待付款狀態。
+
+考慮到此次登入裝置異常且金額與您的消費習慣不符，為了保障您的 ID 安全並避免帳號被鎖定，請您於 2026/12/20 23:59 前與 Apple 支援中心客服聯繫。
+
+若此筆購買確實由您操作，請勿嘗試手動付款，系統將會透過綁定的「信用卡 / 簽帳金融卡」自動扣款並寄出。
+
+若您並未授權此交易，這意味著您的 ID 帳號密碼可能已經外洩，請立即聯絡 Apple 支援中心取消該筆自動扣款訂單。
+
+支援中心客服 Line：https://line.me/ti/p/~@513zmejo
+
+支援中心 Line ID：@513zmejo
+
+
+---
+### 牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！
+
+*2026-12-20 12:33｜Cofacts 真的假的（社群查核資料）*
+
+牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！
+
+
+---
+### https://www.threads.com/share/ERlrjKAzo
+
+*2026-12-20 12:32｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/ERlrjKAzo
+
+
+---
+### 好市多線上購物黑鑽會員生日禮🖤十二月壽星滿$5,000折$500，當月底前，結帳輸入em2612-AKK9-TAKB-LTLL享優惠！
+
+*2026-12-20 12:11｜Cofacts 真的假的（社群查核資料）*
+
+好市多線上購物黑鑽會員生日禮🖤十二月壽星滿$5,000折$500，當月底前，結帳輸入em2612-AKK9-TAKB-LTLL享優惠！
+
+
+---
+### IKEA生日卡友滿200折100和主餐優惠！月底前綁定LINE或下載App領取 https://accu.tw/2ZjF/rV3lo
+
+*2026-12-20 12:01｜Cofacts 真的假的（社群查核資料）*
+
+IKEA生日卡友滿200折100和主餐優惠！月底前綁定LINE或下載App領取 https://accu.tw/2ZjF/rV3lo
+
+
+---
 ### https://www.instagram.com/reel/DhKGBUlu5os/?hvrq=MThtandrMmgyZzk3Zw==
 
 *2026-12-20 11:45｜Cofacts 真的假的（社群查核資料）*
@@ -1601,27 +1675,3 @@ https://smile-tw.com/blog/nhi-teeth-cleaning/
 4、美日澳英等民主國家是幫助台灣的朋友或盟邦，他們若不幫台灣，台灣還是要自己面對邪惡的中共，所以台灣不是美日的棋子！
 
 藍白營人士不譴責敵人卻在懷疑朋友，無恥！
-
-
----
-### https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
-
-
----
-### 你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔
-
-
----
-### 我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額
