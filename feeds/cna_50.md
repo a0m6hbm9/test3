@@ -356,6 +356,48 @@
 
 
 ---
+### 緩解天然氣短缺　伊朗宣布22日政府機關停擺一天
+
+*2026-12-21 02:38｜陳昱婷*
+
+（中央社德黑蘭20日綜合外電報導）伊朗國營媒體報導，為節約燃料、緩解天然氣短缺問題，伊朗宣布22日停辦政府機關業務一天。
+
+伊朗國營電視台報導，內閣決議為節約能源，全國政府機關及國營機構22日一律停止辦公，但部分銀行照常營業，大學課程則改採線上授課。
+
+然而，根據國營電視台報導，其他各級學校仍將停課，也不會改採線上授課。
+
+伊朗擁有全球數一數二豐富的天然氣儲量，但近年來一直面臨能源短缺問題，冬季尤其嚴重，數百萬民眾為了取暖而增加能源消耗。
+
+過去幾年冬季，伊朗也曾在天氣嚴寒時宣布實施類似停擺措施，尤其是在北部及西部地區。伊朗幾乎所有發電廠及供暖系統都仰賴天然氣運作。
+
+然而，自2月底中東戰爭爆發以來，伊朗天然氣危機進一步惡化。戰事期間，伊朗能源基礎設施遭到攻擊，其中包括天然氣設施。
+
+近幾週，伊朗政府已經宣布放假兩天，以節約能源。目前，各級學校及大學目前已停課，直到3月學期結束，期間改採線上教學。
+
+伊朗當局經常呼籲全國8500多萬民眾調低暖氣溫度，改穿保暖衣物禦寒。
+
+近年來，由於天然氣及燃料短缺，發電廠運作所需能源不足，伊朗也被迫實施限電措施。（編譯： 陳昱婷 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：伊朗
+
+
+---
 ### 美參院通過晶片出口管制法案　眾院料於21日表決
 
 *2026-12-21 01:30｜陳昱婷*
@@ -571,50 +613,6 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聚隆、芳苑鄉
-
-
----
-### 路透：美保守派青年多支持再加強打擊移民　川普有後盾
-
-*2026-12-20 22:45｜張正芊*
-
-（中央社鳳凰城19日綜合外電報導）儘管美國川普政府採取的強硬移民政策，對11月期中選舉帶來負面效應；但在美國保守派青年組織「美國轉捩點」選後首場大型活動中，許多人仍要求對移民事務還要更強硬。
-
-路透社報導，川普（Donald Trump）去年1月重返白宮後顯著擴大移民執法，派遣數千名聯邦幹員到全美各城市突襲搜索逮捕，並撤銷數十萬移民的法律保障。但如今川普承認，這些行動付出政治代價。
-
-他11月接受哥倫比亞廣播公司（CBS）電視節目「60分鐘」（60 Minutes）訪問時表示，他的遣返移民政策「過於強硬」，暗示可能不排斥讓一些對社會有貢獻的移民取得合法身分。
-
-不過，路透社在「美國轉捩點」（Turning Point USA）於亞利桑那州鳳凰城（Phoenix）舉行的年度「美國節」（AmericaFest）活動上訪問了25名保守派青年，其中多達19人贊成對移民採取更嚴格限制，認為這對維繫美國社會凝聚力及減少就業市場競爭至關重要。
-
-20歲大學生莫謝（Myzell Moshay）就說，他希望川普在後2年任內加強遣返非法移民，以及進一步限制合法移民，「我對總統的批評一直是他做得還不夠徹底，期中選舉已結束，沒什麼好失去的，不如就做對的事」。
-
-另名22歲大學生希爾（Christopher Hill）甚至贊成美國現在暫停接納任何新移民，而是先讓已在美國的移民融入社會，及讓美國人能較先享有工作機會。
-
-他希望川普政府至少要對移民採取更嚴格限制，包括縮限H-1B簽證。這種簽證讓美國業主能短期雇用主要從事科學、科技、工程和數學等行業的高技術勞工。
-
-雖說出席這場活動的人士，立場會比一般投票給共和黨的選民更保守；但這些意見顯示，若川普接下來進一步打壓移民，會有一批堅實的支持者作後盾。
-
-事實上，川普也已拔擢之前移民執法行動的策劃者米勒（Stephen Miller）出任白宮幕僚長，暗示他無意改弦易轍。
-
-被認為可能角逐2028年美國總統大選的川普副手范斯（JD Vance），本月稍早也肯定美國知名科技公司IBM不再替外籍人員申請H-1B簽證的決定；他今天在美國節發言時，亦排除特赦非法移民的可能性。（編譯： 張正芊 ）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：H-1B簽證、美國轉捩點、米勒、范斯、鳳凰城、移民、哥倫比亞廣播公司、美國、保守派、川普
 
 
 ---
@@ -1016,6 +1014,50 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
+### 路透：美保守派青年多支持再加強打擊移民　川普有後盾
+
+*2026-12-20 22:45｜張正芊*
+
+（中央社鳳凰城19日綜合外電報導）儘管美國川普政府採取的強硬移民政策，對11月期中選舉帶來負面效應；但在美國保守派青年組織「美國轉捩點」選後首場大型活動中，許多人仍要求對移民事務還要更強硬。
+
+路透社報導，川普（Donald Trump）去年1月重返白宮後顯著擴大移民執法，派遣數千名聯邦幹員到全美各城市突襲搜索逮捕，並撤銷數十萬移民的法律保障。但如今川普承認，這些行動付出政治代價。
+
+他11月接受哥倫比亞廣播公司（CBS）電視節目「60分鐘」（60 Minutes）訪問時表示，他的遣返移民政策「過於強硬」，暗示可能不排斥讓一些對社會有貢獻的移民取得合法身分。
+
+不過，路透社在「美國轉捩點」（Turning Point USA）於亞利桑那州鳳凰城（Phoenix）舉行的年度「美國節」（AmericaFest）活動上訪問了25名保守派青年，其中多達19人贊成對移民採取更嚴格限制，認為這對維繫美國社會凝聚力及減少就業市場競爭至關重要。
+
+20歲大學生莫謝（Myzell Moshay）就說，他希望川普在後2年任內加強遣返非法移民，以及進一步限制合法移民，「我對總統的批評一直是他做得還不夠徹底，期中選舉已結束，沒什麼好失去的，不如就做對的事」。
+
+另名22歲大學生希爾（Christopher Hill）甚至贊成美國現在暫停接納任何新移民，而是先讓已在美國的移民融入社會，及讓美國人能較先享有工作機會。
+
+他希望川普政府至少要對移民採取更嚴格限制，包括縮限H-1B簽證。這種簽證讓美國業主能短期雇用主要從事科學、科技、工程和數學等行業的高技術勞工。
+
+雖說出席這場活動的人士，立場會比一般投票給共和黨的選民更保守；但這些意見顯示，若川普接下來進一步打壓移民，會有一批堅實的支持者作後盾。
+
+事實上，川普也已拔擢之前移民執法行動的策劃者米勒（Stephen Miller）出任白宮幕僚長，暗示他無意改弦易轍。
+
+被認為可能角逐2028年美國總統大選的川普副手范斯（JD Vance），本月稍早也肯定美國知名科技公司IBM不再替外籍人員申請H-1B簽證的決定；他今天在美國節發言時，亦排除特赦非法移民的可能性。（編譯： 張正芊 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：H-1B簽證、美國轉捩點、米勒、范斯、鳳凰城、移民、哥倫比亞廣播公司、美國、保守派、川普
+
+
+---
 ### 伊朗首都西部驚傳汽車爆炸　媒體形容為暗殺行動
 
 *2026-12-20 22:42｜陳正健*
@@ -1201,60 +1243,6 @@ OpenAI上月完成一輪融資，籌措約110億美元（約新台幣3639億元�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：良十四世、停火、耶誕節、教宗、烏克蘭、俄羅斯、俄烏戰爭、川普
-
-
----
-### 彭博：美國逼太緊恐使黃仁勳投奔中國　錢學森成為前車之鑑
-
-*2026-12-20 19:37｜更新：2026-12-20 20:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1024x682_wmkn_834947258718_0.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（美聯社）</em></p>
-
-（中央社華盛頓20日綜合外電報導）美國總統川普近日表示，若將輝達執行長（NVIDIA）黃仁勳逼太緊，恐使他轉向為中國效力，彭博報導，美國1950年代逼走頂尖航太工程師錢學森、使其投奔中國，成了前車之鑑。
-
-川普（Donald Trump）在一場記者會中說：「他們說黃仁勳永遠不會為中國工作。但若你對待他夠差勁的話，我想他有權利這麼做。」
-
-川普認為北京也許會募資數十億美元成立一家公司，讓黃仁勳藉此為中國打造新一代人工智慧（AI）晶片，「這種事情有可能發生」。
-
-彭博（Bloomberg News）資深編輯安思特（Chris Anstey）表示，雖不清楚川普是否知道某些案例，但美國過去確實發生過這種事。
-
-安思特寫道，頂尖航太工程師錢學森是美國噴射推進實驗室（Jet Propulsion Laboratory）創始團隊一員。這座位於加州的實驗室打造了美國第一顆人造衛星，目前隸屬美國國家航空暨太空總署（NASA）。
-
-不過，在1950年代，錢學森成了美國聯邦參議員麥卡錫（Joseph McCarthy）推動「反共產滲透」行動的針對目標之一，他先是遭到軟禁，隨後被驅逐出境。
-
-美國海軍研究協會（U.S. Naval Institute）的記錄顯示，錢學森抵達中國後，成為「推動中國太空與核武計畫發展的關鍵人物」。
-
-時任美國海軍部長金波（Dan Kimball）曾說：「這是這個國家做過最蠢的事。他跟我一樣都不是共產黨員，我們卻逼他出走。」
-
-安思特認為，暫且不提黃仁勳風波的具體細節，歷史早已證明，當華府陷入某種特定論述，往往會採取適得其反、自食惡果的行動。
-
-在1940和1950年代，美國曾對任何帶有「傾向社會主義」色彩的事物極為敏感。如今，一股強大的反中浪潮正日益高漲。這類舉措若缺乏審慎考量，可能使美國自食惡果。
-
-黃仁勳一直試圖表明自身立場與美國一致。他在本月稍早擬好並遞交國會的聲明稿中說：「我熱愛美國，成為美國人使我自豪和充滿感激。我致力於為美國的成功做出貢獻。」
-
-他也說，美國必須在AI研發競賽中勝出，還提到美國「在世界各地弘揚民主價值的使命」。
-
-有關川普提到黃仁勳可能轉而為中國效力，及黃仁勳知否知曉錢學森一案，輝達對此暫未回應置評請求。白宮也未就涉及錢學森一案的提問做出回應。
-
-安思特強調，美國受惠於外國人才良多，無論他們來自大中華地區或者全球其他地方。川普將黃仁勳視為這方面的典範，沒有人會提出異議。對華府而言，致力調整過去數年的反移民措施，或許比推動出口管制更重要。（編譯：洪啓原）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、輝達、美國國家航空暨太空總署、美國、黃仁勳、彭博、川普、中國、NVIDIA
 
 
 ---

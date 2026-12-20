@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T18:40:52+00:00</updated>
+  <updated>2026-12-20T19:10:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,107 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322</id>
+    <title>Hopes traffic cones will restore 'devastated' fish habitat</title>
+    <updated>2026-12-20T19:10:23+00:00</updated>
+    <author>
+      <name>Rachael Merritt</name>
+    </author>
+    <content type="html"><![CDATA[<p>A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322"/>
+    <summary>A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.</summary>
+    <category term="Environmental Management"/>
+    <category term="Oceans"/>
+    <category term="Reefs"/>
+    <category term="Fish"/>
+    <category term="Algal Blooms"/>
+    <category term="Environmental Impacts"/>
+    <category term="Marine Biology"/>
+    <category term="Fishing and Aquaculture Industry"/>
+    <published>2026-12-20T19:10:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966</id>
+    <title>Revenge killing of police witness prompts family to push for review</title>
+    <updated>2026-12-20T19:07:29+00:00</updated>
+    <author>
+      <name>Josie Taylor and Charmaine Manuel</name>
+    </author>
+    <content type="html"><![CDATA[<p>Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966"/>
+    <summary>Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.</summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <category term="Courts"/>
+    <category term="Justice System"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-20T19:07:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346</id>
+    <title>Deadly car explosion in Iran labelled 'targeted assassination'</title>
+    <updated>2026-12-20T19:02:13+00:00</updated>
+    <content type="html"><![CDATA[<p>No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346"/>
+    <summary>No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.</summary>
+    <category term="Terrorism"/>
+    <category term="Crime"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-20T19:02:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356</id>
+    <title>Coroner to deliver findings after mammoth William Tyrrell inquest</title>
+    <updated>2026-12-20T19:01:42+00:00</updated>
+    <author>
+      <name>Lia Harris</name>
+    </author>
+    <content type="html"><![CDATA[<p>William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356"/>
+    <summary>William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.</summary>
+    <category term="Courts"/>
+    <category term="Missing Person"/>
+    <published>2026-12-20T19:01:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270</id>
+    <title>Australia is being swamped by cyber attacks, but it's far from alone</title>
+    <updated>2026-12-20T18:45:53+00:00</updated>
+    <author>
+      <name>Andrew Thorpe</name>
+    </author>
+    <content type="html"><![CDATA[<p>With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270"/>
+    <summary>With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Internet"/>
+    <published>2026-12-20T18:45:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526</id>
+    <title>Fake invoices, sexual harassment, drug deals on 'Uber' for disability</title>
+    <updated>2026-12-20T18:43:38+00:00</updated>
+    <author>
+      <name>Alison Branley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526"/>
+    <summary>Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.</summary>
+    <category term="Online Safety"/>
+    <category term="Disability Access"/>
+    <category term="People With Disability"/>
+    <category term="Stock Market"/>
+    <category term="Information Technology Industry"/>
+    <published>2026-12-20T18:43:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400</id>
     <title>Qld's Christmas Day forecast is for rain with chance of cyclone</title>
@@ -152,12 +253,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090</id>
-    <title>Unidentified gunfire rings out at largest Hezbollah rally in Beirut</title>
+    <title>Gunfire kills two, wounds several at largest Hezbollah rally in Beirut</title>
     <updated>2026-12-20T12:52:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.
+    <content type="html"><![CDATA[<p>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"/>
-    <summary>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.</summary>
+    <summary>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-20T12:52:08+00:00</published>
   </entry>
@@ -268,93 +369,5 @@
     <category term="Disasters and Hazards"/>
     <category term="Disaster and Emergency Response"/>
     <published>2026-12-20T06:18:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440</id>
-    <title>Miscommunication led to grandmother's hospital morphine overdose, inquest finds</title>
-    <updated>2026-12-20T06:04:32+00:00</updated>
-    <author>
-      <name>Joshua McIntosh and Emma Johnson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440"/>
-    <summary>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.</summary>
-    <category term="Courts"/>
-    <category term="Healthcare Facilities"/>
-    <published>2026-12-20T06:04:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286</id>
-    <title>'A lot of healing to go' as hundreds paddle out for shark attack victim</title>
-    <updated>2026-12-20T05:41:25+00:00</updated>
-    <author>
-      <name>Isla Evans</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286"/>
-    <summary>The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.</summary>
-    <category term="Shark Attacks"/>
-    <category term="Community and Cultural Events"/>
-    <category term="Funerals and Memorial Services"/>
-    <category term="Surfing"/>
-    <published>2026-12-20T05:41:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634</id>
-    <title>Warnings downgraded after toxic smoke from industrial fire clears</title>
-    <updated>2026-12-20T05:36:17+00:00</updated>
-    <author>
-      <name>Lua Ikenasio</name>
-    </author>
-    <content type="html"><![CDATA[<p>The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634"/>
-    <summary>The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.</summary>
-    <category term="Industrial Fires"/>
-    <published>2026-12-20T05:36:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</id>
-    <title>Cyber attack hits 'security focussed government agency'</title>
-    <updated>2026-12-20T04:59:12+00:00</updated>
-    <author>
-      <name>Rachel Carbonell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The department says alternative arrangements have been put in place to allow people to continue accessing affected services.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"/>
-    <summary>The department says alternative arrangements have been put in place to allow people to continue accessing affected services.</summary>
-    <category term="Cyber Security"/>
-    <published>2026-12-20T04:59:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092</id>
-    <title>Jewish leader challenges Coalition over opposition to hate speech laws</title>
-    <updated>2026-12-20T04:46:36+00:00</updated>
-    <author>
-      <name>Holly Tregenza</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal government says it is open to reviving the legislation, but only with support from the federal opposition.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092"/>
-    <summary>The federal government says it is open to reviving the legislation, but only with support from the federal opposition.</summary>
-    <category term="Laws"/>
-    <category term="Information and Communication"/>
-    <category term="Federal Government"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-20T04:46:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480</id>
-    <title>Australian astronaut 'deeply disappointed' after failed space flight bid</title>
-    <updated>2026-12-20T04:45:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480"/>
-    <summary>Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".</summary>
-    <category term="Space Exploration"/>
-    <published>2026-12-20T04:45:45+00:00</published>
   </entry>
 </feed>

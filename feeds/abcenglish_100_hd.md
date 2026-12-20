@@ -1,3 +1,63 @@
+### Hopes traffic cones will restore 'devastated' fish habitat
+
+*2026-12-20 19:10｜Rachael Merritt*
+
+A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.
+
+標籤：Environmental Management、Oceans、Reefs、Fish、Algal Blooms、Environmental Impacts、Marine Biology、Fishing and Aquaculture Industry
+
+
+---
+### Revenge killing of police witness prompts family to push for review
+
+*2026-12-20 19:07｜Josie Taylor and Charmaine Manuel*
+
+Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.
+
+標籤：Crime、Police、Courts、Justice System、Regional Communities
+
+
+---
+### Deadly car explosion in Iran labelled 'targeted assassination'
+
+*2026-12-20 19:02*
+
+No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.
+
+標籤：Terrorism、Crime、Unrest, Conflict and War
+
+
+---
+### Coroner to deliver findings after mammoth William Tyrrell inquest
+
+*2026-12-20 19:01｜Lia Harris*
+
+William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.
+
+標籤：Courts、Missing Person
+
+
+---
+### Australia is being swamped by cyber attacks, but it's far from alone
+
+*2026-12-20 18:45｜Andrew Thorpe*
+
+With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.
+
+標籤：Cyber Security、Cyber Crime、Internet
+
+
+---
+### Fake invoices, sexual harassment, drug deals on 'Uber' for disability
+
+*2026-12-20 18:43｜Alison Branley*
+
+Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.
+
+標籤：Online Safety、Disability Access、People With Disability、Stock Market、Information Technology Industry
+
+
+---
 ### Qld's Christmas Day forecast is for rain with chance of cyclone
 
 *2026-12-20 18:40｜Owen Jacques*
@@ -98,11 +158,11 @@ Ellyse Perry has batted her way into the record books twice in Australia's ODI w
 
 
 ---
-### Unidentified gunfire rings out at largest Hezbollah rally in Beirut
+### Gunfire kills two, wounds several at largest Hezbollah rally in Beirut
 
 *2026-12-20 12:52*
 
-The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.
+The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.
 
 標籤：Unrest, Conflict and War
 
@@ -185,63 +245,3 @@ Australia's Liam Paro loses his IBF boxing welterweight title against former spa
 A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
 
 標籤：Road Accidents and Incidents、Disasters and Hazards、Disaster and Emergency Response
-
-
----
-### Miscommunication led to grandmother's hospital morphine overdose, inquest finds
-
-*2026-12-20 06:04｜Joshua McIntosh and Emma Johnson*
-
-Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.
-
-標籤：Courts、Healthcare Facilities
-
-
----
-### 'A lot of healing to go' as hundreds paddle out for shark attack victim
-
-*2026-12-20 05:41｜Isla Evans*
-
-The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.
-
-標籤：Shark Attacks、Community and Cultural Events、Funerals and Memorial Services、Surfing
-
-
----
-### Warnings downgraded after toxic smoke from industrial fire clears
-
-*2026-12-20 05:36｜Lua Ikenasio*
-
-The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.
-
-標籤：Industrial Fires
-
-
----
-### Cyber attack hits 'security focussed government agency'
-
-*2026-12-20 04:59｜Rachel Carbonell*
-
-The department says alternative arrangements have been put in place to allow people to continue accessing affected services.
-
-標籤：Cyber Security
-
-
----
-### Jewish leader challenges Coalition over opposition to hate speech laws
-
-*2026-12-20 04:46｜Holly Tregenza*
-
-The federal government says it is open to reviving the legislation, but only with support from the federal opposition.
-
-標籤：Laws、Information and Communication、Federal Government、Federal Parliament
-
-
----
-### Australian astronaut 'deeply disappointed' after failed space flight bid
-
-*2026-12-20 04:45*
-
-Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".
-
-標籤：Space Exploration

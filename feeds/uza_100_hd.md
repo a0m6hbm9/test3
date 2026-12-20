@@ -328,16 +328,6 @@
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
-
-*2025-06-02 08:30｜Sherzod Isayev*
-
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
 ### 乌兹别克斯坦与美国：将发展水电领域合作
 
 *2026-12-15 16:08｜Sherzod Isayev*
@@ -350,25 +340,25 @@
 
 
 ---
-### 截肢者足球：今天开赛的世界锦标赛上乌兹别克斯坦队参赛
+### 俄罗斯空军基地遭到大规模袭击
 
-*2026-11-15 10:51｜Sherzod Isayev*
+*2025-06-02 08:30｜Sherzod Isayev*
 
-今天，11月15日，在墨西哥圣胡安-德洛斯拉戈斯市，有24个国家队伍参加的截肢者足球世界锦标赛开赛。
+6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F29%2F12%2F05%2FbalZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg&q=75"></div>
-
-乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
-### 中国地震造成至少61人死亡
+### 乌兹别克斯坦共和国人口统计指标（数据）
 
-*2026-12-14 14:24｜Sherzod Isayev*
+*2026-01-28 11:15｜Sherzod Isayev*
 
-中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
+根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75"></div>
+
+乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
 
 ---
@@ -1141,3 +1131,13 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F11%2F13%2F22%2FfPLGOKZnaRVxXWTCU1ybkQ8akQUUIqBb_low.jpg&q=75"></div>
 
 乌兹别克斯坦与韩国：议会将助力扩大数字经济和先进技术合作
+
+
+---
+### 乌兹别克斯坦扩大全球数字化转型合作
+
+*2026-05-04 20:50｜Sherzod Isayev*
+
+在亚洲开发银行理事会第 59 届年会期间，数字技术部长谢尔佐德·谢尔马托夫参加了题为“连接亚太：实现包容性和可信赖增长的数字高速公路”的会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F06%2F16%2F40%2FiFmUUqDINys0PmtQNfQ8AXEZXHOLKyZp_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦在日本展示其信息技术改革</em></p>

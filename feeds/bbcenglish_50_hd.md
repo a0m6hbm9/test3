@@ -16,7 +16,7 @@ More than 150,000 Hezbollah supporters took part in the protest, AFP news agency
 ---
 ### Briefings against King over Lords plan must stop, says No 10
 
-*2026-12-20 16:20*
+*2026-12-20 19:08*
 
 The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
@@ -50,7 +50,7 @@ Wintry conditions to start the new week in the festive run-up but milder air is 
 
 *2026-12-20 15:29*
 
-The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
 
 
 ---
@@ -62,11 +62,11 @@ Its government releases documents dating back to the 16th Century it says suppor
 
 
 ---
-### Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
+### Safety warning issued two years before Glasgow carnival ride accident
 
-*2026-12-20 11:14*
+*2026-12-20 15:38*
 
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
 
 
 ---
@@ -142,6 +142,14 @@ Kent Police appeals for witnesses and asks those who saw anything suspicious to 
 
 
 ---
+### Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
+
+*2026-12-20 11:14*
+
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+
+
+---
 ### Doctors could have saved my husband's life - but they let him die
 
 *2026-12-20 07:27*
@@ -190,6 +198,14 @@ England captain Joe Root says his team are still “miles off”, despite an imp
 
 
 ---
+### Man Utd bottom of the table at Christmas - what does history tell us?
+
+*2026-12-20 18:53*
+
+Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+
+
+---
 ### Moyes questions desire as Everton's season continues to drift
 
 *2026-12-20 17:50*
@@ -211,11 +227,3 @@ Tottenham have taken big strides as they close in the Women's Super League's top
 *2026-12-20 18:28*
 
 How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.
-
-
----
-### Scratch golfer Drayton reaches third round on debut
-
-*2026-12-20 17:16*
-
-Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.
