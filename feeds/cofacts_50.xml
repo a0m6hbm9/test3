@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T17:22:07.806000+00:00</updated>
+  <updated>2026-12-20T18:00:28.476000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1b4iktf5mf5ob</id>
+    <title>https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd</title>
+    <updated>2026-12-20T18:00:28.476000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1b4iktf5mf5ob"/>
+    <summary>https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd</summary>
+    <published>2026-12-20T18:00:28.476000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/urboy10obiop</id>
+    <title>https://www.threads.com/share/GEaobiMob</title>
+    <updated>2026-12-20T17:52:47.747000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.threads.com/share/GEaobiMob
+</p>]]></content>
+    <link href="https://cofacts.tw/article/urboy10obiop"/>
+    <summary>https://www.threads.com/share/GEaobiMob</summary>
+    <published>2026-12-20T17:52:47.747000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/18vlem5azfkon</id>
     <title>唱歌功效等同於急步行？研究證實：有助護心、防腦退化</title>
@@ -1284,31 +1310,5 @@
     <link href="https://cofacts.tw/article/3qi0qjuv7iqkw"/>
     <summary>https://www.facebook.com/share/v/1AYjb6yDSZ/</summary>
     <published>2026-12-20T04:49:47.342000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2cb1isd5symp1</id>
-    <title>https://vivatok.com/x22/%E7%89%9B%E7%89%9B</title>
-    <updated>2026-12-20T04:31:22.690000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://vivatok.com/x22/%E7%89%9B%E7%89%9B
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2cb1isd5symp1"/>
-    <summary>https://vivatok.com/x22/%E7%89%9B%E7%89%9B</summary>
-    <published>2026-12-20T04:31:22.690000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1qo42bkm46o76</id>
-    <title>這個行業交流會是“台湾企业家兼收藏家”蔡一鸣先生的弟弟蔡國民組織舉辦(Cony hope)蔡國民先生還有一個身份就是我的小姨丈哦，平時也是一個很低調的人，家族的…</title>
-    <updated>2026-12-20T03:49:35.315000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>這個行業交流會是“台湾企业家兼收藏家”蔡一鸣先生的弟弟蔡國民組織舉辦(Cony hope)蔡國民先生還有一個身份就是我的小姨丈哦，平時也是一個很低調的人，家族的企業也是他和小姨撐起來的，是我很仰慕的前輩(scream)
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1qo42bkm46o76"/>
-    <summary>這個行業交流會是“台湾企业家兼收藏家”蔡一鸣先生的弟弟蔡國民組織舉辦(Cony hope)蔡國民先生還有一個身份就是我的小姨丈哦，平時也是一個很低調的人，家族的企業也是他和小姨撐起來的，是我很仰慕的前輩(scream)</summary>
-    <published>2026-12-20T03:49:35.315000+00:00</published>
   </entry>
 </feed>

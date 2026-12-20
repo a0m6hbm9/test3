@@ -368,7 +368,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -496,7 +496,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -637,28 +637,6 @@
 对越南来说，《越南—美国对等、公平与平衡贸易协定》（ART）谈判成果不仅为合作开辟了机遇，也要求越南在国际经济一体化中发挥更加积极主动的作用。越南不会被动地适应全球贸易的变化，而是积极参与对话、谈判，提出解决方案，并在利益协调的基础上寻求共同立场。同时，越南将继续完善自身体制，提升企业竞争力，拓展市场和合作伙伴，从而有效利用与美国的合作机遇，增强经济的自主性和韧性。
 
 《越南—美国对等、公平与平衡贸易协定》（ART）谈判的结束为深化越美全面战略伙伴关系提供了更多机遇，同时也彰显了越南积极融入国际的方针：将对话转化为共识，将承诺转化为机遇，将国际合作转化为推动国家和人民发展的动力。（完）
-
-
----
-### 越南出席G20协调人会议
-
-*2026-12-13 07:01*
-
-星期日, 13/12/2026, 14:01
-
-[VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/1000308595.jpg"></div><p align="center"><em>Image 31: 越南外交部副部长阮明姮同跨部门工作代表团出席二十国集团峰会第四次协调人会议。</em></p>
-
-越南外交部副部长阮明姮同跨部门工作代表团出席二十国集团峰会第四次协调人会议。
-
-这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
-
-在美国主持下，会议审视了二十国集团合作成果，集中讨论预计将在二十国集团峰会上提交各国领导人审议的文件内容。与此同时，各国高级官员还考察了峰会举办地——特朗普国家多拉尔迈阿密度假村。
-
-阮明姮和工作代表团积极参加协调人会议框架内各项活动并为会议讨论内容作出贡献。值此出席会议之际，阮明姮还与美国、印度、巴西、韩国、新加坡、乌兹别克斯坦等国高级官员举行双边会晤和接触，就二十国集团峰会筹备工作和越南与各伙伴双边合作关系交换意见。
-
-标签:VOV / VOVWORLD / 越南 / 出席 / G20 / 协调人 / 会议
 
 
 ---
@@ -950,6 +928,82 @@ VOV5、丽芝、明玉
 
 
 ---
+### 2026年越南国际防务展开幕
+
+*2026-12-10 13:50*
+
+Thứ năm, 10/12/2026, 20:50
+
+叶草、志方
+
+[VOVWORLD] - 2026年越南国际防务展于12月10日至14日在河内嘉林机场举行，主题为“和平·友好·合作共促发展”。
+
+今年，越南国际防务展规模大于前两届，吸引44个国家的约80个国际代表团前来参观。
+
+这不仅是展示现代国防工业成就和产品的平台，更为越南与各国、国际伙伴交流、对接和推动合作提供机会。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh1.jpg"></div><p align="center"><em>Image 1</em></p>
+
+12月10日上午在防务展开幕式上，越共中央总书记、国家主席苏林和政府副总理、国防部长潘文江大将检阅仪仗队。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh2.jpg"></div><p align="center"><em>Image 2</em></p>
+
+开幕式上，各位代表和各种力量出席升旗仪式。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh3.jpg"></div><p align="center"><em>Image 3</em></p>
+
+越共中央总书记、国家主席苏林、各国代表和41个受邀代表团代表出席防务展。图片来源：VOV，摄影：叶草。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh4.jpg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh5.jpg"></div><p align="center"><em>Image 5</em></p>
+
+防空空军部队直升机编队悬挂国旗飞越河内天空。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh6.jpg"></div><p align="center"><em>Image 6</em></p>
+
+悬挂国旗的无人机（UAV）在2026年越南国际防务展上进行飞行表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh7.jpg"></div><p align="center"><em>Image 7</em></p>
+
+越南人民军各种力量，其中包括维和力量官兵。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh8.jpg"></div><p align="center"><em>Image 8</em></p>
+
+特种部队武术表演。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh9.jpg"></div><p align="center"><em>Image 9</em></p>
+
+开幕式的亮点是“越南高飞”艺术演出及其中扶董天王乘铁马升天的形象。节目主要表现扶董天王传说和越南民族建国卫国历史。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh10.jpg"></div><p align="center"><em>Image 10</em></p>
+
+5V27-VT防空导弹，这是S-125 Pechora防空系统导弹的现代升级版。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh11.jpg"></div><p align="center"><em>Image 11</em></p>
+
+多种现代化军事装备、器材在展览上展示。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh12.jpg"></div><p align="center"><em>Image 12</em></p>
+
+展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
+
+总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh14.jpg"></div><p align="center"><em>Image 14</em></p>
+
+……也是国际伙伴与越南会面、交流之地。摄影：志方。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh15.1.png"></div><p align="center"><em>Image 15</em></p>
+
+参展各国国旗在风中飘扬。摄影：志方。
+
+标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 开幕 / 国防
+
+
+---
 ### 中国女副教授和她的越南河粉店
 
 *2026-12-09 02:22*
@@ -1016,7 +1070,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1102,7 +1156,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1488,7 +1542,7 @@ Thứ năm, 12/11/2026, 22:59
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_2.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
 
@@ -1526,7 +1580,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_1.jpg"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1810,7 +1864,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 兴安省正开启发展新篇章，经济空间更加广阔，潜力无限，增长动力也焕然一新。调整后的《2021—2030年兴安省规划及展望至2050年》不仅调整了行政边界，更体现了在规划发展空间、提升竞争力以及巩固兴安省在红河平原乃至越南经济中的地位方面的战略思维。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/23-29.11-kinh_te-anh_1.jpg"></div><p align="center"><em>Image 1: 2021—2030年兴安省规划及展望至2050年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F23-29.11-kinh_te-anh_1.jpg&q=75"></div><p align="center"><em>Image 1: 2021—2030年兴安省规划及展望至2050年</em></p>
 
 2021—2030年兴安省规划及展望至2050年
 
@@ -2034,7 +2088,7 @@ Thứ năm, 10/09/2026, 14:57
 
 这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/30.11%20am%2018.png"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
 
 代表们参观越南青年革命同志会旧址。
 
@@ -2222,7 +2276,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 有听众提问：“作为一名在科技创业领域工作的年轻人，我非常关心胡志明市支持产品输出的政策。关注2026年胡志明市创新、科技和创业周，我得知胡志明市面向成为科技产品的‘首位客户’。你们能否更具体介绍这一发展方向？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_2_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_2_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
 
 2026年胡志明市创新、科技和创业周开幕式。
 
@@ -2304,7 +2358,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_3_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 11月19日举行的韩越经济合作论坛。
 
@@ -2418,7 +2472,7 @@ Thứ năm, 26/11/2026, 10:24
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/15-doi_k93.jpg"></div><p align="center"><em>Image 32: K93小组在安江省收集11具烈士遗骸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
 
 在线收听 VOV5
 
@@ -2458,7 +2512,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 胡志明市司令部烈士遗骸归集队11日表示，当天各力量继续在黎氏莲公园开展搜寻、归集工作，又发现6具烈士遗骸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
 
 在黎氏莲公园共找到1238具烈士遗骸
 
@@ -2670,7 +2724,7 @@ Thứ năm, 26/11/2026, 11:24
 
 [VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_1_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
 
 胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
 
@@ -2696,7 +2750,7 @@ Thứ năm, 26/11/2026, 11:24
 
 *2026-03-12 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_1.jpg"></div><p align="center"><em>Image 1</em></p>
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 

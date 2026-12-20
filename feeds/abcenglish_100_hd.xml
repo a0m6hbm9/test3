@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T18:00:00+00:00</updated>
+  <updated>2026-12-20T18:40:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,74 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400</id>
+    <title>Qld's Christmas Day forecast is for rain with chance of cyclone</title>
+    <updated>2026-12-20T18:40:52+00:00</updated>
+    <author>
+      <name>Owen Jacques</name>
+    </author>
+    <content type="html"><![CDATA[<p>A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400"/>
+    <summary>A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.</summary>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-20T18:40:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818</id>
+    <title>How to reach 100 points of recovery this festive season</title>
+    <updated>2026-12-20T18:30:00+00:00</updated>
+    <author>
+      <name>Kellie Scott</name>
+    </author>
+    <content type="html"><![CDATA[<p>If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818"/>
+    <summary>If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.</summary>
+    <category term="Wellbeing"/>
+    <category term="Careers"/>
+    <published>2026-12-20T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086</id>
+    <title>The best video games released in 2026</title>
+    <updated>2026-12-20T18:30:00+00:00</updated>
+    <author>
+      <name>Gianfranco Di Giovanni, Naomi Jackson, Kyle Pauletto, Al Newstead, and Gemma 'Gem' Driscoll</name>
+    </author>
+    <content type="html"><![CDATA[<p>From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086"/>
+    <summary>From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.</summary>
+    <category term="Video Games"/>
+    <published>2026-12-20T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524</id>
+    <title>Grab your Santa hat, it's time for the history quiz</title>
+    <updated>2026-12-20T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524"/>
+    <summary>We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.</summary>
+    <category term="History"/>
+    <published>2026-12-20T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008</id>
+    <title>Law and order top of the agenda as Victorian parliament resumes</title>
+    <updated>2026-12-20T18:16:42+00:00</updated>
+    <author>
+      <name>Rachel Eddie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008"/>
+    <summary>Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.</summary>
+    <category term="State and Territory Government"/>
+    <published>2026-12-20T18:16:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</id>
     <title>NZ bank's climate risk policy holds a warning for Australian home owners</title>
@@ -27,21 +95,6 @@
     <published>2026-12-20T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
-    <title>How the cost of Christmas has changed since COVID</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
-    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
-    <category term="Cost of Living"/>
-    <category term="Christmas"/>
-    <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228</id>
     <title>Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?</title>
     <updated>2026-12-20T18:00:00+00:00</updated>
@@ -55,6 +108,21 @@
     <category term="Parliament"/>
     <category term="World Politics"/>
     <category term="Voting"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
+    <title>How the cost of Christmas has changed since COVID</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
+    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
+    <category term="Cost of Living"/>
+    <category term="Christmas"/>
     <published>2026-12-20T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -288,75 +356,5 @@
     <summary>Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".</summary>
     <category term="Space Exploration"/>
     <published>2026-12-20T04:45:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/couple-80s-double-fatal-rollover-crash-buckland-tasmania/107521526</id>
-    <title>Elderly pair dead after rollover crash in rural Tasmania</title>
-    <updated>2026-12-20T04:37:18+00:00</updated>
-    <content type="html"><![CDATA[<p>A man and woman in their 80s are dead after the car they were in ran off the road and rolled several times in a paddock in rural Tasmania.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/couple-80s-double-fatal-rollover-crash-buckland-tasmania/107521526"/>
-    <summary>A man and woman in their 80s are dead after the car they were in ran off the road and rolled several times in a paddock in rural Tasmania.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-20T04:37:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790</id>
-    <title>Extended outage spoils Christmas trade in Harvey</title>
-    <updated>2026-12-20T04:28:01+00:00</updated>
-    <author>
-      <name>Gabrielle Becerra Mellet and Kirsty Lichtenstein</name>
-    </author>
-    <content type="html"><![CDATA[<p>Small businesses in the town of Harvey say a five-day Telstra outage has spoiled holiday trade during their busiest time of year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790"/>
-    <summary>Small businesses in the town of Harvey say a five-day Telstra outage has spoiled holiday trade during their busiest time of year.</summary>
-    <category term="Telecommunications Services Industry"/>
-    <published>2026-12-20T04:28:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662</id>
-    <title>Dampier's 60 years of cyclones, iron ore bustle and Red Dog</title>
-    <updated>2026-12-20T04:00:57+00:00</updated>
-    <author>
-      <name>Alistair Bates</name>
-    </author>
-    <content type="html"><![CDATA[<p>In the WA mining town, there are three statues of Australia's most famous canine, but locals say this is just one tale of their remarkable home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662"/>
-    <summary>In the WA mining town, there are three statues of Australia's most famous canine, but locals say this is just one tale of their remarkable home.</summary>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-20T04:00:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334</id>
-    <title>'Learn to tell the truth': Melania Trump hits back at Epstein files claim</title>
-    <updated>2026-12-20T03:44:35+00:00</updated>
-    <author>
-      <name>Rex Siu</name>
-    </author>
-    <content type="html"><![CDATA[<p>US First Lady accuses a Republican politician of spreading "baseless lies" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334"/>
-    <summary>US First Lady accuses a Republican politician of spreading "baseless lies" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.</summary>
-    <category term="Law, Crime and Justice"/>
-    <category term="World Politics"/>
-    <published>2026-12-20T03:44:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250</id>
-    <title>Flights cancelled as QantasLink pilots begin week of industrial action</title>
-    <updated>2026-12-20T02:09:19+00:00</updated>
-    <author>
-      <name>Evan Young</name>
-    </author>
-    <content type="html"><![CDATA[<p>QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250"/>
-    <summary>QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.</summary>
-    <category term="Travel and Tourism"/>
-    <category term="Christmas"/>
-    <category term="Industrial Relations"/>
-    <published>2026-12-20T02:09:19+00:00</published>
   </entry>
 </feed>

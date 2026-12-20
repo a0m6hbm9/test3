@@ -18,7 +18,7 @@
 
 選前的「藍白合」默契靠新市府延續，民眾黨再新增兩位人士入閣，包含綽號Z9的吳達偉，擔任資訊局長，至於現任台灣民眾黨政策會副執行長徐文路，則擔任翡翠水庫局長，連續兩天公布新的市府人事，新官25日即將走馬上任，迎接首都新政局。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114013.jpg&q=75"></div>
 
@@ -30,7 +30,7 @@
 
 *2026-12-20 19:35｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=1"></div><p align="center"><em>花蓮普發2萬有譜？ 游淑貞：盼最快明3月.最慢5月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=75"></div><p align="center"><em>花蓮普發2萬有譜？ 游淑貞：盼最快明3月.最慢5月</em></p>
 
 普發現金議題從選前延燒到選後，花蓮縣長當選人游淑貞，選前承諾要普發2萬，當選後，她表示，最快明年3月、最慢5月發放2萬元的時程，但64億元的財源怎麼籌措，在地方掀起論戰。民進黨花蓮縣議員張美慧質疑，縣府還有長期債務，要普發2萬勢必要舉債。
 
@@ -46,11 +46,11 @@
 
 花蓮縣府曾公布，預估累計歲計賸餘約82億元，如果普發兩萬，這帳目與預算分配，是否能兼顧擴大內需以及應急救助，都將被各界一一檢視。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fcf%2Fc2%2Fce%2F64cfc2ce91a24ef8ca3f6812b9dfc4f2.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fcf%2Fc2%2Fce%2F64cfc2ce91a24ef8ca3f6812b9dfc4f2.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3f/75/0f/97/3f750f9703d98cce7e4daadcd1237ccf.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2F75%2F0f%2F97%2F3f750f9703d98cce7e4daadcd1237ccf.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100662.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100662.jpg&q=75"></div>
 
 標籤：花蓮、普發、游淑貞
 
@@ -74,11 +74,11 @@
 
 是否再戰，留伏筆，但蘇巧慧承諾未來還會舉辦更多見面會，以及人才培力營，和新北隊一起，為這座城市繼續加油。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611223103966.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611223103966.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103877.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103877.jpg&q=75"></div>
 
 標籤：見面會、新北市、蘇巧慧
 
@@ -100,7 +100,7 @@
 
 台北市議員(眾)陳宥丞說：「不管是六個議員，還是剛剛的協商討論，是沒有討論到有任何民進黨來協商，或者來致電的這個選項，目前是沒有的。」至於原先也遞出橄欖枝的民進黨，看來並未在民眾黨討論的範圍內，這25日的正副議長選舉，有沒有可能藍白合，仍有變數。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107167.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107167.jpg&q=75"></div>
 
 標籤：張志豪、副議長、藍白、陳炳甫
 
@@ -124,7 +124,7 @@
 
 對於玩具破損問題，業者回應，玩具採用TPR塑膠材質製作，不含塑化劑，並取得安全標章，相關安全檢測項目，皆符合標準，考量每隻毛孩的啃咬力道，與習慣不同，玩具的耐用程度，可能有所差異，也提醒如果發現玩具破損，請停止使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
 
@@ -218,9 +218,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114015.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114018.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114018.jpg&q=1"></div>
 
 標籤：查緝、認養、天竺鼠、移工
 
@@ -344,9 +344,9 @@
 
 律師表示長期將鋼琴放在大廳彈奏是否屬於非經常性活動，未來將成為法律重要爭點，若演奏人無法主張合理使用，除了刑事責任，還可能面臨侵權行為的高額賠償金，提醒前來體驗的旅客自行注意，以免觸法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095767.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095767.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/32/54/b7/d1/3254b7d1a5af722e241b35efc8c94130.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F54%2Fb7%2Fd1%2F3254b7d1a5af722e241b35efc8c94130.webp&q=75"></div>
 
 標籤：鋼琴、台南、台鐵、著作權、爭議
 
@@ -458,7 +458,7 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 強風夜襲宜蘭多處災情！ 鷹架.帳篷.遮雨棚坍塌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=75"></div>
 
 工人爬6樓高鷹架疑沒綁安全繩 雲縣府：最高罰30萬
 
@@ -486,11 +486,11 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203114024.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114022.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203114022.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -678,7 +678,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

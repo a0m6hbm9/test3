@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T17:57:08+00:00</updated>
+  <updated>2026-12-20T18:28:51+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -259,6 +259,26 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o"/>
     <summary>David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.</summary>
     <published>2026-12-20T17:50:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o</id>
+    <title>Spurs make WSL strides as Man Utd seek forward power</title>
+    <updated>2026-12-20T18:12:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o"/>
+    <summary>Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.</summary>
+    <published>2026-12-20T18:12:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o</id>
+    <title>Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings</title>
+    <updated>2026-12-20T18:28:51+00:00</updated>
+    <content type="html"><![CDATA[<p>How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o"/>
+    <summary>How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.</summary>
+    <published>2026-12-20T18:28:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>

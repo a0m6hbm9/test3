@@ -484,8 +484,6 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 托卡耶夫总统祝贺谢尔佐德·达夫拉托夫在国际柔道大师赛上夺冠
@@ -517,8 +515,6 @@ Photo credit: Akorda
 谢尔佐德·达夫拉托夫 在男子60公斤级比赛中先后击败日本名将近藤隼斗和福田大和，夺得冠军。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---

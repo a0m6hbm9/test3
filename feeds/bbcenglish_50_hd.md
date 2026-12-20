@@ -198,6 +198,22 @@ David Moyes questions desire of Everton as they slip to defeat at Nottingham For
 
 
 ---
+### Spurs make WSL strides as Man Utd seek forward power
+
+*2026-12-20 18:12*
+
+Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.
+
+
+---
+### Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings
+
+*2026-12-20 18:28*
+
+How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.
+
+
+---
 ### Scratch golfer Drayton reaches third round on debut
 
 *2026-12-20 17:16*

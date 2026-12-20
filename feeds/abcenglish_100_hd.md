@@ -1,3 +1,53 @@
+### Qld's Christmas Day forecast is for rain with chance of cyclone
+
+*2026-12-20 18:40｜Owen Jacques*
+
+A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.
+
+標籤：Weather Forecasts
+
+
+---
+### How to reach 100 points of recovery this festive season
+
+*2026-12-20 18:30｜Kellie Scott*
+
+If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.
+
+標籤：Wellbeing、Careers
+
+
+---
+### The best video games released in 2026
+
+*2026-12-20 18:30｜Gianfranco Di Giovanni, Naomi Jackson, Kyle Pauletto, Al Newstead, and Gemma 'Gem' Driscoll*
+
+From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.
+
+標籤：Video Games
+
+
+---
+### Grab your Santa hat, it's time for the history quiz
+
+*2026-12-20 18:30*
+
+We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.
+
+標籤：History
+
+
+---
+### Law and order top of the agenda as Victorian parliament resumes
+
+*2026-12-20 18:16｜Rachel Eddie*
+
+Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.
+
+標籤：State and Territory Government
+
+
+---
 ### NZ bank's climate risk policy holds a warning for Australian home owners
 
 *2026-12-20 18:00｜Rhiannon Stevens*
@@ -8,16 +58,6 @@ As the realities of climate change sink in for some Australians through higher h
 
 
 ---
-### How the cost of Christmas has changed since COVID
-
-*2026-12-20 18:00｜Jessica Irvine*
-
-The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
-
-標籤：Cost of Living、Christmas
-
-
----
 ### Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?
 
 *2026-12-20 18:00｜Annabel Crabb*
@@ -25,6 +65,16 @@ The increased cost of living has dominated many conversations in 2026. So consid
 There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.
 
 標籤：Parliament、World Politics、Voting
+
+
+---
+### How the cost of Christmas has changed since COVID
+
+*2026-12-20 18:00｜Jessica Irvine*
+
+The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
+
+標籤：Cost of Living、Christmas
 
 
 ---
@@ -195,53 +245,3 @@ The federal government says it is open to reviving the legislation, but only wit
 Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".
 
 標籤：Space Exploration
-
-
----
-### Elderly pair dead after rollover crash in rural Tasmania
-
-*2026-12-20 04:37*
-
-A man and woman in their 80s are dead after the car they were in ran off the road and rolled several times in a paddock in rural Tasmania.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Extended outage spoils Christmas trade in Harvey
-
-*2026-12-20 04:28｜Gabrielle Becerra Mellet and Kirsty Lichtenstein*
-
-Small businesses in the town of Harvey say a five-day Telstra outage has spoiled holiday trade during their busiest time of year.
-
-標籤：Telecommunications Services Industry
-
-
----
-### Dampier's 60 years of cyclones, iron ore bustle and Red Dog
-
-*2026-12-20 04:00｜Alistair Bates*
-
-In the WA mining town, there are three statues of Australia's most famous canine, but locals say this is just one tale of their remarkable home.
-
-標籤：Rural and Remote Communities
-
-
----
-### 'Learn to tell the truth': Melania Trump hits back at Epstein files claim
-
-*2026-12-20 03:44｜Rex Siu*
-
-US First Lady accuses a Republican politician of spreading "baseless lies" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.
-
-標籤：Law, Crime and Justice、World Politics
-
-
----
-### Flights cancelled as QantasLink pilots begin week of industrial action
-
-*2026-12-20 02:09｜Evan Young*
-
-QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
-
-標籤：Travel and Tourism、Christmas、Industrial Relations

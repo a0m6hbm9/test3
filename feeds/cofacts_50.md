@@ -1,3 +1,19 @@
+### https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd
+
+*2026-12-20 18:00｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd
+
+
+---
+### https://www.threads.com/share/GEaobiMob
+
+*2026-12-20 17:52｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/GEaobiMob
+
+
+---
 ### 唱歌功效等同於急步行？研究證實：有助護心、防腦退化
 
 *2026-12-20 17:22｜Cofacts 真的假的（社群查核資料）*
@@ -1027,19 +1043,3 @@ https://youtube.com/shorts/1doDb8sa70A?si=128pHX5_x4YlWfMv
 *2026-12-20 04:49｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1AYjb6yDSZ/
-
-
----
-### https://vivatok.com/x22/%E7%89%9B%E7%89%9B
-
-*2026-12-20 04:31｜Cofacts 真的假的（社群查核資料）*
-
-https://vivatok.com/x22/%E7%89%9B%E7%89%9B
-
-
----
-### 這個行業交流會是“台湾企业家兼收藏家”蔡一鸣先生的弟弟蔡國民組織舉辦(Cony hope)蔡國民先生還有一個身份就是我的小姨丈哦，平時也是一個很低調的人，家族的…
-
-*2026-12-20 03:49｜Cofacts 真的假的（社群查核資料）*
-
-這個行業交流會是“台湾企业家兼收藏家”蔡一鸣先生的弟弟蔡國民組織舉辦(Cony hope)蔡國民先生還有一個身份就是我的小姨丈哦，平時也是一個很低調的人，家族的企業也是他和小姨撐起來的，是我很仰慕的前輩(scream)

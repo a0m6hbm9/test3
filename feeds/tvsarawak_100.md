@@ -198,28 +198,6 @@
 
 
 ---
-### 叶耀星：团结从小培养 奠定和谐社会基础
-
-*2026-12-20 04:55｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
-
-（古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
-
-他昨晚在七哩商联幼儿园第41届毕业典礼上致词时表示，该园汇聚来自不同种族及社区的孩子，让他们从小接触多元文化，也将社会包容与族群团结的理念落实在日常生活中。
-
-“团结始于友谊、尊重与理解。当我们从小学会互相接纳与欣赏，我们就能建立一个更加团结与和谐的社会。”
-
-他指出，教师及教职员在培育下一代方面扮演着重要角色，应持续向孩子灌输良好的道德观、伦理价值及包容精神，让不同族群的孩子如同一个大家庭般共同成长。
-
-叶耀星也呼吁年长一代以身作则，维护砂各族人民之间的团结，并以实际行动践行团结就是力量的精神。
-
-另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
-
-至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
-
-
----
 ### Dua daripada tiga perkara rundingan PETROS-PETRONAS dimuktamadkan
 
 *2026-12-20 05:03｜Izzah Kamilah Yunus*
@@ -249,6 +227,28 @@ Bagaimanapun, beliau berkata aspek komersial masih memerlukan penelitian dan run
 Beliau berkata, sekiranya persetujuan tidak dapat dicapai dalam tempoh ditetapkan, prosiding mahkamah boleh diteruskan atau kedua-dua pihak boleh memohon penangguhan singkat, tertakluk kepada persetujuan bersama.
 
 Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu dasar berkaitan pengagihan gas di Sarawak telah diselesaikan, manakala rundingan berhubung perkara komersial masih diteruskan.-TVS
+
+
+---
+### 叶耀星：团结从小培养 奠定和谐社会基础
+
+*2026-12-20 04:55｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
+
+（古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
+
+他昨晚在七哩商联幼儿园第41届毕业典礼上致词时表示，该园汇聚来自不同种族及社区的孩子，让他们从小接触多元文化，也将社会包容与族群团结的理念落实在日常生活中。
+
+“团结始于友谊、尊重与理解。当我们从小学会互相接纳与欣赏，我们就能建立一个更加团结与和谐的社会。”
+
+他指出，教师及教职员在培育下一代方面扮演着重要角色，应持续向孩子灌输良好的道德观、伦理价值及包容精神，让不同族群的孩子如同一个大家庭般共同成长。
+
+叶耀星也呼吁年长一代以身作则，维护砂各族人民之间的团结，并以实际行动践行团结就是力量的精神。
+
+另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
+
+至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
 
 
 ---
