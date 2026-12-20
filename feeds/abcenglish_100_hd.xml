@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T20:41:20+00:00</updated>
+  <updated>2026-12-20T21:13:04+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,83 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</id>
+    <title>Man critically injured in axe attack north of Sunshine Coast</title>
+    <updated>2026-12-20T21:13:04+00:00</updated>
+    <content type="html"><![CDATA[<p>A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618"/>
+    <summary>A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.</summary>
+    <category term="Crime"/>
+    <category term="Domestic Violence"/>
+    <published>2026-12-20T21:13:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824</id>
+    <title>Government takes $500 from man's bank account to pay someone else's fine</title>
+    <updated>2026-12-20T21:11:22+00:00</updated>
+    <author>
+      <name>Lucy Murray and Rebecca Trigger</name>
+    </author>
+    <content type="html"><![CDATA[<p>The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824"/>
+    <summary>The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?</summary>
+    <category term="Scams and Fraud"/>
+    <category term="Government Debt"/>
+    <category term="Personal Debt"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-20T21:11:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722</id>
+    <title>Skier gives up maiden podium after 'vile, hurtful and devastating' comments</title>
+    <updated>2026-12-20T21:10:26+00:00</updated>
+    <content type="html"><![CDATA[<p>French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722"/>
+    <summary>French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.</summary>
+    <category term="Winter Sports"/>
+    <category term="Skiing"/>
+    <category term="Sport"/>
+    <published>2026-12-20T21:10:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520</id>
+    <title>Prince William retrieves Christmas tree in festive family photos</title>
+    <updated>2026-12-20T21:01:20+00:00</updated>
+    <author>
+      <name>Nelli Saarinen</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520"/>
+    <summary>The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.</summary>
+    <category term="Royalty"/>
+    <category term="Celebrations"/>
+    <category term="Religious Festivals"/>
+    <published>2026-12-20T21:01:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212</id>
+    <title>Upgraded Monaro Street reopens in Queanbeyan after delays</title>
+    <updated>2026-12-20T21:00:46+00:00</updated>
+    <author>
+      <name>Caitlin Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212"/>
+    <summary>Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.</summary>
+    <category term="Roads"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Local Government"/>
+    <published>2026-12-20T21:00:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948</id>
-    <title>Darwin girl wins humanitarian award for helping croc attack survivor open up</title>
+    <title>9yo helps teenager open up about poking croc in the eye to survive attack</title>
     <updated>2026-12-20T20:41:20+00:00</updated>
     <author>
       <name>Jane Bardon</name>
@@ -118,6 +193,7 @@
     <summary>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.</summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
+    <category term="Protests and Demonstrations"/>
     <published>2026-12-20T20:01:47+00:00</published>
   </entry>
   <entry>
@@ -324,77 +400,5 @@
     <summary>From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.</summary>
     <category term="Video Games"/>
     <published>2026-12-20T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524</id>
-    <title>Grab your Santa hat, it's time for the history quiz</title>
-    <updated>2026-12-20T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524"/>
-    <summary>We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.</summary>
-    <category term="History"/>
-    <published>2026-12-20T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008</id>
-    <title>Law and order top of the agenda as Victorian parliament resumes</title>
-    <updated>2026-12-20T18:16:42+00:00</updated>
-    <author>
-      <name>Rachel Eddie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008"/>
-    <summary>Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.</summary>
-    <category term="State and Territory Government"/>
-    <published>2026-12-20T18:16:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
-    <title>How the cost of Christmas has changed since COVID</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
-    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
-    <category term="Cost of Living"/>
-    <category term="Christmas"/>
-    <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</id>
-    <title>NZ bank's climate risk policy holds a warning for Australian home owners</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Rhiannon Stevens</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976"/>
-    <summary>As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.</summary>
-    <category term="Mortgages"/>
-    <category term="Climate Change"/>
-    <category term="Personal Finance"/>
-    <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228</id>
-    <title>Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Annabel Crabb</name>
-    </author>
-    <content type="html"><![CDATA[<p>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228"/>
-    <summary>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.</summary>
-    <category term="Parliament"/>
-    <category term="World Politics"/>
-    <category term="Voting"/>
-    <published>2026-12-20T18:00:00+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T18:00:28.476000+00:00</updated>
+  <updated>2026-12-20T21:22:02.678000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1s47vk2th4esk</id>
+    <title>https://share.google/OZ3BonZ2bYhund75O</title>
+    <updated>2026-12-20T21:22:02.678000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://share.google/OZ3BonZ2bYhund75O
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1s47vk2th4esk"/>
+    <summary>https://share.google/OZ3BonZ2bYhund75O</summary>
+    <published>2026-12-20T21:22:02.678000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1b4iktf5mf5ob</id>
     <title>https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd</title>
@@ -2204,18 +2217,5 @@
     <link href="https://cofacts.tw/article/2o1p3pscgvbim"/>
     <summary>確保您的帳號不受限，請立即確認近期活動。</summary>
     <published>2026-12-19T13:25:36.897000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3rkt2p8fex9vg</id>
-    <title>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc</title>
-    <updated>2026-12-19T13:19:54.506000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3rkt2p8fex9vg"/>
-    <summary>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc</summary>
-    <published>2026-12-19T13:19:54.506000+00:00</published>
   </entry>
 </feed>

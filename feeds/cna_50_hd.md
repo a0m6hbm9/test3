@@ -356,6 +356,44 @@
 
 
 ---
+### 真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂
+
+*2026-12-21 05:10｜陳昱婷*
+
+（中央社貝魯特20日綜合外電報導）黎巴嫩衛生部官員表示，首都貝魯特今天發生槍擊事件，一名身分不明的槍手開火，造成1人死亡、多人受傷。事發前不久，武裝組織真主黨發起的大規模反政府集會剛開始散場。
+
+路透社報導，這起致命事件加深外界對宗派暴力衝突爆發的憂慮。真主黨（Hezbollah）幾乎每天都在貝魯特各地發起抗議活動，試圖迫使政府撤回將這個什葉派穆斯林組織軍事活動列為非法的決定。
+
+針對真主黨武器庫的對峙已醞釀多時，這些決定近幾週更讓緊張情勢一觸即發。大批真主黨支持者今天手持該組織的黃色旗幟，以及在與以色列交戰中喪生的武裝分子肖像，湧入黎巴嫩內閣總部附近的主要廣場，這是該組織迄今規模最大的一場反政府集會。
+
+兩名安全官員向路透社表示，今天集會開始散場後，一群抗議者行經貝魯特一處以遜尼派穆斯林為主的地區附近時，現場突然傳出槍響。黎巴嫩衛生部表示，一名男子喪生。
+
+目前尚不清楚這起槍擊事件的起因，也不確定傷亡者是否為參與抗議活動的人士。
+
+根據黎巴嫩總理辦公室發布的聲明，總理薩萊姆（Nawaf Salam）下令法官迅速展開調查，查明槍手身分，並表示任何經查證涉案的人，都將面臨「最嚴厲的懲罰」。
+
+黎巴嫩軍方稍後表示，已派兵進駐事發地區維護安全，並逮捕槍手。（編譯： 陳昱婷 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貝魯特、黎巴嫩、槍擊案、真主黨
+
+
+---
 ### 國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係
 
 *2026-12-21 03:59｜陳昱婷*
@@ -587,36 +625,6 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：病毒、網路攻擊、豐興
-
-
----
-### 泰鼎-KY泰國一廠火災　1小時內撲滅無人傷亡
-
-*2026-12-20 22:50｜江明晏*
-
-泰鼎-KY泰國一廠火災 1小時內撲滅無人傷亡
-
-（中央社記者台北20日電）PCB廠泰鼎-KY今天公告，泰國子公司Apex Circuit（Thailand）泰國一廠於當地時間12時30分發生火災，經消防單位協助，火勢已於1個小時內迅速撲滅，無人員傷亡。
-
-泰鼎-KY說明，廠房及生產設備均已投保火險，目前正進行相關設備損害評估及後續理賠作業。
-
-泰鼎-KY表示，受影響的產能可透過其他廠區彈性調度，預期不影響整體生產及出貨安排。經初步評估，本事件對財務及業務尚無重大影響，後續將配合相關單位釐清起火原因，並持續強化廠區安全管理。（編輯：林克倫）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：泰鼎-KY、PCB
 
 
 ---
@@ -1180,44 +1188,6 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
-### 金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件
-
-*2026-12-20 21:38｜洪啓原*
-
-（中央社舊金山20日綜合外電報導）英國「金融時報」披露，市場日益擔憂AI聊天機器人ChatGPT開發商OpenAI的信用度之際，放款機構對其提出更嚴格的條件，包括縮短貸款融資合約期限。
-
-路透社無法立即核實「金融時報」（Financial Times）這篇報導。OpenAI未在正常上班以外的時段回應置評請求。
-
-金融時報引述一名投資人說法報導，談到OpenAI履行合約承諾的能力時，「他們正處於一個必須證明營收成長出現轉折，否則就得出售算力產能的處境」。
-
-路透社近日報導，OpenAI過去數週已與銀行接洽，打算在首次公開募股（IPO）前擴大其數十億美元的循環信用額度。
-
-OpenAI上月完成一輪融資，籌措約110億美元（約新台幣3639億元），使當時估值達到1.25兆美元。
-
-正如其他主要人工智慧（AI）開發商，快速擴張的OpenAI正砸重金投資人才與訓練，以及運作AI模型所需的算力和基礎設施。
-
-科技新聞網站The Information本月稍早報導，OpenAI今年預計消耗450億美元現金，高於之前預估的250億美元，2027年估再消耗400億美元。（編譯： 洪啓原 ）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、舊金山、金融時報、OpenAI、ChatGPT
-
-
----
 ### 監控無所不在　中國員工識別證全天錄音惹議
 
 *2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
@@ -1555,6 +1525,36 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿發、網路銀行、國泰世華銀行
+
+
+---
+### 泰鼎-KY泰國一廠火災　1小時內撲滅無人傷亡
+
+*2026-12-20 22:50｜江明晏*
+
+泰鼎-KY泰國一廠火災 1小時內撲滅無人傷亡
+
+（中央社記者台北20日電）PCB廠泰鼎-KY今天公告，泰國子公司Apex Circuit（Thailand）泰國一廠於當地時間12時30分發生火災，經消防單位協助，火勢已於1個小時內迅速撲滅，無人員傷亡。
+
+泰鼎-KY說明，廠房及生產設備均已投保火險，目前正進行相關設備損害評估及後續理賠作業。
+
+泰鼎-KY表示，受影響的產能可透過其他廠區彈性調度，預期不影響整體生產及出貨安排。經初步評估，本事件對財務及業務尚無重大影響，後續將配合相關單位釐清起火原因，並持續強化廠區安全管理。（編輯：林克倫）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：泰鼎-KY、PCB
 
 
 ---

@@ -46,6 +46,14 @@ Wintry conditions to start the new week in the festive run-up but milder air is 
 
 
 ---
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+*2026-12-20 21:06*
+
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+
+---
 ### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
 *2026-12-20 15:29*
@@ -67,14 +75,6 @@ Its government releases documents dating back to the 16th Century it says suppor
 *2026-12-20 15:38*
 
 A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
-
-
----
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
-
-*2026-12-20 20:55*
-
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 
 
 ---
@@ -190,6 +190,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
+
+*2026-12-20 21:04*
+
+Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
+
+
+---
 ### Man Utd bottom of the table at Christmas - what does history tell us?
 
 *2026-12-20 18:53*
@@ -198,19 +206,19 @@ Manchester United are bottom of the Premier League at Christmas - but what does 
 
 
 ---
-### Ipswich sack manager O'Neil after just six months
-
-*2026-12-20 20:18*
-
-Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
-
-
----
 ### Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas
 
 *2026-12-20 20:03*
 
 Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+
+
+---
+### Ipswich sack manager O'Neil after just six months
+
+*2026-12-20 20:18*
+
+Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
 
 
 ---

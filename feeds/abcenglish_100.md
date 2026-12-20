@@ -1,4 +1,54 @@
-### Darwin girl wins humanitarian award for helping croc attack survivor open up
+### Man critically injured in axe attack north of Sunshine Coast
+
+*2026-12-20 21:13*
+
+A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
+
+標籤：Crime、Domestic Violence
+
+
+---
+### Government takes $500 from man's bank account to pay someone else's fine
+
+*2026-12-20 21:11｜Lucy Murray and Rebecca Trigger*
+
+The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?
+
+標籤：Scams and Fraud、Government Debt、Personal Debt、State and Territory Parliament、Cyber Crime
+
+
+---
+### Skier gives up maiden podium after 'vile, hurtful and devastating' comments
+
+*2026-12-20 21:10*
+
+French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.
+
+標籤：Winter Sports、Skiing、Sport
+
+
+---
+### Prince William retrieves Christmas tree in festive family photos
+
+*2026-12-20 21:01｜Nelli Saarinen*
+
+The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
+
+標籤：Royalty、Celebrations、Religious Festivals
+
+
+---
+### Upgraded Monaro Street reopens in Queanbeyan after delays
+
+*2026-12-20 21:00｜Caitlin Maloney*
+
+Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.
+
+標籤：Roads、Urban Development and Planning、Local Government
+
+
+---
+### 9yo helps teenager open up about poking croc in the eye to survive attack
 
 *2026-12-20 20:41｜Jane Bardon*
 
@@ -64,7 +114,7 @@ Residents are frustrated that insurance companies are not considering efforts to
 
 Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
 
-標籤：Unrest, Conflict and War、World Politics
+標籤：Unrest, Conflict and War、World Politics、Protests and Demonstrations
 
 
 ---
@@ -195,53 +245,3 @@ If you're feeling burnt out as an end-of-year break approaches, optimising the t
 From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.
 
 標籤：Video Games
-
-
----
-### Grab your Santa hat, it's time for the history quiz
-
-*2026-12-20 18:30*
-
-We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.
-
-標籤：History
-
-
----
-### Law and order top of the agenda as Victorian parliament resumes
-
-*2026-12-20 18:16｜Rachel Eddie*
-
-Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.
-
-標籤：State and Territory Government
-
-
----
-### How the cost of Christmas has changed since COVID
-
-*2026-12-20 18:00｜Jessica Irvine*
-
-The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
-
-標籤：Cost of Living、Christmas
-
-
----
-### NZ bank's climate risk policy holds a warning for Australian home owners
-
-*2026-12-20 18:00｜Rhiannon Stevens*
-
-As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
-
-標籤：Mortgages、Climate Change、Personal Finance
-
-
----
-### Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?
-
-*2026-12-20 18:00｜Annabel Crabb*
-
-There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
-
-標籤：Parliament、World Politics、Voting

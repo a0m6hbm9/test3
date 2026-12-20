@@ -1,3 +1,11 @@
+### https://share.google/OZ3BonZ2bYhund75O
+
+*2026-12-20 21:22｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/OZ3BonZ2bYhund75O
+
+
+---
 ### https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd
 
 *2026-12-20 18:00｜Cofacts 真的假的（社群查核資料）*
@@ -1737,11 +1745,3 @@ Apple 偵測到您的帳戶於 2026/12/19 有一筆 Apple 禮物卡訂單（規�
 客服 Line：https://line.me/ti/p/~@479nwrcr
 
 服務窗口 Line ID：@479nwrcr
-
-
----
-### https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc
-
-*2026-12-19 13:19｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc

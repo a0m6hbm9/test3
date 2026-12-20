@@ -1,3 +1,11 @@
+### https://share.google/OZ3BonZ2bYhund75O
+
+*2026-12-20 21:22｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/OZ3BonZ2bYhund75O
+
+
+---
 ### https://youtube.com/shorts/p4I7V4yhmKY?si=oiitXpucrWdI5Uwd
 
 *2026-12-20 18:00｜Cofacts 真的假的（社群查核資料）*
@@ -1035,11 +1043,3 @@ https://vivatok.com/x22a/%E5%BC%9F%E5%AD%90%E6%98%A5%E6%A6%AE%E9%80%81%E4%B8%8A%
 *2026-12-20 05:23｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/1doDb8sa70A?si=128pHX5_x4YlWfMv
-
-
----
-### https://www.facebook.com/share/v/1AYjb6yDSZ/
-
-*2026-12-20 04:49｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AYjb6yDSZ/

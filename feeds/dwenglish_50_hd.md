@@ -92,7 +92,7 @@ Australia's Home Affairs department has reported a "cyber incident" affecting "n
 
 *2026-12-20 06:45*
 
-Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.
+Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.
 
 標籤：News
 
