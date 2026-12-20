@@ -1,4 +1,4 @@
-httpx2>=2.18,<3.0
+httpx2[http2]>=2.18,<3.0
 httpcore2>=2.17,<3.0
 hishel[httpx2]>=2.0,<3.0
 anysqlite>=0.0.5,<1.0
