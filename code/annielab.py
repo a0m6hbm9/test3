@@ -64,7 +64,7 @@ warnings_mod.filterwarnings("ignore", message="The global interpreter lock.*")
 from email.utils import parsedate_to_datetime
 import hashlib
 
-import httpx
+import httpx2 as httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 from urllib.parse import urljoin, urlsplit

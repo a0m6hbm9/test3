@@ -18,12 +18,7 @@ from dataclasses import dataclass, field
 from datetime import timezone
 from email.utils import parsedate_to_datetime
 
-import httpx
-
-try:  # 優先 httpx2（2026 年活躍版本），後備 encode/httpx
-    import httpx2 as _httpx_mod
-except ModuleNotFoundError:  # pragma: no cover - httpx2 未裝時降級 httpx
-    _httpx_mod = httpx
+import httpx2 as _httpx_mod
 
 # hishel for httpx2（用戶要求切換到 httpx2：from hishel.httpx2 import ...）
 try:
