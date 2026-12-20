@@ -220,7 +220,7 @@ def atomic_write(path, text):
 
 
 SITEMAP_URLS = ['https://news.pts.org.tw/xml/sitemap.xml']
-SITEMAP_LIST_URLS = ['https://news.pts.org.tw/category/4', 'https://news.pts.org.tw/category/1', 'https://news.pts.org.tw/category/7']
+SITEMAP_LIST_URLS = ['https://news.pts.org.tw/category/4', 'https://news.pts.org.tw/category/1', 'https://news.pts.org.tw/category/7', 'https://news.pts.org.tw/category/3', 'https://news.pts.org.tw/category/5', 'https://news.pts.org.tw/category/12']
 SITEMAP_CHILD_PATTERN = ''
 LINK_PATTERN = 'news\\.pts\\.org\\.tw/article/\\d+'
 EXCLUDE_KEYWORDS = []

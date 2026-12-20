@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.zaobao.com.sg/realtime', 'https://www.zaobao.com.sg/news/singapore', 'https://www.zaobao.com.sg/news/china', 'https://www.zaobao.com.sg/news/world', 'https://www.zaobao.com.sg/news/sea', 'https://www.zaobao.com.sg/finance', 'https://www.zaobao.com.sg/finance/singapore', 'https://www.zaobao.com.sg/finance/world', 'https://www.zaobao.com.sg/lifestyle']
+LIST_URLS = ['https://www.zaobao.com.sg/realtime', 'https://www.zaobao.com.sg/news/singapore', 'https://www.zaobao.com.sg/news/china', 'https://www.zaobao.com.sg/news/world', 'https://www.zaobao.com.sg/news/sea', 'https://www.zaobao.com.sg/finance', 'https://www.zaobao.com.sg/finance/singapore', 'https://www.zaobao.com.sg/finance/world', 'https://www.zaobao.com.sg/lifestyle', 'https://www.zaobao.com.sg/forum', 'https://www.zaobao.com.sg/forum/editorial', 'https://www.zaobao.com.sg/forum/views', 'https://www.zaobao.com.sg/news/sports', 'https://www.zaobao.com.sg/entertainment', 'https://www.zaobao.com.sg/lifestyle/culture', 'https://www.zaobao.com.sg/lifestyle/history-heritage', 'https://www.zaobao.com.sg/lifestyle/columns']
 LIST_LINK_PATTERN = 'zaobao\\.com\\.sg/.+/story\\d+-\\d+'
 EXCLUDE_KEYWORDS = ['/videos', '/multimedia']
 

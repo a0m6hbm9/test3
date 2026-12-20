@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.dw.com/zh-hant/', 'https://www.dw.com/zh-hant/%E6%94%BF%E6%B2%BB/s-1681', 'https://www.dw.com/zh-hant/%E7%B6%93%E6%BF%9F/s-1682', 'https://www.dw.com/zh-hant/%E6%96%87%E5%8C%96/s-1683']
+LIST_URLS = ['https://www.dw.com/zh-hant/', 'https://www.dw.com/zh-hant/%E6%94%BF%E6%B2%BB/s-1681', 'https://www.dw.com/zh-hant/%E7%B6%93%E6%BF%9F/s-1682', 'https://www.dw.com/zh-hant/%E6%96%87%E5%8C%96/s-1683', 'https://www.dw.com/zh-hant/%E5%8C%8B%E4%BA%9B/s-68398488', 'https://www.dw.com/zh-hant/%E5%8C%8B%E9%87%91/s-68398523', 'https://www.dw.com/zh-hant/%E9%8F%B0%E6%B5%AE/s-68398524', 'https://www.dw.com/zh-hant/%E6%9C%AC%E5%9E%90/s-68398532', 'https://www.dw.com/zh-hant/%E6%B8%AF%E6%BE%B3/s-68820324', 'https://www.dw.com/zh-hant/%E4%B8%8A%E6%B5%8D/s-68398536', 'https://www.dw.com/zh-hant/%E4%BA%BA%E6%AD%A5/s-68398577', 'https://www.dw.com/zh-hant/%E6%96%96%E8%A8%80%E7%9E%96/s-68398580', 'https://www.dw.com/zh-hant/%E6%B3%95%E5%AF%9A%E5%9E%96%E5%8C%96/s-68398589', 'https://www.dw.com/zh-hant/%E6%B4%8B%E6%B0%A1%E7%9A%84%E7%9A%96%E5%A2%83/s-68398593', 'https://www.dw.com/zh-hant/%E6%A9%9F%E8%A1%93%E5%8A%A9%E6%96%B0/s-1686']
 LIST_LINK_PATTERN = 'dw\\.com/zh-hant/.+/a-\\d+'
 EXCLUDE_KEYWORDS = ['/suche', '/mediathek', '/av-', 'a-15718269', 'legal-notice']
 

@@ -18,7 +18,7 @@ import threading
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from urllib.parse import quote as urlquote, urljoin, urlsplit
+from urllib.parse import parse_qsl, quote as urlquote, urlencode, urljoin, urlsplit, urlunsplit
 
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
@@ -26,7 +26,8 @@ from feedgen.feed import FeedGenerator
 from feed_clean import (absolutize_url, atom_cdata_normalize, atomic_write_text, clean_article_html,
                         clean_text_line, clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date,
                         filter_substance, img_identity, md_url_encode, og_text, parse_date,
-                        plaintext_html, plaintext_md_text, plaintext_text, unescape_text_deep)
+                        plaintext_html, plaintext_md_text, plaintext_text, unescape_text_deep,
+                        _dedupe_alt_and_captions as _dedupe_alt)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
                           wsrv_base_url, wsrv_base_url_raw)
 from _concurrency import detect_cpu_cores, worker_count
@@ -131,6 +132,28 @@ def make_item(ctx, title, link, published=None, author="", content_html="", summ
     }
 
 
+# 來源 feed／sitemap 連結常帶追蹤參數（BBC at_medium／at_campaign／at_*、utm_*、fbclid…），
+# 會令同一文以不同參數值產出重複 entry／id，連結亦不乾淨。進入 item 前統一剔除，
+# 只保留實際路徑／必要查詢參數，不改動連結本身指向。
+_TRACKING_PARAM_PREFIXES = ("at_", "utm_", "fbclid", "gclid", "igshid", "mc_cid", "mc_eid")
+
+
+def _strip_url_tracking_params(url):
+    if not url:
+        return url
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return url
+    if not parts.query:
+        return url
+    kept = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+            if k not in _TRACKING_PARAM_PREFIXES and not k.startswith(_TRACKING_PARAM_PREFIXES)]
+    if len(kept) == len(parse_qsl(parts.query, keep_blank_values=True)):
+        return url
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(kept), parts.fragment))
+
+
 def parse_feed(ctx, raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
@@ -138,7 +161,7 @@ def parse_feed(ctx, raw_bytes):
         rss_ns = "{http://purl.org/rss/1.0/}"
         for entry in root.findall(rss_ns + "item"):
             title = (entry.findtext(rss_ns + "title", "") or "").strip()
-            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            link = _strip_url_tracking_params((entry.findtext(rss_ns + "link", "") or "").strip())
             published = parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
             content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
             summary = (entry.findtext(rss_ns + "description", "") or "").strip()
@@ -152,7 +175,7 @@ def parse_feed(ctx, raw_bytes):
             link = ""
             for lnk in entry.findall("atom:link", ns):
                 if lnk.get("rel") in (None, "alternate"):
-                    link = lnk.get("href", "")
+                    link = _strip_url_tracking_params(lnk.get("href", ""))
                     break
             content = entry.findtext("atom:content", "", ns) or ""
             summary = entry.findtext("atom:summary", "", ns) or ""
@@ -167,9 +190,9 @@ def parse_feed(ctx, raw_bytes):
         raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
-        link = (entry.findtext("link", "") or "").strip()
+        link = _strip_url_tracking_params((entry.findtext("link", "") or "").strip())
         if not link:
-            guid = (entry.findtext("guid", "") or "").strip()
+            guid = _strip_url_tracking_params((entry.findtext("guid", "") or "").strip())
             if guid.startswith("http"):
                 link = guid
         published = parse_date(entry.findtext("pubDate", "") or entry.findtext("{http://purl.org/dc/elements/1.1/}date", ""))
@@ -1020,13 +1043,15 @@ async def fetch_article_page(ctx, client, url):
         ctx.direct_fail_counts[host] = 0
         return item
     ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
-    jina_item = await _fetch_article_via_jina(ctx, client, url)
-    if jina_item is not None and jina_item.get("content_html"):
-        return jina_item
+    # JINA_FALLBACK=0 時跳過 Jina，直接用 Wayback 後備
+    if os.environ.get("JINA_FALLBACK", "1") != "0":
+        jina_item = await _fetch_article_via_jina(ctx, client, url)
+        if jina_item is not None and jina_item.get("content_html"):
+            return jina_item
     arch_item = await _fetch_article_via_archive(ctx, client, url)
     if arch_item is not None:
         return arch_item
-    return jina_item if jina_item is not None else item
+    return item
 
 
 async def process_item(ctx, client, item):
@@ -1354,9 +1379,23 @@ def _xml_img_captions(body):
             # 同時含單雙引號嘅屬性值冇辦法完全唔轉義，改為純圖說（rthken 實證）；
             # feed_clean 已經喺清理階段做過，呢度係防禦式補漏
             img.attrs.pop("alt", None)
-        if not alt or alt in seen_alts or alt in existing_texts:
-            continue  # 冇 alt 唔 invent；同文重複 alt／alt 同正文已有段落逐字相同 圖說只出一次／唔出
+        if not alt:
+            # 空 alt 是無意義佔位符（如 src 只有圖片沒有描述），直接移除 alt 屬性；
+            # 圖本身保留，只不保留空 alt 避免顯示「空 alt」或破圖佔位文字。
+            img.attrs.pop("alt", None)
+            continue
+        if alt in existing_texts:
+            # alt 同正文已有段落逐字相同：圖說只出一次／唔出
+            # （alt 屬性保留供破圖／無障礙用，因為冇可見圖說對應）
+            continue
+        if alt in seen_alts:
+            # 同一文內重複 alt：移除 alt 屬性（圖本身保留），避免 alt 文字印兩次
+            img.attrs.pop("alt", None)
+            continue
         seen_alts.add(alt)
+        # 會加可見 <em> 圖說：移除 img 上嘅重複 alt，避免 alt 文字印兩次（圖片 alt 屬性
+        # 同可見圖說 <em> 內容逐字相同）；冇印 <em> 嗰啲則保留 alt 屬性供破圖／無障礙用。
+        img.attrs.pop("alt", None)
         cap = soup.new_tag("p")
         cap["align"] = "center"
         em = soup.new_tag("em")
@@ -1422,7 +1461,7 @@ def build_feed(ctx, items, hd=False):
         # 只留 HTML 合法性必需嘅轉義（用戶 2026-12-16 要求）
         fe.content(_expand_html_blocks(plaintext_html(_xml_img_captions(body))), type="html")
         if it["summary"]:
-            fe.summary(it["summary"])
+            fe.summary(_dedupe_alt(it["summary"]))
     return fg
 
 
@@ -1474,19 +1513,23 @@ def build_markdown(ctx, items, hd=False):
                         alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
                         lines.append("")
                         if alt_txt:
-                            # 有 alt：用 HTML 出圖＋可見圖說（GitHub 原生 div/p align 寫法；
-                            # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）；
-                            # MD 側 HTML 收縮做一行（圖＋圖說同行）
-                            if '"' in alt_txt and "'" in alt_txt:
-                                # 屬性值冇合法裸引號寫法，焗住 &quot;：改為純圖說，唔出 alt
+                            _will_emit_caption = alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts
+                            if _will_emit_caption:
+                                # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字
+                                # 印兩次：圖片 alt 屬性 + 可見圖說 <em> 內容逐字相同）；只保留可見圖說。
+                                _seen_caption_alts.add(alt_txt)
                                 _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
                                              + '"></div>')
-                            else:
-                                _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                             + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
-                            if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
-                                _seen_caption_alts.add(alt_txt)
                                 _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
+                            else:
+                                # 不印可見圖說（內容已在正文出現或重複）：保留 alt 屬性供破圖／無障礙用
+                                if '"' in alt_txt and "'" in alt_txt:
+                                    # 屬性值冇合法裸引號寫法，焗住 &quot;：改為純圖說，唔出 alt
+                                    _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                                 + '"></div>')
+                                else:
+                                    _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                                 + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
                             lines.append(plaintext_html(_img_html))
                         else:
                             # 冇 alt 就唔好加字：用同一跨平台 HTML 置中出圖（唔加 alt 屬性、
@@ -2234,10 +2277,12 @@ async def fetch_list(ctx, client, list_urls, link_pattern, exclude_keywords):
             except Exception as exc:
                 ctx.log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
                 ctx.direct_fail_counts[host] = ctx.direct_fail_counts.get(host, 0) + 1
-                hrefs = await _jina_links(ctx, client, page_url)
-                if hrefs:
-                    _via_jina = True
-                    ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
+                # JINA_FALLBACK=0 時跳過 Jina，直接讓 Wayback 後備（第 2283 行）處理
+                if os.environ.get("JINA_FALLBACK", "1") != "0":
+                    hrefs = await _jina_links(ctx, client, page_url)
+                    if hrefs:
+                        _via_jina = True
+                        ctx.log("🔁", f"列表頁經 Jina 後備取得連結：{page_url}")
         _got_hrefs = bool(hrefs)
         _jina_empty = False
         links = _filter_hrefs(hrefs or [], page_url, link_pattern, exclude_keywords, seen)

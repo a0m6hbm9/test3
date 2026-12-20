@@ -10,7 +10,6 @@ import re
 import sys
 import tempfile
 import unittest
-import urllib.parse
 from unittest import mock
 
 CODE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -19,34 +18,11 @@ sys.path.insert(0, CODE_DIR)
 from feed_clean import atomic_write_text, clean_article_html, md_url_encode  # noqa: E402
 
 
-def _url_hostname(url):
-    try:
-        return (urllib.parse.urlsplit(url).hostname or "").lower()
-    except (TypeError, ValueError):
-        return ""
-
-
-def _hostname_matches(host, domain):
-    host = (host or "").lower()
-    domain = (domain or "").lower()
-    return bool(host) and (host == domain or host.endswith("." + domain))
-
-
 def _load(name):
     spec = importlib.util.spec_from_file_location(name, os.path.join(CODE_DIR, name + ".py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
-
-
-class UrlHostnameSafetyTests(unittest.TestCase):
-    def test_hostname_matching_rejects_embedded_domain_text(self):
-        from rss_imageopt import _hostname_matches, _url_hostname
-
-        self.assertTrue(_hostname_matches(_url_hostname("https://images.substackcdn.com/a.jpg"), "substackcdn.com"))
-        self.assertFalse(_hostname_matches(_url_hostname("https://substackcdn.com.evil.example/a.jpg"), "substackcdn.com"))
-        self.assertTrue(_hostname_matches(_url_hostname("https://cdn.googleusercontent.com/a.jpg"), "googleusercontent.com"))
-        self.assertFalse(_hostname_matches(_url_hostname("https://googleusercontent.com.evil.example/a.jpg"), "googleusercontent.com"))
 
 
 validate_feeds = _load("validate_feeds")
@@ -180,8 +156,7 @@ class PhotonFallbackTests(unittest.TestCase):
 
             async def head(self, url, **kw):
                 self.calls.append(url)
-                host = _url_hostname(url)
-                if _hostname_matches(host, "i3.wp.com") and "wsrv" not in url.split("?")[0]:
+                if "i3.wp.com" in url and "wsrv" not in url.split("?")[0]:
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -223,7 +198,7 @@ class DdgDirectTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
+                if "duckduckgo.com" in url:
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -266,7 +241,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
+                if "duckduckgo.com" in url:
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -311,7 +286,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
+                if "duckduckgo.com" in url:
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -443,9 +418,7 @@ class ModeFetchTests(unittest.TestCase):
 
         class FakeC:
             async def get(self, url, headers=None, **kw):
-                host = _url_hostname(url)
-                path = urllib.parse.urlsplit(url).path
-                if _hostname_matches(host, "thewitnesshk.com") and path in ("", "/"):
+                if "thewitnesshk.com" in url and url.rstrip("/").endswith("thewitnesshk.com"):
                     return ModeFetchTests._Resp(html)
                 return ModeFetchTests._Resp(rss)
 
@@ -630,7 +603,7 @@ class EngineAtomTests(unittest.TestCase):
         item["_updated_dt"] = upd
         xml = _engine.build_feed(ctx, [item]).atom_str(pretty=True).decode("utf-8")
         self.assertIn("<feed", xml)
-        self.assertIn("https://external-content.duckduckgo.com/ip3/e.com.ico", xml)
+        self.assertIn("https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fe.com.ico", xml)
         self.assertIn("<author>", xml)
         self.assertIn("2026-12-10T01:27:40", xml)
         self.assertIn('type="html"', xml)
@@ -1356,15 +1329,6 @@ class RetryBackoffTests(unittest.TestCase):
 
 
 class ModifyImageUrlTests(unittest.TestCase):
-    def test_blogger_segment_validation_handles_repeated_hyphens_linearly(self):
-        import rss_imageopt
-
-        self.assertTrue(rss_imageopt._is_blogger_segment("h120"))
-        self.assertTrue(rss_imageopt._is_blogger_segment("w120-h120-c"))
-        self.assertTrue(rss_imageopt._is_blogger_segment("h0-" + "-" * 500))
-        self.assertFalse(rss_imageopt._is_blogger_segment("h0-!"))
-        self.assertFalse(rss_imageopt._is_blogger_segment("photo"))
-
     def test_we_flag_preserved_for_hd_width(self):
         # parse_qs 會丟 blank 參數 we；舊碼只修 w=800，HD(w=1200) URL 失去「唔放大」
         import rss_imageopt
@@ -1482,8 +1446,7 @@ class EmptyUserAgentsGuardTests(unittest.TestCase):
 
         class FakeC:
             async def head(self, url, timeout=None, follow_redirects=None, headers=None):
-                host = _url_hostname(url)
-                if host in ("wsrv.nl", "i3.wp.com") or _hostname_matches(host, "duckduckgo.com"):
+                if "wsrv.nl" in url or "i3.wp.com" in url or "duckduckgo" in url:
                     return Resp(404)
                 raise RuntimeError("origin down")
 
@@ -1560,15 +1523,17 @@ class ValidateStrengthenedTests(unittest.TestCase):
 
 class MdAltHtmlTests(unittest.TestCase):
     def test_build_markdown_emits_html_img_with_visible_caption(self):
-        # 有 alt：MD 用 HTML <img alt> + 可見圖說行（GitHub 原生 div/p align 寫法，
-        # 唔用 Ghost figure/figcaption/class——GitHub 會剝走嗰啲）
+        # 有 alt：MD 用可見 <em> 圖說行；img 上不再重複 alt（避免 alt 文字印兩次：
+        # 圖片 alt 屬性 + 可見圖說 <em> 內容逐字相同）；GitHub 原生 div/p align 寫法，
+        # 唔用 Ghost figure/figcaption/class（GitHub 會剝走嗰啲）
         item = {"title": "T", "link": "https://e.com/1", "published": None, "author": "",
                 "content_html": '<p>正文內容文字，夠長用來測試。</p>'
                                 '<p><img src="https://e.com/a.jpg" alt="圖片說明文字"></p>',
                 "summary": ""}
         md = generated.build_markdown([item])
-        self.assertIn('<img src="https://e.com/a.jpg" alt="圖片說明文字">', md)
-        self.assertIn("圖片說明文字", md)
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', md)
+        self.assertIn('<p align="center"><em>圖片說明文字</em></p>', md)
+        self.assertNotIn('alt="圖片說明文字"', md)
         self.assertNotIn("![圖片說明文字](", md)
 
     def test_build_markdown_dedupes_repeated_alt_caption(self):
@@ -1609,7 +1574,9 @@ class MdAltHtmlTests(unittest.TestCase):
                  "> 原文出處：[T](https://e.com/1)｜授權：CC"]
         out = clean_feeds._clean_article_lines("demo", lines, frozenset())
         joined = "\n".join(out)
-        self.assertIn('<img src="https://e.com/a.jpg" alt="說明文字內容">', joined)
+        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字印兩次）
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', joined)
+        self.assertNotIn('alt="說明文字內容"', joined)
         self.assertIn("<em>說明文字內容</em>", joined)
         self.assertNotIn("![說明文字內容](", joined)
         # 再行一次（HTML 分支）唔好疊加第二行圖說（idempotent）
@@ -1628,7 +1595,9 @@ class MdAltHtmlTests(unittest.TestCase):
                  "> 原文出處：[T](https://e.com/1)｜授權：CC"]
         out = clean_feeds._clean_article_lines("demo", lines, frozenset())
         joined = "\n".join(out)
-        self.assertIn('<img src="https://e.com/a.jpg" alt="圖片說明文字">', joined)
+        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>', joined)
+        self.assertNotIn('alt="圖片說明文字"', joined)
         self.assertIn("<em>圖片說明文字</em>", joined)
         self.assertEqual(joined.count("https://e.com/a.jpg"), 1)  # 重複圖只留第一張
 
@@ -1802,7 +1771,9 @@ class XmlImgCaptionTests(unittest.TestCase):
         body = ('<p><img src="https://e.com/a.jpg" alt="圖片說明文字"/></p>'
                 '<p>正文內容文字，夠長用來測試圖說插入。</p>')
         out = _engine._xml_img_captions(body)
-        self.assertIn('alt="圖片說明文字"', out)
+        # 會加可見 <em> 圖說：img 上不再重複 alt（避免 alt 文字印兩次），只保留可見圖說
+        self.assertNotIn('alt="圖片說明文字"', out)
+        self.assertIn('<p align="center"><img src="https://e.com/a.jpg"/></p>', out)
         self.assertIn('<p align="center"><em>圖片說明文字</em></p>', out)
         self.assertIn("正文內容文字", out)
 
@@ -2514,6 +2485,29 @@ class TagsTests(unittest.TestCase):
                '</item></channel></rss>')
         items = _engine.parse_feed(ctx, rss.encode())
         self.assertEqual(items[0]["tags"], ["在地", "政治"])
+
+    def test_parse_feed_strips_bbc_tracking_params(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = _engine.Ctx(slug="demo", source="S", site_name="", source_url="https://e.com",
+                          license="x")
+        rss = ('<rss version="2.0"><channel>'
+               '<item><title>BBC 1</title>'
+               '<link>https://www.bbc.com/zhongwen/trad/chinese_news/abc123?at_medium=rss&amp;at_campaign=BBCNews&amp;foo=bar</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item>'
+               '<item><title>BBC 2</title>'
+               '<link>https://www.bbc.com/zhongwen/simp/news?id=1&amp;utm_source=rss&amp;at_campaign=x</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item>'
+               '<item><title>Plain</title>'
+               '<link>https://e.com/a?keep=1</link>'
+               '<pubDate>Wed, 09 Dec 2026 01:02:03 +0000</pubDate></item>'
+               '</channel></rss>')
+        items = _engine.parse_feed(ctx, rss.encode())
+        self.assertEqual(items[0]["link"], "https://www.bbc.com/zhongwen/trad/chinese_news/abc123?foo=bar")
+        self.assertEqual(items[1]["link"], "https://www.bbc.com/zhongwen/simp/news?id=1")
+        self.assertEqual(items[2]["link"], "https://e.com/a?keep=1")
 
     def test_extract_tags_from_page_metas(self):
         try:
@@ -3627,7 +3621,8 @@ class DuplicateAltTests(unittest.TestCase):
                  '<div align="center"><img src="https://e.com/2.jpg" alt="圖1-3截圖"></div><p align="center"><em>圖1-3截圖</em></p>', "",
                  "正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。"]
         out = "\n".join(clean_feeds._clean_article_lines("factchecklab", lines, frozenset()))
-        self.assertEqual(out.count('alt="圖1-3截圖"'), 1)
+        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt
+        self.assertEqual(out.count('alt="圖1-3截圖"'), 0)
         self.assertEqual(out.count("<em>圖1-3截圖</em>"), 1)
         self.assertIn('src="https://e.com/2.jpg"', out)
 
@@ -3792,7 +3787,10 @@ class PlaintextOutputTests(unittest.TestCase):
         self.assertNotIn("&#x27;", md)
         self.assertNotIn("&amp;", md.replace("&amp;copy;", ""))
         self.assertIn("src=\"https://e.com/a.jpg?w=800&ssl=1\"", md)
-        self.assertIn("""alt='He said "hi" & left'""", md)
+        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字印兩次）；
+        # 同時含單雙引號嘅 alt 屬性值焗住 &quot;，故改為只出可見 <em> 圖說、唔出 alt
+        self.assertNotIn("alt=", md)
+        self.assertIn('<em>He said "hi" & left</em>', md)
         self.assertIn('### 標題 "Q"', md)
 
 

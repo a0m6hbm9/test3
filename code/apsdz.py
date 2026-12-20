@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.aps.dz/cn', 'https://www.aps.dz/cn/presidence-news']
+LIST_URLS = ['https://www.aps.dz/cn', 'https://www.aps.dz/cn/presidence-news', 'https://www.aps.dz/cn/algerie/actualite-nationale', 'https://www.aps.dz/cn/dossier', 'https://www.aps.dz/cn/video', 'https://www.aps.dz/cn/infographie']
 LIST_LINK_PATTERN = 'aps\\.dz/cn/.*mx[0-9a-z]{6,10}-'
 EXCLUDE_KEYWORDS = []
 

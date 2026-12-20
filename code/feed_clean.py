@@ -1178,11 +1178,36 @@ def _alt_key(v):
     return " ".join(html_mod.unescape(v or "").split()).casefold()
 
 
-def _dedupe_alt_and_captions(body):
+# 無意義 alt 佔位符（由來源 CMS 自動灌入，不具實質圖說價值，唔應顯示）
+_MEANINGLESS_ALT = frozenset({
+    "無標題", "untitled", "no title", "image", "photo", "picture", "img",
+})
+
+
+def _dedupe_alt_and_captions(body, visible_texts=None):
     """同一篇文章入面唔重複 alt 文字（用戶 2026-12-16 要求）：相同 alt 只留第一次，
     其後嘅圖剔走 alt 屬性（圖本身保留）；完全由 <em> 圖說組成嘅段落重複出現都只留首次。
-    實證：factchecklab 99 篇/mediaselangor 57 篇（每圖都攞標題做 alt）同文重複。"""
+    另外，任何有可見圖說（<p><em> 或 純 <p> 段落，內容與 alt 逐字相同）嘅 img，
+    其 alt 屬性都會剔走，避免 alt 文字印兩次。無意義 alt 佔位符（如「無標題」）會被直接剔走。
+    實證：factchecklab 99 篇/mediaselangor 57 篇（每圖都攞標題做 alt）同文重複。
+    visible_texts：可選，預先收集好的可見文本集合（用於 clean_article_html 在段落
+    被修剪之前收集快照，避免段落被剔走後反而保留了重複的 img alt）。"""
     seen_alts = set()
+    # 先收集全部可見圖說文本（<p><em> 或 純 <p> 段落）：有圖說嘅 img 上就唔再保留 alt
+    if visible_texts is None:
+        visible_texts = set()
+    for _m in re.finditer(r"<p\b[^>]*>(.*?)</p\s*>", body, re.S | re.I):
+        _inner = _m.group(1)
+        # 跳過含 <img> 的段落（圖片本身）
+        if re.search(r"<img\b", _inner, re.I):
+            continue
+        # 提取純文本（剔除 <em>…</em> 標籤，只取文字）
+        _text = re.sub(r"</?em\b[^>]*>", "", _inner, flags=re.I)
+        _text = re.sub(r"\s+", " ", _text).strip()
+        if _text:
+            visible_texts.add(_alt_key(_text))
+    # 可變狀態：_img_repl 剔除 alt 時需同步告知後續不再輸出 <p><em> 圖說
+    _alt_state = {"drop_caption": False}
 
     def _img_repl(mm):
         tag = mm.group(0)
@@ -1193,8 +1218,17 @@ def _dedupe_alt_and_captions(body):
         val = raw[1:-1] if raw[:1] in ("\"", "'") else raw
         key = _alt_key(val)
         if not key:
-            return tag
+            # 空 alt：直接剔走 alt 屬性（無意義佔位符，避免顯示空 alt）
+            return tag[:am.start()] + tag[am.end():]
+        # 無意義 alt 佔位符（如「無標題」）：直接剔走 alt，不顯示（用戶要求）
+        if key in _MEANINGLESS_ALT:
+            return tag[:am.start()] + tag[am.end():]
         if key in seen_alts:
+            _alt_state["drop_caption"] = True
+            return tag[:am.start()] + tag[am.end():]
+        if key in visible_texts:
+            # 可見圖說已經顯示同樣內容，img 上剔走重複 alt
+            _alt_state["drop_caption"] = True
             return tag[:am.start()] + tag[am.end():]
         seen_alts.add(key)
         return tag
@@ -1295,7 +1329,8 @@ def _dedupe_alt_and_captions(body):
     return _IMG_TAG_RE.sub(_img_outside_p, body)
 
 
-def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):
+def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset(),
+                       extra_visible_texts=None):
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
     if not html_text:
         return html_text
@@ -1321,6 +1356,18 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body, re.S)
     if wrapper:
         body = wrapper.group(1)
+    # 在 _sanitize_body 之前收集可見純文本／<em> 圖說快照，供 _dedupe_alt_and_captions
+    # 使用。這樣即使 _sanitize_body 後續剔走了重複的純文本段落，img 上的重複 alt
+    # 亦已根據快照被清走（inmediahk 等源實證）。
+    _visible_texts = set()
+    for _vm in re.finditer(r"<p\b[^>]*>(.*?)</p\s*>", body, re.S | re.I):
+        _vinner = _vm.group(1)
+        if re.search(r"<img\b", _vinner, re.I):
+            continue
+        _vtext = re.sub(r"</?em\b[^>]*>", "", _vinner, flags=re.I)
+        _vtext = re.sub(r"\s+", " ", _vtext).strip()
+        if _vtext:
+            _visible_texts.add(_alt_key(_vtext))
     body = _sanitize_body(body, slug)
     if slug == "vovworld":
         # 舊格式 Jina 全頁：H2 文章標題之前成段導航（語言列／選單／聯絡方式）切走，
@@ -1474,7 +1521,9 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
     # 唔好把 <html><body> wrapper 帶入 feed：Atom content 應該係 HTML fragment，
     # 全文件 wrapper 有啲閱讀器會渲染怪（2026-12-15 全樹審計 4591 篇受影響）
-    return _dedupe_alt_and_captions(body) + footer
+    if extra_visible_texts:
+        _visible_texts |= set(extra_visible_texts)
+    return _dedupe_alt_and_captions(body, _visible_texts) + footer
 
 
 def _iter_item_srcs(items):

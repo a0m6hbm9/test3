@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://tvbrics.com/cn/news/', 'https://tvbrics.com/cn/society/', 'https://tvbrics.com/cn/economy/', 'https://tvbrics.com/cn/technologies/', 'https://tvbrics.com/cn/education/', 'https://tvbrics.com/cn/sport/', 'https://tvbrics.com/cn/industry/', 'https://tvbrics.com/cn/agriculture/', 'https://tvbrics.com/cn/tourism/', 'https://tvbrics.com/cn/ecology/', 'https://tvbrics.com/cn/healthcare/']
+LIST_URLS = ['https://tvbrics.com/cn/news/', 'https://tvbrics.com/cn/society/', 'https://tvbrics.com/cn/economy/', 'https://tvbrics.com/cn/technologies/', 'https://tvbrics.com/cn/education/', 'https://tvbrics.com/cn/sport/', 'https://tvbrics.com/cn/industry/', 'https://tvbrics.com/cn/agriculture/', 'https://tvbrics.com/cn/tourism/', 'https://tvbrics.com/cn/ecology/', 'https://tvbrics.com/cn/healthcare/', 'https://tvbrics.com/cn/culture/', 'https://tvbrics.com/cn/persons/', 'https://tvbrics.com/cn/states/', 'https://tvbrics.com/cn/media/', 'https://tvbrics.com/cn/tv-shows/']
 LIST_LINK_PATTERN = 'tvbrics\\.com/cn/(?:news|society|economy|industry|agriculture|technologies|education|tourism|ecology|healthcare|sport)/[a-z0-9][a-z0-9\\-]+/'
 EXCLUDE_KEYWORDS = ['video', 'longread']
 

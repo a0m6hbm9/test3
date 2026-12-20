@@ -30,7 +30,7 @@ def validate(feeds_dir):
     """回傳 (bad_bases, stats)。bad_bases 係出問題嘅源 slug（剝咗 _hd）set。"""
     bad = set()
     stats = {"xml": 0, "items": 0, "pubdates": 0}
-    names = sorted(f for f in os.listdir(feeds_dir) if f.endswith(".xml"))
+    names = sorted(f for f in os.listdir(feeds_dir) if f.endswith(".xml") and f != "opml.xml")
     present = {f[:-4] for f in names}
     for fname in names:
         stem = fname[:-4]

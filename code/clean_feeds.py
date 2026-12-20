@@ -12,6 +12,7 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feed_clean import (  # noqa: E402
@@ -172,20 +173,26 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
                 if _alt == "圖片":
                     _alt = ""
+                _dup_alt = False
                 if _alt and _alt.casefold() in seen_alts:
                     _alt = ""  # 同文重複 alt：淨第一次保留，其後剔 alt＋圖說
+                    _dup_alt = True
                 elif _alt:
                     _kept_alt_key = _alt.casefold()
                 _enc = md_url_encode(repair_malformed_url(_src_raw))
                 if _alt:
-                    line = ('<div align="center"><img src="' + _enc + '" alt="'
-                            + html_mod.escape(_alt, quote=True) + '"></div>')
-                    if '<p align="center"><em>' in _orig_line:
-                        # 組合一行（圖＋圖說同行）保留一行，唔好拆開
-                        line += '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>"
+                    # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt（避免 alt 文字印兩次：
+                    # 圖片 alt 屬性 + 可見圖說 <em> 內容逐字相同）。只保留可見圖說。
+                    line = ('<div align="center"><img src="' + _enc + '"></div>'
+                            + '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>")
                 else:
-                    # 無 alt HTML 圖行：同生成器新格式一致（置中 div，唔加字），唔好轉返 markdown
-                    line = '<div align="center"><img src="' + _enc + '"></div>'
+                    # 無 alt 或重複 alt：不輸出可見圖說（首次已顯示過，或本身無 alt）
+                    # 若原行已帶 <p align="center"><em> 圖說且非重複 alt（冪等重跑首次），保留之。
+                    if not _dup_alt and '<p align="center"><em>' in _orig_line:
+                        line = ('<div align="center"><img src="' + _enc + '"></div>'
+                                + _orig_line[_orig_line.index('<p align="center"><em>'):])
+                    else:
+                        line = '<div align="center"><img src="' + _enc + '"></div>'
                 src = real_src(_src_raw)
                 ident = img_identity(_src_raw)
                 if ident in seen_img_ids:
@@ -208,9 +215,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                         _kept_alt_key = _alt.casefold()
                     _enc = md_url_encode(repair_malformed_url(m.group(2).strip()))
                     if _alt:
-                        # 舊 ![alt](url) 遷移做 HTML＋可見圖說（一行），同 build_markdown 新格式一致
-                        line = ('<div align="center"><img src="' + _enc + '" alt="'
-                                + html_mod.escape(_alt, quote=True) + '"></div>'
+                        # 舊 ![alt](url) 遷移做 HTML＋可見圖說（一行），同 build_markdown 新格式一致。
+                        # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt。
+                        line = ('<div align="center"><img src="' + _enc + '"></div>'
                                 + '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>")
                     else:
                         # 舊 ![](url) 無 alt 遷移做置中 HTML div（同 build_markdown 新格式一致）
@@ -490,6 +497,20 @@ def _clean_item_titles(raw, slug):
     return ITEM_BLOCK_RE.sub(repl_block, raw)
 
 
+def _visible_texts_of(html_text):
+    """從 HTML 片段提取可見純文本／<em> 圖說（不含 <img 段落），供跨區塊 alt 去重用。"""
+    texts = set()
+    for _m in re.finditer(r"<p\b[^>]*>(.*?)</p\s*>", html_text, re.S | re.I):
+        _inner = _m.group(1)
+        if re.search(r"<img\b", _inner, re.I):
+            continue
+        _ttext = re.sub(r"</?em\b[^>]*>", "", _inner, flags=re.I)
+        _ttext = re.sub(r"\s+", " ", _ttext).strip()
+        if _ttext:
+            texts.add(" ".join(html_mod.unescape(_ttext or "").split()).casefold())
+    return texts
+
+
 def _clean_rss(slug, path):
     with open(path, encoding="utf-8") as handle:
         raw = handle.read()
@@ -517,9 +538,30 @@ def _clean_rss(slug, path):
     drop_srcs = crossdup_srcs(slug, pseudo_items)
     drop_texts = crossdup_texts(slug, pseudo_items)
 
+    # 跨區塊可見文本：收集 content + description + summary 裡的純文本／圖說，
+    # 供跨區塊 alt 去重（inmediahk 等源：<content> 有 <p><em>圖說</em></p>，
+    # <summary> 有 <img alt=同樣文字>，需跨區塊剔 alt）
+    _all_visible = set()
+    for _h in items_html:
+        _all_visible |= _visible_texts_of(_h)
+    # description / summary 區塊（未被 _grab 提取，仍在 raw 裡）亦需納入跨區塊可見文本
+    for _m in re.finditer(r"(?:<description>|<summary>)(.*?)</(?:description|summary)>", raw, re.S | re.I):
+        _inner = _m.group(1)
+        _was_cdata = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", _inner, re.S)
+        if _was_cdata:
+            _inner = _was_cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+        else:
+            _inner = html_mod.unescape(_inner)
+        _all_visible |= _visible_texts_of(_inner)
+
     def _put(m):
         idx = int(m.group(1))
-        cleaned = plaintext_html(clean_article_html(slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts))
+        cleaned = plaintext_html(
+            clean_article_html(
+                slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts,
+                extra_visible_texts=_all_visible,
+            )
+        )
         if items_cdata[idx]:
             # Atom CDATA 內容寫返 CDATA（唔好 escape 做 &lt;，同生成器 _atom_cdata 一致；
             # 2026-12-14 全量遷移實測揪出：escaped 輸出會令 raw XML 變爛＋&amp; 雙重編碼）
@@ -536,7 +578,10 @@ def _clean_rss(slug, path):
         text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
         if re.search(r"<(p|img|br|div|html|body)\b", text, re.I):
             cleaned = html_mod.escape(
-                clean_article_html(slug, text, drop_srcs=drop_srcs, drop_texts=drop_texts),
+                clean_article_html(
+                    slug, text, drop_srcs=drop_srcs, drop_texts=drop_texts,
+                    extra_visible_texts=_all_visible,
+                ),
                 quote=False,
             )
         else:
@@ -544,13 +589,60 @@ def _clean_rss(slug, path):
         return m.group(1) + cleaned + m.group(3)
 
     raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
+    # <summary> 亦需同樣清理（inmediahk 等源將圖片＋alt 放喺 summary 入面，避免 alt 與圖說重複顯示）
+    raw = re.sub(r"(<summary>)(.*?)(</summary>)", _clean_desc, raw, flags=re.S)
     if "<content:encoded>" in raw:
         raw = unescape_feed_xml(raw)
     raw = atom_cdata_normalize(raw)
     raw = raw.replace("\ufffd", "")
+    # 剝除 <link>／<link href=...> 入面的追蹤參數（BBC at_* 等），避免重複 entry／id
+    raw = _strip_links_tracking_params(raw)
     ET.fromstring(raw)
     atomic_write_text(path, raw)
     return True
+
+
+# 來源 feed／sitemap 連結常帶追蹤參數（BBC at_medium／at_campaign／at_*、utm_*、fbclid…），
+# 會令同一文以不同參數值產出重複 entry／id，連結亦不乾淨。清理現有 feeds 時亦剔除，
+# 與 _engine.py _strip_url_tracking_params 保持一致。
+_LINK_TRACKING_PARAM_PREFIXES = ("at_", "utm_", "fbclid", "gclid", "igshid", "mc_cid", "mc_eid")
+
+
+def _strip_link_tracking_params(url):
+    if not url:
+        return url
+    # XML/HTML 入面嘅 &amp; / %26 / amp%3B（amp;）要先還原做純 &，
+    # 否則 urlsplit／parse_qsl 會誤判成單個參數名（如 amp;at_campaign）
+    url_decoded = html_mod.unescape(url)
+    url_decoded = url_decoded.replace("%26", "&").replace("%3B", "&")
+    try:
+        parts = urlsplit(url_decoded)
+    except ValueError:
+        return url
+    if not parts.query:
+        return url
+    all_qs = parse_qsl(parts.query, keep_blank_values=True)
+    kept = [(k, v) for k, v in all_qs
+            if k not in _LINK_TRACKING_PARAM_PREFIXES and not k.startswith(_LINK_TRACKING_PARAM_PREFIXES)]
+    if len(kept) == len(all_qs):
+        return url
+    new_query = urlencode(kept)
+    new_url = urlunsplit((parts.scheme, parts.netloc, parts.path, new_query, parts.fragment))
+    # XML 入面要重新轉成 &amp;
+    return html_mod.escape(new_url, quote=False)
+
+
+def _strip_links_tracking_params(raw):
+    # RSS <link>url</link>
+    raw = re.sub(r"<link>([^<]+)</link>",
+                 lambda m: "<link>" + _strip_link_tracking_params(m.group(1)) + "</link>", raw)
+    # Atom <link href="url" .../>
+    raw = re.sub(r'<link\s+href="([^"]+)"',
+                 lambda m: '<link href="' + _strip_link_tracking_params(m.group(1)) + '"', raw)
+    # Atom/RSS <id>url</id>（BBC id 入面亦帶 at_* 參數，可能包裝喺 CDATA 裡）
+    raw = re.sub(r"<id>(?:<!\[CDATA\[)?([^\]]*?)(?:\]\]>)?</id>",
+                 lambda m: "<id><![CDATA[" + _strip_link_tracking_params(m.group(1)) + "]]></id>", raw)
+    return raw
 
 
 def _base_slug_of(stem):

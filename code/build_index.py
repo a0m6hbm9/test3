@@ -4,12 +4,14 @@
 
 每個源一段：官方網站、授權條款、轉載條件、公帑資助聲明、最新文章時間（由 XML
 pubDate 取最大值，feed 未生成則標「未知」）、XML／MD 訂閱連結。
+同時生成 feeds/opml.xml：全部 Atom feeds 的 OPML 1.0 訂閱清單（_50.xml 為主訂閱連結）。
 用法：python3 build_index.py
 """
 import os
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from xml.sax.saxutils import quoteattr, escape
 
 import _gen
 from feed_clean import atomic_write_text
@@ -84,6 +86,35 @@ def main():
     out = os.path.join(FEEDS_DIR, "README.md")
     atomic_write_text(out, "\n".join(lines).rstrip() + "\n")
     print("written:", out)
+
+    # === 生成 OPML 1.0：全部 Atom feeds 訂閱清單（_50.xml 作主連結）===
+    opml_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<opml version="1.0">',
+        '  <head>',
+        '    <title>' + escape(_gen.CONFIGS[0]["source"] + " 等 " + str(len(_gen.CONFIGS)) + " 個來源 Atom Feed") + "</title>",
+        '    <dateCreated>' + datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT") + "</dateCreated>",
+        '    <dateModified>' + datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT") + "</dateModified>",
+        '    <ownerName>rss_sources pipeline</ownerName>',
+        '  </head>',
+        '  <body>',
+    ]
+    for cfg in _gen.CONFIGS:
+        slug = cfg["slug"]
+        xml_path = os.path.join(FEEDS_DIR, slug + "_50.xml")
+        if not os.path.exists(xml_path):
+            continue
+        feed_url = "/" + slug + "_50.xml"
+        opml_lines.append(
+            '    <outline text=' + quoteattr(cfg["source"]) +
+            ' title=' + quoteattr(cfg["source"]) +
+            ' type="rss" xmlUrl=' + quoteattr(feed_url) + ' />'
+        )
+    opml_lines.append('  </body>')
+    opml_lines.append('</opml>')
+    opml_out = os.path.join(FEEDS_DIR, "opml.xml")
+    atomic_write_text(opml_out, "\n".join(opml_lines).rstrip() + "\n")
+    print("written:", opml_out)
 
 
 if __name__ == "__main__":

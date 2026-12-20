@@ -218,7 +218,7 @@ def atomic_write(path, text):
 
 
 
-LIST_URLS = ['https://www.cna.com.tw/list/aall.aspx']
+LIST_URLS = ['https://www.cna.com.tw/list/aall.aspx', 'https://www.cna.com.tw/list/aipl.aspx', 'https://www.cna.com.tw/list/aopl.aspx', 'https://www.cna.com.tw/list/acn.aspx', 'https://www.cna.com.tw/list/aie.aspx', 'https://www.cna.com.tw/list/asc.aspx', 'https://www.cna.com.tw/list/ait.aspx', 'https://www.cna.com.tw/list/ahel.aspx', 'https://www.cna.com.tw/list/asoc.aspx', 'https://www.cna.com.tw/list/aloc.aspx', 'https://www.cna.com.tw/list/acul.aspx', 'https://www.cna.com.tw/list/aspt.aspx', 'https://www.cna.com.tw/list/amov.aspx']
 LIST_LINK_PATTERN = 'cna\\.com\\.tw/news/[a-z]+/2\\d{10,}\\.aspx'
 EXCLUDE_KEYWORDS = ['/list/', '/topic/', 'newsletter']
 
