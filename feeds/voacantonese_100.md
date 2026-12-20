@@ -332,7 +332,7 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -756,7 +756,7 @@ by 美國之音
 
 *2025-03-14 16:56｜林柏宏*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260521193150im_/https:/gdb.voanews.com/754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg?w=800&quality=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260521193150im_%2Fhttps%3A%2Fgdb.voanews.com%2F754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg&q=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
 
 越南近期外交動作頻頻，接連把它與新加坡及印尼的外交關係升級到最高級的全面戰略夥伴關係。觀察家分析，這不僅彰顯河內“竹子外交”的靈活性，也有助於在美中競爭中保持自主。他們也認為，東盟深化在海上安全與經貿領域的合作，或將強化區域應對中國威脅，並減少對其經濟依賴。
 
@@ -1444,7 +1444,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260719101533im_/https:/gdb.voanews.com/a7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg?w=800&quality=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 
@@ -2876,7 +2876,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -2904,7 +2904,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -2962,7 +2962,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
@@ -2990,7 +2990,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
@@ -3018,7 +3018,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
@@ -3036,7 +3036,7 @@ _(本文依據了路透社的報導。)_
 
 海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第一集)
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260608051328im_/https:/gdb.voanews.com/b0447538-5de2-4475-8d00-23c4d5b2d898_w250_r1.jpg?w=800&quality=75" alt="海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第一集)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260608051328im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb0447538-5de2-4475-8d00-23c4d5b2d898_w250_r1.jpg&q=75" alt="海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第一集)"></div>
 
 因參與網上惡搞習近平於兩年多前遭香港國安警員調查而最終逃亡美國的15嵗香港少年-易碎君，近日在美國展開人生新的一頁，正式開始就讀大學，攻讀電腦課程。在這顛沛流離的孤獨人生旅程中，他無怨無悔，不欲帶著仇恨過活，從關心身邊流亡美國的港人做起，希望在學有所成後，回饋美國，貢獻社會。
 

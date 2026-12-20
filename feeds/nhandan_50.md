@@ -778,50 +778,6 @@
 
 
 ---
-### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
-
-*2026-12-17 16:20｜Nhan Dan Online*
-
-12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75" alt="17122.jpg"></div><p align="center"><em>17122.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75" alt="17123.jpg"></div><p align="center"><em>17123.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75" alt="17124.jpg"></div><p align="center"><em>17124.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75" alt="17125.jpg"></div><p align="center"><em>17125.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀及与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75" alt="17126.jpg"></div><p align="center"><em>17126.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75" alt="17127.jpg"></div><p align="center"><em>17127.jpg</em></p>
-
-越南电视台台长阮青林在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75" alt="17128.jpg"></div><p align="center"><em>17128.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75" alt="17129.jpg"></div><p align="center"><em>17129.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75" alt="171210.jpg"></div><p align="center"><em>171210.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀以及与会代表合影留念。
-
-標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
-
-
----
 ### 为各经济体的切实利益培育新的增长动力
 
 *2026-12-17 13:26｜更新：2026-12-17 15:16｜Nhan Dan Online*
@@ -891,6 +847,50 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 12月19日上午，在河内市国家会议中心，越南共产党中央委员会、国会、国家主席、政府、越南祖国阵线中央委员会和河内市隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
+
+
+---
+### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
+
+*2026-12-17 16:20｜Nhan Dan Online*
+
+12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75" alt="17122.jpg"></div><p align="center"><em>17122.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75" alt="17123.jpg"></div><p align="center"><em>17123.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75" alt="17124.jpg"></div><p align="center"><em>17124.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75" alt="17125.jpg"></div><p align="center"><em>17125.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀及与会代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75" alt="17126.jpg"></div><p align="center"><em>17126.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀与各位代表出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75" alt="17127.jpg"></div><p align="center"><em>17127.jpg</em></p>
+
+越南电视台台长阮青林在会议上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75" alt="17128.jpg"></div><p align="center"><em>17128.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀在会议上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75" alt="17129.jpg"></div><p align="center"><em>17129.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75" alt="171210.jpg"></div><p align="center"><em>171210.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀以及与会代表合影留念。
+
+標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
 
 
 ---

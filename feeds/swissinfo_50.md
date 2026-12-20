@@ -2,7 +2,7 @@
 
 *2026-12-20 00:05｜更新：2026-12-20 00:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92573087.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573087.jpg%3Fver%3D48833676&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿19日电） 「纽约时报」报导，美国情报体系评估认为，俄罗斯军事情报局（G.R.U.）是塞尔维亚一座炸药工厂发生剧烈爆炸的幕后主使者。这起爆炸造成16人死亡。
 
@@ -24,7 +24,7 @@
 
 *2026-12-19 20:35｜更新：2026-12-19 21:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92572974.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92572974.jpg%3Fver%3D06cb2186&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那19日电） 古巴总统狄亚士－卡奈（Miguel Diaz-Canel）今天表示，他不希望与美国发生任何军事冲突，但警告，任何人若攻击古巴，都将面临「人间炼狱」。
 
@@ -48,7 +48,7 @@
 
 *2026-12-19 13:20｜更新：2026-12-19 13:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571905.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571905.jpg%3Fver%3D8b5f77c1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加彭自由市18日电） 联合国难民署（UNHCR）今天表示，今年已有超过9万人逃离战火蹂躏的苏丹，前往邻国查德。该署并赞扬查德当局持续开放边境。
 
@@ -72,7 +72,7 @@
 
 德国高速列车与汽车平交道相撞 造成2人死亡
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571919.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571919.jpg%3Fver%3Da43f94be&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林19日电） 德国警方今天表示，一列高速列车在首都柏林附近的波茨坦市（Potsdam）一处平交道与一辆汽车相撞，造成2人死亡。
 
@@ -94,7 +94,7 @@
 
 *2026-12-19 12:50｜更新：2026-12-19 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571787.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571787.jpg%3Fver%3De82e1922&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦19日电） 根据航运业消息人士、专家及法新社分析，伊朗一再声称船只在荷莫兹海峡触及水雷，这样的说法似乎缺乏事实根据；相关证据反而显示，船只是遭到无人机及飞弹攻击。
 
@@ -120,7 +120,7 @@
 
 *2026-12-19 08:05｜更新：2026-12-19 08:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571109.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571109.jpg%3Fver%3Da44906e5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎18日电） 法新社汇整的事故通报资料显示，自中东战争爆发以来，荷莫兹海峡（Strait of Hormuz）及周边海域已发生至少200起经确认的商船遇袭事件。
 
@@ -152,7 +152,7 @@
 
 北海道规模7.2强震后 日本警告仍有地震风险
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571095.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571095.jpg%3Fver%3D3c8558c6&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京19日电） 日本北海道东方外海昨天发生规模7.2强震，虽未造成灾损，日本当局今天警告民众，仍有可能发生进一步的大规模地震。
 
@@ -172,7 +172,7 @@
 
 *2026-12-19 07:35｜更新：2026-12-19 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570977.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570977.jpg%3Fver%3Dc651e6f8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基多18日电） 南美洲国家厄瓜多持续受到圣婴现象影响，当地紧急救援单位表示，西部城镇圣维森特及曼塔今天遭受强烈洪水侵袭，至少造成11人死亡，另有12人失踪。
 
@@ -694,7 +694,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 

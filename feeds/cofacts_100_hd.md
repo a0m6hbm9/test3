@@ -1,3 +1,19 @@
+### 美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+
+*2026-12-20 01:15｜Cofacts 真的假的（社群查核資料）*
+
+美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+
+
+---
+### https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+
+*2026-12-20 01:06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+
+
+---
 ### https://www.expertrition.tw/
 
 *2026-12-20 00:23｜Cofacts 真的假的（社群查核資料）*
@@ -1549,19 +1565,3 @@ THREAD O
 R.O.C. ARMY EXCHANGE
 
 陸軍服裝供售站 藝術企業
-
-
----
-### https://www.facebook.com/share/r/1DPoakhhNe/
-
-*2026-12-19 01:33｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1DPoakhhNe/
-
-
----
-### https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
-
-*2026-12-19 01:19｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr

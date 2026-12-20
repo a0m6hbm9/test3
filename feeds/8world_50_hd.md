@@ -1,3 +1,39 @@
+### 特朗普延长白宫工作组任期 继续调查中国是否干预2020年美国大选
+
+*2026-12-20 09:05｜8world*
+
+摘要：特朗普宣布把调查中国是否干预2020年美国总统选举的白宫工作小组任期延至明年1月28日。
+
+特朗普称工作小组发现“极为敏感”文件，将在未来几周争取完成解密并准备公布。
+
+特朗普也指国家档案馆仍有一项涉及奥巴马与所谓“通俄门骗局”的重要申请待处理。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+
+美国总统特朗普宣布把调查中国是否干预2020年美国总统选举的白宫工作小组的任期，延长到明年1月底。
+
+《路透社》报道，特朗普在自家社交平台发文说，白宫政府透明度工作组最近发现一些极为敏感的文件，而这些文件必须公诸于世。
+
+此外，特朗普指国家档案馆目前还有一项重要申请有待处理，涉及前总统奥巴马在策划所谓“通俄门骗局”中扮演的角色。
+
+特朗普说，工作组将争取在未来几个星期内，完成这些文件的解密工作，并做好对外公布的准备。
+
+有鉴于此，他已要求延长工作组的任期，直到下个月28日。
+
+特朗普在今年7月表示，中央情报局公布的解密情报显示，中国干预了美国的选举，以阻止他在2020年总统选举中胜出。
+
+特朗普称解密情报显示中国干预2020年美国大选
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F17%2Fimage_-_2026-07-17t145235.857.png%3Fitok%3DcJEYsS7m&q=75" alt="特朗普称解密情报显示中国干预2020年美国大选"></div>
+
+標籤：特朗普、干预选举、美国、中国
+
+
+---
 ### 新山拉庆车站设施卫生改善 柔佛州务大臣呼吁再接再厉
 
 *2026-12-20 08:45｜8world*
@@ -12,23 +48,23 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/932577592_1797117379080473_3130591606894138170_n.jpg?w=1200&ssl=1&quality=75" alt="柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932577592_1797117379080473_3130591606894138170_n.jpg%3Fitok%3DK8Eqzmzk&q=75" alt="柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）"></div>
 
 柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）
 
 马来西亚柔佛州新山拉庆中央车站经过多项维修及提升工程后，设施和卫生环境已有所改善。柔佛州务大臣翁哈菲兹再次到车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。 翁哈菲兹星期五（18日）在Facebook页面发文指出，他早前曾针对拉庆中央车站的设施状况提出多项意见，这次再次到访是为了亲自了解修复及维修工作的进展。 他说， 与上一次视察相比 ，车站整体情况已有所改善。 已落实的措施包括维修厕所、重新铺设巴士出入通道的路面、改善照明系统，以及提升候车区和巴刹的卫生环境及设施。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938125483_1797117292413815_8430294569868893085_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938125483_1797117292413815_8430294569868893085_n.jpg%3Fitok%3D15EPoBsL&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938104289_1797117422413802_3378843887043299095_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938104289_1797117422413802_3378843887043299095_n.jpg%3Fitok%3DrCb0YJy1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/932969683_1797117562413788_1803312596406084242_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932969683_1797117562413788_1803312596406084242_n.jpg%3Fitok%3D2Mp_81sG&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/961468007_1797117489080462_4823308221943317767_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F961468007_1797117489080462_4823308221943317767_n.jpg%3Fitok%3DVzMGXkt0&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938394203_1797117542413790_104702396664218750_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938394203_1797117542413790_104702396664218750_n.jpg%3Fitok%3DUHBjY8gS&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/937593090_1797117175747160_2701929764590432162_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F937593090_1797117175747160_2701929764590432162_n.jpg%3Fitok%3Dr83Sp_Lm&q=75"></div>
 
 尽管收到的公众反馈相当正面，但翁哈菲兹坦言，车站仍有不少需要改善的地方，相关工作必须持续进行，确保设施及服务水平达到令人满意的标准。 他也强调，亲自到现场了解实际情况十分重要，因此他经常重访早前视察过的地点，确保之前提出的问题得到处理，改善成果也能持续维持。 翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常出行所依赖的公共交通枢纽，也是马国南部主要交通枢纽之一，车站设施及服务水平也反映柔佛州在国内外旅客眼中的形象。 他希望各方继续致力于改善车站设施及服务，履行职责，为柔佛民众提供更舒适的公共交通环境。
 
@@ -52,7 +88,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=1200&ssl=1&quality=75" alt="中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75" alt="中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -82,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/04/spacious_seating_areas_at_punggol_coast_hawker_centre.jpg?w=1200&ssl=1&quality=75" alt="榜鹅海岸小贩中心。（图：永续发展与环境部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F04%2Fspacious_seating_areas_at_punggol_coast_hawker_centre.jpg%3Fitok%3DhkbMIlMo&q=75" alt="榜鹅海岸小贩中心。（图：永续发展与环境部）"></div>
 
 榜鹅海岸小贩中心。（图：永续发展与环境部）
 
@@ -108,7 +144,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/Screenshot%202026-12-13%20204237.png?w=1200&ssl=1&quality=75" alt="塞尔维亚发生爆炸的军工炸药厂。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2FScreenshot%25202026-12-13%2520204237.png%3Fitok%3DoHplUXIB&q=75" alt="塞尔维亚发生爆炸的军工炸药厂。（图：路透社）"></div>
 
 塞尔维亚发生爆炸的军工炸药厂。（图：路透社）
 
@@ -1250,7 +1286,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/10/11/000_33xn2hh.jpg?w=1200&ssl=1&quality=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F10%2F11%2F000_33xn2hh.jpg%3Fitok%3DIEQE2lYB&q=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
 
 美国参议院民主党领袖舒默。（图：法新社）
 
@@ -1314,7 +1350,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_184602.png?w=1200&ssl=1&quality=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_184602.png%3Fitok%3DByDc87LN&q=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
 
 德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。
 
@@ -1423,40 +1459,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
 
 標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
-
-
----
-### 驻日美军再有士兵涉酒驾被捕 新措施成效受质疑
-
-*2026-12-19 16:04｜8world*
-
-摘要：一名29岁驻日美军士兵19日凌晨涉嫌在冲绳市酒驾，被当地警方当场逮捕。
-
-嫌疑人呼气酒精检测超标，但否认酒驾，称以为自己已酒醒；车上还有另一名美军士兵。
-
-驻日美军本月刚收紧非执勤时间行为准则，限制午夜至清晨基地外饮酒和低阶士兵外出，此案引发对新措施成效的质疑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_160444.png%3Fitok%3DlJuRkUqv&q=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
-
-又有一名驻日美军士兵涉嫌酒驾被捕。他可能违反驻日美军早前修订的非执勤时间行为准则，引发外界对新措施成效的质疑。
-
-《共同网》报道，这名29岁的美军士兵今天(19日）凌晨1点15分左右，涉嫌在冲绳市酒后驾驶，被当地警方当场逮捕。车上当时还有另一名美军士兵。
-
-警方表示，嫌疑人的呼气酒精检测结果超标。不过，他否认酒驾，声称当时以为自己已经酒醒。
-
-鉴于驻日美军人员接连涉及抢劫杀人和酒驾等案件，驻日美军这个月修订非执勤时间行为准则，以防止类似事件再次发生。
-
-根据新规定，所有驻日美军军人原则上不得在午夜12点到清晨5点之间在军事基地外饮酒，军阶较低的士兵也不得在这段时间外出。
-
-美军和冲绳市警方昨天（18日）深夜到今天（19日）凌晨，在当地街区展开新规定实施以来的首次日美联合巡逻。日本外交部副部长堀井岩也参与了巡逻。
-
-冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
-
-標籤：美军士兵、酒驾、冲绳、Okinawa
 
 
 ---

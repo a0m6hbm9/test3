@@ -478,7 +478,7 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 发表时间： 19/12/2026 - 16:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=1200&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 via REUTERS - Thomas Samson
 
@@ -762,13 +762,13 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 *2026-12-19 23:24｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月20日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=1200&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -790,7 +790,7 @@ Podcast © FMM
 
 *2026-12-19 23:23｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 20/12/2026 - 00:23
 
@@ -830,13 +830,13 @@ Podcast © FMM
 
 *2026-12-19 12:36｜更新：2026-12-19 12:36｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月19日第二次播音 北京时间19-20点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b131bd0-0ee4-11ea-8a49-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b131bd0-0ee4-11ea-8a49-005056bfe576/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=1200&ssl=1&quality=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -1416,7 +1416,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc85d9fbe-fa24-11f1-8caa-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP23291173456949.jpg&q=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c85d9fbe-fa24-11f1-8caa-93f4f5b28d02/w:1024/p:16x9/AP23291173456949.jpg?w=1200&ssl=1&quality=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
 
 2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。 © AP - Sarah Hodges
 
@@ -1816,13 +1816,13 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 *2026-12-18 23:33｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月19日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=1200&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -1844,7 +1844,7 @@ Podcast © FMM
 
 *2026-12-18 23:15｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 00:15
 

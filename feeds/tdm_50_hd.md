@@ -2,39 +2,39 @@
 
 *2026-12-20 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/be636b5d4a09befb8aca8aa1ef6d82b8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbe636b5d4a09befb8aca8aa1ef6d82b8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f88e999bf21783d8aa33020a61d40eb9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff88e999bf21783d8aa33020a61d40eb9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b90e85a5de046c424753ac21bf39eb8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8b90e85a5de046c424753ac21bf39eb8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9cacd3d4590430fcf63b316b76525aa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9cacd3d4590430fcf63b316b76525aa.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aa3566ea17dcd0622611667c085f0cd2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa3566ea17dcd0622611667c085f0cd2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d51915598ef1f7402c5b30c8551bab4a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd51915598ef1f7402c5b30c8551bab4a.jpg&q=75"></div>
 
 (澳門電台消息) 特區政府早上在金蓮花廣場舉行升旗儀式，慶祝澳門特別行政區成立 27周年。
 
-儀式由行政長官岑浩輝主禮，澳門中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝、立法會主席張永春等出席。
+儀式由行政長官岑浩輝主禮，澳門中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝、立法會主席張永春等約 670人出席。
 
 今次是保安部隊及保安部門自 10月全面推行中式隊列步操以來，特區成立升旗儀式中首次使用中式步操。
 
-不少市民和旅客在金蓮花廣場附近觀看儀式。天津旅客李先生提早 1小時到場等候，他稱首次來澳，喜歡澳門，認為澳門經濟發達，祝福澳門發展愈來愈好。就讀本澳高校的內地學生黃同學稱，希望在現場觀賞威武雄壯的護旗隊風采，以及群眾愛國愛澳的熱情。 (陳彩新 梁舒婷)
+不少市民和旅客在金蓮花廣場附近觀看儀式。市民歐小姐首次現場觀看升旗，認為很有意義，保安部隊步操整齊壯觀。已多次觀禮的吳小朋友認為，銀樂隊的奏樂特別。天津旅客李先生提早 1小時到場等候，他稱首次來澳，喜歡澳門，認為澳門經濟發達，祝福澳門發展愈來愈好。內地旅客董先生稱，親臨觀看升旗心情更激動，又認為中式步操漂亮。就讀本澳高校的內地學生黃同學稱，到場觀賞威武雄壯的護旗隊風采，以及群眾愛國愛澳的熱情。 (陳彩新 梁舒婷)
+
+註: 此稿於09:20新增內容
 
 
 ---
-### 政府多項活動慶特區成立27周年
+### 政府舉行慶祝特區成立27周年酒會
 
-*2026-12-20 06:30｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-20 09:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/790e2b2d9cf32abb8d5f2280cc88ceb8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ca706c286aa9b55cad0814393b4cff1.jpg&q=75"></div>
 
-(澳門電台消息) 今日 (20日) 是特區成立 27周年，特區政府舉辦多項慶祝活動。
+(澳門電台消息) 特區政府將於上午 9時半在中葡綜合體舉行慶祝特區成立 27周年酒會。
 
-其中金蓮花廣場上午 8時將舉行升旗儀式，新聞局網站及澳廣視全程現場直播；上午 9時半在中葡綜合體舉行慶祝酒會。
-
-郵電局上午 9時至下午 2時在郵政總局集郵商店設置臨時櫃台，提供加蓋紀念郵戳服務，並出售相關紀念封。氹仔龍環葡韻的冬季花卉展，展出約 3萬盆節慶花卉，展期至明年 (2027年) 2月12日。 (何嘉敏 葉永貞)
+受邀出席人士及傳媒已陸續到場，接受安檢後進場。 (陳嘉信 梁舒婷)
 
 
 ---
@@ -42,9 +42,9 @@
 
 *2026-12-20 07:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2cb421079c9b32914decae0a21c5c5b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2cb421079c9b32914decae0a21c5c5b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2e3f6bd3369c74fb8d63cac286efc61a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e3f6bd3369c74fb8d63cac286efc61a.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫提示仍然生效。氣象局實時監測顯示，截至早上 7時半，大炮台氣象站錄得最低溫 7.9℃，其餘各區最低約 8至 9℃。
 
@@ -72,7 +72,7 @@
 
 *2026-12-20 07:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eef4aae77e6b6455f8f05310605b2488.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feef4aae77e6b6455f8f05310605b2488.jpg&q=75"></div>
 
 (澳門電台消息) 孟加拉中部有民眾上街，支持流亡印度的前總理哈西娜回國，期間爆發警民衝突，多人中槍，至今 6人死亡，超過 100人受傷，部分傷者情況危殆。
 
@@ -86,17 +86,31 @@
 
 *2026-12-20 07:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed927717df1b798661b14693bea9109c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed927717df1b798661b14693bea9109c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22487ad3ad8f2501d2238082a827f98a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22487ad3ad8f2501d2238082a827f98a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/453fc14320253b57318117cb1c050c4e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F453fc14320253b57318117cb1c050c4e.jpg&q=75"></div>
 
 (澳門電台消息) 法國多地再有示威，抗議生活成本高企。內政部長努內茲表示，警方共拘捕 662人。
 
 示威正值聖誕假期購物旺季，首都巴黎的商店及銀行提早以木板封窗。內政部估計當地週六 (19日) 全國約 7.3萬人上街，其中巴黎佔 5,500人，當局部署 7萬警力維持秩序，並在多個主要城市的市中心禁止遊行集會。外電報道，遊行大致和平，未有嚴重暴力或搶掠事件，警方在巴黎、馬賽、里昂等地施放催淚彈驅散人群。
 
 法國自 10月的示威演變成騷亂後，一直處於高度戒備。努內茲日前指出，有網民呼籲再次上街製造混亂，加上臨近聖誕，當局已提前做好準備。 (歐婉姍 何嘉敏)
+
+
+---
+### 政府多項活動慶特區成立27周年
+
+*2026-12-20 06:30｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F790e2b2d9cf32abb8d5f2280cc88ceb8.jpg&q=75"></div>
+
+(澳門電台消息) 今日 (20日) 是特區成立 27周年，特區政府舉辦多項慶祝活動。
+
+其中金蓮花廣場上午 8時將舉行升旗儀式，新聞局網站及澳廣視全程現場直播；上午 9時半在中葡綜合體舉行慶祝酒會。
+
+郵電局上午 9時至下午 2時在郵政總局集郵商店設置臨時櫃台，提供加蓋紀念郵戳服務，並出售相關紀念封。氹仔龍環葡韻的冬季花卉展，展出約 3萬盆節慶花卉，展期至明年 (2027年) 2月12日。 (何嘉敏 葉永貞)
 
 
 ---
@@ -791,17 +805,3 @@
 (澳門電台消息) 貴州受冷空氣補充影響，中北部多地昨日 (18日) 起出現低溫雨雪凝凍天氣，全省 51個縣、市、區出現降雪或雨夾雪，多地道路結冰、電線積冰，影響交通出行，部分公路路段須實行交通管制。
 
 貴州省氣象局監測，貴州 15個縣、市、區出現積雪，最大積雪深度為岑鞏縣 4厘米；26個縣、市、區最低氣溫為 0℃及以下，最低為威寧縣零下 4.7℃；多地亦出現電線積冰，其中，銅仁市萬山區錄得最大積冰直徑達 11.2毫米。 (黃彩嬋 梁婉琦)
-
-
----
-### 澳門中銀:積極履職促中葡貿易投資便利化
-
-*2026-12-19 15:36｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57a3eae77c6f5646b9afb93d271e0cac.jpg&q=75"></div>
-
-(澳門電台消息) 中國銀行澳門分行獲中國人民銀行授權擔任葡語國家人民幣清算行。
-
-澳門中銀表示，在澳門設立葡語國家人民幣清算行，有助發揮“一國兩制”優勢，帶動人民幣跨境清結算、投融資及資產管理等業務鏈條在澳集聚，為澳門發展特色金融、推動經濟適度多元注入強勁動能，同時通過構建完善葡語國家人民幣使用生態，提升人民幣在葡語國家的可得性與使用便利性，有助於促進中國與葡語國家貿易投資便利化。
-
-澳門中銀稱，中銀在全球 19個國家和地區擔任人民幣清算行，將持續發揮全球化優勢，積極履行葡語國家人民幣清算行職責，加強人民幣產品創新，積極推動人民幣在跨境貿易、投融資、大宗商品計價等領域的廣泛應用，為中葡經貿往來提供更優質的金融服務，為強化澳門中葡商貿合作服務平台功能、助力人民幣國際使用貢獻更大力量。(郭錦冰 黃翠婷)

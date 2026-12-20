@@ -18,7 +18,7 @@
 
 *2026-12-19 18:48｜更新：2026-12-19 18:51｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEZMHGZau8de99EpIvMATZc/to-lam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEZMHGZau8de99EpIvMATZc%2Fto-lam.jpg.webp&q=75"></div>
 
 越通社河内——12月19日，越共中央总书记、国家主席苏林与夫人吴芳璃参观了在越南美术博物馆举行的纪念画家、烈士苏玉云（1906—1954年）的专题陈列空间。苏玉云是越南现代美术和革命美术领域的代表性画家之一。 该专题展精选展示了苏玉云创作于1945年前后的多种材质作品，包括油画、漆画、绢画、水彩画、铅笔画、墨画等。这些作品清晰反映了苏玉云在思想和艺术风格上的深刻转变，即从“为艺术而艺术”转向“为人生而艺术”。此外，展览空间还展出了由画家家人珍藏的一些珍贵遗物。 参观展览空间时，越共中央总书记、国家主席苏林表示，画家苏玉云是杰出的战士和艺术家代表，是响应胡志明主席号召、从抗战初期便投身抗战的一代人的典型代表。在纪念全国抗战日80周年之际举办此次展览，具有缅怀画家为国家作出贡献的意义。 越共中央总书记、国家主席对越南美术博物馆举办这一富有意义的展览表示欢迎，认为此举有助于公众进一步了解这位美术大师的生平与事业，以及越南美术的发展历程。越共中央总书记、国家主席建议博物馆继续公布馆藏资料，同时研究并向国内公众和国际友人介绍更多越南画家和美术大师。 苏玉云是越南现代美术最具代表性的画家之一。他不仅是越南革命美术的奠基者之一，也是连接两代美术人才的桥梁——从印度支那美术专科学校到越南美术学校（现为越南美术大学），并成为越南革命美术领域首任校长。1954年，他在亲赴前线记录、写生战士时，于奠边府战役中牺牲。（完）
 
@@ -30,7 +30,7 @@
 
 *2026-12-19 17:39｜更新：2026-12-19 17:49｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYE_op_RgKW7PsHBS3aGjsl3oXBcGclguDNzam-04wfvJw/vnanet_tbt1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYE_op_RgKW7PsHBS3aGjsl3oXBcGclguDNzam-04wfvJw%2Fvnanet_tbt1.jpg.webp&q=75"></div>
 
 越通社河内——12月19日下午，越共中央组织部与胡志明国家政治学院在河内联合举行越共第十四届中央委员会候补委员知识更新培训班开班仪式。越共中央总书记、国家主席苏林出席并发表指导讲话。 在为期6天（2026年12月19日至24日）的课程中，学员们将学习由越共中央政治局委员、中央书记直接讲授的13个专题。这些专题集中围绕五大领域展开：经济社会发展思维与国家治理；理论与革新路线；党的建设、整顿和政治体系建设，以及体制、法律完善；科学技术、创新和数字化转型；国防、安全、对外工作、群众工作和阵线工作。 苏林总书记、国际主席在开班仪式上发表讲话时强调，越共第十四次全国代表大会确定了2026—2030年阶段、展望至2045年的总体目标，其中力争国内生产总值（GDP）年均增长10%或以上。政治体系总体模式和两级地方政府运行日益顺畅、有力、高效。 苏林总书记、国家主席认为，在分级管理、资源配置以及基层干部队伍能力方面，仍存在一些困难和瓶颈，需要集中力量加以解决。当前最重要的任务是组织落实，把决议落到实处，将目标转化为具体成果，使人民生活每天都得到改善。 苏林总书记、国家主席指出，越共中央委员会候补委员需要经常锤炼五项核心能力，包括：战略思维；推动发展；治理和组织执行；掌握科学技术、数据和人工智能；学习、对话和凝聚共识。最重要的是坚定的政治立场、道德品质、廉洁操守，以及报效祖国、服务人民的精神。 苏林总书记、国家主席强调，锤炼和奋斗必须成为经常性的制度化要求。作为有发展潜力的干部，更要警惕利益关系和急于谋求职位的心理；不追求成绩，不为保全自身而回避困难工作；必须把国家、民族和人民的利益置于个人利益和局部利益之上。 苏林总书记、国家主席要求学员认真学习，坦诚交流讨论，并将学习成果运用到实际工作中。胡志明国家政治学院要对每份学习总结报告进行实质性审核和评价。越共中央组织部要将学习成果存入干部档案，作为跟踪、评价干部的依据。 开班仪式结束后，越共中央总书记、国家主席苏林立即为越共第十四届中央委员会候补委员讲授“新时代的战略领导：百年愿景、突破性思维、推动发展与执行治理”专题。（完）
 
@@ -58,7 +58,7 @@
 
 《2026-2030年人口数据、身份识别和电子认证发展计划（展望至2035年）（简称第6号计划）》的总体目标是促进人口数据、身份识别和电子认证在各领域的强有力、全面和广泛​​发展和应用，以推动国家数字化转型，并有效服务于数字政府、数字经济和数字社会三大支柱。到2030年，该计划的核心平台和工具将全部建成，确保公民和企业能够便捷、快速、安全地使用数字服务，不受行政区划限制，无需依赖纸质文件和繁琐的行政程序。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=800&ssl=1&quality=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -74,7 +74,7 @@
 
 越通社河内——越南政府副总理胡国勇于2026年5月11日签发关于批准《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》计划（简称第06号方案计划）的第826/QĐ-TTg号决定。 该方案的总体目标是推动人口数据、身份识别及电子认证应用全面且深度融入所有领域，有助于促进国家数字化转型进程，服务于数字政府、数字经济、数字社会三大支柱，成功实施越共十四大、中央政治局和政府的相关决议和计划。 到2030年，确保公民和企业能够获得便捷、快速、安全的数字服务，成功建设跨部门的国家人口数据生态系统，有效开发“准确、齐全、干净、鲜活、统一、共享”的数据，服务于经济社会发展事业和国家治理工作，推动越南发展成为拥有先进科技和创新潜力及能力的国家，跻身领先中等偏上收入国家之列。 从2026-2030年阶段，该计划将集中实现以下6个具体目标，包括服务于办理行政手续，提供在线公共服务，革新指导与治理模式；促进数字经济和数字社会发展；服务于数字公民的发展；扩建基础设施，完善数据的创建、连接、挖掘与补充生态系统；保障社会福利，服务于打击犯罪，维护国家安全及社会秩序；为科学研究与创新提供服务。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tPf2Tq-ze2XXeAtDr1pdaCXIx46TzwoKB5EPpz53RRDT1hzp0cGq4OdDXJKMSchN_OYQtd7VwA5iS6JUubpFUoiXT4WthKtXFwrOCIiKH_GA5d2iW_A2m-_NpcpEuzn8Sw/vnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg"></div><p align="center"><em>vnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPf2Tq-ze2XXeAtDr1pdaCXIx46TzwoKB5EPpz53RRDT1hzp0cGq4OdDXJKMSchN_OYQtd7VwA5iS6JUubpFUoiXT4WthKtXFwrOCIiKH_GA5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg.avif&q=75" alt="vnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg"></div><p align="center"><em>vnanet-potal-ha-noi-pha-rao-dia-gioi-voi-thu-tuc-hanh-chinh-8732518.jpg</em></p>
 
 到2035年，越南致力于发展成为全面可持续发展的数字国家，其中，民众与政府间的所有交易均在数字环境中进行。图自越通社
 
@@ -90,7 +90,7 @@
 
 越通社河内——值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日晚，越南电视台（VTV）与河内市、胡志明市、海防市、岘港市、奠边省和得乐省等6个省市的党组织、政府和人民联合举办特别艺术晚会“胜利信念。越共中央总书记、国家主席苏林在河内主会场出席活动。 活动分为三章：正义信念、人力信念和民心信念。历史故事通过讲述与互动、情景再现、历史见证人交流以及专题报道相结合的形式呈现。 主会场设在河内市巴亭坊万春花园的“决死为祖国决生”纪念碑前。在这里，艺术节目内容唤起人们对首都军民在战火纷飞的60个昼夜中英勇战斗精神的记忆，生动展现“决死为祖国决生”的意志。 胡志明市分会场设在安富东战区传统纪念馆。节目通过实景展示和多种艺术表现形式，讲述革命在人民扶持和庇护下顽强生存、发展的故事，突出抗战岁月中民心所凝聚的力量。 在海防市大剧院，节目再现了1946年11月发生在这座港口城市大剧院的英勇而悲壮的战斗，进一步彰显了人们对军民力量和组织作战能力的信念。 岘港市选择9·2纪念碑作为电视直播分会场的举办场地。该分会场的政论艺术节目带领观众重温广南地区军民悲壮的抗战历程，展现了当地人民从抗战初期便坚守阵地、英勇不屈的精神。 得乐省分会场展现了西原地区的历史印记和文化特色，突出南北中部团结一心、军民鱼水情深，以及对全民大团结力量的信念。节目再现了南进部队与西原各族同胞并肩作战的故事。 位于奠边省的奠边府博物馆延续了节目的历史叙事脉络，以奠边府大捷这一历史里程碑为主题。该分会场的故事彰显了越南人民军的成长壮大，以及人民战争态势的力量。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbanMw21909OStYM8TmoE-e7mAANbYQpk6r7yQSgP06zkG/vnanet_vet1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_vet1.jpg"></div><p align="center"><em>vnanet_vet1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbanMw21909OStYM8TmoE-e7mAANbYQpk6r7yQSgP06zkG%2Fvnanet_vet1.jpg.avif&q=75" alt="vnanet_vet1.jpg"></div><p align="center"><em>vnanet_vet1.jpg</em></p>
 
 越共中央总书记、国家主席苏林在河内主会场出席活动。图自越通社
 
@@ -104,7 +104,7 @@
 
 *2026-12-19 23:14｜更新：2026-12-19 23:17｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFQ9Xk48japvJ2yCzdies2doXBcGclguDNzam-04wfvJw/vnanet_tctu.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFQ9Xk48japvJ2yCzdies2doXBcGclguDNzam-04wfvJw%2Fvnanet_tctu.jpg.webp&q=75"></div>
 
 越通社海防——值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。 中央书记处常务书记陈锦秀对看到尽管已近百岁高龄，但苏红峰老战士（1927年出生，居住在海安坊）和潘福老战士（1930年出生）依然头脑清晰、精神愉快表示欣慰。陈锦秀祝愿两位老人生活愉快、健康长寿，同时聆听两位亲历者讲述朴实而深情的故事，重温80年前全国抗战时期的历史。 在向两位老人赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》时，中央书记处常务书记陈锦秀与历史见证人共同回顾了民族英勇的斗争历史，肯定了党的英明领导、胡志明主席在全民、全面、长期抗战中的作用，以及全民大团结的力量；表达了对为祖国献身的英雄烈士、同胞和同志的感恩与缅怀。 苏红峰老人是八月革命前参加革命的干部、伤残军人。他在1945年八月革命前便投身革命活动。在抗法战争期间，他于1954年4月1日在奠边府战场作战时负伤。 潘福老人在1945年八月革命前便参加革命活动，曾是白藤支队的一名战士。（完）
 

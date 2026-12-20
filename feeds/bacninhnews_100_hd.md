@@ -2084,13 +2084,13 @@ Ecolife 安忠项目正在加快施工进度。
 
 （北宁报网）12月15日上午，北宁市青年联合会同大黄山Opera Wedding Palace活动中心配合为当地七对青年、工人和劳动者举办2026年“百年之约”集体婚礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fdam-cuoi-co-su-chuc-phuc-cua-gia-dinh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/dam-cuoi-co-su-chuc-phuc-cua-gia-dinh.jpg?w=1200&ssl=1&quality=75"></div>
 
 新郎郑贵龙与新娘将氏姮在集体婚礼上与双方父母合影。
 
 这是北宁市青年联合会首次与大黄山Opera Wedding Palace活动中心配合在北宁举办集体婚礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftrao-qua-va-giay-chung-nhan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/trao-qua-va-giay-chung-nhan.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市青年联合会领导向新郎郑维强和新娘谢芳定赠送礼物，祝贺他们新婚快乐。
 

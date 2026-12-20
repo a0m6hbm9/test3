@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T00:33:08+00:00</updated>
+  <updated>2026-12-20T01:22:05+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570</id>
+    <title>Two people charged over shooting in Victoria's Gippsland region</title>
+    <updated>2026-12-20T01:22:05+00:00</updated>
+    <author>
+      <name>Madeleine Stuchbery</name>
+    </author>
+    <content type="html"><![CDATA[<p>A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570"/>
+    <summary>A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.</summary>
+    <category term="Police"/>
+    <published>2026-12-20T01:22:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122</id>
+    <title>Aussie Molly Picklum wins back-to-back surfing world titles</title>
+    <updated>2026-12-20T01:04:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122"/>
+    <summary>Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.</summary>
+    <category term="Surfing"/>
+    <category term="Sport"/>
+    <published>2026-12-20T01:04:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026</id>
     <title>The 89-year-old knitter defying gender roles</title>
@@ -29,7 +55,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530</id>
-    <title>Roger Cook vows to double down on housing after his 'toughest' year</title>
+    <title>Roger Cook eyes rare fourth Labor term despite 'toughest' year in office</title>
     <updated>2026-12-20T00:15:20+00:00</updated>
     <author>
       <name>Courtney Withers</name>
@@ -358,31 +384,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-19T20:54:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374</id>
-    <title>Diver leaves wine bottles to age offshore in DIY project</title>
-    <updated>2026-12-19T20:42:04+00:00</updated>
-    <author>
-      <name>Declan Bowring</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374"/>
-    <summary>A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.</summary>
-    <category term="Human Interest"/>
-    <category term="Outdoor Recreational Activities"/>
-    <published>2026-12-19T20:42:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930</id>
-    <title>Prosecco recalled after it was wrongly labelled alcohol-free</title>
-    <updated>2026-12-19T20:16:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930"/>
-    <summary>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.</summary>
-    <category term="Alcoholic Drinks"/>
-    <published>2026-12-19T20:16:17+00:00</published>
   </entry>
 </feed>

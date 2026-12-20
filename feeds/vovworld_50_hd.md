@@ -708,7 +708,7 @@ Thứ năm, 17/12/2026, 22:10
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=1200&ssl=1&quality=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -730,7 +730,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -1046,7 +1046,7 @@ Thứ năm, 10/12/2026, 18:16
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1556,11 +1556,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 

@@ -1,3 +1,23 @@
+### Hamas accuses Eisenkot of disregarding Gaza ceasefire
+
+*2026-12-20 09:07*
+
+added by RTHK
+
+Hamas accuses Eisenkot of disregarding Gaza ceasefire
+
+2026-12-20 HKT 09:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882195_1_20261220090753.jpg&q=75" alt='Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters'></div>
+
+Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters
+
+A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for "a very long time". Hamas political bureau member Bassem Naim called the premier's comments the day before "a blatant disregard for everything agreed upon with the Board of Peace", the body set up by US President Donald Trump to oversee the Washington-brokered truce. Saturday also saw Israeli strikes in Gaza that killed at least six Palestinians, including three members of the same family, according to emergency services and hospital sources. Eisenkot, who became prime minister this month, said on Friday while visiting areas on the border with the Gaza Strip that "this is a deployment that will last a very long time". "I do not see it ending in the foreseeable future, for one simple reason: The war objective that we defined in the first week of the war, dismantling the military and governing power of Islamic Jihad and Hamas, has not yet been achieved," he added. He has previously promised to end Hamas' rule over Gaza within 18 months, while the Israeli military has continued to strike the Palestinian territory since he came to office. On Saturday, the Israeli military said it had "struck a Hamas terrorist" in central Gaza. Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old niece were killed by "an Israeli strike targeting the Al-Maghazi refugee camp", Al-Aqsa Hospital in Deir el-Balah reported, adding that there were four wounded including a 12-year-old boy. Gaza's civil defence agency, which operates under Hamas authority, confirmed the toll, adding that the strike destroyed their home. "At two o'clock, I was shocked by a missile hitting the house without any prior warning. I got up and found my daughter martyred on her bed," Abdul Hamid Ismail, father of the teenager killed, told AFP. "I was working towards a dream and securing a future for her. All of a sudden, the dream and the joy ended for me and for Alma," he added. AFP footage showed relatives, including children, mourning over the bodies wrapped in shrouds on the hospital floor. The civil defence agency reported that a drone strike killed a Palestinian southwest of Deir el-Balah, and said Israeli forces killed one person in Beit Lahia with a tank shell. Al-Shifa Hospital in Gaza City said a man died from wounds sustained in a strike. The Israeli military said it had struck "a terrorist" in Gaza. It said the same thing regarding the incident outside Deir el-Balah, but could not immediately specify the person's affiliation. The military said it was checking the reports regarding Beit Lahia. Naim accused Eisenkot of wanting to "outflank the right wing and shift the battle toward an external enemy" amid fierce political clashes in Israel, with former premier Benjamin Netanyahu repeatedly attacking the legitimacy of the Eisenkot government. Israel's longest-serving leader has attacked the government for relying on the support of Arab-Israeli parties and has called repeated protests, including one on Saturday evening against the government. Hamas official Naim said his group remained "committed to everything that was agreed upon" in the ceasefire and called for its full implementation, including reconstruction of Gaza. The deal also calls for Hamas's disarmament and the demilitarisation of the Gaza Strip, alongside the gradual withdrawal of Israeli forces who currently control most of the territory. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### City edge closer to Arsenal; Newcastle crush Brentford
 
 *2026-12-20 07:54*
@@ -971,25 +991,5 @@ The 15-year-old girl charged in connection with the fatal attack on Jacky Liang 
 Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters
 
 A New York court on Thursday ordered the release of a 15-year-old suspect accused of helping to instigate a subway confrontation that led to the fatal beating of a Chinese chef, a killing that prompted increased security on the city's transit system and calls for tougher laws around prosecuting minors. Jacky Liang Jiecai, a 42-year-old immigrant, was attacked at a subway station in Brooklyn by three teenagers, aged 17, 15 and 12 at the time of the November 25 attack. He died of severe head injuries the following week, fuelling public outrage and protests organised by Asian Americans concerned about their safety. The girl has not been charged with participating in the fatal beating, but prosecutors allege she helped instigate the initial confrontation. She faces misdemeanour charges, including attempted assault. The girl, who appeared in family court one day before Liang's funeral, was released on condition that she remain at her home in Connecticut, leaving only when accompanied by her mother or another approved adult. In addition to her mother, the girl will be virtually supervised by non-profit Good Shepherd Services that provides child services in New York. The judge scheduled the next appearance for January 11. Surveillance footage showed the girl with long, ginger-dyed curls, but she appeared at the hearing with her hair cut short. Outside the courthouse, dozens of Asian Americans rallied, demanding prosecution of Liang's attackers. Because of their ages, both the girl and the younger boy are being tried in family court. The boy faces a maximum of 18 months in detention if convicted. Prosecutors have charged the 17-year-old, who will be tried as an adult, with second-degree murder and manslaughter. The girl's mother, Mary Ann Gay, told the judge that her daughter would receive home tutoring starting on Monday and would not attend school for safety reasons. The judge said the girl should not return to Brooklyn. "She won't be coming here. Trust me. No more," Gay replied. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### No serious negotiations with US underway: Iran
-
-*2026-12-18 07:39*
-
-added by RTHK
-
-No serious negotiations with US underway: Iran
-
-2026-12-18 HKT 07:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881983_1_20261218073918.jpg&q=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
-
-Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
-
-Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign Minister Abbas Araghchi said in an interview with state TV on Thursday. Reiterating Iran's position that no solution for the Iran-US war can be achieved without Tehran's conditions being met, Araghchi added Iran could adopt stricter conditions if the pressure on Tehran, which is facing a US naval blockade, becomes stronger. The United States and Israel attacked Iran on February 28, prompting Tehran to launch strikes against Israel and Gulf states hosting US military bases. The conflict has drawn in countries across the region, disrupted shipping and pushed up global energy prices. Iran has insisted the US must meet seven conditions set out in a June interim agreement before the Strait of Hormuz can reopen and negotiations resume. Araghchi said on Thursday that no serious negotiation process is underway currently with the US, due to two reasons: "They depend to a big extent on these sanctions, in which they will soon be disappointed and that there is confusion in the White House." "Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change," the Iranian diplomat added. (Reuters)
 
 Edited by Cecil Wong

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T00:23:09.991000+00:00</updated>
+  <updated>2026-12-20T01:15:09.629000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/35chlp1l9xoaq</id>
+    <title>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!</title>
+    <updated>2026-12-20T01:15:09.629000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+</p>]]></content>
+    <link href="https://cofacts.tw/article/35chlp1l9xoaq"/>
+    <summary>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!</summary>
+    <published>2026-12-20T01:15:09.629000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/o8h3tw1odrxl</id>
+    <title>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr</title>
+    <updated>2026-12-20T01:06:36.234000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/o8h3tw1odrxl"/>
+    <summary>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr</summary>
+    <published>2026-12-20T01:06:36.234000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3usou83obgqx5</id>
     <title>https://www.expertrition.tw/</title>
@@ -1961,31 +1987,5 @@
     <link href="https://cofacts.tw/article/aDkFjKIBEY7yIwhpRtM6"/>
     <summary>圖片來源:Getty Creative,圖片僅為示意</summary>
     <published>2026-12-19T01:58:05.617000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3futty4fog1hf</id>
-    <title>https://www.facebook.com/share/r/1DPoakhhNe/</title>
-    <updated>2026-12-19T01:33:27.093000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1DPoakhhNe/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3futty4fog1hf"/>
-    <summary>https://www.facebook.com/share/r/1DPoakhhNe/</summary>
-    <published>2026-12-19T01:33:27.093000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/19zum7f9la18g</id>
-    <title>https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr</title>
-    <updated>2026-12-19T01:19:10.180000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/19zum7f9la18g"/>
-    <summary>https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr</summary>
-    <published>2026-12-19T01:19:10.180000+00:00</published>
   </entry>
 </feed>

@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-20 HKT 08:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882194_1_20261220083507.jpg?w=1200&ssl=1&quality=75" alt="中式隊列步操亮相升旗儀式。（新華社）"></div><p align="center"><em>中式隊列步操亮相升旗儀式。（新華社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882194_1_20261220083507.jpg&q=75" alt="中式隊列步操亮相升旗儀式。（新華社）"></div><p align="center"><em>中式隊列步操亮相升旗儀式。（新華社）</em></p>
 
 澳門特別行政區政府，上午在金蓮花廣場，舉行升旗儀式，慶祝澳門回歸祖國27周年。 中式隊列步操，首次亮相澳門回歸紀念日的升旗儀式。 編輯：羅宇光
 
@@ -22,7 +22,7 @@ added by RTHK
 
 2026-12-20 HKT 08:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882193_1_20261220081741.jpg?w=1200&ssl=1&quality=75" alt="李家超上午抵達機場，出發前往北京述職，會向國家領導人匯報香港各方面最新情況。（陳韋丞攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882193_1_20261220081741.jpg&q=75" alt="李家超上午抵達機場，出發前往北京述職，會向國家領導人匯報香港各方面最新情況。（陳韋丞攝）"></div>
 
 李家超上午抵達機場，出發前往北京述職，會向國家領導人匯報香港各方面最新情況。（陳韋丞攝）
 
@@ -40,11 +40,11 @@ added by RTHK
 
 2026-12-20 HKT 07:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882192_2_20261220083835.jpg?w=1200&ssl=1&quality=75" alt="天文台預測，本港今早市區氣溫普遍下降至10度左右，而新界再低一、兩度。（任浩鋒攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882192_2_20261220083835.jpg&q=75" alt="天文台預測，本港今早市區氣溫普遍下降至10度左右，而新界再低一、兩度。（任浩鋒攝）"></div>
 
 天文台預測，本港今早市區氣溫普遍下降至10度左右，而新界再低一、兩度。（任浩鋒攝）
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882192_1_20261220082545.jpg?w=1200&ssl=1&quality=75" alt="截至早上7時半，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。（天文台網頁圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882192_1_20261220082545.jpg&q=75" alt="截至早上7時半，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。（天文台網頁圖片）"></div>
 
 截至早上7時半，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。（天文台網頁圖片）
 
@@ -62,7 +62,7 @@ added by RTHK
 
 2026-12-20 HKT 06:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882190_1_20261220065022.jpg?w=1200&ssl=1&quality=75" alt="天文台錄得最低氣溫10.4度，是入冬以來的最低紀錄。（天文台網站截圖）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882190_1_20261220065022.jpg&q=75" alt="天文台錄得最低氣溫10.4度，是入冬以來的最低紀錄。（天文台網站截圖）"></div>
 
 天文台錄得最低氣溫10.4度，是入冬以來的最低紀錄。（天文台網站截圖）
 
@@ -80,7 +80,7 @@ added by RTHK
 
 2026-12-20 HKT 06:21
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882189_1_20261220062140.jpg?w=1200&ssl=1&quality=75" alt="警方出動水砲車驅散示威者。（路透社）"></div><p align="center"><em>警方出動水砲車驅散示威者。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882189_1_20261220062140.jpg&q=75" alt="警方出動水砲車驅散示威者。（路透社）"></div><p align="center"><em>警方出動水砲車驅散示威者。（路透社）</em></p>
 
 以色列特拉維夫有數千名右翼支持者，響應前總理內塔尼亞胡號召上街，抗議現任總理艾森科特領導的新政府，觸發警民衝突。 以色列警方表示，示威者擲石和放煙花，又在馬路上縱火，至少六名警員受傷。路透社報道，示威者在特拉維夫的主要公路縱火，警方出動水砲車驅散。 內塔尼亞胡較早時透過視像向民眾發表講話，批評艾森科特領導的新政府充滿謊言、欺騙與背信棄義，呼籲支持者繼續抗議，直至推翻新政府，又重申政府的組成不應該包含阿拉伯裔政黨，而是需要穩固的猶太人多數。 編輯：許敬軒
 
@@ -96,7 +96,7 @@ added by RTHK
 
 2026-12-20 HKT 05:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882188_1_20261220055532.jpg?w=1200&ssl=1&quality=75" alt="截至清晨5時半 天文台錄得最低10.5度的入冬最低紀錄"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882188_1_20261220055532.jpg&q=75" alt="截至清晨5時半 天文台錄得最低10.5度的入冬最低紀錄"></div>
 
 寒冷天氣警告和強烈季候風信號生效。截至清晨5時半，天文台錄得最低氣溫10.5度，是入冬以來的最低紀錄。 天文台在特別天氣提示中表示，受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動人士請留意天氣變化，注意安全及天氣警告和提示信息。 編輯：許敬軒
 
@@ -110,7 +110,7 @@ added by RTHK
 
 2026-12-20 HKT 05:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882187_1_20261220055131.jpg?w=1200&ssl=1&quality=75" alt="美軍在東太平洋打擊販毒船 船上三人獲救"></div><p align="center"><em>美軍在東太平洋打擊販毒船 船上三人獲救</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882187_1_20261220055131.jpg&q=75" alt="美軍在東太平洋打擊販毒船 船上三人獲救"></div><p align="center"><em>美軍在東太平洋打擊販毒船 船上三人獲救</em></p>
 
 美軍在東太平洋打擊一艘販毒船，船上三人獲救。 美軍南方司令部表示，美軍西半球聯合特遣部隊星期五對一艘在東太平洋既定販毒路線上的船隻，實施打擊。南方司令部隨後通知海岸警衛隊，搜救三名毒品恐怖份子。 華爾街日報引述美國和哥倫比亞官員說，三人被附近一艘商船救起，及後轉移至美國海岸警衛隊的巡邏艦。海岸警衛隊證實，三人已被轉移至艦上，將會與哥倫比亞方面協調移交工作。 編輯：許敬軒
 
@@ -126,7 +126,7 @@ added by RTHK
 
 2026-12-20 HKT 05:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882186_1_20261220054739.jpg?w=1200&ssl=1&quality=75" alt="朝鮮勞動黨第九屆中央委員會第三次全會，星期六舉行第二日會議。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882186_1_20261220054739.jpg&q=75" alt="朝鮮勞動黨第九屆中央委員會第三次全會，星期六舉行第二日會議。（路透社）"></div>
 
 朝鮮勞動黨第九屆中央委員會第三次全會，星期六舉行第二日會議。（路透社）
 
@@ -230,7 +230,7 @@ added by RTHK
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882180_1_20261220033240.jpg&q=75" alt="巴黎有大批警員戒備。(路透社)"></div><p align="center"><em>巴黎有大批警員戒備。(路透社)</em></p>
 
-法國全國多處星期六再有示威，抗議生活成本高漲，部分演變成警民衝突，警方發射催淚氣體驅散，內政部長努內茲表示，至少660人被捕。 內政部估計，全國共有73000人上街，其中巴黎有5500人，當局部署7萬名警員和安保人員維持秩序。雖然未傳出嚴重暴力或搶劫事件，但在馬賽、里昂等城市，都有幾十至幾百人規模的民眾遊行。 自10月17日的示威演變成騷亂以來，法國一直處於高度戒備狀態，雖然近期參與抗議的人數大幅減少，但努內茲日前表示，有人號召民眾周末再次干擾巴黎、里昂、馬賽等地的公共生活，加上臨近聖誕，當局已做好應對的準備，巴黎很多商店與銀行以木板封住櫥窗。 路透社報道，由於大量旅客取消行程，巴黎的高檔酒店近期要減價促銷。 編輯：許敬軒
+法國全國多處星期六再有示威，抗議生活成本高漲，部分演變成警民衝突，警方發射催淚氣體驅散，內政部長努內茲表示，至少660人被捕。 內政部估計，全國共有73000人上街，其中巴黎有5500人，當局部署7萬名警員和安保人員維持秩序。雖然未傳出嚴重暴力或搶劫事件，但在馬賽、里昂等城市，都有幾十至幾百人規模的民眾遊行。 自10月17日的示威演變成騷亂以來，法國一直處於高度戒備狀態，雖然近期參與抗議的人數大幅減少，但努內茲日前表示，有人號召民眾周末再次干擾巴黎、里昂、馬賽等地的公共生活，加上臨近聖誕，當局已做好應對準備，巴黎很多商店與銀行以木板封住櫥窗。 路透社報道，由於大量旅客取消行程，巴黎的高檔酒店近期要減價促銷。 編輯：許敬軒
 
 
 ---
@@ -372,13 +372,13 @@ added by RTHK
 
 
 ---
-### 劍橋校監涉嚴重不當行為指控受查　承認曾雙方合意親吻成年男學生
+### 劍橋校監受查已暫停部分職責　稱願為失誤承責但否認作出不當行為
 
 *2026-12-20 00:22*
 
 added by RTHK
 
-劍橋校監涉嚴重不當行為指控受查 承認曾雙方合意親吻成年男學生
+劍橋校監受查已暫停部分職責 稱願為失誤承責但否認作出不當行為
 
 2026-12-20 HKT 00:22
 

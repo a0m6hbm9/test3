@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T00:51:47+00:00</updated>
+  <updated>2026-12-20T01:06:55+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,16 @@
     <published>2026-12-20T00:49:44+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Jack Lowden would have made a tremendous Bond, says Slow Horses author</title>
+    <updated>2026-12-20T01:06:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.</summary>
+    <published>2026-12-20T01:06:55+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
     <updated>2026-12-19T10:21:20+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
     <published>2026-12-19T11:30:36+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
-    <updated>2026-12-19T13:01:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
-    <published>2026-12-19T13:01:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>

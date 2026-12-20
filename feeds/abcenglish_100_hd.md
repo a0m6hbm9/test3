@@ -1,3 +1,23 @@
+### Two people charged over shooting in Victoria's Gippsland region
+
+*2026-12-20 01:22｜Madeleine Stuchbery*
+
+A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.
+
+標籤：Police
+
+
+---
+### Aussie Molly Picklum wins back-to-back surfing world titles
+
+*2026-12-20 01:04*
+
+Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
+
+標籤：Surfing、Sport
+
+
+---
 ### The 89-year-old knitter defying gender roles
 
 *2026-12-20 00:33｜Isabella Garrido*
@@ -8,7 +28,7 @@ Jim Woods learned to knit as a young boy. He now uses his needle skills to make 
 
 
 ---
-### Roger Cook vows to double down on housing after his 'toughest' year
+### Roger Cook eyes rare fourth Labor term despite 'toughest' year in office
 
 *2026-12-20 00:15｜Courtney Withers*
 
@@ -225,23 +245,3 @@ A paramedic has detailed the "traumatic experience" of being told to "dump" a pa
 With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.
 
 標籤：Cricket、Sport
-
-
----
-### Diver leaves wine bottles to age offshore in DIY project
-
-*2026-12-19 20:42｜Declan Bowring*
-
-A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.
-
-標籤：Human Interest、Outdoor Recreational Activities
-
-
----
-### Prosecco recalled after it was wrongly labelled alcohol-free
-
-*2026-12-19 20:16*
-
-The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
-
-標籤：Alcoholic Drinks

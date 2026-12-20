@@ -1,3 +1,35 @@
+### My Legacy网站明年1月4日起 不再保存用户遗嘱与身后事安排等资料
+
+*2026-12-20 09:00｜胡洁梅*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefef42e8fe61112e2d94a7e8a8ff701ca237db44ac775fd6e752d8711ffca2ae%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="公共服务署答复《联合早报》询问时说，推出My Legacy@LifeSG的主要目的是把遗产规划信息和政府服务集中在一个平台，方便引导人民进行遗产规划。 （档案照片）"></div><p align="center"><em>公共服务署答复《联合早报》询问时说，推出My Legacy@LifeSG的主要目的是把遗产规划信息和政府服务集中在一个平台，方便引导人民进行遗产规划。 （档案照片）</em></p>
+
+从明年1月4日起，一站式政府网站My Legacy将不再保存用户输入的个人资料、身后事安排及 遗嘱 记录。
+
+想保留这些资料的用户应在明年1月4日前，登录网站（ mylegacy.life.gov.sg ）下载资料。
+
+公共服务署 答复《联合早报》询问时说，推出My Legacy@LifeSG的主要目的是把遗产规划信息和政府服务集中在一个平台，方便引导人民进行遗产规划。
+
+当局检讨后，决定停止让用户保存个人资料、身后事安排和遗嘱记录，因为如果用户未定期更新资料，这些资料日后可能会过时，或与官方记录不符。
+
+保存在My Legacy网站的个人资料也可能被误解为正式或具有法律约束力的记录，而引发后续纠纷。例如，My Legacy上的遗嘱记录不能替代经正式签署的实体遗嘱正本，遗嘱正本才是获法律认可的文件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Feeb97c8810d4089b1a345d47273843564824131dcb64fef2d7079bc9003829dc&q=75" alt="越来越多丧家 选办“一日丧礼”"></div><p align="center"><em>越来越多丧家 选办“一日丧礼”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3b1ee67b3144474ccbc98e739c4e066e4611ce851ddcdb8eaf54573da49a153&q=75" alt="理财锦囊：人生最后一笔开销 预留1万元够吗？"></div><p align="center"><em>理财锦囊：人生最后一笔开销 预留1万元够吗？</em></p>
+
+发言人指出，保存功能的使用率也相当低。在29万3000名用户中，仅有8.5%曾使用平台的功能来保存记录。因此，My Legacy接下来将着重于提供来自权威机构的信息。用户仍然可通过平台查阅 持久授权书 （Lasting Power of Attorney，简称LPA）、预先护理计划（Advance Care Planning，简称ACP），以及公积金提名等官方记录。
+
+受影响用户已在今年8月12日、11月16日和30日，以及12月14日通过电邮和短信收到通知，可在明年1月4日之前下载他们的资料。他们可通过其他方式继续保存这些资料，包括直接与信任的家人或指定代表分享。当局目前不打算推出替代的保存服务。
+
+根据My Legacy网站，如果受影响用户不需要这些资料，就不必采取任何行动，系统在明年1月4日会自动删除资料。
+
+政府在2020年推出My Legacy@LifeSG网站（mylegacy.life.gov.sg），为人们提供遗产规划、死亡相关行政事宜的一站式信息和服务平台。
+
+標籤：遗嘱、公共服务署、科技、持久授权书
+
+
+---
 ### 蓝勾认证不等于保障 佳节网购慎防骗局
 
 *2026-12-20 07:00｜锦丹·安达娜丽*
@@ -410,33 +442,27 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 
 ---
-### AI能取代总理吗？黄循财总理：AI无法取代人情味 人类始终比机器珍贵
+### 知情人士：高通全球裁员或波及7%中国区员工
 
-*2026-12-19 20:35｜胡洁梅*
+*2026-12-20 09:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4c2f822ffcfb6aefb72d3dabd4adbe311d3f4d62d150305cc2a05b35100a32e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄总理星期六（12月19日）在脸书说：“AI可以从多方面帮助人们，但我不认为AI可以取代总理，或者说不可以取代人情味，人类始终比机器更珍贵。” （取自黄循财总理脸书）"></div><p align="center"><em>黄总理星期六（12月19日）在脸书说：“AI可以从多方面帮助人们，但我不认为AI可以取代总理，或者说不可以取代人情味，人类始终比机器更珍贵。” （取自黄循财总理脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97fa38d43ab94bff388863fd189ebeb5ea11efc6efff79fa9e5dd1b9997ac61f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="有中国媒体引述消息报道，美国晶片巨头高通（Qualcomm）本轮裁员计划预计涉及7%的中国区员工。图为11月5日，中国上海进博会高通展台上的公司标志。 （路透社）"></div><p align="center"><em>有中国媒体引述消息报道，美国晶片巨头高通（Qualcomm）本轮裁员计划预计涉及7%的中国区员工。图为11月5日，中国上海进博会高通展台上的公司标志。 （路透社）</em></p>
 
-人工智能走入各行各业，甚至衍生出AI主播等角色，那这个看似万能的科技能取代总理吗？
+美国晶片巨头高通（Qualcomm）证实在全球范围内裁员。有中国媒体引述消息报道，裁员计划预计涉及7%的中国区员工。
 
-黄循财 总理星期六（12月19日）在个人社交媒体发布以“随你问”（Ask Me Anything）为主题的 视频 ，回应网民提出的这道问题：AI是否能取代总理？
+高通星期五（12月18日）证实，正缩减全球员工规模，但未透露裁员人数及涉及部门。路透社10月曾报道，高通预计将裁减旗下英国晶片设计公司Alphawave约5%的员工。
 
-黄总理说：“AI可以从多方面帮助人们，但我不认为AI可以取代总理，或者说不可以取代人情味，人类始终比机器更珍贵。”
+中国媒体第一财经报道，这次人员调整也涉及高通中国区业务。有知情人士透露，该裁员计划已经在内部进行，调整与年度绩效考核、岗位匹配度及公司业务优先级有关，持续至2027年2月，预计涉及7%的员工比例。
 
-那如果不当总理，他又会选择哪一行呢？黄总理回应另一道网民问题时说，他应该会留在公共服务部门，继续从事政策工作。但如果要选择不一样的跑道，他应该会往音乐的兴趣发展。
+目前尚无高通中国区员工人数的正式公开统计。不过，据新浪财经、科技媒体“科技行者”等报道，高通中国区董事长孟朴今年9月透露，高通在中国的员工人数已从2018年的约3000人，增至6000多人。
 
-至于他如何松懈解压，黄循财回答网民时就例举阅读、听音乐或玩吉他这几种方式。
+若以6000人估算，本波中国区裁员人数约为420人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3fc77e061c21a9a47ac582ae3a7029b54674b0af1c32cdc69b0dbc1b6b8f7843&q=75" alt="黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险"></div><p align="center"><em>黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29d2fff1b28b4d9bbb47adca2380e56a6666eb8a4fd0bbe520478f1f1eb3dfc8&q=75" alt="高通证实全球裁员 英国子公司Alphawave料削减约5%员工"></div><p align="center"><em>高通证实全球裁员 英国子公司Alphawave料削减约5%员工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e479b80de20b7d204f8ee2b29811112117cda4aa3f2122e75fc9f037b4c3260&q=75" alt="黄循财总理：新加坡与加拿大互鉴经验 借助AI推动公共服务转型"></div><p align="center"><em>黄循财总理：新加坡与加拿大互鉴经验 借助AI推动公共服务转型</em></p>
+全球最大智能手机晶片制造商之一的高通本轮裁员之际，消费电子产品销售表现疲软，存储晶片价格高企也进一步抑制关键市场的需求。
 
-问及对2026年的交流活动感想时，黄总理表示很高兴能与来自各阶层的新加坡人见面，听大家分享个人故事，他也有机会尝试新事物。他更不忘为自己的社媒平台“打广告“，邀请公众通过平台留意他的贴文分享。
-
-也有网民想知道总理的人生座右铭，他说: “持续学习，无论做什么都要力求进步，追求卓越。”
-
-黄总理刚结束美国和加拿大访问行程，星期六（19日）至下星期二（22日）休假。副总理兼能源贸工部部长（贸易）颜金勇这段时间出任代总理。
-
-標籤：黄循财、总理
+標籤：晶片、裁员、中美
 
 
 ---
@@ -476,7 +502,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 王毅进一步说，要以两国元首重要共识为根本遵循，继续在涉及彼此核心利益和重大关切问题上坚定相互支持，不断深化发展战略对接，发挥好“零关税”举措对双边贸易投资的牵引作用，携手打造蒙内铁路繁荣带，推动两国各领域合作迈上新台阶，共同实现现代化。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77189c0343c8255cfc3005209d38c67771ad11ce45ebcaf91cc5d20ec360e2f1?w=1200&ssl=1&quality=75" alt="王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争"></div><p align="center"><em>王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77189c0343c8255cfc3005209d38c67771ad11ce45ebcaf91cc5d20ec360e2f1&q=75" alt="王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争"></div><p align="center"><em>王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争</em></p>
 
 王毅也表示，中国支持肯尼亚发挥联合国四大总部之一所在地的独特优势，在国际和地区事务中发挥更大作用，愿同肯尼亚加强多边协作，维护好中非和全球南方正当权益。
 
@@ -498,11 +524,11 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 纳瓦罗称特朗普政府担心中国介入美国中期选举
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b094c1992077a468b59690938c5509c6cc20bdb2d73ff82b4eaf383275870d4?w=1200&ssl=1&quality=75" alt="纳瓦罗称特朗普政府担心中国介入美国中期选举"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b094c1992077a468b59690938c5509c6cc20bdb2d73ff82b4eaf383275870d4&q=75" alt="纳瓦罗称特朗普政府担心中国介入美国中期选举"></div>
 
 特朗普重炒2020选举争议 指中国窃取2.2亿选民资料
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64093ba83a37316a9fe2626768ec4a4120b92926dbe90959f2231a782247494e?w=1200&ssl=1&quality=75" alt="特朗普重炒2020选举争议 指中国窃取2.2亿选民资料"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64093ba83a37316a9fe2626768ec4a4120b92926dbe90959f2231a782247494e&q=75" alt="特朗普重炒2020选举争议 指中国窃取2.2亿选民资料"></div>
 
 中国特稿：发展机遇多生活开销低 港青北上就业渐升温
 
@@ -516,7 +542,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-20 05:00｜戴庆成*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/227f8a5852ad32daf80771bd9cee2be1b1cdb8a48b9bb4b58d804e3d55dff588?w=1200&ssl=1&quality=75" alt="随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）"></div><p align="center"><em>随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F227f8a5852ad32daf80771bd9cee2be1b1cdb8a48b9bb4b58d804e3d55dff588%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）"></div><p align="center"><em>随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）</em></p>
 
 “虽然在大陆企业工作的收入暂时还比不上香港，但我仍然倾向到大陆打工。”
 
@@ -526,7 +552,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 她说：“如果我要在香港的中环、尖沙咀这些地方上班，租房的压力是很大的。在深圳或者广州的话，基本上只须支付香港三分之一的租金，就可以有一个比较宽敞、舒适的居住环境。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34bd309fdad17b4c0af461fb4908309735f35de44eb42caeee54b8693f509d52?w=1200&ssl=1&quality=75" alt="香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）"></div><p align="center"><em>香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34bd309fdad17b4c0af461fb4908309735f35de44eb42caeee54b8693f509d52&q=75" alt="香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）"></div><p align="center"><em>香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）</em></p>
 
 尹嘉宝透露，目前她在大陆企业工作，实际到手的收入相信不及香港，但公司提供住房补贴、员工食堂及接驳班车等福利，加上当地餐饮和交通开销较低，综合计算下来，在大陆工作对她反而更具吸引力。
 
@@ -548,7 +574,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 例如公司每月允许员工累计迟到30分钟，请假也能以小时为单位，无须每次请一整天假。她说：“我觉得香港公司可能会更严格地跟随规章制度，而大陆公司在处理上会更有人情味一些。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0e254234f22510aa885c6077e7cba9880e9c2bc773c3bcb813653ed366736e0?w=1200&ssl=1&quality=75" alt="23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）"></div><p align="center"><em>23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0e254234f22510aa885c6077e7cba9880e9c2bc773c3bcb813653ed366736e0&q=75" alt="23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）"></div><p align="center"><em>23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）</em></p>
 
 另一方面，广州的生活开销比香港低，也在一定程度上弥补了薪酬差距。陈晋菲举例说，以往在香港上班，每天交通费接近50港元（约8.32新元），在广州每天来回公司的交通费则不足10元人民币（约1.94新元）。
 
@@ -594,7 +620,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 首先是大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c98fbd75529dd4d2a74b69ef00123a348f44a742cc2bbbfeebded137e1cca92?w=1200&ssl=1&quality=75" alt="香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）"></div><p align="center"><em>香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c98fbd75529dd4d2a74b69ef00123a348f44a742cc2bbbfeebded137e1cca92&q=75" alt="香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）"></div><p align="center"><em>香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）</em></p>
 
 其次是香港部分专业领域的竞争白热化。蔡思行以大专学界为例说，近年香港助理教授或以上职位，基本上已呈现非英美名校博士难以成功申请到的局面。
 
@@ -608,13 +634,13 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 他说：“若当局能穿针引线，由已在大陆扎根的港青以过来人身份，分享真实的职场文化、租房避坑和生活经验，并建立跨行业的港青导师制，提供实质的职场引导，将有助于建立品牌效应，进一步打造港青在大陆就业的快速通道。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6a247038d9e8403ea5638f5264c1979531907fcc42b5d5ac25f4931500211ae?w=1200&ssl=1&quality=75" alt="香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）"></div><p align="center"><em>香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6a247038d9e8403ea5638f5264c1979531907fcc42b5d5ac25f4931500211ae&q=75" alt="香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）"></div><p align="center"><em>香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）</em></p>
 
 香港中文大学政务与政策科学学院讲师孔永乐接受《联合早报》访问时指出，“大湾区青年就业计划”对参与机构、工作地点、工时及职务性质等均有不少限制。但香港“Z世代”青年对工作有着截然不同的定义与追求，他们普遍渴望拥有更高的自由度与弹性，抗拒繁琐的制度束缚，部分青年也倾向在求职过程中掌握更大的自主权，因而宁愿选择自行寻找合适的工作。
 
 他认为，香港大学生毕业后随即到大陆工作是一项重大的转变。“过去几年我在大学期间观察到，不少大学生均希望有机会参访大陆知名企业，但真正亲身走访过这些企业的学生并不多。两地政府可以更主动邀请大陆企业走进香港的大学举办更多专题讲座，让港青掌握充分的资讯，作出更合适的职业选择。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eda0225d2360bca5fce27127fd8ff730d7ee77f406b4dc43bb235fe399bd3bc?w=1200&ssl=1&quality=75" alt="（插图：张进培）"></div><p align="center"><em>（插图：张进培）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eda0225d2360bca5fce27127fd8ff730d7ee77f406b4dc43bb235fe399bd3bc&q=75" alt="（插图：张进培）"></div><p align="center"><em>（插图：张进培）</em></p>
 
 標籤：香港、中国、深圳
 
@@ -772,31 +798,29 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 
 ---
-### 巴西拟发行更多人民币熊猫债 以扩大全球影响力
+### 古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”
 
-*2026-12-19 19:26｜联合早报*
+*2026-12-20 09:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Face75ac7ada242b14964a1b5cc8bb910feae50a93c053443104f68df09229c25%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债务市场的影响力。图为巴西总统卢拉星期二（12月15日）在美国迈阿密举行的二十国集团（G20）峰会后进行的记者会上发言。 （路透社）"></div><p align="center"><em>由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债务市场的影响力。图为巴西总统卢拉星期二（12月15日）在美国迈阿密举行的二十国集团（G20）峰会后进行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F164172c70d1d8b981df529660c05bc2e203e593982d8e47d0e560a4460375cfc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国自1962年起对古巴实施贸易禁运，今年又加码石油封锁，令当地陷入数十年来最严峻的经济危机，公共服务濒临崩溃。图为12月15日，一名男子在哈瓦那取水。 （路透社）"></div><p align="center"><em>美国自1962年起对古巴实施贸易禁运，今年又加码石油封锁，令当地陷入数十年来最严峻的经济危机，公共服务濒临崩溃。图为12月15日，一名男子在哈瓦那取水。 （路透社）</em></p>
 
-由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债市的影响力。
+面对美国总统特朗普接连放话与制裁施压，古巴总统迪亚斯-卡内尔星期六（12月19日）在立法会期闭幕日发表强硬讲话，警告任何袭击古巴的势力都将迎来“人间地狱”。
 
-据彭博社报道，根据巴西财政部星期五（12月18日）发布的2027年度融资计划，继2026年首次在中国债市发行熊猫债后，财政部计划重返中国市场，同时提高美元、欧元等币种的海外发债频率，并开展债务回购。
+不过他同时表示，古巴不愿与美方发生军事对抗，仍愿意通过严肃、负责任的对话化解部分分歧，并称哈瓦那已就“作战战区”作出部署。
 
-巴西国库署署长丹尼尔·莱亚尔（Daniel Leal）在巴西利亚向记者介绍，巴西的目标是每年都到中国债券市场融资。
+此前一天，特朗普在佛罗里达州回应记者关于推翻古巴领导人的提问时预测，古巴未来两年内将出现“非常戏剧性且积极”的变化，甚至“可能更快”，并称部分政权“别无选择，只能垮台”。美方多次夸口可“拿下”古巴、终结逾60年共产党统治。
 
-他表示，政府预计2027年在国际市场上总共发行约150亿美元（195亿新元）的债券，与今年的发行规模大致持平。
+自今年初美方在委内瑞拉采取行动，导致古巴盟友马杜罗下台并被美方控制后，华盛顿持续加码对古巴施压。今年1月，美方收紧能源封锁并切断委内瑞拉对古巴供油，随后对多数涉古巴官方往来实施制裁，严重冲击古巴外汇与财政收入。
 
-据介绍，尽管美元市场仍将是海外发债的主要重心，但巴西计划逐步将外债占联邦债务总额的比例提高至7%。财政部计划继续发行传统债券和可持续发展债券。
+美国国务院周五（18日）再对金融、制造与能源相关企业及个人祭出新一轮制裁。古巴经济部长同日宣布，2026年国内生产总值（GDP）预计萎缩约12%，旅游与采矿业受创，民生面临粮食短缺、饥饿加剧与频繁停电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15a065f39a1b056a6d2c4680811c68279e1b00f77a7b33ad6bf2da3c93835c79&q=75" alt="拉美国家首次进入中国债市融资 巴西发行45亿人民币熊猫债"></div><p align="center"><em>拉美国家首次进入中国债市融资 巴西发行45亿人民币熊猫债</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7083eeb269324e3d917477eb89afae01229c7aa1dcfcda8bd429b3d8b9704cb4&q=75" alt="古巴指美军侦察活动增加 更新防御计划加强战备"></div><p align="center"><em>古巴指美军侦察活动增加 更新防御计划加强战备</em></p>
 
-巴西参议院已批准政府提出的将国际市场年度发债上限提高至350亿美元的请求。莱亚尔曾表示，新的上限旨在为政府提供充足的灵活性。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25a5f179d0e1b16709a1c3b8229749c3b299943e0f1e63673be09e5c178b9c27&q=75" alt="特朗普：古巴未来两年将发生“非常积极”变化"></div><p align="center"><em>特朗普：古巴未来两年将发生“非常积极”变化</em></p>
 
-巴西财政部12月10日通报，巴西发行了39亿元人民币（7.57亿新元）的三年期熊猫债，以及6亿元人民币的五年期债券，由此成为首个进入中国境内债市融资的拉美国家。
+相关动向引发外界揣测，认为美军年底前或采取类似抓捕马杜罗的行动。媒体也称华盛顿正施压古巴高层流亡，并拟向关塔那摩湾增派海军陆战队举行军演。
 
-这次债券发行也是总统卢拉连任以来，巴西首次重返国际债务市场，推动了政府实现融资渠道多元化的努力。
-
-標籤：巴西、中国、财经看点、债券
+標籤：特朗普政府、古巴
 
 
 ---
@@ -804,7 +828,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-20 08:43｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3e8a98538a37a6d8f3055723c50cb74fcbad848cad2196f336748087e997b21?w=1200&ssl=1&quality=75" alt="12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）"></div><p align="center"><em>12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3e8a98538a37a6d8f3055723c50cb74fcbad848cad2196f336748087e997b21%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）"></div><p align="center"><em>12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）</em></p>
 
 美国副总统万斯星期六（12月19日）亮相年轻保守派盛会“美国转折点”（Turning Point USA）主办的“美国节”（AmericaFest）。他以职业摔角风格登场，在造势短片、频闪灯、配乐与烟火中走上主舞台，却在数分钟内遭遇疑似有组织的嘘声。
 
@@ -816,7 +840,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 对这位首位千禧一代副总统而言，在仍具主导力却民望承压的总统光环外建立独立人设，是迈向白宫的核心课题。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/55073d86598722c05c79c63d39eaec67e35d7850e0068e983380b3ea767d8c12?w=1200&ssl=1&quality=75" alt="万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”"></div><p align="center"><em>万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F55073d86598722c05c79c63d39eaec67e35d7850e0068e983380b3ea767d8c12&q=75" alt="万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”"></div><p align="center"><em>万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”</em></p>
 
 多场辩论暴露出保守派在伊朗战事、对以色列态度，以及处理爱泼斯坦文件上的不满。民调变化也引起关注。据耶鲁青年民调，万斯在23至29岁受访者中占21%，高于国务卿鲁比奥的15%。但在整体初选调查中，鲁比奥以28%微幅领先万斯的26%，选情胶着。
 
@@ -834,7 +858,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 土耳其东部5.7级地震 17次余震后展开搜救
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bec5a1f01af4240beb5c542e938a7046b2ad693b1e09edbc453c7f8123ad60c?w=1200&ssl=1&quality=75" alt="2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bec5a1f01af4240beb5c542e938a7046b2ad693b1e09edbc453c7f8123ad60c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）"></div>
 
 2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）
 
@@ -856,7 +880,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-20 07:14｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9c4fd3b381fde4f656b7fe09f451d336a6e863a1db65a2fe00d02698d484acd?w=1200&ssl=1&quality=75" alt="12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）"></div><p align="center"><em>12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9c4fd3b381fde4f656b7fe09f451d336a6e863a1db65a2fe00d02698d484acd%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）"></div><p align="center"><em>12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）</em></p>
 
 法国多座城市星期六（12月19日）爆发针对生活成本的抗议活动，打乱一年中最繁忙的购物时段之一。警方动用催泪瓦斯遏制示威，并逮捕662人。
 
@@ -884,7 +908,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 特拉维夫抗议再爆冲突 内坦亚胡促推翻新政府
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbeb66d12b4ba752e5021a6cc408172ee0d47bb87b9d5fdb4ad01d554f18668c?w=1200&ssl=1&quality=75" alt="12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbeb66d12b4ba752e5021a6cc408172ee0d47bb87b9d5fdb4ad01d554f18668c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）"></div>
 
 12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）
 
@@ -892,7 +916,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 据以色列警方通报，抗议者在现场投掷石块、燃放烟花并在道路上纵火。路透社画面显示，示威者一度在特拉维夫主干道点燃火堆，警方则动用水炮试图驱散人群。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b2814df8e374bdc027cdf55bbbf9c4dbfa1169dc5c7fb82fe166cf236b167c0?w=1200&ssl=1&quality=75" alt="示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）"></div><p align="center"><em>示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2814df8e374bdc027cdf55bbbf9c4dbfa1169dc5c7fb82fe166cf236b167c0&q=75" alt="示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）"></div><p align="center"><em>示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）</em></p>
 
 内坦亚胡周六通过视频向集会群众喊话，敦促支持者持续示威，直至推翻总理艾森科特领导的政府，并痛斥新执政团队“充满谎言、欺骗与背弃信任”。示威人群随后高喊“打倒恐怖分子”，扬言要拉下刚组建的艾森科特执政联盟。
 
@@ -902,11 +926,11 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/818ed972cff9339f8342b3c83a9847f902e757da91496fa6ddecf5e9edff9aff?w=1200&ssl=1&quality=75" alt="内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F818ed972cff9339f8342b3c83a9847f902e757da91496fa6ddecf5e9edff9aff&q=75" alt="内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧"></div>
 
 特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27?w=1200&ssl=1&quality=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27&q=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div>
 
 AI深伪假扮安全局行骗 乌克兰崛起为欧洲最大电诈之都
 
@@ -1093,40 +1117,6 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 黄敏珊现任英伟达物理人工智能（AI）平台产品与技术营销高级总监。曾和她共事的人说，她很少提及父亲，但有时公司还没宣布策略有变，她就先透露消息，让人知道她掌握公司机密。英伟达内部有人揣测黄敏珊可能是接班人选，但黄仁勋10月曾强调首席执行长的职位并非世袭。
 
 標籤：英伟达、黄仁勋、国会、晶片
-
-
----
-### 哈马斯高官批艾森科特公然无视加沙停火协议
-
-*2026-12-19 22:15｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）"></div><p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em></p>
-
-以色列新任总理 艾森科特 声称以军将在加沙地带停留很长一段时间后，哈马斯一名高级官员指责他公然无视加沙停火协议。
-
-法新社报道，哈马斯政治局成员纳伊姆（Bassem Naim）星期六（12月19日）说，艾森科特前一天的言论“公然无视与和平委员会达成的一切协议”。这个委员会由美国总统特朗普设立，负责监督这项由华盛顿斡旋的停火协议。
-
-本月就任总理的艾森科特星期五（12月18日）视察加沙边境地区时说：“这项部署将持续很长一段时间。”
-
-他补充说：“在可预见的未来，我看不到它结束的可能，原因很简单：我们在战争第一周设定的目标，即瓦解伊斯兰圣战组织和哈马斯的军事及执政能力，尚未实现。”
-
-艾森科特此前曾承诺在18个月内结束哈马斯对加沙的统治。自他上任以来，以军持续对这片巴勒斯坦领土发动袭击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf7a4483011e55d03c519cb9b8306640282eb0d0d0c445b492cd3a9a2653e3ba&q=75" alt="以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿"></div><p align="center"><em>以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b&q=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
-
-以军星期六称，在加沙中部“打击了一名哈马斯恐怖分子”。当地民防局和一家医院则说，以军打死至少五人，其中包括同一家庭的三名成员。
-
-在以色列国内政治冲突激烈之际，纳伊姆指责艾森科特企图“包抄右翼，并将战火转向外部敌人”。以色列前总理内坦亚胡也一再抨击艾森科特政府的合法性。
-
-纳伊姆表示，哈马斯仍“致力于履行停火协议中达成的一切内容”，并呼吁全面落实协议，包括重建加沙。
-
-停火协议还要求哈马斯解除武装、加沙地带实现非军事化，以及目前控制相关地区大部分土地的以军分阶段撤离。然而，协议的落实几乎毫无进展，加沙仍在等待国际稳定部队的进驻。
-
-法新社根据加沙卫生部数据统计，自2025年停火协议生效以来，以军已打死至少1756名巴勒斯坦人。同期，以军称有七名士兵和一名文职承包商丧生。
-
-標籤：以色列、加沙、哈马斯、艾森科特
 
 
 ---

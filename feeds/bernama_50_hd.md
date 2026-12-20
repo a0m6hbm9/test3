@@ -310,19 +310,11 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 ---
 ### 大马AI准备度排名跃升12位· 数码部：须发展本土AI能力
 
-*2026-12-19 11:24*
+*2026-12-19 11:24｜BERNAMA*
 
-|
+大马AI准备度排名跃升12位· 数码部：
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-19/12/2026 11:24 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b&q=75"></div>
 
 （布城19日马新社讯）在英国研究机构牛津洞察发布的《2026年政府人工智能（AI）准备度指数》中，马来西亚排名跃升12位，在196个国家中排名第26位，2025年排名为第38位。
 
@@ -354,7 +346,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 “这些措施配合国家整体发展方针，符合昌明经济的愿景，平衡三大核心重点，即AI治理、AI安全及AI经济。”
 
-KEYWORDS
+標籤：大马AI准备度排名跃升12位· 数码部：须发展本土AI能力、news malaysia
 
 
 ---
@@ -420,19 +412,11 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 ---
 ### 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
-*2026-12-18 18:30*
+*2026-12-18 18:30｜BERNAMA*
 
-|
+巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-18/12/2026 06:30 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"></div>
 
 （吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
 
@@ -440,13 +424,17 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 “巫统强调，最高理事会从未讨论任何策动‘掀屋顶’（组后门政府）的行动，或撤换国家最高领导层。”
 
-他今日在巫统大厦召开记者会时，这么说。
-
 他说，任何政党在全国大选周期进入最后阶段，也就是第5年时，开始讨论和评估政治决策。
 
 他说，此举实属惯常的做法，因为选举随时可能举行。
 
-KEYWORDS
+RelatedNews Recommended
+
+隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+
+Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
+
+標籤：巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战、news malaysia
 
 
 ---
@@ -1224,21 +1212,13 @@ AWING 的生态体系由四大商业解决方案构成：
 ---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
-*2026-12-17 11:26*
-
-商讯
-
-17/12/2026 11:26 AM
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+*2026-12-17 11:26｜BERNAMA*
 
 伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
 
 该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
 
 Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-全球对企业家财富的竞逐
 
 更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
 
@@ -1250,27 +1230,15 @@ Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante �
 
 国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
 
-将国际关注转化为本地机遇
-
 Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
 
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
-媒体联络
-
-如需了解更多信息，请联系：
-
-Sarah Nicklin
-
-集团公共关系与传播主管
-
 sarah.nicklin@henleyglobal.com
-
-+27 72 464 8965
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
---BERNAMA
+標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
 
 ---

@@ -1,3 +1,11 @@
+### SBS 廣東話新聞 (2026 年 12 月 20 日)
+
+*2026-12-20 12:11*
+
+2026 年 12 月 20 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【文化360】《廣州十三行》（三）
 
 *2026-12-20 10:00*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 07:00*
 
 Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 8 日)
-
-*2026-12-08 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbscantonese #cantonese

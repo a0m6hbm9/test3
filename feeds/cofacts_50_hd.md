@@ -1,3 +1,19 @@
+### 美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+
+*2026-12-20 01:15｜Cofacts 真的假的（社群查核資料）*
+
+美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+
+
+---
+### https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+
+*2026-12-20 01:06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+
+
+---
 ### https://www.expertrition.tw/
 
 *2026-12-20 00:23｜Cofacts 真的假的（社群查核資料）*
@@ -981,19 +997,3 @@ https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
 *2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
 
 你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔
-
-
----
-### 我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額
-
-
----
-### 公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的

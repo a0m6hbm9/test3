@@ -708,7 +708,7 @@ Thứ năm, 17/12/2026, 22:10
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=800&ssl=1&quality=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -1484,7 +1484,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=800&ssl=1&quality=65" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1560,7 +1560,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1664,7 +1664,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 
@@ -1778,25 +1778,25 @@ VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目
 ---
 ### 有一段青春化作了祖国
 
-*2026-10-21*
+*2026-10-21 03:05*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110153956im_/https:/vovworld.vn/sites/default/files/2026-10/CLIP%20THANG%20-%20ANH.jpg?w=800&quality=75"></div>
+星期三, 21/10/2026, 10:05
 
-星期三, 10:05, 21/10/2026
+VOV5、志芳
 
 [VOVWORLD] - 提起战争，人们便联想到残酷、血与火。但在战火之中，那些富有人情味的故事、那些承载着前线与后方情感的书信，也成为了历史的一部分。那是十八、十九、二十来岁的青年离开校园，搁置青春，奔赴战场的故事；是后方的姑娘们，以一封封信、一条条手帕、一句句约定寄托思念，而有些约定再无可能实现。
 
-[VOVWORLD] - 七月，突如其来的阵雨放慢了日常生活的节奏，让越南人民心中又涌起对为祖国独立自由而倒下的英烈的思念。这份思念寄托在正在全国范围内开展的“加快推进烈士遗骸搜寻、归集与身份确认500昼夜战役”中。
+标签:VOV / VOVWORLD / 青春 / 约定 / 恋人 / 入伍 / 战斗 / 抗战 / 解放 / 斗争 / 祖国 / 独立 / 自由 / 牺牲 / 烈士
 
-各地隆重举行烈士吊唁、追悼和遗骸安葬仪式
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg" alt="Image 30: 在渭川云雾中、岩石间寻找战友"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-[VOVWORLD] - 10月14日和15日两天，全国各地隆重举行烈士吊唁、追悼和遗骸安葬仪式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
-[VOVWORLD] - 出访美国和加拿大期间，越共中央总书记、国家主席苏林会见海外越南人的活动成为合作的新转折点。核心信息再次得到强调，即：最大限度发挥海外越南人的知识、技术资源和爱国精神，携手建设繁荣国家。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg" alt="Image 32: 携手共创民族未来"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
-Audio Player Latest Section Popular Section
+在线收听 VOV5
 
-標籤：VOV、VOVWORLD、青春、约定、恋人、入伍、战斗、抗战、解放、斗争
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -1846,7 +1846,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32: 释明忍上座"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75" alt="Image 32: 释明忍上座"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -2840,7 +2840,7 @@ Thứ năm, 26/11/2026, 10:24
 
 在线收听 VOV5
 
-1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -3377,6 +3377,48 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 在条件艰苦的边境地区，这位边防女军医的奉献精神体现在每一次检查、每一条建议和每一次分享中。她默默、坚持不懈的工作为社区医疗做出了贡献，并巩固了祖国边境地区军民之间的感情。（完）
 
 标签:VOV / VOVWORLD / 高平省 / 边境 / 地区 / 尽职尽责 / 服务 / 人民 / 女军医
+
+
+---
+### 加入“网络集市” 规范农产品品牌
+
+*2026-12-06 09:50*
+
+星期日, 06/12/2026, 16:50
+
+[VOVWORLD] - 社交媒体和数字平台为许多广宁农民自主推介和销售农产品提供了灵活环境。而随着点击量和销量的增加，他们有了更大的追求：标准化产品、打造品牌，让农产品销得更远。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_ccl_anh_1.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+广罗葡萄种植者一方面设法提高葡萄的品质，一方面扩大在社交媒体上的宣传推广。
+
+六七公担葡萄仅3天就卖光。这是广宁市广罗乡同蒙村的赵文专家今年葡萄季的销售成绩单。其中的决定性因素是在数字平台上的推广。
+
+广罗是山区乡、也是少数民族地区，社交媒体正帮助拉近农民与市场之间的距离。赵文专的葡萄园采用大棚种植，使用节水灌溉系统。除了通过扎洛（Zalo）群组、脸书（Facebook）介绍产品外，他家还单独建了粉丝专页，发布挂满果实的葡萄架照片和视频，吸引了大量评论和互动。
+
+赵文专说：“通过粉丝专页，产品向顾客的推广更加深入广泛。今年，这是决定性因素——六七公担葡萄，我家只用了3天就卖完了，这是巨大的成功。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_ccl_anh_2.jpg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+
+高文雄录制视频，分享他种植水培蔬菜的经验。
+
+不仅赵文专，在广宁西部农业区的平溪坊，高文雄家的农产品在社交媒体上也有了知名度，并正逐步按标准完善以建立自己的品牌。高文雄生于1993年，热爱农业，创业时曾尝试种植空心菜、水培青菜，但效果不佳。冬季试种少量积雪草后，他发现北方此时积雪草稀缺而市场需求大，于是决定扩大种植，将750多平方米面积完全转向水培积雪草，。5年后，他的积雪草不仅每天鲜销60至70公斤，还被烘干、磨粉并加工成茶。他家还开了2家果汁店，吸引了大量常客。
+
+高文雄敏锐地盯上了社交媒体，创建了“阿雄积雪草”脸书账号。在视频中，他亲自讲述、介绍菜园、产品，并分享水培积雪草的种植和养护方法。多个视频上了热搜，有的点击量达近90万次，主页目前有超过7.6万人关注。不少外地人专程到农场学习。
+
+高文雄表示：“按照高科技和可循环方向发展农业才能可持续。初步来说，我已为积雪草粉和水培积雪草注册了食品安全卫生保障产品。今后，我还希望注册‘一乡一品’（OCOP）产品，以打造更大的品牌，建立信任，让大家放心使用产品。”
+
+高文雄也正在获得支持，加快溯源注册，让消费者清楚了解产品信息。同时，他投资建设积雪草果汁深加工厂，朝着从种植、加工到销售的全闭环价值链迈进。这些计划正得到地方政府的切实支持。平溪坊经济、基础设施与城市管理办公室的阮文胜说：“我们与基层及坊农民协会同行、配合，积极完善种植区代码发放档案。种植区代码发放完成后，将完善与地方‘一乡一品’产品注册相关的档案和法律手续。眼下是注册3星级‘一乡一品’产品，接下来发展到4至5星。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_ccl_anh_3.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+在参加“网络集市”之后，高文雄下一个目标是规范品牌标准并提高质量。
+
+在广罗乡，乡农民协会有1100多名会员，分布在19个分会，也设定了推广“数字农民”的目标，以提高地方农产品接触消费者的能力。广罗乡农民协会主席盘文长表示：“目标是农民教农民，正在有效经营的农户将指导其他农民使用生产经营类数字平台，以及在数字平台上介绍和销售产品。”
+
+从“网络集市”到产品标准化、品牌建设，广宁农民正经历从生产思维向现代经营思维的重要转变。社交媒体让农产品被更多人知晓，而标准和品牌则让农产品长期受到信赖。
+
+标签:VOV / VOVWORLD / 加入 / 网络 / 集市 / 规范 / 农产品 / 品牌
 
 
 ---

@@ -282,7 +282,7 @@
 
 *2026-12-20 07:30*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/potal-tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-viet-9225815-758-1053.jpeg?w=1200&ssl=1&quality=75" alt="中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。"></div><p align="center"><em>中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fpotal-tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-viet-9225815-758-1053.jpeg&q=75" alt="中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。"></div><p align="center"><em>中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。</em></p>
 
 据越通社报道，中国与越南在智慧城市领域的合作已具备坚实基础，涵盖政策、产业能力和具体项目。这是中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成在接受越通社驻北京记者采访时提出的看法。
 
@@ -312,7 +312,7 @@
 
 在岘港市西面连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/dan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg?w=1200&ssl=1&quality=75" alt="通过红外相机发现的象群。"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg&q=75" alt="通过红外相机发现的象群。"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
 
 据越通社报道，在岘港市西部连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
 
@@ -322,7 +322,7 @@
 
 在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=1200&ssl=1&quality=75" alt="通过红外相机发现的大象。"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA%2Fmot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif&q=75" alt="通过红外相机发现的大象。"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
 
 在一次巡护中，护林力量发现了疑似幼象留下的小脚印。意识到这可能是反映象群繁衍状况的重要迹象，该单位建议在合适点位增设红外相机进行监测。幼象的出现表明该象群在自然环境中仍具备繁殖能力，这对岘港市维持野生象种群的努力而言是一个积极信号。
 
@@ -340,7 +340,7 @@
 
 据越通社报道， 12月17日，越南驻瑞士大使馆与瑞越经济论坛（SVEF）在苏黎世联合举行“2027年越南商业与投资前景”（Vietnam Business & Investment Outlook 2027）活动，旨在介绍越南经济形势与投资环境，推动两国企业界对接，尤其是在越南—欧洲自贸联盟（EFTA）自贸协定刚签署的背景下。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/svef-7910-4590.jpeg?w=1200&ssl=1&quality=75" alt="出席活动的国内外代表。"></div><p align="center"><em>出席活动的国内外代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fsvef-7910-4590.jpeg&q=75" alt="出席活动的国内外代表。"></div><p align="center"><em>出席活动的国内外代表。</em></p>
 
 越南驻瑞士大使周梅英在开幕致辞中概述了越南营商环境及2027年经济积极前景，重申越南正聚焦体制改革、创新、数字化转型、绿色增长、基础设施发展以及提升民营经济部门竞争力。
 
@@ -362,13 +362,13 @@
 
 12月19日，落实关于提高防打毒品弊端与罪犯工作效果、力争到2030年建成无毒品胡志明市的第2号《决议》的指委会（简称"胡志明市第26号指委会"）举行2026年胡志明市毒品防打宣传、普及和法律教育会议。会议集中传授识别传统毒品、合成毒品和新型毒品的知识，并介绍将毒品伪装成食品、饮料和电子烟的手段。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-99-3221-8980-8226-5669.jpg?w=1200&ssl=1&quality=75" alt="出席会议的代表。图：建文"></div><p align="center"><em>出席会议的代表。图：建文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-99-3221-8980-8226-5669.jpg&q=75" alt="出席会议的代表。图：建文"></div><p align="center"><em>出席会议的代表。图：建文</em></p>
 
 会议于12月19日、22日和24日分三天在本市3个地点举行，约1444名代表参加。参会者包括市领导以及各厅、部门代表，乡、坊、特区第26号指委会代表，胡志明共青团干部、妇女会员、共青团员、青年，以及各所大学、高等院校代表。
 
 会上，胡志明市公安厅通报了毒品犯罪形势、犯罪分子的活动方式和手段的资讯，并指引与会代表识别各类毒品及其常见伪装形式。会议还向代表们普及法律规定， 2025年《禁毒法》和2026年《刑法》的新内容，同时分析毒品对健康、家庭和社会治安秩序的危害。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611-9466-2034.jpg?w=1200&ssl=1&quality=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611-9466-2034.jpg&q=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg</em></p>
 
 胡志明市公安干部通报关于毒品犯罪的活动方式和手段的资讯。图：建文
 
@@ -376,7 +376,7 @@
 
 胡志明市第26号指委会襄理小组副组长范国泰少校强调，宣传工作要创新内容和方式，注重传授识别、防范和自我保护技能，以应对日益隐蔽的诱导吸毒手法。胡志明共青团、妇女联合会和基层第26号指委会要发挥骨干作用，把毒品防打知识送到每个家庭、每个居民区，尤其是青少年群体。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823-8471-5669.jpg?w=1200&ssl=1&quality=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823-8471-5669.jpg&q=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg</em></p>
 
 向在了解毒品知识竞赛中获奖者颁发奖品。图：建文
 
@@ -466,13 +466,13 @@
 
 胡志明市党委、司令部12月19日举行2026年军政会议。胡志明市市委常务委员、市司令部司令武文田少将主持会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6282-5378-9531-5897-6224.jpg?w=1200&ssl=1&quality=75" alt="胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新"></div><p align="center"><em>胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6282-5378-9531-5897-6224.jpg&q=75" alt="胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新"></div><p align="center"><em>胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新</em></p>
 
 胡志明市人委会副主席陈文柒在会议上发表指导意见时记取，并高度评价武装力量在胡志明市2026年各项共同成就中取得的成果和作出的重要贡献。
 
 关于2027年的任务，胡志明市人委会副主席建议胡志明市司令部继续主持，并与各厅、部门、地方配合，为本市市委、市人委会作参谋，有效组织开展有关新形势下祖国保卫战略的主张与决议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6304-4471-3479-2485-1026.jpg?w=1200&ssl=1&quality=75" alt="ale6304-4471-3479.jpg"></div><p align="center"><em>ale6304-4471-3479.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6304-4471-3479-2485-1026.jpg&q=75" alt="ale6304-4471-3479.jpg"></div><p align="center"><em>ale6304-4471-3479.jpg</em></p>
 
 出席会议的代表。图：友新
 
@@ -480,7 +480,7 @@
 
 他建议胡志明市司令部主动与各厅、部门协调，加快由该单位担任投资商的工程和项目开展进度；重视为军官、专业军人建设社会住房和公务住房，为干部、战士安心履职创造条件。胡志明市领导将与相关单位同行，辅助排除项目开展过程中遇到的困难与障碍。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6297-5768-935-5250-3967.jpg?w=1200&ssl=1&quality=75" alt="ale6297-5768-935.jpg"></div><p align="center"><em>ale6297-5768-935.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6297-5768-935-5250-3967.jpg&q=75" alt="ale6297-5768-935.jpg"></div><p align="center"><em>ale6297-5768-935.jpg</em></p>
 
 武文田少将作会议总结。图：友新
 

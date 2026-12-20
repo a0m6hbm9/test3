@@ -94,6 +94,14 @@ Can some young men be stopped from reoffending if they experience family life ra
 
 
 ---
+### Jack Lowden would have made a tremendous Bond, says Slow Horses author
+
+*2026-12-20 01:06*
+
+Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
+
+
+---
 ### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 *2026-12-19 10:21*
@@ -139,14 +147,6 @@ Kerry Ellis says attempts were made to gain entry to her room while she was slee
 *2026-12-19 11:30*
 
 The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-
-
----
-### Sydney to host William's environmental Earthshot Prize in 2027
-
-*2026-12-19 13:01*
-
-The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 
 
 ---

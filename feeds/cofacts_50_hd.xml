@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T00:23:09.991000+00:00</updated>
+  <updated>2026-12-20T01:15:09.629000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/35chlp1l9xoaq</id>
+    <title>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!</title>
+    <updated>2026-12-20T01:15:09.629000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!
+</p>]]></content>
+    <link href="https://cofacts.tw/article/35chlp1l9xoaq"/>
+    <summary>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!</summary>
+    <published>2026-12-20T01:15:09.629000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/o8h3tw1odrxl</id>
+    <title>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr</title>
+    <updated>2026-12-20T01:06:36.234000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/o8h3tw1odrxl"/>
+    <summary>https://www.facebook.com/share/r/1AMamTZKw7/?mibextid=wwXIfr</summary>
+    <published>2026-12-20T01:06:36.234000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3usou83obgqx5</id>
     <title>https://www.expertrition.tw/</title>
@@ -1237,31 +1263,5 @@
     <link href="https://cofacts.tw/article/5fmnvhapvqfc"/>
     <summary>你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔</summary>
     <published>2026-12-19T08:23:17.351000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3fmdiz8yajynj</id>
-    <title>我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額</title>
-    <updated>2026-12-19T08:23:17.350000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3fmdiz8yajynj"/>
-    <summary>我們公司在澳洲有合作公司 澳洲政府都有給當地創收較高的公司內部名額</summary>
-    <published>2026-12-19T08:23:17.350000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1mtdyiaij6n67</id>
-    <title>公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的</title>
-    <updated>2026-12-19T08:23:17.349000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1mtdyiaij6n67"/>
-    <summary>公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的</summary>
-    <published>2026-12-19T08:23:17.349000+00:00</published>
   </entry>
 </feed>
