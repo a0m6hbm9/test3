@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-21T00:25:00+08:00</updated>
+  <updated>2026-12-21T00:52:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,27 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882252-20261221.htm</id>
+    <title>伊朗發生汽車爆炸兩人死亡　當地傳媒稱懷疑是暗殺</title>
+    <updated>2026-12-21T00:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>伊朗發生汽車爆炸兩人死亡 當地傳媒稱懷疑是暗殺
+</p>
+<p>2026-12-21 HKT 00:52
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882252_1_20261221005221.jpg&q=75"/>
+</p>
+<p>伊朗首都德黑蘭以西的馬拉德縣發生汽車爆炸事件，兩人死亡，法爾斯通訊社報道，初步調查顯示是一宗疑似定點暗殺事件。 事發在星期日，報道說，死者是事發地點附近一間私營科技企業的負責人及其司機，事件仍在進一步調查中。 塔斯尼姆通訊社就報道，事件涉及安全問題，並非普通事故，又引述德黑蘭省司法部門負責人說，司法部門已要求展開調查，相關專家和技術人員已抵達現場。 編輯：許敬軒
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882252-20261221.htm"/>
+    <summary>伊朗首都德黑蘭以西的馬拉德縣發生汽車爆炸事件，兩人死亡，法爾斯通訊社報道，初步調查顯示是一宗疑似定點暗殺事件。 事發在星期日，報道說，死者是事發地點附近一間私營科技企業的負責人及其司機，事件仍在進一步調查中。 塔斯尼姆通訊社就報道，事件涉及...</summary>
+    <published>2026-12-21T00:52:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882251-20261221.htm</id>
     <title>烏克蘭防長證實烏軍襲擊克里米亞大橋　導致鐵路運輸中斷</title>
-    <updated>2026-12-21T00:25:00+08:00</updated>
+    <updated>2026-12-20T16:25:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>烏克蘭防長證實烏軍襲擊克里米亞大橋 導致鐵路運輸中斷
@@ -33,7 +51,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882250-20261221.htm</id>
     <title>美國國會參議院拒絕推進國防授權法案</title>
-    <updated>2026-12-21T00:16:00+08:00</updated>
+    <updated>2026-12-20T16:16:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-21 HKT 00:16
@@ -51,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882249-20261221.htm</id>
     <title>天文台料今早市區最低約8度　高地氣溫顯著較低並可能結冰</title>
-    <updated>2026-12-21T00:13:00+08:00</updated>
+    <updated>2026-12-20T16:13:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台料今早市區最低約8度 高地氣溫顯著較低並可能結冰
@@ -71,7 +89,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882248-20261220.htm</id>
     <title>王毅分別與中亞三國外長會晤　冀加強雙邊合作</title>
-    <updated>2026-12-20T23:50:00+08:00</updated>
+    <updated>2026-12-20T15:50:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅分別與中亞三國外長會晤 冀加強雙邊合作
@@ -91,7 +109,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882247-20261220.htm</id>
     <title>國泰飛新德里客機疑因制動系統過熱取消起飛　事件中無人受傷</title>
-    <updated>2026-12-20T23:44:00+08:00</updated>
+    <updated>2026-12-20T15:44:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>國泰飛新德里客機疑因制動系統過熱取消起飛 事件中無人受傷
@@ -973,23 +991,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm"/>
     <summary>以色列特拉維夫有數千名右翼支持者，響應前總理內塔尼亞胡號召上街，抗議現任總理艾森科特領導的新政府，觸發警民衝突。 以色列警方表示，示威者擲石和放煙花，又在馬路上縱火，至少六名警員受傷。路透社報道，示威者在特拉維夫的主要公路縱火，警方出動水砲...</summary>
     <published>2026-12-20T06:21:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882188-20261220.htm</id>
-    <title>截至清晨5時半　天文台錄得最低10.5度的入冬最低紀錄</title>
-    <updated>2026-12-20T16:42:22.090315+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>截至清晨5時半 天文台錄得最低10.5度的入冬最低紀錄
-</p>
-<p>2026-12-20 HKT 05:55
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882188_1_20261220055532.jpg&q=75"/>
-</p>
-<p>寒冷天氣警告和強烈季候風信號生效。截至清晨5時半，天文台錄得最低氣溫10.5度，是入冬以來的最低紀錄。 天文台在特別天氣提示中表示，受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動人士請留意天氣變化，注意安全及天氣警告和提示信息。 編輯：許敬軒
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882188-20261220.htm"/>
-    <summary>寒冷天氣警告和強烈季候風信號生效。截至清晨5時半，天文台錄得最低氣溫10.5度，是入冬以來的最低紀錄。 天文台在特別天氣提示中表示，受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有...</summary>
-    <published>2026-12-20T05:55:00+08:00</published>
   </entry>
 </feed>

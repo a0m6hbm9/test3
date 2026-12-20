@@ -32,7 +32,7 @@ International companies use IT staff in Pakistan to keep labor costs low. It hel
 
 *2026-12-20 12:02*
 
-The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but unliked by many in the GOP.
+The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.
 
 標籤：News
 

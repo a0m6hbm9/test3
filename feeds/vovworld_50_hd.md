@@ -368,7 +368,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -546,80 +546,6 @@
 
 
 ---
-### 从G20出发，为越南拓展合作与发展空间
-
-*2026-12-12 05:44*
-
-星期六, 12/12/2026, 12:44
-
-[VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12%20tsct%20am%20anh%201.jpg"></div><p align="center"><em>Image 32</em></p>
-
-这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
-
-在G20贡献越南声音与发展经验
-
-在世界经济继续面临诸多变动的背景下，二十国集团在协调经贸、金融政策和全球治理中的作用日益重要。
-
-对于越南来说，出席这一论坛不仅是与主要经济体交流的机会，也是分享发展经验、就影响世界经济未来的问题贡献观点和倡议的机会。越南的重点方向是推动国际经济和金融体系改革朝着公平、透明、增强代表性并更好满足发展中国家需求的方向发展。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_tsct_am_anh_2.jpg"></div><p align="center"><em>Image 33: 外交部副部长阮明恒</em></p>
-
-外交部副部长阮明恒
-
-外交部副部长阮明恒表示： “越南希望与二十国集团成员共同贡献声音，推动国际经济和金融体系改革，使其更好适应和有效治理不断涌现的新问题，增强代表性和透明度，更符合发展中国家需求，特别是在获取资金、技术和创新成果方面。越南将以主动、积极和负责任的精神参会，分享发展经验，提出符合国家利益和条件的倡议，并推动与各伙伴的务实合作。”
-
-值得注意的是，出席本次峰会还与越南为2027年APEC东道国角色所做的准备相关联。阮明恒强调： “作为2027年APEC东道国，出席本次峰会也是越南加强交流、争取二十国集团成员和合作伙伴支持2027年APEC倡议和优先方向的重要机会，从而为2027越南APEC年的成功作出贡献。元首外交有助于继续拓展发展空间、提升战略自主能力、吸引国际资源服务国家增长和发展目标。”
-
-因此，出席本次峰会不仅拓展全球合作机会，还为越南准备和发挥2027年APEC东道主作用创造更多条件。
-
-越南—美国：巩固信任，挖掘合作新动力
-
-除多边活动外，在美国的双边接触和工作会谈也对推动两国关系具有重要意义。
-
-越南驻美国大使阮国勇表示： “美国担任二十国集团峰会主席国并邀请越南出席峰会，是两国加强高层接触、巩固信任并在全面战略伙伴关系基础上推动双边合作的机会。值得注意的是，美国在本次峰会主席年内的优先方向与越南的发展方向有许多相似之处，特别是在体制改革、保障能源安全、科学技术和创新创意方面。”
-
-与美国在半导体、人工智能、数字经济和人力资源培训方面的合作，不仅帮助越南接触先进技术成果，还为提升生产能力、人力资源质量和在全球价值链中的地位创造条件。
-
-从二十国集团峰会到APEC 2027，从多边合作到双边关系，苏林总书记、国家主席此访表明，提升国际地位的目标与为国家发展调动资源的要求正日益紧密结合。
-
-标签:VOV / VOVWORLD / G2 / 0出发 / 越南 / 拓展 / 合作 / 发展 / 空间
-
-在线收听 VOV5
-
-1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
-
-
----
-### 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
-
-*2026-12-15 09:39*
-
-星期二, 15/12/2026, 16:39
-
-[VOVWORLD] - 当地时间12月14日，2026年二十国集团（G20）峰会在美国迈阿密开幕。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_8.jpg"></div><p align="center"><em>Image 31: 美国总统特朗普致开幕辞</em></p>
-
-美国总统特朗普致开幕辞
-
-美国总统特朗普在开幕致辞中表示，在12月14日至15日的两天里，各国领导人将讨论从贸易和经济到战争与和平等诸多议题，并表示希望峰会能够更加注重促进和平。
-
-关于经济和能源合作，特朗普总统表示希望扩大美国石油对其他国家的出口；并希望与中国国家主席习近平就将美国石油运往中国炼油厂进行加工达成协议。
-
-特朗普还宣布，俄罗斯和乌克兰已同意在12月24日至26日圣诞节期间再次停火三天。他表示，短时间内连续达成停火协议对解决冲突的前景来说是一个积极的信号；并重申了他推动解决与伊朗冲突的愿望。
-
-关于人工智能，特朗普表示，二十国集团领导人将讨论建立超级智能控制机制的必要性，以及各国协调制定共同法规的可能性。
-
-标签:VOV / VOVWORLD / 美国 / 总统 / 特朗普 / G20 / 峰会 / 开幕 / 致辞 / 强调 / 贸易 / 和平
-
-在线收听 VOV5
-
-1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
-
-
----
 ### 越美共同推动可持续互利贸易
 
 *2026-12-15 07:58*
@@ -665,6 +591,34 @@
 对越南来说，《越南—美国对等、公平与平衡贸易协定》（ART）谈判成果不仅为合作开辟了机遇，也要求越南在国际经济一体化中发挥更加积极主动的作用。越南不会被动地适应全球贸易的变化，而是积极参与对话、谈判，提出解决方案，并在利益协调的基础上寻求共同立场。同时，越南将继续完善自身体制，提升企业竞争力，拓展市场和合作伙伴，从而有效利用与美国的合作机遇，增强经济的自主性和韧性。
 
 《越南—美国对等、公平与平衡贸易协定》（ART）谈判的结束为深化越美全面战略伙伴关系提供了更多机遇，同时也彰显了越南积极融入国际的方针：将对话转化为共识，将承诺转化为机遇，将国际合作转化为推动国家和人民发展的动力。（完）
+
+
+---
+### 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
+
+*2026-12-15 09:39*
+
+星期二, 15/12/2026, 16:39
+
+[VOVWORLD] - 当地时间12月14日，2026年二十国集团（G20）峰会在美国迈阿密开幕。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_8.jpg"></div><p align="center"><em>Image 31: 美国总统特朗普致开幕辞</em></p>
+
+美国总统特朗普致开幕辞
+
+美国总统特朗普在开幕致辞中表示，在12月14日至15日的两天里，各国领导人将讨论从贸易和经济到战争与和平等诸多议题，并表示希望峰会能够更加注重促进和平。
+
+关于经济和能源合作，特朗普总统表示希望扩大美国石油对其他国家的出口；并希望与中国国家主席习近平就将美国石油运往中国炼油厂进行加工达成协议。
+
+特朗普还宣布，俄罗斯和乌克兰已同意在12月24日至26日圣诞节期间再次停火三天。他表示，短时间内连续达成停火协议对解决冲突的前景来说是一个积极的信号；并重申了他推动解决与伊朗冲突的愿望。
+
+关于人工智能，特朗普表示，二十国集团领导人将讨论建立超级智能控制机制的必要性，以及各国协调制定共同法规的可能性。
+
+标签:VOV / VOVWORLD / 美国 / 总统 / 特朗普 / G20 / 峰会 / 开幕 / 致辞 / 强调 / 贸易 / 和平
+
+在线收听 VOV5
+
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
 
 
 ---
@@ -994,7 +948,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq-thong_tin_doi_ngoai_7.png"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1080,7 +1034,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1152,11 +1106,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1182,7 +1136,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1228,13 +1182,79 @@ VOV5、丽芝
 ---
 ### 嘉莱省诸登亚火山进入金色花季
 
-*2026-11-07*
+*2026-11-07 15:37*
+
+星期六, 07/11/2026, 22:37
+
+VTCNEWS
 
 [VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261110154008im_%2Fhttps%3A%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_1.jpg"></div><p align="center"><em>Image 32: 11月，野肿柄菊沿着山坡、顺着红土路并在苍茫山林的绿色之间绽放时，嘉莱省诸登亚火山又披上了金灿灿的新装。</em></p>
 
-標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
+11月，野肿柄菊沿着山坡、顺着红土路并在苍茫山林的绿色之间绽放时，嘉莱省诸登亚火山又披上了金灿灿的新装。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_2.jpg"></div><p align="center"><em>Image 33: 从山脚到高坡，一片片肿柄菊绵延开来，金黄的花竞相向阳光伸展，纤薄的花瓣在风中轻颤，在棕红色土地和湛蓝天空之间勾画出一幅绚丽的美景。</em></p>
+
+从山脚到高坡，一片片肿柄菊绵延开来，金黄的花竞相向阳光伸展，纤薄的花瓣在风中轻颤，在棕红色土地和湛蓝天空之间勾画出一幅绚丽的美景。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_3.jpg"></div><p align="center"><em>Image 34: 有些地方，肿柄菊密密生长，结成绵延的金色花毯；另一些地方，肿柄菊则羞涩地傍着小路、田边或藏在树冠下。其顽强生命力使整个火山地区仿佛在雨后苏醒。</em></p>
+
+有些地方，肿柄菊密密生长，结成绵延的金色花毯；另一些地方，肿柄菊则羞涩地傍着小路、田边或藏在树冠下。其顽强生命力使整个火山地区仿佛在雨后苏醒。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_4_0.jpg"></div><p align="center"><em>Image 35: 不仅肿柄菊的金色，嘉莱族少女灿烂而友善的笑容也是成千上万游客在节庆之际前来嘉莱高原相聚的原因之一。</em></p>
+
+不仅肿柄菊的金色，嘉莱族少女灿烂而友善的笑容也是成千上万游客在节庆之际前来嘉莱高原相聚的原因之一。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_5_0.jpg"></div><p align="center"><em>Image 36: 嘉莱族传统服饰与黄绿花草完美融合。</em></p>
+
+嘉莱族传统服饰与黄绿花草完美融合。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_6_0.jpg"></div><p align="center"><em>Image 37: 衬着花色的是少女清澈的眼眸和羞涩的笑容。</em></p>
+
+衬着花色的是少女清澈的眼眸和羞涩的笑容。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_7_0.jpg"></div><p align="center"><em>Image 38: 少女们健康、质朴、充满生命力的美点亮了西原整片天地。</em></p>
+
+少女们健康、质朴、充满生命力的美点亮了西原整片天地。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_8_0.jpg"></div><p align="center"><em>Image 39: 除观赏肿柄菊外，此时来到伊亚·格里村（Ia Gri），游客还可参加锣钲节系列活动。诸登亚火山肿柄菊文化周于10月30日在村里正式开幕。</em></p>
+
+除观赏肿柄菊外，此时来到伊亚·格里村（Ia Gri），游客还可参加锣钲节系列活动。诸登亚火山肿柄菊文化周于10月30日在村里正式开幕。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_9_0.jpg"></div><p align="center"><em>Image 40: 游客沉浸在嘉莱族同胞的文化空间：一个富有西原地区特色的空间。</em></p>
+
+游客沉浸在嘉莱族同胞的文化空间：一个富有西原地区特色的空间。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_10_0.jpg"></div><p align="center"><em>Image 41: 锣钲声声，回荡在诸登亚山间；健壮的小伙欢快的舞步；身着传统服饰的少女柔美的舞姿……留住了游客。</em></p>
+
+锣钲声声，回荡在诸登亚山间；健壮的小伙欢快的舞步；身着传统服饰的少女柔美的舞姿……留住了游客。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_11_0.jpg"></div><p align="center"><em>Image 42: 嘉莱族社区各项仪式在庄重、恭敬的氛围中举行，完整再现数代人一直守护的文化之美和精神生活。</em></p>
+
+嘉莱族社区各项仪式在庄重、恭敬的氛围中举行，完整再现数代人一直守护的文化之美和精神生活。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_12_0.jpg"></div><p align="center"><em>Image 43: 今年文化周的亮点是伊亚·格里村的公房落成典礼。</em></p>
+
+今年文化周的亮点是伊亚·格里村的公房落成典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 44: 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。</em></p>
+
+伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_14_0.jpg"></div><p align="center"><em>Image 45: 海湖乡人民委员会主席郑文桑表示，当地人民为拥有海湖、诸登亚火山、茶丘、百年松林和传统手工艺村等许多独特的旅游景点而感到自豪。这次举办的系列活动是推广旅游的桥梁，也是交流、携手保护民族文化和诸登亚火山自然之美的机会。</em></p>
+
+海湖乡人民委员会主席郑文桑表示，当地人民为拥有海湖、诸登亚火山、茶丘、百年松林和传统手工艺村等许多独特的旅游景点而感到自豪。这次举办的系列活动是推广旅游的桥梁，也是交流、携手保护民族文化和诸登亚火山自然之美的机会。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_15_0.jpg"></div><p align="center"><em>Image 46: 诸登亚山被视为地区“屋顶”，是世代庇护、养育嘉莱族村寨的母亲山。嘉莱族人的质朴、好客，保护自然的意识加上传统习俗、节庆活动，让花季的魅力和文明之风年年得到彰显。</em></p>
+
+诸登亚山被视为地区“屋顶”，是世代庇护、养育嘉莱族村寨的母亲山。嘉莱族人的质朴、好客，保护自然的意识加上传统习俗、节庆活动，让花季的魅力和文明之风年年得到彰显。
+
+标签:VOV / VOVWORLD / 诸登亚 / 进入 / 金色 / 花季 / 嘉莱 / 少女 / 展现 / 风情
+
+在线收听 VOV5
+
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
 
 
 ---
@@ -1256,7 +1276,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 
@@ -1382,7 +1402,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/15.10_psa_09.jpg"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
@@ -1438,7 +1458,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_1.jpg"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1467,6 +1487,48 @@ Thứ năm, 05/11/2026, 15:01
 完善法律框架，不仅为组织和个人的信仰宗教活动创造更便利的条件，也有助于提高国家管理效果，保障人民的合法权益。其中，宗教平等、尊重差异、保障信仰自由、弘扬宗教人文价值的原则，是巩固全民族大团结阵线，为实现建设和平、繁荣、文明、幸福国家的目标作出贡献的基础。
 
 标签:VOV / VOVWORLD / 弘扬 / 宗教 / 价值 / 新纪元 / 巩固 / 大团结 / 阵线
+
+
+---
+### 构建多层次、现代化、覆盖全民的社会保障体系
+
+*2026-10-15 09:30*
+
+Thứ năm, 15/10/2026, 16:30
+
+红云
+
+[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
+
+享有社会保障是人民的基本权利，是国家和全社会的责任，是对人民和国家未来的直接投资。政策的有效性必须通过社会稳定和人民信任得到充分肯定。
+
+减贫政策成效
+
+在岘港昆江山区乡，戈都族占人口的90%以上。通过有效整合国家目标资金和其他综合资金，扶贫工作取得了许多积极成果。岘港市昆江山区乡人委会主席杜友松表示：“昆江乡受益于三大国家重点项目政策，包括基础设施建设、经济发展和经济模式开发。贫困率年均下降超过5%，体现了党和国家对少数民族的关怀。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/15.10-tsct-am-anh1.jpg"></div><p align="center"><em>Image 32: 岘港市山区人民获得生猪养殖和畜牧业发展支持</em></p>
+
+岘港市山区人民获得生猪养殖和畜牧业发展支持
+
+作为纯农边境乡，西宁省宣平乡将减贫列为重点任务。该乡全面落实了对生计、住房和基本生活条件的扶持政策。仅在卡荣村，大多数村民就拥有稳定的住房。村委会副主任陈伯维表示：“目前，村里有5个贫困户，主要从事农业。今年，政府资助为一个贫困户盖了新房，村民们非常高兴。现在大多数贫困户都有了稳定的住所。至于另外2个近贫困户，地方政府正在寻求其他途径提供帮助。”
+
+投资社会保障就是投资未来
+
+越南的社会保障工作取得了显著成就。减贫、信贷、住房、医疗、教育、就业和灾害救助等方面的政策已成为数百万家庭的坚实依靠。根据越南多维贫困标准，2025年，越南的贫困户率降至1.3%左右，比2024年下降1个百分点。目前，越南有超过9900万人参加了医疗保险（覆盖96.9%的人口），约有250万人领取社会退休福利。
+
+然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+
+西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
+
+8月25日下午，在与政府党委会就社会保障政策落实情况举行的工作会议上，苏林总书记、国家主席强调，落实“不让任何人掉队”精神的成果必须是可验证的。苏林强调：“我们必须建立社会保障档案和中央服务联络点。政府必须抓紧建立国家社会保障数据库，将人口、保险、税收、就业、健康、教育、住房和自然灾害等数据纳入，做好安全和隐私保护。每个公民都应拥有伴其一生的社会保障档案，同时全面评估每个家庭的情况和救助需求。我们必须守好社会保障底线，革新社会救助政策。我们必须审查和整合重叠项目，减少服务点数量，规范核心标准，同时保留地方处理具体问题的空间。救助程度必须根据最低生活水平、物价波动和预算能力进行调整，为遭遇突发状况的人提供及时的额外救助。”
+
+落实该指示，越南政府近日发布了实施计划。该计划概述了具体的行动路线图，并设定了两个战略性时间节点：到2030年，基本建立起多层次、包容性和数字化的社会保障体系，确保所有公民享有最低社会保障；到2045年，该体系将达到高收入发达国家的标准，具备优质服务、可持续的财政资源、透明的实施以及快速应对风险的能力。
+
+社会保障并非短期救助政策，而是可持续的社会基础，巩固减贫目标成果，为越南增强自身能力、实现繁荣发展的愿景注入动力。（完）
+
+标签:VOV / VOVWORLD / 构建 / 多层次 / 现代化 / 覆盖 / 全民 / 社会 / 保障 / 体系
 
 
 ---

@@ -502,76 +502,6 @@
 
 
 ---
-### 2027年APEC会议主办省市基本情况介绍
-
-*2026-12-17 00:09｜更新：2026-12-17 08:23｜Nhan Dan Online*
-
-河内、广宁、岘港、庆和、嘉莱、胡志明市和安江富国等2027年APEC会议主办省市基本情况介绍。
-
-首都河内早已确立了其作为国家政治和行政中枢的地位，同时也是越南的文化、经济、教育、科学和国际交往中心。在李朝（1009—1225年）将升龙选为大越国都之前，这片土地曾被多个封建王朝选为都城，并先后被称为古螺、宋平、大罗等。
-
-如今，河内是越南唯一一座汇聚了全部中央部委、机构以及各国外交代表机构和国际组织的城市。
-
-河内曾承办多项重要国际活动，其中包括2006年11月举行的亚太经合组织第十四次领导人会议。
-
-经过60多年的建设和发展，2026年9月1日，广宁正式成为城市。这一里程碑不仅意味着行政组织模式的转变，也为广宁市构建新的城市发展空间格局打开了新局面。
-
-广宁市按照绿色、智慧城市模式进行规划建设，将城市、海洋、岛屿、边境和文化遗产空间有机融合，构建统一的空间发展体系；推动发展模式从分散布局向多中心布局转变，进一步增强区域互联互通和协同发展能力。
-
-广宁市积极保护和弘扬国家级特殊遗迹的价值。其中，下龙湾已被列入世界遗产名录，安子、白藤以及东朝陈朝遗迹区等则是安子—永严—昆山—劫泊遗迹群的重要组成部分。该遗迹群正继续申报联合国教科文组织相关世界遗产称号。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S325EVm6M-Gb2BSf4V46iYF%2F1280-1.jpg.avif&q=75"></div><p align="center"><em>1280-1.jpg</em></p>
-
-下龙湾已被列入世界遗产名录。
-
-经过近30年的建设和发展，2025年6月12日，越南国会正式通过关于2025年省级行政单位重组的决议。根据该决议，将原岘港市和广南省的全部自然面积及人口规模合并，设立新的岘港市。
-
-岘港是越南唯一一座同时拥有会安古镇和美山圣地两处世界文化遗产，以及占婆岛世界生物圈保护区的城市，三者共同构成了生态、文化与旅游相融合的“黄金三角”。此外，当地还拥有美溪、山水、古岱、安旁、河眉、三清等众多美丽海滩，以及丰富多样的旅游景点和沿海高端度假区、酒店及度假村，为游客提供了多种选择。
-
-作为中部—西原地区的经济中心，岘港正大力发展工业、高新技术产业和信息技术产业，现有各工业园区运行稳定，其中岘港高新技术园区和朱莱开放经济区尤为突出，一批产业集群也即将投入运营。
-
-2017年11月，岘港有幸承办了亚太经合组织第二十五次领导人会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S1mFSa_dl10UVA2xA0_E0wx%2F1280-2.jpg.avif&q=75"></div><p align="center"><em>1280-2.jpg</em></p>
-
-2025年7月1日，宁顺省与庆和省正式合并，组建新的庆和省，标志着该省发展历程中的一个重要里程碑，也为其开辟了更加广阔、多元且潜力巨大的发展空间。
-
-庆和省拥有近500公里长的海岸线、200多个大小岛屿，以及云峰湾、芽庄湾、金兰湾和永希湾等众多风景秀丽的海湾。庆和省气候温和，自然资源丰富多样，拥有燕窝、沉香、多种珍稀海产品，以及榴莲、葡萄、枣、大蒜、芦荟、辣椒、山羊、绵羊、黄牛等特色农产品。此外，庆和省还是越南最大的食盐生产基地。
-
-凭借优越的自然条件、地理位置以及深厚的历史文化底蕴，庆和省在地区贸易、国防安全和国际合作方面一直发挥着重要的战略作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2rLw0S_wxNXjPqiT63J0G-%2F1280-3.jpg.avif&q=75"></div><p align="center"><em>1280-3.jpg</em></p>
-
-如今的嘉莱省汇聚了两片土地的特色：一片是位于阳光充沛、海风习习的中部沿海地区，发展迅速、作风果敢、勇于创新的平定；另一片则是以原生态自然风光和西原各民族丰富多彩的传统文化著称的嘉莱。
-
-嘉莱省拥有丰富多样的生态系统，涵盖高原、草原、雄伟壮观的瀑布、广袤的稻田以及绵延至大海的海岸空间。这里被誉为“越南缩影”，是文化、人民与自然和谐交融的地方。
-
-嘉莱省位于西原和南中部沿海地区的中心地带，拥有广阔的发展空间和综合发展潜力，能够充分发挥沿海地区与高原地区的互补优势，推动农业、工业、贸易、服务业和旅游业协同发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2M8nsnrtZO7ffBpoUsHSKJ%2F1280-4.jpg.avif&q=75"></div><p align="center"><em>1280-4.jpg</em></p>
-
-2025年7月1日，新的胡志明市由原来的胡志明市、平阳省和巴地—头顿省三个省级行政单位合并组建而成。
-
-如今，胡志明市正朝着文明、现代、充满人情味的方向发展，大力推进数字化转型和绿色增长，坚持可持续发展，积极保护生态环境。城市发展的新愿景是建设“国际超级都市”，打造一座智慧、绿色、创新的现代化城市，不仅经济实力雄厚，而且文化、艺术、体育和娱乐事业繁荣发展，生活方式现代而充满活力。
-
-秉持团结、开放的精神，汇聚亚洲和世界的先进价值，胡志明市不仅是越南的经济火车头，也将成为全球城市网络中具有影响力的现代化都市。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2JcrDRd3uw52UU7_8V6Xz3%2F1280-5.jpg.avif&q=75"></div><p align="center"><em>1280-5.jpg</em></p>
-
-新安江省由原来的安江省和坚江省合并组建而成，兼具海洋、边境和内陆等多方面优势，具备实现全面、协调、可持续发展的有利条件。该省重点发展海洋经济、边境贸易经济和农业经济三大支柱产业。
-
-随着越南迈入民族奋发图强的新纪元，安江省也迎来了新的发展机遇。依托更加广阔的发展空间、更大的发展潜力和不断完善的经济社会基础设施，该省正逐步形成一系列新的经济轴线和经济走廊，包括朱笃—龙川—芹苴轴线、富国—河仙—静边—朱笃—新州轴线、河仙—迪石—薄寮轴线，以及富国—迪石—河仙发展三角区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S0VxwjQvBSbVfhRnMlQ4r3e%2F1280-6.jpg.avif&q=75"></div><p align="center"><em>1280-6.jpg</em></p>
-
-安江省富国特区荣幸地被选为2027年APEC会议各项正式活动的举办地。
-
-安江省富国特区荣幸地被选为2027年APEC会议各项正式活动的举办地。（完）
-
-標籤：2027年APEC会议、主办省市、河内、广宁、岘港、庆和、嘉莱、胡志明市、安江富国、'2027年APEC会议
-
-
----
 ### 越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
 
 *2026-12-18 20:47｜Nhan Dan Online*
@@ -580,31 +510,141 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月20日星期日 20:55
+2026年12月16日星期三 21:31
 
-越共中央总书记、国家主席苏林出席公安部调查警察机关办公厅传统日75周年纪念仪式【组图】
+国会主席陈青敏出席国会办公厅2027年任务部署会议【组图】
 
-越南公安部12月20日上午在河内举行公安部调查警察机关办公厅传统日75周纪念仪式暨胡志明勋章授勋及“人民武装力量英雄”称号颁发仪式。越共中央总书记、国家主席苏林出席并发表讲话。
+12月16日下午，在国会大厦，国会党委书记、国会主席陈青敏出席了国会办公厅党部和国会办公厅2026年业务工作总结和2027年任务部署会议。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
 
 ---
-### 中国全国政协主席王沪宁即将访问越南
+### 全国抗战日80周年纪念典礼隆重举行【组图】
 
-*2026-12-18 18:27｜Nhan Dan Online*
+*2026-12-19 15:05｜更新：2026-12-19 16:22｜Nhan Dan Online*
 
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将于2026年12月20日至22日对越南进行工作访问。
+12月19日上午，在河内市国家会议中心，越南共产党中央委员会、国会、国家主席、政府、越南祖国阵线中央委员会和河内市隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
+出席纪念典礼的有：越共中央总书记、国家主席苏林；原越共中央总书记农德孟；原越共中央政治局委员、原国家主席张晋创；原越共中央政治局委员、原国家主席梁强；越共中央政治局委员、政府总理黎明兴；原越共中央政治局委员、原政府总理阮晋勇；原越共中央政治局委员、原政府总理范明正；越共中央政治局委员、国会主席陈青敏；原越共中央政治局委员、原国会主席阮文安；原越共中央政治局委员、原国会主席阮生雄；原越共中央政治局委员、原国会主席阮氏金银。
 
-2026年12月20日星期日 20:53
+一同出席典礼的有：越共中央政治局委员、越共中央书记处常务书记陈锦秀；原越共中央政治局委员、原越共中央书记处常务书记潘演；原越共中央政治局委员、原越共中央书记处常务书记黎鸿英；越共中央政治局委员、越共中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀；越共中央政治局委员、河内市委书记、河内市国会代表团团长陈德胜。
 
-中国全国政协主席王沪宁抵达河内 开始对越南进行访问
+出席纪念典礼的还有越共中央政治局委员、原政治局委员；越共中央书记处书记、原书记处书记；国家副主席、原国家副主席；政府副总理、原政府副总理；国会副主席、原国会副主席；越共中央委员、原越共中央委员；各部委、行业、团体及中央直辖省市领导。
 
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7%2F2-8841.jpg.avif&q=75"></div><p align="center"><em>2-8841.jpg</em></p>
 
-標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
+越共中央总书记、国家主席苏林同党和国家领导人、原领导人及与会代表向国旗敬礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd%2F3-4065.jpg.avif&q=75"></div><p align="center"><em>3-4065.jpg</em></p>
+
+党和国家领导人、原领导人及与会代表向国旗敬礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM%2F4-5524.jpg.avif&q=75"></div><p align="center"><em>4-5524.jpg</em></p>
+
+党和国家领导人、原领导人及与会代表向国旗敬礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV%2F5-5099.jpg.avif&q=75"></div><p align="center"><em>5-5099.jpg</em></p>
+
+党和国家领导人、原领导人及与会代表向国旗敬礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a%2F6-5051.jpg.avif&q=75"></div><p align="center"><em>6-5051.jpg</em></p>
+
+党和国家领导人、原领导人及与会代表出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag%2F7-9354.jpg.avif&q=75"></div><p align="center"><em>7-9354.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H%2F8-2916.jpg.avif&q=75"></div><p align="center"><em>8-2916.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o%2F9-8527.jpg.avif&q=75"></div><p align="center"><em>9-8527.jpg</em></p>
+
+青年一代代表出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F%2F10-3592.jpg.avif&q=75"></div><p align="center"><em>10-3592.jpg</em></p>
+
+庆祝纪念典礼文艺演出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1%2F11-8362.jpg.avif&q=75"></div><p align="center"><em>11-8362.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI%2F12-5847.jpg.avif&q=75"></div><p align="center"><em>12-5847.jpg</em></p>
+
+越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
+
+越南青年一代代表杨燕如在纪念典礼上发言。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN%2F14-2664.jpg.avif&q=75"></div><p align="center"><em>14-2664.jpg</em></p>
+
+全国抗战日80周年纪念典礼全景。
+
+標籤：全国抗战日80周年、苏林、黎明兴、陈青敏、陈锦秀、'全国抗战日80周年、陈锦秀'
+
+
+---
+### 越共中央总书记、国家主席苏林出席全国抗战日80周年纪念典礼【组图】
+
+*2026-12-19 14:06｜更新：2026-12-19 16:22｜Nhan Dan Online*
+
+12月19日上午，在河内，越共中央总书记、国家主席苏林同党和国家领导人、原领导人以及各位代表出席全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJW2Mtsdxm7rIUz-iMLxERp%2F2-1466.jpg.avif&q=75"></div><p align="center"><em>2-1466.jpg</em></p>
+
+仪仗队在纪念典礼上执行任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBK_DTfVEX10moHSGIWLunIV%2F3-8403.jpg.avif&q=75"></div><p align="center"><em>3-8403.jpg</em></p>
+
+原越共中央总书记农德孟前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1O-mcNZbysI9ZnkGOkeSq%2F4-2007.jpg.avif&q=75"></div><p align="center"><em>4-2007.jpg</em></p>
+
+原国家主席梁强前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL8uqabw_A2ALFHHNXjiX6P%2F5-2577.jpg.avif&q=75"></div><p align="center"><em>5-2577.jpg</em></p>
+
+原政府总理范明正出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL7EH3IIGbLzZqaCvIcnX9_%2F6-9101.jpg.avif&q=75"></div><p align="center"><em>6-9101.jpg</em></p>
+
+国会主席陈青敏前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLquPkXz1hEWbwzQCIQY1NJ%2F7-918.jpg.avif&q=75"></div><p align="center"><em>7-918.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLXsW7D7_MGyNYdYuJn5jAn%2F8-3236.jpg.avif&q=75"></div><p align="center"><em>8-3236.jpg</em></p>
+
+政府副总理兼国防部长潘文江大将前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLDGCEo1HU0MJGi99O6MC2N%2F9-8432.jpg.avif&q=75"></div><p align="center"><em>9-8432.jpg</em></p>
+
+越共中央宣教部部长郑文决前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIHgK-YP6tfwHtEyy7_qlUY%2F10-1092.jpg.avif&q=75"></div><p align="center"><em>10-1092.jpg</em></p>
+
+河内市委书记陈德胜前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKszToaWUMT5mE9Io4QYm9E%2F11-7998.jpg.avif&q=75"></div><p align="center"><em>11-7998.jpg</em></p>
+
+各国驻越南大使及外国机构、组织代表前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJbu77pOzsYv-3KuWImC3NJ%2F12-491.jpg.avif&q=75"></div><p align="center"><em>12-491.jpg</em></p>
+
+与会代表前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJ7NST1hpCUgOpSEJ0Hm5Kq%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
+
+出席纪念典礼的与会代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1kEGVydVIxC5FYXWMwqaf%2F14-4597.jpg.avif&q=75"></div><p align="center"><em>14-4597.jpg</em></p>
+
+与会代表前来出席纪念典礼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
+
+越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
+
+標籤：全国抗战日80周年、纪念典礼、苏林、原总书记农德孟、国会主席陈青敏、陈锦绣、'全国抗战日80周年、陈锦绣'
 
 
 ---
@@ -1100,134 +1140,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 越共中央总书记、国家主席苏林出席全国抗战日80周年纪念典礼【组图】
-
-*2026-12-19 14:06｜更新：2026-12-19 16:22｜Nhan Dan Online*
-
-12月19日上午，在河内，越共中央总书记、国家主席苏林同党和国家领导人、原领导人以及各位代表出席全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJW2Mtsdxm7rIUz-iMLxERp%2F2-1466.jpg.avif&q=75"></div><p align="center"><em>2-1466.jpg</em></p>
-
-仪仗队在纪念典礼上执行任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBK_DTfVEX10moHSGIWLunIV%2F3-8403.jpg.avif&q=75"></div><p align="center"><em>3-8403.jpg</em></p>
-
-原越共中央总书记农德孟前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1O-mcNZbysI9ZnkGOkeSq%2F4-2007.jpg.avif&q=75"></div><p align="center"><em>4-2007.jpg</em></p>
-
-原国家主席梁强前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL8uqabw_A2ALFHHNXjiX6P%2F5-2577.jpg.avif&q=75"></div><p align="center"><em>5-2577.jpg</em></p>
-
-原政府总理范明正出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL7EH3IIGbLzZqaCvIcnX9_%2F6-9101.jpg.avif&q=75"></div><p align="center"><em>6-9101.jpg</em></p>
-
-国会主席陈青敏前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLquPkXz1hEWbwzQCIQY1NJ%2F7-918.jpg.avif&q=75"></div><p align="center"><em>7-918.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLXsW7D7_MGyNYdYuJn5jAn%2F8-3236.jpg.avif&q=75"></div><p align="center"><em>8-3236.jpg</em></p>
-
-政府副总理兼国防部长潘文江大将前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLDGCEo1HU0MJGi99O6MC2N%2F9-8432.jpg.avif&q=75"></div><p align="center"><em>9-8432.jpg</em></p>
-
-越共中央宣教部部长郑文决前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIHgK-YP6tfwHtEyy7_qlUY%2F10-1092.jpg.avif&q=75"></div><p align="center"><em>10-1092.jpg</em></p>
-
-河内市委书记陈德胜前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKszToaWUMT5mE9Io4QYm9E%2F11-7998.jpg.avif&q=75"></div><p align="center"><em>11-7998.jpg</em></p>
-
-各国驻越南大使及外国机构、组织代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJbu77pOzsYv-3KuWImC3NJ%2F12-491.jpg.avif&q=75"></div><p align="center"><em>12-491.jpg</em></p>
-
-与会代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJ7NST1hpCUgOpSEJ0Hm5Kq%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
-
-出席纪念典礼的与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1kEGVydVIxC5FYXWMwqaf%2F14-4597.jpg.avif&q=75"></div><p align="center"><em>14-4597.jpg</em></p>
-
-与会代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
-
-越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
-
-標籤：全国抗战日80周年、纪念典礼、苏林、原总书记农德孟、国会主席陈青敏、陈锦绣、'全国抗战日80周年、陈锦绣'
-
-
----
-### 全国抗战日80周年纪念典礼隆重举行【组图】
-
-*2026-12-19 15:05｜更新：2026-12-19 16:22｜Nhan Dan Online*
-
-12月19日上午，在河内市国家会议中心，越南共产党中央委员会、国会、国家主席、政府、越南祖国阵线中央委员会和河内市隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
-
-出席纪念典礼的有：越共中央总书记、国家主席苏林；原越共中央总书记农德孟；原越共中央政治局委员、原国家主席张晋创；原越共中央政治局委员、原国家主席梁强；越共中央政治局委员、政府总理黎明兴；原越共中央政治局委员、原政府总理阮晋勇；原越共中央政治局委员、原政府总理范明正；越共中央政治局委员、国会主席陈青敏；原越共中央政治局委员、原国会主席阮文安；原越共中央政治局委员、原国会主席阮生雄；原越共中央政治局委员、原国会主席阮氏金银。
-
-一同出席典礼的有：越共中央政治局委员、越共中央书记处常务书记陈锦秀；原越共中央政治局委员、原越共中央书记处常务书记潘演；原越共中央政治局委员、原越共中央书记处常务书记黎鸿英；越共中央政治局委员、越共中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀；越共中央政治局委员、河内市委书记、河内市国会代表团团长陈德胜。
-
-出席纪念典礼的还有越共中央政治局委员、原政治局委员；越共中央书记处书记、原书记处书记；国家副主席、原国家副主席；政府副总理、原政府副总理；国会副主席、原国会副主席；越共中央委员、原越共中央委员；各部委、行业、团体及中央直辖省市领导。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7%2F2-8841.jpg.avif&q=75"></div><p align="center"><em>2-8841.jpg</em></p>
-
-越共中央总书记、国家主席苏林同党和国家领导人、原领导人及与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd%2F3-4065.jpg.avif&q=75"></div><p align="center"><em>3-4065.jpg</em></p>
-
-党和国家领导人、原领导人及与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM%2F4-5524.jpg.avif&q=75"></div><p align="center"><em>4-5524.jpg</em></p>
-
-党和国家领导人、原领导人及与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV%2F5-5099.jpg.avif&q=75"></div><p align="center"><em>5-5099.jpg</em></p>
-
-党和国家领导人、原领导人及与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a%2F6-5051.jpg.avif&q=75"></div><p align="center"><em>6-5051.jpg</em></p>
-
-党和国家领导人、原领导人及与会代表出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag%2F7-9354.jpg.avif&q=75"></div><p align="center"><em>7-9354.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H%2F8-2916.jpg.avif&q=75"></div><p align="center"><em>8-2916.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o%2F9-8527.jpg.avif&q=75"></div><p align="center"><em>9-8527.jpg</em></p>
-
-青年一代代表出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F%2F10-3592.jpg.avif&q=75"></div><p align="center"><em>10-3592.jpg</em></p>
-
-庆祝纪念典礼文艺演出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1%2F11-8362.jpg.avif&q=75"></div><p align="center"><em>11-8362.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI%2F12-5847.jpg.avif&q=75"></div><p align="center"><em>12-5847.jpg</em></p>
-
-越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
-
-越南青年一代代表杨燕如在纪念典礼上发言。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN%2F14-2664.jpg.avif&q=75"></div><p align="center"><em>14-2664.jpg</em></p>
-
-全国抗战日80周年纪念典礼全景。
-
-標籤：全国抗战日80周年、苏林、黎明兴、陈青敏、陈锦秀、'全国抗战日80周年、陈锦秀'
-
-
----
 ### 2026年出口额有望达到6000亿美元【视频】
 
 *2026-12-18 21:58｜更新：2026-12-19 00:01｜Nhan Dan Online*
@@ -1443,3 +1355,43 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、'宁平省、亚洲世界级赛事'
+
+
+---
+### 2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
+
+*2026-12-13 23:45｜Nhan Dan Online*
+
+2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw%2F2026-12.png.webp&q=75"></div>
+
+庆和报与广播电视台经理、赛事组委会主任黎黄朝在致开幕辞时强调，本次赛事在芽庄坊和北芽庄坊沿海路线举行，设有5公里、10公里和21公里三个赛程。
+
+今年赛事吸引5200名职业、业余运动员、跑步爱好者以及国内外游客参赛。其中有来自18个国家的128名外国运动员和55名10岁运动员。
+
+赛事组委会称，比赛起点、终点和颁奖地点设在芽庄坊4月2日广场。运动员在滨海城市夜景的沿海路线上比赛，这有利于宣传庆和省美景、风土人情和旅游潜力，也有助于丰富夜间旅游产品并促进地方经济社会发展。
+
+除了助力当地跑步运动以外，本次赛事是2026年底推介芽庄海滩美景的一项有意义的体育旅游活动。本次赛事有助于丰富地方旅游产品，又有利于刺激旅游需求，并向各阶层民众和游客传播热爱海岛的寄语。（完）
+
+標籤：午夜马拉松赛、庆和省、芽庄、'午夜马拉松赛、芽庄'
+
+
+---
+### 第十届全国运动会闭幕
+
+*2026-12-13 22:04｜Nhan Dan Online*
+
+经过一个多月的激烈角逐，第十届全国运动会12月12日在胡志明市闭幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw%2Faction-dung-30.jpg.webp&q=75"></div>
+
+文化、体育与旅游部副部长黄道纲在闭幕式上发表总结讲话时表示，本届全运会的组织工作严肃、全面地展开。各部委、胡志明市及各承办地方之间协作紧密。本届全运会汇聚来自34个省市以及军队和人民公安单位的运动员、教练员、团部人员等14297名成员。
+
+在赛绩方面，全部36个体育代表团均获得奖牌，其中夺得金牌的体育代表团共有33个。赛事组委会共颁发1003金、935银、1513铜，共3451枚奖牌。胡志明市体育代表团以197枚金牌、145枚银牌、212枚铜牌的成绩位居奖牌榜首位；紧随其后的河内体育代表团摘下166枚金牌；名列奖牌榜第三名的军队体育代表团拿下80枚金牌。
+
+本届全运会在游泳、田径、潜水、射击、射箭、举重和铁人三项等项目中创造26项全国纪录和132项全运会纪录。许多国家队选手和年轻运动员继续展现能力，为国家队培养后备力量，面向东运会、亚运会和奥运会等大型赛事。
+
+第十一届全国运动会将于2030年在岘港市举办。（完）
+
+標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'

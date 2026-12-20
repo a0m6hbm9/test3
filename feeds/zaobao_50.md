@@ -44,7 +44,7 @@
 
 *2026-12-20 23:45｜黄宇璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d667ebdfe03a33ac95a3185a80d4b7f18c8bd50bd352c7024d394d94a8dfcbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>临时帐篷的支架坍塌后，有鸟主留在现场苦等爱鸟归来，也有公众闻讯而至，希望捕获飞走的鸟儿。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7eebbc7fee6816de079ebd2f07b0a35d2c4fe8b0c128b176a52aaee9c6afb49%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>临时帐篷的支架坍塌后，有鸟主留在现场苦等爱鸟归来，也有公众闻讯而至，希望捕获飞走的鸟儿。 （白艳琳摄、受访者提供）</em></p>
 
 鸟儿歌唱比赛竟变成一场“寻鸟行动”！临时帐篷的支架疑不胜负荷坍塌，上百个鸟笼从两三米高处坠落，部分价值上万元的鸟笼损坏，三四十只名种鸟趁乱从笼中飞走。事后，有鸟主留在现场苦等，盼爱鸟归来，也有公众闻讯而至，希望捕获飞走的鸟。
 
