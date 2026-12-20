@@ -1,3 +1,63 @@
+### 澳洲内政部遭网络攻击 部分线上服务受影响
+
+*2026-12-20 09:42｜8world*
+
+澳大利亚内政部证实遭到网络攻击，影响一些非核心线上服务。澳洲内政部在官方网站发表声明说，作为预防措施，当局在调查期间，已暂时关闭部分线上表格及门户网站，并在可行的情况下，作出替代安排，让民众能够继续使用受影响的服务。不过，声明没有具体说明哪些服务受到影响。澳大利亚多家大型企业，以及联邦和州政府机构近期接连遭受网络攻击。
+
+摘要：澳大利亚内政部证实遭网络攻击，部分非核心线上服务受影响。
+
+内政部在调查期间暂时关闭部分线上表格和门户网站，并尽量安排替代服务。
+
+声明未说明受影响服务；澳洲近期多家大型企业和政府机构接连遭网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+澳大利亚内政部证实遭到网络攻击，影响一些非核心线上服务。
+
+澳洲内政部在官方网站发表声明说，作为预防措施，当局在调查期间，已暂时关闭部分线上表格及门户网站，并在可行的情况下，作出替代安排，让民众能够继续使用受影响的服务。
+
+不过，声明没有具体说明哪些服务受到影响。
+
+澳大利亚多家大型企业，以及联邦和州政府机构近期接连遭受网络攻击。
+
+標籤：澳大利亚、网络攻击
+
+
+---
+### 内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
+
+*2026-12-20 09:39｜8world*
+
+摘要：以色列前总理内坦亚胡支持者在特拉维夫反政府示威，演变成暴力冲突。
+
+冲突造成29名警员受伤，逾20人被捕；滋事者焚烧轮胎、投掷石块并燃放烟火。
+
+内坦亚胡号召全国示威，誓言在国会和街头对抗新总理艾森科特政府。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DLH7J1N4x&q=75" alt="内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威。（图：路透社）"></div>
+
+内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威。（图：路透社）
+
+以色列前总理内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威，结果演变成暴力冲突，造成29名警员受伤、超过20人被逮捕。
+
+《法新社》记者估计，集会开始时，现场聚集了约7000、8000人。滋事者到了晚上在高速公路上焚烧轮胎、拆除防撞护栏、燃放烟火、并向警员投掷石块。
+
+内坦亚胡号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。
+
+他昨天（19日）通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。
+
+標籤：以色列、内坦亚胡、示威
+
+
+---
 ### 特朗普延长白宫工作组任期 继续调查中国是否干预2020年美国大选
 
 *2026-12-20 09:05｜8world*
@@ -423,34 +483,6 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 artificial intelligence
 
 標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
-
-
----
-### 妈祖搭飞机赴泰国巡安 登机牌姓名写着“LIN MO”
-
-*2026-12-19 22:44｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75" alt="2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）"></div>
-
-2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
-
-中国民间信仰中的妈祖搭乘飞机前往泰国曼谷，展开为期六天的巡安活动。妈祖不仅有专属登机牌，上面还印着她的名字“LIN MO”（林默）。
-
-据中国新闻社报道，湄洲妈祖星期四（18日）搭乘厦门航空MF853航班，从中国福建厦门飞往泰国曼谷，展开自2019年以来的第二次泰国巡安活动。
-
-这次活动从12月17日持续至22日。根据行程安排，主办方19日将在泰国潮州会馆举行妈祖祭祀大典，并于20日在曼谷唐人街举行绕境巡安活动。
-
-2019年，湄洲妈祖首次赴泰国巡安，沿途吸引超过50万人次参与。
-
-除了登机牌，网上也流传一组妈祖的专属虚拟证件号码。不过，这并非真正的居民身份证，而是文化传播的创意表达，希望以更贴近现代生活的方式推广妈祖文化。
-
-妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75" alt="妈祖（林默）的身份证照片。（图：中国新闻社）"></div>
-
-妈祖（林默）的身份证照片。（图：中国新闻社）
-
-標籤：妈祖、mazu、曼谷、Bangkok
 
 
 ---
@@ -1402,63 +1434,31 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 
 ---
-### 美国麻疹疫情创35年来最严重 今年逾9000人染病22人死亡
+### 妈祖搭飞机赴泰国巡安 登机牌姓名写着“LIN MO”
 
-*2026-12-19 16:55｜8world*
+*2026-12-19 22:44｜8world*
 
-摘要：美国今年麻疹确诊病例达9210起，为35年来最严重疫情。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75" alt="2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）"></div>
 
-美国疾病控制与预防中心把今年麻疹相关死亡人数上调至22人；至少6州通报死亡病例。
+2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
-97%病例涉及未接种疫苗或接种情况不明者；专家指实际病例可能更多，病例仍在增加。
+中国民间信仰中的妈祖搭乘飞机前往泰国曼谷，展开为期六天的巡安活动。妈祖不仅有专属登机牌，上面还印着她的名字“LIN MO”（林默）。
 
-本摘要由AI辅助生成，仅供参考
+据中国新闻社报道，湄洲妈祖星期四（18日）搭乘厦门航空MF853航班，从中国福建厦门飞往泰国曼谷，展开自2019年以来的第二次泰国巡安活动。
 
----
+这次活动从12月17日持续至22日。根据行程安排，主办方19日将在泰国潮州会馆举行妈祖祭祀大典，并于20日在曼谷唐人街举行绕境巡安活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+2019年，湄洲妈祖首次赴泰国巡安，沿途吸引超过50万人次参与。
 
-美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
+除了登机牌，网上也流传一组妈祖的专属虚拟证件号码。不过，这并非真正的居民身份证，而是文化传播的创意表达，希望以更贴近现代生活的方式推广妈祖文化。
 
-《路透社》报道，截至12月17日，美国47个行政辖区共通报了9210起麻疹确诊病例。
+妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-美国疾病控制与预防中心昨天（18日）也将今年麻疹相关死亡人数，从一个星期前公布的17人上调到22人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75" alt="妈祖（林默）的身份证照片。（图：中国新闻社）"></div>
 
-当地至少六个州通报了麻疹相关死亡病例，其中宾夕法尼亚州的死亡人数最多，达11人。
+妈祖（林默）的身份证照片。（图：中国新闻社）
 
-数据也显示，百分之97的麻疹病例涉及未接种疫苗或疫苗接种情况不明的人士。
-
-美国里士满大学流行病学专家雅各布森（Kathryn Jacobsen）指出，目前的统计的病例数低于实际病例数，相关病例还在不断增加。
-
-麻疹死亡人数增加之际，美国疫苗接种率下降，民众对接种疫苗的疑虑也日益加深。这种趋势在小罗伯特·肯尼迪（Robert F. Kennedy Jr.）担任卫生部长期间进一步加剧。
-
-麻疹病毒通过呼吸道飞沫和空气中的微粒传播。患者通常在接触病毒后的7到14天内出现症状，包括发烧、咳嗽、流鼻涕、眼睛发红和斑状皮疹。
-
-標籤：麻疹、measles、死亡人数
-
-
----
-### 智利森林大火酿138死 前消防员等七人被判监至少20年
-
-*2026-12-19 15:31｜8world*
-
-摘要：智利法院18日裁定7名前消防员及林业官员涉2024年严重森林大火纵火罪成，判监20年至38年。
-
-这场智利史上死亡人数最多的森林大火造成138人死亡、逾2万人无家可归，重创多个中部沿海城市。
-
-法院认定被告蓄意纵火致死并参与犯罪组织；另2名被告无罪，7人是否上诉尚不清楚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
-
-智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
-
-智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
-
-標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
+標籤：妈祖、mazu、曼谷、Bangkok
 
 
 ---
@@ -2844,6 +2844,48 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 
 ---
+### 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+
+*2026-12-20 09:13｜vibes by 8world*
+
+摘要：参加第一季《中国好声音》的伍佳丽于12月19日因乳癌在贵州遵义医科大学第二附属医院病逝，享年40岁，妹妹伍艺已发讣告证实。
+
+伍佳丽约6年前确诊乳癌且属中晚期，之后多处转移；即使饱受病痛，她仍坚持创作，2024年7月推出专辑《抱紧生命之树》。
+
+伍佳丽2012年凭《中国好声音》演唱《一想到你呀》获杨坤转身走红，被称为“小巨人”；妹妹透露，她临终前仍轻声哼唱自己写的歌。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_wu_jiali_01.jpeg%3Fitok%3DDdzL5SNk&q=75"></div>
+
+（综合讯）曾参加第一季《中国好声音》的中国女歌手伍佳丽，昨天（19日）因乳癌病逝，享年40岁。她身高仅148公分，凭藉极具爆发力的嗓音受封“小巨人”，2012年在节目献唱《一想到你呀》获杨坤转身爆红。妹妹伍艺悲痛发布讣告证实死讯，并透露姐姐抗癌6年，临终前意识模糊时，口中仍在轻声哼唱自己创作的歌曲。
+
+根据妹妹伍艺昨天发布的讣告内容写道：“泣告：姐姐伍佳丽，于2026年，12月19号在医学院附二院病逝，享年40岁。灵停灵鼎山殡仪馆3号厅。定于12月21号火化，叩望各位亲朋好友抽出百忙时间送我姐最后一程。”证实她在贵州遵义医科大学第二附属医院离世。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_wu_jiali_02.jpg.jpg%3Fitok%3Dwlaiayz3&q=75"></div>
+
+根据中国媒体《极目新闻》报道，伍佳丽约6年前确诊乳癌时已属中晚期，此后癌细胞发生全身多处转移，近期检查显示颅脑、肝脏及胸腰椎均出现转移瘤。尽管饱受病痛折磨，她仍相当坚强且坚持音乐创作，2024年7月还推出专辑《抱紧生命之树》。妹妹回应媒体时悲痛表示，姐姐一生热爱音乐，直到生命最后一刻、意识已经模糊时，仍在轻声哼唱自己写的歌。
+
+伍佳丽非科班出身，大学期间靠着每晚在酒吧驻唱赚取学费，并曾参与《我型我秀》、《花儿朵朵》等赛事累积舞台经验。她2012年经歌手梁凡推荐登上《中国好声音》第一季舞台，同年7月27日在盲选环节演唱《一想到你呀》，成功获得导师杨坤转身，随后在导师考核与汪洋合唱《超快感》顺利晋级，杨坤甚至在贵州开唱时还曾邀请她担任嘉宾。死讯传出后，同样出身该节目的歌手平安发文悼念，称她为“小巨人”，并写下：“一路走好，愿天堂不再有病痛。”
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：伍佳丽、《中国好声音》、Sing! China
+
+
+---
 ### 丞磊、王楚然传假戏真做热恋中？双方火速回应
 
 *2026-12-20 08:30｜vibes by 8world*
@@ -3159,104 +3201,6 @@ RM并非首次为梁杰财发声。据韩联社及《韩国先驱报》报道，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：罗青浩、Law Ching-Ho
-
-
----
-### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
-
-*2026-12-19 10:50｜林家豪*
-
-摘要：台湾乐团理想混蛋19日在新传媒剧院举行“不是因为天气晴朗才见面”演唱会，带着新专辑《偶像包袱》回归狮城，并以多首作品掀起全场合唱。
-
-新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
-
-理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75" alt="20261219 ent bestards 01"></div><p align="center"><em>20261219 ent bestards 01</em></p>
-
-（图：CK Star Entertainment ）
-
-（图：CK Star Entertainment ）
-
-台湾人气创作乐团理想混蛋再度来新开唱！他们带着全新专辑《偶像包袱》回归狮城，于昨天（18日）在新传媒剧院举行“不是因为天气晴朗才见面”演唱会。除了献上新加坡限定曲目，团员们妙语连珠、宠粉有求必应，让“小混蛋”（粉丝昵称）度过一个充满欢笑与惊喜的夜晚。
-
-演唱会一开场，主唱鸡丁、吉他手阿哲和建廷，以及鼓手可沛以一身全黑酷炫造型登场，率先带来节奏强劲的《天真世界的叛徒》，紧接着献唱《离开的一路上》，引发全场大合唱。
-
-4名成员随后轮流自我介绍，还不忘秀英文与狮城“小混蛋”互动。可沛更透露自己的英文名字其实是Patrick，艺名则是Look，还入乡随俗，用Singlish向台下歌迷喊话：“You guys are so sexy sia！”
-
-鸡丁感慨距离上一次在新加坡举办专场演唱会已有一段时间，直言团员们期待这一天已久。而理想混蛋也准备了新加坡站独有的惊喜，让“小混蛋”一起揭开这个有趣又好玩的夜晚。
-
-鸡丁也感性表示，理想混蛋的成员当初因学校吉他社而结缘，从未想过有一天能推出自己的专辑、举办演唱会，甚至一路唱到新加坡。
-
-他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75" alt="（图：CK Star Entertainment ）"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
-
-适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
-
-团员还在台上化身爱情顾问，鼓励处于暧昧阶段的歌迷趁机告白，意外发现台下竟有一对当天刚结婚的新人，让鸡丁直呼感动。
-
-来到歌迷最期待的点歌环节，理想混蛋出题考验粉丝对乐团歌曲的熟悉程度，可沛还搞笑提醒大家不要点唱BTS的歌曲。
-
-鸡丁笑说：“谢谢你们来看Bestards，BTS！”更自称4人是“混蛋少年团”，逗得全场笑声不断。一名昵称“面包”的资深男歌迷成功获得点歌机会，不仅主动要求鸡丁清唱《被你讨厌也没关系》，还如愿与偶像合唱。
-
-理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
-
-（图：CK Star Entertainment ）
-
-来到encore环节，理想混蛋接连带来《在地球爆炸之前》、《一样会爱上你》、《什么什么》及《一定会的》。团员们与狮城“小混蛋”玩得意犹未尽，直呼现场有种提前跨年的感觉，更带领全场一起倒数，齐喊“Happy New Year”，提前迎接2027年。
-
-吉他手建廷曾在演唱会上破例裸着上身弹奏吉他，大秀健硕身材，鸡丁更在台上爆料，建廷已答应在理想混蛋成军10周年时推出写真集！
-
-鸡丁甚至搞笑地为本地歌迷出谋划策，笑称届时可以请台湾朋友帮忙代购写真集，或直接将写真集运来新加坡，逗乐全场。
-
-演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
-
-（图：CK Star Entertainment ）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75" alt="理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75" alt="“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75" alt="GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
 
 ---
@@ -3689,6 +3633,104 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
+
+
+---
+### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
+
+*2026-12-19 10:50｜林家豪*
+
+摘要：台湾乐团理想混蛋19日在新传媒剧院举行“不是因为天气晴朗才见面”演唱会，带着新专辑《偶像包袱》回归狮城，并以多首作品掀起全场合唱。
+
+新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
+
+理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75" alt="20261219 ent bestards 01"></div><p align="center"><em>20261219 ent bestards 01</em></p>
+
+（图：CK Star Entertainment ）
+
+（图：CK Star Entertainment ）
+
+台湾人气创作乐团理想混蛋再度来新开唱！他们带着全新专辑《偶像包袱》回归狮城，于昨天（18日）在新传媒剧院举行“不是因为天气晴朗才见面”演唱会。除了献上新加坡限定曲目，团员们妙语连珠、宠粉有求必应，让“小混蛋”（粉丝昵称）度过一个充满欢笑与惊喜的夜晚。
+
+演唱会一开场，主唱鸡丁、吉他手阿哲和建廷，以及鼓手可沛以一身全黑酷炫造型登场，率先带来节奏强劲的《天真世界的叛徒》，紧接着献唱《离开的一路上》，引发全场大合唱。
+
+4名成员随后轮流自我介绍，还不忘秀英文与狮城“小混蛋”互动。可沛更透露自己的英文名字其实是Patrick，艺名则是Look，还入乡随俗，用Singlish向台下歌迷喊话：“You guys are so sexy sia！”
+
+鸡丁感慨距离上一次在新加坡举办专场演唱会已有一段时间，直言团员们期待这一天已久。而理想混蛋也准备了新加坡站独有的惊喜，让“小混蛋”一起揭开这个有趣又好玩的夜晚。
+
+鸡丁也感性表示，理想混蛋的成员当初因学校吉他社而结缘，从未想过有一天能推出自己的专辑、举办演唱会，甚至一路唱到新加坡。
+
+他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75" alt="（图：CK Star Entertainment ）"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
+
+适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
+
+团员还在台上化身爱情顾问，鼓励处于暧昧阶段的歌迷趁机告白，意外发现台下竟有一对当天刚结婚的新人，让鸡丁直呼感动。
+
+来到歌迷最期待的点歌环节，理想混蛋出题考验粉丝对乐团歌曲的熟悉程度，可沛还搞笑提醒大家不要点唱BTS的歌曲。
+
+鸡丁笑说：“谢谢你们来看Bestards，BTS！”更自称4人是“混蛋少年团”，逗得全场笑声不断。一名昵称“面包”的资深男歌迷成功获得点歌机会，不仅主动要求鸡丁清唱《被你讨厌也没关系》，还如愿与偶像合唱。
+
+理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+来到encore环节，理想混蛋接连带来《在地球爆炸之前》、《一样会爱上你》、《什么什么》及《一定会的》。团员们与狮城“小混蛋”玩得意犹未尽，直呼现场有种提前跨年的感觉，更带领全场一起倒数，齐喊“Happy New Year”，提前迎接2027年。
+
+吉他手建廷曾在演唱会上破例裸着上身弹奏吉他，大秀健硕身材，鸡丁更在台上爆料，建廷已答应在理想混蛋成军10周年时推出写真集！
+
+鸡丁甚至搞笑地为本地歌迷出谋划策，笑称届时可以请台湾朋友帮忙代购写真集，或直接将写真集运来新加坡，逗乐全场。
+
+演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75" alt="理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75" alt="“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75" alt="GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
 
 ---
@@ -4265,69 +4307,3 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：海南会馆、新加坡海南会馆、Singapore Hainan Hwee Kuan
-
-
----
-### 新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028
-
-*2026-12-18 10:21｜吴淑慧*
-
-摘要：新加坡缆车宣布，2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把魔法体验带到花柏山，活动持续至2028年1月。
-
-花柏山线车厢将换上Hogwarts四大学院配色，乘客可在高空欣赏港景；山顶也会设置“Harry Potter”拍照装置，营造沉浸式主题氛围。
-
-新加坡缆车礼品店将售卖“Harry Potter”相关商品。票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DJLStNkLA&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_2.jpg%3Fitok%3DfbnPd4JL&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_3.jpg%3Fitok%3DKEv2Hm0x&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_4.jpg%3Fitok%3DB-FBRxF2&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_5.jpg%3Fitok%3D5wJkA-4k&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_6.jpg%3Fitok%3DPiV2yiJn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_7.jpg%3Fitok%3D5sOTfhUS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_8.jpg%3Fitok%3Dxjz_fVkx&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_9.jpg%3Fitok%3DJPWIr_W3&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_10.jpg%3Fitok%3DMVtcvAWQ&q=75"></div>
-
-麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
-
-这次企划最吸睛的，是新加坡缆车花柏山线（Mount Faber Line）的车厢将换上Hogwarts四个学院的颜色，Gryffindor、Slytherin、Hufflepuff和Ravenclaw，让乘客在海拔100m的高空，一边看新加坡港景，一边感受魔法氛围。
-
-除了主题车厢，花柏山山顶从大厅到登车处还会设置一系列“Harry Potter”主题拍照装置，新加坡缆车礼品店也会售卖“Harry Potter”相关商品，让你把这段魔法旅程带回家。更多细节会在临近开幕时公布。
-
-票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。活动从2027年3月1日持续到2028年1月，横跨近1年，你可以慢慢安排朝圣时间。
-
-花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：新加坡缆车、singapore cable car、Harry Potter

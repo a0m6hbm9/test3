@@ -708,7 +708,7 @@ Thứ năm, 17/12/2026, 22:10
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=800&ssl=1&quality=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -1484,7 +1484,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=800&ssl=1&quality=65" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1560,7 +1560,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1664,7 +1664,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 

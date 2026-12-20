@@ -152,7 +152,7 @@
 
 她也通过古来国会议员选区拨款，移交1万令吉捐款予斯里玛哈沙拉斯瓦蒂兴都庙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
 
 標籤：Ai制作极端冒犯色情内容·张念群：已触犯通讯法令、news malaysia
 
@@ -189,8 +189,6 @@
 谈及我国推行16岁以下用户的使用社交媒体年龄限制措施，包括现有未经验证的账户或虚假账户问题，法米说，通讯委会与平台供应商当务之急是年龄验证机制。
 
 “因此，这将是首要任务。各平台采用的机制会稍有不同，我会交由通讯委会展开讨论，并在适时发文告，相信会在明年1月1日之前，公布专门针对马来西亚用户所采取的措施。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"></div>
 
 標籤：法米促韩沙撤回不尊重司法独立言论、news malaysia
 
@@ -267,6 +265,8 @@
 他补充，该部也鼓励工程提前竣工，以提高国家基础设施建设的效率。
 
 RelatedNews Recommended
+
+国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
 
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
@@ -350,6 +350,34 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 
 ---
+### 国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+
+*2026-12-20 09:57｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042&q=75"></div>
+
+（吉隆坡20日马新社讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括网络攻击、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
+
+他在文告中说，在日益复杂的世界中，威胁国家主权的因素已不再局限于陆地或海域边界的入侵。
+
+他说，最近7名外籍人士携带危险武器非法入侵沙巴海域是严重事件，不能因涉案者遭逮捕及监禁，就认为问题已解决，掉以轻心，反之此事提醒各方，国家主权与安全绝不容妥协。
+
+李霖泰赞扬执法当局所采取的行动，并认为，我国须加强与菲律宾、印尼及泰国的安全合作，通过情报共享、协调巡逻及持续监控，以遏制各类跨境活动。
+
+他说，居住在我国海域地区或在当地工作的大马人，也可以充当边境管控部队的耳目。
+
+“国家边境不仅是地图上画出的线条，更是一个国家必须捍卫的尊严、主权与权利。
+
+“我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
+
+他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
+
+標籤：国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动、news malaysia
+
+
+---
 ### 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
 *2026-12-19 18:30｜BERNAMA*
@@ -370,11 +398,11 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 RelatedNews Recommended
 
+国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+
 Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"></div>
-
-明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
 
 標籤：隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具、news malaysia
 
@@ -407,34 +435,6 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发送讯息的紧急预警系统。
 
 標籤：通讯部：MySiren料明年中全面接入地方政府、news malaysia
-
-
----
-### 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
-
-*2026-12-18 18:30｜BERNAMA*
-
-巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"></div>
-
-（吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
-
-巫统总秘书拿督阿斯拉夫指出，该党于本月15日召开的每月例常最高理事会议，唯一讨论的议题是为全国大选做准备。
-
-“巫统强调，最高理事会从未讨论任何策动‘掀屋顶’（组后门政府）的行动，或撤换国家最高领导层。”
-
-他说，任何政党在全国大选周期进入最后阶段，也就是第5年时，开始讨论和评估政治决策。
-
-他说，此举实属惯常的做法，因为选举随时可能举行。
-
-RelatedNews Recommended
-
-隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-
-標籤：巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战、news malaysia
 
 
 ---
@@ -545,6 +545,8 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
 RelatedNews Recommended
+
+国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
 
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
@@ -882,6 +884,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
 Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
@@ -1143,6 +1147,8 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 RelatedNews Recommended
+
+国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
 
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 

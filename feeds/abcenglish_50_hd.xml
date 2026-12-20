@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T01:22:05+00:00</updated>
+  <updated>2026-12-20T01:29:29+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322</id>
+    <title>Jetski exclusion zones may be expanded to more Adelaide beaches</title>
+    <updated>2026-12-20T01:29:29+00:00</updated>
+    <author>
+      <name>Malcolm Sutton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322"/>
+    <summary>Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.</summary>
+    <category term="Outdoor Recreational Activities"/>
+    <category term="Oceans"/>
+    <published>2026-12-20T01:29:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570</id>
     <title>Two people charged over shooting in Victoria's Gippsland region</title>
@@ -71,15 +86,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090</id>
-    <title>Live: Aussies off to perfect start on day four as Neser strikes immediately</title>
+    <title>Live: Aussies buoyed by more Carey brilliance after Neser's early strike</title>
     <updated>2026-12-20T00:08:01+00:00</updated>
     <author>
       <name>Chris De Silva and Dean Bilton</name>
     </author>
-    <content type="html"><![CDATA[<p>Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.
+    <content type="html"><![CDATA[<p>Alex Carey once again shows his worth to the Australian team with New Zealand looking to build a big lead on day four in Adelaide. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"/>
-    <summary>Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.</summary>
+    <summary>Alex Carey once again shows his worth to the Australian team with New Zealand looking to build a big lead on day four in Adelaide. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-20T00:08:01+00:00</published>
@@ -372,17 +387,5 @@
     <category term="Health"/>
     <category term="Public Health"/>
     <published>2026-12-19T20:59:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942</id>
-    <title>Joe Root surpasses Ricky Ponting with another Test century in South Africa</title>
-    <updated>2026-12-19T20:54:14+00:00</updated>
-    <content type="html"><![CDATA[<p>With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942"/>
-    <summary>With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-19T20:54:14+00:00</published>
   </entry>
 </feed>

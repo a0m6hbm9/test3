@@ -220,6 +220,46 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
+### Impian bergelar pelakon dorong orang ramai cuba nasib sertai uji bakat Gerak Khas 2.0
+
+*2026-12-19 12:30｜Ali Toupan Rajalee*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-KL-TVS-GERAKKHAS-UJIBAKAT.jpg&q=75"></div>
+
+KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
+
+Ada yang hadir dengan pengalaman dalam bidang lakonan, manakala sebahagian lagi melihat peluang itu sebagai platform untuk mencuba sesuatu yang baharu dan membuktikan kemampuan diri.
+
+Bagi Rehan Hamdan, 27, minat terhadap watak antagonis mendorongnya menyertai uji bakat berkenaan selepas mengetahui peluang itu menerusi perkongsian seorang rakan.
+
+Meskipun belum pernah berlakon secara profesional, dia tertarik untuk mencuba watak seperti pencuri dan karakter jahat lain yang ditawarkan pihak produksi.
+
+“Saya memang berminat dengan watak jahat. Saya pun ada perasaan ingin tahu bagaimana hendak membawa watak sebegitu walaupun tidak pernah menjadi pelakon sebelum ini.
+
+“Saya tidak boleh kata yakin 100 peratus akan berjaya, tetapi jika ada rezeki, saya akan teruskan,” katanya ketika ditemui TVS pada sesi ujibakat itu di sini, hari ini.
+
+Sementara itu, Muhammad Azizul Mazlan, 36, berkata dia tertarik menyertai uji bakat itu selepas mengetahui mengenai peluang berkenaan menerusi Instagram.
+
+Menurutnya, dia tidak menetapkan sebarang pilihan watak dan bersedia membawa apa sahaja karakter yang ditawarkan pihak produksi.
+
+“Saya tiada masalah untuk membawa apa-apa watak. Saya yakin, tetapi semuanya bergantung kepada ketentuan Allah. Kalau ada rezeki, saya dapat. Kalau tidak, saya perlu terus berusaha kerana masih banyak peluang lain di luar sana,” katanya.
+
+Bagi Ivory Anne Butlar Madden, 25, pengalaman dalam bidang lakonan sebelum ini menjadi kelebihan untuknya merebut peluang membintangi drama berkenaan.
+
+Dia yang sebelum ini sering membawa watak puteri dan mangsa dan turut berminat untuk mencuba karakter antagonis sekiranya diberikan kesempatan.
+
+“Apa pun keputusannya, perkara paling penting ialah memberikan yang terbaik,” katanya.
+
+Sementara itu, Zuraida Ahmad, 45, berkata, minatnya terhadap drama Gerak Khas sejak zaman kanak-kanak mendorongnya untuk turut mencuba nasib dalam uji bakat berkenaan.
+
+Berpengalaman membintangi beberapa drama dan filem sebagai pelakon pembantu serta cameo, beliau berkata sokongan rakan-rakan dalam kalangan penggiat seni turut mendorongnya menyertai uji bakat itu.
+
+“Saya cuba sehabis baik kerana memang sangat meminati Gerak Khas sejak kecil lagi. Keyakinan itu perlu ada, kalau tidak, kita tidak akan datang untuk menjalani uji bakat,” katanya.
+
+Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi Gerak Khas 2.0, sekali gus memperlihatkan minat orang ramai untuk mencuba nasib dalam industri lakonan tempatan.- TVS
+
+
+---
 ### 砂舜祖公办冬至祭祖 冀青年传承中华传统
 
 *2026-12-19 09:46｜Siaw Yan*

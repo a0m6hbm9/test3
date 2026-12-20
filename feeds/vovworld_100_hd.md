@@ -708,7 +708,7 @@ Thứ năm, 17/12/2026, 22:10
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=1200&ssl=1&quality=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -730,7 +730,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -1046,7 +1046,7 @@ Thứ năm, 10/12/2026, 18:16
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1556,11 +1556,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -2662,6 +2662,56 @@ Thứ năm, 26/11/2026, 10:24
 
 
 ---
+### 听众来信摘录
+
+*2026-10-31 10:00*
+
+星期六, 31/10/2026, 17:00
+
+[VOVWORLD] - 这里是《听友信箱》节目，是我们一起阅读和分享各地朋友来信的地方。
+
+今天和大家分享的第一封信有点特别。这封信不是寄给我们华语广播小组，而是寄给本台驻北京记者的。发信人是陕西省忠实听众郭惠民。
+
+信的开头，郭惠民写道：“越南之声驻北京记者吴主任，您好！我是来自中国陕西的贵台听众郭惠民。时间过得真快！眨眼间2026年已经正式步入第四季度了。多年来，作为贵台一位忠实听众的我一直在默默的坚守越南之声广播电台，感谢多年来贵台全体编播人员的辛勤耕耘和陪伴，愿我们共同携起手来共同努力前进。”
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bk_ttg_2.jpg?w=1200&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+忠实听众郭惠民寄给本台驻北京记者的信件和赠品。
+
+接下来，郭惠民讲了一段旧闻：“吴主任，难忘几年前我们在西安的相遇，记得我给越南之声制作了一面锦旗转交您的手中；难忘的西安那次聚餐，您长途跋涉来到西安还让您请客。牢牢的记忆在我们的心中。有机会我会报答您。”
+
+说到这件事，我也记得，那好像是2019年，吴主任到西安出差时，还见了听众。郭惠民送锦旗的时候，两人还合过影。锦旗上面写着八个字：“空中彩虹、友好使者。”
+
+确实是一件非常有意义的赠品。听众朋友应该也有印象吧！因为，我们曾在《听友信箱》节目里分享过这件事。这次信中，郭惠民还说，为了表达对越南之声的热爱，且临近年末，他特意赠送吴主任和我们华语小组两本由陕西美术馆制作的陕西民间剪纸艺术杂志，希望我们喜欢。
+
+郭惠民听友，谢谢你的惠赠！我们都喜欢你这份礼物，特别是它还承载着你的家乡的文化。吴主任已经拍了照片发给我们，并说有机会带回国给我们。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-10/bk_ttg_1.jpg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+
+本台驻北京记者吴氏碧顺与忠实听众郭惠民在西安相遇。
+
+郭惠民听友，在这里，我们也转达吴主任对你的来信和礼物的感谢。我们祝你身体健康、阖家幸福；希望继续保持联系，继续做越南之声的忠实听众，做我们的坚强后盾。
+
+除此之外，我们还收到江苏省听众李坤荣关于10月24日北京时间晚上八点到八点半节目的收听报告；以及湖南省听众邓旭的电子邮件。
+
+电子邮件中，邓旭说，10月17日晚上八点，他收听《听友信箱》节目，听到我们播出他的来信摘要了，并向我们表示感谢。
+
+感谢各位朋友来信通报收听情况，也欢迎大家收听《听友信箱》节目，本节目永远是越南之声采编播人员与各地忠实听众沟通的桥梁，从而增进我们之间的互相了解和友谊。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bk_ttg_3.jpg" alt="Image 35: 郭惠民的赠品我们仍在收藏。"></div><p align="center"><em>Image 35: 郭惠民的赠品我们仍在收藏。</em></p>
+
+郭惠民的赠品我们仍在收藏。
+
+最后，我们想和大家商量一下。我们最近有个想法，为了增进听众朋友和我们之间的互动，我们希望大家每周收听广播、浏览网页，特别是新播客节目《周日看越南》后，把自己印象最深的一条信息告诉我们，并请说明理由。信息的范围没有限制，政治、经济、社会都行。
+
+或者，如果大家发现越南有什么是与你的家乡或与中国相似的，也可以来信和我们分享。这样的话，可以大大增进我们之间的互相了解。
+
+大家觉得这个想法如何，希望能给点意见，也非常希望大家来信和我们分享。
+
+标签:VOV / VOVWORLD / 听众 / 来信 / 摘录
+
+
+---
 ### 胡志明市拟建300公顷影视城，让电影走入1500多所学校：国际合作机会
 
 *2026-11-23 12:00*
@@ -2762,36 +2812,6 @@ Thứ năm, 26/11/2026, 10:24
 
 
 ---
-### 在黎氏莲公园又归集14具烈士遗骸
-
-*2026-12-16 05:03*
-
-星期三, 16/12/2026, 12:03
-
-[VOVWORLD] - 从6月23日至12月15日，胡志明市司令部烈士遗骸归集队已在黎氏莲公园发现、归集共1261具烈士遗骸，其中390具附带遗物。
-
-12月15日，各力量继续扩大在黎氏莲公园B区的搜寻范围；发掘、处理620多立方米土地，发现、归集14具烈士遗骸，其中1具附带遗物。
-
-从10月15日至12月15日的第二阶段累计搜寻、归集530具烈士遗骸，其中83具附带遗物。此前，在第一阶段，职能力量已归集731具烈士遗骸并按规定举行追悼和安葬仪式。
-
-目前，搜寻、归集工作仍以高度责任精神开展，体现对为民族解放、祖国建设和保卫事业牺牲的英雄烈士的深切感恩。
-
-标签:VOV / VOVWORLD / 黎氏莲 / 公园 / 归集 / 烈士 / 遗骸
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/bq-19.9-am%20toi-25-%20quy%20tap.jpg" alt="Image 30: 在柬埔寨归集多具牺牲烈士遗骸"></div><p align="center"><em>Image 30: 在柬埔寨归集多具牺牲烈士遗骸</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/1008_am_16_0.jpg" alt="Image 31: 国会副主席阮氏红出席1951年牺牲的47具烈士遗骸追悼安葬仪式"></div><p align="center"><em>Image 31: 国会副主席阮氏红出席1951年牺牲的47具烈士遗骸追悼安葬仪式</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/15-doi_k93.jpg" alt="Image 32: K93小组在安江省收集11具烈士遗骸"></div><p align="center"><em>Image 32: K93小组在安江省收集11具烈士遗骸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_fms_7.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 黎氏莲公园发现1238具烈士遗骸"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
-
-在线收听 VOV5
-
-1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
-
-
----
 ### 黎氏莲公园再发现九具阵亡士兵遗骸
 
 *2026-12-15 09:35*
@@ -2860,7 +2880,7 @@ Thứ năm, 26/11/2026, 10:24
 
 在线收听 VOV5
 
-1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---

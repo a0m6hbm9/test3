@@ -1,3 +1,41 @@
+### 聖誕新年假期將至 澳洲短短24小時至少11人死於車禍
+
+*2026-12-20 12:52*
+
+聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。 在不久前一個短短 24 小時的窗口裡，便有至少 11 人在車禍中喪生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F98%2F4e%2F18662b574847b839cd63b7ce72f3%2F20261205157434314960-original.jpg&q=75" alt="20261205157434314960-original.jpg"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
+
+聖誕及新年假期是交通事故發生的高峰期，警方已呼籲市民要小心駕駛，否則將面對重罰。 Source: AAP / 9News
+
+Published 20 December 2026 12:52 pm
+
+Presented by Aaron Wan
+
+當中維州佔了 4 人、新州 3 人、西澳 2 人、南澳及塔州各一人。
+
+警方表示，該女童星期五晚上在 Rockingham 的住宅區 Baldivis，被一輛 Transperth 巴士撞倒，其後送往醫院後傷重不治。
+
+星期四，一名 26 歲單車騎手在 Port Adelaide 同樣遭巴士撞倒身亡；另外，星期六早上，兩架車在維州西部Stawell 附近迎頭相撞，兩架車上嘅司機也同告死亡。
+
+聯邦緊急事務管理部長麥克貝恩 (Kristy McBain) 表示，道路安全是每個人的責任。
+
+麥克貝恩表示：「踏入夏季，大家必須確保不會酒後駕駛，不會在受酒精或其他物質影響下開車，駕駛時要繫好安全帶，不要觸碰手機，並且按照路面及天氣情況，調整駕駛方式。」
+
+很多州份已開始在這段聖誕及新年假期期間加强道路安全執法，違例者懲罰會十分嚴重。警方提醒大家 — 沒有任何事情緊急得值得拿生命冒險。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 【經濟變化難阻澳洲人旅行】明年有哪些旅遊目的地「最抵玩 」？
 
 *2026-12-19 12:09｜Alexandra Koster*

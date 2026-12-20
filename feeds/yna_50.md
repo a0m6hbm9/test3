@@ -26,7 +26,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -134,7 +134,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -158,9 +158,7 @@
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
-
-韩美元首将迎近一年半四度会晤 或主谈安全议题
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -206,7 +204,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -248,7 +246,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 2023年 韩美日三国军方正式启动“朝鲜导弹预警信息实时共享体系”，以实现对朝鲜发射导弹情报的实时共享与协同应对。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -464,9 +462,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
-
-韩美元首将迎近一年半四度会晤 或主谈安全议题
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 15：30外汇汇率：1美元=1338.1韩元
 
@@ -534,7 +530,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F19%2FMYH20261219009000038_P1.jpg&q=75" alt="韩美元首商定推动安全磋商提速"></div><p align="center"><em>韩美元首商定推动安全磋商提速</em></p>
 
 
 ---
@@ -555,6 +551,10 @@ zhanglili456@yna.co.kr
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121814390088100_P2.jpg&q=75" alt="央行工会集会反对总行外迁"></div><p align="center"><em>央行工会集会反对总行外迁</em></p>
 
 
 ---
@@ -620,6 +620,10 @@ lizhengyun@yna.co.kr
 
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121814390088100_P2.jpg&q=75" alt="央行工会集会反对总行外迁"></div><p align="center"><em>央行工会集会反对总行外迁</em></p>
+
 
 ---
 ### 韩防长在夏威夷会见美太平洋司令帕帕罗
@@ -641,6 +645,10 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003500881_02_i_P4.jpg&q=75" alt="当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P2.jpg&q=75" alt="李在明与随行记者团座谈"></div><p align="center"><em>李在明与随行记者团座谈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -680,6 +688,8 @@ lizhengyun@yna.co.kr
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 李在明批准外交部长官任命案
@@ -697,6 +707,8 @@ lizhengyun@yna.co.kr
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -719,6 +731,8 @@ lizhengyun@yna.co.kr
 当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -755,6 +769,8 @@ lizhengyun@yna.co.kr
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -868,6 +884,10 @@ lizhengyun@yna.co.kr
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121814390088100_P2.jpg&q=75" alt="央行工会集会反对总行外迁"></div><p align="center"><em>央行工会集会反对总行外迁</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▼8.09
@@ -946,6 +966,10 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P2.jpg&q=75" alt="李在明与随行记者团座谈"></div><p align="center"><em>李在明与随行记者团座谈</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.8韩元
@@ -981,6 +1005,8 @@ lizhengyun@yna.co.kr
 *2026-12-17 09:01｜中文新闻组*
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1020,6 +1046,8 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -1035,6 +1063,8 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 *2026-12-16 15:31｜中文新闻组*
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121903180088100_P2.jpg&q=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---

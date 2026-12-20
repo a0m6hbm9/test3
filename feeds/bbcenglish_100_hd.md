@@ -102,6 +102,14 @@ Mick Herron says the actor's career will not be hindered after the 007 role went
 
 
 ---
+### Hiking boom draws more Kenyans to the mountains despite safety concerns
+
+*2026-12-20 01:15*
+
+As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
+
+
+---
 ### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 *2026-12-19 10:21*
@@ -139,14 +147,6 @@ Police said three adults died at the scene, with two more taken to hospital for 
 *2026-12-19 13:45*
 
 Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
-
-
----
-### Nandy's business class flights to World Cup cost £25,000, BBC learns
-
-*2026-12-19 11:30*
-
-The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
 
 
 ---

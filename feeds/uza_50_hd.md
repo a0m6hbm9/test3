@@ -28,9 +28,9 @@
 
 在迈阿密举行的“二十国集团”峰会期间，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与越南共产党中央委员会总书记、越南社会主义共和国主席苏林举行了会晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F08%2F04%2F20%2F26%2FVBZ66mDHsOEEz7pFlDKniiu62ZOXLMsv_low.jpg&q=75" alt="乌兹别克斯坦和土库曼斯坦领导人讨论双边关系紧迫问题"></div>
 
-乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+乌兹别克斯坦和土库曼斯坦领导人讨论双边关系紧迫问题
 
 
 ---
@@ -40,9 +40,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫正在迈阿密市出席由美国总统唐纳德·特朗普主持的二十国集团峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F3505c3ebfa46c5fddadde9824a3068e0_low.jpg&q=75" alt="美国商务部长：我们看到与乌兹别克斯坦合作的巨大机遇"></div>
-
-美国商务部长：我们看到与乌兹别克斯坦合作的巨大机遇
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2Fcd9b73ac49d4ba00bd762a1f1cf0b96e_low.jpg&q=75" alt="乌兹别克斯坦总统出席了G20峰会开幕式"></div><p align="center"><em>乌兹别克斯坦总统出席了G20峰会开幕式</em></p>
 
 
 ---
@@ -122,9 +120,9 @@
 
 我国领导人在“二十国集团”（G20）峰会上的讲话，被视为我国经济改革的合理延续，是旨在将国际经济合作推向新阶段的重要政治法律倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F18%2F14%2F59%2FBNqD2G0iuryWaDBusXPR5rttvawHWtRM_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Ffc6d3555b29d37bf453b8a27018555f5_low.jpg&q=75" alt="乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展"></div>
 
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话
+乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
 
 
 ---
@@ -166,7 +164,7 @@
 
 中国中部和东部地区遭遇强冬季风暴。强降雪、冻雨和严寒使居民出行困难。国家气象中心发布了风暴、结冰状况、冰冻气温和大风预警。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F12%2F20%2FZEUbLxa1Kq0JgaIcwDUzTjPiW7egTX2N_low.jpg&q=75" alt="中国乡村冬季旅游：雪山成为居民收入来源"></div><p align="center"><em>中国乡村冬季旅游：雪山成为居民收入来源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F25%2F20%2F14%2FU2UrAsMJJprfMsxSSzJRecjUBBzU6pVa_low.jpg&q=75" alt="台风“拉格萨”逼近，中国数百万人撤离"></div><p align="center"><em>台风“拉格萨”逼近，中国数百万人撤离</em></p>
 
 
 ---
@@ -208,7 +206,7 @@
 
 中国西北部发生5.8级地震，造成至少62人死亡，147名公民受伤。数千座房屋被毁或严重受损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F12%2F20%2FZEUbLxa1Kq0JgaIcwDUzTjPiW7egTX2N_low.jpg&q=75" alt="中国乡村冬季旅游：雪山成为居民收入来源"></div><p align="center"><em>中国乡村冬季旅游：雪山成为居民收入来源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2Fe4460340dd583b05c99d740d416cd992_low.webp&q=75" alt="中国地震造成至少61人死亡"></div><p align="center"><em>中国地震造成至少61人死亡</em></p>
 
 
 ---
@@ -278,9 +276,9 @@
 
 乌兹别克斯坦国际特级大师贾沃希尔·辛达罗夫夺得古典国际象棋世界王冠，在国际媒体空间引起巨大关注。特别是美国CNN、NBC News和《华尔街日报》等主流媒体，纷纷发表了关于我国同胞这一历史性壮举的分析文章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Ffc6d3555b29d37bf453b8a27018555f5_low.jpg&q=75" alt="乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
-乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
 
 ---
@@ -390,7 +388,9 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75" alt="每周摘要"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F02%2F8c01456ef3da5e6f7bd56431c1ffd365_low.jpg&q=75" alt="将扩大欧洲和中亚国家在保障性别平等方面的工作"></div>
+
+将扩大欧洲和中亚国家在保障性别平等方面的工作
 
 
 ---
@@ -412,7 +412,9 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75" alt="美国和日本计划建造世界上最深的海底矿井"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2F8a94222bb713c4ac598790a3450de79f_low.jpg&q=75" alt="国际足联不会对被暂停的大型投资项目进行独立审查"></div>
+
+国际足联不会对被暂停的大型投资项目进行独立审查
 
 
 ---
@@ -458,9 +460,9 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在迈阿密进行工作访问期间，与阿塞拜疆共和国总统伊利哈姆·阿利耶夫举行了会晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Ffc6d3555b29d37bf453b8a27018555f5_low.jpg&q=75" alt="乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F14%2F21%2F18%2FzmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg&q=75" alt="乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况"></div>
 
-乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况
 
 
 ---
@@ -528,7 +530,9 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75" alt="在乌兹别克斯坦，绿地减少了不到 8%"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F11%2F30%2F8e175257b9d8738b47612881d665c569_low.jpg&q=75" alt="第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军"></div>
+
+第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军
 
 
 ---

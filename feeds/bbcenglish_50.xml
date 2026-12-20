@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T01:06:55+00:00</updated>
+  <updated>2026-12-20T01:15:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,6 +141,16 @@
     <published>2026-12-20T01:06:55+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Hiking boom draws more Kenyans to the mountains despite safety concerns</title>
+    <updated>2026-12-20T01:15:27+00:00</updated>
+    <content type="html"><![CDATA[<p>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.</summary>
+    <published>2026-12-20T01:15:27+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
     <updated>2026-12-19T10:21:20+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.</summary>
     <published>2026-12-19T13:45:40+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
-    <updated>2026-12-19T11:30:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
-    <published>2026-12-19T11:30:36+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>

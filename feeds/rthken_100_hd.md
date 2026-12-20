@@ -1,3 +1,45 @@
+### 29 police hurt in protests against new Israeli govt
+
+*2026-12-20 09:32*
+
+added by RTHK
+
+29 police hurt in protests against new Israeli govt
+
+2026-12-20 HKT 09:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882197_1_20261220093231.jpg&q=75" alt="Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters"></div>
+
+Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters
+
+Twenty-nine Israeli police officers were injured on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival's new government "in the streets and everywhere", taking aim at Eisenkot's reliance on lawmakers from Israel's Arab minority. The protests degenerated into clashes with the police, who arrested more than 20 protesters as a result, while the largely outnumbered officers were forced to retreat despite the use of water cannon, according to an AFP photographer. "So far, more than 20 rioters have been arrested and 29 police officers have been injured, sustaining injuries of varying severity," the police said in a statement, adding that they were working to restore public order. The force said earlier its officers were "working to disperse hundreds of rioters on the Ayalon Highway, who are throwing rocks at officers, firing pyrotechnic devices and setting fires along the highway". Netanyahu has called for nationwide demonstrations to bring down Eisenkot, who ousted him a week ago with a broad left-to-right coalition. Eisenkot in turn has called for calm following recent violence targeting the Arab minority, who make up 20 percent of the population. But Netanyahu amped up his rhetoric for larger protests against the new government, which he has sought to paint as illegitimate for not having a "Jewish majority" to govern. "We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence," Netanyahu said to the crowd by video. "We will uphold the truth of our people." AFP journalists estimated a crowd of between 7,000 and 8,000 people as the gathering began. Later in the evening, protesters had burnt tyres and torn down crash barriers on the motorway. Some protesters were seen trampling a sign bearing the image of Mansour Abbas, leader of the Arab party known by its Hebrew acronym Raam, whose support proved decisive for the government's formation. "We are losing the very essence of this country. As long as these internal conflicts persist... this country will head toward ruin," said 58-year-old protester Avner Laspi. Netanyahu had told supporters the previous day to gather on Tel Aviv's Kaplan Street — a regular meeting point for protesters — and had pledged to attend the rally in person. The road became emblematic in 2023 during major protests against Netanyahu's reforms aimed at curtailing judicial independence. In his video message, Netanyahu repeated his call for a government that does not rule with the support of the country's Arab parties. "We need a solid Jewish majority. They formed a government without a Jewish majority and without a Zionist majority. This is a government that projects weakness abroad," he said. According to a video published by Netanyahu's Likud Party, far-right former minister Itamar Ben-Gvir was knocked to the ground by a water cannon during the demonstrations. Railway traffic was suspended in the centre of the country after protesters walked onto the train lines, while demonstrations also disrupted road traffic in Jerusalem. Pro-Netenyahu protesters have repeatedly assaulted Arab Israeli motorists and passers-by, including by trying to pull them out of vehicles while chanting "Death to Arabs!" Netanyahu, while ramping up his calls to oppose the country's new leader, has also remarked that he does not want violence, calling the attacks unacceptable. Yair Golan, the new minister for internal security, had told protesters to use their voices but to refrain from violence. "We will allow ample space for freedom of protest and freedom of expression. But there is a clear line between protest and lynching," he said. "What has been happening over the past week is a new and dangerous phenomenon. Lynchings of innocent Arab citizens are not protest." Eisenkot ally and parliament speaker Matan Kahana saw worshippers walk out of a southern Israeli synagogue in protest earlier Saturday when he entered. Protesters later blocked him from leaving a home where he was staying, according to Israeli media. Eisenkot called it a "serious incident" that would not be tolerated. The unrest comes as the new government tries to repair Israel's shattered image in the world amid wars in Gaza and Lebanon. "I call on everyone to ease tensions," Eisenkot said on Friday during a visit to southern Israel, after earlier promising to crack down on racist attacks against Arab Israelis. "Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it". (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Nepal wants UN probe into killing of its peacekeepers
+
+*2026-12-20 09:23*
+
+Nepal's foreign minister called on Saturday for "full accountability" after an Israeli strike killed four...
+
+added by RTHK
+
+Nepal wants UN probe into killing of its peacekeepers
+
+2026-12-20 HKT 09:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882196_1_20261220092344.jpg&q=75" alt="Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters"></div>
+
+Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters
+
+Nepal's foreign minister called on Saturday for "full accountability" after an Israeli strike killed four Nepalese peacekeepers in Syria and repeated Kathmandu's demand for an independent investigation on a visit to Damascus where he met Syrian President Ahmad al-Sharaa. The blue helmets were killed in an area of southern Syria occupied by Israel, which responded to the ousting of Syrian ruler Bashar al-Assad in December 2024 by invading the UN-patrolled buffer zone that separated Israeli and Syrian forces on the Golan Heights for 50 years. "To the international community, to the United Nations, to Israel, we demand full accountability," Shisir Khanal said, days after the deadly strike. "In that, we have requested (the) government of Syria to stand by us in calling for (an) impartial United Nations-led... independent investigation." He later met Sharaa for talks where the Syrian leader "offered his condolences to the government and people of Nepal and the families of the Nepali soldiers who were killed in the Israeli attack", the Syrian presidency said in a statement. "The meeting discussed the implications of the attack, and both sides stressed the need to ensure the safety of peacekeeping forces and enable them to carry out their duties," it added. Israel has launched frequent incursions into Syrian territory beyond the buffer zone and vowed to maintain a "security zone" in the country while insisting that southern Syria be demilitarised. It seized most of the Golan Heights during the 1967 Arab-Israeli war and later annexed the territory it held in a move not recognised by most of the world. Syrian Foreign Minister Asaad al-Shaibani said "perhaps the most alarming aspect of all this is that Israel targeted the very force tasked with preventing military confrontation". He backed Nepal's call for a UN-led investigation saying its findings must be published and those responsible held to account. "If this attack goes unpunished, no UN peacekeeper will be safe anywhere in the world," Shaibani said. The Israeli military said this week that its forces fired an artillery shell that "deviated from its intended target" and "inadvertently" hit a UN post. New Prime Minister Gadi Eisenkot expressed "deep regret" over the deaths and ordered an investigation into the incident. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Hamas accuses Eisenkot of disregarding Gaza ceasefire
 
 *2026-12-20 09:07*
@@ -1941,39 +1983,3 @@ Shares were tepid due to a range of factors ranging from US-China relations to r
 Hong Kong's stock market ended lower on Wednesday, with the benchmark Hang Seng Index down 0.77 percent to close at 21,956 points. The Hang Seng China Enterprises Index dropped 0.63 percent, and the Hang Seng Tech Index shed 1.1 percent. Losses in auto and internet shares weighed down local stocks. Meanwhile, markets on the mainland closed mixed with the benchmark Shanghai Composite Index down 0.15 percent to 3,622 points. The Shenzhen Component Index closed 0.32 percent higher at 10,806 points. The combined turnover of the Shanghai and Shenzhen stock markets totalled about 1.4 trillion yuan, up from 1.35 trillion yuan on the previous trading day. It comes as investors assessed the readout from the meeting between President Xi Jinping and US President Donald Trump on the sidelines of the G20 summit in Miami. Domestically, analysts said investors were looking for policy support details after Beijing pledged more fiscal and monetary support at last week's Central Economic Work Conference to boost demand. "Investors are cautious in the near term, watching whether expected domestic policy support will materialise," Nanhua Futures analysts said in a note. "We believe that should significant downward pressure from headwinds intensify in December, the potential policy response could involve front-loading fiscal measures in 2027," said Jacqueline Rong, chief China economist at BNP Paribas. Over in Japan, shares edged lower as a broad selloff on Wall Street spilled over and a hawkish Federal Reserve outlook damped sentiment. The benchmark Nikkei 225 plunged as much as 2.4 percent before paring losses and ending down 0.28 percent. The broader Topix slipped nearly one percent. "Concerns that inflation may become entrenched have led to expectations of further rate rises, which are weighing on the US stock market," said Maki Sawada, an equities strategist at Nomura Securities. "And in Japan, against a backdrop of mounting attention on the pace of rate hikes, it seems unlikely that investors will be inclined to buy aggressively ahead of these decisions." (Xinhua/Reuters)
 
 Edited by Tony Sabine
-
-
----
-### 100m suspected illicit cigarettes seized in joint op
-
-*2026-12-16 16:57*
-
-added by RTHK
-
-100m suspected illicit cigarettes seized in joint op
-
-2026-12-16 HKT 16:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881764_1_20261216162537.jpg&q=75" alt="Customs officials said some 100 million suspected illicit cigarettes were seized in three regions. Photo: RTHK"></div>
-
-Customs officials said some 100 million suspected illicit cigarettes were seized in three regions. Photo: RTHK
-
-Customs officers on Wednesday said around 100 million suspected duty-not-paid cigarettes were seized in a joint operation with mainland and Australian law enforcement over the past three months. Speaking to reporters, Senior Investigator Wong Wing-yuen from the Revenue Crimes Investigation Bureau said an illicit cigarette syndicate had been exploiting Hong Kong's convenient logistics for smuggling. He said the joint operation, together with the Anti-Smuggling Bureau of the nation's General Administration of Customs and the Australian Border Force, was launched in September to combat the transnational smuggling route. "Investigations from this operation revealed that the smuggling syndicate imported a portion of their illicit cigarettes from Southeast Asian countries into various cities or ports on the mainland," he said. "They would then smuggle the cigarettes into Hong Kong via different channels, repackage them here and mix them with normal goods, and then export these cigarettes to countries with higher tobacco taxes to maximise their profits." Wong said during the operation, eight storage warehouses for the suspected illicit cigarettes were busted on the mainland, with law enforcers seizing some 42 million cigarettes. Hong Kong officers uncovered one storage warehouse and seized 11 suspicious containers, netting 17 million suspected illicit cigarettes, he added. Australian officers, meanwhile, seized around 41 million cigarettes, 10 tonnes of manufactured tobacco and about 20,000 pieces of alternative smoking products, bringing the total seizure to 100 million. Wong said the seized cigarettes in the operation would have been subject to more than HK$700 million in tax. He added that a 42-year-old mainland man was arrested in the SAR on suspicion of participating in the storage and smuggling of the illicit cigarettes.
-
-Edited by Tony Sabine
-
-
----
-### Govt proposes sweeping privacy law overhaul
-
-*2026-12-16 16:47*
-
-added by RTHK
-
-Govt proposes sweeping privacy law overhaul
-
-2026-12-16 HKT 16:47
-
-The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. The Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs. The moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026. It also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for "precision fraud". A single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence. Reporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said. The government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours. Data processors would also have to notify data users without undue delay, to meet the 48-hour deadline. The government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection. Officials also proposed regulating data processors directly. Currently, they are only regulated indirectly through contractual requirements imposed by data users. Under the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines. Many large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly. The proposed overhaul also includes the introduction of maximum administrative fines of HK$8 million for breaching the mandatory reporting requirement or the data protection principles. The government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice. As AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making. The government also proposed clarifying the definition of "personal data" to cover data relating to an "identifiable" person, as well as an "identified" person. The current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users. The proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.
-
-Edited by Edmond Fong

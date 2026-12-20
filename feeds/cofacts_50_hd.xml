@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T01:15:09.629000+00:00</updated>
+  <updated>2026-12-20T01:23:20.779000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/12jh42hii3ni0</id>
+    <title>【街口支付交易核對通告】您好，平台收到一筆正在使用您名下綁定的金融卡購物訂單請您確認。</title>
+    <updated>2026-12-20T01:23:20.779000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>【街口支付交易核對通告】您好，平台收到一筆正在使用您名下綁定的金融卡購物訂單請您確認。
+</p>
+<p>• 交易日期：2026/12/19
+</p>
+<p>• 商品明細：蝦皮購物卡（面額 NT$3,000 × 20 張）
+</p>
+<p>• 應付總計：NT$60,000
+</p>
+<p>• 處理進度：款項已授權，安排出貨中
+</p>
+<p>若為本人正常消費，請勿重複操作付款，系統會依綁定的「信用卡/簽帳金融卡」自動扣款並寄出。
+</p>
+<p>若您確定並未授權此筆交易，說明您的支付賬戶密碼有外洩風險，請立即聯繫客服中心取消該自動扣款訂單。
+</p>
+<p>街口支付客服中心LINE ID :@708zfgcy
+</p>]]></content>
+    <link href="https://cofacts.tw/article/12jh42hii3ni0"/>
+    <summary>【街口支付交易核對通告】您好，平台收到一筆正在使用您名下綁定的金融卡購物訂單請您確認。</summary>
+    <published>2026-12-20T01:23:20.779000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1rmhcypy5mj27</id>
+    <title>https://youtube.com/shorts/KZEMUD_1uMw?si=lE4qTAygU9legVSm</title>
+    <updated>2026-12-20T01:21:39.783000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/KZEMUD_1uMw?si=lE4qTAygU9legVSm
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1rmhcypy5mj27"/>
+    <summary>https://youtube.com/shorts/KZEMUD_1uMw?si=lE4qTAygU9legVSm</summary>
+    <published>2026-12-20T01:21:39.783000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/35chlp1l9xoaq</id>
     <title>美國總統點名暴擊賴清德，台獨被掐住命門！U.S. President Trump singles out Lai Ching-te!</title>
@@ -1237,31 +1277,5 @@
     <link href="https://cofacts.tw/article/1wqxebr4l8ly4"/>
     <summary>郭正亮、侯友宜、柯文哲、郭台銘：</summary>
     <published>2026-12-19T08:37:53.356000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/32ehhfnj7k2jq</id>
-    <title>https://www.threads.com/@maomoremore/post/DhHmh5mCFwe</title>
-    <updated>2026-12-19T08:23:56.430000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
-</p>]]></content>
-    <link href="https://cofacts.tw/article/32ehhfnj7k2jq"/>
-    <summary>https://www.threads.com/@maomoremore/post/DhHmh5mCFwe</summary>
-    <published>2026-12-19T08:23:56.430000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/5fmnvhapvqfc</id>
-    <title>你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔</title>
-    <updated>2026-12-19T08:23:17.351000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔
-</p>]]></content>
-    <link href="https://cofacts.tw/article/5fmnvhapvqfc"/>
-    <summary>你實在擔心的話 妹妹可以去幫你跟公司法務申請切結書 保障你權益喔</summary>
-    <published>2026-12-19T08:23:17.351000+00:00</published>
   </entry>
 </feed>

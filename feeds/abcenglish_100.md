@@ -1,3 +1,13 @@
+### Jetski exclusion zones may be expanded to more Adelaide beaches
+
+*2026-12-20 01:29｜Malcolm Sutton*
+
+Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.
+
+標籤：Outdoor Recreational Activities、Oceans
+
+
+---
 ### Two people charged over shooting in Victoria's Gippsland region
 
 *2026-12-20 01:22｜Madeleine Stuchbery*
@@ -38,11 +48,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Aussies off to perfect start on day four as Neser strikes immediately
+### Live: Aussies buoyed by more Carey brilliance after Neser's early strike
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.
+Alex Carey once again shows his worth to the Australian team with New Zealand looking to build a big lead on day four in Adelaide. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ When night falls and baking summer temperatures drop to a bearable level in the 
 A paramedic has detailed the "traumatic experience" of being told to "dump" a patient in the Launceston General Hospital's emergency department and "run" without a full handover.
 
 標籤：Health、Public Health
-
-
----
-### Joe Root surpasses Ricky Ponting with another Test century in South Africa
-
-*2026-12-19 20:54*
-
-With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.
-
-標籤：Cricket、Sport
