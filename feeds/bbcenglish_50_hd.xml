@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T06:37:35+00:00</updated>
+  <updated>2026-12-20T07:45:20+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,14 +41,14 @@
     <published>2026-12-20T04:15:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo</id>
-    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T17:22:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+    <id>https://www.bbc.co.uk/news/articles/c617478zl2q8o</id>
+    <title>King's Christmas message to come from Highgrove for first time</title>
+    <updated>2026-12-19T22:02:29+00:00</updated>
+    <content type="html"><![CDATA[<p>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"/>
-    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
-    <published>2026-12-19T17:22:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c617478zl2q8o"/>
+    <summary>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.</summary>
+    <published>2026-12-19T22:02:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo</id>
@@ -61,14 +61,14 @@
     <published>2026-12-19T21:49:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c617478zl2q8o</id>
-    <title>King's Christmas message to come from Highgrove for first time</title>
-    <updated>2026-12-19T22:02:29+00:00</updated>
-    <content type="html"><![CDATA[<p>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+    <id>https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo</id>
+    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
+    <updated>2026-12-19T17:22:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c617478zl2q8o"/>
-    <summary>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.</summary>
-    <published>2026-12-19T22:02:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"/>
+    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
+    <published>2026-12-19T17:22:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933gxxexlkpo</id>
@@ -92,7 +92,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwgklldrp8lko</id>
-    <title>His stunning exam results sparked suspicions of cheating - then he was found dead</title>
+    <title>His stunning exam results sparked suspicions of cheating, then he was found dead</title>
     <updated>2026-12-19T23:05:29+00:00</updated>
     <content type="html"><![CDATA[<p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
 </p>]]></content>
@@ -141,16 +141,6 @@
     <published>2026-12-20T05:37:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq98x89164weo</id>
-    <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
-    <updated>2026-12-19T17:16:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo"/>
-    <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
-    <published>2026-12-19T17:16:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c623j3r4g120o</id>
     <title>Jack Lowden would have made a tremendous Bond, says Slow Horses author</title>
     <updated>2026-12-20T01:06:55+00:00</updated>
@@ -161,34 +151,54 @@
     <published>2026-12-20T01:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo</id>
-    <title>Serbia seeks international help to investigate factory explosion</title>
-    <updated>2026-12-20T02:00:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
+    <id>https://www.bbc.co.uk/news/articles/cqp8686d0k52o</id>
+    <title>Australia's Home Affairs department hit in latest wave of cyber-attacks</title>
+    <updated>2026-12-20T05:26:43+00:00</updated>
+    <content type="html"><![CDATA[<p>A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"/>
-    <summary>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</summary>
-    <published>2026-12-20T02:00:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o"/>
+    <summary>A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.</summary>
+    <published>2026-12-20T05:26:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqy0er9xd207o</id>
-    <title>Meet the 103-year-old man mistaken for a toddler</title>
-    <updated>2026-12-15T16:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Somerset centenarian said the issue has caused a lot of frustration and annoyance
+    <id>https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no</id>
+    <title>When is the 2026 winter solstice, and what does it mean?</title>
+    <updated>2026-12-20T03:20:28+00:00</updated>
+    <content type="html"><![CDATA[<p>This year the winter solstice occurs on 21 December - but what does it mean?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqy0er9xd207o"/>
-    <summary>The Somerset centenarian said the issue has caused a lot of frustration and annoyance</summary>
-    <published>2026-12-15T16:21:00+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no"/>
+    <summary>This year the winter solstice occurs on 21 December - but what does it mean?</summary>
+    <published>2026-12-20T03:20:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
-    <title>'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve</title>
-    <updated>2026-12-15T15:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+    <id>https://www.bbc.co.uk/news/articles/cq4gn74288r0o</id>
+    <title>New press-up world record goes to 98-year-old man</title>
+    <updated>2026-12-15T06:57:18+00:00</updated>
+    <content type="html"><![CDATA[<p>A former engineer becomes the oldest person to do 25 consecutive press-ups.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
-    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
-    <published>2026-12-15T15:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq4gn74288r0o"/>
+    <summary>A former engineer becomes the oldest person to do 25 consecutive press-ups.</summary>
+    <published>2026-12-15T06:57:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm36gl35kk98o</id>
+    <title>Donkey twins born on farm in 'one in 10,000' Christmas miracle</title>
+    <updated>2026-12-15T06:11:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Farmer Neil had no idea that Annabelle was pregnant until he saw "two sets of eyes shining back" at him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm36gl35kk98o"/>
+    <summary>Farmer Neil had no idea that Annabelle was pregnant until he saw "two sets of eyes shining back" at him.</summary>
+    <published>2026-12-15T06:11:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqx2ww3l07jwo</id>
+    <title>'Exceptional' stained-glass windows found in storage to go on display</title>
+    <updated>2026-12-18T05:59:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqx2ww3l07jwo"/>
+    <summary>Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.</summary>
+    <published>2026-12-18T05:59:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo</id>
@@ -199,16 +209,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo"/>
     <summary>Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.</summary>
     <published>2026-12-17T05:58:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq5y11l33d32o</id>
-    <title>Missing cat found at hotel 40 miles from home</title>
-    <updated>2026-12-17T13:32:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq5y11l33d32o"/>
-    <summary>Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.</summary>
-    <published>2026-12-17T13:32:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -289,5 +289,15 @@
     <link href="https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o"/>
     <summary>At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.</summary>
     <published>2026-12-20T06:08:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo</id>
+    <title>Why Real Madrid are thriving in Europe but stumbling in La Liga</title>
+    <updated>2026-12-20T07:45:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo"/>
+    <summary>Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.</summary>
+    <published>2026-12-20T07:45:20+00:00</published>
   </entry>
 </feed>

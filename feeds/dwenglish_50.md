@@ -1,3 +1,13 @@
+### Austrian aid group supports Romania's poorest children
+
+*2026-12-20 08:07*
+
+Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
+
+標籤：World
+
+
+---
 ### Australia's Home Affairs department hit in latest cyberattack
 
 *2026-12-20 07:13*
@@ -485,13 +495,3 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
 
 標籤：News
-
-
----
-### Manuela Schwesig: Can she rebuild Germany's battered SPD?
-
-*2026-12-14 17:35*
-
-Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
-
-標籤：Germany

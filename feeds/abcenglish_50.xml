@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T06:47:25+00:00</updated>
+  <updated>2026-12-20T08:32:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162</id>
+    <title>Quick hits: Unknown faces in the field as Aussies drop like flies</title>
+    <updated>2026-12-20T08:32:00+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162"/>
+    <summary>Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-20T08:32:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990</id>
+    <title>Boy, 4, critical after consuming hazardous substance in Sydney's south</title>
+    <updated>2026-12-20T08:20:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990"/>
+    <summary>Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.</summary>
+    <category term="Poisoning"/>
+    <published>2026-12-20T08:20:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862</id>
     <title>Two young girls mauled by dog on NSW Central Coast</title>
@@ -276,7 +302,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026</id>
-    <title>The 89-year-old knitter defying gender roles</title>
+    <title>The 89-year-old knitter defying gender roles and using his skills for charity</title>
     <updated>2026-12-20T00:33:08+00:00</updated>
     <author>
       <name>Isabella Garrido</name>
@@ -309,15 +335,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090</id>
-    <title>Live: Head and Renshaw make it to stumps after horror day of injuries</title>
+    <title>Australia with mountain to climb after horror day of injuries in Adelaide</title>
     <updated>2026-12-20T00:08:01+00:00</updated>
     <author>
       <name>Chris De Silva and Dean Bilton</name>
     </author>
-    <content type="html"><![CDATA[<p>Travis Head and Matt Renshaw reach stumps on 0-9, chasing 351 with New Zealand having declared late on day four. Follow live.
+    <content type="html"><![CDATA[<p>Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"/>
-    <summary>Travis Head and Matt Renshaw reach stumps on 0-9, chasing 351 with New Zealand having declared late on day four. Follow live.</summary>
+    <summary>Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-20T00:08:01+00:00</published>
@@ -337,35 +363,5 @@
     <category term="Agriculture"/>
     <category term="Farmers"/>
     <published>2026-12-20T00:02:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010</id>
-    <title>Netanyahu urges toppling of new Israeli government amid violent protests</title>
-    <updated>2026-12-19T23:51:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010"/>
-    <summary>Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="Activism"/>
-    <published>2026-12-19T23:51:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934</id>
-    <title>Aged care homes warn of more hospital trips as rural GP service closes</title>
-    <updated>2026-12-19T23:44:57+00:00</updated>
-    <author>
-      <name>Kelly Fuller and Grace Crivellaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934"/>
-    <summary>Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.</summary>
-    <category term="Aged Care"/>
-    <category term="Emergency Care"/>
-    <category term="Regional Communities"/>
-    <category term="Doctors and Medical Professionals"/>
-    <published>2026-12-19T23:44:57+00:00</published>
   </entry>
 </feed>

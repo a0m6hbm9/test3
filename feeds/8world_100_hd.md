@@ -1,3 +1,183 @@
+### 贵州女子结婚八次 三名“前夫”追讨逾41万人民币彩礼
+
+*2026-12-20 16:32｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+
+中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
+
+中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。法院在审理女子与第八任丈夫的离婚案件时，发现她的行为涉嫌诈骗，已将相关材料移交警方调查。
+
+中国极目新闻报道，山东聊城一名38岁张姓男子早前急于成家，通过网络认识一名媒人，并于今年9月23日在湖南邵东市与这名陈姓女子相亲。
+
+两人见面隔天便签订协议，男方承诺支付14万元人民币（约2万7200新元）的彩礼，并在支付其中7万元人民币（约1万3600新元）后，与女方登记结婚。
+
+由于彩礼尚未付清，陈姓女子没有立即随丈夫返回山东。张姓男子随后趁中国国庆长假前往贵州，再支付4万5000元人民币（约8740新元），妻子这才随他回家。
+
+不过，陈姓女子在男方家中仅住了两晚便离开，此后再也没有回来。
+
+张姓男子说，女方相亲时自称只结过一次婚，他后来才发现，自己竟是她的第八任丈夫。
+
+他透露，自己当初为了结婚，不惜以高息向他人借钱支付彩礼，如今却连一分钱也没有讨回。
+
+张姓男子进一步打听后发现，湖南及安徽也有男子与陈姓女子发生彩礼纠纷。
+
+湖南一名25岁曾姓男子于今年6月26日与陈姓女子相亲，两人当天便登记结婚。男方支付了17万8000元人民币（约3万4600新元）的彩礼，以及5万元人民币（约9710新元）的婚介费。
+
+陈姓女子在男方家中住了四五天后，便以工作为由离开，之后又以各种理由向男方索要钱财。
+
+两人于9月7日签署离婚协议，女方同意退还彩礼，但至今仍未履行承诺。
+
+签署离婚协议仅17天后，她便与张姓男子登记结婚。
+
+另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+
+张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
+
+陈姓女子受访时承认自己结过八次婚，但否认故意骗婚，并声称婚姻破裂并非她的责任。
+
+对于为何未能退还彩礼，她声称自己曾因诈骗罪入狱，加上与朋友合伙经营的店铺出现亏损，因此无力退款。
+
+法院刑事判决书显示，陈姓女子曾伪造房产证，骗取近31万元人民币（约6万新元）的购房款，并于2018年因合同诈骗罪被判监三年。
+
+陈姓女子于今年11月6日向法院提出离婚，并表示愿意退还张姓男子5万元人民币（约9710新元）的彩礼。
+
+不过，山东聊城当地法院经调查发现，陈姓女子在过去三年多内共办理了八次结婚登记手续。
+
+法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
+
+受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
+
+標籤：中国、China、结婚、骗婚、marriage、彩礼
+
+
+---
+### 新山男子持“枪”逛街头 警方证实并非真枪
+
+*2026-12-20 16:26｜8world*
+
+摘要：新山一名男子持疑似手枪物件在街头行走引关注；警方调查后证实是两把玩具枪。
+
+警方在社媒发现相关贴文后，在至达城苏丽雅路一带找到涉事男子。
+
+初步调查显示男子有健康问题，警方已送他到甘拔士柏迈医院进一步检查，并吁公众勿散播未经证实消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_bandar_seri_alam_man_found_with_gun.jpg%3Fitok%3DdifzYhlG&q=75"></div>
+
+一名男子手持疑似手枪的物件在街头行走，引起民众关注。（图：Threads/@jsnrgn）
+
+马来西亚柔佛州新山一名男子手持疑似手枪的物件在街头行走，引起民众关注。警方展开调查后找到男子，并证实他携带的是两把玩具枪。
+
+马国媒体《中国报》报道，新山至达城（Bandar Seri Alam）警区副主任维克多加内山今天（20日）发布文告表示，警方在社交媒体Facebook一个群组发现一则贴文，画面显示一名男子手持疑似手枪的物件在街头行走。
+
+警方掌握有关消息后展开调查，并在至达城苏丽雅路（Jalan Suria）一带找到涉事男子。
+
+警方检查后，在男子身上发现两把玩具枪，证实并非真正枪械。
+
+初步调查显示，男子患有健康问题，过去曾在甘拔士柏迈医院（Hospital Permai）接受治疗。警方随后将他送往该医院接受进一步检查。
+
+警方呼吁公众不要妄加揣测或散播未经证实的消息，以免引起不必要的恐慌。
+
+標籤：马来西亚、柔佛州、新山、Malaysia、Johor、Johor Bahru、手枪、玩具枪、pistol
+
+
+---
+### 伊朗下令禁售《GTA 6》 因涉暴力裸露吸毒酗酒内容
+
+*2026-12-20 16:28｜8world*
+
+摘要：伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6）。
+
+监管方称，游戏含暴力、裸露、性内容、吸毒、酗酒和犯罪活动等情节。
+
+伊朗此前也曾因内容问题限制该系列前几部作品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_162808.png%3Fitok%3DPZQWNECo&q=75"></div><p align="center"><em>《侠盗猎车手6》。（图：路透社）</em></p>
+
+伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6），理由是游戏含有暴力、裸露、色情内容，以及吸毒和酗酒情节。
+
+法新社报道，伊朗国家电脑游戏基金会负责监管的副总监艾哈迈迪（Reza Ahmadi）星期六（19日）表示，“由于这款作品的内容性质和相关审查结果，犯罪内容认定委员会已宣布，禁止通过网站及零售商发行和出版该游戏。”
+
+他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
+
+此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。
+
+標籤：侠盗猎车手6、GTA VI、暴力、裸露、吸毒
+
+
+---
+### 中国湖南江西湖北遭强降雪多地结冰 当局加强除冰与交通管制
+
+*2026-12-20 16:16｜8world*
+
+摘要：中国中东部湖南、江西、湖北遭遇强降雪，多地道路和桥梁结冰。
+
+湖南凤凰部分高速路段结冰，交警19日实施临时交通管制。
+
+江西南昌派出400名应急人员除冰；湖北咸宁、荆州部分高速和跨江桥梁也结冰。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_161609.png%3Fitok%3DBq058kff&q=75"></div>
+
+工作人员正在清除桥面上的积雪。（图：新华社）
+
+中国中部和东部的湖南、江西和湖北三个省份遭遇强降雪，多地道路和桥梁出现结冰情况。有关部门加强除雪除冰和交通管制工作，确保道路畅通，保障居民出行安全和农业生产。
+
+其中，湖南省凤凰县昨天（19日）出现中到大雪，导致部分高速公路路段结冰，交警实施临时交通管制。
+
+另外，江西省南昌市也降雪，导致桥梁和山区道路结冰风险增加。当局派出400名应急人员，应对道路结冰情况。
+
+湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
+
+咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
+
+標籤：积雪、交通管制、强降雪、heavy snow
+
+
+---
+### 胡塞武装无人机袭击沙特液化石油气公司 联军誓言强硬回应
+
+*2026-12-20 15:55｜8world*
+
+摘要：沙特领导的联军称，也门胡塞武装以无人机袭击吉达一家液化石油气公司。
+
+联军表示已立即应对，并誓言强硬回应针对平民和民用基础设施的袭击。
+
+联军未公布伤亡或损毁；胡塞武装此前警告将袭击沙特红海港口，以报复拉斯伊萨港遇袭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_155516.png%3Fitok%3Dki84yNQY&q=75"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
+
+沙特阿拉伯领导的联军表示，也门胡塞武装发动无人机袭击，攻击沙特西部城市吉达（Jeddah）的一家液化石油气公司。联军誓言作出强硬回应。
+
+《法新社》报道，沙特领导的联军发言人表示，有关部门已立即展开应对工作。
+
+发言人也说，胡塞武装针对平民和民用基础设施的袭击，将遭到强硬回应。
+
+不过，联军尚未公布这次袭击造成的人员伤亡或设施损毁情况。
+
+胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
+
+標籤：阿拉伯联军、无人机袭击、袭击、Houthis
+
+
+---
 ### 印度发情公象脱逃 掀翻多辆汽车致三人死亡
 
 *2026-12-20 15:52｜8world*
@@ -316,42 +496,6 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 
 ---
-### 西班牙国营铁路及包裹递送公司遭网络攻击 客户个人资料外泄
-
-*2026-12-20 13:51｜8world*
-
-西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。公司建议客户更改账户密码，并密切留意是否出现任何异常活动。公司没有透露有多少人受网络攻击影响。在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
-
-摘要：西班牙国营铁路运营商Renfe遭网络攻击，客户个人资料外泄。
-
-Renfe本月14日发现攻击；外泄资料包括电邮、电话和会员奖励计划密码，不含信用卡及身份证件号码。
-
-GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓名、地址、电邮及电话外泄；两家公司均未透露受影响人数。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fafp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg%3Fitok%3Dje7wP3IG&q=75"></div>
-
-西班牙国营铁路运营商Renfe。（图：法新社）
-
-西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。
-
-公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。
-
-外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。
-
-公司建议客户更改账户密码，并密切留意是否出现任何异常活动。
-
-在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。
-
-外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
-
-標籤：西班牙、西班牙国营铁路、Renfe
-
-
----
 ### 黄伟中：全球金融机构未来数月或面对更多网络攻击
 
 *2026-12-20 13:19｜8world*
@@ -373,110 +517,6 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 黄伟中担忧，人工智能的发展速度，同银行提升网络安全防御能力的速度之间，差距越来越大。 他指出，许多银行仍在使用几十年前的科技基础设施。尽管修补系统漏洞已是必做的措施，但这并不能解决系统架构本身存在的弱点。而且提升银行系统可能需要几年的时间，但人工智能技术在短短几个月，甚至几个星期内就有新进展。 他表示，金融生态系统高度互联，一家金融机构或多家机构共用的科技服务供应商一旦出现安全漏洞，就可能引发连锁反应，波及其他金融机构。黄伟中预计，未来几个月可能会出现更复杂的网络攻击事件，银行也可能进一步收紧交易安全措施，并面对更大压力，加大对科技的投资。
 
 为了应对网络安全威胁，黄伟中提出五项建议，包括加快部署利用人工智能技术的网络安全防御系统、隔离存在安全隐患的老旧科技基础设施并加快更换这些设施。他也建议为关键金融服务建立可靠的备用系统、对整个金融系统展开网络安全压力测试，以及加强国内外金融机构之间的实时网络威胁情报共享。 他强调，金融机构必须转变思维，从力求预防网络攻击，转向确保金融系统遭网络攻击后仍能继续运作。 黄伟中指出，信任、安全和可靠性是新加坡作为全球金融中心的立足之本，我国必须持续投入资源，提前做好应对威胁的准备。 他说：“最大的弱点，或许不在于对手的攻击手段有多高明，而在于我们的应对速度。”
-
-
----
-### 遭“美人计”和“间谍”标签化 华裔女性面临种族与性别双重偏见
-
-*2026-12-20 12:55｜8world*
-
-摘要：黄仁勋婚外情风波引发“美人计”“中国间谍”调侃，受访华裔女性担心加深种族与性别偏见。
-
-多名华裔女性称，类似标签早已存在，并可能影响职场发展、工作稳定和就业机会。
-
-学者指出，中美地缘政治竞争与流行文化刻板形象，进一步强化外界对华裔女性的怀疑和性化想象。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
-
-Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
-
-美国晶片巨头英伟达（Nvidia）总裁黄仁勋的婚外情风波，引发网民对“美人计”和“中国间谍”的调侃。受访华裔女性担心，这类看似无伤大雅的玩笑，可能进一步加深种族及性别偏见，影响她们的职场发展及日常生活。
-
-六名华裔女性接受新传媒亚洲新闻台CAN采访时，分享了被贴上类似标签的经历，指出这类偏见早在黄仁勋婚外情风波之前就已存在。受访学者则表示，日益激烈的地缘政治竞争，进一步加深了外界对华裔女性由来已久的刻板印象。
-
-在奥地利出生及长大、目前在上海担任零售业务发展经理的29岁华裔女子Hu Niandong，曾被同事告诫，不要试图利用个人魅力拉拢管理层。这番话令她十分震惊。
-
-“难道我不应该友善、亲切地对待他人，真诚地微笑吗？难道现在连真诚的善意，也会被视为一种诱惑？”
-
-她的一名法国好友也曾开玩笑说，由于她擅长与人打交道、会说多种语言，又能很好地融入欧洲社会，因此很适合当一名中国间谍。
-
-她起初一笑置之，但随着越来越多人开类似的玩笑，她开始感到不安。
-
-“万一那些不认识我的人真的这么认为呢？这又会带来什么后果？”
-
-来自北京、从事公共关系及业务发展咨询工作的32岁女子Heather Li也曾被人调侃，说她回北京后就会向“总部”汇报情况。
-
-目前在上海从事写作及传播策略工作的Stephanie Sam，在黄仁勋婚外情风波曝光后，突然收到一名超过十年未见的大学旧识发来的信息，叫她别再扮演中国“美人计”的角色。
-
-她担心，随着这类玩笑日益常态化，华裔女性乃至整个华裔群体，都可能受到更多猜疑，被视为潜在的间谍。
-
-“这会带来实际的后果，可能影响你的工作稳定性和就业机会。我认为，这才是危险之处。”
-
-来自中国江苏、目前在英国担任数学教师的Gina Huang，也曾被同事调侃是被派来调查英国教育制度的中国间谍。
-
-她当时一笑置之，但她认识的另一名女性却直言：“这一点也不好笑，这是种族歧视。”
-
-她坦言：“有时候，我们很担心自己会成为那个开不起玩笑的人。”
-
-Hu Niandong认为，被称为间谍和被贴上“美人计”的标签，是两回事。
-
-“这再次将亚洲女性性化，仿佛我们唯一能做的，就是利用自己的外貌和魅力。”
-
-她指出，这样的标签也贬低了女性付出的努力、取得的学历及个人价值。如今，她与男性同事及商业伙伴相处时也变得格外谨慎。
-
-一名来自广东、曾到英国爱丁堡攻读硕士学位的32岁女子Liao透露，她曾通过LinkedIn向一家英国公司的男员工询问就业机会，对方却以她长得太可爱、不适合在该公司工作之类的话回应。
-
-出于隐私考虑，仅愿公开姓氏的她说：“我只是希望得到平等的对待。”
-
-另一名来自浙江的33岁女子Chen则曾在美国留学期间与一名同学交往。交往期间，对方不时对她的身份表示怀疑，有时还开玩笑暗示她可能是间谍，令她深感受伤。
-
-台湾政治大学传播学院特聘教授陈忆宁指出，西方影视作品及流行文化长期以来往往将亚洲女性塑造成两种截然不同的形象：要么温顺服从、甘于牺牲，要么工于心计、谋求利益及权力。
-
-英国伦敦国王学院讲师姚嫣然指出，这两种形象看似截然不同，却同样将亚洲女性性化。
-
-她指出，过去十年来，从贸易战到晶片领域的竞争，中美之间的角力进一步加深了这些由来已久的刻板印象，使一些人更倾向于将华裔女性视为可能替中国政府效力的人。
-
-陈忆宁也指出，不少华裔人士为了顾及对方的颜面，即使内心感到不舒服，也会选择一笑置之。
-
-“这些玩笑看似无害，但长远而言却会造成伤害。这其实是在默默接受别人的贬低。”
-
-Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得自己的身份及忠诚度受到质疑。
-
-她说，日后若再遇到类似的玩笑，她会反问对方：“你会向一名白人提出这样的问题吗？你会这样问一名男性吗？”
-
-她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
-
-標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
-
-
----
-### 19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
-
-*2026-12-20 12:59｜8world*
-
-摘要：马来西亚19岁少女黄鑫汇赴台湾后失联；父亲辟谣称，她至今仍下落不明。
-
-网上流传她已被寻获、人在台湾警局的消息和照片，父亲指都是假的，呼吁公众继续协助寻人。
-
-黄鑫汇原称赴吉隆坡受训，实际到台湾；她曾称被骗后逃脱，并计划17日回家，16日后失联。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
-
-失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获，也没有被台湾警方扣留。（图：Facebook/Wong Chin Wah）
-
-马来西亚一名19岁少女前往台湾后失联，网上近日传出她已被寻获、人在台湾警察局的消息。不过，少女的父亲接连发布两段视频辟谣，强调女儿至今仍下落不明，呼吁公众继续协助寻人。 马国《中国报》报道，失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获， 也没有被台湾警方扣留 。 在第一段视频中，黄进华手持报案纸，指有人在网上分享女儿已被寻获的消息，但他当时无法确认消息的真实性，并怀疑有关照片是诈骗集团制作的。 他随后再次发布视频，强调网上流传女儿已被寻获、人在警察局的消息及照片都是假的，并呼吁网民继续分享寻人帖文。
-
-据报道，篮球运动员黄鑫汇疑于本月6日与一名来自加亨的男子离家，声称要到吉隆坡受训，实际上却前往台湾。 她在台湾期间曾与父亲短暂进行视频通话，其余时间则通过手机信息与家人联系。 黄鑫汇曾告诉家人，她在台湾找到工作，但抵达后才发现自己被骗。她声称已成功逃脱，并告知家人将在本月17日回家，却于16日与家人完全失去联系。
-
-標籤：马来西亚、Malaysia、失踪、诈骗、黄鑫汇、台湾
 
 
 ---
@@ -896,6 +936,32 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 
 ---
+### 19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
+
+*2026-12-20 12:59｜8world*
+
+摘要：马来西亚19岁少女黄鑫汇赴台湾后失联；父亲辟谣称，她至今仍下落不明。
+
+网上流传她已被寻获、人在台湾警局的消息和照片，父亲指都是假的，呼吁公众继续协助寻人。
+
+黄鑫汇原称赴吉隆坡受训，实际到台湾；她曾称被骗后逃脱，并计划17日回家，16日后失联。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+
+失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获，也没有被台湾警方扣留。（图：Facebook/Wong Chin Wah）
+
+马来西亚一名19岁少女前往台湾后失联，网上近日传出她已被寻获、人在台湾警察局的消息。不过，少女的父亲接连发布两段视频辟谣，强调女儿至今仍下落不明，呼吁公众继续协助寻人。 马国《中国报》报道，失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获， 也没有被台湾警方扣留 。 在第一段视频中，黄进华手持报案纸，指有人在网上分享女儿已被寻获的消息，但他当时无法确认消息的真实性，并怀疑有关照片是诈骗集团制作的。 他随后再次发布视频，强调网上流传女儿已被寻获、人在警察局的消息及照片都是假的，并呼吁网民继续分享寻人帖文。
+
+据报道，篮球运动员黄鑫汇疑于本月6日与一名来自加亨的男子离家，声称要到吉隆坡受训，实际上却前往台湾。 她在台湾期间曾与父亲短暂进行视频通话，其余时间则通过手机信息与家人联系。 黄鑫汇曾告诉家人，她在台湾找到工作，但抵达后才发现自己被骗。她声称已成功逃脱，并告知家人将在本月17日回家，却于16日与家人完全失去联系。
+
+標籤：马来西亚、Malaysia、失踪、诈骗、黄鑫汇、台湾
+
+
+---
 ### 马国关税局耗资200万令吉购入20只缉毒犬 审计发现成效不如预期
 
 *2026-12-20 12:28｜8world*
@@ -1258,27 +1324,39 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 
 ---
-### 泰国男子度假村内身亡 生前疑喝酒吃榴梿
+### 西班牙国营铁路及包裹递送公司遭网络攻击 客户个人资料外泄
 
-*2026-12-19 15:35｜8world*
+*2026-12-20 13:51｜8world*
 
-摘要：泰国洛坤府一名49岁男子18日被发现陈尸度假村房间，死因仍待法医确认。
+西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。公司建议客户更改账户密码，并密切留意是否出现任何异常活动。公司没有透露有多少人受网络攻击影响。在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
 
-法医初步检查未发现明显外伤或遭袭迹象，推测死亡时间不超过12小时。
+摘要：西班牙国营铁路运营商Renfe遭网络攻击，客户个人资料外泄。
 
-警方怀疑男子前一晚饮酒后吃下朋友送来的榴梿，但相关推测尚未证实。
+Renfe本月14日发现攻击；外泄资料包括电邮、电话和会员奖励计划密码，不含信用卡及身份证件号码。
+
+GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓名、地址、电邮及电话外泄；两家公司均未透露受影响人数。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.35.05_pm.png%3Fitok%3DRMQOzWUx&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fafp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg%3Fitok%3Dje7wP3IG&q=75"></div>
 
-男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
+西班牙国营铁路运营商Renfe。（图：法新社）
 
-泰国一名49岁男子被发现陈尸度假村房间，警方怀疑他生前曾饮酒并吃下朋友送来的榴梿，但切确死因仍待法医确认。 《泰国头条新闻》报道，泰国洛坤府一处度假村昨天（18日）上午发现一名男子死亡。死者49岁，来自那空沙旺府，生前参与当地机场跑道扩建工程，已在度假村居住约四个月。 警方接获通报后到场调查，发现男子上半身赤裸、仅穿短裤，仰躺在床边。法医初步检查没有发现明显外伤或遭袭迹象，推测他死亡时间不超过12小时。 据死者朋友透露，男子前一晚下班后曾在房间外喝酒，朋友期间买了两盒榴莲送给他，之后便各自回房休息。 隔天早上，朋友发现男子没有如常上班，拨打电话也无人接听，于是找上度假村负责人协助开门，没想到发现他已经身亡。 警方向家属了解后得知，死者生前并无疾病。由于房内仍有榴梿气味，但朋友送来的榴梿已经不见，警方初步推测男子可能在喝酒后吃了榴梿，随后身体出现异常。 不过，这一推测尚未获得证实，警方仍在等待进一步法医检查，以确定确切死因。
+西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。
 
-標籤：榴莲、durian、饮酒、drinking、alcohol、死亡
+公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。
+
+外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。
+
+公司建议客户更改账户密码，并密切留意是否出现任何异常活动。
+
+在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。
+
+外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
+
+標籤：西班牙、西班牙国营铁路、Renfe
 
 
 ---
@@ -1518,69 +1596,81 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 
 ---
-### 美情报机构指俄军事情报部门涉塞尔维亚炸药厂爆炸案
+### 遭“美人计”和“间谍”标签化 华裔女性面临种族与性别双重偏见
 
-*2026-12-20 07:34｜8world*
+*2026-12-20 12:55｜8world*
 
-摘要：塞尔维亚上周末炸药厂爆炸，造成16人死亡、逾1800人受伤。
+摘要：黄仁勋婚外情风波引发“美人计”“中国间谍”调侃，受访华裔女性担心加深种族与性别偏见。
 
-《纽约时报》引述美国和盟国情报人士报道，美国情报界评估认为俄罗斯军事情报总局应负责。
+多名华裔女性称，类似标签早已存在，并可能影响职场发展、工作稳定和就业机会。
 
-塞尔维亚尚未公布爆炸原因，当地官员未排除人为破坏；该国被指经第三方向乌克兰售武。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2FScreenshot%25202026-12-13%2520204237.png%3Fitok%3DoHplUXIB&q=75"></div>
-
-塞尔维亚发生爆炸的军工炸药厂。（图：路透社）
-
-塞尔维亚上周末发生炸药厂爆炸事故，造成16人死亡，超过1800人受伤。据报道，美国情报界相信，俄罗斯军事情报机构是爆炸的幕后黑手。
-
-《纽约时报》引述匿名美国官员和一名了解调查情况的盟国情报官员的话说，美国情报机构经评估后，认为俄罗斯军事情报总局格鲁乌（GRU）应对爆炸事故负责。
-
-塞尔维亚当局还未公布爆炸原因，但当地官员并未排除人为破坏的可能性。
-
-报道说，塞尔维亚不是欧洲联盟或北大西洋公约组织的成员国。俄乌战事爆发后，塞尔维亚仍同俄罗斯保持着友好关系。
-
-不过，塞尔维亚被指通过土耳其、捷克和其他北约国家的中间商，向乌克兰出售军火。
-
-標籤：塞尔维亚、炸药厂爆炸、俄罗斯、美国情报机构、Serbia
-
-
----
-### 法国多地再爆发抗议生活费高涨示威 超过660人被捕
-
-*2026-12-20 06:53｜8world*
-
-法国多座城市再度爆发抗议生活费高涨的示威活动，超过660人被逮捕。法国内政部估计昨天（19日）有7万3000人走上街头示威，其中巴黎约有5500人。当局严正以待，部署7万名警员和安保人员维持公共秩序，并禁止示威者在巴黎、波尔多等主要城市的市中心举行抗议活动。不过，仍有示威团体违抗庭令，警方发射催泪弹驱散示威者，并逮捕了662人。大部分示威活动则和平进行。
-
-摘要：法国多座城市19日再爆发抗议生活费高涨示威，内政部估计7万3000人上街。
-
-当局部署7万名警员和安保人员，并禁止在巴黎、波尔多等主要城市市中心抗议。
-
-部分示威团体违抗庭令，警方发射催泪弹并逮捕662人；大部分示威和平进行。
+学者指出，中美地缘政治竞争与流行文化刻板形象，进一步强化外界对华裔女性的怀疑和性化想象。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_3_france-protest.jpg%3Fitok%3DERnrqof8&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
 
-法国多座城市再爆发示威活动。（图：路透社）
+Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
-法国多座城市再度爆发抗议生活费高涨的示威活动，超过660人被逮捕。
+美国晶片巨头英伟达（Nvidia）总裁黄仁勋的婚外情风波，引发网民对“美人计”和“中国间谍”的调侃。受访华裔女性担心，这类看似无伤大雅的玩笑，可能进一步加深种族及性别偏见，影响她们的职场发展及日常生活。
 
-法国内政部估计昨天（19日）有7万3000人走上街头示威，其中巴黎约有5500人。
+六名华裔女性接受新传媒亚洲新闻台CNA采访时，分享了被贴上类似标签的经历，指出这类偏见早在黄仁勋婚外情风波之前就已存在。受访学者则表示，日益激烈的地缘政治竞争，进一步加深了外界对华裔女性由来已久的刻板印象。
 
-当局严正以待，部署7万名警员和安保人员维持公共秩序，并禁止示威者在巴黎、波尔多等主要城市的市中心举行抗议活动。
+在奥地利出生及长大、目前在上海担任零售业务发展经理的29岁华裔女子Hu Niandong，曾被同事告诫，不要试图利用个人魅力拉拢管理层。这番话令她十分震惊。
 
-不过，仍有示威团体违抗庭令，警方发射催泪弹驱散示威者，并逮捕了662人。大部分示威活动则和平进行。
+“难道我不应该友善、亲切地对待他人，真诚地微笑吗？难道现在连真诚的善意，也会被视为一种诱惑？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_3.png%3Fitok%3DxQipDbYU&q=75"></div><p align="center"><em>法国周末预计将举行新一轮大规模示威活动</em></p>
+她的一名法国好友也曾开玩笑说，由于她擅长与人打交道、会说多种语言，又能很好地融入欧洲社会，因此很适合当一名中国间谍。
 
-標籤：法国、示威
+她起初一笑置之，但随着越来越多人开类似的玩笑，她开始感到不安。
+
+“万一那些不认识我的人真的这么认为呢？这又会带来什么后果？”
+
+来自北京、从事公共关系及业务发展咨询工作的32岁女子Heather Li也曾被人调侃，说她回北京后就会向“总部”汇报情况。
+
+目前在上海从事写作及传播策略工作的Stephanie Sam，在黄仁勋婚外情风波曝光后，突然收到一名超过十年未见的大学旧识发来的信息，叫她别再扮演中国“美人计”的角色。
+
+她担心，随着这类玩笑日益常态化，华裔女性乃至整个华裔群体，都可能受到更多猜疑，被视为潜在的间谍。
+
+“这会带来实际的后果，可能影响你的工作稳定性和就业机会。我认为，这才是危险之处。”
+
+来自中国江苏、目前在英国担任数学教师的Gina Huang，也曾被同事调侃是被派来调查英国教育制度的中国间谍。
+
+她当时一笑置之，但她认识的另一名女性却直言：“这一点也不好笑，这是种族歧视。”
+
+她坦言：“有时候，我们很担心自己会成为那个开不起玩笑的人。”
+
+Hu Niandong认为，被称为间谍和被贴上“美人计”的标签，是两回事。
+
+“这再次将亚洲女性性化，仿佛我们唯一能做的，就是利用自己的外貌和魅力。”
+
+她指出，这样的标签也贬低了女性付出的努力、取得的学历及个人价值。如今，她与男性同事及商业伙伴相处时也变得格外谨慎。
+
+一名来自广东、曾到英国爱丁堡攻读硕士学位的32岁女子Liao透露，她曾通过LinkedIn向一家英国公司的男员工询问就业机会，对方却以她长得太可爱、不适合在该公司工作之类的话回应。
+
+出于隐私考虑，仅愿公开姓氏的她说：“我只是希望得到平等的对待。”
+
+另一名来自浙江的33岁女子Chen则曾在美国留学期间与一名同学交往。交往期间，对方不时对她的身份表示怀疑，有时还开玩笑暗示她可能是间谍，令她深感受伤。
+
+台湾政治大学传播学院特聘教授陈忆宁指出，西方影视作品及流行文化长期以来往往将亚洲女性塑造成两种截然不同的形象：要么温顺服从、甘于牺牲，要么工于心计、谋求利益及权力。
+
+英国伦敦国王学院讲师姚嫣然指出，这两种形象看似截然不同，却同样将亚洲女性性化。
+
+她指出，过去十年来，从贸易战到晶片领域的竞争，中美之间的角力进一步加深了这些由来已久的刻板印象，使一些人更倾向于将华裔女性视为可能替中国政府效力的人。
+
+陈忆宁也指出，不少华裔人士为了顾及对方的颜面，即使内心感到不舒服，也会选择一笑置之。
+
+“这些玩笑看似无害，但长远而言却会造成伤害。这其实是在默默接受别人的贬低。”
+
+Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得自己的身份及忠诚度受到质疑。
+
+她说，日后若再遇到类似的玩笑，她会反问对方：“你会向一名白人提出这样的问题吗？你会这样问一名男性吗？”
+
+她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
+
+標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
 ---
@@ -1853,98 +1943,6 @@ artificial intelligence
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
-
-
----
-### 中国早产男婴肛门闭锁命危 两医生冒雪奔赴400公里救命
-
-*2026-12-17 16:41｜8world*
-
-摘要：湖北1.65公斤早产男婴先天性肛门闭锁，武汉两名医生冒雪赴400多公里外手术，成功保命。
-
-大雪增加转院风险，两院决定“患儿不动、医生动”，医生15日下午抵达十堰，当晚手术。
-
-男婴术后排便顺畅、生命体征稳定；满3个月且体重、状况达标后，将赴武汉接受肛门成形手术。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75"></div>
-
-两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
-
-中国湖北一名体重仅1.65公斤的早产男婴，因先天性肛门闭锁无法排出胎便，命悬一线。由于大雪增加长途转院风险，武汉两名医生冒雪乘搭高铁，赶赴400多公里外的医院为男婴动手术，成功挽救他的性命。
-
-中国媒体《极目新闻》报道，一对胎龄仅32周的双胞胎于星期一（14日）下午在湖北十堰市人民医院出生，哥哥出生后便被确诊患有先天性肛门闭锁。
-
-院方透露，男婴腹胀情况不断加剧，隔着肚皮已隐约可见肠道轮廓，若不及时治疗，恐引发感染甚至肠穿孔，危及生命。
-
-由于手术难度高，当地医护人员缺乏相关经验，院方隔天（15日）一早紧急向武汉儿童医院求助。
-
-一般情况下，武汉儿童医院会派出医疗团队，将患儿接到武汉接受手术。
-
-不过，当天两地普降大雪，部分高速公路路段通行困难，长途颠簸、温差及转运耗时，都可能危及男婴的生命。
-
-两家医院经过评估后，决定由武汉儿童医院派出新生儿外科主任医师鲁巍和麻醉科副主任医师孙志鹏，前往十堰为男婴动手术。
-
-两人接获通知后，来不及回家收拾行李，便赶搭高铁，于当天下午4点左右抵达十堰，随即赶往医院。
-
-医生检查发现，男婴的肠道轮廓已清晰可见，若再拖延手术，肠道恐有破裂风险。
-
-两名医生与当地医护人员组成十多人的手术团队，于当晚7点左右展开手术。
-
-然而，男婴刚离开保温箱，体温便迅速下降，可能影响血液循环及凝血功能，增加手术风险。
-
-医护人员立即启用保暖设备并调高室温，将手术室变成一个“大暖箱”，让男婴体温逐渐回升至安全水平。
-
-医生在手术中发现，男婴肠壁极薄，肠管因积聚大量胎便而呈墨绿色，随即进行肠道减压，并通过造瘘手术在腹壁开设临时排便通道。
-
-两名医生昨天（16日）清晨乘搭高铁返回武汉，途中仍密切跟进男婴的术后情况。
-
-得知男婴排便顺畅、生命体征稳定，两人才放下心头大石。
-
-院方表示，待男婴满三个月大、体重及身体状况达标后，将前往武汉接受肛门成形手术，以重建正常的肛门功能。
-
-目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
-
-標籤：中国、wuhan、早产儿、先天性疾病、手术
-
-
----
-### 香港规定个资外泄须48小时内通报 违规最高罚款800万港元
-
-*2026-12-17 11:10｜8world*
-
-摘要：香港拟规定机构发现个人资料外泄后48小时内通报监管机构和受影响人士。
-
-违规者最高可罚800万港元；大型机构罚款可达本地营业额10%。
-
-修订建议也拟直接监管第三方资料处理服务商，并涵盖企业使用自动化AI工具处理个人资料。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
-
-为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
-
-如果机构上一财政年度在当地的营业额超过8000万港元，罚款则可达到营业额的10%。
-
-《香港电台》报道，香港政制及内地事务局和个人资料私隐专员公署公布相关条例的修订建议时说，当局发现，一些机构在得知资料外泄后，最长拖延四个月才作出通报，或在通报时只提供有限资料，以避免损害企业声誉及减轻法律责任。
-
-另一项建议是直接监管负责处理企业资料的第三方服务供应商。
-
-当局指出，近期多起大规模资料外泄事故涉及第三方服务供应商出错或疏忽。由于资料处理机构可能同时为多家企业提供服务，单一安全事故就可能导致多方资料同时外泄。
-
-不过，根据现行制度，私隐监管机构只能向聘用第三方服务供应商的机构，发出执行通知，而不能直接向这些服务供应商采取有关执法行动。
-
-此外，企业使用自动化人工智能工具处理所收集的个人资料，也将受到监管。
-
-香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
-
-標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
 ---
@@ -2566,6 +2564,8 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 不只请帮佣看BTS演唱会，还特地惊喜安排她的女儿从菲律宾飞来新加坡，让母女俩团聚追星！本地艺人 林慧玲 的这份暖心礼物，背后更有着一段充满温情的故事。
 
 林慧玲日前在IG分享自己朝圣韩国天团BTS的演唱会，同行的除了相识于幼时的好友Cheryl，还有为林家服务6年的菲律宾籍帮佣Bev及其21岁女儿。
@@ -2636,6 +2636,8 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 （综合讯）曾参加第一季《中国好声音》的中国女歌手伍佳丽，昨天（19日）因乳癌病逝，享年40岁。她身高仅148公分，凭藉极具爆发力的嗓音受封“小巨人”，2012年在节目献唱《一想到你呀》获杨坤转身爆红。妹妹伍艺悲痛发布讣告证实死讯，并透露姐姐抗癌6年，临终前意识模糊时，口中仍在轻声哼唱自己创作的歌曲。
 
 根据妹妹伍艺昨天发布的讣告内容写道：“泣告：姐姐伍佳丽，于2026年，12月19号在医学院附二院病逝，享年40岁。灵停灵鼎山殡仪馆3号厅。定于12月21号火化，叩望各位亲朋好友抽出百忙时间送我姐最后一程。”证实她在贵州遵义医科大学第二附属医院离世。
@@ -2683,6 +2685,8 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
 丞磊、王楚然传假戏真做热恋中？双方火速回应
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div>
 
 （综合讯）中国男星丞磊和当红小花王楚然，在携手主演古装喜剧《成何体统》后，受到不少观众喜爱。近来疯传两人假戏真做热恋，女方还特地绕道帮男方庆祝33岁生日，掀起热烈议论。对此，双方团队昨天（19日）做出回应。
 
@@ -2756,9 +2760,11 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
-丞磊、王楚然传假戏真做热恋中？双方火速回应
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div>
+
+临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_minichinesealmanac_01.png%3Fitok%3D3Iyd5xTC&q=75"></div>
 
@@ -2807,6 +2813,8 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_01.jpg%3Fitok%3DZALyDyrp&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -2882,6 +2890,8 @@ G-Dragon亲自回应迅速引发讨论，粉丝大赞他反应得体；随着风
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_g-dragon_02.jpg%3Fitok%3DfBS17F0A&q=75"></div>
 
 （综合讯）韩国天团BIGBANG队长G-Dragon权志龙平时经常出没社媒平台、亲自浏览网友帖文，近日他面对有网友对他直接的外貌攻击，G-Dragon不但没有生气，反而亲自现身留言区，用自己歌曲的歌词幽默回击，让粉丝看了直呼太有风度。
@@ -2924,6 +2934,68 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 
 ---
+### 当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
+
+*2026-12-20 16:00｜vibes by 8world*
+
+摘要：“三健客”陈澍城、朱厚仁和刘谦益到黄埔小贩中心拍吃播，重访曾获米其林必比登推荐的Singapore Fried Hokkien Mee，顺道重温拍戏后的深夜回忆。
+
+3人认为这盘炒福建虾面的灵魂在汤头，黄面、米粉、鲜虾和Sotong焖出鲜香；再配酸柑汁、叁巴辣椒，味道更开胃。
+
+朱厚仁和陈澍城也称赞猪油渣香脆新鲜；摊位生意旺，甚至备有两个炒锅，刘谦益则笑说自己是吃着吃着才爱上这一味。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D6A37TjCo&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+由陈澍城、朱厚仁和刘谦益组成的“三健客”（OG Gang），日前在社媒分享一段吃播视频，3人来到黄埔小贩中心，重温记忆中的古早味美食。他们走访的是曾获米其林必比登推荐的新加坡炒福建虾面（Singapore Fried Hokkien Mee）。
+
+对3位资深艺人而言，眼前这盘炒福建虾面，吃的不只是美味，更是昔日拍戏的点滴回忆。“想当年我们一拍完戏，不管是晚上还是半夜，都会跑来这里吃他的炒虾面。”陈澍城忆述并大赞：“他的米粉和面均匀裹上汤汁，吃起来香甜可口！”
+
+刘谦益认为，这盘炒虾面的美味关键，在于摊主熬制汤头的功夫。黄面、米粉和鲜虾、Sotong一同焖煮，让面条充分吸收汤头的鲜香。
+
+鲜甜的炒福建虾面再挤上酸柑汁，拌入叁巴辣椒，鲜、酸、辣交织的滋味，让人越吃越开胃。陈澍城形容，这里的辣椒不会太辣，却特别香。
+
+猪油渣也是一大亮点！朱厚任直赞每一颗都“爆脆”，陈澍城则补充，由于摊位生意好，食材周转快，猪油渣吃起来格外新鲜，丝毫没有油耗味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_02.jpg%3Fitok%3DHGj-7t96&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
+
+视频中，3人也提到，从这摊老字号美食人气高、非常有名，摊位甚至设有两个炒锅，生意好的时候，两位摊主还会同时开炒。
+
+有趣的是，刘谦益坦言，自己最初吃这里的炒福建虾面时，并没有特别惊艳的感觉，反倒是吃着吃着，渐渐爱上了这一味。
+
+地址：90 Whampoa Dr, #01-32, Singapore 320090 营业时间：（星期一、二、三、五）3.30pm-11.30pm,（星期六和星期天）2-11.30pm，星期四休息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_ah_ong_hokkien_mee_01.jpg%3Fitok%3DrH3LMPl6&q=75"></div><p align="center"><em>3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75"></div><p align="center"><em>不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75"></div><p align="center"><em>外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75"></div><p align="center"><em>工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75"></div><p align="center"><em>CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：OG Gang、三健客、陈澍城、朱厚任、刘谦益、炒福建虾面、hokkien mee
+
+
+---
 ### 荣梓杉被刑拘，前女友开直播“撒花庆祝”，亲揭昔日私密照真相
 
 *2026-12-20 15:03｜vibes by 8world*
@@ -2939,6 +3011,8 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rong_zishan_li_yuxi_01.jpg%3Fitok%3DKD9k8R1f&q=75"></div>
 
@@ -2993,6 +3067,8 @@ Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_01_1.jpg%3Fitok%3D-l3ThjAQ&q=75"></div><p align="center"><em>Green Bazaar传统市集（图：黄匡宁）</em></p>
 
@@ -3130,6 +3206,8 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cao_tiankai_01.jpg%3Fitok%3D7mnauHn_&q=75"></div>
 
 （综合讯）曾演红爆款剧《引她入室》、在红果拥有43万粉丝的中国短剧男神曹天恺，近日在直播中自嘲是“过气演员”，模拟片方询价却只开出人民币300元（约58.28新元）预算，当场转向观众感叹宁愿在家演给粉丝看赚打赏，也不想熬夜20小时拍戏。他日前受访更坦言真人短剧行业“被AI打败”，片约大减，引发网友热烈讨论。
@@ -3171,6 +3249,8 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bai_jingting_wang_churan_01.jpg.jpg%3Fitok%3DYC8IPmUH&q=75"></div>
 
@@ -3230,6 +3310,8 @@ VIVEE已在台湾开卖，12月31日前优惠价NT$2,990（约S$118），原价N
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_vivee_01.png%3Fitok%3D_2EtmjvE&q=75"></div><p align="center"><em>（图：VIVEE）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_vivee_02.jpg%3Fitok%3DQQ4dkxFj&q=75"></div>
@@ -3279,6 +3361,8 @@ VIVEE已于台湾开卖，12月31日前享上市优惠价NT$2,990（约S$118）�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
@@ -3335,6 +3419,8 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -3395,6 +3481,8 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3502,6 +3590,8 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3574,6 +3664,8 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -3629,6 +3721,8 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3730,6 +3824,8 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_01.jpg%3Fitok%3DNGXaPWYp&q=75"></div><p align="center"><em>（摄影：陈秋如）</em></p>
@@ -3790,6 +3886,8 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
@@ -3841,6 +3939,8 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3920,6 +4020,8 @@ The 1910 Negroni（图：1910 Bistro）
 
 材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg%3Fitok%3DbpnFMwFK&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3954,104 +4056,6 @@ The 1910 Negroni（图：1910 Bistro）
 
 
 ---
-### British Hainan落脚中峇鲁重新出发！70岁老板潘得立不言休：人生只有一次
-
-*2026-12-17 14:14｜陈诗雨*
-
-怀旧主题餐厅British Hainan回来了！这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店，加冷分店也因租约问题于两个月后结业，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
-
-摘要：British Hainan在如切和加冷分店结业后，于中峇鲁以British Hainan Heritage Kobi Diam重新出发，改走怀旧咖啡店概念，继续主打海南古早味。
-
-新店保留原有多数菜式和价格，不收服务费和消费税，也延续桌边服务；招牌包括英式炖牛尾、海南炸猪扒和药材羊肉汤。
-
-潘得立强调美食、服务和环境缺一不可，接下来将加入南洋咖啡茶水档与鱼圆面，并考虑增设酒吧柜台。
-
-潘得立也在物色地点再开餐厅，希望让古董收藏重新亮相，重现结合怀旧美食与交流氛围的“活博物馆”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-kobi-diam-cover.jpg%3Fitok%3DUjYXPkuw&q=75"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
-
-怀旧主题餐厅British Hainan回来了！
-
-这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店， 加冷分店也因租约问题于两个月后结业 ，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。
-
-新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。
-
-新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。
-
-虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”
-
-在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
-
-潘得立于2013年创立British Hainan，开店灵感源自父亲。父亲早年曾在本地英国家庭担任厨师，后来在雇主推荐下登上英国轮船掌勺。菜单上许多经典海南菜肴及英式海南西餐，承载着潘得立的童年滋味与回忆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-oxtail-stew.jpg%3Fitok%3DrvfgS836&q=75"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
-
-说到最让他引以为傲的招牌菜，非英式炖牛尾（$34.90）莫属，也是vibes尝过后大力推荐的一道菜！
-
-这道菜的食谱源自潘得立的父亲，牛尾经过15小时慢炖，肉质软嫩却不失口感，轻轻一拨便能脱骨，非常入味。
-
-潘得立的父亲当年在英国家庭掌厨时，因雇主患有糖尿病，便巧妙以番薯取代白砂糖为酱汁调味，搭配胡萝卜、马铃薯让浓郁的酱汁带有天然蔬菜甜味。搭配切成厚片、烘烤过的手工法棍面包，蘸着醇厚香浓的炖牛尾酱汁享用，让人一口接一口。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-hainanese-pork-cutlet.jpg%3Fitok%3DtNOVEH4L&q=75"></div>
-
-海南炸猪扒（$17.90）也是这里的招牌菜，金黄酥脆的外衣背后，也藏着一段有趣的饮食故事。
-
-当年英国人爱吃Jacob's苏打饼，但铁罐里的方形饼干只要缺了一角，就不会被端上餐桌。海南厨师灵机一动，将这些上不了台面的饼干敲碎，用来取代面包糠制作炸猪扒，成就了别具特色的海南式做法。炸猪扒外层香脆，而酸甜的番茄酱汁恰好平衡炸肉的咸香，也为整道菜解腻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-herbal-mutton-soup.jpg%3Fitok%3D371RGzmq&q=75"></div>
-
-药材羊肉汤（$34/$54/$74）则是一道传统海南菜肴，采用32种食材熬制，制作工序繁琐，药材汤和羊肉须分开烹煮，最后才合二为一。
-
-潘得立介绍，早年生活艰苦，人们甚至买不起棉被，海南人便会烹煮药材羊肉汤暖身进补。
-
-羊肉汤浓郁醇厚，散发阵阵药材香气，却不带苦涩味，喝起来十分顺口。锅中的腐竹、黑木耳、枸杞等食材充分吸收汤头的精华，羊肉软嫩而不松散，也没有恼人的羊膻味，可见处理得相当用心。
-
-British Hainan坚持多道菜肴从原材料着手、手工自制。比如海南咖喱饭，从晒咖喱叶、研磨香料到自制香料酱（rempah），每一道工序都不马虎。咖喱酱汁香气馥郁，入口先尝到香甜滋味，随后辣劲在口腔蔓延，风味富有层次。
-
-既然转型经营咖啡店，潘得立也希望打造一个完整的海南咖啡店概念。除了自家的海南美食，他还引进合作伙伴开设南洋咖啡茶水档口，售卖咖椰吐司等传统早餐，以及永华手工鱼圆面，预计于本月底开业。
-
-届时，咖啡店的餐饮选择将更加丰富，British Hainan也会适度调整及精简自家菜单。
-
-虽已届退休之龄，潘得立却依然充满创业干劲，丝毫没有放慢脚步的打算。他直言：“道理很简单，人生只有一次。既然有机会来到这个世界，就应该好好把握有限的人生。只要还有精力继续向前，就不要轻言放弃。”
-
-对于新店的未来，他还有不少新点子。接下来，他有意在咖啡店增设酒吧柜台，供应生啤酒，让顾客晚上吹着凉风，一边品尝传统美食，一边小酌，享受更惬意的餐饮体验。
-
-熟悉British Hainan的老顾客一定很好奇：昔日摆满餐厅的古董珍藏，如今都到哪里去了？
-
-潘得立笑说，由于咖啡店空间有限，目前只摆放了一些装饰品，大部分古董珍藏暂时存放在仓库里。
-
-不过，他正在物色合适的地点，计划再开一家餐厅，除了提供更舒适的用餐环境，也希望让这些珍藏重见天日，再现昔日宛如博物馆的餐厅风貌。
-
-对潘得立而言，古董不只是装饰品，更是串联不同世代、促进一家人交流的媒介。
-
-“老一辈能来怀旧、年轻一辈来开眼界，这些古董让一家老少在等菜上桌时有交流的话题，食物上桌继续以古早味促进感情，这就是我乐见再次重现的‘活博物馆’。”
-
-British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160071 电话：9633 8122 营业时间：11 am –2.30 pm、5.30pm – 9.30pm（星期一休息）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：British Hainan、英式海南菜
-
-
----
 ### 直接对瓶喝，还是倒进杯子？喝水的习惯出卖你的真性格！
 
 *2026-12-17 18:25｜高明*
@@ -4070,9 +4074,11 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
-丞磊、王楚然传假戏真做热恋中？双方火速回应
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div>
+
+临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4154,6 +4160,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -4221,6 +4229,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4291,6 +4301,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -4388,6 +4400,8 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_cheng_lei_wang_churan_01.jpeg%3Fitok%3DIV-gM8YK&q=75"></div><p align="center"><em>丞磊、王楚然传假戏真做热恋中？双方火速回应</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_culture_singapore-hainan-hwee-kuan-healthy-happy-sunday.jpeg%3Fitok%3DAxSBo8KH&q=75"></div><p align="center"><em>（图：李雨函FB、互联网）</em></p>
 
 圣诞佳节将至，冬至也即将到来！想在欢快的歌声中感受节日气氛，再与大家一起品尝热腾腾、象征团圆的汤圆吗？新加坡海南会馆诚邀公众前来12月20日（星期天）举行的第3场《健康快乐星期天》歌唱聚会，以歌会友、动起来，在音乐与欢笑中共度充满活力与温情的美好一天。
@@ -4433,6 +4447,8 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D-25cYFZx&q=75"></div><p align="center"><em>当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 

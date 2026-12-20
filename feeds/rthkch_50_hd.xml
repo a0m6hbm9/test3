@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-20T15:31:00+08:00</updated>
+  <updated>2026-12-20T15:46:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,29 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882221-20261220.htm</id>
+    <title>「唐吉訶德」母企稱近75萬個客戶資料懷疑外洩</title>
+    <updated>2026-12-20T15:46:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>「唐吉訶德」母企稱近75萬個客戶資料懷疑外洩
+</p>
+<p>2026-12-20 HKT 15:46
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882221_1_20261220154645.jpg&q=75"/>
+</p>
+<p>公司表示，近75萬個客戶資料懷疑外洩。（法新社資料圖片）
+</p>
+<p>共同社報道，經營日本著名的連鎖綜合折扣店「唐吉訶德」等的企業表示，近75萬個客戶資料懷疑外洩。 日本泛太平洋國際控股公司解釋，集團電子貨幣「majica」的伺服器遭到非法入侵，洩漏資料還包括信用卡、護照及銀行帳戶。 公司在上星期三發現後，關閉伺服器並阻斷異常通信，兩日後官網發佈通知，表示將聯繫受影響的顧客。 編輯：方潤南
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882221-20261220.htm"/>
+    <summary>共同社報道，經營日本著名的連鎖綜合折扣店「唐吉訶德」等的企業表示，近75萬個客戶資料懷疑外洩。 日本泛太平洋國際控股公司解釋，集團電子貨幣「majica」的伺服器遭到非法入侵，洩漏資料還包括信用卡、護照及銀行帳戶。 公司在上星期三發現後，關...</summary>
+    <published>2026-12-20T15:46:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882220-20261220.htm</id>
     <title>梁榮武說風寒效應吹大風　加速人體熱力散發份外覺凍</title>
-    <updated>2026-12-20T15:31:00+08:00</updated>
+    <updated>2026-12-20T07:31:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>梁榮武說風寒效應吹大風 加速人體熱力散發份外覺凍
@@ -33,7 +53,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882219-20261220.htm</id>
     <title>警方拘一男一女涉酒後駕駛　據悉二人體內酒精均超標近3倍</title>
-    <updated>2026-12-20T15:16:00+08:00</updated>
+    <updated>2026-12-20T07:16:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>警方拘一男一女涉酒後駕駛 據悉二人體內酒精均超標近3倍
@@ -985,21 +1005,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882160-20261219.htm"/>
     <summary>友邦嘉年華主辦單位公布，按目前進度，預計嘉年華如期於下星期二開幕。 主辦單位表示，受全球船期延誤影響，部分機動遊戲設施組件較原定時間遲抵港。目前場內組裝工作進展良好，亦已從世界各地調派額外技術人員來港，全力完成餘下的組裝及測試工作，並與機電...</summary>
     <published>2026-12-19T20:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882158-20261219.htm</id>
-    <title>【重溫】2026年12月19日新聞天地</title>
-    <updated>2026-12-19T11:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>2026-12-19 HKT 19:21
-</p>
-<p>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882158-20261219.htm"/>
-    <summary>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。</summary>
-    <published>2026-12-19T19:21:00+08:00</published>
   </entry>
 </feed>

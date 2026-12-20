@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-20T07:13:00+00:00</updated>
+  <updated>2026-12-20T08:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</id>
+    <title>Austrian aid group supports Romania's poorest children</title>
+    <updated>2026-12-20T08:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
+</p>]]></content>
+    <link href="https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.</summary>
+    <category term="World"/>
+    <published>2026-12-20T08:07:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf</id>
     <title>Australia's Home Affairs department hit in latest cyberattack</title>
@@ -548,16 +559,5 @@
     <summary>Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.</summary>
     <category term="News"/>
     <published>2026-12-15T09:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>
-    <title>Manuela Schwesig: Can she rebuild Germany's battered SPD?</title>
-    <updated>2026-12-14T17:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
-</p>]]></content>
-    <link href="https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.</summary>
-    <category term="Germany"/>
-    <published>2026-12-14T17:35:00+00:00</published>
   </entry>
 </feed>

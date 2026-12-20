@@ -1,3 +1,23 @@
+### Quick hits: Unknown faces in the field as Aussies drop like flies
+
+*2026-12-20 08:32｜Henry Hanson*
+
+Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.
+
+標籤：Cricket、Sport
+
+
+---
+### Boy, 4, critical after consuming hazardous substance in Sydney's south
+
+*2026-12-20 08:20*
+
+Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.
+
+標籤：Poisoning
+
+
+---
 ### Two young girls mauled by dog on NSW Central Coast
 
 *2026-12-20 06:47*
@@ -188,7 +208,7 @@ Australian Molly Picklum has won her second-straight world surfing title, becomi
 
 
 ---
-### The 89-year-old knitter defying gender roles
+### The 89-year-old knitter defying gender roles and using his skills for charity
 
 *2026-12-20 00:33｜Isabella Garrido*
 
@@ -208,11 +228,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Head and Renshaw make it to stumps after horror day of injuries
+### Australia with mountain to climb after horror day of injuries in Adelaide
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Travis Head and Matt Renshaw reach stumps on 0-9, chasing 351 with New Zealand having declared late on day four. Follow live.
+Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.
 
 標籤：Cricket、Sport
 
@@ -225,23 +245,3 @@ Travis Head and Matt Renshaw reach stumps on 0-9, chasing 351 with New Zealand h
 West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.
 
 標籤：Harvesting、Agriculture、Farmers
-
-
----
-### Netanyahu urges toppling of new Israeli government amid violent protests
-
-*2026-12-19 23:51*
-
-Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.
-
-標籤：Unrest, Conflict and War、World Politics、Activism
-
-
----
-### Aged care homes warn of more hospital trips as rural GP service closes
-
-*2026-12-19 23:44｜Kelly Fuller and Grace Crivellaro*
-
-Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.
-
-標籤：Aged Care、Emergency Care、Regional Communities、Doctors and Medical Professionals

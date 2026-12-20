@@ -1,3 +1,75 @@
+### 银行或面临网络威胁 政府强化安全防范
+
+*2026-12-20 08:25｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-10.41.10-AM.jpeg&q=75"></div>
+
+（古晋20日讯）随着区域网络攻击威胁日益严峻，政府将进一步加强网络安全防范措施，尤其是提升各公共部门机构应对网络攻击的能力。
+
+政府首席秘书丹斯里山苏阿兹里表示，此举是鉴于新加坡近期发生多起网络安全事件，以及有关银行机构可能成为网络攻击目标的警告。
+
+为此，他提醒所有政府机构务必确保网络安全防护措施始终处于最佳状态，同时公务员也须时刻保持警惕，以防范潜在的网络安全威胁。
+
+“鉴于新加坡近期发生数起网络安全事件，加上我此前在英国发出有关部分银行可能成为网络攻击目标的警告，我们已提高网络安全防范水平。”
+
+“我们要确保所有政府机构做好充分准备，同时要求全体公务员在任何情况下都保持警惕，防止遭受网络攻击。”
+
+山苏阿兹里今日在古晋出席第21届公共服务首要训词大会（MAPPA21）跑步活动后，接受媒体访问时如是表示。
+
+与此同时，山苏阿兹里透露，政府目前正拟定多项专项行动计划，并已召开多场会议，协调各相关机构的防范措施及应对行动。
+
+他强调，各机构携手合作至关重要，以确保潜在网络安全风险能够得到有序且有效的管控。
+
+“我们正制定具体的行动计划，也已召开多场会议，拟定应对网络安全威胁的措施，希望有关情况能够得到有效控制。”
+
+
+---
+### 公寓泳池积水恐成蚊患 砂消协促当局介入
+
+*2026-12-20 08:09｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
+
+（古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
+
+砂消费者协会发文告指出，该会近期接获多名公寓业主投诉，反映住宅区公共设施的卫生、安全及健康问题，尤其是游泳池疑长期未获得妥善维护。
+
+该会接获投诉后，随即派员前往现场视察，发现泳池内存有大量积水，池底布满污垢及疑似藻类物质，水中也漂浮着塑料垃圾及其他废弃物。
+
+泳池周边同样出现污垢及积水，显示有关区域可能长期未获得妥善清理及维护。
+
+砂消费者协会主席王得宾指出，若大面积积水问题长期未获处理，恐成为蚊虫滋生的温床，尤其是传播骨痛热症的伊蚊。
+
+他说，这已不仅是公寓内部管理及卫生问题，更是一项不容忽视的潜在公共卫生威胁。一旦发生骨痛热症传播，受影响的除了公寓住户，也可能波及附近住宅区的居民。
+
+尽管目前尚无证据证实泳池内存在伊蚊幼虫，但他强调，任何潜在的公共卫生风险都不应被忽视。
+
+“公共设施可以暂停使用，但维护责任不能因此停止。公寓管理层有责任确保住户的居住环境安全及卫生。”
+
+此外，泳池周边的积水及污垢也可能导致地面湿滑，增加住户跌倒及受伤的风险，尤其是年长者、儿童及行动不便人士。
+
+为此，砂消费者协会促请相关执法单位、地方政府及卫生部门立即介入，并采取以下措施：
+
+检查是否存在伊蚊幼虫，并评估骨痛热症传播风险。
+
+指示管理层立即清除积水、污垢及垃圾，并落实蚊虫防治措施。
+
+全面检查公寓其他公共设施的卫生及安全状况。
+
+若发现违反相关法律或卫生条例，应采取适当执法行动，并勒令责任方限期整改。
+
+他强调，当局不应仅进行现场检查或口头警告，而应要求责任方在指定期限内完成整改，并展开后续检查，确保问题获得解决。
+
+他指出，预防骨痛热症并非卫生部门的单一责任，地方政府、公寓管理层及社会各界也应共同维护环境卫生及居民安全。
+
+“我们不应该等到有居民感染骨痛热症，甚至出现严重病例后，才开始关注长期存在的卫生问题。预防胜于治疗，居民的健康与生命安全不应因管理及维护疏忽而受到威胁。”
+
+砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
+
+民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
+
+
+---
 ### 沈桂贤拨款近50万 石角逾20条沟渠获清理
 
 *2026-12-20 07:38｜Bong Yi Sien*
@@ -75,54 +147,6 @@
 另一方面，赖文麒也勉励毕业生带着在幼儿园所学的知识、勇气与快乐，勇敢迎接小学生活。
 
 他希望孩子们无论未来面对任何挑战，都能保持好奇心，勇于学习，懂得尊重他人，成为有礼貌、有爱心的孩子。
-
-
----
-### 叶耀星：团结从小培养 奠定和谐社会基础
-
-*2026-12-20 04:55｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
-
-（古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
-
-他昨晚在七哩商联幼儿园第41届毕业典礼上致词时表示，该园汇聚来自不同种族及社区的孩子，让他们从小接触多元文化，也将社会包容与族群团结的理念落实在日常生活中。
-
-“团结始于友谊、尊重与理解。当我们从小学会互相接纳与欣赏，我们就能建立一个更加团结与和谐的社会。”
-
-他指出，教师及教职员在培育下一代方面扮演着重要角色，应持续向孩子灌输良好的道德观、伦理价值及包容精神，让不同族群的孩子如同一个大家庭般共同成长。
-
-叶耀星也呼吁年长一代以身作则，维护砂各族人民之间的团结，并以实际行动践行团结就是力量的精神。
-
-另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
-
-至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
-
-
----
-### 美里老翁坠投资骗局 24次转账损失逾28万
-
-*2026-12-20 04:37｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
-
-（美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
-
-美里警区主任李炳强助理总监发文告指出，警方接获有关诈骗案件的投报。
-
-他说，受害者于今年10月初在脸书浏览到一则投资广告后受到吸引，随后通过WhatsApp联系提供有关投资机会的人士。
-
-受害者信以为真，答应参与有关投资计划，并通过现金存款机（CDM），将款项存入嫌犯所提供的银行账户。
-
-“初步调查发现，受害者于今年10月22日至12月1日期间，分阶段进行24次交易，将款项汇入12个不同的银行账户。”
-
-他说，美里警区商业罪案调查组目前援引刑事法典第420条文（欺骗）调查此案。
-
-李炳强也提醒民众，对于社交媒体上所宣传的任何投资计划，务必保持警惕。
-
-“民众切勿在未经核实的情况下，轻信任何承诺丰厚回酬的投资计划。”
-
-他强调，民众在参与任何投资计划前，必须核实有关投资项目的真实性及合法性，以免成为诈骗集团的受害者。
 
 
 ---
@@ -276,6 +300,54 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
+### 叶耀星：团结从小培养 奠定和谐社会基础
+
+*2026-12-20 04:55｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
+
+（古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
+
+他昨晚在七哩商联幼儿园第41届毕业典礼上致词时表示，该园汇聚来自不同种族及社区的孩子，让他们从小接触多元文化，也将社会包容与族群团结的理念落实在日常生活中。
+
+“团结始于友谊、尊重与理解。当我们从小学会互相接纳与欣赏，我们就能建立一个更加团结与和谐的社会。”
+
+他指出，教师及教职员在培育下一代方面扮演着重要角色，应持续向孩子灌输良好的道德观、伦理价值及包容精神，让不同族群的孩子如同一个大家庭般共同成长。
+
+叶耀星也呼吁年长一代以身作则，维护砂各族人民之间的团结，并以实际行动践行团结就是力量的精神。
+
+另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
+
+至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
+
+
+---
+### 美里老翁坠投资骗局 24次转账损失逾28万
+
+*2026-12-20 04:37｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
+
+（美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
+
+美里警区主任李炳强助理总监发文告指出，警方接获有关诈骗案件的投报。
+
+他说，受害者于今年10月初在脸书浏览到一则投资广告后受到吸引，随后通过WhatsApp联系提供有关投资机会的人士。
+
+受害者信以为真，答应参与有关投资计划，并通过现金存款机（CDM），将款项存入嫌犯所提供的银行账户。
+
+“初步调查发现，受害者于今年10月22日至12月1日期间，分阶段进行24次交易，将款项汇入12个不同的银行账户。”
+
+他说，美里警区商业罪案调查组目前援引刑事法典第420条文（欺骗）调查此案。
+
+李炳强也提醒民众，对于社交媒体上所宣传的任何投资计划，务必保持警惕。
+
+“民众切勿在未经核实的情况下，轻信任何承诺丰厚回酬的投资计划。”
+
+他强调，民众在参与任何投资计划前，必须核实有关投资项目的真实性及合法性，以免成为诈骗集团的受害者。
+
+
+---
 ### 诗巫圣诞大游行 2万人齐庆展团结
 
 *2026-12-20 04:30｜更新：2026-12-20 04:31｜Bong Yi Sien*
@@ -325,6 +397,32 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 消拯员随即展开救援行动，成功将受困女子移出车外。然而，经卫生部医护人员现场检查后，证实两人均已不幸身亡。
 
 两名死者的遗体随后交由警方接手，以作进一步处理。
+
+
+---
+### Pelatih CENTEXS ditawar kerja sebelum tamat latihan
+
+*2026-12-19 10:01｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-02.jpg&q=75"></div>
+
+LAWAS, 19 Dis: Sebahagian pelatih Pusat Kecemerlangan Teknologi Sarawak (CENTEXS) mendapat tawaran pekerjaan daripada syarikat swasta sebelum menamatkan latihan, malah ada yang memperoleh gaji melebihi RM10,000 sebulan dalam sektor minyak dan gas.
+
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan, berkata kejayaan itu membuktikan pendidikan berasaskan kemahiran mampu membuka peluang kerjaya dengan pendapatan lumayan, termasuk kepada mereka yang hanya memiliki kelulusan menengah rendah dan Sijil Pelajaran Malaysia (SPM).
+
+“Ini membuktikan betapa pentingnya kita memberi penekanan kepada pendidikan dan kemahiran,” katanya ketika berucap pada Majlis Penyampaian Bantuan Pendidikan Dewan Undangan Negeri (DUN) Bukit Sari, Penyampaian Lesen Pendudukan Sementara (TOL) Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
+
+Awang Tengah berkata, Pendidikan dan Latihan Teknikal dan Vokasional (TVET) mampu menyediakan laluan kerjaya lebih baik kepada anak tempatan tanpa bergantung sepenuhnya kepada kelulusan akademik tinggi.
+
+Katanya, pelatih CENTEXS di Lawas turut menikmati kemudahan elaun yang disediakan kerajaan Sarawak sepanjang tempoh latihan, termasuk bagi kursus jangka pendek selama enam bulan.
+
+Selain itu, katanya, terdapat bekas pelatih yang memperoleh pendapatan antara RM5,000 hingga RM6,000 sebulan, manakala tawaran pekerjaan dengan gaji melebihi RM2,000 sebulan juga lazim diterima.
+
+Sehubungan itu, beliau berkata, kerajaan Sarawak akan terus memberi penekanan kepada pembangunan pendidikan dan kemahiran bagi melahirkan lebih ramai tenaga kerja tempatan yang memenuhi keperluan industri, sekali gus meningkatkan taraf hidup keluarga.
+
+Katanya, pendidikan bukan sahaja membuka peluang mendapatkan pekerjaan dengan pendapatan lebih baik, malah membolehkan masyarakat menceburi bidang perniagaan dan perusahaan bagi meningkatkan pendapatan keluarga.
+
+Beliau berkata, perubahan landskap ekonomi semasa turut menuntut masyarakat melengkapkan diri dengan pendidikan dan kemahiran bersesuaian bagi merebut peluang ekonomi yang tersedia.
 
 
 ---
@@ -380,28 +478,6 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
-### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
-
-*2026-12-19 13:45｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01-1.jpg&q=75"></div>
-
-LAWAS, 19 Dis: Fasa kedua pembinaan surau Kampung Ladang Baru, Lawas yang melibatkan kerja-kerja pembangunan tanah dan penyediaan infrastruktur asas dijangka mengambil masa sehingga Januari tahun depan untuk disiapkan.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata projek berkenaan merupakan sebahagian daripada usaha menyediakan kemudahan lebih selesa dan lengkap bagi memenuhi keperluan masyarakat setempat.
-
-Menurut beliau, apabila siap kelak, surau itu mampu menampung kira-kira 400 jemaah pada satu-satu masa, selain beberapa kemudahan sokongan lain.
-
-“Pelaksanaannya akan dibuat secara berperingkat mengikut keperluan. Kawasan ini juga agak luas, iaitu lebih daripada satu ekar dan kita turut mencadangkan pembinaan sebuah dewan bagi kemudahan masyarakat setempat,” katanya ketika ditemui pada Lawatan Ke Tapak Projek Surau Kampung Ladang Baru di sini, hari ini.
-
-Beliau berkata, fasa kedua projek itu sepatutnya disiapkan pada Ogos lalu, namun berdepan masalah teknikal dan masa tambahan diberikan bagi memastikan projek berkenaan dapat diselesaikan dalam tempoh ditetapkan.
-
-Katanya, pembangunan fasa ketiga pula akan melibatkan pembinaan bilik pejabat dan kemudahan tambahan bersesuaian dengan keperluan pengurusan serta operasi surau berkenaan dan dijangka bermula awal tahun depan.
-
-Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan infrastruktur asas dan merupakan projek di bawah Program Tranformasi Luar Bandar (RTP).
-
-
----
 ### 14食材列圣诞统制品 价格管制为期5天
 
 *2026-12-19 10:23｜更新：2026-12-19 10:23｜Bong Yi Sien*
@@ -453,25 +529,3 @@ Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan 
 他强调，为新生代提供更多接触中华文化的机会，培养他们对传统文化的兴趣与情感，对中华文化的永续发展具有重要意义。
 
 另一方面，黄天良表示，教总成立75年来，始终致力于维护华文教育权益、解决华小所面对的问题，以及提升华小教育素质，确保华文教育能够与时俱进。
-
-
----
-### 砂舜祖公办冬至祭祖 冀青年传承中华传统
-
-*2026-12-19 09:46｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg&q=75"></div>
-
-（古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
-
-孙守生今日在该会实都东会所举行的丙午年冬至祭祖仪式上致辞时，如是表示。
-
-他指出，砂舜祖公会成立至今已有70年，会员怀着崇敬与感恩之心，通过祭祖仪式慎终追远，共同缅怀始祖舜帝及历代先贤的恩德。
-
-他说，该会由陈、田、孙、胡、袁、陆、姚及虞八大姓氏宗亲组成，在历届理事与会员的共同努力下，取得今日的成就。
-
-孙守生表示，公会始终致力于将舜祖的仁孝精神融入家庭及日常生活，常年举办敬老尊贤、关爱幼小等活动，同时颁发会员子女学业优良奖励金，并积极参与社会公益活动，延续先辈留下的优良家风。
-
-他强调，尽管时代不断变迁，宗亲情谊却不能淡化。
-
-他也呼吁会员在追思祖德的同时，积极鼓励年轻宗亲加入公会，认识自身文化根源，接棒传承尊贤育才的优良传统，让中华传统美德薪火相传。

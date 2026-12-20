@@ -1,3 +1,13 @@
+### Austrian aid group supports Romania's poorest children
+
+*2026-12-20 08:07*
+
+Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
+
+標籤：World
+
+
+---
 ### Australia's Home Affairs department hit in latest cyberattack
 
 *2026-12-20 07:13*
@@ -755,16 +765,6 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 標籤：News
-
-
----
-### How Russia's war against Ukraine is changing life in Kaliningrad
-
-*2026-12-10 05:46*
-
-Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
-
-標籤：World
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-20T07:13:00+00:00</updated>
+  <updated>2026-12-20T08:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</id>
+    <title>Austrian aid group supports Romania's poorest children</title>
+    <updated>2026-12-20T08:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
+</p>]]></content>
+    <link href="https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.</summary>
+    <category term="World"/>
+    <published>2026-12-20T08:07:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf</id>
     <title>Australia's Home Affairs department hit in latest cyberattack</title>
@@ -845,17 +856,6 @@
     <summary>State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.</summary>
     <category term="News"/>
     <published>2026-12-10T08:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf</id>
-    <title>How Russia's war against Ukraine is changing life in Kaliningrad</title>
-    <updated>2026-12-10T05:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.</summary>
-    <category term="World"/>
-    <published>2026-12-10T05:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf</id>

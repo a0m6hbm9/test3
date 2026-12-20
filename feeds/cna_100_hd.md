@@ -320,19 +320,61 @@
 
 
 ---
-### 桃園舊公寓微型修繕補助　延長至116年10月底
+### 麗星郵輪探索星號遇風浪2窗玻璃裂　旅客平安返抵基隆港
 
-*2026-12-20 15:25｜更新：2026-12-20 15:36｜吳睿騏*
+*2026-12-20 16:03｜更新：2026-12-20 16:38｜王朝鈺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmkn_0_C20261220000052.jpg&q=75"></div><p align="center"><em>桃園市政府建築管理處推動舊公寓微型修繕補助計畫，截至目前受理58件申請案，項目包括樓梯間油漆粉刷、水塔清洗、化糞池清理及對講機更新等，協助老舊公寓改善公共設施及建立自主管理機制，辦理期限延長至116年10月31日。（桃園市建管處提供）中央社記者吳睿騏桃園傳真 115年12月20日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F608x1080_wmkn_075041346233_0.jpg&q=75"></div><p align="center"><em>麗星郵輪探索星號18日從基隆港出發的3天2夜公海行程途中遭遇強風浪，12樓餐廳1面玻璃龜裂，船方以板材封住玻璃並圍上警示膠帶。（圖取自麗星郵輪臉書網頁facebook.com）</em></p>
 
-（中央社記者 吳睿騏 桃園20日電）桃園市政府建築管理處推動舊公寓微型修繕補助計畫，截至目前受理58件申請案，辦理期限延長至116年10月31日，協助老舊公寓改善公共設施及建立自主管理機制。
+（中央社記者 王朝鈺 基隆20日電）麗星郵輪探索星號3天2夜公海行程，航行途中遭遇強風浪，5樓客房及12樓餐廳各有1扇窗戶玻璃龜裂，旅客今天全數平安返抵基隆港。
 
-桃園市建管處發布新聞稿表示，58件申請案中，28件完成管理組織成立報備並申請行政作業費補助；共用設施修繕有6案進入申請評估，其中4案已完成修繕補助，項目包括樓梯間油漆粉刷、水塔清洗、化糞池清理及對講機更新等。
+探索星號18日從基隆港出發，展開3天2夜公海行程，航行途中5樓客房窗戶玻璃龜裂，走道局部積水，12樓餐廳也有1面玻璃龜裂，船方暫以板材封住玻璃，並圍上警示膠帶，目前旅客已全數平安返航。
 
-桃園市建管處指出，桃園區復興路一處屋齡36年的公寓，透過補助重新粉刷樓梯間、清洗水塔及清理化糞池，改善公共環境；蘆竹區一處雙棟公寓則藉此成立管委會，並完成樓梯間粉刷及對講機安裝，讓住戶從過去各自處理公共事務，逐步建立共同管理機制。
+一名旅客受訪表示，風浪從昨天深夜起轉大，船艙內晃動明顯，不過他搭乘郵輪遇過多次東北季風，他認為這次風浪還好，但玻璃龜裂「不太正常」，船方立即派員處理並疏散旅客，原訂下午1時許返港也提前，整體應變及時。
 
-桃園市政府表示，市府除將公寓大廈修繕補助總經費由新台幣4200萬元加碼至8000萬元，更推動微型修繕補助計畫，協助老舊公寓改善居住環境。為擴大補助效益，計畫辦理期限已延長至民國116年10月31日，鼓勵符合資格的社區提出申請。（編輯：張雅淨）1151220
+另名旅客說，他每年搭乘郵輪10餘次，這次航程風浪很大，郵輪上下起伏約100公分，他還能承受。5樓海景房玻璃龜裂，走道及房間都積水，不禁讓他聯想到鐵達尼號的情境。
+
+麗星郵輪在臉書（Facebook）粉絲專頁發文指出，受海上瞬間強風浪影響，2扇窗戶玻璃出現裂痕並有雨水滲入，船方與安全團隊第一時間啟動應變機制，迅速完成現場隔離、清潔與安全檢測，不影響船舶結構與整體航行安全。
+
+麗星郵輪指出，針對受影響的旅客，團隊已第一時間提供協助並妥善安排後續事宜。目前船上各項設施及後續航程均正常運作，安全無虞，請旅客安心。（編輯：陳清芳）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：麗星郵輪、臉書、基隆港
+
+
+---
+### 陳晨威「開心打球其實不這麼開心」　想讓家庭更好成動力
+
+*2026-12-20 16:26｜謝靜雯*
+
+（中央社記者 謝靜雯 台北20日電）中職樂天桃猿隊野手陳晨威今天出席TLLB記者會，有感而發「開心打球，但其實不是這麼開心」，訓練過程中漫長而辛苦，也有輸贏壓力，支撐他持續走下去的動力是想讓家庭更好。
+
+台灣世界少棒聯盟（TLLB）今天舉行2027年度賽事發布會，桃猿隊野手陳晨威少棒階段也曾在2010年代表台灣，一路打進美國威廉波特少棒賽，當年度拿下季軍。
+
+陳晨威記者會上跟學弟們分享從小到大打球的心路歷程，鼓勵小球員們，棒球是團隊運動，有好的團隊才能成就好的個人，隊友間需要互相幫忙、互相扶持，知道自己打球的目標和夢想，有了夢想和目標，才能有堅持下去的動力。
+
+陳晨威理解在學生時期打球，有些人還是懵懵懂懂、不確定方向，希望用自身的經驗分享讓小球員們更有方向。
+
+陳晨威有感而發，大家都會說「開心打球」，但其實越長大之後，越會發現「你們其實不是這麼開心」，但過程中還是得享受當下、從中學到東西，不是只有球技，還有更多做人處事的道理。
+
+陳晨威解釋，科班球隊訓練辛苦而漫長，也曾有過每天起床的第一個想法就是：「蛤？又要練球了」等許多抱怨。
+
+被問起過程中支撐他繼續走在棒球這條路的動力是什麼，陳晨威直言：「家庭」，不想因為自己放棄了，造成家庭更大的負擔，相信在棒球路上打出成績，就有機會讓家庭環境變得更好。（編輯：李淑華）1151220
 
 ---
 
@@ -350,7 +392,211 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：桃園市建管處、桃園市政府建築管理處、桃園市政府
+標籤：台灣世界少棒聯盟、樂天桃猿隊、威廉波特少棒賽、陳晨威、中職
+
+
+---
+### 桃園龍潭永福宮門神復位　重現一甲子彩繪風華
+
+*2026-12-20 16:22｜吳睿騏*
+
+（中央社記者 吳睿騏 桃園20日電）龍潭永福宮今天舉行門神復位儀式，桃園市副市長蘇俊賓出席活動表示，歷經約1年的修復，1967年彩繪名師張劍光作品重現風貌，以修舊如舊的方式讓門神重現風華，得以持續流傳。
+
+蘇俊賓出席龍潭永福宮門神復位儀式暨圓醮週年慶典表示，這組門神經考證推論約於1967年由彩繪名師張劍光繪製，去年11月走訪永福宮時發現這批文物，經考證確認其歷史價值促成修復計畫。修復由蔡舜任率領專業團隊執行，依門板及彩繪風化程度，採修舊如舊方式處理，經費全由民間捐助。
+
+蘇俊賓指出，龍潭三坑過去是台灣樟腦產業重要集散地，樟腦運抵三坑後，再沿大漢溪運往淡水河沿岸重要貿易聚點外銷；永福宮位於這段貿易歷史重要節點。這組門神不僅是廟宇彩繪作品，也見證地方產業及文化發展。
+
+永福宮主任委員劉修甲表示，這組門神於2013年廟宇整修時卸下，由中原大學教授馮天蔚協助自費裝框保存，感謝市府及各界促成修復；今天適逢去年圓醮後的週年紀念，能迎回修復完成的門神別具意義。
+
+百廟門修復團隊負責人蔡舜任說，「百廟門」企劃自2021年起以「百廟百門，無私傳承」為理念，致力保存台灣珍貴的門神彩繪，永福宮是企劃推動以來第6件修復案例，也是首次跨越濁水溪向北進行的修復工作，具有特別的意義。（編輯：張國政）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蔡舜任
+
+
+---
+### 陳晨威盼爭取更好條件長約留桃猿　也算對自己的肯定
+
+*2026-12-20 16:06｜謝靜雯*
+
+（中央社記者 謝靜雯 台北20日電）中職樂天桃猿隊主力野手陳晨威合約到2027年底，是否提前換約受到關注。陳晨威今天坦言，當然希望有更好的合約條件，可獲得較長合約續留熟悉的球隊，也是一種肯定。
+
+樂天桃猿隊29歲主力野手陳晨威3年複數年約到2027年底到期，2027年季後也有望取得自由球員（FA）資格。先前桃猿隊副領隊礒江厚綺曾對媒體表示，已經有與陳晨威經紀公司交換意見、整體評估，對於是否提前換約持開放態度。
+
+陳晨威今天出席台灣世界少棒聯盟（TLLB）2027年度賽事發布會，會後受訪談起合約狀況，陳晨威表示，有針對合約跟球隊談過，球隊有誠意，但目前還沒有達成共識。
+
+陳晨威坦言，「希望可以獲得一個比較長的合約，可以一直待在這裡，而不是2、3年這樣的短約」，對桃猿很熟悉，如果換了新環境，可能感覺會完全不一樣，能獲得條件更好的長約續留，也可以當作球團對自己的肯定。
+
+桃猿隊預計2027年1月16日舉行開訓儀式，17日球隊將移師台東縣展開春訓、備戰新賽季。（編輯：張雅淨）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣世界少棒聯盟、樂天桃猿、陳晨威、中職
+
+
+---
+### 印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰
+
+*2026-12-20 15:49｜施施*
+
+（中央社雅加達20日綜合外電報導）印尼雅加達的一處市集裡，戴著頭巾的婦女販售耶誕飾品和耶誕老人帽，展現宗教包容的精神，但批評人士指出，這番和諧景象掩蓋了令人痛心的現實。
+
+法新社報導，在全球穆斯林人口最多的國家印尼，數百個少數宗教及原住民族信仰的信徒抱怨遭到邊緣化，甚至成為攻擊目標。人權觀察組織（Human Rights Watch）指出，目前至少有15人因褻瀆宗教罪名成立，正在監獄服刑。
+
+現年45歲、曾公開自稱無神論者並因此入獄服刑2年的阿安（Alexander Aan）表示，現在「仍有許多事件顯示，宗教自由並未落實」。他告訴法新社，在印尼，不信神的人就會被視為瘋子，或被大家認為他們的想法是錯的。
+
+印尼約有2億8700萬人口，其中近9成是穆斯林。憲法還承認另外5種官方宗教，包括天主教、基督教、印度教、佛教及儒教。基督徒則是印尼最大的宗教少數群體，約有3000萬人。
+
+2017年，政府新增第7種宗教類別「信奉全能神」（belief in God Almighty），作為其他信仰的登記類別，但嚴格來說，這個類別並未涵蓋多神信仰、泛靈信仰或祖先崇拜。
+
+每名印尼公民都必須在身分證上登記宗教信仰，而求職及辦理各項行政事務都需要使用身分證。阿安指出，由於無神論並非可選項目，這代表「不信神的人，就會被視為違反憲法」。
+
+印尼塞塔拉民主和平研究所（Setara Institutefor Democracy and Peace）3月發布報告指出，帶有歧視性的規定不僅「限制少數群體實踐宗教教義及舉行宗教儀式的空間」，並「成為不寬容團體合理化歧視行為的工具」，包括攻擊宗教場所。
+
+批評人士指出，有婦女與女孩在公立學校或政府機關被迫戴上頭巾，也有部分服務業公司禁止員工在職場穿著伊斯蘭服飾。
+
+報告還指出，褻瀆宗教法被當作控制社會、壓制偏離主流觀點的工具。在印尼，褻瀆宗教罪最高可判處5年徒刑。印尼主要伊斯蘭教士組織「印尼伊斯蘭學者理事會」（Indonesian Ulema Council，MUI）對政府也有相當大的影響力。（編譯： 施施 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：印尼、伊斯蘭教、人權觀察組織
+
+
+---
+### 台海安全攸關印度利益　陳牧民籲積極支持和平穩定
+
+*2026-12-20 15:46｜更新：2026-12-20 16:16｜李晉緯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x900_wmky_0_C20261220000063.jpg&q=75"></div><p align="center"><em>駐印度代表陳牧民（中）19日在「東亞新安全秩序」研討會表示，印度是印太國家之一，台海和平穩定攸關其安全利益，呼籲印度以更積極、明確的方式，表達對台海和平穩定的支持。中央社記者李晉緯新德里攝 115年12月20日</em></p>
+
+（中央社記者 李晉緯 新德里20日專電）印度是印太國家之一，台海穩定和平自然攸關其安全利益，駐印度代表陳牧民19日在「東亞新安全秩序」研討會中呼籲，期盼印度以更積極、明確的方式，表達對台海和平穩定的支持。
+
+印度智庫「戰略安全研究所」（Council for Strategic and Defense Research, CSDR）在新德里舉辦「東亞新安全秩序」（The New Security Order in East Asia）研討會，由智庫創辦人雅各（Happymon Jacob）主持。
+
+包括陳牧民、印度國會下議院議員高爾（Tapir Gao）、印度前駐韓國大使塔亞爾（Skand Tayal）及尼赫魯大學（JNU）教授邱赫瑞（Srabani Roy Choudhury）等外交官、前政府官員、智庫學者及學生等約150人出席。
+
+印度執政黨「印度人民黨」（BJP）國會議員高爾曾訪問台灣，他十分肯定台灣在經濟實力及科技發展等領域的成就，指出台灣在全球軟硬體產業占有重要地位，印度在包括軍事科技在內的諸多領域，也高度仰賴台灣的科技產品。
+
+高爾引孫子兵法，分析中國在印中邊境、台海及其他亞洲地區逐步擴張影響力的戰略，呼籲印度積極落實「東進政策」（Act East Policy），深化與東南亞及東亞國家的外交、經濟及民間交流。
+
+陳牧民指出，即便美國目前在維繫區域安全秩序方面扮演著主導角色，但顯然已無法單方面主導一切，尤其從安全的角度來看，中國已成為各方共同關注的焦點，隨著中國軍事及經濟實力擴張，東亞安全秩序已與10年前截然不同，而台灣在全球半導體供應鏈扮演關鍵角色，「一旦台海發生危機，任何國家都難以置身事外」。
+
+陳牧民說：「全球約60%的半導體晶片產自台灣，而最先進的晶片中，更有約90%是由台灣製造；因此，若台灣發生任何變故，相信沒人能說『這與我無關』，因為每個人都會受到波及。」
+
+陳牧民強調，維持現狀是台灣的首要目標，但中國持續透過軍機、軍艦侵擾、網路攻擊及外交施壓等手段，試圖削弱台灣的安全及國際支持，台灣除了強化國防能力外，也致力提升社會韌性、資通安全及自主防衛能力。
+
+談到印度在印太安全秩序中的角色，陳牧民表示，印度致力成為全球南方的領導者，並支持以規則為基礎的國際秩序，「期盼印度能以更積極、明確地方式，支持台海和平穩定」。
+
+對此，塔亞爾認為，面對中國軍事擴張及區域軍力失衡，印太民主國家應加強合作，提升嚇阻能力；邱赫瑞則提到印度與日本的合作，指日本正積極強化自主防衛能力，印度與日本在半導體、關鍵礦物、海事安全及國防科技等領域具有合作潛力。
+
+雅各指出，印度過去多以觀察者角色看待東亞安全局勢，但隨著印度與區域國家的經貿及科技合作日益深化，台海若發生危機不僅將衝擊半導體供應鏈及海上運輸航線，甚至可能影響印中邊境安全。
+
+雅各認為，東亞安全秩序對印度具有重要戰略意義，隨著灰色地帶行動及新興科技改變傳統戰爭型態，理念相近的國家應加強合作，共同提升安全韌性。（編輯：張芷瑄）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x900_wmky_0_C20261220000060.jpg&q=75"></div><p align="center"><em>印度智庫「戰略安全研究所」創辦人雅各（站立者）指出，印度過去多以觀察者角色看待東亞安全局勢，但隨著印度與區域國家的經貿及科技合作日益深化，台海若發生危機不僅將衝擊半導體供應鏈及海上運輸航線，甚至可能影響印中邊境安全。中央社記者李晉緯新德里攝 115年12月20日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x900_wmky_0_C20261220000061.jpg&q=75"></div><p align="center"><em>印度執政黨「印度人民黨」（BJP）國會議員高爾（站立者）曾訪問台灣，他十分肯定台灣在經濟實力及科技發展等領域的成就，指出台灣在全球軟硬體產業占有重要地位，印度在包括軍事科技在內的諸多領域，也高度仰賴台灣的科技產品。中央社記者李晉緯新德里攝 115年12月20日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x900_wmky_0_C20261220000062.jpg&q=75"></div><p align="center"><em>印度智庫「戰略安全研究所」19日在新德里舉辦「東亞新安全秩序」研討會，邀請駐印度代表陳牧民（左2）、印度國會議員高爾（中）參與，會中談及中國在印中邊境、台海及其他亞洲地區逐步擴張影響力的戰略。中央社記者李晉緯新德里攝 115年12月20日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x900_wmky_0_C20261220000057.jpg&q=75"></div><p align="center"><em>印度智庫「戰略安全研究所」（CSDR）於19日在新德里舉辦「東亞新安全秩序」研討會，駐印度代表陳牧民在會中談到台灣議題，活動吸引外交官、前政府官員、智庫學者及學生等約150人出席。中央社記者李晉緯新德里攝 115年12月20日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台海安全、陳牧民、印度、中國
+
+
+---
+### 人安基金會冬至搓湯圓關懷寒士家庭 吸引150人響應
+
+*2026-12-20 15:46｜更新：2026-12-20 15:56｜陳婕翎*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1596x900_wmkn_0_C20261220000056.jpg&q=75"></div><p align="center"><em>人安基金會近期舉行歡慶冬至活動，民眾捐贈20張未開獎發票即可免費參加，共吸引150人報名參與，一起搓湯圓。（人安基金會提供） 中央社記者陳婕翎傳真 115年12月20日</em></p>
+
+（中央社記者 陳婕翎 台北20日電）冬至將至，人安基金會近日舉辦搓湯圓活動，150人捐贈20張未開獎發票者參與，百歲創辦人曹慶親筆春聯送祝福，期盼串聯地方力量，籲大眾關注公益，成為寒士家庭最實質的依靠。
+
+人安基金會近日透過新聞稿分享「睦鄰和樂社區 自做湯圓慶冬至」活動，民眾捐贈20張未開獎發票即可免費參加，共吸引150人報名參與，親子一起手作體驗是以5種色彩圓仔代表五運亨通、和諧圓滿，民眾在DIY的過程中認識傳統文化，對節氣的寓意，更有暖洋洋的溫度。
+
+這次活動特別發送人安基金會創辦人曹慶手寫春聯，祝福現場民眾，傳遞新春平安喜樂的心意。人安基金會表示，活動現場老中青世代齊聚一堂，民眾品嘗冬至熱騰騰的甜湯，還可將親手製作的湯圓帶回與家人分享，有第一次搓湯圓的小朋友提到，最喜歡粉紅色湯圓、混色很有趣。
+
+人安基金會說明，於全台20個平安站推動搓湯圓活動，提供鄰里間彼此認識、交流的機會，拉近距離，凝聚在地情誼，期盼串聯地方力量，讓善念與關懷走進每一個鄰里，為弱勢族群送上祝福，也讓寒冷季節增添一份溫暖。
+
+人安基金會呼籲大眾關注「寒士吃飽30」公益行動，這屆以除餓羊善（取揚善諧音）為主題，邀請社會大眾與在地企業共襄盛舉，集結善意，為社會邊緣人、單親媽媽、貧童、窮老送暖，年禮每份新台幣800元、應急紅包每份600元，讓節慶的溫暖，成為寒士家庭最實質的依靠。（編輯：李淑華）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：曹慶、人安基金會
 
 
 ---
@@ -385,246 +631,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：岑浩輝、香港、李家超
-
-
----
-### 勞動部回應雇主協會及外籍看護工會訴求　籲理性對話避免對立
-
-*2026-12-20 15:24｜更新：2026-12-20 15:57｜張雄風*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1280x900_wmky_0_C20261220000048.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會與聲援團體20日繞行台北車站1圈，提出5大訴求，呼籲社會正視外籍家庭看護工長期面臨的低薪、過勞，以及休假權缺乏實質保障等問題。中央社記者郭日曉攝 115年12月20日</em></p>
-
-（中央社記者 張雄風 台北20日電）針對雇主協會及外籍看護工會的訴求，勞動部今天表示，除將修法免除家庭雇主30天法定空窗期，並會與衛福部精進推動公共照顧資源與人力銜接機制；呼籲各界理性對話，避免對立。
-
-台灣失能者家庭暨看護雇主國際協會及台灣照顧勞動產業工會（SBIPT）今天分別於台北車站東、西側召開記者會。雇主協會要求正視長期失衡的移工政策，終止不合理的政策成本轉嫁，捍衛合法雇主的生存權與失能者的照護權；移工團體呼籲社會正視外籍家庭看護工長期面臨的低薪、過勞，以及休假權缺乏實質保障等問題。
-
-勞動部下午回應，對雙方意見高度重視。勞動部並強調，移工基本權益保障與家庭雇主照顧需求並非「單選題」，願意誠懇聆聽各方意見，檢視現行制度，以「勞雇共好」作為精進方向；呼籲各界理性對話、避免對立。
-
-勞動部表示，以家庭雇主的照顧需求出發，提出4項作法。首先將推動縮減家庭雇主照顧空窗期，預計於1個月內提出修法草案，免除家庭雇主移工轉換的30天法定空窗期，以避免家庭雇主面臨照顧中斷。
-
-第二，擴大投入支持家庭雇主權益的資源與經費，特別是擴大外籍看護照顧技巧多元培訓補助，以提升受看護者能接受到的服務品質。
-
-第三，透過法規鬆綁，減少家庭雇主於行政程序面向的義務與負擔。
-
-第四是銜接長照替代人力。勞動部表示，近半年已多次與衛福部召開雙次長會議，特別針對重症家庭長照替代人力銜接與資源提升，持續研議與精進跨部會合作機制。
-
-勞動部表示，外籍家庭看護工來台工作，薪資皆由勞雇雙方合意約定並簽訂書面契約。為合理改善家事移工的薪資結構，勞動部自111年8月10日起，已將新引進、期滿續聘或轉聘的家事移工每月薪資調高至新台幣2萬元。
-
-勞動部指出，目前整體累計在台失聯移工人數今年已呈逐月下降趨勢，截至11月底，累積的失聯移工數已減少6752人，創下近7年最大降幅；未來持續積極與內政部移民署等相關部會協力合作，強化非法仲介查緝、科技偵查以及移工源頭管理機制。
-
-勞動部表示，將與衛福部跨部會精進推動公共照顧資源與人力銜接機制，以緩解家庭雇主照顧空窗壓力，並減少勞雇之間衝突與緊張，讓外籍看護工休假權益獲得更多的尊重和保障。（編輯：管中維）1151220
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1362x900_wmky_0_C20261220000047.jpg&q=75"></div><p align="center"><em>台灣失能者家庭暨看護雇主國際協會20日在火車站舉辦「雇主站出來！捍衛失能家庭生存權」記者會，雇主團體提出包含建立跨部會移工管理單一窗口、公開近5年就業安定基金收支、補助等5大訴求。中央社記者郭日曉攝 115年12月20日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1180x900_wmky_0_C20261220000037.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會20日在台北車站外舉行「站出來挺看護！保障合理薪資，捍衛休假權益」集會暨遊行活動，與會者手持標語到場力挺，訴求合理薪資及保障休假。中央社記者謝佳璋攝 115年12月20日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣失能者家庭暨看護雇主國際協會、衛福部、勞動部、移工、長照
-
-
----
-### 台中旅宿業主攜手家扶 邀旅人募百份耶誕禮品助弱勢
-
-*2026-12-20 15:16｜蘇木春*
-
-（中央社記者 蘇木春 台中20日電）台中有旅宿業者連續多年於耶誕前夕舉辦公益活動，今年再攜手家扶中心推動禮品認購，昨天舉行捐贈儀式，邀集旅客與在地民眾共募集100份禮品，盼以祝福陪伴弱勢家庭迎向新年。
-
-台中港酒店今天發布新聞稿表示，已連續多年於耶誕節前夕舉辦公益活動，邀集旅客及在地民眾共同關懷弱勢家庭。今年持續與北台中家扶中心合作公益禮品認購計畫，19日舉行公益點燈暨禮品捐贈儀式，共募集100份禮品捐助，台中梧棲區長溫國宏、頂寮里長鐘金水及北台中家扶中心督導曾建誌等人出席。
-
-溫國宏致詞時表示，感謝台中港酒店長期投入公益、回饋鄉里，也肯定北台中家扶中心多年來對海線家庭的陪伴與照顧。孩子們收到的不只是一份禮物，更是社會各界給予的祝福與鼓勵。
-
-曾建誌提到，感謝善心業者多年來不間斷支持，及旅客與社會大眾的響應。期盼這份長年累積的善意，能持續陪伴孩子們勇敢追夢，在愛與關懷中迎接充滿希望的新一年。
-
-台中港酒店公關經理林淳芳表示，耶誕公益活動已成為每年持續推動的重要公益行動，活動邀請到訪住宿、用餐的旅客及在地民眾共同參與，期間獲得各界響應，藉由旅宿產業接待各地旅客的特性，讓到訪台中海線的旅人，也能成為支持地方公益的一份力量。（編輯：張銘坤）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：北台中家扶中心、台中
-
-
----
-### 探索星號遇強浪走廊積水　麗星郵輪：未影響船舶結構
-
-*2026-12-20 15:16｜更新：2026-12-20 15:21｜余曉涵*
-
-（中央社記者 余曉涵 台北20日電）麗星郵輪旗下探索星號今天航行期間受強風浪影響，窗戶玻璃出現裂痕，雨水滲入走廊造成積水。麗星郵輪說，已完成現場隔離、清潔與安全檢測，亦未影響船舶結構與整體航行安全。
-
-麗星郵輪旗下探索星號在航行期間遇到大風浪，有網友在社群平台分享，船上窗戶玻璃破裂，並有雨水滲入，導致走廊積水。
-
-對此，麗星郵輪今天在臉書粉絲專頁表示，受海上瞬間強風浪影響，2扇窗戶玻璃出現裂痕，並有雨水滲入。
-
-麗星郵輪指出，船方與安全團隊已於第一時間啟動應變機制，迅速完成現場隔離、清潔與安全檢測，亦未影響船舶結構與整體航行安全。針對受影響客房旅客，團隊已第一時間提供協助，並妥善安排後續事宜。
-
-麗星郵輪強調，目前船上各項設施及後續航程均正常運作，安全無虞，敬請旅客安心。
-
-麗星郵輪表示，懇請外界及網友勿再轉傳未經證實的誇大訊息或片段，以免造成其他旅客及親友不必要的恐慌，一切資訊以官方說明為準。（編輯：張雅淨）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：麗星郵輪
-
-
----
-### 普發現金尚未發放慎遭詐　刑事局籲3大防詐原則
-
-*2026-12-20 15:12｜更新：2026-12-20 15:56｜黃麗芸*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1330_wmkn_247116829886_0.jpg&q=75"></div><p align="center"><em>刑事局提醒，明年度普發現金1萬元實際發放時程及方式仍待公告，民眾慎防詐騙集團設計相關詐財話術，可掌握「不點擊不明連結」等3大防詐原則。（示意圖／圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 黃麗芸 台北20日電）立法院會表決通過普發現金1萬元預算先予動支案。刑事局今天提醒，實際發放時程及方式仍待公告，民眾慎防詐騙集團設計相關詐財話術，可掌握「不點擊不明連結」等3大防詐原則。
-
-警政署刑事局下午透過新聞稿表示，近期普發現金議題備受各界關注，但實際發放時程及方式仍待政府正式公告，提醒詐騙集團可能趁民眾關注政策進度之際，假冒政府機關或相關單位名義行騙，目前尚未接獲利用本次普發現金議題進行詐騙案件，仍請民眾提高警覺。
-
-詐騙集團常利用民眾對政府政策及補助措施的關注，設計與時事相關的詐騙話術。刑事局提醒，歹徒未來可能假冒政府機關名義，傳送「普發現金登記通知」、「領取資格確認」、「帳戶資料補登」或「逾期未領取」等訊息，並附上偽冒官方網站的釣魚連結，要求民眾輸入姓名、身分證字號、銀行帳號、信用卡資料，甚至提供簡訊驗證碼。
-
-同時，也可能進一步假冒銀行或客服人員來電，謊稱帳戶設定錯誤、需要解除分期付款或進行身分驗證，誘騙被害人操作網路銀行或ATM，造成財產損失。
-
-刑事局表示，面對普發現金相關訊息，應掌握3大防詐原則。首先， 「不點擊不明連結」 ，收到宣稱可提前登記、查詢資格或領取現金的簡訊及LINE訊息，應先透過政府官方網站查證，切勿直接點選訊息中的網址。
-
-其次， 「不提供個人及金融資料」 ，切勿依照陌生訊息指示輸入身分證字號、銀行帳號、信用卡資料或簡訊驗證碼；最後， 「不依指示操作ATM或網路銀行」 ，政府不會要求民眾透過ATM解除分期付款、設定約定帳戶或進行轉帳，也不會要求提供銀行密碼或驗證碼才能領取現金。
-
-刑事局進一步呼籲， 相關政策的實際發放時間、領取資格及辦理方式，應以政府正式公告為準，切勿相信網路流傳的未經證實訊息，也不要透過他人提供的連結進入不明網站 。
-
-另外，民眾 若收到可疑訊息，應先停止操作並向165反詐騙諮詢專線查證 ；若不慎點擊連結或提供個人、金融資料，應立即聯繫銀行辦理相關處置，並儘速向警方報案。（編輯：李淑華）1151220
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x1200_wmkn_0_C20261220003003.jpg&q=75"></div><p align="center"><em>刑事局20日指出，普發現金1萬元實際發放時程及方式仍待政府公告，民眾應掌握「不點擊不明連結」等3大防詐原則。（刑事局提供）中央社記者黃麗芸傳真 115年12月20日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：警政署刑事局、詐騙集團、普發現金、立法院、LINE
-
-
----
-### HBL謝瑋恩雙20率能仁闖8強　重商搭晉級末班車
-
-*2026-12-20 15:01｜更新：2026-12-20 15:11｜陳容琛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F985x900_wmkn_0_C20261220000050.jpg&q=75"></div><p align="center"><em>高中籃球聯賽（HBL）傳統勁旅能仁家商20日外卡賽「生死戰」面對高苑工商，靠著主力謝瑋恩（持球者）狂轟「雙20」33分、20籃板，終場以80比73搶下晉級8強的席次。（高中體總提供）中央社記者陳容琛傳真 115年12月20日</em></p>
-
-（中央社記者 陳容琛 台北20日電）高中籃球聯賽（HBL）傳統勁旅能仁家商今天靠著主力謝瑋恩狂轟「雙20」33分、20籃板，在外卡賽「生死戰」以80比73擊敗高苑工商晉級，攜手三重商工搭上8強末班車。
-
-上季重返4強的能仁，這次12強複賽未能擠進分組前3名，必須通過外卡賽考驗才能挺進8強，所幸今天面對高苑的關鍵戰役，靠著謝瑋恩狂轟「雙20」33分、20籃板，外帶6助攻、5抄截，搭配盧永茗挹注16分，最後以7分之差奪勝，延續球隊打進8強的紀錄。
-
-能仁教練李正豪接受中央社採訪時表示，除了謝瑋恩之外，其餘球員面對「一戰定生死」的經驗沒有這麼多，導致有點過於緊張，尤其廣承翰、葉以勒打得綁手綁腳，進攻執行率很低，「今天才贏得比較辛苦。」
-
-李正豪指出，12強複賽一開始就鎖定盡量搶分組前3名，即便以第4名落入外卡賽，但還算符合目標。接下來會透過影片檢討缺失，搭配多打一些練習賽，增進球員抗壓性。另外寄望廣承翰、葉以勒在8強階段分擔謝瑋恩的得分壓力，並期許高一控球後衛李杰安經過HBL賽場洗禮快速成長。
-
-至於三重商工則與南湖高中爭奪最後一張8強門票，兩隊拚戰到最後一刻才分出勝負，其中重商在李宸緯終場前17秒完成致勝「三分打」，最後以86比82順利搭上晉級末班車，繼112學年度後再闖8強。（編輯：張雅淨）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：能仁家商、三重商工、高中籃球聯賽、南湖高中、高苑工商
-
-
----
-### 嘉市肉品市場斥資逾3.3億元升級　最快116年3月營運
-
-*2026-12-20 14:53｜更新：2026-12-20 15:06｜姜宜菁*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmky_0_C20261220000049.jpg&q=75"></div><p align="center"><em>嘉義市肉品市場斥資逾3.3億元升級肉品市場現代化設施，20日「大型屠宰線更新改善工程」竣工，預計1天能屠宰800頭豬、60頭牛，最快明年3月正式營運。 中央社記者姜宜菁攝 115年12月20日</em></p>
-
-（中央社記者 姜宜菁 嘉義市20日電）嘉義市肉品市場斥資逾新台幣3.3億元升級肉品市場現代化設施，今天「大型屠宰線更新改善工程」竣工，預計1天能屠宰800頭豬、60頭牛，最快明年3月正式營運。
-
-嘉義市肉品市場今天辦理「大型屠宰線更新改善工程」竣工典禮，由嘉義市長黃敏惠主持，為全新現代化屠宰線揭牌啟用。
-
-黃敏惠表示，肉品市場設備升級歷經多年努力，市府及肉品市場團隊曾於110年時任行政院長蘇貞昌視察時爭取經費，並獲允諾全額補助。今年11月12日獲農業部正式核定整體計畫總額新台幣2億4641萬7000元，其中農業部補助1億4156萬7000元，自籌配合款也獲議會支持通過，工程逾3億3000萬元。
-
-黃敏惠說，豬隻大型屠宰線完工後，後續還有豬隻小線以及牛線施工，期盼中央未來持續給予支持，透過中央與地方攜手合作，進一步健全肉品市場營運體質、提升服務量能。
-
-嘉義市建設處說明，嘉義市肉品市場自民國79年起陸續開辦拍賣及豬、牛屠宰業務，是雲嘉南地區重要的肉品供應樞紐。為回應消費者對食安的高標準期待，市場啟動設備更新計畫，此次完工的大型屠宰線不僅大幅提升作業效率與環境衛生，更與冷鏈系統緊密銜接，落實從屠宰、預冷到出貨的全程品質把關。
-
-農業部動植物防疫檢疫署台中分署副分署長賴敏銓指出，肉品市場現代化轉型是必然趨勢，如何兼顧產能提升與食品衛生安全至關重要。此次工程在維持市場正常營運下，採分階段施工方式，同步改善豬、牛屠宰線，實屬不易。
-
-嘉義市肉品市場透過設備更新、作業環境改善及冷鏈系統整合，全面提升屠宰作業效率與肉品衛生安全，預計每一天能屠宰800頭豬、60頭牛，最快明年3月正式營運。（編輯：李淑華）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：農業部、建設處、蘇貞昌、黃敏惠
 
 
 ---
@@ -958,55 +964,11 @@ FAPA總會長林素梅透過新聞稿表示，隨著台灣持續提升太空科�
 
 
 ---
-### 新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練
-
-*2026-12-20 12:57｜更新：2026-12-20 13:11｜吳昇鴻*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1351x900_wmkn_0_C20261220000033.jpg&q=75"></div><p align="center"><em>新加坡空軍19日在美國廠區舉行首架F-35B戰機出廠儀式。（新加坡國防部提供）中央社記者吳昇鴻新加坡傳真 115年12月20日</em></p>
-
-（中央社記者 吳昇鴻 新加坡20日專電）印有新加坡獅頭標誌的首架F-35B型戰機近日在美國出廠。新加坡國防部表示，星國空軍明年將在美國展開這款第5代戰機的飛行訓練，此舉不僅是建構未來戰機機隊的重要一步，也展現新加坡與美國長期且互惠互利的國防夥伴關係。
-
-根據新加坡國防部新聞資料，新加坡空軍19日在美國德州沃斯堡（Fort Worth）洛克希德馬丁（Lockheed Martin）廠區，舉行首架F-35B戰機出廠儀式。儀式由新加坡空軍總長范瑞祥少將主持。
-
-新加坡國防部指出，F-35B配備先進匿蹤技術及感測器系統，能在高度威脅的作戰環境中執行任務，並提供更全面的戰場情勢掌握能力。未來，F-35B將與F-15SG及F-35A戰機共同組成新加坡空軍的新一代戰機機隊，以因應新加坡不斷變化的國防需求。
-
-「這些戰機彼此互補的作戰能力，將確保新加坡空軍維持先進戰力及高度作戰整備能力，守護新加坡領空。」當局表示，F-35計畫的推進，也展現新加坡與美國長期且互惠互利的國防夥伴關係。
-
-新加坡空軍預計2027年起，在美國艾賓空軍國民警衛隊基地（Ebbing Air National Guard Base）展開F-35機組人員訓練，首批新加坡空軍F-35飛行員將由具備資格的美國空軍（USAF）F-35教官負責訓練。
-
-聯合早報報導，這是新加坡首批訂購4架F-35B型戰機中最先出廠的一架。新加坡國防部曾透露首架戰機預計按原定計畫在今年底交付，如今距離年底不到2週，這架剛出廠的戰機還須經過系列技術測試。
-
-報導提及，新加坡於2019年宣布採購4架F-35B型戰機，2023年再增購8架同型號戰機，2024年宣布添購8架F-35A型戰機，總計採購20架。
-
-新加坡與美國一向友好，軍事往來也凸顯雙邊關係密切。今年4月美國太平洋陸軍司令克拉克（Ronald P. Clark）上任以來首次訪問新加坡，並會晤新加坡國防官員，重申美國與新加坡之間穩固且長久的防務關係，並探討進一步加強雙方軍事合作。
-
-新加坡國防部長陳振聲過去訪美時，重申與美方緊密國防事務關係和互利的夥伴合作。美國國防安全合作署在官網發布聲明，批准向新加坡出售總值約23.16億美元的P-8A海上巡邏機及相關裝備，並指出，相關海上作戰能力有助提升星國因應威脅。新加坡將成為東南亞首個使用P-8A的國家。（編輯：韋樞）1151220
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1319x900_wmkn_0_C20261220000031.jpg&q=75"></div><p align="center"><em>印有新加坡獅頭標誌的首架F-35B型戰機，19日在美國出廠。（新加坡國防部提供）中央社記者吳昇鴻新加坡傳真 115年12月20日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新加坡空軍、美國、洛克希德馬丁
-
-
----
 ### 畢卡索展幾乎全假貨　跨國集團造假騙過主辦、比利時查扣逾5500件作品
 
-*2026-12-20 14:25｜更新：2026-12-20 15:46｜蔡佳敏*
+*2026-12-20 14:25｜更新：2026-12-20 16:29｜蔡佳敏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmkn_86385959710385_0.jpg&q=75"></div><p align="center"><em>比利時當局正在調查一個龐大的跨國藝術品造假集團，已查扣數千件藝術品，多場展出包括畢卡索、米羅、達利、莫內等國際知名藝術家作品的展覽被認為可能受害，（示意圖／圖取自Unsplash圖庫）</em></p>
 
 （中央社布魯塞爾19日綜合外電報導）比利時檢方表示，當局正在調查一個龐大的跨國藝術品造假集團，已查扣數千件藝術品。這個集團蒙騙了多家知名展覽主辦單位，包括法國一場畢卡索展。
 
@@ -1208,6 +1170,52 @@ CNBC先前也曾報導，有年輕人計劃改用傳統掀蓋手機、逛唱片�
 
 
 ---
+### 新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練
+
+*2026-12-20 12:57｜更新：2026-12-20 13:11｜吳昇鴻*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1351x900_wmkn_0_C20261220000033.jpg&q=75"></div><p align="center"><em>新加坡空軍19日在美國廠區舉行首架F-35B戰機出廠儀式。（新加坡國防部提供）中央社記者吳昇鴻新加坡傳真 115年12月20日</em></p>
+
+（中央社記者 吳昇鴻 新加坡20日專電）印有新加坡獅頭標誌的首架F-35B型戰機近日在美國出廠。新加坡國防部表示，星國空軍明年將在美國展開這款第5代戰機的飛行訓練，此舉不僅是建構未來戰機機隊的重要一步，也展現新加坡與美國長期且互惠互利的國防夥伴關係。
+
+根據新加坡國防部新聞資料，新加坡空軍19日在美國德州沃斯堡（Fort Worth）洛克希德馬丁（Lockheed Martin）廠區，舉行首架F-35B戰機出廠儀式。儀式由新加坡空軍總長范瑞祥少將主持。
+
+新加坡國防部指出，F-35B配備先進匿蹤技術及感測器系統，能在高度威脅的作戰環境中執行任務，並提供更全面的戰場情勢掌握能力。未來，F-35B將與F-15SG及F-35A戰機共同組成新加坡空軍的新一代戰機機隊，以因應新加坡不斷變化的國防需求。
+
+「這些戰機彼此互補的作戰能力，將確保新加坡空軍維持先進戰力及高度作戰整備能力，守護新加坡領空。」當局表示，F-35計畫的推進，也展現新加坡與美國長期且互惠互利的國防夥伴關係。
+
+新加坡空軍預計2027年起，在美國艾賓空軍國民警衛隊基地（Ebbing Air National Guard Base）展開F-35機組人員訓練，首批新加坡空軍F-35飛行員將由具備資格的美國空軍（USAF）F-35教官負責訓練。
+
+聯合早報報導，這是新加坡首批訂購4架F-35B型戰機中最先出廠的一架。新加坡國防部曾透露首架戰機預計按原定計畫在今年底交付，如今距離年底不到2週，這架剛出廠的戰機還須經過系列技術測試。
+
+報導提及，新加坡於2019年宣布採購4架F-35B型戰機，2023年再增購8架同型號戰機，2024年宣布添購8架F-35A型戰機，總計採購20架。
+
+新加坡與美國一向友好，軍事往來也凸顯雙邊關係密切。今年4月美國太平洋陸軍司令克拉克（Ronald P. Clark）上任以來首次訪問新加坡，並會晤新加坡國防官員，重申美國與新加坡之間穩固且長久的防務關係，並探討進一步加強雙方軍事合作。
+
+新加坡國防部長陳振聲過去訪美時，重申與美方緊密國防事務關係和互利的夥伴合作。美國國防安全合作署在官網發布聲明，批准向新加坡出售總值約23.16億美元的P-8A海上巡邏機及相關裝備，並指出，相關海上作戰能力有助提升星國因應威脅。新加坡將成為東南亞首個使用P-8A的國家。（編輯：韋樞）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1319x900_wmkn_0_C20261220000031.jpg&q=75"></div><p align="center"><em>印有新加坡獅頭標誌的首架F-35B型戰機，19日在美國出廠。（新加坡國防部提供）中央社記者吳昇鴻新加坡傳真 115年12月20日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新加坡空軍、美國、洛克希德馬丁
+
+
+---
 ### SpaceX星艦第16次試飛　再拚上下節完整回收
 
 *2026-12-20 12:33｜蔡佳敏*
@@ -1347,44 +1355,6 @@ SpaceX表示，只有在星艦太空船狀況良好時，才會嘗試讓它返�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梅爾茨、恐怖攻擊、敘利亞、伊斯蘭國、史坦麥爾
-
-
----
-### 美國新增實體出口管制清單　日本3家企業入列
-
-*2026-12-20 11:22｜楊惟敬*
-
-美國新增實體出口管制清單 日本3家企業入列
-
-（中央社東京20日綜合外電報導）美國商務部工業暨安全局本月18日祭出新一波出口管制措施，把日本、新加坡、台灣等地共47個實體列入出口管制清單，其中有3家日本企業入列。
-
-日本TBS電視台報導，這3家日本企業跟人工智慧（AI）等業務有關，分別為總部在東京的優必達（Ubitus）、NHP Solution、ViSUAL TECHNOLOGY。
-
-美國商務部這次的措施，認定這些對象「行為違反美國國家安全或外交政策利益」，並指出遭列入管制名單的日本企業等「涉及將用於AI的先進半導體等產品，轉移至未獲准供應的對象」。
-
-美國總統川普政府懷疑輝達（Nvidia）的先進晶片流入中國，正在加強相關管制。（編譯：）1151220
-
-紐時：黃仁勳曾施壓拜登政府 要求放寬晶片出口管制
-
-彭博：黃仁勳之女黃敏珊展現親和力 助黃家重拾公司影響力
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、晶片、半導體、輝達、日本、中國、川普
 
 
 ---
@@ -2778,6 +2748,92 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 
 ---
+### 勞動部回應雇主協會及外籍看護工會訴求　籲理性對話避免對立
+
+*2026-12-20 15:24｜更新：2026-12-20 15:57｜張雄風*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1280x900_wmky_0_C20261220000048.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會與聲援團體20日繞行台北車站1圈，提出5大訴求，呼籲社會正視外籍家庭看護工長期面臨的低薪、過勞，以及休假權缺乏實質保障等問題。中央社記者郭日曉攝 115年12月20日</em></p>
+
+（中央社記者 張雄風 台北20日電）針對雇主協會及外籍看護工會的訴求，勞動部今天表示，除將修法免除家庭雇主30天法定空窗期，並會與衛福部精進推動公共照顧資源與人力銜接機制；呼籲各界理性對話，避免對立。
+
+台灣失能者家庭暨看護雇主國際協會及台灣照顧勞動產業工會（SBIPT）今天分別於台北車站東、西側召開記者會。雇主協會要求正視長期失衡的移工政策，終止不合理的政策成本轉嫁，捍衛合法雇主的生存權與失能者的照護權；移工團體呼籲社會正視外籍家庭看護工長期面臨的低薪、過勞，以及休假權缺乏實質保障等問題。
+
+勞動部下午回應，對雙方意見高度重視。勞動部並強調，移工基本權益保障與家庭雇主照顧需求並非「單選題」，願意誠懇聆聽各方意見，檢視現行制度，以「勞雇共好」作為精進方向；呼籲各界理性對話、避免對立。
+
+勞動部表示，以家庭雇主的照顧需求出發，提出4項作法。首先將推動縮減家庭雇主照顧空窗期，預計於1個月內提出修法草案，免除家庭雇主移工轉換的30天法定空窗期，以避免家庭雇主面臨照顧中斷。
+
+第二，擴大投入支持家庭雇主權益的資源與經費，特別是擴大外籍看護照顧技巧多元培訓補助，以提升受看護者能接受到的服務品質。
+
+第三，透過法規鬆綁，減少家庭雇主於行政程序面向的義務與負擔。
+
+第四是銜接長照替代人力。勞動部表示，近半年已多次與衛福部召開雙次長會議，特別針對重症家庭長照替代人力銜接與資源提升，持續研議與精進跨部會合作機制。
+
+勞動部表示，外籍家庭看護工來台工作，薪資皆由勞雇雙方合意約定並簽訂書面契約。為合理改善家事移工的薪資結構，勞動部自111年8月10日起，已將新引進、期滿續聘或轉聘的家事移工每月薪資調高至新台幣2萬元。
+
+勞動部指出，目前整體累計在台失聯移工人數今年已呈逐月下降趨勢，截至11月底，累積的失聯移工數已減少6752人，創下近7年最大降幅；未來持續積極與內政部移民署等相關部會協力合作，強化非法仲介查緝、科技偵查以及移工源頭管理機制。
+
+勞動部表示，將與衛福部跨部會精進推動公共照顧資源與人力銜接機制，以緩解家庭雇主照顧空窗壓力，並減少勞雇之間衝突與緊張，讓外籍看護工休假權益獲得更多的尊重和保障。（編輯：管中維）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1362x900_wmky_0_C20261220000047.jpg&q=75"></div><p align="center"><em>台灣失能者家庭暨看護雇主國際協會20日在火車站舉辦「雇主站出來！捍衛失能家庭生存權」記者會，雇主團體提出包含建立跨部會移工管理單一窗口、公開近5年就業安定基金收支、補助等5大訴求。中央社記者郭日曉攝 115年12月20日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1180x900_wmky_0_C20261220000037.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會20日在台北車站外舉行「站出來挺看護！保障合理薪資，捍衛休假權益」集會暨遊行活動，與會者手持標語到場力挺，訴求合理薪資及保障休假。中央社記者謝佳璋攝 115年12月20日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣失能者家庭暨看護雇主國際協會、衛福部、勞動部、移工、長照
+
+
+---
+### 探索星號遇強浪走廊積水　麗星郵輪：未影響船舶結構
+
+*2026-12-20 15:16｜更新：2026-12-20 15:21｜余曉涵*
+
+（中央社記者 余曉涵 台北20日電）麗星郵輪旗下探索星號今天航行期間受強風浪影響，窗戶玻璃出現裂痕，雨水滲入走廊造成積水。麗星郵輪說，已完成現場隔離、清潔與安全檢測，亦未影響船舶結構與整體航行安全。
+
+麗星郵輪旗下探索星號在航行期間遇到大風浪，有網友在社群平台分享，船上窗戶玻璃破裂，並有雨水滲入，導致走廊積水。
+
+對此，麗星郵輪今天在臉書粉絲專頁表示，受海上瞬間強風浪影響，2扇窗戶玻璃出現裂痕，並有雨水滲入。
+
+麗星郵輪指出，船方與安全團隊已於第一時間啟動應變機制，迅速完成現場隔離、清潔與安全檢測，亦未影響船舶結構與整體航行安全。針對受影響客房旅客，團隊已第一時間提供協助，並妥善安排後續事宜。
+
+麗星郵輪強調，目前船上各項設施及後續航程均正常運作，安全無虞，敬請旅客安心。
+
+麗星郵輪表示，懇請外界及網友勿再轉傳未經證實的誇大訊息或片段，以免造成其他旅客及親友不必要的恐慌，一切資訊以官方說明為準。（編輯：張雅淨）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：麗星郵輪
+
+
+---
 ### 19歲籃球新星車禍逝　台師大男籃奪勝悼「永遠的一份子」
 
 *2026-12-20 13:55｜更新：2026-12-20 15:51｜陳婕翎*
@@ -2814,7 +2870,7 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：新北市永和區、台灣師範大學、中信學院、UBA
+標籤：大專籃球聯賽、新北市永和區、台灣師範大學、中信學院、UBA
 
 
 ---
@@ -2970,27 +3026,29 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 
 
 ---
-### 雇主團體批移工制度失衡　要求公開就安基金收支補助
+### 普發現金尚未發放慎遭詐　刑事局籲3大防詐原則
 
-*2026-12-20 11:45｜更新：2026-12-20 13:12｜張雄風*
+*2026-12-20 15:12｜更新：2026-12-20 15:56｜黃麗芸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1195x900_wmky_0_C20261220000023.jpg&q=75"></div><p align="center"><em>台灣失能者家庭暨看護雇主國際協會20日在台北車站舉辦記者會，指移工聘僱制度失衡、長照3.0配套不足，呼籲勞動部、衛福部不應互踢皮球。中央社記者張雄風攝 115年12月20日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1330_wmkn_247116829886_0.jpg&q=75"></div><p align="center"><em>刑事局提醒，明年度普發現金1萬元實際發放時程及方式仍待公告，民眾慎防詐騙集團設計相關詐財話術，可掌握「不點擊不明連結」等3大防詐原則。（示意圖／圖取自Unsplash圖庫）</em></p>
 
-（中央社記者 張雄風 台北20日電）雇主團體今天表示，移工聘僱制度失衡、長照3.0配套不足，呼籲勞動部、衛福部不應互踢皮球；並提出5大訴求，包含建立跨部會移工管理單一窗口、公開近5年就業安定基金收支、補助等。
+（中央社記者 黃麗芸 台北20日電）立法院會表決通過普發現金1萬元預算先予動支案。刑事局今天提醒，實際發放時程及方式仍待公告，民眾慎防詐騙集團設計相關詐財話術，可掌握「不點擊不明連結」等3大防詐原則。
 
-台灣失能者家庭暨看護雇主國際協會今天在台北車站舉辦記者會，提出5大嚴正訴求，並赴行政院遞交「台灣雇主反移工政策剝削宣言」，要求行政院正視長期失衡的移工政策，終止不合理的政策成本轉嫁，捍衛合法雇主的生存權與失能者的照護權。
+警政署刑事局下午透過新聞稿表示，近期普發現金議題備受各界關注，但實際發放時程及方式仍待政府正式公告，提醒詐騙集團可能趁民眾關注政策進度之際，假冒政府機關或相關單位名義行騙，目前尚未接獲利用本次普發現金議題進行詐騙案件，仍請民眾提高警覺。
 
-由於由印尼家庭看護工組成的台灣照顧勞動產業工會今天也在台北車站周邊遊行，訴求合理薪資及休假；雇主協會理事長張姮燕接受媒體聯訪時直言「這樣子的對抗實在是非常的不幸」，她強調這不是雇主對抗移工、也不是移工對抗雇主，而是共同面對制度的失衡。
+詐騙集團常利用民眾對政府政策及補助措施的關注，設計與時事相關的詐騙話術。刑事局提醒，歹徒未來可能假冒政府機關名義，傳送「普發現金登記通知」、「領取資格確認」、「帳戶資料補登」或「逾期未領取」等訊息，並附上偽冒官方網站的釣魚連結，要求民眾輸入姓名、身分證字號、銀行帳號、信用卡資料，甚至提供簡訊驗證碼。
 
-張姮燕反映，也曾遇到有印尼移工說「台灣很好，如果不好早就回去了」，結果這名印尼人竟然被肉搜、被大家罵；家中的移工也說只想要好好的工作賺錢回家，翻轉自己原生家庭的經濟；這些移工甚至不認同出來抗議的人。
+同時，也可能進一步假冒銀行或客服人員來電，謊稱帳戶設定錯誤、需要解除分期付款或進行身分驗證，誘騙被害人操作網路銀行或ATM，造成財產損失。
 
-張姮燕強調，正是因為政府推動的長照3.0配套不足且無法跨夜照顧，失能家庭才必須聘僱外籍看護工，她呼籲勞動部與衛福部停止互踢皮球，扛起責任解決照護空窗問題，讓家人、長者與病患獲得妥善照顧，並直言台灣既然是以人權立國的國家，應優先保護自己的國民。
+刑事局表示，面對普發現金相關訊息，應掌握3大防詐原則。首先， 「不點擊不明連結」 ，收到宣稱可提前登記、查詢資格或領取現金的簡訊及LINE訊息，應先透過政府官方網站查證，切勿直接點選訊息中的網址。
 
-雇主協會提出5大訴求，首先，拒當提款機，反對無上限及無條件調薪，並堅持拒絕「零付費、雇主全額買單」；第二，移工必須依法履行工作契約，保障勞雇雙方合法權利及履約義務，建立雙向救濟、調查及調處時限、違約責任認定機制，檢討跨業轉換、待轉換及長期拒案管理，不讓守法雇主因制度延宕而無法重新聘僱。
+其次， 「不提供個人及金融資料」 ，切勿依照陌生訊息指示輸入身分證字號、銀行帳號、信用卡資料或簡訊驗證碼；最後， 「不依指示操作ATM或網路銀行」 ，政府不會要求民眾透過ATM解除分期付款、設定約定帳戶或進行轉帳，也不會要求提供銀行密碼或驗證碼才能領取現金。
 
-第三，拒絕政府把管理責任丟給雇主。全面檢討移工引進、轉換及失聯管理，以及保險、福利等成本分擔機制；由衛福部主責外籍看護聘前技能及語言訓練、分級認證與照護品質，勞動部負責聘僱管理及勞雇救濟，建立跨部會單一窗口。
+刑事局進一步呼籲， 相關政策的實際發放時間、領取資格及辦理方式，應以政府正式公告為準，切勿相信網路流傳的未經證實訊息，也不要透過他人提供的連結進入不明網站 。
 
-第四，徹查安置中心，全面停徵家庭雇主就業安定費，並要求公開近5年就業安定基金收支、補助團體、金額及成效。最後，要落實照護零空窗，別讓老弱病殘處於無人照護的困境。（編輯：李淑華）1151220
+另外，民眾 若收到可疑訊息，應先停止操作並向165反詐騙諮詢專線查證 ；若不慎點擊連結或提供個人、金融資料，應立即聯繫銀行辦理相關處置，並儘速向警方報案。（編輯：李淑華）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1200x1200_wmkn_0_C20261220003003.jpg&q=75"></div><p align="center"><em>刑事局20日指出，普發現金1萬元實際發放時程及方式仍待政府公告，民眾應掌握「不點擊不明連結」等3大防詐原則。（刑事局提供）中央社記者黃麗芸傳真 115年12月20日</em></p>
 
 ---
 
@@ -2998,7 +3056,7 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3008,43 +3066,7 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台灣失能者家庭暨看護雇主國際協會、印尼移工、長照3.0、衛福部、勞動部、行政院
-
-
----
-### 台南強化麻豆區治水　海埔中排抽水站拚汛期運作
-
-*2026-12-20 11:00｜更新：2026-12-20 11:11｜楊思瑞*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmkn_0_C20261220000017.jpg&q=75"></div><p align="center"><em>台南市長黃偉哲（前右1）20日視察麻豆海埔中排抽水站治理工程，了解施工進度及區域排水情形，期盼工程如期如質完成。（台南市政府提供）中央社記者楊思瑞台南傳真 115年12月20日</em></p>
-
-（中央社記者 楊思瑞 台南20日電）台南市政府獲經濟部水利署經費補助，推動麻豆區海埔中排抽水站治理工程，台南市長黃偉哲今天視察工程進度，要求明年汛期前優先完成2部抽水機組設置，強化區域排洪能力。
-
-黃偉哲接受媒體聯訪表示，近年極端氣候加劇，短延時強降雨事件日益頻繁，麻豆區埤子尾、莊禮寮及蔥子等地區過去較易發生積淹水情形；市府積極研擬改善方案並向中央爭取經費，在各界協助下順利推動海埔中排抽水站治理工程，將逐步改善地方長期關切的淹水問題。
-
-黃偉哲指出，海埔中排抽水站治理工程完工後，預計可提供鄰近約16.2公頃土地的防洪保護，讓民眾住得更安心，盼施工團隊在兼顧工程品質及施工安全前提下，於明年汛期前優先完成2部抽水機組設置並投入防汛作業。
-
-台南市政府水利局說明，依據海埔中排抽水站規劃報告，區域所需抽水量為每秒5立方公尺（CMS），本次工程規劃設置3部每秒2.5立方公尺抽水機組，其中1部為備用機組，總裝置抽水容量達每秒7.5立方公尺，另設置容量4340立方公尺的調節前池，作為排洪緩衝設施。
-
-水利局指出，為因應明年汛期，施工團隊預計優先完成2部抽水機組設置，提供每秒5立方公尺抽水量能，並於116年6月底前完成第3部機組設置及整體工程，提升區域防洪韌性。（編輯：張國政）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：短延時強降雨、經濟部水利署、黃偉哲、台南市政府
+標籤：警政署刑事局、詐騙集團、普發現金、立法院、LINE
 
 
 ---
@@ -3238,7 +3260,9 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 ---
 ### 大陸冷氣團急凍 消防署籲防電暖器火災和一氧化碳中毒
 
-*2026-12-20 11:47｜黃麗芸*
+*2026-12-20 11:47｜更新：2026-12-20 16:01｜黃麗芸*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F854x1200_wmkn_0_C20261220003004.jpg&q=75"></div><p align="center"><em>內政部消防署20日表示，入冬首波大陸冷氣團報到，提醒民眾冬季保暖要慎防電暖器火災和瓦斯熱水器引發一氧化碳中毒事故。（消防署提供）中央社記者黃麗芸傳真 115年12月20日</em></p>
 
 （中央社記者 黃麗芸 台北20日電）入冬首波大陸冷氣團報到，消防署今天提醒，冬季保暖要慎防電暖器火災和瓦斯熱水器引發一氧化碳中毒事故，應選購有商品檢驗標識產品和通風，並舉辦一氧化碳預防日活動加強宣導。
 
@@ -3341,6 +3365,118 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：電動車、國道警方、新竹市消防局、國道3號
+
+
+---
+### 桃園舊公寓微型修繕補助　延長至116年10月底
+
+*2026-12-20 15:25｜更新：2026-12-20 15:36｜吳睿騏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmkn_0_C20261220000052.jpg&q=75"></div><p align="center"><em>桃園市政府建築管理處推動舊公寓微型修繕補助計畫，截至目前受理58件申請案，項目包括樓梯間油漆粉刷、水塔清洗、化糞池清理及對講機更新等，協助老舊公寓改善公共設施及建立自主管理機制，辦理期限延長至116年10月31日。（桃園市建管處提供）中央社記者吳睿騏桃園傳真 115年12月20日</em></p>
+
+（中央社記者 吳睿騏 桃園20日電）桃園市政府建築管理處推動舊公寓微型修繕補助計畫，截至目前受理58件申請案，辦理期限延長至116年10月31日，協助老舊公寓改善公共設施及建立自主管理機制。
+
+桃園市建管處發布新聞稿表示，58件申請案中，28件完成管理組織成立報備並申請行政作業費補助；共用設施修繕有6案進入申請評估，其中4案已完成修繕補助，項目包括樓梯間油漆粉刷、水塔清洗、化糞池清理及對講機更新等。
+
+桃園市建管處指出，桃園區復興路一處屋齡36年的公寓，透過補助重新粉刷樓梯間、清洗水塔及清理化糞池，改善公共環境；蘆竹區一處雙棟公寓則藉此成立管委會，並完成樓梯間粉刷及對講機安裝，讓住戶從過去各自處理公共事務，逐步建立共同管理機制。
+
+桃園市政府表示，市府除將公寓大廈修繕補助總經費由新台幣4200萬元加碼至8000萬元，更推動微型修繕補助計畫，協助老舊公寓改善居住環境。為擴大補助效益，計畫辦理期限已延長至民國116年10月31日，鼓勵符合資格的社區提出申請。（編輯：張雅淨）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：桃園市建管處、桃園市政府建築管理處、桃園市政府
+
+
+---
+### 台中旅宿業主攜手家扶 邀旅人募百份耶誕禮品助弱勢
+
+*2026-12-20 15:16｜更新：2026-12-20 16:06｜蘇木春*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1293x900_wmkn_0_C20261220000058.jpg&q=75"></div><p align="center"><em>台中有旅宿業者連續多年於耶誕前夕舉辦公益活動，今年再攜手家扶中心推動禮品認購，19日舉行捐贈儀式，邀集旅客與在地民眾共募集100份禮品，由北台中家扶中心督導曾建誌（右）代表受贈。（業者提供）中央社記者蘇木春傳真 115年12月20日</em></p>
+
+（中央社記者 蘇木春 台中20日電）台中有旅宿業者連續多年於耶誕前夕舉辦公益活動，今年再攜手家扶中心推動禮品認購，昨天舉行捐贈儀式，邀集旅客與在地民眾共募集100份禮品，盼以祝福陪伴弱勢家庭迎向新年。
+
+台中港酒店今天發布新聞稿表示，已連續多年於耶誕節前夕舉辦公益活動，邀集旅客及在地民眾共同關懷弱勢家庭。今年持續與北台中家扶中心合作公益禮品認購計畫，19日舉行公益點燈暨禮品捐贈儀式，共募集100份禮品捐助，台中梧棲區長溫國宏、頂寮里長鐘金水及北台中家扶中心督導曾建誌等人出席。
+
+溫國宏致詞時表示，感謝台中港酒店長期投入公益、回饋鄉里，也肯定北台中家扶中心多年來對海線家庭的陪伴與照顧。孩子們收到的不只是一份禮物，更是社會各界給予的祝福與鼓勵。
+
+曾建誌提到，感謝善心業者多年來不間斷支持，及旅客與社會大眾的響應。期盼這份長年累積的善意，能持續陪伴孩子們勇敢追夢，在愛與關懷中迎接充滿希望的新一年。
+
+台中港酒店公關經理林淳芳表示，耶誕公益活動已成為每年持續推動的重要公益行動，活動邀請到訪住宿、用餐的旅客及在地民眾共同參與，期間獲得各界響應，藉由旅宿產業接待各地旅客的特性，讓到訪台中海線的旅人，也能成為支持地方公益的一份力量。（編輯：張銘坤）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F900x1200_wmkn_0_C20261220000059.jpg&q=75"></div><p align="center"><em>耶誕前夕，台中有旅宿業者邀集旅客及在地民眾共同關懷弱勢家庭，今年攜手北台中家扶中心推出公益禮品認購計畫，19日舉行公益點燈暨禮品捐贈儀式，共募集100份禮品捐助。（業者提供）中央社記者蘇木春傳真 115年12月20日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：北台中家扶中心、台中
+
+
+---
+### 嘉市肉品市場斥資逾3.3億元升級　最快116年3月營運
+
+*2026-12-20 14:53｜更新：2026-12-20 15:06｜姜宜菁*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmky_0_C20261220000049.jpg&q=75"></div><p align="center"><em>嘉義市肉品市場斥資逾3.3億元升級肉品市場現代化設施，20日「大型屠宰線更新改善工程」竣工，預計1天能屠宰800頭豬、60頭牛，最快明年3月正式營運。 中央社記者姜宜菁攝 115年12月20日</em></p>
+
+（中央社記者 姜宜菁 嘉義市20日電）嘉義市肉品市場斥資逾新台幣3.3億元升級肉品市場現代化設施，今天「大型屠宰線更新改善工程」竣工，預計1天能屠宰800頭豬、60頭牛，最快明年3月正式營運。
+
+嘉義市肉品市場今天辦理「大型屠宰線更新改善工程」竣工典禮，由嘉義市長黃敏惠主持，為全新現代化屠宰線揭牌啟用。
+
+黃敏惠表示，肉品市場設備升級歷經多年努力，市府及肉品市場團隊曾於110年時任行政院長蘇貞昌視察時爭取經費，並獲允諾全額補助。今年11月12日獲農業部正式核定整體計畫總額新台幣2億4641萬7000元，其中農業部補助1億4156萬7000元，自籌配合款也獲議會支持通過，工程逾3億3000萬元。
+
+黃敏惠說，豬隻大型屠宰線完工後，後續還有豬隻小線以及牛線施工，期盼中央未來持續給予支持，透過中央與地方攜手合作，進一步健全肉品市場營運體質、提升服務量能。
+
+嘉義市建設處說明，嘉義市肉品市場自民國79年起陸續開辦拍賣及豬、牛屠宰業務，是雲嘉南地區重要的肉品供應樞紐。為回應消費者對食安的高標準期待，市場啟動設備更新計畫，此次完工的大型屠宰線不僅大幅提升作業效率與環境衛生，更與冷鏈系統緊密銜接，落實從屠宰、預冷到出貨的全程品質把關。
+
+農業部動植物防疫檢疫署台中分署副分署長賴敏銓指出，肉品市場現代化轉型是必然趨勢，如何兼顧產能提升與食品衛生安全至關重要。此次工程在維持市場正常營運下，採分階段施工方式，同步改善豬、牛屠宰線，實屬不易。
+
+嘉義市肉品市場透過設備更新、作業環境改善及冷鏈系統整合，全面提升屠宰作業效率與肉品衛生安全，預計每一天能屠宰800頭豬、60頭牛，最快明年3月正式營運。（編輯：李淑華）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：農業部、建設處、蘇貞昌、黃敏惠
 
 
 ---
@@ -3920,27 +4056,21 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 
 
 ---
-### 林水福寫日本文學導遊　從千年物語談到現代心事
+### HBL謝瑋恩雙20率能仁闖8強　重商搭晉級末班車
 
-*2026-12-18 12:21｜更新：2026-12-18 12:46｜邱祖胤*
+*2026-12-20 15:01｜更新：2026-12-20 15:11｜陳容琛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1600x900_wmky_0_C20261218000054.jpg&q=75"></div><p align="center"><em>翻譯家、前輔大外語學院院長林水福鑽研日本文學40多年，近期完成「日本文學導遊」一書，從千年物語談到現代心事，帶讀者一覽日本文學堂奧，以及作品與時代、文化和人生之間的關係。中央社記者邱祖胤攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F985x900_wmkn_0_C20261220000050.jpg&q=75"></div><p align="center"><em>高中籃球聯賽（HBL）傳統勁旅能仁家商20日外卡賽「生死戰」面對高苑工商，靠著主力謝瑋恩（持球者）狂轟「雙20」33分、20籃板，終場以80比73搶下晉級8強的席次。（高中體總提供）中央社記者陳容琛傳真 115年12月20日</em></p>
 
-（中央社記者 邱祖胤 台北18日電）翻譯家、前輔仁大學外語學院院長林水福鑽研日本文學40多年，近期完成「日本文學導遊」一書，從千年物語談到現代心事，帶讀者一覽日本文學堂奧。
+（中央社記者 陳容琛 台北20日電）高中籃球聯賽（HBL）傳統勁旅能仁家商今天靠著主力謝瑋恩狂轟「雙20」33分、20籃板，在外卡賽「生死戰」以80比73擊敗高苑工商晉級，攜手三重商工搭上8強末班車。
 
-林水福在書序中表示，他自1980年赴日本東北大學留學，進入國文學科（後改稱日本文學科），隔年考入碩士班，成為該科第一位外國碩士生，後更取得博士學位。
+上季重返4強的能仁，這次12強複賽未能擠進分組前3名，必須通過外卡賽考驗才能挺進8強，所幸今天面對高苑的關鍵戰役，靠著謝瑋恩狂轟「雙20」33分、20籃板，外帶6助攻、5抄截，搭配盧永茗挹注16分，最後以7分之差奪勝，延續球隊打進8強的紀錄。
 
-他表示，回顧這些年閱讀、翻譯及研究，從平安朝文學到近現代小說，從作家作品到文學與宗教，再到日本文壇最新動態，所關注對象雖不盡相同，卻始終圍繞著作品本身，以及作品與時代、文化和人生之間的關係。
+能仁教練李正豪接受中央社採訪時表示，除了謝瑋恩之外，其餘球員面對「一戰定生死」的經驗沒有這麼多，導致有點過於緊張，尤其廣承翰、葉以勒打得綁手綁腳，進攻執行率很低，「今天才贏得比較辛苦。」
 
-林水福在書中「融高雅與妖豔的紫色」一文提到，日本最早和歌「萬葉集」4516首和歌，「詠藤」就有21首，「源氏物語」作者更把理想女性命名為「紫之上」；他初到日本時還納悶，紫色的藤花「真有這麼美嗎？」後經人引領觀賞，才發現日本人為之著迷的理由。
+李正豪指出，12強複賽一開始就鎖定盡量搶分組前3名，即便以第4名落入外卡賽，但還算符合目標。接下來會透過影片檢討缺失，搭配多打一些練習賽，增進球員抗壓性。另外寄望廣承翰、葉以勒在8強階段分擔謝瑋恩的得分壓力，並期許高一控球後衛李杰安經過HBL賽場洗禮快速成長。
 
-林水福表示，「紫色是融合高雅與妖豔的唯一顏色，平安朝貴族的美意識為紫色傾倒」，不過以紫為最高貴，應是模仿中國隋唐之制。時至今日，日本服飾也常見紫色；而開紫花的桔梗、大岩桐、菖蒲花等，都是日本人特別喜歡的植物。
-
-根據聯合文學出版社提供的新書資訊，「日本文學導遊」分為三部分，輯一聚焦「日本文學作品」，從宮廷情愛到現代人的困境，發現名作耐人尋味的細節，包括探究角田光代如何以當代語言重譯「源氏物語」，讀川端康成如何在極短篇小說裡寫出人心幽微，也看町田康以幽默饒舌筆調描寫不斷逃跑的「廢物」。
-
-輯二聚焦「日本作家」，試圖貼近創作背後的人生與想像，包括松浦理英子以不可思議的身體異變挑戰性別與慾望的界線，谷崎潤一郎在家書中流露父愛，石黑一雄透過小說保存記憶中的日本，村上春樹則在翻譯中汲取創作的養分。
-
-輯三聚焦「日本文化」，揭示文學如何跨越語言，在不同地方找到知音，如從百鬼夜行的奇想，到武士道、櫻花與富士山的文學意象，讀到作家筆名背後的故事，再從翻譯中的古漢語痕跡，走向台灣現代詩在日本的迴響。（編輯：吳素柔）1151218
+至於三重商工則與南湖高中爭奪最後一張8強門票，兩隊拚戰到最後一刻才分出勝負，其中重商在李宸緯終場前17秒完成致勝「三分打」，最後以86比82順利搭上晉級末班車，繼112學年度後再闖8強。（編輯：張雅淨）1151220
 
 ---
 
@@ -3958,7 +4088,7 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：林水福、聯合文學、川端康成、出版情報
+標籤：能仁家商、三重商工、高中籃球聯賽、南湖高中、高苑工商
 
 
 ---
@@ -3995,131 +4125,3 @@ SBIPT呼籲台灣政府必須負起責任，長期照顧體系需要強化，提
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿德巴約、東京奧運、懷孕、WNBA
-
-
----
-### 規避薪資上限遭重罰　NBA公鹿失兩支首輪籤罰4.96億
-
-*2026-12-20 12:06｜屈享平*
-
-（中央社紐約19日綜合外電報導）美國職籃NBA密爾瓦基公鹿與後衛崔蘭特（Gary Trent Jr.），因規避薪資上限遭聯盟重罰。公鹿兩支首輪籤遭沒收並罰款4.96億；崔蘭特的4年合約減為1年，日後不得重返公鹿。
-
-法新社報導，NBA後衛崔蘭特與公鹿隊今天因規避薪資上限遭聯盟重懲，公鹿將喪失2031年與2032年的首輪選秀籤、罰款1500萬美元（約合新台幣4.96億）；崔蘭特7月與公鹿簽下的4年6400萬美元合約將減為1年，日後不得與公鹿重簽。
-
-公鹿總經理霍斯特（Jon Horst）因提議、協商並達成這項協議，遭停職停薪至明年8月。美國職籃球員工會（NBPA）也將暫停崔蘭特經紀人紐頓（Lucas Newton）的球員經紀人執照至明年6月。
-
-這波懲處是在NBA針對崔蘭特、公鹿及經紀公司Klutch Sports Group調查後決定。
-
-調查認定，球團、崔蘭特及其代表在2025年6月達成協議，由崔蘭特簽下折價的2025-26球季合約，以換取公鹿承諾在2026年擁有更多薪資上限空間時，與崔蘭特簽下更優渥的4年合約。
-
-公鹿履行上述承諾，但薪資上限規定禁止球員與球團就未來合約達成協議，因此這整起安排均屬違規。公鹿承認上述行為並願負責，崔蘭特則表示他從未有意違反聯盟規定。
-
-崔蘭特在聲明中表示：「我一向以球隊為重自豪，從未有意違反任何規定。現在我唯一的重點是向前邁進，成為球隊中具價值的貢獻者。」
-
-崔蘭特的合約將於本季結束後終止，失去的其餘3個球季將不會獲得任何補償，至於他本季結束後會效力哪支球隊，目前不得而知。
-
-然而，崔蘭特目前合約的全部金額在2029-30球季結束前，仍將計入公鹿團隊薪資，這對球團網羅人才所需的薪資空間而言，打擊沉重。
-
-聯盟表示，公鹿不得交易這份1年合約，也不得在日後重簽或重新網羅崔蘭特，但崔蘭特一旦成為自由球員，便有資格與其他NBA球隊簽約。
-
-公鹿本季戰績5勝24敗、全聯盟倒數第2。現年27歲的後衛崔蘭特場均貢獻5.8分，他的父親是1990年代NBA名將。
-
-經紀公司Klutch Sports已同意支付75萬美元罰款，這筆金額相當於在崔蘭特合約中所獲得的佣金。
-
-聯盟與工會已達成協議，這些懲處為最終裁決，對所有相關各方均具約束力。
-
-NBA總法律顧問布坎南（Rick Buchanan）表示，透過勞資集體協商建立的球員薪資制度，其公平性與誠信仰賴各方遵守。違反這些規定將面臨嚴重後果。（編譯： 屈享平 ）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：崔蘭特、密爾瓦基公鹿、NBA
-
-
----
-### 台北馬拉松巴林貝萊破場地紀錄封后　提前慶祝30歲生日
-
-*2026-12-20 11:50｜陳容琛*
-
-（中央社記者 陳容琛 台北20日電）2026台北馬拉松今天風雨無阻開跑，2萬8000名跑者齊聚一堂，其中來自巴林的女將貝萊以2小時22分43秒改寫場地紀錄，抱走10萬美元獎金，並提前慶祝30歲生日。
-
-獲得世界田徑總會（WA）金標籤認證的台北馬拉松，來自衣索比亞的狄米西（Gadise Mulu Demissie）去年才以2小時24分17秒刷新全程馬拉松的女子組場地紀錄，不過這項紀錄僅維持1年，今年就被巴林女將貝萊（Tigist Gashaw Belay）以2小時22分43秒刷新。
-
-5天後將滿30歲的貝萊，曾在2018年雅加達亞運獲得女子1500公尺銀牌，近年則逐漸轉戰馬拉松賽場，如今更成為新科台北馬拉松場地紀錄保持人。貝萊賽後接受媒體聯訪時透露，天氣是最大挑戰，畢竟台灣比她的國家還要冷，「感覺身體很沉重，但我還要努力跑完。」
-
-不過，貝萊仍稱讚台北是很棒的城市，不僅感謝有這次難得機會參加台北馬拉松，更提到包含教練、家人特別到場給予她背後支持，讓貝萊直呼感動，「很開心締造不錯成績。」
-
-而首度參加台北馬拉松的肯亞好手基普科里爾（Collins Kipkirui Kipkorir）則以2小時12分46秒拿到全馬男子組總冠軍，他分享因為天氣低溫關係，32公里前採取較為保守的跑法，後面才開始衝刺，並稱讚是蠻好的體驗，「希望有機會可以再來。」（編輯：張銘坤）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：世界田徑總會、雅加達亞運、台北馬拉松
-
-
----
-### 台北馬拉松周庭印全馬國內男子奪冠　張芷瑄蟬聯女子冠軍
-
-*2026-12-20 10:55｜更新：2026-12-20 11:41｜陳容琛*
-
-（中央社記者 陳容琛 台北20日電）世界田徑總會金標籤認證的2026台北馬拉松今天在風雨中開跑，其中「印帝」周庭印以2小時21分鐘32秒拿下全程馬拉松國內男子組冠軍，而張芷瑄則蟬聯國內女子冠軍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1074_wmky_08294495325944_202612200001000000.jpg&q=75"></div><p align="center"><em>2026台北馬拉松20日登場，跑者從台北市政府前廣場出發，在雨中邁開步伐，展開賽程，起跑拱門前湧現大批參賽人潮。中央社記者王飛華攝 115年12月20日</em></p>
-
-本屆台北馬拉松在入冬首波大陸冷氣團報到下登場，吸引2萬8000名跑者共襄盛舉，其中國際參賽人數來到5309名，寫下歷屆新高。
-
-近期狀態出色的台灣馬拉松名將周庭印，這次面對驟降氣溫採取保守策略，盡量跑穩一點，最後以2小時21分鐘32秒再次稱霸全程馬拉松國內男子組，總排則是第8名。
-
-周庭印賽後接受媒體聯訪時表示，抵達終點那刻想說終於跑完了，因為本身也有點怕冷，賽前也擔心會出現失溫，所幸今天感覺都還好，尤其以往跑到約35公里會有「撞牆期」，但最後順利克服，成為重返國內男子組冠軍的關鍵。
-
-尋求國內女子組衛冕的「長跑甜心」張芷瑄，則以2小時45分48秒如願蟬聯頭銜，她分享整體跑起來感覺很舒服，並提到今年設下突破個人在台北馬拉松的2小時46分36秒賽道紀錄，如今順利改寫最佳成績，讓張芷瑄直言滿意，「最終目標是希望打破2小時40分，希望早日達標。」（編輯：張銘坤）1151220
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1334_wmky_6935935535006_202612200008000000.jpg&q=75"></div><p align="center"><em>2026台北馬拉松20日清晨登場，台北市區降雨，不少跑者穿著各色雨衣參賽，沿仁愛路前進，綿延人潮與道路兩旁的國旗相互映襯。中央社記者王飛華攝 115年12月20日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1350x900_wmky_0_C20261220000006.jpg&q=75"></div><p align="center"><em>2026台北馬拉松20日在台北市政府前廣場起跑，台北市長蔣萬安（中）出席活動，在台上舉起雙手，向陸續出發的跑者揮手致意。中央社記者王飛華攝 115年12月20日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmky_69351256026031_202612200012000000.jpg&q=75"></div><p align="center"><em>台北氣象站20日清晨低溫降至攝氏13.7度，達入冬首波大陸冷氣團標準。台北馬拉松同日上午在台北市信義區起跑，一名跑者披著鋁箔保暖毯參賽。中央社記者王飛華攝 115年12月20日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：張芷瑄、周庭印、台北馬拉松

@@ -22,11 +22,11 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 
 ---
-### Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### King's Christmas message to come from Highgrove for first time
 
-*2026-12-19 17:22*
+*2026-12-19 22:02*
 
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
 
 
 ---
@@ -38,11 +38,11 @@ The three remaining couples took to the dance floor for the final of the BBC One
 
 
 ---
-### King's Christmas message to come from Highgrove for first time
+### Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
-*2026-12-19 22:02*
+*2026-12-19 17:22*
 
-The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 
 ---
@@ -62,7 +62,7 @@ Can some young men be stopped from reoffending if they experience family life ra
 
 
 ---
-### His stunning exam results sparked suspicions of cheating - then he was found dead
+### His stunning exam results sparked suspicions of cheating, then he was found dead
 
 *2026-12-19 23:05*
 
@@ -102,14 +102,6 @@ Several newspaper front pages cover Andy Burnham condemning attacks on the King 
 
 
 ---
-### Glasgow carnival ride accident 'was like watching a car crash'
-
-*2026-12-19 17:16*
-
-Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
-
-
----
 ### Jack Lowden would have made a tremendous Bond, says Slow Horses author
 
 *2026-12-20 01:06*
@@ -118,27 +110,43 @@ Mick Herron says the actor's career will not be hindered after the 007 role went
 
 
 ---
-### Serbia seeks international help to investigate factory explosion
+### Australia's Home Affairs department hit in latest wave of cyber-attacks
 
-*2026-12-20 02:00*
+*2026-12-20 05:26*
 
-Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-
-
----
-### Meet the 103-year-old man mistaken for a toddler
-
-*2026-12-15 16:21*
-
-The Somerset centenarian said the issue has caused a lot of frustration and annoyance
+A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
 
 
 ---
-### 'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve
+### When is the 2026 winter solstice, and what does it mean?
 
-*2026-12-15 15:14*
+*2026-12-20 03:20*
 
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+This year the winter solstice occurs on 21 December - but what does it mean?
+
+
+---
+### New press-up world record goes to 98-year-old man
+
+*2026-12-15 06:57*
+
+A former engineer becomes the oldest person to do 25 consecutive press-ups.
+
+
+---
+### Donkey twins born on farm in 'one in 10,000' Christmas miracle
+
+*2026-12-15 06:11*
+
+Farmer Neil had no idea that Annabelle was pregnant until he saw "two sets of eyes shining back" at him.
+
+
+---
+### 'Exceptional' stained-glass windows found in storage to go on display
+
+*2026-12-18 05:59*
+
+Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.
 
 
 ---
@@ -147,14 +155,6 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 *2026-12-17 05:58*
 
 Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.
-
-
----
-### Missing cat found at hotel 40 miles from home
-
-*2026-12-17 13:32*
-
-Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.
 
 
 ---
@@ -219,3 +219,11 @@ Anthony Cacace retains the WBA super-featherweight title with a unanimous points
 *2026-12-20 06:08*
 
 At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.
+
+
+---
+### Why Real Madrid are thriving in Europe but stumbling in La Liga
+
+*2026-12-20 07:45*
+
+Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.

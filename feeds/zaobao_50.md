@@ -1,1305 +1,1619 @@
 ### 义诊年惠逾25万人 佛教施诊所办舞剧《千手观音》筹200万元医药基金
 
-*2026-12-20 15:58*
+*2026-12-20 15:58｜孙靖斐*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F396ffe36388377d7723d1054c270e423a7062a896c5a27716081654acd9ada37%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>佛教施诊所宏茂桥分所刚完成翻新。施诊所秘书陈荣銮（左起）、宏茂桥分所经理文豪法师、执行长贤通法师、主席广声法师和策划《千手观音》舞剧的大唐文化控股创办人廖顺建，希望借由举办大型文化演出，为施诊所的各项服务与设施筹募经费，同时为民众带来心灵启迪。 （吴先邦摄）</em></p>
 
-繁
+每年惠及超过25万名国人的新加坡佛教施诊所，常年提供 中医 义诊、肿瘤辅助治疗与心理辅导等多项免费或低收费社会服务。庞大的常年营运开销，需要仰靠各界善心人士的支持。2026年12月，《千手观音》慈善舞剧即将登场，希望借此为施诊所的医药基金筹得200万元善款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+佛教施诊所成立于1969年11月，至今已有57年历史。目前，施诊所分布于芽笼、红山、宏茂桥、裕廊、杜佛、三巴旺和淡滨尼七个地点，提供中医内科和针灸等义诊服务。施诊所共有35名驻诊医师及近60名诊所助理；所有驻诊医师均为中医师公会会员，须取得中医管委会的合格注册，并具备多年临床经验。部分医师已服务长达二三十年，毕生投入慈善医疗事业。芽笼总所、三巴旺分所和淡滨尼分所另设肿瘤辅助治疗服务。
 
-订阅
+佛教施诊所董事会主席广声法师指出，肿瘤辅助治疗始于2012年。癌症患者主要通过化疗和电疗等治疗抑制癌细胞生长与扩散，但往往会产生副作用，令患者感到不适。他说：“中药调理有助增强元气，提升免疫力，减轻化疗带来的副作用。”
 
-* * *
+除了肿瘤辅助治疗，佛教施诊所的服务网络也延伸至社区。施诊所每周一天在油池林邦景居委会、勿洛北凤山民众俱乐部、巴西立东民众俱乐部、西海岸乐龄中心和轻安村活跃乐龄中心提供社区义诊服务。
 
-以色列大选
+随着 心理健康 议题日益受到关注，施诊所更进一步拓展服务版图，芽笼总所与淡滨尼分所都设立了辅导中心，由25名持有认证的专业辅导员提供志愿服务，为精神受困的民众提供情绪疏导与心灵抚慰。
 
-发布/2026年12月20日 15:58
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd58f500fb43f154c1bcad95a198df5b566c62202a8b10cc4c2473beef1afae08&q=75"></div><p align="center"><em>庆55周年筹250万医药基金 佛教施诊所办大型器乐剧《玄奘西行》</em></p>
 
-小 标准 中 大
+根据佛教施诊所2026财政年的统计，2025年4月至2026年3月间，中医义诊服务受惠者达25万4332人，接受心理辅导者则有1048人。
+
+这些服务得以持续，背后是佛教施诊所“施医赠药”的社会精神。凡是65岁以上的本地公民和永久居民，到各施诊所求诊，登记费、医师咨询费和药费全免；65岁以下者，普通内科药费每日3元，针灸费每次5元，肿瘤治疗药费每日5元。
+
+由于65岁以上求诊者占七成，施诊所所收诊金有限，而常年开销却高达逾800万元，其中医疗费用占比最大，约占八成；其他开支主要来自人力成本、药物采购、水电费及硬体设施维修等。与此同时，从2024年到2026年，拥有超过30年历史的裕廊分所、红山分所和宏茂桥分所陆续完成翻新。
+
+为应付每年庞大的开支，佛教施诊所常年发起筹款活动，2026年12月举办的《千手观音》慈善舞剧演出即为一例。
+
+这并非佛教施诊所首次以文艺演出筹款。2025年，诊所与活动策划公司“大唐文化”合作筹办大型民族器乐剧《玄奘西行》慈善义演，由中国甘肃省歌舞剧院率领90多名表演者赴新演出，既为筹集医药基金，也为民众带来心灵启迪与艺术滋养。
+
+承接《玄奘西行》的成功经验，《千手观音》由太原舞蹈团携手山西工程科技职业大学，连同新加坡团队台前幕后近200人共同打造，定于下星期六（12月26日）晚上8时、下星期天（27日）下午2时30分及晚上8时，在滨海艺术中心剧院登场。
+
+大唐文化控股创办人廖顺建介绍，《千手观音》的创作灵感源自山西五台山金阁寺与太原崇善寺的千手观音艺术形象，以流传千年的民间观音传说为叙事基底，讲述三公主心怀苍生，乐善好施，历经千难万险寻觅圣莲，解救父王与天下众生的慈悲历程。全剧共分12幕，三公主终以圣莲化作甘霖普降人间，救赎苦海中的万民，既铺展了角色的大爱与担当，也传递出“只要心中有光，就要伸出双手、播撒温暖”的永恒主题。
+
+《千手观音》演出所得收入，将悉数捐献给佛教施诊所医药基金。廖顺建说，本次筹款目标为200万元，至今筹获约140万元，距离目标仍有一段距离。他呼吁广大民众购票欣赏演出，为社会公益献力。佛教施诊所是公益机构，捐款可享有2.5倍的所得税豁免。询问电话：67487292，或上网 sbfc.org.sg 。
+
+標籤：团缘、佛教、诊所、中医、慈善、心理健康
 
 
 ---
 ### 佳节送暖！退休叔掷2万元请民众吃免费餐
 
-*2026-12-20 15:51*
+*2026-12-20 15:51｜曾薪机*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0b10bbff7f04f1e1faeb27c5e6d5482ca0d695a4c9b9a22cf6f08d33f0eca04%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>顾客陈俐明（左）赞助摊贩送出200盘鸭饭。 （曾薪机摄）</em></p>
 
-繁
+善心人士豪掷2万元，在来临的平安夜，到后港三间咖啡店赞助免费食物，供民众领取。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+《新明日报》接获消息，指有热心顾客到后港10道第511座咖啡店的“国光潮州卤鸭”赞助资金，并将于本月24日免费送鸭饭。
 
-订阅
+记者走访时，摊主陈国光（56岁）受访时说，他上个月为回馈顾客，自掏腰包赠送300盘鸭饭，有名顾客见状后，就提议自己也赞助200盘鸭饭，指定于本月24日赠送免费食物。
 
-* * *
+他说，下个月也有顾客提出要赞助，若能找到赞助，他愿意每月办一次，让更多人受惠。
 
-以色列大选
+“上个月的活动，只让60岁以上的居民领取，这一次平安夜送餐则没有限定。”
 
-发布/2026年12月20日 15:51
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd925d6cf2d62bc6471a73eaa082b198250fd4a83f5e4c467c09e8dd48be2f416&q=75"></div><p align="center"><em>居家卖古早味咖喱鸡 护士开业派爱心餐</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c56402077a4c8d320be0805e5b868c52dd00a5bc03e9431b02a4e30943ccd18&q=75"></div><p align="center"><em>袁记云饺新增两门店办公益食堂 半年送逾2200份免费餐</em></p>
+
+记者辗转找到热心赞助的顾客陈俐明（62岁）。他受访时说，自己曾开设两家工程公司，但10多年前就已经退休，此次恰逢佳节，也是为了回馈社会。
+
+他说，这次掏出大约2万元，除了赞助200盘鸭饭之外，也会到682座组屋和684座组屋的咖啡店摊位赞助，食物包括卤鸭、螃蟹、罗惹和卤面等。
+
+“圣诞节是非常重要的节日，新加坡是个多元社会，最难能可贵的就是团结的精神，所以我秉持回馈社会的心态去赞助。”
+
+他说，自己目前出租着一个房子，以前也累积一定的储蓄，因此虽然已退休，也不会面对太大的经济压力。
+
+標籤：民生民声、咖啡店、好人好事
+
+
+---
+### 椰子猫疑与妈妈走散 获善心人士及时救援
+
+*2026-12-20 15:49｜王丝绮*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09b72c6897c48aa13c303ef38f77054a1dba42af2f161cd567c40d5aef8ed94a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+有善心人士发现有年幼椰子猫在外独自流浪。 （取自脸书）
+
+年幼椰子猫疑与妈妈走散，所幸获善心人士救起并喂食，也联络了有关当局。
+
+有公众本月17日早上时段在脸书群组Singapore Wildlife Sightings发贴文，指他们发现一只年幼椰子猫在外独自流浪。
+
+“它应该是跟妈妈走散了，看起来茫然无助。它这么小，真让人心疼，肯定吓坏了。”
+
+公众指出，有关当局事后已前来处理并带走椰子猫。
+
+新加坡关爱动物研究协会（ACRES）首席执行长卡莱受访时指出，如果有公众在公共场所发现落单的幼年椰子猫，切勿将它带回家。公众应该先拍照并致电联系ACRES。“椰子猫妈妈可能就在附近，只是椰子猫行踪隐蔽，未必能发现它的身影。”
+
+一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635&q=75"></div>
+
+疑被弃西海岸海边 五只罕见白化红耳龟获救找领养
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2c0d3739d1fa66b7952b0446f111d22d886eb1593e87b1817d6f9ba42ab8498&q=75"></div>
+
+若在自家花园里发现，屋主应该把家中宠物留在室内并从远处观察。
+
+关爱动物研究协会至今已成功协助不少椰子猫母子团聚，并亲手照料长大无数只幼猫。
+
+莱佛士坊水管“从天而降” 汽车挡风玻璃被砸裂
+
+標籤：民生民声、关爱动物研究协会、野生动物
 
 
 ---
 ### 莱佛士坊水管“从天而降” 汽车挡风玻璃被砸裂
 
-*2026-12-20 15:48*
+*2026-12-20 15:48｜管雅凡*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f632974458f5b73d8c7dadea962fe689f5a750fad5f31f8b329f7aae1a4b74d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>撞击力导致挡风玻璃瞬间破碎，十分惊人。 （取自TikTok）</em></p>
 
-繁
+大厦外墙清洗出状况，有水管“从天而降”，砸中路过汽车，导致挡风玻璃严重受损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+这起事件于本月15日早上发生，地点靠近莱佛士坊的共和大厦。一名网民在TikTok上传视频，显示他在市中心路段开车时，突然遭到不明物体砸中，挡风玻璃瞬间出现严重裂痕，几乎完全碎裂开来。
 
-订阅
+根据贴文，网民事后查看，发现砸中车辆的是一条高压水管。根据视频，虽无法清楚看到水管掉落的过程，但看得出撞击力十分惊人。
 
-* * *
+另一段视频则显示，事发地点附近就是共和大厦，外墙似乎悬挂着类似水管的物品。
 
-以色列大选
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92433e75c199d0448fee8a61c47b478d7bc98949bd34086820790f6ef2806dd8&q=75"></div><p align="center"><em>共和大厦外墙当时似乎有类似水管的物品悬挂着。（取自TikTok）</em></p>
 
-发布/2026年12月20日 15:48
+对此，共和大厦发言人回复《新明日报》询问时说，大厦当天早上展开定期外墙清洗工作。其间，一条水管意外脱落，掉落在一辆经过的汽车上，导致挡风玻璃受损。所幸，事故中无人受伤。
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F100f551b14f144a27b83bbc87d8dff864ca32628b71a4d961335ceb4c8acfd61&q=75"></div><p align="center"><em>义顺妇女疑被滑板车绊倒缝针 家属指对方不顾而去报警寻人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fca2f00f7de538ba0c5ec433a797fb83eb1b9cb274cf526fef17fcba610473c83&q=75"></div><p align="center"><em>公园内舍身护童 六旬庙祝伤重亡</em></p>
+
+“负责外墙清洗工作的承包商已与受影响的司机取得联系并提供必要的协助。”
+
+发言人强调，公众、大厦内人士及工人的安全是首要考量。目前大厦的所有外墙清洗工作已暂停。
+
+“我们正与承包商密切合作，以查明事故发生的原因并全面检讨现有的安全规程，确保落实适当的安全措施后，才会恢复相关工作。”
+
+《新明日报》已尝试联系这名网民以了解更多详情。
+
+標籤：民生民声、莱佛士坊、意外
 
 
 ---
 ### 全岛70家Kopitiam食阁年终优惠 5角钱喝咖啡茶 职总会员1元买早餐
 
-*2026-12-20 15:21*
+*2026-12-20 15:21｜安诗一*
 
-简
+全岛70家Kopitiam食阁年终优惠 5角钱喝咖啡茶 职总会员1元买早餐
 
-繁
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16bd32a7c552ed7f9d890fd3eb43143ea0d7699ca0ea4c5d1ef6aede579fa375%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 4: Zaobao</em></p>
+平价集团星期天（12月20日）发文告宣布这项为期11天的优惠活动，活动至12月31日结束。 （Kopitiam提供）
 
-订阅
+公众从下星期一（12月21日）起至年底，可在全岛70家Kopitiam食阁以5角钱购买一杯热咖啡或热茶；会员还可在早上以1元购买招牌早餐套餐。
 
-* * *
+星期天（20日）发文告宣布这项为期11天的优惠活动，活动至12月31日结束，预计将为公众和职总会员带来至少50万元的年终优惠。
 
-习特会
+职总会员每天早上7时30分至11时，可出示实体或电子版会员卡，以1元购买平价集团旗下食阁Kopitiam的招牌早餐套餐。
 
-发布/2026年12月20日 15:21
+此外，公众同期也可在全岛14家“想吃面”摊位购买鱼圆面，每碗减价2元，每日售完为止。
 
-小 标准 中 大
+平价集团总裁韦朴（Vipul Chawla）说，集团希望让日常喜爱的食品和饮料更加实惠，协助家庭节省开销，轻松迎接新年。
+
+平价超市消费满25元 持CHAS蓝橙卡每周可免费领全麦面包
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2db03d4fc4a47536ecc0c3c4a95bb7287440a5ec87f04d555962d1944e78117&q=75"></div>
+
+平价超市再推优惠 每消费50元可获5元回购券
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9141ba37bac83f24196da90bd0621f53079bc29a93cb1632245645b6901eb41&q=75"></div>
+
+职总秘书长说：“日常餐食每省下1元，就意味着家庭能多留下1元。因此，我很高兴平价集团为每个新加坡民众带来年终优惠，而我们的会员还能额外享有1元早餐套餐。”
+
+第三搭客大厦上车点越搬越远 迷你巴士司机：订单频被取消
+
+莱佛士坊水管“从天而降” 汽车挡风玻璃被砸裂
+
+標籤：职总、平价集团、Kopitiam、优惠
 
 
 ---
 ### 第三搭客大厦上车点越搬越远 迷你巴士司机：订单频被取消
 
-*2026-12-20 14:51*
+*2026-12-20 14:51｜杨量而*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fee4f1f8872a7c234c2e3b1fe8ad928230462c7b4feca6f12faba701a3390eb3a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乘客从入境大厅走到迷你巴士上车点，需要步行近六分钟。 （杨量而摄）</em></p>
 
-繁
+多名迷你巴士司机大吐苦水，指樟宜第三搭客大厦一楼，原本供巴士和迷你巴士的上车点，近来进行整修工程，导致上车点变远，乘客不愿走路，订单频被取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+迷你巴士司机拉希德（42岁）向《新明日报》申诉，第三搭客大厦一楼属于巴士和迷你巴士的接客和停车区，靠近出口处的部分区域近来正在整修，巴士和迷你巴士必须停在维修处的后方，导致上车点变远，乘客必须走更远的路。
 
-订阅
+他说，八组客人为此取消订单，原因都是因为嫌上车点太远。
 
-* * *
+“大部分搭乘迷你巴士的顾客，一般都是行李多，若遇上还有老人或是小孩，大包小包走一大段路，真的不方便，每个乘客上车都抱怨。”
 
-以色列大选
+另一名不愿透露姓名的迷你巴士司机（42岁）也说，据他所知，维修工程已经进行约一个月，并且会持续到2028年。过去一个月，他几乎每天都会被取消一个订单。
 
-发布/2026年12月20日 14:51
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F561d78bd09a3eb16c51e7baf21021b1a2adb09f544ab822e84c48ee43ac3e21d&q=75"></div><p align="center"><em>樟宜机场T3建造结合旅巴停靠区办公楼</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd35e8dbfa47902a702dee95b865c75e177fab979aeaf59d3db12643379ef0abd&q=75"></div><p align="center"><em>樟宜机场新服务 新航乘客住市区三酒店 退房可就地托运行李</em></p>
+
+“很多乘客以为是司机嫌麻烦，才不要到门口接他们，但那里不能停车，管理层安排时应该考虑到这一点。”
+
+另一名司机陈先生（50来岁）则说：“为方便乘客，有时我会开到出口处，快快让乘客上车，但希望自己不要被抓到。”
+
+记者走访时发现，若乘客从第三搭客大厦入境大厅45号到48号行李传送带出来，前往巴士和迷你巴士的上车点，绕过整修区域，前后需近六分钟。
+
+乘客祖玛利亚（64岁）受访时说，她们一家七口人，行李很多，所以才乘坐迷你巴士，岂料上车点非常远，感觉很不方便。“以前从出口处就可以上车了。”
+
+另一名迷你巴士女乘客也同样指出，相比德士的上车点，迷你巴士的上车点太远了。
+
+完整报道，请翻阅2026年12月20日的《新明日报》。
+
+標籤：第三搭客大厦、巴士、民生民声
+
+
+---
+### 保安公司疑欠薪1.9万元 11保安员陷困境
+
+*2026-12-20 14:44｜管雅凡*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8c0e345275f18dc6516c60bbb410e98820a91f1c72a59752debeec4fc7773fda%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公司牌匾被一个看似鸟笼的物体和布遮挡。 （取自Stomp）</em></p>
+
+保安公司疑拖欠超过1万9000元薪水，11名保安受影响。保安业雇员联合会指出，高度重视事件，正在提供协助。
+
+涉事的是保安公司Eagle I Security Services，近日传出欠薪风波，一名前员工哈里（57岁）告诉《新明日报》，公司拖欠员工超过1万9000元的薪资，令受影响员工陷入困境。
+
+哈里说，共有11名保安没有收到原定于12月7日发放的11月份薪水。
+
+根据文件记录显示，保安公司拖欠这些员工的薪资总额至少达1万9779.61元，有一些甚至还被拖欠公积金。
+
+哈里指出，欠薪问题似乎波及整个公司，包括在乌节路百利宫执勤的保安。他说，自己之前曾在盛港嘉园公寓执勤，所以掌握了此处保安被欠薪的相关文件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77041097d990127177edb0a5ab6fd2e3af3430e3dcef8638de5ea66191569b66&q=75"></div><p align="center"><em>两家公司拖欠约240名客工薪资 人力部展开调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa01659448bf15ff12fc895cf385f99b082b277553d690b522368a2ec48dac161&q=75"></div><p align="center"><em>承认欠薪安排超长工时等 大士尘爆案Stars工程再罚3.8万元</em></p>
+
+截至12月18日，受影响的员工仍未收到薪水。
+
+哈里说：“其中一名员工曾设法联系上公司的一名高管，对方称由于‘税务问题’，公司账户已被冻结，因此无法支付拖欠的薪资。”
+
+针对欠薪一事，哈里也在Stomp上揭露了情况。根据《海峡时报》报道，Eagle I Security Services将于12月22日面控，预计将对相关罪行认罪。
+
+《新明日报》已就此事联系人力部（MOM）和Eagle I Security Services，了解更多信息。
+
+保安业雇员联合会（简称USE）在脸书发文，称已知晓这起事件并高度重视。
+
+“按时发薪对保安及其家人的生计至关重要。自12月初以来，我们一直为受影响保安提供协助，包括就索薪提供指导、与劳资政纠纷调解联盟（TADM）合作促进索赔，以及为需要调解协助的工会会员提供支持。”
+
+USE也呼吁尚未提交索薪申请的其他受影响保安，发送电邮至use@ntuc.org.sg寻求协助。
+
+完整报道，请翻阅2026年12月20日的《新明日报》。
+
+標籤：保安、保安人员、拖欠工资、民生民声
 
 
 ---
 ### 青年Telegram接打抢“工作” 伙同三人抢走14万元
 
-*2026-12-20 14:16*
+*2026-12-20 14:16｜李耀文*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F54b357812c5f582e150e389568b2b097e1bd9efad057e52618bf1ea0fe4f31ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>抢劫案发生在巴耶利峇中心一带。 （档案照片）</em></p>
 
-繁
+青年为赚快钱通过Telegram接下打抢的“工作”，连同三同谋抢走男子14万元，其中一同谋分得4500元后用赃款买苹果手机，但只享用一天便遭警方逮捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 1: Zaobao</em></p>
+被告是一名18岁的青年，面对33项包括抢劫、无照驾驶、以及蓄意重伤等控状。他承认其中八项，余项待法官下判时一并考虑。由于被告犯罪时未满18岁，受儿童与青少年法令保护，媒体不得报道任何会泄露他身份的资料。
 
-订阅
+案情显示，涉案四人是被告和同谋欧勤睿（18岁）、诺纳加（Noor Najat bin Alwi，27岁）及莫哈默佐法汉（Muhammad Dzoulfarhan bin Jazal，25岁）。
 
-* * *
+欧勤睿今年7月间，加入一个名为“Fastcash SG”的Telegram群组，想找高酬劳的工作。8月9日早上，他在群组看见有人找人打抢一名男子。
 
-以色列大选
+欧勤睿“应聘”成功后，取得受害者会在哪个时间出现及地点等详情，之后将资料发给诺纳加，让后者完成工作任务。
 
-发布/2026年12月20日 14:16
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F69dd794a79a493b5b39f3014368fd54859dc668ea255db2439b3136a802a8f15&q=75"></div><p align="center"><em>抢女游客万元财物 狮城男吃牢饭</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf090f17a3845b82155c89ecb0effb74f77242ed324a9eb0117538e4714b397e&q=75"></div><p align="center"><em>19岁男子持刀闯便利店 抢劫不果挥刀划伤收银员双臂</em></p>
+
+诺纳加则找来被告和莫哈默佐法汉一同干案，三人当天搭私召车到巴耶利峇中心（Paya Lebar Quarter）。途中，诺纳加出示19岁受害者资料，让另外两人去找受害者。
+
+三人抵达目的地后，看见受害者提着一个包包经过，随即尾随他。紧接着，被告突然走到受害者面前，要对方交出包包，发现受害者没听懂，于是试图抢走包包。
+
+受害者极力反抗，大喊救命，还想逃跑，结果被诺纳加和莫哈默佐法汉推到墙角，踢了胸膛。
+
+被告与同谋这时发现包包拉链被扯开，立刻伸手抢走受害者的上衣、耳机和一叠现金。
+
+三人接着逃到附近的回教堂，然后搭车回诺纳加的家。
+
+经点算后，他们发现抢来的现金共有14万元。
+
+被告分得4500元、莫哈默佐法汉分得4000元、欧勤睿分得3万6000元、诺纳加分得9万4500元。
+
+警方在接获受害者报案后，案发隔天将被告逮捕归案，并起获2450元和一部苹果手机。手机是被告用赃款买的。
+
+法官在被告认罪后，令控方准备报告，看他是否适合被判入青年改造所，案展明年1月25日下判。
+
+完整报道，请翻阅2026年12月20日的《新明日报》。
+
+標籤：民生民声、抢劫、Telegram、蓄意重伤他人、儿童与青少年法令、青少年
 
 
 ---
 ### 健走遭四水獭“突袭” 六旬叔双腿缝20针
 
-*2026-12-20 14:14*
+*2026-12-20 14:14｜王佳慧*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F1ee4cfdb41cd686878de53a2f2849c5a2281b599a2313c4f260c36904adeca3a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朴有镇突然遭四只水獭袭击，双腿被咬约10至20口，其中五处伤口较深。 （受访者提供、示意图）</em></p>
 
-繁
+六旬韩国叔在沿海岸边的步道健走时，被四只水獭从后方“突袭”狂咬10多下，紧急送院后双腿缝了约20针。其中约五处较深的伤口还得通过麻醉动手术缝合，如今仍在康复中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+这起水獭伤人事件发生在本月3日晚上8时30分左右，地点是圣淘沙升涛湾（Sentosa Cove）沿海岸边。伤者是66岁的新加坡永久居民朴有镇（译音）。
 
-订阅
+他受访时绘述，当晚如常在住家附近的海岸步道（brisk walk）健走，期间边走边讲电话，突然感觉一只脚被咬，他原本以为是没拴绳的小狗，停步转身想提醒狗主人，却发现“肇祸者”是四只体长约一米或以上的水獭。
 
-* * *
+“它们狠狠地咬我的双腿，从脚踝一直咬到大腿，我试图后退并自卫，但水獭没有停下。后来，我踢脚驱赶，再趁机跑开。”
 
-以色列大选
+途中，朴有镇提醒其他行人小心水獭时，被告知自己身上都是血，回到住处后向保安求助，对方随即通知护林员并叫来救护车。
 
-发布/2026年12月20日 14:14
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F525ed4a2689d132944277bbf4a99d6dabc84a8e7f2fe2b30201321ca9e7ca162&q=75"></div><p align="center"><em>闻沙爹香而来？水獭家族“快闪”老巴刹 翻滚卖萌食客抬脚让路</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F4140786c749b67eb3b9c61b2f1bf3529b430368f57c5003ed2ee540419d9db50&q=75"></div><p align="center"><em>水獭闯金文泰公寓 “包场”畅游20分钟</em></p>
+
+他原想回家清洗伤口，但被告知须留在原地等候。救护员到场后为他包扎双腿并将他送院。
+
+朴有镇说，双腿被咬约10至20口，其中五处伤口较深，当时是有些许疼痛，更担心的是狂犬病和伤口感染。
+
+他原想缝合后就回家，但急诊医生曾处理过类似病例，建议拍X光片，检查伤口内是否有断齿或其他异物残留，以防引发严重感染，甚至截肢。由于X光片显示异常，他因此得留院。
+
+隔天，他在伊丽莎白医院接受全身麻醉手术，五处较深的伤口经彻底清创和冲洗后缝合，直至6日才出院。这些伤口相信将留下永久性疤痕。
+
+他透露，多数咬伤已开始愈合，但最深的一处仍会渗出液体，医生已给他开了第三种抗生素，他也接种了破伤风和狂犬病疫苗，目前仍每天查看伤口，希望两周后能拆线。
+
+朴有镇说，事发后有朋友提醒，若涉及的是年幼孩子或宠物，后果可能致命，而他常见家长或帮佣一边聊电话，一边让孩子在附近跑动，所以希望公开个人经历，提醒大家留意这些水獭。
+
+“即使没去招惹它们，也可能遭到袭击。我被袭击了30秒，就伤成这样。”
+
+圣淘沙发展局（SDC）会加强涉事地段的巡逻，并已采取多项预防措施。
+
+发言人受询时说，已获悉这起事件，随即在事后跟进情况，与该居民了解其康复和健康状况。“访客和居民的安全，对我们而言至关重要。”
+
+发言人也说，圣淘沙是多种野生动物的栖息地，其中包括水獭。“负责监测岛上野生动物的管理团队将加强该区域的巡逻，一系列预防措施已到位，包括增设更清晰的指示牌及改善照明设施。”
+
+海滩的救生员瞭望塔及相关地点也设置了公告，指导访客和居民在遇到包括水獭在内的任何野生动物时如何应对。同时，岛民也会获取额外的指导信息。
+
+当局提醒，访客和居民若遇到水獭等野生动物，切勿靠近，并在安全的距离范围观察。若水獭造成任何滋扰，可致电1800-RANGERS (7264377) 联系圣淘沙护林员。
+
+完整报道，请翻阅2026年12月20日的《新明日报》。
+
+標籤：民生民声、圣淘沙、水獭
 
 
 ---
 ### 宜家第三方供应商遭入侵 本地部分顾客资料外泄
 
-*2026-12-20 13:50*
+*2026-12-20 13:50｜谢慧平*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F805fae934ebcb0b4359295cb272ecb4b3f37d429dce946a59e468dee7ed7819a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>宜家（IKEA）发给顾客的电邮显示，公司星期一（12月14日）接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，导致部分顾客的资料被下载。 （档案照片）</em></p>
 
-繁
+瑞典家具品牌 宜家 的第三方服务供应商遭入侵，导致本地部分顾客的 个人资料 外泄，包括电邮地址和订单资料等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+宜家（IKEA）发给顾客的电邮显示，公司星期一（12月14日）接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，导致部分顾客的资料被下载。
 
-订阅
+外泄的资料包括顾客的名字及姓氏的首字母、电邮地址、所在国家、所撰写的产品评论、评分及评分日期，以及宜家订单的编号和日期。
 
-* * *
+宜家强调，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭访问或泄露。不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实的订单资料，也不应轻信。如有疑问，应通过官方渠道核实。
 
-以色列大选
+宜家说，公司已向有关当局通报事件，目前正检讨Yotpo提供的服务，并采取额外安全措施。公司强调重视顾客个人资料的保护，并对事件造成的不便致歉。
 
-发布/2026年12月20日 13:50
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1&q=75"></div><p align="center"><em>曾兄弟集团遇网安事故 约8万客户个资或外泄</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9c4b054d4726450c37a81bf433ba719396039a61093193562545568c892d3e9&q=75"></div><p align="center"><em>Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能</em></p>
+
+《联合早报》正向宜家和个人资料保护委员会了解更多详情。
+
+標籤：宜家、个人资料、网络攻击、网络安全
+
+
+---
+### 中国国家文物局原副局长胡冰被查
+
+*2026-12-20 16:25｜联合早报*
+
+中国国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中共中央纪委国家监委纪律审查和监察调查。
+
+中央纪委国家监委网站星期天（12月20日）发布上述消息。
+
+公开资料显示，胡冰1962年1月出生，今年64岁，籍贯山西永济，2018年6月出任国家文物局党组成员、副局长，2022年5月卸任。胡冰此前长期在组织和信访系统任职，曾任中组部办公室主任、国家信访局党组成员等职务。
+
+卸任国家文物局副局长后，胡冰继续参与文博领域工作。包头新闻网2024年12月的一篇报道介绍他为“国家文物局原副局长、中华文物交流协会负责人、中华文物交流协会文博书画院院长”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccfe2288d1098c300d47bd6c071590da168f82e3c8c6d77cec185b277961dadc&q=75"></div><p align="center"><em>71岁首都博物馆原党委书记郝东晨被查</em></p>
+
+南博文物流失处理：原院长徐湖平被判刑三年、罚款20万
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66e7dfb635fd3c397635f216340cca0c641a41780e6635191a5fb54316636202&q=75"></div>
+
+標籤：文物、反腐、中国
 
 
 ---
 ### 中国明年将实施更加积极有效的财政政策
 
-*2026-12-20 15:34*
+*2026-12-20 15:34｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9f108423ef88e5d8937c00491208b7c424c1126ae62892f85b3fc2a00f58a90%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共中央财办分管日常工作的副主任、中央农办主任韩文秀指出，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，就业结构性矛盾突出。图为中国一招聘会现场。</em></p>
 
-繁
+中共中央财办分管日常工作的副主任、中央农办主任韩文秀说，中国2027年将实施更加积极有效的财政政策，从量和质两方面更好发力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+综合新华社、央视新闻等报道，第18届中国经济年会星期天（12月20日）在北京举行。
 
-订阅
+韩文秀在会上说，财政政策要更加积极有效，既要保持必要的财政支出强度，合理安排财政赤字率和债务规模，适当增加财政支出，加强对重点领域的支持；也要提高财政政策效果，把钱花在刀刃上，提高资金使用效率和效益，增强财政政策对经济增长的撬动、风险化解的支撑，以及对基本民生的保障。
 
-* * *
+韩文秀重申，地方政府隐性债务须在2028年底之前清零，地方政府融资平台则须于明年6月底前退出。要严防新增隐性债务、虚假化债、变相举债，建立健全政府债务管理长效机制。
 
-以色列大选
+同时，地方政府融资平台退出后遇到转型难的问题，要优化完善相关的金融支持政策。
 
-发布/2026年12月20日 15:34
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb&q=75"></div><p align="center"><em>中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调</em></p>
 
-小 标准 中 大
+韩文秀指出，今年中国经济运行总体平稳，稳中有进，经济增长速度位居主要经济体前列。
+
+他举例说，物价出现温和回升，包括居民消费价格指数（CPI）、工业生产者出厂价格指数（PPI）和国内生产总值平均指数均有所上涨，有利于改善企业效益，有利于居民和财税增收。他还说，加上人民币汇率有序升值，中国经济的国际地位持续上升。
+
+在政策协调方面，韩文秀说，慎重出台有收缩效应的增量政策，及时评估和优化有明显收缩效应的存量政策。涉企重大政策调整，要充分听取地方和企业的意见，留出合理过渡期，防止出现政策“打架”“急转弯”“翻烧饼”等情况。
+
+韩文秀也指出，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业岗位不多，就业结构性矛盾突出。
+
+政府将加强对人工智能就业影响的监测评估和有效应对，大力支持中小微企业和服务业发展，充分发挥中小微企业和服务业吸纳就业的重要作用。
+
+房地产方面，韩文秀说要推动项目公司制、主办银行制、现房销售制等基础制度平稳落地，打通住房卖旧买新通道，鼓励地方探索城市更新可持续发展模式，努力稳住房地产市场。
+
+中国决策层已明确提出，明年要坚持内需主导，提振消费、推动投资止跌回稳。货币政策方面，将继续实施适度宽松的政策，运用降准、降息等工具，保持流动性充裕。
+
+標籤：财经看点、中国经济
+
+
+---
+### 澳门特首：将把维护国家安全摆在首位
+
+*2026-12-20 15:00｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd486093877be147fcdccc81aab204671091d72ef5d4a752907f4cebe8490ef3a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳门政府星期天（12月20日）举行庆祝澳门特别行政区成立27周年招待酒会，澳门行政长官岑浩辉在会上致辞时表示，将坚持底线思维，把维护国家安全摆在首位。 （澳门特区政府入口网站）</em></p>
+
+星期天（12月20日）是澳门回归中国27周年，澳门行政长官岑浩辉表示，将坚持底线思维，把维护国家安全摆在首位，并称只要坚守“一国”之本、善用“两制”之利，坚持“爱国者治澳”原则，澳门就能不断释放制度优势。
+
+据澳门特区政府入口网站消息，澳门政府星期天举行庆祝澳门特别行政区成立27周年招待酒会。酒会上午9时30分在中国与葡语国家商贸合作服务平台综合体举行，全国政协副主席、澳门前特首何厚铧等人出席。
+
+岑浩辉致辞时表示，27年的实践充分证明，只要坚守“一国”之本、善用“两制”之利，坚持“爱国者治澳”原则，澳门就能不断释放制度优势，在大变局中行稳致远，奋力开创具澳门特色“一国两制”事业高质量发展的新局面。
+
+岑浩辉称，当前世界格局深刻演变，机遇与挑战并存，必须以长远眼光识变、科学施策应变、主动作为求变，牢牢把握国家发展战略带来的历史机遇。
+
+他说，将坚持底线思维，把维护国家安全摆在首位，统筹安全与发展。坚持和完善行政主导，持续深化公共行政改革，加快法律体系更新，锻造廉洁、高效、有为的服务型政府。坚定经济适度多元核心目标不动摇，持续攻坚破局，用好政府引导基金、重点工程项目两大抓手。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa28b5a7c18b81d90913dd11dd17f0840ac929ba6a48be24fd6018374da23e634&q=75"></div><p align="center"><em>台陆委会报告指首例国安案引发言论自由担忧 澳门批造谣抹黑</em></p>
+
+台湾陆委会上星期五（12月18日）发布报告指出，澳门政府推动“社团法律制度”修订，将国家安全列为社团运作及设立准驳的重要审查标准；“天眼”系统及相关智能通关措施持续增设，令政治监控疑虑难消，国家安全已成澳门社会运作重要准则。
+
+標籤：澳门、国家安全
+
+
+---
+### 郑丽文：国民党有完整制度 不是一人说了算
+
+*2026-12-20 13:51｜联合早报*
+
+国民党立法院党团早前要求党中央尽早确定2028年总统候选人，引发架空党主席郑丽文的猜测。郑丽文星期天强调，国民党有完整的制度、党章和决策系统，“不是一人说了算，也不是谁要怎样就能怎样”。她并说，明年的总统及立委候选人提名都将依循制度。
+
+郑丽文星期天（12月20日）在脸书发文称，她星期六（19日）到台中召开检讨会议及感恩茶会。她说，此次“九合一”地方选举，全台湾在开票后最关注的，就是国民党在台中的败选。“我们必须面对败选的结果、检讨原因，对的部分继续做，错的部分赶快改。”
+
+郑丽文说，她上星期三（16日）在国民党台中市党部与台中市长卢秀燕等人进行了近一小时的谈话，并称与卢秀燕有多年交情，两人念兹在兹的都是选后的团结。
+
+郑丽文说：“当天的谈话气氛很好，我们也希望继续延续下去，经常聚会、经常沟通……有事一定要直接沟通。”
+
+即将卸任台中市长的卢秀燕，被外界视为国民党2028年总统选举的热门人选之一；由她主政八年的台中市，在此次“九合一”地方选举中意外“蓝转绿”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25&q=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
+
+谈及接下来的选举布局，郑丽文说，她从竞选国民党党主席开始就一再强调，国民党不能再有“酱缸文化”，不能有私心、私相授受，也不能黑箱作业，一切一定要回归制度、遵守制度。
+
+郑丽文强调，国民党是个大党，有完整的制度、党章和决策系统，不是一人说了算，也不是谁要怎样就能怎样，都必须遵守制度。
+
+她进一步说：“这次县市长的整体提名是如此，明年不管是总统或立委的提名，也都会如此，大家不需要有其他不必要的想像和担忧，只要一切回归制度，就能够营造更大的团结。”
+
+她也呼吁国民党党内在检讨败选原因时就事论事，不找战犯、不推诿、不卸责，共同承担责任，并立即进入备战状态。
+
+综合台湾《联合报》《风传媒》报道，国民党立法院党团上星期三（12月16日）发表共同声明，要求党中央推动蓝白合作、在明年3月中旬前确定总统提名人选，并让总统候选人参与决定不分区立委名单。此举被外界解读为试图削弱郑丽文的提名权。
+
+標籤：国民党、郑丽文
 
 
 ---
 ### 香港IPO热潮退烧 逾600家企业上市申请待审批
 
-*2026-12-20 13:31*
+*2026-12-20 13:31｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc51b992a1fe0ab69211d0548c4230dba9b5f5ae6b8a6e3247416bc42e85a66fe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>彭博社数据显示，香港近年来最大规模的IPO（首次公开售股）热潮正在降温。图为12月11日，香港交易及结算所标识。 （彭博社）</em></p>
 
-繁
+香港近年来最大规模的IPO（首次公开售股）热潮正在降温。随着人工智能（AI）交易热度减退，加上监管审查趋严，外界关注香港能否延续复苏势头，继续巩固其作为全球上市集资中心的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+根据彭博汇编的数据，香港今年IPO集资额达528亿美元（687.8亿新元），创2010年以来新高。若计入配股和大宗交易，总集资额接近1000亿美元，略低于2021年创下的1125亿美元纪录。
 
-订阅
+然而，这股热潮如今已明显降温。报道称，本季度至今，IPO集资额从上一季度的224亿美元骤降至略高于30亿美元，上市宗数也创2012年以来同期最低。年内集资额最大的10宗IPO中，有九家公司的股价目前低于发行价。
 
-* * *
+报道认为，这波行情逆转，意味着香港明年的上市集资环境面临更大挑战。
 
-以色列大选
+目前有超过600家公司已向港交所提交上市申请，仍在等待审批。但随着股价估值下跌、投资者选股趋于审慎，以及监管审批速度放缓，企业要成功上市集资变得越来越困难。
 
-发布/2026年12月20日 13:31
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6387eff150f487f669de0c4e2b60168bcad6f1a7518d0dd335c7a40b19d63a&q=75"></div><p align="center"><em>戴庆成：亮丽数据背后的香港“K型经济”</em></p>
 
-小 标准 中 大
+报道指出，尽管中国大陆市场出现大型集资交易，印度也迎来创纪录的一年，香港今年仍以集资额稳居亚洲第一，全球排名仅次于美国。
+
+目前排队等待上市的企业中，包括中国一些大型AI企业。潜在上市企业包括月之暗面、百度旗下AI晶片公司昆仑芯、阿里巴巴旗下晶片公司平头哥，以及光模块制造商新易盛。
+
+科技行业以外，潜在上市企业还包括种子和农药公司先正达集团，以及可持续燃料生产商怡斯莱。
+
+標籤：香港、IPO、财经看点
 
 
 ---
 ### 黄国昌连任民众党主席：吹响迎向2028集结号角
 
-*2026-12-20 13:00*
+*2026-12-20 13:00｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F554c65bc951cb875f3a3f39c49817b44fa31f5db96dc7dae944d56b53aa30192%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾民众党星期六（12月19日）举行党主席选举，现任主席黄国昌成功连任。他当天在脸书发文称，此次选举结果是民众党“正式吹响迎向2028、开创新局的集结号角”。 （黄国昌脸书）</em></p>
 
-繁
+台湾民众党星期六（12月19日）举行党主席选举，现任主席黄国昌成功连任。黄国昌说，此次选举结果是民众党“正式吹响迎向2028、开创新局的集结号角”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+台湾预计将在2028年1月举行总统选举。
 
-订阅
+综合《联合报》、三立新闻网等报道，民众党星期六举行党主席及党员代表选举，以党员网络投票方式进行。选举结果当天傍晚6时公布，作为唯一登记参选人的黄国昌，以6141票成功连任党主席。
 
-* * *
+黄国昌去年与前立委蔡壁如竞逐党主席时，以8903票胜出，比此次获得的票数多2762票。
 
-以色列大选
+黄国昌星期六在社交媒体脸书发文，感谢每一名投票的党员再次将信任托付给他，并称自己深感荣幸，也更加明白肩上的重任。“今天的选举结果，是台湾民众党正式吹响迎向2028、开创新局的集结号角。”
 
-发布/2026年12月20日 13:00
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7e4af6ef5ced6035e0c918bd47671bb049c0b70d1414c2a0e766463390143bb&q=75"></div><p align="center"><em>李四川延揽民众党秘书长担任新北副市长</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99&q=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
+
+黄国昌也说，他将延续民众党创党主席柯文哲教导的科学、理性、务实精神，以最谦卑的态度聆听人民的声音、倾听基层的需要，带领团队继续前行、实现目标。
+
+《太报》报道称，在黄国昌领导下，民众党在今年“九合一”地方选举中拿下34席地方议员，较2022年的14席大幅增加，并可在台北、新北、台中、新竹县、新竹市及彰化县等六个县市成立议会党团，进一步扩大地方政治版图。
+
+標籤：民众党、黄国昌
 
 
 ---
 ### 中国股市大跌 华尔街看涨预期落空
 
-*2026-12-20 12:01*
+*2026-12-20 12:01｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0d6e96ad5855d840142da4c5d0b90cc86d718bb25449a0ee8bf8887bbac6349%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月8日，民众在上海外滩与外滩金融牛雕塑合影。 （法新社）</em></p>
 
-繁
+摩根大通、高盛和摩根士丹利今年初均预计，中国股市今年有望上涨多达20%。然而，MSCI中国指数迄今已大跌23%，沪深300指数也下跌14%，使中国股市成为全球表现最差的股市之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+据彭博社报道，支撑上述乐观预期的诸多利好因素并未兑现。房地产市场持续低迷，抑制消费；激烈的价格战削弱企业盈利能力；虽然中国已跻身人工智能（AI）强国之列，但这一发展尚未带来许多人期待的企业盈利增长。
 
-订阅
+尽管如此，上述三家投行仍预计中国股市明年将上涨。虽然它们已调低预期，但分析师仍寄望于较低的股票估值、投资者持仓水平下降，以及北京提振股市的举措，推动市场回暖。
 
-* * *
+这些投行的看涨态度，与全球投资者日益加深的疑虑形成鲜明对比。美国银行12月发布的基金经理调查显示，做空中国股票连续第二个月成为市场上最拥挤的交易之一，中国经济陷入衰退也再次被视为潜在的尾部风险。
 
-习特会
+这种分歧凸显了投资者在中国市场长期面临的一个更深层次的难题：中国产业和技术领域取得的进展，难以转化为股东回报。
 
-发布/2026年12月20日 12:01
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66a47e2ea12bc63bf0bb942657133c1f2ca8e5f7203e32c57caf56fedffc9895&q=75"></div><p align="center"><em>中国国家队资金11月买入创纪录规模ETF 加码遏制跌势</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951b1336fb82c34062e77e51fb7edc8c315c1f3bd46c2c4fd8335c3232c306fb&q=75"></div><p align="center"><em>官方称“稳股市就是稳预期”释强烈支持信号 A股重回3600点</em></p>
+
+具体预测来看，三家投行为2027年底设定的股指目标，均低于此前为2026年底设定的目标。即便如此，根据三家投行的最新预测，以上星期五（12月18日）亚洲时段傍晚前的指数水平计算，沪深300指数明年有望上涨约13%至20%，MSCI中国指数则有望上涨约18%至32%。
+
+看好中国股市反弹的依据，很大程度上在于今年股市大跌带来的投资机会。股票估值更具吸引力，市场杠杆水平也有所下降。市场还预期，有官方背景的“国家队”资金将有助于限制股市跌幅，尤其是在明年下半年中共重要会议召开前。
+
+不过，即使北京有意干预股市，也无法保证市场持续回暖。中国官方11月27日罕见地在盘中发表声明，承诺进一步发挥“国家队”的稳市作用，但沪深300指数自那以来已下跌1.8%。
+
+投资者也普遍认为，只要中国经济仍有望实现官方相对温和的增长目标，北京就不太可能推出大规模财政刺激措施或采取激进的货币宽松政策。
+
+標籤：中国股市、中国经济、财经看点
 
 
 ---
 ### 中国多地最低气温较历史同期偏低7摄氏度以上
 
-*2026-12-20 11:32*
+*2026-12-20 11:32｜联合早报*
 
-简
+受冷空气影响，预计星期天（12月20日）上午8时至星期二（22日）上午8时，中国多地最低气温较历史同期偏低7摄氏度以上。
 
-繁
+据央视新闻报道，中国中央气象台星期天上午6时发布大风蓝色预警、低温黄色预警。预计星期天上午8时至星期一上午（21日）8时，新疆南部山区、西藏中西部、青海南部、川西高原西部、内蒙古中东部、浙江沿海、广东沿海、广西沿海等地部分地区将有4至6级风、阵风7至9级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 1: Zaobao</em></p>
+受冷空气影响，预计星期天上午8时至星期二上午8时，新疆北部、西北地区中东部、东北地区北部和东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5摄氏度以上。其中，新疆北部、甘肃南部、川西高原北部、湖北西部、安徽中南部、浙江东部和西北部、云南西北部、贵州南部、湖南东部、江西南部、广西中东部、广东北部、福建西南部等地部分地区偏低7摄氏度以上；最低气温0摄氏度线将位于云南北部、贵州南部、广西北部至广东北部、福建南部一带。
 
-订阅
+据新华社早前报道，12月以来，中国中东部迎来两轮寒潮，全国电力负荷迅速抬升，相隔一周连续迈过13亿千瓦、14亿千瓦大关。中国国家能源局最新数据显示，上星期二（12月15日）全国最大电力负荷达到14.53亿千瓦，今冬首次突破历史度冬极值。
 
-* * *
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed36a72e2629fed494f9e637c0b7ea1c2849eed27e96dbf268746975ab62a6f8&q=75"></div><p align="center"><em>中国南方多地大到暴雪 武汉降雪刷新历史65年来最大</em></p>
 
-以色列大选
-
-发布/2026年12月20日 11:32
-
-小 标准 中 大
+標籤：气温、中国
 
 
 ---
 ### 中信证券：国家队调整护市策略 转向小额高频买入
 
-*2026-12-20 11:24*
+*2026-12-20 11:24｜联合早报*
 
-<div align="center"><img src="https://www.zaobao.com.sg/news/china/story20261220-10180729"></div><p align="center"><em>Image 4: ComScore Observer</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda6a5abe8365b06a74ed0013f81496915683263e379f0829e2f14eb084630f1b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国证券机构中信证券称，中国国有背景资金近期改变股市护盘方式，转向规模较小、频率更高的买入操作，并更多买进小型股。 （中新社）</em></p>
 
-简
+中国证券机构中信证券称，俗称“国家队”的中国国有背景资金近期改变股市护盘方式，转向规模较小、频率更高的买入操作，并加码买进小型股。
 
-繁
+彭博社报道，中信证券分析师张铭楷等在一份报告中称，这一策略转变出现在11月27日。当天，中国国务院罕见在盘中发声，要求加力发挥“国家队”稳市作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 5: Zaobao</em></p>
+报告称，11月27日至12月15日期间，“国家队”在进场护盘的交易日，平均每天买入109亿元人民币（约21.2亿新元），较10月14日至12月15日期间的日均买入额低约40%，进场频率却明显提高。11月16日至26日间，“国家队”日均买进金额一度高达309亿元人民币。
 
-订阅
+报告也指出，11月27日以来，“国家队”投资范围也从沪深300指数交易所挂牌基金（ETF）扩大至更多小盘股和成长型基金。
 
-* * *
+报告指出，调整后的策略与本轮入市初期有所不同。此前，“国家队”主要在市场跌幅最大的交易日集中大举买入，避免市场下跌与流动性收缩相互强化，形成恶性循环。
 
-字述一年2026
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951b1336fb82c34062e77e51fb7edc8c315c1f3bd46c2c4fd8335c3232c306fb&q=75"></div><p align="center"><em>官方称“稳股市就是稳预期”释强烈支持信号 A股重回3600点</em></p>
 
-发布/2026年12月20日 11:24
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66a47e2ea12bc63bf0bb942657133c1f2ca8e5f7203e32c57caf56fedffc9895&q=75"></div><p align="center"><em>中国国家队资金11月买入创纪录规模ETF 加码遏制跌势</em></p>
 
-小 标准 中 大
+本轮买入行动中，“国家队”累计买入7490亿元人民币，超过上一轮2025年4月入市时买入的2090亿元人民币。
+
+分析团队认为，此策略调整使大盘拉回幅度渐次收窄，底部区间逐步抬高，护盘作用正由短期的“托底”转化为市场内在的“筑底”。最新一轮干预也帮助中国股市抵御全球股市抛售潮的冲击。
+
+標籤：财经看点、中国股市
 
 
 ---
 ### 英媒：《沙丘3》发行商致歉信 真实性有待确认
 
-*2026-12-20 10:28*
+*2026-12-20 10:28｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac412eb330402616442906c5920443d7b728f7474b3f658866f441f6a556c5f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>好莱坞科幻电影《沙丘3》疑因服饰设计灵感与达赖喇嘛有关，其中国首映礼及多场提前点映取消。图为12月19日，人们走过北京一家影院外的电影《沙丘3》海报。 （路透社）</em></p>
 
-繁
+好莱坞大片《沙丘3》疑因服饰设计灵感涉及达赖喇嘛，在中国的首映礼及多场提前点映取消。英国媒体此前报道称，影片中国发行商已就服装设计师的相关言论致歉，但随后更正报道，指出有关道歉信的真实性仍有待确认。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+《沙丘3》服装设计师韦斯特上周在访谈中称，男主角僧袍式服饰的设计灵感源自西藏精神领袖达赖喇嘛。北京视达赖喇嘛为“从事反华分裂活动的政治流亡者”。
 
-订阅
+英国广播公司（BBC）星期六（12月19日）报道，《沙丘3》中国发行商传奇东方（Legendary East）发表声明说，公司对一次采访引发的误解表示遗憾，并称相关说法属于“个人艺术诠释”，不代表电影的立场或内容。声明还说，公司始终尊重中国的法律法规、文化传统和观众感受，高度重视中国市场，并将以最大的诚意处理此事。
 
-* * *
+不过，BBC星期天（20日）更新上述报道并刊发更正声明，称因编辑过程中出现错误，此前根据一封据称来自发行商、但未经核实的道歉信作出报道。声明称，这封道歉信的真实性仍有待确认。
 
-以色列大选
+目前，原定于周一（21日）及周二（22日）举办的中国首映礼，因活动安排调整已全部取消。电影导演丹尼维勒纳夫（Denis Villeneuve）原定飞往中国出席首映礼。
 
-发布/2026年12月20日 10:28
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814&q=75"></div><p align="center"><em>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</em></p>
 
-小 标准 中 大
+中国多个城市的电影院也已取消《沙丘3》提前点映场次。不过，目前仍可购买电影正式上映后的门票。
 
-
----
-### 知情人士：高通全球裁员或波及7%中国区员工
-
-*2026-12-20 09:19*
-
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月20日 09:19
-
-小 标准 中 大
+標籤：达赖喇嘛、美国、好莱坞电影
 
 
 ---
-### 俄称乌克兰再次袭击克里米亚大桥 铁路交通中断
+### 印度煤矿爆炸已致42死 军方潜水员加入搜救
 
-*2026-12-20 15:21*
+*2026-12-20 16:47｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6bbb02d31557f8e3e44394ee98a29369945429a87af98eb43010a7ff2757515a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月19日，一名印度国家灾难应急部队（NDRF）成员穿戴潜水装备，准备搜救被困矿工。 （路透社）</em></p>
 
-繁
+印度 一座煤矿一星期前发生爆炸，已造成42名工人死亡，成为印度近年来最严重的矿难之一。由于矿井内积水严重影响搜救，印度军方潜水员星期天（12月20日）加入搜救队伍，在矿井内展开搜寻工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+法新社报道，西孟加拉邦的奇纳库里（Chinakuri）煤矿上星期天（13日）因矿井内甲烷气体积聚引发爆炸，导致至少58名工人被困井下。目前搜救人员迄今已打捞出35具遗体，已确认42人死亡。
 
-订阅
+拥有事发煤矿的东方煤田公司董事库马尔说，严重积水一直阻碍着搜救行动。“积水使遗体打捞工作变得极其困难。我们正请求军方潜水员协助这项工作。”
 
-* * *
+当局将这次行动定性为救援行动，但也坦言，由于井下有毒气体浓度致命，找到幸存者的机会“微乎其微”。
 
-习特会
+西孟加拉邦首席部长阿迪卡里（Suvendu Adhikari）星期六（19日）说，地下隧道的积水使救援和打捞工作极具挑战性。他说：“现场仍有大量积水。一旦抽干积水，我们将根据前线救援队的报告提供进一步消息。”
 
-发布/2026年12月20日 15:21
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff40afecb71c0a1c15684cbd14aaa2d42c762eb96affc8dbc26896b027fa7510f&q=75"></div><p align="center"><em>印度煤矿爆炸致33死 逾20矿工仍下落不明</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ec61eda44af99987922d1c0d334a3731b55ae30dc8cee0043b318dc67c7f734&q=75"></div><p align="center"><em>印度煤矿爆炸死亡人数增至42人</em></p>
 
+印度媒体报道，由于部分工人可能未经登记便下井工作，失踪矿工人数可能高于最初估计。
 
----
-### 问遍AI仍撞同款景点 算法扎堆催生“数码过度旅游”
+幸存者指责煤矿运营商在爆炸前无视关于危险气体浓度的警告。阿桑索尔警察局长库马尔说，负责煤矿运营的一家私营公司迄今已有六人被捕。
 
-*2026-12-20 14:10*
+印度矿难频发，安全法规执行不力往往被指为致命事故的主因。政府数据显示，自2022年以来，印度共发生144起矿难，造成至少172人死亡。上一次重大矿难发生在1995年，当时东部比哈尔邦有64名工人遇难。
 
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 1: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月20日 14:10
-
-小 标准 中 大
+標籤：印度、意外、安全问题、煤矿、搜救
 
 
 ---
-### 古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”
+### 英国“无烟世代”新规明年上路 2009年起出生者终身禁买烟
 
-*2026-12-20 09:05*
+*2026-12-20 16:30｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26f3e83b66a544f8a6583d1bc25f5df260651a436cc37361d8e049b6ade2d443%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国将从明年1月起实施新规，终身禁止2009年及以后出生者合法买烟，图为伦敦一家售卖烟草产品的商店。 （路透社）</em></p>
 
-繁
+（伦敦讯）旨在打造“无烟世代”的 英国 终身禁购烟草新规明年起实施，但这项禁令在当地引发年龄歧视和干预个人自由等争议，并在执行上面临巨大挑战。各国政策专家正密切关注，禁令能否成功降低吸烟率，抑或只是把烟民推向黑市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+从明年1月1日起，2009年1月1日及之后出生的英国人，即便在成年后也不能合法购买烟草。此外，合法购烟的年龄将从现有的18岁提高至19岁，并每年递增一岁。
 
-订阅
+由此，英国将成为全球首个禁止部分成年人购烟的主要国家。目前，马尔代夫是唯一实施基于年龄的禁烟令的国家。
 
-* * *
+这项新规得到英国多个党派，以及约三分之二民众的支持，但也引发了争议。烟草史作家盖特利（Iain Gately）批评：“如果人们没有伤害他人，却因年龄而受到歧视，这是不可取的。”
 
-民生民声
+一些媒体评论指出，目前年轻世代似乎再度流行起吸烟。观察人士认为，这股风气与虚无主义抬头有关，而在 人工智能 （AI）末日论甚嚣尘上之际，年轻人未必会考虑到香烟对他们健康的长期影响。
 
-发布/2026年12月20日 09:05
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4b8d71c136ea51064eb4c8f76ded97cc9485d15deb50c573e33c007287226d3&q=75"></div><p align="center"><em>欧盟同意大幅提高烟草税 电子烟及尼古丁袋首次纳税</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8bb903913f1e69919a921ccaa054b14dbddd77983a29e47fae52c94979b75af&q=75"></div><p align="center"><em>西班牙拟禁止在户外公共场所吸烟</em></p>
 
+如何执行这项禁令是一大挑战。英国税务部门估计，当地约有15%的烟草是通过非法渠道购买的。
 
----
-### 李娅宁：迪拜漫步：敞开的大门与未散的阴霾
+烟草公司警告，非法烟草消费已呈现加速增长之势。据报道，伦敦街头随处可见兜售非法烟草的广告，民众只须通过WhatsApp就能以不到市价一半的价格购买私烟，并享受送货上门的服务。
 
-*2026-12-20 05:01*
+不过，剑桥大学行为科学荣休教授马托（Theresa Marteau）认为，质疑新政策的效果，是烟草业阻止其他国家实施类似措施，保护自身利益的策略。
 
-简
+根据英国政府的模型预测，若不实施这项禁令，到2050年英格兰14岁至30岁人群的吸烟率预计为8%；如果实施禁令，四个预测情景中有三个显示，吸烟率将降到零。
 
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 5: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月20日 05:01
-
-小 标准 中 大
+標籤：英国、吸烟、禁烟、烟草、马尔代夫、禁令
 
 
 ---
-### 中国本土消费品牌崛起 西方奢侈品大牌备感压力
+### 生计与就业成Z世代最大焦虑 气候议题滑落首要关切
 
-*2026-12-19 20:37*
+*2026-12-20 16:22｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb433a3476e02549804ce04068cd0870e92fb702213243827211fe7cba5c3ecb6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月12日，德国法兰克福举行“Z世代掌权”抗议活动，抗议学校经费不足，教育、社会服务、文化和医疗保健预算削减，生活费上涨以及义务兵役制。示威者高举的德文横幅写着“你们夺走权利，我们夺走街头”。 （路透社）</em></p>
 
-繁
+（伦敦／贝尔格莱德／古瓦哈蒂路透电） 瑞典 知名环保少女通贝里如今和全球“Z世代”年轻人一样，关注的议题远不止气候变化。在高生活费、就业不稳、紧缩政策与贪腐问题的多重夹击下，气候议题已从年轻一代的首要关切中滑落。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+23岁的通贝里虽然上个月曾现身土耳其举行的第31届联合国气候变化大会（COP31），但今年早些时候，她也曾随数以万计的愤怒年轻示威者走上法国街道抗议当地教育制度，11月在阿尔巴尼亚参加学生的反贪腐示威。
 
-订阅
+Z世代年轻人曾经将气候问题视为首要关切之一，但在席卷全球的青年抗议与选举浪潮中，他们的关注焦点已远远超出环保范畴。
 
-* * *
+民调机构益普索今年10月和11月在30个国家进行的调查显示，约32%的16岁至34岁受访者将生活费列为最大担忧，远高于2019年的10%；相比之下，仅有13%的这一年龄层受访者把气候变化视为首要关注点，略低于2019年水平。
 
-以色列大选
+益普索公共事务全球首席执行官布里克说：“青年如今关注的是：下周能找到工作吗？能搬出父母家独立生活吗？”
 
-发布/2026年12月19日 20:37
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8c2eb956bcb586ed5fc979d7db3a7a8ba69c4006d67d273d94ce333a7a665b6&q=75"></div><p align="center"><em>法国多地爆发生活费抗议 警方逮捕662人扰乱圣诞购物季</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf43254d59a9d7b8f66622fbb30bdf813ad0134b6ecf2789cdd9ce133f4c0678&q=75"></div><p align="center"><em>从公开恋情到宣布单身 Z世代如何在网上告别前任</em></p>
 
+这股Z世代的不满浪潮自2020年泰国青年走上街头举起三指礼以来持续蔓延，2024年推翻孟加拉国政府领导人，去年撼动尼泊尔与马达加斯加政局。今年，这股浪潮席卷塞尔维亚，拉下长期执政的领导人，随后外溢至阿尔巴尼亚引发学生针对腐败和就业不稳的骚乱。
 
----
-### 菲律宾多地体感高达41摄氏度 气象局提醒防暑
+近期欧洲多地频频发生学生与警察的冲突，让人联想到1960年代末婴儿潮世代主导的大规模学运。然而，与当年规模庞大的年轻一代不同，如今欧洲年轻人仅占总人口的少数，投票参与度也普遍偏低。
 
-*2026-12-20 14:44*
+牛津大学政治经济学家弗兰达斯说：“1960年代和1970年代的年轻人，在政治上的话语权远比今天的年轻人强大。”
 
-简
+由于人口占比处于劣势且投票率偏低，欧洲青年的政治能量正走向分化。在法国，虽然学生迫使政府在教育政策上让步，为明年总统大选的左翼阵营注入活力，但获大批婴儿潮世代支持的极右翼候选人勒庞依然领先。
 
-繁
+伦敦大学学院政治学家马利埃尔认为，唯有大批年轻选民在明年4月和5月踊跃投票，才有望提高左翼胜算。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+在 西班牙 和 德国 ，随着法西斯历史的记忆逐渐淡去，不少年轻人转向右翼。西班牙极右翼呼声党（Vox）在年轻选民占比最高的市镇表现最佳；在德国萨克森—安哈尔特州最近的州选举中，极右翼德国选择党（AfD）获得43%的18岁至24岁选民支持而执政。
 
-订阅
+反观 美国 ，投票站出口民调显示，因不满物价高涨、就业不稳以及总统特朗普 对伊朗开战 ，年轻选民在中期选举中明显左倾。
 
-* * *
+相较于西方社会，Z世代在拥有人口红利的全球南方国家展现出更强的政治冲击力。今年3月，尼泊尔年轻选民将一名36岁的前饶舌歌手推上权力宝座。在印度，青年抗议迫使教育部长引咎辞职。在巴西，总统卢拉今年10月得以惊险连任，部分归功于青年发起的反右翼抗议。
 
-发布/2026年12月20日 14:44
+不过，分析也指出，即便握有人口优势，年轻抗议者要把街头胜利转化为长期治理成果依然举步维艰。
 
-小 标准 中 大
-
-
----
-### 新山男子持疑似手枪物件上街 警方证实为两把玩具枪
-
-*2026-12-20 12:34*
-
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 3: Zaobao</em></p>
-
-订阅
-
-* * *
-
-发布/2026年12月20日 12:34
-
-小 标准 中 大
-
-
----
-### 马国特稿：五场地方选举失利 盟友各有盘算 安华迎战大选还剩多少筹码？
-
-*2026-12-20 05:00*
-
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 5: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月20日 05:00
-
-小 标准 中 大
-
-
----
-### 马国再上调网安威胁至警戒级 电子支付单笔限1万令吉
-
-*2026-12-19 17:34*
-
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月19日 17:34
-
-小 标准 中 大
+標籤：Z世代、气候变化、生活费、示威抗议、气候暖化、经济、法国、欧洲
 
 
 ---
 ### 涉暴力裸露内容 伊朗禁售《GTA 6》
 
-*2026-12-20 16:01*
+*2026-12-20 16:01｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d08237d3327a75ef608f5bde3a642f350d7ee8e50e531a86dcc5fe28f4aadf7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《侠盗猎车手6》发售当天（11月19日），一名玩家在印度尼西亚雅加达一家购物中心内的游戏宣传展板前，手持游戏手柄。 （路透社档案照片）</em></p>
 
-繁
+伊朗司法当局以包含暴力和裸露内容为由，禁止发行和销售美国现象级热门电子游戏《侠盗猎车手6》（GTA 6）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 4: Zaobao</em></p>
+法新社报道，伊朗国家电脑游戏基金会负责监管的副总监艾哈迈迪（Reza Ahmadi）星期六（12月19日）说：“鉴于这款作品的内容性质以及相关审查结果，犯罪内容认定委员会已宣布，禁止通过网站及零售商发行和出版该游戏。”
 
-订阅
+艾哈迈迪指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
 
-* * *
+此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。然而，鉴于这款游戏可通过游戏机上的线上游戏商店以数字版形式购买，这项禁令在执行上可能面临困难。
 
-以色列大选
+自《GTA 6》游戏于11月发售以来，伊朗玩家已加入全球玩家的行列，花费约100美元（约130新元）购买这款游戏。在中东战事持续、美国经济制裁导致伊朗货币近几个月大幅贬值的背景下，这笔费用相当高昂。
 
-发布/2026年12月20日 16:01
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf4269f49834b0165ba5e6222d3bf0ff93691462c40619a17b088d64d51dd9cd&q=75"></div><p align="center"><em>《GTA 6》被中国多个平台禁播</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08cbb3f174afeab3f3a2db1adc1b3b268b59a8bb5fe5bebba3952192963f3880&q=75"></div><p align="center"><em>周文龙：AI狂飙下 GTA 6的人工制作会是游戏行业绝唱？</em></p>
+
+標籤：伊朗、电子游戏
+
+
+---
+### 胡塞无人机袭吉达燃气公司 沙特联军誓言坚决回应
+
+*2026-12-20 15:39｜联合早报*
+
+胡塞无人机袭吉达燃气公司 沙特联军誓言坚决回应
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae1775c8a2df2c1762dd3acb96a0a12fea19da777126ee11b28ef81ecc217ca0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+12月14日，沙特阿拉伯鸿海城市吉达滨海路一带的重型机械。 （路透社）
+
+沙特阿拉伯领导的联军说，也门胡塞武装发射的一架无人机袭击了沙特红海城市吉达的一家液化石油气公司，并誓言将对此作出坚决回应。
+
+联军发言人马利基星期天（12月20日）说：“吉达的哈津燃气公司（Khazeen Gas Co）遭到胡塞恐怖民兵发射的无人机袭击，当局正立即在现场展开应对。”
+
+联军谴责胡塞武装系统性地袭击平民、民用场所及民用基础设施，并表明将予以“坚决回应”。
+
+这次袭击发生前一天（19日），联军对三艘涉嫌向胡塞武装控制的拉斯伊萨港走私和运送重要物资的船只采取了行动，并指这些船只在未获许可的情况下进入及滞留也门领海，同时绕过了联合国的检查与核查机制。
+
+随后，获伊朗支持的胡塞武装威胁要打击沙特的红海港口，并警告所有在港口的船只、雇员、工人及附近人员立即撤离并远离港口。
+
+胡塞武装指沙特发动空袭 造成至少15人死亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40e4d5302db6de97f3baf5b4c282d1e2e0662112c4d579d0e0fc04fcee7c7bee&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4888c7adfde9a6a99cb773df357eafc50643140a7108fea61a31232754844d54&q=75"></div><p align="center"><em>也门战略重镇塔伊兹战事升级 逾百人死亡</em></p>
+
+自今年9月胡塞武装夺取也门红海沿岸的战略要地，并向曼德海峡推进以来，沙特与胡塞武装之间的战事不断升级。
+
+俄称乌克兰再次袭击克里米亚大桥 铁路交通中断
+
+標籤：沙特阿拉伯、胡塞武装、中东局势、中东冲突
+
+
+---
+### 俄称乌克兰再次袭击克里米亚大桥 铁路交通中断
+
+*2026-12-20 15:21｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f90db78b39ca9f93f8fd69190d4b451df6022fc49dd92afd082c29443c0a37c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这张由Vantor于12月19日拍摄并发布的卫星图像显示，连接俄罗斯与被吞并的克里米亚刻赤大桥有一段桥跨受损。 （法新社）</em></p>
+
+俄罗斯官员说，乌克兰星期天（12月20日）对连接俄罗斯与克里米亚半岛的克里米亚大桥发动新一轮无人机和导弹袭击，导致铁路交通在两天内第二次中断。
+
+法新社报道，负责管理克里米亚半岛的俄罗斯官员阿克肖诺夫（Sergei Aksyonov）说，乌方在最新一轮袭击中发射了200多架无人机和导弹。
+
+阿克肖诺夫说：“敌人再次袭击克里米亚大桥。目前交通已经暂停。”
+
+俄罗斯于2014年占领克里米亚，这座大桥由俄总统普京于2018年揭幕启用。乌军星期五（18日）也曾袭击大桥，导致铁路通行中断数小时。
+
+自今年11月乌军袭击导致公路桥主跨坍塌、车辆通行被迫暂停以来，目前只有火车仍在使用这座跨海大桥。普京当时谴责乌方袭击“纯民用”基础设施，并誓言将采取“更加沉重”的打击作为回应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd76731e7231c85fcbbd61e762c955c435843cf769c0a76ccd2f409655bf3dd6&q=75"></div><p align="center"><em>欧盟与乌克兰启动所有领域入盟谈判 强调法治改革是关键</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd120a48af0730f8d39d015a6d9e6628b06536ca0beee0ecb797ee71ab1339571&q=75"></div><p align="center"><em>泽连斯基：俄在战场上处于多年来最弱状态</em></p>
+
+近几个月来，俄乌双方都加大了远程打击力度。俄罗斯袭击乌克兰的能源网络，乌克兰则将目标对准俄方的炼油厂和工厂。
+
+尽管美国试图通过谈判结束战争的努力受挫，但双方已同意在12月24日至26日的圣诞节期间、新年期间，以及1月6日至8日的东正教圣诞节期间，分别实施为期三天的停火。
+
+標籤：俄乌战争、克里米亚
+
+
+---
+### 问遍AI仍撞同款景点 算法扎堆催生“数码过度旅游”
+
+*2026-12-20 14:10｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa95cd90cfd0dfe24015641ff27115526813c3d529c68bac57bcd05198c5ffb52%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（示意图/路透社）</em></p>
+
+不少旅客在规划行程时习惯向人工智能（AI）聊天机器人求助，但多家平台给出的答案往往高度雷同。葡萄牙一项研究指出，算法在行前阶段反复推荐同一批热门景点，正催生“数码过度旅游”（digital overtourism），不仅挤压冷门目的地的曝光空间，也可能反噬标榜可持续的旅游地。
+
+这项研究由葡萄牙阿威罗大学旅游研究博士生纳贾菲（Maryam Najafi）与旅游经济学及管理学教授科斯塔（Carlos Costa）合作完成。团队将14道措辞刻意泛化的旅行题各向10款通用型及垂直旅行类AI提问三次，涵盖西班牙小众秘境、葡萄牙文化体验、巴黎替代城市及亚洲生态目的地等场景。
+
+结果显示，回复虽不乏备选名单，但提及度高度集中。以欧洲可持续目的地为例，仅10个地点便占近53%的提及率。询问圣托里尼替代方案时，AI共列出44个去处，前五名占47%，且多集中于米洛斯岛、纳克索斯岛等邻近希腊岛屿。
+
+纳贾菲认为，AI有时只替换具体落脚点，未必能引导游客走向真正不同的区域。
+
+研究也点出双重隐忧。一方面，冷门地区更易被边缘化；另一方面，被AI奉为生态或可持续典范的景点，若因推荐而涌入超载人潮，反而会削弱其环保成效与承载力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57&q=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8df1e245d38cb96ff3ba412006527381e8289d31cf6e5a1e91200ff0336ca94b&q=75"></div><p align="center"><em>下午察：向AI敞开心扉 对朋友画地为牢？</em></p>
+
+要缓解同质化推荐，纳贾菲建议旅客避免直接使用“避开人群”（avoid crowds）或“小众秘境”（hidden gems）等笼统词，改为让AI先做“访谈”，围绕体验偏好、日期、预算、无障碍需求及人流承受度提出最多五个问题，再要求给出地理多元的推荐与依据、引用当前信源并在不知时坦诚说明，最后与近期点评及本地网站交叉核对。
+
+纳贾菲也强调，治本仍需产业协同。AI开发者应与景区管理者及当地社区深化合作，补齐目的地的真实画像。她认为，要做到这一点，光靠提示词不够，还需贴合目的地现实的系统设计。
+
+標籤：旅游、人工智能
+
+
+---
+### 日本发降雪预警 东京等部分高速封路
+
+*2026-12-20 12:16｜联合早报*
+
+受日本以南低压系统向东北方向移动影响，日本气象厅星期天（12月20日）发布大雪预警，预计包括东京在内的关东地区，以及邻近的长野县和山梨县自当天下午起将迎来降雪。
+
+为防范事故，部分高速公路已采取预防性封闭措施。
+
+共同社报道，气象厅预测，12月21日上午，山梨县降雪量最高可达30厘米，关东北部山区及长野县最高可达25厘米。东京23区则预计出现最高5厘米的降雪。
+
+交通方面，东京首都高速公路以及长野、山梨两县的中央高速公路多处路段，已于12月20日上午实施封闭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c&q=65"></div><p align="center"><em>厄尔尼诺带来暖冬 日本滑雪场苦盼降雪</em></p>
+
+韩国“大雪”逢雨 滑雪场等雪 便利店冷面热卖
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb685a45e6da4586d292a134296fb345cb7ef6a06d5b84727e891187664db2bdc&q=75"></div>
+
+澳洲内政部遭网攻 零售与政务系统连环承压
+
+问遍AI仍撞同款景点 算法扎堆催生“数码过度旅游”
+
+標籤：日本、东京、天气
+
+
+---
+### 澳洲内政部遭网攻 零售与政务系统连环承压
+
+*2026-12-20 12:04｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09a2ab18a6c55528a960dd3bbe82aa24d7c11be98df11138d0c14a31dd49eea4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>超市巨头伍尔沃斯集团（Woolworths）网购服务12月起大规模中断，料2027年才有望恢复。图为12月16日，布里斯班一家郊区伍尔沃斯门店仍有顾客照常购物。 （法新社）</em></p>
+
+澳大利亚内政部证实遭遇网络攻击，成为这轮史无前例的全国性黑客潮中，迄今最受瞩目的政府部门。
+
+澳洲内政部星期天（12月20日）在官网发声明称，此次袭击仅波及“有限数量的非核心在线服务”。当局已预防性下线部分表单与门户网站，并在可行范围内安排替代渠道，同时持续调查。官方未透露具体受影响项目。
+
+这起事件紧随零售业连环警报之后。超市巨头伍尔沃斯集团（Woolworths）网购服务12月起大规模中断，料2027年才有望恢复。多州与领地货架也现缺口。德国连锁超市阿尔迪（Aldi）周六通报，部分内部应用与供应商系统遇“安全事件”，但称供应链未受阻，暂未发现客户资料受影响。
+
+据澳洲网络安全机构IronSights统计，自11月底以来已有逾50家澳洲机构中招。除澳洲邮政、国民银行与新南威尔士州警方先后受挫外，第三方平台Yotpo遇袭也牵连凯马特（Kmart）、大卫琼斯（David Jones）等逾十家零售商。
+
+澳洲政府正调查这波网络攻击是否与犯罪团伙有关。内政兼网络安全部长伯克（Tony Burke）警告，假期期间人手与监控精简，恐让机构更易暴露在网络威胁之下。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61ee759a49aff7b92616e47229dcbdd77f15e6fbe96c0f9e519222c8524045fd&q=75"></div><p align="center"><em>澳洲超市遭网袭导致顾客资料外泄 商品供应连带受影响</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1c394924e1a79676577f6d2f1706befd7331a37da74efdf520d195c8e79e2d7&q=75"></div><p align="center"><em>澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策</em></p>
+
+標籤：澳洲、网络攻击
+
+
+---
+### 传伊朗拟化武袭华盛顿 美高官迁入军方住所
+
+*2026-12-20 11:13｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcefa0ef938cc99e90b3f71b4d10cec373864f7bd9411eb375b6d2b50a8ba3e11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗此前企图袭击驻英美军轰炸机未遂，令美方警惕其向中东以外投射武力。图为11月10日，英国米尔登霍尔，传出伊朗威胁之际，一名美空军人员走向基地围栏。 （路透社档案照片）</em></p>
+
+多份情报显示，伊朗可能筹划以化学武器、生物武器甚至“脏弹”袭击华盛顿特区高级官员，促使特朗普政府近期紧急调整安保部署，多名高官在连串威胁下转入军方住所并加强防卫。
+
+美国有线电视新闻网（CNN）引述消息人士报道，相关评估汇集了多个美国机构的情报，以及美方分析的以色列独立搜集信息，可信度足以多次列入《总统每日简报》。然而，警告内容缺乏具体行动细节，令国安团队陷入两难。
+
+报道指出，美国战争部随后与多方召开简报会，包括敦促联邦调查局（FBI）评估能否逮捕境内涉嫌与德黑兰有关联的人员，并与特勤局协调调整高官保护协议。不过，其他国安部门对此反应不一，部分官员认为威胁虽存，但未必如战争部渲染般迫切。
+
+此前，伊朗在英国基地袭击美军轰炸机的未遂行动，让美方警惕其向中东以外投射致命武力的动向。加上美方频频放话重启大规模作战并彻底消灭伊朗政权，官员们并不敢掉以轻心。
+
+自今年2月美伊战事爆发以来，多名美国高官陆续搬入军方住所，其中包括财政部长贝森特，其动向恰逢相关情报传阅前后。据悉，贝森特与国务卿鲁比奥的寓所均加装了防无人机硬件，参谋长联席会议主席凯恩也提高安保级别。鲁比奥多名家属也获外交安保护卫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6eb36614d0fb3983fd199a2863cf6b8a6d548638c3b6a2a3ac2b182e128057c2&q=75"></div><p align="center"><em>G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持</em></p>
+
+针对报道，美国国务院发言人说：“国务卿的安全与安保是国务院的首要任务，出于安全原因，不便透露保护细节或评论威胁。”一名熟悉美方应对情况的消息人士则指出，面对潜在“脏弹”情报，美国国土安全部已检视备战状态。
+
+標籤：美伊冲突、化学武器
 
 
 ---
 ### 新加坡13家公司登美国管制清单两家已被控Aolani：争取移除出清单
 
-*2026-12-20 15:41*
+*2026-12-20 15:41｜李涛*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F681d381d99380346b12afc2848c5f4bee141463923b1f1808dbffeb17d898617%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国商务部工业与安全局12月18日公布文件，将分布在12个经济体的47个实体列入名单，当中包括超速国际（Megaspeed）在印度尼西亚的公司，以及13家新加坡公司。相关措施当天生效。 （法新社）</em></p>
 
-繁
+美国进一步扩大出口管制实体清单（Entity List）， 将多13家新加坡公司列入 。资料显示，一些公司存在直接或间接关联。其中两家公司今年7月已因涉及服务器虚假申报案件，被我国政府控上法庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+被列入名单的云计算公司Aolani回应《联合早报》询问时则说，公司始终遵守美国出口管制规定，并将争取从实体清单中除名。
 
-订阅
+美国商务部工业与安全局（BIS）星期五（12月18日）公布文件，将分布在 12个经济体的47个实体 列入名单，当中包括超速国际（Megaspeed）在印度尼西亚的公司，以及13家新加坡公司。相关措施当天生效。
 
-* * *
+13家公司分别是：Aolani Cloud、ZData Cloud Technology、Novagate Cloud、Aperia International、A-Speed Infotech、Aurica、DSPA-Asia、Greaterheat、ICool、IP Management Service、Metacarbon、Pilot Cloud和Titan AI Tech。一些公司在外地的分公司，也分别被列入所在地区的名单中。
 
-以色列大选
+资料显示，上述10家公司中，Aperia International、A-Speed Infotech和Aurica存在股权及董事关系。
 
-发布/2026年12月20日 15:41
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d6ca5609881efea70c708d93d5fbe92b6b3884bcbd17af7a595baf8b0471254&q=75"></div><p align="center"><em>美国扩大出口管制实体清单 Aolani等多13家新加坡公司列入</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
+
+Aurica自2023年11月起成为A-Speed Infotech的股东，也自同年9月起持有Aperia Cloud Services的股权。后者则是Aperia International的股东。
+
+本地公民韦兆伦（译音，Alan Wei Zhaolun）曾同时担任这三家公司的董事，并曾担任A-Speed Infotech的董事经理，以及持有A-Speed Infotech和Aurica的股权。
+
+另一名董事、本地公民黄立庆（译音，Wee Lee King）则自2003年起担任A-Speed Infotech的董事兼董事经理，2023年9月成为Aurica董事，同年10月成为股东，并于去年3月出任Aperia International董事。
+
+三家公司也曾聘用相同的公司秘书，并使用同一家审计机构Lau Lee Hua & Co，公司地址也都位于宏茂桥62街工业区的同一个单位。
+
+其中，Aperia International和A-Speed Infotech也是涉及服务器虚假申报案件并在7月被控上法庭的企业。
+
+警方今年7月也透露， 已就案件查封或禁止处置超过5600万元的资产 。这包括植物园一带、价值5500万元的紫云道（Chee Hoon Avenue）12号优质洋房，以及涉案银行户头内约100万元的存款。
+
+这栋洋房是属于韦兆伦名下的。控状指出，购房款其中约3800万元属于犯罪所得。
+
+目前，Aurica由黄立庆和中国籍人士韦德森（译音，Wei Desen）各持股50%。两名股东申报的地址也是这座已被发出禁止处置令的紫云道洋房。
+
+另一组存在关联的公司则以Greaterheat为中心。这家公司持有ICool的股权，也曾是DSPA-Asia和IP Management Service的股东。四家公司不仅有相同的董事，所列地址也同为滨海湾金融中心（Marina Bay Financial Centre）的同一个单位。
+
+一名澳洲籍我国永久居民萧贝（译音，Xiao Bei）是在这四家公司担任公司秘书。他自去年11月10日起担任利通控股（新加坡）（Lettall Holding）的公司秘书。 利通控股的实际控制人邵树伟 近日在美国被提控，涉嫌将搭载英伟达技术的服务器非法转运至中国。
+
+另一家被列入名单的本地公司Aolani， 早前于9月宣布与英伟达展开战略合作 ，扩大在东南亚的 人工智能 （AI）算力基础设施布局。不过，美国收紧先进晶片出口管制后，多家银行据报暂停推进一笔涉及这家公司、总值4亿8000万美元（约6亿2500万新元）的贷款计划。
+
+这笔贷款原本用于采购英伟达的先进晶片，并安装在马来西亚的数据中心，供中国互联网公司字节跳动远程使用。星展集团（DBS）是这笔贷款的牵头安排行及簿记行。
+
+Aolani星期日（20日）回应《联合早报》的询问时说：“我们始终遵循美国出口管制法规。有关状况，已由第三方审计机构进行独立验证。我们争取从实体清单中被移除，并在过程中继续与美国监管机构保持定期且主动的沟通。”
+
+標籤：晶片、半导体、美国商务部、数据中心、AI
 
 
 ---
-### My Legacy网站明年1月4日起 不再保存用户遗嘱与身后事安排等资料
+### 李娅宁：迪拜漫步：敞开的大门与未散的阴霾
 
-*2026-12-20 09:00*
+*2026-12-20 05:01｜李娅宁*
 
-简
+李娅宁：迪拜漫步：敞开的大门与未散的阴霾
 
-繁
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6b0f3757e6afd0754c5197a685e242be99e2526a33574e0c0f1993e0dfa58ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+GITEX展会上，美国和中国的科技公司占据显眼位置。阿里云与谷歌云的展台相邻。 （李娅宁摄）
 
-订阅
+12月的迪拜，迎来一年中最宜人的季节。入夜，世界各地的来客，在一家酒店的顶楼露台上，参加一场酒会。池水映照着摇曳灯光，DJ在现场播放音乐，对面是世界第一高楼哈利法塔和高耸的建筑群，灯火在朦胧夜色中点亮。
 
-* * *
+这是迪拜官方为今年第46届海湾信息技术展（GITEX）展商设的欢迎酒会。迪拜经济与旅游局邀请来自世界各地的媒体前来参观报道展会，我是其中之一。站在我身旁的阿根廷同行，为赴这场科技盛会，刚刚经历17个小时的旅程。
 
-习特会
+人们轮流站到露台中央，以哈利法塔和璀璨的城市天际线为背景拍照。晚风扬起衣角和头发，不同肤色的脸上是兴奋的笑容。这场景中没有伊朗战事的阴霾，也不会让人想起数月前炮弹火光在夜空中升起的恐慌。
 
-发布/2026年12月20日 09:00
+早人物：星展集团主席佘林发：推数码银行战略开新局 从服务故障中铭记谦卑
 
-小 标准 中 大
+新加坡13家公司登美国管制清单两家已被控Aolani：争取移除出清单
+
+標籤：就势论市、迪拜、科技
 
 
 ---
-### 蓝勾认证不等于保障 佳节网购慎防骗局
+### 早人物：星展集团主席佘林发：推数码银行战略开新局 从服务故障中铭记谦卑
 
-*2026-12-20 07:00*
+*2026-12-20 05:00｜萧梓卉*
 
-简
+早人物：星展集团主席佘林发：推数码银行战略开新局 从服务故障中铭记谦卑
 
-繁
+在星展集团董事会主席位子上坐了16年，佘林发今年底卸任。对这位资深银行家来说，离开熟悉的岗位难免不舍，但生活总要向前走。回顾在星展的岁月，他将推动数码银行战略视为集团发展的重要转折点，过程中曾经历的服务故障，提醒着他无论是机构还是个人，即便取得成功仍必须始终保持谦卑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff89d7b22513c67235e35481e13b5be7c8a5bb8a3e25120667679538d0868c905%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-订阅
+在甘榜长大的佘林发自称，小时候忙着到处调皮捣蛋、捉蜘蛛，想不到自己有一天会领导新加坡规模最大的银行。 （唐家鸿摄）
 
-* * *
+采访星展集团主席佘林发的那个上午，当记者走进他的办公室时，他早已站在门口迎接。
 
-习特会
+今年80岁的他2009年加入星展董事会，隔年出任主席。坐镇这家新加坡规模最大的银行16年，佘林发的“出勤表”满分，从没缺席过任何一次董事会或委员会会议。
 
-赞助企划
+不过，低调的他鲜少接受媒体采访，过去也从未公开过退休时间表，所以外界对他的个人情况了解不多。
 
-锦丹·安达娜丽 王莉雁/译
+美国扩大出口管制实体清单 Aolani等多13家新加坡公司列入
 
-发布/2026年12月20日 07:00
+李娅宁：迪拜漫步：敞开的大门与未散的阴霾
 
-小 标准 中 大
-
-今年首10个月，电商诈骗案的受害者蒙受至少1550万元损失，高于去年同期的1360万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a5de119771df3b407ef5210e067f7f82df3e5af0172fdfe2bcfb42229ac0103%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Image 12: 警方指出，佳节期间，消费者须兼顾送礼、餐饮和旅游等开销，因此可能更容易被折扣优惠或限时促销活动吸引。 （Getty Images）</em></p>
-
-警方指出，佳节期间，消费者须兼顾送礼、餐饮和旅游等开销，因此可能更容易被折扣优惠或限时促销活动吸引。 （Getty Images）
-
-今年佳节期间，30多岁的家庭主妇茜蒂在网上选购衣服时格外谨慎，往后也会如此。
-
-现在网购时，茜蒂都会仔细查看卖家的评价，尽可能通过购物平台付款。如果心仪的商品在品牌官网售罄，她便会到旋转拍卖（Carousell）等二手交易平台寻找。
-
-基于隐私考量，茜蒂不愿透露全名。她如此小心，事出有因。今年8月，她曾遇上网购骗局。
-
-当时，茜蒂在旋转拍卖上看到自己钟爱的本地时装品牌推出的棕色长裤和上衣套装。这款服饰早已售罄，卖家开价50元，比原价便宜7元。
-
-她当时就觉得价格有些蹊跷。茜蒂说：“这个品牌已售罄的款式，如果是全新的，一般都会以原价转售。如果迟迟没有补货，有些甚至会加价出售。”
-
-尽管心存疑虑，她还是联系了卖家，担心心仪的衣服被别人抢先买走。当时商品页面显示，有多达20人对这套衣服感兴趣。
-
-茜蒂记得，卖家的个人资料页面上还有一个蓝色勾号的认证标志，这让她放下戒心，决定继续交易。
-
-旋转拍卖信任与用户体验总监海斯·费尔海克（Gijs Verheijke）表示，用户验证手机号码和电邮地址后，即可获得认证标志。在平台上发布房地产或门票交易信息的用户，则须通过Singpass验证身份，才能获得认证标志。
-
-费尔海克指出，平台推出认证标志，是为了加强对用户的问责，同时帮助新卖家建立信誉。不过，单凭认证标志，并不能确保卖家或交易正当可信。
-
-茜蒂说，该商品页面没有“购买”（Buy）按钮，无法直接在平台付款。若通过平台付款，买家未收到商品，或收到的商品与描述严重不符，便可获得退款。
-
-费尔海克表示，买家通过平台付款须支付4.5%至6%的手续费，用于处理付款，以及在商品送达前代为保管款项。如今，即使商品页面没有“购买”按钮，只要不是大件商品，买家也可点击“申请旋转拍卖官方配送”（Request Carousell Official Delivery）按钮。若卖家的评分和订单取消率符合平台要求，并同意使用这项服务，买家便可直接通过应用付款。
-
-茜蒂回忆，她与卖家在平台上聊天时，并未察觉异样，对方也没有催她付款。她于是用PayNow转账，这是她用过多次、从未出问题的方式。
-
-然而，卖家拖了好几天才发来物流链接，却没有追踪号码，她开始觉得不对劲。
-
-八天过去，茜蒂仍未收到包裹，卖家回复信息的速度也越来越慢。她到该时装品牌的Instagram页面留言，提醒其他消费者提高警惕。当时有好几个人回复，指他们也曾向同一名卖家询问同一套衣服。
-
-直到茜蒂表明会凭对方的PayNow资料报警，卖家才退款。她庆幸对方使用的并非诈骗集团惯用的钱骡账户。
-
-她事后向旋转拍卖举报该卖家，如今对方的账号已被暂停使用。
-
-新加坡警察部队的数据显示，今年首10个月，本地共发生7172起电商诈骗案，受害者蒙受至少1550万元损失，高于去年同期的5364起案件及1360万元损失。
-
-案件增加，主要与今年的热门新品发售和演唱会相关的诈骗案增加有关。
-
-尽管公众对这类诈骗手法已有所认识，为何还是有人上当？
-
-警方网络犯罪危害法令办事处外展与参与主任陈敏仪警监说：“具备防诈骗意识，并不意味着人们在交易时就能识破骗局。”
-
-她指出，物以稀为贵，商品越稀缺，消费者往往越急于下单，就来不及核实卖家身份、商品信息或付款要求。
-
-诈骗分子也会利用正规商家的标志、照片及顾客评价，制作以假乱真的网店和商品页面。
-
-陈敏仪说，佳节期间，消费者须兼顾送礼、餐饮和旅游等开销，因此可能更容易被折扣优惠或限时促销活动吸引。
-
-30多岁、从事销售工作的陈女士就有类似经历。基于隐私考量，她只愿透露姓氏。
-
-2025年10月，陈女士想以较低的价格添购出席年终聚会的服饰，恰好在TikTok上看到一则看似本地时装品牌仓库特卖的广告，便点了进去。
-
-然而，填写姓名、手机号码和电邮地址后，她收到的却是一则与特卖活动无关的WhatsApp信息。对方声称是从TikTok人力资源部门取得她的手机号码。
-
-对方还发来一个链接，让她挑选商品售卖，并报名参加直播课程。她随即封锁了对方的号码。
-
-陈敏仪说，面对层出不穷的诈骗手法，警方与电商平台密切合作，掌握最新诈骗趋势，并加强防范措施。
-
-例如，平台在侦测到可疑活动时，会加强核查，防止用户账号遭盗用。一些平台也会拦截试图将用户引导至其他应用或网站的可疑链接。许多平台还提供站内付款功能及买家保障机制。
-
-除了这些防范措施，指定平台也须遵守《网络犯罪危害法令》的相关规定。当局今年8月推出加强版电子商务服务守则，要求指定平台最迟于2027年1月31日落实更严格的防范措施。
-
-其中一项规定是，脸书（Facebook）、Instagram和TikTok须在广告刊登前，依据政府签发的记录核实广告商身份，并检查广告是否含有伪装链接。这类链接会隐藏真实网址，或将用户引导至含有可疑内容的网页。
-
-陈敏仪指出，消费者须善用平台提供的安全功能，才能让这些防范措施发挥最大效用。
-
-她说：“诈骗分子可能会试图绕过这些防范措施，例如发送网络钓鱼链接、要求用户转到其他通讯平台沟通，或诱导用户通过购物平台以外的渠道付款。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15a5f46e6755f66c1215f47889baf68afc1380878755bdaa0e3c4b0e4cb04880&q=75"></div><p align="center"><em>Image 14</em></p>
-
-【本系列由新加坡警察部队与全国罪案防范理事会呈献】
-
-订户登录后，即可阅读全文
-
-用户最爱
-
-*第一年$59.40，第二年起每年$118.80
-
-立即解锁
-
-可随时退订
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Ftag-icon-DBg1OUV_.webp&q=75"></div><p align="center"><em>Image 15: tag icon</em></p>
-
-热文推荐
-
-Undo
-
-推荐购买
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fa034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb%2F1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg&q=75"></div><p align="center"><em>Image 18: V12 Absolute Vacuum Cleaner</em></p>
-
-Dyson
-
-V12 Absolute Vacuum Cleaner
-
-$799.00
-
-$1,099.00 27% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Ff37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47%2F4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg&q=75"></div><p align="center"><em>Image 19: Hello Kitty Aclium Cordless Cat Water Fountain</em></p>
-
-Aclium
-
-Hello Kitty Aclium Cordless Cat Water Fountain
-
-$62.93
-
-$89.90 30% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521%2Ff010d925-b822-4ea8-a9ae-3e050a797f76.jpg&q=75"></div><p align="center"><em>Image 20: Banana Caramel Log Cake</em></p>
-
-Conrad Singapore Orchard
-
-$62.70
-
-$82.00 24% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620%2F91848665-ba36-481f-ae9c-076d0803475d.jpg&q=75"></div><p align="center"><em>Image 21: Air Purifier With Fan</em></p>
-
-Mistral
-
-$329.00
-
-$499.00 34% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa%2F89940e0b-1389-49cd-9802-5082da03c6af.jpg&q=75"></div><p align="center"><em>Image 22: ChillPill 3-in-1 Personal Cooling System</em></p>
-
-Shark
-
-ChillPill 3-in-1 Personal Cooling System New
-
-$199.00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded%2Fe42bd978-575b-467d-b2c8-95853889b62a.jpg&q=75"></div><p align="center"><em>Image 23: Bespoke AI Washer Dryer</em></p>
-
-Samsung
-
-$1,799.00
-
-$2,149.00 16% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf%2F96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg&q=75"></div><p align="center"><em>Image 24: Stainless Steel Frying Pan Set</em></p>
-
-All-Clad
-
-Stainless Steel Frying Pan Set
-
-$354.84
-
-$519.00 32% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd%2F37bf34a6-15d3-419d-882e-54059984de5e.jpg&q=75"></div><p align="center"><em>Image 25: CatSnap Chip Clips (Set of 6)</em></p>
-
-Ototo
-
-CatSnap Chip Clips (Set of 6)
-
-$25.90
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fb67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06%2F7952f339-6d33-4e73-8983-bb1d56581a9c.jpg&q=75"></div><p align="center"><em>Image 26: Superdynamic Massage Gun</em></p>
-
-Philips
-
-$189.00
-
-$459.00 59% off
-
--Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fc7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d%2F5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg&q=75"></div><p align="center"><em>Image 27: Keys-To-Go 2 Portable Bluetooth Keyboard</em></p>
-
-Logitech
-
-Keys-To-Go 2 Portable Bluetooth Keyboard -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-$84.00
-
-$139.00 40% off
-
-立即购买 -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Ff2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d%2F350b69a3-ea31-444b-8f17-6f3b87dba154.jpg&q=75"></div><p align="center"><em>Image 28: Flip Instant Camera</em></p>
-
-Polaroid
-
-$299.00
-
-$349.00 14% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb%2F728e2409-3464-45ef-9577-6a629778296e.jpg&q=75"></div><p align="center"><em>Image 29: Biotin, 5,000 mcg</em></p>
-
-California Gold Nutrition
-
-$4.85
-
-$8.06 40% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b%2F8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg&q=75"></div><p align="center"><em>Image 30: uCozy V Neck &amp;amp; Shoulder Massager</em></p>
-
-Osim
-
-uCozy V Neck & Shoulder Massager
-
-$179.00
-
-$299.00 40% off
-
-所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
-
-* 6分钟前 涉暴力裸露内容 伊朗禁售《GTA 6》 * 8分钟前 义诊年惠逾25万人 佛教施诊所办舞剧《千手观音》筹200万元医药基金 * 16分钟前 佳节送暖！退休叔掷2万元请民众吃免费餐 * 18分钟前 椰子猫疑与妈妈走散 获善心人士及时救援 * 19分钟前 莱佛士坊水管“从天而降” 汽车挡风玻璃被砸裂 * 26分钟前 新加坡13家公司登美国管制清单两家已被控Aolani：争取移除出清单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fzbsg_banner%2F2026%2F11%2Fe09208e9.gif&q=75"></div><p align="center"><em>Image 32: Subscription Promo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fs3fs-public%2F2024-10%2Fzaobao-active-aging-720x240.png&q=75"></div><p align="center"><em>Image 33: 壮龄go!</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fs3fs-public%2F2024-06%2Flianhe-zaobao-club-720x240.png&q=75"></div><p align="center"><em>Image 34: Lianhe Zaobao Club</em></p>
-
-热线
-
-新报业媒体总机
-
-63196319
-
-订阅热线
-
-63883838
-
-早报广告联系
-
-新闻热线
-
-1800-7416388 或92288736
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FFooterLogo-DITbEuhX.webp&q=75"></div><p align="center"><em>Image 37: footer-logo</em></p>
-
-MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
-
-提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
-
-第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
-
-2.1.33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Fgift-close-Inroj-LA.webp&q=75"></div><p align="center"><em>Image 38: Close gift modal</em></p>
-
-订户专享 赠阅文章
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Fgift-gray-S7WvrpKV.webp&q=75"></div><p align="center"><em>Image 39: Gift subscribe icon</em></p>
-
-早报VIP会员登录后，即可使用此功能。
-
-登录
-
-立即订阅
-
-早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2F1%2Fi%2Fadsct%3Fbci%3D4%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D3%26event%3D%257B%257D%26event_id%3Ddcb76c93-f44d-4d2d-8e19-eead92b3790e%26integration%3Dgtm%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4a1f50cb-e0f8-412f-8fb5-810ad1ab1e84%26tw_document_href%3Dhttps%253A%252F%252Fwww.zaobao.com.sg%252Fnews%252Fsingapore%252Fstory20261220-10161783%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_pid_src%3D1%26tw_session_count%3D1%26tw_session_id%3D1797754064757-721747045%26twpid%3Dtw.1797754064757.843321419678743308%26txn_id%3Domhlb%26type%3Djavascript%26version%3D2.4.14&q=75"></div><p align="center"><em>Image 41</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2F1%2Fi%2Fadsct%3Fbci%3D4%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D3%26event%3D%257B%257D%26event_id%3Ddcb76c93-f44d-4d2d-8e19-eead92b3790e%26integration%3Dgtm%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4a1f50cb-e0f8-412f-8fb5-810ad1ab1e84%26tw_document_href%3Dhttps%253A%252F%252Fwww.zaobao.com.sg%252Fnews%252Fsingapore%252Fstory20261220-10161783%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_pid_src%3D1%26tw_session_count%3D1%26tw_session_id%3D1797754064757-721747045%26twpid%3Dtw.1797754064757.843321419678743308%26txn_id%3Domhlb%26type%3Djavascript%26version%3D2.4.14&q=75"></div><p align="center"><em>Image 42</em></p>
+標籤：早人物、财经人物、星展银行、数码银行、人工智能、网络安全
 
 
 ---
-### 从省时省钱到休闲健身 汤东线改变沿线居民生活
+### 新兴市场盈利增长跑赢股价表现
 
-*2026-12-20 05:00*
+*2026-12-20 05:00｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6da8223a569c650c01d8863c690bd4a19b65bc860a1ab8f404ceb1f25c2b8ee5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新兴市场当中多个领域的估值具吸引力，并受惠于强劲的基本增长动力，仍有不少诱人的投资机遇。 （曾坤顺摄）</em></p>
 
-繁
+2026年，新兴市场面对地缘政治局势不明朗、债券收益率上升，以及人工智能（AI）相关科技股价格大幅波动等多重挑战。尽管如此，新兴市场当中多个领域的估值具吸引力，并受惠于强劲的基本增长动力，仍有不少诱人的投资机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+其中一个值得关注的市场发展，是主要由科技板块推动的股价表现与估值走势出现分歧。虽然MSCI新兴市场指数今年以来显著上升，但由韩国记忆体晶片生产商带动的企业盈利增长更为强劲。因此，部分科技股的估值倍数已回落至全球金融危机，以及2012至2013年通缩时的水平。
 
-订阅
+AI仍然是重要的增长动力。尽管AI供应链有不少不确定性，不过基建投资持续，正支持市场对半导体、记忆体晶片及其他关键零件的需求，惠及新兴市场的硬件供应链。其中，记忆体晶片的投资前景尤其值得关注。随着AI推理应用带动需求上升，而供应持续受限，加上长期供应协议为韩国领先生产商提供更高的盈利可见度，这些均有利于相关企业前景。
 
-* * *
+富达认为AI投资周期仍有进一步发展空间。市场的基本需求依然强劲，而云端服务供应商亦从相关投资中取得可观回报，支持进一步增加资本开支。然而，庞大的基建投资规模，以及部分AI模型开发商依赖外部资金融资的情况，令市场关注相关投资的资金来源。
 
-以色列大选
+另一方面，成本较低的中国AI模型可能对市场定价构成压力，但也有助降低AI应用成本，推动技术更广泛普及。因此，投资机遇并非单纯来自AI相关投资，更须要审慎选股，识别具备稳固竞争优势、拥有清晰可持续盈利增长路径的企业。
 
-发布/2026年12月20日 05:00
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe443743c6796f88d9f9d70afccd3387f960e8f8a2c986c7d4db324abefe4df7c&q=75"></div><p align="center"><em>美元走强及晶片出口限制夹击 亚细安股市濒临熊市水平</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1&q=75"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
 
+虽然科技股带动大部分盈利增长，但新兴市场的投资机遇远不止于此。中东地缘政治局势紧张推高能源价格，而发达市场持续面对财政赤字，加上须要以较高利率为债务再融资，可能令债券孳息率维持高企。
 
----
-### 王毅：愿同肯尼亚加强多边协作 维护好中非和全球南方权益
+借贷成本及能源价格上升，对消费者及企业均构成挑战，尤其是高度依赖能源进口的国家。然而，同样的市场环境亦可为部分企业带来机遇。新兴市场银行可透过较高利率改善净息差，从中受惠。金融板块的盈利预期持续上调，富达亦继续在当中发掘具吸引力的投资机会。
 
-*2026-12-20 07:42*
+新兴市场金融股的吸引力不仅限于利率因素。在不少市场，具规模的银行有稳固的竞争优势及忠诚的客户群。客户曾经历金融市场不稳定时期，往往更重视银行的信誉及资金安全，而非略高的存款利率，这可进一步巩固领先银行的市场地位。
 
-简
+此外，不少新兴市场的金融服务渗透率仍然相对偏低，为行业提供长远增长空间。与此同时，数码银行的发展趋势亦为金融科技企业带来另类投资机遇，让它们有机会挑战传统金融服务供应商，争取市场份额。
 
-繁
+政府债务持续增加，加上市场对货币长期价值的忧虑，继续支持黄金作为价值储存工具的吸引力。即使近期金价回落，各国央行包括中国内地持续买入黄金，增持黄金储备。虽然债券收益率上升可能在短期内对金价带来压力，但富达对黄金的长远前景仍持正面看法。即使采用审慎的金价假设，部分黄金矿业股的估值仍具吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 1: Zaobao</em></p>
+铜则呈现另一种同样具吸引力的供求格局。随着电气化、电动车及数据中心投资持续增加，对铜的需求不断上升，但新增供应却愈来愈难以实现。现有矿场逐渐老化、矿石品位下降，加上新项目需要较长时间开发，均限制供应增长。在供应难以追上需求的情况下，预料铜价及具备有利市场定位的生产商将继续获得支持。
 
-订阅
+鉴于地缘政治局势、利率走势，以及AI投资周期的融资前景仍存在不确定性，市场波动预料将继续主导新兴市场。然而，市场波动亦可能掩盖企业基本盈利表现的强劲势头。富达继续在AI硬件、金融、黄金及铜等不同领域，发掘估值吸引人且盈利前景强劲的企业。
 
-* * *
+经历过去数年的市场升势后，投资者或会质疑市场还有多少上升空间。然而，多个领域的企业盈利增长仍然跑赢股价表现，市场上升并不代表投资价值随之消失。
 
-以色列大选
-
-发布/2026年12月20日 07:42
-
-小 标准 中 大
+標籤：投资理财、投资、股票
 
 
 ---
-### 中国开始允许大学师生合规访问谷歌等被封网站
+### 美国扩大出口管制实体清单 Aolani等多13家新加坡公司列入
 
-*2026-12-19 22:10｜张光辉*
+*2026-12-19 21:26｜李涛*
 
-<div align="center"><img src="http://web.archive.org/web/20261220075545im_/https://cassette.sphdigital.com.sg/image/zaobao/c9eff0fdb89f41ab3c86819640d51e445d5b5721e9558e98fa0f6be3620c0965?f=webp&o=zbimg&oloc=se"></div><p align="center"><em>位于江苏南京的中国重点大学东南大学，星期五（12月18日）宣布正式开放“国际学术资源访问通道”服务，允许师生合规访问谷歌、维基百科等被封网站。图为东南大学11月28日在校园内举办梧桐文化节。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda1f1f6599be9d719fad1c78c02b4ad57f1ce168df6662433799ba51559ade03%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>最新被列入实体清单的，包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。图为超速国际印尼分公司。 （海峡时报）</em></p>
 
-中国正在全国高校快速推广允许师生合规访问谷歌、维基百科等被封网站的服务，以解决学术界的信息获取和国际交流障碍。使用前提是实名登记并下载特定软件，凸显官方试图在开放与管制之间寻求微妙平衡。
+美国进一步扩大出口管制实体清单（Entity List），将47个实体列入名单，其中包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。
 
-位于江苏南京的中国重点大学东南大学，星期五（12月18日）通过官网发通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”（以下简称“通道”）服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的90多个站点。
+美国商务部工业与安全局（BIS）星期五（12月18日）公布的文件显示，新一轮限制措施涉及12个国家和地区，并于当天生效。
 
-过去一段时间里，从中国教育部直属的重点大学到各地的职业技术学院，已纷纷发布类似通知。山东农业大学11月透露，“通道”是上级主管部门统一建设，专门用于师生查阅外文文献、检索国际学术资料、开展国际学术交流，满足教学科研的跨境资源需求。
+新一轮被列入名单的企业，包括今年9月才宣布与美国晶片巨头英伟达（Nvidia）扩大合作的新加坡 云计算公司Aolani ，以及早前卷入服务器虚假申报案件的Aperia International和A-Speed Infotech。
 
-根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。
+美国商务部指出，Aolani和ZData Cloud Technology这两家企业，存在将先进计算产品转移至美国关注的最终用途或使用者的重大风险，包括向美国关注的海外客户提供大量远程算力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261220075545im_%2Fhttps%3A%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25477c449b209c6e9926a2b9683c4396500ee6cfb3b47159987a4205d3819ce4&q=75"></div><p align="center"><em>根据公开资料，近千所中国高校已经接入“国际学术资源访问通道”（图）。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，中国高校师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。（互联网）</em></p>
+Aolani于9月宣布与英伟达展开战略合作，扩大在东南亚的人工智能（AI）算力基础设施布局。公司当时计划于明年初在马来西亚和菲律宾的两座AI算力设施部署2万2000个图形处理器（GPU），使公司部署的GPU总数超过4万8000个。
 
-官方10月披露的数据显示，自5月中旬以来，“通道”使用规模持续增长，暑假前单周会话数约1700万次，9月开学后突破7000万次，之后很快便进一步超过1.3亿次。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1&q=75"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261220075545im_%2Fhttps%3A%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d93c04737e8aad464ef94988107eed2837b1eb04edf90355c9cd3219f12ba7e&q=75"></div><p align="center"><em>中国多所高校密集严查“翻墙” 分析：加强意识形态主阵地思想监管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3604f09978d585efca93ce3a5dbd3bdf4362c2dd6dbb8aeada5f65c5d705b606&q=75"></div><p align="center"><em>美国将超速国际等七企业列黑名单 马国吁数据中心切断有关业务往来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261220075545im_%2Fhttps%3A%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf98c48c0567e2e7ff2a4f6600afcd0a10db3f89fd5c0b1dac7930d576fdf59f&q=75"></div><p align="center"><em>中国多所高校警告不可非法“翻墙” 认清“好奇有代价”</em></p>
+不过，美国收紧先进晶片出口管制后，多家银行据报暂停推进一笔涉及这家公司、总值4亿8000万美元（约6亿2500万新元）的 贷款计划 。
 
-CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。”
+这笔贷款原本用于采购英伟达的先进晶片，并安装在马来西亚的数据中心，供中国短视频平台TikTok母公司字节跳动远程使用。星展集团是这笔贷款的牵头安排行及簿记行。
 
-谷歌学术、维基百科等网站在中国已被屏蔽多年。山东烟台科技学院11月宣布开通“通道”时就称，师生近年来在检索国际期刊数据库、使用开源开发平台、跟踪海外研究动态时，普遍面临“访问不稳定、体验不顺畅”的问题，日益成为制约科研效率的现实瓶颈。
+Aolani当时回应说，公司正积极与监管机构和融资伙伴合作，确保项目符合新规定。公司总裁谢伟明此前也否认公司涉及任何晶片走私活动。
 
-南京林业大学则提到：“很多同学非法翻墙的核心借口，都是写论文、做科研需要查外文资料。但官方明确界定：学术科研需求，绝不等于可以私自非法翻墙。”
+另10家新加坡公司则被美国当局指存在将先进计算产品违规转运、供中国研发超级人工智能（superintelligence）的风险，以及在美国当局核查先进晶片及相关产品的最终用途时，采取拖延、回避或误导行为。
 
-中国各地政府机构和高校近来密集发文警示“翻墙”行为时，公开承认中国存在“国家公共网络监控系统”，俗称“中国国家防火墙”（Great Firewall），指这是维护国家网络安全的重要屏障，绕过防火墙访问被禁网站的“翻墙”是违法行为，并由此推荐高校师生使用“通道”。
+这10家公司分别是Aperia International、A-Speed Infotech、Aurica、DSPA-Asia、Greaterheat、ICool、IP Management Service、Metacarbon、Pilot Cloud和Titan AI Tech。
 
-江苏海洋大学的通知称，“通道”采用站点白名单与访问日志留存相结合的管控方式，“安全、合规、稳定、可追溯”，可以减少师生自行使用来源不明代理工具带来的账号安全、数据泄露与合规风险。校方同时要求使用者不得传输、存储涉密或敏感信息，不得访问与科研教学无关的“违法有害网站”。
+另一家新加坡公司Novagate Cloud及它在巴西、法国、印度尼西亚、马来西亚和泰国的关联公司，也被指存在将先进计算产品违规转移至美国关注的最终用途或使用者的重大风险，但报告没具体提及这些公司提供远程算力的活动。
 
-多所学校的通知就直接点名，“不能也不应该”借由“通道”，访问含大量中国政治信息的视频网站YouTube和社媒X，访问行为会纳入学校网络安全管理。“专网与专用浏览器仅对导航页收录的学术站点开放，这是这套服务能够合规运行的前提。”
+美国今年11月已收紧对新加坡、马来西亚、印尼、泰国和巴西五个经济体的先进晶片出口管制，并将超速国际等企业列入实体清单。
 
-美国智库亚洲协会政策研究所中国分析中心研究助理王晟宇告诉《联合早报》：“这种软件的出现，还是高校和科研院所‘政治安全高于一切’的产物。单从技术上讲，这类带白名单和内容监控的代理，其实远不如成熟的VPN（虚拟专用网络）安全。”
+与针对五个经济体增设的先进晶片采购准证要求相比，被列入实体清单的企业面对更严格的贸易限制，受管制产品的范围也更广。
 
-王晟宇认为，这种“官办翻墙”的特色开放模式，未来可能“扩展到政府部门和需要与政府做科技项目的企业”。
+根据美国商务部的新规定，向清单里的公司出口、再出口或在当地转移任何受美国《出口管理条例》约束的物品，均须取得准证，而相关申请原则上将被拒绝。
 
-標籤：中国、谷歌、大学、大学生、教育、互联网
-
-
----
-### 台陆委会报告指首例国安案引发言论自由担忧 澳门批造谣抹黑
-
-*2026-12-19 18:15*
-
-简
-
-繁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
-
-订阅
-
-* * *
-
-以色列大选
-
-发布/2026年12月19日 18:15
-
-小 标准 中 大
+標籤：晶片、出口、美国商务部
 
 
 ---
-### 台经济部：被列入美出口管制清单部分实体被地检署起诉
+### 中国本土消费品牌崛起 西方奢侈品大牌备感压力
 
-*2026-12-19 17:46*
+*2026-12-19 20:37｜联合早报*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4c0f72b63803b6a18bd31931292ede46a2504f29e0c9a006885948b7eae0a0d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>顾客12月17日在上海运动鞋品牌Pane的门店里选购商品。 （彭博社）</em></p>
 
-繁
+（上海综合讯）中国品牌在智能手机、电动车等领域进展显著，时尚奢侈品被认为是西方品牌仍占主导的最后几个阵地之一。但这一领域的中国品牌正在崛起，开始挑战西方奢侈品在中国市场地位不可撼动的认知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 1: Zaobao</em></p>
+以天然纤维面料和极简设计著称的中国时装品牌之禾（ICICLE），今年10月在中国奢侈品地标上海恒隆广场、意大利奢侈品牌杜嘉班纳（Dolce & Gabbana）隔壁开设了精品店。另一高端商场国金中心里，中国皮具品牌山下有松（Songmont），也开在了路易威登的旁边。
 
-订阅
+路透社指出，咨询公司贝恩每年都会与全球奢侈大牌访谈，今年他们首度表示，感受到了来自中国本土竞争对手的压力。贝恩全球资深合伙人莱瓦托认为，这些品牌往往采用同样的原材料，并具备高超的工艺水准，价格却更便宜，“它们不仅抢占市场份额，也越发能赢得中国消费者的忠诚度和情感认同”。
 
-* * *
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1bbe6e1aa31b3b36269633d83f4dcbede2c8a8eae88091dacdad111900bd473&q=75"></div><p align="center"><em>中国高端商场近年纷纷开始争取本土品牌入驻。图为中国奢侈品地标上海恒隆广场外英国奢侈品牌Burberry的圣诞主题装饰，摄于12月11日。（路透社）</em></p>
 
-以色列大选
+高端商场纷纷开始争取本土品牌入驻。恒隆地产在杭州新开的商场，超过一半的店铺为中国品牌。恒隆中国大陆业务营运高级总监彭兆辉说，他们会主动发掘并引进本土品牌，而非等他们主动上门。
 
-发布/2026年12月19日 17:46
+房地产咨询公司世邦魏理仕（CBRE）中国区零售业务主管季诺指出，这与10年前商场业主基本不愿引进中国品牌的情形截然相反。“如今许多商场业主重新考量其市场定位，从传统奢侈品转向轻奢，而这一策略目前的表现非常好。”
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c43a22b5b013bd046a0cff69551b65b8806c6b33023a40723f3488cfb8716ec&q=75"></div><p align="center"><em>中国低价羽绒服卖断货 官媒称消费者拒绝虚高溢价</em></p>
 
-美国将12个台湾实体列入实体清单，台湾经济部回应时说，部分实体已因相关案件被台湾地检署起诉，台美两地将持续合作共同打击违规转运。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70d9cb7ca7f11d79f74fa29e9c55849a785aae7f27a2c23399539469ebc4d460&q=75"></div><p align="center"><em>下午察：中国时尚圈的“罗曼蒂克消亡史”</em></p>
 
-综合台湾《自由时报》《联合报》报道，美国商务部工业与安全局（BIS）在当地时间星期五（12月18日）公布新一波出口管制措施，将台湾10家企业及两人列入出口管制清单。
+中国消费者受到了经济增长放缓的影响，消费价值观同时也发生了变化。《金融时报》12月13日报道，中国富裕消费者逐渐减少购买奢侈品，转而追求旅游、低调消费及本土品牌，令奢侈品巨头面临销售压力。古驰在亚太区的年度销售额自2021年高峰以来，下跌了58%。路威酩轩旗下时装及皮具部门第三季在中国的销售额，也估计下跌16%。
 
-列入清单的台湾企业包括台湾天虎国际物流、飞虎智能、华运国际物流、长頴国际贸易、商富、德晋科技、优必达。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8430b73ad4ad48390955cd4bf96f7dd93d5b740a2aaa51941c2652b838790c1e&q=75"></div><p align="center"><em>中国皮具品牌山下有松（Songmont）上海一家门店的员工12月17日在为顾客提供服务。（彭博社）</em></p>
 
-台湾经济部回应时说，美方本次纳入的台湾实体、个人，部分已因相关案件被台湾地检署起诉，经济部过往多次配合台湾检调单位调查并提供资料，未来也将持续与美方合作协同打击不法行为。
+中国本土时尚品牌也吸引了外国消费者。《华尔街日报》本月报道，就像中国游客过去在欧洲购买奢侈品，现在外国游客到中国，开始“反向代购”中国产品。
 
-经济部也说，将研析涉案台湾厂商的出口资料及访视相关业者等，主动了解台湾业者是否违反台湾贸易法规，再进一步采取相应处置，以防杜违规出口及转运行为。
+除了山下有松，报道也提及上海运动鞋品牌Pane，以及推出桂花、普洱茶等香型的香氛品牌观夏（To Summer），称相关产品兼具质感和性价比，吸引了被称为“奢侈品孤儿”、定位介于高端奢侈品和大众时尚市场之间的消费者。
 
-经济部称，未来将持续强化法规基础、落实相关执法，并透过向相关公协会宣导，防杜违规转运。经济部也将发函相关公会，要求函转提醒业者注意法规遵行。经济部也呼吁业者勿因图谋暴利，以身试法。
-
-订户登录后，即可阅读全文
-
-用户最爱
-
-*第一年$59.40，第二年起每年$118.80
-
-立即解锁
-
-可随时退订
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Ftag-icon-DBg1OUV_.webp&q=75"></div><p align="center"><em>Image 11: tag icon</em></p>
-
-购买此文章
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Fnewspost-DRpGSKjh.svg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-热文推荐
-
-Undo
-
-推荐购买
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fa034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb%2F1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg&q=75"></div><p align="center"><em>Image 15: V12 Absolute Vacuum Cleaner</em></p>
-
-Dyson
-
-V12 Absolute Vacuum Cleaner
-
-$799.00
-
-$1,099.00 27% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Ff37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47%2F4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg&q=75"></div><p align="center"><em>Image 16: Hello Kitty Aclium Cordless Cat Water Fountain</em></p>
-
-Aclium
-
-Hello Kitty Aclium Cordless Cat Water Fountain
-
-$62.93
-
-$89.90 30% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521%2Ff010d925-b822-4ea8-a9ae-3e050a797f76.jpg&q=75"></div><p align="center"><em>Image 17: Banana Caramel Log Cake</em></p>
-
-Conrad Singapore Orchard
-
-$62.70
-
-$82.00 24% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620%2F91848665-ba36-481f-ae9c-076d0803475d.jpg&q=75"></div><p align="center"><em>Image 18: Air Purifier With Fan</em></p>
-
-Mistral
-
-$329.00
-
-$499.00 34% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa%2F89940e0b-1389-49cd-9802-5082da03c6af.jpg&q=75"></div><p align="center"><em>Image 19: ChillPill 3-in-1 Personal Cooling System</em></p>
-
-Shark
-
-ChillPill 3-in-1 Personal Cooling System New
-
-$199.00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded%2Fe42bd978-575b-467d-b2c8-95853889b62a.jpg&q=75"></div><p align="center"><em>Image 20: Bespoke AI Washer Dryer</em></p>
-
-Samsung
-
-$1,799.00
-
-$2,149.00 16% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf%2F96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg&q=75"></div><p align="center"><em>Image 21: Stainless Steel Frying Pan Set</em></p>
-
-All-Clad
-
-Stainless Steel Frying Pan Set
-
-$354.84
-
-$519.00 32% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd%2F37bf34a6-15d3-419d-882e-54059984de5e.jpg&q=75"></div><p align="center"><em>Image 22: CatSnap Chip Clips (Set of 6)</em></p>
-
-Ototo
-
-CatSnap Chip Clips (Set of 6)
-
-$25.90
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fb67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06%2F7952f339-6d33-4e73-8983-bb1d56581a9c.jpg&q=75"></div><p align="center"><em>Image 23: Superdynamic Massage Gun</em></p>
-
-Philips
-
-$189.00
-
-$459.00 59% off
-
--Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Fc7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d%2F5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg&q=75"></div><p align="center"><em>Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard</em></p>
-
-Logitech
-
-Keys-To-Go 2 Portable Bluetooth Keyboard -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-$84.00
-
-$139.00 40% off
-
-立即购买 -Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2Ff2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d%2F350b69a3-ea31-444b-8f17-6f3b87dba154.jpg&q=75"></div><p align="center"><em>Image 25: Flip Instant Camera</em></p>
-
-Polaroid
-
-$299.00
-
-$349.00 14% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb%2F728e2409-3464-45ef-9577-6a629778296e.jpg&q=75"></div><p align="center"><em>Image 26: Biotin, 5,000 mcg</em></p>
-
-California Gold Nutrition
-
-$4.85
-
-$8.06 40% off
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fam%2F83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b%2F8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg&q=75"></div><p align="center"><em>Image 27: uCozy V Neck &amp;amp; Shoulder Massager</em></p>
-
-Osim
-
-uCozy V Neck & Shoulder Massager
-
-$179.00
-
-$299.00 40% off
-
-所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
-
-* 6分钟前 涉暴力裸露内容 伊朗禁售《GTA 6》 * 8分钟前 义诊年惠逾25万人 佛教施诊所办舞剧《千手观音》筹200万元医药基金 * 16分钟前 佳节送暖！退休叔掷2万元请民众吃免费餐 * 18分钟前 椰子猫疑与妈妈走散 获善心人士及时救援 * 19分钟前 莱佛士坊水管“从天而降” 汽车挡风玻璃被砸裂 * 26分钟前 新加坡13家公司登美国管制清单两家已被控Aolani：争取移除出清单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fzbsg_banner%2F2026%2F11%2Fe09208e9.gif&q=75"></div><p align="center"><em>Image 29: Subscription Promo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fs3fs-public%2F2024-10%2Fzaobao-active-aging-720x240.png&q=75"></div><p align="center"><em>Image 30: 壮龄go!</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdss0.zbstatic5.com%2Fs3fs-public%2F2024-06%2Flianhe-zaobao-club-720x240.png&q=75"></div><p align="center"><em>Image 31: Lianhe Zaobao Club</em></p>
-
-热线
-
-新报业媒体总机
-
-63196319
-
-订阅热线
-
-63883838
-
-早报广告联系
-
-新闻热线
-
-1800-7416388 或92288736
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FFooterLogo-DITbEuhX.webp&q=75"></div><p align="center"><em>Image 34: footer-logo</em></p>
-
-MDDI (P) 025/05/2026, MDDI (P) 026/05/2026 新报业媒体有限公司版权所有（公司登记号：202120748H） 在中国的用户请游览 zaobao.com
-
-提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
-
-第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
-
-2.1.33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Fgift-close-Inroj-LA.webp&q=75"></div><p align="center"><em>Image 35: Close gift modal</em></p>
-
-订户专享 赠阅文章
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2Fgift-gray-S7WvrpKV.webp&q=75"></div><p align="center"><em>Image 36: Gift subscribe icon</em></p>
-
-早报VIP会员登录后，即可使用此功能。
-
-登录
-
-立即订阅
-
-早报VIP会员每月可赠阅 5 篇订户专享文章。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ft.co%2F1%2Fi%2Fadsct%3Fbci%3D4%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D3%26event%3D%257B%257D%26event_id%3Ddcb76c93-f44d-4d2d-8e19-eead92b3790e%26integration%3Dgtm%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4a1f50cb-e0f8-412f-8fb5-810ad1ab1e84%26tw_document_href%3Dhttps%253A%252F%252Fwww.zaobao.com.sg%252Fnews%252Fsingapore%252Fstory20261220-10161783%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_pid_src%3D1%26tw_session_count%3D1%26tw_session_id%3D1797754064757-721747045%26twpid%3Dtw.1797754064757.843321419678743308%26txn_id%3Domhlb%26type%3Djavascript%26version%3D2.4.14&q=75"></div><p align="center"><em>Image 38</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fanalytics.twitter.com%2F1%2Fi%2Fadsct%3Fbci%3D4%26dv%3DAmerica%252FLos_Angeles%2526en-US%252Cen%2526Google%2520Inc.%2526Linux%2520x86_64%2526255%25261280%25261280%25266%252624%25261280%25261280%25260%2526na%25261%26eci%3D3%26event%3D%257B%257D%26event_id%3Ddcb76c93-f44d-4d2d-8e19-eead92b3790e%26integration%3Dgtm%26p_id%3DTwitter%26p_user_id%3D0%26pl_id%3D4a1f50cb-e0f8-412f-8fb5-810ad1ab1e84%26tw_document_href%3Dhttps%253A%252F%252Fwww.zaobao.com.sg%252Fnews%252Fsingapore%252Fstory20261220-10161783%26tw_engaged_ms%3D2%26tw_iframe_status%3D0%26tw_pid_src%3D1%26tw_session_count%3D1%26tw_session_id%3D1797754064757-721747045%26twpid%3Dtw.1797754064757.843321419678743308%26txn_id%3Domhlb%26type%3Djavascript%26version%3D2.4.14&q=75"></div><p align="center"><em>Image 39</em></p>
+標籤：中国、中国企业、时尚、奢侈品、财经看点
 
 
 ---
-### 万斯保守派集会遭嘘 2028选情受考验
+### 金价本周再跌近2% 随着假期来临更多人保持观望
 
-*2026-12-20 08:43*
+*2026-12-19 18:18｜王阳发*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84d03509313f5defe8dd47719e312e20b51329644379caa3696e2227d8efe98c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>金价今年已下跌约15%，势将创下2013年以来的最差年度表现。 （路透社）</em></p>
 
-繁
+随着 美国联邦储备局 偏向鹰派的 利率 前景令投资者保持谨慎， 美元 和美国 公债收益率 双双走高使到国际 金价 在刚过去的一周交易受压再次下跌接近2％，收于每安士3700美元以下，并连续两周下跌。分析师如今已从多数看涨金价转为看法不一，在假期来临前，持观望态度者也增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+现货金价星期五（12月18日）下跌接近1％至每安士3657.5美元，全周再跌超过1.9％；期货金价星期五下跌超过1.5％至每安士3677.9美元，全周再跌约1.8％。金价今年已下跌约15％，势将创下2013年以来的最差年度表现。
 
-订阅
+路透社报道引述Blue Line Futures首席市场策略师斯特雷布尔（Phillip Streible）说：“金市真正期待的是明确的信号，即美联储何时会结束 加息 周期，或者至少明确最后一次加息会在何时发生。但目前我们尚未得到这样的答案。”
 
-* * *
+本周多位美联储官员的表态显示，对于“需要将利率提高到什么水平才能实现这一目标”，他们尚未达成一致。
 
-以色列大选
+中东冲突 导致能源价格上涨，助推通货膨胀居高不下，促使各国央行收紧政策，削弱 黄金 相对于生息资产的吸引力。美联储今年已加息两次，日本和欧洲中央银行今年都已第三次加息。
 
-发布/2026年12月20日 08:43
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
 
-小 标准 中 大
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d&q=75"></div><p align="center"><em>美联储加息虽挫金价 分析师大多预计来临一周金价回弹</em></p>
 
+另一方面，美元持续上涨，反映美元兑一篮子六种货币汇率走势的美元指数在过去一周再涨接近0.9％至106.44，创下八周连涨的超过三年来最长涨势。这使得以美元计价的黄金对于持有其他货币的人而言变得更加昂贵。
 
----
-### 特拉维夫抗议再爆冲突 内坦亚胡促推翻新政府
+与此同时，10年期美国公债收益率的上升也进一步削弱黄金的吸引力，这个收益率已重新逼近5％。
 
-*2026-12-20 07:10*
+信息服务商金拓（Kitco）的每周黄金调查显示，随着假期临近，市场参与者纷纷选择观望。对于接下来一个星期的金价走势，参与调查的13名分析师当中，只有三人或23％看涨，四人或31％看跌，其余六人或46％看平。参与调查的190名散户当中，73人或38％看涨金价，73人或38％看跌，其余44人或23％看平。
 
-简
+金拓报道引述班诺克本全球外汇公司（Bannockburn Global Forex）董事总经理钱德勒（Marc Chandler）说：“金价看起来仍然沉重。”他认为金价的初步支撑位在3570美元至3600美元。
 
-繁
+Forex.com高级市场策略师斯坦利（James Stanley）看涨金价。他说：“尽管美元走强，但金价在过去几周内并未创下新低。我认为这可能是市场触底的早期迹象，因为现货金价在3500美元这一水平表现出良好的韧性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 4: Zaobao</em></p>
+阿德里安戴伊资产管理公司（Adrian Day Asset Management）总裁戴伊（Adrian Day）则看平金价。他说：“除非出现利率将要下调的明确信号，或者中东冲突宣告结束，否则金价很难向上突破。”
 
-订阅
+看涨金价的国际资产策略公司（Asset Strategies International）总裁兼首席运营官切坎（Rich Checkan）说：“随着金价连续两周下跌，且股市出现反弹，预计因追加保证金通知（margin call）而引发的黄金抛售潮将会平息，下周市场整体走势有望偏向上行。此外，由于圣诞假期的影响，下周交易时间缩短，在交投清淡的假期时段，市场波动可能会被放大。这种波动往往会顺应市场的主流趋势，因此下来一周结束时出现大幅上涨也并非不可能。”
 
-* * *
+接下来一个星期将出炉的经济数据，首先是下星期二（22日）美国经济咨商会（Conference Board）将公布的12月份消费信心指数。下星期三（23日）出炉的数据包括个人消费支出（PCE）通胀数据、美国第三季国内生产总值终值、耐用品订单以及新屋销售数据。下星期四（24日）出炉的是每周初请失业救济金人数；下星期五（25日）市场因圣诞节假期休市。
 
-字述一年2026
-
-发布/2026年12月20日 07:10
-
-小 标准 中 大
+標籤：美国联邦调查局、金价、利率、美元、公债收益率、黄金
 
 
 ---
-### 西班牙国营铁路公司遭网攻 客户个资外泄
+### 华联企业以5340万元收购康威医疗27.4%股权
 
-*2026-12-19 23:56*
+*2026-12-19 14:13｜王阳发*
 
-简
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F850f826d1e82c5b3da28a841a17bec649ce34dcc24c3200a5d52d4efb128ffd9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>康威医疗集团运营着一个由130多家私人医疗诊所组成的网络。 （档案照片）</em></p>
 
-繁
+房地产与 医疗保健 集团 华联企业 （OUE Limited）星期五（12月18日）宣布，将以约5340万元收购 康威医疗集团 （Healthway Medical Corporation）的27.4%股权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2Fassets%2FPrimaryLogo-B5sX-LLb.webp&q=75"></div><p align="center"><em>Image 2: Zaobao</em></p>
+华联企业是通过间接独资子公司TI Echo进行这项 收购 ，并完全以现金支付。
 
-订阅
+根据这家新加坡交易所主板 上市公司 星期五晚上通过新交所网站作出的披露，出售方是一家在开曼群岛注册成立的公司，由Gateway Fund I全资拥有。总部位于迪拜和新加坡的投资机构Gateway Partners是出售方的普通合伙人。
 
-* * *
+它指出，收购价比这批股权截至6月30日的约5440万元净资产值，低约2%。假设这项收购于2025年12月31日完成，华联企业的每股净有形资产值将从3.86元降至3.65元。若交易于2025年1月1日完成，则华联企业2025财年的每股亏损将从0.2928元扩大至0.3061元。
 
-字述一年2026
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb734dfcef5826fb793e48c2b5356b034e05acac615dd87b633dc3dc3de29ce52&q=75"></div><p align="center"><em>拟每股5分售出并私有化 华联医疗股价大涨23%</em></p>
 
-发布/2026年12月19日 23:56
+康威医疗集团运营着一个由130多家私人医疗诊所组成的网络，它已于2023年11月8日从新加坡交易所凯利板 除牌 退市。
 
-小 标准 中 大
+华联企业旗下的子公司华联医疗（OUE Healthcare）曾于2023年10月购入超过26%康威医疗集团股份。
+
+华联企业星期五股价涨0.57%，闭市报0.88元；华联医疗本月开始 停牌 ，它将于12月21日从凯利板除牌退市，股价在停牌前最后报4.9分。
+
+標籤：华联企业、医疗保健、康威医疗集团、收购、上市公司
+
+
+---
+### 银丰金融网络遭入侵 正调查个资是否外泄
+
+*2026-12-19 13:19｜王阳发*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd4768e78b21106121029164111874e5870215185383d952c0bb417da19eb85%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>银丰金融目前正在核实受影响伺服机中存储的个人数据，是否遭到访问。 （银丰金融提供）</em></p>
+
+新加坡又发生一起网络安全事件。经营典当行的主板 上市公司 银丰金融（MoneyMax）遭网络入侵，它已隔离有关伺服机并加强控制访问，业务运营估计“未受重大影响”，目前正在调查 个人资料 是否泄漏。
+
+近期有不少公司机构的网络被入侵，凯利板上市共享居住空间运营商聚会场所（The Assembly Place）在12月4日报告说，它的学生公寓项目“Campus”的网站被人未经授权访问。
+
+12月14日，新加坡政府科技局（GovTech Singapore）旗下的“政府开源科技部”（Open Government Products）部门披露， Parking.sg内部网站 中记录的超过4万7800条停车记录在12月12日遭到未经授权访问。
+
+根据银丰金融星期五（12月18日）晚上通过新交所网站的披露，它是在星期三（16日）得知这起网络安全事件，涉及集团某些伺服机（又称服务器）出现“未经授权访问活动”。
+
+它说，在检测到“未经授权访问活动”后，集团已立即采取措施保障系统安全，防止进一步的未经授权访问。有关伺服机已被隔离并加固，访问控制已收紧，访问代码也已更改。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23ddc55ab7a7c2d2fa2478b3d421e9367f63fcd2494ab220d4111a05b2a7ff20&q=75"></div><p align="center"><em>亚太酿酒配送平台系统遭入侵 约3.8万客户或受影响</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21f3cebc954e97f70acd6bb10e85c5c4f70eabb0d30aaf7ee234edaea3511293&q=75"></div><p align="center"><em>金融领域接连出网安事故 分析：资产当下没受损仍须提防诈骗</em></p>
+
+文告补充道：“公司已聘请事件反应管理顾问及数码取证专家，与内部资讯科技团队协作，共同调查这次事件，并就应当采取的任何进一步步骤和行动向公司提供建议。”
+
+它也指出，银丰金融目前正在核实受影响伺服机中存储的个人数据是否遭到访问。
+
+根据初步评估，银丰金融透露，这次事件对业务及运营“未造成任何重大影响”。
+
+银丰金融主要提供典当及有抵押融资服务，同时也是奢侈品的零售商和贸易商。公司在新加坡和马来西亚运营着超过110家门店，是东南亚最大的典当及零售连锁企业之一。
+
+银丰金融股价星期五上涨2.15%，闭市报0.475元。
+
+標籤：网络安全、上市公司、个人资料、金融、资料外泄
+
+
+---
+### 店屋成交量借8M大型组合交易回升 业者：买卖双方仍难就价格达共识
+
+*2026-12-18 23:49｜李娅宁*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bece76d7248f8a9162e8968c1a7787e20ad7bcb48a757321772990763e24ebf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡房地产投资公司8M房地产12月18日宣布，公司以超过5亿元收购丹戎巴葛保留区内约43间店屋的交易已完成。 （档案照片）</em></p>
+
+随着8M房地产收购丹戎巴葛保留区43间 店屋 的交易完成，这宗总值超过5亿元的大型组合交易有望为交投放缓的本地店屋市场注入动力，带动成交量回升。
+
+不过，成交量回升能否转化为更广泛的市场复苏，仍有待观察。受访业者指出，业主不急售、买家更重视实际回报，加上融资及维护成本挤压收益，餐饮业经营压力又限制租金增长，买卖双方仍不容易就价格达成共识。
+
+新加坡房地产投资公司8M房地产星期五（12月18日）宣布，公司以超过5亿元收购丹戎巴葛保留区内43间店屋的交易已完成。
+
+合登集团（Huttons）在报告中指出，店屋交易额自2021年高峰以来总体呈下行趋势。在8M此次交易完成前，今年全年预计有75间店屋成交，少于去年的92间；成交总额预计为6亿7500万元，较去年减少约18%。不过，随着最新43间店屋交易完成，店屋成交量有望回升至接近2023年水平，当年共交易131间店屋。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2db31a81fd2044c13987a1f1ba9f47b959ab28dc350e9ea8fff2255bfa28b8c&q=75"></div>
+
+在上述大型组合交易未完成之前，新加坡店屋市场的交投有放缓的趋势。合登集团高级数据分析总监李思德接受《联合早报》访问时说，店屋供应有限，业主卖出后可能难以再买入另一间，因此不轻易出售。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09f807d04fd68656ac48e50fe55549a8c5b0318699ea3992d31265709a3deb48&q=75"></div><p align="center"><em>8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8e7bbe58f881e6dccd07ed57f8ea0c0091fcd6162d99a4be1e6e467f663de7a&q=75"></div><p align="center"><em>星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋</em></p>
+
+他说：“业主出售压力不大，除非买家愿意支付溢价。买卖双方的价格预期往往存在差距，导致交易陷入僵局。”
+
+投资店屋的爱必恩资产管理（ABIEL Asset Management）创办人兼总裁李玉玲受访时也认为，店屋市场交易不多，未必是市场缺乏需求，问题在于买卖双方难以就价格达成共识。“许多店屋由长期业主、家族办公室及私人投资者持有，他们并没有太大出售压力。”
+
+她指出，2021年的交易高峰是由特殊的交易环境造成，当时借贷成本极低、流动性充裕，投资者有时更看重资本增值，而非租金收益。如今，买家重新关注店屋能够持续产生多少收入，以及扣除运营成本后的实际回报。
+
+租赁市场的平淡表现，也拖累店屋交易。李思德指出，受餐饮业严峻经营环境拖累，今年店屋租金大致持平。租金收益率约为2%至3%，投资者仍主要着眼于资本增值。
+
+博纳产业研究与内容主管黄秀莹等分析师在近期的报告中指出，餐饮业压力可能拖累店屋租赁活动，短期租金增长将受到限制，尤其是人流较少的地段。借贷成本上升，也可能进一步压缩租金收益与融资成本之间的空间，令买家更挑剔，并拖慢交易。
+
+不过，博纳产业分析师预计，新加坡稳定、监管完善的市场环境，以及优质地段受保留店屋供应有限，仍将支撑投资需求和资本价值，短期价格升幅则可能较温和。
+
+李思德也预计，店屋市场在2027年将保持韧性。“新加坡是超高净值人士保值及管理财富的主要枢纽之一，截至2025年底，单一家族办公室数量已超过2000家。地缘政治不确定性加剧，也进一步巩固了新加坡作为主要避险地的地位。 ”
+
+李玉玲观察到，新加坡店屋市场正越来越明显地分为两类投资者。
+
+其中，以保值为目标的高净值人士、家族办公室及长期投资者，通常偏好牛车水、直落亚逸及驳船码头等优质地段，部分成交价超过1000万元。
+
+她说：“对这些买家而言，受保留店屋往往被视为可代代传承的资产，而非必须立即带来高收益率的投资。”
+
+另一类买家则更注重经营回报，通常在芽笼、惹兰勿刹、小印度和甘榜格南等买入门槛相对较低的地段，物色改善租金、空间使用和租户组合的机会。
+
+李玉玲预计，未来市场将进一步分化。“标志性优质资产将继续吸引以财富保值为目标的资金。追求更高风险回报的投资者，则会更加审慎地考量收购价格、租赁基本面和资产提升潜力。 ”
+
+標籤：店屋、房地产、房地产投资
+
+
+---
+### AI时代坚守传统 菲律宾钟表匠巧手修古董钟
+
+*2026-12-20 16:27｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00457a1589695cadeeb1b8cbb849d7fbacaf360f70f18ec4e89ca1cdf0fe676d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>每天被钟表围绕的钟表工匠贝利萨里奥说，听到时钟报时、看到指针转动，就感觉房子有了生气，也会感到快乐。 （美联社）</em></p>
+
+（蒙塔尔班美联电）在科技与 人工智能 （AI）主导生活的时代，一名 菲律宾 钟表匠依然执着于打磨纯机械时钟，希望借由滴答作响的传统工艺留住岁月的记忆，并为客户带来喜悦。
+
+在菲律宾首都马尼拉郊外黎刹省蒙塔尔班（Montalban）一处静谧村落里，65岁的钟表工匠贝利萨里奥经营一家摆满约70座时钟的工作坊，各式钟表此起彼伏的报时声交织不绝。
+
+他受访时形容：“一栋漂亮的房子如果没有钟声，就像坟墓一样——美丽却寂静孤独。但当你听到时钟报时、看到指针转动时，房子就有了生气，也会让你感到快乐。”
+
+贝利萨里奥经父亲指导，开启长达45年的维修钟表生涯。他最初修理腕表，之后逐渐接触布谷鸟钟和落地钟。父亲一直经营这门生意，直到他接手为止。
+
+如今，他的收费介于40美元至4000美元（约52至5200新元），工作主要以维修钟表为主。他带领七名员工维修各种钟表，包括落地钟、古董钟、布谷鸟钟、不倒翁钟（tumble clocks）和钟楼等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbca19ec56314d416eed51c59feb02abf18149b8ca30c61962ff03998ce51d524&q=75"></div><p align="center"><em>骏马跃上牛皮 银花绽于腕间 探内蒙草原匠人巧艺</em></p>
+
+他说：“我修过许多世代相传的家族钟表。经过修复后，一座钟可以用上100年。等它坏了，再修复一次，又能再用100年。”
+
+他最珍爱的藏品是几年前从一名顾客手中购得的一座17世纪弗里斯兰钟（Frisian clock），如今价值约7900美元。
+
+他最大的成就则是修好了马尼拉圣托马斯大学一栋近百年历史主楼上的钟楼大钟。
+
+尽管钟情于老派工艺，贝利萨里奥也会借助科技如智能手机，来校准那些笨重的老式钟表。他说：“没有其他设备能像手机那样提供准确时间，所以我用它作为调校钟表的依据。”
+
+他说，这门手艺正逐渐被人遗忘，因此他会继续做下去，把技艺传授给子女。“看到顾客开心，我就开心。这跟钱没关系。”
+
+標籤：菲律宾、钟表
+
+
+---
+### 马国通讯部长：银行系统未发生网攻盗款事件
+
+*2026-12-20 16:11｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bb114b7e250f1cee163dcee792535008c91bfdb673ad7170f268c6e19d98475%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚通讯部长法米星期天（12月20日）反驳社交媒体传言，指马国至今未发生因网络入侵导致银行存款被盗的事件。 （档案照片）</em></p>
+
+（吉隆坡综合讯）马来西亚通讯部长法米反驳社交媒体传言，指马国至今未发生因网络入侵导致银行存款被盗的事件，并强调 银行及金融机构实施电子交易限额仅属防范措施 。
+
+据《星报》报道，法米星期天（12月20日）出席活动后指出，国家网络安全机构几乎每天向他汇报网络攻击情况，至今未接获银行存款被盗的事件。
+
+马国政府决定从12月24日起，将国家网络安全威胁级别由中度上调至警戒水平。配合这项决定，马国付款网络公司（PayNet）、银行公会、回教银行及金融机构协会，以及马国发展金融机构协会将个人及企业客户通过DuitNow转账、DuitNow二维码支付，以及共享自动提款机网络（SAN）进行的即时转账限额，收紧至每笔不超过1万令吉（约3111新元），直至另行通知。
+
+法米说，银行及金融机构星期六（19日）宣布实施临时交易限额，目的是防止骗子一次过转走大笔款项。“这是一项预防措施，国家银行作为银行业监管机构肯定也已审视过这项措施。”
+
+他透露，通讯部也正研究新加坡等多个国家采用的系统，让执法机构统一使用特定电话号码或前缀，协助民众辨别真伪，防范冒充诈骗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63b1a669cdc26be68135b4068eab743361f6c90fa47a0a0c615d01e7b9b0bf35&q=75"></div><p align="center"><em>政府提高警戒防网攻 马国强调国内局势仍受控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533&q=75"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
+
+为提升民众的网安意识，国家网络安全机构及通讯与多媒体委员会也将在未来几天陆续发布有关网安及数码卫生知识的解说。
+
+標籤：马来西亚、网络安全、诈骗、银行、网络攻击、金融机构
+
+
+---
+### 菲律宾多地体感高达41摄氏度 气象局提醒防暑
+
+*2026-12-20 14:44｜联合早报*
+
+菲律宾多地体感高达41摄氏度 气象局提醒防暑
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10895ddbd76d93d9e059b3b8f84bd66ba45c8da977293ac076cae774600cb9d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+菲律宾多地持续高温。图为12月13日，马尼拉商业区内的工人在烈日下搬运货物。 （彭博社）
+
+菲律宾气象部门发布预警，全国大部分地区12月20日高温指数达33至41摄氏度，属于“高度警戒级”，提醒民众注意防暑降温。
+
+预报显示，包括首都马尼拉大都会在内的多数地区都在这一级别，另有少数市镇为28至32度，属“警戒级”。仅碧瑶等五个监测点未发预警，体感约24至26度。12月20日没有地区达到“危险级”。
+
+高温指数是结合气温和湿度算出的体感温度。气象部门提醒，身处“高度警戒级”地区的民众容易出现抽筋、虚脱等热伤害，长时间暴晒还可能中暑，外出应多喝水、做好防晒措施，尽量避开正午时段。
+
+雨季不凉爽反而酷热！气象署：今年新加坡12月初气温偏高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97a80a8bcc53c1c62a61410793ccd08eb2612af0aee1e4da71f0b1c806349dfb&q=75"></div>
+
+BMI：厄尔尼诺恐引发干旱 新柔峇三地数据中心最受考验
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93397e71399723f2893202f9a8c4fe7f403e788c8ea37cea6c8c8434f6bde5e8&q=75"></div>
+
+政府提高警戒防网攻 马国强调国内局势仍受控
+
+马国通讯部长：银行系统未发生网攻盗款事件
+
+標籤：菲律宾、高温
+
+
+---
+### 政府提高警戒防网攻 马国强调国内局势仍受控
+
+*2026-12-20 13:32｜联合早报*
+
+政府提高警戒防网攻 马国强调国内局势仍受控
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc19293a4fc2888bcd32e1b307e17855adf78ebfa78c8322a792a0736cd831a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（示意图/路透社）</em></p>
+
+随着国外接连发生网络安全事件，马来西亚政府已提高防范网络威胁的戒备水平，但强调马国国内整体局势仍在受控范围内。
+
+马新社报道，马国政府首席秘书三苏阿兹里星期天（12月20日）指出，马国国家网络安全机构已联同相关政府部门落实防范措施，包括拟定专项行动计划，以应对潜在网络攻击。
+
+他说，当局至今已召开多次会议，协调跨部门行动并强化应变准备。“随着多起事件发生，我们提高了戒备。”
+
+三苏阿兹里也透露，马国正密切留意各方发出的风险警示，包括英国银行业可能面临网络攻击的警告。
+
+他呼吁全体马国公务员保持高度警觉，随时应付突发状况，确保政府系统与公共服务免受网攻干扰。
+
+澳洲内政部遭网攻 零售与政务系统连环承压
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2&q=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
+
+三苏阿兹里也向公众派发定心丸，称在国家网络安全机构及各单位部署防范与应对机制后，马国网络安全局势依然受控。
+
+新山男子持疑似手枪物件上街 警方证实为两把玩具枪
+
+菲律宾多地体感高达41摄氏度 气象局提醒防暑
+
+標籤：马来西亚、网络攻击
+
+
+---
+### 新山男子持疑似手枪物件上街 警方证实为两把玩具枪
+
+*2026-12-20 12:34｜联合早报*
+
+新山男子持疑似手枪物件上街 警方证实为两把玩具枪
+
+马来西亚柔佛州新山传出男子疑持手枪步行街头，警方调查后证实，涉事男子所持为两把玩具枪，并非真枪。据报道，男子疑有精神健康问题，目前已送院检查。
+
+斯里亚南警区副主任维克多吉纳森警监星期天（12月20日）发文告指出，警方周六留意到脸书专页“CHINGHOA COMMUNITY HEADLINES”流传一则帖子，附上的照片显示一名男子疑持手枪在路上行走，随即引起关注。
+
+警方随后根据情报展开行动，并在新山苏丽雅路（Jalan Suria）一带寻获该名男子。经检查，警方证实对方持有两把玩具枪，消除涉及真枪的疑虑。
+
+维克多吉纳森说，初步调查显示，该男子有精神健康问题，过往曾在新山柏迈医院（Hospital Permai）接受治疗。警方已将他送往该院进一步检查与处理。
+
+警方也呼吁公众切勿作出揣测或散播未经证实的消息，以免引发不必要的社会恐慌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d6b67860542644b7d3599450231bf57a400fb7720a7b22bb80193c0f1d1f9cb&q=75"></div><p align="center"><em>马国警方严打仿真枪械贩售网络</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefe19b3120a04120d3371607ace2b0007581b1e4852f7cac805d6757affac2e9&q=75"></div><p align="center"><em>马国小学生持玩具枪挺巴勒斯坦惹争议</em></p>
+
+马国特稿：五场地方选举失利 盟友各有盘算 安华迎战大选还剩多少筹码？
+
+政府提高警戒防网攻 马国强调国内局势仍受控
+
+標籤：新山、枪
+
+
+---
+### 马国特稿：五场地方选举失利 盟友各有盘算 安华迎战大选还剩多少筹码？
+
+*2026-12-20 05:00｜范晓琪*
+
+马国特稿：五场地方选举失利 盟友各有盘算 安华迎战大选还剩多少筹码？
+
+过去一年多，马来西亚首相安华领导的希望联盟在东西马五场被视为大选风向标的地方选举中整体表现低迷。这些选举在安华政府任期进入中后期之际举行，反映出安华的执政表现并没有为他个人和希盟加分。这引发外界质疑：安华与希盟目前究竟还握有多少筹码应对来届全国大选？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d7e45aa487e9fd693116a9a04eae5979bfe83273dc85e9c4b80750818d28dd1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+2022年马来西亚大选，支持者将安华推上首相宝座，寄望他带来体制改革与反腐新气象。然而四年过去，改革光环褪色、地方选举接连失利，安华手上的政治筹码已所剩无几。 （档案照片）
+
+从去年11月沙巴选举开始，马来西亚进入选举年，柔佛、森美兰、马六甲和砂拉越选举先后在今年下半年登场。如今五场地方选举落幕，马国迈入大选年。
+
+一般预料，第16届全国大选将在明年举行。按照宪制期限，马国本届国会最迟须在明年底解散，大选最迟须在2028年2月举行。
+
+过去以巫统为首的国民阵线（国阵）独大时，马国选举基本没有悬念。2018年大选首次政党轮替后，马国政治已从一党独大变为多方力量制衡、没有单一政党或联盟能独自执政的碎片化格局。
+
+马国再上调网安威胁至警戒级 电子支付单笔限1万令吉
+
+新山男子持疑似手枪物件上街 警方证实为两把玩具枪
+
+標籤：马来西亚政治、安华、希望联盟、大选、国民阵线、国民联盟、东南亚特稿、透视国际
+
+
+---
+### 马国再上调网安威胁至警戒级 电子支付单笔限1万令吉
+
+*2026-12-19 17:34｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F327637f474a0ec4c44982cbeb0de55a357c12ece0eebf6184f05ad33fd8bc8a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚11月初已将国家网络安全威胁级别从低度调升至中度，如今再次上调网安威胁级别至警戒水平，以预防及应对日益严峻的网络攻击威胁。 （示意图/路透社）</em></p>
+
+（吉隆坡综合讯） 马来西亚 政府决定将国家网络安全威胁级别，从目前的中度水平上调至警戒水平，新等级从12月24日起生效。
+
+配合这项决策，马国银行与金融机构即日起收紧三类电子支付和即时转账服务的交易限额，每笔不得超过1万令吉（约3111新元）。这项条例适用于个人及企业客户，有效至另行通知。
+
+据《星洲日报》及《南洋商报》报道，马国付款网络公司（PayNet）、银行公会、回教银行及金融机构协会以及马国发展金融机构协会星期六（12月19日）发表联合文告宣布上述临时措施，以保障客户及数码支付安全。
+
+受影响的三类服务分别是DuitNow转账、DuitNow二维码支付及通过共享自动提款机网络（SAN）进行的即时转账。
+
+文告提醒，已设定超过1万令吉定期支付或转账指示的客户，可联系所属银行商讨适当的安排。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05dfadd55db83e9074645fca5472ad422d2b43d17c77772fb610ac8ab99521da&q=75"></div><p align="center"><em>加强网络安全 马国考虑加快量子迁移</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16742754049fa59151bfb1a5bb6556d50987ed5f395cec93fbac6a7242399402&q=75"></div><p align="center"><em>调高网络安全威胁级别 马国全面加强网安防护</em></p>
+
+隶属首相署的马国国家安全理事会（简称国安会）星期五（18日）晚发声明说，首相安华当天主持国安会特别会议时，同意上调国家网安威胁等级。
+
+国安会说，尽管马国的网安局势仍处于可控状态，但考虑到美国和欧洲近期相继发生网安事件，以及新加坡樟宜机场集团最近也发生类似事件，政府决定采取预防措施，保障国家关键服务免受潜在的网安威胁与干扰。
+
+根据议决，马国国家网安机构将向国家关键资讯基础设施发出指示，要求加强防范及应对能力，并于12月21日为所有相关机构主管举行简报会。
+
+马国国家网络控制与协调中心也将24小时全天候运作，加强网安监测、威胁侦测与评估，并适时发布警报和防范建议。
+
+国安会也披露，周五的特别会议还议决加强主权 人工智能 （AI） 网络防御能力，包括和网安及密码技术发展中心公司，以及马国通讯及多媒体委员会合作，设立网安相关的AI实验室。
+
+此外，马国政府将提升武装部队和警方的网安能力，以应对日益复杂的AI威胁。安华早前说，马国面对的 网络攻击 威胁愈发严峻，有必要进一步提升保安部队与国家网络防御系统的能力。
+
+欧美与日本近日接连遭遇网络袭击。 新加坡樟宜机场集团的云端计算环境12月初遭入侵，约170万名乘客的护照资料外泄。
+
+马国政府11月初已将网安威胁级别从低度升至中度，并随即展开网安压力测试，同时依法严惩在境外涉及马国利益的网络犯罪。
+
+標籤：马来西亚、网络安全、网络攻击、银行
+
+
+---
+### 越捷摆脱租赁纠纷 两周内将接收14架新客机
+
+*2026-12-19 17:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c9b55041194834b9229ee6de93df9b149bdf5acca2e027a79bd6c1e7de6e7b3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2025年5月28日，一架越捷航空的飞机停在越南河内的机场。 （路透社档案照片）</em></p>
+
+越南 廉价航空公司越捷航空（VietJet Aviation）将在未来两星期内，接收14架新客机，力图摆脱长期困扰其宏大扩张计划的租赁纠纷。
+
+彭博社报道，这家廉价航空公司在电邮声明中说，公司将在星期六（12月19日）接收首架空中客车A330neo和四架A321neo ACF客机。
+
+随后的14天内，公司还将接收六架波音737-8、一架空客A330neo和两架空客A321neo ACF客机。
+
+声明指出，这架A330neo是越捷订购的40架空客A330neo宽体客机中首架交付的飞机，配备罗尔斯·罗伊斯（Rolls-Royce）遄达7000（Trent 7000）引擎。
+
+越捷目前拥有约112架飞机的机队，并持有超过300架新客机的庞大订单，主要来自空客和波音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879ae5a001e1fa64861d1eb7f6b0dd641dbc383ca80772da1cef43f9b616224c&q=75"></div><p align="center"><em>中国商飞获多笔飞机订单 把按时交付作为首要任务</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F227752c297eef8045e3c76cf1a1154ab60529a39aceb3a334d8dd9a1d181c1f5&q=75"></div><p align="center"><em>美国拟对巴西商品加征新关税 成品飞机将面临10%关税</em></p>
+
+据当地媒体报道，越捷在澳洲新设立的国内航空公司Cherrie Aviation，预计将在今年底前迎来首架波音737 MAX 8客机。
+
+越捷因拒绝向伦敦投资公司FitzWalter Capital旗下的FW航空（FW Aviation）偿还冠病疫情期间欠下的2亿5000万美元（约3亿2560万新元）债务，今年10月被英国法院下令冻结全球资产。英国高等法院法官当时裁定，越捷存在隐匿或转移资产的风险，因此批准了冻结令。
+
+据路透社星期五（18日）报道，越捷此前已达成协议，解决围绕飞机租赁付款的法律纠纷，最终和解金额低于2亿美元。越捷未立即就法律和解一事回应置评请求。
+
+標籤：越南、越捷航空
+
+
+---
+### 阿末扎希驳斥国阵巫统涉“戳穿屋顶”夺权 暗讽安华自乱阵脚推卸责任
+
+*2026-12-19 14:53｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcddcc3cad1df9a151c52aebd5b80d08f475ba4b14a0839b1240e4a2116aff505%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚国阵及巫统主席阿末扎希强调，国阵会继续留在团结政府，直至本届国会解散。 （马新社）</em></p>
+
+（吉隆坡综合讯） 马来西亚 副首相兼巫统主席 阿末扎希 驳斥称，把国民阵线及巫统牵扯进企图推翻联邦政府的“戳穿屋顶”夺权行动毫无根据也毫无道理，并提醒政府主要领导人不应轻信未经核实的传言，否则只会自取其辱。
+
+据《马来西亚前锋报》及《新海峡时报》报道，阿末扎希星期六（12月19日）出席公开活动后受访时强调，国阵和巫统对有关夺权行动既不知情，也未讨论过，不应受到指责。
+
+他说：“我认为，任何组织，尤其是政府的主要领导人，不应听信和转述未经核实的消息。这最终只会让自己难堪。”
+
+阿末扎希也质疑，团结政府任期已剩不到一年，此时传出夺权说法极不合情理。“既然我们已执政超过四年，现在只剩八个月，这种（走后门夺权的）说法难道不牵强吗？”
+
+他更意有所指地说，不能因自身政党内部问题导致政治动荡，就把责任推卸给他人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95f985c3c3bafc5f24dcac88750ec58178f17cc3d15ff537d795183db15bebbb&q=75"></div><p align="center"><em>阿末扎希：马国暂无意全面禁用Waze</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd22ac6c1f63a3fe93b8de57134d02b649ab121b5b00180952b49e124210e69f1&q=75"></div><p align="center"><em>阿邦佐哈里宣誓就任砂总理 开启第三个任期</em></p>
+
+他重申，巫统代表大会去年9月已议决，国阵会继续留在团结政府直至任期届满。“还有什么好担心的？就因为输了三个州？”
+
+阿末扎希虽未明言，但显然是指希望联盟近期接连在柔佛、森美兰及马六甲州选举败北。
+
+马国首相及希盟主席 安华 星期四（17日）声称， 近日有人企图以“戳穿屋顶”的方式推翻政府 ，最终因无法获得多数议员支持而告吹。戳穿屋顶（tebuk atap）是马国政坛惯用语，意指不经过选举而以其他有争议的方式推翻政府。
+
+由于安华是在巫统星期二（15日）召开最高理事会会议后揭露此事，引发外界揣测巫统当天可能讨论撤回对安华的支持并退出团结政府。
+
+阿末扎希对此形容揣测极其荒谬，并重申巫统从未讨论过任何推翻团结政府的行动。
+
+另一方面，马国国会反对党领袖兼国家宏愿党主席韩沙再努丁星期五（12月18日）出席与非政府组织代表的对话会后说，若企图夺权的指控属实，安华应公开参与者名单，以免引发不必要的猜疑和担忧。
+
+他说：“别吓唬民众……如果这件事是真的，那就把他们（参与者）的名字说出来。”
+
+巫统此前也要求安华公开密谋政变者身份并出示证据。
+
+面对各方施压，政府发言人法米星期六简短回应说：“谁吃了辣椒，谁就会觉得辣。”这句马来文谚语意指做贼心虚者自会有反应。
+
+標籤：马来西亚政治、巫统、国民阵线、安华、阿末扎希
+
+
+---
+### 缅甸南部发生4.7级地震 尚无人员伤亡报告
+
+*2026-12-19 13:37｜联合早报*
+
+缅甸南部发生4.7级地震 尚无人员伤亡报告
+
+缅甸南部星期六（12月19日）发生4.7级地震，最大城市仰光震感明显，官方尚未发布人员伤亡报告。
+
+新华社报道，根据缅甸气象和水文局消息，缅甸当地时间星期六上午10时30分（新加坡时间中午12时）发生4.7级地震。
+
+震中位于伊洛瓦底省马乌宾镇附近，震源深度10公里。缅甸官方尚未发布人员伤亡和财产损失报告。
+
+地震发生时，距震中数十公里的仰光震感明显，尤其在高层建筑内。
+
+缅甸中部实皆省曾于2025年3月28日发生7.7级大地震，实皆省、曼德勒省、首都内比都等地建筑与桥梁受损严重，5400多人遇难。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190&q=75"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
+
+委内瑞拉发生4.6级地震 首都加拉加斯有震感
+
+莎拉遭罢免后首开腔称接受裁决 坚称判决有政治色彩
+
+阿末扎希驳斥国阵巫统涉“戳穿屋顶”夺权 暗讽安华自乱阵脚推卸责任
+
+標籤：缅甸、地震

@@ -1,49 +1,3 @@
-### 奈及利亞加油站爆炸噴出大火球　3人燒燙傷 - 國際
-
-*2026-12-20 14:55｜華視新聞網*
-
-奈及利亞加油站爆炸噴出大火球 3人燒燙傷
-
-奈及利亞首都「拉哥斯」費斯塔克鎮，一處加油站昨(19)日凌晨發生爆炸，造成3人受傷。
-
-可以看到加油站爆炸瞬間，巨大火球直竄天際，嚇得民眾一邊驚呼一邊急忙開車逃離。拉哥斯州消防救援局初判，可能是加油站每日營運開始前，站內發生氣體外洩並引發爆炸與火災，造成2男1女受到燒燙傷，已送醫接受急救。附近1間二手車銷售中心，有40多輛車被嚴重燒毀。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-東京返台班機起飛前漏油 消防車戒備急鋪吸油棉
-
-串流疲乏催生CD復興 美國上半年銷量增16%
-
-新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練
-
-范斯出席青年活動遭噓 怒嗆反對者「上台說個夠」
-
-印度礦災軍方潛水員加入搜救 事發一週尋獲生還者機會渺茫
-
-北海道積雪85公分破紀錄 冷空氣南下「關東備戰」
-
-資安研究員稱駭入6國系統 公布阿特曼、哈利王子夫婦等名人護照
-
-日本修訂安保3文件隔天 國會前與各地出現抗議
-
-德總理梅爾茨悼念柏林恐攻罹難者 承諾維護耶誕市集安全
-
-日銀升息衝擊房貸族 民眾憂償還本金占比降
-
-北海道7.4地震 氣象廳示警未來1週強震機率升
-
-川普稱古巴將有「戲劇性正面變化」 外界揣測恐動武
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113937.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113933.jpg"></div>
-
-台鐵APP增「花東優惠常客設定」 明年可實名制訂票
-
-標籤：爆炸、加油站、奈及利亞
-
-
----
 ### 川普稱古巴將有「戲劇性正面變化」　外界揣測恐動武 - 國際
 
 *2026-12-20 13:00｜華視新聞網*
@@ -152,7 +106,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113908.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113902.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=75"></div>
 
 標籤：冷氣團、馬拉松、台北馬拉松
 
@@ -176,9 +130,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611203103461.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113902.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113901.jpg&q=1"></div>
 
 標籤：屏東、亂象、跨海大橋、大鵬灣
 
@@ -366,9 +320,9 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112431.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113902.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113901.jpg&q=1"></div>
 
 標籤：車禍、球員、台師大、不治、UBA
 
@@ -478,7 +432,7 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 至於國民黨中央則有黨務人士私下透露，藍白協調小組，僅針對新北市新竹市，宜蘭縣及嘉義市，4個縣市長選舉進行整合，和傅崐萁可能存在認知上的落差，2028國民黨想重整旗鼓，但黨內聲音，此刻依舊分歧！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113510.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113510.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611133100917.jpg"></div>
 
@@ -552,11 +506,11 @@ SpaceX星艦第16次試飛 再拚上下節完整回收
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113794.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203113953.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113952.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113792.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113950.jpg"></div>
 
 標籤：公益、國票證券
 
