@@ -190,11 +190,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
+### Match of the Day
 
-*2026-12-20 21:04*
+*2026-12-20 23:05*
 
-Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
+Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.
 
 
 ---
@@ -206,11 +206,19 @@ Manchester United are bottom of the Premier League at Christmas - but what does 
 
 
 ---
-### Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas
+### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
 
-*2026-12-20 20:03*
+*2026-12-20 21:04*
 
-Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
+
+
+---
+### Bundesliga
+
+*2026-12-20 21:54*
+
+All the weekend's goals, featuring Leipzig v Dortmund and Leverkusen v Frankfurt
 
 
 ---
@@ -222,8 +230,8 @@ Ipswich Town sack head coach Gary O'Neil after just six months in charge with th
 
 
 ---
-### England still 'miles off' despite SA win - Root
+### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
 
-*2026-12-20 17:47*
+*2026-12-20 20:03*
 
-England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.

@@ -1,3 +1,11 @@
+### 南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意
+
+*2026-12-21 08:30*
+
+南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 廣東話新聞 (2026 年 12 月 20 日)
 
 *2026-12-20 12:11*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 09:33*
 
 2026 年 12 月 15 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 塔州大學收生不足 校園部份土地將改作其他用途
-
-*2026-12-15 08:30*
-
-塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。 #sbsaudiopodcast #sbscantonese #cantonese

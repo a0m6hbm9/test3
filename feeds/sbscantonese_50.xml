@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-20T12:11:00+11:00</updated>
+  <updated>2026-12-21T08:30:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0</id>
+    <title>南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意</title>
+    <updated>2026-12-21T08:30:00+11:00</updated>
+    <content type="html"><![CDATA[<p>南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0"/>
+    <summary><![CDATA[南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
+    <published>2026-12-21T08:30:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-20261220/a85lp3owg</id>
     <title>SBS 廣東話新聞 (2026 年 12 月 20 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-15122026/xrgqss4tg"/>
     <summary><![CDATA[2026 年 12 月 15 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-15T09:33:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/university-to-repurpose-part-of-its-land-due-to-student-shortage/41to7chzj</id>
-    <title>塔州大學收生不足 校園部份土地將改作其他用途</title>
-    <updated>2026-12-15T08:30:00+11:00</updated>
-    <content type="html"><![CDATA[<p>塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/university-to-repurpose-part-of-its-land-due-to-student-shortage/41to7chzj"/>
-    <summary><![CDATA[塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-15T08:30:00+11:00</published>
   </entry>
 </feed>

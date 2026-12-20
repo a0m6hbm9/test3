@@ -1,3 +1,13 @@
+### Serbia to seek international help over arms factory blast
+
+*2026-12-20 21:28*
+
+Serbia's national security council agreed to "internationalize" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.
+
+標籤：News
+
+
+---
 ### Ukrainian Holodomor survivor, 102, remembers losing family to famine
 
 *2026-12-20 19:05*
@@ -183,16 +193,6 @@ Romania accuses Russia of targeting three merchant ships in Black Sea drone atta
 *2026-12-19 16:43*
 
 Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.
-
-標籤：News
-
-
----
-### Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon
-
-*2026-12-19 15:37*
-
-Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.
 
 標籤：News
 

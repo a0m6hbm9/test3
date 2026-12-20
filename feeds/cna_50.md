@@ -356,6 +356,42 @@
 
 
 ---
+### 歐洲之星傳資安事件　強調客戶護照資料及密碼未外洩
+
+*2026-12-21 05:54｜陳昱婷*
+
+歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
+
+（中央社倫敦20日綜合外電報導）歐洲高速鐵路營運商歐洲之星（Eurostar）今天表示，一家供應商使用的App 17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。
+
+路透社報導，歐洲之星發言人表示，公司已立即採取行動控制事件影響範圍，並與旗下資安團隊展開調查。
+
+歐洲之星表示，已通知所有受影響的客戶，並強調保護客戶個資仍是首要任務。
+
+歐洲運輸業近期接連發生資安事件，瑞恩航空（Ryanair）、Jet2及維茲航空（Wizz Air）最近都曾通報客戶資料外洩事件。
+
+歐洲之星提醒客戶，對於涉及行程或要求提供付款、密碼及個資的可疑電子郵件、簡訊或電話，應提高警覺。（編譯：）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：歐洲之星、資安、瑞恩航空、App
+
+
+---
 ### 真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂
 
 *2026-12-21 05:10｜陳昱婷*
@@ -593,38 +629,6 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：維基百科、中國教育部、Google
-
-
----
-### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
-
-*2026-12-20 22:53｜江明晏*
-
-（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
-
-豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
-
-豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
-
-豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：病毒、網路攻擊、豐興
 
 
 ---
@@ -1142,52 +1146,6 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
-### 塞爾維亞大爆炸釀16死　彭博：炸藥廠曾列俄國情報機構目標名單
-
-*2026-12-20 21:46*
-
-（中央社貝爾格勒20日綜合外電報導）塞爾維亞一座炸藥工廠12日發生連環爆炸，造成至少16人喪命、逾1700人受傷；彭博引述知情人士說法指出，該工廠曾出現在一份俄羅斯情報機構的可能目標名單上。
-
-彭博（Bloomberg News）報導，這些匿名知情人士說，被列入名單並不必然代表俄羅斯就是這起爆炸案的幕後黑手，但他們拒絕透露名單上的其他目標。
-
-這起國營炸藥工廠連環爆炸案，發生在塞爾維亞首都貝爾格勒的郊區。
-
-「紐約時報」（The New York Times）昨天報導，美國官員及一位知悉調查內情的盟國情報官員透露，美方情報體系評估認為，俄羅斯軍事情報局（GRU）是塞爾維亞炸藥工廠大爆炸之幕後主使者。
-
-俄羅斯駐貝爾格勒大使波桑­-哈成柯（Alexander Botsan-Kharchenko）則強烈駁斥任何暗示俄國應該對爆炸案負責的說法。
-
-塞爾維亞代理總統兼國會議長丘皮奇（Aleksandar Cupic）表示，塞國將尋求國際協助以調查這起爆炸案。
-
-塞爾維亞相關當局尚未排除蓄意破壞、缺乏安全措施或大量三硝基甲苯（TNT）庫存管理不善等可能情況。
-
-這間工廠是彈藥製造商與多家歐洲國防企業的關鍵供應商，過去曾發生數起致命事故，包含1996年和2006年至少兩起爆炸案，總計有5名工人喪生。
-
-近幾個月來，俄羅斯遭指控在歐洲各地製造一連串蓄意破壞事件，並被懷疑涉及更多其他案件。英國政府近日聲稱，莫斯科當局今年稍早曾對英國能源系統發動網路攻擊。
-
-俄羅斯與塞爾維亞傳統上關係密切，塞國也一直承受住壓力，拒絕加入西方因為俄烏戰爭而對俄國實施的制裁。
-
-儘管如此，塞爾維亞國防工廠生產的彈藥近年來仍流入烏克蘭，引起俄羅斯不滿。（編譯：陳彥鈞）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貝爾格勒、俄羅斯軍事情報局、彭博、紐約時報、俄羅斯、俄烏戰爭
-
-
----
 ### 監控無所不在　中國員工識別證全天錄音惹議
 
 *2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
@@ -1525,6 +1483,38 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿發、網路銀行、國泰世華銀行
+
+
+---
+### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
+
+*2026-12-20 22:53｜江明晏*
+
+（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
+
+豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
+
+豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
+
+豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：病毒、網路攻擊、豐興
 
 
 ---

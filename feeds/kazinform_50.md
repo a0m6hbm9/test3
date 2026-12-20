@@ -186,6 +186,8 @@ Photo credit: Soltan Zheksenbekov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -516,6 +518,8 @@ Photo credit: Akorda
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 致敬电影大师！哈萨克斯坦央行发行阿卜杜拉·卡尔萨克巴耶夫诞辰100周年纪念币
@@ -601,8 +605,6 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 此外，上赛季凯拉特队曾亮相欧冠联赛正赛阶段，先后对阵葡萄牙体育（1:4）、皇家马德里（0:5）、国际米兰（1:2）、奥林匹亚科斯（0:1）、哥本哈根（2:3）、布鲁日（1:4）、阿森纳（2:3）以及塞浦路斯帕福斯队（0:0）。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -922,8 +924,6 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 美国参议院通过限制中国汽车进入美国市场的法案
@@ -993,6 +993,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 这些项目包括旨在研究全球变化、寻找长期发展新动力以及拓展国际科学和专家合作的研究计划。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---

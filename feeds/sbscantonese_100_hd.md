@@ -1,3 +1,11 @@
+### 南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意
+
+*2026-12-21 08:30*
+
+南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 廣東話新聞 (2026 年 12 月 20 日)
 
 *2026-12-20 12:11*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 09:00*
 
 儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
-
-*2026-12-09 07:00*
-
-Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese

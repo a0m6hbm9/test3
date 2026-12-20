@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T21:13:04+00:00</updated>
+  <updated>2026-12-20T22:03:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,60 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976</id>
+    <title>Remote drug seizures spike as police crack down on suppliers</title>
+    <updated>2026-12-20T22:03:33+00:00</updated>
+    <author>
+      <name>Rachel Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>After seizing methylamphetamine and cocaine worth almost half a million dollars from a Broome property, police are putting those supplying the illicit drugs under increasing scrutiny.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976"/>
+    <summary>After seizing methylamphetamine and cocaine worth almost half a million dollars from a Broome property, police are putting those supplying the illicit drugs under increasing scrutiny.</summary>
+    <category term="Drug Offences"/>
+    <category term="Drug Education"/>
+    <published>2026-12-20T22:03:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762</id>
+    <title>Flights cancelled as QantasLink pilots strike ahead of Christmas</title>
+    <updated>2026-12-20T21:59:51+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"/>
+    <summary>More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.</summary>
+    <category term="Air Transport Industry"/>
+    <published>2026-12-20T21:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738</id>
+    <title>Live: Rally against promised axing of Treaty as Victorian parliament returns</title>
+    <updated>2026-12-20T21:51:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738"/>
+    <summary>Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.</summary>
+    <category term="Protests and Demonstrations"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-20T21:51:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322</id>
+    <title>Geelong's south is epicentre of disability housing oversupply</title>
+    <updated>2026-12-20T21:31:52+00:00</updated>
+    <author>
+      <name>Harrison Tippet</name>
+    </author>
+    <content type="html"><![CDATA[<p>Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322"/>
+    <summary>Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.</summary>
+    <category term="People With Disability"/>
+    <category term="Disability Access"/>
+    <published>2026-12-20T21:31:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</id>
     <title>Man critically injured in axe attack north of Sunshine Coast</title>
@@ -232,7 +286,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150</id>
-    <title>Research centre linked to Kathleen Folbigg exoneration in evidence bungle</title>
+    <title>Research centre linked to Kathleen Folbigg exoneration caught in evidence bungle</title>
     <updated>2026-12-20T19:32:45+00:00</updated>
     <author>
       <name>Alex Turner-Cohen and Baz Ruddick</name>
@@ -339,66 +393,5 @@
     <category term="Cyber Crime"/>
     <category term="Internet"/>
     <published>2026-12-20T18:45:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526</id>
-    <title>Fake invoices, sexual harassment, drug deals on 'Uber' for disability</title>
-    <updated>2026-12-20T18:43:38+00:00</updated>
-    <author>
-      <name>Alison Branley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526"/>
-    <summary>Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.</summary>
-    <category term="Online Safety"/>
-    <category term="Disability Access"/>
-    <category term="People With Disability"/>
-    <category term="Stock Market"/>
-    <category term="Information Technology Industry"/>
-    <published>2026-12-20T18:43:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400</id>
-    <title>Qld's Christmas Day forecast is for rain with chance of cyclone</title>
-    <updated>2026-12-20T18:40:52+00:00</updated>
-    <author>
-      <name>Owen Jacques</name>
-    </author>
-    <content type="html"><![CDATA[<p>A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400"/>
-    <summary>A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.</summary>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-20T18:40:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818</id>
-    <title>How to reach 100 points of recovery this festive season</title>
-    <updated>2026-12-20T18:30:00+00:00</updated>
-    <author>
-      <name>Kellie Scott</name>
-    </author>
-    <content type="html"><![CDATA[<p>If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818"/>
-    <summary>If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.</summary>
-    <category term="Wellbeing"/>
-    <category term="Careers"/>
-    <published>2026-12-20T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086</id>
-    <title>The best video games released in 2026</title>
-    <updated>2026-12-20T18:30:00+00:00</updated>
-    <author>
-      <name>Gianfranco Di Giovanni, Naomi Jackson, Kyle Pauletto, Al Newstead, and Gemma 'Gem' Driscoll</name>
-    </author>
-    <content type="html"><![CDATA[<p>From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086"/>
-    <summary>From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.</summary>
-    <category term="Video Games"/>
-    <published>2026-12-20T18:30:00+00:00</published>
   </entry>
 </feed>

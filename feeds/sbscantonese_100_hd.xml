@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-20T12:11:00+11:00</updated>
+  <updated>2026-12-21T08:30:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0</id>
+    <title>南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意</title>
+    <updated>2026-12-21T08:30:00+11:00</updated>
+    <content type="html"><![CDATA[<p>南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0"/>
+    <summary><![CDATA[南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
+    <published>2026-12-21T08:30:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-20261220/a85lp3owg</id>
     <title>SBS 廣東話新聞 (2026 年 12 月 20 日)</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-09122026/q6a131l1r"/>
     <summary><![CDATA[儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-09T09:00:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-124-talking-about-accessibility/kb49nhxkm</id>
-    <title>Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施</title>
-    <updated>2026-12-09T07:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。<br /><br />Find the full episode, learning notes and more free resources at <a href="https://www.sbs.com.au/language/english/en/learn-english">SBS Learn English</a>. <br>#sbsaudiopodcast #sbslearnenglish<br> - #sbsaudiopodcast #sbscantonese #cantonese<br>
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-124-talking-about-accessibility/kb49nhxkm"/>
-    <summary><![CDATA[Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。<br /><br />Find the full episode, learning notes and more free resources at <a href="https://www.sbs.com.au/language/english/en/learn-english">SBS Learn English</a>. <br>#sbsaudiopodcast #sbslearnenglish<br> - #sbsaudiopodcast #sbscantonese #cantonese<br>]]></summary>
-    <published>2026-12-09T07:00:00+11:00</published>
   </entry>
 </feed>

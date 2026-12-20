@@ -1,32 +1,32 @@
-### Head 連續五場 Test 賽事取得過百分 南澳州長倡以其名字命名球場看台
+### Head連續五場Test賽事取得過百分 南澳州長倡以其名字命名球場看台
 
 *2026-12-20 13:58*
 
-澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中取得過百分，成為球壇焦點。
+澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中，取得過百分，成為球壇焦點。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc4%2F43%2Fbca3a82d4113a76ec2c722e5b18a%2F20261219130121066268-original.jpg&q=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
 
-澳洲板球球員 Travis Head 星期六 (2026 年 12 月 19 日) 在阿德雷德舉行的澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
+澳洲板球球員 Travis Head 星期六 (12 月 19 日) 在阿德雷德舉行，澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
 
 Published 20 December 2026 1:58 pm
 
-Updated 18 hrs ago, 2:05 pm
+Updated 2 min ago, 9:08 am
 
 Presented by Aaron Wan
 
-這名球員在對新西蘭第二場 Test 賽事第 3 天，締造歷史性紀錄。他在阿德雷德橢圓球場取得 151 分後出局。
+這名球員在對新西蘭第二場 Test 賽事第 3 天，締造歷史性紀錄。在阿德雷德橢圓球場取得 151 分後出局。
 
-這名 32 歲球員成為近 150 年板球歷史上，第二位能夠在同一個球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
+這名 32 歲球員，成為近 150 年板球歷史上，第二位能夠在同一球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2b%2F7e%2F2b7b2fc24382b5e992478c424558%2F20251029150898542694-original.jpg&q=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
 
-Kane Williamson 是新西蘭近代最出色的板球擊球手之一。他曾在新西蘭 Hamilton 的球場締造出與 Travis Head 相同的紀錄，因此，兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
+Kane Williamson 是新西蘭近代最出色的板球擊球手之一。曾在新西蘭 Hamilton 球場締造與 Travis Head 相同紀錄。兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
 
-Travis Head 表示，這個球場的場地條件很適合他的打法。他亦深深感受到球迷對澳洲隊的支持。
+Travis Head 表示，這個球場的場地條件適合他的打法。他亦深深感受到球迷對澳洲隊的支持。
 
-南澳州長馬馬思諾 (Peter Malinauskas) 更提出，可考慮將阿德雷德橢圓球場的 Riverbank 看台，以 Travis Head 的名字重新命名，以表揚他的傑出成就。
+南澳州長馬馬思諾 (Peter Malinauskas) 提出，可考慮將阿德雷德橢圓球場 Riverbank 看台，以 Travis Head 名字重新命名，表揚他的傑出成就。
 
-馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為，Travis Head 能夠在連續 5 場 Test 賽事眾都取得過百分，這項非凡成就，足以令他成為看台命名的人選。
+馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為 Travis Head 能夠在連續 5 場 Test 賽事，取得過百分，這項非凡成就，足以令他成為看台命名的人選。
 
 ---
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 19 hrs ago, 12:58 pm
+Updated 20 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 

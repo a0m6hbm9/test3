@@ -106,6 +106,26 @@
 
 
 ---
+### 在中国澳门广泛宣传与弘扬越南文化的桥梁
+
+*2026-12-20 11:07*
+
+星期日, 20/12/2026, 18:07
+
+[VOVWORLD] - 在中国澳门广泛宣传与弘扬越南文化的桥梁
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/20.12_am_4_0.jpg"></div><p align="center"><em>Image 31: Các đại biểu tại buổi làm việc. Ảnh: Xuân Vịnh/TTXVN</em></p>
+
+12月19日，越南驻中国香港和澳门总领事馆与旅居澳门越南人协会执行委员会及 代表举行工作会议，总结2026年工作并部署2027年活动方向。 越南驻香港和澳门总领事黎德幸在会上发表讲话，高度评价旅居澳门越南人协会执行委员会所作出的努力，特别是在组织多项富有意义、务实高效的活动方面，从而加强社区内部的团结与凝聚力，同时在当地社会生活中广泛宣传和弘扬越南文化。 值此机会，黎德幸进一步宣介越共中央政治局于2026年8月2日颁布的关于 海外越南人工作的决议的主要内容，强调海外越南人社区是重要的战略资源，也是将越南推向世界的一线桥梁。他希望协会充分宣传并深入贯彻落实上述精神，将其转化为2027年的具体项目、计划和活动，从而帮助旅居海外同胞进一步加强与祖国的联系，弘扬民族特色，传播越南文化，并为国家共同发展事业作出更加务实的贡献。
+
+标签:VOV / VOVWORLD / 中国 / 澳门 / 广泛 / 宣传 / 弘扬 / 越南 / 文化 / 桥梁
+
+在线收听 VOV5
+
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
+
+
+---
 ### 《胜利的信念》电视连线晚会：全国抗战日80周年的壮丽史诗
 
 *2026-12-20 10:52*
@@ -348,7 +368,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -572,6 +592,54 @@
 
 
 ---
+### 越南参加二十国集团峰会：扩大合作，争取发展资源
+
+*2026-12-14 11:25*
+
+[VOVWORLD] - 较大的经济开放度和与世界各大经济体日益紧密的贸易联系，使得越南在促进国际经济环境稳定、开放方面有着直接的利益。出席在美国举行的二十国集团（G20）峰会，越南不仅就全球经济问题发声，还争取资源、扩大合作，服务实现增长目标并提高在国际价值链中的地位。
+
+二十国集团峰会讨论的问题都与越南增长模式转型要求有关。这些也是最明显反映越南在新发展阶段融入国际经济方向的领域。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/14.12_tsct_am_anh_1.jpg"></div><p align="center"><em>Image 1: 二十国集团（G20）峰会第四次协调人会议。</em></p>
+
+二十国集团（G20）峰会第四次协调人会议。
+
+争取资源，提升发展能力
+
+越南是在本国经济与大型市场联系日益紧密的背景下出席本次二十国集团峰会的。二十国集团成员目前是越南重要的贸易、投资伙伴。其中，越南已与美国、日本、韩国、印度和欧盟（EU）建立了战略伙伴关系；与中国建立了全面战略合作伙伴关系，同时不断扩大与巴西、南非等其他成员的合作。
+
+今年前11个月，越南进出口总额超过1.137万亿美元，同比增长35.2%。美国继续是最大出口市场，而中国则是最大进口来源地。这种紧密的联系既开辟了发展机会，也提出了维持稳定、透明和可预测贸易环境的要求。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14.12_tsct_am_anh_2.jpg"></div><p align="center"><em>Image 2</em></p>
+
+越南驻美国大使阮国勇。
+
+在二十国集团峰会集中讨论经济增长、国际贸易、能源安全和供应链抗御力问题的背景下，越南有机会与在资本、技术和市场方面拥有巨大潜力的经济体对接。越南驻美国大使阮国勇强调：“二十国集团峰会是世界顶尖经济体汇聚之地。在越南正大力革新增长模式的背景下，会议是了解和争取国际资源服务2030年发展目标和2045年愿景的重要机会。我认为，有三个前景特别明朗的合作方向。第一，吸引高质量投资；同时加强与国际金融机构和投资者对接。第二，推进科技和创新合作。第三，通过分享体制改革经验，进一步提高生产率、治理能力，同时支持越南企业更深入参与全球价值链，从而提高竞争力。”
+
+在吸引投资的同时，提高技术掌握能力也是越南发展方向中日益重要的要求。在访问框架内，于12月13日举行的全球技术论坛上，越共中央总书记、国家主席苏林强调：“发展国家技术能力始终与国际合作相连。越南珍视外国企业和投资者在国家发展过程中的贡献。进入新发展阶段，我们希望提升合作水平：不仅吸引资本，还共同发展技术、形成新产业并创造可持续附加值；发扬‘共同创造’精神，从一开始就共同参与产品开发，以创造具有全球竞争力的技术产品。”
+
+这一方向正在为越南与各伙伴开辟更广阔的合作空间。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14.12_tsct_am_anh_3.jpg"></div><p align="center"><em>Image 3</em></p>
+
+越共中央总书记、国家主席苏林12月13日在全球技术论坛上发表演讲。
+
+推动越美经济合作
+
+在二十国集团伙伴中，美国对越南经济具有特别重要的地位。美国是越南最大出口市场，同时具备金融、科技合作潜力。在越南增长模式转型方面，两国合作空间尤为广阔。因此，除了出席二十国集团峰会的多边活动外，越共中央总书记、国家主席苏林的访问还着眼于推动双方达成各项协议并扩大双边经济合作。其中，值得注意的是，推动完成对等、公平与平衡贸易协定（ART）谈判。
+
+越南外交部副部长阮明姮表示：“访问将推动签署关于完成对等、公平与平衡贸易协定（ART）谈判的协议，以及推进双方经济贸易、投资、科技和创新合作，使这些领域成为战略合作支柱，为两国人民、企业带来新价值和切实利益。与美国领导人、各界人士和企业界代表的会晤以及访问中签署的协议将有助于继续带来合作新机会，为两国关系稳定、长期、务实和可持续发展奠定基础。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14.12_tsct_am_anh_4.jpg"></div><p align="center"><em>Image 4</em></p>
+
+越南外交部副部长阮明姮。
+
+推动达成对等、公平与平衡贸易协定在两国贸易日益发展，同时不断广泛且深入互联互通的背景下具有重大意义。与贸易协议一道，扩大投资和技术合作将给两国企业带来更多机会，同时助力越南改善生产能力、更深入参与供应链和提高出口商品价值。
+
+从多边论坛到双边合作框架，越共中央总书记、国家主席苏林的美国之行为越南争取国际资源、扩大市场和推动具有战略意义领域的合作提供机会。有效争取资源，同时提高经济内生能力，将为实现新发展阶段快速可持续发展目标创造动力。
+
+
+---
 ### 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
 
 *2026-12-15 09:39*
@@ -645,6 +713,28 @@
 对越南来说，《越南—美国对等、公平与平衡贸易协定》（ART）谈判成果不仅为合作开辟了机遇，也要求越南在国际经济一体化中发挥更加积极主动的作用。越南不会被动地适应全球贸易的变化，而是积极参与对话、谈判，提出解决方案，并在利益协调的基础上寻求共同立场。同时，越南将继续完善自身体制，提升企业竞争力，拓展市场和合作伙伴，从而有效利用与美国的合作机遇，增强经济的自主性和韧性。
 
 《越南—美国对等、公平与平衡贸易协定》（ART）谈判的结束为深化越美全面战略伙伴关系提供了更多机遇，同时也彰显了越南积极融入国际的方针：将对话转化为共识，将承诺转化为机遇，将国际合作转化为推动国家和人民发展的动力。（完）
+
+
+---
+### 越南出席G20协调人会议
+
+*2026-12-13 07:01*
+
+星期日, 13/12/2026, 14:01
+
+[VOVWORLD] - 12月10日至12日，越南外交部副部长阮明姮率领由外交部和财政部官员组成的跨部门工作代表团出席在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会第四次协调人会议（Sherpa）。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/1000308595.jpg"></div><p align="center"><em>Image 31: 越南外交部副部长阮明姮同跨部门工作代表团出席二十国集团峰会第四次协调人会议。</em></p>
+
+越南外交部副部长阮明姮同跨部门工作代表团出席二十国集团峰会第四次协调人会议。
+
+这是2026年最后一次协调人会议，目的是完成将于12月14日至15日在迈阿密举行的二十国集团峰会的筹备工作。二十国集团成员国和受邀国家高级官员参加会议，其中包括越南。
+
+在美国主持下，会议审视了二十国集团合作成果，集中讨论预计将在二十国集团峰会上提交各国领导人审议的文件内容。与此同时，各国高级官员还考察了峰会举办地——特朗普国家多拉尔迈阿密度假村。
+
+阮明姮和工作代表团积极参加协调人会议框架内各项活动并为会议讨论内容作出贡献。值此出席会议之际，阮明姮还与美国、印度、巴西、韩国、新加坡、乌兹别克斯坦等国高级官员举行双边会晤和接触，就二十国集团峰会筹备工作和越南与各伙伴双边合作关系交换意见。
+
+标签:VOV / VOVWORLD / 越南 / 出席 / G20 / 协调人 / 会议
 
 
 ---
@@ -1248,7 +1338,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1324,7 +1414,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1634,7 +1724,7 @@ Thứ năm, 12/11/2026, 22:59
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_2.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
 
@@ -1798,7 +1888,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/08.10-tsct-anh1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -2046,7 +2136,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn1.jpg"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
 
 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
 
@@ -2180,7 +2270,7 @@ Thứ năm, 10/09/2026, 14:57
 
 这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/30.11%20am%2018.png"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
 
 代表们参观越南青年革命同志会旧址。
 
@@ -2270,7 +2360,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -2604,7 +2694,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 胡志明市司令部烈士遗骸归集队11日表示，当天各力量继续在黎氏莲公园开展搜寻、归集工作，又发现6具烈士遗骸。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
 
 在黎氏莲公园共找到1238具烈士遗骸
 
@@ -2842,7 +2932,7 @@ Thứ năm, 26/11/2026, 11:24
 
 *2026-03-12 10:45*
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 
