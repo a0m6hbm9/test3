@@ -1,16 +1,16 @@
+### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+*2026-12-20 14:38*
+
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+
+---
 ### Briefings against King over Lords plan must stop, says No 10
 
 *2026-12-20 11:56*
 
 The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
-
-
----
-### Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
-
-*2026-12-20 11:14*
-
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
 
 ---
@@ -22,7 +22,7 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 
 ---
-### William dragging tree with family among festive images as Christmas card released
+### William drags Christmas tree as family laugh in festive photos
 
 *2026-12-20 13:33*
 
@@ -30,11 +30,11 @@ The photo, one of six taken of the family, shows them preparing to celebrate the
 
 
 ---
-### Seven arrested after teenager injured in suspected shooting
+### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 
-*2026-12-20 12:31*
+*2026-12-20 14:42*
 
-Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+Services across the bridge have been suspended as officials inspect the structure for damage.
 
 
 ---
@@ -94,22 +94,6 @@ Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decide
 
 
 ---
-### Two men held after British man's death in Pakistan
-
-*2026-12-20 12:48*
-
-Police say any formal charges against the two men will depend on the outcome of their investigation.
-
-
----
-### Serbia seeks international help to investigate factory explosion
-
-*2026-12-20 02:00*
-
-Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-
-
----
 ### Snow is on the way - but will it last until Christmas?
 
 *2026-12-20 13:34*
@@ -118,11 +102,27 @@ Wintry conditions to start the new week in the festive run-up but milder air is 
 
 
 ---
-### Strictly Come Dancing crowns its latest winner
+### Two men held after British man's death in Pakistan
 
-*2026-12-19 21:49*
+*2026-12-20 12:48*
 
-The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+Police say any formal charges against the two men will depend on the outcome of their investigation.
+
+
+---
+### Seven arrested after teenager injured in suspected shooting
+
+*2026-12-20 12:31*
+
+Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+
+
+---
+### Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
+
+*2026-12-20 11:14*
+
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
 
 ---
@@ -198,16 +198,24 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### England begin Fleming era with statement win in South Africa
+
+*2026-12-20 14:42*
+
+England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+
+
+---
+### Has Tribe created selection decision? SA-England player ratings
+
+*2026-12-20 15:04*
+
+Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.
+
+
+---
 ### Man Utd's January signings need 'mentality for a relegation battle'
 
 *2026-12-20 06:37*
 
 Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
-
-
----
-### New Zealand declare to set up thrilling finish v Australia
-
-*2026-12-20 09:05*
-
-New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.

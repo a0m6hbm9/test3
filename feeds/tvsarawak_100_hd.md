@@ -206,30 +206,6 @@ Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu das
 
 
 ---
-### Hujan lebat, angin kencang cetus banjir dan gangguan trafik di Jakarta
-
-*2026-12-19 14:23｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-JAKARTA-AFP-HUJAN-TRAFIK.jpg&q=75"></div>
-
-JAKARTA, 19 Dis: Hujan lebat disertai angin kencang mencetuskan banjir di beberapa bahagian ibu negara Indonesia pada petang Sabtu, dengan kawasan komersial popular dinaiki air, mengganggu aliran trafik serta menumbangkan pokok.
-
-Badan Pengurusan Bencana Daerah (BPBD) Wilayah Jakarta melaporkan beberapa jalan raya dinaiki air termasuk di Kemang, daerah tumpuan warga kota menjamu selera dan berhibur popular di Jakarta Selatan, setakat 4 petang waktu tempatan.
-
-Dalam beberapa kemas kini menerusi akaun media sosial rasminya, agensi itu turut memaklumkan paras air meningkat di beberapa pintu air di seluruh ibu negara termasuk di Manggarai, Pesanggrahan dan Karet.
-
-Sementara itu, video dan gambar yang dikongsikan oleh akaun Instagram @jakarta_foodies dan @kabarjaksel menunjukkan kawasan sekitar Dataran Blok M, destinasi beli-belah popular di Jakarta Selatan, turut ditenggelami air.
-
-Media tempatan juga melaporkan gangguan trafik di sepanjang Jalan MH Thamrin berhampiran Bulatan Hotel Indonesia, lokasi Monumen Selamat Datang yang ikonik serta dikelilingi pusat beli-belah utama dan hotel mewah di tengah-tengah ibu negara.
-
-Sementara itu, sebatang pokok besar tumbang dan menghempap pondok pengawal keselamatan di pejabat Majlis Pertimbangan Presiden berhampiran Istana Presiden di Jakarta Pusat, mengakibatkan kerosakan struktur serta pintu pagar masuknya runtuh.
-
-Ketua BPBD Marulitua Sijabat berkata kejadian itu dilaporkan pada kira-kira 2.17 petang dan anggota kecemasan memulakan operasi pembersihan kira-kira 30 minit kemudian.
-
-“Pokok angsana itu tumbang akibat hujan lebat disertai angin kencang,” katanya dalam satu kenyataan seperti dipetik agensi berita negara Indonesia, Antara, sambil menambah penilaian terhadap kerosakan dan kemungkinan kecederaan atau kemalangan jiwa sedang dijalankan. – TVS
-
-
----
 ### 公寓泳池积水恐成蚊患 砂消协促当局介入
 
 *2026-12-20 08:09｜Siaw Yan*
@@ -353,30 +329,6 @@ Ketua BPBD Marulitua Sijabat berkata kejadian itu dilaporkan pada kira-kira 2.17
 另一方面，赖文麒也勉励毕业生带着在幼儿园所学的知识、勇气与快乐，勇敢迎接小学生活。
 
 他希望孩子们无论未来面对任何挑战，都能保持好奇心，勇于学习，懂得尊重他人，成为有礼貌、有爱心的孩子。
-
-
----
-### Pelantikan menteri penuh bidang kuasa Premier Sarawak
-
-*2026-12-20 05:12｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-1.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Timbalan Menteri Utiliti (Sarawak Energy Berhad dan PETROS), Datuk Ibrahim Baki menyerahkan kepada kebijaksanaan Premier Sarawak berhubung spekulasi pelantikan beliau sebagai menteri penuh termasuk cadangan mewujudkan sebuah kementerian khusus bagi mengendalikan hal ehwal tenaga.
-
-Beliau berkata, pelantikan anggota kabinet negeri, sama ada sebagai menteri penuh atau timbalan menteri merupakan hak dan bidang kuasa Premier Sarawak.
-
-“Saya tidak boleh memberi komen mengenai perkara itu kerana ia bukan dalam bidang kuasa saya. Pelantikan mana-mana anggota Kabinet, sama ada menteri penuh atau timbalan menteri, terletak di bawah bidang kuasa Premier.
-
-“Jadi, kita serahkan perkara itu kepada pertimbangan dan kebijaksanaan beliau. Sama ada ia berlaku atau tidak, kita akan tetap memberikan sumbangan,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Program Agihan Christmas Gift N8 Satok anjuran SUPP Cawangan Satok dan Pusat Khidmat DUN N8 Satok, di sini, hari ini.
-
-Menurut Ibrahim, Premier Sarawak mempunyai pertimbangan tersendiri dalam menentukan hala tuju pentadbiran negeri, termasuk penyusunan portfolio serta pelantikan anggota Kabinet.
-
-Katanya, kepimpinan Premier Sarawak turut memainkan peranan penting dalam mencorakkan pelbagai kemajuan negeri, termasuk peningkatan hasil, pembangunan sektor tenaga serta usaha mengekalkan keharmonian masyarakat berbilang kaum dan agama.
-
-“Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mempunyai pandangan jauh dan sangat inovatif,” ujarnya.-TVS
 
 
 ---

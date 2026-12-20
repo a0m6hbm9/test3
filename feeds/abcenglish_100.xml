@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T14:03:01+00:00</updated>
+  <updated>2026-12-20T14:57:15+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344</id>
+    <title>Ukraine targets key bridge linking Crimea and Russia with 200 drones</title>
+    <updated>2026-12-20T14:57:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"/>
+    <summary>Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Territorial Disputes"/>
+    <published>2026-12-20T14:57:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130</id>
     <title>Perry bats her way to greatest Australian run-scorer with unbeaten century</title>
@@ -25,12 +37,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090</id>
-    <title>Hezbollah supporters in stage biggest anti-government protests in Beirut</title>
+    <title>Unidentified gunfire rings out at largest Hezbollah rally in Beirut</title>
     <updated>2026-12-20T12:52:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.
+    <content type="html"><![CDATA[<p>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"/>
-    <summary>The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.</summary>
+    <summary>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-20T12:52:08+00:00</published>
   </entry>
@@ -340,19 +352,5 @@
     <category term="Outdoor Recreational Activities"/>
     <category term="Oceans"/>
     <published>2026-12-20T01:29:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570</id>
-    <title>Two people charged over shooting in Victoria's Gippsland region</title>
-    <updated>2026-12-20T01:22:05+00:00</updated>
-    <author>
-      <name>Madeleine Stuchbery</name>
-    </author>
-    <content type="html"><![CDATA[<p>A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570"/>
-    <summary>A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.</summary>
-    <category term="Police"/>
-    <published>2026-12-20T01:22:05+00:00</published>
   </entry>
 </feed>

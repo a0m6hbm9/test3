@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T14:04:05.892000+00:00</updated>
+  <updated>2026-12-20T14:22:23.299000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,50 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/wTnVk6IBEY7yIwhpDuRi</id>
+    <title>今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。</title>
+    <updated>2026-12-20T14:22:23.299000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。
+</p>
+<p>想像一位58歲的太太正在煮稀飯，手機叮一聲，跳出驗證碼。心裡一慌，「帳戶被盜了嗎？」
+</p>
+<p>10分鐘後，自稱銀行客服的電話來了。對方說：「把剛剛的驗證碼唸給我」，「幫您保護帳戶」。她差點唸出來，還好先掛掉，自己打給銀行。
+</p>
+<p>這可能正發生在你爸媽身上。你以為簡訊來了，帳戶就完了？其實不是。驗證碼就像大門最後一把鑰匙，收到簡訊，代表有人在試著開門；鑰匙不交出去，他就進不來。
+</p>
+<p>真的銀行客服，不會打電話跟你要驗證碼。開口要驗證碼，就是詐騙。
+</p>
+<p>記住三件事：
+</p>
+<p>第一：不輸入、不回覆，不告訴任何人。
+</p>
+<p>第二：打開CUBE App查看登入紀錄。
+</p>
+<p>第三：找銀行要自己撥官方電話，不回撥來電。
+</p>
+<p>爸媽有用國泰世華的，現在就傳給他們。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/wTnVk6IBEY7yIwhpDuRi"/>
+    <summary>今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。</summary>
+    <published>2026-12-20T14:22:23.299000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3dxcc17zx2fzx</id>
+    <title>https://www.facebook.com/share/r/1EuiNFqu8x/</title>
+    <updated>2026-12-20T14:09:24.982000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1EuiNFqu8x/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3dxcc17zx2fzx"/>
+    <summary>https://www.facebook.com/share/r/1EuiNFqu8x/</summary>
+    <published>2026-12-20T14:09:24.982000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/iTnEk6IBEY7yIwhpT-SK</id>
     <title>10:02</title>
@@ -2224,18 +2268,5 @@
     <link href="https://cofacts.tw/article/lsjxd6d1a7jg"/>
     <summary>傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？</summary>
     <published>2026-12-19T12:15:06.790000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3plhxfm4ry8j8</id>
-    <title>https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitati…</title>
-    <updated>2026-12-19T12:08:40.878000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3plhxfm4ry8j8"/>
-    <summary><![CDATA[https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default]]></summary>
-    <published>2026-12-19T12:08:40.878000+00:00</published>
   </entry>
 </feed>

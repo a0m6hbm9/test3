@@ -1,3 +1,37 @@
+### 今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。
+
+*2026-12-20 14:22｜Cofacts 真的假的（社群查核資料）*
+
+今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。
+
+想像一位58歲的太太正在煮稀飯，手機叮一聲，跳出驗證碼。心裡一慌，「帳戶被盜了嗎？」
+
+10分鐘後，自稱銀行客服的電話來了。對方說：「把剛剛的驗證碼唸給我」，「幫您保護帳戶」。她差點唸出來，還好先掛掉，自己打給銀行。
+
+這可能正發生在你爸媽身上。你以為簡訊來了，帳戶就完了？其實不是。驗證碼就像大門最後一把鑰匙，收到簡訊，代表有人在試著開門；鑰匙不交出去，他就進不來。
+
+真的銀行客服，不會打電話跟你要驗證碼。開口要驗證碼，就是詐騙。
+
+記住三件事：
+
+第一：不輸入、不回覆，不告訴任何人。
+
+第二：打開CUBE App查看登入紀錄。
+
+第三：找銀行要自己撥官方電話，不回撥來電。
+
+爸媽有用國泰世華的，現在就傳給他們。
+
+
+---
+### https://www.facebook.com/share/r/1EuiNFqu8x/
+
+*2026-12-20 14:09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1EuiNFqu8x/
+
+
+---
 ### 10:02
 
 *2026-12-20 14:04｜Cofacts 真的假的（社群查核資料）*
@@ -1761,11 +1795,3 @@ https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
 *2026-12-19 12:15｜Cofacts 真的假的（社群查核資料）*
 
 傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
-
-
----
-### https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitati…
-
-*2026-12-19 12:08｜Cofacts 真的假的（社群查核資料）*
-
-https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default

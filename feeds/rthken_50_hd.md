@@ -1,3 +1,23 @@
+### Hezbollah holds major rally in Beirut
+
+*2026-12-20 22:41*
+
+Hezbollah's protest against the Lebanese authorities has "no limits", the group's chief warned on Su...
+
+added by RTHK
+
+Hezbollah holds major rally in Beirut
+
+2026-12-20 HKT 22:41
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882243_1_20261220224109.jpg&q=75"></div>
+
+A sea of Hezbollah flags fluttered in downtown Beirut. Photo: Reuters
+
+Hezbollah's protest against the Lebanese authorities has "no limits", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut. Hezbollah supporters were gathering since the morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group under intense pressure, particularly from the United States. The movement will continue with "no limits... until our goals are achieved", secretary general Naim Qassem declared in a speech broadcast on giant screens in the packed squares of downtown Beirut. Qassem, whose group emerged weakened from two wars with Israel, also called for the expulsion of the US ambassador to Lebanon, Michel Issa, accusing him of "interfering in the internal affairs of the country". A sea of yellow Hezbollah flags fluttered downtown, where protesters burned a US flag and trampled an enormous Israeli flag, AFP news agency reported. A large banner showed President Joseph Aoun and Prime Minister Nawaf Salam in orange prisoners' clothing behind bars. The showdown between the two sides has seen Hezbollah supporters blocking roads in and around the capital since December 1 when the government decided to refer the seizure of a half-tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes. Hezbollah says the explosives were intended for the fight against Israel, which it has battled in two recent wars and whose forces occupy swathes of southern Lebanon. The government has refused to back down and Hezbollah has threatened to escalate the protests, the first such mobilisation since the government last year committed to disarming the group and this March banned its military and security activities after it drew Lebanon into the Middle East conflict. (AFP)
+
+
+---
 ### Iran to shut government on Tuesday to conserve fuel
 
 *2026-12-20 21:50*
@@ -154,9 +174,9 @@ HK records lowest min temperature this winter
 
 The Observatory said the public should keep warm and take care of the elderly. Photo: RTHK
 
-The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong. According to the Observatory’s website, the temperature at Tai Mo Shan dropped to 2.8 degrees at around 4am, and fell further to one degree at around 9.30am. Several districts also saw temperature drop below 10 degrees, including Tate's Cairn which saw the mercury drop to as low as 4.1 degrees, Ngong Ping to 4.5 degrees and Tai Mei Tuk to 7.7 degrees. The weather forecaster said it would be cold in the morning and at night on Sunday and Monday, with a minimum temperature of around nine degrees in the urban areas. It warned that it would be very cold over parts of the New Territories, and that temperatures on high ground would even be close to freezing. The Observatory also warned that there may be frost over inland areas of the New Territories and on high ground. It reminded the public to keep warm and take care of the elderly and chronically ill patients. With the weather turning colder, some people are opting to have hot pot to stay warm. At Kowloon City Market, queues were seen at a stall selling hot pot ingredients and beef. They said business is up by 70 percent. "Business is very good, very good. A lot of people are coming to buy – people do not want to cook so they do hot pot. "Our business is up by 60 to 70 percent. When the weather was hot, we had no business and were running at a loss. It’s only now that we are making money." Some people said they plan to spend up to HK$2,000 to buy hot pot ingredients, such as beef, seafood and meat balls. _____________________________
+The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong. According to the Observatory’s website, the temperature at Tai Mo Shan dropped to 2.8 degrees at around 4am, and fell further to one degree at around 9.30am. Several districts also saw temperature drop below 10 degrees, including Tate's Cairn which saw the mercury drop to as low as 4.1 degrees, Ngong Ping to 4.5 degrees and Tai Mei Tuk to 7.7 degrees. The weather forecaster said it would be cold in the morning and at night on Sunday and Monday, with a minimum temperature of around eight degrees in the urban areas. It warned that it would be very cold over parts of the New Territories, and that temperatures on high ground would even be close to freezing. The Observatory also warned that there may be icy conditions on high ground. It reminded the public to keep warm and take care of the elderly and chronically ill patients. With the weather turning colder, some people are opting to have hot pot to stay warm. At Kowloon City Market, queues were seen at a stall selling hot pot ingredients and beef. They said business is up by 70 percent. "Business is very good, very good. A lot of people are coming to buy – people do not want to cook so they do hot pot. "Our business is up by 60 to 70 percent. When the weather was hot, we had no business and were running at a loss. It’s only now that we are making money." Some people said they plan to spend up to HK$2,000 to buy hot pot ingredients, such as beef, seafood and meat balls. _____________________________
 
-Last updated: 2026-12-20 HKT 17:21
+Last updated: 2026-12-20 HKT 22:48
 
 Edited by Tony Sabine
 
@@ -951,27 +971,5 @@ Inquiry finds police outgunned in Bondi Beach attack
 Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
 
 An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### AI fear as Tsinghua postdoc beats encryption puzzle
-
-*2026-12-18 13:01｜Robert Yeap*
-
-A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption...
-
-added by RTHK
-
-AI fear as Tsinghua postdoc beats encryption puzzle
-
-2026-12-18 HKT 13:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75"></div>
-
-GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
-
-A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas," he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
 
 Edited by Tony Sabine

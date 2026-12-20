@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T13:34:53+00:00</updated>
+  <updated>2026-12-20T15:04:09+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
+    <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
+    <updated>2026-12-20T14:38:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
+    <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
+    <published>2026-12-20T14:38:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
     <title>Briefings against King over Lords plan must stop, says No 10</title>
@@ -19,16 +29,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
     <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
     <published>2026-12-20T11:56:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
-    <title>Israeli PM Eisenkot says government 'will not surrender' as protests turn violent</title>
-    <updated>2026-12-20T11:14:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
-    <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
-    <published>2026-12-20T11:14:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
@@ -42,7 +42,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
-    <title>William dragging tree with family among festive images as Christmas card released</title>
+    <title>William drags Christmas tree as family laugh in festive photos</title>
     <updated>2026-12-20T13:33:23+00:00</updated>
     <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 </p>]]></content>
@@ -51,14 +51,14 @@
     <published>2026-12-20T13:33:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyylvj20ldo</id>
-    <title>Seven arrested after teenager injured in suspected shooting</title>
-    <updated>2026-12-20T12:31:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
+    <updated>2026-12-20T14:42:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyylvj20ldo"/>
-    <summary>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.</summary>
-    <published>2026-12-20T12:31:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-20T14:42:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
@@ -131,26 +131,6 @@
     <published>2026-12-20T07:27:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo</id>
-    <title>Two men held after British man's death in Pakistan</title>
-    <updated>2026-12-20T12:48:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say any formal charges against the two men will depend on the outcome of their investigation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo"/>
-    <summary>Police say any formal charges against the two men will depend on the outcome of their investigation.</summary>
-    <published>2026-12-20T12:48:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo</id>
-    <title>Serbia seeks international help to investigate factory explosion</title>
-    <updated>2026-12-20T02:00:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"/>
-    <summary>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</summary>
-    <published>2026-12-20T02:00:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/weather/articles/c60rrwgerpzno</id>
     <title>Snow is on the way - but will it last until Christmas?</title>
     <updated>2026-12-20T13:34:53+00:00</updated>
@@ -161,14 +141,34 @@
     <published>2026-12-20T13:34:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo</id>
-    <title>Strictly Come Dancing crowns its latest winner</title>
-    <updated>2026-12-19T21:49:01+00:00</updated>
-    <content type="html"><![CDATA[<p>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+    <id>https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo</id>
+    <title>Two men held after British man's death in Pakistan</title>
+    <updated>2026-12-20T12:48:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say any formal charges against the two men will depend on the outcome of their investigation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6x2999jqdnzo"/>
-    <summary>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.</summary>
-    <published>2026-12-19T21:49:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo"/>
+    <summary>Police say any formal charges against the two men will depend on the outcome of their investigation.</summary>
+    <published>2026-12-20T12:48:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6lyylvj20ldo</id>
+    <title>Seven arrested after teenager injured in suspected shooting</title>
+    <updated>2026-12-20T12:31:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyylvj20ldo"/>
+    <summary>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.</summary>
+    <published>2026-12-20T12:31:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
+    <title>Israeli PM Eisenkot says government 'will not surrender' as protests turn violent</title>
+    <updated>2026-12-20T11:14:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
+    <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
+    <published>2026-12-20T11:14:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
@@ -261,6 +261,26 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
+    <title>England begin Fleming era with statement win in South Africa</title>
+    <updated>2026-12-20T14:42:37+00:00</updated>
+    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
+    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
+    <published>2026-12-20T14:42:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo</id>
+    <title>Has Tribe created selection decision? SA-England player ratings</title>
+    <updated>2026-12-20T15:04:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo"/>
+    <summary>Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.</summary>
+    <published>2026-12-20T15:04:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do</id>
     <title>Man Utd's January signings need 'mentality for a relegation battle'</title>
     <updated>2026-12-20T06:37:35+00:00</updated>
@@ -269,15 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do"/>
     <summary>Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.</summary>
     <published>2026-12-20T06:37:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o</id>
-    <title>New Zealand declare to set up thrilling finish v Australia</title>
-    <updated>2026-12-20T09:05:24+00:00</updated>
-    <content type="html"><![CDATA[<p>New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o"/>
-    <summary>New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.</summary>
-    <published>2026-12-20T09:05:24+00:00</published>
   </entry>
 </feed>

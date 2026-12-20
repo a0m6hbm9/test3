@@ -58,11 +58,11 @@ Authorities have little hope of finding survivors at the Chinakuri coal mine in 
 
 
 ---
-### Israel protests turn violent as Netanyahu seeks Eisenkot ouster
+### Israel: Eisenkot 'won't surrender' to Netanyahu's attempts to oust him
 
 *2026-12-20 03:30*
 
-Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot.
+Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
 
 標籤：News
 

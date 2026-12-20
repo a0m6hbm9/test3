@@ -1,3 +1,13 @@
+### Ukraine targets key bridge linking Crimea and Russia with 200 drones
+
+*2026-12-20 14:57*
+
+Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
+
+標籤：Unrest, Conflict and War、Territorial Disputes
+
+
+---
 ### Perry bats her way to greatest Australian run-scorer with unbeaten century
 
 *2026-12-20 14:03*
@@ -8,11 +18,11 @@ Ellyse Perry has batted her way into the record books twice in Australia's ODI w
 
 
 ---
-### Hezbollah supporters in stage biggest anti-government protests in Beirut
+### Unidentified gunfire rings out at largest Hezbollah rally in Beirut
 
 *2026-12-20 12:52*
 
-The struggle between Hezbollah supporters and Lebanon's leadership intensifies as anti-government rallies erupt in the country's capital.
+The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed one and wounded several others.
 
 標籤：Unrest, Conflict and War
 
@@ -235,13 +245,3 @@ Pauline Graves was researching the Margaret River Cemetery and its records when 
 Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.
 
 標籤：Outdoor Recreational Activities、Oceans
-
-
----
-### Two people charged over shooting in Victoria's Gippsland region
-
-*2026-12-20 01:22｜Madeleine Stuchbery*
-
-A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.
-
-標籤：Police

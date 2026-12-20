@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-20T21:59:00+00:00</updated>
+  <updated>2026-12-20T22:25:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -297,6 +297,24 @@
     <published>2026-12-20T12:33:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275117</id>
+    <title>美國防授權法案未獲參議院通過</title>
+    <updated>2026-12-20T22:25:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0531ad52338876e18ad6c61874199128.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 美國國會參議院未能通過規模達 1.15萬億美元的國防授權法案。
+</p>
+<p>美國傳媒報道，參議院於當地週日 (20日) 就國防授權法案舉行程序性投票，投票結果為 56票贊成、42票反對，有關法案未能獲得所需 60票支持。
+</p>
+<p>美國國會參眾兩院本月 (12月) 上旬公布撥款達 1.15萬億美元的 2027財年國防授權法案妥協版本。美媒早前報道，法案涵蓋從軍人薪酬到購買武器等開支。 (黃彩嬋   梁婉琦)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275117"/>
+    <published>2026-12-20T22:25:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275135</id>
     <title>台山平民新邨休憩區轉由公建局重整</title>
     <updated>2026-12-20T21:59:00+00:00</updated>
@@ -306,7 +324,7 @@
     <content type="html"><![CDATA[<p>
   <p>台山和青洲區現有8個休憩區正在分階段分批重整，市政署表示，經架構重整調整優化工作安排後，台山平民新邨休憩區轉由公共建設局負責設計以及建造。
   </p>
-  <p>市政署回覆議員顏奕恆有關休憩區重整項目進展的書面質詢時表示，蓮花廣場休憩區優化工程目前已完成判給，預計年底前開展工程；花地瑪教會街休憩區預計明年第二季動工。至於青洲河邊馬路休憩區、李寶椿街休憩區等亦已完成設計，正編制招標文件，預計明年第一季開展招標程序。市政署會持續檢視全澳各休憩區的使用情況，因地制宜並結合居民需求，適時開展休憩區重整優化工作。
+  <p>市政署回覆議員顏奕恆有關休憩區重整項目進展的書面質詢時表示，蓮花廣場休憩區優化工程目前已完成判給，預計年底前開展工程；花地瑪教會街休憩區預計明年第二季動工。至於青洲河邊馬路休憩區等亦已完成設計，正編制招標文件，預計明年第一季開展招標程序。市政署會持續檢視全澳各休憩區的使用情況，因地制宜並結合居民需求，適時開展休憩區重整優化工作。
   </p>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275135"/>
@@ -1074,21 +1092,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274991"/>
     <published>2026-12-20T13:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274982</id>
-    <title>台山平民新邨休憩區重整轉由公建局負責</title>
-    <updated>2026-12-20T13:10:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F23107769dcd44f8d1ced48dfbf2299fc.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 市政署正分階段分批重整台山及青洲區 8個休憩區。市政署表示，今年(2026年) 6月完成組織架構重整後，調整區內部分休憩區重整優化工作安排，其中台山平民新邨休憩區轉由公共建設局負責設計及建造。
-</p>
-<p>市政署回覆議員顏奕恆書面質詢稱，青洲河邊馬路休憩區、李寶椿街休憩區、菜園涌邊街明愛側休憩區、工廠街休憩區均已完成設計，現正編制招標文件，預計明年首季開展招標程序；花地瑪教會街休憩區優化工程則預計明年第 2季動工。署方又稱，會持續檢視全澳各休憩區的使用情況，因地制宜並結合居民需求，適時開展休憩區的重整優化工作。 (陳彩新  梁舒婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274982"/>
-    <published>2026-12-20T13:10:00+00:00</published>
   </entry>
 </feed>
