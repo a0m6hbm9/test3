@@ -2,7 +2,7 @@
 
 *2026-12-20 04:59｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋20日讯）七哩商联幼儿园园长廖玉樱指出，幼小衔接不应着重于提前学习学术知识，更重要的是培养孩子的独立能力、自信心及学习兴趣，帮助他们适应小学生活。
 
@@ -32,7 +32,7 @@
 
 *2026-12-20 04:57｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋20日讯）七哩商联幼儿园校董会主席本固鲁赖文麒表示，幼儿教育有赖于校方、家长及社会各界共同努力，为孩子营造安全、快乐且充满关爱的学习与成长环境。
 
@@ -60,7 +60,7 @@
 
 *2026-12-20 04:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
 
@@ -82,7 +82,7 @@
 
 *2026-12-20 04:37｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
 
@@ -108,7 +108,7 @@
 
 *2026-12-20 04:30｜更新：2026-12-20 04:31｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/IMG_4709.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4709.jpg?w=1200&ssl=1&quality=75"></div>
 
 （诗巫20日讯）2026年诗巫联合教会圣诞大游行昨晚热闹登场，吸引约2万名来自不同种族与宗教背景的民众共襄盛举。游行队伍带着欢乐与祝福走上街头，沿途洋溢着浓厚的圣诞气息，展现诗巫多元族群和谐共融的景象。
 
@@ -140,7 +140,7 @@
 
 *2026-12-19 09:48｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg&q=75"></div>
 
 （古晋19日讯）砂政府持续重视教育发展，通过提供教育拨款、推动数码教育及落实免费高等教育计划，减轻家庭教育负担，同时培育具备专业知识、文化素养及国际视野的新一代人才。
 
@@ -170,7 +170,7 @@
 
 *2026-12-19 12:30｜更新：2026-12-20 04:48｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://i.ytimg.com/vi/ZFrTFCJn90w/hqdefault.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ZFrTFCJn90w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
 
@@ -210,7 +210,7 @@ Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi
 
 *2026-12-19 08:54｜Muqri Aziz*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=1200&ssl=1&quality=75"></div>
 
 MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
 
@@ -232,11 +232,33 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
+### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
+
+*2026-12-19 09:34｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01.jpg&q=75"></div>
+
+LAWAS, 19 Dis: Pemegang Lesen Pendudukan Sementara (TOL) diingatkan supaya tidak menjual lot tanah untuk mengaut keuntungan jangka pendek kerana urus niaga tanpa kelulusan pihak berkuasa tidak akan diiktiraf.
+
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, kerajaan tidak membenarkan amalan itu, malah pembeli berisiko kehilangan wang kerana urus niaga berkenaan tidak memberikan hak pemilikan sah ke atas tanah terbabit.
+
+“Saya cakap terus terang. Kalau ada yang mahu menjual TOL untuk mengambil keuntungan jangka pendek, kita tidak akan benarkan,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Penyampaian Bantuan Pendidikan DUN Bukit Sari, Penyampaian TOL Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
+
+Awang Tengah berkata, individu yang didapati menjual lot TOL juga tidak akan diberi peluang mendapatkan lot baharu pada masa hadapan.
+
+Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam keadaan tertentu, khususnya membabitkan penyerahan kepada anak atau ahli keluarga atas faktor kemampuan dan keperluan keluarga.
+
+“Kalau ada keperluan menyerahkan kepada anak atau ahli keluarga, buat permohonan kepada Jabatan Tanah dan Survei. Hanya apabila diluluskan barulah pertukaran itu boleh dibuat,” katanya.
+
+
+---
 ### 中华文化大乐园首进砂 逾300名学子体验传统文化
 
 *2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
 
@@ -264,33 +286,11 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
-### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
-
-*2026-12-19 09:34｜TVS*
-
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01.jpg"></div>
-
-LAWAS, 19 Dis: Pemegang Lesen Pendudukan Sementara (TOL) diingatkan supaya tidak menjual lot tanah untuk mengaut keuntungan jangka pendek kerana urus niaga tanpa kelulusan pihak berkuasa tidak akan diiktiraf.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, kerajaan tidak membenarkan amalan itu, malah pembeli berisiko kehilangan wang kerana urus niaga berkenaan tidak memberikan hak pemilikan sah ke atas tanah terbabit.
-
-“Saya cakap terus terang. Kalau ada yang mahu menjual TOL untuk mengambil keuntungan jangka pendek, kita tidak akan benarkan,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Penyampaian Bantuan Pendidikan DUN Bukit Sari, Penyampaian TOL Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
-
-Awang Tengah berkata, individu yang didapati menjual lot TOL juga tidak akan diberi peluang mendapatkan lot baharu pada masa hadapan.
-
-Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam keadaan tertentu, khususnya membabitkan penyerahan kepada anak atau ahli keluarga atas faktor kemampuan dan keperluan keluarga.
-
-“Kalau ada keperluan menyerahkan kepada anak atau ahli keluarga, buat permohonan kepada Jabatan Tanah dan Survei. Hanya apabila diluluskan barulah pertukaran itu boleh dibuat,” katanya.
-
-
----
 ### 马当路轿车翻覆坠沟 男女受困双双丧命
 
 *2026-12-20 04:26｜更新：2026-12-20 04:27｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-7.22.53-AM.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-7.22.53-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋20日讯）古晋马当路今天凌晨发生致命车祸，一辆轿车疑失控冲出路面，翻覆坠入路旁沟渠，导致车内一男一女双双丧命。
 
@@ -310,7 +310,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=1200&ssl=1&quality=75"></div>
 
 （美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
@@ -336,7 +336,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
 
@@ -362,7 +362,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 10:23｜更新：2026-12-19 10:23｜Bong Yi Sien*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-31.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-31.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吧巴19日讯）配合圣诞节来临，国内贸易及生活成本部宣布，从本月23日起至27日，一连5天将14种食材列为佳节统制品。
 
@@ -390,7 +390,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:53｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）大马华校教师会总会（教总）第一副主席拿督黄天良指出，华校不仅是让学生通过母语获取知识的场所，更是传承中华文化及优良传统价值观的重要平台。
 
@@ -416,7 +416,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:46｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
 
@@ -438,7 +438,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:43｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-35.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-35.jpg?w=1200&ssl=1&quality=75"></div>
 
 （甲抛峇底19日讯）国防部正进一步加强我国的网络防御能力，以应对日益复杂的网络安全威胁，其中包括组建大马武装部队旗下的网络部队。
 
@@ -462,7 +462,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:39｜更新：2026-12-19 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-28-1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-28-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡19日讯）巫统主席拿督斯里阿末扎希否认该党曾讨论通过“戳穿屋顶”行动推翻政府的指控，并强调巫统最高理事会从未在任何会议上讨论此事，包括本月15日召开的会议。
 

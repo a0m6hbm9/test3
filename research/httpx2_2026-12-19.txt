@@ -1,0 +1,282 @@
+你今次收窄咗範圍到 **`per-SLD / per-domain`**（即係成個主域名，例如 `example.com` 連同佢下面嘅 `[www.example.com](https://www.example.com)`、`api.example.com`、`cdn.example.com` 加埋最多只得 **1 條** active/concurrent 連線），同時又想**優先用 HTTP/2 multiplexing 同多個 streams**。
+
+先講一個最關鍵、好多人踩過先知嘅底層事實：**喺 `httpx2` / `httpx` 入面做「per-SLD / per-domain 最多 1 條連線」，同「HTTP/2 多個 streams multiplexing」之間有一個先天結構性矛盾**——因為底層 `httpcore` / `httpcore2` **唔支援 RFC 9113 HTTP/2 Connection Coalescing**，佢內部永遠只按嚴格嘅 `Origin = (scheme, host, port)` 重用連線 [httpcore `connection_pool.py`](https://github.com/encode/httpcore/blob/master/httpcore/_async/connection_pool.py) [httpcore `http2.py`](https://github.com/encode/httpcore/blob/master/httpcore/_async/http2.py)。
+
+即係話：
+- **同一個 subdomain / Origin**（例如 50 個請求全部打 `https://api.example.com:443`）：可以完美喺嗰 **1 條 TCP 連線** 入面行 HTTP/2 multiplexing（最多 `min(server SETTINGS_MAX_CONCURRENT_STREAMS, 100)` 個 streams）[encode/httpx#2418](https://github.com/encode/httpx/discussions/2418)。
+- **唔同 subdomain / scheme / port**（例如交替打 `[https://api.example.com](https://api.example.com)` 同 `[https://cdn.example.com](https://cdn.example.com)`）：就算佢哋同屬 `example.com`、甚至同一個 IP 同 wildcard TLS 證書，`httpcore` / `httpcore2` 都**唔會**合併條連線。喺 `max_connections=1` 之下，第二個 subdomain 嘅請求**必須等第一個變 `IDLE` 先可以踢走舊連線（evict）**，再重新做一次 TCP+TLS+ALPN handshake。
+
+---
+
+## 1. 截至今時今日（2026 年 12 月）：庫版本同原生支援
+
+無論係 **`httpx2`（v2.18.1，2026-12-07）**[PyPI httpx2](https://pypi.org/project/httpx2/) 定係原版 **`httpx`（v0.29.0，2026-11-26）**[GitHub Releases](https://github.com/encode/httpx/releases)，**都冇內建 `max_connections_per_domain` / `per_SLD` 參數**。兩邊嘅 `Limits` 仍然只有三個全域（pool-level）欄位：`max_connections=100`、`max_keepalive_connections=20`、`keepalive_expiry=5.0` [httpx2 Resource Limits](https://pydantic.dev/docs/httpx2/advanced/resource-limits/) [httpx Resource Limits](https://www.python-httpx.org/advanced/resource-limits/)。
+
+- 靜態 `mounts` 只係適合**預先知晒**有邊啲 domain 嘅場景（例如 `mounts={"all://*example.com": AsyncHTTPTransport(limits=Limits(max_connections=1), http1=True, http2=True)}`）[httpx2 Transports](https://pydantic.dev/docs/httpx2/advanced/transports/)。
+- 留意語法細節：`all://*example.com` 會匹配 `example.com` **連同**佢嘅 subdomains；而 `all://*.example.com` **只會匹配 subdomains**，唔包頂層 `example.com` [httpx2 Transports](https://pydantic.dev/docs/httpx2/advanced/transports/)。
+- 如果目標 domain 係**動態／未知**（例如爬蟲、API gateway、webhook sender），你一定要寫自訂 **`AsyncBaseTransport`**。
+
+---
+
+## 2. 「SLD / Domain」切詞嘅正確做法（避開字面 SLD 陷阱）
+
+做 `per-SLD / per-domain` 嘅第一步係將 `request.url.host` 轉成真正嘅 **registrable domain（eTLD+1）**，千萬唔好做 `host.split(".")[-2:]`：
+
+- 遇上 `.com.hk`、`.co.uk`、`.org.kg` 呢類多層 public suffix，`split(".")[-2:]` 會將 `forums.bbc.co.uk` 錯切做 `co.uk`，結果將**成個英國商業網站**塞晒入同一個 `max_connections=1` 嘅 pool！
+- **兩個最常見嘅 Python PSL（Public Suffix List）庫比較**：
+
+| 套件 | 優點 | 必須注意嘅坑位 / 設定 |
+| :--- | :--- | :--- |
+| **`tldextract`**（推薦）[PyPI](https://pypi.org/project/tldextract/) | 處理 private suffix 規則準確（例如 `blah.apps.fbsbx.com` vs `blah.www.fbsbx.com` [openwpm/domain_utils#5](https://github.com/openwpm/domain_utils/issues/5)），支援 Punycode / IDN 同 `extract_urllib(urlsplit(...))`。 | Production 一定要傳 `suffix_list_urls=()`（或設 env `TLDEXTRACT_PUBLIC_SUFFIX_LIST_URLS=""`）用離線 bundled snapshot，費事佢 runtime 偷偷發 HTTP 請求下載 PSL [PyPI](https://pypi.org/project/tldextract/)。 |
+| **`publicsuffix2`** [GitHub](https://github.com/aboutcode-org/python-publicsuffix2) | Wheel 自帶 PSL snapshot，唔會聯網；提供 `get_sld()`（等同 `get_public_suffix()`）、`wildcard=False` 同 `strict=True`。 | 預設 `idna=True`，如果輸入係 raw UTF-8 域名（如 `食狮.com.cn`）要較 `idna=False` [GitHub](https://github.com/aboutcode-org/python-publicsuffix2)。 |
+
+**Private Domains（`include_psl_private_domains`）点揀？**
+- **`False`（預設）**：`a.github.io` 同 `b.github.io` 會視為同一個 domain（`github.io`），共享 1 條連線。
+- **`True`**：`a.github.io` 同 `b.github.io`（或者 `x.blogspot.com` 同 `y.blogspot.com`）會被當成**兩個獨立嘅 domain**，各自有 1 條連線 [tldextract PyPI](https://pypi.org/project/tldextract/)。做爬蟲或者 multi-tenant webhook 通常應該設 **`True`**，除非你真係想限制去成個託管平台嘅總連線數。
+
+---
+
+## 3. 完整實作：`PerDomainSingleConnTransport`（兼顧 HTTP/2 multiplexing 同 anti-thrashing）
+
+因為 `httpcore` / `httpcore2` 冇 cross-subdomain connection coalescing，如果同時有大量 `api.example.com` 同 `cdn.example.com` 嘅請求搶同一個 `max_connections=1` 嘅 pool，普通寫法有機會變成「`api` 連完即刻被 `cdn` 踢走、`cdn` 連完又被 `api` 踢走」嘅 **ping-pong TLS handshake thrashing**。
+
+下面呢段程式碼支援 **兩種 `per-domain` 模式**：
+- **嚴格限制整個 eTLD+1 最多 1 條 active TCP 連線**；
+- **`http1=True, http2=True`**（HTTPS 用 ALPN 優先協商 `h2` 並開多條 streams；明文 `http://` 會固定行 HTTP/1.1，因為 `httpcore`/`httpcore2` 唔支援 `Upgrade: h2c`）[httpcore2 HTTP/2 Docs](https://pydantic.dev/docs/httpx2/httpcore2/http2/)；
+- **Origin-sticky 排程（可開關 `sticky_origin=True`）**：當條 TCP 連線正服務緊 `[https://api.example.com:443](https://api.example.com:443)` 時，其他打同一個 Origin 嘅請求會**直接放行入去行 HTTP/2 multiplexing**；唔同 Origin 嘅請求會先等目前 Origin 嘅 in-flight 請求清零先切換過去，大幅減少來回斷線重連！
+- **Refcount-safe LRU**：唔會喺 streaming response 未讀完/`aclose()` 時意外關掉底層 transport。
+
+```python
+import asyncio
+from collections import OrderedDict
+from dataclasses import dataclass, field
+
+try:
+    import httpx2 as httpx  # 推薦：2026 年活躍版本 (v2.18.1+)
+except ModuleNotFoundError:
+    import httpx  # 後備：encode/httpx (建議 >= 0.29.0)
+
+import tldextract
+
+# 離線模式：唔會喺 runtime 聯網下載 PSL
+_EXTRACTOR = tldextract.TLDExtract(
+    suffix_list_urls=(),
+    include_psl_private_domains=True,  # 例如將 a.github.io 同 b.github.io 當成唔同 domain；要合併就改 False
+)
+
+
+def extract_domain_key(request: httpx.Request) -> str:
+    """提取 eTLD+1 (registrable domain)，IP / localhost 直接用原 host。"""
+    host = (request.url.host or "").lower().rstrip(".")
+    ext = _EXTRACTOR(host)
+    return ext.top_domain_under_public_suffix or host
+
+
+def extract_origin_key(request: httpx.Request) -> tuple[str, str, int]:
+    """對齊 httpcore 內部嘅 Origin 比較邊界。"""
+    scheme = request.url.scheme.lower()
+    host = (request.url.host or "").lower().rstrip(".")
+    port = request.url.port or (443 if scheme == "https" else 80)
+    return (scheme, host, port)
+
+
+@dataclass
+class _DomainEntry:
+    transport: httpx.AsyncHTTPTransport
+    in_flight: int = 0
+    evicted: bool = False
+    # 以下用於 sticky_origin，減少跨 subdomain 來回踢線 thrashing
+    active_origin: tuple[str, str, int] | None = None
+    active_origin_count: int = 0
+    origin_cond: asyncio.Condition = field(default_factory=asyncio.Condition)
+
+
+class PerDomainSingleConnTransport(httpx.AsyncBaseTransport):
+    """
+    對每個 eTLD+1 (SLD / registrable domain) 強制最多 1 條 active/concurrent TCP 連線，
+    優先協商 HTTP/2 multiplexing 多個 streams，並可選用 sticky_origin 減少跨 subdomain 踢線。
+    """
+
+    def __init__(
+        self,
+        *,
+        max_domains: int = 512,
+        keepalive_expiry: float | None = 30.0,
+        http1: bool = True,
+        http2: bool = True,
+        sticky_origin: bool = True,
+        retries: int = 0,
+        verify=True,
+    ) -> None:
+        self._max_domains = max_domains
+        self._keepalive_expiry = keepalive_expiry
+        self._http1 = http1
+        self._http2 = http2
+        self._sticky_origin = sticky_origin
+        self._retries = retries
+        self._verify = verify
+
+        self._pools: OrderedDict[str, _DomainEntry] = OrderedDict()
+        self._lock = asyncio.Lock()
+
+    async def _acquire(
+        self, domain_key: str, origin: tuple[str, str, int]
+    ) -> _DomainEntry:
+        to_close: list[httpx.AsyncHTTPTransport] = []
+        async with self._lock:
+            entry = self._pools.get(domain_key)
+            if entry is None:
+                transport = httpx.AsyncHTTPTransport(
+                    limits=httpx.Limits(
+                        max_connections=1,
+                        max_keepalive_connections=1,
+                        keepalive_expiry=self._keepalive_expiry,
+                    ),
+                    http1=self._http1,
+                    http2=self._http2,
+                    retries=self._retries,
+                    verify=self._verify,
+                )
+                entry = _DomainEntry(transport=transport)
+                self._pools[domain_key] = entry
+            else:
+                self._pools.move_to_end(domain_key)
+
+            entry.in_flight += 1
+
+            while len(self._pools) > self._max_domains:
+                _, old_entry = self._pools.popitem(last=False)
+                old_entry.evicted = True
+                if old_entry.in_flight == 0:
+                    to_close.append(old_entry.transport)
+
+        for t in to_close:
+            await t.aclose()
+
+        # Sticky origin：同一個 subdomain 嘅請求可以並發入去行 HTTP/2 multiplexing；
+        # 唔同 subdomain 就等目前 Origin 嘅 in-flight 歸零先切換過去。
+        if self._sticky_origin:
+            try:
+                async with entry.origin_cond:
+                    while (
+                        entry.active_origin is not None
+                        and entry.active_origin != origin
+                        and entry.active_origin_count > 0
+                    ):
+                        await entry.origin_cond.wait()
+                    entry.active_origin = origin
+                    entry.active_origin_count += 1
+            except BaseException:
+                await self._release_pool_only(entry)
+                raise
+
+        return entry
+
+    async def _release_pool_only(self, entry: _DomainEntry) -> None:
+        should_close = False
+        async with self._lock:
+            entry.in_flight -= 1
+            if entry.evicted and entry.in_flight == 0:
+                should_close = True
+        if should_close:
+            await entry.transport.aclose()
+
+    async def _release(self, entry: _DomainEntry, origin: tuple[str, str, int]) -> None:
+        if self._sticky_origin:
+            async with entry.origin_cond:
+                entry.active_origin_count -= 1
+                if entry.active_origin_count == 0:
+                    entry.origin_cond.notify_all()
+        await self._release_pool_only(entry)
+
+    async def handle_async_request(self, request: httpx.Request) -> httpx.Response:
+        domain_key = extract_domain_key(request)
+        origin = extract_origin_key(request)
+        entry = await self._acquire(domain_key, origin)
+        try:
+            response = await entry.transport.handle_async_request(request)
+        except BaseException:
+            await self._release(entry, origin)
+            raise
+
+        orig_stream = response.stream
+        release = self._release
+
+        class _ReleasingStream(httpx.AsyncByteStream):
+            def __init__(self) -> None:
+                self._released = False
+
+            async def __aiter__(self):
+                async for chunk in orig_stream:
+                    yield chunk
+
+            async def aclose(self) -> None:
+                try:
+                    await orig_stream.aclose()
+                finally:
+                    if not self._released:
+                        self._released = True
+                        await release(entry, origin)
+
+        return httpx.Response(
+            status_code=response.status_code,
+            headers=response.headers,
+            stream=_ReleasingStream(),
+            extensions=response.extensions,
+        )
+
+    async def aclose(self) -> None:
+        async with self._lock:
+            transports = [e.transport for e in self._pools.values()]
+            self._pools.clear()
+        for t in transports:
+            await t.aclose()
+
+
+# === 使用示範 ===
+async def main() -> None:
+    transport = PerDomainSingleConnTransport(
+        max_domains=256,
+        keepalive_expiry=30.0,
+        http1=True,
+        http2=True,
+        sticky_origin=True,
+    )
+    timeout = httpx.Timeout(
+        connect=10.0,
+        read=30.0,
+        write=10.0,
+        pool=60.0,  # 若對方只支援 HTTP/1.1 或需要等其他 subdomain 釋放連線，記得加大 pool timeout
+    )
+    async with httpx.AsyncClient(transport=transport, timeout=timeout) as client:
+        resps = await asyncio.gather(
+            *[client.get("https://httpbingo.org/get") for _ in range(10)]
+        )
+        print("協定:", {r.http_version for r in resps})
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+> **一個小細節（公平性）**：如果 `api.example.com` 不斷有新請求源源不絕湧入，上面嘅 `sticky_origin=True` 有機會令 `cdn.example.com` 餓死（starvation）一直排唔到。如果係呢種流量模式，可以簡單加一個 `has_waiters` 計數器或者設 `sticky_origin=False`（交返俾 `httpcore` 本身嘅 FIFO 排隊，但會多咗跨 subdomain 嘅 TLS handshake）。
+
+---
+
+## 4. `per-SLD / per-domain` 單一連線必睇嘅底層細節同伏位
+
+1. **HTTP/2 `is_available()` 同 `_max_streams` 嘅行為**：
+   - `AsyncHTTP2Connection.is_available()` 唔會 check active stream 數量，只要未 `CLOSED`／未出錯就會一直收新請求，超過 `min(server SETTINGS_MAX_CONCURRENT_STREAMS, 100)` 就會喺 `_max_streams_semaphore` 排隊，**唔會開第 2 條連線** [httpcore `http2.py`](https://github.com/encode/httpcore/blob/master/httpcore/_async/http2.py)。
+   - 剛連線、仲未收到 server `SETTINGS` frame 時，`_max_streams` 由 **`1`** 起步；如果 server 個初始 `SETTINGS` 漏咗 `SETTINGS_MAX_CONCURRENT_STREAMS`，舊版會卡死喺 1 stream，**`httpcore2` `2.17.2`（`#1386`）已經修正** [PyPI httpcore2](https://pypi.org/project/httpcore2/)。
+   - **Cold-start thundering herd**：`https://` + `http2=True` 就算喺 TCP+TLS+ALPN 未完成時 `is_available()` 都係 `True`，所有同 Origin 請求會自動排同一個 `_request_lock`；而明文 `http://` + `http1=True, http2=True` 就靠外層個 `max_connections=1` 擋住第 2 條 socket [httpcore `connection.py`](https://github.com/encode/httpcore/blob/master/httpcore/_async/connection.py)。
+2. **如果跨 subdomain 出現 `421 Misdirected Request` 點算？**
+   - 因為 `httpcore` / `httpcore2` 唔會做 RFC 9113 connection coalescing（即唔會對 `a.example.com` 嘅連線送 `:authority: b.example.com`），你基本上唔會自己觸發 `421 Misdirected Request`（反而如果自己手動改寫 `Host` / `:authority` header 去共用連線，遇上 mTLS 或唔同 SNI host 嘅 server 先會遇到 `421` 或 `400`）[apache/apisix#14008](https://github.com/apache/apisix/issues/14008)。
+3. **強烈建議用 `httpx2` + `httpcore2` 而唔係 `httpcore 1.0.9`**：
+   - 原版 `httpcore 1.0.9` 有 **`#1093`**（取消 coroutine 可能令 `max_connections=1` 嘅 pool 永久卡死喺 `CONNECTING`/`NEW` 孤兒連線，之後無限 `PoolTimeout`）[encode/httpcore#1093](https://github.com/encode/httpcore/issues/1093) 同 **`#943`**（提早關閉 streaming HTTP/2 response 漏發 `RST_STREAM`，滿 100 次後爆 `LocalProtocolError: Max outbound streams is 100, 100 open`）[encode/httpcore#943](https://github.com/encode/httpcore/issues/943)。
+   - `httpcore2` 另外仲修咗並發 HTTP/2 upload 耗盡 flow-control window 卡死（`2.16.1 #1163`）、server 動態調低 `MAX_CONCURRENT_STREAMS` 卡住 read lock（`2.14.0 #1217`）、同 `http1=False` ALPN 協商（`2.13.1 #1155`）[PyPI httpcore2](https://pypi.org/project/httpcore2/)。
+4. **`GOAWAY` 同 `MAX_CONCURRENT_STREAMS=0`**：
+   - 收到 `GOAWAY` 後，`stream_id > last_stream_id` 會自動重開新連線重試；`stream_id <= last_stream_id` 仲有可能丟 `RemoteProtocolError` [encode/httpcore#46](https://github.com/encode/httpcore/issues/46)。
+   - 如果 server 廣告 `MAX_CONCURRENT_STREAMS=0`，`httpcore` 嘅 `if new_max_streams and ...` 寫法會忽略更新，導致之後嘅請求爆 `LocalProtocolError: Max outbound streams is 0, 0 open` [encode/httpcore Discussion #1124](https://github.com/encode/httpcore/discussions/1124)。
+5. **用 `AsyncClient` 唔好用 Sync `Client` + `ThreadPoolExecutor`**：HTTP/2 喺多線程下開銷大兼易出 exception [pydantic/httpx2#802](https://github.com/pydantic/httpx2/issues/802)。另外記住 catch `httpx.TimeoutException`（例如 `PoolTimeout`）做 log 時要印 `type(exc).__name__`，因為 `str(exc)` 好多時係空字串 [SegmentFault](https://segmentfault.com/a/1190000048461976)。
+
+如果你想更進一步做到「跨 subdomain 都真真正正共享同一條 HTTP/2 連線（真正嘅 RFC 9113 coalescing）」，咁就唔可以靠 `httpx`/`httpx2` 嘅預設 `httpcore` pool，而係要喺底層自己做 DNS IP 同 TLS 證書 SAN 驗證、改寫 `:authority` header 同處理 `421 Misdirected Request` retry——如果你有呢個硬性需求（例如要連自己嘅 CDN / API gateway），可以講我知，我再幫你拆解應該點實作！

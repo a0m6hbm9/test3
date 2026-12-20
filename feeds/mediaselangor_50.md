@@ -1,8 +1,388 @@
+### 拟统一执法机构官方电话防诈骗 法米：银行系统安全无存款失窃
+
+*2026-12-20 06:48｜马新社*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/83308e55c66914f3a69d9939f99e014b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拟统一执法机构官方电话防诈骗 法米：银行系统安全无存款失窃</em></p>
+
+（吉隆坡20日讯）通讯部长拿督斯里法米指出，该部与通讯及多媒体委员会（MCMC）正研究为我国执法机构设立统一官方电话号码或号码前缀，以打击电话诈骗集团。
+
+他说，这项措施参考包括新加坡在内的数个国家所采用的制度，以提高民众对官方来电真实性的信心。
+
+“如果我们接到来自这个号码的电话，就能确认这是警方号码，而不是有人冒充反洗黑钱罪案调查组（AMLA）、刑事调查局或其他官员。”
+
+法米也是班底谷国会议员，他今日在斯里圣淘沙花园社区礼堂出席班底谷国会议席返校活动后，向记者这么说。
+
+他说，这项措施至关重要，可避免民众轻易陷入恐慌，以及成为不法分子冒充政府及司法机构人员进行诈骗的受害者。
+
+“法庭不会在公共假期致电我们。通讯部不会致电要求我们停用电话服务，MCMC也没有权终止我们的电话服务。
+
+“因此，如果接到自称来自法庭、MCMC或通讯部的来电，很可能就是诈骗电话。”
+
+他也提醒民众，切勿向任何不认识的人透露一次性密码（OTP）、账户密码或个人识别码（PIN）。
+
+另一方面，法米指出，我国银行系统安全且处于可控状态，迄今没有发生因网络攻击导致民众银行存款被窃的事件。
+
+他说，根据国家网络安全机构（NACSA）提供的简报及报告，社交媒体流传有关银行账户资金因网络入侵被盗的指控并不属实。
+
+“我们的银行系统安全且受到监管，目前没有发生银行账户存款遭窃的事件。”
+
+针对大马银行公会（ABM）及大马伊斯兰银行与金融机构协会（AIBIM）昨日宣布，DuitNow系统实施1万令吉转账限额的声明，法米说，这是国家银行经过研究后采取的预防措施。
+
+他解释，此举旨在防止诈骗集团一旦获取受害者账户访问权限后，一次性转移巨额资金。
+
+因此，他已要求NACSA与MCMC尽快磋商，并发布一系列有关网络安全及数码安全习惯的公众教育资讯。
+
+他也呼吁互联网用户提高个人安全意识，启用双重验证机制，每3至6个月更换重要应用程序的密码，并使用字母与数字组合的密码。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>应对网络攻击威胁 法米促加强防护及账户管理</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/253bfe5d7704ba5b50e8a985055c2e11.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法米：电讯塔AI监控系统 太阳能供电24小时运作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a7cb5ff5c688c4a05af2945da10afb33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法米促韩沙撤回不尊重司法独立言论</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/e15db15bab8dfc74ace37c67aff47adc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>明年斋戒月国人获100令吉援金 法米：扩大使用范围至FAMA市集</em></p>
+
+標籤：法米、MCMC、执法机构、官方电话、诈骗集团
+
+
+---
+### 长期作物未成熟先有收入 专家建议小农多元种植
+
+*2026-12-20 06:38｜Amirahwani Rahimi*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/3173972d09a376f16077d299e2aac644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>长期作物未成熟先有收入 专家建议小农多元种植</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/48cb5395c8251c1d8fde2978885893a9.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/c54af9de8fabe32f288a4cfd9134a322.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/196797b86e9d2d51ea493172c2b99441.webp?w=800&ssl=1&quality=75"></div>
+
+（莎阿南20日讯）对于小农而言，变幻莫测的天气是一大挑战，尤其豪雨、水灾及长期干旱，不仅可能影响农作物收成，也会直接冲击收入来源。
+
+若农作物在收割前受损，农民不仅面对经济损失，也必须设法维持生计。
+
+面对气候变化带来的不确定性，采用多元化种植方式，成为协助农民分散风险、减少损失的可行策略之一。
+
+马来西亚博特拉大学（UPM）农业学院土地管理系高级讲师达尔吉星博士指出，农民可通过种植不同收成期的作物，在等待长期作物成熟期间，继续获得收入。
+
+他说，农民可同时种植短期及长期作物，让收入来源更具持续性，降低因单一作物受损而面对的经济风险。
+
+“短期作物可选择生长期较短、能较快收成的品种，让农民在长期作物成熟前先获得收入，待长期作物收成后，也能继续带来收益。”
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c48f2a187271ab468cc672d3d20b472d.webp?w=800&ssl=1&quality=75"></div>
+
+他日前接受《雪兰莪媒体》时事访谈节目访问时指出，农民在选择种植作物时，必须考量土壤状况、当地农业条件及市场需求。
+
+他也强调，专家提供的咨询与指导同样重要，有助农民更妥善地规划种植活动，尤其是在天气不稳定的情况下。
+
+“我们也必须与农民保持密切联系，实地了解当地情况，并评估有关地区是否适合种植。”
+
+天气异常不只冲击农民 消费者也面对粮价压力
+
+极端天气带来的冲击不只局限于农业领域，农作物一旦受到影响，农产品供应也可能随之减少，进而波及消费者。
+
+马来西亚博特拉大学农业学院作物科学系高级讲师莫哈末哈迪博士指出，天气变化对农作物的影响，不仅体现在树木倒塌、枯萎或遭水灾破坏等肉眼可见的损害，气温过高同样会干扰作物的生长及繁殖过程，导致产量下降。
+
+他说，以稻米为例，极端高温便可能造成稻米产量减少。
+
+他指出，农作物产量下滑不仅会加重农民的收入压力，也可能推高食品价格，增加消费者购买粮食的负担。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/318f9681908d93d70cdda9a5cf14c92d.webp?w=800&ssl=1&quality=75"></div>
+
+“当农田生产受到冲击，食品价格便可能随之上涨，消费者购买相关粮食的成本也会增加。”
+
+他说，尽管天气变化难以掌控，但通过更完善的农业规划，包括推行多元化种植，有助农民降低损失风险，维持收入来源。
+
+这不仅关系到依靠农业维持生计的农民，也与每一名仰赖农产品满足日常饮食需求的消费者息息相关。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/3ca34245f5c1acb400f25c090b2b3f2f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿克玛：长期烟霾灾害 或影响农民收入与农作物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2b0a33d36d5898c4ae830eaf6fc2859a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>超级厄尔尼诺恐来袭 日本警惕极端高温冲击稻米</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>农民在儿子住处前被枪杀 警方捕一人助查</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/02/94387b26ab9ad326514ed24251dda4dc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州7387名稻农获现金援助 每公顷稻田获500令吉</em></p>
+
+標籤：农民、天气、农作物、收成
+
+
+---
+### 格拉那再也400米排水保留地 将耗30万打造社区绿色走廊
+
+*2026-12-20 06:20｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4b6d610bf8e5bcae3d22ea7bcc31a9af.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>格拉那再也400米排水保留地 将耗30万打造社区绿色走廊</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b2ab2a45bd56549e17ffa5a41d489f06.jpg?w=800&ssl=1&quality=75"></div>
+
+（八打灵再也20日讯）八打灵再也市政厅（MBPJ）与玛拉工艺大学（UiTM）合作，计划将格拉那再也SS7区Lengkok Golf一段长约400米的排水保留地，改造成社区绿色走廊，为居民提供更安全、舒适及环保的公共空间。
+
+八打灵再也市政厅通过社交媒体发文指出，这项耗资30万令吉的公共空间营造（Placemaking）计划，由雪州大臣机构基金会（Yayasan MBI）通过雪州一家理念2.0（GRS 2.0）提供资金，旨在将未充分利用的空间，转型为更安全、包容及可持续发展的公共场所。
+
+市政厅表示，经过技术评估及与当地社区交流后，最终选定以“Laman Sereni”为主题、采用“蓝绿社区走廊”概念的设计方案，作为实际落实的项目。
+
+八打灵再也市长拿督莫哈末亚兹日前在市政厅总部举行颁奖仪式时，向设计比赛的10组得奖队伍颁发总值1万令吉的现金奖励及感谢状。
+
+这项设计比赛共收到33份参赛作品，参赛者来自玛拉工艺大学建筑环境学院的本科生及研究生，为学术界及年轻一代提供参与城市环境建设、贡献创意的平台。
+
+有关计划也是八打灵再也市政厅与玛拉工艺大学于2025年11月22日签署谅解备忘录后的合作成果之一，重点涵盖设计、研究及公共空间营造领域。
+
+根据规划，这段排水保留地将融入步行及骑行等主动出行设施、休闲活动、健康促进、社区交流及生物多样性保育元素，同时确保不会影响原有排水系统的功能。
+
+市政厅指出，这项合作结合大学的专业知识、学生的创意、地方政府的技术经验，以及当地社区的需求与期望，以打造真正符合居民需要的公共空间。
+
+出席颁奖仪式者包括玛拉工艺大学建筑环境学院院长艾玛玛丽妮教授、该学院高级讲师拉惹诺拉莎京博士，以及SS7区Lengkok Golf睦邻计划（KRT）代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9924a2881869fb65fdfce84b202e71d3.jpg&q=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F19c092d32f137c3913f4c25d54c39b00.jpg&q=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
+
+標籤：MBPJ、UiTM、公共空间
+
+
+---
+### 强化中小微企业生态系统 企合部扩大融资市场准入
+
+*2026-12-20 06:07｜马新社*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/c18f9bca869c8ae73eb12bd351a94a6e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>强化中小微企业生态系统 企合部扩大融资市场准入</em></p>
+
+（吉隆坡20日讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
+
+企合部长沈志强通过Instagram官方账号发布成绩单，列出上述举措，并称这是他掌管该部一年来所取得的部分成就。
+
+根据该帖文，本年度总额150亿令吉的融资目标中，已有130亿令吉的融资申请获批，惠及35万名企业家；培训10万名企业家的目标也超额完成，以及逾10万2000人接受培训，以推动生产力跃升议程。
+
+在提升企业竞争力方面，近7000家企业成功扩大营运规模，包括近4000家非正规经济单位转型为微型企业、逾2000家微型企业升级为小型企业，以及近600家小型企业升级为中型企业。
+
+企合部加快企业家融资审批程序，通过国家创业集团商业基金（TEKUN Nasional）申请最高2万令吉的融资，最快可在24小时内获批，最高10万令吉的融资则可在7天内获批。
+
+至于人民银行和中小型企业银行提供的最高100万令吉融资，审批时间则为14天，且人民银行也简化融资申请程序，将申请表格从16页缩减至仅3页。
+
+企合部也通过全国各国会选区的国家资讯传播中心（NADI）设立222所昌明企业家包容性咨询中心（PRIME MADANI）服务柜台，进一步扩大融资渠道，方便企业家获取融资相关服务。
+
+截至11月30日，共有35万家中小微企业获得资金援助，包括总额达45亿令吉的微型融资，其中6万6400名企业家首次获得融资。
+
+在拓展国内市场方面，通过TEKUN x TikTok Shop计划，与TikTok Shop直播中心合作设立12间免费直播室，供吉隆坡、柔佛新山、槟城大山脚、吉兰丹哥打峇鲁、彭亨关丹和沙巴兵南邦的企业家预约直播带货，并提供直播销售培训和数码营销指导，累计销售额达4800万令吉。
+
+中小微企业也有机会从大型活动中受惠，包括10月在雪邦国际赛车场（SIC）举行的一级方程式赛车（F1）海湾航空巴林大奖赛，近100名本地小贩取得近100万令吉的销售额，同时在企合部承担摊位租金的情况下，节省高达6000令吉的租赁成本。
+
+在国际市场方面，本地企业今年参与3项主要贸易展览会，也成功开拓高价值商机。
+
+其中，31家企业参加在东京举行的2026年日本国际食品展（FOODEX Japan 2026），取得3200万令吉的实际销售额；5家企业参与沙地阿拉伯麦加清真论坛，则达成总值20亿令吉的协议。
+
+此外，12家企业参与在中国广州举行的第21届中国国际中小企业博览会（CISMEF），开拓价值1亿5000万令吉的商机。
+
+为协助更多本地企业进军海外市场，企合部也向符合资格的企业提供最高20万令吉的出口发展补助金（BEP）。
+
+在合作社改革方面，政府提供2亿5400万令吉拨款，被形容为自1922年推介合作社运动以来，史上最高的拨款额。
+
+通过上述拨款，马来西亚合作社委员会（SKM）已向331家合作社提供总额逾1亿令吉的融资，并通过融资费用支付数码化，将融资申请处理时间从40天缩短至14天。
+
+该帖文指出，合作社伊斯兰典当计划（Ar-Rahnu）也推行改革，取消2.5%的额外典当收费，让客户在典当价值1万令吉的黄金时，可节省高达250令吉。
+
+根据这份成绩单，2027年财政预算案也为中小微企业取得3项历史性成就，即拨款679亿令吉用于该领域的融资、培训和发展；调降税率，以及豁免中小微企业执行明年6月起生效的2000令吉最低薪金制新规定。
+
+为延续发展势头，企合部制定2027年行动计划（SCALER），聚焦6大重点，以增强中小微企业的韧性并推动成长。
+
+该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
+
+其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/d8f57081911630217e7ca84beae8b197.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>企合部通过全球电商平台支持 协助中小企业进军国际市场</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/5673bc051f6db0b4b5d8b5abb8768c56.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027财案：企合部放眼为中小企提供更多资金</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/1fb11749b7e52a2f4636ff397e3240d9.png?w=800&ssl=1&quality=75"></div><p align="center"><em>FMBA促扩大企业暂缓还贷援助 沈志强：依个案处理应对瓶颈</em></p>
+
+標籤：企合部、中小微型企业、沈志强、融资计划
+
+
+---
+### 环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉
+
+*2026-12-20 06:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/638674cbcfe8beff9f72135956e1778f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e8dcf8dd27ae2cf5b1f26ce75a69cb13.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南20日讯）梳邦再也市政厅（MBSJ）推出一次性门牌税回扣优惠，鼓励屋主在住家落实环境友好措施或安装节能设施，其中电动车车主最高可享有250令吉回扣。
+
+据《星报》报道，这项“雪州环境友好住家奖励计划”旨在鼓励居民采用绿色科技、节约资源，以及实践可持续废物管理。
+
+有关奖励计划涵盖4大类别、共7项环保措施，包括节约能源、节约用水、绿色交通，以及减少废物与资源回收。
+
+符合资格的环保措施包括安装雨水收集系统、使用五星级节能电器、回收资源、使用家用堆肥机、报废车龄超过10年的车辆、拥有电动车（EV），以及安装太阳能板。
+
+其中，大部分项目可获得30令吉的门牌税回扣。
+
+梳邦再也市政厅指出，拥有电动车的屋主可获得相等于当前门牌税额100%的回扣，但最高以250令吉为限，并以较低者为准。
+
+市政厅企业及策略管理局表示，申请回扣的环保设施或技术，必须已于2026年1月1日安装并投入使用。
+
+申请者必须填写官方表格，并附上相关证明文件，包括屋主身份证副本、最新且没有拖欠税款的门牌税账单、环保设施或技术的照片，以及相关购买或安装收据。
+
+市政厅强调，每项获批准的环保措施仅可享有一次性回扣，并须符合相关条件及指南。
+
+此外，门牌税回扣总额不得超过当年的门牌税总额，任何超出部分也不得结转至下一年度。
+
+这项优惠仅开放给梳邦再也市政厅管辖范围内，以个人名义持有并自住的住宅业主申请。
+
+商业及工业单位，以及出租住宅，均不符合申请资格。
+
+有意申请的屋主须在12月31日截止日期前提交申请。
+
+欲了解更多申请资格及详情，可拨打梳邦再也市政厅热线03-8024 7700或03-8026 7453，或通过WhatsApp 019-368 7833查询，也可浏览市政厅官方社交媒体平台获取资讯。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/310945428f23548503bf877fa5f5e6e7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒲种城市7路发生路陷？ 市议员澄清是施工现场</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2d37f3ec861e21ec45d6187206d09b7d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>无牌营业2年无视通知 沙登按摩院被取缔查封</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/f1271ab2b2f4e8df30b3dc033f60867a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/20b980797822290409e25bc89bd5b0ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ设13水位监测站防水灾 民众可线上掌握实时水位及风险</em></p>
+
+標籤：MBSJ、环保、门牌税、节能电器
+
+
+---
+### 摩托车撞四驱车酿1死1伤 16岁少年当场丧命
+
+*2026-12-20 05:46｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a517d5aed778491f9e4815fb5d42e326.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>摩托车撞四驱车酿1死1伤 16岁少年当场丧命</em></p>
+
+（怡保20日讯）两名少年共乘摩托车，今日凌晨在霹雳州丹绒马林附近与一辆四轮驱动车发生碰撞，导致16岁男骑士当场丧命，15岁男乘客受伤送院。
+
+这起死亡车祸于凌晨约1时30分，在怡保通往吉隆坡联邦公路第124公里处，靠近丹绒马林甘榜柏洛（Kampung Berop）交通灯路口发生。
+
+慕亚林警区主任卡立莫哈末警监今日发文告指出，事发时，一名29岁男子驾驶丰田Hilux四轮驱动车，从旺沙再也花园（Taman Wangsa Jaya）驶往丹绒马林市区。
+
+他说，四轮驱动车抵达交通灯路口时，在绿灯情况下向右转弯。
+
+“与此同时，一辆由16岁少年骑乘、载着15岁男乘客的雅马哈Lagenda摩托车，疑似撞上四轮驱动车的左侧车身。”
+
+他说，摩托车骑士因伤势严重，当场被证实死亡，后座乘客则被送往仕林河医院接受进一步治疗。
+
+至于29岁的四轮驱动车司机，则没有受伤。
+
+死者遗体随后被送往仕林河医院法医部解剖，以查明死因。
+
+警方目前援引1987年陆路交通法令第41（1）条文调查此案。
+
+卡立呼吁任何目击事故或掌握相关消息的公众，拨打016-4184507，联系查案官莫哈末陶菲克警长，协助警方调查。
+
+他也提醒所有道路使用者遵守交通灯指示及交通规则，以避免发生交通事故。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ceab3bca06e3f56b25e70d0ad91c1e78.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>T411巴士与摩托车碰撞 骑士及乘客受伤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/bbb6ca4c0abb5cc85b78ddadac0843b7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>危险骑行“翘孤轮” 两14岁少年认罪罚9300令吉</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黄宝腾Satria撞倒女骑士逃逸 警方追查司机下落</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/ae98f9093acd03f0f7b9904e68f89c3a.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>王诗棋派送250顶安全头盔 供选民免费领取</em></p>
+
+標籤：摩托车、四轮驱动车、死亡、慕亚林警区
+
+
+---
+### 疑打瞌睡失控撞电柱 印尼骑士丧命女乘客骨折
+
+*2026-12-20 05:38｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0a13be644adb58dc488c0f5f53c4737e.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>疑打瞌睡失控撞电柱 印尼骑士丧命女乘客骨折</em></p>
+
+（怡保20日讯）一名50余岁印尼籍男子疑骑摩托车时打瞌睡，失控撞上路旁国能公司（TNB）电柱，最终伤重不治，同行的40余岁印尼籍女乘客则手脚骨折。
+
+这起死亡车祸于昨日下午约5时30分，在霹雳州打巴附近的联邦土地发展局双溪格拉路（Jalan Felda Sungai Klah）发生。
+
+打巴警区主任莫哈末法兹尔警监今日发文告指出，事发时，男骑士正从宋溪（Sungkai）骑摩托车返回位于联邦土地发展局双溪格拉的住家。
+
+他说，初步调查显示，骑士疑因打瞌睡而失去对摩托车的控制，随后撞上道路左侧路肩的国能公司电柱。
+
+“事故发生后，两名伤者均由救护车送往仕林河医院接受治疗。”
+
+“男骑士于晚上约7时20分，在医院急诊部被证实死亡；至于40余岁的女乘客，则手臂及腿部骨折，目前仍在接受治疗。”
+
+莫哈末法兹尔呼吁任何掌握事故相关消息的公众，拨打打巴警区总部行动室电话05-4011222，或联系查案交警莫哈末纳兹慕丁警长（017-3256140），协助警方调查。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/80b8b07d730e7dd0f47535bd3567b8cf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>疑骑摩托失控翻覆酿祸 私校16岁男生返家途中丧命</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>摩托失控冲入反方向车道 骑士撞拖格罗里轮胎丧命</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/59d8aa3c266c5820a419a0716bae9901.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>参与者125ZR车聚失控逆驶酿祸 28岁骑士魂断波德申</em></p>
+
+標籤：摩托车失控、死亡、打巴警区
+
+
+---
+### 八打灵再也拨7000万防洪 推15工程降水灾风险
+
+*2026-12-20 05:24｜Nadhirah Fattah*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9924a2881869fb65fdfce84b202e71d3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd6f0f3dc1a0a4dbc8f67b71f7305d2b.jpg?w=800&ssl=1&quality=75"></div>
+
+（八打灵再也19日讯）八打灵再也市政厅（MBPJ）拨款约7000万令吉，落实短期、中期及长期防洪措施，重点改善水灾热点地区的排水系统，以降低水灾风险。
+
+八打灵再也市长拿督莫哈末亞兹指出，市政厅已鉴定多个水灾高风险地区，并根据各地区的迫切程度，制定相应的行动计划。
+
+他说，部分防洪措施将通过短期速效方案（Quick Win）落实，预计明年完成，其余工程则按照长期计划分阶段进行。
+
+“我们已整理所有水灾热点地区，并根据州政府指示展开评估，再按照不同情况制定行动计划。”
+
+“其中部分工程属于短期速效方案，目前已经动工，预计明年完成。”
+
+他今日在哥打白沙罗第二区多用途礼堂出席2027年“重返校园”（Jom Kembali Ke Sekolah）购物券移交仪式后，接受《雪兰莪媒体》访问时，如是表示。
+
+莫哈末亞兹指出，约7000万令吉的总拨款涵盖多项防洪计划，包括目前正在关键地区展开的15项防洪工程。
+
+“值得庆幸的是，我们目前已看到八打灵再也的水灾发生次数有所减少。”
+
+他进一步指出，市政厅也将重点放在沟渠排水系统及蓄洪池的维护工作，以长期降低水灾风险。
+
+他说，市政厅已指示工作人员检查各区沟渠，鉴定可能因缺乏清理而引发水灾的地点。
+
+“我们已调派工作人员检查可能因未及时清理而导致水灾的沟渠。”
+
+“至于蓄洪池，我们也已指示相关部门展开加深工程，以提高蓄水容量，应对八打灵再也的豪雨天气。”
+
+据了解，八打灵再也市政厅此前已推行15项主要防洪工程，成功将水灾热点从超过68个减少至34个。
+
+不过，其中11个地点仍被列为水灾风险最高的关键地区。
+
+另一方面，雪州地方政府、旅游及新村行政议员拿督黄瑞林本月1日指出，州内12个地方政府受促必须在2027年 增加防洪拨款 ，即使可能面对赤字预算，也须优先处理水灾问题。
+
+他说，增加拨款有助加快落实短期速效防洪工程、增设抽水泵，以及降低关键地区的水灾风险。
+
+此前，雪州农业及基础设施行政议员拿督依兹汉表示，州政府每周监督各项短期防洪工程的进展，确保工程按照时间表进行，尤其是经常发生水灾的高风险地区。
+
+此外，雪州政府也计划规定，所有 新发展项目必须设立专属蓄洪池 ，以提升雨水管理及防洪能力。
+
+有关规定将纳入地方政府的发展审批指南，作为州内所有地方政府审核及批准发展项目的依据。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/19c092d32f137c3913f4c25d54c39b00.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6aca80129babe4f10c900d0457bf865e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bdebebe8b0fa9fc2177b8fdf5a990e27.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划</em></p>
+
+標籤：MBPJ、水灾热点、排水系统
+
+
+---
 ### 雪州Nine及SELangkah未受网络威胁 法米促服务商加强防护
 
 *2026-12-20 05:08｜Sofia Nasir*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb4ffe86e2dccf4b209bf4a59382fe945.png&q=75"></div><p align="center"><em>雪州Nine及SELangkah未受网络威胁 法米促服务商加强防护</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b4ffe86e2dccf4b209bf4a59382fe945.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州Nine及SELangkah未受网络威胁 法米促服务商加强防护</em></p>
 
 （莎阿南20日讯）尽管多个国家近期接连发生网络安全事故，雪兰莪州政府旗下两大主要应用程式Nine及SELangkah，目前并未接获任何网络安全威胁报告。
 
@@ -14,7 +394,7 @@
 
 据了解，SELangkah应用程式由Selangkah Ventures私人有限公司（SVSB）拥有及营运，该公司是Selgate Healthcare私人有限公司与Hayat Technologies私人有限公司成立的合资企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8d33bf0a934c054332e01d5d2b8be8c4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/8d33bf0a934c054332e01d5d2b8be8c4.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，Nine应用程式由雪州大臣机构（MBI Selangor）通过旗下子公司Selangor E-Wallet私人有限公司提供，技术开发工作则由Wavpay Fintech Holding私人有限公司负责。
 
@@ -28,11 +408,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 随着网络安全威胁级别调升，我国银行业及支付服务领域也宣布，即日起暂时将特定数码支付服务的每笔交易限额设为1万令吉，以加强防范并保障客户利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5702f1e93cd546ab446890a8a098e854.jpg&q=75"></div><p align="center"><em>【雪州议会】州政府考虑合并Worldwide与KDEBWM</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5702f1e93cd546ab446890a8a098e854.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】州政府考虑合并Worldwide与KDEBWM</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F9da36c7ba53cc8f4f3c8e7bcdf250c1e.jpg&q=75"></div><p align="center"><em>【雪州议会】SELangkah与NINE整合需时 阿米鲁丁：合并后打造“超级App”</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/9da36c7ba53cc8f4f3c8e7bcdf250c1e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】SELangkah与NINE整合需时 阿米鲁丁：合并后打造“超级App”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F07%2F00618568bd9654f5b7904ca58e97cb84.jpg&q=75"></div><p align="center"><em>【雪州议会】NINE与SELangkah战略整合 提升数码服务便利与效率</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/07/00618568bd9654f5b7904ca58e97cb84.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】NINE与SELangkah战略整合 提升数码服务便利与效率</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>加强准备防网安威胁 政府首秘指局势受控</em></p>
 
@@ -44,7 +424,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 05:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7c6d6ea6111ba2642e5074be70088827.jpg&q=75"></div><p align="center"><em>少年与两童坠入6米深地下空间 17岁少年髋骨受伤送院</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7c6d6ea6111ba2642e5074be70088827.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>少年与两童坠入6米深地下空间 17岁少年髋骨受伤送院</em></p>
 
 （芙蓉20日讯）一名17岁少年与两名儿童昨晚在森美兰州芙蓉达城（Bandar Sri Sendayan）一栋建筑物内，不慎坠入深达6米的地下空间，其中少年左侧髋骨受伤，两名儿童则蒙受轻伤。
 
@@ -66,13 +446,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 他说，救援行动于午夜12时09分全面结束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>华裔男子昨坠河失踪 今证实溺毙</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>华裔男子昨坠河失踪 今证实溺毙</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>峇六拜公寓失火波及4单位 一单位70%烧毁无人伤亡</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a4e849300e1dbf3560e02428af742c0a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇六拜公寓失火波及4单位 一单位70%烧毁无人伤亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8687a03e0594fabe1ef997c26fb4da01.jpg&q=75"></div><p align="center"><em>木制家具厂大火烧逾8小时 消拯员漏夜灌救幸无人伤亡</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8687a03e0594fabe1ef997c26fb4da01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>木制家具厂大火烧逾8小时 消拯员漏夜灌救幸无人伤亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F55270a31fe49505a71520c2538610fca.jpg&q=75"></div><p align="center"><em>班底谷变电站大火波及5层建筑 消拯局：疑地下室电缆爆裂起火</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/55270a31fe49505a71520c2538610fca.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>班底谷变电站大火波及5层建筑 消拯局：疑地下室电缆爆裂起火</em></p>
 
 標籤：消拯局、坠落
 
@@ -82,7 +462,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 04:52｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b1af29b594479e795161f68a5ee0795.jpg&q=75"></div><p align="center"><em>高渊昨豪雨成灾比以往严重 法丽娜与相关机构查明导因</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2b1af29b594479e795161f68a5ee0795.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>高渊昨豪雨成灾比以往严重 法丽娜与相关机构查明导因</em></p>
 
 （高渊20日讯）教育部长兼高渊国会议员拿督斯里法丽娜说，随着昨午一场豪雨导致高渊多个地区发生水灾，她将联同相关机构深入调查水灾肇因，尤其是首次遭遇水灾的地区。
 
@@ -98,13 +478,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 根据社会福利局InfoBencana网站的统计资料，位于高渊双溪吉舌乡村社区管理委员会（MPKK）礼堂的临时疏散中心，所安置的灾民人数已从昨晚的12人增至今早的108人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Ff1e816aca22021441e964f9b111fd4f1.jpg&q=75"></div><p align="center"><em>重新安排明年开学日期 法丽娜促家长提早规划</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/f1e816aca22021441e964f9b111fd4f1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>重新安排明年开学日期 法丽娜促家长提早规划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa09bf418a979dc3158935c379823f11d.webp&q=75"></div><p align="center"><em>SPM重考不影响开学 法丽娜：如期1月4日开课</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a09bf418a979dc3158935c379823f11d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SPM重考不影响开学 法丽娜：如期1月4日开课</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F79b5fde84de4e1aa3c418a6d75d6607b.jpg&q=75"></div><p align="center"><em>教部推全面改进措施 考试管理人员限任最长5年</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/79b5fde84de4e1aa3c418a6d75d6607b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>教部推全面改进措施 考试管理人员限任最长5年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F050b6456c248823bbe0da6c71800ec8d.jpg&q=75"></div><p align="center"><em>教长亲赴学校为SPM考生打气 助学生重拾考试信心</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/050b6456c248823bbe0da6c71800ec8d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>教长亲赴学校为SPM考生打气 助学生重拾考试信心</em></p>
 
 標籤：法丽娜、水灾、高渊
 
@@ -114,11 +494,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 04:40｜Amni Harith Badrul Hisyam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F88ddf7cf0f5c1bc3bd1e5faece1d4d36.jpg&q=75"></div><p align="center"><em>哥打哥文宁聚焦4防洪工程 全面提升排水应灾</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/88ddf7cf0f5c1bc3bd1e5faece1d4d36.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打哥文宁聚焦4防洪工程 全面提升排水应灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F08%2Facb6b4c6bd309e60c2f7ffc44dbec022.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/acb6b4c6bd309e60c2f7ffc44dbec022.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2F41b16de4fb530a3b912f2342306f1d2d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/41b16de4fb530a3b912f2342306f1d2d.jpg?w=800&ssl=1&quality=65"></div>
 
 （莎阿南20日讯）哥打哥文宁州选区将重点推进4项防洪及排水系统提升工程，以解决区内反复发生的水灾问题。
 
@@ -128,7 +508,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 峇卡斯接受《雪兰莪媒体》访问时，说明4项防洪工程的最新进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fd0d7b70eaff4029a820bdbaea1f1dc00.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/d0d7b70eaff4029a820bdbaea1f1dc00.webp?w=800&ssl=1&quality=75"></div>
 
 1. 哥文宁Greenville及哥本路
 
@@ -174,13 +554,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 “我们不能每次等到水灾发生后才采取行动，而是必须从整个排水系统着手，全面解决问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5eec34e5a669ad73c62ef9fb3d8c3086.webp&q=75"></div><p align="center"><em>莎阿南加强防洪监测 市政厅增CCTV及备用发电机</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/5eec34e5a669ad73c62ef9fb3d8c3086.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>莎阿南加强防洪监测 市政厅增CCTV及备用发电机</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F19a6fcd342d12c03dfe7928f0b82fe46.jpg&q=75"></div><p align="center"><em>吉隆坡频频闪电水灾 李霖泰提6建议解决</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/19a6fcd342d12c03dfe7928f0b82fe46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>吉隆坡频频闪电水灾 李霖泰提6建议解决</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe63161ec974f576c59cc75ebe24941c7.jpg&q=75"></div><p align="center"><em>黄思汉跟进公主城防洪进展 确保排水系统运作正常</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9924a2881869fb65fdfce84b202e71d3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa64e4b8e01f8a2acf0b831f3159882d7.webp&q=75"></div><p align="center"><em>白沙罗英达路地陷事件 PKNS：非地下排水系统所致</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e63161ec974f576c59cc75ebe24941c7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黄思汉跟进公主城防洪进展 确保排水系统运作正常</em></p>
 
 標籤：排水系统、峇卡斯、防洪工作、MBSA、闪电水灾
 
@@ -190,9 +570,9 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 04:28｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4ee25129f0d3ea075b38f720a60d569b.jpg&q=75"></div><p align="center"><em>印度拟限未成年使用社媒及网游 加强保护18岁以下用户</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4ee25129f0d3ea075b38f720a60d569b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度拟限未成年使用社媒及网游 加强保护18岁以下用户</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F89154618d047a0bc7c7243f6fd127bcc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/89154618d047a0bc7c7243f6fd127bcc.jpg?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦布尔20日讯）印度提出限制儿童使用社交媒体及网络游戏平台的建议，以保护18岁以下未成年用户免受有害内容、网络虐待及容易导致成瘾的功能影响。
 
@@ -216,13 +596,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 当局将接受公众意见至2027年1月20日，相关指导方针预计在最终敲定后分两个阶段落实，分别在3个月及6个月内实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F0e0be2b12b19517f813d34cca7574be6.png&q=75"></div><p align="center"><em>印度爆发立百病毒疫情 多州加强戒备</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/0e0be2b12b19517f813d34cca7574be6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>印度爆发立百病毒疫情 多州加强戒备</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd12baa753fdeebc0412bbf0c94fc337f.png&q=75"></div><p align="center"><em>马泰边界可疑入境活动攀升 印度公民明年起须申请签证入境</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d12baa753fdeebc0412bbf0c94fc337f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马泰边界可疑入境活动攀升 印度公民明年起须申请签证入境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fe9f6fd27f4bf195294b5ea50ac756350.jpg&q=75"></div><p align="center"><em>印度疑爆假酒夺命事件 死亡人数增至37人</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/e9f6fd27f4bf195294b5ea50ac756350.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度疑爆假酒夺命事件 死亡人数增至37人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F88bfa104a3d9f57142d099631e795524.jpg&q=75"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/88bfa104a3d9f57142d099631e795524.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
 
 標籤：印度、未成年、社交媒体、网络游戏
 
@@ -232,7 +612,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 04:14｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F8acc8afbf5326c0a34b57bad0826a7b3.jpg&q=75"></div><p align="center"><em>手机藏大量色情视频及材料 失业汉认罪罚6000令吉</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/8acc8afbf5326c0a34b57bad0826a7b3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>手机藏大量色情视频及材料 失业汉认罪罚6000令吉</em></p>
 
 （瓜拉勿浪20日讯）一名34岁失业汉因在手机内储存大量色情视频及材料，今日在瓜拉勿浪推事庭俯首认罪，被判罚款6000令吉，若无法缴付罚款，则须以监禁8个月替代。
 
@@ -256,13 +636,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 最终，法庭批准在删除手机内所有色情视频及材料后，将手机归还被告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F01%2F2c578da5685d0d8516f2982ed3c2f6fa.jpg&q=75"></div><p align="center"><em>假借拍卖车诈骗 失业汉判监3年</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/01/2c578da5685d0d8516f2982ed3c2f6fa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>假借拍卖车诈骗 失业汉判监3年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F9b01860aaf1aef6653a1615ae7f4a0bf.webp&q=75"></div><p align="center"><em>主妇连同男友人企图杀夫 两人今被控皆不认罪</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/9b01860aaf1aef6653a1615ae7f4a0bf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>主妇连同男友人企图杀夫 两人今被控皆不认罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F0358327a45c330bad389257ac49411a9.jpg&q=75"></div><p align="center"><em>被控强奸前大嫂 失业汉不认罪</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/0358327a45c330bad389257ac49411a9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>被控强奸前大嫂 失业汉不认罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8d916dd784fd8f2e8b3151df248f3b7e.jpg&q=75"></div><p align="center"><em>“恋童癖行动2.0”逮31嫌犯 17岁少年线上卖儿童色情视频</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8d916dd784fd8f2e8b3151df248f3b7e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“恋童癖行动2.0”逮31嫌犯 17岁少年线上卖儿童色情视频</em></p>
 
 標籤：失业汉、色情视频、法庭
 
@@ -272,7 +652,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 04:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcd026ffc72943195abeea7c42c2ce9c3.jpg&q=75"></div><p align="center"><em>2027年为地球奋斗奖 悉尼获选主办颁奖典礼</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/cd026ffc72943195abeea7c42c2ce9c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年为地球奋斗奖 悉尼获选主办颁奖典礼</em></p>
 
 （伦敦20日讯）英国威尔士亲王威廉王子宣布，澳洲悉尼获选为2027年“为地球奋斗奖”（Earthshot Prize）颁奖典礼的主办城市。
 
@@ -288,13 +668,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 这项颁奖典礼此前曾在伦敦、新加坡、南非开普敦、美国波士顿、巴西里约热内卢及印度孟买举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F64c428cef2cf8fe5cc6b4ee7c700e83e.png&q=75"></div><p align="center"><em>澳洲降半旗悼念海滩枪击死者 安华谴责袭击暴行.向家属致哀</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/64c428cef2cf8fe5cc6b4ee7c700e83e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>澳洲降半旗悼念海滩枪击死者 安华谴责袭击暴行.向家属致哀</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe7feec375e531b3b4c7e801a06332a27.jpg&q=75"></div><p align="center"><em>雪州迈向绿色垃圾管理 全国首两辆电动垃圾车试行半年</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fe6edcc0a530fb085aab8b96d9ffeb959.png&q=75"></div><p align="center"><em>气候变化影响日益明显 民众促加强环保意识与教育</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e7feec375e531b3b4c7e801a06332a27.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州迈向绿色垃圾管理 全国首两辆电动垃圾车试行半年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Ff2b499b8a0a61b66d720d0546274e7e2.jpg&q=75"></div><p align="center"><em>灵市厅塑料袋收费累计688万 拨117万推动14项环保计划</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/e6edcc0a530fb085aab8b96d9ffeb959.png?w=800&ssl=1&quality=75"></div><p align="center"><em>气候变化影响日益明显 民众促加强环保意识与教育</em></p>
 
 標籤：威廉王子、悉尼、环保
 
@@ -304,7 +684,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 03:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F100dc4b78240116db8ce7309e94b6eb0.jpg&q=75"></div><p align="center"><em>莎阿南上城新商场租金引忧虑 丹尼尔促PKNS重新检讨</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/100dc4b78240116db8ce7309e94b6eb0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>莎阿南上城新商场租金引忧虑 丹尼尔促PKNS重新检讨</em></p>
 
 （莎阿南20日讯）峇都知甲区州议员丹尼尔促请雪兰莪发展机构（PKNS）重新检讨莎阿南第24区上城商业中心的租金结构，以免加重小商贩的经济负担。
 
@@ -318,7 +698,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 他说，自2023年以来，他已多次与商贩代表会面，聆听他们对迁入新建筑的意见及忧虑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F11%2F9dc907ea90658a5b57f34e9af68ddd31.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/11/9dc907ea90658a5b57f34e9af68ddd31.png?w=800&ssl=1&quality=75"></div>
 
 他也于今年4月28日正式致函雪州发展机构总执行长，要求重新考虑及检讨建议租金，当时距离5月举行的摊位抽签程序尚有一段时间。
 
@@ -338,7 +718,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 “我们希望全新的莎阿南上城不仅更加安全、现代化及井然有序，也能继续成为小商贩有能力参与并从中受惠的民生经济中心。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa09ca16226d8f34d8f2f14cc5b7e68e6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/a09ca16226d8f34d8f2f14cc5b7e68e6.jpg?w=800&ssl=1&quality=75"></div>
 
 此前，《雪兰莪媒体》曾报道，莎阿南上城商贩对租金上涨表达忧虑，同时希望雪州发展机构持续策划活动，吸引更多访客前往即将成为商贩新营业地点的亲善市场（Pasar Muhibah）。
 
@@ -350,13 +730,13 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 已营运超过10年的莎阿南上城商业中心，于2018年11月12日发生火灾，造成41个商业单位被烧毁，因此展开重建工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fec4514de323f8947703f76468ee367d1.jpg&q=75"></div><p align="center"><em>雪州拟推3项残疾人士友善指南 打造更具包容性的生活环境</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/ec4514de323f8947703f76468ee367d1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拟推3项残疾人士友善指南 打造更具包容性的生活环境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fb0458626816a2793dea5fd692a7799e3.jpg&q=75"></div><p align="center"><em>峇都知甲9区防洪工程见效 从灾后应灾转向源头治理</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/b0458626816a2793dea5fd692a7799e3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇都知甲9区防洪工程见效 从灾后应灾转向源头治理</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F43cd25490234290647680aebb31556ec.jpg&q=75"></div><p align="center"><em>峇都知甲水灾黑区减剩2个 丹尼尔：目标零水灾黑区</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/43cd25490234290647680aebb31556ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇都知甲水灾黑区减剩2个 丹尼尔：目标零水灾黑区</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F42a350346d31ac0503ba17a4b6d861bb.png&q=75"></div><p align="center"><em>强降雨未酿水灾 甘榜哥本布雅防洪工程奏效</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/42a350346d31ac0503ba17a4b6d861bb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>强降雨未酿水灾 甘榜哥本布雅防洪工程奏效</em></p>
 
 標籤：丹尼尔、PKNS、上城商业中心、租金
 
@@ -386,11 +766,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F898949574a4316ddd6b867e272f72fe5.png&q=75"></div><p align="center"><em>黑客滥用AI加快攻击 NACSA调高我国网络威胁级别</em></p>
 
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b4ffe86e2dccf4b209bf4a59382fe945.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州Nine及SELangkah未受网络威胁 法米促服务商加强防护</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2be4813f5c1cc9aba931aa5e73136406.png&q=75"></div><p align="center"><em>网络威胁随科技发展升级 专家提醒慎防个人资料外泄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed242a3deb362606a3dc834d0a7e216a.jpg&q=75"></div><p align="center"><em>马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F8a0d5fa3070a83ed55077b25873395a9.png&q=75"></div><p align="center"><em>全国网络安全事件5918宗 超越去年全年5837宗</em></p>
 
 標籤：网络安全、威胁
 
@@ -458,11 +838,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>加强准备防网安威胁 政府首秘指局势受控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd0a54435d13203e24ff0282aacdcbb6c.png&q=75"></div><p align="center"><em>网络安全机构 7月推AI安全指南</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/d0a54435d13203e24ff0282aacdcbb6c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>网络安全机构 7月推AI安全指南</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b4ffe86e2dccf4b209bf4a59382fe945.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州Nine及SELangkah未受网络威胁 法米促服务商加强防护</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2be4813f5c1cc9aba931aa5e73136406.png&q=75"></div><p align="center"><em>网络威胁随科技发展升级 专家提醒慎防个人资料外泄</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed242a3deb362606a3dc834d0a7e216a.jpg&q=75"></div><p align="center"><em>马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗</em></p>
 
 標籤：网络安全、国家网络安全机构、威胁、人工智能
 
@@ -472,9 +852,9 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 03:09｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa43bf4367648741c35b7f22ffa7ebbdd.jpg&q=75"></div><p align="center"><em>MPS查万挠4娱乐场所 1家无牌经营遭取缔</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a43bf4367648741c35b7f22ffa7ebbdd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MPS查万挠4娱乐场所 1家无牌经营遭取缔</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818f5a26b0c094e2b1a60b7bd89434b7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/818f5a26b0c094e2b1a60b7bd89434b7.jpg?w=800&ssl=1&quality=55"></div>
 
 （莎阿南20日讯）士拉央市议会（MPS）持续加强执法与监督行动，确保辖区内娱乐场所及商业活动遵守相关条例与法律规定。
 
@@ -490,19 +870,19 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 士拉央市会取缔非法摆摊 充公65件摊贩用具
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff9a8b3faf7116c0e32b5d8563f38b9ba.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f9a8b3faf7116c0e32b5d8563f38b9ba.jpg?w=800&ssl=1&quality=75"></div>
 
 强化公共交通接驳 鹅唛3大车站将完善步行系统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1cf365df4cbef82292aa89a395221f8e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1cf365df4cbef82292aa89a395221f8e.jpg?w=800&ssl=1&quality=75"></div>
 
 鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5e83f15a73b494d2e9da1086e17640c2.jpg?w=800&ssl=1&quality=70"></div>
 
 乌雪士拉央市会联手取缔非法垃圾 违例者接罚单及限14天整改
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0b75c6e11a0adb22a3b76822f33c1667.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0b75c6e11a0adb22a3b76822f33c1667.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：MPS、娱乐场所、执法
 
@@ -512,7 +892,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 03:03｜Anna Farina Abdul Rauf*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Faa5281a6f3f7e84224f60bae35cd9ef3.jpg&q=75"></div><p align="center"><em>孕妇染风疹可致胎儿缺陷 医生吁密切接触者尽早检查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/aa5281a6f3f7e84224f60bae35cd9ef3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孕妇染风疹可致胎儿缺陷 医生吁密切接触者尽早检查</em></p>
 
 （莎阿南20日讯）孕妇感染 风疹 后，即使仅出现轻微症状，也可能对胎儿造成严重影响，甚至导致婴儿出生时患有永久性缺陷。
 
@@ -532,11 +912,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 不过，她提醒，错过接种疫苗机会、体内缺乏风疹免疫力的女性，仍面对感染及相关并发症的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F29ed9730ec54e164dd93f180a1112356.webp&q=75"></div><p align="center"><em>泰国购物中心爆枪击案 孕妇中弹身亡男童受伤</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/29ed9730ec54e164dd93f180a1112356.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国购物中心爆枪击案 孕妇中弹身亡男童受伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F30767deccc323ce363d069df57f39609.jpg&q=75"></div><p align="center"><em>人资部两修正法案呈国会一读 涵盖跨境工作及产后福利</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/30767deccc323ce363d069df57f39609.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人资部两修正法案呈国会一读 涵盖跨境工作及产后福利</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F001f6b1b05ec5c7119e28427b570895d.jpg&q=75"></div><p align="center"><em>怀疑孕妇偷窃要求露腹自证清白 莲花超市致歉全面调查事件</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/001f6b1b05ec5c7119e28427b570895d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>怀疑孕妇偷窃要求露腹自证清白 莲花超市致歉全面调查事件</em></p>
 
 標籤：孕妇、风疹、胎儿、婴儿、缺陷
 
@@ -546,7 +926,7 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 *2026-12-20 02:50｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2Fceb349e202e3630909d5d97e01af9da4.jpg&q=75"></div><p align="center"><em>泰国蚊症逾4.1万宗夺56命 政府吁加强防范</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/10/ceb349e202e3630909d5d97e01af9da4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国蚊症逾4.1万宗夺56命 政府吁加强防范</em></p>
 
 （曼谷20日讯）泰国今年累计通报4万1515宗骨痛热症病例，造成56人死亡，随着南部、中部及曼谷等多个地区的病例持续增加，泰国政府呼吁民众提高警惕，加强防范，以遏制疫情扩散。
 
@@ -568,15 +948,227 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 她提醒，若出现持续两天或以上的高烧，尤其伴随头痛、眼窝后方疼痛、肌肉酸痛，或皮肤出现细小出血点等症状，应立即就医。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf7a7fddb0b5e038744fb32bf503966e.jpg&q=75"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/df7a7fddb0b5e038744fb32bf503966e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fac2545f6eea6b562ffd553a7e0793048.png&q=75"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/ac2545f6eea6b562ffd553a7e0793048.png?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f5a6d989b593c8d1cd1608448e80876.webp&q=75"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f5a6d989b593c8d1cd1608448e80876.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fc868bb14e046bfe5cfe2f992e4b91138.webp&q=75"></div><p align="center"><em>KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/c868bb14e046bfe5cfe2f992e4b91138.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼</em></p>
 
 標籤：泰国、骨痛热症
+
+
+---
+### 国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+
+*2026-12-20 02:10｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa23ea7731b372f7f07787013a1b2e3e3.webp&q=75"></div><p align="center"><em>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动</em></p>
+
+（吉隆坡20日讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括 网络攻击 、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
+
+他在文告中说，在日益复杂的世界中，威胁国家主权的因素已不再局限于陆地或海域边界的入侵。
+
+他说，最近7名外籍人士携带危险武器非法入侵沙巴海域是严重事件，不能因涉案者遭逮捕及监禁，就认为问题已解决，掉以轻心，反之此事提醒各方，国家主权与安全绝不容妥协。
+
+李霖泰赞扬执法当局所采取的行动，并认为，我国须加强与菲律宾、印尼及泰国的安全合作，通过情报共享、协调巡逻及持续监控，以遏制各类跨境活动。
+
+他说，居住在我国海域地区或在当地工作的大马人，也可以充当边境管控部队的耳目。
+
+“国家边境不仅是地图上画出的线条，更是一个国家必须捍卫的尊严、主权与权利。
+
+“我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
+
+他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F99438dde3d03e053cbb5f8c79d1916ba.png&q=75"></div><p align="center"><em>明年起禁售瓶装电子烟烟油 李霖泰促加强执法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fd58a0d3051af0b4462d0bbfa93474732.png&q=75"></div><p align="center"><em>李霖泰促政府研究社会养老金 保障乐龄人士经济稳定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F02%2F9aee61830d08db86f1598654b4fc5b61.jpg&q=70"></div><p align="center"><em>雇主应以员工安全为先 李霖泰：勿只顾短期利润</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F10%2Fb9dc95b376121dccb53d6fcb35402c68.png&q=75"></div><p align="center"><em>空军涉运毒案引关注 李霖泰促加强特定岗位廉正审查</em></p>
+
+標籤：李霖泰、国家安全、网络攻击
+
+
+---
+### 大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩
+
+*2026-12-20 02:01｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc6e04514937c7a0e62ec708e393109eb.jpg&q=75"></div><p align="center"><em>大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩</em></p>
+
+（吉隆坡20日讯）首相拿督斯里安华恭贺我国代表团在2026年东盟大学运动会（AUG）中，以75枚金牌、73枚银牌及49枚铜牌的成绩勇夺全场总冠军。
+
+安华今日在脸书发文指出，我国代表团不仅成功夺冠，金牌数也超越原定目标，充分展现我国大学生运动员在区域体育舞台上的实力。
+
+“希望这项成就能继续激励年轻一代，提升我国体育运动的地位，并在国际舞台上为马来西亚争光。”
+
+我国代表团最终以75金、73银及49铜的成绩结束本届赛事，远超原定的55枚金牌目标。
+
+本届赛事于昨日正式落幕，闭幕仪式在马来亚大学东姑礼堂（Dewan Tunku Canselor）举行。
+
+我国此次在主场夺冠，也重现2008年勇夺东盟大学运动会总冠军的佳绩。
+
+其中， 游泳 名将丘浩延是我国代表团的夺金功臣之一，个人共斩获5枚金牌，并刷新男子400公尺及1500公尺自由泳赛会纪录。
+
+本届赛事于12月10日至19日举行，吸引来自东盟11个国家的1310名大学生运动员参与，共设19个运动项目。
+
+2028年东盟大学运动会将由柬埔寨主办。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>安华感谢沙砂盟友力挺团结政府 推翻政府企图未动摇其领导决心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F898949574a4316ddd6b867e272f72fe5.png&q=75"></div><p align="center"><em>乌克兰成网络攻击据点之一 安华：不排除政府资料外泄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F388759539bc8bf4a9280420ace12e48f.jpg&q=75"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
+
+標籤：安华、东盟大学运动会、总冠军
+
+
+---
+### 谷歌地图成诈骗工具？集团冒充商家订餐先讨余额
+
+*2026-12-20 01:51｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabea4074d22c86fba79f7fd6b44b96a3.jpg&q=75"></div><p align="center"><em>谷歌地图成诈骗工具？集团冒充商家订餐先讨余额</em></p>
+
+（莎阿南20日讯）诈骗集团疑通过谷歌地图搜集商家电话号码，再冒充当地商家订购大量食物，要求食肆业者预先转账所谓的“余额”，双溪龙昨早至少有5名商家接获相关诈骗电话。
+
+加影市议员陈狄源在脸书发文指出，诈骗集团以冒充当地商家的方式取得食肆业者信任，再通过WhatsApp订购大量食物，声称会安排员工到场以现金付款。
+
+“诈骗者随后会告知商家，届时支付的现金金额将高于订单费用，并要求业者事先将多出的款项转账至指定银行户头。”
+
+他举例，若订单总额为450令吉，诈骗者便声称将支付540令吉现金，同时要求业者先转账90令吉至另一个户头。
+
+“双溪龙周六早上至少有5名商家接获类似电话，其中两家商店因察觉情况有异而拒绝汇款，惟已准备好的食材无法追回，蒙受数百令吉损失。”
+
+陈狄源表示，诈骗者通常选择商家营业高峰时段行骗，趁业者忙于处理订单、无暇仔细核实交易细节时下手。
+
+他提醒商家提高警惕，尤其接获大量订餐要求或涉及预先转账的交易时，应先核实订餐者身份及付款安排，切勿轻易汇款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F058aaf919d21eaa3b8dd07788e3fc1e7.jpg&q=75"></div><p align="center"><em>接获商民投诉鼠患加剧 加影市会在双溪龙2商业区投放鼠药</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/83308e55c66914f3a69d9939f99e014b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拟统一执法机构官方电话防诈骗 法米：银行系统安全无存款失窃</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>砂警方展开7次突击行动 捣毁7诈骗集团捕42人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F4c5da8571f880a70688ab22da320a802.png&q=75"></div><p align="center"><em>假冒执法人员诈骗 11泰籍男女在甲州落网</em></p>
+
+標籤：诈骗集团、谷歌、地图、食物、双溪龙、陈狄源
+
+
+---
+### 轿车失控坠沟翻覆 女歌手与健身教练双亡
+
+*2026-12-20 01:38｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fec78351afea49b673804bcab5de87f61.jpg&q=75"></div><p align="center"><em>轿车失控坠沟翻覆 女歌手与健身教练双亡</em></p>
+
+（古晋20日讯）一辆轿车今早在马当路失控冲出路面，坠入沟渠后翻覆，造成一名来自砂拉越西连比达友的39岁女歌手及一名33岁私人健身教练当场丧命。
+
+砂拉越消防及拯救局指出，两名死者分别为女歌手罗兹米米拉（Rozzie Mila）及文森马兰（Vincent Maran），两人均在现场证实身亡。
+
+砂拉越消拯局表示，当局于今早凌晨2时10分接获投报，消拯员随后于凌晨2时20分抵达现场。
+
+“消拯行动中心报告指出，这是一宗涉及一辆第二国产车Bezza的单方面车祸，轿车失控冲出路面，随后坠入沟渠并翻覆。”
+
+当局指出，事故涉及两名受害者，其中男死者在公众协助下脱困，女性死者则仍受困车内。
+
+消拯员随后成功将受困女子救出，惟抵达现场的医护人员证实身亡。
+
+两名死者随后交由警方处理后续事宜，救援行动于凌晨2时30分受控，并于清晨5时30分全面结束。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75"></div><p align="center"><em>奔驰撞斜坡翻覆酿两死 男司机弃车逃逸</em></p>
+
+疑失控撞收费站水泥墩 19岁青年凌晨毙命
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F59a170ca1f27595873b5df26e1c60463.jpg&q=75"></div>
+
+10吨罗里直落巴巷路翻覆 消拯队耗10小时移走
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F599fbd474354e4256b97f8b36862c144.jpg&q=75"></div>
+
+“Virgo Transport 8”客船翻覆 搜救行动入次日129人仍失踪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F1ccfc60a41fd0d2613c254ebdfc0529b.jpg&q=75"></div>
+
+標籤：翻覆、失控、歌手、死亡
+
+
+---
+### 土耳其东部发生5.8级地震
+
+*2026-12-20 01:29｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F171bc573bc2c3621ab2f7773e024980e.webp&q=75"></div><p align="center"><em>土耳其东部发生5.8级地震</em></p>
+
+（北京20日讯）美国地质调查局（USGS）指出，土耳其埃尔吉斯（Ercis）东南偏东约34公里处昨日发生5.8级地震，震源深度为10公里。
+
+新华社报道，地震于周六格林威治标准时间（GMT）晚上9时36分发生。
+
+根据初步测定，震中位于北纬38.91度、东经43.73度。
+
+大马无力收容庞大难民人数 安华：探讨第三国安置方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F9b658129354279f235ad814c89da22de.jpg&q=75"></div>
+
+拟安置1万罗兴亚难民赴土耳其 扎希：接受3至6个月技职培训
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd49175aabd2906aea373298cc7f9b24d.jpg&q=75"></div>
+
+阿末扎希抵土耳其展开4天访问 出席TRT世界论坛参与专题讨论
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75"></div>
+
+东盟接纳土耳其为对话伙伴 末哈山：大马任关系协调国
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F2678c28efc95e674e5e88c9e508d8214.png&q=75"></div>
+
+標籤：土耳其、地震
+
+
+---
+### 柔佛摄政王肖像遭AI篡改 警方追查涉案人士
+
+*2026-12-20 01:13｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛摄政王肖像遭AI篡改 警方追查涉案人士</em></p>
+
+（新山20日讯）警方正追查涉嫌在社交媒体散播一段疑似利用人工智能（AI）技术制作，并篡改柔佛摄政王东姑依斯迈肖像的视频人士。
+
+柔州总警长拿督拉哈曼指出，警方发现有关视频最初发布于社交媒体Threads，内容涉及侮辱东姑依斯迈，但警方检查时，发现相关账号持有人已删除视频。
+
+“不过，相信有关视频遭他人截屏，并重新上传至社交媒体X平台，此类内容可能损害柔佛王室的尊严与地位。”
+
+他昨日发文告指出，警方于当天上午10时33分接获一名46岁本地男子投报，对方曾观看有关视频。
+
+他说，有关视频不仅含有侮辱性内容，也引来网民点赞及留言，相关互动可能进一步助长他人嘲讽或贬损王室。
+
+“有关视频也可能在社会上引发针对东姑依斯迈的负面情绪及仇恨，同时也出现涉及马来西亚皇家警察（PDRM）形象的画面。”
+
+拉哈曼指出，警方目前援引1948年煽动法令第4（1）条文，以及1998年通讯与多媒体法令第233条文调查此案。
+
+柔摄政王：大马足球水平远未达标 财务管理混乱是主因
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/16047e7f24fd4bb851970cb1c2ab17a7.png?w=800&ssl=1&quality=75"></div>
+
+假冒同善医院账号卖产品 AI篡改医生照片营造可信假象
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/bece62df5b61722a51fbf1fa5b700813.jpg?w=800&ssl=1&quality=75"></div>
+
+气象局向彭亨柔佛发黄色警报 持续降雨至下周一
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/45ea27967027c454bea7cca7b13af8c4.png?w=800&ssl=1&quality=75"></div>
+
+柔发展工程优先本地承包商 元首：确保本地公司直接参与
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fb1e92398b5742b94a294bb4c09047fc.png?w=800&ssl=1&quality=75"></div>
+
+標籤：柔佛、摄政王、东姑依斯迈、肖像、篡改、AI
 
 
 ---
@@ -674,373 +1266,11 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 
 
 ---
-### 国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-
-*2026-12-20 02:10｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa23ea7731b372f7f07787013a1b2e3e3.webp&q=75"></div><p align="center"><em>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动</em></p>
-
-（吉隆坡20日讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括 网络攻击 、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
-
-他在文告中说，在日益复杂的世界中，威胁国家主权的因素已不再局限于陆地或海域边界的入侵。
-
-他说，最近7名外籍人士携带危险武器非法入侵沙巴海域是严重事件，不能因涉案者遭逮捕及监禁，就认为问题已解决，掉以轻心，反之此事提醒各方，国家主权与安全绝不容妥协。
-
-李霖泰赞扬执法当局所采取的行动，并认为，我国须加强与菲律宾、印尼及泰国的安全合作，通过情报共享、协调巡逻及持续监控，以遏制各类跨境活动。
-
-他说，居住在我国海域地区或在当地工作的大马人，也可以充当边境管控部队的耳目。
-
-“国家边境不仅是地图上画出的线条，更是一个国家必须捍卫的尊严、主权与权利。
-
-“我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
-
-他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F99438dde3d03e053cbb5f8c79d1916ba.png&q=75"></div><p align="center"><em>明年起禁售瓶装电子烟烟油 李霖泰促加强执法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fd58a0d3051af0b4462d0bbfa93474732.png&q=75"></div><p align="center"><em>李霖泰促政府研究社会养老金 保障乐龄人士经济稳定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F02%2F9aee61830d08db86f1598654b4fc5b61.jpg&q=70"></div><p align="center"><em>雇主应以员工安全为先 李霖泰：勿只顾短期利润</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F10%2Fb9dc95b376121dccb53d6fcb35402c68.png&q=75"></div><p align="center"><em>空军涉运毒案引关注 李霖泰促加强特定岗位廉正审查</em></p>
-
-標籤：李霖泰、国家安全、网络攻击
-
-
----
-### 大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩
-
-*2026-12-20 02:01｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc6e04514937c7a0e62ec708e393109eb.jpg&q=75"></div><p align="center"><em>大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩</em></p>
-
-（吉隆坡20日讯）首相拿督斯里安华恭贺我国代表团在2026年东盟大学运动会（AUG）中，以75枚金牌、73枚银牌及49枚铜牌的成绩勇夺全场总冠军。
-
-安华今日在脸书发文指出，我国代表团不仅成功夺冠，金牌数也超越原定目标，充分展现我国大学生运动员在区域体育舞台上的实力。
-
-“希望这项成就能继续激励年轻一代，提升我国体育运动的地位，并在国际舞台上为马来西亚争光。”
-
-我国代表团最终以75金、73银及49铜的成绩结束本届赛事，远超原定的55枚金牌目标。
-
-本届赛事于昨日正式落幕，闭幕仪式在马来亚大学东姑礼堂（Dewan Tunku Canselor）举行。
-
-我国此次在主场夺冠，也重现2008年勇夺东盟大学运动会总冠军的佳绩。
-
-其中， 游泳 名将丘浩延是我国代表团的夺金功臣之一，个人共斩获5枚金牌，并刷新男子400公尺及1500公尺自由泳赛会纪录。
-
-本届赛事于12月10日至19日举行，吸引来自东盟11个国家的1310名大学生运动员参与，共设19个运动项目。
-
-2028年东盟大学运动会将由柬埔寨主办。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>安华感谢沙砂盟友力挺团结政府 推翻政府企图未动摇其领导决心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F898949574a4316ddd6b867e272f72fe5.png&q=75"></div><p align="center"><em>乌克兰成网络攻击据点之一 安华：不排除政府资料外泄</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F388759539bc8bf4a9280420ace12e48f.jpg&q=75"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
-
-標籤：安华、东盟大学运动会、总冠军
-
-
----
-### 谷歌地图成诈骗工具？集团冒充商家订餐先讨余额
-
-*2026-12-20 01:51｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabea4074d22c86fba79f7fd6b44b96a3.jpg&q=75"></div><p align="center"><em>谷歌地图成诈骗工具？集团冒充商家订餐先讨余额</em></p>
-
-（莎阿南20日讯）诈骗集团疑通过谷歌地图搜集商家电话号码，再冒充当地商家订购大量食物，要求食肆业者预先转账所谓的“余额”，双溪龙昨早至少有5名商家接获相关诈骗电话。
-
-加影市议员陈狄源在脸书发文指出，诈骗集团以冒充当地商家的方式取得食肆业者信任，再通过WhatsApp订购大量食物，声称会安排员工到场以现金付款。
-
-“诈骗者随后会告知商家，届时支付的现金金额将高于订单费用，并要求业者事先将多出的款项转账至指定银行户头。”
-
-他举例，若订单总额为450令吉，诈骗者便声称将支付540令吉现金，同时要求业者先转账90令吉至另一个户头。
-
-“双溪龙周六早上至少有5名商家接获类似电话，其中两家商店因察觉情况有异而拒绝汇款，惟已准备好的食材无法追回，蒙受数百令吉损失。”
-
-陈狄源表示，诈骗者通常选择商家营业高峰时段行骗，趁业者忙于处理订单、无暇仔细核实交易细节时下手。
-
-他提醒商家提高警惕，尤其接获大量订餐要求或涉及预先转账的交易时，应先核实订餐者身份及付款安排，切勿轻易汇款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F058aaf919d21eaa3b8dd07788e3fc1e7.jpg&q=75"></div><p align="center"><em>接获商民投诉鼠患加剧 加影市会在双溪龙2商业区投放鼠药</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>砂警方展开7次突击行动 捣毁7诈骗集团捕42人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F4c5da8571f880a70688ab22da320a802.png&q=75"></div><p align="center"><em>假冒执法人员诈骗 11泰籍男女在甲州落网</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F9e601d7b4158ae70d7f143b054046bee.webp&q=75"></div><p align="center"><em>遭冒充警员诈骗集团欺骗 退休老翁损失近18万</em></p>
-
-標籤：诈骗集团、谷歌、地图、食物、双溪龙、陈狄源
-
-
----
-### 轿车失控坠沟翻覆 女歌手与健身教练双亡
-
-*2026-12-20 01:38｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fec78351afea49b673804bcab5de87f61.jpg&q=75"></div><p align="center"><em>轿车失控坠沟翻覆 女歌手与健身教练双亡</em></p>
-
-（古晋20日讯）一辆轿车今早在马当路失控冲出路面，坠入沟渠后翻覆，造成一名来自砂拉越西连比达友的39岁女歌手及一名33岁私人健身教练当场丧命。
-
-砂拉越消防及拯救局指出，两名死者分别为女歌手罗兹米米拉（Rozzie Mila）及文森马兰（Vincent Maran），两人均在现场证实身亡。
-
-砂拉越消拯局表示，当局于今早凌晨2时10分接获投报，消拯员随后于凌晨2时20分抵达现场。
-
-“消拯行动中心报告指出，这是一宗涉及一辆第二国产车Bezza的单方面车祸，轿车失控冲出路面，随后坠入沟渠并翻覆。”
-
-当局指出，事故涉及两名受害者，其中男死者在公众协助下脱困，女性死者则仍受困车内。
-
-消拯员随后成功将受困女子救出，惟抵达现场的医护人员证实身亡。
-
-两名死者随后交由警方处理后续事宜，救援行动于凌晨2时30分受控，并于清晨5时30分全面结束。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75"></div><p align="center"><em>奔驰撞斜坡翻覆酿两死 男司机弃车逃逸</em></p>
-
-疑失控撞收费站水泥墩 19岁青年凌晨毙命
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F59a170ca1f27595873b5df26e1c60463.jpg&q=75"></div>
-
-10吨罗里直落巴巷路翻覆 消拯队耗10小时移走
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F599fbd474354e4256b97f8b36862c144.jpg&q=75"></div>
-
-“Virgo Transport 8”客船翻覆 搜救行动入次日129人仍失踪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F1ccfc60a41fd0d2613c254ebdfc0529b.jpg&q=75"></div>
-
-標籤：翻覆、失控、歌手、死亡
-
-
----
-### 土耳其东部发生5.8级地震
-
-*2026-12-20 01:29｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F171bc573bc2c3621ab2f7773e024980e.webp&q=75"></div><p align="center"><em>土耳其东部发生5.8级地震</em></p>
-
-（北京20日讯）美国地质调查局（USGS）指出，土耳其埃尔吉斯（Ercis）东南偏东约34公里处昨日发生5.8级地震，震源深度为10公里。
-
-新华社报道，地震于周六格林威治标准时间（GMT）晚上9时36分发生。
-
-根据初步测定，震中位于北纬38.91度、东经43.73度。
-
-大马无力收容庞大难民人数 安华：探讨第三国安置方案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F9b658129354279f235ad814c89da22de.jpg&q=75"></div>
-
-拟安置1万罗兴亚难民赴土耳其 扎希：接受3至6个月技职培训
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd49175aabd2906aea373298cc7f9b24d.jpg&q=75"></div>
-
-阿末扎希抵土耳其展开4天访问 出席TRT世界论坛参与专题讨论
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75"></div>
-
-东盟接纳土耳其为对话伙伴 末哈山：大马任关系协调国
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F2678c28efc95e674e5e88c9e508d8214.png&q=75"></div>
-
-標籤：土耳其、地震
-
-
----
-### 柔佛摄政王肖像遭AI篡改 警方追查涉案人士
-
-*2026-12-20 01:13｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>柔佛摄政王肖像遭AI篡改 警方追查涉案人士</em></p>
-
-（新山20日讯）警方正追查涉嫌在社交媒体散播一段疑似利用人工智能（AI）技术制作，并篡改柔佛摄政王东姑依斯迈肖像的视频人士。
-
-柔州总警长拿督拉哈曼指出，警方发现有关视频最初发布于社交媒体Threads，内容涉及侮辱东姑依斯迈，但警方检查时，发现相关账号持有人已删除视频。
-
-“不过，相信有关视频遭他人截屏，并重新上传至社交媒体X平台，此类内容可能损害柔佛王室的尊严与地位。”
-
-他昨日发文告指出，警方于当天上午10时33分接获一名46岁本地男子投报，对方曾观看有关视频。
-
-他说，有关视频不仅含有侮辱性内容，也引来网民点赞及留言，相关互动可能进一步助长他人嘲讽或贬损王室。
-
-“有关视频也可能在社会上引发针对东姑依斯迈的负面情绪及仇恨，同时也出现涉及马来西亚皇家警察（PDRM）形象的画面。”
-
-拉哈曼指出，警方目前援引1948年煽动法令第4（1）条文，以及1998年通讯与多媒体法令第233条文调查此案。
-
-柔摄政王：大马足球水平远未达标 财务管理混乱是主因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2F16047e7f24fd4bb851970cb1c2ab17a7.png&q=75"></div>
-
-假冒同善医院账号卖产品 AI篡改医生照片营造可信假象
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbece62df5b61722a51fbf1fa5b700813.jpg&q=75"></div>
-
-气象局向彭亨柔佛发黄色警报 持续降雨至下周一
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F45ea27967027c454bea7cca7b13af8c4.png&q=75"></div>
-
-柔发展工程优先本地承包商 元首：确保本地公司直接参与
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffb1e92398b5742b94a294bb4c09047fc.png&q=75"></div>
-
-標籤：柔佛、摄政王、东姑依斯迈、肖像、篡改、AI
-
-
----
-### 印尼多海域料掀4公尺巨浪 峇厘岛周边也受影响
-
-*2026-12-20 01:05｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F10%2F5b1410eec74f26c6f41afe8a9375e89e.jpg&q=75"></div><p align="center"><em>印尼多海域料掀4公尺巨浪 峇厘岛周边也受影响</em></p>
-
-（雅加达20日讯）印尼气象局发出海浪预警，预计从本周日至下周三（23日），多个海域可能出现高达4公尺的巨浪，包括热门旅游胜地峇厘岛周边海域。
-
-印尼气象、气候及地球物理局（BMKG）指出，北纳土纳海、爪哇海中部及东部海域，以及苏门答腊岛西部的印度洋海域，也可能出现2.5至4公尺高的海浪。
-
-该局昨日通过官方社交媒体账号发布通告指出，其他预计出现类似高浪的海域，还包括西爪哇、东爪哇、西努沙登加拉及东努沙登加拉南部的印度洋海域。
-
-此外，该局也针对其他多个海域发出预警，预计海浪高度介于1.25至2.5公尺，包括马六甲海峡北部、卡里马塔海峡、望加锡海峡、峇厘海、弗洛勒斯海及班达海。
-
-该局表示，西北至东北方向的盛行风预计将持续吹袭，其中赤道以北地区风速介于6至27节，赤道以南地区则介于4至23节。
-
-“预计风速最高的地区包括北纳土纳海、亚齐西部的印度洋海域、望加锡海峡南部，以及北马鲁古群岛以北的太平洋海域。”
-
-北苏门答腊发生5.2级地震 大马气象局：无海啸威胁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F171bc573bc2c3621ab2f7773e024980e.webp&q=75"></div>
-
-印尼班达海今午地震 大马气象局：无海啸威胁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fcb2c63d8d8ff9267e119647cf5623d80.png&q=75"></div>
-
-印尼东部发生6.3级地震 峇厘岛等数岛屿有震感
-
-印尼马鲁古群岛强震 7.2级地震未引发海啸
-
-標籤：印尼、气象局、海啸、峇厘岛
-
-
----
-### 隆动漫展访客携违规品进场 警充公仿真枪角色扮演道具
-
-*2026-12-19 11:45｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F7071086669e605139763bfbb0635957a.jpg&q=75"></div><p align="center"><em>隆动漫展访客携违规品进场 警充公仿真枪角色扮演道具</em></p>
-
-（吉隆坡19日讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
-
-金马警区主任阿末阿兹万助理总监说，警方是在检查身穿军事风格服装，以及携带仿真枪道具的访客后，充公有关物品。
-
-他今日发文告：“警方也劝告和提醒相关人士遵守保安指示，别携带任何类似枪械的道具。”
-
-阿末阿兹万指出，动漫展主办方此前已通过横幅和传单等线下宣传物料，提醒访客禁止携带任何形式的武器，包括仿真武器或危险器具。
-
-该动漫展吸引大量民众参与，尤其是动漫、漫画和角色扮演文化爱好者，他们身穿各式以动漫、电子游戏、电影和虚构角色为灵感的服装亮相。
-
-喜欢动漫角色很奇怪吗？专家解析人与角色的情感联系
-
-Aliff Haiqal Mohamed
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd01e6b8372acd97a325106b176cefa14.jpg&q=75"></div>
-
-潜入宝马偷走500令吉 男子行窃过程网上疯传
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div>
-
-马印联手追查跨国贩毒网络 胡申：“Mr G”身份有待确认
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fd062b1da2ba3e9cbc5b84ef693f818cf.jpg&q=75"></div>
-
-黄金投资案：警接113宗投报 捕3名代理助查
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F99de90c831c4b886769140e2159a9bb3.jpg&q=75"></div>
-
-標籤：角色扮演、动漫角色、警方
-
-
----
-### 空军特种部队演练发生意外 队员经治疗后情况稳定
-
-*2026-12-19 11:19｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7065613d74ec180874d36e92d9e83953.jpg&q=75"></div><p align="center"><em>空军特种部队演练发生意外 队员经治疗后情况稳定</em></p>
-
-（莎阿南19日讯）大马皇家空军特种部队（PASKAU）一名队员今早在槟城2026年军民合作（CIMIC）嘉年华进行演示时，发生降落意外，随后被紧急送往医院接受治疗。
-
-大马皇家空军（TUDM）指出，事故于上午约11时50分发生。当时，该名队员与队友乘坐EC725 AP直升机，进行模拟潜入敌方区域的演示。
-
-有关演示采用快速绳降（Fast Roping）技术，即队员利用专用绳索从直升机下降至地面。
-
-空军今日发表文告指出，队员事发后先在现场接受初步治疗，随后被送往医院接受进一步检查及治疗。
-
-文告表示，该名队员目前情况稳定，医疗人员也已证实其没有蒙受严重伤势。
-
-空军指出，PASKAU的训练内容以模拟真实战斗情境为基础，旨在考验队员的体能、心理素质及战术技能。
-
-由于训练过程中始终存在受伤风险，当局也呼吁公众为受伤队员祈祷，并避免作出揣测，以免引起公众混淆。
-
-涉滥用空军资产运毒案 大卫乌丁为集团首脑左右手
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F098653c4e606e9ee9a0ea64816086825.webp&q=75"></div>
-
-利用空军设施运毒主谋 大卫乌丁已移交大马警方
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe6aad384c40f5b7567e873ba12b29d83.jpg&q=75"></div>
-
-涉军机走私毒品案首脑 料明日从印尼押返大马
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F18442fdf630aadaafb35722d4c77065a.jpg&q=75"></div>
-
-军机运毒案复杂且嫌犯众多 内长：援引SOSMA延长扣留期
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F763db01871a2b8ed2cdae0670c4d2d25.webp&q=75"></div>
-
-標籤：空军、PASKAU、直升机
-
-
----
-### 雪州5县雷雨警报 延长至今晚9时
-
-*2026-12-19 10:46｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
-
-（莎阿南19日讯）雪兰莪多个地区的雷暴及豪雨警报延长至今晚9时，巴生及沙白安南各有一座水位监测站录得警戒水平读数。
-
-马来西亚气象局下午5时55分发布最新天气警报，涉及雪州5个县，即八打灵、雪邦、瓜拉冷岳、乌鲁冷岳及乌鲁雪兰莪。
-
-较早前，当局曾针对雪州8个县发出恶劣天气警报，警报有效至晚上7时。
-
-另一方面，根据雪兰莪州水利灌溉局（JPS）水灾资讯系统（InfoBanjir）截至下午5时31分的报告，雪州4个县共有26个监测站在一小时内录得豪雨及暴雨。
-
-其中，瓜拉冷岳8哩监测站雨量最高，达65毫米；其次是班达马兰水闸（63毫米），以及巴生的 拉惹鲁姆 （ Raja Lumu）国中和约翰斯迪亚甘榜，分别录得62毫米。
-
-另外22个监测站也录得豪雨，雨量介于30.5至59毫米。
-
-水位监测方面，沙白安南与安顺边界桥的水位达2.8公尺，超过2.5公尺的警戒水平，目前水位趋势保持不变。
-
-巴生 马来短剑纪念碑 （ Tugu Keris）监测站则录得3.6公尺水位，处于警戒水平，且水位呈上升趋势。
-
-其他水位监测站则处于警戒关注或正常水平。
-
-除了雪州，吉打、槟城、霹雳、彭亨、森美兰、柔佛及砂拉越部分地区，以及吉隆坡和布城，也受到雷暴警报影响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div><p align="center"><em>雪州8县料雷雨至7pm 民众受促做好防范</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div><p align="center"><em>雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div><p align="center"><em>雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
-
-標籤：雷雨、天气预报、气象局
-
-
----
 ### 雪州救援单位严阵以待 随时应对水灾及大涨潮
 
 *2026-12-20 01:22｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff0bad68c3bff1d424e23f0422bb0ec49.jpg&q=75"></div><p align="center"><em>雪州救援单位严阵以待 随时应对水灾及大涨潮</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f0bad68c3bff1d424e23f0422bb0ec49.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州救援单位严阵以待 随时应对水灾及大涨潮</em></p>
 
 （莎阿南20日讯）雪兰莪州天灾管理事务行政议员纳兹旺指出，州内各相关单位及救援设备全面进入戒备状态，随时准备调动展开救援行动。
 
@@ -1054,19 +1284,19 @@ Aliff Haiqal Mohamed
 
 雪州加强水灾高风险区监测 纳兹旺促机构全面戒备
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F82e9e5a9f463f9d516b636371df8368f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/82e9e5a9f463f9d516b636371df8368f.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州全力支持运动员备战东运会 纳兹旺：提供备战支援
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8ac836e69ee1d02907847669a51ca3d4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/8ac836e69ee1d02907847669a51ca3d4.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州复查已批发展项目 确保工地落实防洪措施
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb12986129196b0225beca6585fbd8606.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b12986129196b0225beca6585fbd8606.jpg?w=800&ssl=1&quality=75"></div>
 
 明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F08%2F7a9c0661d9b6b844664d59fa6044f136.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/08/7a9c0661d9b6b844664d59fa6044f136.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：雪州、水灾、救援、戒备、纳兹旺
 
@@ -1120,7 +1350,7 @@ Aliff Haiqal Mohamed
 
 益山慈悯市集今日（20日）将在雪州4个地点举行，让居民就近选购各类新鲜食材。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div><p align="center"><em>益山慈悯市集今移师4地点 附近居民切勿错过</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>益山慈悯市集今移师4地点 附近居民切勿错过</em></p>
 
 （莎阿南20日讯）益山慈悯市集今日将在雪州4个地点举行，让居民就近选购各类新鲜食材。
 
@@ -1134,21 +1364,21 @@ Aliff Haiqal Mohamed
 
 至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ee947935b6845e8b4ed967b61d4d5f7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ee947935b6845e8b4ed967b61d4d5f7.jpg?w=800&ssl=1&quality=75"></div>
 
 不必一早赶巴刹！慈悯市集明雪州4地点开市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe67721dfcd7d9242eb5044a235b5830f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e67721dfcd7d9242eb5044a235b5830f.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州4地点今日大平卖 12种超值商品待采购
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
 
 益山慈悯市集今早5地促销 附近居民切勿错过
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdbb5cf483b61d21a89aefacd91265844.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/dbb5cf483b61d21a89aefacd91265844.png?w=800&ssl=1&quality=75"></div>
 
 標籤：益山慈悯市集、PKPS
 
@@ -1158,13 +1388,13 @@ Aliff Haiqal Mohamed
 
 *2026-12-20 00:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3ef0d169b008b564e6609feadf9e37ee.jpg&q=75"></div><p align="center"><em>雪州拨240万修复太平村土崩 增建挡土墙防泥土流失</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3ef0d169b008b564e6609feadf9e37ee.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨240万修复太平村土崩 增建挡土墙防泥土流失</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b50171ec44286066a2eca5c7ed4f2e6.jpg&q=50"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3b50171ec44286066a2eca5c7ed4f2e6.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffa097b55402a428a86037b226626f965.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fa097b55402a428a86037b226626f965.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7bc980fd150f94162e1e9b878facbd80.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7bc980fd150f94162e1e9b878facbd80.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南20日讯）雪兰莪州政府拨款240万令吉，修复双溪毛糯太平村土崩地点，包括增建挡土墙、巩固斜坡及提升排水系统，以解决当地泥土流失问题。
 
@@ -1200,13 +1430,13 @@ Aliff Haiqal Mohamed
 
 “士拉央市议会将把工程延误一事提呈小组会议讨论，探讨是否有必要延长工程期限，同时我们也会考虑增加对受影响村民的援助。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe83450c17fc62d90f285d05963595276.png&q=75"></div><p align="center"><em>获17.6万提升沟渠铺路 太平村30户告别水患</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/e83450c17fc62d90f285d05963595276.png?w=800&ssl=1&quality=75"></div><p align="center"><em>获17.6万提升沟渠铺路 太平村30户告别水患</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F345b803327eb558b5e1a7d071c7d64b6.jpg&q=75"></div><p align="center"><em>雪州农历新年购物券开放申请 加影与武吉兰樟选民受惠</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/345b803327eb558b5e1a7d071c7d64b6.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>雪州农历新年购物券开放申请 加影与武吉兰樟选民受惠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F7d2f8cf9e85e9260a1c891f86e016a1a.png&q=75"></div><p align="center"><em>【雪州议会】潘佩玲：设一站式咨询中心 助中小企渡经营难关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/7d2f8cf9e85e9260a1c891f86e016a1a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】潘佩玲：设一站式咨询中心 助中小企渡经营难关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fcd7d07e52704f52f1e557255f3c2541b.png&q=75"></div><p align="center"><em>【雪州议会】潘佩玲吁“雪州速度”纳入投诉管理 加速解决民瘼</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/cd7d07e52704f52f1e557255f3c2541b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】潘佩玲吁“雪州速度”纳入投诉管理 加速解决民瘼</em></p>
 
 標籤：潘佩玲、太平村、土崩、修复、雪州政府
 
@@ -1276,7 +1506,7 @@ Aliff Haiqal Mohamed
 
 “雪州有许多景点需要申请拨款进行提升，以加强生态和农业旅游，而住宿永续费将用于这方面。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F056a5d352febb79dda6fc35668df7ec8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/056a5d352febb79dda6fc35668df7ec8.jpg?w=800&ssl=1&quality=75"></div>
 
 此外，他提及，随着冬至的到来，意味2026年已步入尾声，并准备迎接2027年；回顾过去一年，我国面临诸多挑战，如今年初发生的中东战争。
 
@@ -1292,9 +1522,9 @@ Aliff Haiqal Mohamed
 
 雪州政府从今年1月起推行住宿永续费，凡入住雪州各星级酒店与民宿，都需缴费每晚2至7令吉不等的永续费，包括五星级每晚收费为7令吉、三星级酒店为5令吉、无星级酒店为3令吉，民宿则为2令吉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F321d00bb35e875bac26e3de658053150.jpg&q=75"></div><p align="center"><em>雪州征收住宿永续费 首3个月仅宣导暂不执法</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/321d00bb35e875bac26e3de658053150.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州征收住宿永续费 首3个月仅宣导暂不执法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fdf3f1d24669ecdcced2087f148ba9b74.jpg&q=75"></div><p align="center"><em>【雪州议会】3年办35场MICE活动 黄瑞林：创4.5亿消费额</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/df3f1d24669ecdcced2087f148ba9b74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】3年办35场MICE活动 黄瑞林：创4.5亿消费额</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F819b9318deedc1c8737c4acbee17db75.png&q=75"></div><p align="center"><em>雪州强制发展项目设蓄水池 小型地段可整合处理</em></p>
 
@@ -1308,7 +1538,7 @@ Aliff Haiqal Mohamed
 
 *2026-12-19 10:55｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>潜入宝马偷走500令吉 男子行窃过程网上疯传</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>潜入宝马偷走500令吉 男子行窃过程网上疯传</em></p>
 
 （莎阿南19日讯）巴生峇尤丁宜7路一处停车场发生车内偷窃案，一名男子趁无人注意，潜入一辆宝马轿车偷走500令吉现金，整个过程被闭路电视拍下并在社交媒体流传。
 
@@ -1328,13 +1558,13 @@ Aliff Haiqal Mohamed
 
 也有网民推测，车主可能因一时匆忙而忘记关好车门，另有网民质疑，即使车门没有完全关闭，车辆警报系统为何没有启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F4c5da8571f880a70688ab22da320a802.png&q=75"></div><p align="center"><em>男子潜入住家范围偷钱包 加影警方逮捕20岁嫌犯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f1a0ff35558e5857e811bd5343ed115.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/818e64bf7a97f424c584650b5576b0ff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
 
 標籤：巴生、峇尤丁宜、偷窃、警方、宝马
 
@@ -1344,7 +1574,7 @@ Aliff Haiqal Mohamed
 
 *2026-12-19 10:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb6372fb39749e5970351d0802276471c.jpg&q=75"></div><p align="center"><em>病患医院袭击3医护1病患 雪州卫生局严正看待</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b6372fb39749e5970351d0802276471c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>病患医院袭击3医护1病患 雪州卫生局严正看待</em></p>
 
 （莎阿南19日讯）雪兰莪州一家医院急诊与创伤部发生袭击事件，3名医护人员及一名病患遭另一名病患攻击，所幸4名受害者仅蒙受轻伤。
 
@@ -1362,19 +1592,19 @@ Aliff Haiqal Mohamed
 
 少年医院治疗期间身亡 母疑医护疏忽给药报警
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75"></div>
 
 彭亨增卡医院昨晚失火 21名患者临时疏散
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Faacc73f8c59cdf7b668a6a222979c1a0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/aacc73f8c59cdf7b668a6a222979c1a0.jpg?w=800&ssl=1&quality=75"></div>
 
 政府重新检讨HTJ2规划后拍板 卫长：汝来恩斯德镇建新医院
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6b465a60bfa8e4f8f3c768a6d3a086c9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6b465a60bfa8e4f8f3c768a6d3a086c9.jpg?w=800&ssl=1&quality=75"></div>
 
 从普通诊所到医疗集团 Selgate打造雪州医疗生态系统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F35e4028faa2a0b4bfbdbe81e5a02fe17.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/35e4028faa2a0b4bfbdbe81e5a02fe17.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：医院、袭击、轻伤、雪州卫生局
 
@@ -1384,7 +1614,7 @@ Aliff Haiqal Mohamed
 
 *2026-12-19 10:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe67721dfcd7d9242eb5044a235b5830f.jpg&q=75"></div><p align="center"><em>不必一早赶巴刹！慈悯市集明雪州4地点开市</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e67721dfcd7d9242eb5044a235b5830f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>不必一早赶巴刹！慈悯市集明雪州4地点开市</em></p>
 
 （莎阿南19日讯）不用一早赶巴刹！益山慈悯市集明日（20日）将在雪州4个地点举行，让居民就近选购各类新鲜食材。
 
@@ -1398,21 +1628,21 @@ Aliff Haiqal Mohamed
 
 至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ee947935b6845e8b4ed967b61d4d5f7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2ee947935b6845e8b4ed967b61d4d5f7.jpg?w=800&ssl=1&quality=75"></div>
 
 益山慈悯市集今移师4地点 附近居民切勿错过
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州4地点今日大平卖 12种超值商品待采购
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
 
 益山慈悯市集今早5地促销 附近居民切勿错过
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdbb5cf483b61d21a89aefacd91265844.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/dbb5cf483b61d21a89aefacd91265844.png?w=800&ssl=1&quality=75"></div>
 
 標籤：益山慈悯市集、PKPS
 
@@ -1422,7 +1652,7 @@ Aliff Haiqal Mohamed
 
 *2026-12-19 08:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F19c092d32f137c3913f4c25d54c39b00.jpg&q=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/12/19c092d32f137c3913f4c25d54c39b00.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
 
 （莎阿南19日讯）八打灵再也市政厅（MBPJ）辖区内有多处电讯塔未持有营运执照，市政厅因此可能损失近100万令吉收入。
 
@@ -1444,155 +1674,13 @@ Aliff Haiqal Mohamed
 
 “不过，若要在八打灵再也市政厅管辖范围内营运，他们仍须向市政厅申请执照。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9924a2881869fb65fdfce84b202e71d3.jpg&q=75"></div><p align="center"><em>MBPJ助减轻开学经济负担 100个低收入家庭获RM300购物券</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4b6d610bf8e5bcae3d22ea7bcc31a9af.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>格拉那再也400米排水保留地 将耗30万打造社区绿色走廊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9924a2881869fb65fdfce84b202e71d3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbdebebe8b0fa9fc2177b8fdf5a990e27.jpg&q=75"></div><p align="center"><em>灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5a127876dc444eee24ca5084dea3a9c5.jpg&q=75"></div><p align="center"><em>灵市厅加强食肆卫生监管 151家饮食店遭勒令停业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6aca80129babe4f10c900d0457bf865e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
 
 標籤：MBPJ、电讯塔、执照、损失、收入
-
-
----
-### 明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
-
-*2026-12-19 07:44｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F08%2F7a9c0661d9b6b844664d59fa6044f136.jpg&q=75"></div><p align="center"><em>明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务</em></p>
-
-（莎阿南19日讯）雪兰莪州政府明年拨款220万令吉，继续推动 全民体检 活动（Saringan Selangor），为州内居民提供免费健康检查，项目涵盖血液、尿液、视力、牙科及癌症筛查。
-
-雪州大臣拿督斯里阿米鲁丁在脸书发帖指出，根据2023年全国健康与发病率调查（NHMS），我国15.6%的成年人口患有糖尿病，更令人担忧的是，许多患者往往在病情恶化，甚至进入慢性阶段后，才发现自己患病。
-
-他说，雪州政府因此于2022年启动全民体检计划，并在全州超过40个地点提供免费检查服务，协助居民及早发现潜在健康问题。
-
-“计划筛查的常见疾病包括糖尿病、高血压、高胆固醇及慢性肾病，同时也涵盖前列腺癌、子宫颈癌、结直肠癌及乳癌筛查。”
-
-他表示，州政府明年将继续拨款220万令吉推动这项计划，民众可通过SELangkah应用程式登记，并填写初步筛查表格，以预约相关检查。
-
-“我也借此呼吁民众善用免费健康筛查服务，抽出时间关注自身健康，及早发现疾病并采取适当行动；花一小时照顾自己的健康，也是对所爱之人的一份关怀。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F335f535cfa612a55672597d2ef7055bb.jpg&q=75"></div><p align="center"><em>雪州免费全民体检活动 本周日来到无拉港州选区</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F05%2Faf215829c44c122925f7b07fc38ea5c4.webp&q=75"></div><p align="center"><em>RS-1五年成果回顾 雪州迈向精明、宜居、繁荣新篇章</em></p>
-
-標籤：全民体检活动、雪州、阿米鲁丁、NHMS、糖尿病
-
-
----
-### MBPJ助减轻开学经济负担 100个低收入家庭获RM300购物券
-
-*2026-12-19 07:32｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9924a2881869fb65fdfce84b202e71d3.jpg&q=75"></div><p align="center"><em>MBPJ助减轻开学经济负担 100个低收入家庭获RM300购物券</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F40930e483487c50036ed8405ac1ac76e.jpg&q=75"></div>
-
-（八打灵再也19日讯）八打灵再也市政厅（MBPJ）拨款3万令吉，协助100个低收入家庭为孩子准备开学用品，每户家庭获发300令吉购物礼券。
-
-八打灵再也市长莫哈末雅兹指出，这项名为“2027年重返校园购物礼券援助计划”（Jom Kembali Ke Sekolah 2027）的年度活动，是市政厅与弱势群体经济发展机构（TERAS）合作推行，旨在减轻B40家庭为孩子准备开学用品的经济负担。
-
-他今日在哥打白沙罗第2区多用途礼堂出席礼券移交仪式后，接受《雪兰莪媒体》访问时说，每户受惠家庭可获得价值300令吉的购物礼券，用于购买学校用品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffd6f0f3dc1a0a4dbc8f67b71f7305d2b.jpg&q=75"></div>
-
-这项计划通过城市社区赋权计划（PPKB）推行，主要援助有需要的低收入家庭，减轻他们迎接新学年的开销。
-
-受惠家庭根据eKasih数据库资料遴选，以确保援助发放给符合既定资格的家庭。
-
-除了派发购物礼券，MBPJ也举办“2026年重返校园流动慈悯促销”活动，提供各类学校用品，价格比一般售价低最多30%。
-
-通过这项促销活动，家庭可用较实惠的价格购买开学必需品，进一步减轻开学前的经济负担。
-
-有关措施也配合“儿童友善城市倡议”（CFCI），推动儿童赋权及保障儿童权益，确保所有儿童不论社会经济背景，都能平等获得教育机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F19c092d32f137c3913f4c25d54c39b00.jpg&q=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbdebebe8b0fa9fc2177b8fdf5a990e27.jpg&q=75"></div><p align="center"><em>灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5a127876dc444eee24ca5084dea3a9c5.jpg&q=75"></div><p align="center"><em>灵市厅加强食肆卫生监管 151家饮食店遭勒令停业</em></p>
-
-標籤：MBPJ、开学援助
-
-
----
-### 雪州拟推3项残疾人士友善指南 打造更具包容性的生活环境
-
-*2026-12-19 06:46｜Sofia Nasir*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fec4514de323f8947703f76468ee367d1.jpg&q=75"></div><p align="center"><em>雪州拟推3项残疾人士友善指南 打造更具包容性的生活环境</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5244faed4e5e8a8624350688fe3f6027.jpg&q=75"></div>
-
-（莎阿南19日讯）雪兰莪州残障人士行动理事会（MTOS）明年将重点推动3项与残障人士友善设施及基础建设相关的 新指南 ，涵盖住房、交通及旅游领域。
-
-MTOS主席丹尼尔指出，3项优先事项分别是残障人士友善住房、交通流动与公共交通，以及包容性旅游。
-
-他接受《雪兰莪媒体》访问时说，当局目前也在制定另外两项指南，预计完成后将分别涵盖通用设计及包容性就业。
-
-他指出，通用设计指南将作为雪州各地发展 残障人士友善设施 的标准，供所有地方政府（PBT）及公共工程局（JKR）采用。
-
-至于包容性就业指南，则将作为雇主安排及聘用员工的参考，以配合首相提高残障人士就业安置率至6%的目标。
-
-他说，通用设计指南预计于明年初提呈雪州行政会议（MMKN），而包容性就业指南目前仍处于制定阶段。
-
-雪州政府今年6月曾宣布，正着手制定一项专门针对残障人士设施及基础建设的指南，以确保雪州发展更具包容性。
-
-雪州社会福利事务行政议员谢安宝指出，该指南将由州政府与MTOS共同制定，同时配合雪州政府今年5月推介的《雪州残障人士政策》，以及《2026年至2030年雪州残障人士行动计划》落实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa67a8ef8014d5dbbc22c68c554278c85.webp&q=75"></div><p align="center"><em>BRIDGE-OKU筛出24人 15公司有意聘用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fd69bc8e5e88fcbac14f6bcc9bf826931.jpg&q=75"></div><p align="center"><em>【马残运会】摘60金非终点 雪州继续追逐胜利</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F100dc4b78240116db8ce7309e94b6eb0.jpg&q=75"></div><p align="center"><em>莎阿南上城新商场租金引忧虑 丹尼尔促PKNS重新检讨</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fb0458626816a2793dea5fd692a7799e3.jpg&q=75"></div><p align="center"><em>峇都知甲9区防洪工程见效 从灾后应灾转向源头治理</em></p>
-
-標籤：丹尼尔、MTOS、残障人士
-
-
----
-### 黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰
-
-*2026-12-19 06:00｜蔡琦淮*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2ddc987a5b5700792049f8b5427c46a.jpg&q=75"></div>
-
-（巴生19日讯）雪兰莪地方政府、旅游及新村行政议员拿督黄瑞林呼吁，各新村村委应加强网络宣传，确保在社媒保持活跃，积极与村民沟通和汇报成绩单，切勿在获得官职后固步自封，最终遭到淘汰。
-
-他指出，雪州共有77座新村、渔村和重组村，而每个村长与村委会都扮演着极其重要的角色，乃希盟州政府的喉舌与桥梁。
-
-“无论协调官、村长或村委，都必须积极为人民服务，如24小时皆服务和回应人民的信息，确保州政府的政策上情下达给村民，并把村民的心声，下情上达给领袖，彼此相互交流和沟通，以便能了解民瘼并加以解决。
-
-“大家所扮演的角色，值得尊重，我也非常感谢大家无私的付出。
-
-”然而，新村仍有许多设备，必须持续美化并保持清洁、干净，以便将新村和渔村文化传承给年轻一代，并加强旅游价值打造为独有特色，再融合文旅谋取正面发展。“
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1c55181f2d3f1cfc41e82ba1567f772a.jpg&q=75"></div>
-
-对此，他呼吁各村村委加强网络宣传，确保在社媒保持活跃，持续与村民沟通，时刻汇报各设施的状态、提升工程和进度，切勿固步自封或采取鸵鸟政策，否则终将受到淘汰。
-
-他昨晚出席雪州新村冬至团员晚宴发表致辞时，这么表示。出席者包括莲花苑区州议员游佳豪、武吉兰樟区州议员潘佩玲、雪州旅游局总执行长蔡依霖、各县协调官与多名村长与村委。
-
-他也强调，一个施政有方的政府，不能单靠大臣、行政议员和官员撑起，最重要是桥梁发挥强而有力的凝聚力，如此一来，才能在治理方面事半功倍。
-
-他续说，各村长应摒弃与纠正，获官职就”走路有风“、拒绝与人民沟通、拒接电、拒自省和不融入社区等坏习惯，致力成为强大团队并为民服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe2d5df19d21bf67f32cb1d0658df1db3.jpg&q=75"></div><p align="center"><em>【雪州议会】9县可打造专属吉祥物 黄瑞林：塑造地方品牌吸客</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5ad7a071578a024999a864a968be8cd1.webp&q=75"></div><p align="center"><em>【雪州议会】4大举措塑造新村独特品牌 RS-2拟推“2030现代化新村计划”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5d31271891d9dc2ac53f0acfb3509aa9.jpg&q=75"></div><p align="center"><em>冲刺900万游客目标 雪州未来4个月加强旅游推广</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F819b9318deedc1c8737c4acbee17db75.png&q=75"></div><p align="center"><em>雪州强制发展项目设蓄水池 小型地段可整合处理</em></p>
-
-標籤：黄瑞林、新村、网络、宣传
 
 
 ---
@@ -2146,9 +2234,9 @@ MTOS主席丹尼尔指出，3项优先事项分别是残障人士友善住房、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南9日讯） 坐拥马六甲海峡黄金航道的雪兰莪巴生港口，凭借优越地理位置、亲商政策和高效率营运体系，不仅稳居我国最繁忙港口之列，更首次跻身全球十大最繁忙集装箱港口，为雪州乃至我国海事贸易写下历史性新篇章。
 
@@ -2206,11 +2294,11 @@ MTOS主席丹尼尔指出，3项优先事项分别是残障人士友善住房、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5a8d080dc3261a827d6de3de849fe1dc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd582fcbaf7ada016aba171c0429423ce.jpg&q=75"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F37269773b09ee50e83fd654c75eb885d.png&q=75"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
 標籤：巴生港口、巴生港务局、欧阳捍华、港口、北港、西港、吞吐量、集装箱
 

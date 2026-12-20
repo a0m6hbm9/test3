@@ -6,9 +6,9 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Police officers injured as Israel anti-government protests turn violent
+### Dozens injured as Israel anti-government protests turn violent
 
-*2026-12-20 00:05*
+*2026-12-20 05:48*
 
 Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
@@ -104,7 +104,7 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 ---
 ### The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
 
-*2026-12-20 03:11*
+*2026-12-20 05:37*
 
 Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
 

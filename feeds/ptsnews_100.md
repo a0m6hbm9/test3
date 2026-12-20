@@ -1,3 +1,223 @@
+### 入冬首波大陸冷氣團報到 今晚至明晨中部以北跌破14℃
+
+*2026-12-20 12:38｜更新：2026-12-20 13:06｜林志堅*
+
+鋒面已經通過台灣，今（20）日白天起雨勢趨緩，但大陸冷氣團影響下，氣溫將一路溜滑梯，今日晚上到明日清晨，中部以北及東北部低溫下探12至14℃，沿海空曠及近山地區甚至不排除出現8℃以下低溫。若水氣和溫度配合得當，3500公尺以上高山也會有降雪的機會。
+
+保暖衣物上身，鋒面通過及大陸冷氣團南下，全台氣溫溜滑梯；新北市富貴角清晨僅有11.1℃是本島溫度最低。
+
+前氣象局長鄭明典指出，週六深夜到週日清晨降溫相當快速，以台北站為例從19℃多直接跌破14℃，是入冬首次大陸冷氣團達標，印象中沒見過這麼快速降溫。
+
+中央氣象署預報員王品翔表示，「在今天清晨到今天晚間、到明天清晨，低溫都有機會來到大概是14度甚至是13度。」
+
+週日白天起是降溫過程，一直到週一北部、東北部及東部天氣還是偏冷，雖然各地水氣逐漸收乾，但迎風面大台北及東北部地區有局部短暫雨。
+
+氣象署表示若水氣和溫度條件配合，3500公尺以上高山仍有降雪機率；氣象專家提醒，週日到週一是從濕冷轉變為乾冷的過程，空曠地須可能出現8℃左右低溫，平地的體感溫度也偏低。
+
+氣象專家林得恩提及，「體感溫度在平地，大概就在10度至11度之間，那這一波的冷空氣南下，連南部跟花東地區同樣會有感。」
+
+週二白天起溫度逐漸回升，不過很快在週五又會再冷空氣報到，強度也可能逼近大陸冷氣團等級，週末各地會再次明顯降溫。
+
+
+---
+### 對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案
+
+*2026-12-20 12:40｜王龍韜*
+
+天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
+
+附近民眾說道，「那樣的行為很不好，街友會碎念，不會對人家怎樣，如果你拿東西給他吃，他也不會拿。」
+
+事發在18日晚間8時許，台中市大里區一處宮廟旁的涼亭。2名少年疑似為了博取網路流量，持多罐辣椒水朝街友的棉被及衣物噴灑，事後還將影片PO上網，對自己的行為似乎毫無悔意。警方獲報後主動追查，在短短8小時內，就通知2名少年及拍攝者到案說明。
+
+霧峰分局成功派出所副所長傅傳輝說明，「雖噴灑辣椒水處僅有棉被及衣服，並無街友在該處休息，其脫序行為仍依《社會秩序維護法》第63條第1項第4款，移請地方法院簡易庭裁處。」
+
+人本教育基金會台中辦公室主任曾芳苑表示，「覺得因為針對這個個案，在我們台中應該要建立起少輔會，跟教育局的學生諮商輔導中心的合作模式，因為他們還是要提供輔導。」
+
+青少年為了博取網路關注，做出傷害他人的行為，凸顯背後的教育與家庭關懷問題。如何讓青少年理解行為背後的傷害，也讓弱勢族群獲得應有的尊重與保護，成為社會必須正視的課題。
+
+
+---
+### 民眾為觀賞大鵬灣煙火折樹枝 大鵬灣風管處：最高可罰3萬元
+
+*2026-12-20 12:48｜更新：2026-12-20 13:06｜孟昭權*
+
+屏東「大鵬灣暖冬派對」19日晚間登場，為鵬灣跨海大橋重新點燈帶來活動的高潮，除了有300架無人機表演，也有長達8分鐘的高空煙火秀，可是就在煙火施放的同時，有民眾為了要看煙火，把遮擋視線的樹枝折斷，讓目擊的民眾不以為然。
+
+從空拍看鵬灣跨海大橋在夜晚中顯得更加顯目豔麗，讓大鵬灣的印象煥然一新，這是歷經將近半年的燈飾改善工程後，重新點亮的夜晚。
+
+300架無人機編隊演出，排列出創意圖像。「大鵬灣暖冬派對」登場，主辦單位估計19日夜間人數最高超過4萬多人，煙火結束後，機車全部都卡在停車場動不了，人潮盛況空前。
+
+在煙火施放的同時，有民眾目擊拍攝到有男子為了看煙火，不只一次把眼前阻礙視線的樹枝折斷，讓人無法苟同，但也有網友認為男子折斷的是對環境有害的外來樹種銀合歡，所以應該沒有關係。
+
+民眾說：「就很沒有水準、很沒有道德啊，就沒有公民水準。」
+
+民眾說道，「樹枝這種應該算公共的東西吧，應該不要為了私人的這種，擋到視線你就去折損它。」
+
+大鵬灣國家風景區管理處副處長施宗泓說明，「隨意攀折花木這行為已經觸法，依法最高可罰3萬元罰鍰。」
+
+大鵬灣風管處呼籲遊客在遊玩盡興之餘，各項行為也須遵從相關規定，以免影響自身與他人旅遊權益。
+
+鵬灣跨海大橋呈現夜晚新貌，為暖冬活動增添亮點，但風景區仍得靠遊客的公德心，觀光環境才能得以永續。
+
+
+---
+### 移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案
+
+*2026-12-20 12:42｜更新：2026-12-20 13:05｜陳柏諭*
+
+家庭看護工薪資4年沒有調漲，移工團體也表示休假權益缺乏保障。台灣照顧勞動產業工會今（20）日和40多個移工組織、工會上街，要求建立定期調薪機制，並修法保障每月固定休假及連續24小時休息。雇主團體則擔憂人力不足、增加家庭負擔，呼籲中央建立輪替人力，減少照顧空窗期為雇主家庭帶來的衝擊。
+
+「保障看護薪資、捍衛休假權利。」移工一早聚集在台北車站外高呼口號，要求調漲薪資，並依法保障休假權。
+
+桃園市家庭看護工職業工會區域負責人Jocelyn提及，「我們很多移工，每晚都要起來好幾次，去幫被照顧者換尿布、清理排泄物，照顧他們的需求，甚至還要幫雇主照顧他們家的新生兒和小孩。」
+
+台灣照顧勞動產業工會20日號召勞團與勞工上街遊行，也公布1200多份看護工的聯署。內容提及家庭看護工的月薪從2022年調整至2萬元，就一直沒再動過；台灣最低工資則是逐年調升，讓兩者的差異越來越大。因此呼籲能建立薪資調整機制，依據生活成本和經濟發展，定期調薪。
+
+台灣照顧勞動產業工會秘書Kevin說明，「第一，將家事勞工、家庭看護工納入《勞動基準法》。第二，工時必須明確，要有上限、要有休息時間。第三，休假必須確保，禁止勞工休假的雇主必須得到懲罰。」
+
+勞團也訴求，修法保障看護工每月固定且足夠的休假天數，每日休假也必須是完整、連續的24小時，並且不能以加班費取代法定休假。
+
+同樣在北車，雇主也出面訴說心聲，主張要先有足夠的輪替人力，避免照顧空窗期。另外針對調薪，雇主團體也喊話，不希望成本會轉嫁到需要照顧的家庭身上。
+
+失能者家庭暨看護雇主協會理事長張姮燕認為，「我們只是按照政府給的基本薪資，能加薪水的，很多有錢的雇主也已經加了。所以我們覺得應該面對現實，今天並不是雇主不加，而是真的有人沒有辦法加，所以這樣子的薪資差距應該由政府來補，如果可能的話，但是也不能全部一視同仁的亂加，而是比如移工今天願意照顧重症、罕見疾病、三管的，我們用專業技能來判斷。」
+
+雇主團體指出，部分家庭經濟條件有限，無力負擔移工要求的加薪，因此認為中央應盡速建立的移工遞補人力，促成移工與雇主間的對話，面對雙方各有立場，勞動部則表示，會檢討移工政策，預計2027年1月中提出相關修正案。
+
+
+---
+### 美國會通過NASA授權法案 促擴大台美民用太空合作
+
+*2026-12-20 12:49｜更新：2026-12-20 13:05｜謝其文*
+
+美國參眾議院接連通過「2026年美國國家航空暨太空總署授權法案」，要求NASA等相關單位協調，尋求跟台灣擴大民用太空領域的合作。我外交部回應，會密切關注法案後續進展，持續跟美國國會以及行政部門緊密溝通。專家分析，台灣太空產業屬於非紅供應鏈，是美國願意深化合作的因素之一，而太空合作將更有助於台灣國防。
+
+2019年發射升空的福衛7號、以及2006年發射升空的福衛3號，都是台美在太空領域合作的代表。
+
+強化雙邊交流，美國參眾議院接連通過「2026年美國國家航空暨太空總署授權法案」，法案納入「台美太空援助法案」相關內容，要求NASA跟台灣擴大民用太空合作。
+
+外交部發言人蕭光偉表示，「外交部將密切關注法案後續進展，持續和美國國會以及行政部門保持緊密溝通，進一步拓展台美在太空科技及其他領域的實質合作。」
+
+外交部說明，美國會要求的合作項目涵蓋大氣研究、衛星計畫、科學教育及互惠的太空研究與應用活動等，法案將送交白宮，待美國總統川普（Donald Trump）簽署後生效。
+
+台美持續深化太空領域發展，不過受限於俄烏戰爭影響美國軍工產能，美對台軍售仍有部分遲交情形。
+
+空軍對美新購66架F-16V戰機近期分批陸續抵台，不過仍跟原先規劃時程有落差，為了加速對台軍售，美眾議院「美中戰略競爭特別委員會」18日發布「給台灣的10項建議」報告，其中就包含對台軍售制度化、美台高層政治跟軍事交流常態化以及美台共同研發低成本防空跟拒止武器等。
+
+全球防衛雜誌採訪主任陳國銘分析，「不代表說我們的裝備就能迅速遞交，參眾議院通過相關的法案，這是一個好事情，透過我們的外交關係，真的要督促美國戰爭部再加把勁，因為其實貨到了才算數。」
+
+陳國銘分析，報告明確呼籲華府重新檢討並優先核准售台6架E-2D先進鷹眼預警機，讓國軍有機會進一步強化空中作戰管理，也提到台灣太空產業屬於非紅供應鏈，不容易牽涉國安疑慮，是美國願意深化合作的因素之一，也更有助於台灣國防。
+
+
+---
+### 選前提花蓮縣民普發2萬 游淑貞：最快明年3月發放
+
+*2026-12-20 12:44｜更新：2026-12-20 13:04｜溫嘉楷*
+
+花蓮縣長當選人游淑貞選前提出縣民每人普發2萬元政策，昨（19）日游淑貞宣布，最快明（2027）年3月就會開始發放，不過錢從哪裡來、是否會排擠其他預算，引起地方上關注。
+
+花蓮縣長在大選後，近期引發話題，就是何時可以領到游淑貞選前承諾的要普發的2萬。
+
+花蓮民眾說：「就對我來說，我會覺得是好的。有就有，沒有就，也不能怎麼樣。」
+
+花蓮民眾認為，「一個政治人物都已經跟大眾講了，應該是不會亂講話啦。」
+
+為了要實踐自己競選前的普發2萬政策，花蓮縣長當選人游淑貞19日參加新城鄉公所舉辦的感恩餐會上，首次提到了最快發放時間。
+
+花蓮縣長當選人游淑貞提及，「在1月15日，所有的經費預算，縣府所有的歲入歲出總結算之後，我們會提縣議會，希望能夠在3月，最慢5月以前能夠普發2萬，好不好？」
+
+但依照花蓮人口數，每人普發2萬就要60幾億，錢從哪來備受質疑，如果是舉債，是否會影響其他建設預算也引起關注。
+
+花蓮縣議員張美慧指出，「花蓮縣政府還有46億元的長期債務，你如果花蓮縣，每個人普發2萬要用到64億元，所以你的歲計賸餘跟你的長期債務這個部分，你根本不夠來讓你發64億元，所以你就勢必要舉債。」
+
+游淑貞強調，普發2萬政策會須提交縣議會審查，希望能夠在明年3月、最慢5月以前普發完成，希望大家未來領到的普發現金後，能擴大花蓮內需，帶動地方經濟。
+
+
+---
+### AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次
+
+*2026-12-20 12:52｜更新：2026-12-20 13:04｜彭耀祖*
+
+AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次
+
+隨著AI工具發展，網路攻擊的手法也變化多端，數發部資安署就發現，境外駭客從今（2026）年7月開始，運用AI代理工具發動攻擊，統計目前國內已經有十多家業者受害、超過百萬筆個資受到影響。
+
+資安署指出，AI工具讓網攻呈現成本更低、規模更大的特性，政府網路服務網今年截至9月，平均每天遭到侵擾超過258萬次，7月單月更超過1億次。
+
+駭客主要鎖定常見軟體的已知漏洞，透過AI大規模自動掃描並入侵，資安署表示，後續仍須透過數位鑑識，才能進一步研判案件是否涉及AI。
+
+
+---
+### 陽明山設5條地下動物通道 鏡頭捕捉山羌低頭穿越畫面
+
+*2026-12-20 12:46｜更新：2026-12-20 13:04｜張梓嘉*
+
+動物通道是為了讓野生動物、安全穿過馬路等人工障礙的設施，能降低路殺風險，陽明山國家公園記錄到山羌微微低頭、穿越地下動物通道的珍貴畫面。學者分析，動物通道的設計大小、樣態、應該要根據目標物種的體型、移動方式和生活習性；也要評估路殺的熱點、進行科學調查。
+
+山羌微微低頭穿越地下動物通道，圓滾滾的大眼睛模樣相當可愛，這是陽明山國家公園記錄到的珍貴畫面。
+
+由於一直以來，通道記錄到使用頻率最高的都是鼬獾、白鼻心、刺鼠及鼩鼱等小型哺乳類動物，直到2024年4月，攝影機首度捕捉到山羌現身通道，接著2025年5月、7月及8月期間，又陸續記錄到多達8次山羌利用地下通道通行。
+
+內政部國家公園署陽明山國家公園管理處保育研究科科長高千雯說明，「我們總共有5條地下通道，這個地下通道設置的年代，大概是2007年到2011年之間，我們同事發現因為陽明山遊客很多在路上常常會看到動物屍體，確認了幾個路殺高峰的熱點，所以我們就選擇在那個高峰的熱點下面挖設地下涵洞。」
+
+台灣蠻野心足生態協會研究員郭佳雯指出，「如果說我們山羌，牠是可以低頭走得過去的話，就表示不用憑這個動作就判斷說，這個通道太小或者是太低，我們要看這個動物通道它原本的設計利用，是要給什麼樣的動物使用的。」
+
+郭佳雯分析，動物通道的設計大小、樣態應根據目標物種的體型、移動方式與生活習性，提供安全且自然的棲地連接；也要評估路殺的熱點、進行科學調查。
+
+郭佳雯說明，「因為這個會配合到我們整個淺山地區，或者是我們一般交通頻繁的地區，附近的一些野生動物的科學調查，再來做設計規劃，這樣子會比較有效率。」
+
+根據台灣動物路死觀察網統計，截至2025年9月，全台灣道路已登錄的專用「生態通道」至少有36處，而包含圍籬、警示牌在內的整體「道路生態友善設施」總數則超過330處。
+
+
+---
+### 板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管
+
+*2026-12-20 12:53｜更新：2026-12-20 13:03｜彭耀祖*
+
+板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管
+
+新北市板橋區南雅南路，靠近湳雅夜市的路段，今（20）日上午8時許發生自來水管破裂的情況，造成了周邊積水，現場目前已經暫時封閉管制。
+
+從現場畫面可以看到混濁的黃泥水不斷夾雜泥沙流向路邊水溝，工程人員也出動小怪手進場。
+
+由於這個路段的老舊管線，過去就曾經多次發生破裂的意外，雖然水公司曾進行修復和更換管線，但這次破損是什麼原因，還得等測試後來進一步釐清。
+
+
+---
+### 納坦雅胡號召支持者反對新政府 以色列外長批公然煽風點火
+
+*2026-12-20 12:51｜更新：2026-12-20 13:03｜翁如玫*
+
+以色列政權才剛輪替，卸任不到2週的前總理納坦雅胡（Benjamin Netanyahu），就不斷號召支持者示威，反對仰賴阿拉伯政黨支持的新政府。昨（19）晚特拉維夫有數千名右翼支持者走上街頭，他們縱火、燃放煙火，並對前來維安的警察投擲石塊。以色列警方除了逮捕至少20名暴力示威者，也表示這波示威至少造成了6名員警受傷。
+
+這個月10日才剛上任，以色列新總理艾森科特（Gadi Eisenkot）的照片，19日晚間被激動的特拉維夫示威者踩在腳下。
+
+這場由右翼支持者發起的街頭示威，特地選在卡普蘭街，因為這裡是過去反納坦雅胡示威的主要舞台。而卸任後持續策動民眾反新政府的納坦雅胡，還高呼行動要擴散到各地、扳倒新政府。
+
+以色列前總理納坦雅胡說道，「我們將在國會戰鬥、在街頭戰鬥、在廣場戰鬥，在各地為我們的認同、為我們的生存而戰。」
+
+繼上週的示威後，19日示威人士再次封鎖高速公路、縱火並向警方投擲石塊。稍早，示威者還將以色列國會議長卡哈納（Matan Kahana）困在一棟建築物內長達約4小時，最後是由警方將他救出。
+
+BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民的事件。阿拉伯裔人口約占以色列總人口的五分之一。
+
+以色列抗議者說：「我們也被允許示威，我們站在右派這邊，這裡有罹難者家屬、後備軍人，不要壓制我們的抗議，這不是暴力抗議，別說謊。」
+
+民眾對前國家安全部長班吉維爾（Itamar Ben-Gvir）提出質疑，「你要如何為中東地區帶來和平？你的雙手沾滿鮮血高興嗎？」
+
+新總理艾森科特則在上週五表示，抗議是民眾的基本權利，但這類事件已經逾越了紅線，他並譴責任何針對猶太人或阿拉伯人的暴力。
+
+外交部長拉皮德（Yair Lapid）也指責前總理和他的盟友「公然煽風點火」。
+
+隨著示威衝突越演越烈，以色列警方19日也出動水砲車、騎警及震撼彈，驅離占據道路、燒街並企圖推倒警車的民眾。
+
+納坦雅胡雖然一度譴責暴力，但他也指控阿拉伯裔政治人物為「恐怖主義支持者」。以色列新執政聯盟，橫跨了中間、右翼、左翼與極端正統派，同時仰賴阿拉伯政黨支持。如今政治對立升高，演變為街頭衝突，這恐將是艾森科特新政府上任後，最嚴峻的政治考驗。
+
+
+---
 ### 法國7.3萬人上街抗議 巴黎多店家憂暴動重演提早打烊
 
 *2026-12-20 11:01｜更新：2026-12-20 12:09｜彭耀祖*
@@ -114,7 +334,7 @@
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -136,7 +356,7 @@
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -186,7 +406,7 @@
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -440,7 +660,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 *2026-12-19 11:06｜更新：2026-12-19 11:06｜蘇聖文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 
@@ -494,7 +714,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 日新版「安保三文件」修訂通過 暫不修無核三原則
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305394%2Fconversions%2FGxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305394/conversions/GxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 日本高市早苗內閣今（18）日正式通過修改後的新版「安保三文件」，其中，最受矚目的無核三原則，決定暫時不修改。但是將在2027財政年度內，評估是否引進核動力潛艦。
 
@@ -558,7 +778,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 蘇澳軍港「宜陽號」火警 1士官送醫搶救不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305357%2Fconversions%2FYuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305357/conversions/YuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 宜蘭蘇澳軍港，一艘正在維修的宜陽號巡防艦今（18）日下午傳出火警事故，軍艦先是冒出大量白煙，隨後疑似起火燃燒，警消獲報到場搶救。目前已知2人輕傷、1名官兵被救出時已無生命跡象。
 
@@ -878,7 +1098,7 @@ Từ năm 2022, Đài Loan đã bãi bỏ quy định lao động nước ngoài
 
 Ngân hàng Trung ương Đài Loan chấm dứt chuỗi 10 lần liên tiếp giữ nguyên lãi suất, lần đầu tiên tăng thêm 0,125 điểm% sau 2 năm rưỡi, đưa lãi suất tái chiết khấu lên 2,125%/năm. Nguyên nhân chủ yếu là do áp lực lạm phát trong nước gia tăng. Đồng thời, nâng dự báo CPI cả năm nay lên 2,07% và tăng trưởng GDP lên 13,5%.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305350%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305350/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Tại cuộc họp quý IV, Ngân hàng Trung ương Đài Loan quyết định tăng lãi suất thêm 0,125 điểm phần trăm, đưa lãi suất tái chiết khấu lên 2,125% /năm. Đây là biện pháp phòng ngừa nguy cơ lạm phát tăng trở lại. Đồng thời, ngân hàng nâng dự báo tăng trưởng kinh tế năm nay lên 13,5% và CPI lên 2,07%. Tuy nhiên, ngân hàng nhấn mạnh đây không phải là dấu hiệu bắt đầu chu kỳ tăng lãi suất và sẽ tiếp tục theo dõi diễn biến lạm phát theo từng quý. Về việc đồng Đài tệ gần đây mất giá, Ngân hàng cho biết nguyên nhân chủ yếu là các nhà đầu tư nước ngoài chốt lời, không liên quan đến chênh lệch lãi suất. Nếu tỷ giá biến động bất thường, ngân hàng sẽ kịp thời can thiệp để ổn định thị trường.
 
@@ -890,7 +1110,7 @@ Tại cuộc họp quý IV, Ngân hàng Trung ương Đài Loan quyết định 
 
 Sau cuộc gặp thượng đỉnh lần thứ tư giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình, Trung Quốc tuyên bố "ông Trump không ủng hộ quan điểm và hành động của nhà lãnh đạo Đài Loan". Tuy nhiên, Bộ Ngoại giao Mỹ khẳng định Trung Quốc dẫn lời không chính xác, đồng thời nhấn mạnh chính sách của Mỹ đối với Đài Loan không thay đổi. Ủy ban các vấn đề Trung Quốc của Đài Loan cũng chỉ trích chính quyền Trung Quốc thường xuyên diễn giải sai lệch, đồng thời khẳng định Đài Loan và Mỹ vẫn duy trì liên lạc chặt chẽ.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305349%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305349/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Ngay sau thượng đỉnh Mỹ - Trung lần thứ tư, phía Trung Quốc tuyên bố Tổng thống Donald Trump "không ủng hộ quan điểm và hành vi của nhà lãnh đạo Đài Loan". Tuy nhiên, trả lời phỏng vấn, ông Trump đính chính rằng hai bên "hầu như không đề cập đến vấn đề Đài Loan". Bộ Ngoại giao Mỹ cũng nhận định cách dẫn chiếu của Bắc Kinh là không chính xác, đồng thời tái khẳng định chính sách của Washington đối với Đài Loan không đổi.
 
@@ -910,7 +1130,7 @@ Lo ngại an toàn hàng không bùng lên khi Sân bay Tường An tại Hạ M
 
 Liên minh châu Âu (EU) vừa phạt TikTok gần 68 tỷ Đài tệ, mức phạt cao nhất kể từ khi Đạo luật Dịch vụ Kỹ thuật số có hiệu lực. EU cho rằng các tính năng như "cuộn video vô hạn" và "tự động phát", dễ gây nghiện cho người dùng. Vì vậy, EU yêu cầu TikTok hạn chế các tính năng gây nghiện và cấm trẻ vị thành niên sử dụng nền tảng vào ban đêm. TikTok không đồng tình với quyết định này và tuyên bố sẽ kháng cáo.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305347%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305347/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Ngày 17/12, Liên minh châu Âu (EU) thông báo áp mức phạt kỷ lục 1,91 tỷ Euro đối với nền tảng TikTok do vi phạm Đạo luật Dịch vụ Kỹ thuật số. Ủy ban châu Âu (EC) kết luận nền tảng này đã sử dụng loạt thiết kế gây nghiện như cuộn video vô hạn, tự động phát video, liên tục gửi thông báo đẩy cùng thuật toán đề xuất cá nhân hóa cao độ, khiến người dùng khó dứt khỏi màn hình, đặc biệt tiềm ẩn nhiều rủi ro cho sức khỏe thể chất và tinh thần của trẻ em lẫn thanh thiếu niên.
 
@@ -946,7 +1166,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 ธนาคารกลางไต้หวันยุติการตรึงอัตราดอกเบี้ยต่อเนื่อง 10 ครั้ง โดยมีมติปรับขึ้น 0.125% เป็นครั้งแรกในรอบ 2 ปีครึ่ง ส่งผลให้อัตราดอกเบี้ยขยับขึ้นสู่ระดับ 2.125% ธนาคารกลางเผยว่า จากแรงกดดันด้านเงินเฟ้อในประเทศที่เพิ่มขึ้น จึงปรับเพิ่มคาดการณ์ CPI ของไต้หวันปีนี้เป็น 2.07% และ GDP เพิ่มเป็น 13.5%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305345%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305345/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 ในการประชุมธนาคารกลางไต้หวันไตรมาส 4 มีมติปรับขึ้นอัตราดอกเบี้ย 0.125% สู่ระดับ 2.125% และเพื่อสกัดความเสี่ยงเงินเฟ้อระลอกสองจากต้นทุนที่เพิ่มสูงขึ้น จึงปรับเพิ่มคาดการณ์ผลิตภัณฑ์มวลรวมภายในประเทศ (GDP) ปีนี้เป็น 13.5% และดัชนีราคาผู้บริโภค (CPI) เป็น 2.07% พร้อมกัน อย่างไรก็ตามธนาคารกลางย้ำว่านี่ไม่ใช่จุดเริ่มต้นวัฏจักรขาขึ้นของดอกเบี้ย และจะติดตามทิศทางเงินเฟ้อแบบรายไตรมาสต่อไป สำหรับเงินไต้หวันที่อ่อนค่าลงในช่วงนี้ ธนาคารกลางชี้ว่าเกิดจากแรงขายทำกำไรของต่างชาติเป็นหลัก ไม่เกี่ยวกับส่วนต่างอัตราดอกเบี้ย และหากผันผวนผิดปกติ ก็พร้อมเข้าดูแลเพื่อรักษาเสถียรภาพตลาด
 
@@ -958,7 +1178,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 หลังการพบปะกันครั้งที่ 4 ของปีนี้ระหว่างผู้นำสหรัฐฯ และจีน ทางการจีนก็ได้ออกแถลงการณ์ระบุว่า “ทรัมป์ไม่เห็นด้วยกับแนวคิดและการกระทำของผู้นำไต้หวัน” ขณะที่กระทรวงการต่างประเทศของสหรัฐฯ โต้ทันควันว่า คำกล่าวอ้างดังกล่าวคลาดเคลื่อน พร้อมยืนยันว่านโยบายต่อไต้หวันยังคงไม่เปลี่ยนแปลง ด้าน MAC ไต้หวันระบุว่า จีนมักตีความเกินจริงหรือบิดเบือนข้อเท็จจริงอยู่เสมอ และย้ำว่าไต้หวันกับสหรัฐฯ ยังคงสื่อสารกันอย่างใกล้ชิด
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305344%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305344/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 หลังการประชุมสุดยอดระหว่างประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ กับประธานาธิบดีสีจิ้นผิง ของจีน ครั้งที่ 4 ปิดฉากลง ทางการจีนได้ออกมาแถลงว่า ทรัมป์ไม่สนับสนุนมุมมองและพฤติกรรมของผู้นำไต้หวัน ขณะที่ทรัมป์ให้สัมภาษณ์ว่า แทบไม่ได้การหารือถึงประเด็นไต้หวัน ด้านกระทรวงการต่างประเทศสหรัฐฯ ชี้ว่า คำกล่าวของจีนนั้นไม่ถูกต้อง และย้ำว่านโยบายที่มีต่อไต้หวันยังไม่เปลี่ยนแปลง
 
@@ -978,7 +1198,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 นักเรียนชั้น ม.4 ของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ ถูกสงสัยว่าใช้คำพูดไม่เหมาะสมต่อครูประจำชั้น จนสร้างความไม่พอใจให้กลุ่มนักเรียน ทำให้มีนักเรียนหลายร้อยคนรวมตัวกันภายในโรงเรียน เพื่อแสดงจุดยืนสนับสนุนครูและต่อต้านการบูลลี่ โรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน พร้อมขอความร่วมมือให้เปิดโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305343%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305343/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เมื่อช่วงเที่ยงของวันที่ 17 ธันวาคม ที่ผ่านมา นักเรียนหลายร้อยคนของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ มารวมตัวกันบริเวณลานของโรงเรียน เพื่อแสดงพลังสนับสนุนครูประจำชั้นที่ถูกนักเรียนชั้น ม.4 รายหนึ่ง พูดจาไม่เหมาะสมในช่วงพักกลางวัน จนสร้างความไม่พอใจให้กลุ่มนักเรียน โดยนักเรียนที่ประพฤติไม่เหมาะสมได้โพสต์ขอโทษแล้ว ขณะที่ทางโรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน แต่ขณะเดียวกันก็ขอโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว และหลีกเลี่ยงการรุมประณามหรือการแบ่งแยก ด้านสหภาพครูชี้ว่าเหตุการณ์นี้สะท้อนถึงอำนาจการดูแลและอบรมสั่งสอนของครูในปัจจุบันที่ค่อนข้างจำกัดและถูกตำหนิได้ง่าย จนทำให้นักเรียนต้องออกมาปกป้องแทน
 
@@ -990,7 +1210,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 สหภาพยุโรป (EU) สั่งปรับ TikTok เป็นเงินราว 68,000 ล้านเหรียญไต้หวัน ทุบสถิติสูงสุดนับตั้งแต่มีการบังคับใช้กฎหมายบริการดิจิทัล โดย EU ชี้ว่าการออกแบบที่ให้เลื่อนดูได้ไม่รู้จบและการเล่นอัตโนมัติทำให้เสพติดได้ง่าย พร้อมสั่งจำกัดฟีเจอร์ที่กระตุ้นการเสพติด รวมถึงห้ามผู้เยาว์ใช้งานช่วงกลางคืน ขณะที่ TikTok แสดงจุดยืนไม่เห็นด้วยและเตรียมยื่นอุทธรณ์
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305342%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305342/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เมื่อวันที่ 17 ธ.ค. ที่ผ่านมา สหภาพยุโรป (EU) ประกาศว่า ได้สั่งปรับ TikTok เป็นเงินสูงถึง 1,910 ล้านยูโร ฐานละเมิดกฎหมายบริการดิจิทัล คณะกรรมาธิการยุโรประบุว่า TikTok ใช้ฟีเจอร์ลักษณะกระตุ้นให้เกิดการเสพติด ได้แก่ การเลื่อนดูวิดีโอได้ไม่สิ้นสุด การเล่นวิดีโออัตโนมัติ การแจ้งเตือน รวมถึงระบบแนะนำเนื้อหา ที่ส่งผลให้ผู้ใช้รับชมวิดีโออย่างต่อเนื่องไม่หยุด ซึ่งมีความเสี่ยงต่อสุขภาพกายกับจิตใจของเด็กและเยาวชน
 
@@ -1026,7 +1246,7 @@ Penghapusan kewajiban surat persetujuan majikan sejak 2022 memberi kesetaraan ba
 
 Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase setelah 10 kali berturut-turut mempertahankannya, dalam dua setengah tahun, sehingga suku bunga rediskonto menjadi 2,125%. Pertimbangan utama adalah tekanan inflasi dalam negeri yang naik belakangan ini, sekaligus merevisi proyeksi IHK Taiwan tahun ini menjadi 2,07 persen, dan laju pertumbuhan PDB menjadi 13,5 persen.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305339%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305339/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga sebesar 0,125 poin persentase, sehingga suku bunga rediskonto naik menjadi 2,125%. Langkah preventif ini diambil untuk mencegah lonjakan biaya memicu inflasi putaran kedua, sekaligus menaikkan proyeksi pertumbuhan ekonomi tahun ini menjadi 13,5%, dan IHK menjadi 2,07%. Namun, Bank Sentral menekankan hal ini bukan berarti Taiwan memasuki siklus kenaikan suku bunga, dan ke depannya akan memantau perkembangan inflasi setiap kuartal. Terkait pelemahan dolar Taiwan belakangan ini, Bank Sentral menilai hal ini terutama dipicu oleh aksi ambil untung investor asing, bukan perbedaan suku bunga. Jika gejolak nilai tukar tidak terkendali, Bank Sentral akan turun tangan untuk menjaga stabilitas pasar.
 
@@ -1038,7 +1258,7 @@ Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga
 
 Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305338%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305338/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Tiongkok mengklaim Trump tak mendukung pemimpin Taiwan setelah pertemuan keempatnya dengan Xi Jinping. Namun, Trump membantah dengan menyebut isu Taiwan nyaris tak dibahas, sementara AS menegaskan kutipan Beijing keliru dan menegaskan kebijakan terhadap Taiwan tidak berubah.
 
@@ -1058,7 +1278,7 @@ Shen menegaskan komunikasi lintas selat tetap diperlukan. Urusan kesejahteraan w
 
 Seorang siswa SMA kelas satu di Chiayi diduga melontarkan kata tidak sopan kepada wali kelasnya, hingga membuat siswa lain geram. Ratusan siswa berkumpul di sekolah untuk menyerukan anti-perundungan. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar siswa yang bersalah diberi kesempatan memperbaiki diri, serta tidak dihakimi secara publik atau dikucilkan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305337%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305337/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untuk membela wali kelas. Guru tersebut dikenal tekun mengajar, ramah dan sangat disukai siswa. Namun ia diduga mendapat ucapan tidak pantas dari seorang siswa SMA satu saat jam istirahat siang, sehingga memicu kekecewaan siswa lain yang menyerukan anti-perundungan. Siswa terkait kemudian mengunggah permintaan maaf di medsos. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar jangan melakukan penghakiman publik atau pengucilan terhadap siswa tersebut. Sementara itu, serikat guru menyatakan insiden ini menyoroti lemahnya kewenangan pendisiplinan guru, yang khawatir dan serba salah, sehingga justru siswa lain yang turun tangan dan membela.
 
@@ -1070,7 +1290,7 @@ Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untu
 
 Uni Eropa menjatuhkan denda sebesar hampir 68 miliar dolar Taiwan terhadap TikTok, tertinggi sejak UU Layanan Digital diberlakukan. Uni Eropa menilai fitur platform seperti gulir tanpa batas dan pemutaran video otomatis mudah memicu kecanduan. TikTok diminta membatasi fitur adiktif, serta melarang anak di bawah umur menggunakan platform tersebut pada malam hari. Namun, TikTok menyatakan keberatan dan akan mengajukan banding.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305336%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305336/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Uni Eropa menjatuhkan denda 1,91 miliar euro kepada TikTok pada tanggal 17 atas pelanggaran Undang-Undang Layanan Digital, menyamai rekor denda tertinggi. Komisi Eropa menilai fitur yang memicu kecanduan seperti gulir tanpa batas, putar otomatis, notifikasi berulang hingga rekomendasi personal membuat pengguna sulit berhenti. Kondisi ini dinilai membahayakan kesehatan fisik dan mental, terutama bagi anak-anak dan remaja.
 
@@ -1088,7 +1308,7 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 美國商務部長盧特尼克17日出席聽證會，說明今（2026）年11月才把Megaspeed列入商務部黑名單的緣由，他也在證詞中提到，相信黃仁勳不知情輝達晶片遭走私，並認為黃樂很快就會被起訴。盧特尼克聽證會還有哪些重點？為什麼證詞會提及台灣？川普對此又是如何回應？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305293%2Fconversions%2F8HSj39NK46Qbyh662xOjfZzxAeBb46CqE4Nevjny-cover_lg.webp&q=75"></div><p align="center"><em>美國商務部長盧特尼克17日出席國會聽證會。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305293/conversions/8HSj39NK46Qbyh662xOjfZzxAeBb46CqE4Nevjny-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國商務部長盧特尼克17日出席國會聽證會。（圖／美聯社）</em></p>
 
 美國國會於當地時間17日舉行以「美國出口管制監督」為主題的聽證會，並邀請美國商務部長盧特尼克出席。 根據盧特尼克證詞 及外媒綜合報導，他除對美國商務部在今（2026）年11月才將Megaspeed列入黑名單一事做出回應外，也針對黃仁勳與黃樂等人可能涉及輝達晶片遭走私中國案發表自身看法。
 
@@ -1118,11 +1338,11 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 這也是史考特二度公開要求泰特出席作證，而泰特先前曾於12月初赴眾議院接受閉門訪談，根據眾院後續公布的逐字稿顯示，泰特證詞中有多項細節與黃仁勳說法矛盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304237%2FheviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx.jpg&q=75"></div><p align="center"><em>美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304237/heviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303844%2FlyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc.jpg&q=75"></div><p align="center"><em>美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/303844/lyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN</em></p>
 
 
 ---
@@ -1306,7 +1526,7 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 屏東鹽埔一名女性居服員到日照中心上班時，遭陌生男子噴辣椒水並持甩棍毆打，導致右腿骨折。由於附近往來多為長者及師生，消息一出引起當地恐慌，警方獲報循線追查，目前已鎖定嫌犯身分，將全力查緝涉案嫌犯到案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305307%2Fconversions%2FQSk0X6Dhh2fYrjSPLW0QJTvBziThWueFCDJRlE1w-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305307/conversions/QSk0X6Dhh2fYrjSPLW0QJTvBziThWueFCDJRlE1w-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 居服員一下車，隨即有男子衝出噴辣椒水並以甩棍毆打她。事發在屏東鹽埔某日照中心外，吳姓女居服員14日一早上班就遭攻擊，導致右腿骨折。
 
@@ -1538,7 +1758,7 @@ TikTok在歐盟擁有1億8900萬名使用者，接近歐盟人口的一半，有
 
 英國政府16日宣布實施新的公共媒體改革方案，將BBC現行、以每戶收視行為繳納電視執照費，改成每戶都徵收的國家媒體執照費，無論是否收看電視或使用BBC服務，每年都要繳150英鎊（約新台幣6300元），較現行電視執照費的180英鎊少了30英鎊，新制預計2028年1月1日起正式生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305286%2Fconversions%2FYMQPfhshCPLZBLEsItw0lj5uvkxujc8Yzciye5SU-cover_lg.webp&q=75"></div><p align="center"><em>英國BBC電視執照費改成家戶普遍徵收的方式，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305286/conversions/YMQPfhshCPLZBLEsItw0lj5uvkxujc8Yzciye5SU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英國BBC電視執照費改成家戶普遍徵收的方式，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
 
 英國政府16日提出新的 公共媒體改革方案 ，將英國廣播公司（BBC）的電視執照費改為「國家媒體執照費」（National Media Licence），所有家戶不論是否使用BBC服務，都需繳納， 但電視執照年費現行為180英鎊，國家媒體執照費則調降至150英鎊，相當於每月12.5英鎊（約新台幣528元），新政策預計在2028年1月1日起正式生效。
 
@@ -1909,229 +2129,3 @@ DJ兼電子工程師松達爾說：「不用說晚安，而是說好好把握今
 參議院7月正式開庭，控方為了加快審判進度，10月撤回其中3項指控，僅保留財產來源不明一項，指控她未依法申報超過8億1700萬披索的財產。薩拉杜特蒂否認指控，辯方則質疑控方證據不足。
 
 2022年，小馬可仕和薩拉杜特蒂搭檔，高票當選正副總統，兩人的政治聯盟卻迅速出現裂痕。2024年，薩拉杜特蒂辭去教育部長職務。去（2025）年3月，父親杜特蒂遭逮捕、移送荷蘭海牙的國際刑事法院，兩大家族關係進一步惡化。今年2月，薩拉杜特蒂宣布角逐2028年總統大選，在多項民調中居於領先地位，如今隨著彈劾案定罪，總統之路也遭到阻斷。
-
-
----
-### 繼美印五千億協議後 莫迪再與歐盟簽自由貿易協定
-
-*2026-12-17 20:50｜更新：2026-12-17 21:01｜翁如玫*
-
-印度總理莫迪才剛與美國總統川普，簽下總額高達5000億美元的貿易協議。結束美國G20行程後，莫迪隨即轉往比利時首都布魯塞爾，與歐盟簽署重量級的自由貿易協定。同一天，也就是16日，歐盟峰會登場。為了展現對烏克蘭的支持，歐盟特地邀請澤倫斯基出席，回應川普日前指稱他不想達成和平協議的說法。
-
-美國總統川普表示，「我相信他蒲亭想要達成協議，這只是我的感覺、我的直覺，我和他談過，我相信這一點，而且我認為澤倫斯基比較不想達成協議。」
-
-川普15日在G20演說的這番話，引發軒然大波。G20一結束，烏克蘭總統澤倫斯基隨即前往巴黎，尋求盟友支持。
-
-法國總統馬克宏表示，「我聽到輿論的討論出現一種走向，我認為這既不正確，也不恰當，那就是有人暗示澤倫斯基總統不願意談判。」
-
-馬克宏公開駁斥了川普的說法。而緊接著G20，16日在比利時布魯塞爾登場的歐盟峰會，主軸則圍繞著最迫切的問題，烏克蘭。為了展現支持，歐盟特地邀請澤倫斯基到場參加。
-
-歐洲理事會主席安東尼歐科斯塔指出，「沒有人比烏克蘭人民更渴望和平。」
-
-歐盟執委會主席馮德萊恩表示，「我們已經提議在2027年再提供450億歐元貸款，我們將在1月討論這項提案。」
-
-由於美國延遲交付愛國者飛彈系統，烏克蘭的軍事需求變得更加緊迫。稍早在巴黎，澤倫斯基、馬克宏，與7月剛成立、由13國組成的反彈道飛彈聯盟舉行會談。這個聯盟正在支持烏克蘭開發名為「弗雷亞」的飛彈防禦系統，而10月初烏方傳出已完成彈體部分，就等歐洲夥伴的其他組件，以便年底初步測試。
-
-而歐盟也正力圖強化供應鏈韌性，擺脫對單一市場依賴。16日印度總理莫迪，在布魯塞爾與歐盟簽下了自由貿易協定（FTA），根據新協議，到了2032年，印度將開放96.6%的歐盟進口商品，使歐洲公司每年節省40億歐元關稅。
-
-歐盟執委會主席馮德萊恩指出，「今天，我們以過去的領導人幾乎難以想像的方式，將歐洲與印度緊密連結在一起。」
-
-莫迪表示，歷史將會記得，在世界各地築起新壁壘的時刻，印度與歐盟攜手搭起新的橋梁，而這個談了長達20年的重量級貿易協議，涵蓋全球人口近20億人，預計到了2037年，歐盟對印度的出口額將增加54%。
-
-
----
-### 美四州聯手提告9家AI企業 要求暫停高風險AI模型開發
-
-*2026-12-17 20:19｜更新：2026-12-17 20:26｜陳秋玫*
-
-人工智慧快速發展，安全及監管問題也日益受到重視。美國4州16日聯手對美中9家AI企業提告，要求法院下令暫停高風險AI模型的開發及發布，直到通過獨立安全評估。另一方面，Google因涉嫌侵犯兒童網路隱私，同意支付高達10億美元和解金，社群媒體巨擘Meta也開始推出青少年使用限制新措施。
-
-美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州，16日跨黨派聯手對美中9家AI企業提告，包括美國的OpenAI、Anthropic、Google、Meta及SpaceX，以及中國的阿里巴巴、DeepSeek、月之暗面及智譜AI。
-
-4州沒有要求金錢賠償，而是尋求法院頒布禁制令，要求高風險AI模型在通過獨立安全評估之前，暫停開發及發布。Anthropic表示支持強化AI監管，但不同意訴訟中的相關指控。
-
-在此同時，Google也因兒童使用AI的安全及隱私問題，同意支付高達10億美元和解金。
-
-美國聯邦貿易委員會指控，Google在未取得家長同意的情況下，向未滿13歲的兒童推出AI聊天機器人Gemini，涉嫌違反《兒童網路隱私保護法》。
-
-Google沒有承認相關指控，但同意讓全球中小學自行選擇是否關閉搜尋引擎內建的AI功能，家長也能透過親子監護程式，限制子女使用AI。
-
-除了人工智慧，社群媒體成癮問題也是監管焦點。社群媒體巨擘Meta 今（2026）年8月與美國多州政府達成高達180億美元的和解協議，16日開始推出第一階段青少年使用限制措施。
-
-除了提醒青少年適時放下手機，家長也能選擇讓子女的社群動態按照發文時間排序，而非由演算法決定。未來還將陸續推出每日使用時間上限，以及夜間和上課時段的限制措施。
-
-
----
-### 秘魯居民再告德能源企業 指控燃煤電廠碳排加劇冰河融化
-
-*2026-12-17 20:57｜更新：2026-12-17 21:01｜張淑芬*
-
-德國能源巨擘RWE再度遭到秘魯居民控告，指控燃煤發電排放加劇冰河融化，威脅當地居民的生命安全。4名秘魯居民本週將向德國法院提告，要求RWE分攤安地斯山脈冰河湖的防洪工程費用。2015年一名秘魯農民就曾提出類似訴訟，雖然最終敗訴，但法院首度確認，企業可能須為排放造成的氣候損害承擔法律責任。
-
-秘魯北部安地斯山脈壯麗的雪峰與冰河，曾是瓦拉斯居民熟悉的日常風景。但隨著氣候變遷加劇，冰河逐年退縮，裸露的岩壁逐漸增加，原本熟悉的山林景致，也開始出現令人不安的變化。
-
-秘魯農民、RWE訴訟案原告奧羅佩薩表示，「我記得以前的冰河比現在大得多。」
-
-秘魯居民、RWE訴訟案原告加馬拉指出，「我剛搬來的時候，沒有人談論過這件事，沒有人說過這條河有危險。」
-
-居民的擔憂，也指向遠在德國的能源巨擘RWE。RWE旗下燃煤電廠長年排放溫室氣體，原告認為這些排放加劇全球暖化，加速安地斯山脈冰河融化。
-
-根據新案提出的估算，RWE自1965年以來的排放，約占全球人為溫室氣體排放量的0.24%。居民憂心，一旦冰河或山壁崩落，可能引發冰河湖潰堤，威脅居民身家安全。德國環保組織Germanwatch協助4名居民提告，要求RWE按排放比例分攤防洪工程費用。
-
-秘魯老師、RWE訴訟案原告弗洛雷斯表示，「這麼做也是避免這情況發生在下一代身上，讓我們不必一輩子都活在恐懼之中。」
-
-這並非RWE頭一次遭到提告。2015年，秘魯農民琉亞也在Germanwatch協助下提訟，要求RWE分攤防洪費用。案件雖在2025年遭德國法院駁回，但法院首度確認企業原則上可能須為排放造成的氣候損害負法律責任。
-
-秘魯農民、RWE舊訴訟案原告琉亞指出，「一開始只有我一個人，現在又多了4個人，我認為這讓我們的力量大了許多。」
-
-從一個人的抗爭，到4名居民接力提告，秘魯居民希望透過法律追究大型能源企業的排放責任，也讓這場訴訟成為追究企業氣候責任的示範案例，進一步將訴訟焦點延伸至實際防災成本的分擔。當氣候變遷威脅跨越國界，如何讓排放企業承擔相應責任，也成為全球氣候司法的重要課題。
-
-
----
-### 高鐵向日本增購12組新列車 58組列車估2030年底到位
-
-*2026-12-17 20:59｜更新：2026-12-17 21:11｜施勗皓*
-
-台灣高鐵向日本增購12組新列車，今（17）日傍晚在東京舉行簽約儀式，包括我國交通部長陳世凱、日本前首相夫人安倍昭惠、前國土交通大臣等重量級人物都出席。高鐵董事長史哲表示，目前陸續交車在加上增購後，共58組列車，將有望大幅提升運量，他也說在明（2027）年7月新車上路前，不會調整票價。
-
-高鐵董事長史哲親手接下來自日方的禮物，象徵雙方合作情誼，台灣高鐵繼2023年後，今（2026）年12月再度向日本購買新列車N700ST。
-
-公視國際記者施勗皓指出，「台灣高鐵再度向日方購買新車，並進行簽約儀式，預計在2030年全數到位之後，將有望大幅提升運能。」
-
-這次耗費249.41億台幣增購，再加上目前正陸續交車，共58組列車全數上線後，尖峰時段班次間隔可縮短到5分鐘一班，是台灣交通動脈一大進步，包括台日雙方有不少重量級人物出席見證。
-
-前首相安倍晉三夫人安倍昭惠表示，「今年也有收到來自很多人說歡迎回家的訊息，我去高雄的時候也都會搭高鐵。」
-
-交通部長陳世凱指出，「我要謝謝日本鐵道跟企業夥伴的支持跟協助，也要謝謝台日政界的交流夥伴，長期以來對於台灣交通以及高鐵的支持。」
-
-以同車型的JR東海來說，擁有131組列車，最短發車間隔達到3分鐘一班，運量高出許多，同時在年節連假時，還會暨出全車對號座等措施，對台灣高鐵來說，則期盼以增購列車，解決離峰尖峰運量差異大的課題，另外史哲也承諾，明年7月前不會調整票價。
-
-高鐵董事長史哲回應，「票價的問題，我們在明年7月之後，等到新車上路之後，才會讓民眾來看、了解整個成本計算，我想大家也會支持永續發展的方案。」
-
-隨著新列車陸續到位，未來旅客搭高鐵，南來北往時擁擠情況，有望獲得緩解。
-
-
----
-### 台中男子確診茲卡病毒 國內首度出現本土案例
-
-*2026-12-17 21:03｜更新：2026-12-17 21:30｜彭煥羣*
-
-國內出現首例本土茲卡病毒感染症。疾管署今（17）日公布，個案是台中市大里區一名60多歲男性，潛伏期間沒有出國旅遊史，主要活動地點在住家及太平區咬人狗坑登山步道，也是國內首度發現本土病例。台中市衛生局表示，目前已完成周邊環境的孳生源清除與化學防治，呼籲民眾在明（2027）年1月17日前，非必要避免前往活動。
-
-台中太平區的咬人狗坑登山步道，各入口處已經貼上告示牌，提醒民眾小心注意，防治蚊子叮咬，因為台中出現國內首例本土茲卡病毒感染症確定病例。
-
-台中市政府衛生局疾病管制科長游寶珠表示，「12月11日因全身痠痛、發燒、咳嗽、喉嚨痛等症狀就醫，後經中央實驗室檢驗，確診為本市首例本土茲卡病毒感染症個案。」
-
-市府表示，這名個案是居住在大里區的1名60多歲男性，11日出現不適、14日確診，衛生局立即啟動疫調、病媒蚊調查與化學防治，同住的7名家人與密切接觸者都沒有症狀。由於男子完全沒有出國旅遊史，這也是國內自2003年開始監測茲卡病毒以來，相隔23年首度發現本土病例。疾管署表示，由於約80%的茲卡感染者沒有症狀，也增加感染源追查的難度。
-
-疾管署副署長曾淑慧指出，「因為這個個案有一些登山的習慣，所以會把他的一些工作地、居住地跟他主要活動地，把它列為疫情的一個風險區。」
-
-市府表示，相關場域也已完成化學防治，並呼籲市民在明年1月17日前，非必要暫緩前往相關場域活動。
-
-附近民眾王先生說，「昨（16）日就來噴藥了，今日有來清垃圾，上面有養狗、垃圾太多，比較有樹什麼的，蚊蟲多。」
-
-醫師表示，茲卡病毒主要透過病媒蚊叮咬傳染，一旦感染後，除了發燒、關節痛，還可能出現紅疹與結膜炎等典型症狀。
-
-小兒科醫師施勝桓說明，「孕婦感染的話，則有可能會造成新生兒小頭性畸形，預防的方式就是做好防蚊的措施。」
-
-醫師提醒，預防茲卡病毒最關鍵的方式，就是避免蚊蟲叮咬；同時也要注意居家環境，清理積水容器。若曾出入風險區且出現疑似症狀，應盡速就醫並主動告知活動史，才能防堵疫情擴散。
-
-
----
-### 彰化禽場鵪鶉異常死亡 驗出H5N1禽流感
-
-*2026-12-17 21:06｜更新：2026-12-17 21:09｜張國樑*
-
-彰化禽場鵪鶉異常死亡 驗出H5N1禽流感
-
-彰化縣竹塘鄉一場鵪鶉場，出現鵪鶉異常死亡的情況，採樣送農業部獸醫研究所檢驗，確診感染新型H5N1亞型高病原性禽流感病毒。動防所防疫人員昨（16）日晚完成清場及消毒工作，撲殺近10萬5000隻鵪鶉。
-
-動物防疫所也提醒，沿海農田溼地多處出現冬季過境候野鳥，感染禽流感病毒風險提高；加上近期早晚溫差大，容易造成禽隻抵抗力降低，呼籲養禽業者加強防鳥設施、人車進出管制及消毒工作。
-
-若禽隻連續2日異常死亡，或出現飲水、攝食量下降及疑似感染症狀，應立即通報。若未通報，最高可處100萬元罰鍰；防疫措施不合規定，最高也可罰15萬元，若限期未改善，確診後撲殺將不予補償。
-
-
----
-### 林宸佑涉共諜案二度交保遭撤銷 橋院更裁羈押禁見
-
-*2026-12-17 19:24｜更新：2026-12-17 20:36｜蔡明孝*
-
-林宸佑涉共諜案二度交保遭撤銷 橋院更裁羈押禁見
-
-前電視台主播「馬德」林宸佑因涉犯共諜案遭起訴，並求處12年重刑，橋頭地院15日更審將保證金從50萬提高到70萬元，同時增加電子腳鐶、定期到派出所報到等防逃措施，不過，橋檢不服二度抗告成功，高雄高分院撤銷交保裁定，橋頭地院下午重開羈押庭，裁定羈押禁見。
-
-林宸佑提前一個小時抵達法院，面對記者提問，不發一語走向報到處，有民眾趨前為他加油。由於檢方認為，林宸佑交保無法完全阻絕勾串、滅證和潛逃風險，恐怕形成重大國安破口，隨即提出抗告，橋頭地院二度更裁，最新結果，林宸佑遭羈押禁見。
-
-
----
-### 央行宣布升息半碼 終結利率連十凍
-
-*2026-12-17 19:13｜更新：2026-12-17 20:24｜應磊奇*
-
-央行週四召開第四季理監事會議，終結利率連10凍，睽違超過2年半宣布升息半碼，重貼現率年息2.125%。以升息半碼試算，貸款房貸1000萬元、繳30年期的房貸族，每月將多繳653元。央行總裁楊金龍表示，升息是因近月國內通膨壓力上升，央行同步上修台灣今（2026）年CPI 2.07%、GDP 13.5%。另外，考量房市投機炒作減少等因素，央行大幅放寬房市管制，刪除自然人第二戶購屋貸款成數上限。
-
-央行總裁楊金龍表示，「我上一次說我不是驚奇先生，這一次也不是，所以我們調升半碼。」
-
-央行第四季理監事會議宣布，一致同意升息半碼，重貼現率年息2.125%、擔保放款融通利率2.5%、短期融通利率4.375%，終結利率連10凍。
-
-針對國內經濟金融情勢，央行上修台灣今年經濟成長率至13.50%，CPI年增率也上修到2.07%。為預防成本上漲壓力擴散，引發第二輪通膨效應，央行啟動預防性升息。
-
-楊金龍說明，「通膨的壓力是有上升，但是通膨的預期是還好。只是說，我們現在做這樣升息的動作的時候，是有一個防範的作用。」
-
-觀察近幾年央行利率決策，2022年升半碼，一直到2024年都是升息半碼步調；在當年3月升息後，央行就沒再調整利率。
-
-央行表示，這次升息不代表台灣邁入升息循環，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。只是，確認升息後，恐衝擊房貸族還款成本。以利率2.5%試算，貸款1000萬元、分30年期，升半碼後等於每月多繳653元。
-
-而央行一邊升息，也同步大幅放寬房市管制，包含刪除自然人第二戶購屋貸款成數上限、調高高價住宅認定標準、刪除工業區閒置土地抵押貸款規定。
-
-楊金龍表示，「集中度下降，那還有就是說，我們原先就是說希望你的資源支援我們的首購，還有就是說危老都更，那這個都有達到。另外呢，銀行的授信品質到目前，即使我們兩度的放鬆，現在呢，它的授信的風險還可控。」
-
-台灣房屋集團趨勢中心資深經理陳定中認為，「對市場來說的壓制性就會變得淡化許多。同時呢，信用管制的大幅度放寬，也可以稍微淡化、沖淡這一個升息半碼對房市造成的影響。」
-
-針對近期新台幣貶值，央行再次強調與利差無關，主因是外資獲利了結。如果匯率有過度或失序波動，央行將維持外匯市場秩序。
-
-
----
-### 廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
-
-*2026-12-17 18:20｜更新：2026-12-17 18:20｜謝承恩*
-
-廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305230%2Fconversions%2F2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp&q=75"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
-
-?xml encoding="utf-8" ?
-
-中國廈門翔安機場預計明（2027）年1月21日啟用，因距離金門尚義機場僅約10公里，加上規劃24小時運作，對金廈兩地機場飛航安全均可能造成噪音影響。民航局17日表示，已與中方達成協議，未來翔安機場起降航班通過金門終端空域時，將採取高度隔離及固定飛行路徑等措施來因應。
-
-中國廈門翔安機場預計2027年1月21日啟用，由於該機場與金門尚義機場距離僅約10公里，交通部民航局17日召開記者會，說明雙方終端空域重疊對飛航安全可能造成的影響，以及相關因應措施。
-
-民航局表示，今年4月航管技術人員赴翔安機場實地考察，後續雙方在9月至11月間展開密集技術性協商，並於11月6日簽署「金門與廈門機場空中運行協調工作機制」協議，內容包含兩地機場航管協調作業，例如航空器異常、緊急事件及其他可能影響飛航安全事項聯繫、通報及協調方式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305231%2Fconversions%2F01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp&q=75"></div>
-
-翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）
-
-根據該協議，未來由翔安機場起降的航機通過金門機場終端空域時，將依航管作業原則，採取高度隔離及固定飛行路徑等措施，以確保飛航安全。
-
-此外，由於廈門翔安機場為24小時運作的國際機場，考量啟用後可能衍生的噪音問題，雙方也同意建立「航空噪音溝通平台」，作為常態性聯繫及協調機制。
-
-
----
-### 台灣寬尾鳳蝶10年復育有成 林保署首度公布野外羽化影像
-
-*2026-12-17 18:15｜更新：2026-12-17 18:28｜謝承恩*
-
-林保署宜蘭分署歷經10個月架設紅外線自動相機追蹤，成功記錄3隻台灣寬尾鳳蝶幼蟲結蛹、羽化並飛向林間的過程，並於16日首度公開完整影像紀錄。宜蘭分署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，此次紀錄到羽化影像的太平山，即為過去10年長期推動復育有成的重要棲息地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305229%2Fconversions%2FqUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp&q=75"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
-
-林保署宜蘭分署透過架設紅外線自動相機方式，16日首度公開歷經10個月追蹤拍攝，捕捉到3隻台灣寬尾鳳蝶幼蟲結蛹及羽化的完整過程，也是全台首筆野外完整影像紀錄。
-
-林保署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，宜蘭太平山為其重要棲息地，由於幼蟲結蛹越冬的位置隱密，羽化時間也難以掌握，過去難以完整記錄野外生活史。
-
-宜蘭分署自2017年起，將太平山的台灣寬尾鳳蝶棲地，列為優先關注及推動保育的重要區域，2018年進一步委託台師大徐堉峰教授及宜蘭大學陳子英教授，辦理「太平山臺灣寬尾鳳蝶棲地建置與復育計畫」，調查台灣寬尾鳳蝶族群分布、寄主植物及蜜源植物等生態資源，逐步建立棲地復育基礎。
-
-宜蘭分署說明，台灣檫樹是台灣寬尾鳳蝶幼蟲在野外唯一的寄主植物，需要充足陽光才能生長，從2019年起透過柳杉人工林疏伐作業調整林木密度，適度改善林下光照條件，促進台灣檫樹大量天然更新與生長；2026年時，再透過林保署生物多樣性保育ESG專案，在宜蘭大同鄉英士村梵梵部落，完成300餘株台灣檫樹小苗移地保存，為台灣寬尾鳳蝶創造更有利的棲息環境，逐步擴大保育能量。
-
-宜蘭分署指出，此次發布影像紀錄，不僅讓民眾見證台灣寬尾鳳蝶從結蛹到羽化的珍貴生命歷程，也呈現該分署近10年來公私協力的長期復育成果，希望藉此喚起社會大眾對台灣特有物種及森林生態保育的關注，共同守護太平山珍貴的自然資源。

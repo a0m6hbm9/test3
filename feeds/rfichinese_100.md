@@ -280,6 +280,52 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 
 
 ---
+### 以色列总理首度与阿联总统通话　承诺深化双边合作
+
+*2026-12-20 05:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社耶路撒冷20日电） 以色列总理艾森科特（Gadi Eisenkot）办公室表示，艾森科特19日晚间首度与阿拉伯联合大公国（UAE）总统穆罕默德（Sheikh Mohamed bin Zayed Al Nahyan）通电话。
+
+发表时间： 20/12/2026 - 06:32
+
+法新社报导，阿联过去长期对以色列抱持敌意，2020年签署「亚伯拉罕协议」（Abraham Accords），与以色列关系正常化。此后，阿联逐步与以色列建立关系，并发展密切的贸易及交通往来。
+
+艾森科特办公室发布声明指出，两国领袖讨论了如何「深化及拓展双边合作」。新任总理艾森科特赞扬穆罕默德签署亚伯拉罕协议的「历史性决定」，并重申致力于强化两国关系。
+
+声明指出，艾森科特有意扩大双方在「安全及民用领域的合作，包括投资、能源、水资源及科技」。
+
+两人通话前2天，以色列新任外交部长拉皮德（Yair Lapid）才刚访问阿联，这是他10日就任后首度出访，他在阿联会晤阿联外长阿布杜拉（Sheikh Abdullah bin Zayed Al Nahyan）。拉皮德就任后不久，也曾与阿布杜拉通电话，讨论如何强化双边关系。
+
+阿拉伯联合大公国被视为以色列及美国今年对伊朗发动攻击时的重要盟友。
+
+艾森科特的新政府已表态，不排除再次与美国联手攻击伊朗，但主张应聚焦削弱伊朗备受争议的核计画，同时淡化前总理尼坦雅胡（Benjamin Netanyahu）推翻伊朗伊斯兰共和国的政策目标。
+
+
+---
+### SpaceX星舰将试飞　再拚两节舱体完整回收
+
+*2026-12-20 04:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿19日电） 美国太空探索科技公司（SpaceX）预定明天进行星舰（Starship）第16次试飞，将再次尝试完整回收火箭上下两节舱体。
+
+发表时间： 20/12/2026 - 05:31
+
+SpaceX上月缔造历史：火箭上节星舰太空船本体，在德州星际基地（Starbase）上空缓缓下降，随后平稳落入机械「筷子臂」之间。
+
+至于火箭另一部分，也就是下节助推器，SpaceX自2024年底首度成功以机械臂接住以来，已数度成功完成这项操作。不过，上月同一次任务中，助推器在下降途中中止回收程序，改为溅落墨西哥湾（Gulf of Mexico）。
+
+若能同时回收两节舱体，将为太空产业数十年来追求的完全可重复使用火箭系统写下里程碑。这种系统可降低成本，并提高发射频率。
+
+SpaceX在声明中表示：「若能成功，这将是首次完整回收轨道发射系统。」
+
+第16次试飞的发射窗口将于德州时间20日下午3时开启，为时75分钟，备用发射日期为德州时间21日、22日及接下来的1月4日。
+
+
+---
 ### 议员揣测川普否决法案护妻　梅兰妮亚斥谎促道歉
 
 *2026-12-20 02:32｜RFI - 法国国际广播电台*
@@ -359,52 +405,6 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 美国有线电视新闻网（CNN）先前报导，根据消息人士说法，美国战争部长赫格塞斯（Pete Hegseth）的幕僚长布里亚（Ricky Buria）本周主持一场会议，讨论对古巴采取军事行动相关事宜，与会者包括美军南方司令部（US Southern Command）司令杜诺文（Frank Donovan）和美国联合特种作战司令部（Joint Special Operations Command）司令布拉加（Jonathan Braga）。
 
 美国于今年初推翻委内瑞拉总统马杜洛（Nicolas Maduro）后，加强对古巴施压。马杜洛是古巴的重要盟友。
-
-
----
-### 德国高速列车与汽车平交道相撞　造成2人死亡
-
-*2026-12-19 13:34｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-德国高速列车与汽车平交道相撞 造成2人死亡
-
-（法新社柏林19日电） 德国警方今天表示，一列高速列车在首都柏林附近的波茨坦市（Potsdam）一处平交道与一辆汽车相撞，造成2人死亡。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-警方表示，2名死者均为汽车乘客，列车上所有乘客均未受伤。
-
-德国东西交通动脉、连接柏林与汉诺威（Hanover）的繁忙铁路主干线正在进行整修，列车因此改道行驶，事故就发生在改道路线上。事故原因尚待厘清。
-
-警方发言人表示，改道路线已封闭，预估需要「几天」才能恢复通车。
-
-耶诞假期将至，许多德国人搭乘列车返乡与家人团聚；这条途经汉诺威、连接柏林与德国西部的铁路线是热门交通路线。
-
-
----
-### 联合国难民署：今年逾9万名苏丹难民逃往查德
-
-*2026-12-19 13:34｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社加彭自由市18日电） 联合国难民署（UNHCR）今天表示，今年已有超过9万人逃离战火蹂躏的苏丹，前往邻国查德。该署并赞扬查德当局持续开放边境。
-
-发表时间： 19/12/2026 - 14:34
-
-自2023年以来，苏丹政府军与准军事组织「快速支援部队」（Rapid Support Forces，RSF）之间的内战，已造成超过20万人死亡，并迫使数百万人流离失所。
-
-联合国难民署负责救援行动的助理高级专员贾西亚（Anton Leis Garcia）在声明中表示：「查德仍处于全球最大规模流离失所危机的最前线。」
-
-他补充说：「仅今年一年，就有超过9万名难民越境进入查德，其中大多是妇女和女孩。」
-
-贾西亚刚走访查德与苏丹边境。他赞扬「查德政府与人民，尽管公共服务承受压力、资源有限，仍持续开放边境，维护难民寻求庇护的权利」。
-
-他并表示，查德的包容性政策正协助难民融入当地并提供公共服务。目前近3000名难民教师在教室任教，另有超过300名难民医疗工作者协助提供医疗照护。
 
 
 ---
@@ -1412,7 +1412,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-17 14:43｜更新：2026-12-17 15:14｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 15:43
 
@@ -3530,6 +3530,10 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3549,6 +3553,10 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 

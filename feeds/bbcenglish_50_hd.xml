@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T04:15:07+00:00</updated>
+  <updated>2026-12-20T05:48:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
-    <title>Police officers injured as Israel anti-government protests turn violent</title>
-    <updated>2026-12-20T00:05:23+00:00</updated>
+    <title>Dozens injured as Israel anti-government protests turn violent</title>
+    <updated>2026-12-20T05:48:41+00:00</updated>
     <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
     <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
-    <published>2026-12-20T00:05:23+00:00</published>
+    <published>2026-12-20T05:48:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
@@ -143,12 +143,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o</id>
     <title>The Papers: 'Labour's civil war over King' and 'The greatest gift of all'</title>
-    <updated>2026-12-20T03:11:07+00:00</updated>
+    <updated>2026-12-20T05:37:34+00:00</updated>
     <content type="html"><![CDATA[<p>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o"/>
     <summary>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.</summary>
-    <published>2026-12-20T03:11:07+00:00</published>
+    <published>2026-12-20T05:37:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo</id>

@@ -1,36 +1,44 @@
-### 俄军摧毁扎波罗热地区乌军弹药库
+### 俄克里米亚共和国行政长官：克里米亚大桥再次遭袭
 
-*2026-12-20 12:37｜俄罗斯卫星通讯社*
+*2026-12-20 14:15｜更新：2026-12-20 14:57｜俄罗斯卫星通讯社*
 
-俄罗斯国防部发布消息称，俄军无人机班组在扎波罗热地区发现乌军弹药库，并引导炮兵将其摧毁。
+俄罗斯克里米亚共和国行政长官谢尔盖·阿克肖诺夫表示，在乌军发动袭击后，克里米亚大桥的交通已暂停。
 
-据通报，俄军“扎拉”侦察无人机班组在扎波罗热州卡梅舍瓦哈居民点附近发现一处乌军弹药库，并校正炮兵火力将其摧毁。该任务由“第聂伯”部队集群下辖乌里扬诺夫斯克近卫空降突击兵团的无人机系统分队执行。
+此前，阿克肖诺夫通报称，乌军袭击了克里米亚大桥，敌方发射200多无人机和导弹。
 
-俄国防部表示，在昼夜不间断对敌方前沿和后方区域实施空中侦察过程中，“扎拉”侦察无人机综合体班组发现了一处伪装在半毁建筑群中的乌克兰武装组织弹药库。观察期间查明，定期有货运车辆前往该处卸载弹药。
+阿克肖诺夫在Max平台写道：“目前，交通暂停。事态发展情况将另行通报。”
 
-经补充侦察并确认目标坐标后，数据被传送至指挥所，随后决定以师属炮兵火力实施摧毁。得益于“扎拉”操作员提供的精确目标指示，炮兵成功命中目标，摧毁了该弹药库。俄国防部称，“扎拉”无人机班组实时记录了炮兵的战斗结果。
+周五，曾试图袭击克里米亚大桥，铁路交通中断后当天即恢复。11月，该大桥曾三次遭敌方袭击。俄侦委已就恐怖袭击进行刑事立案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1b%2F1067079074_0%3A147%3A1024%3A557_1920x0_80_0_0_453996ea36483ec5f5af4970a9a7735f.jpg&q=75"></div><p align="center"><em>Боевая работа группировки войск Центр в зоне СВО - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+作为对敌方袭击的回应，俄军对乌军和北约专家共同使用的决策中心、企业和仓库实施打击。俄军动用了攻击型无人机和远程高精度武器，能够摧毁乌克兰境内任何目标。
 
-俄国防部：俄军击中向乌军工企业供电的变电站和热电厂
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0b/02/1054623266_0:249:3055:1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
-標籤：俄罗斯、乌克兰、袭击
+標籤：克里米亚大桥、袭击、交通
 
 
 ---
 ### 俄外交部：摩尔多瓦正走向全面切断与德左的往来
 
-*2026-12-20 12:38｜俄罗斯卫星通讯社*
+*2026-12-20 12:38｜更新：2026-12-20 13:37｜俄罗斯卫星通讯社*
 
 俄罗斯卫星通讯社莫斯科12月20日电 俄罗斯外交部无任所大使、俄方德涅斯特河沿岸问题谈判代表特利亚皮岑在接受卫星通讯社采访时表示，摩尔多瓦政府已定下方向：抛弃此前达成的协议，全面收缩与德涅斯特河沿岸摩尔达维亚共和国（德左）的各种往来。
+
+德涅斯特河沿岸摩尔达维亚共和国（简称“德左”，首府蒂拉斯波尔）位于德涅斯特河左岸。1992年摩尔多瓦与该地区爆发武装冲突后，德左事实上脱离基希讷乌控制至今，基希讷乌仍视其为本国领土的一部分；俄罗斯在该地区驻有维和部队，并一直是德左最主要的经济和政治伙伴。
 
 特利亚皮岑说：“政府走了一条破坏性的路子，既不认此前达成的协议，也在砍掉与德涅斯特河沿岸所有实实在在的往来，结果就是双方对话冷到了前所未有的程度。现在占上风的是对德涅斯特河沿岸搞经济、金融施压那一套。双方眼下那点零星的接触，无论从频率还是内容看，都称不上对话。”
 
 他指出，2026年德涅斯特河沿岸问题的解决局势没有好转。基希讷乌和蒂拉斯波尔面前摆着能源、交通物流、社会等一堆难办的问题，本应促使双方围绕现实往来找共同点，顾及两岸居民的利益，但摩尔多瓦政府却选了破坏性的路线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694343_0%3A112%3A1025%3A522_1920x0_80_0_0_754f55437c76b7141f4d2b632f979482.jpg.webp&q=75"></div><p align="center"><em>摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694343_0%3A112%3A1025%3A522_1920x0_80_0_0_b362efc16410c7cb7ef34eb8a840a54b.jpg&q=75"></div><p align="center"><em>摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
 
 摩尔多瓦外交部：摩将在两个月内制定加入欧盟对俄制裁的计划
+
+此次表态正值德左权力交接期：12月13日，德左举行总统选举，副总理维塔利·尼亚古以72.77%的得票率击败议员瓦季姆·克拉夫丘克（22.28%），当选新总统。尼亚古由与现任总统克拉苏谢尔斯基关系密切的阵营推举，两位候选人均主张德左自主并与俄罗斯保持密切关系、通过谈判和平解决与摩尔多瓦的矛盾。基希讷乌官方拒绝承认选举结果。
+
+近两个月来，基希讷乌对德左和俄方的压力不断加码：11月4日，普京在莫斯科授予德左总统克拉苏谢尔斯基“荣誉勋章”；次日，摩尔多瓦重新融入事务局宣布将对其采取为期五年的出境禁令，并称俄方此举是“阻碍摩尔多瓦欧洲一体化的挑衅”。11月下旬，摩尔多瓦外交部还表示，将在两个月内制定加入欧盟对俄制裁的计划
+
+能源是基希讷乌与蒂拉斯波尔矛盾的核心之一：2025年初乌克兰停止俄罗斯天然气过境运输后，德左工业失去廉价俄气，目前正经历第二个能源紧张的冬天。今年11月，双方曾在欧安组织斡旋下就冬季供气问题展开磋商。
 
 標籤：俄罗斯、俄外交部、摩尔多瓦
 
@@ -54,7 +62,7 @@
 
 预计这些风险将持续到2027年，超三分之二的船东将冲突和安全威胁视为未来面临的最大挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102901%2F37%2F1029013783_0%3A0%3A1000%3A401_1920x0_80_0_0_9dda9fd2fb0d26a7774cab3501228dd0.jpg.webp&q=75"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102901/37/1029013783_0:0:1000:401_1920x0_80_0_0_ae27caa244c8ac052a6d05a15bcf64d1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>霍尔木兹海峡 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 伊朗称一天内4艘油轮在霍尔木兹海峡附近触雷
 
@@ -96,7 +104,7 @@
 
 特朗普还补充说，韩国通过芯片和电子产品“赚了很多钱”，完全有能力支付相关费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F13%2F1074736332_0%3A0%3A3072%3A1228_1920x0_80_0_0_7fa16c337a005817a1630e0df2fc6eb4.jpg.webp&q=75"></div><p align="center"><em>韩国总统李在明 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/13/1074736332_0:0:3072:1228_1920x0_80_0_0_7fa16c337a005817a1630e0df2fc6eb4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统李在明 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：美国、韩国、军事
 
@@ -138,7 +146,7 @@
 
 报道指出，从谷歌DeepMind离职的尼尔·南达曾任该公司AI模型运行研究部门负责人，他表示，现有理解人工智能模型的工具不足以及时防止其危险行为。他呼吁放缓AI发展，同时宣布转入一家专注于该领域安全的独立公司。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F0c%2F1039902970_0%3A259%3A1920%3A1027_1920x0_80_0_0_a3c71ac3c14c6dd0535b8d12a0b0dfb9.jpg&q=75"></div><p align="center"><em>中国科技公司百度宣布即将推出一个新的人工智能项目 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/03/0c/1039902970_0:259:1920:1027_1920x0_80_0_0_a3c71ac3c14c6dd0535b8d12a0b0dfb9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科技公司百度宣布即将推出一个新的人工智能项目 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：美国、人工智能、社会、科技
 
@@ -918,7 +926,7 @@ __ 俄罗斯卫星通讯社
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 京ICP备2020045094号-1 京公网安备11010502053235号 18+
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fservices%2Fcounter%3Fproject%3D%26obj_id%3D1068321698%26obj_type%3Dwhite_longread%26action_type%3D%26ts%3D1797742823&q=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/sputniknews.cn/services/counter?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
 
 新闻时间线
 
@@ -953,8 +961,6 @@ __ 俄罗斯卫星通讯社
 02:01 罗马尼亚国防部：罗马尼亚在黑海上空击落一架进入其领空的无人机
 
 01:29 德国政界人士：默茨已成为乌克兰实现和平的最大障碍
-
-00:29 法国政府债务2027年将在国内生产总值中占比122% 将达3.8万亿欧元
 
 
 ---
@@ -1080,7 +1086,7 @@ Video 6 Video Player is loading.
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1096,7 +1102,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Evgeny Biyatov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1b%2F1067079011_0%3A262%3A889%3A762_1920x0_80_0_0_9dc1cf055c47d7bae373a022f3683b9e.jpg.webp&q=75"></div><p align="center"><em>俄国防部：扎波罗热被围乌军面临歼灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/1b/1067079011_0:262:889:762_1920x0_80_0_0_af2c4024347722cd7298ae53786743af.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：扎波罗热被围乌军面临歼灭 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 在扎波罗热州基洛夫村附近，一支乌军部队被俄军切断并围困。
 
@@ -1104,13 +1110,33 @@ MIA „Rossiya Segodnya“
 
 乌军损失约1030名士兵，以及5门火炮、13辆装甲车和61辆军用车辆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_5dbd1077eda3d975e4b983c9e396926d.jpg.webp&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0b/02/1054623266_0:249:3055:1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
 標籤：扎波罗热州、军事
+
+
+---
+### 俄军摧毁扎波罗热地区乌军弹药库
+
+*2026-12-20 12:37｜俄罗斯卫星通讯社*
+
+俄罗斯国防部发布消息称，俄军无人机班组在扎波罗热地区发现乌军弹药库，并引导炮兵将其摧毁。
+
+据通报，俄军“扎拉”侦察无人机班组在扎波罗热州卡梅舍瓦哈居民点附近发现一处乌军弹药库，并校正炮兵火力将其摧毁。该任务由“第聂伯”部队集群下辖乌里扬诺夫斯克近卫空降突击兵团的无人机系统分队执行。
+
+俄国防部表示，在昼夜不间断对敌方前沿和后方区域实施空中侦察过程中，“扎拉”侦察无人机综合体班组发现了一处伪装在半毁建筑群中的乌克兰武装组织弹药库。观察期间查明，定期有货运车辆前往该处卸载弹药。
+
+经补充侦察并确认目标坐标后，数据被传送至指挥所，随后决定以师属炮兵火力实施摧毁。得益于“扎拉”操作员提供的精确目标指示，炮兵成功命中目标，摧毁了该弹药库。俄国防部称，“扎拉”无人机班组实时记录了炮兵的战斗结果。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/1b/1067079074_0:147:1024:557_1920x0_80_0_0_dfa1d33f7903bc5b0029e3b801b4cf2a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Боевая работа группировки войск Центр в зоне СВО - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+
+俄国防部：俄军击中向乌军工企业供电的变电站和热电厂
+
+標籤：俄罗斯、乌克兰、袭击
 
 
 ---
@@ -1122,69 +1148,11 @@ MIA „Rossiya Segodnya“
 
 米罗什尼克在俄罗斯一家电视台的节目中表示：“自应总统倡议重启伊斯坦布尔谈判以来，已过去一年半。我们刚刚统计了一下，在此期间共接回5158人。仅凭这一点，就值得开展谈判。”俄罗斯总统弗拉基米尔·普京12月11日在与总统唐纳德·特朗普通电话时提议，同乌克兰进行大规模战俘交换。此次战俘交换于12月15日至16日在白俄罗斯境内进行，是特别军事行动开始以来俄乌双方规模最大的一次战俘交换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F04%2F1068713706_0%3A129%3A1024%3A539_1920x0_80_0_0_e126aa4eb2ac2c736dbb07118e1e9a05.jpg&q=75"></div><p align="center"><em>克宫：俄方不清楚美总统特使向基辅转交的方案 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/04/1068713706_0:129:1024:539_1920x0_80_0_0_e126aa4eb2ac2c736dbb07118e1e9a05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方不清楚美总统特使向基辅转交的方案 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 克宫：俄方不清楚美总统特使向基辅转交的方案
 
 標籤：俄外交部、战俘
-
-
----
-### 乌军过去一昼夜在特别军事行动中损失约1030名军人
-
-*2026-12-19 17:28｜更新：2026-12-20 08:01｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月19日电 据俄罗斯国防部12月19日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1030名军人。
-
-战报显示，过去一昼夜内，乌军在俄军“中部”集团军责任区内损失超340名军人，在“西部”集团责军任区内损失达220名军人，在“东部”集团军责任区内损失超180名军人，在“北部”集团军责任区内损失超80名军人，在“南部”集团军责任区内损失达170名军人，在“第聂伯”集团军责任区内损失达40名军人。
-
-俄防空系统一昼夜内击落582架乌克兰固定翼无人机。
-
-2021年底，乌克兰东部顿巴斯地区局势加剧。基辅和西方国家对俄罗斯在乌克兰边境附近集结部队表示担忧。2022年初，2014年乌克兰政变后自行宣布成立的顿涅茨克人民共和国和卢甘斯克人民共和国称基辅方面准备入侵，请求俄罗斯总统普京承认两国独立。俄罗斯总统普京于2022年2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。克宫称行动的目标是将乌克兰去军事化。西方国家随即对俄罗斯实施多项制裁，涉及国债、银行业等多个方面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F05%2F1072642242_0%3A79%3A1025%3A489_1920x0_80_0_0_1fae3c674174afbc8b341bdfef4a764c.jpg.webp&q=75"></div><p align="center"><em>俄军击中扎波罗热两座乌军武器运输桥梁 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
-
-標籤：俄罗斯、军事、乌克兰
-
-
----
-### 媒体：乌克兰外交部被扎卢日内辞职声明打个措手不及
-
-*2026-12-19 14:07｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月19日电 据英国《金融时报》援引一名乌克兰高级消息人士的话报道，乌克兰外交部被扎卢日内辞去驻英国大使职务的声明打了个措手不及。
-
-另一名乌克兰外交部消息人士对该报表示，扎卢日内未与泽连斯基讨论过自己离职一事。
-
-12月18日，有报道称，前总司令、乌克兰驻英国大使扎卢日内已递交辞去驻英国大使职务的申请，其媒体顾问托罗普也证实了这一消息。据外交消息人士透露，泽连斯基办公室是从媒体上得知扎卢日内辞职一事的。
-
-扎卢日内递交辞呈的原因可能是他希望回国从政。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074488287_0%3A259%3A3072%3A1488_1920x0_80_0_0_43ca4d96d700babbed7a2bef8c744cff.jpg&q=75"></div><p align="center"><em>专家：乌克兰后勤困境与机动能力瘫痪助推俄军稳步推进 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
-
-专家：乌克兰后勤困境与机动能力瘫痪助推俄军稳步推进
-
-標籤：乌克兰、政治、辞职
-
-
----
-### 王毅：中国反对利用人工智能制造“硅幕”
-
-*2026-12-19 20:56｜更新：2026-12-19 20:57｜俄罗斯卫星通讯社*
-
-中共中央政治局委员、外交部长王毅周六表示，中国反对将人工智能作为制造“硅幕”的工具。
-
-王毅在世界人工智能合作组织理事会全体会议上发言时说：“合作组织要与联合国框架内的人工智能治理进程相辅相成，致力于打造开放、公平、公正、非歧视的人工智能发展环境。”
-
-他指出，要维护全球产业链供应链韧性和稳定，旗帜鲜明反对把人工智能作为编织“硅幕”的工具，支持最终形成联合国主导、各方协商一致的规则体系。
-
-2026年7月16日，俄罗斯、中国及其他27个国家签署了关于成立世界人工智能合作组织的协定。该组织总部设在上海，旨在根据《联合国宪章》的原则扩大人工智能领域的国际合作，提高人工智能技术和服务的可及性，并推动安全、符合伦理规范且值得信赖的人工智能解决方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F0f%2F1069313694_0%3A383%3A3208%3A1666_1920x0_80_0_0_cc8c59bd81d4f51c709fb96a8e4be747.jpg.webp&q=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
-
-俄罗斯政府已批准关于成立世界人工智能合作组织的协定
-
-標籤：中国、人工智能、王毅
 
 
 ---
@@ -1206,11 +1174,31 @@ MIA „Rossiya Segodnya“
 
 对此，中国外交部发言人回应称，日本政府修订“安保三文件”，严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。各方必须高度警惕、坚决遏止日本“再军事化”图谋，共同捍卫二战胜利成果和战后国际秩序，共同维护地区和世界和平稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F13%2F1074737809_0%3A156%3A1920%3A924_1920x0_80_0_0_51053644cc8d4dbba310ea18de329d8a.jpg&q=75"></div><p align="center"><em>日本国会前爆发最大规模反政府集会，5万人参加 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/13/1074737809_0:156:1920:924_1920x0_80_0_0_51053644cc8d4dbba310ea18de329d8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本国会前爆发最大规模反政府集会，5万人参加 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 日本国会前爆发近年来最大规模反政府集会，约5万人参加
 
 標籤：日本、美国、防卫
+
+
+---
+### 王毅：中国反对利用人工智能制造“硅幕”
+
+*2026-12-19 20:56｜更新：2026-12-19 20:57｜俄罗斯卫星通讯社*
+
+中共中央政治局委员、外交部长王毅周六表示，中国反对将人工智能作为制造“硅幕”的工具。
+
+王毅在世界人工智能合作组织理事会全体会议上发言时说：“合作组织要与联合国框架内的人工智能治理进程相辅相成，致力于打造开放、公平、公正、非歧视的人工智能发展环境。”
+
+他指出，要维护全球产业链供应链韧性和稳定，旗帜鲜明反对把人工智能作为编织“硅幕”的工具，支持最终形成联合国主导、各方协商一致的规则体系。
+
+2026年7月16日，俄罗斯、中国及其他27个国家签署了关于成立世界人工智能合作组织的协定。该组织总部设在上海，旨在根据《联合国宪章》的原则扩大人工智能领域的国际合作，提高人工智能技术和服务的可及性，并推动安全、符合伦理规范且值得信赖的人工智能解决方案。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/01/0f/1069313694_0:383:3208:1666_1920x0_80_0_0_1e426e4c969f678de01b9d206091318c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+
+俄罗斯政府已批准关于成立世界人工智能合作组织的协定
+
+標籤：中国、人工智能、王毅
 
 
 ---
@@ -1230,7 +1218,7 @@ MIA „Rossiya Segodnya“
 
 日本的做法引发邻国正当担忧。俄罗斯驻日本大使诺兹德列夫此前向俄罗斯卫星通讯社表示，日本军事化将招致俄罗斯及地区其他国家的反制措施。中方则呼吁所有爱好和平的国家警惕和阻止任何复活日本军国主义的危险动向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101659%2F33%2F1016593381_0%3A138%3A1024%3A548_1920x0_80_0_0_d65c663bca701ae5ce799815f0a97873.jpg&q=75"></div><p align="center"><em>日本社会活动家：东京在无核三原则表述上玩弄手法 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101659/33/1016593381_0:138:1024:548_1920x0_80_0_0_d65c663bca701ae5ce799815f0a97873.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本社会活动家：东京在无核三原则表述上玩弄手法 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 日本社会活动家：东京在无核三原则表述上玩弄手法
 
@@ -1254,9 +1242,29 @@ MIA „Rossiya Segodnya“
 
 美国总统特朗普此前表示，他目前尚未考虑对古巴采取军事行动。他指出，未来两年内古巴将“发生某些事情”，但仅说明此事将对古巴人民产生积极影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102880%2F25%2F1028802571_0%3A300%3A1919%3A1068_1920x0_80_0_0_e7f9628effa46117164609c5908ad3e7.jpg&q=75"></div><p align="center"><em>RC-135V/W Rivet Joint侦察机 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102880/25/1028802571_0:300:1919:1068_1920x0_80_0_0_e7f9628effa46117164609c5908ad3e7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>RC-135V/W Rivet Joint侦察机 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 標籤：美国、古巴、军事
+
+
+---
+### 朝鲜谴责联合国大会涉朝“人权决议”
+
+*2026-12-20 00:36｜俄罗斯卫星通讯社*
+
+朝中社报道，#朝鲜#外务省发言人发表谈话，强烈谴责并坚决反对联合国大会通过的所谓朝鲜人权决议，称其严重侵犯国家尊严和主权，是不可容忍的政治挑衅。
+
+谈话指出，第81届联大全体会议再次通过恶意歪曲和捏造朝鲜人权状况的“决议”。这一由敌对势力每年例行炮制的文件，是抹黑朝鲜形象、为其敌视政策合理化的政治化阴谋文件。
+
+朝鲜外务省认定，敌对势力利用“人权决议”把戏严重侵害朝鲜尊严和主权，对此予以强烈谴责和反对。 谈话还批评美国、欧盟等系统性践踏人权，却将人权问题政治化、武器化。
+
+谈话强调，在朝鲜，保障公民社会政治权利和增进物质文化福祉是最重大的国事，朝鲜将坚决维护国家主权和社会制度。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0b/1074609672_0:328:2480:1320_1920x0_80_0_0_64f9197294530712d0a54040be90b175.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜称日本正准备成为拥有核动力潜艇的“军事国家” - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+
+朝鲜称日本正准备成为拥有核动力潜艇的“军事国家”
+
+標籤：国际、朝鲜、联合国大会、联合国、决议、人权
 
 
 ---
@@ -1272,7 +1280,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -1290,7 +1298,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -1478,7 +1486,7 @@ MIA „Rossiya Segodnya“
 
 在周四的国会证词中，卢特尼克说，实际上负责黑名单的是贝森特和格里尔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068818938_0%3A0%3A1329%3A532_1920x0_80_0_0_0c9adaebc744832d096d0f0923f28ab6.png.webp&q=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068818938_0%3A0%3A1329%3A532_1920x0_80_0_0_ab340ddc991b392a560036870751ce7b.png&q=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告
 
@@ -1496,7 +1504,7 @@ MIA „Rossiya Segodnya“
 
 这番言论迅速引发外界对华盛顿芯片产业政策与对台经贸姿态的新一轮解读。分析人士指出，特朗普的措辞看似在陈述供应链地理事实，实则延续了其将芯片产业政治化的惯常手法：一方面承认美国本土制造能力的缺失，另一方面将地区置于“中国”的框架下讨论，既服务于其“制造业回流”的叙事，也为后续对台经贸施压预留空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074245947_0%3A410%3A3072%3A1639_1920x0_80_0_0_f780d8ab100d4fa1731ed124b0cd6a5f.jpg&q=75"></div><p align="center"><em>习近平在深圳会见特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074245947_0:410:3072:1639_1920x0_80_0_0_f780d8ab100d4fa1731ed124b0cd6a5f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平在深圳会见特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 標籤：美国、芯片、台湾、中国
 
@@ -1516,7 +1524,7 @@ MIA „Rossiya Segodnya“
 
 衬底“位错”密度直接关系高压器件的漏电、耐压与长期可靠性。随着3.3kV及以上数据中心电源架构、10kV及以上电网柔性输变电体系等行业的迭代发展，该技术的产业化应用将为人工智能数据中心、智能电网建设提供坚实材料支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F02%2F13%2F1033141862_0%3A85%3A1200%3A565_1920x0_80_0_0_fa9df94f1a6f6dec83553eec16970813.jpg&q=75"></div><p align="center"><em>韩国总统表示，同荷兰在半导体领域的合作将有助于加强韩国的国防工业 - 俄罗斯卫星通讯社, 1920, 02.11.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/02/13/1033141862_0:85:1200:565_1920x0_80_0_0_fa9df94f1a6f6dec83553eec16970813.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统表示，同荷兰在半导体领域的合作将有助于加强韩国的国防工业 - 俄罗斯卫星通讯社, 1920, 02.11.2026</em></p>
 
 台湾讨论扩大先进半导体对中国大陆出口管制
 
@@ -1542,7 +1550,7 @@ MIA „Rossiya Segodnya“
 
 发言人强调，历史上日本军国主义曾给中国、亚洲乃至世界带来深重灾难。此次修订行径再次给国际社会敲响了警钟。各方必须高度警惕、坚决遏止日本“再军事化”图谋，共同捍卫二战胜利成果和战后国际秩序，共同维护地区和世界和平稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101442%2F43%2F1014424318_26%3A0%3A1479%3A581_1920x0_80_0_0_6c09f27d0f2863622cd62aa061e9b385.jpg&q=75"></div><p align="center"><em>独岛 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101442/43/1014424318_26:0:1479:581_1920x0_80_0_0_6c09f27d0f2863622cd62aa061e9b385.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独岛 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：中国、日本、外交
 
@@ -1566,7 +1574,7 @@ MIA „Rossiya Segodnya“
 
 此前，中国外交部发言人郭嘉昆就日本新版“安保三文件”回应说，日本作为《不扩散核武器条约》无核武器缔约国，“不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务”，并强调“国际社会将密切关注日方后续行动”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074457789_0%3A141%3A1179%3A613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg&q=75"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/03/1074457789_0:141:1179:613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 標籤：国际、中国、中国外交部、日本
 
@@ -1586,7 +1594,7 @@ MIA „Rossiya Segodnya“
 
 他补充说：“一半的受访者指出，需要大量用其本国语言编写的关于我们国家的资料以及有保障的教育和旅游项目的信息来源。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F07%2F1b%2F1060650398_0%3A16%3A1080%3A448_1920x0_80_0_0_27cac1e2baddd7e4325b3e553a1a00f8.jpg&q=75"></div><p align="center"><em>2026年从俄罗斯到中国的旅游销售增长了近40% - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/07/1b/1060650398_0:16:1080:448_1920x0_80_0_0_27cac1e2baddd7e4325b3e553a1a00f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年从俄罗斯到中国的旅游销售增长了近40% - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
 
 2026年从俄罗斯到中国的旅游销售增长了近40%
 
@@ -1610,7 +1618,7 @@ MIA „Rossiya Segodnya“
 
 米努林娜表示，最大外资投资者-中国海尔集团已在鞑靼斯坦建成有六座工厂，并正继续扩大对当地的投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102854%2F77%2F1028547725_0%3A405%3A3072%3A1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg&q=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102854/77/1028547725_0:405:3072:1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验
 
@@ -1638,7 +1646,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Maksim Bogodvid
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072251667_0%3A153%3A3098%3A1896_1920x0_80_0_0_83b6b8de9c46556381e225854c288c25.jpg&q=75"></div><p align="center"><em>媒体：印度想建立无人机零部件生产中心并减少对中国的依赖 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072251667_0:153:3098:1896_1920x0_80_0_0_83b6b8de9c46556381e225854c288c25.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：印度想建立无人机零部件生产中心并减少对中国的依赖 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 外国媒体援引印度坎普尔理工学院院长马尼德拉·阿格拉瓦尔的话报道，印度想建立一个军用无人机零部件生产中心，从而减少在这个领域对中国的依赖。
 
@@ -1648,7 +1656,7 @@ MIA „Rossiya Segodnya“
 
 媒体指出，目前很多方面依赖进口军用无人机零部件，进口量大约占70%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0a%2F0c%2F1044651830_0%3A188%3A1401%3A748_1920x0_80_0_0_996956776ad780976eb3d0442708cca1.jpg&q=75"></div><p align="center"><em>媒体：印度国防部取消采购400架采用中国零部件的无人机 - 俄罗斯卫星通讯社, 1920, 07.02.2025</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/0a/0c/1044651830_0:188:1401:748_1920x0_80_0_0_996956776ad780976eb3d0442708cca1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：印度国防部取消采购400架采用中国零部件的无人机 - 俄罗斯卫星通讯社, 1920, 07.02.2025</em></p>
 
 媒体：印度国防机构取消采购400架采用中国零部件的无人机
 
@@ -1676,7 +1684,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，中俄贸易总额达2717.96亿美元，同比增长33.4%。其中，前11个月，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；中国自俄罗斯进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F08%2F09%2F1052371017_0%3A397%3A3138%3A1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png&q=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/08/09/1052371017_0:397:3138:1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄罗斯建筑师考察中国成都城市规划实践经验
 
@@ -1698,7 +1706,7 @@ MIA „Rossiya Segodnya“
 
 英伟达是一家图形处理器制造商，成立于1999年。公司也从事人工智能开发。总部位于加利福尼亚州圣克拉拉市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0c%2F0b%2F1063106780_0%3A160%3A1204%3A642_1920x0_80_0_0_ad38e00d652b9cbde0abbf70126c0433.jpg&q=75"></div><p align="center"><em>媒体：纽约州总检察长对英伟达展开调查 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/0c/0b/1063106780_0:160:1204:642_1920x0_80_0_0_ad38e00d652b9cbde0abbf70126c0433.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：纽约州总检察长对英伟达展开调查 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 標籤：中国、国际、技术
 
@@ -1714,7 +1722,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，中方一贯反对缺乏国际法依据、没有联合国安理会授权的非法单边制裁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F1e%2F1061261846_0%3A23%3A3072%3A1252_1920x0_80_0_0_1a349d9a1713d5a5c1119060b330c2f4.jpg&q=75"></div><p align="center"><em>俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/08/1e/1061261846_0:23:3072:1252_1920x0_80_0_0_1a349d9a1713d5a5c1119060b330c2f4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部发言人玛丽娅·扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄外交部发言人：欧盟第22轮对俄制裁决定具有“颠覆性”
 
@@ -1736,7 +1744,7 @@ MIA „Rossiya Segodnya“
 
 近年来，马里安全局势持续动荡，武装组织活动逐渐向南部和西部扩展，多次袭击矿区设施、绑架外国员工。2026年6月，中国驻马里使馆曾提醒，在布古尼、卡伊大区及扬福利拉等矿产资源富集地区的中国公民应加强安全防范。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F08%2F12%2F1031984748_0%3A33%3A1201%3A513_1920x0_80_0_0_b97b68a32121db1570ee88c076e7219f.jpg&q=75"></div><p align="center"><em>马里武装部队 - 俄罗斯卫星通讯社, 1920, 11.07.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/08/12/1031984748_0:33:1201:513_1920x0_80_0_0_b97b68a32121db1570ee88c076e7219f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马里武装部队 - 俄罗斯卫星通讯社, 1920, 11.07.2026</em></p>
 
 马里武装部队在俄罗斯非洲军团支持下消灭约 100名恐怖分子
 
@@ -1764,7 +1772,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Andy Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A195%3A3072%3A1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg&q=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:195:3072:1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月18日电 中国外交部发言人郭嘉昆12月18日在例行记者会上表示，不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务。
 
@@ -1772,7 +1780,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，中方已经多次重申，日本作为无核武器缔约国，不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务。国际社会将密切关注日方后续行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F15%2F1059986633_0%3A410%3A3072%3A1639_1920x0_80_0_0_d583abd1bbd64e1ba0f3aeaa765754bf.jpg&q=75"></div><p align="center"><em>日媒：日本《国家防卫战略》新设条目写入中俄朝核武动向 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/06/15/1059986633_0:410:3072:1639_1920x0_80_0_0_d583abd1bbd64e1ba0f3aeaa765754bf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日媒：日本《国家防卫战略》新设条目写入中俄朝核武动向 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 日媒：日本《国家防卫战略》新设条目写入中俄朝核武动向
 
@@ -1794,7 +1802,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯总统普京12月11日与美国总统特朗普通电话时，提议俄乌之间进行。换俘于12月15日至16日在白俄罗斯境内进行，成为特别军事行动开始以来双方最大规模的换俘之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074689510_0%3A132%3A1024%3A542_1920x0_80_0_0_7221d9c52684969f0c86f9f2dfca9e2e.jpg&q=75"></div><p align="center"><em>美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一步 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074689510_0%3A132%3A1024%3A542_1920x0_80_0_0_05072955f69f290f63fe0433fdc26b4a.jpg.webp&q=75"></div><p align="center"><em>美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一步 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美总统特使威特科夫称俄乌换俘是朝着最终解决冲突迈出的一小步
 
@@ -1814,7 +1822,7 @@ MIA „Rossiya Segodnya“
 
 据日本驻俄罗斯大使馆介绍，武藤已于17日从俄罗斯离任。新大使宇山秀树18日抵达莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074727787_0%3A14%3A1281%3A526_1920x0_80_0_0_ea35569a20ea6ab2620e7d9076224d0b.jpg&q=75"></div><p align="center"><em>俄外交部：俄罗斯在构建防御体系时考虑日本当前路线 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/12/1074727787_0:14:1281:526_1920x0_80_0_0_ea35569a20ea6ab2620e7d9076224d0b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄罗斯在构建防御体系时考虑日本当前路线 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄外交部：俄罗斯在构建防御体系时考虑日本当前路线
 
@@ -1862,7 +1870,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，俄罗斯一直在通过加强卫星星座和防空系统来弥补其“公认的脆弱点”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074730266_0%3A24%3A1920%3A792_1920x0_80_0_0_0913ec2ab814f73ab14c869ec8c5e583.jpg&q=75"></div><p align="center"><em>俄总参谋长称北约月内可向俄边境集结30万兵力 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/12/1074730266_0:24:1920:792_1920x0_80_0_0_0913ec2ab814f73ab14c869ec8c5e583.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总参谋长称北约月内可向俄边境集结30万兵力 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄总参谋长：北约专家直接参与策划对俄打击
 

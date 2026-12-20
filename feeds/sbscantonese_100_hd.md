@@ -1,797 +1,797 @@
-### SBS 晚間新聞 (2026 年 11 月 25 日)
+### SBS 廣東話新聞 (2026 年 12 月 20 日)
 
-*2026-11-25 19:25*
+*2026-12-20 12:11*
 
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 陪審團一致裁定新州前警員兩項謀殺罪成
-
-*2026-11-25 16:46*
-
-陪審團於周三 (11 月 25 日) 對康登 (Beau Lamarre-Condon) 三項控罪，包括兩項謀殺及一項擅闖私人地方罪作出裁決。 #sbsaudiopodcast #sbscantonese #cantonese
+2026 年 12 月 20 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【醫療體系負荷】報告：精神健康患者於急症室需輪候近24小時
+### 【文化360】《廣州十三行》（三）
 
-*2026-11-25 15:46*
+*2026-12-20 10:00*
 
-最新報告顯示，部份精神健康患者在醫院急症室的輪候時間長近 24 小時。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 水耕栽培與土壤耕種哪種更優勝？
-
-*2026-11-25 14:09*
-
-比較使用水培和土壤耕種的方式，哪種會令植物生長得更快、更健康？ #sbsaudiopodcast #sbscantonese #cantonese
+曾經商船雲集、富商輩出的廣州十三行，隨著鴉片戰爭及對外貿易制度的改變，逐漸走向衰落。1842 年《南京條約》簽訂，清朝開放五口通商，十三行的貿易壟斷制度隨之瓦解。1856 年，十三行商館區更在第二次鴉片戰爭期間被大火焚毀。究竟廣州十三行如何由盛轉衰？昔日富甲一方的行商又有何下場？本集《文化360》，陳玉清將為《廣州十三行》系列作結，回顧這段商貿傳奇如何走向終結。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討
+### 【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益
 
-*2026-11-25 13:10*
+*2026-12-20 09:15*
 
-微軟高層向員工發出最高級別的「紅色警報」(Code Red) ，要求全面檢討系統。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 最新報告揭示一首府城市樓價較雪梨更難負擔
-
-*2026-11-25 11:05*
-
-一份最新報告顯示，澳洲樓價急跌，但借貸成本上升，抵銷樓價下跌帶來的購買力改善，令整體置業負擔能力只錄得輕微改善。 #sbsaudiopodcast #sbscantonese #cantonese
+聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS廣東話新聞 (2026 年 11 月 25 日)
+### 【鮮味十足】香草鮮茄海鮮盛宴
 
-*2026-11-25 10:54*
+*2026-12-20 07:00*
 
-2026 年 11 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【泰式香濃滋味】炆牛肋骨配香椰飯
-
-*2026-11-25 10:21*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「泰式炆牛肋骨配香椰飯」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【黃仁勳值幾多？】一人去留牽動全球股市 創辦人是資產還是風險？
+### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
 
-*2026-11-25 09:41*
+*2026-12-19 10:14*
 
-投資者以真金白銀支持，員工以掌聲和歡呼聲迎接回歸，黃仁勳個人影響力值多少？當企業領袖能夠為公司創造巨大價值，企業對其高度依賴，是否同時構成一種重大風險？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 11 月 25 日)
-
-*2026-11-25 09:30*
-
-2026 年 11 月 25 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### Bonus Practice: #123 Talking about a big night (Med) - 【SBS學英語】重溫 123 集：享受狂歡之夜
+### SBS廣東話新聞 (2026 年 12 月 19 日)
 
-*2026-11-25 07:00*
+*2026-12-19 10:12*
 
-Practise speaking the dialogue from episode #123 Talking about a big night. - 讓我們一同練習上星期在第 123 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English. - #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 長者評估工具未能反映照顧需要 非英語者更受語言障礙
-
-*2026-11-24 21:07*
-
-2025 年 11 月推出的綜合評估工具 (Integrated Assessment Tool, IAT)，至今已逾一年。有前線安老服務員工表示，IAT 令評估流程加快，但標準化問卷未必能全面反映長者的實際照顧需要，非英語長者更要面對語言問題。 #sbsaudiopodcast #sbscantonese #cantonese
+2026 年 12 月 19 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS 晚間新聞 (2026 年 11 月 24 日)
+### SBS晚間新聞 (2026 年 12 月 18 日)
 
-*2026-11-24 19:06*
+*2026-12-18 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 逾七成政客指從政損害精神健康 專家憂影響澳洲民主運作
+### 【AI網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
 
-*2026-11-24 15:12*
+*2026-12-18 16:10*
 
-一項研究顯示，超過七成澳洲各級民選的議員及前議員表示，從政工作損害精神健康，不少曾出現自我傷害，甚至輕生念頭，引起外界關注政界工作環境對民主制度的影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【醫家等你call】服中藥的忌囗
-
-*2026-11-24 13:04*
-
-中醫師陳曙儀在今集【醫家等你Call】談及中醫忌口，回應聽眾來電提問關於皮膚搔癢、消化不良、失眠、月經問題及糖尿病飲食等疑問。 #sbsaudiopodcast #sbscantonese #cantonese
+本地企業及政府部門持續遭受網絡攻擊，導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人網騙與身份盜用的第二波攻勢，將在人工智能下，變得更頻密及危險。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【財長預警經濟更艱難】增長放緩 經濟學家憂衰退風險升溫
+### 【超市網絡危機五天蝕1.8億】食品市場加價風險在所難免？
 
-*2026-11-24 11:42*
+*2026-12-18 14:14*
 
-經濟學家警告，澳洲陷入經濟衰退的風險正在上升。聯邦政府預計，未來兩年經濟增長將低於 2%，失業率會進一步攀升，家庭開支可能持續收縮。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026年11月24日）
-
-*2026-11-24 11:29*
-
-2026 年 11 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS九點半新聞 (2026 年 11 月 24 日)
+### 多州假期實施雙倍扣分 一地改例加強道路安全
 
-*2026-11-24 09:34*
+*2026-12-18 13:13*
 
-2026 年 11 月 24 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【2,337隻樹熊藏身城市附近】科學家揭開神秘族群面紗
-
-*2026-11-24 09:15*
-
-新州紐卡素附近森林，隱藏著 2,337 隻野生樹熊族群。 #sbsaudiopodcast #sbscantonese #cantonese
+聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 氣候峰會無果而終 專家指化石燃料背後涉及龐大利益
+### SBS廣東話新聞 (2026 年 12 月 18 日)
 
-*2026-11-23 19:47*
+*2026-12-18 10:58*
 
-土耳其舉行的氣候峰會延長至星期日 (11 月 22 日) 才閉幕，但仍未能發表共同協議。雖然澳洲主持協調談判，前香港天文台高級科學主任李偉才博士指出，無論由哪個國家主持會議，都難以改變談判陷入僵局的結果。 #sbsaudiopodcast #sbscantonese #cantonese
+2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS 晚間新聞 (2026 年 11 月 23 日)
+### 三工會聯手向澳航施壓 聖誕航班或受影響
 
-*2026-11-23 18:30*
+*2026-12-18 10:58*
+
+部份前往東岸及偏遠地區機場的旅客，行程可能受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 調查反猶太主義及社會凝聚力皇家委員會最終報告出爐
+
+*2026-12-18 10:02*
+
+針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，今日 (12 月 18 日) 提交最終報告與建議。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 09:44*
+
+2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異
+
+*2026-12-17 23:09*
+
+日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS 晚間新聞 (2026 年 12 月 17 日)
+
+*2026-12-17 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 澳華歷史博物館擴建惹爭議 洪門民治黨擔心影響毗鄰廣場
+### 家中應急物資儲備充足嗎？
 
-*2026-11-23 15:30*
+*2026-12-17 15:54*
 
-墨爾本澳華歷史博物館擴建計劃，最近引起華人社區關注。有團體擔心博物館的擴建計劃會影響毗鄰廣場的原有功用。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【職‧夢‧人】不只計算卡路里 營養師Macy陪患者重拾飲食快樂
-
-*2026-11-23 12:23*
-
-在澳洲執業約七年的註冊營養師關蕙芝 (Macy Kwan)，協助客人管理體重、改善飲食，到專注進食失調治療，陪伴患者走出飲食與身材焦慮，重新享受美食帶來的快樂。 #sbsaudiopodcast #sbscantonese #cantonese
+超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【醫療費用高昂】半數澳洲人寧忍痛亦不求醫
+### 【轉工18次】回顧崎嶇職場路 港人工程師Danny：一切自有安排
 
-*2026-11-23 12:16*
+*2026-12-17 15:09*
 
-調查發現，近半受訪者過去一年曾放棄接受某些醫療服務，不少人即使身體不適或感到疼痛，亦選擇不看醫生或牙醫。顯示因負擔不起醫療費用而減少求醫的澳洲人，日益增加。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【總理民望跌谷底】反對黨泰勒首度領先 成總理首選
-
-*2026-11-23 11:50*
-
-最新公布 Newspoll 民意調查顯示，總理艾巴尼斯支持度進一步下滑，淨滿意度跌至歷史新低。聯邦反對黨領袖泰勒首次在「首選總理」民調中，超越艾巴尼斯。 #sbsaudiopodcast #sbscantonese #cantonese
+香港移民墨爾本的退休工程師梁國才 (Danny)，涉獵八個不同行業，先後從事 19 份工作。曾多次無奈轉工，但始終深信「天自有安排」，每當面對失業或待業的困境，總能找到新的出路。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 數學家與人工智能聯手 破解逾百年數學難題
+### 外賣平台收費陷阱 餐飲可比店內原價高兩成
 
-*2026-11-23 11:29*
+*2026-12-17 14:42*
 
-困擾數學界 165 年的世紀難題「黎曼猜想」，可能被人工智能破解。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 11 月 23 日）
-
-*2026-11-23 11:00*
-
-2026 年 11 月 23 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲網上外賣平台年度收入，據報於 2025 年增至 19 億元，估計約 45% 澳洲成年人，過去 12 個月曾使用至少一個網上外賣平台，每張訂單平均消費約 51 元。外賣平台為消費者帶來便利，但可能存在收費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【潮玩科技】睇病問AI暗藏危機 剖析「AI醫生」技術盲點與安全界線
+### 11月失業率微跌至4.8% 全職職位減少逾4萬個
 
-*2026-11-23 09:45*
+*2026-12-17 14:06*
 
-現代人遇到身體不適，不少習慣隨手向人工智能 (AI) 尋求健康諮詢，但盲目依賴可能暗藏危機。本集節目剖析「AI 醫生」背後的技術盲點，包括大型語言模型如何傾向迎合用戶的預設立場、醫療安全護欄為何出現漏洞，以及在私隱保障與安全介入之間如何取得平衡。立即收聽，了解善用 AI 搜集健康資訊的同時，如何釐清安全界線。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 11 月 23 日)
-
-*2026-11-23 09:36*
-
-2026 年 11 月 23 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 西澳拓展往返中國航線 珀斯機場新大樓投入服務
+### 2026年維州VCE學校排名 私校及女校稱霸
 
-*2026-11-23 09:00*
+*2026-12-17 13:16*
 
-西澳州長庫克 (Roger Cook) 本月初，曾到訪中國北京四日，除了積極推廣西澳旅遊業，亦促成開通珀斯往返北京的航線，以及恢復珀斯直航廣州的航班。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【文化360】《促織》(四)
-
-*2026-11-22 10:00*
-
-在蒲松齡《聊齋誌異》的短篇小說《促織》中，主人翁成名因官府徵收蟋蟀而飽受折磨，兒子更因意外陷入昏迷。就在一家人走投無路之際，一隻神奇的小蟋蟀出現，令成名一家獲得賞賜，生活從此改變。看似圓滿的結局，背後卻隱藏著蒲松齡對官場腐敗、上位者荒唐喜好，以及百姓悲慘處境的深刻諷刺。本集《文化360》，陳玉清將為四集《促織》系列畫上句號，探討蒲松齡如何借一隻蟋蟀的命運，反映封建社會的權力不公與百姓的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
+維州 VCE 考試成績已放榜，今年哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS廣東話新聞（2026 年 11 月 22 日）
+### SBS廣東話新聞 (2026 年 12 月 17 日)
 
-*2026-11-22 09:30*
+*2026-12-17 11:11*
 
-2026 年 11 月 22 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【創業搵食GUIDE】職場心理社會危害 打工仔應該如何保護自己？
-
-*2026-11-22 09:15*
-
-工作量過高、職場欺凌、缺乏上司支持，可能構成心理社會危害。僱主應該如何識別及管理相關風險？今集【創業搵食GUIDE】探討。 #sbsaudiopodcast #sbscantonese #cantonese
+2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【鹹香酥脆】簡單版炸雞軟骨
+### Woolworths網購服務恐停運至明年 中東資金入股Santos引發能源安全爭議
 
-*2026-11-22 07:00*
+*2026-12-17 10:31*
 
-鹹酥雞軟骨以雞軟骨加入調味料醃製，再裹上粉漿炸至金黃香脆，外層酥脆，內裡爽口彈牙。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【瀛寰搜奇】明星河馬誤吞冷帽離世 早產曾歷生存考驗
-
-*2026-11-21 23:10*
-
-美國動物園名為 Fiona 的河馬，因誤吞針織冷帽，需接受 24 小時的醫療護理。護理員如何幫助牠面對生死難關？ #sbsaudiopodcast #sbscantonese #cantonese
+Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【西澳地廣人稀】電動車自駕遊可行嗎？
+### 東京車站兩隻山羊返工兩個月「提早退休」 澳洲鐵路工程也請過羊？
 
-*2026-11-21 10:06*
+*2026-12-17 09:56*
 
-西澳地廣人稀、生活節奏極慢，是體驗「慢活」絕佳勝地，但廣闊地域亦為近年興起的電動車自駕遊帶來考驗。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 11 月 21日)
-
-*2026-11-21 09:30*
-
-2026 年 11 月 21 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### What are feral and invasive animals in Australia? - 解「識」澳洲：如何應對野化及入侵動物威脅？
+### SBS九點半新聞 (2026 年 12 月 17 日)
 
-*2026-11-20 21:35*
+*2026-12-17 09:32*
 
-Feral and invasive animal species are causing significant damage to Australia’s environment and threaten the existence of many native wildlife species. In this episode of Australia Explained learn about feral and invasive animal species in Australia and what is being done to control them. - 野化及入侵動物對澳洲自然環境造成嚴重破壞，亦威脅本地野生動物生存。今集將帶大家認識澳洲常見的野化及入侵動物，以及當局如何控制數量，減低對生態環境影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 'Something we build together': How young people are shaping the future of this regional city - 【SBS Examines】Toowoomba年輕人眼中的理想社區：歸屬感如何建立？
-
-*2026-11-20 19:04*
-
-Australians are more pessimistic and more divided, according to the latest social cohesion report by the Scanlon Foundation. But these teenagers are showing how strong local connections help maintain social cohesion in their communities. - 根據 Scanlon Foundation 最新公布社會凝聚力調查報告，澳洲人對未來看法越趨悲觀，社會分歧日益加深。一群 Toowoomba 青少年提出，透過加強社區內的人際聯繫，增進彼此歸屬感，維繫社會凝聚力。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
+2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS晚間新聞 (2026 年 11 月 20 日)
+### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
 
-*2026-11-20 18:30*
+*2026-12-16 22:12*
+
+近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半，套現約 72 億元。為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS晚間新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【黑色星期五攻防戰】「大減價」口號下 商家如何令你花費更多？
+### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve為身為猶太人與太平洋島民身份而驕傲
 
-*2026-11-20 17:59*
+*2026-12-16 16:37*
 
-去年數據顯示，「黑色星期五」(Black Friday) 已超越聖誕節與財年結束 (EOFY) 促銷節，成為澳洲全年銷售額最高的單一促銷節日。促銷節背後，商人如何利用商業心理學及大數據等科技，增加個人購物意欲？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【維州選舉】逾廿位華裔候選人參選 競逐多個關鍵選區
-
-*2026-11-20 17:27*
-
-今年維州議會選舉有超過 20 名華裔候選人參選，更有多個選區出現華人對壘的情況。 #sbsaudiopodcast #sbscantonese #cantonese
+Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷，至今仍揮之不去，但她從猶太教信仰及庫克群島文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
 
 
 ---
-### 反洗黑錢專家棄厚職睇好旅遊業 帶遊客發掘隱世寶藏
+### 聖誕節暗藏危機 一不小心變寵物「受難日」
 
-*2026-11-20 15:40*
+*2026-12-16 15:45*
 
-曾任跨國金融科技獨角獸公司高層的溫文杰 (Eric Wan)，放棄繼續在獨角獸公司的工作，創立本地旅遊平台，他深信在人工智能的影響下，旅遊行業的未來仍然難以取代。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【電玩股波動大難投資？】《GTA 6》開售前股價急跌後反彈
-
-*2026-11-20 15:17*
-
-《GTA 6》預售數字破紀錄，母公司 Take-Two Interactive (TTWO) 股價在發售前夕，一度急跌至近 200 美元，直至發售日才回穩至約 220 美元。面對這類「高波動」遊戲股，投資者如何部署？ #sbsaudiopodcast #sbscantonese #cantonese
+聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 黑色星期五 八大貼士教你免過度消費
+### 【物業全攻略】預製樓能否成為解決澳洲住房問題的新方向？
 
-*2026-11-20 14:39*
+*2026-12-16 14:06*
 
-黑色星期五 (Black Friday) 快到，部份商戶已開始推出折扣。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【應對醫院暴力】新州公立醫院保安將配備隨身攝錄機
-
-*2026-11-20 13:54*
-
-新州所有公立醫院的保安人員，日後將配備隨身攝錄機，協助緩和暴力事件。 #sbsaudiopodcast #sbscantonese #cantonese
+房屋供應不足，一直被視為推高澳洲房價的重要因素之一。澳洲近年逐漸出現更多「預製房屋」(Prefab Homes)，即是將大部份建築工序移至室內受控環境進行，再運往施工現場組裝。這種建屋方式能否加快供應，紓緩住房短缺及高房價問題？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【酸甜開胃】橙汁排骨
+### 燒烤食材哪間超市最低？調查：差距近20元
 
-*2026-11-20 11:00*
+*2026-12-16 13:38*
 
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「橙汁排骨 」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 11 月 20 日)
-
-*2026-11-20 10:59*
-
-2026 年 11 月 20 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 中美俄元首舉行歷史性會談 未正式提及烏克蘭戰事
+### 【派對小食】韓式海鮮韭菜煎餅
 
-*2026-11-20 10:48*
+*2026-12-16 11:46*
 
-美國總統特朗普、中國國家主席習近平及俄羅斯總統普京，在深圳舉行歷史性三方會談，討論核安全、全球能源供應及聯合國改革等議題。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 11 月 20 日)
-
-*2026-11-20 09:33*
-
-2026 年 11 月 20 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS 晚間新聞 (2026 年 11 月 19 日)
+### 全澳建築業缺14萬工人 專家質疑技術移民改革成效
 
-*2026-11-19 18:42*
+*2026-12-16 11:32*
+
+聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### On Top of the World - 【SBS Examines】《Our Pacific》登上世界之巔：首位斐濟出生的珠峰登頂者
+
+*2026-12-16 11:11*
+
+Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 10:53*
+
+2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 澳洲房地產市場一年蒸發約5,000億元
+
+*2026-12-16 10:02*
+
+房地產研究機構 Cotality 最新數據顯示，澳洲房地產市場過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 09:33*
+
+2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### #125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？
+
+*2026-12-16 07:00*
+
+Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 學習日常實用英語，掌握到商店退貨時常用的表達方式，包括如何解釋貨品不適合自己，以及如何查詢退款、換貨或換取購物額。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbslearnenglish
+
+
+---
+### SBS 晚間新聞 (2026 年 12 月 15 日)
+
+*2026-12-15 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 《GTA 6》被列18禁未成年人無份玩？專家拆解法律限制
+### 【醫家等你Call】選用軟毛牙刷較理想？手動電動刷法各有不同
 
-*2026-11-19 16:56*
+*2026-12-15 17:32*
 
-風靡全球的電玩遊戲《GTA 6》列為 R18+ 遊戲，未成年人能否參與引起關注。新州律師陶建文解構相關法規，包括未成年人、家長等法律責任。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】日本政府出手應對顧客欺凌
-
-*2026-11-19 16:56*
-
-日本厚生勞動省調查發現，約一成受訪員工過去三年曾遇到顧客騷擾。而最新企業調查顯示，過去一年有 15.3% 企業曾受影響，零售業比例更接近 30%。 #sbsaudiopodcast #sbscantonese #cantonese
+牙刷種類繁多，刷毛有軟硬之分，刷頭亦有大小選擇。近年電動牙刷成為不少人的日常用品，應該如何選擇？雪梨牙醫尹元晧醫生 (Dr Y.H. Wan) 在【醫家等你Call】表示，選擇牙刷最重要使用軟毛刷頭，避免長期使用中毛或硬毛牙刷，以免日積月累磨損牙肉及牙根位置。至於刷毛長短及平頭或波浪形設計分別不大，正確刷牙方法反而更重要。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【誰之責？】少年「攀爬火車」出事 律師解構刑責及索償風險
+### 【網絡安全股急升】AI的隱藏代價 企業加碼保安誰是贏家？
 
-*2026-11-19 14:41*
+*2026-12-15 17:03*
 
-一名少年於雪梨海港大橋，被指進行「攀爬火車」，從行駛中的列車外側墮軌重傷，事件再次引起外界關注青少年在公共交通工具上，進行危險特技的問題。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 失業率創五年新高 再有連鎖服裝品牌進入自願託管
-
-*2026-11-19 14:09*
-
-統計局數據顯示，10 月份失業率升至五年新高。再有知名品牌進入自願託管。 #sbsaudiopodcast #sbscantonese #cantonese
+全球接連發生網絡攻擊，企業用 AI 省下的人力成本，會否被新增的網絡保安開支抵銷？網絡安全股急升後，股價又反映多少未來增長？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 旅遊旺季將至 拆解旅遊騙案手法
+### 聖誕烘焙背後故事 達爾文港媽尋找生活新方向
 
-*2026-11-19 13:52*
+*2026-12-15 16:30*
 
-年底將是旅遊旺季， 消費者要留意從規劃行程開始，便有遇上騙徒的風險。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 11 月 19 日)
-
-*2026-11-19 11:21*
-
-2026 年 11 月 19 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。 #sbsaudiopodcast #cantonese #sbscantonese
 
 
 ---
-### 經地產代理租屋 遇租務糾紛機會或高兩倍？
+### 全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫
 
-*2026-11-19 11:09*
+*2026-12-15 14:15*
 
-最新住屋研究顯示，全國約三份一私人物業租客，曾遭遇維修延誤問題。而透過地產代理租屋，遇上各類租務糾紛的機會，較直接與業主簽約高出逾兩倍。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲首辦「試瞓」棺材活動 參加者反思生命意義
-
-*2026-11-19 10:46*
-
-一次接近死亡的體驗，可讓人想活得更好？ #sbsaudiopodcast #sbscantonese #cantonese
+最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 黃仁勳復出遭拒 NVIDIA強勁業績能否穩住投資者信心？
+### 反對黨促簡化建築規範 專家憂能源及無障礙標準倒退
 
-*2026-11-19 09:45*
+*2026-12-15 12:51*
 
-美國晶片巨頭 NVIDIA 最新季度業績勝預期，創辦人黃仁勳復出受阻，管理層風波持續，強勁業績能否穩住投資者信心？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 11 月 19 日)
-
-*2026-11-19 09:37*
-
-2026 年 11 月 19 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲房屋供應不足，樓價及租金持續高企，聯邦政府正研究簡化建築規範，降低建屋成本，加快增加房屋供應。反對黨兩黨聯盟提出更大幅度改革，建議將現時超過 2,000 頁的建築規範，大幅縮減至 80、90 頁，引起外界關注會否影響住宅質素。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS晚間新聞 (2026 年 11 月 18 日)
+### AI衝擊加上高息環境 澳洲就業市場受壓
 
-*2026-11-18 18:35*
+*2026-12-15 12:50*
+
+人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【澳洲人海外求助】被捕個案泰國最多 中國91宗排第二
+
+*2026-12-15 11:20*
+
+聯邦外交部最新公布領事服務報告顯示，國民在海外尋求澳洲領事協助的個案有所增加，其中泰國錄得最多求助個案，意大利有最多澳洲人報失或報稱護照被盜。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2026 年 12 月 15 日）
+
+*2026-12-15 11:03*
+
+2026 年 12 月 15 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【110歲陳婆婆】細說來澳往事、分享養生之道 兒子：從未見過她發怒
+
+*2026-12-15 09:34*
+
+陳婆婆 60 多歲時來澳照顧兒孫，如今已有 6 名孫輩、3 名曾孫。上星期 110 歲生日，在墨爾本護老院接受 SBS 廣東話訪問，談起昔日在香港大埔的魚欄、妹妹寄來的練拳錄影帶、在澳生活點滴，也說起自己的生日願望。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 15 日)
+
+*2026-12-15 09:33*
+
+2026 年 12 月 15 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 塔州大學收生不足 校園部份土地將改作其他用途
+
+*2026-12-15 08:30*
+
+塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS 晚間新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 18:33*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 鄰近工程施工期間物業現裂縫？專家教怎樣保障自己
+### 【禮品卡騙案】警方警告疑針對華人社區 雪梨八旬長者損失二千元
 
-*2026-11-18 17:02*
+*2026-12-14 18:22*
 
-不少住宅區都有新建築工程，包括隔鄰拆屋重建、附近興建多層住宅等，施工安全與居民息息相關。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 黑客散布惡意代碼 多個知名網站受影響
-
-*2026-11-18 15:01*
-
-多間知名機構網站被植入惡意程式碼，包括 Zoom、CNN、Salesforce、Ikea 等。 #sbsaudiopodcast #sbscantonese #cantonese
+雪梨一名 80 多歲華裔長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。警方懷疑，近期發生多宗禮品卡騙案，是以華人社區為目標。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 研究：租屋途徑影響租客居住體驗
+### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
 
-*2026-11-18 13:47*
+*2026-12-14 17:19*
 
-有研究發現，租客透過業主，或地產代理租屋，租住體驗可能有明顯差異。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 四方安全對話同意深化關係 艾巴尼斯否認合作針對特定國家
-
-*2026-11-18 12:29*
-
-艾巴尼斯否認四國合作是針對任何國家，強調目標是維護區內和平安全及自身主權。 #sbsaudiopodcast #sbscantonese #cantonese
+雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS廣東話新聞 (2026 年 11 月 18 日)
+### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
 
-*2026-11-18 12:20*
+*2026-12-14 16:18*
 
-2026 年 11 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【光影會客室】食材變藝術 丘洋以陶藝呈現奇幻蔬果世界
-
-*2026-11-18 10:21*
-
-走進陶瓷藝術家丘洋 (Yang Qiu) 繽紛奇幻的蔬果世界，了解她如何從日常蔬果中發掘美感，透過陶瓷創作賦予平凡事物獨特個性，展現對生活的想像與熱愛。 #sbsaudiopodcast #sbscantonese #cantonese
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS九點半新聞 (2026 年 11 月 18 日)
+### 【宏福苑大火一周年】在澳遺屬創傷未平：賠償換不回至親
 
-*2026-11-18 09:44*
+*2026-12-14 15:27*
 
-2026 年 11 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【市場分析】科技股估值高企 澳洲銀行股仍具吸引力？
-
-*2026-11-18 09:30*
-
-備受市場追捧的 AI 科技股，以及擁有相對穩定盈利及派息表現的澳洲銀行股，股價是否已反映企業未來的增長潛力？ #sbsaudiopodcast #sbscantonese #cantonese
+香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### #123 Talking about a big night (Med) - 【SBS學英語】第 123 集：分享難忘一夜
+### Woolworths遭網絡攻擊 聖誕前多州貨架缺貨
 
-*2026-11-18 07:00*
+*2026-12-14 11:42*
 
-Learn everyday English for talking about a big night out, sharing or responding to gossip, and describing something that may have happened. - 學習日常英語，掌握如何描述狂歡夜生活、分享或回應八卦。 Keep practising the phrases from this episode and test what you’ve learned with our quiz here. #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的測驗，測試你的學習成果。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 免費睇醫生更容易？Medicare全額報銷比率升至83.6%
-
-*2026-11-17 19:45*
-
-目前全澳已有逾 4,000 間全科診所，全面採用「碌卡」收費模式，讓更多澳洲人可以免費求診。 #sbsaudiopodcast #sbscantonese #cantonese
+受網絡攻擊影響，供應鏈受阻。澳洲多間超級市場上周貨架空空如也，部份商品供應短缺，消費者未能買到所需貨品。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS 晚間新聞 (2026 年 11 月 17 日)
+### SBS廣東話新聞（2026 年 12 月 14 日）
 
-*2026-11-17 19:02*
+*2026-12-14 11:15*
+
+2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
+
+*2026-12-14 11:02*
+
+澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 研究首揭澳洲蜱蟲肉類過敏症高危區
+
+*2026-12-14 10:59*
+
+一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰
+
+*2026-12-14 09:45*
+
+2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 14 日)
+
+*2026-12-14 09:31*
+
+2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【文化360】《廣州十三行》（二）
+
+*2026-12-13 10:00*
+
+清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2026 年 12 月 13 日）
+
+*2026-12-13 09:41*
+
+2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【創業搵食GUIDE】如何安全參與公司聖誕派對？打工仔必知注意事項
+
+*2026-12-13 09:15*
+
+公司聖誕派對結束後，同事私下繼續聚會，期間如果發生意外，僱主仍然需要負責嗎？今集【創業搵食GUIDE】探討非正式聚會涉及的職場責任，以及員工應注意的事項。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【特色蛋糕】清香豆腐芝士蛋糕
+
+*2026-12-13 07:00*
+
+清香豆腐芝士蛋糕將豆腐融入芝士蛋糕之中，結合芝士的香濃與豆腐的淡淡豆香，口感綿密細滑，味道清新。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2026 年 12 月 12 日）
+
+*2026-12-12 10:23*
+
+2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
+
+
+---
+### SBS晚間新聞 (2026 年 12 月 11 日)
+
+*2026-12-11 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【醫家等你Call】更年期不只停經？你要知道的身體變化
+### After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
 
-*2026-11-17 15:42*
+*2026-12-11 17:41*
 
-女性踏入更年期，身體和情緒可能出現不同變化，更年期有哪些症狀？有甚麼方法可以紓緩不適？今集【醫家等你Call】請來內分泌科醫生李家驊，講解女性更年期的相關資訊。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 維州語言學校明年於西區增設廣東話班
-
-*2026-11-17 12:01*
-
-維州語言學校 (VSL) 宣布 2027 年在墨爾本西區增設廣東話課程。 #sbsaudiopodcast #sbscantonese #cantonese
+From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
 
 
 ---
-### 【東盟峰會】澳菲加強合作 艾巴尼斯「炸雞外交」惹熱議
+### 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
 
-*2026-11-17 11:48*
+*2026-12-11 15:54*
 
-東盟峰會一連三日在菲律賓舉行，期間澳、菲簽署防務協議，艾巴尼斯宣布當地連鎖快餐品牌將進軍澳洲，但他為品牌宣傳引起熱議。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 11 月 17 日）
-
-*2026-11-17 11:00*
-
-2026 年 11 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【32.1歲初為人母】全澳去年近30萬嬰兒出生 遲婚少生成趨勢？
+### 【淨零排放犧牲更平電費】環保代價應由誰支付？
 
-*2026-11-17 09:45*
+*2026-12-11 15:34*
 
-全澳去年出生人數回升 2.6% 至近 30 萬人，但生育率仍徘徊在 1.50 的歷史低位。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 11 月 17 日)
-
-*2026-11-17 09:30*
-
-2026 年 11 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS晚間新聞 (2026 年 11 月 16 日)
+### 政府大削NDIS及基建工程 冀四年慳132億元
 
-*2026-11-16 18:45*
+*2026-12-11 13:34*
+
+聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？
+
+*2026-12-11 12:26*
+
+被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Koorie Krismas以原住民文化特色迎接聖誕
+
+*2026-12-11 12:16*
+
+除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
+
+*2026-12-11 12:14*
+
+兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 11 日)
+
+*2026-12-11 11:07*
+
+2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
+
+*2026-12-11 10:08*
+
+有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
+
+*2026-12-11 10:00*
+
+一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 11 日)
+
+*2026-12-11 09:33*
+
+2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS 晚間新聞 (2026 年 12 月 10 日)
+
+*2026-12-10 18:35*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 統計局公布樓市歷史數據 全澳15年升逾兩倍
+### 新一輪熱浪將至 新州火災風險上升
 
-*2026-11-16 17:40*
+*2026-12-10 18:12*
 
-全澳有數十個住宅區獨立屋價格中位數，過去 15 年升幅超過兩倍，有地區升幅更超過四倍。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 港產攝影師奪國家級獎項 作品談父女距離獲跨文化認可
-
-*2026-11-16 15:15*
-
-一場在雪地上捕捉女兒背影的照片，令港產攝影師曾繁基奪得國家肖像美術館年度「大眾票選獎」，他認為相片獲大眾認可，比任何大獎更珍貴。 #sbsaudiopodcast #sbscantonese #cantonese
+新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【美國航空大癱瘓】特朗普促國會盡快撥款 全面更新航空管制系統
+### 【維州選舉】三位華人當選州議員 悉數代表自由黨
 
-*2026-11-16 11:14*
+*2026-12-10 17:24*
 
-日前美國航空交通管制中心出現通訊故障，聯邦航空管理局 (FAA) 下令全國所有離境航班暫停起飛，逾兩萬班航班受影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 11 月 16 日）
-
-*2026-11-16 11:00*
-
-2026 年 11 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【最新打卡地點】南澳小鎮出現巨型「烏蠅拍」？
+### 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
 
-*2026-11-16 10:08*
+*2026-12-10 12:56*
 
-澳洲巨型地標 “Big Things" 最近添加新成員：巨型蒼蠅拍。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【潮玩科技】澳洲AI主動出擊反詐騙 人工智能代理如何逆襲詐騙集團
-
-*2026-11-16 09:45*
-
-雪梨麥覺理大學 (Macquarie University) 澳洲新創公司 Apate.ai 正利用人工智能代理技術主動反擊詐騙。這項自 2024 年成立以來投入應用的技術，已與詐騙者進行 250 萬次對話，消耗詐騙者相當於 17 年時間，收集銀行帳戶、加密貨幣錢包等情報。今集探討 AI 反詐騙機制運作原理，如何結合執法部門與電訊機構，提升防詐成效。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS九點半新聞 (2026 年 11 月 16 日)
+### 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
 
-*2026-11-16 09:30*
+*2026-12-10 12:24*
 
-2026 年 11 月 16 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【文化360】《促織》(三)
-
-*2026-11-15 10:00*
-
-蒲松齡《聊齋誌異》的短篇小說《促織》中，主人翁成名好不容易找到一隻上等蟋蟀，卻被兒子意外弄死。就在全家陷入絕望之際，一隻體型細小、外表不起眼的蟋蟀突然出現。這隻小蟋蟀究竟有何來歷？牠能否幫助成名完成官府的要求，扭轉一家人命運？本集《文化360》，陳玉清將繼續講述《促織》的故事。 #sbsaudiopodcast #sbscantonese #cantonese
+財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS廣東話新聞（2026 年 11 月 15 日）
+### 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
 
-*2026-11-15 09:45*
+*2026-12-10 11:12*
 
-2026 年 11 月 15 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【創業搵食GUIDE】認識澳洲《現代奴役法》企業如何保障勞工？
-
-*2026-11-15 09:15*
-
-澳洲原來也設有《現代奴役法》，要求符合條件的企業披露相關風險。究竟法律涵蓋邊啲情況？今集【創業搵食GUIDE】帶大家了解。 #sbsaudiopodcast #sbscantonese #cantonese
+2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand
 
 
 ---
-### 【清新細膩滋味】翡翠魚羹
+### SBS廣東話新聞 (2026 年 12 月 10 日)
 
-*2026-11-15 07:00*
+*2026-12-10 10:56*
 
-翡翠魚羹以鮮嫩魚肉配搭翠綠蔬菜烹調，湯羹質感細滑，魚肉鮮甜，蔬菜清香，口感豐富又不失清新。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 11 月 14 日)
-
-*2026-11-14 11:46*
-
-2026 年 11 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。
+2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### Reports of child abuse have risen, but most of us still underestimate the problem - 【SBS Examines】澳洲虐兒舉報個案增加 研究指公眾低估問題嚴重性
+### 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
 
-*2026-11-14 00:15*
+*2026-12-10 10:10*
 
-Two in three adults think children make up stories about being abused, or are uncertain whether to believe children when they disclose abuse, according to research by the Australian Childhood Foundation. - 澳洲兒童基金會 (Australian Childhood Foundation) 研究指出，三份二成年人認為兒童可能編造受虐經歷，或在兒童透露自己遭受虐待時，不確定是否應該相信他們。 #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
+澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS晚間新聞 (2026 年 11 月 13 日)
+### 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
 
-*2026-11-13 18:30*
+*2026-12-10 10:00*
+
+加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
+
+*2026-12-10 09:46*
+
+美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 10 日)
+
+*2026-12-10 09:30*
+
+2026 年 12 月 10 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS 晚間新聞 (2026 年 12 月 9 日)
+
+*2026-12-09 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【黑松露｜藍魔蝦｜鯨魚站】西澳旅行社老闆公開私藏秘境
+### 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
 
-*2026-11-13 17:06*
+*2026-12-09 15:07*
 
-到西澳自駕遊，除了瑪格麗特河 (Margaret River) 和巴瑟爾頓 (Busselton) 等熱門景點外，還有許多隱世好去處。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【有無轉機？】 David Jones進入託管後銷情反升
-
-*2026-11-13 15:59*
-
-擁有近兩百年歷史的澳洲老牌百貨公司 David Jones，近日正式進入自願託管程序後，全澳 38 間門市及網店報稱錄得破紀錄的客流量與銷售額，這趨勢是否有望成為公司最後救命草？ #sbsaudiopodcast #sbscantonese #cantonese
+聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 臨時畢業生簽證副申請人收緊 多數不能後加
+### 黑斑、雀斑點樣去？拆解美白護膚迷思
 
-*2026-11-13 15:42*
+*2026-12-09 12:00*
 
-政府收緊臨時畢業生簽證 485的副申請人申請資格。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 今年首九個月逾60港人獲庇護簽證 申請人親述經歷
-
-*2026-11-13 15:00*
-
-內政部最新公布數據顯示，9 月份有 18 名香港申請人獲批庇護簽證，當月獲批率達 66.67%。而今年截至 9 月底，累計至少有 60 名港人獲批，或創歷年新高。 #sbsaudiopodcast #sbscantonese #cantonese
+臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【香港到美國】白石千回顧經典作品 由演員走向世界
+### 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
 
-*2026-11-13 11:50*
+*2026-12-09 11:43*
 
-由香港到美國，再回到香港，白石千的演藝路不斷轉換方向。 #sbsaudiopodcast #sbscantonese #cantonese
+前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 少年疑「攀爬火車」墮軌命危 社交媒體助長危險挑戰？
+### 【派對小食之選】越式炸春卷
 
-*2026-11-13 11:39*
+*2026-12-09 11:12*
 
-17 歲少年於雪梨海港大橋 (Sydney Harbour Bridge)，從行駛中的列車外側墮軌；頭部、胸部及骨盆多處受傷，情況危殆。警方初步調查認為，少年當時可能正進行俗稱「攀爬火車」(upper riding) 的危險活動。 #sbsaudiopodcast #sbscantonese #cantonese
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 9 日)
+
+*2026-12-09 11:02*
+
+2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
+
+*2026-12-09 10:16*
+
+超市巨頭 Woolworths 繼上周五發生客戶資料外洩事件後，再次受網絡攻擊，導致 Woolworths 及 Big W 網上購物和獎勵計劃服務暫停。另外，澳洲郵政證實發生客戶資料外洩事件。接連出現網絡安全事故，市民應如何保障個人資料？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 一夜限定 粵語流行金曲爵士新演繹
+
+*2026-12-09 10:00*
+
+這場音樂會不單是一次懷舊之旅，更希望透過不同音樂文化的融合，連結身處海外的港人，讓觀眾重新思考爵士樂與香港文化之間的共通之處，並在熟悉旋律中，重新建構記憶，思考昔日回憶如何在今天賦予新意義。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 9 日)
+
+*2026-12-09 09:38*
+
+2026 年 12 月 9 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
+
+*2026-12-09 09:00*
+
+儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
+
+*2026-12-09 07:00*
+
+Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese

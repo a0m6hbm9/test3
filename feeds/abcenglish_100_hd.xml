@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T04:37:18+00:00</updated>
+  <updated>2026-12-20T06:36:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,122 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566</id>
+    <title>Aussie Paro outclassed by home favourite in world title bout</title>
+    <updated>2026-12-20T06:36:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566"/>
+    <summary>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.</summary>
+    <category term="Boxing"/>
+    <category term="Sport"/>
+    <published>2026-12-20T06:36:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550</id>
+    <title>Pacific Highway closed as crews clear toxic hazard after truck rollover</title>
+    <updated>2026-12-20T06:18:11+00:00</updated>
+    <author>
+      <name>Marina Trajkovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550"/>
+    <summary>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Disasters and Hazards"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-20T06:18:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440</id>
+    <title>Miscommunication led to grandmother's hospital morphine overdose, inquest finds</title>
+    <updated>2026-12-20T06:04:32+00:00</updated>
+    <author>
+      <name>Joshua McIntosh and Emma Johnson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440"/>
+    <summary>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.</summary>
+    <category term="Courts"/>
+    <category term="Healthcare Facilities"/>
+    <published>2026-12-20T06:04:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286</id>
+    <title>'A lot of healing to go' as hundreds paddle out for shark attack victim</title>
+    <updated>2026-12-20T05:41:25+00:00</updated>
+    <author>
+      <name>Isla Evans</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286"/>
+    <summary>The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.</summary>
+    <category term="Shark Attacks"/>
+    <category term="Community and Cultural Events"/>
+    <category term="Funerals and Memorial Services"/>
+    <category term="Surfing"/>
+    <published>2026-12-20T05:41:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634</id>
+    <title>Warning to stay indoors as toxic smoke billows from Irymple industrial fire</title>
+    <updated>2026-12-20T05:36:17+00:00</updated>
+    <author>
+      <name>Lua Ikenasio</name>
+    </author>
+    <content type="html"><![CDATA[<p>The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634"/>
+    <summary>The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.</summary>
+    <category term="Industrial Fires"/>
+    <published>2026-12-20T05:36:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</id>
+    <title>Australia's Home Affairs hit by cyber attack affecting online services</title>
+    <updated>2026-12-20T04:59:12+00:00</updated>
+    <author>
+      <name>Rachel Carbonell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The department's website says it is "responding to a cyber incident affecting a limited number of non-core online services".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"/>
+    <summary>The department's website says it is "responding to a cyber incident affecting a limited number of non-core online services".</summary>
+    <category term="Cyber Security"/>
+    <published>2026-12-20T04:59:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092</id>
+    <title>Jewish leader challenges Coalition over opposition to hate speech laws</title>
+    <updated>2026-12-20T04:46:36+00:00</updated>
+    <author>
+      <name>Holly Tregenza</name>
+    </author>
+    <content type="html"><![CDATA[<p>The federal government says it is open to reviving the legislation, but only with support from the federal opposition.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092"/>
+    <summary>The federal government says it is open to reviving the legislation, but only with support from the federal opposition.</summary>
+    <category term="Laws"/>
+    <category term="Information and Communication"/>
+    <category term="Federal Government"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-20T04:46:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480</id>
+    <title>Australian astronaut 'deeply disappointed' after failed space flight bid</title>
+    <updated>2026-12-20T04:45:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480"/>
+    <summary>Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".</summary>
+    <category term="Space Exploration"/>
+    <published>2026-12-20T04:45:45+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/couple-80s-double-fatal-rollover-crash-buckland-tasmania/107521526</id>
     <title>Elderly pair dead after rollover crash in rural Tasmania</title>
@@ -68,6 +184,9 @@
     <id>https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250</id>
     <title>Flights cancelled as QantasLink pilots begin week of industrial action</title>
     <updated>2026-12-20T02:09:19+00:00</updated>
+    <author>
+      <name>Evan Young</name>
+    </author>
     <content type="html"><![CDATA[<p>QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250"/>
@@ -164,7 +283,7 @@
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530</id>
     <title>Roger Cook eyes rare fourth Labor term despite 'toughest' year in office</title>
-    <updated>2026-12-20T04:00:07.890309+00:00</updated>
+    <updated>2026-12-20T00:15:20+00:00</updated>
     <author>
       <name>Courtney Withers</name>
     </author>
@@ -179,15 +298,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090</id>
-    <title>Live: Starc sent for scans, Carey's injury confirmed as Black Caps build lead</title>
-    <updated>2026-12-20T04:43:27.084567+00:00</updated>
+    <title>Live: Boland strikes after tea to keep Aussies in hunt amid injury carnage</title>
+    <updated>2026-12-20T00:08:01+00:00</updated>
     <author>
       <name>Chris De Silva and Dean Bilton</name>
     </author>
-    <content type="html"><![CDATA[<p>Mitchell Starc has been sent for scans on a hamstring complaint, while Alex Carey's finger injury has been confirmed as New Zealand pushes towards a big lead in Adelaide. Follow live.
+    <content type="html"><![CDATA[<p>Scott Boland adds a third wicket immediately after the tea break on day four as Australia fights on despite losing both Alex Carey and Mitchell Starc to injury. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"/>
-    <summary>Mitchell Starc has been sent for scans on a hamstring complaint, while Alex Carey's finger injury has been confirmed as New Zealand pushes towards a big lead in Adelaide. Follow live.</summary>
+    <summary>Scott Boland adds a third wicket immediately after the tea break on day four as Australia fights on despite losing both Alex Carey and Mitchell Starc to injury. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-20T00:08:01+00:00</published>
@@ -249,131 +368,5 @@
     <category term="Sport"/>
     <category term="Cricket"/>
     <published>2026-12-19T23:28:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200</id>
-    <title>NSW rolls out vape recycling plan as battery fires plague rubbish trucks</title>
-    <updated>2026-12-19T23:12:39+00:00</updated>
-    <author>
-      <name>Jessica Kidd</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"/>
-    <summary>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.</summary>
-    <category term="Vaping"/>
-    <category term="State and Territory Government"/>
-    <category term="Fires"/>
-    <category term="Batteries"/>
-    <published>2026-12-19T23:12:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864</id>
-    <title>Restaurant removes images after backlash over AI-altering of woman's ethnicity</title>
-    <updated>2026-12-19T23:05:35+00:00</updated>
-    <author>
-      <name>Madeleine Rojahn</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"/>
-    <summary>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.</summary>
-    <category term="AI"/>
-    <category term="Social Media"/>
-    <category term="Hospitality Industry"/>
-    <published>2026-12-19T23:05:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092</id>
-    <title>When Christmas means spreading love and joy to those who need it most</title>
-    <updated>2026-12-19T23:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092"/>
-    <summary>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.</summary>
-    <category term="Family and Relationships"/>
-    <category term="Human Interest"/>
-    <published>2026-12-19T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904</id>
-    <title>An 11yo boy's quick thinking saved his dad's life</title>
-    <updated>2026-12-20T04:00:07.890309+00:00</updated>
-    <author>
-      <name>Ava Timms</name>
-    </author>
-    <content type="html"><![CDATA[<p>Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904"/>
-    <summary>Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.</summary>
-    <category term="Human Interest"/>
-    <published>2026-12-19T22:56:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252</id>
-    <title>Bishop urges compassion after fence installed around historic NT cathedral</title>
-    <updated>2026-12-19T22:41:43+00:00</updated>
-    <author>
-      <name>Matt Garrick</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252"/>
-    <summary>The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.</summary>
-    <category term="Churches"/>
-    <category term="Fences"/>
-    <category term="Antisocial Behaviour"/>
-    <category term="Local Government"/>
-    <category term="State and Territory Government"/>
-    <category term="NT CLP"/>
-    <category term="Substance Abuse"/>
-    <category term="Police"/>
-    <category term="Homelessness"/>
-    <published>2026-12-19T22:41:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550</id>
-    <title>Experts warn of privacy concerns with AI toys targeted at children</title>
-    <updated>2026-12-19T22:35:21+00:00</updated>
-    <author>
-      <name>Gavin McGrath and Kristofor Lawson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550"/>
-    <summary>A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.</summary>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <category term="Retail Industry"/>
-    <category term="Chatbots"/>
-    <published>2026-12-19T22:35:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434</id>
-    <title>Baby's death sparks call for better maternity ward support for mothers</title>
-    <updated>2026-12-19T22:32:27+00:00</updated>
-    <author>
-      <name>Grace Atta</name>
-    </author>
-    <content type="html"><![CDATA[<p>Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434"/>
-    <summary>Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.</summary>
-    <category term="Women's Health"/>
-    <category term="Health Policy"/>
-    <category term="Public Health"/>
-    <published>2026-12-19T22:32:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944</id>
-    <title>US to sell nearly $US7 billion worth of weapons to Israel</title>
-    <updated>2026-12-19T22:16:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"/>
-    <summary>The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-19T22:16:42+00:00</published>
   </entry>
 </feed>

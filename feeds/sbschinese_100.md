@@ -10,7 +10,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 2 hrs ago, 2:05 pm
+Updated 3 hrs ago, 2:05 pm
 
 Presented by Aaron Wan
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 3 hrs ago, 12:58 pm
+Updated 5 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 
@@ -1656,7 +1656,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F5b07dac%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7399x4162%2B0%2B231%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd4%252Fbe%252Fdb393d4c4c5d81165200fce1d1fb%252F20250708177896157966-original.jpg%26imwidth%3D1280&q=75"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75"></div><p align="center"><em>China Visa Free</em></p>
 
 澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
 
