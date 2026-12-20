@@ -1,3 +1,115 @@
+### MPS查万挠4娱乐场所 1家无牌经营遭取缔
+
+*2026-12-20 03:09｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa43bf4367648741c35b7f22ffa7ebbdd.jpg&q=75" alt="MPS查万挠4娱乐场所 1家无牌经营遭取缔"></div><p align="center"><em>MPS查万挠4娱乐场所 1家无牌经营遭取缔</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818f5a26b0c094e2b1a60b7bd89434b7.jpg&q=75"></div>
+
+（莎阿南20日讯）士拉央市议会（MPS）持续加强执法与监督行动，确保辖区内娱乐场所及商业活动遵守相关条例与法律规定。
+
+士拉央市议会在脸书发文指出，当局于本月18日在万挠一带展开联合执法行动，共派出15名执法人员，检查范围涵盖马当巴加、李金狮村、万挠市中心及M Residence 2住宅区一带。
+
+“执法人员检查后发现，其中3家娱乐场所持有市议会发出的营业执照，另有1家场所则没有营业执照。”
+
+当局也援引1995年娱乐和娱乐场所法令第6（1）条文，展开充公行动。
+
+市议会表示，这项行动体现当局加强监督与执法的决心，确保所有场所业者依法、有序经营，并遵守现行法律规定。
+
+当局将持续加强执法力度，营造受监管、安全及和谐的商业环境，以保障社区福祉。
+
+士拉央市会取缔非法摆摊 充公65件摊贩用具
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff9a8b3faf7116c0e32b5d8563f38b9ba.jpg&q=75" alt="士拉央市会取缔非法摆摊 充公65件摊贩用具"></div>
+
+强化公共交通接驳 鹅唛3大车站将完善步行系统
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1cf365df4cbef82292aa89a395221f8e.jpg&q=75" alt="强化公共交通接驳 鹅唛3大车站将完善步行系统"></div>
+
+鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5e83f15a73b494d2e9da1086e17640c2.jpg&q=75" alt="鹅唛9哩发生土崩及泥浆水 士拉央市会开罚业者"></div>
+
+乌雪士拉央市会联手取缔非法垃圾 违例者接罚单及限14天整改
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0b75c6e11a0adb22a3b76822f33c1667.jpg&q=75" alt="乌雪士拉央市会联手取缔非法垃圾 违例者接罚单及限14天整改"></div>
+
+標籤：MPS、娱乐场所、执法
+
+
+---
+### 孕妇染风疹可致胎儿缺陷 医生吁密切接触者尽早检查
+
+*2026-12-20 03:03｜Anna Farina Abdul Rauf*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Faa5281a6f3f7e84224f60bae35cd9ef3.jpg&q=75" alt="孕妇染风疹可致胎儿缺陷 医生吁密切接触者尽早检查"></div><p align="center"><em>孕妇染风疹可致胎儿缺陷 医生吁密切接触者尽早检查</em></p>
+
+（莎阿南20日讯）孕妇感染 风疹 后，即使仅出现轻微症状，也可能对胎儿造成严重影响，甚至导致婴儿出生时患有永久性缺陷。
+
+根据世界卫生组织（WHO）资料，孕妇若在怀孕初期，尤其是第一孕期感染风疹，病毒传染给胎儿的风险可高达90%。
+
+管理与科学大学（MSU）医疗中心家庭医学专科医生周雪莹（译音）指出，风疹病毒可能影响胎儿的生长与发育，同时增加早产、流产及胎死腹中的风险。
+
+“其中最令人担忧的是先天性风疹综合征（CRS），可能对婴儿的一生造成深远影响。受感染的婴儿可能出现视力障碍、听力受损、心脏缺损及智力障碍，生长与发育也可能受到影响。”
+
+她接受《雪兰莪媒体》时事访谈节目访问时指出，孕妇若被列为风疹患者的密切接触者，应立即接受检查，不应等到出现症状才求医。
+
+她说，若证实感染，患者将转介至妇产科专科医生，以进一步监测胎儿的发育情况。
+
+“专科医生将持续追踪胎儿的生长情况，并进行相关检查，以确认是否出现先天性缺陷。即使检查未发现异常，孕妇仍须持续接受监测直至分娩，因为胎儿依然面对胎死腹中或早产的风险。”
+
+另一方面，她指出，随着马来西亚从儿童时期便推行免疫接种计划，先天性风疹综合征病例在她的临床工作中已越来越少见。
+
+不过，她提醒，错过接种疫苗机会、体内缺乏风疹免疫力的女性，仍面对感染及相关并发症的风险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F29ed9730ec54e164dd93f180a1112356.webp&q=75" alt="泰国购物中心爆枪击案 孕妇中弹身亡男童受伤"></div><p align="center"><em>泰国购物中心爆枪击案 孕妇中弹身亡男童受伤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F30767deccc323ce363d069df57f39609.jpg&q=75" alt="人资部两修正法案呈国会一读 涵盖跨境工作及产后福利"></div><p align="center"><em>人资部两修正法案呈国会一读 涵盖跨境工作及产后福利</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F001f6b1b05ec5c7119e28427b570895d.jpg&q=75" alt="怀疑孕妇偷窃要求露腹自证清白 莲花超市致歉全面调查事件"></div><p align="center"><em>怀疑孕妇偷窃要求露腹自证清白 莲花超市致歉全面调查事件</em></p>
+
+標籤：孕妇、风疹、胎儿、婴儿、缺陷
+
+
+---
+### 泰国蚊症逾4.1万宗夺56命 政府吁加强防范
+
+*2026-12-20 02:50｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2Fceb349e202e3630909d5d97e01af9da4.jpg&q=75" alt="泰国蚊症逾4.1万宗夺56命 政府吁加强防范"></div><p align="center"><em>泰国蚊症逾4.1万宗夺56命 政府吁加强防范</em></p>
+
+（曼谷20日讯）泰国今年累计通报4万1515宗骨痛热症病例，造成56人死亡，随着南部、中部及曼谷等多个地区的病例持续增加，泰国政府呼吁民众提高警惕，加强防范，以遏制疫情扩散。
+
+泰国总理府副发言人普洛伊塔莱指出，泰国目前每周平均新增约1300宗病例，当局担心即将到来的新年假期可能进一步推高感染人数，甚至引发疫情暴发。
+
+她昨日发文告说，根据流行病学司数码疾病监测系统的数据，今年1月1日至12月9日期间，全国累计通报上述病例，其中曼谷录得最多死亡病例。
+
+她指出，10至14岁儿童的发病率最高，其次为15至19岁及5至9岁年龄层。
+
+“尽管泰国多个地区已进入旱季，骨痛热症疫情仍不容忽视，病例在11月5日至12月2日期间持续增加。”
+
+在上述期间，骨痛热症发病率最高的10个地区，依序为普吉、宋卡、佛统、北大年、曼谷、博他仑、龙仔厝、暖武里、北榄及沙敦。
+
+普洛伊塔莱指出，政府已指示疾病控制厅及相关机构加强疫情监测，一旦接获病例通报，便立即展开调查及鉴定高风险地区，同时确保各项防疫措施落实，并定期评估成效。
+
+她说，当局也将特别关注连续超过4周感染人数居高不下的地区，以遏制社区传播，避免疫情持续至2027年。
+
+她也呼吁民众清除住家周围的蚊虫滋生地，做好防蚊措施，并定期留意自身及家人的健康状况。
+
+她提醒，若出现持续两天或以上的高烧，尤其伴随头痛、眼窝后方疼痛、肌肉酸痛，或皮肤出现细小出血点等症状，应立即就医。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf7a7fddb0b5e038744fb32bf503966e.jpg&q=75" alt="两艘油轮疑非法拖带 执法单位扣船调查"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fac2545f6eea6b562ffd553a7e0793048.png&q=75" alt="泰国16府空气品质不达标 曼谷及周边污染最严重"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f5a6d989b593c8d1cd1608448e80876.webp&q=75" alt="深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fc868bb14e046bfe5cfe2f992e4b91138.webp&q=75" alt="KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼"></div><p align="center"><em>KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼</em></p>
+
+標籤：泰国、骨痛热症
+
+
+---
 ### SS15微型交通试行近一年 黄美诗：有空间扩大计划
 
 *2026-12-20 02:41｜Suhaila Shahrul Annuar*
@@ -682,42 +794,6 @@ Aliff Haiqal Mohamed
 
 
 ---
-### 潜入宝马偷走500令吉 男子行窃过程网上疯传
-
-*2026-12-19 10:55｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="潜入宝马偷走500令吉 男子行窃过程网上疯传"></div><p align="center"><em>潜入宝马偷走500令吉 男子行窃过程网上疯传</em></p>
-
-（莎阿南19日讯）巴生峇尤丁宜7路一处停车场发生车内偷窃案，一名男子趁无人注意，潜入一辆宝马轿车偷走500令吉现金，整个过程被闭路电视拍下并在社交媒体流传。
-
-巴生南区警区主任林日辉助理总监指出，案件于本周五下午3时至5时之间发生，受害者是一名本地女子。
-
-他说，警方援引刑事法典第379条文（偷窃）展开调查。
-
-“警方已掌握一段记录案发经过的视频，目前有关画面正在社交媒体广泛流传。”
-
-根据网传视频，一名男子将摩托车停在停车场旁的走道，随后趁四下无人，从一辆左侧后门敞开的宝马轿车钻入车内，取走现金后关上车门，再骑摩托车离开现场。
-
-过程中，该男子也被拍到将手中疑似纸张的碎片丢向草丛。
-
-警方呼吁任何掌握案件线索的民众，联络查案官哈兹里：018-3204914，或致电巴生南区警区总部行动室：03-33762222），也可到邻近警局提供资料。
-
-另一方面，相关视频在网上引起网民讨论，有者对男子行窃之余还随地丢弃垃圾的行为表示不满，并希望警方尽快采取行动。
-
-也有网民推测，车主可能因一时匆忙而忘记关好车门，另有网民质疑，即使车门没有完全关闭，车辆警报系统为何没有启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查"></div><p align="center"><em>警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F4c5da8571f880a70688ab22da320a802.png&q=75" alt="男子潜入住家范围偷钱包 加影警方逮捕20岁嫌犯"></div><p align="center"><em>男子潜入住家范围偷钱包 加影警方逮捕20岁嫌犯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75" alt="公共交通融入年轻人生活 学生通勤省钱又方便"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75" alt="丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
-
-標籤：巴生、峇尤丁宜、偷窃、警方、宝马
-
-
----
 ### 雪州5县雷雨警报 延长至今晚9时
 
 *2026-12-19 10:46｜雪兰莪媒体团队*
@@ -1066,71 +1142,39 @@ NACSA:大马深化与中国在AI网安合作
 
 
 ---
-### 雪州8县料雷雨至7pm 民众受促做好防范
+### 潜入宝马偷走500令吉 男子行窃过程网上疯传
 
-*2026-12-19 08:26｜雪兰莪媒体团队*
+*2026-12-19 10:55｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75" alt="雪州8县料雷雨至7pm 民众受促做好防范"></div><p align="center"><em>雪州8县料雷雨至7pm 民众受促做好防范</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="潜入宝马偷走500令吉 男子行窃过程网上疯传"></div><p align="center"><em>潜入宝马偷走500令吉 男子行窃过程网上疯传</em></p>
 
-（莎阿南19日讯）雷雨来袭！雪兰莪、吉隆坡及全国多个州属预计将持续出现雷雨天气，直至今晚7时。
+（莎阿南19日讯）巴生峇尤丁宜7路一处停车场发生车内偷窃案，一名男子趁无人注意，潜入一辆宝马轿车偷走500令吉现金，整个过程被闭路电视拍下并在社交媒体流传。
 
-气象局官方脸书于今午3时25分更新天气预告时表示，雪州多个县区都会迎来恶劣的天气，包括沙白安南、瓜拉雪兰莪、八打灵、鹅唛、巴生、雪邦、瓜拉冷岳和乌鲁冷岳。
+巴生南区警区主任林日辉助理总监指出，案件于本周五下午3时至5时之间发生，受害者是一名本地女子。
 
-整个玻璃市、马六甲、吉隆坡和布城天气同上。
+他说，警方援引刑事法典第379条文（偷窃）展开调查。
 
-吉打、槟城、霹雳、彭亨、柔佛、森美兰、砂拉越和沙巴则是局部地区预计将出现狂风暴雨，直至傍晚6时。
+“警方已掌握一段记录案发经过的视频，目前有关画面正在社交媒体广泛流传。”
 
-当雷暴迹象及降雨量超过每小时20毫米（mm/小时），或预计超过一小时，当局就会发出警告。
+根据网传视频，一名男子将摩托车停在停车场旁的走道，随后趁四下无人，从一辆左侧后门敞开的宝马轿车钻入车内，取走现金后关上车门，再骑摩托车离开现场。
 
-气象局提醒民众，可浏览官方网站、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+过程中，该男子也被拍到将手中疑似纸张的碎片丢向草丛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75" alt="雪州5县雷雨警报 延长至今晚9时"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
+警方呼吁任何掌握案件线索的民众，联络查案官哈兹里：018-3204914，或致电巴生南区警区总部行动室：03-33762222），也可到邻近警局提供资料。
 
-雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
+另一方面，相关视频在网上引起网民讨论，有者对男子行窃之余还随地丢弃垃圾的行为表示不满，并希望警方尽快采取行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75" alt="雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯"></div>
+也有网民推测，车主可能因一时匆忙而忘记关好车门，另有网民质疑，即使车门没有完全关闭，车辆警报系统为何没有启动。
 
-雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查"></div><p align="center"><em>警方巡逻撞见偷电缆嫌犯 两辆车逃逸遭追查</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F4c5da8571f880a70688ab22da320a802.png&q=75" alt="男子潜入住家范围偷钱包 加影警方逮捕20岁嫌犯"></div><p align="center"><em>男子潜入住家范围偷钱包 加影警方逮捕20岁嫌犯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75" alt="公共交通融入年轻人生活 学生通勤省钱又方便"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
 
-標籤：雷雨、气象局、天气预报
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F818e64bf7a97f424c584650b5576b0ff.jpg&q=75" alt="丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
 
-
----
-### 明年斋戒月国人获100令吉援金 法米：扩大使用范围至FAMA市集
-
-*2026-12-19 08:26｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe15db15bab8dfc74ace37c67aff47adc.png&q=75" alt="明年斋戒月国人获100令吉援金 法米：扩大使用范围至FAMA市集"></div><p align="center"><em>明年斋戒月国人获100令吉援金 法米：扩大使用范围至FAMA市集</em></p>
-
-（吉隆坡19日讯）昌明政府发言人兼通讯部长拿督斯里法米指出，国人将在来临斋戒月中旬，获得每人100令吉的慈悯基本援助金（SARA）。
-
-他说，这项由首相拿督斯里安华宣布的援助金，可在更多零售店使用，包括联邦农业销售局（FAMA）旗下的农业市集。
-
-“这笔援助将在斋戒月中旬发放，这次SARA可在更多商店及FAMA农业市集使用。每个人都将获得SARA，如果不想使用，也可以捐给更有需要的人。”
-
-法米也是班底谷国会议员，他今日在格灵芝组屋广场举行的班底谷国会议席昌明领养村计划移交及闭幕仪式时，这么说。
-
-此外，法米宣布，其选区的2000个家庭将通过返校计划获得开学援助。
-
-他说，土地委员会已批准将国能辖下的电力保留地移交给吉隆坡市政局，作为斯里圣淘沙花园居民的免费停车场。
-
-此外，他提醒家长警惕那些假冒武吉阿曼警察总部、法庭、通讯部或通讯及多媒体委员会（MCMC）的诈骗电话；若不慎受骗，应在事发后的30分钟内立即拨打997热线求助。
-
-他也呼吁家长监督孩子使用互联网，限制上网时间，鼓励孩子与朋友去公园玩耍、踢球等，并提醒16岁以下儿童从2027年1月1日起不得开设社交媒体账号。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F30b7760c02d5ee4a1fb4658763635fea.webp&q=75" alt="SARA全国使用率超过95% 刘镇东吁年底前用完余额"></div><p align="center"><em>SARA全国使用率超过95% 刘镇东吁年底前用完余额</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fd7c93859a21d1871d2990a55e9fb8094.webp&q=75" alt="10月SARA援助金 今日起汇入大马卡"></div><p align="center"><em>10月SARA援助金 今日起汇入大马卡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F16fcd72b5d5db971dc4ef4d050e9cbd8.webp&q=75" alt="SARA确实惠及基层目标群体 全球经济挑战无阻政府续推行"></div><p align="center"><em>SARA确实惠及基层目标群体 全球经济挑战无阻政府续推行</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F03%2F86f05ced7f1c0634bb972b16f2691825.jpg&q=75" alt="SARA商家增至1.4万家 阿米尔：偏区也获援助"></div><p align="center"><em>SARA商家增至1.4万家 阿米尔：偏区也获援助</em></p>
-
-標籤：SARA、慈悯基本援助金、法米、斋戒月
+標籤：巴生、峇尤丁宜、偷窃、警方、宝马
 
 
 ---
@@ -1507,84 +1551,6 @@ Suhaila Shahrul Annuar
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75" alt="【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用"></div><p align="center"><em>【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用</em></p>
 
 標籤：士拉央热水湖、谢安宝、士拉央
-
-
----
-### 16支大学队伍 角逐机器人足球赛
-
-*2026-12-19 00:00｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F14e8a0a8cf4de5cf955c30dcedca0252.jpg&q=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa146dc96469f10a9b1e7673f38cc34e8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ca89b36e23a1ab00c7805feb0aa94e6.jpg&q=75"></div>
-
-（吉隆坡19日讯）马来西亚首次举办全自主人形机器人足球挑战赛，来自16所大学的队伍带着各自研发的人形机器人参赛，展示人工智能（AI）与机器人技术的应用成果。
-
-这项名为“2026年人工智能机器人挑战赛”（AI Robotics Challenge 2026，ARC 2026）的赛事，于12月4日至6日在白沙罗高原Pavilion Damansara Heights的The Arena举行。
-
-雪兰莪资讯科技及数码经济机构（Sidec）今日发表文告指出，16支大学队伍必须自行编程，让机器人运用人工智能自主进行足球比赛，整个赛事期间禁止使用遥控操作。
-
-该机构指出，参赛学生来自16所大学，并通过马来西亚先进半导体学院（ASEM）与马来西亚人工智能机器人协会（MARS）主导的计划，免费接受人形机器人技术培训。
-
-赛事优胜队伍将有机会代表马来西亚参加2027年国际赛事。
-
-ARC 2026由MARS与Jorvix Robotics（Jorvix）联合主办，所需经费由主办单位、ASEM及企业赞助商全额承担。
-
-主要企业赞助商包括J&T Express、Fipper、Thousand of Year Media及Tayago Group；Pavilion Damansara Heights与First Pavilion Capital Group为战略合作伙伴，雪兰莪足球俱乐部（Selangor FC）则担任特别合作伙伴。
-
-赛事旨在让马来西亚年轻人亲身接触实体人工智能（Physical AI），同时建立业界与大学之间的长期合作关系。
-
-签署合作协议 推动Physical AI发展
-
-配合赛事举行，相关单位也交换3组合作协议，推动马来西亚机器人技术及智能自动化领域的发展。
-
-雪州资讯科技及数码经济机构（Sidec）与负责赛事足球项目的主要主办单位Jorvix签署合作备忘录（MoC），探讨在雪州开展人形机器人试点项目，并以雪州作为基地，逐步将相关解决方案推广至全国。
-
-这份备忘录由Sidec总执行长杨凯斌与Jorvix联合创办人兼董事陈美云签署。
-
-根据协议，Jorvix计划在雪州设立业务，并与制造商、物流中心、产业运营商、零售商、酒店业者及政府机构合作开展试点项目。
-
-应用范围包括包裹处理、仓库作业、物料运输及其他重复性工作。
-
-Jorvix也计划聘请及培训本地机器人领域的工程师、操作员和技术人员。
-
-Sidec则将协助Jorvix对接政府机构及相关利益单位，争取投资、融资及奖励，同时协助其解决方案进入马来西亚市场。
-
-此外，Sidec也将在蒲种集成电路（IC）设计园区提供空间，供Jorvix设立实体人工智能实验室（Physical AI Lab）。
-
-另一方面，ASEM与Jorvix签署合作谅解备忘录（MoU），计划共同发展机器人培训学院。
-
-Jorvix也与16所大学交换合作意向书，合作范围包括联合研究与开发、工业培训、毕业专题项目，以及在全国培育实体人工智能领域人才。
-
-雪州投资、贸易及交通行政议员黄思汉指出，展望2050年，自主机器人有望超越全球顶尖人类足球选手的表现。
-
-有关讲词由甘榜东姑州议员林怡威代为宣读。
-
-黄思汉希望，未来能看到由马来西亚团队打造的机器人取得突破，包括在本地研发机器人、设计芯片及编写人工智能程序。
-
-ASEM总经理刘安琪指出，通过培训来自16所大学的工程系学生，以及成立专门的机器人培训学院，ASEM正为马来西亚未来高科技产业建立所需的人才基础。
-
-她说，ASEM与Jorvix、Sidec及合作大学携手，旨在让本地人才将课堂所学与实际工业应用衔接起来。
-
-杨凯斌则指出，大学生能够自行编程，让机器人自主进行足球比赛，证明马来西亚已有发展实体人工智能技术的人才基础。
-
-他说，Sidec与Jorvix签署合作备忘录后，雪州将为这些机器人提供从比赛场地迈向实际工作环境的机会，让成功的试点项目未来能够推广至全国。
-
-雪兰莪足球俱乐部总执行长佐汉卡马及两名球员也出席ARC 2026。
-
-赛事另吸引约50名来自日本、澳门、中国大陆、泰国、越南、印度及印尼的国际嘉宾参与，现场也开放公众入场观赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e0febfe74497f01ee59c8fa9f0e532c.jpg&q=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3ce33e974b3046704fc40f2b958d2cbd.jpg&q=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1c29f3e50d1936052a73ddaffb93c0a8.jpg&q=75" alt="小学生已开始编程制机器人 法米亚：机器人产业挑战大"></div><p align="center"><em>小学生已开始编程制机器人 法米亚：机器人产业挑战大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fdb75fe79f5bbf7a958b970af469678d0.jpg&q=75" alt="世界机器人挑战赛 大马队夺2金1银2铜载誉而归"></div><p align="center"><em>世界机器人挑战赛 大马队夺2金1银2铜载誉而归</em></p>
-
-標籤：机器人、足球赛、SIDEC
 
 
 ---

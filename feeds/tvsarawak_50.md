@@ -194,32 +194,6 @@ Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan
 
 
 ---
-### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
-
-*2026-12-19 08:54｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
-
-MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
-
-Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
-
-“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
-
-“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
-
-Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
-
-Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
-
-Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
-
-“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
-
-Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
-
-
----
 ### Impian bergelar pelakon dorong orang ramai cuba nasib sertai uji bakat Gerak Khas 2.0
 
 *2026-12-19 12:30｜Ali Toupan Rajalee*
@@ -257,6 +231,32 @@ Berpengalaman membintangi beberapa drama dan filem sebagai pelakon pembantu sert
 “Saya cuba sehabis baik kerana memang sangat meminati Gerak Khas sejak kecil lagi. Keyakinan itu perlu ada, kalau tidak, kita tidak akan datang untuk menjalani uji bakat,” katanya.
 
 Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi Gerak Khas 2.0, sekali gus memperlihatkan minat orang ramai untuk mencuba nasib dalam industri lakonan tempatan.- TVS
+
+
+---
+### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
+
+*2026-12-19 08:54｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
+
+MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
+
+Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
+
+“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
+
+“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
+
+Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
+
+Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
+
+Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
+
+“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
+
+Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
 
 
 ---

@@ -1,3 +1,51 @@
+### 越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+*2026-12-20 10:03｜vietnam.vnanet.vn*
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日晚，越南电视台（VTV）与河内市、胡志明市、海防市、岘港市、奠边省和得乐省等6个省市的党组织、政府和人民联合举办特别艺术晚会“胜利信念。越共中央总书记、国家主席苏林在河内主会场出席活动。
+
+活动分为三章：正义信念、人力信念和民心信念。历史故事通过讲述与互动、情景再现、历史见证人交流以及专题报道相结合的形式呈现。 主会场设在河内市巴亭坊万春花园的“决死为祖国决生”纪念碑前。在这里，艺术节目内容唤起人们对首都军民在战火纷飞的60个昼夜中英勇战斗精神的记忆，生动展现“决死为祖国决生”的意志。 胡志明市分会场设在安富东战区传统纪念馆。节目通过实景展示和多种艺术表现形式，讲述革命在人民扶持和庇护下顽强生存、发展的故事，突出抗战岁月中民心所凝聚的力量。 在海防市大剧院，节目再现了1946年11月发生在这座港口城市大剧院的英勇而悲壮的战斗，进一步彰显了人们对军民力量和组织作战能力的信念。 岘港市选择9·2纪念碑作为电视直播分会场的举办场地。该分会场的政论艺术节目带领观众重温广南地区军民悲壮的抗战历程，展现了当地人民从抗战初期便坚守阵地、英勇不屈的精神。 得乐省分会场展现了西原地区的历史印记和文化特色，突出南北中部团结一心、军民鱼水情深，以及对全民大团结力量的信念。节目再现了南进部队与西原各族同胞并肩作战的故事。 位于奠边省的奠边府博物馆延续了节目的历史叙事脉络，以奠边府大捷这一历史里程碑为主题。该分会场的故事彰显了越南人民军的成长壮大，以及人民战争态势的力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbanMw21909OStYM8TmoE-e7mAANbYQpk6r7yQSgP06zkG%2Fvnanet_vet1.jpg.avif&q=75" alt="vnanet_vet1.jpg"></div><p align="center"><em>vnanet_vet1.jpg</em></p>
+
+越共中央总书记、国家主席苏林在河内主会场出席活动。图自越通社
+
+越共中央总书记、国家主席苏林以及党和国家领导同志向各分会场直接参加过抗法战争的武装力量和人民代表赠送鲜花和礼品。 “胜利信念”电视直播晚会不仅弘扬了1946年12月19日《全民抗战号召书》的思想价值，以及全民、全面、长期抗战和主要依靠自身力量的抗战路线，还着眼于激发爱国情怀和民族自豪感，进一步坚定人民对党的领导的信心，发挥全民大团结和“民心阵势”的力量，为全民胜利落实越共第十四次全国代表大会决议注入动力。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+
+---
 ### 越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
 
 *2026-12-19 04:59｜vietnam.vnanet.vn*
@@ -14,19 +62,19 @@
 
 必须重视建设全民国防体系、人民安全体系和全民国防阵势，建设革命化、正规化、精锐化、现代化的人民军队和人民公安力量。 越共中央总书记、国家主席苏林指出，必须坚定意志和决心，推动国家快速、可持续发展，牢牢把握民族的未来。党和国家始终重视对教育、科技的投入，为越南人民掌握关键技术创造条件，使越南企业能够自主设计、制造产品，并将产品推向世界市场。 越共中央总书记、国家主席苏林要求，必须赢得民心，发挥全民族大团结的力量。每个党委、每个国家机关、每名干部和党员，特别是主要负责人，都必须了解人民在担忧什么、期盼什么，哪些有利于人民的事情尚未落实，哪些给人民造成不便和损失的问题尚未纠正。属于哪个层级、哪个个人职责范围内的事情，就必须彻底解决。向人民作出的承诺，就必须兑现。 加强党的建设和整顿，坚决开展反腐败、反浪费、反不正之风斗争，保护那些敢想敢干、为共同利益勇于担当的干部，同样是为了维护人民对党的信任。只有党保持纯洁、坚强有力，与人民保持血肉联系，才能凝聚全民族的力量。 越共中央总书记、国家主席苏林强调，秉持全国抗战日的意志和精神，我们决心维护独立与自由，维护和平，建设和发展强盛国家，让越南国土上的每一个家庭都能安宁、富足、幸福。 在纪念典礼上，河内国家大学外语大学学生杨燕如代表青年一代发言，表达了对伟大的胡志明主席、光荣的党、各位英雄烈士、越南英雄母亲、伤病军人以及为民族独立自由作出贡献和牺牲的全国同胞的无限感恩之情。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -198,19 +246,19 @@
 
 * 新加坡总理黄循财与越共中央总书记、国家主席苏林会晤中分享了日前访问越南、出席两国总理年度会晤以及参加越新工业园区（VSIP）成立30周年纪念仪式的丰硕成果；高度评价两国在战略思维与战略愿景方面拥有诸多契合点；同时表示希望在2027年两国分别担任亚太经合组织（APEC）和东盟（ASEAN）轮值主席国期间加强密切协调与配合。 两国领导人重申，下定决心继续保持双边关系的强劲发展势头，持续维护两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。 * 同俄罗斯外交部长谢尔盖·维克托罗维奇·拉夫罗夫（Sergey Viktorovich Lavrov）交谈时，越共中央总书记、国家主席苏林高度评价双方在不断推动越俄全面战略伙伴关系发展方面取得的丰硕成果。俄外长拉夫罗夫强调，苏林总书记、国家主席于2026年9月对俄罗斯联邦进行的国事访问，是越俄传统友谊与全面战略伙伴关系的新里程碑；并重申越南始终是俄罗斯联邦在亚太地区政策中值得信赖的优先伙伴。 在各场会见中，各国领导人均对越南成功签署关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明感到高兴并致以热烈祝贺。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -254,29 +302,33 @@
 
 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -384,19 +436,19 @@
 
 会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德（Alexander Rasnavad）时，苏林高度评价该公司在国际航空金融领域积累的丰富经验，特别是在融资渠道对接、航空资产管理以及为航空公司提供灵活融资方案等方面的专业优势。 亚历山大·拉斯纳瓦德介绍，越南是Carlyle Aviation Partners的重要市场。该公司已成为Sovico集团旗下Vietjet航空公司的航空金融合作伙伴。此前，双方借越南高层领导人互访之机公布了多项合作文件，旨在为Vietjet机队扩充和现代化建设提供融资支持。 Carlyle Aviation Partners希望进一步探索在越南拓展航空金融产品和业务的机会，包括参与越南国际金融中心建设。 苏林总书记、国家主席指出，越南高度重视吸引资金实力雄厚、管理经验丰富、具有长期合作意愿的投资者，并将航空、物流、金融等现代服务业及相关基础设施列为重点发展领域。随着越南不断加大航空基础设施建设投入，航空机队扩充与现代化、航空发动机、技术服务以及航空产业生态系统建设对长期资金和多元化融资方案的需求也日益增加。 苏林建议Carlyle Aviation Partners与Vietjet进一步加强协作，推动已签署的合作协议落地见效，并及时向越方通报协议执行进展、实施过程中遇到的困难及相应解决方案。他强调，双方合作不能停留在签署文件层面，而应切实转化为具体成果，为航空机队发展、运营能力提升和经营效益改善提供有力支持。 苏林重申，越南欢迎符合越南法律规定、契合市场需求、有助于发展本国金融市场的各类投资合作模式。越南始终重视与能够在越南稳定、长期开展业务的国际投资者合作，并致力于营造便利、透明的营商环境。苏林希望Carlyle Aviation Partners继续深入了解越南市场，积极拓展在越业务，与越南企业建立长期、稳定、可持续的合作关系。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -486,29 +538,33 @@
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席由全球规模最大的20个经济体组成的合作机制——二十国集团（G20）峰会，是越南在新的发展阶段贯彻落实对外路线的重要举措，旨在进一步发挥国家作用、提升国际地位，并为解决国际社会共同关切的问题作出积极、负责任的贡献。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -531,76 +587,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林启程赴美出席二十国集团峰会并在美国开展双边活动
-
-
----
-### 芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
-
-*2026-12-10 11:13｜vietnam.vnanet.vn*
-
-2026年12月1日，芒族“芒巫”仪式正式被联合国教科文组织列入《急需保护的非物质文化遗产名录》，成为越南第18项列入该组织名录的文化遗产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fvna-potal-unesco-chinh-thuc-cong-nhan-mo-muong-la-di-san-van-hoa-phi-vat-the-can-bao-ve-khan-cap-91915102-10-3-5.jpg&q=75"></div>
-
-在2026年11月30日至12月5日于中国厦门市举行的联合国教科文组织2003年《保护非物质文化遗产公约》政府间委员会第21届常会期间，12月1日的会议通过了第21.COM 7.a.4号决定，正式将越南芒族芒巫列入《急需保护的非物质文化遗产名录》。
-
-这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。在此前入选的17项遗产中，东湖民间画制作技艺已于2025年12月列入《急需保护的非物质文化遗产名录》；其余16项被列入《人类非物质文化遗产代表作名录》。
-
-据越南文化体育旅游部文化遗产局介绍，芒巫仪式是由芒族社区世代实践与传承的一整套习俗与信仰礼仪体系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmo-muong-12-10-8-54.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm-22-10-9-31.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm32-10-10-20.jpg&q=75"></div>
-
-芒巫仪式在祝寿、解厄和丧葬等多种礼仪中实践。其中，丧葬集中展现了芒族文化的诸多面向，涵盖民间信仰、口头文学、表演艺术、民间知识以及风俗习惯等。
-
-借助芒词和传统仪式，巫师依照芒族观念护送逝者灵魂归返“芒马”亡灵世界，同时表达生者对逝者的敬意、感恩与孝道伦理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm62-10-14-24.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm72-10-15-6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm82-10-15-54.jpg&q=75"></div>
-
-芒词蕴含丰富的民间故事、知识与经验，典型代表为《生土生水》史诗中的相关内容，讲述天地形成、万物起源、生存抗争以及人与自然、社会的相处之道。
-
-芒巫仪式主要以芒语通过口传方式演唱。巫师是掌握、实践并向下一代传承芒巫知识、技艺的主体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm122-10-19-30.jpg&q=75"></div>
-
-据联合国教科文组织评估，芒巫的生命力正面临严重威胁。传统丧葬仪式的举办时长已从9至12个昼夜缩减至约2天，致使许多芒词、史诗故事和礼仪知识被删减或省略。
-
-目前仅存约18名年长巫师完整掌握该遗产的全部知识，而愿意继承的年轻人寥寥无几。此外，年轻一代使用芒语的频率日益减少，也直接影响古老芒词的接受与传承。
-
-联合国教科文组织评价称，越南制定的四年期芒巫保护计划构建系统，设有明确的目标与具体活动，重点聚焦于清查建档、资料化记录、传授教学、复原濒临失传的芒词、保护芒语以及提升社区意识。借此，该计划在地方政府、研究者和文化机构的支持下，将巫师和芒族社区置于保护工作的核心位置。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div>
-
-联合国教科文组织还肯定了社区的广泛参与，并指出，在申报档案编制过程中，有充分证据表明社区是在自愿且充分知情的基础上达成共识的。
-
-这种共识体现在1635份自愿保护遗产及支持申报档案的承诺书中。社区还贡献了大量音视频资料，为建档申报与遗产保护工作提供支持。
-
-芒巫已被纳入各地方非物质文化遗产清查名录，并将在遗产主体社区和地方管理机构等相关各方的参与下定期更新。
-
-芒巫成功入选，体现了联合国教科文组织对社区长期守护、实践与传承的文化价值的认可，同时凸显出保护该遗产生命力的迫切要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm102-10-18-36.jpg&q=75"></div>
-
-今后，越南及各地方将继续同社区密切配合落实保护计划，为巫师实践并向下一代传授知识与技艺创造条件，助力遗产在社区生活中延续传承。
-
-代表越南政府及芒巫实践社区，文化体育旅游部副部长黄道纲和富寿省人民委员会副主席冯氏金娥发表讲话，向政府间委员会、2003年公约秘书处及国际社会致谢；同时重申越南及各地方致力于同社区携手保护并将芒巫代代相传的承诺。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm92-10-17-53.jpg&q=75"></div>
-
-越南18项被联合国教科文组织列入名录的非物质文化遗产名单：
-
-5. 扶董天王庙和朔庙荣圣庙会（2010年）
-
-17. 东湖民间画制作技艺（2025年）
-
-標籤：芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
 
 
 ---
@@ -672,6 +658,360 @@
 
 
 ---
+### 全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+*2026-12-20 10:05｜vietnam.vnanet.vn*
+
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
+
+中央书记处常务书记陈锦秀对看到尽管已近百岁高龄，但苏红峰老战士（1927年出生，居住在海安坊）和潘福老战士（1930年出生）依然头脑清晰、精神愉快表示欣慰。陈锦秀祝愿两位老人生活愉快、健康长寿，同时聆听两位亲历者讲述朴实而深情的故事，重温80年前全国抗战时期的历史。
+
+在向两位老人赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》时，中央书记处常务书记陈锦秀与历史见证人共同回顾了民族英勇的斗争历史，肯定了党的英明领导、胡志明主席在全民、全面、长期抗战中的作用，以及全民大团结的力量；表达了对为祖国献身的英雄烈士、同胞和同志的感恩与缅怀。
+
+苏红峰老人是八月革命前参加革命的干部、伤残军人。他在1945年八月革命前便投身革命活动。在抗法战争期间，他于1954年4月1日在奠边府战场作战时负伤。
+
+潘福老人在1945年八月革命前便参加革命活动，曾是白藤支队的一名战士。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
+
+越南审查《安全、有序和正常移民全球契约》落实情况
+
+12月18日，越南外交部在河内同国际移民组织（IOM）、德国国际合作机构（GIZ）、欧盟（EU）及Wok in Finland组织联合举行2026年《安全、有序和正常移民全球契约》（GCM契约）落实情况审查会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
+
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
+
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+
+---
+### 越南审查《安全、有序和正常移民全球契约》落实情况
+
+*2026-12-20 10:05｜vietnam.vnanet.vn*
+
+12月18日，越南外交部在河内同国际移民组织（IOM）、德国国际合作机构（GIZ）、欧盟（EU）及Wok in Finland组织联合举行2026年《安全、有序和正常移民全球契约》（GCM契约）落实情况审查会议。
+
+外交部副部长黎氏秋姮在开幕式上表示，人口结构转型、经济体结构调整以及科技特别是人工智能的快速发展，在为国际移民开辟新机遇的同时也带来诸多挑战。
+
+在国际移民管理中需要坚持全面、平衡的方式，统筹兼顾发展目标、维护社会治安秩序与社会安全，以及保护移民的合法权益。
+
+在评估越南落实《GCM契约》6年多来的成果时，黎氏秋姮提及2026年两项重要政策里程碑，即政府总理颁布关于2026—2035年时期《GCM契约》落实计划的第1511/QĐ-TTg号决定，以及规定移民数据库的第438号议定，为进一步完善体制、提升国际移民国家管理效能奠定基础。 会上，国际移民组织驻越代表团团长肯德拉·里纳斯（Kendra Rinas）对越南颁布第438/2026/NĐ-CP号议定表示欢迎，并认为2026—2035年时期《GCM契约》落实计划出台十分及时。她重申，国际移民组织愿继续支持越南提升基于数据的移民管理水平，保护移民权益与尊严，拓宽同人力资源开发相结合的合法劳务移民渠道。 欧盟驻越代表团临时代办拉斐尔·德布斯塔曼特·特略（Rafael De Bustamante Tello）高度评价越南颁布2026—2035年时期《GCM契约》落实计划，认为这是将承诺转化为政策与行动的重要框架，并表示愿在2026—2035年时期同越南政府继续保持密切合作。 会议设4场讨论会、共14篇发言，重点审查2026年《GCM契约》落实计划执行情况，推动可持续劳务移民，打击人口贩运并保护受害者。 此次会议在国际移民日（12月18日）之际举行，聚焦移民的愿望、能力及其对家庭、社区和社会作出的贡献，体现《GCM契约》以人为本的原则。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南审查《安全、有序和正常移民全球契约》落实情况
+
+
+---
+### 越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+*2026-12-20 10:05｜vietnam.vnanet.vn*
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、国会主席陈青敏率工作代表团在岘港市走访慰问优抚家庭和革命有功人员。
+
+国会主席陈青敏对革命前辈作出的巨大贡献和牺牲表示深切敬意和感谢，强调党、国家和人民始终珍视并铭记英雄烈士、越南英雄母亲、伤病军人、优抚家庭和革命有功人员的功勋。他亲切询问其健康与生活状况，希望他们继续发扬革命传统，积极参与爱国主义传统教育，激发年轻一代的民族自豪感。 当天下午，国家主席陈青敏前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂，向名将阮知方、各位义士及岘港市英雄烈士敬香献花，缅怀先烈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVCrewtwYBMhpsdIFkDZEW-J-okK2mZh_0GJigNOcziiE%2Fvnanet_da-nang.jpg.avif&q=75" alt="vnanet_da-nang.jpg"></div><p align="center"><em>vnanet_da-nang.jpg</em></p>
+
+国家主席陈青敏率团前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂。图自越通社
+
+国会主席陈青敏在此留下纪念题词时强调，奠海城是特殊的历史见证，记录了岘港军民抗击法西联军（1858—1860年）的英勇斗争，是越南民族爱国精神、不屈意志和保卫祖国斗争传统的象征。国会主席陈青敏要求岘港市党委、政府和人民保护、传承并弘扬遗址的价值，将其建设成为爱国主义传统和民族自豪感教育的红色基地。 1858年9月1日凌晨，法西联军向岘港开火，拉开了侵略越南的序幕。在名将阮知方的指挥下，阮朝军队同义士和当地人民英勇抵抗，挫败了法国殖民者“速战速决”的战略，迫使联军转移进攻方向并于1860年3月23日（即18个月零22天后）撤出岘港。 奠海城是爱国情怀、坚韧意志以及捍卫民族独立与主权斗争精神的象征，也是在岘港市人民精神生活中具有重要意义的历史文化地标。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+
+---
+### 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+*2026-12-20 10:04｜vietnam.vnanet.vn*
+
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+12月19日，越共中央总书记、国家主席苏林与夫人吴芳璃参观了在越南美术博物馆举行的纪念画家、烈士苏玉云（1906—1954年）的专题陈列空间。苏玉云是越南现代美术和革命美术领域的代表性画家之一。
+
+该专题展精选展示了苏玉云创作于1945年前后的多种材质作品，包括油画、漆画、绢画、水彩画、铅笔画、墨画等。这些作品清晰反映了苏玉云在思想和艺术风格上的深刻转变，即从“为艺术而艺术”转向“为人生而艺术”。此外，展览空间还展出了由画家家人珍藏的一些珍贵遗物。
+
+参观展览空间时，越共中央总书记、国家主席苏林表示，画家苏玉云是杰出的战士和艺术家代表，是响应胡志明主席号召、从抗战初期便投身抗战的一代人的典型代表。在纪念全国抗战日80周年之际举办此次展览，具有缅怀画家为国家作出贡献的意义。
+
+越共中央总书记、国家主席对越南美术博物馆举办这一富有意义的展览表示欢迎，认为此举有助于公众进一步了解这位美术大师的生平与事业，以及越南美术的发展历程。越共中央总书记、国家主席建议博物馆继续公布馆藏资料，同时研究并向国内公众和国际友人介绍更多越南画家和美术大师。
+
+苏玉云是越南现代美术最具代表性的画家之一。他不仅是越南革命美术的奠基者之一，也是连接两代美术人才的桥梁——从印度支那美术专科学校到越南美术学校（现为越南美术大学），并成为越南革命美术领域首任校长。1954年，他在亲赴前线记录、写生战士时，于奠边府战役中牺牲。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
+
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
+
+越南审查《安全、有序和正常移民全球契约》落实情况
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
+
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+
+---
+### 为新发展阶段的越新关系夯实基础
+
+*2026-12-20 10:04｜vietnam.vnanet.vn*
+
+据越通社驻新加坡记者报道，为具体落实越共十四大精神及相关决议所提出的党和国家在新阶段对外工作和融入国际方面的路线方针和重大主张，越南与新加坡开展了富有意义的文化外交活动，旨在介绍越南文化的独特价值，进而增进相互了解与信任，为越新全面战略伙伴关系夯实可持续发展的基础。越共中央总书记、国家主席夫人吴芳璃于12月20日至21日赴新加坡参加文化外交活动，将有助于使文化成为桥梁，为新发展阶段的越新关系夯实社会基础。
+
+越南驻新加坡大使陈福英在接受越通社记者采访时表示，吴芳璃夫人访问新加坡具有特别重要的意义，体现了吴芳璃夫人与新加坡总统夫人简·由美子·伊托吉（Jane Yumiko Ittogi）对文化外交和民间交流的承诺与重视。此次访问是向外界介绍越南的良好机会，展现一个不仅经济充满活力、深度融入世界，而且文化特色鲜明、富有人文精神、怀有发展抱负，并始终关注社会进步和人民生活质量的越南。
+
+陈福英大使表示，吴芳璃夫人此次活动安排的一大亮点，是将介绍越南的发展成就和文化价值，与分享越南和新加坡共同关注的人文价值和社会进步成果有机结合起来。他强调，其中有两项活动具有突出意义。
+
+第一，值越南革新40周年（1986—2026年）之际举办的绘画展，不仅仅是一项美术展示活动，也是讲述越南国家四十年来发展与转型历程的一种方式。通过绘画艺术语言，新加坡公众有机会更加生动地感受越南的国家风貌和人民形象，了解越南经济、社会、文化生活发生的深刻变化，以及越南民族奋发向上、融入国际社会的发展抱负。
+
+第二，访问Creative Lab残疾儿童支持中心具有深刻的人文意义。该中心隶属于新加坡Extra•Ordinary People组织，重点培养残疾艺术家的创造能力和艺术实践能力，帮助他们发挥才华、表达自我，并逐步确立自己在艺术和社会生活中的地位。这也是越南了解和交流新加坡在融合教育、残疾人扶助以及发挥艺术促进社会融合方面经验的机会。
+
+陈福英大使强调，如果经济和贸易为两国创造了相互联系的利益，那么文化、艺术和人文价值正是帮助两国人民增进了解、增强信任、真正拉近彼此距离的重要因素。这也是巩固战略互信的重要基础，有助于推动越新全面战略伙伴关系不断走深走实、取得可持续发展。大使表示相信，此次访问将取得切实成效，为新发展阶段的越新关系夯实社会基础。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
+
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
+
+越南审查《安全、有序和正常移民全球契约》落实情况
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
+
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
+
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：为新发展阶段的越新关系夯实基础
+
+
+---
+### 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+*2026-12-20 10:04｜vietnam.vnanet.vn*
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
+
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
+
+越南审查《安全、有序和正常移民全球契约》落实情况
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
+
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
+
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+
+---
 ### 推动中越关系机制化、务实化、民意化
 
 *2026-12-19 05:00｜vietnam.vnanet.vn*
@@ -704,29 +1044,33 @@
 
 总体来看，这次访问不是一次孤立的礼节性活动，而是推动中越关系机制化、务实化、民意化的重要一环，将为下一阶段两国关系稳步发展提供支撑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越南通讯社数字内容与传播中心在河内举办以“从决死誓言到国家强盛渴望”为主题的数字平台直播座谈会，将演播室与多处历史现场分会场连线互动。
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-越南将在新加坡和泰国举办系列文化交流活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -772,27 +1116,33 @@
 
 与会代表认为，1946年冬季构建“民心阵势”的经验教训对当前保卫祖国事业仍具有深刻意义。在保卫国家任务拓展至网络空间和外层空间的背景下，必须主动未雨绸缪地化解风险，绝不陷入被动或措手不及；将经济、文化、社会发展与巩固国防安全相结合；切实改善人民生活并巩固人民对党和国家的信心。民心依然是全民国防和人民安全阵势的坚实基础。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-越南将在新加坡和泰国举办系列文化交流活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -836,29 +1186,33 @@
 
 双方将重点筹备2027年越韩建交35周年系列纪念活动。韩国将积极支持越南成功举办2027亚太经合组织（APEC）“越南年”各项活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-越南将在新加坡和泰国举办系列文化交流活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -898,19 +1252,19 @@
 
 黎明兴要求领导与指导坚决、全面、高效开展有关政治、思想、道德等党建工作，加强捍卫党的思想基础；同步严格执行干部工作各项规定，提高党员素质，做好内部政治保卫工作；加强检查监督工作；持续提升群众工作效能，充分发挥各政治社会组织的作用；在立法工作中严格遵循权力制约原则，绝不允许在立法工作中夹带私利。 在经济社会发展、保障国防安全、对外工作方面，黎明兴指出，要按照政府2027年第1号决议，将落实党中央和政治局各项战略性决议的任务纳入各部委和地方的工作任务安排。 其中，黎明兴总理特别强调了4组重点任务，包括在保持宏观经济稳定、保持经济运行在合理区间的基础上，统筹调动充足资源并高效分配资源，服务于实现2027年两位数增长目标；巩固和发展本土企业体系，同时推动国内市场与分销网络发展；大力发展物流系统，大幅降低物流成本，支持生产经营活动；创造可持续就业岗位。 与此同时，要扎实推进完善体制和法律；保障两级地方政府模式顺畅运行；落实宏观经济调控政策；教育、医疗、文化、社会保障和各国家目标计划；国防安全、对外与融入国际社会等领域的任务与解决方案。 在组织实施方面，黎明兴要求政府直属机关党委抓紧制定并落实具体的工作计划，力争出色完成2027年党建工作和政治任务。 借此机会，黎明兴总理正式发起2027年爱国竞赛运动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -929,402 +1283,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南政府总理黎明兴：坚决全面开展党的各项工作
-
-
----
-### 越南与爱尔兰分享经济发展经验
-
-*2026-12-19 09:55｜vietnam.vnanet.vn*
-
-12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。
-
-越共中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。
-
-黎海平致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。
-
-黎海平指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。
-
-迪尔德丽·尼·法鲁因提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。
-
-胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。
-
-爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。
-
-黎海平发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。
-
-黎海平认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。
-
-黎海平建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
-
-全国抗战80周年：从决死誓言到国家强盛渴望
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
-
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
-
-越南政府总理黎明兴：坚决全面开展党的各项工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
-
-越南将在新加坡和泰国举办系列文化交流活动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南与爱尔兰分享经济发展经验
-
-
----
-### 越南将在新加坡和泰国举办系列文化交流活动
-
-*2026-12-19 09:55｜vietnam.vnanet.vn*
-
-据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
-
-在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yvl7T2XYO5q7zDW_tmKOWai1oHKZ97eHXQjXAmJPJcVstcAD2ZwRvXjgMPHgqzCGDiuDtFOcWBmFY6AuiI_s53t%2Fvnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg.avif&q=75" alt="vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg"></div><p align="center"><em>vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg</em></p>
-
-丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图：越通社
-
-在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
-
-此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
-
-越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动三国全面战略伙伴关系不断深入发展。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-50-56.png&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南将在新加坡和泰国举办系列文化交流活动
-
-
----
-### 越南国会主席陈青敏会见柬埔寨驻越南大使
-
-*2026-12-19 09:55｜vietnam.vnanet.vn*
-
-12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南特命全权大使索帕拉特（Touch Sopharat）。
-
-会见中，国会主席陈青敏祝贺索帕拉特获得柬埔寨国王诺罗敦·西哈莫尼和柬埔寨政府的信任，担任柬埔寨王国驻越南特命全权大使。
-
-陈青敏高兴地看到越柬睦邻友好和传统友谊继续强劲发展，政治互信不断增强，防务安全合作继续作为两国关系的支柱。经贸合作成为亮点，2026年前11个月，双边贸易额达114亿美元，同比增长9.7%。教育培训、文化、旅游和民间交流合作持续得到加强。
-
-索帕拉特对担任柬埔寨驻越南大使深感荣幸和自豪。她强调，将竭尽全力履行好职责使命，为进一步巩固和加强两国立法机构乃至两国之间的友好、团结与良好合作关系作出贡献。
-
-值此机会，索帕拉特表达了柬埔寨人民对越南党、国家和人民，特别是当年为帮助柬埔寨摆脱波尔布特种族灭绝制度、赢得和平与独立而牺牲的越南志愿军的深切感激之情，并感谢越南对柬埔寨当今国家发展事业给予的大力支持。
-
-陈青敏赞同索帕拉特提出关于继续培育两国和两国人民日益紧密、持久传统友谊的建议，并强调，越南国会及相关机构将为索帕拉特顺利履职创造便利条件。双方将重视议会合作，配合办好2027年越柬建交60周年纪念活动，向两国人民特别是年轻一代宣传双方团结互助的优良传统和越柬友谊的宝贵价值。
-
-值此机会，陈青敏向柬埔寨国王诺罗敦·西哈莫尼、柬埔寨人民党主席兼参议院主席洪森、国会主席昆·索达莉、首相洪玛奈及其他领导人转达诚挚问候。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
-
-全国抗战80周年：从决死誓言到国家强盛渴望
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
-
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
-
-越南政府总理黎明兴：坚决全面开展党的各项工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
-
-越南将在新加坡和泰国举办系列文化交流活动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南国会主席陈青敏会见柬埔寨驻越南大使
-
-
----
-### 越南扩大与美国俄勒冈州在半导体和高科技领域的合作
-
-*2026-12-19 09:54｜vietnam.vnanet.vn*
-
-越南扩大与美国俄勒冈州在半导体和高科技领域的合作
-
-12月18日下午，越南工贸部副部长梁黄泰在工贸部驻地与由美国俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领的俄勒冈州贸易促进代表团举行工作会谈。
-
-会见中，梁黄泰强调，越美全面战略伙伴关系正呈现积极发展态势。特别是两国近期签署关于结束《互惠、公平和平衡贸易协定》（ART）内容谈判的联合声明，这是一个重要里程碑，为两国企业界和地方合作注入了新动力并开辟新机遇。
-
-梁黄泰高度评价越南与俄勒冈州经济之间的合作潜力与互补性，并建议双方继续加强企业对接，推进贸易与投资促进活动，有效挖掘农产品、食品、木材及木制品、加工制造业、半导体产业和高科技等彼此具有优势和需求领域的合作潜力。
-
-此外，梁黄泰希望双方加强在供应链发展、辅助工业、高素质人力资源培训、港口联通和物流服务等领域的合作，从而助力提升企业竞争力，推动双边贸易关系朝着稳定、和谐、可持续方向发展。
-
-梁黄泰还建议俄勒冈州各贸易促进机构、组织及企业积极参与由越南工贸部主办的贸易对接活动，其中包括2027年越南国际商品供应链对接系列活动（Viet Nam International Sourcing），以寻找合作伙伴、拓展市场并促进在越经营与投资合作机遇。
-
-丹尼尔· 阮表示，俄勒冈州希望继续扩大与越南的长期务实合作，充分发挥该州在半导体产业、高科技、农业、木材加工、港口和物流等领域的优势。
-
-此次会谈为双方加强交流、推动落实既有合作内容以及寻找新合作机遇提供了良机，有助于推动越南与俄勒冈州之间的经贸投资关系日益深广、务实和高效发展，为越美全面战略伙伴关系作出积极贡献。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
-
-全国抗战80周年：从决死誓言到国家强盛渴望
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
-
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
-
-越南政府总理黎明兴：坚决全面开展党的各项工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
-
-越南将在新加坡和泰国举办系列文化交流活动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南扩大与美国俄勒冈州在半导体和高科技领域的合作
-
-
----
-### 越共中央部署2027年丁未春节工作
-
-*2026-12-19 09:54｜vietnam.vnanet.vn*
-
-越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
-
-指示强调，要将保障民生、做好社会救助作为春节期间的重要工作，全面落实各项社会保障政策，及时解决就业问题，切实保障劳动者工资、奖金和社会保险等合法权益，帮助生活困难的劳动者返乡或留在工作地过年。各地要广泛动员社会力量，关心关爱贫困群众、困难家庭、孤寡老人、残疾人、孤儿以及偏远地区、受灾地区、边境和海岛地区群众，确保人人都能过上温暖、欢乐的春节。 与此同时，要做好市场保供稳价工作，保障电力、成品油、清洁用水等基本生活物资供应，满足群众出行需求；加强市场监管，严厉打击囤积居奇、商业欺诈以及制售假冒伪劣商品等行为。各地还须加强食品安全、环境卫生和疾病防控工作，保障医疗服务和急救工作正常开展。 在文化活动方面，指示要求组织好越南共产党成立97周年（1930年2月3日—2027年2月3日）纪念活动及迎春庆祝活动，宣传国家革新事业取得的成就和越共十四大决议实施第一年的成果。各地应结合实际，开展丰富多彩的文化、艺术、体育和节庆活动，弘扬传统春节文化和各民族文化特色，营造健康文明的节日氛围，坚决防止铺张浪费、形式主义以及节庆活动商业化。各地可根据实际情况决定是否举行新年烟花活动，但必须坚持节俭、安全原则。 指示还要求加强国防、安全和对外工作，严格落实值班和战备制度，维护国家独立、主权、统一和领土完整，确保国家安全和社会秩序。有关部门要加强犯罪预防和打击力度，重点防范春节期间走私、高科技犯罪、网络诈骗、“黑贷”、毒品犯罪及其他社会弊端；做好交通安全、消防、救援等工作，及时处理复杂的群众投诉和举报，防止发生影响社会治安的突发事件。 在对外工作方面，要积极开展对外交往，推动边境地区贸易和民间交流，丰富海外越南人的精神文化生活，办好2027年“家乡之春”活动，为海外越南人返乡过年和外国游客来访创造便利、安全的条件。
-
-指示强调，各级党委和党组织，特别是主要负责人，要带头遵守党纪国法，弘扬廉洁奉公、勤俭节约的优良作风，践行为人民服务的宗旨，坚决反对铺张浪费和不正之风。
-
-严禁利用工作时间参加个人节庆、春游及娱乐活动；严禁组织或参与走访、拜年、慰问上级领导等活动，严禁以任何名义和形式动用公款向各级领导赠送春节礼品。 春节期间的走访慰问和礼品发放，必须严格按照规定的对象、标准和额度执行，确保全过程公开透明。 指示要求各级党委和党组织确保各机关、单位在春节前后正常运转，合理安排人员值班，及时处理组织、个人和企业的各项事务。春节假期结束后，干部、公职人员须及时返岗，迅速投入工作，不得因欢度春节影响工作进度和质量。 2027年伊始，整个政治体系要以高度的决心和有力举措推进各项任务，主动破解困难和障碍，释放资源潜力，促进生产经营，增加就业和收入，努力实现国内生产总值（GDP）增长10%以上，同时保持宏观经济稳定、控制通胀、保障社会民生，推动文化、社会和人的全面发展，加强国防安全，提升对外工作和国际融入成效。 指示明确了政府党委、中央军事委员会、中央公安党委、外交部党委以及各级地方党委等单位的具体职责，要求加强协作，做好春节各项保障工作，并及时检查、督促和汇报指示落实情况。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越共中央部署2027年丁未春节工作
-
-
----
-### 格鲁吉亚“越南文化日”活动留下深刻印象
-
-*2026-12-18 08:44｜vietnam.vnanet.vn*
-
-越南驻哈萨克斯坦兼驻格鲁吉亚大使馆日前在格鲁吉亚首都第比利斯举办了主题为“第比利斯的越南色彩与风味”的“越南文化日”活动，吸引了约120名代表出席。
-
-越通社驻东欧记者报道，越南驻格鲁吉亚大使阮成黎在开幕致辞中邀请每位代表挑选一张最能激发他们前往越南旅游的照片，并设想一旁应配展哪张格鲁吉亚照片。他提议，若这些配对照片能在明年共同亮相河内的某个展厅，将成为纪念越格建交35周年（1992年6月30日—2027年6月30日）的别样方式。 格鲁吉亚外交部副部长亚历山大·赫夫蒂西亚什维利（Khvtisiashvili）发表讲话时表示，尽管两国地理相距遥远，但两国民族在珍视历史、传统、文化特色以及热情好客方面拥有诸多相似之处。格鲁吉亚重视同越南的友好及互利合作关系，双方在经济、贸易、投资、旅游、教育和民间交流等领域仍有广阔合作空间。格鲁吉亚尽早在河内开设大使馆将成为重要里程碑，有助于加强两国机构间的对接，为企业提供便利并开辟新的合作机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2Tc_hOGIJjV0k7DKmevEHhlnlZ0gFYsrKxY0kumFCWt7_5X-ch5NoRByPVXPue7tgU4oh82cntr5mPq0I8RR_UCsQFg5m2YKRgU0k5lUjSBpUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif&q=75" alt="vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg"></div><p align="center"><em>vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg</em></p>
-
-与会代表合影留念。图自越通社
-
-活动现场，与会代表通过影片、图片以及两国友好关系中的重要节点，深入了解了越南的自然风光、风土人情。现场展出的木偶、披肩和精致刺绣手工艺品，生动展现了越南人民的文化生活与创造力。农产品展示区集中呈现了茶叶、咖啡、陆岸荔枝干、兴安桂圆干以及山丹南参花蕾等特色产品，帮助格鲁吉亚商界人士了解越南的生产优势、出口潜力以及同越南企业的合作机遇。 美食也是连接两国文化的一大亮点。品着越南清茶，阮成黎邀请代表品尝花生糖，令人联想到格鲁吉亚人在新年期间常吃的核桃蜂蜜传统糖果Gozinaki。关于春节习俗的故事以及越南家庭围坐守岁、煮制粽子的温馨画面，进一步加深了代表对越南文化的理解。 第比利斯“越南文化日”活动留下了关于一个富有文化特色、充满活力且热情好客的越南的深刻印象，同时有助于培育传统友谊、促进民间交流，并为面向2027年越格建交35周年开辟新的合作前景。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：格鲁吉亚“越南文化日”活动留下深刻印象
-
-
----
-### 2027年“家乡之春”活动将于明年1月30日在河内举行
-
-*2026-12-18 08:44｜vietnam.vnanet.vn*
-
-据海外越南人国家委员会消息，外交部海外越南人国家委员会将联合有关部门举办2027年“家乡之春”活动，活动定于2027年1月30日（丙午年腊月二十三）在河内举行。
-
-活动将包括越南美食大联欢和文艺交流晚会，晚会由越南电视台VTV1和VTV4频道现场直播。“家乡之春”是面向全球越南侨胞举办的年度迎春活动，旨在增进海外侨胞与祖国之间的联系。
-
-组委会邀请在海外生活、工作和学习的越南侨胞于2026年12月30日前通过以下链接报名： https://forms.gle/QdwCNaE9TXCkMmVu5 报名者须准确、完整填写各项信息，特别是电子邮箱地址。信息填写错误、不完整或逾期报名者将不予受理。报名信息提交成功后，侨胞将收到邮件确认。该邮件仅确认组委会已收到报名信息，并非正式邀请函。相关手续完成后，组委会将通过电子邮件发送后续通知及参会指引。 联系方式： 阮氏钗，海外越南人国家委员会社团工作处专员；电话：（84-243）8240401～8240404（分机104）；电子邮箱：vu1.ubnv@gmail.com。 “家乡之春”活动已成为全球越南侨胞每年春节期间相聚的重要平台，充分体现了越南党和国家对海外侨胞的关心，也进一步增进了侨胞与祖国之间的感情。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：2027年“家乡之春”活动将于明年1月30日在河内举行
 
 
 ---
@@ -1360,29 +1318,33 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1507,6 +1469,76 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
 標籤：培育新动能推动九龙江三角洲 可持续发展
+
+
+---
+### 芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
+
+*2026-12-10 11:13｜vietnam.vnanet.vn*
+
+2026年12月1日，芒族“芒巫”仪式正式被联合国教科文组织列入《急需保护的非物质文化遗产名录》，成为越南第18项列入该组织名录的文化遗产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fvna-potal-unesco-chinh-thuc-cong-nhan-mo-muong-la-di-san-van-hoa-phi-vat-the-can-bao-ve-khan-cap-91915102-10-3-5.jpg&q=75"></div>
+
+在2026年11月30日至12月5日于中国厦门市举行的联合国教科文组织2003年《保护非物质文化遗产公约》政府间委员会第21届常会期间，12月1日的会议通过了第21.COM 7.a.4号决定，正式将越南芒族芒巫列入《急需保护的非物质文化遗产名录》。
+
+这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。在此前入选的17项遗产中，东湖民间画制作技艺已于2025年12月列入《急需保护的非物质文化遗产名录》；其余16项被列入《人类非物质文化遗产代表作名录》。
+
+据越南文化体育旅游部文化遗产局介绍，芒巫仪式是由芒族社区世代实践与传承的一整套习俗与信仰礼仪体系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmo-muong-12-10-8-54.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm-22-10-9-31.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm32-10-10-20.jpg&q=75"></div>
+
+芒巫仪式在祝寿、解厄和丧葬等多种礼仪中实践。其中，丧葬集中展现了芒族文化的诸多面向，涵盖民间信仰、口头文学、表演艺术、民间知识以及风俗习惯等。
+
+借助芒词和传统仪式，巫师依照芒族观念护送逝者灵魂归返“芒马”亡灵世界，同时表达生者对逝者的敬意、感恩与孝道伦理。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm62-10-14-24.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm72-10-15-6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm82-10-15-54.jpg&q=75"></div>
+
+芒词蕴含丰富的民间故事、知识与经验，典型代表为《生土生水》史诗中的相关内容，讲述天地形成、万物起源、生存抗争以及人与自然、社会的相处之道。
+
+芒巫仪式主要以芒语通过口传方式演唱。巫师是掌握、实践并向下一代传承芒巫知识、技艺的主体。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm122-10-19-30.jpg&q=75"></div>
+
+据联合国教科文组织评估，芒巫的生命力正面临严重威胁。传统丧葬仪式的举办时长已从9至12个昼夜缩减至约2天，致使许多芒词、史诗故事和礼仪知识被删减或省略。
+
+目前仅存约18名年长巫师完整掌握该遗产的全部知识，而愿意继承的年轻人寥寥无几。此外，年轻一代使用芒语的频率日益减少，也直接影响古老芒词的接受与传承。
+
+联合国教科文组织评价称，越南制定的四年期芒巫保护计划构建系统，设有明确的目标与具体活动，重点聚焦于清查建档、资料化记录、传授教学、复原濒临失传的芒词、保护芒语以及提升社区意识。借此，该计划在地方政府、研究者和文化机构的支持下，将巫师和芒族社区置于保护工作的核心位置。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div>
+
+联合国教科文组织还肯定了社区的广泛参与，并指出，在申报档案编制过程中，有充分证据表明社区是在自愿且充分知情的基础上达成共识的。
+
+这种共识体现在1635份自愿保护遗产及支持申报档案的承诺书中。社区还贡献了大量音视频资料，为建档申报与遗产保护工作提供支持。
+
+芒巫已被纳入各地方非物质文化遗产清查名录，并将在遗产主体社区和地方管理机构等相关各方的参与下定期更新。
+
+芒巫成功入选，体现了联合国教科文组织对社区长期守护、实践与传承的文化价值的认可，同时凸显出保护该遗产生命力的迫切要求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm102-10-18-36.jpg&q=75"></div>
+
+今后，越南及各地方将继续同社区密切配合落实保护计划，为巫师实践并向下一代传授知识与技艺创造条件，助力遗产在社区生活中延续传承。
+
+代表越南政府及芒巫实践社区，文化体育旅游部副部长黄道纲和富寿省人民委员会副主席冯氏金娥发表讲话，向政府间委员会、2003年公约秘书处及国际社会致谢；同时重申越南及各地方致力于同社区携手保护并将芒巫代代相传的承诺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F02%2Fmm92-10-17-53.jpg&q=75"></div>
+
+越南18项被联合国教科文组织列入名录的非物质文化遗产名单：
+
+5. 扶董天王庙和朔庙荣圣庙会（2010年）
+
+17. 东湖民间画制作技艺（2025年）
+
+標籤：芒族“芒巫”：越南第18项列入联合国教科文组织名录的文化遗产
 
 
 ---
@@ -2634,19 +2666,19 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div><p align="center"><em>全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div><p align="center"><em>全国抗战80周年：从决死誓言到国家强盛渴望</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div><p align="center"><em>越南审查《安全、有序和正常移民全球契约》落实情况</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div><p align="center"><em>越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div><p align="center"><em>越南国会主席陈青敏在岘港市看望慰问革命有功人员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div><p align="center"><em>越南政府总理黎明兴：坚决全面开展党的各项工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div><p align="center"><em>越南将在新加坡和泰国举办系列文化交流活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2676,29 +2708,33 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F17%2F717-22-43-51.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2750,29 +2786,33 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2816,29 +2856,33 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2964,29 +3008,33 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 截至目前，同奈市指导委员会已完成将国内及柬埔寨境内搜寻与归集的全部烈士遗骸运送至烈士陵园的工作。各力量正继续完成安葬仪式的各项准备工作。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -3116,29 +3164,33 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 关于创新教育和建设人力资源服务可持续发展的亚欧会议3月30日和31日在顺化市举行。本次会议是由越南倡议，芬兰、印度、印度尼西亚、日本、韩国共同协办。建设服务可持续发展的人力资源是越南经济社会发展战略的重点内容之一。通过倡议举办本次会议，越南希望交流两大洲的经验和实践，服务融入国际与可持续发展目标。 这是在亚欧会议框架内、越南今年承办的最重要跨地区会议，以落实各国政府总理在第11届亚欧首脑会议上通过的倡议，该倡议也是亚欧会议有关第3个十年教育和人力资源开发的首个倡议。 会议是在各国推动创新教育，发展21世纪技能，以建设高质量人力资源，满足第四次工业革命新需求的背景下召开的。会议有助于推动亚欧合作解决教育、劳动、就业等有关问题，提出亚欧会议教育和人力资源开发愿景、亚欧会议新技能计划，为2030年可持续发展议程的开展做出有效贡献。 教育和人力资源在数字和信息技术纪元发挥的作用 越南融入国际进程正深广推进并取得无可置疑的巨大成就。在教育培训领域，除了帮助越南新科技和先进管理技能，融入国际进程还有助于越南培训专业和管理技能兼备的高水平人才队伍。 但融入国际也给教育带来巨大压力，即不断提高培训质量，以建设具有强大竞争力的人力资源。在培训标准符合国际和地区共同标准的背景下，接受培训的越南劳动力不仅能参与国外劳动市场竞争，也能参与国内竞争。 原越南教育培训部副部长陈文绒表示：“在融入国际的目前背景下，全球公民需要两个技能，即英语和信息技术。这是时代性工具。信息技术融入了我国社会生活的方方面面。尽管越南平均收入不高，但目前计算机的普及、应用和一些公司着手开发并向国外销售软件是可喜迹象”。 认识到这一点，近年来，越南出台了多项涉及提高人力资源质量，满足融入国际要求的政策。 越南教育科学院高等与职业教育研究中心主任黎东方强调：“政府颁布了全国和各部门、各地方人力资源开发规划。上述规划的目的是如何使我国教育培训系统与新阶段人力需求相适应。此外，教育培训部也积极向政府制定教育发展战略提出建议。国会也颁布《高等教育法》，其中强调要投资、提高教育培训质量，达到国际标准”。 加强人力资源开发国际合作 参考并借鉴亚洲和欧洲发达国家及亚欧两大洲在推动创新教育和发展高质量人力资源，特别是在信息技术应用领域的合作典范的实践经验、跨国教育、职业培训、高校自主办学等成为越南的优先方向，以服务提高人力资源质量目标。因此，通过承办本次会议，越南希望传递关于主动、积极融入国际，参与制定亚欧会议在教育和发展人力资源方面的合作方向，同时争取成员国的支持和协助，推动实施越南关心的革新、创新、教育与发展人力资源等领域主张的信息。（来源：越南之声）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -3180,29 +3232,33 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FUpload%2F2019%2F5%2F15%2F15052019104921971-24xichlodl.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -3252,29 +3308,33 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 张又侠强调，双方继续坚定不移走着两党、两国高层领导人已确立的道路，同时加强在各领域的合作，旨在建设具有战略意义的命运共同体，为两国人民带来利益。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -3306,29 +3366,33 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 这几天，河内首都大街小巷张灯结彩，庆祝八月革命胜利（1945.8.19~2025.8.19）和九·二国庆80周年（1945.9.2~2025.9.2）。市民沉浸在喜悦和兴奋之中，喜迎这个盛大节日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75" alt="推动中越关系机制化、务实化、民意化"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F120-9-59-21.png&q=75" alt="全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人"></div>
 
-应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+全国抗战日80周年：越共中央书记处常务书记陈锦秀看望慰问海防市历史见证人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-16-58-15.png&q=75" alt="全国抗战80周年：从决死誓言到国家强盛渴望"></div>
+值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，越共中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
 
-全国抗战80周年：从决死誓言到国家强盛渴望
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F520-9-59-28.png&q=75" alt="越南审查《安全、有序和正常移民全球契约》落实情况"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-16-58-9.jpg&q=75" alt="越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展"></div>
+越南审查《安全、有序和正常移民全球契约》落实情况
 
-越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-9-59-22.png&q=75" alt="越南国会主席陈青敏在岘港市看望慰问革命有功人员"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F319-9-51-5.png&q=75" alt="越南国会主席陈青敏会见韩国驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见韩国驻越南大使</em></p>
+越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F419-9-51-6.png&q=75" alt="越南政府总理黎明兴：坚决全面开展党的各项工作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75" alt="越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间"></div>
 
-越南政府总理黎明兴：坚决全面开展党的各项工作
+越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F619-9-51-10.png&q=75" alt="越南与爱尔兰分享经济发展经验"></div><p align="center"><em>越南与爱尔兰分享经济发展经验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75" alt="为新发展阶段的越新关系夯实基础"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F719-9-51-11.png&q=75" alt="越南将在新加坡和泰国举办系列文化交流活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75" alt="《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果"></div>
 
-越南将在新加坡和泰国举办系列文化交流活动
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75" alt="越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
+
+越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-20T10:04:00+08:00</updated>
+  <updated>2026-12-20T10:19:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,27 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882200-20261220.htm</id>
+    <title>大帽山低見1度　多區氣溫10度以下</title>
+    <updated>2026-12-20T10:19:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-20 HKT 10:19
+</p>
+<p align="center"><img alt="根據天文台網站，大帽山早上9時半左右跌至1度。（天文台網頁截圖）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882200_2_20261220103756.jpg&q=75"/>
+</p>
+<p>根據天文台網站，大帽山早上9時半左右跌至1度。（天文台網頁截圖）
+</p>
+<p>強烈冬季季候風帶來寒冷天氣，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。根據天文台網站，大帽山今早接近4時低見2.8度，至早上9時半左右更跌至1度。 本港多個地區在10度以下，大老山曾低至4.1度，昂坪最低4.5度，大美督最低7.7度，打鼓嶺曾低至8.4度。 天文台科學主任黃子鈞表示，今日會漸轉天晴乾燥，但受季候風持續影響，今明兩日早晚仍然寒冷，市區最低氣溫在10度左右，新界部分地區嚴寒，大約7度以下，而高地氣溫更會接近冰點，由於風勢頗大，預計高地及空曠地方風寒效應會比較明顯，提醒市民注意保暖。 天文台預計，冬至早上仍然會相當清涼，隨住季後風稍為緩和，本周中期氣溫會略為回升，但本周後期受一股乾燥的東北季候風補充影響，氣溫會再度下降，預料聖誕假期早晚清涼。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882200-20261220.htm"/>
+    <summary>強烈冬季季候風帶來寒冷天氣，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。根據天文台網站，大帽山今早接近4時低見2.8度，至早上9時半左右更跌至1度。 本港多個地區在10度以下，大老山曾低至4.1度，昂坪最低4.5度，大美督最低7.7...</summary>
+    <published>2026-12-20T10:19:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882198-20261220.htm</id>
     <title>法國總統安全組車輛涉撞死行人　檢察機關展開調查</title>
-    <updated>2026-12-20T10:04:00+08:00</updated>
+    <updated>2026-12-20T02:04:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>法國總統安全組車輛涉撞死行人 檢察機關展開調查
@@ -33,7 +51,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882199-20261220.htm</id>
     <title>塞爾維亞將尋求國際專家協助調查炸藥廠爆炸事故</title>
-    <updated>2026-12-20T09:50:00+08:00</updated>
+    <updated>2026-12-20T01:50:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>塞爾維亞將尋求國際專家協助調查炸藥廠爆炸事故
@@ -1923,29 +1941,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm"/>
     <summary>在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑</summary>
     <published>2026-12-18T19:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882073-20261218.htm</id>
-    <title>友邦嘉年華下周二舉行　政府稱未完成審批前機動遊戲不予使用</title>
-    <updated>2026-12-19T13:45:01.496411+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>友邦嘉年華下周二舉行 政府稱未完成審批前機動遊戲不予使用
-</p>
-<p>2026-12-18 HKT 19:13
-</p>
-<p align="center"><img alt="友邦嘉年華宣傳品展示活動將於本月22日起至明年2月在中環海濱舉行。（友邦嘉年華網站截圖)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882073_1_20261218194658.jpg&q=75"/>
-</p>
-<p>友邦嘉年華宣傳品展示活動將於本月22日起至明年2月在中環海濱舉行。（友邦嘉年華網站截圖)
-</p>
-<p align="center"><img alt="在嘉年華現場，下午可見工作人員正在為下周開幕的活動作準備。（孔令輝攝）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882073_2_20261218194658.jpg&q=75"/>
-</p>
-<p>在嘉年華現場，下午可見工作人員正在為下周開幕的活動作準備。（孔令輝攝）
-</p>
-<p>友邦嘉年華下周二起在中環海濱舉行，主辦單位上月的新聞稿表示設有機動遊戲。政府發言人回應傳媒查詢時說，據了解，部分組件昨天才運抵現場。當局說，公眾安全是政府的首要考慮。現時距離活動開幕日期只有數天，機電工程署已向主辦單位表明，在活動開幕日期前全數完成場內機動遊戲機使用及操作許可證審批工作技術上並不可行。 政府發言人表示，機電署在12月初接獲活動主辦單位通知，由於主辦單位船期延誤，場內的機動遊戲機組件會較原訂時間延遲到達香港。相關的機動遊戲機須在主辦單位進行組裝、測試等工作後，由機電署按照《機動遊戲機（安全）條例》進行檢查及發出使用及操作許可證。 當局說，完成審批前，這些機動遊戲機是不能提供給市民使用。機電署亦向主辦單位表明，主辦單位應及早向訪客及相關持分者說明有關機動遊戲機的情況，並做好相關票務安排。 機電署會繼續和主辦單位保持聯繫，按照法例的規定，在確保公眾安全的大前提下，檢查及審批相關機動遊戲機的使用及操作許可證申請。 編輯：黃佩珊
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882073-20261218.htm"/>
-    <summary>友邦嘉年華下周二起在中環海濱舉行，主辦單位上月的新聞稿表示設有機動遊戲。政府發言人回應傳媒查詢時說，據了解，部分組件昨天才運抵現場。當局說，公眾安全是政府的首要考慮。現時距離活動開幕日期只有數天，機電工程署已向主辦單位表明，在活動開幕日期前...</summary>
-    <published>2026-12-18T19:13:00+08:00</published>
   </entry>
 </feed>

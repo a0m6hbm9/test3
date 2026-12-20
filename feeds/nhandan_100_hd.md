@@ -2214,11 +2214,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg%2Fhai-cot-liet-si.png.webp&q=75"></div>
 
-2026年12月09日星期三 09:02
+2026年12月11日星期五 20:16
 
-越南外汇和黄金市场的相关信息【图表新闻】
+公布国家主席关于国会通过的19部法律的命令
 
-2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25694。
+12月11日上午，越南国家主席办公厅在河内举行新闻发布会，公布国家主席关于第十六届国会第二次会议通过的19部法律的命令。越南国家主席办公厅副主任艮庭才主持发布会。
 
 標籤：500个昼夜、烈士遗骸、'500个昼夜、烈士遗骸'
 
@@ -2228,13 +2228,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-18 20:45｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月09日星期三 15:37
+2026年12月19日星期六 09:47
 
-12月9日越南证券市场数据一览 【图表新闻】
+越南全国已搜寻并归集烈士遗骸 5100 多具【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1671.98点和227.30点。
+截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
 
 標籤：越南证券市场、'越南证券市场'
 
@@ -2482,11 +2484,9 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 22:44
+2026年12月19日星期六 22:08
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩一行。
+中国全国政协主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 

@@ -1,3 +1,79 @@
+### Head 連續五場 Test 賽事取得過百分 南澳州長倡以其名字命名球場看台
+
+*2026-12-20 13:58*
+
+澳洲板球球星 Travis Head 在連續5場 Test 比賽中取得過百分，成為球壇焦點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc4%2F43%2Fbca3a82d4113a76ec2c722e5b18a%2F20261219130121066268-original.jpg&q=75" alt="CRICKET AUSTRALIA NEW ZEALAND"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
+
+澳洲板球球員 Travis Head 星期六 (2026 年 12 月 19 日) 在阿德雷德舉行的澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
+
+Published 20 December 2026 1:58 pm
+
+Presented by Aaron Wan
+
+這名球員在對新西蘭第二場 Test 賽事第 3 天，締造歷史性紀錄。他在阿德雷德橢圓球場取得 151 分後出局。
+
+這名 32 歲球員成為近 150 年板球歷史上，第二位能夠在同一個球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
+
+Travis Head 表示，這個球場的場地條件很適合他的打法。他亦深深感受到球迷對澳洲隊的支持。
+
+南澳州長馬馬思諾 (Peter Malinauskas) 更提出，可考慮將阿德雷德橢圓球場的 Riverbank 看台，以 Travis Head 的名字重新命名，以表揚他的傑出成就。
+
+馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為，Travis Head 能夠在連續 5 場 Test 賽事眾都取得過百分，這項非凡成就，足以令他成為看台命名的人選。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 澳洲網絡攻擊浪潮擴大 內政部 Aldi及Kmart相繼受襲
+
+*2026-12-20 13:32*
+
+澳洲網絡攻擊浪潮持續擴大，政府部門及大型零售企業接連成為目標。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F08%2F63%2F35cff9f34a71a47e57973a17f6b1%2F20250408118558981904-original.jpg&q=75" alt="20250408118558981904-original.jpg"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
+
+以上數家大型超市及百貨公司，相繼宣布受到網絡攻擊。其中 Aldi 成為最新的一家。 Source: AAP / LUKAS COCH
+
+Published 20 December 2026 1:32 pm
+
+Presented by Aaron Wan
+
+據報，過去數星期已有超過 60 間澳洲政府部門、企業及機構受到網絡攻擊，當中包括聯邦律政部、新州警方及 TAFE NSW。
+
+澳洲內政部今天 (星期日) 證實，部份非核心網上服務遭到一次網絡事故影響，他們已暫停部份網上表格及服務平台，一切以小心為上。
+
+內政部又表示，已盡可能安排替代措施，讓民眾繼續使用受影響的服務。
+
+素以價廉物美作招徠的 Aldi 超市亦表示，他們部份內部應用程式及供應商系統受到網絡安全事故影響，目前正努力恢復服務，但強調供應鏈沒有受到干擾，顧客資料亦沒有外洩。
+
+零售商 Kmart 於星期五通知顧客，第三方顧客評價及會員服務平台 Yotpo 曾遭黑客入侵，部份顧客資料被未經授權人士取得，包括姓名、電郵地址、訂單編號及購買產品。事件亦波及 David Jones、Bonds、Kathmandu 及 Rip Curl 等 10 多間零售商。
+
+此外，Woolworths早前遭受重大網絡攻擊，網上購物服務一度暫停，部份地區至今仍出現貨品供應短缺，是眾多網絡攻擊中損失最慘重的企業。
+
+內政部長博克 (Tony Burke) 警告，未來數月網絡攻擊將會大幅增加。澳洲訊號局 (Australian Signals Directorate) 亦提醒，由於聖誕假期期間企業人手及監察工作可能減少，因此提高了遭受網絡攻擊的風險，所以呼籲機構及個人及早加強網絡保安。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 聖誕新年假期將至 澳洲短短24小時至少11人死於車禍
 
 *2026-12-20 12:52*
@@ -10,7 +86,7 @@
 
 Published 20 December 2026 12:52 pm
 
-Updated 24 min ago, 12:58 pm
+Updated 1 hr ago, 12:58 pm
 
 Presented by Aaron Wan
 

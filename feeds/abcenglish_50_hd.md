@@ -18,7 +18,7 @@ The US vice-president faces a difficult reception at a major gathering organised
 
 
 ---
-### Unknown no more, war veterans honoured with plaques on their bare graves
+### Cemetery volunteer named Graves discovers war veterans in unmarked plots
 
 *2026-12-20 02:02｜Gabrielle Becerra Mellet*
 
@@ -52,7 +52,7 @@ A teenager and a man have been charged after an allegedly targeted shooting in D
 
 *2026-12-20 01:04*
 
-Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
+Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
 
 標籤：Surfing、Sport
 
@@ -82,7 +82,7 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Alex Carey takes another sharp catch behind the stumps but leaves the field moments later, having hurt his finger on day four of the second Test in Adelaide. Follow live.
+Both Mitchell Starc and Alex Carey are injured in a horror morning session for Australia at Adelaide Oval, with New Zealand building towards a big lead on day four. Follow live.
 
 標籤：Cricket、Sport
 

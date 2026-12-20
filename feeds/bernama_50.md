@@ -24,38 +24,6 @@
 
 
 ---
-### 安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心
-
-*2026-12-19 15:48｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5159c0dcab80cc4c476520db5a47a3c36b2636afc9ffe&q=75"></div>
-
-（浮罗交怡19日马新社讯）首相兼人民公正党主席拿督斯里安华感谢团结政府盟党，尤其是来自沙巴及砂拉越的伙伴，持续支持并捍卫他所领导的政府。
-
-他说，这份支持对于维护政府稳定至关重要，也让国家发展议程及人民福利工作得以落实。
-
-他坦言，确实有人试图推翻他领导的政府，但这未动摇他继续领导国家的决心。
-
-“确实有人尝试推翻政府。我知道推翻政府的企图确实存在，但最终失败了。这反而更加坚定我的决心。
-
-“我感谢各位同僚的支持，也感谢来自砂拉越及沙巴的同伴捍卫这个政府。”
-
-他今日在浮罗交怡出席公正党主席与吉打州公正党基层党员集会时，这么说。
-
-安华提到，各方必须继续加强合作与团结，以确保政府履行职责，满足人民的需求。
-
-此外，他说，浮罗交怡发展机构（LADA）经营的两艘全新、更先进的客运船，预计将在完成测试后，于明年2月或3月抵达。
-
-“这意味着有更先进的船只，船体会比较小，因为要驶入这个淤泥淤积的港口，船不能太大，因此政府必须承担部分费用，提供这项设施。
-
-“单靠商业船只并不足够，因此政府必须采取措施提供便利，让这两艘船在LADA监管下投入运作。”
-
-另外，安华指出，前第二财长拿督斯里阿米尔韩沙继续担任LADA联合主席，以打造浮罗交怡成为马来西亚乃至区域主要旅游胜地。
-
-標籤：安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心、news malaysia
-
-
----
 ### 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
 *2026-12-19 13:10｜BERNAMA*
@@ -438,46 +406,6 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 
 ---
-### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
-
-*2026-12-16 18:53｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
-
-（拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
-
-7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
-
-他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
-
-控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
-
-所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
-
-他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
-
-阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
-
-所有被告也在武器法令第8（a）条文下，面对5项拥有枪械的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
-
-他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
-
-所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
-
-移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
-
-所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
-
-有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
-
-本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
-
-较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
-
-
----
 ### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
 
 *2026-12-14 19:57｜BERNAMA*
@@ -720,36 +648,6 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 
 ---
-### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
-
-*2026-09-13 13:27｜BERNAMA*
-
-房地部拨642万推环境卫生运动 · 艾曼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
-
-（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
-
-房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
-
-“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
-
-“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
-
-她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
-
-艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
-
-她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
-
-她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
-
-另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
-
-標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
-
-
----
 ### 医保涨或致政府医院病患增·卫生部持续规划和预测应对
 
 *2026-09-13 17:57｜BERNAMA*
@@ -831,42 +729,6 @@ Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保�
 他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
 
 標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
-
-
----
-### 飞医直升机事故：5罹难者遗体移交家属 【视频】
-
-*2026-09-14 09:15｜BERNAMA*
-
-飞医直升机事故：5罹难者遗体移交家属 【视频】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
-
-（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
-
-砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
-
-“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
-
-他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
-
-“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
-
-他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
-
-莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
-
-执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
-
-RelatedNews Recommended
-
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-
-隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-
-標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
 
 
 ---
@@ -971,34 +833,6 @@ RelatedNews Recommended
 Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 標籤：安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖、news malaysia
-
-
----
-### “Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及
-
-*2026-09-13 15:56｜BERNAMA*
-
-“Virgo Transport 8”客船失联 · 外交部
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
-
-（吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
-
-外交部发文告说，该部关注关于这艘客船的报道，并与印尼相关当局保持联系，以获取官方乘客名单及有关事件的进一步核实信息。
-
-“在这初步阶段，外交部没接获任何信息显示有大马公民涉及其中。”
-
-外交部提到，大马驻雅加达大使馆与印尼有关当局保持联系，以核实乘客信息及获取最新进展。
-
-该部也劝请身处印尼，或前往印尼的大马公民遵守当地有关当局发布的任何指示，并鼓励大马公民通过 e-Konsular网站 https://ekonsular.kln.gov.my 登记，并确保联络资料保持最新，以便在必要时得以联系及获领事协助。
-
-若欲提供相关信息或寻求领事协助，可致电大马驻雅加达大使馆，电话号码为+62 21 522 4947；若在非办公时间寻求协助，大马公民可拨打大使馆紧急求助热线+62 813 8081 3036。
-
-另外，大马公民也可通过发送电邮至 mwjakarta@kln.gov.my 联络大使馆。
-
-根据媒体报道，印尼有关当局称载有243名乘客的“Virgo Transport 8”号客船于星期天凌晨在爪哇海域失联，其中103人获救，1人死亡，其余人士仍失联。
-
-標籤：“Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及、news malaysia
 
 
 ---
@@ -1212,32 +1046,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 
 ---
-### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-
-*2026-12-14 16:24｜BERNAMA*
-
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
-
-（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
-
-据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
-
-尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
-
-RelatedNews Recommended
-
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-
-隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
-
-
----
 ### 拉赫蒙结束访问离马
 
 *2026-12-12 12:13｜BERNAMA*
@@ -1331,42 +1139,6 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
-
-
----
-### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
-
-*2026-12-11 12:47｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
-
-（布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
-
-安华今日与拉赫蒙召开联合记者会时说，拉赫蒙提醒他，本身已三度访马，而大马至今尚未回访这个中亚国家。
-
-“所以，作为朋友、作为兄弟，我当然欣然接受邀请，也会尽量安排在明年初访问塔吉克这个伟大的国家。”
-
-安华指出，塔吉克在伊斯兰文明中占有独特地位，历史上对知识、文化及学术发展作出重大贡献，也曾涌现多名杰出的伊斯兰学者。
-
-“如今，我认为这对大马具有战略意义，也将惠及两国。”
-
-较早前，拉赫蒙在首相署出席官方欢迎仪式，为其为期3天的正式访马行程揭开序幕。
-
-这是拉赫蒙第3度访马，他于2003年来马展开工作访问，并于2014年对我国展开国事访问。
-
-2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
-
-大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
-
-主要出口项目包括棕油及棕油类农产品、可可制品、木制家具，以及法定纸币印制服务。
-
-塔吉克是大马在全球范围内的第151大贸易伙伴，同时也是大马在中亚地区的第5大贸易伙伴、出口目的地及进口来源地。
-
-另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
-
-出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
-
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
 ---
@@ -1476,32 +1248,6 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 
 
 ---
-### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
-
-*2026-12-18 18:03｜BERNAMA*
-
-Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
-
-致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
-
-马德里, Dec 18 (Bernama) --
-
-Multiverse Computing
-
-此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
-
-RelatedNews Recommended
-
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-
-隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-
-標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
-
-
----
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
 *2026-12-18 11:14｜BERNAMA*
@@ -1592,206 +1338,6 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 
 ---
-### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-*2026-12-16 15:54｜BERNAMA*
-
-第 21 届 PropertyGuru 亚洲不动产奖总决
-
-2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
-
-曼谷, Dec 16 (Bernama) -- 第 21 届 PropertyGuru 亚洲不动产奖总决赛于曼谷 The Athenee Hotel, a Luxury Collection Hotel 举行，在 80 多个备受瞩目的奖项类别中树立了卓越标准。
-
-2026 年 PropertyGuru 亚洲不动产奖系列活动的压轴盛典，汇聚了来自亚太地区 13 个房地产市场的获奖者，表彰在不断变革的全球市场中树立卓越标准的开发商和设计师。
-
-新加坡 GuocoLand 摘得当晚最高荣誉——最佳开发商（亚洲）。GuocoLand 集团首席执行官 Cheng Hsing Yao 获颁 PropertyGuru 标志性人物奖，以表彰其对行业的杰出贡献。
-
-印度尼西亚企业以 14 项大奖领跑各市场，其中 Paramount Land 荣获最佳商业开发商（亚洲）。中国香港和澳门以 11 项大奖紧随其后，Henderson Land Development Company Limited 获颁最佳可持续发展开发商（亚洲），旗下 Central Yards 项目更是包揽多个类别奖项。
-
-泰国和新加坡各获 10 项大奖，泰国由 Proud Real Estate 领衔，荣获最佳豪宅开发商（亚洲）。新加坡的获奖成果包括 GuocoLand 所获奖项，以及 UOL Group Limited 荣获的最佳酒店开发商（亚洲）奖和 Jean Yip Developments 荣获的最佳精品住宅/有地住宅开发商（亚洲）奖。
-
-菲律宾和马来西亚各获 7 项，菲律宾由 Cebu Landmasters, Inc. 领衔，斩获最佳住宅/有地住宅开发商（亚洲）和最佳精品开发商（亚洲）；马来西亚由 JLand Group 领衔，获评最佳城镇开发商（亚洲）。
-
-中国大陆获 6 项，澳大利亚获 5 项，其中包括 OSK Property 获评最佳生活方式开发商（亚洲）。越南获 4 项，日本 2 项，斯里兰卡 2 项。
-
-评审团由 GroupGSA Vietnam 总经理 Thien Duong 领衔，成员包括：Ajai A Kapoor (印度 360 degrees - Real Estate Services 首席执行官)；Cyndy Tan Jarabata (菲律宾 TAJARA Leisure & Hospitality Group Inc. 总裁) ；Datuk Ar. Ezumi Harzani Ismail (马来西亚 Malaysian Institute of Architects 2020-2022 年主席)；Dr. Nirmal De Silva (斯里兰卡 Paramount Realty 董事/首席执行官)；Eddie Guillemette (日本 Midori no Ki (MnK) 首席执行官)；Hendra Hartono (印度尼西亚 PT. Leads Property Services Indonesia 首席执行官)；Ivan Lam (澳大利亚 Charter Keck Cramer 国际业务执行董事)；Ken Ip (中国大陆 Asia MarTech Society 主席)；Paul Tse (中国香港和澳门 Macao Association of Building Contractors and Developers 会长)；Roy Ling (新加坡 FollowTrade 首席执行官、董事会董事兼兼职教授)；以及 Suphin Mechuchep (泰国 Primo Service Solution 首席执行官)。
-
-总决赛评审团主席 Thien Duong 表示：“今年的总决赛旨在庆祝设计从最初的草图到最终细节的完整实现。亚洲最优秀的开发商共享一个信念：一个地产项目源自一个完整构想，而非零散决策的堆砌。在这些类别中屡次获奖的开发商之所以实至名归，是因为他们从土地开发和总体规划，到建筑、室内及景观设计，始终贯彻同一理念。这些获奖成果涵盖从超豪华住宅到首次置业者的首套住房，涉及从科伦坡到宿务、从曼谷到布里斯班的广阔区域，展现了市场的完整面貌。让获奖者脱颖而出的是，他们将可持续性、健康福祉和社区融入产品本身，并以数十年为尺度评判成功。”
-
-PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“祝贺所有 Best in Asia 的获奖者，他们在不断变化的全球市场中树立了卓越标杆。在整个区域，市场需求正青睐具有弹性的项目，而这一趋势也体现在本届总决赛所表彰的开发商和设计实践中。随着亚洲各地房地产市场再平衡或经历自身转型，清晰的标杆正在显现：品质、战略定位和持久价值。在资本成本上升、市场需求日益审慎的背景下，亚洲最优秀的住宅、商业、综合用途及社区类地产项目正在为行业指明发展方向。致每一位获奖者：你们为未来一年树立了标准，这片区域的城市建设未来可期。”
-
-第 21 届 PropertyGuru 亚洲不动产奖总决赛由 PropertyGuru Group 主办，获得金牌赞助商 LeadingRE、银牌赞助商 MytePro、铜牌赞助商 Sub-Zero & Wolf 支持；官方杂志为 Property Report by PropertyGuru；媒体合作伙伴包括 Apartments.com.au、Bridges、BusinessWorld、d+a Magazine、Detik.com、Gazet International、Hot Magazine、Inquirer Property、Inquirer.net、Kompas.com、Luxury Society Asia、Manila Bulletin、Niaga Times、Penang Property Talk、Philippine Daily Inquirer、PhilStar Property、Philtimes.com.au、Prop2morrow、RealEstateNews.ph、REm Thailand、SquareRooms Magazine、Tatler Homes、TerraBKK、The Grid Asia、The Malaysia Voice、The Philippine Star 和 Top 10 of Asia；支持合作伙伴为 ULI Asia Pacific；支持协会为 AIA Southeast Asia、Australia Malaysia Business Council – Victoria (AMBC-Vic) 和 Australasia Property Advisory Association (APAA)；官方交通合作伙伴为 Bolt for Business；官方快递为 EZY Express；官方 AI 照片体验合作伙伴为 Gump；官方服装合作伙伴为 President Tailors；官方监督机构为 HLB。
-
-如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
-
-最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
-
-最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
-
-最佳住宅/有地住宅开发商（亚洲） Cebu Landmasters, Inc. — 菲律宾（获奖）
-
-最佳城镇开发商（亚洲） JLand Group — 马来西亚（获奖）
-
-最佳工业开发商（亚洲） Aboitiz Economic Estates — 菲律宾（获奖）
-
-最佳可持续发展开发商（亚洲） Henderson Land Development Company Limited — 中国香港和澳门（获奖） Aboitiz Economic Estates — 菲律宾 Landco Pacific Corporation — 菲律宾 UOL Group Limited — 新加坡
-
-最佳商业开发商（亚洲） Paramount Land — 印度尼西亚（获奖）
-
-最佳酒店开发商（亚洲） UOL Group Limited — 新加坡（获奖）
-
-最佳生活方式开发商（亚洲） OSK Property — 澳大利亚（获奖） Palm Lake Resort — 澳大利亚
-
-最佳社区开发商（亚洲） PHirst Park Homes Inc. — 菲律宾（获奖）
-
-最佳国际合作伙伴开发商（亚洲） Nomura Real Estate Vietnam (NREV) — 越南（获奖）
-
-最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
-
-最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
-
-最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
-
-最佳地标酒店开发项目（亚洲） The 13 Palace — 中国香港和澳门（获奖）
-
-最佳大型城镇开发项目（亚洲） PIK2 Sedayu Indo City（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖） EcoLakes My Phuoc（开发商：SetiaBecamex）— 越南
-
-最佳城镇开发项目（亚洲） Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚（获奖） Taman Impian Emas（开发商：Gunung Impian Development Sdn Bhd）— 马来西亚
-
-最佳绿色城镇开发项目（亚洲） Kota Baru Parahyangan（开发商：PT Belaputera Intiland）— 印度尼西亚（获奖）
-
-最佳绿色商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） MFG 深圳 SIC 深湾睿云中心 / MFG Shenzhen SIC Super Headquarters Center（开发商：MFG）— 中国大陆
-
-最佳智能商业开发项目（亚洲） Ibrahim Technopolis (IBTEC) - Aspiration Park（开发商：JLand Group）— 马来西亚（获奖）
-
-最佳改造商业开发项目（亚洲） Suzhou MixC World / 苏州万象天地（开发商：Lead8）— 中国大陆（获奖）
-
-最佳生活方式商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
-
-最佳工业开发项目（亚洲） Subang Smartpolitan（开发商：Suryacipta）— 印度尼西亚（获奖） TARI Estate（开发商：Aboitiz Economic Estates）— 菲律宾
-
-最佳豪华混合用途开发项目（亚洲） Layan Verde（开发商：Villa Carte Group）— 泰国（获奖）
-
-最佳混合用途开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） R&F Princess Cove（开发商：R&F Development Sdn Bhd）— 马来西亚
-
-最佳已竣工混合用途开发项目（亚洲） {Wuhan Alibaba Center / 武汉阿里中心（开发商：Benoy / Benoy贝诺）— 中国大陆（获奖） Biz Hub at LIMA Estate（开发商：Aboitiz Economic Estates）— 菲律宾
-
-最佳豪华酒店开发项目（亚洲） Paradisus by Meliá Bali — 印度尼西亚（获奖） HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳豪华别墅开发项目（亚洲） %Villa Rusutsu（开发商：GA Partners Co., Ltd.） — 日本（获奖）
-
-最佳酒店开发项目（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国（获奖） NoMad Hilton Singapore（开发商：UOL Group Limited — 新加坡 Radisson RED Cebu Mandaue（开发商：Cebu Landmasters, Inc.）— 菲律宾
-
-最佳度假村开发项目（亚洲） Samara Lombok - A Destination by Hyatt（开发商：PT Lombok Torok Developments）— 印度尼西亚（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚
-
-最佳零售开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
-
-最佳文化零售开发项目（亚洲） Zhongguancun ART Park / 中关村 Art Park 大融城（开发商：CAN Design）— 中国大陆（获奖）
-
-最佳办公开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） UOA Parc Tower（开发商：UOA Group）— 越南
-
-最佳超豪华高层公寓开发项目（亚洲） Armani Hallson Bukit Bintang（开发商：Armani Group）— 马来西亚（获奖）
-
-最佳豪华公寓开发项目（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖） Aura（开发商：OSK Property）— 澳大利亚 SURO Collection Saigon（开发商：Vietnam GS Enterprise (VGSE)）— 越南 The Riviera Malibu Residences（开发商：The Riviera Group Thailand）— 泰国
-
-最佳高端公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡 The Wave Towers（开发商：Cebu Landmasters, Inc.）— 菲律宾
-
-最佳中端公寓开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） North Grove at Pristina Town（开发商：Cebu Landmasters, Inc.）— 菲律宾 SkySOLIS（开发商：SkyWorld Vietnam）— 越南 The Peak Shinsaibashi Tsuki（开发商：FMI Japan）— 日本
-
-最佳经济型公寓开发项目（亚洲） MLIMA Kiara（开发商：Infra Park Sdn Bhd）— 马来西亚（获奖）
-
-最佳公寓开发项目（亚洲） The Spinnaker（开发商：Landco Pacific Corporation）— 菲律宾（获奖） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡 The Palace（开发商：TPP）— 中东
-
-最佳超豪华住宅/有地住宅开发项目（亚洲） Island Villa at NavaPark（开发商：PT. Bumi Parama Wisesa (Hongkong Land & Sinar Mas Land)）— 印度尼西亚（获奖）
-
-最佳豪华住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） Richmond at Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚
-
-最佳高端住宅/有地住宅开发项目（亚洲） Leyora at Kota Wisata Ecovia（开发商：PT Kurnia Sinergi Mas (JV Sinar Mas Land & Sumitomo Forestry)）— 印度尼西亚（获奖）
-
-最佳中端住宅/有地住宅开发项目（亚洲） bée（开发商：Faire Development）— 马来西亚（获奖）
-
-最佳经济型住宅/有地住宅开发项目（亚洲） Ixora Garden - Sari Alamanda 4 Phase 2（开发商：Amalan Setar (M) Sdn Bhd）— 马来西亚（获奖）
-
-最佳住宅/有地住宅开发项目（亚洲） SunCasa Villa（开发商：VSIP JV）— 越南（获奖） 35 Chancery Lane Developments（开发商：Jean Yip Developments）— 新加坡 Casa Mira Homes GenSan（开发商：Cebu Landmasters, Inc.）— 菲律宾 丽华雅苑 / Leewah Villas（开发商：Shanghai XIYI Investment Management Co., Ltd. / 上海锡毅投资管理有限公司） — 中国大陆
-
-最佳豪华康养公寓开发项目（亚洲） The Residences at InterContinental Phuket Resort（开发商：Proud Real Estate）— 泰国（获奖）
-
-最佳康养公寓开发项目（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
-
-最佳绿色豪华住宅开发项目（亚洲） Grand Bangkok Boulevard Ratchaphruek-Phrannok（开发商：SC）— 泰国（获奖）
-
-最佳生活方式公寓开发项目（亚洲） Garden Towers（开发商：Finbar）— 澳大利亚（获奖） Oazi（开发商：Bhoomi Realty Holdings (Pvt) Ltd）— 斯里兰卡
-
-最佳生活方式住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） District East（开发商：PT Triniti Dinamik Tbk / True Land）— 印度尼西亚 The Villages at LIMA Estate（开发商：Aboitiz Land, Inc.）— 菲律宾
-
-最佳多代同堂公寓开发项目（亚洲） The Upper East Saigon（开发商：BACH LOC Member of Hasco Holdings）— 越南（获奖）
-
-最佳海景公寓开发项目（亚洲） The Palm Beach Residences at Riverwalk Island（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖）
-
-最佳河景公寓开发项目（亚洲） Rhythm Charoennakhon Iconic（开发商：AP (Thailand) Public Company Limited）— 泰国（获奖）
-
-最佳高尔夫球场景观住宅/有地住宅开发项目（亚洲） The Links Golf Villa（开发商：PT New Kuta Golf and Ocean View）— 印度尼西亚（获奖）
-
-最佳交通配套公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Khải Hoàn Imperial（开发商：Khai Hoan Land）— 越南
-
-最佳投资型住宅/有地住宅开发项目（亚洲） Hideaway Pandawa（开发商：Kane Capital Partners）— 印度尼西亚（获奖）
-
-最佳自然融合开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） The Palace（开发商：TPP）— 中东
-
-最佳长者居住开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖）
-
-最佳改造住宅开发项目（亚洲） Hiroo Residence by R100 tokyo（开发商：ReBITA inc.）— 日本（获奖）
-
-最佳首次置业开发项目（亚洲） Vireya（开发商：PT Sinar Hankyu Hanshin Mas (JV Sinar Mas Land & Hankyu Hanshin Properties)）— 印度尼西亚（获奖）
-
-最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
-
-最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
-
-最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
-
-最佳酒店建筑设计（亚洲） NoMad Hilton Singapore（开发商：UOL Group Limited）— 新加坡（获奖） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳零售建筑设计（亚洲） Astra Lifestyle Centre（开发商：Cebu Landmasters, Inc.）— 菲律宾（获奖）
-
-最佳超豪华公寓建筑设计（亚洲） SKV-51（开发商：Sansiri Public Company Limited）— 泰国（获奖）
-
-最佳高端公寓建筑设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
-
-最佳中端公寓建筑设计（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖）
-
-最佳公寓建筑设计（亚洲） 623 Collins State Bank House （开发商：Sterling Global）— 澳大利亚（获奖） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡 The Peak Shinsaibashi Jewel JY（开发商：FMI Japan）— 日本 Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡
-
-最佳超豪华住宅/有地住宅建筑设计（亚洲） Sea Theatre Rawai（开发商：Boat Pattana）— 泰国（获奖）
-
-最佳住宅/有地住宅建筑设计（亚洲） Burasiri Well Krungthep Kreetha（开发商：Sansiri Public Company Limited）— 泰国（获奖） 30 Abernethy St, Seaforth（开发商：Aform Architecture）— 澳大利亚
-
-最佳酒店室内设计（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset — 泰国（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳零售室内设计（亚洲） Gate M Huazhimen / Gate M 华之门广场（开发商：Sybarite / Sybarite 诗博睿）— 中国大陆（获奖）
-
-最佳办公室内设计（亚洲） UOA Parc Tower（开发商：UOA Group）— 越南（获奖）
-
-最佳公寓室内设计（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
-
-最佳商业景观设计（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） Aurum Batam（开发商：Tana Group）— 印度尼西亚
-
-最佳高端公寓景观设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
-
-最佳公寓景观设计（亚洲） Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡（获奖）
-
-最佳住宅/有地住宅景观设计（亚洲） Greenwoods Country Tembalang Mas（开发商：Greenwoods Group）— 印度尼西亚（获奖） bée（开发商：Faire Development）— 马来西亚
-
-最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
-
-PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
-
-注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
-
-標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
-
-
----
 ### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 *2026-12-16 15:53｜BERNAMA*
@@ -1821,3 +1367,53 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://w
 SOURCE: YYForce Inc.
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
+
+
+---
+### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
+
+*2026-12-15 15:48｜BERNAMA*
+
+NetBox Labs 获得 8,500 万美元 C 轮融资，
+
+随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
+
+纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
+
+此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
+
+此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
+
+NetBox Labs 联合创始人兼首席执行官 Kris Beevers 表示：“网络和基础设施现代化升级应当成为企业董事会的优先议题。 每一个 AI 模型、每一笔银行转账，以及每一项在线服务，都离不开网络和数据中心的支持，而这些基础设施正变得越发庞大且复杂。 面对 AI 驱动的‘补丁末日’ (patchpocalypse)，运维团队已经难以招架。他们迫切需要一个统一、可信的数据记录系统，以梳理日益复杂、分布广泛的网络与基础设施，因为企业自身及其客户所依赖的业务都建立在这些基础之上。 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro、IBM Ventures 和 Cisco Investments 等机构纷纷投资同一家公司，这充分说明，无论是在数据中心、企业网络，还是关键基础设施环境中，准确掌握基础设施的实际状况已经变得至关重要。 这笔融资将帮助我们为每一支网络和基础设施团队提供清晰、全面的视角，同时赋予他们相应的自动化能力和 AI 智能体，使其能够大规模执行相关操作。”
+
+NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
+
+自 2025 年 7 月宣布完成 B 轮融资以来，NetBox Labs 实现了惊人的业务增长。 随着基础设施智能平台的推出，以及业务向 AI 数据中心市场拓展，自上轮融资以来，公司年度经常性收入 (ARR) 增长近 400%，客户数量增至此前的两倍以上，NetBox Cloud 的部署数量也达到数千个。
+
+NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
+
+公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
+
+本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
+
+推动公司业务增长的，是两大趋势的叠加：一方面，AI 发展带动数据中心投资激增；另一方面，企业迫切希望实现复杂网络和基础设施环境的现代化升级与自动化管理，以应对不断变化的工作负载和安全风险所带来的巨大压力。 依托 NetBox 广泛的市场应用基础，NetBox Labs 平台不仅简化了网络和数据中心的管理，还让大规模智能体自动化成为可能。
+
+本轮融资由 Lead Edge Capital 领投。Lead Edge Capital 是一家管理规模达 90 亿美元的成长型股权投资公司，投资组合涵盖 Grafana Labs、Databricks、ClickHouse 和 Spotify 等全球知名品牌。
+
+Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企业网络到当今正在建设的​大多数大型 AI 数据中心，NetBox 已经得到了广泛应用。 当我们联系 NetBox 社区中的客户和合作伙伴进行调研时，所得到的反馈之积极，在我们以往评调研过的企业中名列前茅。 人们认可他们的产品；而随着企业不断升级网络并启用新的基础设施，准确了解系统中究竟运行着什么，以及各部分之间如何相互连接，变得比以往任何时候都更加重要。 本轮融资汇聚了如此高水准的投资方，也充分说明了业界对 Kris 及其团队所打造的产品和业务给予了多高的重视。”
+
+本轮融资还获得了早期投资者 Notable Capital 和 Sorenson Capital 的持续支持。 Notable Capital 管理合伙人兼 Vercel、HashiCorp、Anthropic 和 Slack 的投资人 Glenn Solomon 表示：“NetBox Labs 团队正在攻克当今技术基础设施领域最棘手的难题，并以极快的速度打造一家具有划时代意义的公司。 我们自其成立之初就一直坚定支持这支团队，如今在这一关键发展节点，我们非常高兴能够继续为其提供支持。”
+
+如需了解更多有关 NetBox Labs 的信息，请访问 Netboxlabs.com 。
+
+*Gartner：到 2030 年全球 IT 支出将超过 8.9 万亿美元：各国概况 (IT Spending to Top $8.9 Trillion by 2030: Country Profiles)，2026 年 9 月 15 日， Amarendra
+
+Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
+
+NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
+
+NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
+
+媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
+
+標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
