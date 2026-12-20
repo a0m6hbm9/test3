@@ -1,3 +1,135 @@
+### 新捷运扩大音乐共享计划 增四地铁站明年设三角钢琴
+
+*2026-12-20 17:45｜8world*
+
+摘要：新捷运将扩大音乐共享（Share the Joy of Music）计划，继榜鹅海岸地铁站之后，明年在另外四个地铁站增设平台钢琴，让公众在日常出行时也能享受音乐。
+
+新捷运今天（20日）在社交媒体Facebook发布贴文表示，明年将陆续在武吉士、小印度、实龙岗和明古连，这四个地铁站放置三角钢琴。
+
+新捷运也鼓励公众在经过这些地铁站时，不妨停下脚步，弹奏一曲或欣赏音乐，为日常行程增添乐趣。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F955027421_1494713042850720_6787036341815465967_n.jpg%3Fitok%3D56eMy2pJ&q=75"></div>
+
+公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）
+
+新捷运将扩大音乐共享计划（Share the Joy of Music），继榜鹅海岸地铁站之后，明年在另外四个地铁站设三角钢琴，让公众在日常出行时也能享受音乐。
+
+新捷运今天（20日）在 社交媒体Facebook发布贴文 表示，明年将陆续在武吉士（Bugis）、小印度（Little India）、实龙岗（Serangoon）和明古连（Bencoolen），这四个地铁站放置三角钢琴。
+
+新捷运也鼓励公众，在经过这些地铁站时，不妨停下脚步，弹奏一曲或欣赏音乐，为日常行程增添乐趣。
+
+《8视界新闻网》早前曾报道，榜鹅海岸地铁站从星期五（18日）起启用三角钢琴。这也是新捷运在音乐共享计划下推出的首台三角钢琴。
+
+也是榜鹅集选区议员的副总理兼能源及贸易工业部（贸易）部长颜金勇，当时主持钢琴启用仪式。
+
+颜金勇副总理表示，新设施为居民提供另一个聚集和交流的场所，也有助于通过这些不经意的相遇，加强社区联系。
+
+標籤：新捷运、钢琴、SBS、piano
+
+
+---
+### 勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元
+
+*2026-12-20 19:10｜吕思娴*
+
+摘要：今天（20日）早上在勿洛一带举行的鸟儿歌唱比赛，突然发生帐篷倒塌意外，导致上百个鸟笼坠地损毁，不少鸟儿受惊飞走。
+
+突如其来的事故让很多参赛鸟主感到震惊和愤怒。有参赛鸟主透露，有朋友因此蒙受近3万元的损失。
+
+不少鸟主事后也在社交媒体上发文表达不满。有人质疑帐篷的搭建方式及承重能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191848.440.jpg%3Fitok%3DWvoDiGP8&q=75"></div>
+
+勿洛一带举行的鸟儿歌唱比赛，突然发生帐篷倒塌意外。（图：社交媒体流传）
+
+今天（20日）早上在勿洛一带举行的鸟儿歌唱比赛，突然发生帐篷倒塌意外，导致上百个鸟笼坠地损毁，不少鸟儿受惊飞走，也让参赛的鸟主们措手不及。有参赛鸟主透露，有朋友因此蒙受近3万元的损失。
+
+来自全岛各地的不少爱鸟人士，今早齐聚勿洛水池路第606座组屋附近的空地Eunos Petal Garden。他们将鸟笼悬挂起来，让评审根据鸟儿的鸣叫声，以及展现的领地意识等行为进行评分，选出获得优胜的鸟儿。
+
+比赛从早上9点开始，共设有四个组别，分别为暗绿绣眼鸟（Oriental White-eye）、红耳鹎（Red-whiskered Bulbul）、白腰鹊鸲（White-rumped Shama），以及画眉鸟（Chinese Hwamei）。
+
+没想到，比赛开始约一个小时后，悬挂着大批鸟笼的帐篷突然倒塌。
+
+社交媒体上流传的画面显示，帐篷倒塌的瞬间，大批鸟笼应声坠地，不少鸟儿受惊飞出鸟笼。部分鸟笼因撞击而损毁，零件散落一地，现场一片狼藉。
+
+参赛鸟主陈伟杰接受《8视界新闻网》访问时表示，这起事故波及红耳鹎A型鸟笼组别的参赛者。他估计，约50名参赛者受到影响，而参加该组别比赛的红耳鹎约有200至250只。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t192138.462.jpg%3Fitok%3DZdWnKAKv&q=75"></div>
+
+悬挂着大批鸟笼的帐篷突然倒塌。（图：社交媒体流传）
+
+据了解，至少有20只鸟儿在事故中飞走。事发后，附近组屋一带可见不少红耳鹎四处飞翔。
+
+对参赛者而言，损失的不只是悉心培养多年的爱鸟，还有珍藏多年的鸟笼及配件。陈伟杰说，很多鸟主使用的是古董鸟笼，历史可追溯至上世纪60年代至80年代，价值可能高达5000元至1万5000元。
+
+一些鸟笼内的配件同样价值不菲，包括鸟杯及各类装饰品，部分甚至是用象牙制成的。
+
+他的一名朋友就在这起事故中，损失了两个鸟笼和两只鸟儿，估计总值约2万8000元。
+
+突如其来的事故让不少参赛鸟主感到震惊和愤怒。事发后，现场一片混乱，鸟主们忙着寻找受惊飞走的爱鸟，也有人在清点物品时，发现自己的鸟杯疑遭人偷走。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191052.433.jpg%3Fitok%3DZCgY6VK0&q=75"></div>
+
+有人质疑帐篷的搭建方式及承重能力。（图：社交媒体流传）
+
+有网民指出，涉事的帐篷结构竟然以绳索绑住，而非使用螺栓和螺母固定。他以每个鸟笼重三公斤计算，指250个鸟笼的总重量可达750公斤，质疑有关结构是否足以承受这样的重量。
+
+也有网民表示：“这就是为什么应该使用紧固件来固定结构。”
+
+人民行动党阿裕尼集选区友诺士支部主席杰格（Jagathishwaran Rajo）今早在Facebook发文透露，这场比赛共有超过700只鸟儿参与。
+
+他也在帖文中表示，相信事故中没有人受伤，不过有多只鸟儿飞走。目前部分鸟儿已经寻回，其余鸟儿的搜寻工作仍在进行中。
+
+“我和团队已到现场了解情况，主办方难免对这起事故感到失望，接下来也会与承包商跟进。不过，令我感到欣慰的是，大家都保持冷静，并安慰主办人。”
+
+针对有人质疑帐篷的搭建方式是否符合安全规定，杰格回复留言时指出，基层组织并非活动主办方，但仍高度关注这起事故。
+
+团队将继续与主办方保持联系，确保主办方与负责搭建帐篷的承包商妥善跟进事件。
+
+《8视界新闻网》已向活动主办方了解更多详情。
+
+標籤：鸟儿、鸟儿唱歌比赛、鸟笼、帐篷
+
+
+---
+### 巴黎国际机场征收旅客税 出入境旅客每人付约1.5新元
+
+*2026-12-20 19:00｜8world*
+
+摘要：法国将向巴黎主要国际机场出入境旅客征收每人1.07欧元税款，资助戴高乐快铁项目。
+
+转机旅客不受影响；税收将用于偿还项目22亿欧元贷款。
+
+戴高乐快铁预计明年3月28日运营，连接巴黎东站与戴高乐机场，车程约20分钟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_190043.png%3Fitok%3D-A1M_yRD&q=75"></div><p align="center"><em>法国巴黎国际机场。（图：法新社）</em></p>
+
+法国政府今天（20日）宣布，自巴黎主要国际机场出入境的每名旅客将被征收1.07欧元（约1.5新元）税款，用于资助连接机场与首都的快铁项目。
+
+根据法国媒体 Le Figaro 和 BFM Business，这项新措施将从2027年4月1日起生效。
+
+法新社报道，这项旅客税不适用于在机场转机的旅客，所得款项将用来帮助政府偿还戴高乐快铁（CDG Express）项目的22亿欧元（约30亿新元）贷款。这项工程的总耗资达26亿欧元（约36亿新元）。
+
+全新的戴高乐快铁（CDG Express）连接巴黎东站与戴高乐机场，预计明年3月28日投入运营，往返车票价格为28欧元（约39新元）。
+
+搭乘这条快铁前往机场仅需20分钟，比从巴黎市中心出发的现有通勤列车所需的约40分钟缩短一半。
+
+標籤：出入境、旅客、转机、tax
+
+
+---
 ### 雅加达暴雨淹热门购物区 恶劣天气料持续至明天
 
 *2026-12-20 19:04｜8world*
@@ -91,10 +223,6 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Ftye_shanti.jpeg%3Fitok%3D8bExAHz3&q=75"></div>
-
-我国体育健儿今年都屡屡取得突破，赢得历史性的胜利，包括在亚运会上成功卫冕的我国短跑名将珊蒂。（图：新加坡全国奥理会/Kong Chong Yew）
 
 无论是亚洲最高水平的体育赛事，还是世界级的青年赛事，我国体育健儿今年都屡屡取得突破，赢得历史性的胜利。随着新一代选手逐渐崭露头角，未来的重点已经转向培养年轻人才，以便他们更好地接过接力棒，推动我国体坛再攀高峰。
 
@@ -320,134 +448,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 
 ---
-### 以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
-
-*2026-12-20 16:57｜8world*
-
-以色列前总理内坦亚胡的支持者举行的反政府示威，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
-
-摘要：以色列前总理内坦亚胡支持者在特拉维夫反政府示威，演变成暴力冲突。
-
-冲突造成43名警员受伤，其中13人送院；警方逮捕45名示威者。
-
-总理艾森科特表明政府绝不向暴力屈服；国家安全部长指责内坦亚胡煽动仇恨。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_165638.png%3Fitok%3D4KE_Q_ql&q=75"></div><p align="center"><em>示威者。（图：法新社）</em></p>
-
-，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。
-
-以色列前总理内坦亚胡的支持者举行的反政府示威
-
-昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。
-
-以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。
-
-内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。
-
-他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。
-
-总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
-
-以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
-
-内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DDQZbuRTq&q=75"></div>
-
-以色列右翼示威抗议新政府 与警冲突五警伤30人被捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG%3Fitok%3Dv17O7w2p&q=75"></div>
-
-【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2Fscreenshot_2026-11-29_065712.png%3Fitok%3Dbq91gz_A&q=75"></div>
-
-標籤：内坦亚胡、艾森科特、示威者、protests
-
-
----
-### 约旦绞刑处决九名恐怖主义罪犯 近十年来最大规模
-
-*2026-12-20 16:43｜8world*
-
-摘要：约旦20日绞刑处决9名涉恐罪犯，是当地近十年来最大规模集体处决。
-
-其中3人涉及今年10月教堂袭击，事件造成10人死亡、25人受伤；其余6人涉袭击安全人员。
-
-约旦甚少执行死刑，但近年来主要针对涉恐和严重暴力罪犯；当地仍有逾100名死囚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_jordan_greek_orthodox_church_shooting.jpg%3Fitok%3Dq60d_zk0&q=75"></div>
-
-约旦一座希腊东正教教堂今年10月发生枪击事件后，民众和安全部队人员聚集在教堂外。（图：法新社）
-
-中东国家约旦对九名涉及恐怖主义罪行的罪犯执行绞刑，其中三人涉及今年 10 月造成十人死亡的教堂袭击。这也是当地近十年来最大规模的集体处决。
-
-法新社报道，约旦政府发言人穆马尼（ Mohammed Al-Momani ）表示，九人今天（ 20 日）在首都安曼以南约 70 公里的萨瓦卡监狱（ Sawaqa Prison ）被处决。
-
-九名罪犯当中， 三人涉及今年 10 月针对一座希腊东正教教堂发动的袭击 。这起事件造成 10 人死亡、 25 人受伤。
-
-其余六人则涉及多起针对警察、军人和安全部队人员的袭击，其中包括一名同极端组织伊斯兰国有联系的叙利亚籍男子。
-
-一名不愿具名的安全部门消息人士透露，由于这些罪犯的家属已同他们断绝关系，当局将负责安葬遗体，也不会允许为他们举行送葬仪式或守灵。
-
-穆马尼昨天（ 19 日）接受当地国营电视台访问时表示，约旦政府将继续把涉及恐怖主义活动的人绳之以法。
-
-约旦甚少执行死刑，近年来主要处决涉及恐怖主义和严重暴力罪行的罪犯。
-
-据报道，这是当地自 2017 年 3 月以来最大规模的集体处决。当时共有 15 名涉及恐怖主义及其他刑事罪行的罪犯被处决。
-
-约旦今年较早前也处决六名罪犯，涉及的罪行包括杀害安全部队人员。
-
-穆马尼今年 6 月曾透露，当地仍有超过 100 名死囚，并表示当局将陆续执行死刑。
-
-约旦曾一度暂停执行死刑。国王阿卜杜拉二世 2005 年表示，希望当地效仿多数欧洲国家，成为中东首个停止执行死刑的国家。
-
-当地法院之后虽然继续判处死刑，但多年没有实际执行。直到 2014 年，约旦恢复执行死刑，一次过绞刑处决 11 名谋杀罪犯，当时曾引起人权组织批评。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2mQREZwh--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F27%2Fw_2.jpg%3Fitok%3D-pB6oRlO&q=75"></div><p align="center"><em>约旦打击叙利亚武装分子匿藏点 为教堂遇袭报复</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F2026-10-26_11h52_48.png%3Fitok%3DpKMvZmvN&q=75"></div><p align="center"><em>约旦教堂发生枪击案 安全部队逮捕三名嫌犯</em></p>
-
-標籤：约旦、Jordan、死刑、Death Sentence、恐怖袭击、教堂、terrorist attacks、church
-
-
----
-### 乌再以无人机和导弹袭克里米亚大桥 铁路交通两天内二度中断
-
-*2026-12-20 16:40｜8world*
-
-摘要：俄方称乌克兰再以无人机和导弹攻击俄占克里米亚大桥，铁路交通两天内第二度中断。
-
-俄任命的克里米亚行政长官称，乌军在最新袭击中发射逾200个无人机和导弹。
-
-俄方未公布伤亡和大桥损毁情况；大桥公路交通早前受袭后仍未恢复。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163809.png%3Fitok%3DN7QX_8oj&q=75"></div><p align="center"><em>克里米亚大桥。（图：法新社）</em></p>
-
-俄罗斯官员表示，乌克兰再次使用无人机和导弹，攻击俄军占领的克里米亚半岛的大桥，导致铁路交通两天内第二度中断。
-
-俄罗斯任命的克里米亚行政长官阿克肖诺夫（Sergei Aksyonov）在通讯平台Max发文表示，乌克兰在最新一轮袭击中发射的无人机和导弹超过200个。
-
-俄方还未公布这次袭击造成的人员伤亡和大桥损毁情况。这座大桥早前已在乌克兰的袭击中严重受损，公路交通至今仍未恢复。
-
-克里米亚大桥在2018年由俄罗斯总统普京主持开通，是连接俄罗斯本土与克里米亚半岛的重要交通通道。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
 ### 雨天客流量减三至四成 户外圣诞市集出招吸引访客
 
 *2026-12-20 15:07｜8world*
@@ -461,10 +461,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fchristmas.jpeg%3Fitok%3DZk-59X6r&q=75"></div>
-
-本地未来两周预计将会出现更多雷阵雨，受访户外圣诞市集摊贩表示，生意在下雨天有所减少。
 
 年底前多数午后预料会有雷阵雨，有户外圣诞市集摊贩表示，雨天人潮可能减少三到四成。一些市集主办方灵活调整入场时间或设置遮雨区，希望留住人潮。
 
@@ -499,10 +495,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fred_cross_charity.jpeg%3Fitok%3DNey2IaLq&q=75"></div>
-
-新加坡红十字会在年底佳节期间，通过为公众包装礼物的方式筹款。
 
 距离2026年结束还有不到两个星期，本地一些慈善机构正加紧筹款，争取在年底前达到筹款目标。面对筹款环境充满挑战，一些机构尝试开拓新的筹款渠道，包括鼓励公众每月定期捐款，以及动员更多年轻人参与筹款活动。 本地慈善机构The Red Pencil趁年底举办义卖会，通过出售各类商品，为有需要的群体筹集善款。不过，由于一些企业削减捐款，机构自2011年成立以来，首次面对捐款额显著下滑的情况。 机构执行董事沈秀青接受访问时说：“我们收到的捐款减少了近50%，这可能同目前的经济环境有关。” 她指出，不少企业和家庭都感受到经济压力，这可能是捐款减少的原因之一。 与此同时，越来越多人希望通过艺术治疗寻求心理健康支援，机构因此正探讨申请政府津贴，以维持服务并应付日益增长的需求。 机构也观察到，越来越多年轻人主动参与筹款，通过举办义跑活动、制作手工贺卡等方式筹集善款。
 
@@ -595,10 +587,6 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fa82f801e-e56f-4180-ae6c-d48a3950e63a.jpg%3Fitok%3DX7BgDm2z&q=75"></div>
-
-警方在其中一起破门行窃案起获总值超过2800新元的现金和外币以及多件首饰。
 
 警方侦破这个月发生在武吉知马的四起破门行窃案，其中一名中国籍嫌犯Lin Fuping早前已被提控。警方在后续调查中发现，他相信也涉及附近华登园路的另一起破门行窃案，明天（21日）将被加控一项破门行窃罪。
 
@@ -791,92 +779,6 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 “不一定要一直挑战自己，不过趁我们还年轻，还能做的话就去做吧，别等太迟了。”
 
 標籤：hiking、pickleball、喜马拉雅山、Mount Yala、匹克球
-
-
----
-### 圣诞佳节送暖 义顺东125名孩童获赠心仪礼物
-
-*2026-12-20 11:03｜8world*
-
-摘要：义顺东区基层组织为该区125名低收入家庭的孩童送上他们心仪的圣诞礼物，满足孩子的圣诞愿望。
-
-计划目前面向年龄介于18个月至6岁，就读义顺东区人民行动党社区基金会（PCF）幼儿园，并正接受经济援助的孩童。
-
-受惠孩童人数已从去年的88人增加到今年的125人。未来也计划逐步推广到义顺东的所有幼儿园，让更多孩童受益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0927.jpeg%3Fitok%3DiSN1S7RO&q=75"></div>
-
-孩子们在义顺东区圣诞庆祝活动上与圣诞老人互动，现场洋溢着欢乐的佳节气氛。（图：人民协会）
-
-佳节送暖，人民协会义顺东区基层组织为该区100多名低收入家庭的孩童送上圣诞礼物，满足孩子的圣诞愿望。
-
-这项圣诞爱心礼物计划去年在义顺东区推出，希望来自低收入家庭的孩子们也能选择自己喜欢的圣诞礼物。
-
-受惠孩童可从十个选项中，选择一份自己心仪的圣诞礼物，每份礼物价值50元。
-
-计划面向年龄介于18个月至6岁，就读义顺东区人民行动党社区基金会（PCF）幼儿园，并正接受经济援助的孩童。
-
-目前受惠孩童人数已从去年的88人增加到今年的125人，未来也计划逐步推广到义顺东的所有幼儿园，让更多孩童受益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0703_0.jpg%3Fitok%3DwrJATgpB&q=75"></div><p align="center"><em>（图：人民协会）</em></p>
-
-配合这项活动，义顺东基层组织星期六（19日）晚上在该区乐龄中心举办圣诞节庆祝活动，邀请受惠家庭和居民一起参与。
-
-区内妇女执行委员会成员和义工也为孩子们烘焙圣诞饼干，现场还有圣诞歌谣献唱、脸部彩绘和幸运抽奖等活动，吸引大约1000人参与。
-
-发起这项计划的义顺集选区议员林纬量也出席了活动，与居民同欢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1035_0.jpeg%3Fitok%3DL0ZGTZh1&q=30"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0831.jpg%3Fitok%3D3E9c3ujJ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0517_0.jpeg%3Fitok%3DE1eUiTov&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0907_0.jpeg%3Fitok%3DyYlgVTDg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0768_0.jpg%3Fitok%3D1MQ7-lG8&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0587_0.jpg%3Fitok%3D5cx589UY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0854_0.jpg%3Fitok%3Dzchtc_e1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1015_0.jpeg%3Fitok%3Diqtb3oB9&q=75"></div>
-
-標籤：义顺东、nee soon east、圣诞、Christmans
-
-
----
-### 一家四口经济支柱遭车撞伤 妻子发文寻目击者
-
-*2026-12-20 10:02｜8world*
-
-摘要：一名男子星期五（18日）凌晨在杜生路一带，通过行人过道过马路时，被右转汽车撞伤，一度失去意识。
-
-男子是家中唯一的经济支柱，事后头部受伤、手肘骨折，目前行动不便。他的妻子说，车祸严重影响一家四口的日常生活，希望寻找目击者了解详情。
-
-她说，虽然他们已掌握涉事汽车的车牌资料，但据她所知，事发地点没有交通监控摄像头，因此希望公众能提供行车记录仪或闭路电视画面，以还原事发经过。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F934795958_30756920110564581_8622603558115002960_n.jpg%3Fitok%3D3TkIK4gD&q=75"></div>
-
-男子被撞后一度失去意识，醒来时发现自己躺在草地上，但他记得自己当时才走到行人过道的一半。（图：Facebook/Carmen Pang）
-
-一名男子凌晨在杜生路一带通过行人过道横穿马路时，被一辆右转的汽车撞倒，一度失去意识。他的家属事后在社交媒体平台发文，呼吁目击者提供事发经过或行车记录仪的画面。 根据伤者妻子Carmen Pang在社交媒体发布的帖文，这起交通事故发生在上个星期五（18日）凌晨12点10分左右，地点是杜生路（Dawson Road）和史达拉摩（Strathmore Road）的十字路口。 她说，丈夫当时正通过行人过道过马路，不料被一辆右转的汽车撞倒，一度失去意识。他醒来时发现自己躺在行人道旁的草地上，但他记得自己当时才走到行人过道的一半。 她指出，丈夫的头部撞到路缘石受伤，手肘骨折，身上也有多处割伤和擦伤。由于右半身多处受伤，导致他目前行动不便。 民防部队答复《8视界新闻网》询问时证实，当局当天凌晨12点15分左右接到杜生路发生交通意外的通报，民防人员过后将一人送往国大医院。
-
-Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有两岁半和六个月大，丈夫是家中唯一的经济支柱，这场车祸彻底扰乱了一家四口的日常生活。她表示，孩子们很想念爸爸抱着他们、陪他们玩耍的时光，而身为妻子和母亲，看着丈夫受伤，自己又必须设法维持家庭生活，让她感到十分心痛。 她指出，虽然他们已掌握涉事车辆的车牌资料，但据她所知，事发地点没有交通监控摄像头，因此希望通过寻找目击者，还原事发经过。 她呼吁在12月17日晚上11点45分到隔天凌晨12点半之间，经过有关路段的驾车人士，以及附近居民和商家，如果有行车记录仪或闭路电视画面，能主动联系她。 Carmen Pang特别感谢一名车牌号码为FBJ 8XXD的摩托车骑士下车协助她的丈夫。不过，她当时未能及时取得对方的联络资料，因此希望对方看到帖文后能同她取得联系。 她强调，家人无意妄下定论或指责任何人，只希望通过目击者提供的资料进一步了解事故的来龙去脉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_100223.png%3Fitok%3DYmRCKYJs&q=75"></div>
-
-一家四口经济支柱遭车撞伤，妻子发文寻目击者。（图：Facebook/Carmen Pang）
-
-標籤：交通事故、目击者
 
 
 ---
@@ -1262,39 +1164,129 @@ Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有
 
 
 ---
-### 调查：泰国逾七成警员负债 人均欠债约4万2000新元
+### 以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
 
-*2026-12-19 21:07｜8world*
+*2026-12-20 16:57｜8world*
 
-摘要：泰国调查显示，全国逾七成警务人员负债，平均每名负债人员欠近110万泰铢。
+以色列前总理内坦亚胡的支持者举行的反政府示威，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
 
-近19万8000名警务人员中，逾14万4000人负债；约四分之三债务来自储蓄合作社。
+摘要：以色列前总理内坦亚胡支持者在特拉维夫反政府示威，演变成暴力冲突。
 
-超过1500名警务人员无法按期还债，近300人面临诉讼或强制执行；警方正研究低息资金和理财教育等措施。
+冲突造成43名警员受伤，其中13人送院；警方逮捕45名示威者。
+
+总理艾森科特表明政府绝不向暴力屈服；国家安全部长指责内坦亚胡煽动仇恨。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_165638.png%3Fitok%3D4KE_Q_ql&q=75"></div><p align="center"><em>示威者。（图：法新社）</em></p>
 
-调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
+，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。
 
-泰国警方正研究多项措施，以减轻警务人员的经济负担。
+以色列前总理内坦亚胡的支持者举行的反政府示威
 
-《曼谷邮报》报道，今年3月进行的一项调查显示，泰国全国近19万8000名警务人员中，有超过14万4000人负债，占总人数的73%。
+昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。
 
-其中，约四分之三的债务来自储蓄合作社，其余主要来自金融机构。
+以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。
 
-调查也发现，超过1500名警务人员无法按期偿还债务，另有近300人面临诉讼或法律强制执行程序。
+内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。
 
-对此，泰国全国警察总长萨姆兰（Samran Nualma）同多个机构召开会议，探讨如何解决警务人员的债务问题。
+他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。
 
-当局探讨的措施包括争取低息资金，以降低储蓄合作社的借贷成本、提高警务人员的理财知识，以及培养良好的理财习惯。
+总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
 
-泰国基层警员的基本起薪为8610泰铢，约相等于327新元；初级警官的基本起薪则为1万2530泰铢，约相等于476新元。
+以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
 
-標籤：泰国警察、负债、debts、警务人员
+内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DDQZbuRTq&q=75"></div>
+
+以色列右翼示威抗议新政府 与警冲突五警伤30人被捕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG%3Fitok%3Dv17O7w2p&q=75"></div>
+
+【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2Fscreenshot_2026-11-29_065712.png%3Fitok%3Dbq91gz_A&q=75"></div>
+
+標籤：内坦亚胡、艾森科特、示威者、protests
+
+
+---
+### 约旦绞刑处决九名恐怖主义罪犯 近十年来最大规模
+
+*2026-12-20 16:43｜8world*
+
+摘要：约旦20日绞刑处决9名涉恐罪犯，是当地近十年来最大规模集体处决。
+
+其中3人涉及今年10月教堂袭击，事件造成10人死亡、25人受伤；其余6人涉袭击安全人员。
+
+约旦甚少执行死刑，但近年来主要针对涉恐和严重暴力罪犯；当地仍有逾100名死囚。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_jordan_greek_orthodox_church_shooting.jpg%3Fitok%3Dq60d_zk0&q=75"></div>
+
+约旦一座希腊东正教教堂今年10月发生枪击事件后，民众和安全部队人员聚集在教堂外。（图：法新社）
+
+中东国家约旦对九名涉及恐怖主义罪行的罪犯执行绞刑，其中三人涉及今年 10 月造成十人死亡的教堂袭击。这也是当地近十年来最大规模的集体处决。
+
+法新社报道，约旦政府发言人穆马尼（ Mohammed Al-Momani ）表示，九人今天（ 20 日）在首都安曼以南约 70 公里的萨瓦卡监狱（ Sawaqa Prison ）被处决。
+
+九名罪犯当中， 三人涉及今年 10 月针对一座希腊东正教教堂发动的袭击 。这起事件造成 10 人死亡、 25 人受伤。
+
+其余六人则涉及多起针对警察、军人和安全部队人员的袭击，其中包括一名同极端组织伊斯兰国有联系的叙利亚籍男子。
+
+一名不愿具名的安全部门消息人士透露，由于这些罪犯的家属已同他们断绝关系，当局将负责安葬遗体，也不会允许为他们举行送葬仪式或守灵。
+
+穆马尼昨天（ 19 日）接受当地国营电视台访问时表示，约旦政府将继续把涉及恐怖主义活动的人绳之以法。
+
+约旦甚少执行死刑，近年来主要处决涉及恐怖主义和严重暴力罪行的罪犯。
+
+据报道，这是当地自 2017 年 3 月以来最大规模的集体处决。当时共有 15 名涉及恐怖主义及其他刑事罪行的罪犯被处决。
+
+约旦今年较早前也处决六名罪犯，涉及的罪行包括杀害安全部队人员。
+
+穆马尼今年 6 月曾透露，当地仍有超过 100 名死囚，并表示当局将陆续执行死刑。
+
+约旦曾一度暂停执行死刑。国王阿卜杜拉二世 2005 年表示，希望当地效仿多数欧洲国家，成为中东首个停止执行死刑的国家。
+
+当地法院之后虽然继续判处死刑，但多年没有实际执行。直到 2014 年，约旦恢复执行死刑，一次过绞刑处决 11 名谋杀罪犯，当时曾引起人权组织批评。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2mQREZwh--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F27%2Fw_2.jpg%3Fitok%3D-pB6oRlO&q=75"></div><p align="center"><em>约旦打击叙利亚武装分子匿藏点 为教堂遇袭报复</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F26%2F2026-10-26_11h52_48.png%3Fitok%3DpKMvZmvN&q=75"></div><p align="center"><em>约旦教堂发生枪击案 安全部队逮捕三名嫌犯</em></p>
+
+標籤：约旦、Jordan、死刑、Death Sentence、恐怖袭击、教堂、terrorist attacks、church
+
+
+---
+### 乌再以无人机和导弹袭克里米亚大桥 铁路交通两天内二度中断
+
+*2026-12-20 16:40｜8world*
+
+摘要：俄方称乌克兰再以无人机和导弹攻击俄占克里米亚大桥，铁路交通两天内第二度中断。
+
+俄任命的克里米亚行政长官称，乌军在最新袭击中发射逾200个无人机和导弹。
+
+俄方未公布伤亡和大桥损毁情况；大桥公路交通早前受袭后仍未恢复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+俄罗斯官员表示，乌克兰再次使用无人机和导弹，攻击俄军占领的克里米亚半岛的大桥，导致铁路交通两天内第二度中断。
+
+俄罗斯任命的克里米亚行政长官阿克肖诺夫（Sergei Aksyonov）在通讯平台Max发文表示，乌克兰在最新一轮袭击中发射的无人机和导弹超过200个。
+
+俄方还未公布这次袭击造成的人员伤亡和大桥损毁情况。这座大桥早前已在乌克兰的袭击中严重受损，公路交通至今仍未恢复。
+
+克里米亚大桥在2018年由俄罗斯总统普京主持开通，是连接俄罗斯本土与克里米亚半岛的重要交通通道。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -1500,62 +1492,6 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 
 ---
-### 日本明年樱花料提早绽放 东京3月19日或率先开花
-
-*2026-12-20 10:54｜8world*
-
-摘要：日本2027年樱花预计多地提早绽放，东京料3月19日率先开花，比历年平均早5天。
-
-日本北部和东部花期预计提前，西部大致接近往年或稍早；九州部分地区可能较迟。
-
-气象机构指冬季至初春气温偏高将加速花芽生长，抵消东、西部较迟解除休眠的影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F29%2F000_a4zw2ke.jpg%3Fitok%3DFjk1lAHo&q=40"></div><p align="center"><em>000 a4zw2ke</em></p>
-
-民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
-
-民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
-
-计划明年前往日本赏樱的国人可以留意了！受气温偏高影响，日本多地的樱花预计将比往年提早绽放，其中东京预计于明年3月19日率先迎来樱花季，比历年平均开花日期提早五天。
-
-日本气象株式会社（Japan Meteorological Corporation）公布2027年首轮樱花开花及盛开日期预测，涵盖日本全国约1000个赏樱地点。
-
-根据预测，日本北部地区的樱花将比往年明显提早绽放，东部地区的花期也将提前，西部地区则预计与往年相近或有所提前。不过，九州部分地区的樱花可能比往年迟开。
-
-日本气象株式会社指出，樱花的花芽在开花前一年的夏季形成，并于秋季进入休眠状态。花芽须经历一段时间的冬季低温才能解除休眠，随后随着气温回升逐渐生长，直至开花。
-
-受今年秋季至冬季气温偏高影响，日本东部和西部地区的樱花花芽预计将分别比往年迟约七至十天解除休眠。
-
-不过，从今年冬季至明年初春，日本各地的气温预计将明显高于往年，加速花芽生长，弥补较迟解除休眠所造成的生长延误，使多地樱花得以提早绽放。
-
-至于日本北部地区，樱花花芽解除休眠的时间预计与往年相近，加上随后气温偏高，花芽生长速度将明显加快，促使樱花比往年显著提早绽放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fdownload.png%3Fitok%3DB_fG2h6t&q=75"></div>
-
-根据预测，东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。（图：日本气象株式会社）
-
-东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。
-
-岐阜和名古屋预计紧随其后，于3月20日开花，分别比往年提早五天和四天，其中名古屋的樱花预计于3月30日盛开。
-
-广岛的樱花预计于3月21日开花，并于3月31日盛开。
-
-深受游客欢迎的大阪和京都，樱花预计同样于3月24日绽放，并分别于3月31日和4月1日迎来盛开期。
-
-金泽和仙台的樱花预计分别于3月28日和31日开花，并于4月2日和5日盛开。
-
-长野和青森的樱花则预计分别于4月4日和10日绽放，并于4月8日和14日迎来盛开期。
-
-北海道札幌的樱花预计于4月20日绽放，比往年提早11天，并于4月23日迎来盛开期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_105308.png%3Fitok%3DxSusHzRB&q=75"></div>
-
-
----
 ### 贵州女子结婚八次 三名“前夫”追讨逾41万人民币彩礼
 
 *2026-12-20 16:32｜8world*
@@ -1635,10 +1571,6 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_161609.png%3Fitok%3DBq058kff&q=75"></div>
-
-工作人员正在清除桥面上的积雪。（图：新华社）
 
 中国中部和东部的湖南、江西和湖北三个省份遭遇强降雪，多地道路和桥梁出现结冰情况。有关部门加强除雪除冰和交通管制工作，确保道路畅通，保障居民出行安全和农业生产。
 
@@ -2606,6 +2538,76 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 
 ---
+### ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+
+*2026-12-20 19:02｜vibes by 8world*
+
+当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！这名幸运的女工作人员究竟是谁？当时的她又是什么心情？The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
+
+摘要：BTS昨晚（19日）在新加坡国家体育场举行第2场演出，V在演唱“Coffee”时走近女引导员Roanne，还模仿她的站姿，他俏皮的片段随后在网上疯传。
+
+The Kallang今天（20日）发布访问视频。Roanne形容近距离见到V“像阳光和彩虹”，虽紧张又惊喜，仍记得自己当时正在执勤。
+
+在The Kallang工作1年的Roanne平时负责检票、指路与现场安全。她也借这次意外走红，感谢各岗位幕后人员的付出与合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（图：BTS IG/ thevdiaries)
+
+当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！
+
+韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！
+
+这名幸运的女工作人员究竟是谁？当时的她又是什么心情？
+
+The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_02.jpg%3Fitok%3DJw3G13wI&q=75"></div>
+
+（图：BTS IG/ thevdiaries)
+
+在The Kallang工作已有1年的Roanne，平时主要负责检票、为观众指路，以及确保大家能安全、愉快地享受演唱会。
+
+回忆当时的情景，她透露，自己突然发现所有镜头都朝着她的方向，顿时一头雾水，心想：“发生什么事了？”没想到一转头，眼角余光竟瞥见一名帅哥！
+
+面对近在咫尺的V，Roanne坦言自己紧张不已，却也为能有如此难得的机会感到开心。“我提醒自己，我是来工作的，但看到他时，还是忍不住露出了一点笑容。”
+
+短暂成为众人瞩目的焦点，Roanne也不忘借此机会，让大家认识演唱会幕后工作人员的付出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_03.jpg%3Fitok%3DHVWIOQ82&q=75"></div><p align="center"><em>（图：The Kallang）</em></p>
+
+她分享，尽管已见惯演唱会现场的热闹场面，但每次看到来自不同背景、过着不同生活的人们，在短短几个小时内因为音乐而相聚，共享同一份喜悦与热情，依然会让她感到震撼与感动。
+
+“虽然我有了属于自己的一小段高光时刻，但还有许多人在幕后默默付出，才让每一场活动得以举行。”
+
+The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日……直到它变得不再平凡！”同时感谢从现场引导员到各个幕后团队的辛勤付出。
+
+下次到The Kallang看演唱会，除了为台上的偶像应援，也别忘了给这些默默付出的工作人员送上一点爱！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_01.jpg%3Fitok%3D2JWkIb4Y&q=75"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：BTS热浪、BTS、BTS V
+
+
+---
 ### 当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
 *2026-12-20 16:00｜vibes by 8world*
@@ -2661,230 +2663,6 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：OG Gang、三健客、陈澍城、朱厚任、刘谦益、炒福建虾面、hokkien mee
-
-
----
-### 临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
-
-*2026-12-20 09:13｜vibes by 8world*
-
-摘要：参加第一季《中国好声音》的伍佳丽于12月19日因乳癌在贵州遵义医科大学第二附属医院病逝，享年40岁，妹妹伍艺已发讣告证实。
-
-伍佳丽约6年前确诊乳癌且属中晚期，之后多处转移；即使饱受病痛，她仍坚持创作，2024年7月推出专辑《抱紧生命之树》。
-
-伍佳丽2012年凭《中国好声音》演唱《一想到你呀》获杨坤转身走红，被称为“小巨人”；妹妹透露，她临终前仍轻声哼唱自己写的歌。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）曾参加第一季《中国好声音》的中国女歌手伍佳丽，昨天（19日）因乳癌病逝，享年40岁。她身高仅148公分，凭藉极具爆发力的嗓音受封“小巨人”，2012年在节目献唱《一想到你呀》获杨坤转身爆红。妹妹伍艺悲痛发布讣告证实死讯，并透露姐姐抗癌6年，临终前意识模糊时，口中仍在轻声哼唱自己创作的歌曲。
-
-根据妹妹伍艺昨天发布的讣告内容写道：“泣告：姐姐伍佳丽，于2026年，12月19号在医学院附二院病逝，享年40岁。灵停灵鼎山殡仪馆3号厅。定于12月21号火化，叩望各位亲朋好友抽出百忙时间送我姐最后一程。”证实她在贵州遵义医科大学第二附属医院离世。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_wu_jiali_02.jpg.jpg%3Fitok%3Dwlaiayz3&q=75"></div>
-
-根据中国媒体《极目新闻》报道，伍佳丽约6年前确诊乳癌时已属中晚期，此后癌细胞发生全身多处转移，近期检查显示颅脑、肝脏及胸腰椎均出现转移瘤。尽管饱受病痛折磨，她仍相当坚强且坚持音乐创作，2024年7月还推出专辑《抱紧生命之树》。妹妹回应媒体时悲痛表示，姐姐一生热爱音乐，直到生命最后一刻、意识已经模糊时，仍在轻声哼唱自己写的歌。
-
-伍佳丽非科班出身，大学期间靠着每晚在酒吧驻唱赚取学费，并曾参与《我型我秀》、《花儿朵朵》等赛事累积舞台经验。她2012年经歌手梁凡推荐登上《中国好声音》第一季舞台，同年7月27日在盲选环节演唱《一想到你呀》，成功获得导师杨坤转身，随后在导师考核与汪洋合唱《超快感》顺利晋级，杨坤甚至在贵州开唱时还曾邀请她担任嘉宾。死讯传出后，同样出身该节目的歌手平安发文悼念，称她为“小巨人”，并写下：“一路走好，愿天堂不再有病痛。”
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：伍佳丽、《中国好声音》、Sing! China
-
-
----
-### 香港“BB通胜”变身开运挂饰！2027年好运一手掌握
-
-*2026-12-20 12:19｜陈宝珠*
-
-摘要：香港兴起“BB通胜”热潮，迷你通胜保留传统大红封面，变身可挂在包包上的复古小物，也带有港式御守风格。
-
-以广经堂版本为例，尺寸仅6x12cm，但每日宜忌、吉凶方位等内容齐全，方便随手查阅，只是字较小较考眼力。
-
-这类迷你通胜在香港文具店和香烛店都买得到，售价约HKD20至HKD30（约S$3.30至S$5），也有人当伴手礼或车内挂饰。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
-
-当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
-
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_minichinesealmanac_01.png%3Fitok%3D3Iyd5xTC&q=75"></div>
-
-在香港，连通胜都能变成潮流小物。这款俗称“BB通胜”的迷你通胜，保留了传统的大红封面，挂在包包上复古又讨喜。
-
-以广经堂推出的迷你通胜为例，尺寸仅6x12cm，比巴掌还小，内容却没缩水，连每日宜忌和吉凶方位都能查到。出门前想知道今天财运如何？随手翻一翻，无论是想趋吉避凶，还是讨个好彩头，都能真正做到“一手掌握”。不过，想看清密密麻麻的小字，可能就得费点眼力了。
-
-不少店家还为迷你通胜配上透明保护套，搭配红绳或小金粒等开运配饰，颇有港式御守的味道。除了挂在包包上，也有人将它当作车内挂饰。
-
-目前香港多家文具店及传统香烛店都有售，售价约HKD20至HKD30（约S$3.30至S$5）。年底赴港旅游不妨带几本回来送亲友，花几块钱就能送出整年的好兆头。
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：迷你通胜
-
-
----
-### 热带宝宝冬游崩溃实录！脸变面包超人、走路学企鹅，8大求生SOS
-
-*2026-12-20 12:38｜陈宝珠*
-
-摘要：文章盘点新加坡人冬游常见8大状况，包括脸颊泛红、鼻腔干裂流血、小腿发痒起疹，主因多与冷风、干燥和室内外温差有关。
-
-应对重点是提早保湿与加强皮肤屏障，可准备鼻腔保湿凝胶、生理盐水喷雾；若常出现寒冷性荨麻疹，出发前应先问诊备药。
-
-低温还会引发静电、手机异常掉电，建议用钥匙先碰金属释电，并把手机和充电宝贴身收好，待自然回温后再处理。
-
-雪地行走要提防Black Ice，放慢步伐并可搭配防滑鞋钉；进出暖气房则要留意相机冷凝、眼镜起雾，以及分层穿衣避免过热流汗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_01.jpg%3Fitok%3DZALyDyrp&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
-
-身为一年365天都活在热带的新加坡人，冬天出国最期待的莫过于浪漫雪景，还有终于能派上用场的漂亮冬装。殊不知，冬天的杀伤力远远不止一个冷字。脸变面包超人、小腿痒到抓狂，连摸个门把都能触发皮卡丘技能。以下8大冬游崩溃现场，你中了几个？出发前赶紧恶补这些求生冷知识。
-
-出门前精心化了个美美的妆，冷风一吹，两颊红得像面包超人，连腮红都省了。踏进暖气房，脸颊更是又红又烫。
-
-SOS：冷风、干燥空气及温差都可能刺激皮肤。除了使用滋润度较高的面霜，也可搭配护肤油帮助锁住水分。冬游期间让去角质产品放个假，回到酒店也别急着用热水洗脸或搓揉脸颊，小心越护肤越毁肤。
-
-面霜、润唇膏、护手霜都带齐了，万万没想到，连鼻孔也需要保湿。冬季空气干燥，加上室内暖气，有时擤个鼻涕都能擤出血丝。
-
-SOS：鼻腔专用保湿凝胶（Nasal Moisturising Gel）或生理盐水鼻腔喷雾堪称冬游隐藏版神器！别只顾着给脸保湿，出门前及睡前也记得给鼻孔补补水。入住酒店时，也可问问是否提供加湿器，免得一觉醒来鼻孔干成撒哈拉沙漠。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_03.jpg%3Fitok%3DTTTQOTDT&q=75"></div>
-
-小腿在户外没什么感觉，一回到暖气房就痒到抓狂。掀开裤管才发现双腿冒出密密麻麻的红疹，俨然变成行走的红豆冰。
-
-SOS：别等到皮肤拉响警报才开始保湿。出发前一星期，每天早晚在小腿涂抹含神经酰胺（Ceramides）的保湿霜，提前加强皮肤屏障，旅途中也要持续保湿。不过，若碰上寒冷性荨麻疹（Cold Urticaria），皮肤回暖时反而可能更痒，光靠保湿可救不了场。每逢冬游必中招？最好出发前找医生问诊备药。
-
-摸门把被电，按电梯也被电，连碰一下旅伴都能擦出爱的火花！脱下毛帽，头发还会自动解锁怒发冲冠造型。
-
-SOS：不想当行走的皮卡丘？随身带一枚硬币或金属钥匙，握紧它，让它先替你碰触金属门把，把静电释放出去，指尖就能少挨电。平时勤涂护手霜，也能减少放电机会。裙摆和裤管也会因静电紧贴双腿，喷点衣物专用防静电喷雾就能摆脱这股恼人的黏劲。
-
-手机明明还有30%的电量，才拍了几张雪景照，竟然黑屏罢工？
-
-SOS：手机也有自己的舒适圈！以iPhone为例，官方建议的使用环境温度为0°C至35°C，太冷就可能掉电，甚至自动关机。手机用完就收回贴身内袋，充电宝也一样，借点体温续命。万一手机冻到罢工，先让它自然回温，别急着充电，更别拿暖暖包给它做热敷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_02.jpg%3Fitok%3Dii32p0rj&q=75"></div>
-
-雪地最可怕的未必是积雪，而是肉眼难以辨认的透明薄冰（Black Ice）。看似湿漉漉的路面，一脚踩下去随时原地表演花式滑冰。
-
-SOS：遇到结冰路面，是时候向企鹅拜师学艺！身体微微前倾，缩短步幅，脚掌尽量平贴地面，双手别插口袋。也可使用可拆式防滑鞋钉（Ice Cleats），但踏上光滑的室内地面前记得脱下。
-
-去札幌还可以查询当地的路面湿滑预报，部分路口也设有免费防滑砂供行人使用。走姿可以不优雅，但屁股不能开花。
-
-路面湿滑预报（つるつる予報）： https://sp.tsurutsuru.jp
-
-从雪地走进咖啡馆，眼镜瞬间白茫茫，相机镜头也自带朦胧美颜滤镜。眼镜起雾事小，相机内部产生冷凝水才麻烦。
-
-SOS：厨房里的密封袋竟是相机的冬游救星？进入暖气房前，先在户外把相机装进密封袋，待机身回升至室温才取出，以减少镜头及机身内部产生冷凝水的风险。别急着掏相机打卡，先让它暖暖身子吧。四眼星人若不想每次进门都自带仙气，记得备好适合镜片镀膜的防雾布或喷雾。
-
-在户外冷到发抖，一进商场或地铁却热到冒汗。最尴尬的是，羽绒服可以脱，穿在最里面的超厚保暖内衣却脱不了。
-
-SOS：如果当天大部分时间都在商场或地铁里，就别一味追求顶级保暖内衣，否则热起来超难“脱身”。贴身衣物以排汗快干为佳，保暖任务交给方便穿脱的中层衣物及外套。进入暖气房也别硬撑到满头大汗才脱外套，否则带着一身汗出门吹冷风，保暖内衣秒变降温装备，冷到你怀疑人生。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：冬天、旅游
-
-
----
-### 被网友呛“长得真丑”，G-Dragon高EQ回应获赞！
-
-*2026-12-20 11:53｜vibes by 8world*
-
-摘要：一名网友分享与男友观看MAMA视频的片段，男方在BIGBANG成员Taeyang领奖、提及队友时，公开批评G-Dragon外貌。
-
-G-Dragon看到帖文后，没有正面争执，而是引用SOLO歌曲“One of a Kind”歌词留言，幽默化解恶评。
-
-G-Dragon亲自回应迅速引发讨论，粉丝大赞他反应得体；随着风波扩大，原帖已被删除，账号也一并消失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_g-dragon_02.jpg%3Fitok%3DfBS17F0A&q=75"></div>
-
-（综合讯）韩国天团BIGBANG队长G-Dragon权志龙平时经常出没社媒平台、亲自浏览网友帖文，近日他面对有网友对他直接的外貌攻击，G-Dragon不但没有生气，反而亲自现身留言区，用自己歌曲的歌词幽默回击，让粉丝看了直呼太有风度。
-
-事情起因于一名网友分享和男友看视频的日常，当时播放的画面正是GD在MAMA颁奖典礼上的一幕。当时BIGBANG成员Taeyang上台领奖，特别感谢团体及队友，坐在台下的GD听见后，忍不住抬起头，似乎努力克制自己的情绪，感性模样让不少粉丝印象深刻。
-
-没想到，同样观看视频的男子却有不同反应，不仅没有被画面感动，还当场评论GD的外貌，直言：“说真的，长得真丑，这叫帅吗？我好看多了吧，这孩子长真丑！”女方随后将两人的对话制成成字幕，连同视频一起发布到网上，没想到竟然被GD本人看见。
-
-向来喜欢在IG上与网友互动的GD，这次也没有错过这则帖文。他直接引用个人SOLO歌曲“One of a Kind”的歌词回应：“请多指教嘛，不要骂我啦，请接受我嘛，请你爱我吧！”面对外界的负面评论，GD不但没有正面开呛，反而用歌曲歌词轻松化解，意外展现幽默又高EQ的一面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_g-dragon_01.jpg%3Fitok%3DRw2ZpOZ9&q=75"></div>
-
-GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像反应太帅气，甚至有人开始检举帖文，还找出男子的照片反击，留言酸说：“长这样还敢说 GD 丑？”、“我看是忌妒 GD 吧”、“看不懂为什么要发那种视频，为了流量吗？”随着事件发酵，原本发布视频的网友目前已经删除帖文，连社媒账号也一并消失。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_g-dragon-1.jpg%3Fitok%3D6ilILVTk&q=75"></div><p align="center"><em>G-DRAGON一人占公司营收8成 解约传闻烧近1年，公司终于出声了</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2F20261109_ent_bigbang_01.jpg%3Fitok%3Dbef4g8eE&q=75"></div><p align="center"><em>BIGBANG演出唱一半紧急取消！G-Dragon、Daesung和Taeyang亲自道歉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_gd_01.jpg%3Fitok%3DwR3w-u_O&q=75"></div><p align="center"><em>G-DRAGON亲姐喜迎二胎！宝宝萌样曝光，网友直呼“超像舅舅”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F22%2F20260622_ent-g-dragon_01.png%3Fitok%3DBYH6s5z3&q=75"></div><p align="center"><em>手握近200首版权，G-Dragon不工作也年收破百万</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2F20260529_ent_jk-zone_g-dragon.png%3Fitok%3D6KuJZntZ&q=75"></div><p align="center"><em>G-Dragon又因“手滑点赞”掀争议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F13%2F20260413_ent_gdragon_cha-eunwoo_01.jpg%3Fitok%3DPBsn13hF&q=75"></div><p align="center"><em>公开力挺泄好交情？G-Dragon点赞车银优逃税道歉帖文引热议</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：G-Dragon、权志龙、BIGBANG
 
 
 ---
@@ -2952,15 +2730,15 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 
 ---
-### 金允植粉丝见面会爆发肢体冲突，经纪公司发声道歉
+### 香港“BB通胜”变身开运挂饰！2027年好运一手掌握
 
-*2026-12-20 17:32｜vibes by 8world*
+*2026-12-20 12:19｜陈宝珠*
 
-摘要：韩国演员金允植凭BL剧《检察官的提案》人气上升，昨天（19日）在首尔举办首场个人粉丝见面会。
+摘要：香港兴起“BB通胜”热潮，迷你通胜保留传统大红封面，变身可挂在包包上的复古小物，也带有港式御守风格。
 
-活动进行期间，现场粉丝突然爆发推挤冲突，还有人挥舞应援物品，场面一度混乱，视频随后在网上疯传。
+以广经堂版本为例，尺寸仅6x12cm，但每日宜忌、吉凶方位等内容齐全，方便随手查阅，只是字较小较考眼力。
 
-经纪公司今天发声明致歉，称正与主办及营运单位确认事发经过与应对流程，现阶段不对特定个人责任下定论。
+这类迷你通胜在香港文具店和香烛店都买得到，售价约HKD20至HKD30（约S$3.30至S$5），也有人当伴手礼或车内挂饰。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -2968,19 +2746,19 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+
 当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_minichinesealmanac_01.png%3Fitok%3D3Iyd5xTC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_01.jpg.jpg%3Fitok%3Dpud1S01K&q=75"></div>
+在香港，连通胜都能变成潮流小物。这款俗称“BB通胜”的迷你通胜，保留了传统的大红封面，挂在包包上复古又讨喜。
 
-（综合讯）曾演出《机智医生生活2》、《二十五，二十一》等作品的韩国演员金允植，今年凭BL剧《检察官的提案》人气暴涨，收获大批粉丝。他昨天（19日）举行首场个人粉丝见面会，现场却有粉丝爆发肢体冲突，视频在网上疯传，引发热议。经纪公司今天紧急发表声明，表示正在厘清状况当中。
+以广经堂推出的迷你通胜为例，尺寸仅6x12cm，比巴掌还小，内容却没缩水，连每日宜忌和吉凶方位都能查到。出门前想知道今天财运如何？随手翻一翻，无论是想趋吉避凶，还是讨个好彩头，都能真正做到“一手掌握”。不过，想看清密密麻麻的小字，可能就得费点眼力了。
 
-金允植昨天在首尔举行首场个人粉丝见面会，不料活动进行到一半，粉丝之间竟爆发推挤冲突。画面中，一名坐在第一排的粉丝突然冲向另一名粉丝，还挥舞手中的应援物品，其他人见状连忙上前制止，现场一度陷入骚动，冲突画面全被拍下。
+不少店家还为迷你通胜配上透明保护套，搭配红绳或小金粒等开运配饰，颇有港式御守的味道。除了挂在包包上，也有人将它当作车内挂饰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_02.jpg.jpg%3Fitok%3DXzbmw7Yt&q=75"></div>
-
-对此，经纪公司今天发表声明，表示最近在金允植的多个官方行程中，接连发生令人担忧艺人与粉丝安全的情况，对于首场个人粉丝见面会上的突发状况造成粉丝不便与担忧，深感抱歉。公司强调，目前正与主办及营运单位仔细确认当时情况与现场应对过程，在事实厘清前，难以对特定个人的行为或责任下定论。
+目前香港多家文具店及传统香烛店都有售，售价约HKD20至HKD30（约S$3.30至S$5）。年底赴港旅游不妨带几本回来送亲友，花几块钱就能送出整年的好兆头。
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -3000,7 +2778,7 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：金允植、Kim Yoon Sik
+標籤：迷你通胜
 
 
 ---
@@ -3022,9 +2800,9 @@ GD 亲自回应后，立刻引起粉丝热议，许多人忍不住称赞偶像�
 
 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
-当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
 
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_zhang_linghe_tian_xiwei_01.jpeg%3Fitok%3Dov3JEgrk&q=75"></div>
 
@@ -3083,6 +2861,58 @@ WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：张凌赫、Zhang Linghe、田曦薇、Tian Xiwei、逐玉
+
+
+---
+### 金允植粉丝见面会爆发肢体冲突，经纪公司发声道歉
+
+*2026-12-20 17:32｜vibes by 8world*
+
+摘要：韩国演员金允植凭BL剧《检察官的提案》人气上升，昨天（19日）在首尔举办首场个人粉丝见面会。
+
+活动进行期间，现场粉丝突然爆发推挤冲突，还有人挥舞应援物品，场面一度混乱，视频随后在网上疯传。
+
+经纪公司今天发声明致歉，称正与主办及营运单位确认事发经过与应对流程，现阶段不对特定个人责任下定论。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
+
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+
+当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_01.jpg.jpg%3Fitok%3Dpud1S01K&q=75"></div>
+
+（综合讯）曾演出《机智医生生活2》、《二十五，二十一》等作品的韩国演员金允植，今年凭BL剧《检察官的提案》人气暴涨，收获大批粉丝。他昨天（19日）举行首场个人粉丝见面会，现场却有粉丝爆发肢体冲突，视频在网上疯传，引发热议。经纪公司今天紧急发表声明，表示正在厘清状况当中。
+
+金允植昨天在首尔举行首场个人粉丝见面会，不料活动进行到一半，粉丝之间竟爆发推挤冲突。画面中，一名坐在第一排的粉丝突然冲向另一名粉丝，还挥舞手中的应援物品，其他人见状连忙上前制止，现场一度陷入骚动，冲突画面全被拍下。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_kimyoonsik_02.jpg.jpg%3Fitok%3DXzbmw7Yt&q=75"></div>
+
+对此，经纪公司今天发表声明，表示最近在金允植的多个官方行程中，接连发生令人担忧艺人与粉丝安全的情况，对于首场个人粉丝见面会上的突发状况造成粉丝不便与担忧，深感抱歉。公司强调，目前正与主办及营运单位仔细确认当时情况与现场应对过程，在事实厘清前，难以对特定个人的行为或责任下定论。
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：金允植、Kim Yoon Sik
 
 
 ---
@@ -3429,66 +3259,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、BTS热浪、BTS THE CITY ARIRANG SINGAPORE
-
-
----
-### BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
-
-*2026-12-11 11:15｜vibes by 8world*
-
-摘要：配合BTS即将在新加坡连办4晚演出，foodpanda旗下pandamart从今天（11日）起发售BTS第4代官方荧光棒。
-
-荧光棒售价$69.90，原价$91，并附送7名成员官方小卡一套，方便粉丝演唱会前补货或升级装备。
-
-粉丝可通过foodpanda App下单，商品最快一小时送达，也可加购AAA电池；输入优惠码“LOBANG”，符合条件可再享$6折扣。
-
-这波限量开卖售完为止，想提前备齐应援用品的ARMY需尽快下单。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
-
-ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备准备好了吗？还没入手官方荧光棒的粉丝，现在动动手指就能轻松搞定！
-
-配合演唱会热潮，foodpanda旗下的pandamart今天（11日）起推出BTS第4代官方荧光棒（BTS Official Light Stick Ver.4），售价$69.90（原价$91），还附送7名成员的官方小卡一套。
-
-无论是想升级手中的旧款荧光棒，还是临时发现荧光棒遗失或损坏，都不用特地跑一趟实体店，更不必在演唱会周边商品摊位大排长龙。
-
-只要打开foodpanda App，通过pandamart下单，荧光棒就能在一小时内送到手！粉丝也可顺手加购AAA电池，一收到荧光棒就能点亮，做好应援准备。
-
-演唱会前想再省一点？下单时输入优惠码“LOBANG”，符合消费条件还可享有额外$6折扣。
-
-荧光棒数量有限，售完为止。准备和偶像一起点亮狮城紫色海洋的ARMY，手脚要快啦！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75"></div><p align="center"><em>（图：foodpanda）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS热浪、pandamart、foodpanda
 
 
 ---
@@ -4182,9 +3952,9 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
 
-当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
 
-临终前还在哼歌……《中国好声音》女歌手癌逝，享年40岁
+当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4387,3 +4157,329 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生
+
+
+---
+### 热带宝宝冬游崩溃实录！脸变面包超人、走路学企鹅，8大求生SOS
+
+*2026-12-20 12:38｜陈宝珠*
+
+摘要：文章盘点新加坡人冬游常见8大状况，包括脸颊泛红、鼻腔干裂流血、小腿发痒起疹，主因多与冷风、干燥和室内外温差有关。
+
+应对重点是提早保湿与加强皮肤屏障，可准备鼻腔保湿凝胶、生理盐水喷雾；若常出现寒冷性荨麻疹，出发前应先问诊备药。
+
+低温还会引发静电、手机异常掉电，建议用钥匙先碰金属释电，并把手机和充电宝贴身收好，待自然回温后再处理。
+
+雪地行走要提防Black Ice，放慢步伐并可搭配防滑鞋钉；进出暖气房则要留意相机冷凝、眼镜起雾，以及分层穿衣避免过热流汗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_01.jpg%3Fitok%3DZALyDyrp&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+身为一年365天都活在热带的新加坡人，冬天出国最期待的莫过于浪漫雪景，还有终于能派上用场的漂亮冬装。殊不知，冬天的杀伤力远远不止一个冷字。脸变面包超人、小腿痒到抓狂，连摸个门把都能触发皮卡丘技能。以下8大冬游崩溃现场，你中了几个？出发前赶紧恶补这些求生冷知识。
+
+出门前精心化了个美美的妆，冷风一吹，两颊红得像面包超人，连腮红都省了。踏进暖气房，脸颊更是又红又烫。
+
+SOS：冷风、干燥空气及温差都可能刺激皮肤。除了使用滋润度较高的面霜，也可搭配护肤油帮助锁住水分。冬游期间让去角质产品放个假，回到酒店也别急着用热水洗脸或搓揉脸颊，小心越护肤越毁肤。
+
+面霜、润唇膏、护手霜都带齐了，万万没想到，连鼻孔也需要保湿。冬季空气干燥，加上室内暖气，有时擤个鼻涕都能擤出血丝。
+
+SOS：鼻腔专用保湿凝胶（Nasal Moisturising Gel）或生理盐水鼻腔喷雾堪称冬游隐藏版神器！别只顾着给脸保湿，出门前及睡前也记得给鼻孔补补水。入住酒店时，也可问问是否提供加湿器，免得一觉醒来鼻孔干成撒哈拉沙漠。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_03.jpg%3Fitok%3DTTTQOTDT&q=75"></div>
+
+小腿在户外没什么感觉，一回到暖气房就痒到抓狂。掀开裤管才发现双腿冒出密密麻麻的红疹，俨然变成行走的红豆冰。
+
+SOS：别等到皮肤拉响警报才开始保湿。出发前一星期，每天早晚在小腿涂抹含神经酰胺（Ceramides）的保湿霜，提前加强皮肤屏障，旅途中也要持续保湿。不过，若碰上寒冷性荨麻疹（Cold Urticaria），皮肤回暖时反而可能更痒，光靠保湿可救不了场。每逢冬游必中招？最好出发前找医生问诊备药。
+
+摸门把被电，按电梯也被电，连碰一下旅伴都能擦出爱的火花！脱下毛帽，头发还会自动解锁怒发冲冠造型。
+
+SOS：不想当行走的皮卡丘？随身带一枚硬币或金属钥匙，握紧它，让它先替你碰触金属门把，把静电释放出去，指尖就能少挨电。平时勤涂护手霜，也能减少放电机会。裙摆和裤管也会因静电紧贴双腿，喷点衣物专用防静电喷雾就能摆脱这股恼人的黏劲。
+
+手机明明还有30%的电量，才拍了几张雪景照，竟然黑屏罢工？
+
+SOS：手机也有自己的舒适圈！以iPhone为例，官方建议的使用环境温度为0°C至35°C，太冷就可能掉电，甚至自动关机。手机用完就收回贴身内袋，充电宝也一样，借点体温续命。万一手机冻到罢工，先让它自然回温，别急着充电，更别拿暖暖包给它做热敷。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_winter-travel_02.jpg%3Fitok%3Dii32p0rj&q=75"></div>
+
+雪地最可怕的未必是积雪，而是肉眼难以辨认的透明薄冰（Black Ice）。看似湿漉漉的路面，一脚踩下去随时原地表演花式滑冰。
+
+SOS：遇到结冰路面，是时候向企鹅拜师学艺！身体微微前倾，缩短步幅，脚掌尽量平贴地面，双手别插口袋。也可使用可拆式防滑鞋钉（Ice Cleats），但踏上光滑的室内地面前记得脱下。
+
+去札幌还可以查询当地的路面湿滑预报，部分路口也设有免费防滑砂供行人使用。走姿可以不优雅，但屁股不能开花。
+
+路面湿滑预报（つるつる予報）： https://sp.tsurutsuru.jp
+
+从雪地走进咖啡馆，眼镜瞬间白茫茫，相机镜头也自带朦胧美颜滤镜。眼镜起雾事小，相机内部产生冷凝水才麻烦。
+
+SOS：厨房里的密封袋竟是相机的冬游救星？进入暖气房前，先在户外把相机装进密封袋，待机身回升至室温才取出，以减少镜头及机身内部产生冷凝水的风险。别急着掏相机打卡，先让它暖暖身子吧。四眼星人若不想每次进门都自带仙气，记得备好适合镜片镀膜的防雾布或喷雾。
+
+在户外冷到发抖，一进商场或地铁却热到冒汗。最尴尬的是，羽绒服可以脱，穿在最里面的超厚保暖内衣却脱不了。
+
+SOS：如果当天大部分时间都在商场或地铁里，就别一味追求顶级保暖内衣，否则热起来超难“脱身”。贴身衣物以排汗快干为佳，保暖任务交给方便穿脱的中层衣物及外套。进入暖气房也别硬撑到满头大汗才脱外套，否则带着一身汗出门吹冷风，保暖内衣秒变降温装备，冷到你怀疑人生。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：冬天、旅游
+
+
+---
+### 和龙猫等巴士、找无脸男求签！“The Story of Studio Ghibli”沉浸式展5大亮点
+
+*2026-12-19 13:09｜陈诗雨*
+
+摘要：吉卜力沉浸式展览“The Story of Studio Ghibli”已在滨海湾花园开幕，展至2027年7月4日，铃木敏夫到场出席。
+
+展览占地近3500平方米，重现12部经典动画场景，结合机械装置、投影与互动体验。
+
+亮点包括全球首个8m高“油屋”、龙猫雨中巴士站、《幽灵公主》森林、无脸男求签和UNIQLO集章换徽章活动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli6.jpg%3Fitok%3DGu8MpESb&q=75"></div><p align="center"><em>（图：M Experience）</em></p>
+
+想走进《千与千寻》的神隐世界，与龙猫在雨中等巴士，或是到《幽灵公主》的神秘森林寻找可爱的小精灵？吉卜力迷不用飞日本，在新加坡就能开启一场奇幻冒险！
+
+吉卜力沉浸式展览“The Story of Studio Ghibli”昨天（18日）起在滨海湾花园正式登场，展期持续至2027年7月4日。吉卜力工作室联合创办人兼制作人铃木敏夫也亲临新加坡出席开幕仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli5.jpg%3Fitok%3Dx_8xe18Z&q=75"></div>
+
+占地近3500平方米的展览重现12个吉卜力动画电影世界，结合动态机械装置、多媒体投影及互动体验，让观众不再只是银幕前的旁观者，而是摇身一变，成为动画世界里的主角。
+
+从《千与千寻》、《龙猫》、《幽灵公主》，到《风之谷》、《魔女宅急便》、《哈尔的移动城堡》、《悬崖上的金鱼姬》及《苍鹭与少年》等经典作品，熟悉的角色与场景一一跃出银幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli.jpg%3Fitok%3DeyohOwRU&q=75"></div>
+
+还记得千寻误闯神灵世界时，那座气势磅礴的汤屋吗？
+
+沿着挂满灯笼的神秘商店街前行，一座高达8m的《千与千寻》经典建筑“油屋”映入眼帘。这是全球首个同等高度的立体油屋复刻装置，壮观程度令人期待。
+
+展区还特别设计了灯光变化效果，重现神隐世界从白昼到黑夜的转变。随着天色渐暗，街道上的灯笼逐渐亮起，油屋的窗户透出光芒，里头还有移动的人影，烟囱也缓缓冒出烟雾。
+
+仿佛下一秒，汤婆婆就会现身，招呼来自四面八方的神灵客人！
+
+圆滚滚的身躯、毛茸茸的肚皮，加上一脸呆萌的表情，谁能抵挡龙猫的魅力？
+
+《龙猫》中最深入民心的雨夜巴士站场景也被搬到展览现场。透过特别设计的水幕装置，观众可以站在龙猫身旁，体验在雨中等待巴士的经典一幕，为自己拍下一张充满童年回忆的照片。
+
+龙猫迷还可探索猫巴士、穿越以小梅邂逅两只小龙猫为灵感打造的森林隧道，以及欣赏细致还原小月和小梅住家的微缩模型，细细寻找电影里的熟悉元素。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli3.jpg%3Fitok%3Do3-Hn4-k&q=75"></div>
+
+走进《幽灵公主》的神秘杉树林，小心留意树木之间，说不定有一群小精灵正在偷偷观察你！
+
+展区结合动态机械装置、沉浸式投影及互动特效，重现山兽神栖息的森林。一只只长着圆圆脑袋、黑溜溜眼睛的“Kodama”树精灵，不仅会转动脑袋，还会发出电影中标志性的咔嗒声响。
+
+脚下也藏着小惊喜！随着观众迈开脚步，地面会泛起阵阵涟漪，配合大面积投影营造的森林景致，仿佛真的踏入一个万物皆有灵性的奇幻世界。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli4.jpg%3Fitok%3D143PAMLs&q=75"></div>
+
+这回见到无脸男，不必担心被他吞进肚子里，还能向他求个好彩头！
+
+展览特别打造以《千与千寻》电影场景为灵感的神社，观众除了能与无脸男合照，还能体验趣味求签活动。
+
+有兴趣的观众可在网上购票时加购Fortune Coin Bundle祈福金币配套，抵达展览现场后领取金币，再将金币放在无脸男的掌心，抽取一支运势签，看看自己会收到什么样的祝福。
+
+不妨把这份来自吉卜力世界的祝福带回家，作为迎接新一年的特别纪念！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli2.jpg%3Fitok%3D1pnm4C3s&q=75"></div>
+
+吉卜力周边收藏控注意！配合展览开幕，主办方特别携手日本服饰品牌UNIQLO推出集章活动，让观众在探索动画世界之余，也能体验寻宝乐趣。
+
+只须在展览内的指定地点收集印章，即可前往参与活动的UNIQLO门店兑换限定纪念徽章。
+
+活动已包含在展览门票内，无须额外消费。徽章数量有限，送完为止，参与及兑换详情可留意展览现场和官方平台公布的信息。
+
+The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am – 7pm 地点： West Lawn, Gardens by the Bay（18 Marina Gardens Drive, Singapore 018953） 票价： • 新加坡公民及永久居民：成人$39，优惠票$29 • 普通门票（非高峰时段）：成人$49，优惠票$43 • 普通门票（高峰时段）：成人$55，优惠票$49 优惠票适用于65岁及以上年长者，以及3岁至12岁儿童。 购票及详情： https://storyofstudioghibli.com
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ls_travel_studio_ghibli_singapore.jpg%3Fitok%3DcnppXmcq&q=75"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_japan_main.jpg%3Fitok%3D0RmNTrhD&q=75"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F25%2F20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg%3Fitok%3D_-Uz-xUB&q=75"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F03%2F20241003_ls_the-world-of-studio-ghibli_01_0.jpg%3Fitok%3DL27cZpFM&q=75"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：The Story of Studio Ghibli、吉卜力工作室物语展、吉卜力工作室
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75"></div><p align="center"><em>20261101 ent singlang</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F21%2F20250421_ent_ivylee.jpg%3Fitok%3DA2W2oFrt&q=75"></div><p align="center"><em>“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F30%2F20241030_ent_ivy-lee-1.jpg%3Fitok%3D1V6_q_7P&q=75"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：艾薇、Ivy Lee
+
+
+---
+### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09 12:15｜陈秋如*
+
+摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+
+Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+
+Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+
+Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=65"></div>
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Game On、Dreamers!、G.O.D、Akairi

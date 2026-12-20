@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T11:14:22+00:00</updated>
+  <updated>2026-12-20T11:56:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
     <title>Briefings against King over Lords plan must stop, says No 10</title>
-    <updated>2026-12-19T23:21:26+00:00</updated>
+    <updated>2026-12-20T11:56:22+00:00</updated>
     <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
     <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
-    <published>2026-12-19T23:21:26+00:00</published>
+    <published>2026-12-20T11:56:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
@@ -32,7 +32,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
-    <title>Vance calls out hecklers as he's booed at conservative conference</title>
+    <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
     <updated>2026-12-20T04:15:07+00:00</updated>
     <content type="html"><![CDATA[<p>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 </p>]]></content>
@@ -131,14 +131,24 @@
     <published>2026-12-20T07:27:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c65yy837vy2zo</id>
+    <title>Two men die on M6 after lorry hits broken-down van</title>
+    <updated>2026-12-20T10:57:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say the two men died after a lorry crashed into their broken-down van on the M6.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65yy837vy2zo"/>
+    <summary>Police say the two men died after a lorry crashed into their broken-down van on the M6.</summary>
+    <published>2026-12-20T10:57:06+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
     <title>Jordan executes three men over deadly church shooting</title>
-    <updated>2026-12-20T10:57:22+00:00</updated>
+    <updated>2026-12-20T11:32:25+00:00</updated>
     <content type="html"><![CDATA[<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw144zz42exeo"/>
     <summary>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</summary>
-    <published>2026-12-20T10:57:22+00:00</published>
+    <published>2026-12-20T11:32:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp8686d0k52o</id>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckddd77d0769o"/>
     <summary>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.</summary>
     <published>2026-12-20T09:37:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo</id>
-    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T17:22:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"/>
-    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
-    <published>2026-12-19T17:22:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no</id>
@@ -299,25 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o"/>
     <summary>After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.</summary>
     <published>2026-12-20T09:03:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o</id>
-    <title>Cacace beats Ball in thriller to retain world title</title>
-    <updated>2026-12-19T23:39:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o"/>
-    <summary>Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.</summary>
-    <published>2026-12-19T23:39:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo</id>
-    <title>Why Real Madrid are thriving in Europe but stumbling in La Liga</title>
-    <updated>2026-12-20T07:45:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo"/>
-    <summary>Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.</summary>
-    <published>2026-12-20T07:45:20+00:00</published>
   </entry>
 </feed>

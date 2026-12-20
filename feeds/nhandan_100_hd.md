@@ -656,50 +656,6 @@
 
 
 ---
-### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
-
-*2026-12-17 16:20｜Nhan Dan Online*
-
-12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75"></div><p align="center"><em>17122.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75"></div><p align="center"><em>17123.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75"></div><p align="center"><em>17124.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75"></div><p align="center"><em>17125.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀及与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75"></div><p align="center"><em>17126.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75"></div><p align="center"><em>17127.jpg</em></p>
-
-越南电视台台长阮青林在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75"></div><p align="center"><em>17128.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75"></div><p align="center"><em>17129.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75"></div><p align="center"><em>171210.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀以及与会代表合影留念。
-
-標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
-
-
----
 ### 越南审查《安全、有序和正常移民全球契约》落实情况
 
 *2026-12-19 22:48｜更新：2026-12-19 22:59｜Nhan Dan Online*
@@ -3213,3 +3169,39 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 为响应这一善举，越南大使馆会同东盟各国外交机构为约300名儿童筹备并赠送了节日礼物。该活动不仅在圣诞和新年到来之际为孩子们带来了欢乐，也充分彰显了东盟外交使团团结协作的精神与社会责任感，进一步密切了与当地组织及民众的联系。（完）
 
 標籤：越南、匈牙利、克罗地亚、文化外交、慈善活动、越南形象、融入国际、'越南、融入国际'
+
+
+---
+### 巨型灯笼上的500张竹根雕刻人脸
+
+*2026-12-09 21:00｜Nhan Dan Online*
+
+由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。每张人脸都呈现出独特的表情，生动展现了会安人淳朴、善良的特质。
+
+12月初，会安古镇（岘港市会安坊）正在紧锣密鼓地完成各项筹备工作，迎接将于淮河广场举行的2026年首届会安国际灯笼节。
+
+在色彩缤纷的灯笼群中，艺人黄方红的作品格外引人注目。数百张竹根雕刻的人脸交错排列，构成一个生动的人物世界。这盏灯笼直径3米、高4米、重近800公斤，以铁架为主体结构，外部覆盖经过处理的竹片。
+
+最引人注目的是，500张人脸均由竹根纯手工雕刻而成。每张人脸都有独特的神态，有的面带和善的微笑，有的神情沉思、惊讶或诙谐，没有一张面孔完全相同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmbLyArDVBCh1c_r8tkAcB5_wuU0HYxcJ7cd8Jt8FsiWg%2Fden-long1.jpg.avif&q=75"></div><p align="center"><em>这盏巨型灯笼高达4米，重量近800公斤，给游客留下深刻的印象。（图片来源：青年报）</em></p>
+
+拥有40年竹根雕刻经验的艺人黄方红表示，创作这些造型不仅需要精湛的技艺，还需要对材料有敏锐、细致的感知。艺人必须巧妙利用竹根天然的曲线、竹节和纹理，寻找合适的造型，为每一张人脸赋予灵魂。
+
+黄方红女士分享道：“这些人脸全部由手工雕刻而成。每张脸都有自己的笑容和神态，淳朴、善良，就像会安人一样。”
+
+他介绍，从构思到完成作品，他与团队成员共花费15天时间。通过这盏灯笼，他希望向各地游客展现会安人民淳厚、热情好客的形象。
+
+从质朴的竹根到会安古城的文化故事 这盏灯笼很快吸引了淮河广场游客的目光。许多游客驻足观赏，仔细欣赏每块竹根上雕刻出的独特表情，并在作品旁拍照留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmbLyArDVBCh1c_r8tkAcB5_6FOGLoEoILxODH4M1Umpw%2Fden-long.jpg.avif&q=75"></div><p align="center"><em>框架制作完成后，工匠们依次将竹片覆盖在框架上，逐步塑造作品的整体造型。（图片来源：青年报）</em></p>
+
+来自胡志明市的游客阮怀安女士表示，这盏灯笼的庞大尺寸和精湛工艺给她留下了深刻印象。
+
+阮怀安女士分享道：“这是我第一次看到如此大型、制作如此精巧，而且拥有这么多不同表情的灯笼。每张人脸都有自己的神态，给人一种质朴、亲切的感觉，就像会安人一样。”
+
+她认为，利用传统材料进行艺术创作，不仅有助于美化古城空间，也能让游客更加了解当地艺人的精湛技艺和匠心精神。
+
+除了艺人黄方红的作品外，会安的许多艺人和工匠也正在加紧完成各组灯笼的制作，为节日活动做好准备。从传统灯笼到大型艺术作品，绚丽的灯光色彩正逐渐点缀古城各条街道，为这座文化遗产之城营造独具特色的节日氛围。（完）
+
+標籤：艺人、黄方红、巨型灯笼、竹根手工雕刻而成的人脸、游客、会安、灯笼、'艺人、灯笼'

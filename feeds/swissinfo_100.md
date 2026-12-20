@@ -1,3 +1,23 @@
+### 伊朗禁GTA 6　因暴力、裸露等内容
+
+*2026-12-20 11:35｜更新：2026-12-20 12:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92574353.jpg%3Fver%3D145f54b4&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社德黑兰19日电） 伊朗电玩监管机关今天表示，美国热门游戏「侠盗猎车手」（Grand Theft Auto，GTA）系列最新作品GTA 6因含有暴力、裸露等内容，已遭到伊朗司法当局禁止发行和贩售。
+
+伊朗「国家电脑游戏基金会」（National Foundation for Computer Games）监管事务部副主任阿玛迪（Reza Ahmadi）指出，这款游戏「反覆出现激烈逼真暴力、成人笑话和用语、裸露画面、性内容、非传统关系、吸毒饮酒及犯罪活动等题材」。
+
+他表示：「根据其内容的性质及审查结果，（伊朗）犯罪内容认定委员会（Committee for Determining Instances of Criminal Content）已宣告，这款游戏禁止在网路或零售通路发行、播放及贩售。」 不过，这道禁令最后可能证明难以落实，因为伊朗玩家可透过游戏主机连上的网路商店，来买到这款游戏的数位版。
+
+事实上GTA 6在11月上市后，伊朗玩家已加入全球玩家抢购行列；但每套约100美元（约新台币3310元）售价，对伊朗民众而言是笔不小开销，因为伊朗货币已大幅贬值，尤其在中东战争爆发后。
+
+伊朗之前也对GTA系列游戏实施过禁令，同样因为内容问题。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 俄控乌克兰再袭克里米亚大桥
 
 *2026-12-20 08:50｜更新：2026-12-20 09:05｜SWI swissinfo.ch*
@@ -805,47 +825,3 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列总理与乌克兰总统通话　同意近期会面
-
-*2026-12-18 11:05｜更新：2026-12-18 11:35｜SWI swissinfo.ch*
-
-以色列总理与乌克兰总统通话 同意近期会面
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92567080.jpg%3Fver%3Dbdb524f0&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷17日电） 以色列总理办公室表示，总理艾森科特（Gadi Eisenkot）今天与乌克兰总统泽伦斯基（Volodymyr Zelenskyy）通话，双方同意近期会面。
-
-法新社报导，以色列总理办公室在通话声明中指出，艾森科特提及，他期待以色列与乌克兰的关系持续发展，并推动两国合作。双方领袖同意近期会面。
-
-俄罗斯2022年入侵乌克兰后，以色列维持中立立场，拒绝制裁莫斯科当局，与其他西方国家的做法不同。
-
-然而，俄罗斯与伊朗结盟，伊朗据报导曾向俄国提供攻击无人机，加上俄方谴责加萨战争，以色列与俄国紧张关系随之升高。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### Netflix取得未来两届世足美国转播权　球迷收看恐得付费
-
-*2026-12-18 10:50｜更新：2026-12-18 11:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566724.jpg%3Fver%3D048d942d&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社洛杉矶17日电） Netflix今天证实，已取得未来两届国际足球总会（FIFA）世界杯在美国的转播权。这笔协议金额据报导最高达40亿美元，意味美国首度所有世足赛事都将付费才能收看。
-
-法新社报导，影音串流巨头Netflix指出，这项协议涵盖2030年及2034年世界杯在美国的英语和西班牙语转播权，每届赛事的104场比赛都将全程直播。
-
-Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划免费提供转播内容给「全美数以万计的酒吧、餐厅及其他地方性场所」，供民众聚集观赛。
-
-美国民主党籍联邦众议员莱恩（Pat Ryan）要求国际足球总会（FIFA）和Netflix承诺，男子及女子世界杯赛事都应提供含广告、无须付费订阅即可收看的管道。
-
-莱恩今天发布声明指出：「全球最多人收看的体育赛事-世界杯，竟然要透过一家市值2000亿美元企业的付费墙才能收看。够了！」
-
-这项协议的消息11日首度曝光，美国媒体报导，Netflix为取得转播权支付的金额介于35亿至40亿美元之间。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

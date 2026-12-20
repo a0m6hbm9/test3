@@ -1,3 +1,45 @@
+### 冒充老板WhatsApp指示转账　女书记误汇30万令吉公司蒙损
+
+*2026-12-20 11:41｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F4fb5cb519e0f2a735fc3ad200b323da0.png&q=75"></div><p align="center"><em>冒充老板WhatsApp指示转账 女书记误汇30万令吉公司蒙损</em></p>
+
+（朱盖20日讯）一名45岁女会计书记误信WhatsApp上冒充老板的骗子指示，先后两次将公司资金汇入指定银行户头，导致登嘉楼甘马挽一家公司的30万令吉不翼而飞。
+
+甘马挽警区副主任旺莫哈末警监发文告指出，这起网络诈骗案于本周四（17日）发生，受害者当天通过WhatsApp收到一名自称是其老板的人士发来的信息。
+
+他说，对方指示受害者先检查公司的银行户头余额，再将款项转入指定的银行户头。
+
+“受害者当天按照指示转账两笔，涉及总额达30万令吉。”
+
+他指出，直到对方进一步要求转入更多款项时，受害者才开始起疑，并主动联系老板核实有关指示。
+
+“受害者的老板证实，从未发出任何转账指示。”
+
+他说，受害者这才惊觉遭不明人士冒充老板诈骗，并于上周五（18日）向警方报案。
+
+警方目前援引刑事法典第420条文（欺骗）展开调查。
+
+NSRC今年拦截876万 已归还1502万给网诈受害者
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2F8770c3f8eed88fc09632ac2627ad05bb.jpg&q=75"></div>
+
+雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c8883a7bfa018e2390a358acb753578.jpg&q=75"></div>
+
+捣破假冒福利援助诈骗集团 警方捕6中国籍男子
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div>
+
+坠脸书卖车广告骗局 71岁度假村业者痛失262万
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fab102de989b2ae86bc93a2cf9ad53751.png&q=75"></div>
+
+標籤：网络诈骗、甘马挽警区
+
+
+---
 ### 车祸现场辱骂挑衅警员　37岁男子妨碍公务被捕
 
 *2026-12-20 11:32｜雪兰莪媒体团队*
@@ -766,42 +808,6 @@ Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜�
 
 
 ---
-### 格拉那再也400米排水保留地 将耗30万打造社区绿色走廊
-
-*2026-12-20 06:20｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4b6d610bf8e5bcae3d22ea7bcc31a9af.jpg&q=75"></div><p align="center"><em>格拉那再也400米排水保留地 将耗30万打造社区绿色走廊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb2ab2a45bd56549e17ffa5a41d489f06.jpg&q=75"></div>
-
-（八打灵再也20日讯）八打灵再也市政厅（MBPJ）与玛拉工艺大学（UiTM）合作，计划将格拉那再也SS7区Lengkok Golf一段长约400米的排水保留地，改造成社区绿色走廊，为居民提供更安全、舒适及环保的公共空间。
-
-八打灵再也市政厅通过社交媒体发文指出，这项耗资30万令吉的公共空间营造（Placemaking）计划，由雪州大臣机构基金会（Yayasan MBI）通过雪州一家理念2.0（GRS 2.0）提供资金，旨在将未充分利用的空间，转型为更安全、包容及可持续发展的公共场所。
-
-市政厅表示，经过技术评估及与当地社区交流后，最终选定以“Laman Sereni”为主题、采用“蓝绿社区走廊”概念的设计方案，作为实际落实的项目。
-
-八打灵再也市长拿督莫哈末亚兹日前在市政厅总部举行颁奖仪式时，向设计比赛的10组得奖队伍颁发总值1万令吉的现金奖励及感谢状。
-
-这项设计比赛共收到33份参赛作品，参赛者来自玛拉工艺大学建筑环境学院的本科生及研究生，为学术界及年轻一代提供参与城市环境建设、贡献创意的平台。
-
-有关计划也是八打灵再也市政厅与玛拉工艺大学于2025年11月22日签署谅解备忘录后的合作成果之一，重点涵盖设计、研究及公共空间营造领域。
-
-根据规划，这段排水保留地将融入步行及骑行等主动出行设施、休闲活动、健康促进、社区交流及生物多样性保育元素，同时确保不会影响原有排水系统的功能。
-
-市政厅指出，这项合作结合大学的专业知识、学生的创意、地方政府的技术经验，以及当地社区的需求与期望，以打造真正符合居民需要的公共空间。
-
-出席颁奖仪式者包括玛拉工艺大学建筑环境学院院长艾玛玛丽妮教授、该学院高级讲师拉惹诺拉莎京博士，以及SS7区Lengkok Golf睦邻计划（KRT）代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9924a2881869fb65fdfce84b202e71d3.jpg&q=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F19c092d32f137c3913f4c25d54c39b00.jpg&q=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
-
-標籤：MBPJ、UiTM、公共空间
-
-
----
 ### 强化中小微企业生态系统 企合部扩大融资市场准入
 
 *2026-12-20 06:07｜马新社*
@@ -1082,35 +1088,39 @@ Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜�
 
 
 ---
-### 2027年为地球奋斗奖 悉尼获选主办颁奖典礼
+### 格拉那再也400米排水保留地 将耗30万打造社区绿色走廊
 
-*2026-12-20 04:05｜雪兰莪媒体团队*
+*2026-12-20 06:20｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcd026ffc72943195abeea7c42c2ce9c3.jpg&q=75"></div><p align="center"><em>2027年为地球奋斗奖 悉尼获选主办颁奖典礼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4b6d610bf8e5bcae3d22ea7bcc31a9af.jpg&q=75"></div><p align="center"><em>格拉那再也400米排水保留地 将耗30万打造社区绿色走廊</em></p>
 
-（伦敦20日讯）英国威尔士亲王威廉王子宣布，澳洲悉尼获选为2027年“为地球奋斗奖”（Earthshot Prize）颁奖典礼的主办城市。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb2ab2a45bd56549e17ffa5a41d489f06.jpg&q=75"></div>
 
-据马新社引述PA Media及德新社报道，这项环保奖项将表彰澳洲、纽西兰及太平洋岛国在环境保护领域的领导能力与保育成果。这些地区拥有全球部分最重要的生态系统。
+（八打灵再也20日讯）八打灵再也市政厅（MBPJ）与玛拉工艺大学（UiTM）合作，计划将格拉那再也SS7区Lengkok Golf一段长约400米的排水保留地，改造成社区绿色走廊，为居民提供更安全、舒适及环保的公共空间。
 
-“为地球奋斗奖”创办人兼主席威廉王子表示，该地区正处于应对全球各种环境挑战的最前线。
+八打灵再也市政厅通过社交媒体发文指出，这项耗资30万令吉的公共空间营造（Placemaking）计划，由雪州大臣机构基金会（Yayasan MBI）通过雪州一家理念2.0（GRS 2.0）提供资金，旨在将未充分利用的空间，转型为更安全、包容及可持续发展的公共场所。
 
-“我们将表彰澳洲、纽西兰及太平洋岛国在环保领域展现的卓越领导能力，并向世界展示他们的成功故事，以推动全球采取更积极的行动，保护我们的地球。”
+市政厅表示，经过技术评估及与当地社区交流后，最终选定以“Laman Sereni”为主题、采用“蓝绿社区走廊”概念的设计方案，作为实际落实的项目。
 
-另一方面，纽西兰前首相兼“为地球奋斗奖”信托人阿德恩表示，在悉尼举办这项盛会，将为向全球展示该地区的创新成果及社区领导能力提供良好机会。
+八打灵再也市长拿督莫哈末亚兹日前在市政厅总部举行颁奖仪式时，向设计比赛的10组得奖队伍颁发总值1万令吉的现金奖励及感谢状。
 
-“为地球奋斗奖”于2021年创立，是一项长期环保倡议，旨在表彰及奖励有助于修复地球环境的创新理念。
+这项设计比赛共收到33份参赛作品，参赛者来自玛拉工艺大学建筑环境学院的本科生及研究生，为学术界及年轻一代提供参与城市环境建设、贡献创意的平台。
 
-这项颁奖典礼此前曾在伦敦、新加坡、南非开普敦、美国波士顿、巴西里约热内卢及印度孟买举行。
+有关计划也是八打灵再也市政厅与玛拉工艺大学于2025年11月22日签署谅解备忘录后的合作成果之一，重点涵盖设计、研究及公共空间营造领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F64c428cef2cf8fe5cc6b4ee7c700e83e.png&q=75"></div><p align="center"><em>澳洲降半旗悼念海滩枪击死者 安华谴责袭击暴行.向家属致哀</em></p>
+根据规划，这段排水保留地将融入步行及骑行等主动出行设施、休闲活动、健康促进、社区交流及生物多样性保育元素，同时确保不会影响原有排水系统的功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg&q=75"></div><p align="center"><em>环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉</em></p>
+市政厅指出，这项合作结合大学的专业知识、学生的创意、地方政府的技术经验，以及当地社区的需求与期望，以打造真正符合居民需要的公共空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe7feec375e531b3b4c7e801a06332a27.jpg&q=75"></div><p align="center"><em>雪州迈向绿色垃圾管理 全国首两辆电动垃圾车试行半年</em></p>
+出席颁奖仪式者包括玛拉工艺大学建筑环境学院院长艾玛玛丽妮教授、该学院高级讲师拉惹诺拉莎京博士，以及SS7区Lengkok Golf睦邻计划（KRT）代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fe6edcc0a530fb085aab8b96d9ffeb959.png&q=75"></div><p align="center"><em>气候变化影响日益明显 民众促加强环保意识与教育</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
 
-標籤：威廉王子、悉尼、环保
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9924a2881869fb65fdfce84b202e71d3.jpg&q=75"></div><p align="center"><em>八打灵再也拨7000万防洪 推15工程降水灾风险</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F19c092d32f137c3913f4c25d54c39b00.jpg&q=75"></div><p align="center"><em>MBPJ电讯塔执照合规率仅19.43% 业者受促月底前补齐文件</em></p>
+
+標籤：MBPJ、UiTM、公共空间
 
 
 ---

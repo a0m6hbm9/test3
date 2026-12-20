@@ -1,31 +1,3 @@
-### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
-
-*2026-12-20 17:47*
-
-寒冷天氣警告下，今早（20日）天文台錄得 10.3 度，是今年入冬以來最低温。早上十時，得氣溫 12 度，天氣晴朗。今日日間陽光普照，有太陽的時候，頗為和暖，有時甚至感到有點熱，但當太陽被雲遮蓋，或日落後，就明顯感到寒冷，不少假日帶寵物外出的市民，也為寵物做好保暖措施。下午五時，天文台錄得氣溫 13 度天文台表示，今明兩日，市區最低氣溫九度左右，新界部分地區嚴寒，高地氣溫會接近冰點。天文台又指，因天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地，有機會出現結霜現象。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6648-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6670-1024x684.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6665-1024x684.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6669-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6672-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6658-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
-
-
----
 ### 圖輯｜又到聖誕
 
 *2026-12-19 17:13｜集誌社記者*
@@ -260,6 +232,6 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="http://web.archive.org/web/20261216160627im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261216160627im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：奪命工傷

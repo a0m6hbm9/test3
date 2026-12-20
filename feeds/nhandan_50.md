@@ -656,50 +656,6 @@
 
 
 ---
-### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
-
-*2026-12-17 16:20｜Nhan Dan Online*
-
-12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75"></div><p align="center"><em>17122.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75"></div><p align="center"><em>17123.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75"></div><p align="center"><em>17124.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75"></div><p align="center"><em>17125.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀及与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75"></div><p align="center"><em>17126.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75"></div><p align="center"><em>17127.jpg</em></p>
-
-越南电视台台长阮青林在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75"></div><p align="center"><em>17128.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75"></div><p align="center"><em>17129.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75"></div><p align="center"><em>171210.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀以及与会代表合影留念。
-
-標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
-
-
----
 ### 越南审查《安全、有序和正常移民全球契约》落实情况
 
 *2026-12-19 22:48｜更新：2026-12-19 22:59｜Nhan Dan Online*
@@ -1477,3 +1433,31 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动越南与新加坡和泰国的全面战略伙伴关系不断深入发展。（完）
 
 標籤：新加坡、泰国、文化交流、战略伙伴关系、'新加坡、战略伙伴关系'
+
+
+---
+### 大力推广大叻“千花之城”亲善好客、富有特色的形象
+
+*2026-12-18 18:25｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y%2Fvnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp&q=75"></div>
+
+据越通社报道，为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。
+
+在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
+
+据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。
+
+国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。
+
+大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。
+
+大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。
+
+大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。
+
+主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。
+
+林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
+
+標籤：大叻、千花之城、大叻花卉节、亲善好客、'大叻、亲善好客'

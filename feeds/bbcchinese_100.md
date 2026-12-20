@@ -4,8 +4,6 @@
 
 美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
-
 圖像來源， Cheng Chia Huang/Getty Images
 
 美國商務部週五（12月18日）宣佈，在「實體清單」上新增 47個企業及個人 ，分佈於12個國家及地區。當中包括三間在香港設址的中國企業、Megaspeed在印尼的子公司，以及12個來自台灣的實體。
@@ -19,6 +17,8 @@
 在美國新增的實體清單中，有三間企業列在中國一欄，分別為阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他們都有在香港設址。
 
 這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
 
@@ -86,9 +86,9 @@
 
 他在向集會人群發表的視像講話中說：「我們會在國會、街頭及各處，為我們的身份認同和生存本身而抗爭。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
-
 他在集會上表示：「一個由左派人士和恐怖主義支持者組成的政府已在以色列掌權，他們正試圖摧毀以色列。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 圖像加註文字， 示威者在特拉維夫一條遭封鎖的道路上圍着營火聚集，抗議右翼活動人士反對以色列新組成的政府。
 
@@ -154,8 +154,6 @@
 
 高市早苗在深夜舉行的記者會上表示：「自戰爭結束以來，我國一直奉行專守防衛政策，作為愛好和平的國家，為國際社會和平與繁榮作出貢獻。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
-
 面對來自俄羅斯、朝鮮及中國日益增長的威脅，以及三國之間不斷加強的軍事合作，日本正進行自第二次世界大戰以來最大規模的軍事擴張。中國的軍事現代化，以及在領土爭端中日益強硬的姿態，令地區緊張局勢升溫。
 
 高市早苗表示：「日本周邊的安全環境正日益變化，變得更加複雜和嚴峻。」
@@ -214,7 +212,7 @@
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
@@ -269,8 +267,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 紐約市長馬姆達尼（Zohran Mamdani）談及梁傑財在紐約的生活，憶述他儘管每週工作六天，仍會為朋友準備十道菜的盛宴，而且喜歡唱卡拉OK。
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
 
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
@@ -333,6 +329,8 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -564,6 +562,8 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -689,6 +689,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 *2026-12-18 07:22｜更新：2026-12-18 07:24｜謝全恩（Osmond Chia)*
 
 美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 

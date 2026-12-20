@@ -1,3 +1,33 @@
+### https://www.instagram.com/reel/DhKGBUlu5os/?hvrq=MThtandrMmgyZzk3Zw==
+
+*2026-12-20 11:45｜Cofacts 真的假的（社群查核資料）*
+
+https://www.instagram.com/reel/DhKGBUlu5os/?hvrq=MThtandrMmgyZzk3Zw==
+
+
+---
+### 1️⃣ 報名及資格確認
+
+*2026-12-20 11:09｜Cofacts 真的假的（社群查核資料）*
+
+1️⃣ 報名及資格確認
+
+先提供10萬的資金證明，這個階段還不需要支付配案成本。
+
+2️⃣ 團長安排多輪銷售
+
+雙方確認合約後，由團長統一安排商品進貨與銷售，透過多輪銷售去累積到配案的利潤。
+
+3️⃣ 銷售結束後結清成本
+
+完成銷售及結算確認後，再依合約支付10萬元方案成本，並提供帳戶資料供會計建檔。
+
+4️⃣ 會計核對及撥款
+
+成本結清、帳務核對完成後，由會計提交銀行辦理撥款，實際入帳時間最快當天，最慢隔天銀行關門之前會撥款完成。
+
+
+---
 ### https://www.facebook.com/share/v/1AGhy8bFGx/
 
 *2026-12-20 10:31｜Cofacts 真的假的（社群查核資料）*
@@ -1001,19 +1031,3 @@ https://share.google/Uh7aZfBO5SEZUg5JQ
 *2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
 
 https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
-
-
----
-### https://www.threads.com/share/EKcs-AiVo
-
-*2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/EKcs-AiVo
-
-
----
-### https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
-
-*2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b

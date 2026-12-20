@@ -1,3 +1,171 @@
+### 蔣第2波小內閣！陳國君任副市長　殷瑋升副祕書長 - 政治
+
+*2026-12-20 19:40｜華視新聞網*
+
+蔣第2波小內閣！陳國君任副市長 殷瑋升副祕書長
+
+台北市長蔣萬安第二任的小內閣備受關注，今(20)日北市府公布第二波名單，前悠遊卡公司總經理陳國君，出任副市長。蔣萬安的核心幕僚研考會主委殷瑋則升任副祕書長，持續參與北市府決策圈。
+
+台北市長蔣萬安，在體育局長游竹萍陪同之下，20日一早見證台北馬「鳴槍起跑」，但接下來類似場合，就要換人陪同，因為蔣萬安公布第二波小內閣，體育局長有異動，除此之外還有回鍋市府的他。
+
+競選期間蔣萬安參與辯論會，他的競選操盤手、陳國君陪同現身，輔選有功這回升任副市長，另外副市長名單，還有還有現任秘書長王玉芬入列，現任副市長林奕華留任，至於蔣萬安核心幕僚，研考會主委殷瑋，則升任副祕書長，持續參與北市府決策圈。
+
+台北市社會局長姚淑文VS.台北市議員(社民)苗博雅(8.31)說：「然後另外我也讓你知道司法上是沒有起訴的，哇，欸，局長什麼意思啊。」
+
+頻頻被點名換血的，社會局長姚淑文，任內多次發生兒虐等爭議事件，如今拍板社會局長改由，現任副秘書長王崇斌出任，而這回蔣市府也能看到台中市長盧秀燕的人馬，工務局長，由盧市府水利局長范世億接掌，衛生局長曾梓展，同樣是跟盧秀燕借將。
+
+台北市議員(民)洪健益說：「蔣萬安真的對這個小內閣的部分，好像也非常不用心，這些人裡面有一些是台中過來的，有一些是乾坤大挪移，從局處互相對調，很多的市政問題亟待解決。」
+
+選前的「藍白合」默契靠新市府延續，民眾黨再新增兩位人士入閣，包含綽號Z9的吳達偉，擔任資訊局長，至於現任台灣民眾黨政策會副執行長徐文路，則擔任翡翠水庫局長，連續兩天公布新的市府人事，新官25日即將走馬上任，迎接首都新政局。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114013.jpg&q=75"></div>
+
+標籤：台北市、副市長、蔣萬安、殷瑋、陳國君
+
+
+---
+### 花蓮普發2萬有譜？　游淑貞：盼最快明3月.最慢5月 - 政治
+
+*2026-12-20 19:35｜華視新聞網*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114014.jpg&q=75"></div><p align="center"><em>花蓮普發2萬有譜？ 游淑貞：盼最快明3月.最慢5月</em></p>
+
+普發現金議題從選前延燒到選後，花蓮縣長當選人游淑貞，選前承諾要普發2萬，當選後，她表示，最快明年3月、最慢5月發放2萬元的時程，但64億元的財源怎麼籌措，在地方掀起論戰。民進黨花蓮縣議員張美慧質疑，縣府還有長期債務，要普發2萬勢必要舉債。
+
+錢是不是越多越好，普發議題從選前延燒到選後，尤其在花蓮縣長當選人游淑貞，選前承諾普發現金2萬塊的政見，現在要如何兌現。
+
+花蓮縣長當選人游淑貞說：「大家要答應淑貞喔，未來領到的我們的這個普發現金(2萬)，一半要拿來買東西好不好(好)，要來吃喝玩樂，買我們的生活物資，來享有花蓮的擴大內需好不好。」
+
+但這樣的承諾花蓮鄉親願不願意買單。記者VS.民眾董先生說：「不太可能啦(不太可能，為什麼說不太可能)，那個政府(中央)說一萬啦，她這邊(地方)說兩萬不太可能。」
+
+記者VS.民眾丁小姐說：「你覺得她(花蓮)大概今年(明年)有機會發嗎，不好說耶，我也是抱著一半一半的，有就有，沒有就也不能怎麼樣。」游淑貞公布整個時程，希望明年1月15日，縣府總決算完後，追加預算送交議會審議，預計最快明年3月最慢5月能完成發放，但這筆錢從哪來也引發地方論戰。
+
+花蓮縣議員(民)張美慧說：「花蓮縣政府還有46億元的長期債務，那你如果花蓮縣每個人普發兩萬，要用掉64億元，所以你的歲計賸餘跟你的長期債務的這個部分，你根本不夠來讓你發64億元，所以你就勢必要要舉債。」
+
+花蓮縣府曾公布，預估累計歲計賸餘約82億元，如果普發兩萬，這帳目與預算分配，是否能兼顧擴大內需以及應急救助，都將被各界一一檢視。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fcf%2Fc2%2Fce%2F64cfc2ce91a24ef8ca3f6812b9dfc4f2.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2F75%2F0f%2F97%2F3f750f9703d98cce7e4daadcd1237ccf.webp&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100662.jpg&q=75"></div>
+
+標籤：花蓮、普發、游淑貞
+
+
+---
+### 500名額見面會1.5小時搶光　蘇巧慧：繼續一起走 - 政治
+
+*2026-12-20 19:25｜華視新聞網*
+
+500名額見面會1.5小時搶光 蘇巧慧：繼續一起走
+
+兼任民進黨新北市黨部主委的立委蘇巧慧，今(20)日舉辦了黨員見面會，500個名額在開放報名一個小時後就迅速額滿；會中蘇巧慧更感性喊話，這場選戰一路走來並非沒有意義，只要各位不散，就會繼續一起走；這句話，是否代表有望再戰2030？不過蘇巧慧僅表示，這場活動，是為了擴大民進黨的基層實力。
+
+立委蘇巧慧說：「謝謝，謝謝大家。」一邊走向舞台，一邊和支持者擊掌握手比愛心，民進黨立委兼新北市黨部主委蘇巧慧，舉辦黨員見面會，五百個名額開放一個半小時後就迅速額滿。
+
+立委蘇巧慧說：「這個再答錯，我就真的...，我就真的會懷疑，你們到底有沒有認真聽我演講。」除了和大家一起玩快問快答，更現場開放民眾填寫入黨同意書，由蘇巧慧親自簽名，還附帶合照福利，談到這回新北選戰失利，她也特別向支持者喊話。
+
+立委蘇巧慧說：「還沒走出(悲傷)五階段舉手，我看看，真的假的，你們要什麼時候才走出來啊，我們就差一點點，就走到我們的理想，但是這件事情，真的不會沒有意義，只要各位不散，我們就會繼續一起走。」
+
+小水獺不離不棄，更有不少聲音喊話再戰2030，選後蘇巧慧也迅速整合黨員量能持續保溫聲量，四年後是否有可能捲土重來？立委蘇巧慧說：「今天是我們的黨員見面會，那這是我作為新北市黨部主委，在舉辦的地方黨部的活動，目的當然就是希望能夠擴大民進黨的基層實力。」
+
+是否再戰，留伏筆，但蘇巧慧承諾未來還會舉辦更多見面會，以及人才培力營，和新北隊一起，為這座城市繼續加油。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611223103966.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103877.jpg&q=75"></div>
+
+標籤：見面會、新北市、蘇巧慧
+
+
+---
+### 拍板！白營推張志豪選副議長　合作藍營陳炳甫 - 政治
+
+*2026-12-20 19:25｜華視新聞網*
+
+拍板！白營推張志豪選副議長 合作藍營陳炳甫
+
+台北市議會正副議長改選25日就要登場，不過這回藍綠席次都沒有過半，要代表國民黨競逐議長的陳炳甫，今(20)日下午為此親自來到民眾黨中央，拜會黨主席黃國昌；不過會後，民眾黨也宣布，將派出黨籍議員張志豪競選副議長，與陳炳甫搭檔參選，若雙方未達共識，民眾黨將自行推出正副議長參選人選；對此，陳炳甫事後透露，會再和黨團討論，但還是希望以國民黨人選為主！
+
+國民黨議員陳炳甫，親自為了北市議長選舉，拜會民眾黨主席黃國昌爭取支持，大約一個小時的閉門會議後，陳炳甫和民眾黨議員陳宥丞，肩並肩走出民眾黨中央，還互相擁抱拍肩，難道是藍白合有譜了嗎？
+
+台北市議員(國)陳炳甫說：「國昌主席有很明確地分享了，他們今天早上的一個決議，那我也有跟他表白我們目前國民黨的一個立場。」台北市議員(眾)陳宥丞說：「台灣民眾黨是推出張志豪議員與陳炳甫議員，來共同搭配議長跟副議長的參選，請陳炳甫議員能夠將這樣的方案，正副議長的搭配方案，帶回去中國國民黨來做協商跟討論。」
+
+民眾黨中央隨後也正式發布新聞稿說明，推出副議長人選張志豪與議長人選陳炳甫搭檔參選，若雙方無法達成合作共識，民眾黨將自行推出人選參選正副議長，但國民黨原定推出現任副議長葉林傳競選連任，如今民眾黨表態角逐，陳炳甫事後透露，會再和黨團討論，但還是希望以國民黨人選為主。
+
+台北市議員(眾)陳宥丞說：「不管是六個議員，還是剛剛的協商討論，是沒有討論到有任何民進黨來協商，或者來致電的這個選項，目前是沒有的。」至於原先也遞出橄欖枝的民進黨，看來並未在民眾黨討論的範圍內，這25日的正副議長選舉，有沒有可能藍白合，仍有變數。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107167.jpg&q=75"></div>
+
+標籤：張志豪、副議長、藍白、陳炳甫
+
+
+---
+### 寵物玩具「一咬就碎.掉色」飼主憂　速食店：符安全標準 - 綜合
+
+*2026-12-20 19:20｜華視新聞網*
+
+寵物玩具「一咬就碎.掉色」飼主憂 速食店：符安全標準
+
+知名連鎖速食業者推出套餐加價購，就有寵物玩具。但是有飼主買回去發現，薯條玩具被狗狗一咬就碎掉，另一款炫風球甚至用濕紙巾一擦就掉色。對於這樣的狀況，業者回應，產品符合安全標準，不過考量寵物的咬力不同，只要破損就建議停止使用。但到底寵物玩具該怎麼挑選，帶您來聽專家解析。
+
+超Q的貴賓狗勾，啃著薯條造型玩具，超級卡哇依，讓人看了心融化，但這個玩具，卻讓飼主們心驚驚，小貴賓一咬黃色薯條，幾乎快被扯壞，最後四根全被拔起，甚至碎成好幾塊。
+
+連鎖速食業者，16日推出寵物玩具，把薯條冰炫風漢堡麵包等，通通變成狗狗玩具，主打可以讓寵物啃咬，如今不少寵物，一咬就壞引發疑慮，而另一款炫風球，同樣傳出災情，咖嚓掉色，濕紙巾一擦就掉色，沾了米色痕跡，這樣的品質讓飼主擔憂，確定可以給毛小孩玩嗎？
+
+當事人温先生說：「就看到盒子內部，有一點顏色，我想說這不會是玩具掉的吧，我就嘗試著用不含酒精的濕紙巾，抹一下真的有掉一點顏色，所以我們就沒有再給小孩子(寵物)玩。」
+
+不只會掉色，還有人反映，聞到很重的塑膠味，讓飼主們不敢讓毛孩玩，那寵物玩具到底該如何挑選？動物醫院院長楊靜宇(聲源)說：「毛孩子牠不曉得哪些該吃，哪些不該吃，堅固是最重要，不能有一些有害的物質，乾淨，比較容易清洗，棉質的或什麼的話，如果牠的唾液沾在上面，三天，五天，上面很容易滋生細菌。」
+
+對於玩具破損問題，業者回應，玩具採用TPR塑膠材質製作，不含塑化劑，並取得安全標章，相關安全檢測項目，皆符合標準，考量每隻毛孩的啃咬力道，與習慣不同，玩具的耐用程度，可能有所差異，也提醒如果發現玩具破損，請停止使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114003.jpg&q=75"></div>
+
+標籤：速食店、掉色、寵物玩具
+
+
+---
+### 俄重金拍片大內宣　普丁見證首艘鋯石核潛艦 - 國際
+
+*2026-12-20 19:20｜華視新聞網*
+
+俄重金拍片大內宣 普丁見證首艘鋯石核潛艦
+
+俄羅斯指控烏克蘭，在18日轟炸連接俄國與克里米亞半島的克赤大橋，導致交通中斷，而烏克蘭近期成功攻擊到俄國境內，讓克里姆林宮一方面，用電影加大國內宣傳力道，另一邊對黑海周遭國家，展開遊走灰色地帶的軍事行動。同時，俄羅斯近期也接收一艘新的核動力潛艦，並且首度配備鋯石超音速巡弋飛彈，未來將加入北極圈和遠東部署，加大對北約國家地區的施壓力道。
+
+巨大的黑色潛艦，連發三枚飛彈直衝天際，這是俄羅斯海軍近期接收的，新一艘核動力攻擊潛艦「彼爾姆號」，俄羅斯總統普丁，甚至親自前往位於西北部的白海，舉行新艦入列升旗儀式。
+
+俄羅斯總統普丁說：「這些潛艦能夠在世界海域各處，順利執行任務，同時具備隱蔽作戰能力，可使用各種海射巡弋飛彈，包括鋯石高超音速飛彈。」
+
+「彼爾姆號」是俄軍過去6年來，接收的第五艘885型亞森-M級潛艦，也是第一艘將鋯石高超音速飛彈，列為標準武裝的潛艦，最多可搭載32枚，除此之外「彼爾姆號」同樣也能配備，最多32枚時速超過3000公里，打擊範圍可達300公里遠的，P800縞瑪瑙高超音速反艦巡弋飛彈，綜合外媒報導，「彼爾姆號」預計2027年起逐漸加入，俄軍在遠東和北極週邊戰略巡邏行列。
+
+Firstpost 記者說：「這艘潛艦的母港，將設在北摩爾斯克的俄國北部艦隊基地，這個城鎮位於莫曼斯克州，靠近芬蘭，可眺望位於北極圈內重要船運航線。」
+
+重要船運航線，俄軍加大在北極圈軍事部署，就是要持續施壓北約，一方面北約成員國之一的羅馬尼亞，18日還傳出有3艘商船在黑海的領海海域，遭無人機襲擊，昨(19)日軍方的F-16戰機再緊急出動，擊落一架闖進領空的無人機，總統達恩直言兇手就是俄羅斯。
+
+羅馬尼亞總統達恩說：「昨天(12/18)襲擊商船的無人機，是俄羅斯從克里米亞半島發射的，飛行軌跡可以證明這一點。」美國情報還披露近期塞爾維亞，發生炸藥廠大爆炸，也是俄國軍事情報局搞鬼，為了報復塞爾維亞將武器運交歐洲，好軍援烏克蘭。
+
+俄羅斯境內包括被占領的克里米亞半島，基礎建設頻頻遭烏軍轟炸，克里姆林宮選擇砸錢拍，沙皇彼得大帝建立帝國的史詩片，被外界視為藉此宣傳攻擊烏克蘭正當性，繼續對民眾大內宣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114007.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114008.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114003.jpg&q=75"></div>
+
+標籤：俄羅斯
+
+
+---
 ### 傅崐萁籲黨中央檢討　秦慧珠：你檢討報告寫好沒？ - 政治
 
 *2026-12-20 19:10｜華視新聞網*
@@ -20,7 +188,7 @@
 
 立法院國民黨團書記長許宇甄說：「選後深刻的反省檢討，提出改革建言，本來就是國民黨立法院黨團該做的事，請不要把善意的建言，當作是挑戰。」國民黨布局2028大選，不僅要談藍白合，黨內檢討的炮口對準誰也有分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113920.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113920.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100870.jpg&q=75"></div>
 
@@ -56,28 +224,6 @@
 
 
 ---
-### 19歲新星Flagg轟48分　改寫詹皇紀錄登史上第1 - 運動
-
-*2026-12-20 19:10｜華視新聞網*
-
-19歲新星Flagg轟48分 改寫詹皇紀錄登史上第1
-
-來看NBA例行賽，達拉斯獨行俠今(20)日在主場迎戰芝加哥公牛。19歲的弗拉格(Cooper Flagg)，在滿20歲前的最後一場比賽，轟下48分，外帶7籃板、8助攻，率領獨行俠以128比107贏球。他也在這一戰，打破「詹皇」詹姆斯(LeBron James)所保持的一項紀錄，成為史上第一人。
-
-公牛昨(19)日中斷馬刺例行賽6連勝，今天開場就遇到麻煩。獨行俠的Caleb Martin抄到球，直接往前場送。賽事主播說：「這邊有兩名球員快攻推進，Risacher起飛暴扣。」
-
-開賽不到5分鐘，獨行俠就以20比2領先。不過第2節公牛稍微把分差縮小後，選擇從外線追分，這時，獨行俠19歲新星Cooper Flagg，表示不同意。賽事主播說：「掩護，切入，Cooper Flagg今晚第2次封阻三分球，Risacher接應，Cooper又來一記。」
-
-蓋完火鍋跑快攻灌籃，一氣呵成，半場打完，FLAGG拿了25分。第3節，公牛追到只差9分，他在底角退一步，踩著三分線投進！賽事主播說：「還剩6分鐘，Cooper Flagg已經拿了31分，又再次切入，得分後還狠狠瞪著對方。」
-
-12月21日生日的Flagg，寫下未滿20歲的第20場單場至少30分，追平LeBron James，並列NBA史上第一。到了第4節，他在外圍運球，接著突然加速切進禁區。
-
-賽事主播說：「Cooper Flagg來了，挑戰40分沒問題。」人倒地，球還是進。加上7個籃板和8次助攻，這是他滿20歲前，第4次單場至少40分、5籃板、5助攻，超越詹皇原本的3場，獨居NBA史上第一。Flagg接著又在兩波進攻灌籃得手，把個人得分推到48分，獨行俠終場以128比107擊敗公牛。
-
-標籤：NBA、詹皇、Flagg
-
-
----
 ### 採購美.泰大麻非法轉賣　歐洲警破「毒品逆向走私」 - 國際
 
 *2026-12-20 18:55｜華視新聞網*
@@ -102,9 +248,9 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 大麻逆向走私已成為全球性隱憂，英國和比利時深受其害，來自美國和加拿大與泰國的，攔截案件激增3倍，就連長期被視為毒品主要來源地的中南美洲，都成為加州大麻的銷售地點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F34%2F28%2Fa5%2F783428a53581c1e0af17a28965110941.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F34%2F28%2Fa5%2F783428a53581c1e0af17a28965110941.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=1"></div>
 
 標籤：美國、轉賣、大麻、採購、非法
 
@@ -128,9 +274,9 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2Fb1%2Fd7%2F9a%2Fe2b1d79af34d2df3b75849738f0c7987.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F38%2F0f%2F47%2F58%2F380f4758158f3a0110c6ca61bae0a62b.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F38%2F0f%2F47%2F58%2F380f4758158f3a0110c6ca61bae0a62b.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113993.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113993.jpg&q=75"></div>
 
 標籤：湯圓、傳統、冬至
 
@@ -166,11 +312,11 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 
 今北東降雨機率仍高! 各地白天舒適早晚稍涼
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113993.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113993.jpg&q=75"></div>
 
 陣風達10級！ 台南南島文化節帳篷遭吹翻緊急停辦
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113992.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113992.jpg&q=75"></div>
 
 強風夜襲宜蘭多處災情！ 鷹架.帳篷.遮雨棚坍塌
 
@@ -179,62 +325,6 @@ CNN指出，2026年的5個月內，就10個貨櫃共19噸大麻，從美國運�
 工人爬6樓高鷹架疑沒綁安全繩 雲縣府：最高罰30萬
 
 標籤：天氣、氣象、華視生活氣象
-
-
----
-### 墨西哥神父屢遭毒梟追殺　控天主教會冷處理 - 國際
-
-*2026-12-20 18:30｜華視新聞網*
-
-墨西哥神父屢遭毒梟追殺 控天主教會冷處理
-
-販毒集團猖獗，至今仍是墨西哥最大的治安問題，而且這些販毒集團，現在還會使用無人機，作為攻擊手段之一。日前有一名長期對抗販毒集團的神父，在與民眾開會途中，遭販毒集團無人機投下炸彈攻擊，現場傳出1人重傷，而神父則驚險保住性命，事件引起8國使館關切，但神父控訴天主教會，至今仍沒有對相關事件公開表態，讓他感到心寒。
-
-無人機從高空，對準一處民宅投下炸彈，隨即發生大爆炸，空拍畫面顯示，地面有多人急忙逃逸，無人機仍持續投彈。它的目標是當時在現場的這位神父維拉斯奎茲。墨西哥神父維拉斯奎茲說：「我記錄這種情況很多年了，但從未親身經歷過。」
-
-現年44歲的維拉斯奎茲神父，長年關注墨西哥治安問題，積極協助民眾對抗販毒集團。日前他公開這段驚險畫面，事發時間是11月29日，當時神父在墨西哥南部格雷羅州這處小村莊，正與居民商討籌組遊行，聲援遭綁架的農民，沒想到販毒集團出動無人機突襲。
-
-神父回憶，無人機前後共投下7枚炸彈，原本準備吃飯的大家，立刻陷入兵荒馬亂，事後傳出1人重傷，神父則驚險保住性命。墨西哥神父維拉斯奎茲 說：「這不是一般的無人機，是能夠載重高達，15到20公斤的大型機，然後(販毒集團)利用它們，投擲爆裂物到民宅和聚落上。」
-
-神父指控販毒集團「新米卻肯家族」是幕後主使，並指出這種對平民發動恐攻的手法，是仿效惡名昭彰的「哈利斯科新世代」販毒集團。事後有8個歐洲國家使館，關切神父的人身安全，墨西哥政府也展開調查。
-
-然而讓神父心寒的是，他所屬的教區至今仍未對此表態，懷疑遭天主教會冷處理，因此他公開呼籲教宗良十四世伸出援手。儘管神父從2021年起，便接受墨西哥政府的保護措施，仍無法杜絕死亡威脅。他對紐約郵報表示，雖然曾考慮到美國尋求庇護，但放不下信眾的他，還是決定留在墨西哥，即使代價可能是自己的命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611223103985.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611213103905.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610083087734.jpg&q=75"></div>
-
-標籤：毒梟、追殺、墨西哥
-
-
----
-### 窯爐300年不熄！　馬德里「世界最老餐廳」　海明威也愛 - 國際
-
-*2026-12-20 18:25｜華視新聞網*
-
-窯爐300年不熄！ 馬德里「世界最老餐廳」 海明威也愛
-
-西班牙首都馬德里有一間餐廳，在2025年時營業滿300年，獲得金氏世界紀錄機構認證為「世界最古老餐廳」，這一間由法國廚師創辦的餐廳，雖然後來被其他家族收購，但是老味道和烹飪方式都沒有改變，餐廳內的窯爐更是300年來從未熄火，至今客人依舊絡繹不絕，而這裡也是美國大文豪海明威，生前最愛的餐廳之一。
-
-從柴燒窯爐出爐的乳豬，金黃外皮帶點琥珀色，口感香脆，是西班牙馬德里這間300年老店的招牌菜。餐廳1725年由法國廚師波丁和西班牙籍妻子創辦，被金氏世界紀錄認定為「全球最古老的餐廳」。CNN記者Vasco Cotovio 說：「它，(窯爐)，從餐廳1725年開業以來就在運作，在這之間，他們從未讓它熄火。」
-
-餐廳知名的石墨和防火磚窯爐，就算經歷戰爭與新冠疫情，都沒有熄火，就怕降溫讓爐子破裂。餐廳老闆岡薩雷茲說：「餐廳的特色，在於它貨真價實，就和18以及19世紀一樣。」
-
-不只窯爐本身到烹飪方式，維持18到19世紀原汁原味，內部也留下當時的磁磚，以及作為餐廳前身的旅館留下的酒窖。開業至今，餐廳客人始終絡繹不絕，也不乏名人前來光顧，美國大文豪海明威也曾是座上賓。
-
-DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓上吃午餐，它是世界上最好的餐廳之一，我們吃了烤乳豬，喝了上利奧哈，(葡萄酒)。」
-
-餐廳如今仍保留，號稱是海明威坐過的座位。現任老闆岡薩雷茲的祖父，1925年從波丁家族手中收購餐廳，儘管老闆變了，老味道和氣氛始終不變，岡薩雷茲希望，這裡除了美食，也能成為大家度過美好時光的地方。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113993.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113992.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
-
-標籤：餐廳、馬德里、古老
 
 
 ---
@@ -258,7 +348,7 @@ DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610023085691.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113992.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113992.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=1"></div>
 
@@ -316,7 +406,7 @@ DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113989.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
 
 標籤：積水、關渡大橋、路滑
 
@@ -340,7 +430,7 @@ DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113989.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
 
 標籤：工人、鷹架、危險
 
@@ -362,7 +452,7 @@ DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓
 
 不過涉及食安健康，想請收到小物的朋友暫停使用，後續會協助將菜瓜布寄回服務處，運費將由團隊全額負擔，也會請廠商查明原因，實際拿服務處裡另一批菜瓜布搓洗，實測沒有掉色問題，究竟是個別產品瑕疵還是製程出問題就等廠商釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
 
@@ -392,7 +482,7 @@ DW記者Meggin Leigh (引述海明威小說內文)說：「我們在波丁的樓
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102758.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096555.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096555.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095759.jpg&q=75"></div>
 
@@ -795,46 +885,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 台鐵APP增「花東優惠常客設定」　明年可實名制訂票 - 綜合
-
-*2026-12-20 14:20｜華視新聞網*
-
-台鐵APP增「花東優惠常客設定」 明年可實名制訂票
-
-台鐵E訂通APP再升級，新增花東優惠「選擇常用乘客」功能，旅客預先設定證號，未來免重複輸入，明年3月更將推出花東實名制加班車可在APP訂票。
-
-台鐵公司說明，這次APP改版主要優化2項功能，首先新增花東優惠常用乘客設定，讓旅客可預先輸入乘客證號，以後申請優惠時直接選取，不必反覆填寫資料。台鐵預告，預計於116年3月底前，在APP新增花東常態及連假加班車實名制訂票功能，並整合花東會員點數倍數回饋優惠，讓旅客未來透過手機就能更便利地完成訂票及優惠申請。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-中國機器人將採實名制 明年2月實施「一機一碼」
-
-台鐵APP訂票新制！ 11/10起「開車前5分鐘」仍可購票
-
-SpaceX星艦第16次試飛 再拚上下節完整回收
-
-東北季風影響桃園以北偏涼 北涼南暖注意溫差
-
-當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
-
-熱帶性低氣壓最快23日成颱 28、29日桃園以北及宜蘭有雨
-
-蔣萬安拋松山機場遷移 侯友宜：配套要做好
-
-國泰爆資安漏洞「智能阿發」急暫停 官方：調查中
-
-強風引發揚塵 雲林麥寮罕見空氣品質褐紅警報
-
-中秋各地有望賞月 颱風舒力基最快24日生成、25日增強中颱
-
-颱風薔琵遠離花東防較大雨勢 10/27迎東北季風轉涼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F2e%2F13%2F27%2F5c2e132757f0cef9ee1c337aaa4cd30e.webp&q=75"></div>
-
-標籤：花東、台鐵、訂票、明年、實名制
 
 
 ---

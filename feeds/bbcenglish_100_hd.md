@@ -1,6 +1,6 @@
 ### Briefings against King over Lords plan must stop, says No 10
 
-*2026-12-19 23:21*
+*2026-12-20 11:56*
 
 The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
@@ -14,7 +14,7 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 
 ---
-### Vance calls out hecklers as he's booed at conservative conference
+### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
 *2026-12-20 04:15*
 
@@ -94,9 +94,17 @@ Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decide
 
 
 ---
-### Jordan executes three men over deadly church shooting
+### Two men die on M6 after lorry hits broken-down van
 
 *2026-12-20 10:57*
+
+Police say the two men died after a lorry crashed into their broken-down van on the M6.
+
+
+---
+### Jordan executes three men over deadly church shooting
+
+*2026-12-20 11:32*
 
 They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
 
@@ -123,14 +131,6 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 *2026-12-20 09:37*
 
 The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
-
-
----
-### Romania accuses Russia of attacking three cargo ships in Nato country's waters
-
-*2026-12-19 17:22*
-
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 
 ---
@@ -227,19 +227,3 @@ Mikel Arteta has overseen a big transformation at Arsenal since taking charge in
 *2026-12-20 09:03*
 
 After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.
-
-
----
-### Cacace beats Ball in thriller to retain world title
-
-*2026-12-19 23:39*
-
-Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.
-
-
----
-### Why Real Madrid are thriving in Europe but stumbling in La Liga
-
-*2026-12-20 07:45*
-
-Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.
