@@ -476,7 +476,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -514,7 +514,7 @@
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1248,7 +1248,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1320,11 +1320,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1616,7 +1616,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
@@ -1634,7 +1634,7 @@ Thứ năm, 12/11/2026, 22:59
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_2.jpg"></div><p align="center"><em>Image 32</em></p>
 
 在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
 
@@ -1732,7 +1732,7 @@ Thứ năm, 15/10/2026, 16:30
 
 然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
 
 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
 
@@ -1754,7 +1754,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
 
 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
 
@@ -1840,7 +1840,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_01_0.jpg"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 

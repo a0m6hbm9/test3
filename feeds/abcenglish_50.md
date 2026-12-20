@@ -1,3 +1,33 @@
+### Darwin girl wins humanitarian award for helping croc attack survivor open up
+
+*2026-12-20 20:41｜Jane Bardon*
+
+A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.
+
+標籤：Crocodile Attacks、Awards and Prizes、Volunteering、Rural and Remote Communities
+
+
+---
+### The NT EPA worried about carcinogens. Then it gave Santos extra polluting days
+
+*2026-12-20 20:34｜Roxanne Fitzgerald*
+
+FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.
+
+標籤：Oil and Gas、Greenhouse Gases、Business and Industry Regulation、Regulatory Authorities、Environmental Impacts、Air Pollution
+
+
+---
+### New poison bait being explored to cull native birds ravaging crops
+
+*2026-12-20 20:33｜Selina Green*
+
+Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.
+
+標籤：Birds、Agricultural Pest Control、Grain Growing
+
+
+---
 ### Australian athletics great Pam Kilborn-Ryan dies aged 87
 
 *2026-12-20 20:15*
@@ -108,7 +138,7 @@ No organisation has claimed responsibility, but Iran regularly accuses Israeli i
 
 
 ---
-### Coroner to deliver findings after mammoth William Tyrrell inquest
+### Coroner to deliver findings after marathon William Tyrrell inquest
 
 *2026-12-20 19:01｜Lia Harris*
 
@@ -188,16 +218,6 @@ Victoria's new premier Jess Wilson has laid out her legislative agenda as the st
 
 
 ---
-### NZ bank's climate risk policy holds a warning for Australian home owners
-
-*2026-12-20 18:00｜Rhiannon Stevens*
-
-As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
-
-標籤：Mortgages、Climate Change、Personal Finance
-
-
----
 ### How the cost of Christmas has changed since COVID
 
 *2026-12-20 18:00｜Jessica Irvine*
@@ -208,6 +228,16 @@ The increased cost of living has dominated many conversations in 2026. So consid
 
 
 ---
+### NZ bank's climate risk policy holds a warning for Australian home owners
+
+*2026-12-20 18:00｜Rhiannon Stevens*
+
+As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
+
+標籤：Mortgages、Climate Change、Personal Finance
+
+
+---
 ### Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?
 
 *2026-12-20 18:00｜Annabel Crabb*
@@ -215,33 +245,3 @@ The increased cost of living has dominated many conversations in 2026. So consid
 There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
 
 標籤：Parliament、World Politics、Voting
-
-
----
-### Ukraine targets key bridge linking Crimea and Russia with 200 drones
-
-*2026-12-20 14:57*
-
-Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
-
-標籤：Unrest, Conflict and War、Territorial Disputes
-
-
----
-### Perry bats her way to greatest Australian run-scorer with unbeaten century
-
-*2026-12-20 14:03*
-
-Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.
-
-標籤：Cricket、Sport、Onedayseries
-
-
----
-### Gunfire kills two, wounds several at largest Hezbollah rally in Beirut
-
-*2026-12-20 12:52*
-
-The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.
-
-標籤：Unrest, Conflict and War

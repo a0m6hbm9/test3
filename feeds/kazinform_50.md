@@ -2118,6 +2118,8 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### 阿拉木图跻身联合国城市数字化服务全球15强

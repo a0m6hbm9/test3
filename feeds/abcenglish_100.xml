@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T20:15:35+00:00</updated>
+  <updated>2026-12-20T20:41:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,58 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948</id>
+    <title>Darwin girl wins humanitarian award for helping croc attack survivor open up</title>
+    <updated>2026-12-20T20:41:20+00:00</updated>
+    <author>
+      <name>Jane Bardon</name>
+    </author>
+    <content type="html"><![CDATA[<p>A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948"/>
+    <summary>A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.</summary>
+    <category term="Crocodile Attacks"/>
+    <category term="Awards and Prizes"/>
+    <category term="Volunteering"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-20T20:41:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804</id>
+    <title>The NT EPA worried about carcinogens. Then it gave Santos extra polluting days</title>
+    <updated>2026-12-20T20:34:05+00:00</updated>
+    <author>
+      <name>Roxanne Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804"/>
+    <summary>FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.</summary>
+    <category term="Oil and Gas"/>
+    <category term="Greenhouse Gases"/>
+    <category term="Business and Industry Regulation"/>
+    <category term="Regulatory Authorities"/>
+    <category term="Environmental Impacts"/>
+    <category term="Air Pollution"/>
+    <published>2026-12-20T20:34:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618</id>
+    <title>New poison bait being explored to cull native birds ravaging crops</title>
+    <updated>2026-12-20T20:33:23+00:00</updated>
+    <author>
+      <name>Selina Green</name>
+    </author>
+    <content type="html"><![CDATA[<p>Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618"/>
+    <summary>Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.</summary>
+    <category term="Birds"/>
+    <category term="Agricultural Pest Control"/>
+    <category term="Grain Growing"/>
+    <published>2026-12-20T20:33:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594</id>
     <title>Australian athletics great Pam Kilborn-Ryan dies aged 87</title>
@@ -183,7 +235,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356</id>
-    <title>Coroner to deliver findings after mammoth William Tyrrell inquest</title>
+    <title>Coroner to deliver findings after marathon William Tyrrell inquest</title>
     <updated>2026-12-20T19:01:42+00:00</updated>
     <author>
       <name>Lia Harris</name>
@@ -299,6 +351,21 @@
     <published>2026-12-20T18:16:42+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
+    <title>How the cost of Christmas has changed since COVID</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
+    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
+    <category term="Cost of Living"/>
+    <category term="Christmas"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</id>
     <title>NZ bank's climate risk policy holds a warning for Australian home owners</title>
     <updated>2026-12-20T18:00:00+00:00</updated>
@@ -312,21 +379,6 @@
     <category term="Mortgages"/>
     <category term="Climate Change"/>
     <category term="Personal Finance"/>
-    <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
-    <title>How the cost of Christmas has changed since COVID</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
-    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
-    <category term="Cost of Living"/>
-    <category term="Christmas"/>
     <published>2026-12-20T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -344,41 +396,5 @@
     <category term="World Politics"/>
     <category term="Voting"/>
     <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344</id>
-    <title>Ukraine targets key bridge linking Crimea and Russia with 200 drones</title>
-    <updated>2026-12-20T14:57:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"/>
-    <summary>Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Territorial Disputes"/>
-    <published>2026-12-20T14:57:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130</id>
-    <title>Perry bats her way to greatest Australian run-scorer with unbeaten century</title>
-    <updated>2026-12-20T14:03:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130"/>
-    <summary>Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <category term="Onedayseries"/>
-    <published>2026-12-20T14:03:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090</id>
-    <title>Gunfire kills two, wounds several at largest Hezbollah rally in Beirut</title>
-    <updated>2026-12-20T12:52:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"/>
-    <summary>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-20T12:52:08+00:00</published>
   </entry>
 </feed>

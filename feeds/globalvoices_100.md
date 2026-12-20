@@ -1948,7 +1948,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324-scaled.jpg&q=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2490,7 +2490,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=1"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -4652,7 +4652,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR-800x600.jpg&q=75"></div>
 
 Photo from DAR activists showing maps of Block 58, used with permission
 
@@ -5846,7 +5846,7 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 
 針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2.jpg&q=1"></div>
 
 照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
 

@@ -348,7 +348,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -476,7 +476,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -1248,7 +1248,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=70"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1324,7 +1324,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1634,7 +1634,7 @@ Thứ năm, 12/11/2026, 22:59
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_2.jpg"></div><p align="center"><em>Image 32</em></p>
 
 在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
 
@@ -1840,7 +1840,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_01_0.jpg"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2008,7 +2008,7 @@ Thứ năm, 10/09/2026, 14:57
 
 和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/16-22.11-kinh_te-anh_2.jpg"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
 
 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目
 
@@ -2046,7 +2046,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn1.jpg"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
 
 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
 
@@ -2180,7 +2180,7 @@ Thứ năm, 10/09/2026, 14:57
 
 这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/30.11%20am%2018.png"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
 
 代表们参观越南青年革命同志会旧址。
 
@@ -2270,7 +2270,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg"></div><p align="center"><em>Image 31</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -2564,7 +2564,7 @@ Thứ năm, 26/11/2026, 10:24
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/15-doi_k93.jpg"></div><p align="center"><em>Image 32: K93小组在安江省收集11具烈士遗骸</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
 
 在线收听 VOV5
 

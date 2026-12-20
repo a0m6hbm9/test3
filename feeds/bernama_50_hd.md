@@ -1,3 +1,33 @@
+### 斯里士曼丹非法黄金投资案·警方传召创办人和高层录供
+
+*2026-12-20 17:56｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
+
+（吉隆坡20日马新社讯）警方已发出通知，要求连锁金店“斯里士曼丹”（Sri Semantan）私人有限公司的创办人和高层管理人员现身录供，以协助调查涉嫌非法黄金投资案。
+
+武吉阿曼警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山说，随着警方进一步盘问仍在延扣期间的涉案人士，预计后续将有更多人被捕。
+
+他今天受询时告诉马新社说：“警方已鉴定创办人和高层管理人员的身份，并发出通知，要求他们现身录供，以协助调查。”
+
+法兹利山指出，警方将根据调查进展继续采取冻结资产措施，包括冻结其他被鉴定与此案有关的产业。
+
+据媒体昨天报道，该调查组再逮捕3名男嫌犯，使被捕人数增至30人，而警方至今已接获144宗投报。
+
+本月9日，警方与内陆税收局和马来西亚网络安全机构合作，同步检查全国29个场所，包括一家工厂和该金店总部，逮捕12人，并冻结34个银行账户，涉及逾318万令吉资金。
+
+警方在首都一个场所展开进一步搜查，发现32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+警方援引刑事法典第420条文（诈骗）及第406条文（刑事失信）调查此案。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2-medium&q=75"></div>
+
+標籤：斯里士曼丹非法黄金投资案·警方传召创办人和高层录供、news malaysia
+
+
+---
 ### 拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
 
 *2026-12-20 14:37｜BERNAMA*
@@ -40,6 +70,32 @@
 
 
 ---
+### 加强准备防网安威胁·政府首秘指局势受控
+
+*2026-12-20 12:39｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2&q=75"></div>
+
+（古晋20日马新社讯）鉴于国外接连发生数宗网络安全事件，包括涉及新加坡樟宜机场的事件，我国已进一步提高应对网络安全威胁的准备水平。
+
+政府首席秘书丹斯里山苏阿兹里说，国家网络安全机构（NACSA）已联同相关政府机构采取防范措施，包括拟定专项行动计划，以应对我国可能面临的任何网络安全威胁。
+
+他说，迄今已召开数次会议，以协调行动并加强各政府机构应对相关威胁的准备工作。
+
+“随着发生多宗事件，最新一宗涉及新加坡樟宜机场，因此我们已提高戒备水平。
+
+“我们也密切关注各方发出的警示，包括英国有关银行业可能成为网络攻击目标的警告。”
+
+他今天为2026年第21届公共服务首要大会（MAPPA XXI）跑步活动主持挥旗礼后，对记者这么说。
+
+有鉴于此，他促请全体公务员时刻提高警惕，并做好应对各种突发情况的准备，以确保政府系统和服务免受网络攻击。
+
+不过，山苏阿兹里保证，随着国家网络安全机构联同相关机构采取各项防范和应对措施，目前我国的网络安全局势仍受控。
+
+標籤：加强准备防网安威胁·政府首秘指局势受控、news malaysia
+
+
+---
 ### 明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集
 
 *2026-12-19 16:26｜BERNAMA*
@@ -68,21 +124,9 @@
 ---
 ### 脱售莫实得种植股权非审计建议·审计局：属于LTAT战略规划范畴
 
-*2026-12-20 17:19*
+*2026-12-20 17:19｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-20/12/2026 05:19 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe789144626171142909cf1f7ad31b6eb6b2798a944982&q=75"></div><p align="center"><em>Image 4</em></p>
-
-取自网络
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe789144626171142909cf1f7ad31b6eb6b2798a944982&q=75"></div>
 
 （吉隆坡20日马新社讯）国家审计局指出，武装部队基金局（LTAT）拟脱售其在莫实得种植的约75%股权，属于该基金局战略规划的一部分，并非审计局提出的特定建议。
 
@@ -98,7 +142,9 @@
 
 “审计局将在后续审计中，根据总审计司的职权，继续审查有关交易的进展，以及其对LTAT财务状况和达致战略资产配置目标的影响。”
 
-KEYWORDS
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2-medium&q=75"></div>
+
+標籤：脱售莫实得种植股权非审计建议·审计局：属于LTAT战略规划范畴、news malaysia
 
 
 ---
@@ -190,19 +236,9 @@ KEYWORDS
 ---
 ### 法米促韩沙撤回不尊重司法独立言论
 
-*2026-12-19 16:33*
+*2026-12-19 16:33｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-19/12/2026 04:33 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99&q=75"></div>
 
 （吉隆坡19日马新社讯）通讯部长拿督斯里法米敦促国会反对党领袖拿督斯里韩沙再努丁，撤回恫言一旦国盟执政，将让涉及敛财者在4小时内入狱的言论，以示尊重司法独立。
 
@@ -230,7 +266,7 @@ KEYWORDS
 
 “因此，这将是首要任务。各平台采用的机制会稍有不同，我会交由通讯委会展开讨论，并在适时发文告，相信会在明年1月1日之前，公布专门针对马来西亚用户所采取的措施。”
 
-KEYWORDS
+標籤：法米促韩沙撤回不尊重司法独立言论、news malaysia
 
 
 ---
@@ -348,19 +384,9 @@ RelatedNews Recommended
 ---
 ### 网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
-*2026-12-19 11:55*
+*2026-12-19 11:55｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-19/12/2026 11:55 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div>
 
 （布城19日马新社讯）卫生部强调，一些声称在出席12月12及13日举行的演唱会后确诊甲型流感或新冠病毒的人士，未必是在活动期间受到感染。
 
@@ -384,7 +410,7 @@ RelatedNews Recommended
 
 卫生部将继续通过现有监测系统监督呼吸道感染情况，并根据当前风险评估，采取适当的公共卫生措施。
 
-KEYWORDS
+標籤：网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播、news malaysia
 
 
 ---

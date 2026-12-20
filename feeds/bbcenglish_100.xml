@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T20:18:17+00:00</updated>
+  <updated>2026-12-20T20:55:19+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -101,14 +101,14 @@
     <published>2026-12-20T15:38:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
-    <title>Root leads England to statement win in South Africa</title>
-    <updated>2026-12-20T14:42:37+00:00</updated>
-    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
+    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
+    <updated>2026-12-20T20:55:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
-    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
-    <published>2026-12-20T14:42:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
+    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
+    <published>2026-12-20T20:55:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>

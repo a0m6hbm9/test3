@@ -70,11 +70,11 @@ A child was injured and two women were badly hurt, one of them critically, when 
 
 
 ---
-### Root leads England to statement win in South Africa
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
 
-*2026-12-20 14:42*
+*2026-12-20 20:55*
 
-England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 
 
 ---

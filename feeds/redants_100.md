@@ -942,7 +942,7 @@ _“陪你熬夜 聊天到爆肝也没关系~~”_
 
 李国豪
 
-发布:2026年03月24日 22:14
+发布:2026年03月24日 07:14
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6d209bf90a4810140731224a899510589077704b9e3b0354fafba90e6679fa60&q=75"></div><p align="center"><em>Image 14: 面对天然气供应短缺与价格飙升的双重压力，不少亚洲国家不得不大幅增加高污染燃煤发电的比例。</em></p>
 
@@ -1884,10 +1884,6 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 *2026-03-06 15:11*
 
-<div align="center"><img src="http://web.archive.org/web/20260815155600im_/https://cassette.sphdigital.com.sg/image/redants/21f8f1ac9862d520c2d34685676150394e62cffdba60a397d3be09190a373573?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。</em></p>
-
-数据显示，有更高比例的应届大学毕业生陷入毕业即失业的困境。（联合早报）
-
 副总理兼贸工部长颜金勇今年1月曾警告，未来在人工智能（AI）浪潮下，新加坡经济即便增长，也不必然带来就业机会。
 
 这句话说的或许并非未来，而是现在进行式。
@@ -1900,23 +1896,17 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 本地六所公立大学周四（5日）公布的报告显示：
 
-本地应届大学毕业生的就业率持续下滑，2025年的全职就业率只有74.4%， 较2024年的79.4%少了五个百分点，2023年则仍有83.7%。
-
 这也是近年来，应届大学毕业生找到全职工作比例最低的一次，仅次于2020年疫情最严重时的69.8%。
 
-究竟是大学毕业生太挑工作，还是想上班，却没有班上？
+这不啻是一项警讯。
 
 放大检视相关报告的部分数据，或许能解读到一些信息。
 
 根据六所公立大学公布的《2025年毕业生就业调查》，
 
-2025年，多达8.5%的大学毕业生曾经申请全职工作，但最终并未获得任何聘约。
-
 相比之下，2023年和2024年分别只有4.1%及5.7%的应届大学毕业生有相同际遇。
 
 这意味着，去年被叫回家等消息，且最终没等到消息的大学毕业生大幅增加。
-
-2025年，有3.1%的应届大学毕业生“非自愿”从事兼职或临时工作。
 
 这同样比2024年的2.3%及2023年的1.2%来得高。
 
@@ -1924,9 +1914,7 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 有找全职工，但没被录取，以及“非自愿”从事兼职或临时工“顶一下”的比例增高意味着：
 
-应届大学毕业生就业率降低，更有可能是“心有余而‘班’不足”。
-
-<div align="center"><img src="http://web.archive.org/web/20260815155600im_/https://cassette.sphdigital.com.sg/image/redants/fa807f7a265dc886733b0788479c52230e7342e6acfedbc895732fb9ca2f5cf5?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>（资料来源：大学毕业生就业调查报告 制图：李国豪）</em></p>
+（资料来源：大学毕业生就业调查报告 制图：李国豪）
 
 其中，与科技业、金融业及出口导向型产业相关的领域，由于经济的不确定性而采取较保守的招聘策略。
 
@@ -1940,8 +1928,6 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 每月1800新元至2400新元培训津贴过低，以及见习生无法保障能在同一公司转正等因素，都可能导致应届毕业生不愿在此计划下“浪费时间”。
 
-<div align="center"><img src="http://web.archive.org/web/20260815155600im_/https://cassette.sphdigital.com.sg/image/redants/7ee071ad66f5794ec2c7a79ef853fd94fca57a3085671a3fcc8fbcb37450762e?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>本地应届大学毕业生就业率持续下滑。</em></p>
-
 本地应届大学毕业生就业率持续下滑。（联合早报）
 
 无论如何，有分析指出，应届大学毕业生就业率下滑，是因企业缩小招聘规模或延长招聘周期。
@@ -1952,7 +1938,7 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 在本地生育率屡创新低的节骨眼，若年轻人更晚在职场站稳脚步，恐进一步推迟他们组成家庭及生育的计划，进而加剧国家面临的劳动力短缺及人口老龄化的双重挑战。
 
-標籤：新加坡、大学、就业、全职
+新加坡 大学 毕业生 就业 全职
 
 
 ---
@@ -2026,19 +2012,9 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 *2026-03-04 10:36*
 
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/3186a9aaa2661da212d968e41de9335d72954a8958807c5eb59ca80c7f833962?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。</em></p>
-
-从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。（联合早报）
-
 新加坡人力部长陈诗龙3月3日在国会拨款委员会讨论部门开支预算重申，从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁，并计划在2030年前分别提高到65岁和70岁。
 
 虽然这项政策修改几年前已宣布，算不上“新”闻，但如今距离实施只剩几个月，难免又掀起一波舆论：“政府是不是要人民做到老、做到死、做到最后一口气？”
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/a5bc92101e592f8c368266ea6dea4e60cad9e62ca784589efcfa9de290820318?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/4174cc397eb64516e9bc7ef62cdb4b0540192a70afb087631423291e12995267?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/c663c441beda9138475eba412e08cf22363176c1b01315b26a9bd61b8b965f28?w=960&q=80&dpr=2&f=webp"></div>
 
 其实，这项政策并不是要强迫年长员工继续工作，而是为他们提供更多选择。到达退休年龄时，雇主不能仅以“年龄大”为由要求员工离职，是否继续工作完全取决于个人意愿。
 
@@ -2052,11 +2028,11 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 企业若为重新受雇员工提供兼职工作机会、灵活工作安排和结构化的职业规划，每聘请一名满60岁的居民雇员，可获得2500新元津贴。
 
+● 调高年长员工的公积金缴交率：
+
 从2027年1月起，55岁以上到60岁的员工须额外缴1个百分点的公积金，总缴交率为35.5%；60岁以上至65岁者则须额外缴交0.5个百分点的公积金，总缴交率是26%。
 
 55岁以上到65岁的员工，他们的雇主必须多支付0.5个百分点的公积金缴交率，帮助年长员工积累退休储蓄。
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/d6626ccaf39761de941ccd67d3d229dc77bb8f2a52411533f2575995fc9302c5?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。</em></p>
 
 为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。（海峡时报）
 
@@ -2064,15 +2040,9 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 “提高退休年龄并非坏事，关键在于你如何看待它。如今许多年长者更健康，而且确实希望继续工作，因为这能让他们保持活跃并维持社交联系。退休年龄并不意味着强迫人们工作，它只是为那些有能力、也愿意继续工作的人提供一个选择。”
 
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/d67b2b7f977532d8bb9c525515705151364963a483aecd29af04ecd38ef94556?w=960&q=80&dpr=2&f=webp"></div>
-
 “我欢迎提高退休年龄的想法，并希望有关部门能够为65岁以上、愿意继续工作的年长者创造更多灵活的就业机会。”
 
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/a955bb5a9948c3088404d330e669db07012ead5ed8d6ff6ab57eee733feececf?w=960&q=80&dpr=2&f=webp"></div>
-
 “这是一个非常有远见、深思熟虑的举措。提高退休年龄，让希望继续贡献的年长者有机会这样做，同时也增强了退休保障。
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/c390f15bab43730a4575a95b48fc35b671febb652a1201f482d41df0e88f1fee?w=960&q=80&dpr=2&f=webp"></div>
 
 综合多项调查的结果，年长者确实有意愿继续工作。
 
@@ -2088,23 +2058,17 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 这不仅反映了年长员工保持经济活跃的强烈意愿，也显示市场上支持年长者就业的机会正在增加。
 
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/a4e7a2458f7cc106f252658b0db1d36c3a36a5c8b1db650ad2d8c96c03ad64ee?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>随着年龄增长，年长员工更想延迟退休。</em></p>
-
 随着年龄增长，年长员工更想延迟退休。（海峡时报）
 
 职工总会的调查显示，受访者选择继续工作的首要原因，是希望通过维持工作状态来保持身心健康；其次才是赚取收入，以应付日常生活开销。
 
 去年5月发布的《AIA优质生活调查》也得出类似结论：
 
-大部分新加坡居民计划在退休后继续工作，当中有不到三分之一的人将经济因素视为唯一动机。
-
 在那些表示退休后有意继续工作的55%受访者中，仅28%纯粹出于经济考量；27%希望从工作中寻找人生意义；26%想借此排解无聊；另有18%希望尝试新事物。
 
 早在2022年，当新加坡把法定退休年龄从62岁提高至63岁，并将重新受聘年龄从67岁延至68岁时，《海峡时报》曾就此进行一项调查。当时，在受访的172人中，有四分之三的60岁及以上员工不打算在65岁前退休。
 
 受访者延迟退休的三大原因依次为：工作能让人保持活跃、让生活更有意义，以及维持活跃的社交圈。
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/1264b9d5cbcf75618009186fe50ee2e7128be4a91b19c45321b93e5b396dc664?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。</em></p>
 
 相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。（海峡时报）
 
@@ -2118,15 +2082,7 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 若能提前规划，年老时便能拥有更多选择权，决定何时退休、如何退休，以及退休后想过什么样的生活。
 
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419042729im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：退休、年长者
+退休 年长者
 
 
 ---
@@ -4783,6 +4739,96 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 问题是，特朗普的善变众所周知，因凡蒂诺、马查多等人对他极尽讨好之能事，能否换来他们想要的结果，还有待观察。
 
 特朗普 诺贝尔和平奖 委内瑞拉
+
+想分享你的文章？
+
+
+---
+### 哪位议员“最多问题”？　这台“望远镜”让你一探究竟
+
+*2026-01-16 11:09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
+新闻 哪位议员“最多问题”？ 这台“望远镜”让你一探究竟
+
+陈慧婷
+
+发布:2026年01月16日 19:09
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc2736cd7c804100dcb69756dcb27a8b1fec03babe33826f51e9ba64f7aad4528&q=75"></div><p align="center"><em>Image 14: 你对新加坡国会议事过程有多了解？</em></p>
+
+你对新加坡国会议事过程有多了解？（gov.sg 视频截图）
+
+议员大PK：谁是PQ王？
+
+过去几天的国会，虽然都聚焦 反对党领袖一职 的讨论，实际上还辩论了不少课题，想了解更多细节的公众除了查阅媒体报道，也可以浏览国会议事记录（Hansard）。
+
+新加坡国会议事记录和程序虽然是公开的，但要从中抓取重点，对不熟悉的民众来说，有点吃力和枯燥，就算看了也可能说不清议员在国会里到底聊了什么。
+
+于是，政府科技局（GovTech）旗下的政府开源科技部（Open Government Products）着手解决了这个“难题”。
+
+他们建立了一个网站—— Telescope ，整理过去12年的国会议事记录，让大家可以更快搜索关于国会的资料。
+
+你可以看到每位议员提出或回答的问题，还有AI 贴心地帮你总结他们关心的课题，让你一眼就能看懂：_哦，原来这位议员平时关注的是教育问题，这位议员关心的则是房屋问题。_
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0a82143b032f6ff8b8364a0cc83844ddfad2f9f3a8a38448944098d3fcd553cb&q=75"></div><p align="center"><em>Image 15: 黄循财总理最近回答了关于财政治理、公共资源管理等方面的问题。</em></p>
+
+黄循财总理最近回答了关于财政治理、公共资源管理等方面的问题。（截图）
+
+网站中，目前每位国会议员都有卡通头像，除了九位官委议员（大概是因为他们刚刚宣誓就任，网站设计师还没来得及做好他们的头像？）。
+
+虽说头像没有像足本人，但也算“忠于原作”。戴眼镜的有眼镜，白头发的有白头发；有的开口笑，有的只是浅浅笑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc19844f80200969541e11d53abdfc393a38d92511022fcec6622b36d159bd265&q=75"></div><p align="center"><em>Image 16: 每一位议员都有专属的“招牌笑容”。</em></p>
+
+每一位议员都有专属的“招牌笑容”。（截图）
+
+不过最好玩的是，当中两位议员表情严肃，没带一丝笑容，那就是国家安全统筹部长兼内政部长尚穆根和刚刚被撤除反对党领袖职务的毕丹星。
+
+还挺贴切的，一位是铁面部长，嗯，另一位可能最近比较烦……
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F95ec7f2559056b602a02cd41035769e8a0aaaaac0254a514d0d801f001467c0a&q=75"></div><p align="center"><em>Image 17: 咦，画风怎么突然严肃了起来？</em></p>
+
+咦，画风怎么突然严肃了起来？（红蚂蚁制图）
+
+正如前议员颜添宝所说：
+
+“国会提问（Parliamentary Questions，简称PQ）往往是政策检讨的基础，很多时候，问题问着问着，政策就真的改了。”
+
+红蚂蚁根据网站数据做个不官方统计，过去12年里，参与最多国会提问（口头询问＋书面答复）的十名议员如下：
+
+1. 教育部长李智陞：1623题
+
+2. 副总理兼贸工部长颜金勇：1539题
+
+3. 社会政策统筹部长兼卫生部长王乙康：1409题
+
+4. 国家安全统筹部长兼内政部长尚穆根：1402题
+
+5. 总理兼财政部长黄循财：1074题
+
+6. 公共服务统筹部长兼国防部长陈振声：1070题
+
+7. 社会及家庭发展部长马善高：919题
+
+8. 人力部长陈诗龙：915题
+
+9. 永续发展与环境部长傅海燕：793题
+
+10. 数码发展及新闻部长杨莉明：768题
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd0b491c230972a325383f6be55eeaa118a5df000f296bc7f32b4867df80537a1&q=75"></div><p align="center"><em>Image 18: 恭喜教育部长李智陞金榜题名，大书包里面装的，都是回答议员提问的参考资料吗？</em></p>
+
+恭喜教育部长李智陞金榜题名，大书包里面装的，都是回答议员提问的参考资料吗？（李智陞Instagram）
+
+你选区的议员表现如何？有空不妨点进网站逛逛，了解一下个别议员的“业绩”。
+
+国会 国会议事记录
 
 想分享你的文章？
 
