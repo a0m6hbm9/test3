@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T17:16:08+00:00</updated>
+  <updated>2026-12-20T17:57:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
     <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-    <updated>2026-12-20T15:59:49+00:00</updated>
+    <updated>2026-12-20T17:57:08+00:00</updated>
     <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
     <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
-    <published>2026-12-20T15:59:49+00:00</published>
+    <published>2026-12-20T17:57:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
@@ -239,6 +239,26 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
+    <title>England still 'miles off' despite SA win - Root</title>
+    <updated>2026-12-20T17:47:56+00:00</updated>
+    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
+    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
+    <published>2026-12-20T17:47:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o</id>
+    <title>Moyes questions desire as Everton's season continues to drift</title>
+    <updated>2026-12-20T17:50:14+00:00</updated>
+    <content type="html"><![CDATA[<p>David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o"/>
+    <summary>David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.</summary>
+    <published>2026-12-20T17:50:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>

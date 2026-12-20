@@ -1,6 +1,6 @@
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
-*2026-12-20 15:59*
+*2026-12-20 17:57*
 
 The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 
@@ -179,6 +179,22 @@ The story of the unlikely friendship of four characters who go on a journey toge
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
+
+
+---
+### England still 'miles off' despite SA win - Root
+
+*2026-12-20 17:47*
+
+England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+
+
+---
+### Moyes questions desire as Everton's season continues to drift
+
+*2026-12-20 17:50*
+
+David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.
 
 
 ---

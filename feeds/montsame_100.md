@@ -2,7 +2,7 @@
 
 *2026-12-18 08:48｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙央行货币政策委员会于12月17日召开会议，考虑到当前通货膨胀、经济、银行及金融市场状况，以及国内外部环境和风险因素，决定将政策利率维持在12.5%不变。
 
@@ -52,7 +52,7 @@
 
 *2026-12-18 13:28｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
 
@@ -150,7 +150,7 @@
 
 *2026-12-18 09:42｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FKJyBHbTeZGisSLEyf2xIUntpfxc_6b22868b22dfb32b15f75df3_x974.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F7rn10MbTT3cy0zlVTrdql53qdpQQL4WuXdZo7zHbQ.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 乌兰巴托市首次将天然气燃料引入工业领域，并签署了建设供热能源设施的“天然气燃料供应及燃气能源供应设施”项目协议。
 
@@ -174,7 +174,7 @@
 
 *2026-12-18 08:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国国家创伤与骨科中心领导人和专家代表近日赴中国天津市，到访天津医院和天津彭瑞利医院，并与两家医院签署了国际医疗服务合作备忘录。
 
@@ -202,7 +202,7 @@
 
 蒙通社乌兰巴托12月18日电，蒙古国与欧亚经济联盟就加快落实双方签署的《临时贸易协定》、扩大肉类及肉制品和鸡蛋贸易等议题进行了讨论
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 蒙古国与欧亚经济联盟就扩大肉类及鸡蛋贸易举行会谈
 
@@ -221,8 +221,6 @@
 英泰斯国际事务所年度专属客户会议圆满举行
 
 双方签署以天然气解决乌兰巴托市供热能源问题项目协议
-
-蒙古国与欧亚经济联盟就扩大肉类及鸡蛋贸易举行会谈 | 蒙通社
 
 
 ---
@@ -252,7 +250,7 @@
 
 *2026-12-18 02:47｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F3sanEYrynNAVrJJ4FgzL9Untitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPBfJtTM6IqQX3cMxagdm71.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电 ，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
 
@@ -274,7 +272,7 @@
 
 蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FOqpMryEov88zONFbNlBDO%D0%BD%D3%A9%D0%BC%D1%80%D3%A9%D0%B3.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 诺姆勒格自然保护区发现约600只马鹿等野生动物
 
@@ -287,8 +285,6 @@
 蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
 
 苏赫巴托尔省：将把温都尔汗机场升级为国际机场
-
-诺姆勒格自然保护区发现约600只马鹿等野生动物 | 蒙通社
 
 
 ---
@@ -310,7 +306,7 @@
 
 2026年10月15日，蒙古国“第三热电站”国有股份公司与俄罗斯“Inter RAO Export”公司签署了基本设计编制合同。双方强调，下一步需要进一步加快合同实施进度，并共同推动解决项目所需资金问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FufRBGHHSkimJAP3XPd85jScreenshot%25202026-12-18%2520112257.png&q=75"></div><p align="center"><em>1_02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FDpMyhiFMxdvBw7j3DnDlS1_02.jpg&q=75"></div><p align="center"><em>1_02.jpg</em></p>
 
 蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
@@ -344,7 +340,7 @@
 
 *2026-12-17 07:59｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F3sanEYrynNAVrJJ4FgzL9Untitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FO5elgBB3ZdlvQPjsli27Fmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ， 据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
@@ -366,7 +362,7 @@
 
 *2026-12-17 06:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F3sanEYrynNAVrJJ4FgzL9Untitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F7rn10MbTT3cy0zlVTrdql53qdpQQL4WuXdZo7zHbQ.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电， 12月16日召开的政府例会上 总理签发关于支持纳税人的行政指令。
 
@@ -448,7 +444,7 @@
 
 本次出版的著作由项目团队与俄罗斯国立东方艺术博物馆的研究人员共同编纂。在新书发布会上，项目负责人萨·楚伦院士介绍了项目未来的发展目标及合作情况。他表示，“我们计划在该项目框架下继续出版20卷系列著作。此次能够与俄罗斯国立东方艺术博物馆馆长亚历山大·谢多夫开展合作，我感到非常高兴。早在2023年，我们就在莫斯科进行了会面，并就合作事宜展开讨论。如今，当初的设想已经付诸实践，最终形成了这部实实在在的著作。感谢博物馆全体工作人员在短时间内高质量完成书稿的编纂工作。本书已在乌兰巴托以俄文、蒙文和英文三种语言出版。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FufRBGHHSkimJAP3XPd85jScreenshot%25202026-12-18%2520112257.png&q=75"></div><p align="center"><em>media (1).jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FvjZxqjmb8knNdgshDvHsQmedia%2520%281%29.jpeg&q=75"></div><p align="center"><em>media (1).jpeg</em></p>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -493,8 +489,6 @@
 活动期间，将组织“优良品种公驼”、“优良品种母驼”评选、“骆驼赛跑”比赛、驼球比赛、骆驼选美比赛、烈性骆驼驯服等特色赛事。
 
 “传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
-
-冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行 | 蒙通社
 
 
 ---
@@ -574,7 +568,7 @@
 
 亚洲举重联合会执委会由来自蒙古国、日本、土库曼斯坦、中国台湾、印度尼西亚、朝鲜、东帝汶、伊朗、约旦、叙利亚和黎巴嫩的11个国家和地区代表组成。此外，卡塔尔籍人士穆罕默德·优素福·阿尔马纳将在未来四年担任亚洲举重联合会主席，沙特阿拉伯代表穆罕默德·艾哈迈德·阿尔哈比将担任秘书长。2026年至2030年期间，该联合会将设一名第一副主席和六名副主席，共同开展相关工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FufRBGHHSkimJAP3XPd85jScreenshot%25202026-12-18%2520112257.png&q=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FvjZxqjmb8knNdgshDvHsQmedia%2520%281%29.jpeg&q=75"></div><p align="center"><em>2.jpg</em></p>
 
 蒙古球手特别款球衣以720万图格里克拍卖成交
 
@@ -1528,8 +1522,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
 
-蒙古国总理会见俄罗斯联邦能源部长 | 蒙通社
-
 
 ---
 ### 蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行
@@ -1545,8 +1537,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
-
-蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行 | 蒙通社
 
 
 ---
@@ -1565,8 +1555,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
-
-芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演 | 蒙通社
 
 
 ---
@@ -1691,8 +1679,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
-
-蒙古国代表团出席联合国国际移民组织第117届理事会会议 | 蒙通社
 
 
 ---
@@ -1964,8 +1950,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6434b052e3681.jpeg&q=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
 
-第一副总理兼经济与发展部长会见日本驻蒙大使率团 | 蒙通社
-
 
 ---
 ### 投资方案制定培训及投资者座谈会举办
@@ -1987,8 +1971,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 英泰斯国际事务所年度专属客户会议圆满举行
 
 双方签署以天然气解决乌兰巴托市供热能源问题项目协议
-
-投资方案制定培训及投资者座谈会举办 | 蒙通社
 
 
 ---
@@ -2575,8 +2557,6 @@ RE/MAX MONGOLIA公司销售额增至740亿图格里克 | 蒙通社
 苏赫巴托尔省：将把温都尔汗机场升级为国际机场
 
 诺姆勒格自然保护区发现约600只马鹿等野生动物
-
-丹巴达尔扎热电站建设工程已完成82% | 蒙通社
 
 
 ---

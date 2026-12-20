@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T14:57:15+00:00</updated>
+  <updated>2026-12-20T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,53 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</id>
+    <title>NZ bank's climate risk policy holds a warning for Australian home owners</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Rhiannon Stevens</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976"/>
+    <summary>As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.</summary>
+    <category term="Mortgages"/>
+    <category term="Climate Change"/>
+    <category term="Personal Finance"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
+    <title>How the cost of Christmas has changed since COVID</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658"/>
+    <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
+    <category term="Cost of Living"/>
+    <category term="Christmas"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228</id>
+    <title>Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Annabel Crabb</name>
+    </author>
+    <content type="html"><![CDATA[<p>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228"/>
+    <summary>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.</summary>
+    <category term="Parliament"/>
+    <category term="World Politics"/>
+    <category term="Voting"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344</id>
     <title>Ukraine targets key bridge linking Crimea and Russia with 200 drones</title>
@@ -311,46 +358,5 @@
     <category term="Christmas"/>
     <category term="Industrial Relations"/>
     <published>2026-12-20T02:09:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102</id>
-    <title>JD Vance faces hostile reception at Turning Point USA gathering</title>
-    <updated>2026-12-20T02:04:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102"/>
-    <summary>The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.</summary>
-    <category term="World Politics"/>
-    <category term="US Elections"/>
-    <published>2026-12-20T02:04:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504</id>
-    <title>Cemetery volunteer named Graves discovers war veterans in unmarked plots</title>
-    <updated>2026-12-20T02:02:07+00:00</updated>
-    <author>
-      <name>Gabrielle Becerra Mellet</name>
-    </author>
-    <content type="html"><![CDATA[<p>Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504"/>
-    <summary>Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.</summary>
-    <category term="Veterans"/>
-    <published>2026-12-20T02:02:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322</id>
-    <title>Jetski exclusion zones may be expanded to more Adelaide beaches</title>
-    <updated>2026-12-20T01:29:29+00:00</updated>
-    <author>
-      <name>Malcolm Sutton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322"/>
-    <summary>Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.</summary>
-    <category term="Outdoor Recreational Activities"/>
-    <category term="Oceans"/>
-    <published>2026-12-20T01:29:29+00:00</published>
   </entry>
 </feed>

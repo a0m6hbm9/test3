@@ -1,3 +1,33 @@
+### NZ bank's climate risk policy holds a warning for Australian home owners
+
+*2026-12-20 18:00｜Rhiannon Stevens*
+
+As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.
+
+標籤：Mortgages、Climate Change、Personal Finance
+
+
+---
+### How the cost of Christmas has changed since COVID
+
+*2026-12-20 18:00｜Jessica Irvine*
+
+The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
+
+標籤：Cost of Living、Christmas
+
+
+---
+### Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?
+
+*2026-12-20 18:00｜Annabel Crabb*
+
+There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.
+
+標籤：Parliament、World Politics、Voting
+
+
+---
 ### Ukraine targets key bridge linking Crimea and Russia with 200 drones
 
 *2026-12-20 14:57*
@@ -215,33 +245,3 @@ US First Lady accuses a Republican politician of spreading "baseless lies" about
 QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
 
 標籤：Travel and Tourism、Christmas、Industrial Relations
-
-
----
-### JD Vance faces hostile reception at Turning Point USA gathering
-
-*2026-12-20 02:04*
-
-The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.
-
-標籤：World Politics、US Elections
-
-
----
-### Cemetery volunteer named Graves discovers war veterans in unmarked plots
-
-*2026-12-20 02:02｜Gabrielle Becerra Mellet*
-
-Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.
-
-標籤：Veterans
-
-
----
-### Jetski exclusion zones may be expanded to more Adelaide beaches
-
-*2026-12-20 01:29｜Malcolm Sutton*
-
-Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.
-
-標籤：Outdoor Recreational Activities、Oceans
