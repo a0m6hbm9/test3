@@ -1,3 +1,19 @@
+### https://youtube.com/shorts/4uZRqrjfItA?si=pw3619N-TM6A3Nqv
+
+*2026-12-20 01:58｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/4uZRqrjfItA?si=pw3619N-TM6A3Nqv
+
+
+---
+### https://youtube.com/shorts/EuGU6Px0Jzg?si=1zhqAu6aioRnxJ8g
+
+*2026-12-20 01:57｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/EuGU6Px0Jzg?si=1zhqAu6aioRnxJ8g
+
+
+---
 ### 【街口支付交易核對通告】您好，平台收到一筆正在使用您名下綁定的金融卡購物訂單請您確認。
 
 *2026-12-20 01:23｜Cofacts 真的假的（社群查核資料）*
@@ -1481,35 +1497,3 @@ https://www.facebook.com/share/v/1CgZn17YCn/?mibextid=wwXIfr
 *2026-12-19 04:03｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/vzaAgiphnR0?si=yiuDX0b1tquDgfsi
-
-
----
-### https://youtube.com/shorts/2UeAYq2tOv0?si=LCLyt2RUduqByLok
-
-*2026-12-19 03:41｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/2UeAYq2tOv0?si=LCLyt2RUduqByLok
-
-
----
-### https://11e3oe.cfd/go.php?id=456
-
-*2026-12-19 03:40｜Cofacts 真的假的（社群查核資料）*
-
-https://11e3oe.cfd/go.php?id=456
-
-
----
-### https://vivatok.com/x22/%E6%B7%91%E8%8A%AC
-
-*2026-12-19 03:33｜Cofacts 真的假的（社群查核資料）*
-
-https://vivatok.com/x22/%E6%B7%91%E8%8A%AC
-
-
----
-### https://www.facebook.com/share/p/1E4eGm4ALa/
-
-*2026-12-19 03:20｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1E4eGm4ALa/

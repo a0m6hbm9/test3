@@ -2,13 +2,15 @@
 
 *2026-12-20 12:52*
 
-聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。 在不久前一個短短 24 小時的窗口裡，便有至少 11 人在車禍中喪生。
+聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。 在不久前一個短短 24 小時窗口裡，便有至少 11 人在車禍中喪生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F98%2F4e%2F18662b574847b839cd63b7ce72f3%2F20261205157434314960-original.jpg&q=75" alt="20261205157434314960-original.jpg"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
 
 聖誕及新年假期是交通事故發生的高峰期，警方已呼籲市民要小心駕駛，否則將面對重罰。 Source: AAP / 9News
 
 Published 20 December 2026 12:52 pm
+
+Updated 24 min ago, 12:58 pm
 
 Presented by Aaron Wan
 

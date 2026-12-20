@@ -4862,7 +4862,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 *2026-12-15 18:42*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
 
 韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
 
@@ -4876,7 +4876,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
 
 今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
 
@@ -4886,7 +4886,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
 
 Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
 
@@ -4906,7 +4906,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
 
 加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
 
@@ -4930,7 +4930,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -4948,7 +4948,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -4972,7 +4972,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-14 22:40*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=1200&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
 
 在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
 
@@ -4990,7 +4990,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 特朗普表示看到雙方 試圖達成和平協議的跡象 。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-g20.jpg?w=1200&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
 
 2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
 
@@ -5006,7 +5006,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vladimir-poutine-mark-carney-g20-doral-videoconference.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
 
 加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
 
@@ -5022,7 +5022,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=1200&ssl=1&quality=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
 
 美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
 

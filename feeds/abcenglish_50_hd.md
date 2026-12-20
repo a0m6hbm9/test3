@@ -1,3 +1,33 @@
+### Flights cancelled as QantasLink pilots begin week of industrial action
+
+*2026-12-20 02:09*
+
+QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
+
+標籤：Travel and Tourism、Christmas、Industrial Relations
+
+
+---
+### JD Vance faces hostile reception at Turning Point USA gathering
+
+*2026-12-20 02:04*
+
+The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.
+
+標籤：World Politics、US Elections
+
+
+---
+### Unknown no more, war veterans honoured with plaques on their bare graves
+
+*2026-12-20 02:02｜Gabrielle Becerra Mellet*
+
+Pauline Graves was researching the Margaret River Cemetery and its records when she discovered 19 veterans of the world wars in unmarked plots.
+
+標籤：Veterans
+
+
+---
 ### Jetski exclusion zones may be expanded to more Adelaide beaches
 
 *2026-12-20 01:29｜Malcolm Sutton*
@@ -48,11 +78,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Aussies buoyed by more Carey brilliance after Neser's early strike
+### Live: Carey, Starc leave field with injuries as Australia's woes deepen
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Alex Carey once again shows his worth to the Australian team with New Zealand looking to build a big lead on day four in Adelaide. Follow live.
+Alex Carey takes another sharp catch behind the stumps but leaves the field moments later, having hurt his finger on day four of the second Test in Adelaide. Follow live.
 
 標籤：Cricket、Sport
 
@@ -128,7 +158,7 @@ In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold
 
 
 ---
-### Eleven-year-old boy hailed a hero after saving dad's life
+### An 11yo boy's quick thinking saved his dad's life
 
 *2026-12-19 22:56｜Ava Timms*
 
@@ -215,33 +245,3 @@ They chose to live in the building instead of turning it into a museum.
 While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.
 
 標籤：Retail Industry、Small Businesses、Community and Society、Shopping
-
-
----
-### Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'
-
-*2026-12-19 21:06｜Claudia Williams*
-
-The three-week closure of Brisbane's Story Bridge has been labelled "short-sighted" by a local business owner, while others have raised concerns about having to pay tolls.
-
-標籤：Urban Development and Planning、Local Government
-
-
----
-### Parenting, poverty, boredom behind kids roaming the streets at night
-
-*2026-12-19 21:04｜Victoria Ellis*
-
-When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.
-
-標籤：Young People、Rural and Remote Communities、Indigenous Australians
-
-
----
-### Paramedic told to 'dump' patient at Launceston hospital
-
-*2026-12-19 20:59*
-
-A paramedic has detailed the "traumatic experience" of being told to "dump" a patient in the Launceston General Hospital's emergency department and "run" without a full handover.
-
-標籤：Health、Public Health

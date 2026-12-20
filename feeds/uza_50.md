@@ -120,9 +120,9 @@
 
 我国领导人在“二十国集团”（G20）峰会上的讲话，被视为我国经济改革的合理延续，是旨在将国际经济合作推向新阶段的重要政治法律倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Ffc6d3555b29d37bf453b8a27018555f5_low.jpg&q=75" alt="乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F18%2F14%2F59%2FBNqD2G0iuryWaDBusXPR5rttvawHWtRM_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话"></div>
 
-乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话
 
 
 ---
@@ -388,9 +388,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F02%2F8c01456ef3da5e6f7bd56431c1ffd365_low.jpg&q=75" alt="将扩大欧洲和中亚国家在保障性别平等方面的工作"></div>
-
-将扩大欧洲和中亚国家在保障性别平等方面的工作
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75" alt="每周摘要"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -412,9 +410,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2F8a94222bb713c4ac598790a3450de79f_low.jpg&q=75" alt="国际足联不会对被暂停的大型投资项目进行独立审查"></div>
-
-国际足联不会对被暂停的大型投资项目进行独立审查
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75" alt="美国和日本计划建造世界上最深的海底矿井"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -530,9 +526,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F11%2F30%2F8e175257b9d8738b47612881d665c569_low.jpg&q=75" alt="第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军"></div>
-
-第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75" alt="在乌兹别克斯坦，绿地减少了不到 8%"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---

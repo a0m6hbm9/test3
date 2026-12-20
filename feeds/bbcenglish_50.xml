@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T01:15:27+00:00</updated>
+  <updated>2026-12-20T02:00:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,16 @@
     <published>2026-12-20T00:49:44+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
+    <updated>2026-12-19T10:21:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".</summary>
+    <published>2026-12-19T10:21:20+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Jack Lowden would have made a tremendous Bond, says Slow Horses author</title>
     <updated>2026-12-20T01:06:55+00:00</updated>
@@ -151,24 +161,14 @@
     <published>2026-12-20T01:15:27+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
-    <updated>2026-12-19T10:21:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Serbia seeks international help to investigate factory explosion</title>
+    <updated>2026-12-20T02:00:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".</summary>
-    <published>2026-12-19T10:21:20+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
-    <updated>2026-12-19T12:37:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
-    <published>2026-12-19T12:37:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</summary>
+    <published>2026-12-20T02:00:53+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss]]></id>

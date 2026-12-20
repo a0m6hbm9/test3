@@ -1,3 +1,55 @@
+### 紐約布魯克林區自來水管破裂　路面塌陷現天坑 - 國際
+
+*2026-12-20 10:25｜華視新聞網*
+
+紐約布魯克林區自來水管破裂 路面塌陷現天坑
+
+美國紐約市布魯克林區1條擁有百年歷史的51公分自來水主幹管，當地時間18日清晨破裂，導致一處路口出現寬4.5到6公尺的天坑。
+
+從空拍畫面中可以看到，第4大道與第49街路口，路面大面積塌陷，現場有好幾輛消防車和救護車，以及數十名消防人員在現場待命。紐約市環保局指出，自來水主幹管破裂後，相關單位已緊急切斷附近地區的水電與瓦斯供應。消防局從周圍的4棟建築物中撤離30位民眾，其中1棟經確認已偏離中心位置。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+川普：調查中國是否介選尋獲敏感文件 專案小組續運作至明年
+
+黑海商船遭無人機攻擊 羅馬尼亞總統：俄混合戰一環
+
+北海道暴風雪來襲 東京20日可能降下冬季初雪
+
+以色列反政治抗議升溫！ 示威者公路縱火 當局水車驅趕
+
+尼坦雅胡號召抗議新政府 特拉維夫衝突29警傷
+
+北韓官媒：金正恩發表重要談話 聚焦2027施政方向
+
+日本通過新版安保3文書 美國務院：推進共同安全強化同盟
+
+梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義
+
+孟加拉前總理支持者封路 與警爆衝突致6死
+
+印度大象脫逃攻擊3人致死 3天後遭麻醉制伏
+
+中泰寮拍板新路橋 泛亞鐵路東南亞整合恐加深對中依賴
+
+紐時：塞爾維亞炸藥廠爆炸 疑俄軍情局主使
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113869.jpg"></div>
+
+「2027台南好Young」開唱！ 八三夭.許富凱炸場
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113867.jpg&q=75"></div>
+
+涉騎車撞孕婦！ 肇事男被質問怒瞪後掉頭離去
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113868.jpg&q=75"></div>
+
+高雄永安200米内一個月2死劫 女大生遭輾亡
+
+標籤：美國、紐約、天坑
+
+
+---
 ### 「2027台南好Young」開唱！　八三夭.許富凱炸場 - 生活
 
 *2026-12-20 09:40｜華視新聞網*
@@ -42,7 +94,7 @@
 
 根據了解，保安路為台17線濱海公路，大型車輛往來頻繁且車速偏快，一直是事故熱點，如今不到一個月內，接連發生兩起19歲女大生成輪下亡魂的事件，除了警方將進一步釐清肇責外，當地路口安全改善刻不容緩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F09%2F24%2Fbe%2F89%2F0924be8930d3aadc3f05199136e52885.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F09%2F24%2Fbe%2F89%2F0924be8930d3aadc3f05199136e52885.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609223081743.jpg&q=75"></div>
 
@@ -72,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610053086242.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113720.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113720.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113858.jpg&q=75"></div>
 
@@ -175,54 +227,6 @@ Curry帶傷打暴龍進帳19分 總得分登歷史第15名
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113858.jpg&q=75"></div>
 
 標籤：北海道、日本、東京、暴風雪、初雪
-
-
----
-### 以色列反政治抗議升溫！　示威者公路縱火　當局水車驅趕 - 國際
-
-*2026-12-20 08:55｜華視新聞網*
-
-以色列反政治抗議升溫！ 示威者公路縱火 當局水車驅趕
-
-以色列反對新政府的抗議者，19日在前總理納坦雅胡的呼籲下再度集體示威，封鎖特拉維夫的高速公路，並在路上燃起火堆。
-
-上千人擠在路上圍著火，時不時還有人丟樹枝木材進去。當局也出動水砲、騎警及閃光震撼彈驅趕抗議民眾。以色列警方發出聲明表示，抗議民眾投擲石塊、點燃煙火並在路上縱火，導致6名警察受傷。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-川普：調查中國是否介選尋獲敏感文件 專案小組續運作至明年
-
-日本通過新版安保3文書 美國務院：推進共同安全強化同盟
-
-推翻敵人支持的新政府！ 納坦雅胡號召右翼抗議
-
-塞爾維亞炸藥工廠大爆炸 紐時：美情報指俄軍情局主使
-
-古巴總統：不願與美交戰 侵略者將面臨人間煉獄
-
-黑海商船遭無人機攻擊 羅馬尼亞總統：俄混合戰一環
-
-黑海3商船遭無人機攻擊 羅馬尼亞總統控俄羅斯幕後操縱
-
-印度大象脫逃攻擊3人致死 3天後遭麻醉制伏
-
-德車評試駕中國車落淚 嘆西方車業走向終結
-
-印度煤礦場爆炸增至50死 約8名礦工受困地下
-
-孟加拉前總理支持者封路 與警爆衝突致6死
-
-紐時：塞爾維亞炸藥廠爆炸 疑俄軍情局主使
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113853.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113854.jpg&q=75"></div>
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113855.jpg&q=75"></div>
-
-標籤：抗議、示威、縱火、以色列
 
 
 ---
@@ -663,54 +667,6 @@ Curry帶傷打暴龍進帳19分 總得分登歷史第15名
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113801.jpg&q=75"></div>
 
 標籤：高金素梅、開庭、起訴、違法、陳政宗
-
-
----
-### 印度大象脫逃攻擊3人致死　3天後遭麻醉制伏 - 國際
-
-*2026-12-20 08:50｜華視新聞網*
-
-印度大象脫逃攻擊3人致死 3天後遭麻醉制伏
-
-印度近日發生大象殺人事件！14日一頭原本被圈養的大象不明原因脫逃，隨後在街頭四處遊蕩。
-
-畫面中可以看到，大象就這麼大搖大擺地走在路上，還將車輛推下山坡，不僅造成多輛汽車損毀，更接連攻擊當地民眾，短短幾天就造成3人死亡，其中1名死者甚至還是象夫，當地森林部門人員獲報後趕到現場，最後在16日利用麻醉方式成功制伏大象，結束這場驚魂悲劇。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-黑海商船遭無人機攻擊 羅馬尼亞總統：俄混合戰一環
-
-孟加拉前總理支持者封路 與警爆衝突致6死
-
-印度煤礦場爆炸增至50死 約8名礦工受困地下
-
-川普：調查中國是否介選尋獲敏感文件 專案小組續運作至明年
-
-哥倫比亞無人機攻擊猖獗 黑幫運毒.掛砲彈作案
-
-推翻敵人支持的新政府！ 納坦雅胡號召右翼抗議
-
-日本通過新版安保3文書 美國務院：推進共同安全強化同盟
-
-黑海3商船遭無人機攻擊 羅馬尼亞總統控俄羅斯幕後操縱
-
-塞爾維亞炸藥工廠大爆炸 紐時：美情報指俄軍情局主使
-
-紐時：塞爾維亞炸藥廠爆炸 疑俄軍情局主使
-
-德車評試駕中國車落淚 嘆西方車業走向終結
-
-古巴總統：不願與美交戰 侵略者將面臨人間煉獄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113855.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113853.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113854.jpg&q=75"></div>
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-標籤：大象、殺人、印度、攻擊
 
 
 ---

@@ -216,7 +216,7 @@
 
 在科技公司任职近七年，被裁时却只获替代通知金，30多岁的软件工程师亨利（化名）对此感到不解。遭遇职场变故，往往让人震惊、焦虑和茫然。打工族接到通知信后，该如何判断补偿是否合理？替代通知金是否等同裁员补偿？裁员与解雇有何区别？本期《说法识法》结合匿名真实个案，请全国职工总会代表和律师解析相关法律和应对要点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6650dfbe77673112f9e018511770724365f57e875ce93527a873d0ed324b5707%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="（插图／陈锐勤）"></div><p align="center"><em>（插图／陈锐勤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204e13d68f4e31bfd6b99de8fbaa8194936ca3b06cfa6ab6eb80dc11a0cfd45a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="（插图／陈锐勤）"></div><p align="center"><em>（插图／陈锐勤）</em></p>
 
 2025年，亨利任职的公司进行重组，他接到岗位被裁撤的通知。突如其来的消息让他措手不及，除了烦恼如何找下一份工作、应付失业期间的开销，他也想弄清楚自己有哪些权益，以及公司提供的离职配套是否合理，不想仓促签字。
 

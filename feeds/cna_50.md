@@ -364,6 +364,98 @@
 
 
 ---
+### 當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
+
+*2026-12-20 10:09｜更新：2026-12-20 10:15｜張欣瑜*
+
+（中央社記者 張欣瑜 舊金山19日專電）富比世日前公布2027「30歲以下30位傑出人士」榜單，多位具有台灣背景的青年創業者入選；他們並未投入熱門的AI領域，而是將台灣人熟悉的QQ口感融入鬆餅粉，或是從母親的奶茶配方汲取靈感，開拓美國市場。
+
+今年富比世雜誌（Forbes）「30歲以下30位傑出人士」（30 Under 30）評選類別從原有20個整併為10個，入選名額由600名減半至300名，競爭更加激烈；入選者累計募資規模卻突破80億美元，較上一屆的38億美元增加逾1倍，創下歷年新高。
+
+其中，絕大部分資金流向AI新創企業，但仍有青年創業家在其他領域嶄露頭角。
+
+出生於台灣的劉泰恩（John Liu）入選富比世「食品與飲料」（Food & Drink）類別榜單。他畢業於史丹佛大學，曾參與TikTok Shop創建工作，以及生成式AI影片平台的開發。
+
+2025年4月，他辭去TikTok的工作，投入約6.5萬美元（約新台幣215萬元）個人積蓄，在舊金山創立食品品牌KiuKiu，名稱取自台灣人形容食物口感的QQ，並透過米製鬆餅預拌粉，將麻糬的Q彈口感融入美式鬆餅，並選用在台灣烘焙及研磨的黑芝麻等亞洲食材。
+
+同年11月，他接受美國創業雜誌Entrepreneur訪問時表示，創立食品品牌一直是他的夢想，觀察到美國超市鮮少販售具有QQ口感的米製食品，因此看見市場商機。
+
+根據富比世，主打亞洲風味的KiuKiu，產品已在喜互惠超市（Safeway）、全食超市（Whole Foods）等約300個零售據點販售，2026年營收可望達到120萬美元。
+
+另一名入選「食品與飲料」類別的台灣移民第二代Michele Chen，則從父母在美國經營的珍珠奶茶店找到靈感。大學時期曾是健力選手的她，希望兼顧健身需求與自己喜愛的亞洲飲品風味，於是以母親的奶茶配方為基礎，研發不同口味高蛋白粉。
+
+美國天然食品產業媒體New Hope Network於2024年7月報導，Michele Chen成長過程中，隨家人返台探望阿公、阿嬤時，也喜愛探索台北夜市的各種美食。
+
+疫情期間，她開始嘗試將母親的奶茶粉與無調味乳清蛋白混合。2023年，她在加州爾灣成立品牌Lunar Lifts Nutrition。根據品牌官網介紹，她歷經逾百種配方的反覆試驗，並與台灣珍珠奶茶產品製造商合作開發奶茶、抹茶及芋頭等風味的蛋白粉。
+
+富比世指出，Michele Chen未引進外部資金，便將品牌拓展至超過600個零售據點，包括全食超市（Whole Foods），品牌營運第2年營收預估突破350萬美元。
+
+在紐澤西州長大的Elina Wang，則在美妝產業闖出一片天，入選「零售」（Retail）類別榜單。
+
+她2025年接受美國亞裔女性媒體Jade Magazine訪問時表示，自己是台裔美國人，從小就懷有創業夢想。今年2月，她向「商業內幕」（Business Insider）指出，16歲便開始在母親經營的韓國美妝產品經銷公司工作，並從這段工作經驗中培養出對保養品產業的興趣。
+
+2019年，年僅21歲的她創立美妝保養品牌ESW Beauty，將自身對健康生活的理念融入產品開發，推出以果汁為靈感的面膜，之後逐步拓展產品線。
+
+富比世報導，她最初以2.5萬美元的銀行貸款創業，如今產品已進入連鎖藥局CVS、華爾格林（Walgreens）等大型連鎖零售通路，在北美約1萬9000個零售據點販售。
+
+她接受「商業內幕」訪問時透露，2025年公司營收達1140萬美元，2026年的營收目標是突破2000萬美元。（編輯：韋樞）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：富比世雜誌
+
+
+---
+### 遊園車管理指引出爐 納管25家業者車輛
+
+*2026-12-20 09:43｜余曉涵*
+
+（中央社記者 余曉涵 台北20日電）杉林溪遊園車今年3月墜谷釀死傷。觀光署表示，已訂定交通部觀光署觀光遊樂業遊園車自主管理指引，並發函給地方政府及業者參考辦理，納管25家業者的遊園車輛。
+
+今年3月南投縣杉林溪森林生態渡假園區1輛園區電動接駁車墜落邊坡，釀駕駛與乘客共1死7傷事故。
+
+交通部觀光署表示，已訂定「交通部觀光署觀光遊樂業遊園車自主管理指引」，發函給地方政府及業者參考辦理，目前業者均已參考指引制定相關安全管理規範，待後續法制作業完成後將對外公告，並由地方政府及觀光署實施管理與督導。
+
+觀光署說，預計明年下半年將訂定「觀光遊樂業遊園車管理注意事項」等規範，提供業者與縣市政府遊園車管理基本項目與原則參考，縣市政府再依各自需求進行增加或調整。
+
+觀光署表示，指引內容包含遊園車管理、駕駛管理及教育訓練、場域管理及保險等項目，由於遊園車非專屬於觀光遊樂業所有，各場域、各形式運具或遊具應有其主管機關，觀光署僅能就目前已取得觀光遊樂業執照且營業中的25家業者園區內遊園車進行管理。
+
+至於是否會有罰則，觀光署表示，由於相關研究案尚在執行中，後續是否會有罰則將審慎評估，並考量搭配其他方式輔導業者加強車輛與行駛動線等相關軟硬體之安全管理措施，例如遊園車的制動煞車提升與行駛中警示、路線標示與警示等安全提升事項、提高督導考核中遊園車相關項目評比比重等。（編輯：張銘坤）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：杉林溪森林生態渡假園區、交通部觀光署、南投縣
+
+
+---
 ### 中泰寮拍板新路橋 泛亞鐵路東南亞整合恐加深對中依賴
 
 *2026-12-20 09:29｜曾婷瑄*
@@ -478,7 +570,9 @@
 ---
 ### 法國民眾抗議生活成本高漲　耶誕前夕7萬人走上街頭
 
-*2026-12-20 09:00｜更新：2026-12-20 09:46｜屈享平*
+*2026-12-20 09:00｜更新：2026-12-20 09:55｜屈享平*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1024x682_wmkn_612558211598_0.jpg&q=75" alt="法國巴黎民眾19日上街抗議生活成本高漲。（美聯社）"></div><p align="center"><em>法國巴黎民眾19日上街抗議生活成本高漲。（美聯社）</em></p>
 
 （中央社巴黎19日綜合外電報導）法國各地民眾持續抗議生活成本高漲，耶誕前夕購物週末再度走上街頭。當局透過法院禁令阻止並驅離群眾，內政部數據顯示全國抗議人數約7萬3000人，並有數百人遭逮捕。
 
@@ -597,86 +691,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：北韓、金正恩、中央通信社
-
-
----
-### 2026台北馬拉松風雨無阻開跑 近8萬人報名創新高
-
-*2026-12-20 08:20｜更新：2026-12-20 08:40｜楊淑閔*
-
-（中央社記者 楊淑閔 台北20日電）全台唯一市區路線金標賽事「2026台北馬拉松」今天風雨無阻開跑，市長蔣萬安說，近8萬人報名及登記抽籤創新高。
-
-榮獲世界田徑總會（World Athletics,WA）認證、全台唯一市區路線金標賽事的「2026台北馬拉松」，今天清晨在蔣萬安鳴槍下，於台北市市民廣場風雨無阻開跑，現場等待開跑的人潮不僅擠滿台北市市民廣場，並湧入市府大廳。
-
-台北市體育局說，今年賽事以「Small Steps, Big Changes. 每一步啟動改變」為主題，吸引近8萬人報名及登記抽籤。蔣萬安致詞時並說，創下歷年新高，共計2萬8000名國內外跑者參與，全馬9000名、半馬1萬9000名，還有半馬輪椅組11名選手，以及來自58國及地區共5309名國際跑者與會，所以也創下了新高。
-
-蔣萬安並說，今年第一次為3小時完成全馬賽事的跑者，特別準備了榮譽徽章，鼓勵大家突破自我、拼出好成績；同時感謝主辦單位、贊助企業及工作人員、志工。
-
-體育局補充，隨著近年跑者整體實力躍升，今年大會雖提高成績達標門檻，全馬組仍有2554人、半馬組804人取得免抽籤資格；加上過去兩年全馬3小時內完賽（SUB3）人數皆突破400人，反映出台灣長跑水準與金標賽事的競爭強度。
-
-體育局說，為肯定國內好手的優異表現，大會持續設置「金標百傑封神榜」，將2025年全馬組國內男、女前100名姓名登錄於電子秩序冊及台北田徑場暖身區榮耀牆，本屆更首度推出「金標百傑專屬號碼布」與「金標SUB 3專屬榮耀徽章」。
-
-此外，體育局說，今年也針對半馬組60歲以上跑者放寬達標門檻，加上視障陪跑員與輪椅跑者的熱情投入，讓不同年齡層與族群都能挑戰自我。（編輯：張銘坤）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台北市體育局、蔣萬安、台北馬拉松
-
-
----
-### 10縣市防大雨　吳德榮：入冬首波大陸冷氣團達標
-
-*2026-12-20 08:10｜更新：2026-12-20 08:29｜張雄風*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmky_41481705167245_202612150125000000.jpg&q=75" alt="氣象專家吳德榮表示，20日凌晨台北氣象站低溫降至攝氏13.7度，入冬首波大陸冷氣團達標。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）"></div><p align="center"><em>氣象專家吳德榮表示，20日凌晨台北氣象站低溫降至攝氏13.7度，入冬首波大陸冷氣團達標。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）</em></p>
-
-（中央社記者 張雄風 台北20日電）氣象署提醒今天台中以北、宜花等地區防大雨。氣象專家吳德榮表示，今晨台北氣象站低溫降至攝氏13.7度，入冬首波大陸冷氣團達標，明天清晨苗栗以北部分縣市的平地最低氣溫將下探至8度左右。
-
-中央氣象署今天發布大雨特報，今天上午北部地區、台中山區、宜蘭及花蓮山區有局部大雨發生，注意瞬間大雨，山區留意坍方、落石及溪水暴漲。
-
-大雨地區為基隆市、台北市、新北市、桃園市、新竹市、新竹縣、苗栗縣、台中市山區、宜蘭縣、花蓮縣山區。
-
-中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，今晨中部以北明顯降雨，南台灣零星降雨；台北氣象站凌晨低溫13.7度，確定入冬首波大陸冷氣團達標。
-
-吳德榮指出，本島縣市的平地最低氣溫為新北市石門區11.1度、桃園市楊梅區11.4度，各地區平地最低氣溫約在11至15度。
-
-吳德榮表示，最新歐洲模式模擬顯示，今天白天起降雨漸緩，北部及東半部仍有局部雨，中南部雨後轉晴；大陸冷氣團南下，氣溫下降、愈晚愈冷。明天清晨苗栗以北部分縣市的平地最低氣溫將降至8度左右。
-
-吳德榮說，最新歐洲模式模擬顯示，明天白天起水氣減少，西半部晴朗穩定，北台灣氣溫仍偏低，中南部早晚偏冷，東半部偶有局部短暫雨。22日清晨大陸冷氣團及輻射冷卻加成，苗栗以北部分縣市的平地最低氣溫仍在10度以下。
-
-吳德榮提到，最新模式模擬顯示，22日白天起至24日冷空氣漸減弱，氣溫逐日漸升。25日鋒面通過，天氣轉變、氣溫下降。26日至28日另一波勢力更強大的冷空氣南下，氣溫遽降，有再創低溫的機會；不過模式末期的模擬不確定性較大，需再觀察。（編輯：張銘坤）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：歐洲模式、中央氣象署、輻射冷卻、吳德榮、鋒面、台北氣象站、大雨特報、大陸冷氣團
 
 
 ---
