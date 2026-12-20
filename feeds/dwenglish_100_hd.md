@@ -22,7 +22,7 @@ The US vice president was heckled while speaking to young conservatives at a Tur
 
 *2026-12-20 10:16*
 
-This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.
+This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.
 
 標籤：News
 
@@ -62,7 +62,7 @@ Authorities have little hope of finding survivors at the Chinakuri coal mine in 
 
 *2026-12-20 03:30*
 
-Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.
+Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot.
 
 標籤：News
 

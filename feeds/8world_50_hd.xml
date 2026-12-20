@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-20T20:31:56+08:00</updated>
+  <updated>2026-12-20T22:03:36+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.8world.com.ico</icon>
   <subtitle>8world 新傳媒中文新聞 自動轉載 ─ 授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾</subtitle>
   <entry>
+    <id>https://www.8world.com/world/more-than-150000-protesters-at-hezbollah-rally-in-beirut-3375691</id>
+    <title>黎巴嫩逾15万名真主党支持者示威 抗议当局推动解除武装</title>
+    <updated>2026-12-20T22:03:36+08:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_220333.png%3Fitok%3DDXrNWzgn&q=75"/>
+</p>
+<p>黎巴嫩首都贝鲁特举行大规模示威集会。（图：路透社）
+</p>
+<p>黎巴嫩首都贝鲁特举行大规模示威集会，超过15万名真主党（Hezbollah）支持者聚集在市中心政府总部附近，抗议黎巴嫩当局推动解除真主党武装的行动。
+</p>
+<p>《法新社》报道，一名安全部门消息人士透露，在现场通过大型屏幕播放真主党领导人卡西姆（Naim Qassem）的讲话期间，贝鲁特市中心多个广场聚集了至少15万人，人数可能多达20万，周边街道也挤满了示威者。
+</p>
+<p>报道指出，真主党安排巴士接载来自黎巴嫩全国各地的支持者前往贝鲁特参加集会。
+</p>]]></content>
+    <link href="https://www.8world.com/world/more-than-150000-protesters-at-hezbollah-rally-in-beirut-3375691"/>
+    <summary>黎巴嫩首都贝鲁特举行大规模示威集会，超过15万名真主党（Hezbollah）支持者聚集在市中心政府总部附近，抗议黎巴嫩当局推动解除真主党武装的行动。《法新社》报道，一名安全部门消息人士透露，在现场通过大型屏幕播放真主党领导人卡西姆（Naim Qassem）的讲话期间，贝鲁特市中心多个广场聚集了至少15万人，人数可能多达20万，周边街道也挤满了示威者。报道指出，真主党安排巴士接载来自黎巴嫩全国各地的支持者前往贝鲁特参加集会。</summary>
+    <category term="示威集会"/>
+    <category term="真主党"/>
+    <category term="Hezbollah"/>
+    <category term="protesters"/>
+    <category term="贝鲁特"/>
+    <published>2026-12-20T22:03:36+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.8world.com/singapore/senior-minister-amk-mp-lee-hsien-loong-library-first-monthsary-3375536</id>
     <title>宏茂桥新图书馆“满月” 李显龙资政发文祝贺</title>
-    <updated>2026-12-20T18:34:22+08:00</updated>
+    <updated>2026-12-20T10:34:22+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -46,7 +72,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/malaysia-says-banking-system-secure-3375676</id>
     <title>马国部长：银行系统安全处可控状态 至今无网络攻击导致存款被盗事件</title>
-    <updated>2026-12-20T20:31:56+08:00</updated>
+    <updated>2026-12-20T12:31:56+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -80,7 +106,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-police-3375671</id>
     <title>泰警甲米外海无人岛寻获122名移民 来自孟加拉和缅甸</title>
-    <updated>2026-12-20T20:25:58+08:00</updated>
+    <updated>2026-12-20T12:25:58+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -120,7 +146,7 @@
   <entry>
     <id>https://www.8world.com/world/supporters-of-former-bangladesh-pm-hasina-clash-with-security-forces-3375666</id>
     <title>孟加拉爆发要求哈西娜回国示威 与安全部队爆发冲突八人死亡</title>
-    <updated>2026-12-20T20:08:15+08:00</updated>
+    <updated>2026-12-20T12:08:15+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -158,7 +184,7 @@
   <entry>
     <id>https://www.8world.com/singapore/minlaw-on-moneymax-cybersecurity-incident-3375526</id>
     <title>银丰金融网安事故 律政部：密切关注事态发展</title>
-    <updated>2026-12-20T18:15:21+08:00</updated>
+    <updated>2026-12-20T10:15:21+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -408,7 +434,7 @@
   <entry>
     <id>https://www.8world.com/world/reporter-mobile-phone-snatched-during-livestreaming-3375546</id>
     <title>巴西女记者直播手机突被抢 窃贼逃跑意外拍下自己样貌</title>
-    <updated>2026-12-20T10:44:54+00:00</updated>
+    <updated>2026-12-20T14:20:24.852389+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -421,7 +447,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_reporter_mobile_phone_snatched_during_livestreaming.jpg%3Fitok%3DMmIxElHD&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F8World%2520-%2520Hero%2520Image.jpg%3Fitok%3D8niyeTXy&q=75"/>
 </p>
 <p>巴西一名女记者在街头进行新闻直播时，手机突然被一名骑摩托车的男子抢走。（图：Reddit/@Wellthatsucks）
 </p>
@@ -840,39 +866,6 @@
     <link href="https://www.8world.com/singapore/shawn-huang-on-cyberattacks-3375361"/>
     <summary>随着人工智能技术迅速发展，全球金融机构加强网络安全防御能力的步伐恐怕难以跟上。财政部兼人力部高级政务次长黄伟中认为，未来几个月可能会发生更多更复杂的网络攻击，甚至可能出现更大规模的服务中断。黄伟中在Facebook发文说，一些全球规模最大的金融机构，目前已面对加强网络安全防御能力的巨大压力。他举例说，汇丰银行已重新调配科技资源，加强网络安全，渣打银行早前也暂时停止多个市场的网上银行服务。欧洲央行则透露，近半数接受评估的银行在达到数码韧性要求方面进展不足。银行系统更新速度恐跟不上人工智能发展黄伟中担忧，人工智能的发展速度，同银行提升网络安全防御能力的速度之间，差距越来越大。他指出，许多银行仍在使用几十年前的科技基础设施。尽管修补系统漏洞已是必做的措施，但这并不能解决系统架构本身存在的弱点。而且提升银行系统可能需要几年的时间，但人工智能技术在短短几个月，甚至几个星期内就有新进展。他表示，金融生态系统高度互联，一家金融机构或多家机构共用的科技服务供应商一旦出现安全漏洞，就可能引发连锁反应，波及其他金融机构。黄伟中预计，未来几个月可能会出现更复杂的网络攻击事件，银行也可能进一步收紧交易安全措施，并面对更大压力，加大对科技的投资。提出五项建议 加强金融系统韧性为了应对网络安全威胁，黄伟中提出五项建议，包括加快部署利用人工智能技术的网络安全防御系统、隔离存在安全隐患的老旧科技基础设施并加快更换这些设施。他也建议为关键金融服务建立可靠的备用系统、对整个金融系统展开网络安全压力测试，以及加强国内外金融机构之间的实时网络威胁情报共享。他强调，金融机构必须转变思维，从力求预防网络攻击，转向确保金融系统遭网络攻击后仍能继续运作。黄伟中指出，信任、安全和可靠性是新加坡作为全球金融中心的立足之本，我国必须持续投入资源，提前做好应对威胁的准备。他说：“最大的弱点，或许不在于对手的攻击手段有多高明，而在于我们的应对速度。”</summary>
     <published>2026-12-20T13:19:04+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/singapore/ikea-data-breach-3375316</id>
-    <title>宜家第三方供应商遭入侵 部分本地顾客个人资料外泄</title>
-    <updated>2026-12-20T11:16:30.742024+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。
-</p>
-<p>新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。
-</p>
-<p>宜家表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2Fistock-458591757.jpg%3Fitok%3DgbFWEiA3&q=75"/>
-</p>
-<p align="center"><em>宜家。（图：iStock）</em>
-</p>
-<p>再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。 据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。 新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。 外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。 宜家答复《8视界新闻网》询问时表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。 不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。
-</p>
-<p>宜家已向有关当局通报事件，目前正在检讨Yotpo提供的服务，并采取额外的安全措施。 宜家也表示，公司重视顾客个人资料的保护，并对事件造成的不便表示歉意。
-</p>
-<p>个人资料保护委员会受询时表示，已经获悉宜家海外服务供应商的数据泄露书简，并与其取得联系。
-</p>
-<p>网络安全局也表示已经知晓此事，并向宜家提供了补救建议。
-</p>]]></content>
-    <link href="https://www.8world.com/singapore/ikea-data-breach-3375316"/>
-    <summary>再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。宜家答复《8视界新闻网》询问时表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。宜家已向有关当局通报事件，目前正在检讨Yotpo提供的服务，并采取额外的安全措施。宜家也表示，公司重视顾客个人资料的保护，并对事件造成的不便表示歉意。个人资料保护委员会受询时表示，已经获悉宜家海外服务供应商的数据泄露书简，并与其取得联系。网络安全局也表示已经知晓此事，并向宜家提供了补救建议。</summary>
-    <category term="宜家"/>
-    <published>2026-12-20T11:54:55+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/southeast-asia/onn-hafiz-visits-larkin-sentral-3375491</id>
@@ -1634,46 +1627,6 @@
     <published>2026-12-20T15:32:21+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/world/japan-braces-for-heavy-snow-in-kanto-koshin-and-shizuoka-3375386</id>
-    <title>日本关东甲信地区及静冈县料迎降雪</title>
-    <updated>2026-12-20T11:16:30.742024+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：受低气压系统影响，关东甲信地区和静冈县预计20日下午至21日早上降雪，山区将有大雪。
-</p>
-<p>甲信地区降雪量可能达30厘米，东京都23区可能达5厘米；若气温低于预期，可能出现警报级大雪。
-</p>
-<p>气象厅提醒防范积雪和路面结冰造成交通受阻；日本政府已设情报联络室，国土交通省呼吁避免非必要外出。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"/>
-</p>
-<p>关东甲信地区预计迎来降雪。（图：彭博社）
-</p>
-<p>受日本本州以南的低气压系统影响，包括东京都在内的关东甲信地区，以及静冈县，预计从今天（20日）午后到明天（21日）早上迎来降雪。
-</p>
-<p>《日本放送协会NHK》报道，气象厅的预报显示，关东地区和静冈县的山区将出现大雪。包括东京都23区在内的关东南部平原地区也可能出现积雪。
-</p>
-<p>当局预计，甲信地区的降雪量可能高达30厘米。关东北部山区可能达到25厘米；北部及南部低洼地区的降雪量则可能多达10厘米；东京都23区可能达到5厘米。
-</p>
-<p>气象厅警告，如果气温低于预期，可能会触发警报级别的大雪天气。
-</p>
-<p>气象厅呼吁民众警惕积雪或路面结冰造成的交通受阻情况，同时留意电线和树木积雪的情况。
-</p>
-<p>《共同网》报道，日本政府为防备降雪，已在首相官邸的危机管理中心设置了情报联络室。
-</p>
-<p>国土交通省呼吁可能积雪地区的民众避免非必要不紧急的外出，不得不开车出行时采取安装雪地胎或防滑链等措施。
-</p>]]></content>
-    <link href="https://www.8world.com/world/japan-braces-for-heavy-snow-in-kanto-koshin-and-shizuoka-3375386"/>
-    <summary>受日本本州以南的低气压系统影响，包括东京都在内的关东甲信地区，以及静冈县，预计从今天（20日）午后到明天（21日）早上迎来降雪。《日本放送协会NHK》报道，气象厅的预报显示，关东地区和静冈县的山区将出现大雪。包括东京都23区在内的关东南部平原地区也可能出现积雪。当局预计，甲信地区的降雪量可能高达30厘米。关东北部山区可能达到25厘米；北部及南部低洼地区的降雪量则可能多达10厘米；东京都23区可能达到5厘米。气象厅警告，如果气温低于预期，可能会触发警报级别的大雪天气。气象厅呼吁民众警惕积雪或路面结冰造成的交通受阻情况，同时留意电线和树木积雪的情况。《共同网》报道，日本政府为防备降雪，已在首相官邸的危机管理中心设置了情报联络室。国土交通省呼吁可能积雪地区的民众避免非必要不紧急的外出，不得不开车出行时采取安装雪地胎或防滑链等措施。</summary>
-    <category term="日本"/>
-    <category term="降雪"/>
-    <published>2026-12-20T14:06:32+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.8world.com/greater-china/macau-marks-27th-anniversary-of-return-to-china-3375521</id>
     <title>澳门庆祝回归27周年 特区政府金莲花广场举行升旗仪式</title>
     <updated>2026-12-20T11:16:30.742024+00:00</updated>
@@ -2194,5 +2147,38 @@
     <category term="付费"/>
     <category term="廉价航空"/>
     <published>2026-12-18T14:10:28+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.8world.com/finance/us-stock-market-3374346</id>
+    <title>华尔街股市连续三个交易日上扬 三股指涨幅逾1%</title>
+    <updated>2026-12-20T08:45:40.815043+00:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：华尔街三大股指连续第三个交易日上扬，涨幅均逾1%。
+</p>
+<p>道指涨1.23%，标普500指数升1.46%，纳指涨1.92%。
+</p>
+<p>美光科技警告晶片需求或受出口管制、中国需求疲弱等影响，股价跌6.2%，拖累半导体类股涨幅。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"/>
+</p>
+<p align="center"><em>美国华尔街。（图：iStock）</em>
+</p>
+<p>美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
+</p>
+<p>道琼斯工商指数涨601点或1.23%，报将近4万9575点；标准与普尔500指数升高105点或1.46%，报大约7301点。反映科技股走势的纳斯达克指数也涨468点或1.92%，闭市报2万4888点。
+</p>
+<p>美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
+</p>
+<p>这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+</p>]]></content>
+    <link href="https://www.8world.com/finance/us-stock-market-3374346"/>
+    <summary>美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。尽管如此，三大股指的涨幅仍超过1%。道琼斯工商指数涨601点或1.23%，报将近4万9575点；标准与普尔500指数升高105点或1.46%，报大约7301点。反映科技股走势的纳斯达克指数也涨468点或1.92%，闭市报2万4888点。美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。</summary>
+    <category term="华尔街股市"/>
+    <published>2026-12-19T06:39:22+08:00</published>
   </entry>
 </feed>

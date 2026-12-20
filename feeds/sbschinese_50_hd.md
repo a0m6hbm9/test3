@@ -10,7 +10,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 10 hrs ago, 2:05 pm
+Updated 11 hrs ago, 2:05 pm
 
 Presented by Aaron Wan
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 11 hrs ago, 12:58 pm
+Updated 12 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 
@@ -476,7 +476,7 @@ Two pretty women laughing while walking down the beach with a watermelon slices 
 
 Published 18 December 2026 6:00 pm
 
-Updated 1 day ago, 12:20 pm
+Updated 2 days ago, 12:20 pm
 
 《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
 

@@ -20,19 +20,19 @@
 
 蒙央行货币政策委员会将根据通胀走势、供给侧因素、预算政策以及经济前景和形势的变化，适时采取下一步政策措施。
 
+英泰斯国际事务所年度专属客户会议圆满举行
+
+双方签署以天然气解决乌兰巴托市供热能源问题项目协议
+
 
 ---
 ### 苏赫巴托尔省：将把温都尔汗机场升级为国际机场
 
 *2026-12-17 09:42｜Munkhtuul Banzragch*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
+
 蒙通社巴彦乌尔特12月16日电, 蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
-
-苏赫巴托尔省：将把温都尔汗机场升级为国际机场
-
-蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
 
 在阿拉伯经济发展科威特基金会提供的无偿援助资金支持下，蒙古国肯特省温都尔汗机场国际化扩建项目正在实施。该项目计划将现有机场升级为符合4C级标准的机场，并建设配套旅客服务综合设施。
 
@@ -42,13 +42,17 @@
 
 该项目咨询服务合同将持续至2027年8月6日，合同金额为8万科威特第纳尔，按照签约时的汇率折合约9.3亿图格里克。
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### 英泰斯国际事务所年度专属客户会议圆满举行
 
 *2026-12-18 13:28｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F7rn10MbTT3cy0zlVTrdql53qdpQQL4WuXdZo7zHbQ.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
 
@@ -78,6 +82,8 @@
 
 此次活动最后，中国路桥工程有限责任公司蒙古代表处荣获“英泰斯国际事务所年度最佳客户奖”，以表彰其在过去一年与公司建立的良好合作关系。
 
+双方签署以天然气解决乌兰巴托市供热能源问题项目协议
+
 
 ---
 ### 蒙方代表介绍蒙古国过境运输面临的困难及解决方案
@@ -86,7 +92,7 @@
 
 蒙通社乌兰巴托12月20日电，由联合国秘书长于2026年9月24日任命的“内陆发展中国家过境运输自由”高级别专家组首次会议于本月17日至18日在美国纽约举行。 会议探讨了与内陆发展中国家过境运输自由...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FnWjdlQCw8cZqkpxS1yQNgScreenshot%2B2026-12-18%2B112249.png&q=75"></div>
 
 蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
@@ -97,6 +103,8 @@
 专家组成员瓦·恩赫包勒德出席本次会议，就提升内陆发展中国家的运输和贸易竞争力、拓展进入国际市场的渠道等关键问题提出了相关意见，并将过境运输自由、运输走廊可及性以及区域互联互通等重要问题纳入专家组通过的文件。
 
 在内陆发展中国家集团的各位大使与高级别专家组举行的磋商会议上，临时代办巴·恩赫策策格介绍了蒙古国过境运输面临的主要困难、挑战及解决方案，并通报了蒙古国目前在这一领域开展的相关倡议。
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
 
 
 ---
@@ -116,13 +124,25 @@
 
 同期，根据初步统计，流通中的现金总额达到1.3万亿图格里克，同比增长5.2%，增加624亿图格里克；环比下降0.3%，减少36亿图格里克。
 
+英泰斯国际事务所年度专属客户会议圆满举行
+
+双方签署以天然气解决乌兰巴托市供热能源问题项目协议
+
 
 ---
 ### 英泰斯事务所年度专属客户会议圆满举行
 
 *2026-12-18 10:39｜Ariuka Ariunbold*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FF0ggdLPZ9Uo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FDxy7_GOVQfc%2Fmqdefault.jpg&q=75"></div>
+
+蒙古国科学院中国研究中心成立暨《习近平谈治国理政》第三卷首发式举行
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6aed8f6a467f0.jpeg&q=75"></div>
+
+芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ace08bee0ac3.jpeg&q=75"></div><p align="center"><em>全球女性议员大会圆满结束</em></p>
 
 
 ---
@@ -130,7 +150,7 @@
 
 *2026-12-18 09:42｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FKJyBHbTeZGisSLEyf2xIUntpfxc_6b22868b22dfb32b15f75df3_x974.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 乌兰巴托市首次将天然气燃料引入工业领域，并签署了建设供热能源设施的“天然气燃料供应及燃气能源供应设施”项目协议。
 
@@ -146,13 +166,15 @@
 
 此外，项目投入运营后预计可创造最多50个长期就业岗位，建设施工期间将创造100多个季节性就业岗位。项目总投资额初步估算为2,079亿图格里克，其中70%由私营部门承担，30%由首都市政府承担。此外，双方还将签订长期协议，以确保天然气价格保持稳定。查干达瓦天然气设施将在运营10年后无偿移交给首都市政府，成为首都市政府所有的资产。
 
+英泰斯国际事务所年度专属客户会议圆满举行
+
 
 ---
 ### 蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
 
 *2026-12-18 08:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F94uOk051oJzPXFOwyJzDrgemtel.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPBfJtTM6IqQX3cMxagdm71.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国国家创伤与骨科中心领导人和专家代表近日赴中国天津市，到访天津医院和天津彭瑞利医院，并与两家医院签署了国际医疗服务合作备忘录。
 
@@ -167,6 +189,10 @@
 在此背景下，将成立一个联合工作组，分阶段开展相关工作，按照国际标准发展针对 65 岁及以上髋部骨折患者的医疗服务，并建立一个专科诊疗中心。
 
 此次合作对于蒙古国创伤与骨科医学领域引进国际先进经验、提升医生及医疗专业人员的专业技能、提高医疗服务质量和普及性，以及改善患者安全和治疗效果具有重要意义。
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
 
 
 ---
@@ -192,13 +218,17 @@
 
 双方表示，将以推动实际合作成果为目标，进一步深化和扩大双边贸易合作。
 
+英泰斯国际事务所年度专属客户会议圆满举行
+
+双方签署以天然气解决乌兰巴托市供热能源问题项目协议
+
 
 ---
 ### 双方就推进额金河水电站项目交换意见
 
 *2026-12-18 03:23｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FnWjdlQCw8cZqkpxS1yQNgScreenshot%2B2026-12-18%2B112249.png&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国与俄罗斯政府官员于12月17日就推进位于蒙古国布尔干省呼塔格-温都尔县境内的额金河水电站项目进行了讨论。
 
@@ -210,23 +240,29 @@
 
 值此蒙俄建交105周年之际，双方表示，将进一步巩固两国传统友好关系取得的成果，以新的内涵丰富互利合作，持续深化全面战略伙伴关系，并表达了为此开展密切合作的共同意愿。
 
+英泰斯国际事务所年度专属客户会议圆满举行
+
+双方签署以天然气解决乌兰巴托市供热能源问题项目协议
+
 
 ---
 ### 蒙俄签署合作文件
 
 *2026-12-18 02:47｜Myagmardulam S*
 
-蒙通社乌兰巴托12月18日电，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。 期间，蒙俄政府间委员会蒙方主席扎·恩赫巴亚尔与俄方主席阿·科兹洛夫共同签署了蒙俄政府间经...
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPBfJtTM6IqQX3cMxagdm71.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
-
-，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
+蒙通社乌兰巴托12月18日电 ，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
 
 期间，蒙俄政府间委员会蒙方主席扎·恩赫巴亚尔与俄方主席阿·科兹洛夫共同签署了蒙俄政府间经贸科技合作委员会第28次会议议定书及其他部门间合作文件。
 
 会议期间，双方总结了2025年12月在乌兰巴托举行的蒙俄政府间委员会第27次会议议定书的落实情况，并就进一步拓展两国经贸、银行与金融、能源、交通运输、农业、环境保护、地区间合作及人文领域合作，以及加快落实蒙古国与欧亚经济联盟之间临时贸易协定等问题进行了讨论。双方表示，今后将在增加双边贸易额并便利两国之间的支付结算等方面继续加强合作。
 
 双方决定继续推动两国科学院及专家组在贝加尔湖和色楞格河保护，以及评估额根河水电站项目环境影响等方面的合作。双方商定，将于2027年上半年组织色楞格河流域问题的联合工作组会议。
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
 
 
 ---
@@ -236,7 +272,7 @@
 
 蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FOqpMryEov88zONFbNlBDO%D0%BD%D3%A9%D0%BC%D1%80%D3%A9%D0%B3.png&q=75"></div>
 
 诺姆勒格自然保护区发现约600只马鹿等野生动物
 
@@ -246,13 +282,17 @@
 
 诺姆勒格自然保护区管理局呼吁公众，不要为了拍摄野生动物的照片或视频而驾驶车辆或使用机械设备惊扰野生动物，以免给它们造成不必要的干扰和威胁。
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
 
 ---
 ### 蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
 
 *2026-12-17 08:27｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ，值此蒙古国电力系统与俄罗斯联邦电力系统并网运行50周年之际，俄罗斯联邦能源部长谢·叶·齐维廖夫率代表团正在访问蒙古国。
 
@@ -268,13 +308,13 @@
 
 2026年10月15日，蒙古国“第三热电站”国有股份公司与俄罗斯“Inter RAO Export”公司签署了基本设计编制合同。双方强调，下一步需要进一步加快合同实施进度，并共同推动解决项目所需资金问题。
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
 
 *2026-12-17 08:09｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ， 国际货币基金组织（IMF）于2026年10月8日发布的蒙古国工作组访问声明指出，鉴于通胀压力依然较大，蒙央行有必要进一步收紧货币政策。
 
@@ -288,23 +328,33 @@
 
 因此，IMF认为，在当前高通胀压力和扩张性预算政策的背景下，蒙央行必要进一步收紧货币政策。IMF还强调，加强蒙央行的运作独立性，并尽快批准《中央银行法》修正案，是对于建立一个独立、负责和高效的中央银行体系至关重要。
 
+第一副总理兼经济与发展部长会见日本驻蒙大使率团
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6434b052e3681.jpeg&q=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
+
 
 ---
 ### 东方省：致力于扩大交通物流领域区域合作
 
 *2026-12-17 07:59｜Myagmardulam S*
 
-蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
-据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
+蒙通社乌兰巴托12月17日电 ， 据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
 会议期间，东方省政府行政办公室区域及地方投资、政策规划司司长纳·格日勒策策格以“蒙古国东部地区及东方省交通物流发展与潜力”为题发表了演讲。她介绍了蒙古国东部地区的发展方向、交通物流领域的现状及未来发展机遇，并向国际代表就今后机遇做了介绍。
 
 “大图们倡议”旨在扩大东北亚地区的区域合作，推动经贸、交通及物流等领域交流与合作。
 
 本次会议有来自蒙古国、中国、韩国和俄罗斯的代表出席。此外，蒙古国东方、苏赫巴特尔和色楞格等省代表也出席会议。与会者就扩大区域合作、促进贸易发展以及加快交通物流领域发展等问题深入交换了意见。
+
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
 
 
 ---
@@ -322,25 +372,9 @@
 
 此外，政府将按照《税法》的规定，允许纳税人将税款缴纳期限最长延长至24个月。对于税务欠款金额较大的企业，政府将通过制定灵活的分期偿还计划，帮助其维持正常经营活动。部长还表示，2027年年初起实施的《税法》修正案将不再设有冻结银行账户的相关规定，而是引入一项新规定，即在企业账户收到的资金流入中，保留30%的资金在账户内。
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
----
-### 蒙古国迎来第100万名外国游客
-
-*2026-12-09 07:20｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
-
-蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
-
-文化体育旅游和青年部部长珠·阿勒达尔扎布赫兰率领旅游业界代表在“成吉思汗”国际机场隆重迎接了这位游客。在迎接仪式上，蒙古国政府向第100万名游客颁发了总理签署的纪念证书，并邀请他携家人于2027年再次访问蒙古国，观看蒙古国国庆那达慕节。此外，蒙古国民航公司MIAT向其一家提供往返机票，蒙古国旅游专业协会则赠送了免费旅游券。
-
-根据国家统计数据，截至本月8日，赴蒙古国旅游的外国游客主要来自以下国家：
-
-2025年，蒙古国接待外国游客超过84.7万人次。根据联合国世界旅游组织的评估，蒙古国在旅游业短期快速增长的前十个国家中排名第七。今后，蒙古国计划进一步提升旅游服务质量和标准，完善基础设施，发展四季旅游，给当地居民分配旅游业发展成果，同时吸引更多来自欧洲、北美和东南亚国家的游客。
-
-蒙古国政府将2023-2028年定为“做客蒙古国之年”，积极推广“Go Mongolia”国家品牌，提升口岸通关能力，实施签证便利化政策以及增加国际航班运力等措施，是有效促进了外国游客数量的增长。
-
-未来，蒙古国计划通过优惠旅游贷款政策，改善公路沿线旅游服务和公共卫生设施，同时增加飞往欧洲国家的航班数量以促进吸引游客的机遇。
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
 
 
 ---
@@ -348,17 +382,17 @@
 
 *2026-12-11 10:53｜Myagmardulam S*
 
-蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
-蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
-
-12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
+蒙通社乌兰巴托12月11日电， 12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
 蒙古国第11学校派出两支队伍参加该赛事的Invention Trail / 5S及Skyline Adventure等两个项目，与来自世界各地的优秀选手同场竞技，充分展现了速度、实力与创新思维。其中，该校8年级学生巴·奥云在Skyline Adventure项目中脱颖而出，勇夺了金牌，并在世界舞台上提升了蒙古国和学校的声誉。
 
 此外，参加本届赛事的其他学生也在国际舞台上积累了宝贵的比赛经验，拓展了全球视野，学习了先进知识与创新理念，为迎接下一次胜利迈出了坚实的一步。
+
+俄罗斯国立东方艺术博物馆收藏的270件蒙古精品艺术品入选图录
+
+蒙古学生在数学科目中取得全球最高分，荣获国际大奖
 
 
 ---
@@ -390,6 +424,12 @@
 
 专家学者指出，蒙古国科学院中国研究中心的成立，不仅将成为推动两国科研机构、研究院所及学者扩大合作，开展联合研究和项目合作、促进学术交流的重要桥梁，也有望成为蒙古国中国问题研究学者交流学术成果、开展学术研讨的重要平台。
 
+蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
+
+俄罗斯国立东方艺术博物馆收藏的270件蒙古精品艺术品入选图录
+
+蒙古学生在数学科目中取得全球最高分，荣获国际大奖
+
 
 ---
 ### 俄罗斯国立东方艺术博物馆收藏的270件蒙古精品艺术品入选图录
@@ -406,6 +446,10 @@
 
 本次出版的著作由项目团队与俄罗斯国立东方艺术博物馆的研究人员共同编纂。在新书发布会上，项目负责人萨·楚伦院士介绍了项目未来的发展目标及合作情况。他表示，“我们计划在该项目框架下继续出版20卷系列著作。此次能够与俄罗斯国立东方艺术博物馆馆长亚历山大·谢多夫开展合作，我感到非常高兴。早在2023年，我们就在莫斯科进行了会面，并就合作事宜展开讨论。如今，当初的设想已经付诸实践，最终形成了这部实实在在的著作。感谢博物馆全体工作人员在短时间内高质量完成书稿的编纂工作。本书已在乌兰巴托以俄文、蒙文和英文三种语言出版。”
 
+蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
+
+蒙古学生在数学科目中取得全球最高分，荣获国际大奖
+
 
 ---
 ### 《蒙古皮革艺术》邮票正式发行
@@ -421,6 +465,10 @@
 在此次邮票首发仪式上，“青铜鹿” 蒙古皮革艺术协会主席普·巴特扎布表示，“在现代社会，蒙古皮革艺术已经完全超越了日常实用范畴，逐渐发展成为一个将传统与现代艺术思维相结合的独立艺术创作领域。蒙古民族世世代代生活在游牧环境中，与牲畜的皮毛和皮革有着密切的联系。因此，用乳清、酸奶等天然物质腌制、鞣制和加工皮革的传统知识早已融入我们的文化之中。这可以说赋予了蒙古人一种与生俱来的皮革感知能力和制作技艺。因此，皮革艺术不仅仅是满足日常生活需求的物品，更一直是蒙古人的世界观、人与自然相处的哲学理念以及审美思维的体现。”
 
 此套邮票共印制1万张，每张售价为1000图格里克。首日封套装共印制350套，每套售价为3万图格里克。该邮票在法国印制，目前可在蒙古国首都和地方邮局购买。
+
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
+“传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
 
 
 ---
@@ -440,6 +488,8 @@
 
 活动期间，将组织“优良品种公驼”、“优良品种母驼”评选、“骆驼赛跑”比赛、驼球比赛、骆驼选美比赛、烈性骆驼驯服等特色赛事。
 
+“传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
+
 
 ---
 ### “中国味道”美食活动在乌兰巴托举行
@@ -455,6 +505,10 @@
 中国驻蒙古国大使馆参赞、乌兰巴托中国文化中心主任李峙在致辞中表示，中国烹饪技艺源远流长，植根于中华文明深厚的文化底蕴。中国饮食文化讲究顺应自然规律和时令变化，注重五味调和、保持食材本味以及精准掌握烹饪火候。同时，也强调人与自然和谐共生，以及人们通过饮食表达敬意、共享美食、增进彼此情谊。
 
 据了解，12月1日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会在中国福建省厦门市举行。会议审议并通过了中国申报的“中餐：中国人民烹饪与享用食物的相关知识和实践”，将其列入联合国教科文组织人类非物质文化遗产代表作名录。
+
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
+“传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
 
 
 ---
@@ -476,19 +530,17 @@
 
 目前，他同时代表蒙古国家篮球队和NBA发展联盟（G League）的奥西奥拉魔术队参赛，继续身披55号球衣。
 
+蒙古国队在世界记忆锦标赛中斩获66枚奖牌
+
 
 ---
 ### 蒙古国家男子篮球队世界排名上升六位
 
 *2026-12-15 04:25｜Munkhtuul Banzragch*
 
-蒙通社乌兰巴托12月15日电，国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
-蒙古国家男子篮球队世界排名上升六位 | 蒙通社
-
-国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
+蒙通社乌兰巴托12月15日电， 国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
 
 为争取获得2029年男篮亚洲杯预选赛的参赛资格，蒙古国男子国家篮球队上个月在主场进行了三场比赛，并全部战胜对手。受此影响，根据FIBA最新公布的世界排名，蒙古国男子国家篮球队上升了六个名次。
 
@@ -500,21 +552,27 @@
 
 截至目前，FIBA尚未正式公布本届赛事的具体举办日期及赛程安排。
 
+蒙古球手特别款球衣以720万图格里克拍卖成交
+
+蒙古国队在世界记忆锦标赛中斩获66枚奖牌
+
 
 ---
 ### 蒙古人当选亚洲举重联合会执委会委员
 
 *2026-12-15 03:51｜lkhavgadulam*
 
-蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
-在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
+蒙通社乌兰巴托12月15日电， 在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
 
 在执委会委员选举投票中，共有来自43个国家的代表参加，其中39名代表投票支持鲁··奥德格日勒，获得最高票数；1名代表投了反对票，另有3张选票被认定为无效票。在此之前，鲁·奥德格日勒曾连续四年担任亚洲举重联合会技术委员会委员，同时也是国际举重联合会创新委员会委员。
 
 亚洲举重联合会执委会由来自蒙古国、日本、土库曼斯坦、中国台湾、印度尼西亚、朝鲜、东帝汶、伊朗、约旦、叙利亚和黎巴嫩的11个国家和地区代表组成。此外，卡塔尔籍人士穆罕默德·优素福·阿尔马纳将在未来四年担任亚洲举重联合会主席，沙特阿拉伯代表穆罕默德·艾哈迈德·阿尔哈比将担任秘书长。2026年至2030年期间，该联合会将设一名第一副主席和六名副主席，共同开展相关工作。
+
+蒙古球手特别款球衣以720万图格里克拍卖成交
+
+蒙古国队在世界记忆锦标赛中斩获66枚奖牌
 
 
 ---
@@ -522,7 +580,7 @@
 
 *2026-10-06 10:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac45f9c36428.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac45f9c36428.jpeg&q=75"></div><p align="center"><em>在“十亿棵树”全国行动框架下秋季植树活动持续开展</em></p>
 
 蒙通社乌兰巴托 1 0 月6 日电， 在由蒙古国总统发起的“十亿棵树”全国行动框架下，秋季植树活动正在全国范围内持续开展。
 
@@ -538,13 +596,25 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fa33e63d92c3848d4ba1589093bfd1474.png&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a9167161cc1d.jpeg&q=75"></div>
+
+雷加强：蒙古国荒漠化不仅影响自身生态环境，也对东北亚地区产生影响
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a912d010051a.jpeg&q=75"></div>
+
+段伟利：科技与区域合作是推动蒙古国荒漠化治理的关键
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a90f6ac08bff.jpeg&q=75"></div>
+
+刘卫东：干旱区不是“废弃地”，应通过国际合作实现可持续利用
+
 
 ---
 ### 雷加强：蒙古国荒漠化不仅影响自身生态环境，也对东北亚地区产生影响
 
 *2026-08-28 18:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a9167161cc1d.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a9167161cc1d.jpeg&q=75"></div><p align="center"><em>雷加强：蒙古国荒漠化不仅影响自身生态环境，也对东北亚地区产生影响</em></p>
 
 蒙通社乌兰巴托 8 月 28 日电， COP17 在乌兰巴托市召开期间中国科学院新疆生态与地理研究所研究员雷加强教授接受了本报记者的采访。
 
@@ -582,13 +652,19 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5b4f6e4e60b8bbb2d01fe4c4f319260c.png&q=75"></div>
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### 段伟利：科技与区域合作是推动蒙古国荒漠化治理的关键
 
 *2026-08-28 14:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a912d010051a.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a912d010051a.jpeg&q=75"></div><p align="center"><em>段伟利：科技与区域合作是推动蒙古国荒漠化治理的关键</em></p>
 
 蒙通社乌兰巴托 8 月 28 日电， 在联合国防治荒漠化公约第 17 届缔约方大会（ COP17 ）在乌兰巴托举行期间，本报记者在大会中国馆采访了中国科学院新疆生态与地理研究所副所长专家段伟利先生。
 
@@ -622,6 +698,12 @@
 
 他强调，中蒙两国在荒漠化治理方面具有较大的合作空间，通过加强科技交流、人才培养和治理经验共享，可以进一步推动蒙古国荒漠化防治工作，为区域可持续发展作出贡献。
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### 保护自然，就是守护我们的未来
@@ -641,6 +723,8 @@
 保护自然，就是守护我们的未来。只要我们能够珍惜并保护好自然的原始风貌和宝贵资源，其带来的福祉就能够留给我们的子孙后代。
 
 乌布苏湖盆地国家特别保护区管理局旅游与周边缓冲区事务负责人额·扎布赞苏荣
+
+每年均有100多个蒙古家庭和约150名外国游客来我们家做客
 
 
 ---
@@ -684,13 +768,13 @@
 
 蒙古国国防部“Soyombo”编辑部记者、上尉特·伊德尔
 
+每年均有100多个蒙古家庭和约150名外国游客来我们家做客
+
 
 ---
 ### 达·乌勒吉额尔登：骑摩托车旅行，每天的道路都是新的，每一次旅程都不一样
 
 *2026-11-30 10:55｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 
@@ -714,13 +798,25 @@
 
 在高海拔山区旅行，让我们真正感受到了人体所承受的巨大压力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a7ac657e6522.jpeg&q=75"></div>
+
+策·桑达格奥其尔：游牧传统不仅是蒙古国在COP17上展示的“民族特色”，更是蒙古国能够向世界提出的现实解决方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a631912aee47.jpeg&q=75"></div>
+
+达·阿润图雅: 蒙古国将从草原向世界提出解决方案，开启全球新的讨论
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a4ef43c44a06.jpeg&q=75"></div>
+
+李在明：期待此次访问成为共同开启韩蒙关系“新黄金时代”的一步
+
 
 ---
 ### 刘卫东：干旱区不是“废弃地”，应通过国际合作实现可持续利用
 
 *2026-08-28 10:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a90f6ac08bff.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a90f6ac08bff.jpeg&q=75"></div><p align="center"><em>刘卫东：干旱区不是“废弃地”，应通过国际合作实现可持续利用</em></p>
 
 蒙通社乌兰巴托 8 月 28 日电， 在 COP17 在乌兰巴托市进行期间本社记者在会场设立的中国馆采访了中国科学院 “ 一带一路 ” 国际科学组织联盟秘书长刘卫东先生。
 
@@ -758,13 +854,19 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fae03add2aafbbc77dcece0bfd76d92b2.png&q=75"></div>
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### COP 17 时装秀
 
 *2026-08-27 16:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F962a230ea4cf954cccef7c8420486dcb.png&q=75"></div>
 
@@ -792,25 +894,33 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe3dd38fd8dca2441185b92bd58903433.png&q=75"></div>
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### “Agro Expo 2025”展展示农业先进技术
 
 *2025-04-07 17:33*
 
-“Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75"></div><p align="center"><em>“Agro Expo 2025”展展示农业先进技术</em></p>
 
-“Agro Expo 2025”展展示农业先进技术
+蒙通社乌兰巴托4月7日电， “ Agro Expo 2025 ” 国际农业展览于本月 4-6 日在 “ Buyant Ukhaa ”体育馆 举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67f39ba82d730.jpeg&q=75"></div>
+该展会由 “ 蒙古博览会 ” 公司主办并得到食品农牧业与轻工业部的支持。期间展示了农牧业的先进技术和设备以及种苗、草、花卉种子等产品和服务。此外，该行业科学家和农牧业专家提供有关行业增速和发展趋势相关信息。
 
-公司主办并得到食品农牧业与轻工业部的支持。期间展示了农牧业的先进技术和设备以及种苗、草、花卉种子等产品和服务。此外，该行业科学家和农牧业专家提供有关行业增速和发展趋势相关信息。
-
-上述展会旨在寻求新机会、扩大跨行间合作和增进合作交流。食品农牧业和轻工业部代理国务秘书
-
-。虽然蒙古国未生产农业设备，是个进口国，但利用现代设备并引进新技术是至关重要。我们决定向经销商公司提供优惠贷款。在此范围下，将进行技术改造。
+上述展会旨在寻求新机会、扩大跨行间合作和增进合作交流。食品农牧业和轻工业部代理国务秘书 策·包勒尔楚伦 说， “ 在由总统发起的 ‘ 食品革命 ’ 全国行动 和政府宣布的 ‘ 第四开垦行动 ’ 框架内举办 “ Agro Expo 2025 ”展会 。虽然蒙古国未生产农业设备，是个进口国，但利用现代设备并引进新技术是至关重要。我们决定向经销商公司提供优惠贷款。在此范围下，将进行技术改造。 ”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7c78cb9b7eae21e08817ebfddcd46e13.png&q=75"></div>
+
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
 
 
 ---
@@ -818,7 +928,7 @@
 
 *2025-03-31 14:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67ea3b89ddc11.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F67ea3b89ddc11.jpeg&q=75"></div><p align="center"><em>达尔汗乌拉：第四开垦行动启动</em></p>
 
 蒙通社乌兰巴托 3 月31 日电， 由蒙古国政府发起的“ 第四开垦 行动”全国农业生产者大会于 3 月 28 日在达尔汗乌拉省举行。蒙古国总理鲁·奥云额尔登在达尔汗乌拉省进行视察时，出席全国农业生产者大会并宣布正式启动第四开垦行动。
 
@@ -846,6 +956,10 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F7564ae889d00f775ec80cd03fdea671e.png&q=75"></div>
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+
 
 ---
 ### 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
@@ -853,6 +967,8 @@
 *2025-03-10 17:08*
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源，对中央地区尤其对乌兰巴托市能源系统做出较大贡献。
+
+巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源 | 蒙通社
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
@@ -870,13 +986,19 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2f8260e39b4455bc4f1edbd1f8a64d0a.png&q=75"></div>
 
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
+
 
 ---
 ### 蒙古国政府与欧安诺矿业公司签署历史性投资协议
 
 *2025-01-17 16:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F678a1b85be84b.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F678a1b85be84b.jpeg&q=75"></div><p align="center"><em>蒙古国政府与欧安诺矿业公司签署历史性投资协议</em></p>
 
 蒙通社乌兰巴托 1 月 17 日电， 据政府新闻办消息，蒙古国政府与欧安诺矿业公司今天签署了《铀矿项目合作投资协议》。 在签字仪式上，蒙法双方签字人员包括：蒙古国政府办公厅主任尼·乌其日勒、财政部长巴·扎布赫兰、工业与矿产资源部长查·图旺、“额尔登斯蒙古”公司总经理萨·纳仁朝格图以及法国欧洲和外交部长主管外贸和海外侨民事务的部长级代表洛朗·圣·马丁、欧安诺集团首席执行官尼古拉斯· 梅斯、欧安诺矿业公司首席执行官扎维·圣·马尔唐·提、蒙法合资“ Badrakh Energy ”公司总经理马克·米勒尔德等。
 
@@ -898,13 +1020,17 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffc7d651a744bba20064f8c7c599ba875.png&q=75"></div>
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+
 
 ---
 ### 鲁·奥云额尔登：蒙古国2025年预算是实施区域发展改革的首个预算
 
 *2024-10-28 13:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F671f1a782efdc.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F671f1a782efdc.png&q=75"></div><p align="center"><em>鲁·奥云额尔登：蒙古国2025年预算是实施区域发展改革的首个预算</em></p>
 
 蒙通社乌兰巴托10月28日电， 蒙古国政府宣布 2024 年为 “ 促进 区域发展之年 ” ，并将区域发展政策纳入政府实施的纲领。 10 月 26 日，为确定乌兰巴托、西部、杭盖、北部、中部、戈壁和东部等七个地区的发展政策，组织召开了“全国区域发展大会”。
 
@@ -916,6 +1042,10 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fef1e44f24e36118b2e8e8535525fc5ad.png&q=75"></div>
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+
 
 ---
 ### 蒙古国正加大跨境口岸铁路建设工程
@@ -924,7 +1054,9 @@
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75"></div>
+蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6501438e7affc.jpeg&q=75"></div><p align="center"><em>蒙古国正加大跨境口岸铁路建设工程</em></p>
 
 策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
 
@@ -933,6 +1065,12 @@
 在此背景下，交通运输发展部、外交部、中国驻蒙古国大使馆以及铁路承包商代表就
 
 珠恩嘎达布其口岸铁路建设工程进程及其所面临的问题进行商讨。
+
+蒙古国国家创伤与骨科中心将与中国天津市医院开展合作
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+诺姆勒格自然保护区发现约600只马鹿等野生动物
 
 
 ---
@@ -953,6 +1091,8 @@
 本月3日至4日，成功将“传统擀毡技艺”列入联合国教科文组织名录的八个国家共同举办了联合展览。蒙古国以“传统擀毡技艺与社区可持续发展”为主题，与擀毡技艺传承人及相关学者、研究人员共同展示了联合展览。
 
 随着“传统擀毡技艺”成功被列入该名录，蒙古国列入联合国教科文组织《人类非物质文化遗产代表作名录》和《急需保护的非物质文化遗产名录》的遗产总数增至19项。
+
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
 
 ---
@@ -978,6 +1118,8 @@
 
 由于诺彦乌拉遗址位于永久冻土区域，墓葬中的纺织品、毛皮制品、丝绸等有机质文物得以相对完好地保存下来。
 
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
 
 ---
 ### “兽医传统民间疗法”被列入联合国教科文组织非物质文化遗产名录
@@ -995,6 +1137,8 @@
 他表示，蒙古国将与相关传承人、群体、社区及利益相关方密切合作，有效落实保护和传承这一文化遗产的政策与措施，确保这一传统知识得以延续。
 
 随着“兽医传统民间疗法”成功列入名录，蒙古国被列入联合国教科文组织非物质文化遗产代表作名录及急需保护的非物质文化遗产名录的项目总数达到18项。
+
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
 
 ---
@@ -1020,6 +1164,8 @@
 
 Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
 
 ---
 ### “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
@@ -1040,6 +1186,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 该舞团在2025年世界锦标赛两个组别中分别夺冠，获得两枚金牌和两座冠军奖杯。在本届世界拉丁编排舞锦标赛中，蒙古国共有三支舞团斩获金牌和铜牌。其中，Moon Dance和Royal Dance俱乐部在各自参赛组别中均夺得金牌，Ori Dance俱乐部则获得铜牌。
 
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
 
 ---
 ### 乌布苏省狩猎区盘羊数量增至1960只
@@ -1048,7 +1196,9 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div>
+乌布苏省狩猎区盘羊数量增至1960只 | 蒙通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
 
 近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
 
@@ -1065,6 +1215,14 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F6fef26fcf055dce1a0532a32e8aeb1da.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcd7f998ef9a4683ffcffcfdf8eb5c913.png&q=45"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75"></div>
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff27a7c17e.jpeg&q=75"></div><p align="center"><em>游牧大节举办</em></p>
 
 
 ---
@@ -1090,13 +1248,19 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F02dfb187ca338c4f111435841120e5d9.png&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff27a7c17e.jpeg&q=75"></div><p align="center"><em>游牧大节举办</em></p>
+
 
 ---
 ### 游牧大节举办
 
 *2026-08-27 16:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff27a7c17e.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff27a7c17e.jpeg&q=75"></div><p align="center"><em>游牧大节举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff88e0fbf48a663d6db302bcc4fc860d4.png&q=75"></div>
 
@@ -1126,13 +1290,17 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1463b1740d73c200ad004c8c2fdfed50.png&q=75"></div>
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
+蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+
 
 ---
 ### COP17
 
 *2026-08-17 19:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82f73a4b239.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82f73a4b239.jpeg&q=75"></div><p align="center"><em>COP17</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ff8a16d007fdb2e61e9e38347ada226a3.png&q=75"></div>
 
@@ -1183,3 +1351,51 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd2c691600bdf28f1d181c72988eadb8f.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F375b48c9240a3b2fce52680b4d768825.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75"></div>
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
+
+
+---
+### 来自各国的牧民在蒙古国欢聚一堂
+
+*2026-08-17 19:26*
+
+来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75"></div><p align="center"><em>来自各国的牧民在蒙古国欢聚一堂</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffa1baedc4f4a690f75edd108d595b3cc.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F80fb885019b2d839c09bc4eb3064f982.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1f66ad2cf2b7e720aaba7776137f8c23.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F0f2fbc795b070d088805e4291cff603a.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcb6a6d1479aa4380227ad4071b89ff1b.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F33967a89774aaf4b49a116ab72138b6b.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffc4aab6f3c0afa7fbfc1663e748b68a3.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe8302f72ca7a666895fd42ab96f1f736.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcef969e1616e9591ab6dbb26ee807f43.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F3283594701b734dc39e5b99dd1438551.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffd472a3e12b646a158c89e7270ab49a2.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75"></div>
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>

@@ -1,3 +1,13 @@
+### Perry bats her way to greatest Australian run-scorer with unbeaten century
+
+*2026-12-20 14:03*
+
+Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.
+
+標籤：Cricket、Sport、Onedayseries
+
+
+---
 ### Hezbollah supporters in stage biggest anti-government protests in Beirut
 
 *2026-12-20 12:52*
@@ -235,13 +245,3 @@ Jetskis and electric hydrofoils have been restricted over summer to within 200 m
 A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.
 
 標籤：Police
-
-
----
-### Aussie Molly Picklum wins back-to-back surfing world titles
-
-*2026-12-20 01:04*
-
-Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
-
-標籤：Surfing、Sport

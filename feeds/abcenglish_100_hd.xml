@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T12:52:08+00:00</updated>
+  <updated>2026-12-20T14:03:01+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130</id>
+    <title>Perry bats her way to greatest Australian run-scorer with unbeaten century</title>
+    <updated>2026-12-20T14:03:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130"/>
+    <summary>Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <category term="Onedayseries"/>
+    <published>2026-12-20T14:03:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090</id>
     <title>Hezbollah supporters in stage biggest anti-government protests in Beirut</title>
@@ -341,17 +354,5 @@
     <summary>A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.</summary>
     <category term="Police"/>
     <published>2026-12-20T01:22:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122</id>
-    <title>Aussie Molly Picklum wins back-to-back surfing world titles</title>
-    <updated>2026-12-20T01:04:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122"/>
-    <summary>Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.</summary>
-    <category term="Surfing"/>
-    <category term="Sport"/>
-    <published>2026-12-20T01:04:41+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-20T20:28:00+08:00</updated>
+  <updated>2026-12-20T21:50:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,29 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm</id>
+    <title>Iran to shut government on Tuesday to conserve fuel</title>
+    <updated>2026-12-20T21:50:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>Iran to shut government on Tuesday to conserve fuel
+</p>
+<p>2026-12-20 HKT 21:50
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882241_1_20261220215038.jpg&q=75"/>
+</p>
+<p>Nearly all of Iran's power plants and heating systems rely on gas. File photo: Reuters
+</p>
+<p>Iran declared a one-day government shutdown set for Tuesday to conserve fuel, state media reported, as the country grapples with gas shortages. "By the decision of the cabinet, and in order to conserve energy, all government offices and state-run centres across the country will be closed on Tuesday," state TV reported, adding that some banks will remain open and school and university classes will be held online. Iran, possessing some of the world's largest gas reserves, has been grappling with energy shortages in recent years – particularly in winter, when millions of Iranians increase their consumption for heating. Similar shutdowns have been declared in previous winters when the weather is freezing cold, especially in the north and west. Nearly all of the country's power plants and heating systems rely on gas. However, the gas crisis has deepened since the start of the Middle East war in late February, which saw strikes on Iran's energy infrastructure, including gas facilities. In recent weeks, the government had already declared two public holidays to conserve energy. Schools and universities are now closed for the rest of term, which ends in March, with instruction being delivered online. Authorities frequently urge Iran's over 85 million citizens to turn down their heating and opt for warm clothing instead. In recent years, Iran has also been forced to ration electricity due to a lack of sufficient gas and fuel to run its power plants.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882241-20261220.htm"/>
+    <summary>Iran declared a one-day government shutdown set for Tuesday to conserve fuel, state media reported, as the country grapp...</summary>
+    <published>2026-12-20T21:50:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882237-20261220.htm</id>
     <title>Evening News on TV32 - Dec 20</title>
-    <updated>2026-12-20T20:28:00+08:00</updated>
+    <updated>2026-12-20T12:28:00+00:00</updated>
     <content type="html"><![CDATA[<p><font my="my"><b>Top stories for Sunday, Dec 20, 2026</b>&l...
 </p>
 <p><a href="#top"> <span></span> </a> added by RTHK
@@ -1089,25 +1109,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882022-20261218.htm"/>
     <summary>A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption...</summary>
     <published>2026-12-18T13:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882006-20261218.htm</id>
-    <title>Action stations as MTR on track for Hung Shui Kiu</title>
-    <updated>2026-12-20T12:01:40.943821+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>Action stations as MTR on track for Hung Shui Kiu
-</p>
-<p>2026-12-18 HKT 12:31
-</p>
-<p>The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
-</p>
-<p>Edited by Tony Sabine
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882006-20261218.htm"/>
-    <summary>The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tue...</summary>
-    <published>2026-12-18T12:31:00+08:00</published>
   </entry>
 </feed>

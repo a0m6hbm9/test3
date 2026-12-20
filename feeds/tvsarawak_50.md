@@ -126,87 +126,29 @@
 
 
 ---
-### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
+### 佳节毒检4人呈阳性 陆交局加强长巴筛检
 
-*2026-12-19 13:45｜TVS*
+*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
 
-LAWAS, 19 Dis: Fasa kedua pembinaan surau Kampung Ladang Baru, Lawas yang melibatkan kerja-kerja pembangunan tanah dan penyediaan infrastruktur asas dijangka mengambil masa sehingga Januari tahun depan untuk disiapkan.
+（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata projek berkenaan merupakan sebahagian daripada usaha menyediakan kemudahan lebih selesa dan lengkap bagi memenuhi keperluan masyarakat setempat.
+国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
 
-Menurut beliau, apabila siap kelak, surau itu mampu menampung kira-kira 400 jemaah pada satu-satu masa, selain beberapa kemudahan sokongan lain.
+砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
 
-“Pelaksanaannya akan dibuat secara berperingkat mengikut keperluan. Kawasan ini juga agak luas, iaitu lebih daripada satu ekar dan kita turut mencadangkan pembinaan sebuah dewan bagi kemudahan masyarakat setempat,” katanya ketika ditemui pada Lawatan Ke Tapak Projek Surau Kampung Ladang Baru di sini, hari ini.
+他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
 
-Beliau berkata, fasa kedua projek itu sepatutnya disiapkan pada Ogos lalu, namun berdepan masalah teknikal dan masa tambahan diberikan bagi memastikan projek berkenaan dapat diselesaikan dalam tempoh ditetapkan.
+“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
 
-Katanya, pembangunan fasa ketiga pula akan melibatkan pembinaan bilik pejabat dan kemudahan tambahan bersesuaian dengan keperluan pengurusan serta operasi surau berkenaan dan dijangka bermula awal tahun depan.
+除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
 
-Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan infrastruktur asas dan merupakan projek di bawah Program Tranformasi Luar Bandar (RTP).
+他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
 
+因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
 
----
-### Edu Health dedah belia Mukah kepada peluang kerjaya sektor kesihatan
-
-*2026-12-19 13:34｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MUKAH-HANIFAHHAJARTAIB-PENDIDIKAN.jpg&q=75"></div>
-
-MUKAH, 19 Dis: Program Edu Health Pendidikan Kesihatan Komuniti @ Mukah memberi pendedahan kepada masyarakat setempat, khususnya golongan muda, mengenai peluang melanjutkan pengajian ke institusi pendidikan tinggi serta prospek kerjaya dalam sektor kesihatan.
-
-Timbalan Menteri Kesihatan merangkap Ahli Parlimen Mukah, Dato Hanifah Hajar Taib, berkata program itu menyediakan ruang kepada masyarakat mendapatkan maklumat secara langsung mengenai pelbagai program pengajian yang ditawarkan institusi pendidikan tinggi.
-
-“Antara institusi pengajian tinggi yang mengambil bahagian ialah Universiti Malaya (UM), Universiti Kebangsaan Malaysia (UKM), Universiti Sains Malaysia (USM), Universiti Malaysia Sarawak (UNIMAS), Universiti Teknologi MARA (UiTM) dan Politeknik.
-
-“Menerusi pameran pendidikan yang disediakan, pengunjung berpeluang mendapatkan maklumat secara langsung mengenai institusi berkenaan, termasuk program pengajian yang ditawarkan sebagai panduan untuk merancang hala tuju pendidikan masing-masing,” katanya.
-
-Program anjuran Universiti Putra Malaysia (UPM) dengan sokongan Hanifah itu berlangsung selama dua hari bermula semalam di Dataran Pehin Setiaraja, di sini.
-
-Hanifah berkata, program berkenaan turut menampilkan sesi perkongsian pengalaman dan pengetahuan oleh individu berlatarbelakangkan bidang kesihatan bagi memberi gambaran lebih jelas mengenai prospek kerjaya dalam sektor berkenaan.
-
-Beliau turut menekankan kepentingan memberi pendedahan awal kepada golongan muda di Mukah supaya mereka dapat mengenal pasti pilihan pengajian serta merancang hala tuju pendidikan dan kerjaya masing-masing.
-
-“Saya berharap program ini memberi manfaat secara langsung kepada masyarakat, khususnya dalam meningkatkan kesedaran mengenai kepentingan pendidikan dan peluang melanjutkan pengajian ke peringkat lebih tinggi,” katanya.
-
-
----
-### N.Sembilan lulus Belanjawan 2027 berimbang RM700 juta
-
-*2026-12-19 13:28｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-NEGERISEMBILAN-BERNAMA-ISMAILLASIM-01.jpg&q=75"></div>
-
-SEREMBAN, 19 Dis: Dewan Undangan (DUN) Negeri Sembilan hari ini meluluskan Belanjawan Negeri 2027 yang berimbang berjumlah RM700 juta meliputi perbelanjaan pembangunan sebanyak RM169 juta.
-
-Rang Undang-Undang Perbekalan 2027 diluluskan itu terdiri daripada hasil cukai RM238.79 juta, hasil bukan cukai RM387.79 juta dan terimaan bukan hasil RM73.42 juta.
-
-Menteri Besar Datuk Ismail Lasim berkata belanjawan bertemakan “Makmur Bersama, Maju Sejahtera” menumpukan pada sembilan teras meliputi 103 inisiatif diyakini mampu memastikan kebajikan dan kesejahteraan rakyat di negeri ini, melibatkan peruntukan RM152.33 juta.
-
-“Setakat semalam (18 Dis), jumlah kutipan hasil kerajaan negeri telah mencapai RM747.81 juta. Peningkatan kutipan hasil negeri bukan didorong oleh hasil cukai.
-
-“Sebaliknya, 93.7 peratus daripada keseluruhan peningkatan disumbangkan oleh sumber hasil bukan cukai dan terimaan bukan hasil,” katanya ketika sesi penggulunggan Rang Undang-Undang Perbekalan (2027) pada persidangan Dewan Undangan Negeri (DUN) Negeri Sembilan di sini hari ini.
-
-Ismail berkata pertumbuhan hasil tidak ditampung menerusi kenaikan kadar cukai ke atas peniaga kecil atau isi rumah berpendapatan rendah tetapi melalui kecekapan perniagaan, pengoptimuman aset negeri dan agihan pembiayaan persekutuan.
-
-Dalam pada itu, Ismail berkata kerajaan negeri kekal komited meneruskan aspirasi mencapai sasaran kutipan hasil sebanyak RM1.0 bilion menjelang 2030 sebagaimana digariskan dalam Pelan Pengurusan Kewangan MADANI 2025–2030.
-
-Beliau berkata usaha berkenaan dilaksanakan menerusi pengoptimuman sumber sedia ada, penerokaan sumber baharu serta peningkatan kecekapan pengurusan hasil.
-
-“Unjuran hasil negeri ditetap dan dirancang berasaskan trajektori iaitu RM820 juta bagi tahun 2028, RM926 juta (2029), RM1.0 bilion (2030) dibantu oleh anggaran kenaikan hasil daripada pelarasan cukai tahunan pada 2029.
-
-Ketika sesi perbahasan, Ketua Pembangkang J. Arul Kumar (PH-Nilai) mengemukakan beberapa cadangan penambahbaikan belanjawan supaya dapat diperluas lagi kepada rakyat, antaranya meningkatkan semula peruntukan penyelenggaraan pangsapuri swasta kos rendah dan sederhana kepada RM2 juta berbanding RM1 juta manakala peruntukan menaik taraf rumah pangsa kerajaan dikembalikan kepada RM3 juta.
-
-Selain itu, beliau berharap peruntukan Sistem Maklumat Rekod-Rekod Jalan Raya Malaysia (MARRIS) terus dibelanjakan secara berkesan bagi memastikan penyelenggaraan jalan negeri, jalan perbandaran dan jalan kampung dapat dilaksanakan mengikut keperluan.
-
-Menyentuh pengecualian kenaikan cukai taksiran selama lima tahun, beliau mencadangkan kerajaan negeri menyediakan bantuan kewangan mencukupi kepada pihak berkuasa tempatan (PBT) supaya projek pembangunan dan penyediaan kemudahan awam tidak terjejas.
-
-Dalam pada itu, Datuk Mustapha Nagoor (BN-Palong) menyarankan agar kerajaan negeri menubuhkan Dana Pembangunan FELDA Negeri Sembilan dengan peruntukan permulaan sekurang-kurangnya RM5 juta bagi membiayai pembangunan dan penambahbaikan komuniti di 49 rancangan FELDA di negeri ini.
-
-Mustapha turut membangkitkan isu bekalan air di kawasan FELDA dan meminta Syarikat Air Negeri Sembilan (SAINS) memperincikan pelaksanaan peruntukan RM11 juta bagi menangani masalah air tidak berhasil serta meminta penyelesaian bagi gangguan bekalan dan tekanan air rendah di Palong 9, 10, 11, 14, 15 dan 16, selain kawasan Serting Hilir, Raja Alias, Lui dan Pasoh.
-
-Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TVS
+此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
 
 
 ---
@@ -232,29 +174,59 @@ Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TV
 
 
 ---
-### 佳节毒检4人呈阳性 陆交局加强长巴筛检
+### Dua daripada tiga perkara rundingan PETROS-PETRONAS dimuktamadkan
 
-*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
+*2026-12-20 05:03｜Izzah Kamilah Yunus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-2.jpg.jpeg&q=75"></div>
 
-（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
+KUCHING, 20 Dis: Dua daripada tiga perkara utama dalam rundingan penyelesaian pertikaian antara Petroleum Sarawak Berhad (PETROS) dan Petroliam Nasional Berhad (PETRONAS) dimuktamadkan, manakala aspek komersial masih dalam peringkat rundingan.
 
-国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
+Timbalan Menteri Utiliti (Sarawak Energy Berhad dan PETROS), Datuk Ibrahim Baki berkata, dua perkara yang telah mencapai persetujuan itu melibatkan pengiktirafan terhadap undang-undang negeri Sarawak serta keperluan bekalan gas domestik bagi menyokong pembangunan industri di negeri ini.
 
-砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
+“Dua perkara telah diselesaikan dan ditandatangani. Paling penting ialah pengiktirafan terhadap undang-undang negeri Sarawak, khususnya Ordinan Pengagihan Gas (DGO).
 
-他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
+“Pada masa sama, kita juga telah mencapai persetujuan berhubung jumlah bekalan gas domestik yang diperlukan Sarawak untuk tujuan pembangunan khususnya bagi Kuching Low Carbon Hub yang memerlukan bekalan gas bagi menyokong kemasukan pelabur,” katanya.
 
-“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
+Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Program Agihan Christmas Gift N8 Satok anjuran SUPP Cawangan Satok dan Pusat Khidmat DUN N8 Satok, di sini, hari ini.
 
-除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
+Mengulas lanjut, Ibrahim menjelaskan bahawa berdasarkan persefahaman yang dicapai, Akta Pembangunan Petroleum 1974 (PDA) akan terus terpakai bagi aktiviti huluan, manakala aktiviti pertengahan dan pengagihan gas tertakluk kepada bidang kuasa Sarawak menerusi undang-undang negeri.
 
-他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
+Menurutnya, kedua-dua pihak perlu terus bekerjasama dan beroperasi secara saling melengkapi dengan mengambil kira kepentingan negeri serta negara bagi memastikan pembangunan sektor minyak dan gas dapat diteruskan.
 
-因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
+Bagaimanapun, beliau berkata aspek komersial masih memerlukan penelitian dan rundingan lanjut kerana membabitkan nilai kewangan serta terma perjanjian yang perlu dipersetujui kedua-dua pihak.
 
-此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
+“Dua perkara tersebut telah dimuktamadkan. Satu-satunya perkara yang masih belum selesai ialah aspek komersial, seperti yang telah disebut oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg kira-kira seminggu lalu.
+
+“Perkara ini perlu diselesaikan menjelang akhir tahun,” ujarnya.
+
+Beliau berkata, sekiranya persetujuan tidak dapat dicapai dalam tempoh ditetapkan, prosiding mahkamah boleh diteruskan atau kedua-dua pihak boleh memohon penangguhan singkat, tertakluk kepada persetujuan bersama.
+
+Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu dasar berkaitan pengagihan gas di Sarawak telah diselesaikan, manakala rundingan berhubung perkara komersial masih diteruskan.-TVS
+
+
+---
+### Hujan lebat, angin kencang cetus banjir dan gangguan trafik di Jakarta
+
+*2026-12-19 14:23｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-JAKARTA-AFP-HUJAN-TRAFIK.jpg&q=75"></div>
+
+JAKARTA, 19 Dis: Hujan lebat disertai angin kencang mencetuskan banjir di beberapa bahagian ibu negara Indonesia pada petang Sabtu, dengan kawasan komersial popular dinaiki air, mengganggu aliran trafik serta menumbangkan pokok.
+
+Badan Pengurusan Bencana Daerah (BPBD) Wilayah Jakarta melaporkan beberapa jalan raya dinaiki air termasuk di Kemang, daerah tumpuan warga kota menjamu selera dan berhibur popular di Jakarta Selatan, setakat 4 petang waktu tempatan.
+
+Dalam beberapa kemas kini menerusi akaun media sosial rasminya, agensi itu turut memaklumkan paras air meningkat di beberapa pintu air di seluruh ibu negara termasuk di Manggarai, Pesanggrahan dan Karet.
+
+Sementara itu, video dan gambar yang dikongsikan oleh akaun Instagram @jakarta_foodies dan @kabarjaksel menunjukkan kawasan sekitar Dataran Blok M, destinasi beli-belah popular di Jakarta Selatan, turut ditenggelami air.
+
+Media tempatan juga melaporkan gangguan trafik di sepanjang Jalan MH Thamrin berhampiran Bulatan Hotel Indonesia, lokasi Monumen Selamat Datang yang ikonik serta dikelilingi pusat beli-belah utama dan hotel mewah di tengah-tengah ibu negara.
+
+Sementara itu, sebatang pokok besar tumbang dan menghempap pondok pengawal keselamatan di pejabat Majlis Pertimbangan Presiden berhampiran Istana Presiden di Jakarta Pusat, mengakibatkan kerosakan struktur serta pintu pagar masuknya runtuh.
+
+Ketua BPBD Marulitua Sijabat berkata kejadian itu dilaporkan pada kira-kira 2.17 petang dan anggota kecemasan memulakan operasi pembersihan kira-kira 30 minit kemudian.
+
+“Pokok angsana itu tumbang akibat hujan lebat disertai angin kencang,” katanya dalam satu kenyataan seperti dipetik agensi berita negara Indonesia, Antara, sambil menambah penilaian terhadap kerosakan dan kemungkinan kecederaan atau kemalangan jiwa sedang dijalankan. – TVS
 
 
 ---
@@ -381,6 +353,30 @@ Persidangan ditangguhkan kepada suatu tarikh yang akan dimaklumkan kelak. – TV
 另一方面，赖文麒也勉励毕业生带着在幼儿园所学的知识、勇气与快乐，勇敢迎接小学生活。
 
 他希望孩子们无论未来面对任何挑战，都能保持好奇心，勇于学习，懂得尊重他人，成为有礼貌、有爱心的孩子。
+
+
+---
+### Pelantikan menteri penuh bidang kuasa Premier Sarawak
+
+*2026-12-20 05:12｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-1.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Timbalan Menteri Utiliti (Sarawak Energy Berhad dan PETROS), Datuk Ibrahim Baki menyerahkan kepada kebijaksanaan Premier Sarawak berhubung spekulasi pelantikan beliau sebagai menteri penuh termasuk cadangan mewujudkan sebuah kementerian khusus bagi mengendalikan hal ehwal tenaga.
+
+Beliau berkata, pelantikan anggota kabinet negeri, sama ada sebagai menteri penuh atau timbalan menteri merupakan hak dan bidang kuasa Premier Sarawak.
+
+“Saya tidak boleh memberi komen mengenai perkara itu kerana ia bukan dalam bidang kuasa saya. Pelantikan mana-mana anggota Kabinet, sama ada menteri penuh atau timbalan menteri, terletak di bawah bidang kuasa Premier.
+
+“Jadi, kita serahkan perkara itu kepada pertimbangan dan kebijaksanaan beliau. Sama ada ia berlaku atau tidak, kita akan tetap memberikan sumbangan,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Program Agihan Christmas Gift N8 Satok anjuran SUPP Cawangan Satok dan Pusat Khidmat DUN N8 Satok, di sini, hari ini.
+
+Menurut Ibrahim, Premier Sarawak mempunyai pertimbangan tersendiri dalam menentukan hala tuju pentadbiran negeri, termasuk penyusunan portfolio serta pelantikan anggota Kabinet.
+
+Katanya, kepimpinan Premier Sarawak turut memainkan peranan penting dalam mencorakkan pelbagai kemajuan negeri, termasuk peningkatan hasil, pembangunan sektor tenaga serta usaha mengekalkan keharmonian masyarakat berbilang kaum dan agama.
+
+“Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mempunyai pandangan jauh dan sangat inovatif,” ujarnya.-TVS
 
 
 ---

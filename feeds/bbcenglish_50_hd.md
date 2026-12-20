@@ -22,19 +22,11 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 
 ---
-### Serbia seeks international help to investigate factory explosion
+### William dragging tree with family among festive images as Christmas card released
 
-*2026-12-20 02:00*
+*2026-12-20 13:33*
 
-Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-
-
----
-### Strictly Come Dancing crowns its latest winner
-
-*2026-12-19 21:49*
-
-The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 
 
 ---
@@ -46,11 +38,11 @@ Kent Police appeals for witnesses and asks those who saw anything suspicious to 
 
 
 ---
-### The remarkable science of birdsong - and how it helped me through a painful year
+### Maldives says it has documents showing historic claim to Chagos Islands
 
-*2026-12-20 00:17*
+*2026-12-20 13:11*
 
-BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
+Its government releases documents dating back to the 16th Century it says support the historic claim.
 
 
 ---
@@ -59,6 +51,14 @@ BBC's Victoria Gill reflects on the science behind how birdsong can provide huma
 *2026-12-20 00:49*
 
 Can some young men be stopped from reoffending if they experience family life rather than prison life?
+
+
+---
+### Discovering birdsong's secret language during my painful year
+
+*2026-12-20 00:17*
+
+BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
 
 
 ---
@@ -94,14 +94,6 @@ Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decide
 
 
 ---
-### King's Christmas message to come from Highgrove for first time
-
-*2026-12-19 22:02*
-
-The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
-
-
----
 ### Two men held after British man's death in Pakistan
 
 *2026-12-20 12:48*
@@ -110,11 +102,27 @@ Police say any formal charges against the two men will depend on the outcome of 
 
 
 ---
-### Two men die on M6 after lorry hits broken-down van
+### Serbia seeks international help to investigate factory explosion
 
-*2026-12-20 10:57*
+*2026-12-20 02:00*
 
-Police say the two men died after a lorry crashed into their broken-down van on the M6.
+Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
+
+
+---
+### Snow is on the way - but will it last until Christmas?
+
+*2026-12-20 13:34*
+
+Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself
+
+
+---
+### Strictly Come Dancing crowns its latest winner
+
+*2026-12-19 21:49*
+
+The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
 
 
 ---
@@ -123,14 +131,6 @@ Police say the two men died after a lorry crashed into their broken-down van on 
 *2026-12-20 11:32*
 
 They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
-
-
----
-### Australia's Home Affairs department hit in latest wave of cyber-attacks
-
-*2026-12-20 05:26*
-
-A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
 
 
 ---
@@ -150,19 +150,19 @@ A former engineer becomes the oldest person to do 25 consecutive press-ups.
 
 
 ---
-### Donkey twins born on farm in 'one in 10,000' Christmas miracle
-
-*2026-12-15 06:11*
-
-Farmer Neil had no idea that Annabelle was pregnant until he saw "two sets of eyes shining back" at him.
-
-
----
 ### 'Exceptional' stained-glass windows found in storage to go on display
 
 *2026-12-18 05:59*
 
 Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.
+
+
+---
+### Killer whales spotted off Welsh coast 'truly remarkable'
+
+*2026-12-14 20:21*
+
+It is the first time two sightings have been reported there within a week, a wildlife charity says.
 
 
 ---
@@ -211,11 +211,3 @@ Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from a
 *2026-12-20 09:05*
 
 New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
-
-
----
-### From Achilles rupture to gold - Sawyers' remarkable comeback
-
-*2026-12-20 09:03*
-
-After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.
