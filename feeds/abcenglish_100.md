@@ -1,3 +1,23 @@
+### Research centre linked to Kathleen Folbigg exoneration in evidence bungle
+
+*2026-12-20 19:32｜Alex Turner-Cohen and Baz Ruddick*
+
+The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.
+
+標籤：Law, Crime and Justice
+
+
+---
+### Man United to spend Christmas at the bottom of the Premier League
+
+*2026-12-20 19:30*
+
+Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.
+
+標籤：Soccer、English Premier League、Sport
+
+
+---
 ### Hopes traffic cones will restore 'devastated' fish habitat
 
 *2026-12-20 19:10｜Rachael Merritt*
@@ -118,16 +138,6 @@ As the realities of climate change sink in for some Australians through higher h
 
 
 ---
-### Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?
-
-*2026-12-20 18:00｜Annabel Crabb*
-
-There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.
-
-標籤：Parliament、World Politics、Voting
-
-
----
 ### How the cost of Christmas has changed since COVID
 
 *2026-12-20 18:00｜Jessica Irvine*
@@ -135,6 +145,16 @@ There are many enjoyable comedic elements to Burnham's plan to abolish the House
 The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.
 
 標籤：Cost of Living、Christmas
+
+
+---
+### Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?
+
+*2026-12-20 18:00｜Annabel Crabb*
+
+There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
+
+標籤：Parliament、World Politics、Voting
 
 
 ---
@@ -225,23 +245,3 @@ Police and paramedics were called to a home in Miranda, in Sydney's south, this 
 Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.
 
 標籤：Dog Attacks
-
-
----
-### Paro outclassed by home favourite in world title bout
-
-*2026-12-20 06:36*
-
-Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.
-
-標籤：Boxing、Sport
-
-
----
-### Pacific Highway traffic delays as crews clear toxic hazard after truck rollover
-
-*2026-12-20 06:18｜Marina Trajkovich*
-
-A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
-
-標籤：Road Accidents and Incidents、Disasters and Hazards、Disaster and Emergency Response

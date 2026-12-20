@@ -256,6 +256,8 @@ Photo credit: Soltan Zheksenbekov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 12款哈萨克斯坦游戏项目上线国际平台
@@ -484,6 +486,8 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 托卡耶夫总统祝贺谢尔佐德·达夫拉托夫在国际柔道大师赛上夺冠
@@ -515,6 +519,8 @@ Photo credit: Akorda
 谢尔佐德·达夫拉托夫 在男子60公斤级比赛中先后击败日本名将近藤隼斗和福田大和，夺得冠军。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -603,6 +609,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 此外，上赛季凯拉特队曾亮相欧冠联赛正赛阶段，先后对阵葡萄牙体育（1:4）、皇家马德里（0:5）、国际米兰（1:2）、奥林匹亚科斯（0:1）、哥本哈根（2:3）、布鲁日（1:4）、阿森纳（2:3）以及塞浦路斯帕福斯队（0:0）。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -925,6 +933,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 据悉，联合国脱离接触观察员部队成立于1974年，负责监督叙利亚与以色列在戈兰高地履行脱离接触协议，成员包括哈萨克斯坦在内的多国军人。截至发稿时，观察员部队在回复哈通社询问时，尚未明确伤员中是否包含哈萨克斯坦军人。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---

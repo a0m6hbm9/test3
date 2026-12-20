@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T19:08:49+00:00</updated>
+  <updated>2026-12-20T19:43:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -251,14 +251,14 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
-    <title>England still 'miles off' despite SA win - Root</title>
-    <updated>2026-12-20T17:47:56+00:00</updated>
-    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+    <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
+    <title>Ipswich sack manager O'Neil after just six months</title>
+    <updated>2026-12-20T19:43:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
-    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
-    <published>2026-12-20T17:47:56+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"/>
+    <summary>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.</summary>
+    <published>2026-12-20T19:43:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
@@ -269,6 +269,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
     <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
     <published>2026-12-20T18:53:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
+    <title>England still 'miles off' despite SA win - Root</title>
+    <updated>2026-12-20T17:47:56+00:00</updated>
+    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
+    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
+    <published>2026-12-20T17:47:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o</id>
@@ -289,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o"/>
     <summary>Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.</summary>
     <published>2026-12-20T18:12:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o</id>
-    <title>Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings</title>
-    <updated>2026-12-20T18:28:51+00:00</updated>
-    <content type="html"><![CDATA[<p>How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o"/>
-    <summary>How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.</summary>
-    <published>2026-12-20T18:28:51+00:00</published>
   </entry>
 </feed>

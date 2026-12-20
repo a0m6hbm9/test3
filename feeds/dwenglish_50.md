@@ -1,3 +1,23 @@
+### Ukrainian Holodomor survivor, 102, remembers losing family to famine
+
+*2026-12-20 19:05*
+
+It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.
+
+標籤：World
+
+
+---
+### Ukraine says fresh strikes on Crimean Bridge have fully cut transport
+
+*2026-12-20 19:04*
+
+Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.
+
+標籤：News
+
+
+---
 ### Lebanon: Hezbollah stages large anti-government protest in Beirut
 
 *2026-12-20 15:40*
@@ -173,26 +193,6 @@ Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season
 *2026-12-19 15:37*
 
 Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.
-
-標籤：News
-
-
----
-### FDA clears cancer blood test, but does it save lives?
-
-*2026-12-19 15:36*
-
-The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
-
-標籤：Health
-
-
----
-### Thomas Müller wins 36th career trophy with MLS Cup victory
-
-*2026-12-19 15:14*
-
-Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.
 
 標籤：News
 

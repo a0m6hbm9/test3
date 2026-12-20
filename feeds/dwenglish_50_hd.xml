@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-20T15:40:00+00:00</updated>
+  <updated>2026-12-20T19:05:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukrainian Holodomor survivor, 102, remembers losing family to famine</title>
+    <updated>2026-12-20T19:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p>It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"/>
+    <summary>It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.</summary>
+    <category term="World"/>
+    <published>2026-12-20T19:05:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
+    <updated>2026-12-20T19:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.</summary>
+    <category term="News"/>
+    <published>2026-12-20T19:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</id>
     <title>Lebanon: Hezbollah stages large anti-government protest in Beirut</title>
@@ -207,28 +229,6 @@
     <summary>Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.</summary>
     <category term="News"/>
     <published>2026-12-19T15:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf</id>
-    <title>FDA clears cancer blood test, but does it save lives?</title>
-    <updated>2026-12-19T15:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
-</p>]]></content>
-    <link href="https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?</summary>
-    <category term="Health"/>
-    <published>2026-12-19T15:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf</id>
-    <title>Thomas Müller wins 36th career trophy with MLS Cup victory</title>
-    <updated>2026-12-19T15:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.
-</p>]]></content>
-    <link href="https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.</summary>
-    <category term="News"/>
-    <published>2026-12-19T15:14:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf</id>

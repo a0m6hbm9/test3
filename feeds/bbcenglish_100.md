@@ -190,11 +190,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### England still 'miles off' despite SA win - Root
+### Ipswich sack manager O'Neil after just six months
 
-*2026-12-20 17:47*
+*2026-12-20 19:43*
 
-England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
 
 
 ---
@@ -203,6 +203,14 @@ England captain Joe Root says his team are still “miles off”, despite an imp
 *2026-12-20 18:53*
 
 Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+
+
+---
+### England still 'miles off' despite SA win - Root
+
+*2026-12-20 17:47*
+
+England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
 
 
 ---
@@ -219,11 +227,3 @@ David Moyes questions desire of Everton as they slip to defeat at Nottingham For
 *2026-12-20 18:12*
 
 Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.
-
-
----
-### Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings
-
-*2026-12-20 18:28*
-
-How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.

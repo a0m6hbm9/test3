@@ -368,7 +368,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -496,7 +496,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -534,7 +534,7 @@
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -711,6 +711,118 @@
 关于越美双边关系，美国总统特朗普邀请苏林总书记、国家主席出席二十国集团峰会表明，美国高度重视越南的作用、国际地位和发展潜力，以及对越美全面战略伙伴关系的重视。在两国关系继续积极发展的背景下，苏林此次在美国开展的双边活动将继续巩固政治互信，推动落实高层协议，推进长期合作框架，为两国贸易、投资、经济关系增添长期性、稳定性和可持续性，推动越美关系在各领域合作实现新发展、新突破。
 
 标签:VOV / VOVWORLD / 苏林 / 抵达 / 迈阿密 / 开始 / 美国 / 活动
+
+
+---
+### 从抗战之冬到和平之春的80年
+
+*2026-12-19 08:26*
+
+[VOVWORLD] - 胡志明主席在1946年冬季发表的全国抗战号召，距今已有80年了。抗战号召激励数百万越南人民奋起战斗，凝聚全国人民的力量，为了一个共同的目标而奋斗：不能让国家灭亡，不能让人民再次沦为奴隶。80年过去了，当年的号召提醒着每一位公民对国家的命运负有责任，关于共同建设一个和平、繁荣、幸福的越南的责任。值此全国抗战日80周年之际（1946年12月19日-2026年12月19日），今天的 “从抗战之冬到和平之春的80年”特别广播节目将回顾这段历史，从当年的全国号召到今日越南的梦想。
+
+“全国同胞们！我们希望和平，我们愿意忍让。但我们越是忍让，法国殖民主义者就越是步步紧逼。不！我们宁可牺牲一切，也决不甘心亡国，决不甘心做奴隶。”
+
+您刚刚听到的是胡志明主席在1946年冬季发表的全国抗战号召，距今已有80年了。抗战号召激励数百万越南人民奋起战斗，凝聚全国人民的力量，为了一个共同的目标而奋斗：不能让国家灭亡，不能让人民再次沦为奴隶。
+
+80年过去了，当年的号召提醒着每一位公民对国家的命运负有责任，关于共同建设一个和平、繁荣、幸福的越南的责任。
+
+值此全国抗战日80周年之际（1946年12月19日-2026年12月19日），今天的 “从抗战之冬到和平之春的80年”特别广播节目将回顾这段历史，从当年的全国号召到今日越南的梦想。
+
+------
+
+1946年冬季的号召 1946年冬季，越南人民面临着一个历史性的抉择：当法国殖民者将所有通过谈判维持和平的努力都逼到退无可退的地步时，越南只能选择拿起武器捍卫来之不易的独立。越南坚定地选择和平，但也做好了在独立和主权遭到侵犯时奋起反抗的准备。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/19.12_ctpt_dac_biet_anh1_0.jpg"></div><p align="center"><em>Image 1: 19.12_ctpt_dac_biet_anh1</em></p>
+
+胡志明主席在1946年冬季发表的全国抗战号召
+
+1946年12月19日，河内打响抗战第一枪，标志着全国反抗法国殖民统治的战争正式打响。这并非一时冲动，而是刚刚获得独立的越南在寻求和平的过程中经过多方努力后做出的决定。
+
+1945年八月革命后，新生的革命政府面临着无数困难。越南不断做出让步，寻求和平解决之道，以避免战争。越南党史研究所前所长武孟河副教授、博士表示：“我们不想要战争，我们想要和平。胡志明主席在时局艰难的情况下，进行了为期四个月零二十天的海外访问，其目的也是为了挽救和平。1946年9月14日，胡志明主席亲自与法国殖民部长签署了《临时协定》，越南在协定中向法国让渡了更多权利，希望以此避免战争爆发。然而，签署协定后，局势依然升级。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/19.12_ctpt_dac_biet_anh4_0.jpg"></div><p align="center"><em>Image 2: 19.12_ctpt_dac_biet_anh4</em></p>
+
+在河内的街头，每家每户都变成了战斗的阵地
+
+努力争取和平绝不能等同于放弃独立和主权。原胡志明博物馆工作人员、多年来一直保存着《全国抗战号召书》原件的阮曰书强调了这一点：“胡志明主席曾说过，我们竭尽全力避免这场战争，因为我们知道，一旦战争爆发，后果将不堪设想。但如果法国人强迫我们开战，越南人民必将战斗到底。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/19.12_ctpt_dac_biet_anh3_0.jpg"></div><p align="center"><em>Image 3: 19.12_ctpt_dac_biet_anh3</em></p>
+
+胡志明博物馆前馆长朱德性 图自：庆玄 —人民报
+
+1946年12月19日，胡志明主席发布全国抗战号召，它凝聚着越南人民争取独立的意志、对自由的渴望以及保卫祖国的决心。尤其值得一提的是，这一号召点燃了民族团结的力量。胡志明博物馆前馆长朱德性表示：“胡志明主席强调，越南人民深爱和平，如今却被迫拿起武器战斗。更重要的是，他号召所有越南人，无论性别、年龄、宗教或政治立场，所有越南人，都站起来保卫祖国。”
+
+正是源自这一号召，捍卫独立的意志成为全民族的共同力量，激发了团结一致、决心保卫祖国的精神。
+
+人民的力量
+
+从首都河内开始，抗战蔓延至全国各地。在那些艰苦卓绝的日子里，民族的力量不仅来自于拿起武器的战士，也来自于团结一致、决心保卫祖国的普通民众。在河内的街头，每家每户都变成了战斗的阵地。
+
+一名历史证人表示：“人们士气高昂。木床和木柜被搬出来阻挡敌人。在每条街道和小巷里，人们逐屋抵抗。他们一无所有，没有武器弹药，大米也十分匮乏，但每个人都随时准备牺牲。”
+
+另一名历史证人表示：“我们的人民有很高的觉悟。政府颁布的任何政策，人民都严格遵守。我们动员人民购买大米并储藏在家中，留给留守作战的部队。这种特殊的后勤保障体现了人民战争的精神，也正是有了这种物质支持，我们才能连续作战60昼夜保卫首都。”
+
+另一名表示：“河内人民十分踊跃，准备付出一切，将河内变成一座堡垒，一个与敌人作战的迷宫般的战场。于是，他们开始逐屋拆墙，准备砍伐树木、挖掘战壕、修筑城墙等…”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/19.12_ctpt_dac_biet_anh2_0.jpg"></div><p align="center"><em>Image 4: 19.12_ctpt_dac_biet_anh2</em></p>
+
+越南党史研究所前所长武孟河副教授、博士 图自: 天蓝 —人民报
+
+防御工事背后是人民的团结。越南军事史研究专家武桑蓬大校、博士解释了抗战初期人民的愿望：“当时越南人民的愿望仅仅是和平，而不是战争。但这并不意味着不惜一切代价追求和平；和平必须是以独立和自由为前提。”
+
+离开了家和熟悉的街道，首都人民始终没有放弃总有一天会回来的信念。
+
+“我们彼此宣誓，誓死捍卫河内。执行任务时，我们牢记胡志明主席的号召，他的号召深深铭刻在我们心中，激励着我们坚定地完成任务。每个人都举手宣誓。”
+
+“在清化避难的日子里，我一直很想念家乡，想念河内。但内心深处，即使年纪尚小，我也始终坚信自己迟早会回去。父母总是说我们一定会赢，很快就能回到河内，而事实上，他们所说的最终实现了。”
+
+八十年后的今天，1946年冬季河内人民的故事，依然是人民的力量、坚强意志、不屈精神以及自主决定命运的渴望的最好证明。
+
+正是这种力量，引领国家赢得了战争，带领国家走出困境，最终实现了独立、统一并开启了建设和平的新篇章。
+
+从冬季抗战到和平之春
+
+对越南来说，和平一直是目标，从战争岁月到今天的融入与发展征程，一向如此。1946年冬天的经验仍然为今天的建设和保卫祖国事业照亮前路。本台记者与中央宣教部副部长裴怀山副教授、博士进行了交流。
+
+记者：裴怀山副教授、博士，全国抗战号召的贯穿性思想，特别是坚持维护和平但在独立、主权问题上决不屈服的精神，是如何体现的？
+
+裴怀山副教授、博士：“在1946年国家刚刚独立的背景下，我们渴望和平是为了建设新生活。胡志明主席已尽最大努力避免战争。但当所有和平努力不再受到尊重，民族的独立和自决权受到威胁时，我们被迫奋起捍卫最神圣的价值。这体现了和平渴望与捍卫独立意志之间的深刻统一，体现了策略上的灵活与原则上的坚定之间的统一。和平是我们一直期盼的，但必须是独立、自由、平等和尊严的和平，而不是以牺牲国家主权换来的安宁。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/19.12_ctpt_dac_biet_anh5_0.jpg"></div><p align="center"><em>Image 5</em></p>
+
+中央宣教部副部长裴怀山副教授、博士 图自：VOV
+
+记者：胡志明主席号召中的民族大团结精神对于今天有怎样的价值？
+
+裴怀山：“全国抗战号召的特殊力量在于它能够触及越南人内心深处的价值：对家乡的热爱、民族自尊心以及对国家命运的责任感。八十年过去了，这一经验仍然保留着原有的价值：坚持对话、合作，以和平方式解决分歧，尊重国际法，同时坚定捍卫国家民族利益、独立、主权和领土完整。越热爱和平，我们就越须具备足够的实力、本领和智慧来维护和平。”
+
+记者：您认为，在今天的国家发展事业中应如何发扬爱国精神？
+
+裴怀山：“在新发展阶段，爱国精神需要转化为发展渴望、革新创新和奉献意识。
+
+如果说80年前，爱国心让我们不甘亡国、不甘为奴，那么今天，爱国心必须成为我们不甘落后的动力，决心建设一个发展、繁荣、文明和幸福的越南。这是在新纪元最切实延续全国抗战号召精神的方式。”
+
+记者：感谢中央宣教部副部长裴怀山副教授、博士。
+
+发扬大团结精神——续写和平征程
+
+独立、自主和民族大团结精神仍然是越南发展和融入的基础。当今一代正以知识、创造力和奉献渴望延续前辈的传统。
+
+在河内，20多年来，河内小使者（Hanoikids）俱乐部的成员志愿担任导游，向国际游客介绍首都的历史和文化。
+
+外交学院学生黎水玉根据每位游客的兴趣选择合适的历史故事。她表示：“我们选择重要和最突出的信息传递给游客。同时在引导和讲述风格上保持灵活，以适应每位游客的文化背景。从而让他们更容易接受关于越南特别是河内的文化故事。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/19.12_ctpt_dac_biet_anh6_0.jpg"></div><p align="center"><em>Image 6: 19.12_ctpt_dac_biet_anh6</em></p>
+
+河内小使者（Hanoikids）俱乐部 图自: TTXVN
+
+不仅介绍名胜，俱乐部成员还带领游客探索河内人的日常生活。俱乐部旅游协调组组长陈燕儿表示：“我们希望带来一个非常独特的视角，即那些在河内生活、学习和成长的年轻人的视角。然后向国际朋友讲述关于这座城市和我们自己的文化的故事。他们不仅感受到文化和历史，还能感受到河内人既现代、充满活力又保留悠久美好传统的生活。”
+
+通过简单的交流，年轻人正在为传播越南文化和连接国际朋友作出贡献。
+
+从1946年冬天的河内到今天的融入之都，团结精神仍然是民族克服挑战、奋发向上的力量源泉。武明江副教授、博士说：“这提醒我们，在前行道路上，民族团结不仅仅是集体的力量，更是一种帮助整个民族克服严峻挑战的动力。”
+
+八十年前，全国抗战号召唤起了全民族保卫祖国的力量。今天，这一精神继续在国家建设、国际融入以及为和平与发展作出贡献的事业中得到发扬。（完）
 
 
 ---
@@ -1070,7 +1182,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1156,7 +1268,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1228,15 +1340,15 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
-1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
 
 
 ---
@@ -1258,7 +1370,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1398,7 +1510,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 
@@ -1580,7 +1692,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_1.jpg"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1954,7 +2066,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn1.jpg"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
 
 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
 
@@ -2004,7 +2116,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 兴安省地处红河平原中心地带，正逐步向海洋拓展发展空间，逐步形成产业、物流、城区、港口和供应链一体化的新型经济结构。兴安省不仅在地理边界上不断扩张，也利用海洋开辟新的发展机遇，为经济增长注入动力，并加强与区域和国际经济的联系。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/9-15.11-kinh_te-anh_1_1.jpg"></div><p align="center"><em>Image 33: 兴安省致力于发展现代化海港和内河航道网络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F9-15.11-kinh_te-anh_1_1.jpg&q=75"></div><p align="center"><em>Image 33: 兴安省致力于发展现代化海港和内河航道网络</em></p>
 
 兴安省致力于发展现代化海港和内河航道网络
 
@@ -2276,7 +2388,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 有听众提问：“作为一名在科技创业领域工作的年轻人，我非常关心胡志明市支持产品输出的政策。关注2026年胡志明市创新、科技和创业周，我得知胡志明市面向成为科技产品的‘首位客户’。你们能否更具体介绍这一发展方向？”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_2_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_2_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 2026年胡志明市创新、科技和创业周开幕式。
 
@@ -2472,7 +2584,7 @@ Thứ năm, 26/11/2026, 10:24
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/15-doi_k93.jpg"></div><p align="center"><em>Image 32: K93小组在安江省收集11具烈士遗骸</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
 
 在线收听 VOV5
 
@@ -2512,7 +2624,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 胡志明市司令部烈士遗骸归集队11日表示，当天各力量继续在黎氏莲公园开展搜寻、归集工作，又发现6具烈士遗骸。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
 
 在黎氏莲公园共找到1238具烈士遗骸
 
@@ -2724,7 +2836,7 @@ Thứ năm, 26/11/2026, 11:24
 
 [VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_1_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
 
@@ -2750,7 +2862,7 @@ Thứ năm, 26/11/2026, 11:24
 
 *2026-03-12 10:45*
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 
@@ -2855,6 +2967,44 @@ Thứ năm, 26/11/2026, 11:24
 历经无数风雨，相平协漆器的多层漆面依然静静地装点着每一件产品，在现代生活中讲述着越南文化的故事。
 
 从翁邦桥边拥有百年历史的雕塑村，到传承了三百年的相平协漆器村，正是艺人们的巧手和赤诚之心，塑造了一座充满人文气息、拥有鲜活文化遗产的城市——胡志明市的独特风貌。（完）
+
+
+---
+### 广宁省在课堂上培养“数字技能”
+
+*2026-12-05 09:33*
+
+星期六, 05/12/2026, 16:33
+
+[VOVWORLD] - 广宁省教育部门正在加速数字化转型，革新教学方法，以培养学生的科学、技术、工程和数学（STEM）领域技能，并将人工智能应用于学校教育。学生从小学开始就接触基本的机器人编程，通过智能教室和课堂应用程序来获取知识。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_vncds_anh_2.jpg"></div><p align="center"><em>Image 33</em></p>
+
+学生们在STEM课堂上给机器人编程。
+
+广宁市冒溪坊冒溪小学的科学、技术、工程和数学（STEM）教室配备了模型、电脑和小机器人。学生们围坐在课桌旁，一边练习，一边与老师进行热烈的讨论。5E4班的学生阮安庆说，机器人课给他带来了许多惊喜。一开始，学生们在电脑上学习了命令块和命令，然后将这些命令块编程为机器人的路径，加载代码并让机器人在沙盘上测试运行，能够根据需要拾取和移动木块。
+
+机器人运行不正常，就回到代码修复区，重新加载，再次运行。阮安庆说：“我觉得机器人能听懂我们的指令非常有趣，也很出乎我的意料。我觉得难度并不大，而且很有意思。我想花更多时间学习STEM人工智能机器人技术，创造出更多有趣的产品。”
+
+隔壁桌，陈光荣和他的朋友们正在练习解决各种编程题，为即将到来的全国机器人大赛做准备。为了提高效率，陈光荣的小组做了明确分工。他说：“我将安排一名同学负责阅读模型，另一名同学负责编程，以简化流程并提高速度。每位同学朗读一个单词，我将根据单词的含义判断其是直行、左转、右转还是拿起积木。我的目标是在即将到来的比赛中赢得最高奖。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_vncds_anh_3.jpg"></div><p align="center"><em>Image 34</em></p>
+
+学生接受计算机使用技能、问题解决技能和团队合作技能等方面的培训。
+
+据冒溪小学STEM人工智能课程负责人阮氏幸老师介绍，该校学生从三年级开始就可以接触机器人和STEM课程。学校从周五下午的社团活动中选拔最有天赋的学生参加比赛训练。于去年五月在河内举行的2025-2026学年全国STEM、人工智能和机器人（VSAR）锦标赛上，该校学生获得了一项二等奖、两项三等奖以及多项才艺奖。阮氏幸说：“事实上，多年接触机器人后，我发现学生们学习热情高涨，积极主动。此外，他们的思维能力，尤其是解决问题和团队合作能力，都得到了显著提升。”
+
+不仅STEM（科学、技术、工程和数学）和人工智能，数字技术的应用在广宁省的课堂上也日益普及。在冒溪初中，数字技术已广泛应用于文化课。教室配备了智能屏幕，学生们可以随时使用教室里的笔记本电脑。
+
+9D5班的学生梁琼梅从六年级就开始接触智能教室。在化学课上，学生们观看模拟实验的视频，了解元素的性质及其在生活中的用途；在英语课上，他们查找词汇、发音和上下文；在历史、地理等课程中，电脑帮助他们拓展课本以外的知识。这些设备仅在必要时用于研究，并在老师的密切监督下使用。琼梅分享道：“智慧教室非常有趣且有益。借助交互式白板和视觉辅助工具，老师的讲课更容易理解。学生们能够通过更新、更具吸引力的方式，更深入地理解课本之外的知识。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_vncds_anh_1.jpg"></div><p align="center"><em>Image 35</em></p>
+
+智能教室有帮助师生教学。
+
+冒溪小学和毛溪中学只是广宁省众多将数字技术应用于教学的学校中 的两所。目前，广宁市所有教育机构都已采用在线学校管理系统、电子学生档案和电子成绩册，并能够组织在线教学。这些进步有助于广宁市的教育适应现代发展趋势，并提高教与学的质量。
+
+标签:VOV / VOVWORLD / 广宁 / 课堂 / 培养 / 数字 / 技能
 
 
 ---

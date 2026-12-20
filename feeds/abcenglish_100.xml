@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T19:10:23+00:00</updated>
+  <updated>2026-12-20T19:32:45+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150</id>
+    <title>Research centre linked to Kathleen Folbigg exoneration in evidence bungle</title>
+    <updated>2026-12-20T19:32:45+00:00</updated>
+    <author>
+      <name>Alex Turner-Cohen and Baz Ruddick</name>
+    </author>
+    <content type="html"><![CDATA[<p>The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150"/>
+    <summary>The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.</summary>
+    <category term="Law, Crime and Justice"/>
+    <published>2026-12-20T19:32:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522</id>
+    <title>Man United to spend Christmas at the bottom of the Premier League</title>
+    <updated>2026-12-20T19:30:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522"/>
+    <summary>Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.</summary>
+    <category term="Soccer"/>
+    <category term="English Premier League"/>
+    <category term="Sport"/>
+    <published>2026-12-20T19:30:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322</id>
     <title>Hopes traffic cones will restore 'devastated' fish habitat</title>
@@ -196,22 +223,6 @@
     <published>2026-12-20T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228</id>
-    <title>Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?</title>
-    <updated>2026-12-20T18:00:00+00:00</updated>
-    <author>
-      <name>Annabel Crabb</name>
-    </author>
-    <content type="html"><![CDATA[<p>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228"/>
-    <summary>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.</summary>
-    <category term="Parliament"/>
-    <category term="World Politics"/>
-    <category term="Voting"/>
-    <published>2026-12-20T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</id>
     <title>How the cost of Christmas has changed since COVID</title>
     <updated>2026-12-20T18:00:00+00:00</updated>
@@ -224,6 +235,22 @@
     <summary>The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.</summary>
     <category term="Cost of Living"/>
     <category term="Christmas"/>
+    <published>2026-12-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228</id>
+    <title>Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?</title>
+    <updated>2026-12-20T18:00:00+00:00</updated>
+    <author>
+      <name>Annabel Crabb</name>
+    </author>
+    <content type="html"><![CDATA[<p>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228"/>
+    <summary>There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.</summary>
+    <category term="Parliament"/>
+    <category term="World Politics"/>
+    <category term="Voting"/>
     <published>2026-12-20T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -341,33 +368,5 @@
     <summary>Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.</summary>
     <category term="Dog Attacks"/>
     <published>2026-12-20T06:47:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566</id>
-    <title>Paro outclassed by home favourite in world title bout</title>
-    <updated>2026-12-20T06:36:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566"/>
-    <summary>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.</summary>
-    <category term="Boxing"/>
-    <category term="Sport"/>
-    <published>2026-12-20T06:36:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550</id>
-    <title>Pacific Highway traffic delays as crews clear toxic hazard after truck rollover</title>
-    <updated>2026-12-20T06:18:11+00:00</updated>
-    <author>
-      <name>Marina Trajkovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550"/>
-    <summary>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Disasters and Hazards"/>
-    <category term="Disaster and Emergency Response"/>
-    <published>2026-12-20T06:18:11+00:00</published>
   </entry>
 </feed>
