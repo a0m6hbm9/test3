@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-21T00:20:00+00:00</updated>
+  <updated>2026-12-21T06:18:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -193,6 +193,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274904"/>
     <published>2026-12-20T12:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275186</id>
+    <title>內地對澳供電量突破870億千瓦時</title>
+    <updated>2026-12-21T06:18:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc1c41e30538dbfba4e93f7bdf4faab80.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 南方電網表示，內地向澳門供電量累計超過 870億千瓦時，今年 (2026年) 供電量較 1999年增長約 29倍。
+</p>
+<p>南方電網稱，對澳供電已形成“北、中、南”三通道，最大輸電能力 170萬千瓦。今年完成改造 220千伏線路電纜化後，構成全電纜通道格局，對澳供電通道整體防風抗災能力進一步加強。南方電網廣東珠海供電局 5個對澳供電變電站並實現設備實時感知、數據 AI研判，重點區域保電巡檢效率與精準度大幅提升。 (何嘉敏  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275186"/>
+    <published>2026-12-21T06:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275183</id>
@@ -1028,25 +1044,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275003"/>
     <published>2026-12-20T14:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275000</id>
-    <title>今晨錄入冬最低溫 未來2天仍寒冷</title>
-    <updated>2026-12-20T13:50:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff66f4e219eb8dbe17e4c7a696e3859b8.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F010eae34a3f9236a47f07e6103e8d4fe.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 黃色低溫提示仍然生效。氣象局在大潭山錄得今年 (2026年)入冬以來最低溫 8℃，而大炮台氣象站今早亦曾錄得 7.9℃的日低溫。
-</p>
-<p>氣象局預料受冬季季風影響，本澳未來兩天天氣持續寒冷，風勢頗大，天色良好及較為乾燥，展望本週中期氣溫略為回升，雲量增多，本週後期將受另一股冬季季風影響，氣溫將再度下降。(陳彩新  李芬艷)
-</p>
-<p>音頻：氣象局氣象技術員孫德浩講述天氣。
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275000"/>
-    <published>2026-12-20T13:50:00+00:00</published>
   </entry>
 </feed>

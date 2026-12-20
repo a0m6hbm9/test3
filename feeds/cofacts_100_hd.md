@@ -1,3 +1,85 @@
+### https://youtube.com/shorts/FAIrj0QjXSc?si=pY-GKos45711Msrs
+
+*2026-12-20 22:26｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/FAIrj0QjXSc?si=pY-GKos45711Msrs
+
+
+---
+### 您已被邀請加入「活力新日常」！請點選以下連結加入社群！
+
+*2026-12-20 22:24｜Cofacts 真的假的（社群查核資料）*
+
+您已被邀請加入「活力新日常」！請點選以下連結加入社群！
+
+
+---
+### 4:21
+
+*2026-12-20 22:14｜Cofacts 真的假的（社群查核資料）*
+
+may.natcha1409@gm...
+
+訂單摘要:
+
+訂單日期:
+
+2026/12/19
+
+購買內容:
+
+蝦皮購物卡
+
+NT$3,000,
+
+共35張
+
+訂單總額:
+
+NT$105,00
+
+目前狀態:
+
+已授權,待
+
+52
+
+
+---
+### 4:20
+
+*2026-12-20 22:14｜Cofacts 真的假的（社群查核資料）*
+
+may.natcha1409@gm...
+
+我們的安全
+
+系統偵測到
+
+您的蝦皮帳
+
+號出現一筆
+
+NT$105,00
+
+O 的訂單,是
+
+從一個從未綁
+
+定的裝置送
+
+出,登入地
+
+點和您平常的
+
+習慣明顯不
+
+同,已被
+
+52
+
+
+---
 ### https://share.google/OZ3BonZ2bYhund75O
 
 *2026-12-20 21:22｜Cofacts 真的假的（社群查核資料）*
@@ -1635,113 +1717,3 @@ https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
 *2026-12-19 15:10｜Cofacts 真的假的（社群查核資料）*
 
 https://share.google/H3ss463rbvBsSBtBS
-
-
----
-### 彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisK…
-
-*2026-12-19 15:05｜Cofacts 真的假的（社群查核資料）*
-
-彭博：黃仁勳之女黃敏珊展現親和力 助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ
-
-
----
-### https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
-
-*2026-12-19 14:13｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
-
-
----
-### https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
-
-*2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
-
-
----
-### @All 封鎖再加入領咖啡！
-
-*2026-12-19 13:55｜Cofacts 真的假的（社群查核資料）*
-
-@All 封鎖再加入領咖啡！
-
-🎄❤️愛．Sharing聖誕好禮分享❤️🎄
-
-🔗https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=line-pm1217
-
-先封鎖官方Line，再點第2個連結，第2個連結會叫你解除封鎖，解除以後秒領到拿鐵
-
-
----
-### iSharing
-
-*2026-12-19 13:53｜Cofacts 真的假的（社群查核資料）*
-
-iSharing
-
-愛·Sharing
-
-2026
-
-贊助・最近瀏覽過.
-
-愛·Sharing 限時限量15萬杯咖· 查看更多
-
-愛·Sharing
-
-2026
-
-加入 愛·Sharing
-
-LINE官方帳號
-
-**CITY CAFE
-
-中杯熱拿鐵
-
-PRAGUE
-
-前往加入 ▶
-
-愛·Sharing 2026
-
-瞭解詳情
-
-
----
-### https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
-
-*2026-12-19 13:48｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
-
-
----
-### https://www.storm.mg/lifestyle/11192104
-
-*2026-12-19 13:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.storm.mg/lifestyle/11192104
-
-
----
-### 確保您的帳號不受限，請立即確認近期活動。
-
-*2026-12-19 13:25｜Cofacts 真的假的（社群查核資料）*
-
-確保您的帳號不受限，請立即確認近期活動。
-
-Apple 偵測到您的帳戶於 2026/12/19 有一筆 Apple 禮物卡訂單（規格：30 張，每張 3000 元，總額：NT$ 90,000）因扣款未果而處於待支付狀態，且登錄設備有異，與您的日常習慣不同。
-
-若您確實發起了此交易，請無需重複提交，系統將透過連結的「信用卡 / 簽帳金融卡」自動完成扣費與寄送。
-
-若此操作非您本人為之，您的帳密資料可能遭竊。請務必在 2026/12/19 23:59 前聯繫 Apple 客服部門以撤銷此扣款申請。
-
-諮詢窗口：
-
-客服 Line：https://line.me/ti/p/~@479nwrcr
-
-服務窗口 Line ID：@479nwrcr

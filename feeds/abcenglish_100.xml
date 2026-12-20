@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T22:03:33+00:00</updated>
+  <updated>2026-12-20T22:39:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,57 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494</id>
+    <title>Farmer who is 'not the best swimmer' becomes first to conquer Darling River</title>
+    <updated>2026-12-20T22:39:07+00:00</updated>
+    <author>
+      <name>Bill Ormonde</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494"/>
+    <summary>Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.</summary>
+    <category term="Motor Neurone disease"/>
+    <category term="Parkinson's Disease"/>
+    <category term="Marathon Swimming"/>
+    <category term="Swimming"/>
+    <category term="Charities"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-20T22:39:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924</id>
+    <title>Greaves's stunning comeback equals best world championship result by female</title>
+    <updated>2026-12-20T22:34:01+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924"/>
+    <summary>Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.</summary>
+    <category term="Darts"/>
+    <category term="Sport"/>
+    <published>2026-12-20T22:34:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708</id>
+    <title>SA braces for record temperatures, total fire bans</title>
+    <updated>2026-12-20T22:18:29+00:00</updated>
+    <author>
+      <name>George Yankovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708"/>
+    <summary>South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.</summary>
+    <category term="Heatwaves"/>
+    <category term="Weather"/>
+    <category term="Weather Warnings"/>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-20T22:18:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976</id>
     <title>Remote drug seizures spike as police crack down on suppliers</title>
@@ -158,7 +209,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804</id>
-    <title>The NT EPA worried about carcinogens. Then it gave Santos extra polluting days</title>
+    <title>Extra emissions approved for NT gas hub despite concerns over carcinogens</title>
     <updated>2026-12-20T20:34:05+00:00</updated>
     <author>
       <name>Roxanne Fitzgerald</name>
@@ -245,9 +296,8 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498"/>
     <summary>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
     <category term="Protests and Demonstrations"/>
+    <category term="World Politics"/>
     <published>2026-12-20T20:01:47+00:00</published>
   </entry>
   <entry>
@@ -349,49 +399,5 @@
     <category term="Justice System"/>
     <category term="Regional Communities"/>
     <published>2026-12-20T19:07:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346</id>
-    <title>Deadly car explosion in Iran labelled 'targeted assassination'</title>
-    <updated>2026-12-20T19:02:13+00:00</updated>
-    <content type="html"><![CDATA[<p>No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346"/>
-    <summary>No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.</summary>
-    <category term="Terrorism"/>
-    <category term="Crime"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-20T19:02:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356</id>
-    <title>Coroner to deliver findings after marathon William Tyrrell inquest</title>
-    <updated>2026-12-20T19:01:42+00:00</updated>
-    <author>
-      <name>Lia Harris</name>
-    </author>
-    <content type="html"><![CDATA[<p>William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356"/>
-    <summary>William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.</summary>
-    <category term="Courts"/>
-    <category term="Missing Person"/>
-    <published>2026-12-20T19:01:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270</id>
-    <title>Australia is being swamped by cyber attacks, but it's far from alone</title>
-    <updated>2026-12-20T18:45:53+00:00</updated>
-    <author>
-      <name>Andrew Thorpe</name>
-    </author>
-    <content type="html"><![CDATA[<p>With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270"/>
-    <summary>With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Internet"/>
-    <published>2026-12-20T18:45:53+00:00</published>
   </entry>
 </feed>

@@ -320,21 +320,27 @@
 
 
 ---
-### 美國防授權法案參院受阻　恐65年來首度無法過關
+### 美參院通過晶片出口管制法案　眾院料於21日表決
 
-*2026-12-20 22:16｜更新：2026-12-20 22:41｜陳正健*
+*2026-12-21 01:30｜更新：2026-12-21 06:39｜陳昱婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1280x960_wmky_993262571219_202404210008000000.jpg&q=75"></div><p align="center"><em>美國國會山莊。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_82412357503_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
-（中央社華盛頓20日綜合外電報導）美國聯邦參議院今天擋下制定明年度國防政策的「國防授權法案」（NDAA）審議案，即便共和黨領袖試圖趕在民主黨明年1月3日接掌國會前促成法案通過。
+（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
 
-路透社報導，美國參院以56票贊成、42票反對，未能通過將「國防授權法案」付諸審議的提案，離60票的必要門檻，還差了4票。目前還不確定今年底前是否會再度提出表決。
+法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
 
-美國聯邦眾議院同樣難以讓「國防授權法案」過關，在民主黨人與保守派共和黨人本月反對下，法案在眾院受阻。
+這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
 
-這次「國防授權法案」涉及的金額規模高達1.15兆美元（約新台幣38兆元），該法案自1961年制定以來，每年都獲得通過。
+議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
 
-另一方面，參院則以73比25票通過「外國情報監聽法」（FISA）第702條延長授權案，眾院上週已先行通過。（編譯： 陳正健 ）1151220
+如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
+
+這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
+
+美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
+
+這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
 
 ---
 
@@ -342,7 +348,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -352,7 +358,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：國防授權法案、美國聯邦眾議院、美國聯邦參議院
+標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
 
 
 ---
@@ -510,46 +516,6 @@
 
 
 ---
-### 美參院通過晶片出口管制法案　眾院料於21日表決
-
-*2026-12-21 01:30｜陳昱婷*
-
-（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
-
-法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
-
-這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
-
-議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
-
-如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
-
-這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
-
-美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
-
-這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
-
-
----
 ### 亞青暨亞青少射箭賽　陳芳翊奪複合弓U21女子組金牌
 
 *2026-12-20 23:22｜陳容琛*
@@ -629,6 +595,38 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：維基百科、中國教育部、Google
+
+
+---
+### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
+
+*2026-12-20 22:53｜江明晏*
+
+（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
+
+豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
+
+豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
+
+豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：病毒、網路攻擊、豐興
 
 
 ---
@@ -1146,6 +1144,42 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
+### 美國防授權法案參院受阻　恐65年來首度無法過關
+
+*2026-12-20 22:16｜更新：2026-12-20 22:41｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1280x960_wmky_993262571219_202404210008000000.jpg&q=75"></div><p align="center"><em>美國國會山莊。（中央社檔案照片）</em></p>
+
+（中央社華盛頓20日綜合外電報導）美國聯邦參議院今天擋下制定明年度國防政策的「國防授權法案」（NDAA）審議案，即便共和黨領袖試圖趕在民主黨明年1月3日接掌國會前促成法案通過。
+
+路透社報導，美國參院以56票贊成、42票反對，未能通過將「國防授權法案」付諸審議的提案，離60票的必要門檻，還差了4票。目前還不確定今年底前是否會再度提出表決。
+
+美國聯邦眾議院同樣難以讓「國防授權法案」過關，在民主黨人與保守派共和黨人本月反對下，法案在眾院受阻。
+
+這次「國防授權法案」涉及的金額規模高達1.15兆美元（約新台幣38兆元），該法案自1961年制定以來，每年都獲得通過。
+
+另一方面，參院則以73比25票通過「外國情報監聽法」（FISA）第702條延長授權案，眾院上週已先行通過。（編譯： 陳正健 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防授權法案、美國聯邦眾議院、美國聯邦參議院
+
+
+---
 ### 監控無所不在　中國員工識別證全天錄音惹議
 
 *2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
@@ -1483,38 +1517,6 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿發、網路銀行、國泰世華銀行
-
-
----
-### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
-
-*2026-12-20 22:53｜江明晏*
-
-（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
-
-豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
-
-豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
-
-豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：病毒、網路攻擊、豐興
 
 
 ---

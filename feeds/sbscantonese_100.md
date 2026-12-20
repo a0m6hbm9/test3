@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 21 日)
+
+*2026-12-21 09:35*
+
+2026 年 12 月 21 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意
 
 *2026-12-21 08:30*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 09:38*
 
 2026 年 12 月 9 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
-
-*2026-12-09 09:00*
-
-儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese

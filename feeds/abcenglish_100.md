@@ -1,3 +1,33 @@
+### Farmer who is 'not the best swimmer' becomes first to conquer Darling River
+
+*2026-12-20 22:39｜Bill Ormonde*
+
+Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.
+
+標籤：Motor Neurone disease、Parkinson's Disease、Marathon Swimming、Swimming、Charities、Rural and Remote Communities
+
+
+---
+### Greaves's stunning comeback equals best world championship result by female
+
+*2026-12-20 22:34｜Michael Doyle*
+
+Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.
+
+標籤：Darts、Sport
+
+
+---
+### SA braces for record temperatures, total fire bans
+
+*2026-12-20 22:18｜George Yankovich*
+
+South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.
+
+標籤：Heatwaves、Weather、Weather Warnings、Weather Forecasts
+
+
+---
 ### Remote drug seizures spike as police crack down on suppliers
 
 *2026-12-20 22:03｜Rachel Jackson*
@@ -98,7 +128,7 @@ A nine-year-old Darwin girl has been recognised with a humanitarian award for he
 
 
 ---
-### The NT EPA worried about carcinogens. Then it gave Santos extra polluting days
+### Extra emissions approved for NT gas hub despite concerns over carcinogens
 
 *2026-12-20 20:34｜Roxanne Fitzgerald*
 
@@ -154,7 +184,7 @@ Residents are frustrated that insurance companies are not considering efforts to
 
 Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
 
-標籤：Unrest, Conflict and War、World Politics、Protests and Demonstrations
+標籤：Protests and Demonstrations、World Politics
 
 
 ---
@@ -215,33 +245,3 @@ A group of volunteers have found a novel solution to restore critical razorfish 
 Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.
 
 標籤：Crime、Police、Courts、Justice System、Regional Communities
-
-
----
-### Deadly car explosion in Iran labelled 'targeted assassination'
-
-*2026-12-20 19:02*
-
-No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.
-
-標籤：Terrorism、Crime、Unrest, Conflict and War
-
-
----
-### Coroner to deliver findings after marathon William Tyrrell inquest
-
-*2026-12-20 19:01｜Lia Harris*
-
-William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.
-
-標籤：Courts、Missing Person
-
-
----
-### Australia is being swamped by cyber attacks, but it's far from alone
-
-*2026-12-20 18:45｜Andrew Thorpe*
-
-With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.
-
-標籤：Cyber Security、Cyber Crime、Internet

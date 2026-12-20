@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 21 日)
+
+*2026-12-21 09:35*
+
+2026 年 12 月 21 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意
 
 *2026-12-21 08:30*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 09:34*
 
 陳婆婆 60 多歲時來澳照顧兒孫，如今已有 6 名孫輩、3 名曾孫。上星期 110 歲生日，在墨爾本護老院接受 SBS 廣東話訪問，談起昔日在香港大埔的魚欄、妹妹寄來的練拳錄影帶、在澳生活點滴，也說起自己的生日願望。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 15 日)
-
-*2026-12-15 09:33*
-
-2026 年 12 月 15 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

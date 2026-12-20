@@ -32,7 +32,7 @@ The photo, one of six taken of the family, shows them preparing to celebrate the
 ---
 ### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 
-*2026-12-20 15:50*
+*2026-12-20 22:19*
 
 Services across the bridge have been suspended as officials inspect the structure for damage.
 
@@ -214,11 +214,11 @@ Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manches
 
 
 ---
-### Bundesliga
+### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
 
-*2026-12-20 21:54*
+*2026-12-20 20:03*
 
-All the weekend's goals, featuring Leipzig v Dortmund and Leverkusen v Frankfurt
+Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
 
 
 ---
@@ -230,8 +230,16 @@ Ipswich Town sack head coach Gary O'Neil after just six months in charge with th
 
 
 ---
-### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
+### Greaves makes history with comeback & Littler wins
 
-*2026-12-20 20:03*
+*2026-12-20 21:33*
 
-Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+
+
+---
+### England still 'miles off' despite SA win - Root
+
+*2026-12-20 17:47*
+
+England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
