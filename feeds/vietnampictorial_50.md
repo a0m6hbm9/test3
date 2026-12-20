@@ -20,9 +20,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-16-58-13.png&q=75"></div><p align="center"><em>推动中越关系机制化、务实化、民意化</em></p>
 
@@ -70,9 +70,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
@@ -320,9 +320,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -444,9 +444,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
@@ -556,9 +556,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -720,9 +720,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -822,9 +822,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
@@ -880,9 +880,9 @@
 
 越南国会主席陈青敏在岘港市看望慰问革命有功人员
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -950,7 +950,7 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -1094,9 +1094,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -1166,9 +1166,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -1236,9 +1236,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -1292,9 +1292,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
@@ -1368,9 +1368,9 @@
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -2686,9 +2686,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-9-59-26.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F1420-0-31-53.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席特别艺术晚会胜利信念</em></p>
 
@@ -2738,9 +2738,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -2816,9 +2816,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F620-9-59-30.png&q=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/620-9-59-30.png?w=800&ssl=1&quality=75"></div><p align="center"><em>为新发展阶段的越新关系夯实基础</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F720-9-59-32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/720-9-59-32.png?w=800&ssl=1&quality=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 

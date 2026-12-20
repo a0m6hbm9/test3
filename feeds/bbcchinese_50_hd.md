@@ -24,6 +24,10 @@
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
@@ -85,6 +89,14 @@
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -242,12 +254,6 @@
 
 該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
 
-傳奇東方週六（12月19日）發聲明表示，對電影的服裝設計師受訪時的個人表述可能引發誤解感到遺憾，而該表述「並不代表片方立場⋯⋯影片本身不涉及任何與現實政治相關的議題」。
-
-聲明指：「我們始終尊重中國的法律法規、文化傳統與觀眾情感，高度重視中國市場」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
 
 圖像來源， Press Association
@@ -255,6 +261,12 @@
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
 
@@ -313,6 +325,12 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -446,6 +464,10 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
 路易斯安那州共和黨參議員約翰·肯尼迪（John Kennedy）對盧特尼克說：「部長先生，我認為你正在真正傷害美國總統，也正在傷害你的國家。」
@@ -511,6 +533,10 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 在遊戲中，擁有不同武器和穿戴護甲能帶來實質優勢，但獲取這些裝備非常耗時，而且一旦玩家的角色被擊殺，便很容易失去這些裝備。
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
@@ -662,6 +688,10 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
@@ -735,6 +765,10 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 但是，也有許多經濟學家擔心，人口成長停滯甚至下降，將導致繳稅的勞動人口減少，而社會卻須支撐日益老化的人口結構。
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
@@ -814,7 +848,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 少女案件的下一次聆訊定於1月11日舉行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -885,6 +923,12 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 對來自倫敦的尼克而言，今年聖誕節不再以食物或酒精為重心，令他鬆了一口氣。
 
 他說：「最重要的是與家人相聚，包括我的兄弟和他的伴侶、侄兒，以及表親。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
@@ -975,6 +1019,10 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 其他一些國家也採用牌照費制度，規定擁有電視機或收音機的家庭必須繳費。
 
 牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
 
@@ -1083,6 +1131,10 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -1270,6 +1322,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -1351,6 +1409,12 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1470,6 +1534,12 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1564,6 +1634,12 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1643,6 +1719,12 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1793,6 +1875,12 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 俄羅斯總統普京並未親身出席，而是透過視像連線向各國領導人發表講話，呼籲解除因戰爭而對俄羅斯實施的制裁。
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -2002,6 +2090,12 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
@@ -2200,6 +2294,12 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
 克拉克的言論也受到其他人工智能專家的質疑。
@@ -2253,6 +2353,12 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2442,6 +2548,12 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
@@ -2608,6 +2720,12 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2701,6 +2819,12 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2797,6 +2921,12 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2932,6 +3062,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3057,6 +3193,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 當莉迪雅還是胎兒時，她在母親的子宮內發育時吸收了另一枚受精卵的細胞，也就是所謂的「消失雙胞胎」。
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -3184,6 +3326,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3243,6 +3391,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3402,6 +3556,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
+
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3477,6 +3637,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

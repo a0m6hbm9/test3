@@ -1692,7 +1692,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）安江省严格执行“三不”原则，加强施工进度管控，提高公共投资资金拨付效率，全力推进服务于在富国特区举行的2027年APEC领导人会议的重点工程项目建设。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 全力推进服务2027年APEC会议的21个项目建设。
 
@@ -1852,7 +1852,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
 
@@ -2152,7 +2152,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 越南Sinowin工业责任有限公司是一家投资超过2507亿越盾的企业，专门为多种科技产品提供磁性材料，如：智能手机、笔记本电脑、汽车零部件、线性电机，战略合作伙伴包括三星、富士康、歌尔等。公司目前有招聘需求，尤其是技术人才。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市融合航空业人力资源开发的培训与实践
 
@@ -2184,7 +2184,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）在越南未来航空技术人力资源开发项目的框架内，Kenan Foundation Asia组织与北宁市教育培训厅前往内排国际航空港进行实地考察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 参观考察内排国际机场运营情况的工作会议现场。
 
@@ -2476,7 +2476,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：从国际游客接待量创新高到保持市场发展势头
 
@@ -2520,7 +2520,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 （北宁报网）北宁市体育代表团12月8日在第十届全国运动会上夺得了三枚金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市柔术运动员邓氏垂云在一号颁奖台上领取柔术女子寝技57公斤级金牌。
 

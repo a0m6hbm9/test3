@@ -1,3 +1,53 @@
+### 'A lot of healing to go' as hundreds paddle out for shark attack victim
+
+*2026-12-20 05:41｜Isla Evans*
+
+The NSW far south coast community is "banding together" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.
+
+標籤：Shark Attacks、Community and Cultural Events、Funerals and Memorial Services、Surfing
+
+
+---
+### Warning to stay indoors as toxic smoke billows from Irymple industrial fire
+
+*2026-12-20 05:36｜Lua Ikenasio*
+
+The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.
+
+標籤：Industrial Fires
+
+
+---
+### Australia's Home Affairs hit by cyber attack affecting online services
+
+*2026-12-20 04:59｜Rachel Carbonell*
+
+The department's website says it is "responding to a cyber incident affecting a limited number of non-core online services".
+
+標籤：Cyber Security
+
+
+---
+### Jewish leader challenges Coalition over opposition to hate speech laws
+
+*2026-12-20 04:46｜Holly Tregenza*
+
+The federal government says it is open to reviving the legislation, but only with support from the federal opposition.
+
+標籤：Laws、Information and Communication、Federal Government、Federal Parliament
+
+
+---
+### Australian astronaut 'deeply disappointed' after failed space flight bid
+
+*2026-12-20 04:45*
+
+Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training "would be the beginning of something for Australia, rather than the culmination of it".
+
+標籤：Space Exploration
+
+
+---
 ### Elderly pair dead after rollover crash in rural Tasmania
 
 *2026-12-20 04:37*
@@ -40,7 +90,7 @@ US First Lady accuses a Republican politician of spreading "baseless lies" about
 ---
 ### Flights cancelled as QantasLink pilots begin week of industrial action
 
-*2026-12-20 02:09*
+*2026-12-20 02:09｜Evan Young*
 
 QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.
 
@@ -118,11 +168,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Starc sent for scans, Carey's injury confirmed as Black Caps build lead
+### Live: Boland strikes after tea to keep Aussies in hunt amid injury carnage
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Mitchell Starc has been sent for scans on a hamstring complaint, while Alex Carey's finger injury has been confirmed as New Zealand pushes towards a big lead in Adelaide. Follow live.
+Scott Boland adds a third wicket immediately after the tea break on day four as Australia fights on despite losing both Alex Carey and Mitchell Starc to injury. Follow live.
 
 標籤：Cricket、Sport
 
@@ -195,53 +245,3 @@ A Canberra eatery has apologised after its use of AI resulted in the altering of
 In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
 
 標籤：Family and Relationships、Human Interest
-
-
----
-### An 11yo boy's quick thinking saved his dad's life
-
-*2026-12-19 22:56｜Ava Timms*
-
-Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.
-
-標籤：Human Interest
-
-
----
-### Bishop urges compassion after fence installed around historic NT cathedral
-
-*2026-12-19 22:41｜Matt Garrick*
-
-The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.
-
-標籤：Churches、Fences、Antisocial Behaviour、Local Government、State and Territory Government、NT CLP、Substance Abuse、Police、Homelessness
-
-
----
-### Experts warn of privacy concerns with AI toys targeted at children
-
-*2026-12-19 22:35｜Gavin McGrath and Kristofor Lawson*
-
-A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.
-
-標籤：AI、AI Ethics、Retail Industry、Chatbots
-
-
----
-### Baby's death sparks call for better maternity ward support for mothers
-
-*2026-12-19 22:32｜Grace Atta*
-
-Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.
-
-標籤：Women's Health、Health Policy、Public Health
-
-
----
-### US to sell nearly $US7 billion worth of weapons to Israel
-
-*2026-12-19 22:16*
-
-The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.
-
-標籤：World Politics、Unrest, Conflict and War

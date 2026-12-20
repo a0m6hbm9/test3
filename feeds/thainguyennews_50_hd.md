@@ -60,95 +60,17 @@
 ---
 ### 省委书记检查各项目的展开进度
 
-*2026-11-07 16:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fstatic-assets%2Fencode%2Fcommon%2Fassets%2Fcn%2Flogo.png&q=75"></div><p align="center"><em>Image 2: 太原报</em></p>
-
-搜索
-
-网络新闻运营许可证第431/GP-BTTTT号，于2023年11月20日颁发。
-
-社长： Đỗ Xuân Hòa
-
-主管副社长： Nguyễn Ngọc Sơn
-
-总部： 第一办公地：Bến Oánh 街226号；第二办公地：Nhị Quý 街19号，潘廷逢坑，太原省
-
-电话： 0208.3859.666
-
-热线： 0902006113 - 091 2039880
-
-电子邮箱： toasoan@baothainguyen.vn; toasoan@baothainguyen.com.vn
-
-Đăng Thái•07/11/2026
+*2026-11-07 16:17｜Đăng Thái*
 
 11月4日，党中央执委会委员、省委书记郑春长对嘉摆桥新建项目、以及从高岸桥到塔况坝段的右桥堤坝项目的展开进度进行检查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2Fd62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg&q=75"></div><p align="center"><em>Image 4: 省委书记检查各项目的展开进度。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-06%2Fd62b2266-1d87-49ce-92c2-6cbee55ce193_bt.jpg&q=75"></div><p align="center"><em>省委书记检查各项目的展开进度。</em></p>
 
-省委书记检查各项目的展开进度。
-
-嘉摆桥新建项目的总投资金额为 804 0 多 亿越盾。目前，该项目正在加快施工进度。就在玲山坊的征地拆迁工作已达 99.24%，在潘廷逢坊的已达 98.42%。经实地 检查，省委书记建议各行、各有关部门、地方和投资业主集中实施完成征地拆迁工作，利用有利天气加快施工，力争于 2026 年 12 月 22 日进行技术通车。对于路过范廷逢、玲山、嘉床和关朝等四个坊的从高岸桥到塔况坝段的右桥堤坝项目，目前各职能单位正在对受该项目影响的民户开展统计、清点工作。
+嘉摆桥新建项目的总投资金额为 804 0 多 亿越盾。目前，该项目正在加快施工进度。就在玲山坊的征地拆迁工作已达 99.24% ，在潘廷逢坊的已达 98.42% 。 经实地 检查，省委书记建议各行、各有关部门、地方和投资业主集中实施完成征地拆迁工作，利用有利天气加快施工，力争于 2026 年 12 月 22 日进行技术通车。对于路过范廷逢、玲山、嘉床和关朝等四个坊的从高岸桥到塔况坝段的右桥堤坝项目，目前各职能单位正在对受该项目影响的民户开展统计、清点工作。
 
 经检查，省委书记要求各行、各部门和地方尽快完成征地拆迁补偿、为居民安置再定居等工作，以将土地移交给项目。对于那些已经有了土地平面的位置，投资业主和承包商必须立即进行施工；施工工作必须与确保景观、都市空间的要求相结合，尤其是在 武元甲 广场区域。省委书记强调，这些工程对防洪、保护居民区和都市基础设施的安全具有重要的意义，为完善交通系统、美化都市面貌做出贡献。因此，各级、各行、各有关部门和地方要提高责任精神， 以确保进度、质量和投资效果决心展开各项目。
 
-提交
-
-加载更多
-
-热门
-
-* 11:47, 01/12/2026 坚决完成2026年经济社会发展目标
-
-* 16:17, 07/11/2026 省委书记检查各项目的展开进度
-
-* 16:15, 07/11/2026 发挥罗平茶区的价值、拓展旅游潜能
-
-* 05:26, 06/06/2026 加快各项目公共投资资金的拨付进度
-
-* 02:14, 24/07/2026 奋斗最高完成2026年的各项指标
-
-总部：
-
-Bến Oánh 街226号，潘廷逢坊，太原省
-
-社长：
-
-Đỗ Xuân Hòa
-
-副社长：
-
-Nguyễn Ngọc Sơn
-
-电话：
-
-0208.3859.666
-
-热线：
-
-0902006113 - 091 2039880
-
-电子邮箱：
-
-toasoan@baothainguyen.vn
-
-扫码下载应用：
-
-安卓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fstatic-assets%2Fencode%2Fcommon%2Fassets%2Fandroid.jpg%3Fv%3D20260820&q=75"></div><p align="center"><em>Image 6: 下载安卓版应用</em></p>
-
-iOS
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fstatic-assets%2Fencode%2Fcommon%2Fassets%2Fios.jpg%3Fv%3D20260820&q=75"></div><p align="center"><em>Image 7: 下载 iOS 版应用</em></p>
-
-* * *
-
-新闻运营许可证第132/GP-BVHTTDL号，于2026年12月3日颁发。
-
-版权所有 © 太原广播电视报。转载本网站信息时请注明来源 “ https://baothainguyen.vn ”。
-
-↑
+標籤：嘉摆桥、技术通车、再定居、交通系统
 
 
 ---

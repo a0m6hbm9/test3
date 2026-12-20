@@ -1,3 +1,63 @@
+### Vance faces hecklers as he makes his case in Phoenix
+
+*2026-12-20 13:32*
+
+added by RTHK
+
+Vance faces hecklers as he makes his case in Phoenix
+
+2026-12-20 HKT 13:32
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882217_1_20261220133244.jpg?w=1200&ssl=1&quality=75"></div>
+
+US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters
+
+US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month's midterm elections. "I hear the few ankle biters out there.… I know that there are a few people who wish that we had made even more progress over the last couple of years," he said, acknowledging the boos. "And I see a few of them out there chanting right now." Soon after Vance took the stage at the Phoenix Convention Centre to a remix of the Southern rock anthem "Free Bird," clusters of young men in the crowd began chanting "Never Vance" and "End the War." The vice president quickly confronted his detractors at Turning Point USA's AmericaFest conference, normally friendly territory for Republicans. "Here’s my challenge to you: rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your ass on up here and speak for yourself?" Vance said, singling out one individual shouting at him. Louder chants of "JD" and "USA, USA, USA" eventually drowned out the protesters, as security escorted several men from the venue. Vance then delivered a roughly 40-minute speech in which he retold his family story and pitched his populist vision, assailing illegal immigration and aspects of corporate America, drawing frequent applause alongside intermittent jeers. Vance, widely viewed as a leading contender to be the Republican Party's presidential nominee, has used recent public appearances to lay out a broad political philosophy heading into the 2028 presidential election. As in previous speeches, he suggested immigrants in the country illegally were robbing Americans of quality public services, and he criticized the Republican establishment for cozying up to big business at the expense of everyday Americans. "Stop being cheap dates to corporate America," Vance told the crowd in Phoenix. "Fight for the American businesses that align with our values and support our people." The gathering followed major Republican losses in November's midterm elections, which were fuelled partly by a sharp shift toward Democrats among Gen Z voters, born roughly between 1997 and 2012, a core constituency of Turning Point's events. Vance's comments on corporate America drew occasional boos, suggesting his vision is controversial in a Republican Party that once held free-market principles sacred. Some protesters called on Vance to end the US-Israeli war with Iran, a deeply unpopular conflict that has divided the conservative movement. The vice president did not reference the war on Saturday, although previously he blamed the conflict for last month's electoral setback for Republicans. Preston Paris, 21, a Georgia State University student, was among those escorted out by security. He said he and others nearby booed Vance and chanted slogans against him and the Iran war. They also shouted "McEntee," a reference to John McEntee, a former Trump White House aide and conservative social media influencer who has generated some buzz among the online right as a possible, albeit long-shot, presidential contender. "We wanted to make our voices heard regarding JD Vance, in that we don't support him at all," said Paris, who dismissed Vance as "not fit for any sort of office." Saturday's address was Vance's third major speech in recent weeks promoting an economic populist vision focused on helping working Americans afford homes, raise families and achieve financial security rather than simply touting economic growth. The message, criticised as socialist by some within Trump's Maga movement, is aimed at winning back young voters disillusioned by the high cost of living. Invoking the late Charlie Kirk, the founder of Turning Point USA, Vance said Republican leaders owed young Americans solutions to their economic struggles, though he did not offer specific proposals. "We owe them the kind of economy that, whether they have grand ambitions like Charlie or simpler ambitions, can produce the kind of good jobs that allow them to support a family, to buy a house, and to build wealth in the United States of America." (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### More cyberattacks ahead, HKPC warns
+
+*2026-12-20 13:22*
+
+added by RTHK
+
+More cyberattacks ahead, HKPC warns
+
+2026-12-20 HKT 13:22
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882211_1_20261220132222.jpg?w=1200&ssl=1&quality=75"></div>
+
+Edmond Lai says that as cyberattacks become more frequent, companies need to stay vigilant and strengthen their internal security systems. Photo: RTHK
+
+Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday. Speaking on Commercial Radio, the HKPC's Executive Director Edmond Lai said he foresees a continued upward trend and warned of increased risks over the upcoming Christmas and New Year holiday season. He urged companies to exercise utmost precaution and put holiday response rosters in place. "If something does happen, who is responsible during the holiday? That person has to make sure they are monitoring their communications devices at all times and can respond immediately," Lai said. Lai stressed the need for human oversight when deploying artificial intelligence. "We really emphasise one thing — when businesses use AI, humans must be involved, especially when making important decisions," Lai stressed. The council rolled out internal AI training this year through its "AI 100" programme, where every staff member receives training guided by an AI specialist to solve real workplace problems and develop solutions usable across departments. Lai said the council plans to introduce "AI 100+" next year to incorporate AI agents. "We will have a new AI 100+ programme next year that brings in AI agents. The risks are greater because they can execute tasks for you, so you need proper controls in place yet you really do need them to further boost productivity and even transform your operating model. It brings both risks and opportunities, so we want to try it ourselves first." Lai added that organisations would increasingly need versatile, cross-disciplinary talent. "Our surveys show the talent businesses will need most in the future are multi-skilled people who understand both these technologies and industry knowledge, so we are helping them build those skills," Lai said. Also speaking on the radio programme, Cola Lam, General Manager of the Digital Trust and AI Transformation Division at the HKPC, stressed the importance of foundational AI literacy and understanding AI risks, rather than focusing only on specific tools and chasing the latest model. Last month, the government rolled out 18 measures to address cybersecurity risks including free, one-time AI-powered security scans for high-risk systems operated by small and medium-sized enterprises and NGOs. Lam urged eligible organisations to apply as soon as possible and said a report detailing risk levels would be provided following the initial scan. Organisations would then be given three to four months to implement remediation measures before a follow-up scan is conducted.
+
+Edited by Tony Sabine
+
+
+---
+### New harbour experience lined up for festivals: FS
+
+*2026-12-20 12:45*
+
+added by RTHK
+
+New harbour experience lined up for festivals: FS
+
+2026-12-20 HKT 12:45
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882209_1_20261220120103.jpg?w=1200&ssl=1&quality=75"></div>
+
+Paul Chan says festive decorations have been put up along both sides of Victoria Harbour. Photo courtesy of Paul Chan’s blog
+
+Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy as many as 5,000 drones for the first time. The show, which has been regularised since this year, would also feature pyrotechnic elements on New Year’s Day to enrich its visual effects, he said. Writing in his weekly blog, Chan said festive decorations had been put up along both sides of Victoria Harbour as Christmas and New Year approach. He said new experiences would be introduced to the harbourfront this year, including a Christmas market at the Central harbourfront event space. Refreshment stalls would also be set up at the Central and Tsim Sha Tsui harbourfronts, offering noodles, snacks and coffee, he said. Chan said the government had been working with different sectors to connect the city's harbourfront promenades. “The latest progress in harbourfront enhancement has now reached Kowloon West,” he said. “A pedestrian link connecting the West Kowloon Cultural District and Tai Kok Tsui will open on December 28. “This nearly one-kilometre-long link – a walk of about 15 minutes – will make travel between the two waterfront areas more convenient and provide the public with more options for recreation and running.” Chan said the government aims to develop the city’s harbourfront promenades into landmarks that the public can enjoy and share good memories.
+
+Edited by Tony Sabine
+
+
+---
 ### HK records lowest min temperature this winter
 
 *2026-12-20 11:57*
@@ -8,7 +68,7 @@ HK records lowest min temperature this winter
 
 2026-12-20 HKT 11:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882202_1_20261220110603.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882202_1_20261220110603.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Observatory said the public should keep warm and take care of the elderly. Photo: RTHK
 
@@ -28,7 +88,7 @@ added by RTHK
 
 2026-12-20 HKT 09:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882197_1_20261220093231.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882197_1_20261220093231.jpg?w=1200&ssl=1&quality=75"></div>
 
 Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters
 
@@ -50,7 +110,7 @@ Nepal wants UN probe into killing of its peacekeepers
 
 2026-12-20 HKT 09:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882196_1_20261220092344.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882196_1_20261220092344.jpg?w=1200&ssl=1&quality=75"></div>
 
 Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters
 
@@ -70,7 +130,7 @@ Hamas accuses Eisenkot of disregarding Gaza ceasefire
 
 2026-12-20 HKT 09:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882195_1_20261220090753.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882195_1_20261220090753.jpg?w=1200&ssl=1&quality=75"></div>
 
 Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters
 
@@ -90,7 +150,7 @@ City edge closer to Arsenal; Newcastle crush Brentford
 
 2026-12-20 HKT 07:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882191_1_20261220075446.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882191_1_20261220075446.jpg?w=1200&ssl=1&quality=75"></div>
 
 Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters
 
@@ -110,7 +170,7 @@ Israel gets US$7bn weapons ahead of new Congress
 
 2026-12-20 HKT 06:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882150_1_20261219162654.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882150_1_20261219162654.jpg?w=1200&ssl=1&quality=75"></div>
 
 Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. File photo: Reuters
 
@@ -130,7 +190,7 @@ US pushing for AI takeover of some air-traffic roles
 
 2026-12-20 HKT 06:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882156_1_20261219172323.jpg?w=1200&ssl=1&quality=75"></div>
 
 A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters
 
@@ -150,7 +210,7 @@ Despite parts delays, carnival will open as scheduled
 
 2026-12-19 HKT 22:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882168_1_20261219222123.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882168_1_20261219222123.jpg?w=1200&ssl=1&quality=75"></div>
 
 Carnival organisers say the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. File photo: RTHK
 
@@ -170,7 +230,7 @@ Toll rises in Mediterranean migrant shipwreck
 
 2026-12-19 HKT 21:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882166_1_20261219213351.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882166_1_20261219213351.jpg?w=1200&ssl=1&quality=75"></div>
 
 Search and rescue staff look for survivors off Lampedusa. Photo: AFP
 
@@ -208,7 +268,7 @@ US says Somali non-residents can be deported
 
 2026-12-19 HKT 19:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882137_1_20261219111306.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882137_1_20261219111306.jpg?w=1200&ssl=1&quality=75"></div>
 
 People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
 
@@ -228,7 +288,7 @@ Anthropic moves to rein in AI advances
 
 2026-12-19 HKT 17:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882141_1_20261219120859.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882141_1_20261219120859.jpg?w=1200&ssl=1&quality=75"></div>
 
 Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
 
@@ -248,7 +308,7 @@ Gradual resumption of eClass services days after hack
 
 2026-12-19 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75"></div>
 
 eClass says it has filed a report with the police. Image courtesy of eClass website
 
@@ -268,7 +328,7 @@ Cost, war, AI curbs top plans for Dems in new Congress
 
 2026-12-19 HKT 16:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
@@ -304,7 +364,7 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 
@@ -324,7 +384,7 @@ Kai Tak transit 'may stop during extreme weather'
 
 2026-12-19 HKT 13:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882142_1_20261219121448.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=1200&ssl=1&quality=75"></div>
 
 An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
 
@@ -344,7 +404,7 @@ John Lee to head to Beijing on Sunday for duty visit
 
 2026-12-19 HKT 12:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219150703.jpg?w=1200&ssl=1&quality=75"></div>
 
 The chief executive will spend three days in the capital. File photo: RTHK
 
@@ -364,7 +424,7 @@ Trump makes pullout threat as he flags Kim meeting
 
 2026-12-19 HKT 12:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882124_1_20261219100144.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=1200&ssl=1&quality=75"></div>
 
 South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
 
@@ -384,7 +444,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219150955.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219150955.jpg?w=1200&ssl=1&quality=75"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -420,7 +480,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=1200&ssl=1&quality=75"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -440,7 +500,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=1200&ssl=1&quality=75"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -462,7 +522,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -482,7 +542,7 @@ added by RTHK
 
 2026-12-18 HKT 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882094_1_20261218225355.jpg?w=1200&ssl=1&quality=75"></div>
 
 A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
 
@@ -502,7 +562,7 @@ added by RTHK
 
 2026-12-18 HKT 22:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882089_1_20261218222159.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882089_1_20261218222159.jpg?w=1200&ssl=1&quality=75"></div>
 
 Preparation is under way for the carnival's opening on December 22. Photo: RTHK
 
@@ -522,7 +582,7 @@ Extended hours at 2 checkpoints for New Year rush
 
 2026-12-18 HKT 21:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882071_1_20261218185743.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882071_1_20261218185743.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
 
@@ -560,7 +620,7 @@ China speaks out against new Japan military strategy
 
 2026-12-18 HKT 19:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_20261218193506.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882075_1_20261218193506.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
 
@@ -580,7 +640,7 @@ HK told to brace for cold weather
 
 2026-12-18 HKT 18:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882062_1_20261218184726.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
 
@@ -600,7 +660,7 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association
 
@@ -620,7 +680,7 @@ More comprehensive elderly services to arrest declines
 
 2026-12-18 HKT 17:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=1200&ssl=1&quality=75"></div>
 
 The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
 
@@ -640,7 +700,7 @@ Hang Seng Index rises as mainland markets end flat
 
 2026-12-18 HKT 17:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
@@ -660,7 +720,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=1200&ssl=1&quality=75"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -680,7 +740,7 @@ IShowSpeed livestreams HK on second Asian tour
 
 2026-12-18 HKT 16:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882039_1_20261218144315.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882039_1_20261218144315.jpg?w=1200&ssl=1&quality=75"></div>
 
 IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
 
@@ -700,7 +760,7 @@ added by RTHK
 
 2026-12-18 HKT 16:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882044_1_20261218160235.jpg?w=1200&ssl=1&quality=75"></div>
 
 Hong Kong Productivity Council executive director Edmond Lai, left, urges local businesses to strengthen their cybersecurity governance. Photo: RTHK
 
@@ -722,7 +782,7 @@ Banks take association, clearing websites offline
 
 2026-12-18 HKT 15:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882042_1_20261218150135.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
 
@@ -742,7 +802,7 @@ Court fight looms as Trump races for project approvals
 
 2026-12-18 HKT 15:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882032_2_20261218143620.jpg?w=1200&ssl=1&quality=75"></div>
 
 Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
 
@@ -762,7 +822,7 @@ Seven more new drugs approved under '1+' mechanism
 
 2026-12-18 HKT 15:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882035_1_20261218142559.jpg?w=1200&ssl=1&quality=75"></div>
 
 The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
 
@@ -782,7 +842,7 @@ JPMorgan racing for AI quantum of solace by July
 
 2026-12-18 HKT 13:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882028_1_20261218131456.jpg?w=1200&ssl=1&quality=75"></div>
 
 Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
 
@@ -824,7 +884,7 @@ AI fear as Tsinghua postdoc beats encryption puzzle
 
 2026-12-18 HKT 13:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882022_1_20261218123956.jpg?w=1200&ssl=1&quality=75"></div>
 
 GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
 
@@ -860,7 +920,7 @@ Bank of Japan hikes rates to 31-year high
 
 2026-12-18 HKT 12:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882012_1_20261218113936.jpg?w=1200&ssl=1&quality=75"></div>
 
 Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
 
@@ -880,7 +940,7 @@ Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 2026-12-18 HKT 11:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881966_1_20261218044122.jpg?w=1200&ssl=1&quality=75"></div>
 
 Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
 
@@ -900,7 +960,7 @@ Netflix wins US$4bn rights to 2030, 2034 World Cups
 
 2026-12-18 HKT 11:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881982_1_20261218073523.jpg?w=1200&ssl=1&quality=75"></div>
 
 Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters
 
@@ -920,72 +980,10 @@ HK rises amid Micron concern for potential Santa rally
 
 2026-12-18 HKT 10:51
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882003_1_20261218103400.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882003_1_20261218103400.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters
 
 Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision. In Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043. The tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523. On the mainland, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625. The Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397. The gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations. America's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips. That pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading. Global stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days. "The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle," said Chris Weston, head of research at Pepperstone. "The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market." The Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates. In Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening. In Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)
 
 Edited by Raymond Yeung
-
-
----
-### 'Jewish Australians still at risk after Bondi attacks'
-
-*2026-12-18 10:23*
-
-An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish...
-
-added by RTHK
-
-'Jewish Australians still at risk after Bondi attacks'
-
-2026-12-18 HKT 10:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75"></div>
-
-An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
-
-An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish Australians face a "significant and continuing" threat in a climate of antisemitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens wounded when a father and son allegedly opened fire at a Jewish festival on Sydney's famous Bondi Beach last December. An elderly woman wounded in the attack died last month from complications, bringing the death toll to 16. The killings on a beach emblematic of Australians' love of the sea stirred widespread anger over the failure to shield Jewish Australians from harm. In the wake of the shooting, Prime Minister Anthony Albanese tasked a royal commission with investigating the killings and the circumstances surrounding them, as well as antisemitism in Australia and what could be done to strengthen social cohesion. The high-powered inquiry, led by former High Court Justice Virginia Bell, heard from hundreds of witnesses and received more than 20,000 submissions. On Friday, it found "no reasonable basis" to say intelligence failures led to the attack, but said there was an "enduring" threat to Jewish Australians. The report issued 74 recommendations including that all police forces in Australia establish an armed rapid response capacity and provide antisemitism training to officers. Albanese told journalists the report exposed the "scale of antisemitism" in Australia and promised to adopt its recommendations. After several long-running pro-Palestinian protests on Australian campuses in the wake of the Gaza conflict, the report recommended that universities take steps to ban protest encampments and exclude individuals not connected with campus life. "Acceptance of student protest as part of university life does not entail the right to camp on university property," it said, adding that campus activism had been linked with Jewish students and academics being abused and threatened. The Royal Commission also pointed to a "flawed" process that had led deceased shooter Sajid Akram to obtain a firearms license. New South Wales police "did not act with maximum effectiveness in determining to issue the firearms license to the deceased shooter," it said. Despite strong criticism from the Jewish community of coverage of Israel and Gaza by publicly funded broadcasters, the commission "did not find objective evidence to support a finding of bias or lack of balance". However, it pointed a finger at tech giants, with witnesses reporting "abhorrent antisemitic abuse" was widespread on social media. Facebook and Instagram owner Meta has weakened its policies on content removal, and trust and safety staff for the platforms "are typically not based in Australia and, as a general observation, their tolerance for extreme antisemitic content is high," it said. Although Australia was a world leader in seeking to regulate social media, effective enforcement is "a challenge that needs to be addressed", it added. The report recommended a licensing scheme "for persons responsible for an online service". Albanese also announced that the Australian Security and Intelligence Organisation (ASIO) will receive a AU$310 million funding boost to deal with new forms of radicalisation, including online threats. The commission urged Australian states that have rejected a national Gun Buy-Back Scheme announced by Albanese after the attack to accept it. New South Wales state has begun buying back weapons, but conservative rural lawmakers and the far-right party One Nation have campaigned against the scheme, with Queensland and the Northern Territory refusing to participate. The commissioner said reducing the number of weapons circulating is "an obvious and important preventative measure" but the scheme "depends on the cooperation of the states and territories". "The death toll in the eight minutes of terror at Bondi Beach on 14 December 2025 should give pause to Australians in other jurisdictions who question the need to adopt such measures," the report said. Albanese said the report showed the impact of high-powered weapons, causing the loss of life of 10 people in 29 seconds. He said it was "extraordinary" his government had been criticised by political opponents for seeking gun reform in the wake of the tragedy. (AFP)
-
-Edited by Nazvi Careem
-
-
----
-### 'Au Revoir': France-born pandas head to China
-
-*2026-12-18 08:21*
-
-added by RTHK
-
-'Au Revoir': France-born pandas head to China
-
-2026-12-18 HKT 08:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881989_1_20261218082108.jpg&q=75"></div>
-
-The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
-
-The last two giant pandas in France departed for China on Thursday, marking the first time there have been none on French soil since 2012, with a new pair not due to arrive until January. Around a dozen devoted fans of the pandas arrived at the ZooParc de Beauval in Saint-Aignan overnight to watch the twins, Yuan Dudu and Huan Lili, who were born there in 2021, loaded into crates marked with the message "have a safe trip". "We're very sad; it really hits us hard, but we had to say goodbye," said 77-year-old fan Michel Julien, who was wearing a bucket hat featuring a panda. The pandas were put onto a specialised truck that left the zoo at 5.40 am local time under police escort. They took off from Paris-Charles de Gaulle Airport aboard an Air China plane shortly after 2 pm heading to the Chengdu Research Base of Giant Panda Breeding in southwestern China. Nearly 180 kilogrammes of bamboo and supplies of water were provided for their journey. The animals are accompanied by French and Chinese keepers. Rodolphe Delord, director of the Beauval zoo, described the moment as "the end of a chapter". He also voiced his "great pride" that the two females were born in France – a milestone that has sparked significant public enthusiasm ever since. "We knew from the moment they were born that they would eventually return" to China, he added. Their departure was planned as part of a French-Chinese cooperation programme for the conservation of the species. Chen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins. He described the cooperation on giant panda conservation as "a vivid illustration of the friendship between China and France." The twins, who underwent medical checks with their keepers in preparation for the journey, are the latest offspring of the pair of giant pandas that arrived at Beauval in 2012 and departed in late 2025. Their older brother Yuan Meng, the first panda born in France, in 2017, had already returned to China in 2023. "It's going to feel strange to see the panda enclosure empty," remarked their keeper, Delphine Pouvreau. "But we know it's only temporary." In early December, Beauval announced a new pair would arrive from China in January: a four-year-old male, Ziyu, and a three-year-old female, Xingyun. They are expected to be introduced to the public in early February and will be in France for 10 years. (AFP/Xinhua)
-
-Edited by Cecil Wong
-
-
----
-### US population growth slows as immigration slumps
-
-*2026-12-18 08:13*
-
-added by RTHK
-
-US population growth slows as immigration slumps
-
-2026-12-18 HKT 08:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881968_1_20261218081301.jpg&q=75"></div>
-
-The decline in population growth in the US comes amid the Trump administration's immigration crackdown. File photo: AFP
-
-More people departed the United States than came to the country for the first time in decades, while overall population growth has slowed to a crawl, the US Census Bureau said on Thursday. The major shift in immigration figures came after US President Donald Trump's administration launched a sweeping crackdown on migration involving raids, arrests and the deportations of hundreds of thousands of people. The US population still increased by more than 500,000 people – or 0.15 percent – between July 2025 and July 2026, but that rate was down from a 0.52 percent increase the previous year, according to US Census Bureau data. "For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it," the bureau said in a statement. "Without international migration contributing to growth, natural increase (when births outnumber deaths) stood as the sole driver of US population gain over the past year," it said. Net immigration peaked at 2.7 million people in 2024, the last year of Democrat Joe Biden's presidency, before falling to a net gain of 1.3 million in 2025, the first year of Trump's second term. The White House Rapid Response account made multiple posts on X on Thursday highlighting the decline in immigration, but did not directly attribute the shift to Trump's policies. The Census Bureau also noted that 17 states and the District of Columbia lost population in 2026 – up from just five states the previous year – the highest number since 1945. "Declining international migration contributed to state population losses or slower growth," the bureau said. "Twenty-six states experienced net losses in international migrants in 2026 – something that had not occurred since 2018, when Nevada's net international migration was -679," it added. (AFP)
-
-Edited by Cecil Wong

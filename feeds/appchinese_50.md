@@ -54,6 +54,8 @@
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
 
@@ -77,6 +79,8 @@
 贾斯帕尔教授博士强调了新兴技术日益增长的重要性，他表示，将人工智能有效且负责任地融入学术活动对于推进研究、创新、知识发展和高等教育质量至关重要。
 
 他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
@@ -175,6 +179,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 ### 总统赞扬安全部队挫败帕斯尼恐怖袭击
 
 *2026-12-16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月16日电 巴基斯坦总统阿西夫·阿里·扎尔达里周三对安全部队挫败帕斯尼恐怖袭击表示赞扬，称赞他们在击毙六名受印度庇护的恐怖分子时展现出的专业精神和英勇无畏。
 
@@ -322,6 +328,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 中国驻巴基斯坦大使: 中巴联合航天任务标志着双边战略合作取得历史性里程碑
@@ -365,6 +373,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 他说，即使在建设阶段，中国空间站也向所有联合国会员国开放，来自多个国家的科学家利用中国空间实验室开展前沿科学研究。
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -448,6 +458,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 此外，会议还举办了四个平行论坛，分别聚焦海洋信息、人工智能、先进材料与智能制造，以及青年合作。这些交流活动再次彰显了双方在中巴经济走廊框架下推进学术合作与创新的坚定决心。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 阿赫桑·伊克巴尔：中巴经济走廊2.0版已成为富有成效的伙伴关系
@@ -467,6 +479,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 阿赫桑·伊克巴尔表示，中巴经济走廊正迈入一个更具雄心的新阶段。他指出，中巴经济走廊2.0版标志着从基础设施建设向产业伙伴关系的转变，从主要由政府主导的项目向企业间合作的转变，以及从双边互联互通向融入区域及全球价值链的转变。
 
 中巴经济走廊2.0版并非从零起步，其第一阶段已取得了丰硕成果。总价值约250亿美元的43个项目已顺利完工。其中，17个能源项目为巴基斯坦新增了约8900兆瓦的发电能力，此外还包括两个煤矿项目以及具有里程碑意义的默蒂亚里-拉合尔（Matiari-Lahore）高压输电线路。重大交通基础设施项目改善了互联互通状况，同时为巴基斯坦创造了约20万个直接就业岗位。部长指出，对于2013年当时面临严重电力短缺和基础设施匮乏困境的国家而言，中国挺身而出，展现了真诚友谊。电力供应保障了工厂的正常运转，而交通网络的贯通则为投资开辟了新的机遇。 这一新阶段的显著特征在于“中巴经济走廊2.0版”（CPEC 2.0）与“URAAN Pakistan”（意为“崛起巴基斯坦”）的深度融合。后者是我们国家的转型发展框架，其优先事项与中巴经济走廊的五大发展方向——即增长、创新、绿色发展、民生改善以及开放与区域互联互通——高度契合。 中巴经济走廊2.0版为加速推进“URAAN Pakistan”提供了国际合作平台，而“URAAN”则赋予了走廊项目明确的国家发展目标。这两大框架的结合，将注入技能提升、企业发展、创新驱动及高效体制机制等“软件”要素，从而实现协同增效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 
 ---

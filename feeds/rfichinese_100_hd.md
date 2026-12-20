@@ -280,6 +280,42 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 
 
 ---
+### 议员揣测川普否决法案护妻　梅兰妮亚斥谎促道歉
+
+*2026-12-20 02:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿19日电） 美国第一夫人梅兰妮亚．川普今天要求共和党联邦众议员马西道歉。马西先前揣测，总统川普否决一项要求公开更多艾普斯坦档案的法案，是担心里头有对梅兰妮亚不利的难堪内容。
+
+发表时间： 20/12/2026 - 03:32
+
+梅兰妮亚（Melania Trump）在社群平台X发文，直接喊话马西（Thomas Massie），说马西的「指控与影射都是谎言。我针对这件事的声明，早在几个月前就已公开」。
+
+她说：「如果你真敢为自己毫无根据的谎言负责，就随便引述一段来证明你的说法。」
+
+「拿出点风度，澄清事实，并为把我当成你幼稚政治游戏的棋子道歉。」
+
+川普16日深夜在午夜生效大限前几分钟，否决「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）；然而，国会参众两院17日以压倒性票数，推翻了川普的否决。这项法案将迫川普政府公布更多与已故性犯罪者艾普斯坦（Jeffrey Epstein）有关的档案。
+
+带头推动强制公开档案、即将于下个月离开国会的马西，在17日录制的专访中表示，他认为「里头有些让梅兰妮亚非常难堪的东西，川普不希望那些内容曝光」。
+
+Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦众议员说：「也许她曾替这些人当中的某些人工作。」
+
+马西接着提到，梅兰妮亚4月曾无预警现身白宫记者会，罕见面对镜头发表谈话，否认知悉艾普斯坦的任何侵害行为，也否认自己是受害者。
+
+外界不清楚梅兰妮亚为何选在当时发表声明，她也未具体说明任何指控。
+
+马西表示，他本月17日在国会议场发言时，曾引述第一夫人当时的谈话：「她说国会必须采取行动，而且艾普斯坦并非独自行事。」
+
+他在专访中说：「我认为她当时是想在某则始终没曝光的报导刊出前，先发制人。」
+
+梅兰妮亚与川普都曾被拍到与艾普斯坦同框，但她曾表示，自己在认识艾普斯坦的两年前，就已认识丈夫。
+
+川普否认自己涉及任何与艾普斯坦有关的不法行为。艾普斯坦生前是富裕金融家，在因联邦性贩运罪名被捕之前，曾与川普及其他政商名流往来数十年。他2019年在狱中候审期间死亡，死因被判定为自杀。
+
+
+---
 ### 塞尔维亚炸药工厂大爆炸　纽时：美情报指俄是幕后黑手
 
 *2026-12-20 00:33｜RFI - 法国国际广播电台*
@@ -306,7 +342,7 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 
 *2026-12-19 21:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社哈瓦那19日电） 古巴总统狄亚士－卡奈（Miguel Diaz-Canel）今天表示，他不希望与美国发生任何军事冲突，但警告，任何人若攻击古巴，都将面临「人间炼狱」。
 
@@ -330,7 +366,7 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 
 *2026-12-19 13:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 德国高速列车与汽车平交道相撞 造成2人死亡
 
@@ -369,32 +405,6 @@ Passengers navigate holiday travel on final day of Thanksgiving holiday weekend,
 贾西亚刚走访查德与苏丹边境。他赞扬「查德政府与人民，尽管公共服务承受压力、资源有限，仍持续开放边境，维护难民寻求庇护的权利」。
 
 他并表示，查德的包容性政策正协助难民融入当地并提供公共服务。目前近3000名难民教师在教室任教，另有超过300名难民医疗工作者协助提供医疗照护。
-
-
----
-### 法新社分析：荷莫兹海峡船只遇袭非触雷所致
-
-*2026-12-19 13:04｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社伦敦19日电） 根据航运业消息人士、专家及法新社分析，伊朗一再声称船只在荷莫兹海峡触及水雷，这样的说法似乎缺乏事实根据；相关证据反而显示，船只是遭到无人机及飞弹攻击。
-
-发表时间： 19/12/2026 - 14:04
-
-自2月28日中东战争爆发以来，伊朗一直试图透过攻击未依照德黑兰核准航线航行的船只，掌控对波斯湾能源运输至关重要的荷莫兹海峡（Strait of Hormuz）。不过近几个月来，伊朗经常宣称船只受损是水雷所致。
-
-法新社检视了约200起攻击事件的通报纪录，但没有任何一份提到船只触及水雷。
-
-海事安全专家表示，这些攻击造成的损害也与水雷爆炸的情况不符。他们认为，德黑兰声称海面下潜藏危险，可能是为了让航运公司产生疑虑，担忧在美国保护下改走其他航线通过海峡的安全性。
-
-自10月以来，随着船只开始改走沿着阿曼海岸的南部航线，海峡内的船舶交通量增加，攻击事件也攀升至平均每天1起；先前的频率约为每3天1起。
-
-法新社分析伊朗伊斯兰革命卫队（IRGC）的声明发现，过去3个月来，革命卫队超过40次将船舶受损事件归咎于水雷，而非承认发动攻击。
-
-然而，航运业消息人士及专家指出，船只触雷的情况根本没有发生。
-
-国际独立油轮船东协会（Intertanko）、劳合社市场协会（Lloyd's Market Association）及印度海员前进工会（FSUI）均向法新社表示，曾有船只通报遭飞弹和无人机攻击，但未提及水雷。
 
 
 ---
@@ -3490,7 +3500,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3518,7 +3528,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 将 RFI 添加到 Google 收藏夹中
 
@@ -3540,7 +3550,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
@@ -3564,7 +3574,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 将 RFI 添加到 Google 收藏夹中
 
@@ -3584,7 +3594,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 磋商期限逼近 WTO努力催生渔业补贴禁令
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/11/2020 - 07:35
 
@@ -3610,7 +3620,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 *2020-11-22 16:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/11/2020 - 17:20
 
@@ -3636,7 +3646,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 *2020-11-22 16:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/11/2020 - 17:20
 
@@ -3670,7 +3680,7 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 
 沙国高官：沙乌地相信能与拜登维系友好关系
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/11/2020 - 16:50
 

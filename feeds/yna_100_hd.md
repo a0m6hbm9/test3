@@ -1,3 +1,45 @@
+### 韩执政党党首：倾听大学生对弹劾最高院长的意见
+
+*2026-12-20 14:18｜全寅庆*
+
+韩联社首尔12月20日电 韩国执政党共同民主党党首金民锡20日就各大院校学生纷纷发表声明反对弹劾大法院（最高法院）院长曹喜大一事表示，民主党正对相关情况高度关切，并倾听学生们的各种意见。
+
+金民锡当天在国会与媒体记者座谈时作如上表述。他说，党方面正了解学生们发表的声明内容，总结他们反映的问题及原因。弹劾大法院长立足于大韩民国宪法秩序与三权分立。若民主党有考虑不周的地方，希望民众尽管指出来，我们会倾听有关意见和建议。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001000881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月20日，在国会，金民锡与媒体记者座谈。 韩联社
+
+金民锡表示，党方面正尝试与全国学生联合会接触并对话。在现阶段，党与国民就弹劾曹喜大一案进行充分讨论是首要任务。
+
+金民锡强调，近两年来，解决司法机关违法、违宪问题的呼声持续不断，其中包括弹劾大法院长，但国会其间始终保持了克制。国会认为，若继续对有关情况放任不管，将无法挽救民主秩序与司法部门的未来，而且这也是一种渎职行为，故作出弹劾决定。
+
+金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
+
+
+---
+### 韩国PARATA航空开通襄阳至上海浦东航线
+
+*2026-12-20 13:44｜刘羽安*
+
+韩联社首尔12月20日电 韩国江原道襄阳国际机场国际定期航班时隔3年7个月恢复运营，开通上海航线。
+
+据韩国国土交通部20日消息，低成本航空公司PARATA航空（前身为江原航空）将于21日开通襄阳至中国上海浦东航线，每周运营两班（周一、周五），使用载客量为174人的空客A320客机执飞。航班晚间11时45分从襄阳机场起飞，次日凌晨2时抵达上海；后于凌晨3时从上海起飞，早晨6时15分抵达襄阳。
+
+自2023年5月江原航空进入企业重整程序后，襄阳机场的国际定期航班一直处于停航状态。目前，该机场仅有PARATA航空运营襄阳至济州的国内定期航线。
+
+为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
+
+韩国PARATA航空开通襄阳至上海浦东航线
+
+
+---
 ### 李在明结束美国、秘鲁之行启程回国
 
 *2026-12-20 11:01｜全寅庆*
@@ -8,15 +50,13 @@
 
 16日，李在明前往秘鲁进行正式访问，并与秘鲁总统藤森庆子举行会谈，商讨军工、造船合作方案。17日，李在明应美国总统特朗普的邀请再次访问迈阿密，在海湖庄园与其举行会谈，双方就安全、造船合作等多项议题深入交换意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002430001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002430001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -28,7 +68,7 @@
 
 此前，由于国会未能在两人的人事听证期限15日前通过人事听证报告，李在明16日再次要求国会于18日前提交人事听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告，若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F19%2F01%2FPCM20261219000001990_P4.jpg&q=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -38,19 +78,17 @@
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
 ### 韩美元首商定推动安全磋商提速
 
-*2026-12-20 10:11｜全寅庆*
+*2026-12-20 10:11*
 
 韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
 
@@ -62,7 +100,7 @@
 
 特朗普强调韩美同盟关系的重要性，并表示愿与韩方在包括美国对韩贸易逆差、驻韩美军经费等在内的所有问题上紧密合作，推动同盟关系在军事上、经济上朝着更加互惠互利的方向发展。魏圣洛说，美方重点介绍贸易逆差逐渐扩大的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 就特朗普在现场直播环节提到驻韩美军撤军可能性一事，青瓦台负责人表示，特朗普的发言主要涉及贸易逆差问题，而非地区局势或安全相关内容，不宜对相关言论进行过度解读。
 
@@ -70,9 +108,9 @@
 
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -84,7 +122,7 @@
 
 据报道，金正恩提出了2027年度工作方向，以及旨在有力保障全党强化的蓬勃发展和国家全面发展，高度发扬并巩固发展社会主义制度优越性的任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122000400004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122000400004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝中社12月20日报道称，朝鲜劳动党第九届中央委员会第三次全会第二天会议前一天继续举行，金正恩发表重要讲话。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -94,7 +132,7 @@
 
 鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -140,7 +178,7 @@
 
 2016年 韩国空军战术航控大队下属空军地面联合作战学校获得“国际公认的联合终端攻击控制员（JTAC）课程”认证。由此，韩国成为全球第17个获得航空火力支援国际认证的国家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -150,7 +188,7 @@
 
 韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fetc%2Faf%2F2026%2F12%2F19%2FPAF20261219077001009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -160,7 +198,7 @@
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902220001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
 
@@ -168,7 +206,7 @@
 
 驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
 
@@ -178,9 +216,9 @@
 
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -194,7 +232,7 @@
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -204,9 +242,7 @@
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -216,7 +252,7 @@
 
 韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选为“年度最闪耀艺人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_06_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》狂揽北美两大影评人协会奖项
 
@@ -226,13 +262,13 @@
 
 在此之前，该片荣膺美国波士顿影评人协会的年度最佳外语片奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
 
 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
 
 新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》、《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
@@ -240,7 +276,7 @@ Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
 这是BIGBANG纪念出道20周年世界巡演“XX : COSMOS”的东京站演出，此次他们时隔9年再次登上东京巨蛋舞台。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
@@ -250,9 +286,9 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -294,7 +330,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 2023年 韩美日三国军方正式启动“朝鲜导弹预警信息实时共享体系”，以实现对朝鲜发射导弹情报的实时共享与协同应对。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -304,7 +340,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -322,9 +358,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
@@ -336,7 +370,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817290001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817290001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，李在明（左）飞抵后走出“空军一号”总统专机。 韩联社
 
@@ -346,13 +380,13 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 预计，此次两国领导人有望就韩方建造核动力潜艇、获得铀浓缩及乏燃料后处理权限等问题，以及韩方收回战时作战指挥权问题等交换意见。韩国对美投资、参与阿拉斯加液化天然气（LNG）项目等也可能成为会谈议题。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -368,11 +402,11 @@ zhanglili456@yna.co.kr
 
 外交部随即以发言人名义发表评论就此表示强烈抗议，并敦促日方立即撤回相关不当主张。外交部重申，无论从历史、地理还是国际法角度来看，独岛属于韩国固有领土，这一点毋庸置疑。日本政府提出的不当主张不会给韩国对独岛的主权造成任何影响，外交部将坚决应对针对独岛的任何挑衅。外交部当天召见日本驻韩大使馆总括公使中条一夫表示抗议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816820001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -384,7 +418,7 @@ zhanglili456@yna.co.kr
 
 国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816990050400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816990050400_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -394,13 +428,13 @@ zhanglili456@yna.co.kr
 
 另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816970050400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816970050400_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -414,7 +448,7 @@ zhanglili456@yna.co.kr
 
 大韩贸易投资振兴公社（KOTRA）18日发布一份报告，介绍对2015年至2025年中国自韩国进口结构变化的分析结果。据报告，近10年来，中国自韩国进口额从2015年的1703.5亿美元增至2025年的1833.9亿美元，增长7.7%，其中半导体进口额大增60.4%。这显示中国自韩进口重点正转向高新技术产业所需的核心材料和零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002700881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002700881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 ▲韩政府决定为首个对美投资项目追加汇款76亿美元
 
@@ -428,7 +462,7 @@ zhanglili456@yna.co.kr
 
 据韩国企划预算处18日发布的《2025会计年度一般政府债务和公共部门债务统计》报告，韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -438,7 +472,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月18日电 据韩国流行音乐排行榜“Circle Chart”18日消息，今年前11个月K-POP唱片累计销量达1.0093亿张，时隔3年再次突破1亿张大关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_07_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_07_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 图为首尔明洞的一家K-POP周边商店 韩联社
 
@@ -448,17 +482,17 @@ K-POP唱片销量于2023年达到1.1908亿张，2024年和2025年分别降至983
 
 Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载音乐的平台专辑（Platform Album）销量增加推高整体唱片销量。今年黑胶唱片销量为144万张，同比增加1.6倍。平台专辑销量从2020年的84.8万张增至2025年的1813万张，增幅约为21倍，今年前11个月累计销量已超过去年全年水平，达1962万张。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2023年至2026年唱片（左起）、黑胶唱片、平台专辑销量走势 Circle Chart供图（图片严禁转载复制）
 
 另据韩国内容振兴院发布的一项调查结果，消费者购买唱片的首要理由是出于收藏意愿。曾购买过黑胶唱片、平台专辑的受访者比例分别为8.8%和19.7%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -474,9 +508,9 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -486,9 +520,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -498,23 +530,7 @@ KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
 KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
-
-
----
-### 15：30外汇汇率：1美元=1338.1韩元
-
-*2026-12-18 15:30｜中文新闻组*
-
-韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div>
-
-金正恩出席朝鲜劳动党九届三中全会部署发展方针
-
-15：30外汇汇率：1美元=1338.1韩元
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220004000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明结束美国、秘鲁之行启程回国</em></p>
 
 
 ---
@@ -524,7 +540,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 韩联社利马12月17日电 韩国总统李在明17日结束为期两天的对秘鲁正式访问行程后再次飞赴美国，将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121810080001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121810080001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁卡亚俄第二空军基地，李在明（右）和夫人金惠景在搭乘总统专机空军一号赴美之前，向前来送行的人士致意。 韩联社
 
@@ -532,11 +548,15 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 李在明当天启程赴美，将于18日下午4时（韩国时间19日上午6时）起在佛罗里达州海湖庄园同特朗普举行会谈。这将是李在明自就任以来第四次与特朗普举行双边会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220003800038_P1.jpg&q=75"></div><p align="center"><em>金正恩出席朝鲜劳动党九届三中全会部署发展方针</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -552,11 +572,17 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 经贸方面，韩方计划重点讨论涵盖军舰和商船建造的造船合作。双方还可能就扩大半导体领域投资、参与阿拉斯加液化天然气（LNG）项目等交换意见。也不排除特朗普敦促韩方加快落实对美投资承诺，并就电商平台酷澎（Coupang）及数字监管问题向韩方施压的可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -566,7 +592,7 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁进行正式访问的韩国总统李在明17日在秘鲁总统藤森庆子的陪同下访问卡亚俄海军基地，表示将全力支持两国联合建造潜艇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802790001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802790001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在卡亚俄海军基地，韩国总统李在明发表讲话。 韩联社
 
@@ -574,7 +600,7 @@ lizhengyun@yna.co.kr
 
 藤森庆子表示，韩国是秘鲁的重要合作伙伴，舰艇交付仅是开端，双方今后还将推进潜艇联合建造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802760001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802760001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁卡亚俄，韩国总统李在明（居中）在秘鲁总统藤森庆子的陪同下参观秘鲁海军基地。卡亚俄海军基地是秘鲁海军的主要基地，地处首都利马以西沿海地带。 韩联社
 
@@ -582,11 +608,17 @@ lizhengyun@yna.co.kr
 
 目前，两家公司正联合建造一艘远洋巡逻舰和一艘护卫舰，计划分别于2028年和2030年交付。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802410001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802410001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -596,13 +628,13 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁访问的韩国总统李在明17日同秘鲁总统藤森庆子举行会谈。他在会后发表联合新闻公报时表示，双方商定在过去15年的双边自贸协定（FTA）成果基础上，进一步深化贸易、产业、基础设施、关键矿产等领域的经济合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801290001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801290001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社
 
 李在明表示，双方签署了关于促进贸易合作的谅解备忘录（MOU），并将以此为契机重启高级别对话机制，进一步扩大双边贸易和投资。根据谅解备忘录，双方明年上半年举行FTA联合委员会会议，探讨FTA现代化转型。他还表示，韩方请求秘方为韩企积极参与当地主要建设项目予以关注和支持。关键矿产方面，双方将基于2024年签署的合作谅解备忘录，持续发掘后续合作措施，助力韩企顺利开展经营活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801110001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801110001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社
 
@@ -610,7 +642,7 @@ lizhengyun@yna.co.kr
 
 李在明还介绍，双方商定基于人工智能（AI）等尖端技术在保护公民安全、民生领域深化合作。韩方根据关于气象气候合作的MOU，与秘方分享气象预测技术和经验。双方还商定加强AI合作、共同应对跨境犯罪，并为加强智慧农业和粮食安全奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800760001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800760001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社
 
@@ -618,9 +650,15 @@ lizhengyun@yna.co.kr
 
 另外，两国领导人在会谈结束后共同发表了涵盖会谈主要成果的《韩秘联合声明》。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800840001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800840001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -630,7 +668,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月17日电 韩国国防部17日表示，正在访美的国防部长官姜信哲16日（当地时间）访问位于夏威夷的美国太平洋司令部，并接见太平洋司令部司令塞缪尔·帕帕罗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003500881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，在美国夏威夷，姜信哲（右）和帕帕罗合影留念。 国防部供图（图片严禁转载复制）
 
@@ -640,9 +678,15 @@ lizhengyun@yna.co.kr
 
 姜信哲于14日启程赴美，15日（当地时间）在美国五角大楼同美国战争部长（国防部长）皮特·赫格塞思举行会谈，两国防长就韩方从美方收回战时作战指挥权等事宜进行讨论。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003500881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003500881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -658,9 +702,15 @@ lizhengyun@yna.co.kr
 
 总统李在明当天上午批准任雄淳任命案 ，此前担任国家安保室第二次长的任雄淳随即被任命为外长，在未举行就职仪式的情况下就启程赴迈阿密，将陪同出席韩美元首会谈。李在明和美国总统特朗普将于当地时间18日在美国佛罗里达州海湖庄园举行会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121711800001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711800001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -670,17 +720,23 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月16日电 韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700310001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700310001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社
 
 当天，李在明将与当地韩人韩侨举行座谈会。17日，李在明将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。据悉，韩国综合产业集团HD现代会长郑基宣及军工企业相关人士陪同访秘，此访能否在韩国潜艇出口南美等军工领域取得成果备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700370001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700370001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -694,11 +750,17 @@ lizhengyun@yna.co.kr
 
 青瓦台有关人士表示，考虑到外长缺席韩美首脑会谈有欠妥当，李在明将报告提交期限设为16日，并于期限届满后立即批准任命。预计任雄淳将出席定于韩国时间19日在美国佛罗里达州海湖庄园举行的韩美首脑会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121012960001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012960001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -716,11 +778,17 @@ lizhengyun@yna.co.kr
 
 朝鲜常驻联合国代表金星在表决前发言，批评美国和西方国家将人权问题政治化，指责美国在国际刑事法院及人权问题上奉行双重标准。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000300881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -734,29 +802,15 @@ lizhengyun@yna.co.kr
 
 韩美安保会议是两国防长讨论战权移交、延伸威慑等国防议题的例行协商机制。两位防长今年10月底在菲律宾商定12月举行双边会谈，并就明年初举行韩美安保会议达成一致。这是该会议自1998年以来时隔28年再次跨年度举行。据分析，双方在此次会谈上着力缩小在战权移交问题上的分歧。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
 
----
-### 详讯：朝鲜向西部海域发射近程弹道导弹
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
 
-*2026-12-16 19:02｜张黎莉*
-
-韩联社首尔12月16日电 韩国联合参谋本部（联参）16日表示，韩军下午4时20分许发现朝鲜从平安北道定州郡一带朝向韩半岛西部海域方向发射包括近程弹道导弹（CRBM）在内的多枚飞行器。
-
-联参称，韩军为应对朝鲜再次发射而加强监视和警备力度，韩美日在紧密共享朝鲜弹道导弹相关动向的同时，保持万全的应对态势。韩美情报部门已从朝鲜发射初期阶段就进行追踪，并保持信息共享。韩军将基于稳固的韩美联防态势，严密关注朝鲜各种动向，维持可压倒性应对朝鲜任何挑衅的能力和态势。韩军并未公开朝鲜当天所射弹道导弹的具体飞行距离。一般来说，射程低于300公里的弹道导弹被界定为近程弹道导弹。
-
-这是朝鲜自本月10日之后，时隔6天再次发射弹道导弹，也是今年以来的第21次。朝鲜本月9日和10日连续两天发射短程弹道导弹。这还是朝鲜自10月31日后再次向西部海域发射弹道导弹。朝鲜当时曾在平安北道定州郡一带试射搭载集束弹头的战术弹道导弹。
-
-当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75"></div>
-
-资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
-
-zhanglili456@yna.co.kr
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -782,6 +836,12 @@ zhanglili456@yna.co.kr
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 金正恩参谒锦绣山太阳宫纪念金正日去世15周年
@@ -799,6 +859,12 @@ zhanglili456@yna.co.kr
 据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -824,6 +890,12 @@ lizhengyun@yna.co.kr
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -844,6 +916,28 @@ lizhengyun@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
+
+---
+### 15：30外汇汇率：1美元=1338.1韩元
+
+*2026-12-18 15:30｜中文新闻组*
+
+韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
+15：30外汇汇率：1美元=1338.1韩元
+
 
 ---
 ### 韩政府决定为首个对美投资项目追加汇款76亿美元
@@ -852,17 +946,23 @@ lizhengyun@yna.co.kr
 
 韩联社世宗12月18日电 韩国政府决定为首个对美战略投资项目——得克萨斯州恩西纳尔燃气联合循环电站建设项目‌追加汇款‌76亿美元，缴款截止日期为美国东部时间本月22日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F12%2F21%2FPCM20261012000021990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 韩国财政经济部和韩美战略投资公社18日召开韩美战略投资运营委员会第九次会议，并审议通过了包括上述内容的投资款拨付议案，以回应美国商务部10月15日提出的出资要求。若第二轮汇款完成，加上9月底首轮汇出的24亿美元，韩国对该项目的累计出资额将达到100亿美元，约占项目总投资额的45%。
 
 运营委员会认为该项目正顺利推进，并已确认韩企参与其中。截至目前，变压器等部分设备已向韩国企业发出采购订单。政府计划通过多种协商渠道，积极支持更多韩国企业参与该项目。政府和公社方面将继续与美方开展定期协商，持续关注投资款拨付情况及项目推进进度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121705820001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121705820001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，在美国华盛顿，韩国产业通商部长官金正官（右）会见美国商务部长霍华德·卢特尼克。 韩联社/产业通商部供图（图片严禁转载复制）
 
 值得关注的是，政府在韩美首脑会谈即将举行之际作出上述决定。在此之前，产业通商部长官金正官15日至17日访美，并同美国商务部长霍华德·卢特尼克会面。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -878,11 +978,17 @@ lizhengyun@yna.co.kr
 
 圃美多近期在中国市场推出鸡肉拌饭之后，计划扩大除紫菜包饭之外的大米加工食品产品线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002100881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：中国山姆会员商店货架上的圃美多紫菜包饭 圃美多供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -892,15 +998,21 @@ zhanglili456@yna.co.kr
 
 韩联社世宗12月18日电 韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2020%2F10%2F15%2F02%2FPCM20201015000102990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2020/10/15/02/PCM20201015000102990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 韩国企划预算处18日发布包括上述内容的《2025会计年度一般政府债务和公共部门债务统计》报告。报告显示，去年一般政府债务为1427万亿韩元，较前一年增加156.2万亿韩元。一般政府债务占GDP比重为53.3%，较前一年上升3.8个百分点，创历史新高。分析认为，一般政府债务增加主要归因于政府两次追加编制补充预算，国库债券发行规模扩大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2021%2F03%2F04%2FPYH2021030411730005200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2021/03/04/PYH2021030411730005200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：韩国土地住宅公社（LH）总部大楼 韩联社
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -910,6 +1022,12 @@ zhanglili456@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲4.10
@@ -917,6 +1035,12 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 *2026-12-18 09:01｜中文新闻组*
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -926,7 +1050,7 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 韩联社首尔12月17日电 韩国国土交通部（国土部）17日发布“自动驾驶人工智能技术测试及商用化路线图”。根据路线图，韩国计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试，力争缩小与中美等自动驾驶技术领先国家之间的差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113010330005400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113010330005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：行驶在光州的自动驾驶汽车 韩联社
 
@@ -938,11 +1062,17 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 国土部表示，计划通过大规模测试，争取到2029年实现自动驾驶汽车累计行驶里程超过5亿公里，以加快追赶自动驾驶技术领先国家的步伐。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003300881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003300881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 现代汽车·起亚12月17日表示，在光州未来汽车移动出行振兴院，与国土部等签署推动自动驾驶汽车测试和商用化的合作协议。 现代汽车·起亚供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -956,11 +1086,17 @@ zhanglili456@yna.co.kr
 
 乙酸乙酯是核心工业溶剂，广泛应用于涂料、胶粘剂、人造革等产品的生产加工。应韩国酒精产业公司申请，贸易委员会于今年8月启动反倾销调查，调查对象包括泰兴金江化学工业有限公司、江苏索普化工股份有限公司等3家中国供应商。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F06%2F14%2FPCM20260106000114990_P4.jpg&q=75"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/01/06/14/PCM20260106000114990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
 
@@ -972,6 +1108,12 @@ lizhengyun@yna.co.kr
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲10.94
@@ -980,6 +1122,12 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.8韩元
@@ -987,6 +1135,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 *2026-12-17 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 15：30外汇汇率:1美元=1344.8韩元
 
@@ -1004,9 +1158,15 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 财政经济部指出，中东战事带来的不确定性持续，在高油价推升物价、利率上行及弱势群体就业困难等多重因素叠加下，民生负担恐进一步加重。数据显示，11月居民消费价格同比上涨2.7%，青年就业率已连续31个月下滑，降至2020年以来同期最低水平。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F06%2FPYH2026120603960001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120603960001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1016,6 +1176,12 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲9.39
@@ -1023,6 +1189,12 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 *2026-12-17 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1032,7 +1204,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 韩联社首尔12月17日电 韩国两大航司——大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004100881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004100881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 大韩航空波音777-300ER客机 大韩航空供图（图片严禁转载复制）
 
@@ -1044,15 +1216,21 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 大韩航空表示，为从整合首日起保障飞行安全和客户服务不受影响，公司已及时获得国内外相关许可和批准，并提前推进系统整合，为顺利完成合并做好充分准备。在正式启航前，大韩航空已从韩国国土交通部获得了整合后的航司航空运营许可（AOC）的最终批准，并通过了包括美国联邦航空管理局（FAA）、欧洲航空安全局（EASA）和中国民用航空局（CAAC）在内的39个国家和地区航空主管部门的审查。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121615910001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121615910001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月16日，在仁川国际机场第二航站楼，韩亚航空值机台前摆放着大韩航空提示条幅。根据今年5月签订的合并协议，两家航司于17日以“大韩航空”之名进行合并登记。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121514470001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：停在金浦机场的大韩航空客机 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1062,13 +1240,11 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
 
----
-### 股市收盘:KOSPI▲29.65
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
 
-*2026-12-16 15:31｜中文新闻组*
-
-KOSPI收盘报5039.69点，较前一交易日上升29.65点。
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1099,6 +1275,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2026年12月14日韩国主要报纸头条新闻
 
 2026年12月11日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 2026年12月18日韩国主要报纸头条新闻
 
@@ -1154,6 +1336,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 2026年12月17日韩联社要闻简报
@@ -1174,9 +1362,15 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩国大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。韩亚航空于前一天结束最后一次执飞，沿用38年的航司名称正式退出历史舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1192,9 +1386,15 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 SC第一银行当天也在官网发布公告称，该行网上银行附加服务13日遭遇异常查询，造成236名用户个人信息泄露，包括网银用户号码和网银账号。截至目前，尚未发现相关信息被用于外部金融交易的情况。SC第一银行方面表示，公司14日得知相关情况后，随即暂停相关服务并屏蔽疑似攻击源头的IP地址。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F31%2FPCM20261217000031990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/17/31/PCM20261217000031990_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1208,9 +1408,15 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 本月10日，国会在全体会议上通过了《高等教育法修正案》，规定对高考重大作弊者取消当次考试成绩，并暂停其未来10年的报考资格。修正案于16日公布施行，2027学年度高考作弊考生也适用该规定。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111906440001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906440001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1224,7 +1430,7 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 此外，大法院当天上午召开由代理院长千大烨主持的例行法官会议。预计会议将审议六项议案，还可能讨论曹喜大被停职的后续应对方案，包括在代理院长体制下如何处理合议庭宣判等司法部门重要工作。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121604520001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
 
 韩最高院院长弹劾案首次庭前会议定于29日
 
@@ -1233,6 +1439,12 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 韩宪院召开法官会议讨论最高法院长弹劾案审理
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1263,6 +1475,12 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 2026年12月17日韩国主要报纸头条新闻
 
@@ -1308,6 +1526,12 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 2026年12月16日韩联社要闻简报
@@ -1328,9 +1552,15 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1340,25 +1570,31 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610850001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
 
 这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
 
 随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610700001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610690001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1368,7 +1604,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月16日电 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：仁川西区的西仁川综合火电站 韩联社
 
@@ -1378,11 +1614,17 @@ zhanglili456@yna.co.kr
 
 此外，对于配合“脱煤”政策推进的五家国有发电企业整合工作，政府计划于明年上半年确定整合后新公司的总部选址。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1413,6 +1655,12 @@ zhanglili456@yna.co.kr
 2026年12月10日韩国主要报纸头条新闻
 
 2026年12月9日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1460,6 +1708,12 @@ zhanglili456@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 尹锡悦涉嫌违法接受民调案下周终审宣判
@@ -1472,9 +1726,15 @@ zhanglili456@yna.co.kr
 
 但 二审法院10月推翻一审判决，判处尹锡悦无罪 。二审法院认定，难以将明泰均向尹锡悦夫妇提供的利益视为财产利益。考虑到“政治基金捐赠行为”的前提条件是受贿方取得财产利益，因此不能将明泰均相关行为视为政治资金捐赠。独检组就此不服提起抗诉。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1500,9 +1760,15 @@ zhanglili456@yna.co.kr
 
 韩国联合参谋本部议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500950001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500950001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1516,33 +1782,21 @@ zhanglili456@yna.co.kr
 
 德国联邦警察局日前向崔龙贤致函，高度赞赏其奋不顾身救出遇险人员，并表示由衷感谢。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002900881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 崔龙贤 崔龙贤社交平台截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002900881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
-
-
----
-### 韩国全民AI服务启用 平台故障频出
-
-*2026-12-15 16:01｜全寅庆*
-
-韩联社首尔12月15日电 韩国政府携手民企推出的全民人工智能（AI）服务“大家的AI”启用首日便出现故障。
-
-“大家的AI”由政府携手电信运营商SK电讯、韩国电信（KT）以及IT巨头Kakao联合推出，15日上午10时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。
-
-当天，社交平台上出现多条反映使用不便、性能欠佳的帖文。有网友还指出，与现有海外AI服务相比，该服务的搜索功能并不具备竞争优势，与其他服务的兼容性也不足。但也有用户给出积极反馈，称不需另行安装专门程序，通过现有平台即可使用。
-
-“大家的AI” 是依托本土AI技术力量，由民企主导研发、政府提供支持的AI服务项目，旨在让AI更便捷地融入全民日常生活。用户可通过手机应用程序、电话、短信、电视等多种方式使用该服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002100881_04_i_P4.jpg&q=75"></div>
-
-资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
 
 ---
@@ -1566,6 +1820,12 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
@@ -1584,6 +1844,12 @@ Stray Kids釜山游宣传视频播放量破千万
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
 
@@ -1601,6 +1867,12 @@ zhanglili456@yna.co.kr
 BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1621,6 +1893,12 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1646,6 +1924,12 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
 
@@ -1667,6 +1951,12 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 韩片《可能的爱》获波士顿影评人协会外语片奖
 
 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
 
@@ -1692,6 +1982,12 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 NewJeans《Super Shy》Spotify播放量破9亿
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 NewJeans《Ditto》Spotify播放量破10亿
 
 
@@ -1712,6 +2008,12 @@ IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载�
 
 IU发行新单曲辑《Unknown Planet》
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
@@ -1729,6 +2031,12 @@ IU发行新单曲辑《Unknown Planet》
 《可能的爱》海报 奈飞供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1748,6 +2056,12 @@ zhanglili456@yna.co.kr
 
 防弹少年团成为2026年Melon音乐奖六冠王
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 
@@ -1765,6 +2079,12 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001600881_01_i_P4.jpg&q=75"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1793,6 +2113,12 @@ lizhengyun@yna.co.kr
 资料图片：8月25日，新片《可能的爱》发布会在首尔麻浦区举行。图为主演赵寅成（左起）、曹汝贞、全度妍和薛景求在活动上摆出比心手势接受记者拍照。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1842,6 +2168,12 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 
 资料图片：宋康昊（左）和李敏镐 Galaxy Corporation和MYM娱乐供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
+
 
 ---
 ### 韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破
@@ -1857,5 +2189,11 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121113830001300_P4.jpg&q=75"></div>
 
 12月11日，在中国杭州举行的世界羽联世界巡回赛总决赛女单小组赛B组最后一轮比赛上，安洗莹不敌王祉怡。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122006240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261220/ck_339_20261220141954_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005320088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>积雪成景</em></p>
 
 韩羽球名将安洗莹无缘年终总决赛四强 57连胜告破

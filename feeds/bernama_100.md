@@ -20,7 +20,7 @@
 
 不过，山苏阿兹里保证，随着国家网络安全机构联同相关机构采取各项防范和应对措施，目前我国的网络安全局势仍受控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
 
 標籤：加强准备防网安威胁·政府首秘指局势受控、news malaysia
 
@@ -47,6 +47,8 @@
 此外，他提醒家长警惕那些假冒武吉阿曼警察总部、法庭、通讯部或通讯及多媒体委员会（MCMC）的诈骗电话；若不慎受骗，应在事发后的30分钟内立即拨打997热线求助。
 
 他也呼吁家长监督孩子使用互联网，限制上网时间，鼓励孩子与朋友去公园玩耍、踢球等，并提醒16岁以下儿童从2027年1月1日起不得开设社交媒体账号。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集、news malaysia
 
@@ -79,6 +81,8 @@
 “单靠商业船只并不足够，因此政府必须采取措施提供便利，让这两艘船在LADA监管下投入运作。”
 
 另外，安华指出，前第二财长拿督斯里阿米尔韩沙继续担任LADA联合主席，以打造浮罗交怡成为马来西亚乃至区域主要旅游胜地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心、news malaysia
 
@@ -136,7 +140,9 @@
 
 根据社会福利局InfoBencana网站的统计资料，位于高渊双溪吉舌乡村社区管理委员会（MPKK）礼堂的临时疏散中心，所安置的灾民人数已从昨晚的12人增至今早的108人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
 
 標籤：高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因、news malaysia
 
@@ -164,7 +170,7 @@
 
 他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动、news malaysia
 
@@ -201,6 +207,8 @@
 较早前，也是古来国会议员的张念群指出，当地社区举办多项活动，包括由马来西亚印裔社会转型单位（MITRA）资助的免费健康检查和眼睛检查服务。
 
 她也通过古来国会议员选区拨款，移交1万令吉捐款予斯里玛哈沙拉斯瓦蒂兴都庙。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：Ai制作极端冒犯色情内容·张念群：已触犯通讯法令、news malaysia
 
@@ -284,6 +292,8 @@
 
 他说，这3项措施，体现政府在圣诞节来临之际，为减轻人民的生活成本负担所作出的努力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
+
 標籤：14食材列圣诞节统制品·627场昌明促销减轻负担、news malaysia
 
 
@@ -314,9 +324,11 @@
 
 RelatedNews Recommended
 
+强化中小微企业生态系统·企合部扩大融资市场准入
+
 高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
 
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：工程部病态工程降至2.97%· 81%归咎承包商管理弱点、news malaysia
 
@@ -342,9 +354,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+强化中小微企业生态系统·企合部扩大融资市场准入
+
 高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
 
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具、news malaysia
 
@@ -420,6 +434,8 @@ RelatedNews Recommended
 
 “这些措施配合国家整体发展方针，符合昌明经济的愿景，平衡三大核心重点，即AI治理、AI安全及AI经济。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
+
 標籤：大马AI准备度排名跃升12位· 数码部：须发展本土AI能力、news malaysia
 
 
@@ -459,6 +475,8 @@ RelatedNews Recommended
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -508,6 +526,8 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -532,11 +552,65 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+强化中小微企业生态系统·企合部扩大融资市场准入
+
 高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
 
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+
+
+---
+### 强化中小微企业生态系统·企合部扩大融资市场准入
+
+*2026-12-20 14:00｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
+
+企合部长沈志强说，通过他的Instagram官方账号发布成绩单所列出的上述举措，是他掌管该部一年来所取得的部分成就。
+
+根据该帖文，本年度总额150亿令吉的融资目标中，已有130亿令吉的融资申请获批，惠及35万名企业家；培训10万名企业家的目标也超额完成，以及逾10万2000人接受培训，以推动生产力跃升议程。
+
+在提升企业竞争力方面，近7000家企业成功扩大营运规模，包括近4000家非正规经济单位转型为微型企业、逾2000家微型企业升级为小型企业，以及近600家小型企业升级为中型企业。
+
+企合部加快企业家融资审批程序，通过国家创业集团商业基金（TEKUN Nasional）申请最高2万令吉的融资，最快可在24小时内获批，最高10万令吉的融资则可在7天内获批。
+
+至于人民银行和中小型企业银行提供的最高100万令吉融资，审批时间则为14天，且人民银行也简化融资申请程序，将申请表格从16页缩减至仅3页。
+
+企合部也通过全国各国会选区的国家资讯传播中心（NADI）设立222所昌明企业家包容性咨询中心（PRIME MADANI）服务柜台，进一步扩大融资渠道，方便企业家获取融资相关服务。
+
+截至11月30日，共有35万家中小微企业获得资金援助，包括总额达45亿令吉的微型融资，其中6万6400名企业家首次获得融资。
+
+在拓展国内市场方面，通过TEKUN x TikTok Shop计划，与TikTok Shop直播中心合作设立12间免费直播室，供吉隆坡、柔佛新山、槟城大山脚、吉兰丹哥打峇鲁、彭亨关丹和沙巴兵南邦的企业家预约直播带货，并提供直播销售培训和数码营销指导，累计销售额达4800万令吉。
+
+中小微企业也有机会从大型活动中受惠，包括10月在雪邦国际赛车场（SIC）举行的一级方程式赛车（F1）海湾航空巴林大奖赛，近100名本地小贩取得近100万令吉的销售额，同时在企合部承担摊位租金的情况下，节省高达6000令吉的租赁成本。
+
+在国际市场方面，本地企业今年参与3项主要贸易展览会，也成功开拓高价值商机。
+
+其中，31家企业参加在东京举行的2026年日本国际食品展（FOODEX Japan 2026），取得3200万令吉的实际销售额；5家企业参与沙地阿拉伯麦加清真论坛，则达成总值20亿令吉的协议。
+
+此外，12家企业参与在中国广州举行的第21届中国国际中小企业博览会（CISMEF），开拓价值1亿5000万令吉的商机。
+
+为协助更多本地企业进军海外市场，企合部也向符合资格的企业提供最高20万令吉的出口发展补助金（BEP）。
+
+在合作社改革方面，政府提供2亿5400万令吉拨款，被形容为自1922年推介合作社运动以来，史上最高的拨款额。
+
+通过上述拨款，马来西亚合作社委员会（SKM）已向331家合作社提供总额逾1亿令吉的融资，并通过融资费用支付数码化，将融资申请处理时间从40天缩短至14天。
+
+该帖文指出，合作社伊斯兰典当计划（Ar-Rahnu）也推行改革，取消2.5%的额外典当收费，让客户在典当价值1万令吉的黄金时，可节省高达250令吉。
+
+根据这份成绩单，2027年财政预算案也为中小微企业取得3项历史性成就，即拨款679亿令吉用于该领域的融资、培训和发展；调降税率，以及豁免中小微企业执行明年6月起生效的2000令吉最低薪金制新规定。
+
+为延续发展势头，企合部制定2027年行动计划（SCALER），聚焦6大重点，以增强中小微企业的韧性并推动成长。
+
+该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
+
+其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
+
+標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
 ---
@@ -546,7 +620,7 @@ RelatedNews Recommended
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -580,7 +654,7 @@ RelatedNews Recommended
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -610,7 +684,7 @@ RelatedNews Recommended
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -654,7 +728,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -686,7 +760,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -718,7 +792,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=800&ssl=1&quality=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -756,7 +830,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -796,7 +870,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -822,36 +896,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 
 ---
-### 安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作
-
-*2026-12-11 10:28｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
-
-（布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
-
-安华是于早上9时在首相署迎接拉赫蒙，随后为这名到我国进行3天访问的政府首脑，举行官方欢迎仪式。
-
-拉赫蒙自昨天起出访大马，以期加强双边关系及提升两国合作。
-
-会晤结束后，两国领导人继续举行双边会议，并召开联合记者会。
-
-出席者的包括外交部长拿督斯里莫哈末哈山、第二财政部长拿督斯里阿米尔韩沙，以及卫生部长拿督斯里祖基菲里阿末，祖基菲里也是拉赫蒙此行的侍从部长。
-
-外交部昨天发文告指出，两国领导人预计将评估双边关系的进展，并探讨新的合作机会，以加强主要领域的合作。
-
-有关领域包括贸易与投资、农产商、基础设施与联通、矿产资源、清真工业、旅游、教育及能力建设，双方也将就共同关注的区域及国际课题交换意见。
-
-双边会议结束后，两国领导人将见证金融情报交流、关税合作、促进出口领域的谅解备忘录交换仪式，此外，双方也将互换照会，涵盖投资、交通、可再生能源及数码转型等主要领域。
-
-2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
-
-大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
-
-標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
-
-
----
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
 *2026-12-14 16:24｜BERNAMA*
@@ -868,9 +912,9 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
+强化中小微企业生态系统·企合部扩大融资市场准入
 
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1130,9 +1174,9 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
+强化中小微企业生态系统·企合部扩大融资市场准入
 
-国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

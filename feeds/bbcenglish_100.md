@@ -6,27 +6,19 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Police officers injured as Israel anti-government protests turn violent
+### Dozens injured as Israel anti-government protests turn violent
 
-*2026-12-20 00:05*
+*2026-12-20 05:48*
 
 Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
 
 ---
-### First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+### Vance calls out hecklers as he's booed at conservative conference
 
-*2026-12-19 20:38*
+*2026-12-20 04:15*
 
-Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
-
-
----
-### Strictly Come Dancing crowns its latest winner
-
-*2026-12-19 21:49*
-
-The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 
 
 ---
@@ -35,6 +27,14 @@ The three remaining couples took to the dance floor for the final of the BBC One
 *2026-12-19 17:22*
 
 Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+
+
+---
+### Strictly Come Dancing crowns its latest winner
+
+*2026-12-19 21:49*
+
+The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
 
 
 ---
@@ -94,19 +94,27 @@ Can some young men be stopped from reoffending if they experience family life ra
 
 
 ---
-### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+### First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
-*2026-12-19 10:21*
+*2026-12-19 20:38*
 
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
 
 
 ---
 ### The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
 
-*2026-12-20 03:11*
+*2026-12-20 05:37*
 
 Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
+
+
+---
+### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+
+*2026-12-19 10:21*
+
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
 
 ---
@@ -131,14 +139,6 @@ As more and more Kenyans take up hiking, the number of accidents and even fatali
 *2026-12-20 02:00*
 
 Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-
-
----
-### Three dead in Londonderry house fire
-
-*2026-12-19 18:27*
-
-Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 
 
 ---

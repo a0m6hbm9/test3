@@ -1,44 +1,92 @@
+### 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟
+
+*2026-12-17 03:23｜Jason Fang*
+
+近日，上海一家官媒发布了一篇罕见的调查报道，揭露了中国东北黑龙江省首府哈尔滨两家屠宰场宰杀并销售濒死及患病生猪的丑闻，事件再次引发公众对中国食品安全的强烈关注与不满。
+
+隶属于中国共产党上海市委的“上海报业集团”旗下的网络媒体澎湃新闻报道称，位于哈尔滨的两家私营屠宰场，从猪贩手中低价收购濒死或患病生猪。
+
+报道指称，这两家屠宰场通过伪造记录，将病猪、濒死猪谎报为健康生猪，随后将肉品销往本地及全国各地，用于人类食用或制作宠物食品。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5fd1f8aa472b54e899f5fc6bf3e70b15?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks</em></p>
+
+据称，哈尔滨的两家私营屠宰场宰杀并出售了病猪或濒死生猪。 ( Weibo )
+
+其中一家涉事企业——哈尔滨福润食品有限公司，在今年3月曾被指定为哈尔滨市呼兰区的猪肉定点屠宰场及肉品供应商，这意味着它已获得官方批准并持有生猪屠宰许可。
+
+澎湃新闻报道指出，这些患病或濒死的生猪可能携带多种疾病。
+
+屠宰场监控摄像头拍摄的画面显示，许多生猪身上带有红色斑块和斑点，部分生猪甚至长有明显的肿瘤。
+
+澳大利亚广播公司（ABC）尚未对上述指控进行独立核实。
+
+目前，澎湃新闻的网站及其社交媒体账号上已无法找到最初的报道和视频。
+
+然而，这些涉嫌违规的行为已被广泛报道，多家官媒也进行了跟进，并在中国互联网上引发了网民的强烈抨击。
+
+有网民评论称，这或许解释了为何市场上猪肉价格如此低廉。
+
+还有网民表示，在看过视频后，再也不敢吃猪肉了。
+
+许多网民对记者及媒体机构耗时数月进行调查表示感谢，同时也质疑为何公众现在无法再查阅最初的报道和视频资料。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b3c1a951dbef0b4a686f3565f24c1a4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks while a worker cuts them up.</em></p>
+
+一些病猪身上似乎布满了红色斑块与斑点。 ( Weibo )
+
+该报道发布次日，哈尔滨市政府发表了情况通报中称，涉事责任人已被“控制”，并将依法受到严肃处理。
+
+官方表示，涉事屠宰场现场已被查封，相关调查工作仍在进行中。然而，许多网民仍在不断提出疑问，例如：这种违规操作持续了多久？由此制成了哪些产品？这些问题猪肉销往了何处？食品安全规范是否得到了有效监管？
+
+一些人甚至要求撤职哈尔滨的相关政府官员的职务。
+
+此次丑闻也再次引发了人们对食品安全的担忧。
+
+在中国，食品安全多年来一直是公众关注的焦点；而中央政府对于媒体曝光此类丑闻的态度，似乎也变得更加包容。
+
+今年8月，一位博主发布了一段视频，显示有工人在装车前，将刚采收的大白菜浸泡在一种据称含有甲醛，即一种已知致癌物的溶液中。
+
+两年前，《新京报》也曾披露，一些罐车在运输工业化学品后，未经彻底清洗便直接用于运载食用油。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/852bac56a50d5b365beb3f529d7d12b3?w=1200&ssl=1&quality=75"></div><p align="center"><em>A factory where freshly slaughtered pigs hang in rows.</em></p>
+
+“澎湃新闻”报道中展示的屠宰场所显得脏乱不堪。 ( Weibo )
+
+熟悉中国食品安全问题的澳大利亚兽医科学家、总部位于堪培拉的食品安全信息委员会（Food Safety Information Council）主席斯科特·克雷拉（Scott Crerar）指出，在监管与执法之间似乎出现了脱节。
+
+他说：“这篇媒体报道尤其令人担忧，因为在动物进入屠宰场之前，似乎既没有进行检验，也无法确保它们确实健康。”
+
+“在监管和质量把控方面，存在着不当操作和监管疏漏。”
+
+克雷拉博士表示，这种做法不仅对食用这些猪肉的消费者构成风险，也威胁到了中国各地的动物健康。
+
+他解释道：“动物身上存在多种人畜共患疾病。如果肉类未煮熟，或者人们在接触、加工肉类的过程中，都可能导致病原体传染给人类。”
+
+“将这些肉类运往中国其他地区，也可能导致这些动物疾病随之扩散到其他地方。”
+
+他认为，这起丑闻还可能削弱公众信心，并导致猪肉销量在相当长的一段时间内出现下滑。
+
+澳大利亚农业、渔业和林业部（Department of Agriculture, Fisheries and Forestry）发言人表示，澳大利亚仅允许从中国进口符合其进口要求的猪肉及猪肉制品，前提是这些产品已“经过充分加工，足以管控动物生物安全风险”。
+
+该发言人指出，这包括符合人类食用加工要求的特定罐装猪肉产品，以及经过有效处理的宠物饲料。
+
+该发言人还表示：“该部门密切监测全球动物疫病形势（包括疫情爆发情况），并在必要时修订进口条件，以应对经评估后生物安全风险的变化。”
+
+Government and Politics
+
+標籤：ABC中文、中国、猪肉、病猪、斌死猪、屠宰、食品安全
+
+
+---
 ### 中方称特朗普向习近平表态：愿对华出口更多芯片
 
-*2026-12-17 00:22*
+*2026-12-17 00:22｜Xiaoning Mo*
 
-Skip to news navigation, settings and search
+据报特朗普释放信号，愿向中国出口更多芯片。美中两国元首在迈阿密举行私人晚宴，为一年来的高层会晤画上句号。
 
-More from ABC
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75"></div><p align="center"><em>两名穿西装男子面对镜头</em></p>
 
-Close menu ABC
-
-Read our editorial guiding principles
-
-Follow the ABC
-
-* * * * *
-
-More
-
-Search
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-ABC中文 中方称特朗普向习近平表态：愿对华出口更多芯片
-
-Share Share article
-
-Posted Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75"></div><p align="center"><em>Image 4: 两名穿西装男子面对镜头</em></p>
-
-特朗普与习近平在迈阿密的特朗普国家多拉尔高尔夫俱乐部共进晚餐。(Reuters: Jonathan Ernst)
-
-abc.net.au/news/trump-says-us-willing-to-export-more-chips-to-china/107510736
-
-Link copied
+特朗普与习近平在迈阿密的特朗普国家多拉尔高尔夫俱乐部共进晚餐。 ( Reuters: Jonathan Ernst )
 
 据中方发布的消息，美国总统特朗普表示，美国愿向中国出口更多芯片。中美两国领导人在二十国集团（G20）峰会结束时举行私人晚宴，双方同意在芯片领域开展合作，"实现互利共赢"。
 
@@ -60,15 +108,13 @@ Link copied
 
 特朗普称，先进人工智能芯片和伊朗问题是晚宴的主要话题。他还表示，如果习近平同意为人工智能模型设置安全护栏，他也愿意这样做，两国“有可能一起做”。
 
-他说两人也谈到了贸易，但没有透露细节。
-
 目前外界对双方讨论了什么、是否取得进展所知甚少。晚宴不对媒体开放，两位领导人均未发表开场讲话。
 
 记者事后也没有机会向任何一位领导人提问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd71ab0322758f9ce413ba855838004c2&q=75"></div><p align="center"><em>Image 5: A group of world leaders posing for a photo on the red carpet.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd71ab0322758f9ce413ba855838004c2&q=75"></div><p align="center"><em>A group of world leaders posing for a photo on the red carpet.</em></p>
 
-G20领导人在佛罗里达州多拉尔合影。(Reuters: Jonathan Ernst)
+G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 白宫记者团随后报道称，特朗普在晚宴结束后不久便离开度假村，登机前往棕榈滩。
 
@@ -82,11 +128,9 @@ G20领导人在佛罗里达州多拉尔合影。(Reuters: Jonathan Ernst)
 
 但亚洲协会美中关系中心主任夏伟（Orville Schell）表示，他曾现场参加过三次特习峰会，但"没有任何重大问题得到解决，甚至没有得到有实质意义的讨论"。夏伟说："每次峰会的目的似乎更多是营造两人关系热络的表象，并确保下一次峰会不受干扰，而不是解决任何真正造成两国分歧的重大问题。"
 
-> "这在很大程度上是一场外交表演，为的是让特朗普看上去与习近平有某种实质性的交情。"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F542468169407059fda724475beea1eed&q=75"></div><p align="center"><em>Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F542468169407059fda724475beea1eed&q=75"></div><p align="center"><em>Image 6: Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
-
-特朗普与夫人梅拉尼娅欢迎习近平出席G20峰会晚宴。(Reuters: Jonathan Ernst)
+特朗普与夫人梅拉尼娅欢迎习近平出席G20峰会晚宴。 ( Reuters: Jonathan Ernst )
 
 战略与国际研究中心（CSIS）高级顾问甘思德（Scott Kennedy）表示，两人会晤次数之多“在历史上令人瞩目”，但“就达成的成果而言，放在历史上看却很有限”。
 
@@ -94,9 +138,9 @@ G20领导人在佛罗里达州多拉尔合影。(Reuters: Jonathan Ernst)
 
 他说：“他们设立了一个人工智能安全小组，用于通报重大事件，但除了最初的宣布之外，这一构想再无进展。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F604d7ca1d03555e155779d11fa6bc88f&q=75"></div><p align="center"><em>Image 7: Two men in suits shaking hands firmly</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F604d7ca1d03555e155779d11fa6bc88f&q=75"></div><p align="center"><em>Two men in suits shaking hands firmly</em></p>
 
-特朗普与习近平在G20聚焦能源领域的第二次全体会议上握手。(Reuters: Jonathan Ernst)
+特朗普与习近平在G20聚焦能源领域的第二次全体会议上握手。 ( Reuters: Jonathan Ernst )
 
 今年9月，美中两国将贸易休战期延长至2027年1月10日，并宣布各自对来自对方的价值300亿美元的非敏感商品下调关税。
 
@@ -124,61 +168,221 @@ G20领导人在佛罗里达州多拉尔合影。(Reuters: Jonathan Ernst)
 
 但中国目前唯一确认的承诺仍是5月同意购买的200架，远低于分析人士的预期。中国官员尚未确认任何新增订单。
 
-相关英文文章 声明
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、美国、中国、中美关系、特朗普
 
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
 
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
+---
+### 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
 
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
+*2026-12-09 02:54｜Xiaoning Mo*
 
-* Chinese@abc.net.au
+沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
 
-Share options * *
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c3d483b557f5d808553356f2ac28f93e?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名穿西装戴眼镜的中年男子。</em></p>
 
-See more ABC coverage in your search results
+沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 ( LinkedIn: Yixin Shen )
 
-Make ABC a preferred source in Google
+据公开记录，涉嫌为中国充当单独行动间谍、被控外国干涉的沈易欣（Shen Yixin）多年来在澳大利亚经营企业，他也被称为“Fernando”。
 
-Email address
+这名40岁的悉尼男子昨天（12月8日）被澳大利亚联邦警察（AFP）逮捕。商业文件显示，他曾担任建筑和财富管理公司的负责人。
 
-Subscribe
+一个以“Fernando Shen”为名的领英（LinkedIn）个人页面上，有一张他与澳大利亚前总理托尼·阿博特（Tony Abbott）的合影。
 
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
+以下是公开记录中有关沈易欣的资料。他目前被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。
 
-* * *
+澳大利亚广播公司（ABC）了解到，沈易欣出生于中国，后来以国际学生身份来到澳大利亚学习会计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33&q=75"></div><p align="center"><em>Image 8: 中美俄峰会</em></p>
+商业记录显示，2014年至2015年期间，沈易欣曾担任一家澳大利亚公司——上海建工集团有限公司（Shanghai Construction Group Pty Ltd）的总监和秘书。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F789d7646be1bfd295c56df21a40c7b51&q=75"></div><p align="center"><em>Image 9: two couples dressed in black tie formal wear enter foyer of white house.</em></p>
+这家澳大利亚公司的名称与中国国有建筑企业上海建工集团完全相同。后者在澳大利亚也设有业务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57b6fd8af78bce906b826a347241de44&q=75"></div><p align="center"><em>Image 10: Two men wearing suits shake hands.</em></p>
+2019年，一篇刊登在微信公众号上的采访称，沈易欣是FCS集团的创办人。称该集团已经为数十名投资移民提供移民、财务和税务咨询服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb942c3d64843029bf9dc42b98799f259&q=75"></div><p align="center"><em>Image 11: 习近平陪同特朗普参观天坛。</em></p>
+在采访中，沈易欣谈到了人们移民的原因，并就如何满足澳大利亚188C重大投资移民签证的申请条件提供建议。该签证类别要求申请人在澳大利亚至少投资500万澳元，目前已关闭。
 
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
+商业登记资料还显示，沈易欣于2013年至2022年期间担任悉尼公司FCS Business Service Pty Ltd的董事。
 
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
+一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为“Fernando”。
 
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/58d6301b68f1c80cac95f9363c00eeab?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.</em></p>
 
-* * * * * *
+“Fernando Shen”的领英页面头像是一张与澳大利亚前总理阿博特合影。 ( LinkedIn: Fernando Shen )
 
-Get the latest ABC News delivered to your email inbox
+“Fernando Shen”的领英个人页面头像是他和澳大利亚前总理阿博特的合影。阿博特向ABC表示，他对沈易欣“毫无印象”，也“不认识”此人。
 
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
+阿博特说：“公众人物每天都会被人拦下来要求自拍十几次。我通常也很乐意与公众合影，但之后这张照片会被怎样使用，我实在无法负责。”
 
-Browse all ABC newsletters
+沈易欣还被列为WMOA Fund Management Pty Ltd的创办人。该公司于2017年成立。
 
-* * * *
+根据公司网站介绍，WMOA澳亚集团是一家财富管理公司，在悉尼、新加坡和上海设有办公室。
 
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+网站称，该公司主要服务中国超高净值家族和企业家。
+
+公司表示，其业务包括协助这些客户“进入澳大利亚和新加坡，及海外资金投资中国”。
+
+该公司的中文网站介绍，沈易欣是在澳大利亚、新西兰和新加坡均获得认可的特许会计师。
+
+网站还称，他经手的房地产交易总额超过40亿澳元。
+
+该公司的英文网站则没有刊登有关沈易欣的任何介绍。
+
+澳大利亚联邦警察（AFP）指称，沈易欣曾“主动联系”中国国家安全部，协助其收集情报。
+
+澳大利亚联邦警察副局长希尔达·西雷克（Hilda Sirec）表示，在澳大利亚安全情报组织（ASIO）展开调查后，警方于2025年8月启动了相关调查。
+
+她说，沈易欣涉嫌“利用公开来源的信息，收集并提供有关支持香港民主活动人士、宗教界高级领袖、澳大利亚要职人员及其他政府官员的详细资料”。
+
+警方还指称，沈易欣曾雇用一名私人调查员，收集一名澳大利亚居民的个人信息，此人是知名的支持香港民主的活动人士。
+
+ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、公务员、一名佛教领袖，以及澳大利亚和新西兰多名高级公职人员。
+
+当被问及这些指控时，中国外交部发言人毛宁表示，她“不了解”有关情况。
+
+但是ABC在外交部每日例行记者会举行前数小时就已向中国外交部提出相关问题。
+
+西雷克表示，沈易欣可能是单独行动，而非某个更大间谍网络的一部分。
+
+周三，沈易欣的案件在法庭上简短提及，但他本人并未出庭。
+
+代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
+
+案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、沈易欣、外国干涉、Fernando Shen、澳大利亚联邦警察
+
+
+---
+### 美中科技战扩展至人形机器人领域 中国企业主导全球市场
+
+*2026-12-07 21:43*
+
+中国引领人形机器人产业发展，但新的出口贸易限制揭示出两个超级大国之间日益加剧的紧张关系。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a028ccea96d8dfd92be178a2c0abd061?w=1200&ssl=1&quality=75"></div><p align="center"><em>从时装秀到体育赛事，人形机器人已经出现在各种场合。</em></p>
+
+从时装秀到体育赛事，人形机器人已经出现在各种场合。 ( Reuters: Kim Hong-Ji )
+
+它们曾与海地的士兵并肩行动，在日本搬运行李，还在迪拜协助警方巡逻。
+
+如今，中国中央电视台（CCTV）播出的最新画面让外界得以一窥北京眼中这项技术的未来——人形机器人士兵。
+
+这款机器人由国有军工企业中国北方工业集团（Norinco）生产，画面显示它匍匐钻过铁丝网，并与四足“机器狼”一起投放模拟炸药。
+
+报道没有说明这款机器人能否自主作业，也没有透露已生产多少台。
+
+这段画面公开的几天前，中国刚宣布对重型机器人，以及用于研发这些机器人的仿真软件、操作系统和AI模型训练系统实施出口管制。相关规定将于本月生效。
+
+此举正值 英伟达（Nvidia）丑闻 余波未平之际。此前美国因担心芯片被转运至中国，进一步收紧了芯片出口。
+
+今年早些时候，美国限制进口新的外国制造的人形机器人，受影响的绝大部分是中国产品。
+
+中国已是全球最大的人形机器人制造国，工业和信息化部预计，2026年中国将生产超过10万台人形机器人。
+
+这个行业的崛起折射出北京的雄心：让机器人技术成为国家优先发展领域之一，并引导投资和科研人才投入其设想的未来。
+
+2016年，26岁的王兴兴在无人机制造商大疆短暂任职后决定创办一家机器人公司。据中国媒体报道，他的启动资金是早期投资人提供的200万元人民币（约合45.3万澳元）。
+
+根据9月在中国举行的一场行业会议上公布的数据，五家中国企业如今合计占全球人形机器人出货量的74%。王兴兴创办的宇树科技（Unitree Robotics）是其中之一。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/779ab8e683482489bfa00cacdfab9248?w=1200&ssl=1&quality=75"></div><p align="center"><em>A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left</em></p>
+
+萨尔瓦多总统分享了一段视频，显示一只机器狗上月在海地的突袭行动中与该国军队一同开火。 ( Supplied: X: Nayib Bukele )
+
+悉尼科技大学（UTS）科技与地缘政治专家张越副教授说，这表明“有创业精神的企业可以借助成熟的工业生态系统，进入一个全新的市场”。
+
+主导全球市场的五家中国企业是宇树科技、智元机器人（AgiBot）、乐聚机器人（Leju Robot）、加速进化（Booster Robotics）和优必选（UBTech）。
+
+这些企业成功的共同点是年轻的创业者获得了政府支持。
+
+至少有四家企业的投资方中包括国有关联基金。
+
+中国国家发展和改革委员会一名发言人说，到2030年，该行业产值将达到4000亿元人民币（约合906亿澳元）。
+
+中国政府在推动人形机器人产业发展，但这项技术尚未普及。不过专家表示，未来它有可能进入我们的家庭、仓库乃至战场。
+
+张教授说，先进机器人可以利用摄像头、传感器和麦克风“收集数据、做出决策、在物理环境中移动，并有可能与关键基础设施产生互动”。
+
+她说商用机器人可能具有“军民两用”的用途，模糊了民用与军用技术的界限，引发了合理的安全担忧。
+
+不过她补充说这个行业仍处于早期阶段，中国出口管制带来的直接经济影响“相对有限”。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/f6cd3573ed43ec3c772174a432d8099b?w=1200&ssl=1&quality=75"></div><p align="center"><em>A humanoid robot stands next to a large metal cargo container on wheels</em></p>
+
+日本航空今年早些时候在东京羽田机场启动人形机器人试验，协助搬运货舱内的重型货柜。 ( Supplied: Japan Airlines )
+
+大多数人形机器人的技能有限，只能执行预设程序或由操作员控制，而且主要是在受控环境中测试。
+
+德国墨卡托中国研究中心（MERICS）的一份报告认为，这项技术距离完全自主还有很长的路要走。
+
+MERICS发现，中国的人形机器人产业在开发机器人智能方面严重依赖英伟达的技术，并警告这可能会拖慢其发展。
+
+报告还发现，2025年中国生产的12,870台人形机器人中大部分用于中国的研究实验室、物流枢纽、制造业和汽车行业。
+
+特朗普政府在宣布机器人进口禁令时提出了对机器人通过“后门”遭黑客入侵的担忧，也担心机器人会生成“高精度地图”之类对情报机构有价值的数据。
+
+昆士兰科技大学机器人学教授乔纳森·罗伯茨（Jonathan Roberts）说，自动驾驶汽车、手机和智能家居设备已经能够收集敏感数据。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/094297735dbf8748fd282684e00367ca?w=1200&ssl=1&quality=75"></div><p align="center"><em>Black and white humanoid robots stand on display behind a black table</em></p>
+
+特斯拉的Optimus人形机器人似乎将成为该公司未来的关键部分。 ( Reuters: Go Nakamura )
+
+他说理论上“不法分子”可以入侵机器人，但“后门”通常是技术人员远程维修所必需的。
+
+他说产品设计将决定数据如何存储，而机器人用户将决定数据如何使用，并补充说开发者会把这些数据视为“黄金”，因为它们有助于推动未来的技术进步。
+
+安东·范登亨格尔（Anton van den Hengel）是阿德莱德大学机器学习教授，也是澳大利亚Metacognition公司首席执行官，该公司致力于让人们通过对话来控制机器人。他说，数据的安全存储比存储位置更重要。
+
+范登亨格尔教授说，人们需要确信自己的数据是安全的，并会像对待手机等其他技术一样，自行决定如何看待隐私问题。
+
+“你会花很多时间在上面输入自己最深、最黑暗的秘密，但笔记本电脑或手机并没有全球性的监管机构，”他说。
+
+他补充说中国的人形机器人企业比美国同行价格更低、技术更先进，美国的进口禁令可能反而会进一步刺激本已领先的中国产业。
+
+他说，消费者现在在中国可以花5000美元（7500澳元）买到一台人形机器人，而类似的美国技术，价格要高出四到五倍，人们很难买到。
+
+除了在电视上跳舞和表演武术，人形机器人也已成为中国推动习近平所称“新质生产力”的重要组成部分。习近平于2023年提出这一概念。
+
+张教授说，中国的人形机器人产业大大受益于在电子、电动汽车和无人机等其他制造业领域积累的能力。
+
+不过，她对这个行业的前景持“谨慎乐观”态度。
+
+她说，中国能制造价格实惠的机器人，并不意味着它们能在陌生环境中可靠地完成复杂任务。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2158c6e349de786610c0d4a33788389d?w=1200&ssl=1&quality=75"></div><p align="center"><em>A red robot lays on a blue floor on fire with bright orange sparks coming from its body</em></p>
+
+在中国举行的2026年世界人形机器人运动会上，荣耀公司的“闪电”人形机器人在100米赛跑后起火。 ( Reuters: Tingshu Wang )
+
+中国国家发展和改革委员会发言人李超承认这个行业的增长可能伴随风险，她说“速度与泡沫”是需要把握和平衡的问题。
+
+根据中国工信部数据，截至2025年，中国有140多家人形机器人制造商，推出了330多款人形机器人型号。
+
+而这波热潮的背后是数十年的研究、实验和工业发展。
+
+1986年，中国启动了国家高技术研究发展计划（863计划），将智能机器人列为重点方向，张教授形容这在很大程度上是“国家主导的追赶”。
+
+但此后多年，由于依赖进口，中国一直是日本、德国和美国等机器人强国的追随者。
+
+国内制造业在2000年代和2010年代加速发展，根据国际机器人联合会（IFR）的数据，2013年中国超过日本成为全球最大的工业机器人市场。
+
+自2018年以来与美国的贸易紧张局势进一步强化了北京追求技术自立的决心。
+
+张教授说，中国目前在硬件工程、供应链和快速商业化方面具有优势，而美国则拥有先进的AI芯片、基础模型和前沿研究。
+
+"[但]这些优势既不是排他的，也不是一成不变的，”她说。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、人形机器人、机器人、人工智能、芯片
 
 
 ---
 ### 金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”
 
 *2026-12-03 04:59*
+
+本周，金正恩与习近平在中国举行会晤，这是这位朝鲜领导人首次对中国进行国事访问，两位领导人举行了约两个小时的会谈。这次会晤取得了什么成果？又将带来哪些变化？
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ce379bb61ef1891f6ba31bfc05b0b0c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。</em></p>
+
+习近平在北京以高规格仪仗欢迎金正恩到访。 ( Reuters: Korean Central News Agency )
 
 本周，金正恩与习近平在中国举行会晤，这是这位朝鲜领导人首次对中国进行国事访问。
 
@@ -194,9 +398,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 专家表示，对于金正恩而言，本周为期两天的访华行程，部分目的在于平衡朝鲜与中俄之间的关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869&q=75"></div><p align="center"><em>Image 1: Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869&q=75"></div><p align="center"><em>Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
 
-习近平于2026年6月8日对朝鲜平壤进行国事访问，朝中社发布。(Reuters: Korean Central News Agency)
+习近平于2026年6月8日对朝鲜平壤进行国事访问，朝中社发布。 ( Reuters: Korean Central News Agency )
 
 “金正恩很可能希望表明，朝鲜已经走出新冠疫情阴影，并不会完全倒向俄罗斯阵营。”悉尼大学国际关系教授贾斯汀·黑斯廷斯（Justin Hastings）表示。
 
@@ -214,9 +418,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 近年来，平壤通过向俄罗斯提供士兵和武器支援俄乌战争，换取经济支持，因此与俄罗斯的关系愈发密切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4&q=75"></div><p align="center"><em>Image 2: Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4&q=75"></div><p align="center"><em>Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
 
-普京和金正恩在朝鲜平壤锦绣山迎宾馆。(Reuters: KCNA/File)
+普京和金正恩在朝鲜平壤锦绣山迎宾馆。 ( Reuters: KCNA/File )
 
 朝鲜与俄罗斯日益深化的伙伴关系，是当前北京与平壤关系面临的“最直接挑战”，墨尔本大学亚洲研究所（University of Melbourne's Asia Institute）的卓少杰（Sow Keat Tok）博士表示。
 
@@ -238,9 +442,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “金正恩显然是在借此大力赞扬习近平主办习近平、特朗普和普京三方峰会这一举措，”黑斯廷斯教授说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1&q=75"></div><p align="center"><em>Image 3: Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1&q=75"></div><p align="center"><em>Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
 
-中国国家主席习近平和夫人彭丽媛在国事访问期间欢迎朝鲜领导人金正恩及夫人李雪主。(CCTV via Reuters)
+中国国家主席习近平和夫人彭丽媛在国事访问期间欢迎朝鲜领导人金正恩及夫人李雪主。 ( CCTV via Reuters )
 
 与此同时，据央视播出的会谈内容摘要，习近平表示：“中国党和政府高度重视中朝传统友好的坚定立场不会改变。”
 
@@ -252,9 +456,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 他说，这反映出北京优先事项正在发生变化。当前，中国似乎将维持与平壤的密切政治关系置于推动朝鲜无核化之上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312&q=75"></div><p align="center"><em>Image 4: Military officials look at nuclear sub with red star on its front</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312&q=75"></div><p align="center"><em>Military officials look at nuclear sub with red star on its front</em></p>
 
-朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。(Reuters:KCNA news agency)
+朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
 “随着中国与美国及其盟友之间竞争加剧，朝鲜对北京的战略价值也随之上升，”卓少杰博士表示。
 
@@ -278,11 +482,137 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “双方经济关系或许会出现一些改善，但这些改善未必会公开宣布。即便中国愿意无视联合国对平壤的制裁，目前阻碍中国与朝鲜开展贸易、人员往来和投资的许多障碍和限制，其实更多来自朝鲜自身，”他说。
 
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、朝鲜、金正恩、习近平
+
+
+---
+### 黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面
+
+*2026-11-26 02:46｜Xiaoning Mo*
+
+黄仁勋重返英伟达，在中国大陆和台湾受到欢迎，而西方媒体则在继续调查美国芯片如何可能绕过出口管制，流入中国客户手中。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bc82f7c99e9ee685b0c004fae96816ff?w=1200&ssl=1&quality=75"></div><p align="center"><em>退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。</em></p>
+
+退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。 ( Reuters: Chris Helgren )
+
+黄仁勋（Jensen Huang）和黄乐（Alice Huang）这几天突然有了几百个和他们俩“长得像的人”。
+
+在温哥华和纽约，数百人参加模仿这两人比赛。但“看起来像什么”与“实际是什么”之间的差别，恰恰是这起英伟达丑闻的核心。
+
+黄乐涉嫌是中国间谍，被指通过总部位于新加坡的公司Megaspeed协助将对人工智能发展至关重要的芯片转运至中国，违反了美国的出口管制规定。
+
+据报与她有婚外情的黄仁勋已重返英伟达掌舵。美国总统特朗普表示，美国“没有理由相信”黄仁勋重返英伟达会对国家安全构成任何风险。
+
+美国已将Megaspeed及其关联公司列入黑名单，未经特别许可，美国企业不得向其出口受管制物项。
+
+以下是目前已知的有关Megaspeed、相关指控、芯片如何流入中国，以及中国官方媒体如何报道这起丑闻的情况。
+
+Megaspeed是一家总部位于新加坡的云计算公司，也是英伟达丑闻的核心。
+
+该公司主要在东南亚各地的数据中心提供计算基础设施，服务主要用于人工智能的开发和运行。
+
+Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公司，以设计和生产图形处理器（GPU）而闻名，其硬件和软件对人工智能发展至关重要。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two large silver cards inside a computer server with the brand Nvidia.</em></p>
+
+英伟达的芯片被广泛用于开发人工智能模型。 ( Reuters: Ann Wang )
+
+美国一直试图限制向中国出口先进芯片，担心北京借此比美国更快地发展人工智能技术。
+
+人工智能竞赛已经成为中美地缘政治竞争中的另一个关键议题。
+
+这起丑闻最初于10月29日爆发。美国《纽约时报》当天援引美国情报部门消息人士报道称，黄仁勋与黄乐（二人没有亲属关系）有“亲密关系”。
+
+报道指出，黄乐涉嫌是中国间谍，并涉嫌通过Megaspeed将先进计算机芯片输送到中国。
+
+黄仁勋随后承认有婚外情，并于11月12日辞职。
+
+英国《金融时报》的 报道 指出，一个与黄乐有关联的复杂公司网络涉嫌协助走私英伟达芯片。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a807729c96957427c1e77cd254673d1b?w=1200&ssl=1&quality=75"></div><p align="center"><em>Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.</em></p>
+
+据报道，黄乐在中国数据中心行业中被称为“黄仁勋的私人助理”。 ( Supplied: NetThunder/LinkedIn )
+
+《金融时报》报道称，希望获得英伟达先进芯片的中国客户认为，设立一家离岸空壳公司可以绕过美国的出口管制。
+
+2023年，在黄乐的领导下，Megaspeed成功让英伟达相信自己是一名符合条件的客户，并成为这家芯片制造商在东南亚最大的客户之一。
+
+随着Megaspeed业务不断增长，黄乐与黄仁勋的关系也日益密切。
+
+《纽约时报》援引情报来源 报道 称，从2025年到2026年底，黄乐一直与一名与中国国家安全部有关联的官员保持联系，时间上与她和黄仁勋的交往重叠。
+
+Megaspeed表示，黄乐已于2025年8月离开公司，并坚持称公司的业务合法合规。
+
+北京方面斥责“所谓‘中国间谍’的论调纯属是捕风捉影，污蔑抹黑”。
+
+自与黄仁勋的婚外情曝光以来，黄乐一直没有公开回应，目前她人在哪里也不清楚。
+
+Megaspeed及其关联公司已被列入美国商务部的实体清单，未经许可，美国企业不得向其出口某些技术。
+
+这一消息于美国时间周一公布，同一天，黄仁勋 在特朗普政府的支持下 重返英伟达，出任首席执行官。
+
+这些芯片被指运往中国，但目前尚不清楚通过什么方法，也不清楚数量有多少。
+
+《金融时报》报道称，这些芯片可能通过东南亚多个国家的走私路线转运。一些媒体将这一网络称为芯片“ 地下世界 ”。
+
+据称，芯片到达中国后，在黑市上以数倍于原价的价格出售。
+
+《金融时报》报道称，一家与黄乐有关联的公司据称在中国境内的整个运作过程中发挥了关键作用。
+
+新加坡总理黄循财周二表示，他不希望新加坡被企业“利用和滥用”来规避美国的出口管制。
+
+他说：“这些芯片经由新加坡转运到其他国家……显然，我们无法调查这些国家正在发生的一切。”
+
+他还表示，新加坡将继续支持美国执行出口管制措施。
+
+尽管黄乐的名字在中国社交媒体上并未被屏蔽，但有关她涉嫌从事间谍活动的讨论却受到严格限制。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3e67ba83ed31d922b1c0ea4ef9911c54?w=1200&ssl=1&quality=75"></div><p align="center"><em>Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.</em></p>
+
+在中国受到严格审查的社交媒体上，讨论焦点集中在黄乐与黄仁勋的婚外情上。 ( Reuters: Ann Wang, file photo )
+
+一些网民分享了据称是她早年的照片，一些官方媒体账号似乎也已关闭了相关帖子的评论功能。
+
+在小红书上，一名用户质疑有关她是间谍的说法：“如果她真的是（间谍），（政府）怎么会允许大家在互联网上讨论呢？”
+
+黄仁勋重返英伟达，引发了中国网民一场看似庆祝的热潮。
+
+截至周三一早，相关话题标签在微博上的阅读量超过三亿，讨论量超过10万。约300家新闻机构，包括官方媒体新华社和央视，都报道了此事。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/fcbaf952a49fa0e14eb58b740294fddf?w=1200&ssl=1&quality=75"></div><p align="center"><em>A composite image of screen grabs of social media posts.</em></p>
+
+中国社交媒体上，关于黄仁勋与黄乐之间关系的讨论相当热烈。 ( RedNote and Douyin )
+
+另一些人则不以为然。一人写道：“资本和权力的游戏而已。”另一人说，普通人只关心显卡会不会涨价。
+
+黄仁勋的出生地台湾也在各大城市举行了庆祝。
+
+据路透社报道，新北市一处公交车站的电子大屏幕打出这样的信息：“期待王者归来。”
+
+中国官方媒体《环球时报》表示，“角力并未结束”，黄仁勋重返英伟达似乎并不是这场政治争论的句号，“而更像是一个新的逗号”。
+
+《中国日报》在社论中说：“中国一贯反对通过政治化解读‘国家安全’，将半导体贸易政治化。”
+
+中国多次驳斥所谓“中国间谍”的指控，并指责美国以此类说法为借口，限制中国获取技术。
+
+该社论呼吁美国减少出口限制，以稳定两国关系，而不是“制造戏剧性事件，并试图利用战略性产业作为筹码”。
+
+社论称：“人工智能代表的是一场全球性的产业变革，而不是一个私人俱乐部。最终引领这场变革的国家，未必是筑起最高围墙的那个，而是能够营造出最具创新力、最开放、最有韧性的生态系统的那个。”
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、英伟达、黄仁勋、黄乐、重返
+
 
 ---
 ### 90分钟、五段话：中美俄历史性峰会结束 各方反应迥异
 
-*2026-11-20 03:21*
+*2026-11-20 03:21｜Xiaoning Mo*
+
+习近平、特朗普与普京在深圳举行历史性峰会，随后发表了一份仅有五段话的《中俄美元首和平宣言》，提出国家官员享有豁免，国际刑事法院不得滥用管辖权。宣言没有提及俄乌战争，也没有提及美国与伊朗的冲突。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3606561ce952197a47a2115ff0b4df33?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美俄峰会</em></p>
+
+中国高度评价这次“和平峰会”，称其意义重大，影响深远，“是载入史册的标志性事件”。 ( Win McNamee/Pool via Reuters )
 
 中国国家主席习近平、美国总统特朗普与俄罗斯总统普京在深圳APEC峰会期间举行历史性的三方会晤。会谈进行了约90分钟，随后发表了一份仅有五段话的《中俄美元首和平宣言》。
 
@@ -292,9 +622,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 会晤结束后，各方反应也迅速而分化。特朗普称会谈“大获成功”。普京一边炫耀外交收获，一边就克里米亚大桥再度遇袭发出强硬警告。欧洲盟友则忙于切割“雅尔塔”式的联想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2&q=75"></div><p align="center"><em>Image 1: Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2&q=75"></div><p align="center"><em>Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
 
-习近平主持三方峰会。(Sputnik: Vyacheslav Prokofyev via Reuters)
+习近平主持三方峰会。 ( Sputnik: Vyacheslav Prokofyev via Reuters )
 
 在会谈开场白中，特朗普对习近平和普京说：“我们正在创造历史。”他还说：“从来没有哪种和平是靠拒绝接触的机会换来的。”
 
@@ -312,9 +642,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 他说习近平在“构想”上与他看法一致，“但与此同时，让一个人说‘我们有4000枚核武器，我们削减一半’，是很难做到的”。他表示会继续提这件事，“因为这件事应该做，但在心理上很难做到”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd&q=75"></div><p align="center"><em>Image 2: 习近平与特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd&q=75"></div><p align="center"><em>习近平与特朗普</em></p>
 
-特朗普在参加三方峰会之前与习近平举行了双边会晤。(Mark Schiefelbein/Pool via Reuters)
+特朗普在参加三方峰会之前与习近平举行了双边会晤。 ( Mark Schiefelbein/Pool via Reuters )
 
 在伊朗问题上，他似乎把是否再度发动大规模打击的决定推迟到明年，说：“年初之后，我再跟你们谈这个。”他还补充说：“我们有时间。”
 
@@ -326,9 +656,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “美国根本不可能大规模的来降低点关税，”他说，“可能唯一能够达成一些协议的就是地区安全方面的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae&q=75"></div><p align="center"><em>Image 3: 普京记者会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae&q=75"></div><p align="center"><em>普京记者会</em></p>
 
-普京称特朗普总统似乎真心致力于结束乌克兰战争。(Reuters: Maxim Shemetov/Pool)
+普京称特朗普总统似乎真心致力于结束乌克兰战争。 ( Reuters: Maxim Shemetov/Pool )
 
 普京在昨晚离开深圳前举行了记者会，表示他与中美两国领导人举行了一次“坦率而有益的”会晤，并称特朗普总统似乎真心致力于结束乌克兰战争，俄美关系有可能改善，特朗普政府对莫斯科的态度令人有理由保持乐观。
 
@@ -354,17 +684,15 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 特朗普通过电话参加了会议。他对路透社说，自己传达的信息是：“普京总统想达成协议，他们想达成协议，每个人都想达成协议，那就达成协议吧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695&q=75"></div><p align="center"><em>Image 4: Donald Trump and Vladimir Putin shake hands.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695&q=75"></div><p align="center"><em>Donald Trump and Vladimir Putin shake hands.</em></p>
 
-特朗普称普京为他的“朋友”。(Reuters: Sputnik/Vyacheslav Prokofyev)
+特朗普称普京为他的“朋友”。 ( Reuters: Sputnik/Vyacheslav Prokofyev )
 
 德、法、英、乌领导人在会后的联合声明中说，俄罗斯无法拖垮乌克兰主要盟友的坚定支持。据报道，英国首相伯纳姆称，美欧在乌克兰问题上数月来首次真正达成一致。
 
 德国总理默茨则直接回应了“雅尔塔”的类比：“‘雅尔塔模式’不会带来和平。”
 
 他表示各国领导人不会允许欧洲被瓜分，并把中美俄深圳峰会淡化为“一次拍照机会”。他也强调：“美国明白，没有我们就不可能有和平。反过来，我们也知道，有美国在我们身边，和平的前景会增加。”
-
-欧洲国家内部的反应并不一致。
 
 波兰总理图斯克说：“普京先生不是我们的朋友，永远也不会是。”
 
@@ -376,9 +704,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 不过他在会后对记者强调，欧洲必须被纳入和谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75"></div><p align="center"><em>Image 5: Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75"></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
 
-习近平、特朗普和普京在举行三方会晤前合影。(Reuters: Win McNamee)
+习近平、特朗普和普京在举行三方会晤前合影。 ( Reuters: Win McNamee )
 
 美国参议院民主党领袖查尔斯·舒默（Charles Schumer）的批评最为激烈。他称这场三方峰会是“一场将被人们长久铭记的历史性难堪”，并说：“这是对美国的背叛，出自一位最爱向对手鞠躬、只为拍照的总统。”
 
@@ -406,9 +734,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 阿尔巴尼斯警告，乌克兰和中东等地的冲突正在推高通胀，加重家庭预算压力，并表示欢迎三方会晤，希望取得“符合世界利益的积极成果”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491&q=75"></div><p align="center"><em>Image 6: 澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491&q=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
 
-澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。(Lintao Zhang/Pool via Reuters)
+澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。 ( Lintao Zhang/Pool via Reuters )
 
 阿尔巴尼斯今天（11月20日）在深圳与习近平举行了双边会晤。
 
@@ -430,11 +758,19 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 不过，阿尔巴尼斯访华前夕刚与菲律宾签署防务合作协议，参加了四方机制峰会，并签署了一项美国牵头的人工智能供应链协议，这些举动北京未必乐见。
 
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、美国、中国、俄罗斯、习近平
+
 
 ---
 ### 外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑
 
-*2026-11-16 03:23*
+*2026-11-16 03:23｜Xiaoning Mo*
+
+一名中国外卖骑手之死，在中文社交媒体上引发了一场争论：墨尔本是否配得上“全球最宜居城市之一”的美誉。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/347b245bfdc67ab5b45eeafcd443dfbc?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。</em></p>
+
+一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。 ( ABC News: Jarrod Fankhauser )
 
 熊猫外卖（HungryPanda）一名外卖骑手被刺身亡，震动的不只是本地社区，消息通过社交媒体和官方媒体的报道传遍中国。
 
@@ -450,9 +786,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75"></div><p align="center"><em>Image 1: A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75"></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
 
-有的人将墨尔本称为“犯罪之都”。(ABC News: Jason Fang)
+有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
 盖瑞克·杨（Garrick Yang）经常往返于上海和墨尔本之间。他曾在墨尔本生活十多年，父母至今仍住在这里。
 
@@ -460,15 +796,13 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “当你深入墨尔本的日常生活，看到这些事件、这些案件，就会发现它和这个美誉之间的距离其实非常大，”杨先生说。
 
-杨先生本人也曾是犯罪的受害者。
-
 今年9月，他位于Heidelberg West的投资房被人闯入，热水器的铜管零件被偷。
 
 他说，他把监控录像交给了警方，此后再无下文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb&q=75"></div><p align="center"><em>Image 2: A composite image showing damage to a fence and a broken copper pipe.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb&q=75"></div><p align="center"><em>A composite image showing damage to a fence and a broken copper pipe.</em></p>
 
-杨先生位于Heidelberg West的投资房被人闯入，围栏遭到破坏，热水器的铜管零件被盗。(Supplied: Garrick Yang)
+杨先生位于Heidelberg West的投资房被人闯入，围栏遭到破坏，热水器的铜管零件被盗。 ( Supplied: Garrick Yang )
 
 据经济学人智库（EIU）的全球宜居城市排名，墨尔本在过去四年一直位列全球前四。
 
@@ -488,13 +822,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 他还说，这可能对人们是否选择在墨尔本居住、留学或投资产生相当大的影响，至少在未来一两年内如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e&q=75"></div><p align="center"><em>Image 3: A middle-aged man wearing glasses and a suit</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e&q=75"></div><p align="center"><em>A middle-aged man wearing glasses and a suit</em></p>
 
-黄松山教授表示，墨尔本的城市形象可能受损，影响有意前来求学、工作或移民的人士对这座城市的看法。(Supplied: Sam Huang)
-
-“首先安全是最基本的一个方面，”他说。
-
-“你不能在街上会感到人身安全受威胁。”
+黄松山教授表示，墨尔本的城市形象可能受损，影响有意前来求学、工作或移民的人士对这座城市的看法。 ( Supplied: Sam Huang )
 
 对杨先生来说，对安全的担忧逐渐消磨了他对墨尔本的投资信心。
 
@@ -518,13 +848,11 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 维州犯罪统计局（CSA）的数据显示，全州犯罪率在2025年达到峰值，在截至2026年6月的12个月内下降了3.8%。
 
-墨尔本市的犯罪率呈类似趋势。
-
 然而，墨尔本市政府2025–26年报显示，在接受调查的人中，夜间感到安全的女性只有34%、男性只有49%，上一年分别为35%和51%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440&q=75"></div><p align="center"><em>Image 4: A woman smiles as she stands on a city street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440&q=75"></div><p align="center"><em>A woman smiles as she stands on a city street.</em></p>
 
-郭绮雯博士表示，犯罪统计数据与民众实际感受到的安全感往往存在落差。(Supplied: Sharon Kwok)
+郭绮雯博士表示，犯罪统计数据与民众实际感受到的安全感往往存在落差。 ( Supplied: Sharon Kwok )
 
 西悉尼大学犯罪学讲师郭绮雯博士（Dr Sharon Kwok）说，犯罪数据与人们对安全的感知有时并不一致。
 
@@ -538,57 +866,267 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “同一件事，有那么多不同的人在讲，加上朋友、家人也在讲，不停地重复，形成回音，担忧就会越来越大，”她说。
 
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、熊猫外卖、外卖员、外卖骑手、冯建明
+
 
 ---
-### 英国防长突然辞职 澳洲防长访英行程被打乱
+### 中国希望更多人加入社保 但一些人表示负担不起
 
-*2026-06-12 00:39*
+*2026-11-06 02:50*
 
-Skip to news navigation, settings and search
+与许多中国零工经济从业者一样，自由摄影师阿梅未来可能无法依靠养老金退休。她经常四处奔波，收入并不稳定，负担不起每月一千多元人民币的费用买齐“社会保险”体系中的所有五项保险。
 
-More from ABC
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/af878b1029cbb368396336a4dd40b9d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>去年中国灵活就业人员数量已超过2亿人。</em></p>
 
-Close menu ABC
+去年中国灵活就业人员数量已超过2亿人。 ( AP:Andy Wong )
 
-Read our editorial guiding principles
+与许多中国零工经济从业者一样，自由摄影师阿梅（Ah May）未来退休可能无法依靠养老金。
 
-Follow the ABC
+她经常四处跑，收入并不稳定，负担不起全部费用每月千元人民币（约213澳元）的中国“社会保险”。
 
-* * * * *
+“对我来说有一点贵了。我目前收入不高，没有办法交上，”阿梅说。出于隐私考虑，她要求媒体仅使用她的英文名字。
 
-More
+中国面向城镇劳动者的社会保障网络采用保险制模式，要求参保人或其雇主持续缴费。
 
-Search
+该体系包括医疗、养老、失业、工伤和生育保险等组成部分。
 
-Appearance (BETA)
+雇主为员工缴纳社保是法定义务，而个体经营者则可自愿选择是否参保。
 
-Follow system settings
+今年10月，时任人力资源和社会保障部副部长李忠表示，政府将利用大数据识别未参保人员。
 
-Select an option
+他说，目标是建立一个“更加优化更可持续”的社会保障网，并使其“更密、更牢靠”。
 
-* Always light * Always dark * Follow system settings
+自11月1日起，对于未依法缴纳社保的雇主，处罚标准也已统一，最高可处以应缴保险费用三倍的罚款。
 
-ABC中文 英国防长突然辞职 澳洲防长访英行程被打乱
+经济学家认为，将社会保障网络覆盖至更多人群，可以使民众减少应急储蓄，从而提振家庭消费支出。
 
-Share Share article
+阿梅目前只缴纳医保部分，每月需支付数百元，这已经占了她月收入中的很大一部分。她认为，如果完全自费承担医疗开支，成本会更高。
 
-头条
+她表示，自己也希望拥有养老保险保障，但看不到能够负担得起的办法。
 
-* Topic:World Politics
+“除非有一些福利补贴的政策[缴纳完整保险费用]。”她说。
 
-Posted Fri 12 Jun 2026 at 10:39am Fri 12 Jun 2026 at 10:39am Fri 12 Jun 2026 at 10:39am
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6f6aeee5a0e6eb044fe420878fba6db1?w=1200&ssl=1&quality=75"></div><p align="center"><em>A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c00c7f5f038ba5f9940f19687bc0e7f&q=75"></div><p align="center"><em>Image 3: Four people standing and smiling. A member of the King's Guard can be seen in the background.</em></p>
+不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
-澳大利亚外长黄英贤（左二）和防长马尔斯（右一）正在英国参加一年一度的两国防长和外长会晤。(Pool: Kin Cheung via Reuters)
+根据全国人大2025年12月发布的一份报告，中国有超过2亿人从事灵活就业。
 
-abc.net.au/news/richard-marles-blindsided-after-uk-counterpart-john-healey-quits/106789562
+这一群体包括自由职业者，以及通过各类应用程序和网站提供劳务、服务或商品的个体平台劳动者。
 
-Link copied
+官方媒体《中国青年报》今年早些时候发布的一项针对1400名平台劳动者的调查显示，在35岁以下受访者中，77%表示愿意自行缴费参加社会保险。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d8695434a6c4ff59e888031a6eb0b34?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES</em></p>
+
+一些年轻人表示，退休年龄提高，使他们对缴纳养老保险是否划算产生了疑虑。 ( Reuters: Tingshu Wang )
+
+然而，该调查还发现，真正足额缴纳社保的年轻平台劳动者仅约占17%。
+
+一些灵活就业人员和个体经营者由于无法确定30年后的情况，在20多岁或30多岁时选择不缴纳养老保险。
+
+独立从事金融产品交易的李先生（Lucian Li）便是其中之一。
+
+“自己做交易这么多年，我觉得这个收益率远远超社保。”
+
+悉尼新南威尔士大学（UNSW Sydney）社会政策教授李秉勤表示，政府这些年来一直在逐步加强对未依法缴纳社保费企业的执法力度。
+
+2025年，中国最高法院裁定，企业与员工之间为了节约成本而放弃缴纳社保的私下协议无效。
+
+然而，李教授指出，对企业处以罚款以及让更多人加入社保体系，并不能解决中国社会保障制度面临的根本挑战。
+
+中国人口老龄化意味着缴纳养老金的劳动年龄人口不断减少，而领取养老金的老年人口持续增加。
+
+根据中国国家统计局数据，中国60岁及以上人口已达3.23亿，占总人口约23%。
+
+预计到2030年，这一数字将增至约3.9亿，而劳动年龄人口则将进一步缩减。
+
+李教授表示，中国学者早在2019年就曾提出，对企业职工养老基金而言，到2028年前后可能开始出现收不抵支，并在2035年前后耗尽结余。
+
+“后续更新研究认为，延迟退休政策可能将这一时间点推迟8至9年，”她说。
+
+自2025年起，中国政府开始在15年期限内逐步提高法定退休年龄：蓝领女性由50岁提高至55岁，白领女性由55岁提高至58岁，男性则由60岁提高至63岁。
+
+“[中国社保体系]短期内不存在支付危机，但确实面临现实的结构性[人口]压力。”她说。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、社保、人口、老龄化
+
+
+---
+### 澳大利亚成为中国游客“黄金周”假期的热门目的地之一
+
+*2026-10-08 03:30｜Iris Zhao*
+
+今年，中国为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。数据显示从中国飞往澳大利亚的机票预订量有所增加。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26f0d1c5ca94306d1b5aba25e558e596?w=1200&ssl=1&quality=75"></div><p align="center"><em>两个人躺在沙滩上。</em></p>
+
+常菲和丈夫在圣灵群岛。 ( Supplied by Fei Chang )
+
+当常菲（音译：Fei Chang）和她的丈夫抵达圣灵群岛度假时，他们很惊讶看到很多中国游客。
+
+“在一些旅游景点，感觉我可以只说中文，都不用说英文了，”她说。
+
+常女士和丈夫是中国国庆“黄金周”期间到访澳大利亚的中国游客。
+
+今年，为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。这个假期于本周三结束
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2d601db66cc7f9fc06ea5fd43dc79d1?w=1200&ssl=1&quality=75"></div><p align="center"><em>couple on a beach</em></p>
+
+常女士和丈夫在悉尼海滩度假。 ( Supplied: Fei Chang )
+
+中国知名旅游预订平台携程（Trip.com）显示，澳大利亚是中国游客最喜欢的目的地之一。
+
+该公司称，今年游客倾向于进行“更长、更远且超出本地区的旅行”。
+
+国际航空运输协会（IATA）的数据显示，2026年10月从中国飞往澳大利亚的机票预订量较2025年10月增长了19%。
+
+中国官方出入境数据显示，中秋节期间出入境旅客总数超过220万人次，较去年同期增长16.8%。
+
+墨尔本旅行社“长城旅行社”的老板张澄（音）告诉澳大利亚广播公司（ABC），过去一周她的预订量增长很多。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/4add3bc8ab70a5c05fd0088a1ebf5e06?w=1200&ssl=1&quality=75"></div><p align="center"><em>circular bay view</em></p>
+
+赴澳中国游客人数尚未恢复到新冠疫情前的峰值水平。 ( Supplied: Fei Chang )
+
+不过，张女士并不确定这些游客中有多少来自海外，又有多少来自澳大利亚的华人社区。
+
+“我们的大洋路两日游行程已经全部订满，”她说。
+
+本周，张女士带着一群说中文的游客前往堪培拉，参观南半球规模最大的花展之一。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2275777653e9518a2efeac5b63453692?w=1200&ssl=1&quality=75"></div><p align="center"><em>a Chinese tourist taking a self by using the Opera House as a background</em></p>
+
+常女士说她很惊讶看到这么多华人游客。 ( Reuters: David Gray, file )
+
+澳大利亚旅游研究局数据显示，2025年，中国是澳大利亚的第二大入境游客来源市场。
+
+2025年，澳大利亚接待了中国游客104万人次，同比增长17%。
+
+不过，这一数字仍低于2019年新冠疫情前140万人次的水平。
+
+张女士表示，在疫情之前，人们更喜欢参加大团旅游。
+
+但她指出，现在游客更倾向于小团“品质游”或自行自驾游。
+
+中国导游带领的旅行团有时会通过“批准旅游目的地地位”（ADS）计划运作，这是一项双边协议，旨在促进由经批准的旅行社组织的中国赴澳团体旅游。
+
+该计划在疫情期间曾暂停，并于2023年恢复。
+
+据澳大利亚贸易委员会（Austrade）数据显示，2019财年有超过30万名游客参加了ADS团体游。
+
+在2026财年，参加ADS团体游的游客人数降至70,205人。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、游客、黄金周、旅行团
+
+
+---
+### 头条：最新民调显示澳洲人对美国的信任度跌至历史新低
+
+*2026-06-23 00:43*
+
+洛伊研究院最新民调显示，澳大利亚民众对美国的信任度跌至历史新低；与此同时，对中国的信任度上升了8个百分点。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a69fa3626f6bc5b2f4a186f16d444332?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xi Jinping and Donald Trump walk together along the Temple of Heaven.</em></p>
+
+澳大利亚人对美国失去信任，但对中国的信任正在增加。 ( Reuters: Brendan Smialowski )
+
+每日新鲜资讯，为您萃览精华！周一至周五ABC中文《头条》展阅愉快！今天是6月23日，星期二。
+
+澳大利亚洛伊研究院的最新民调-世界观调查（ How do Australians feel about the world in 2026? ）显示，在特朗普政府执政期间，澳大利亚民众对美国的信任度跌至历史新低，仅有31%的澳大利亚人表示相信美国会在国际舞台上“负责任地行事”，与此同时，对中国的信任度上升了8个百分点，达到28%。
+
+这意味着，尽管澳大利亚人对中国的疑虑仍然高于对美国的疑虑，但这两个大国之间的信任差距几乎完全消失。
+
+这与2022年的情况截然不同。当时，65%的澳大利亚人表示他们相信美国会采取负责任的行动，而只有12%的人表示他们信任中国。
+
+民调还显示，澳大利亚人对中国的态度正在升温，61%的受访者表示，他们更多地将中国视为经济伙伴而非安全威胁。这一比例比去年的民调结果上升了11个百分点，也是自2020年以来，澳大利亚人首次对中国持更为积极的态度。
+
+只有45%的受访者（比2025年少了7%）认为与美国的关系比与中国的关系更重要。同时，54%的澳大利亚人认为从现在起10年内，中国将成为世界上最强大的国家；64%的澳大利亚人认为美国需要在世界事务中优先稳定与中国的关系。
+
+60%的澳大利亚人支持在中国对台湾展开封锁时，皇家澳大利亚海军应该与美军一起协助台湾。54%表示澳大利亚应该与盟国一道，阻止中国使用武力。此外，62%（比2025年少了7%）的澳大利亚人认为今后20年内，中国将成为澳大利亚的一个军事威胁。
+
+只有21%的澳大利亚人表示他们相信美国总统特朗普会在国际事务中做出正确的决定，这是该民调历史上对历任美国总统信任度最低的一次，与对中国国家主席习近平表示信任的澳大利亚人比例（20%）几乎相同。
+
+洛伊研究院该民调作者查尔斯·莱昂斯-琼斯（Charles Lyons-Jones）表示，澳大利亚人“强烈反感特朗普主义及其政策议程”。
+
+他说：“澳大利亚人一致反对特朗普政府的许多政策，例如向丹麦施压，要求其放弃[对格林兰岛]主权控制权。”
+
+“他们不赞成利用关税胁迫其他国家遵守美国的目标。”
+
+尽管民众对美国和特朗普的信任度大幅下降，但民调显示，绝大多数澳大利亚人并不急于放弃美澳联盟，73%的受访者表示，美澳联盟对澳大利亚的安全“非常重要”或“相当重要”。
+
+这一比例较2024年认为美澳联盟对国家安全重要的澳大利亚人比例（83%）大幅下降，但仍远高于2007年小布什执政时期伊拉克战争期间创下的63%的历史最低纪录。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0de7e7b5b2936949bf075023b972b38d?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close-up image of a man with short brown hair and blue eyes, pointing with his index finger as he looks up</em></p>
+
+万斯表示，技术性谈判将持续数周。 ( Reuters: Nathan Howard/Pool )
+
+美国副总统万斯表示，与伊朗的谈判已取得进展，德黑兰同意允许核查人员入境，并同意建立处理其被冻结资产的相关机制。
+
+万斯与美方官员称，谈判在多个方面均有进展，包括建立确保霍尔木兹海峡保持开放的“机制”，以及巩固以色列与伊朗支持的黎巴嫩南部真主党武装之间的停火。
+
+万斯周一在瑞士会谈结束后表示，有关伊朗核检查的具体磋商最快本周即可启动。
+
+“最终协议就像一栋房子，”万斯在与伊朗议会议长卡利巴夫展开初步会谈后对记者表示，“我们已经打好了地基，房子还没建起来，但我们已为美国人民的利益打下了坚实的基础，朝着良好的方向迈进。”
+
+伊朗方面则表示，在结束黎巴嫩战事问题上取得了“重大进展”，并称这是检验此次谈判成效的首个真正考验。
+
+此次在瑞士开展的斡旋努力始于周日，一直持续至周一凌晨，期间出现过一些波折，但调解方表示也达成了若干共识。
+
+万斯提议，美国或可同意解冻部分伊朗资产，专门用于购买美国大豆、玉米和小麦。他表示，这一构想是由特朗普总统的女婿、美方主要谈判代表之一贾里德·库什纳与卡塔尔官员共同提出的。
+
+万斯表示，该流程将由卡塔尔负责审批，随着制裁解除而可动用的伊朗资金，“将实际用于购买美国大豆、美国玉米和美国小麦，造福伊朗民众”。
+
+伊朗方面一直要求解冻数十亿美元的资产，但尚未对将这些资金用于购买美国商品的提议作出表态。多年来，由于美国及国际社会对这一伊斯兰共和国实施的制裁、银行限制及法律纠纷，这些资产一直处于无法动用的状态。
+
+调解方巴基斯坦和卡塔尔在联合声明中表示，尽管高层会晤已经结束，但技术性谈判将继续在瑞士进行。两国对此次会谈取得的“令人鼓舞的进展”表示赞赏。
+
+美伊两国领导人上周签署的临时协议为结束伊朗境内战事设定了一个60天窗口期，供双方就德黑兰核计划的未来等议题展开谈判——外界担忧伊朗意图将核技术用于军事目的，伊朗方面对此予以否认。
+
+万斯在返回华盛顿途中表示，技术性谈判至关重要。“我们希望为此建立一套机制，以确保有适当的政治监督，但说实话，尽管这个地方风景宜人，我也不可能在这里待上接下来的60天，”万斯对记者说。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/1a5ecb835a6135a6102099700222e49c?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man in thick-rimmed glasses smiles and waves from a stage.</em></p>
+
+安迪·伯纳姆已成为斯塔默的主要挑战者。 ( Reuters: Temilade Adelaja )
+
+随着英国首相斯塔默宣布离任时间表，工党内部接班人之争逐渐浮出水面。凭借在英格兰西北部梅克菲尔德选区（Makerfield）补选中的大胜，大曼彻斯特市长安迪·伯纳姆（Andy Burnham）迅速成为斯塔默最有力的接班人之一。
+
+现年55岁的伯纳姆已在国会下议院议员的见证下宣誓就任议员。他在社交媒体上确认将参与党内领导人竞选。
+
+出生于英格兰默西塞德郡（Merseyside）的伯纳姆14岁时加入工党。1990年代末，他担任时任文化大臣克里斯·史密斯（Chris Smith）的特别顾问，并于2001年当选下议院议员。年仅31岁的他先后在托尼·布莱尔和戈登·布朗政府中担任多个职位，包括文化大臣和卫生大臣。
+
+2009年，伯纳姆出席希尔斯堡惨案20周年纪念活动时，遭到利物浦球迷当场抗议。球迷指责政府长期未能为97名遇难者伸张正义，迫使他中断讲话。伯纳姆后来表示，这次经历改变了自己的政治理念。
+
+1989年的希尔斯堡惨案发生在利物浦队与诺丁汉森林队的一场比赛中。球场发生致命踩踏事故，造成97名球迷死亡、766人受伤，是英国体育史上最严重的灾难。
+
+事故发生后，时任保守党政府在很大程度上将责任归咎于行为失控的球迷，尽管已有证据显示球场安全管理存在严重问题。
+
+伯纳姆推动成立希尔斯堡独立调查委员会。委员会2012年公布的调查结果认定，警方和应急部门存在严重失误，遇难球迷属于“非法致死”。
+
+2010年工党大选失利后，伯纳姆首次竞选党魁，但未能成功；2015年再次参选失败。英国脱欧期间，他一直支持留欧，但近年表示尊重公投结果，不主张重新举行脱欧公投。
+
+2017年，伯纳姆当选人口约300万的大曼彻斯特市长，成绩斐然，连续三次连任。在任期间，他推动将当地公交系统重新纳入公共管理，使大曼彻斯特成为伦敦以外首个实现公交国有化运营的地区。
+
+新冠疫情期间，伯纳姆多次公开批评时任首相约翰逊政府对英格兰北部地区的防疫政策，指责中央政府忽视北方利益，因此获得“北方之王”（King of the North）的称号。
+
+在政策主张方面，伯纳姆支持进一步向地方下放权力，推动基础公共服务改革，并主张加强对供水等公共事业的监管。他同时提出改革英国社会护理体系，以缓解国民保健制度面临的压力。
+
+分析人士认为，在英国政治版图持续变化、右翼势力支持率上升的背景下，伯纳姆被视为工党重新争取传统工人阶层支持的重要人物。不过，他长期扎根英格兰北部的政治经历，也使其如何争取全国范围内的支持成为未来面临的挑战。
+
+標籤：民调、澳大利亚、美国、中国、信任、伊朗、核检查、英国、首相、接任
+
+
+---
+### 头条：英国防长突然辞职 澳洲防长访英行程被打乱
+
+*2026-06-12 00:39｜Xiaoning Mo*
+
+澳大利亚国防部长马尔斯正在英国访问，然而就在双方原定举行一场重要联合媒体活动前数小时，英国国防大臣希利突然宣布辞职，令马尔斯的访问计划陷入混乱。希利在致英国首相斯塔默的一封信中指出，政府在国防开支上的投入严重不足，令他“别无选择，只能提交辞呈”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c00c7f5f038ba5f9940f19687bc0e7f&q=75"></div><p align="center"><em>Four people standing and smiling. A member of the King's Guard can be seen in the background.</em></p>
+
+澳大利亚外长黄英贤（左二）和防长马尔斯（右一）正在英国参加一年一度的两国防长和外长会晤。 ( Pool: Kin Cheung via Reuters )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是6月12日，星期五。
-
-今天的新闻提要：
 
 澳大利亚国防部长、副总理理查德·马尔斯正在英国访问，然而就在双方原定举行一场重要联合媒体活动前数小时，英国国防大臣希利突然宣布辞职，令马尔斯的访问计划陷入混乱。
 
@@ -602,9 +1140,9 @@ Link copied
 
 马尔斯于周四下午晚些时候发表声明，称希利是“一位好朋友”，并表示澳英两国关系依然牢固。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb597dfdaa449bde358a7403a03f9ccfb&q=75"></div><p align="center"><em>Image 4: Three men in suits walking and laughing.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb597dfdaa449bde358a7403a03f9ccfb&q=75"></div><p align="center"><em>Three men in suits walking and laughing.</em></p>
 
-美澳英三国防长两周前才在新加坡会面。(Reuters: Edgar Su)
+美澳英三国防长两周前才在新加坡会面。 ( Reuters: Edgar Su )
 
 希利与马尔斯此前两周还曾在新加坡的香格里拉安全对话会上会面，美国国防部长赫格塞斯也出席了那次会议。
 
@@ -612,11 +1150,11 @@ Link copied
 
 而此时奥库斯核动力潜艇计划在澳大利亚国内正面临日益严格的审视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F52f09c3cfd521ba0379d30dcce6761c5&q=75"></div><p align="center"><em>Image 5: A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F52f09c3cfd521ba0379d30dcce6761c5&q=75"></div><p align="center"><em>A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors</em></p>
 
-联邦政府大幅且快速推进NDIS改革，引发残障群体担忧。(ABC News: Michelle McNamara)
+联邦政府大幅且快速推进NDIS改革，引发残障群体担忧。 ( ABC News: Michelle McNamara )
 
-澳大利亚参议院委员会对联邦政府的全国残障社会保障计划（NDIS）改革的调查获悉，将有24万人“退出”该计划。
+澳大利亚参议院委员会对联邦政府的全国残障社会保障计划（NDIS） 改革的调查获悉，将有24万人“退出”该计划。
 
 全国残障社会保障计划部长珍妮·麦卡利斯特（Jenny McAllister）拒绝透露，如果参议院委员会建议修改立法以彻底改革该计划，政府是否会采取行动。
 
@@ -630,71 +1168,143 @@ Link copied
 
 “如果出现意想不到的后果，我们当然会采取措施。但我们采取的方法是长期推进这项工作。”
 
-以上新闻来源：ABC/通讯社
-
-订阅ABC中文周报 网罗每周精选内容
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-* * *
-
-Topic:Unrest, Conflict and War
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9139c0d47f8a288d2875a232fa42c571&q=75"></div><p align="center"><em>Image 6: 霍尔木兹海峡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe893991b0dd7a020dcc5122ddf2511f4&q=75"></div><p align="center"><em>Image 7: A US military helicopter in flight.</em></p>
-
-Topic:Defence and National Security
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe08b6e7f0b0e84f7b9858034a59cd7cc&q=75"></div><p align="center"><em>Image 8: Sign at Alibaba headquarters in Hangzhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F199c2814764ac2c35a32db35a81186b6&q=75"></div><p align="center"><em>Image 9: 习近平与金正恩会晤</em></p>
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、头条
 
 
 ---
-### 澳洲联邦预算案锁定三项重大税改政策
+### 电影《给阿嬷的情书》是否被“政治绑架”？
+
+*2026-05-29 04:22｜Xiaoning Mo*
+
+电影《给阿嬷的情书》精准触及了许多观众内心最柔软的情感。然而，这种情感共鸣却似乎被赋予了额外的政治解读，甚至被质疑遭到“政治绑架”。这部与台湾无直接关联的电影也被中国当局解读为阐释了两岸“同根同源”。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/91f1b391c494914234c5280154081242?w=1200&ssl=1&quality=75"></div><p align="center"><em>这部低成本小制作的电影在中国大陆全国公映后爆红。</em></p>
+
+这部低成本小制作的电影在中国大陆全国公映后爆红。 ( 微博 )
+
+电影《给阿嬷的情书》剧情并不复杂，却精准触及了许多观众内心最柔软的情感。然而，这种情感共鸣在舆论场中却似乎被赋予了额外的政治解读，甚至被质疑遭遇了某种“政治绑架”。
+
+影片讲述了一位潮汕阿嬷多年等待远赴南洋的丈夫归来，却在孙子寻亲过程中发现丈夫早已去世。而十几年来以丈夫名义持续寄侨批（信和钱）、维系“阿公身份”的，其实是一名曾受阿公恩惠的泰国女子。她默默替他完成了几十年的承诺与守护。
+
+这部带有潮汕方言、南洋离散记忆与侨批文化色彩的电影，5月初在中国大陆全国公映后爆红。截至发稿，影片在豆瓣获得9.2高分，超过70万人评价，其中65.5%打出五星。
+
+导演蓝鸿春此前表示，原本只期待票房破亿，然而影片连续多日位居单日票房榜首，累计票房已突破12亿元人民币，如今将延长上映至6月30日，市场预测票房将超过20亿元。
+
+香港浸会大学电影学院副教授吴国坤认为，需要从多个层面理解这部电影。
+
+“它吸引观众的是‘失去’的主题——失去的家庭、失去的感情，以及因离散、贫困等因素造成的分离；同时，它也呈现了一种持续支持国内家庭的跨境情感关系，体现了人性中的温情与历史感。”
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26b0b428f496832ba072edab388ad1af?w=1200&ssl=1&quality=75"></div><p align="center"><em>给阿嬷的情书</em></p>
+
+市场预测这部电影票房将超过20亿元。 ( 微博 )
+
+市场预测这部电影票房将超过20亿元。 ( 微博 )
+
+然而，随着票房与舆论热度持续攀升，这部原本以人性与亲情为核心的电影，也逐渐被赋予越来越浓厚的政治色彩。
+
+从公开信息可见，从电影题材发源地广东汕头，到北京、安徽、江苏、河南等地党政机关、统战部门以及高校，都曾组织相关“主题观影活动”。
+
+这些活动的主题，几乎都围绕“家国情怀”展开，例如：
+
+河南省统战部门在报道相关活动时写道：“影片以‘侨批’这一承载着海外华侨思乡情、爱国心的特殊载体为情感纽带......生动诠释了中华儿女血脉相连、守望相助的文化根脉，以及坚守信义、报效祖国的责任担当。”
+
+广东省文联党组书记王垂林则在观影活动总结讲话中表示，《给阿嬷的情书》成功“出圈”，关键在于扎根地域文化、讲好侨批故事，“以普通人的共情传递家国情怀”。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef284374043c8c94937bedf32ca1238a?w=1200&ssl=1&quality=75"></div><p align="center"><em>江西南昌和广东虎门的侨务及统战部门组织的观影活动。</em></p>
+
+江西南昌和广东虎门的侨务及统战部门组织的观影活动。 ( 微博 )
+
+“中华”、“根脉”、“祖国”、“家国”等关键字眼频繁出现在相关的报道中。
+
+与此同时，新华社、《人民日报》、《环球时报》、中国央视、中新网等中国官媒，也持续以长篇、高频率报道为影片背书。
+
+吴国坤指出，这类电影本身依靠人性情感打动观众，但它的传播与爆红，也离不开公共传播机制的推动。
+
+“在没有社交媒体传播或‘病毒式效应’的情况下，这类电影很难形成如此大的影响力。因此，它的成功也与传播机制有关。”
+
+导演蓝鸿春表示，随着电影在国内的成功，也受到许多海外侨胞的关注，目前他们在积极推动电影到海外上映。
+
+中国国台办在5月20日的表态将这部电影推向两岸政治舆论的聚光灯下。当天也恰逢台湾总统赖清德发表执政两周年演讲。
+
+国台办发言人朱凤莲在记者会上表示，潮汕地区与台湾地区在语言、习俗方面有很多相近之处。
+
+“一声‘阿嬷’是两岸同根同源的乡音，一句‘做人一定要有情有义’是两岸同文同种的根魂。”她说。
+
+她还表示，台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣，并希望未来有更多大陆电影能在台湾上映。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0104677c2b447d966b88e99031e36012?w=1200&ssl=1&quality=75"></div>
+
+中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )
+
+随后，《闽南日报》发表文章称：“潮汕的故事，引来闽南的共情”，始于“侨批故事”，归于“家国叙事”。
+
+于是，这部在内容上与台湾并无直接关联的电影被卷入了两岸同属一家的舆论叙事之中。
+
+随着电影不断被纳入“家国”“血脉”“同根同源”等叙事框架，外界也开始出现不同声音。
+
+上周，新加坡《联合早报》发表题为《〈给阿嬷的情书〉的统战启示》的评论文章，指出新加坡虽以华人为多数，但并非“华人国家”，经过数代人落地生根后，人们对国家认同与身份认同已有清晰界定，“与中国是祖籍连接，而非祖国情感”。
+
+位于墨尔本的澳大利亚迪肯大学资讯安全系主任、墨尔本台湾电影节主席张耀中博士则认为，这部电影原本应该并不带有明显政治意味，但“现在已经被贴标签了”，逐渐变成了一部“主旋律电影”。
+
+“（北京）要趁着这个机会来宣扬所谓祖国情怀或是血浓于水的概念，我觉得有点太过了，其实大部分人都知道这是被操作的。”张博士说。
+
+吴国坤也认为，电影本身不应该被过度政治化。
+
+“它讲述的是中国人、海外华人以及离散历史中的情感连接，我们更应该聚焦于这种跨文化、跨地域的经验与桥梁。”
+
+张耀中则担忧，电影如今被卷入政治争议后，反而可能影响它原本进入台湾市场的机会。
+
+“这种赚人热泪的电影在台湾向来都会有相当的票房存在，然而如今被政治绑架，电影能在台湾上映的几率可能本来有，现在可能也没有了。”
+
+澳大利亚广播公司致信中国国务院新闻办公室请求就此做出回应，但直至截稿未收到回复。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3ca23626ecf5e01b88e21c961ecf7607?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
+
+专家认为，电影不应被过度政治化。 ( 微博 )
+
+专家认为，电影不应被过度政治化。 ( 微博 )
+
+张耀中博士认为，北京已经不止一次将商业、文化与娱乐议题政治化。
+
+今年5月，台湾文化部旗下“文化内容策进院”公布由林志玲出任董事。大陆指该机构近年来策动和出资拍摄了多部渲染大陆威胁的影视剧，是民进党推行文化“台独”的政治工具。
+
+因此该任命在大陆迅速引发反弹与抵制声浪，舆论批评其“背离一中原则”。林志玲在中国大陆发展演艺事业期间，曾多次公开表达“中国人”认同，并祝贺中国国庆。
+
+在争议爆发后，林志玲迅速辞去文策院董事职务。中国国台办随后公开回应，称该决定是“明智的”。
+
+尽管如此，大陆的抵制行动并未停止。她原本参与特别演出的陆剧《玉兰花开君再来》，随后传出遭剧组除名与删减戏份，其在大陆的商业活动也面临不确定性。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9640ca3b86a9051ca5ae41300c8f0ed1?w=1200&ssl=1&quality=75"></div><p align="center"><em>Zhang Linghe poses on the red carpet</em></p>
+
+张凌赫主演的古装剧《逐玉》热播期间，他饰演的将军因妆容过于精致被网友戏称为“粉底液将军”。 ( Reuters: Stephane Mahe )
+
+而在林志玲事件爆发前不久，中国大陆舆论场上才刚刚经历过另一起围绕娱乐与政治交织展开的“张凌赫事件”。
+
+大陆演员张凌赫主演的古装剧《逐玉》热播期间，他饰演的将军造型因妆容过于白皙精致，被网友戏称为“粉底液将军”。解放军媒体平台“钧正平工作室”还发文点名批评，称古装剧里涂脂抹粉的“将军”承载不起塑造阳刚之气的社会责任。
+
+然而事件突然出现反转。国民党主席郑丽文4月中旬率团访问大陆，返台后在广播节目中透露自己也在追看《逐玉》。她提到，随团年轻女孩告诉她：“大人们为什么把两岸关系搞得这么复杂？只要叫大陆艺人张凌赫来台湾就好了。”
+
+言论在两岸引发热议。国台办发言人张晗在例行记者会上公开回应，称这体现了台湾青年对两岸影视交流的真诚期盼，并强调大陆方面一贯支持两岸影视“双向奔赴”。
+
+而张凌赫也随即从此前被军方批评的“粉底液将军”，摇身一变成为两岸关系的正面宣传人物，接连接受《人民日报》、新华社与央视的专访。
+
+“从演员的角度来看，他们跟一般商人一样，为了利益，一定要去服从中国的一些要求。”张耀中博士说。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、电影、给阿嬷的情书、政治、台湾
+
+
+---
+### 头条: 澳洲联邦预算案锁定三项重大税改政策
 
 *2026-05-05 01:18*
 
-每日新鲜资讯，为您萃览精华！周一至周五ABC中文《头条》展阅愉快！今天是5月5日，星期二。
+下周二的联邦预算将针对负扣税、资产增值税和信托进行重大税改。对电动车的优惠也有可能会提早结束。
 
-今天的新闻提要：
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a52d53ed34cf23c9605c3867096b783d?w=1200&ssl=1&quality=75"></div><p align="center"><em>Jim Chalmers Anthony Albanese and Katy Gallagher__4924102b288b023a6a758034ed96da4a</em></p>
+
+下周的预算案将重点讨论负扣税、资本利得税和信托等方面的改革。 ( ABC News: Matt Roberts )
+
+每日新鲜资讯，为您萃览精华！周一至周五ABC中文《头条》展阅愉快！今天是5月5日，星期二。
 
 在下周二（5月12日）的联邦预算中，负扣税（negative gearing）将被收紧，资产增值税（capital gains tax）优惠将被改革，同时将对信托（trust）实施新的税收规则。此外，对电动汽车的优惠也有可能会提早结束。
 
@@ -704,7 +1314,15 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 此外，多名消息人士对澳大利亚广播公司（ABC）表示，政府将改变对酌情信托的课税方式，但在最佳方案上存在分歧，相关改革尚未最终敲定。
 
-> 新闻背景： > > > 负扣税投资房产是指以亏损方式运营的房产，通常是因为利息支出高于租金收入。这些亏损可以抵税，不仅可以抵扣投资收入，还可以抵扣普通工资收入。 > > > 资产增值税是在出售投资房产（或股票）时缴纳的，增值部分按个人普通税率的 50% 计税。这通常比1999年前的制度以及某些其他形式的投资收入税更为优惠。 > > > 这两项规则的结合，使投资者可以让房产以亏损方式运营，缴纳比原本应缴更少的工资所得税，并在出售房产时以折扣税率缴纳资本利得税，从而通过资本增值弥补此前的亏损。 > > > 信托是一种用于管理金融资产并在受益人之间分配收入的法律结构。尽管信托在许多国家都很常见，但澳大利亚在赋予信托运营者的自由裁量权方面属于例外。 > > > 因此，信托成为减少税负的热门工具，包括通过在受益人（如子女）之间分配收入以利用免税门槛，以及使用涉及控股公司的复杂结构。
+负扣税投资房产是指以亏损方式运营的房产，通常是因为利息支出高于租金收入。这些亏损可以抵税，不仅可以抵扣投资收入，还可以抵扣普通工资收入。
+
+资产增值税是在出售投资房产（或股票）时缴纳的，增值部分按个人普通税率的 50% 计税。这通常比1999年前的制度以及某些其他形式的投资收入税更为优惠。
+
+这两项规则的结合，使投资者可以让房产以亏损方式运营，缴纳比原本应缴更少的工资所得税，并在出售房产时以折扣税率缴纳资本利得税，从而通过资本增值弥补此前的亏损。
+
+信托是一种用于管理金融资产并在受益人之间分配收入的法律结构。尽管信托在许多国家都很常见，但澳大利亚在赋予信托运营者的自由裁量权方面属于例外。
+
+因此，信托成为减少税负的热门工具，包括通过在受益人（如子女）之间分配收入以利用免税门槛，以及使用涉及控股公司的复杂结构。
 
 政府的经济顾问机构此前曾猛烈抨击一项针对电动车的税收优惠，称其成本高昂且效率低下。尽管如此，该优惠仍将被保留在预算中，但形式将有所削减，以控制成本。
 
@@ -714,9 +1332,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 但从2026/27财年预算开始，分阶段收紧该激励措施将在四年内为纳税人节省17亿澳元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54f19961ea7433f3881ca8ab04b1ec90&q=75"></div><p align="center"><em>Image 1: Signage reading "Law Courts Alice Springs" on the outside wall of a building.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54f19961ea7433f3881ca8ab04b1ec90&q=75"></div><p align="center"><em>Signage reading "Law Courts Alice Springs" on the outside wall of a building.</em></p>
 
-今天的庭审原计划进行网络直播，但由于技术问题，该计划被取消了。(ABC News: Hamish Harty)
+今天的庭审原计划进行网络直播，但由于技术问题，该计划被取消了。 ( ABC News: Hamish Harty )
 
 被控谋杀“库曼贾伊小宝贝”的杰弗逊·刘易斯将于今天上午首次出庭，此次庭审也是北领地首次将刑事诉讼程序向公众进行网络直播。
 
@@ -738,9 +1356,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “现在是哀悼的时刻，请尊重我们的家庭，给予我们悲伤和缅怀的空间，”他上周表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb0c41bcaefff6a7cd962ad12ffd7842d&q=75"></div><p align="center"><em>Image 2: A cruise ship on the ocean</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb0c41bcaefff6a7cd962ad12ffd7842d&q=75"></div><p align="center"><em>A cruise ship on the ocean</em></p>
 
-“洪迪厄斯”号邮轮上疑似暴发汉塔病毒疫情。(Oceanwide Expeditions via AP)
+“洪迪厄斯”号邮轮上疑似暴发汉塔病毒疫情。 ( Oceanwide Expeditions via AP )
 
 位于西非近海悬挂荷兰国旗的“洪迪厄斯”号（MV Hondius）豪华邮轮疑似暴发致命的汉坦病毒（hantavirus）疫情，医务人员正努力转移两名出现症状的患者。
 
@@ -770,27 +1388,21 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 瑞士日内瓦高级国际关系学院访问教授丹尼尔·鲍施（Daniel Bausch）表示，在阿根廷和智利发现一种汉坦病毒——安第斯病毒（Andes Virus），已有一定人际传播的证据。
 
-以上新闻来源：ABC/通讯社
-
-Email address
+標籤：澳大利亚、重大、税收、改革、预算、原住民、谋杀、受审、女童、邮轮
 
 
 ---
-### 杀害五岁原住民女童的嫌疑凶手被捕 爱丽丝泉陷入暴力冲突
+### 头条：杀害五岁原住民女童的嫌疑凶手被捕 爱丽丝泉陷入暴力冲突
 
-*2026-05-01 00:43*
+*2026-05-01 00:43｜Xiaoning Mo*
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是5月1日，星期五。
 
-今天的新闻提要：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d9f52dfebd9d69536c12e424e9390c5&q=75"></div><p align="center"><em>A person picking up a smoke canister on the street at night with crowds in the background.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d9f52dfebd9d69536c12e424e9390c5&q=75"></div><p align="center"><em>Image 1: A person picking up a smoke canister on the street at night with crowds in the background.</em></p>
+许多人高喊刘易斯需要受到“惩罚”，并指责警方包庇他，称他应该因涉嫌袭击“库曼贾伊小宝贝”而被处死。 ( ABC News: Xavier Martin/Matt Garrick )
 
-许多人高喊刘易斯需要受到“惩罚”，并指责警方包庇他，称他应该因涉嫌袭击“库曼贾伊小宝贝”而被处死。(ABC News: Xavier Martin/Matt Garrick)
-
-涉嫌在爱丽丝泉杀害一名五岁原住民女童的嫌犯已被空运至达尔文。此前，约400名“愤怒的民众”聚集在当地医院外，试图找到嫌犯并要求以传统方式“报复”。
-
-注：本文含有一张已故原住民人士的图片，经其家属授权使用，请澳大利亚原住民及托雷斯海峡岛民读者留意。
+涉嫌在爱丽丝泉杀害一名五岁原住民女童的嫌犯已被空运至达尔文。此前，约400名“愤怒的民众”聚集在当地医院外，试图找到嫌犯并要求以传统方式“报复”。 注：本文含有一张已故原住民人士的图片，经其家属授权使用，请澳大利亚原住民及托雷斯海峡岛民读者留意。
 
 本文亦含有部分读者可能感到不安的内容，敬请注意。
 
@@ -814,9 +1426,9 @@ Email address
 
 出于安全担忧，刘易斯现已被转移到达尔文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b3b39d1affbb726978d0aec40cd4bdb&q=75"></div><p align="center"><em>Image 2: Young girl in pink dress does peace sign with fingers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b3b39d1affbb726978d0aec40cd4bdb&q=75"></div><p align="center"><em>Young girl in pink dress does peace sign with fingers</em></p>
 
-这名女童在死后被家人根据原住文化传统尊称为“库曼贾伊小宝贝”（Kumanjayi Little Baby）。(Supplied: NT Police Force)
+这名女童在死后被家人根据原住文化传统尊称为“库曼贾伊小宝贝”（Kumanjayi Little Baby）。 ( Supplied: NT Police Force )
 
 多尔表示，虽然他理解爱丽丝泉社区正处于悲痛之中，但昨晚发生的暴力事件“不可接受”。
 
@@ -834,9 +1446,9 @@ Email address
 
 爱丽丝泉圣心天主教堂的一位发言人表示，今晚将为“库曼贾伊小宝贝”举行守夜活动，并邀请公众参加并点燃蜡烛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff11d9aa13767dd5f7ed1eac063c1dca4&q=75"></div><p align="center"><em>Image 3: Two men shake hands in front of US and China flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff11d9aa13767dd5f7ed1eac063c1dca4&q=75"></div><p align="center"><em>Two men shake hands in front of US and China flag.</em></p>
 
-中国官媒表示，何立峰副总理与贝森特视频通话，进行了“坦诚、深入、建设性”的交流。(Reuters: EDA/Martial Trezzini)
+中国官媒表示，何立峰副总理与贝森特视频通话，进行了“坦诚、深入、建设性”的交流。 ( Reuters: EDA/Martial Trezzini )
 
 美国财政部和中国官方媒体表示，两国最高经济官员周四进行了“坦诚”的会谈，为美国总统特朗普与中国国家主席习近平计划于5月举行的会晤做准备，双方都提出了对彼此贸易政策的不满。
 
@@ -864,9 +1476,9 @@ Email address
 
 中国外交部长王毅也在周四与美国国务卿卢比奥通电话，王毅强调，台湾问题事关中国的核心利益，是中美关系的最大风险点。美方应信守承诺，作出正确抉择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0d9a551ee63156fd28171e041ba16911&q=75"></div><p align="center"><em>Image 4: Three ships and a small dinghy on a body of water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0d9a551ee63156fd28171e041ba16911&q=75"></div><p align="center"><em>Three ships and a small dinghy on a body of water.</em></p>
 
-特朗普政府正寻求其他国家参与，在“冲突后”情境下组建一个国际联盟，以重新开放霍尔木兹海峡。(Reuters)
+特朗普政府正寻求其他国家参与，在“冲突后”情境下组建一个国际联盟，以重新开放霍尔木兹海峡。 ( Reuters )
 
 就在特朗普政府寻求建立国际联盟、恢复霍尔木兹海峡航行自由之际，澳大利亚已开始与美国就加入这一最新倡议展开磋商。
 
@@ -894,15 +1506,21 @@ Email address
 
 今天的ABC中文《头条》就是这些，感谢关注！
 
-以上新闻来源：ABC/通讯社
-
-Email address
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、头条、原住民、暴力冲突、中美
 
 
 ---
 ### 澳大利亚华裔原住民医生江启文的成长之路
 
-*2026-02-11 03:57*
+*2026-02-11 03:57｜Iris Zhao*
+
+澳大利亚首位被确认的原住民医生江启文，也有马来西亚华裔血统，周二他在国会举行的年度王赓武讲座上，讲述了关于他独特的身份认同和归属感的故事。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a6e6eb4ad42ab3c33ecf510a2d7688e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>江启文对耳部健康医学充满热忱。</em></p>
+
+江启文对耳部健康医学充满热忱。 ( Supplied )
+
+江启文对耳部健康医学充满热忱。 ( Supplied )
 
 在一个空气潮湿的夜晚，霓虹灯映照在雨后上海昏暗的人行道上。江启文医生（Dr Kelvin Kong）坐在城郊一家小酒吧里，周围是素不相识的陌生人，他却莫名感到亲切。
 
@@ -910,15 +1528,13 @@ Email address
 
 江医生是一位华裔原住民。此刻，他刚在当地大学做完关于耳科的演讲，他感觉很幸运能与新结识的听障朋友一起来到酒吧，一起欢笑。
 
-> "我不会说他们的语言，他们也不太会说英语，"他说。"他们贴了手语的海报，你可以打手语点饮料和酒。"
-
 在手势、微笑与共享空间的静谧韵律中，交流变得轻而易举——这与他在澳大利亚成长过程中所经历的、需要小心翼翼应对的处世之道形成了鲜明对比。
 
 对于江医生而言，身份认同从来不是抽象的概念。它存在于他的生命中——存在于他人如何看待他，存在于他被置于何种位置，更存在于谁被允许拥有归属感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fda66c8fd1845fd19bdea9a1cc00a08d6&q=75"></div><p align="center"><em>Image 1: Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fda66c8fd1845fd19bdea9a1cc00a08d6&q=75"></div><p align="center"><em>Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House.</em></p>
 
-王赓武教授和江启文医生。(Supplied: National Foundation for Australia-China Relations)
+王赓武教授和江启文医生。 ( Supplied: National Foundation for Australia-China Relations )
 
 作为澳大利亚首位原住民外科医生，江医生同时拥有马来西亚华裔血统。周二，他在澳大利亚联邦国会举行的2026年王赓武年度讲座上，谈及自己的首次中国行。
 
@@ -940,9 +1556,11 @@ Email address
 
 “成长过程中，有些人认为我‘太像华人’，又被另一些人认为‘不够像原住民’。校园里，我的相貌特征总让人费解。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1194dbc52eebd58fa612dbd835f746d&q=75"></div><p align="center"><em>Image 2: A man and a woman sit in a park in an old yellowed photo.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1194dbc52eebd58fa612dbd835f746d&q=75"></div><p align="center"><em>A man and a woman sit in a park in an old yellowed photo.</em></p>
 
-江启文的父母。(Supplied)
+江启文的父母。 ( Supplied )
+
+江启文的父母。 ( Supplied )
 
 他的故事始于出生之前，家庭环境、政策和国界共同塑造了他的命运。
 
@@ -958,15 +1576,15 @@ Email address
 
 尽管他仍珍藏着家人在太平市经营面馆、烹饪与逛市集的快乐回忆，但他在童年早期习得的语言，随着他在史蒂芬港（Port Stephens）长大，被逐渐压制和遗忘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa35d7f51ea915fb2e324687af1391acb&q=75"></div><p align="center"><em>Image 3: Kelvin Kong with his father.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa35d7f51ea915fb2e324687af1391acb&q=75"></div><p align="center"><em>Kelvin Kong with his father.</em></p>
 
-江启文和他的父亲。(Supplied)
+江启文和他的父亲。 ( Supplied )
+
+江启文和他的父亲。 ( Supplied )
 
 他说：“在那样的小社区长大，你总被告诫不要谈论自己的文化，因为这会惹麻烦，让你显得格格不入。”
 
 “你只想融入群体。成长过程中，‘白澳政策’的影响力无处不在。尤其在那个年代，当你处处模仿他人时，真的会感到自己微不足道。”
-
-> "我被要求永远不要说原住民语言，永远不要说中文——因为人们会嘲笑你，让你显得与众不同。"
 
 他很早就明白，沉默能带来安全感。但代价是语言、故事和自信心的削弱。
 
@@ -976,9 +1594,11 @@ Email address
 
 “在和谐日（Harmony Day），孩子们会探讨不同语言和文化。这对孩子们至关重要，让他们明白自己成长的世界，与我们这代人的成长环境截然不同。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F12eef1cc6b70ddc32379e72dacf6ad20&q=75"></div><p align="center"><em>Image 4: Kelvin Kong poses for a photo with his wife and children at the beach.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F12eef1cc6b70ddc32379e72dacf6ad20&q=75"></div><p align="center"><em>Kelvin Kong poses for a photo with his wife and children at the beach.</em></p>
 
-江启文、妻子和孩子们。(Supplied)
+江启文、妻子和孩子们。 ( Supplied )
+
+江启文、妻子和孩子们。 ( Supplied )
 
 江医生指出，澳大利亚虽已做出改变，但也并没全变。
 
@@ -1000,11 +1620,11 @@ Email address
 
 “Ngangkari才是我们真正的初代医生与外科医师，但西方医学体系从未承认他们的存在。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c9dad0907b18c2619aa264157452a79&q=75"></div><p align="center"><em>Image 5: Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c9dad0907b18c2619aa264157452a79&q=75"></div><p align="center"><em>Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital.</em></p>
 
-江启文和同事。(Supplied)
+江启文和同事。 ( Supplied )
 
-他说，西方的认可并不等同于历史真相。
+江启文和同事。 ( Supplied )
 
 他还指出，这凸显了社会依然存在的不平等现象，以及外科医疗队伍在公平与平等方面还有多大的差距。
 
@@ -1022,23 +1642,25 @@ Email address
 
 “获得优质教育极其困难，因此必须增加教育资源，引入更多优秀教师，确保我们给予充分支持，并培养原住民教师力量。”
 
-“这方面仍有大量工作需要做。”
-
 2026年王赓武讲座将于澳大利亚广播公司（ABC）旗下的ABC iview平台首播。该讲座由ABC国际部与澳中关系基金会（National Foundation for Australia-China Relations）合作呈现，该基金会由澳大利亚外交及贸易部（DFAT）设立。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、澳中基金会、江启文、外科医生、原住民
 
 
 ---
-### 澳大利亚首部原住民条约立法在维州议会获得通过
+### 头条：习近平将在APEC韩国峰会上会晤加拿大总理卡尼
 
-*2025-10-30 23:28*
+*2025-10-30 23:28｜更新：2025-10-31 05:06｜Ning Pan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33c769057076d8669d06e8bebdc4f38a&q=75"></div><p align="center"><em>Two people wearing possum skins pass hold a traditional object.</em></p>
+
+昨晚通过的条约立法将设立一个名为Gellung Warl的原住民委员会。 ( ABC News: Dylan Anderson )
 
 每日新鲜资览精华！周一至周五ABC中文《头条》展阅愉快！今天是2025年10月31日，星期五。
 
-今天的新闻提要：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fca9e853b23fb0ed63d64a07b98023ccd&q=75"></div><p align="center"><em>Xi and Carney</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fca9e853b23fb0ed63d64a07b98023ccd&q=75"></div><p align="center"><em>Image 1: Xi and Carney</em></p>
-
-这将是2017年以来加中两国领导人首次正式会晤。(Reuters)
+这将是2017年以来加中两国领导人首次正式会晤。 ( Reuters )
 
 中国国家主席习近平将于周五在APEC韩国峰会上会晤加拿大总理卡尼。这将是2017年以来加中两国领导人首次正式会晤。
 
@@ -1066,9 +1688,9 @@ Email address
 
 美国财政部长贝森特代表缺席的特朗普出席了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb9ae12941f1e75b7f11db0c0f9d70eb&q=75"></div><p align="center"><em>Image 2: The TikTok logo with the United States and China flags surrounding it</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb9ae12941f1e75b7f11db0c0f9d70eb&q=75"></div><p align="center"><em>The TikTok logo with the United States and China flags surrounding it</em></p>
 
-美国财政部长表示，中国已批准TikTok转让协议。(Reuters: Florence Lo)
+美国财政部长表示，中国已批准TikTok转让协议。 ( Reuters: Florence Lo )
 
 美国财政部长贝森特周四表示，中国已批准短视频应用TikTok的转让协议，并补充说，他预计该协议将在未来几周或几个月内推进，但没有透露其他细节。
 
@@ -1087,10 +1709,6 @@ TikTok由中国公司字节跳动所有，该公司没有立即置评。
 关于TikTok美国业务的协议包括字节跳动在新实体中任命七名董事会成员之一，其余六个席位由美国人持有。
 
 字节跳动在TikTok美国公司的持股比例将低于20%，以符合法律规定的要求。该法律规定，如果字节跳动不出售其美国资产，则必须在2025年1月前关闭该应用程序。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33c769057076d8669d06e8bebdc4f38a&q=75"></div><p align="center"><em>Image 3: Two people wearing possum skins pass hold a traditional object.</em></p>
-
-昨晚通过的条约立法将设立一个名为Gellung Warl的原住民委员会。(ABC News: Dylan Anderson)
 
 澳大利亚首部原住民条约立法 昨天深夜 在维州议会获得通过 。现场掌声雷动，有人激动落泪。
 
@@ -1116,57 +1734,21 @@ Gellung Warl将通过议会设立的一项特别拨款法案获得保障，一�
 
 “ 条约关乎真相、正义和自决权 。它关乎与原住民携手同行，尊重他们的领导地位，颂扬世界上最古老的现存文化，共同建设更美好的未来，”她说。
 
-以上新闻源自：ABC/通讯社
-
 今天的ABC中文《头条》就是这些，感谢关注！
 
-Email address
+標籤：澳大利亚、维州、原住民、条约、立法、通过、TikTok、转让、美国、中国
 
 
 ---
 ### 香港“反送中”入狱者获释后 新生活之路举步维艰
 
-*2026-11-05 05:22*
+*2026-11-05 05:22｜Jason Fang*
 
-Skip to news navigation, settings and search
+香港亲民主抗议运动中的部分参与者因身负刑事案底，在申请移居海外时遭遇签证困难，重建人生的道路困难重重。
 
-More from ABC
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044&q=75"></div><p align="center"><em>许多因参与亲民主抗议活动而入狱的抗议者现已获释。</em></p>
 
-Close menu ABC
-
-Read our editorial guiding principles
-
-Follow the ABC
-
-* * * * *
-
-More
-
-Search
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-ABC中文 香港“反送中”入狱者获释后 新生活之路举步维艰
-
-Share Share article
-
-* Topic:World Politics
-
-Posted Thu 5 Nov 2026 at 4:22pm Thu 5 Nov 2026 at 4:22pm Thu 5 Nov 2026 at 4:22pm
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044&q=75"></div><p align="center"><em>Image 4: 许多因参与亲民主抗议活动而入狱的抗议者现已获释。</em></p>
-
-许多因参与亲民主抗议活动而入狱的抗议者现已获释。(ABC News: Brant Cumming)
-
-abc.net.au/news/hongkongers-struggle-to-start-new-life-after-protests/107348900
-
-Link copied
+许多因参与亲民主抗议活动而入狱的抗议者现已获释。 ( ABC News: Brant Cumming )
 
 2019年，Kris（化名）参加香港的大规模游行时从未想过这会让自己入狱，甚至断送职业生涯。
 
@@ -1174,7 +1756,7 @@ Kris是一大批因参与“暴动”而遭起诉的人之一。当时的“反�
 
 这场反对修例的抗争，最终演变成更广泛的民主运动。
 
-Loading... “我并不是罪犯，我没有犯罪。我因为我的良知参加反送中运动，一直是很和平，在现场帮助有需要的人。”Kris说。
+“我并不是罪犯，我没有犯罪。我因为我的良知参加反送中运动，一直是很和平，在现场帮助有需要的人。”Kris说。
 
 Kris因担心人身安全，也要求ABC不要透露其性别和职业。
 
@@ -1198,19 +1780,15 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 现年30多的Kris，希望在澳大利亚“重新开始”生活，并于2025年提交了学生签证申请。
 
-Kris至今仍在等待结果。
-
 “我在香港的刑事纪录，出国遇到困难，”Kris说。
-
-> "这样一路等待让我很难去计划将来……觉得是一个没有完结日期的惩罚。"
 
 澳大利亚签证申请人必须通过品格审查，其中会考虑申请人的刑事案底等因素。
 
 如果申请人有着“重大刑事记录”，包括被判处12个月或以上监禁，就可能无法通过审查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F727e2763c379bba98559b85f8a029dc7&q=75"></div><p align="center"><em>Image 5: a protester wearing a gas mask running away from police</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F727e2763c379bba98559b85f8a029dc7&q=75"></div><p align="center"><em>a protester wearing a gas mask running away from police</em></p>
 
-香港警方表示，自2019年以来，已有超过一万人因与这些街头抗议活动有关而遭拘捕。(Reuters: Tyrone Siu)
+香港警方表示，自2019年以来，已有超过一万人因与这些街头抗议活动有关而遭拘捕。 ( Reuters: Tyrone Siu )
 
 根据澳大利亚 《1958年移民法》 ，像Kris这样的申请，很可能会被转交内政部下属的专门单位——签证申请人品格审议组（Visa Applicant Character Consideration Unit，简称VACCU）处理。
 
@@ -1222,9 +1800,9 @@ Kris至今仍在等待结果。
 
 不过，该部门没有回应有关Kris个案的提问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee67f3a80893ec3e9f07472e3b403eb7&q=75"></div><p align="center"><em>Image 6: a man in suit facing camera</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee67f3a80893ec3e9f07472e3b403eb7&q=75"></div><p align="center"><em>a man in suit facing camera</em></p>
 
-沃德洛律师认为，大部分这类香港申请人不会对澳大利亚社会构成威胁。(Supplied)
+沃德洛律师认为，大部分这类香港申请人不会对澳大利亚社会构成威胁。 ( Supplied )
 
 沃德洛先生目前代表多名向澳大利亚申请庇护的香港居民。
 
@@ -1238,9 +1816,9 @@ Kris至今仍在等待结果。
 
 今年2月，澳大利亚国际人权事务特使马克·德赖弗斯（Mark Dreyfus）在联合国人权理事会上重申了这些关切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95e3904ad28711be44d4b19e09668d2e&q=75"></div><p align="center"><em>Image 7: tourists facing HK skyline from a mountain top viewing deck</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95e3904ad28711be44d4b19e09668d2e&q=75"></div><p align="center"><em>tourists facing HK skyline from a mountain top viewing deck</em></p>
 
-2019年和2020年，香港爆发了多轮街头抗议活动；这些抗议最初源于对一项拟议引渡法案的反对。(Reuters: Tyrone Siu)
+2019年和2020年，香港爆发了多轮街头抗议活动；这些抗议最初源于对一项拟议引渡法案的反对。 ( Reuters: Tyrone Siu )
 
 香港特区政府在回应ABC的提问时，否定了这些批评，并称堪培拉“虚伪”。
 
@@ -1248,107 +1826,25 @@ Kris至今仍在等待结果。
 
 “所有被告人都会依照适用于香港的法律（包括《香港国安法》）接受公平审判，并受《基本法》和《香港人权法案条例》保障。”
 
-ABC也联系了中国外交部寻求置评。
-
 澳大利亚政府于2022年推出了“技术移民独立签证（189类别）”的香港专属途径，为符合资格的香港申请人提供获得永久居留权的渠道。
 
 据内政部数据，2022年3月至2026年8月期间，该途径共批出1804张签证。
 
 内政部数据还显示，截至2026年8月的六个月内，约有47宗香港居民的境内保护签证申请获批。
 
-相关英文文章 声明
-
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-* * *
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F651d4e071319b13a000406ba1d4eb2d1&q=75"></div><p align="center"><em>Image 8: 周一，香港前传媒大亨黎智英因与国家安全相关罪名被判处20年徒刑。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc50e6703ba4d442046cca88f88359094&q=75"></div><p align="center"><em>Image 9: A man in a surgical mask standing in a suburban backyard.</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F840bbcf0684667e3ed863593c1539da9&q=75"></div><p align="center"><em>Image 10: a woman sitting down and facing the camera</em></p>
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+標籤：香港、抗议、民主、自由、出狱、澳大利亚、签证、犯罪记录、反送中
 
 
 ---
-### 澳洲初步裁定中国进口铝制门窗存在倾销 立即开征最高73.3%临时保证金
+### 澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金
 
-*2026-10-16 01:06*
+*2026-10-16 01:06｜Xiaoning Mo*
 
-Skip to news navigation, settings and search
+澳大利亚贸易救济委员会发布初裁报告，认定中国进口铝制门窗存在倾销行为，宣布自10月15日起，对中国铝制门窗征收最高73.3%的临时保证金。
 
-More from ABC
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593&q=75"></div><p align="center"><em>一扇铝制门窗</em></p>
 
-Close menu ABC
-
-Read our editorial guiding principles
-
-Follow the ABC
-
-* * * * *
-
-More
-
-Search
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-ABC中文 澳洲初步裁定中国进口铝制门窗存在倾销 立即开征最高73.3%临时保证金
-
-Share Share article
-
-* Topic:Trade
-
-Posted Fri 16 Oct 2026 at 12:06pm Fri 16 Oct 2026 at 12:06pm Fri 16 Oct 2026 at 12:06pm
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593&q=75"></div><p align="center"><em>Image 2: 一扇铝制门窗</em></p>
-
-委员会专员提出建议工业与创新部长对中国铝制门窗征收反倾销税。(ABC News: Will Hunter)
-
-abc.net.au/news/chinese-aluminium-windows-doors-imports-trade-remedies-report/107270076
-
-Link copied
+委员会专员提出建议工业与创新部长对中国铝制门窗征收反倾销税。 ( ABC News: Will Hunter )
 
 澳大利亚贸易救济委员会（Australian Trade Remedies Commission，前身为反倾销委员会）初步认定，中国生产的铝制门窗以倾销价格进入澳大利亚市场，大幅压低本地产品价格，对澳大利亚相关产业造成损害。从10月15日起，以保证金的形式对中国铝制门窗征收临时反倾销税和反补贴税。这一规定引发了建筑成本可能上涨以及中国可能采取反制措施的警告。
 
@@ -1382,9 +1878,9 @@ Link copied
 
 这些保证金用于确保进口商能够支付未来可能需要缴纳的反倾销和反补贴税。是否最终征税，将由澳大利亚工业与创新部长作出决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5d1999f8935c743bdb0a4ee444a8330&q=75"></div><p align="center"><em>Image 3: Housing construction</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5d1999f8935c743bdb0a4ee444a8330&q=75"></div><p align="center"><em>Housing construction</em></p>
 
-专家表示，征收临时保证金可能推高铝制门窗价格。(ABC News: John Gunn)
+专家表示，征收临时保证金可能推高铝制门窗价格。 ( ABC News: John Gunn )
 
 新南威尔士大学国际经济法教授周围欢表示，贸易救济委员会发布的初裁结论“很难改变”，因此最终实施反倾销和反补贴税的可能性很大。
 
@@ -1397,8 +1893,6 @@ Link copied
 申请方指称，本地产业因销售流失和价格受到压制而“遭受实质性损害”。
 
 澳大利亚玻璃与门窗协会首席执行官克林顿·斯基奥克（Clinton Skeoch）告诉澳大利亚广播公司（ABC）：“我们并不是要求政府保护澳大利亚企业免受竞争。”
-
-> "我们要求政府维护公平竞争，免受不公平贸易行为影响。"
 
 该协会对收取保证金的措施表示欢迎，并称对于一个长期承受倾销进口产品巨大压力的产业而言，这是“一项重要且积极的进展”。
 
@@ -1414,63 +1908,25 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 澳大利亚建筑商协会（Master Builders Australia）代理首席执行官梅丽莎·伯恩（Melissa Byrne）表示，该协会将“仔细审查委员会的调查结果”。
 
-> "与此同时，任何导致建筑成本上升的措施，都恰逢住房可负担性和项目可行性仍面临巨大压力的时期。"
-
 她表示，澳大利亚“绝不能限制高质量、符合规定的建筑产品和材料的流通”。
 
 贸易救济委员会将于12月16日前提交最终建议。预计工业与创新部长将在收到建议后的30天内作出决定。
 
-最终报告将在部长作出决定后公布。
-
 编辑注（2026年10月20日）： 本文已删除原文中非铝制门窗的图片。
 
-相关英文文章 声明
-
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-* * *
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、铝制门窗、中澳自贸协定、贸易
 
 
 ---
 ### 一国党领袖宝琳·汉森在全国新闻记者俱乐部里打了一场“搏击”
 
 *2026-06-19 02:35*
+
+科技让一国党得以建立自己的话语权平台。宝琳·汉森意识到一个重要的事实：当采访者刻意让她显得愚蠢或格格不入时，这反而对她产生了全新的效果，尤其是在那些同样感到格格不入的选民当中。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bf96a5b223745ee23ff564dade003b36?w=1200&ssl=1&quality=75"></div><p align="center"><em>一国党领袖汉森</em></p>
+
+一国党领袖与记者发生冲突的场面，对汉森算法来说简直是莫大的诱惑。 ( ABC News: Adam Kennedy )
 
 宝琳·汉森（Pauline Hanson）1996年刚踏入政坛时，接触澳大利亚全国受众的唯一途径就是通过主流媒体。当年，她曾在这个舞台上亲身感受到被轻视、被冒犯和被居高临下地对待。
 
@@ -1494,7 +1950,7 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 在通常的新闻俱乐部午餐会上，演讲者的发言时间都会受到严格限制。但汉森却被允许继续发言。或许是因为在她演讲进行到一半时，一张班克斯风格（译者注：班克西风格指的是英国匿名街头艺术家班克斯（Banksy）的标志性创作手法，通常以声东击西的方式躲避警方的追踪）的海报缓缓展开，显然是事先准备好的，以至于惊恐万分的全国新闻记者俱乐部工作人员不得不冲上前去将其撕毁，才使得打断她变得不太可能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff475db7ddc52199f65f26a44d60c0e4a&q=75"></div><p align="center"><em>Image 1: Protest banner coming down behind Pauline Hanson.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff475db7ddc52199f65f26a44d60c0e4a&q=75"></div><p align="center"><em>Protest banner coming down behind Pauline Hanson.</em></p>
 
 在汉森参议员于全国新闻记者俱乐部发表讲话时，她身后展开了一幅抗议横幅。
 
@@ -1504,19 +1960,13 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 当汉森参议员的演讲进行到45分钟时，活动主持人——天空电视台的汤姆·康奈尔（Tom Connell）——不得不请求她进入演讲结尾部分。
 
-“我只剩下几页了，”她怒声说道。
-
-“这非常重要。”
-
 在演讲过程中，一国党领袖提出了许多要求：结束“移民危机”；建立单一文化；解雇性别歧视专员；摧毁SBS和ABC；建造真正的核武器；废除气候变化部和原住民事务部；结束“跨性别颠覆运动”。
 
 最后，她直接对媒体记者发表讲话，指责这场“正在改变澳大利亚和其他国家政治格局的地震”与媒体的关系，与两党制也脱不了干系：
 
-> “他们知道你们一直在攻击我，甚至乐见我入狱。他们知道你们对我说过什么，现在很多人已经不再相信你们了。他们眼睁睁地看着你们最初把一国党的崛起轻描淡写地称为昙花一现。随着民调结果不断更新，他们看着你们自信满满地断言[一国党]会垮台。然后，他们看着你们开始说[一国党的崛起]确实令人担忧，但这仅仅会给[自由国家党]联盟带来问题。后来，你们又说这确实令人担忧，然后他们看着你们用惯用的双重标准攻击来积极阻止[一国党]。是的，我说的就是澳大利亚媒体的某个部分。他们看着他们说我们[一国党]的支持率不会持久。而每一次攻击，我们的支持率都在继续增长。”
+“他们知道你们一直在攻击我，甚至乐见我入狱。他们知道你们对我说过什么，现在很多人已经不再相信你们了。他们眼睁睁地看着你们最初把一国党的崛起轻描淡写地称为昙花一现。随着民调结果不断更新，他们看着你们自信满满地断言[一国党]会垮台。然后，他们看着你们开始说[一国党的崛起]确实令人担忧，但这仅仅会给[自由国家党]联盟带来问题。后来，你们又说这确实令人担忧，然后他们看着你们用惯用的双重标准攻击来积极阻止[一国党]。是的，我说的就是澳大利亚媒体的某个部分。他们看着他们说我们[一国党]的支持率不会持久。而每一次攻击，我们的支持率都在继续增长。”
 
 尽管一国党领袖在讲话中声称自己“30年来从未改变”，但这种说法显然不实。
-
-这位政治家比当年更清楚什么对她有利。
 
 1996年10月，刚刚当选昆州奥克斯利（Oxley）选区独立议员的宝琳·汉森声音颤抖地接受了九号电视台收视率王牌节目《60分钟》的采访。
 
@@ -1524,11 +1974,11 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 在2017年出版的关于汉森的书中，作家兼电影制作人艾莉森·布罗伊诺夫斯基（Alison Broinowski）重现了那段电视采访。
 
-“我脑子里一片混乱，”汉森回忆道，“我该诈唬一番吗？”“我该怎么办？”
+“我脑子里一片混乱，”汉森回忆道，“我该诈唬一番吗？” “我该怎么办？”
 
 与此同时，库罗提出这个问题时，假设“如果她读过过去三周内任何关于她的文章，她肯定会看到这个词”。
 
-“所以……要么她根本不看评论，要么如果她看到生僻词，就直接略过，”库罗说。
+“所以……要么她根本不看评论，要么如果她看到生僻词，就直接略过，” 库罗说。
 
 最终，汉森咬牙切齿地问道：“请解释一下？”当时汉森的政治顾问约翰·帕斯夸雷利（John Pasquarelli）在一旁看着。
 
@@ -1536,15 +1986,15 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 采访播出后几个小时，汉森、帕斯夸雷利以及库罗都清楚地意识到，这次失言的结果与他们预想的截然相反。
 
-“媒体都是一群自作聪明的家伙，想贬低我，”她告诉布罗伊诺夫斯基。“但他们越是抨击我、诋毁我，我得到的公众支持就越多。”
+“媒体都是一群自作聪明的家伙，想贬低我，”她告诉布罗伊诺夫斯基。 “但他们越是抨击我、诋毁我，我得到的公众支持就越多。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F747825ddf8bb426dd530e9d0b8519131&q=75"></div><p align="center"><em>Image 2: pauline smiles at her colleagues as a cameraman films in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F747825ddf8bb426dd530e9d0b8519131&q=75"></div><p align="center"><em>pauline smiles at her colleagues as a cameraman films in the background.</em></p>
 
-尽管汉森称自己“30年来从未改变”，但这种说法显然不实。(ABC News: Adam Kennedy )
+尽管汉森称自己“30年来从未改变”，但这种说法显然不实。 ( ABC News: Adam Kennedy )
 
 “请解释一下”如今已成为汉森个人品牌不可或缺的一部分。这句话既是布罗伊诺夫斯基的书名，也是汉森所在政党定期在YouTube上发布的讽刺漫画的标题，这些漫画深受观众喜爱。
 
-这幅漫画的基调尖锐，反建制。例如，在2023年9月，这幅漫画讽刺了总理安东尼·阿尔巴尼斯让他的成年儿子内森进入澳航主席（Qantas Chairman）休息室，并将当时的澳航首席执行官描绘成保留总理睾丸，作为“幸运符”。
+这幅漫画的基调尖锐，反建制。例如，在2023年9月，这幅漫画讽刺了总理安东尼·阿尔巴尼斯让他的成年儿子内森进入澳航主席（Qantas Chairman）休息室，并将当时的澳航首席执行官描绘成保留总理睾丸，作为 “幸运符”。
 
 不到三年，一国党领袖就接受了澳大利亚实力雄厚的企业高管吉娜·莱因哈特（Gina Rinehart）赠送的一架飞机。她还暗示，她的女儿李（Lee）可能会接替她成为一国党领袖。
 
@@ -1554,13 +2004,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 尽管“觉醒文化”（woke culture）的批评者经常抨击为什么可以拿天主教徒开玩笑，却不能拿穆斯林开玩笑，但事实是，“向上攻击”和“向下攻击”之间的区别，对于政治圈内人和圈外人来说，其运作方式惊人地相似。
 
-在场的记者们似乎都明白汉森此行的目的。
-
 提问者们大多就像慢跑者避开水坑一样，躲着汉森参议员在事先准备好的发言稿中埋下的挑衅炸弹。
 
 他们礼貌地感谢汉森的演讲，并以应有的尊重询问了有关税收、对外援助以及储备银行独立性等问题，毕竟她现在享有澳大利亚人最希望看到当选总理人选的地位。
-
-他们也并不愚蠢。
 
 直到第11个问题，这位一国党领袖才如愿以偿。
 
@@ -1580,51 +2026,293 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 总而言之，6月17日对于一国党党魁汉森来说，过得很愉快。
 
+標籤：ABC中文、澳大利亚、澳洲、新闻、澳、广、头条、一国党、汉森、讲话
+
 
 ---
-### 布里斯班婴儿被泼热咖啡案：澳中关系的新考验
+### 中国正测试对台湾新策略 “习郑会”释放转变信号
 
-*2026-02-03 06:54*
+*2026-04-17 06:38｜Bang Xiao*
 
-Skip to news navigation, settings and search
+这一切始于一道曾在1972年端给尼克松的菜。如今，北京正借用同样的舞台来重塑台湾问题。中国正在推进一种更为缓慢的策略：通过经济激励和政治接触来影响台湾的未来。
 
-More
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c132013c28d0f1f5e6ba2ce50d9a4293?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
 
-Search
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d1d1aceb73f25cfef27fb17f5f5c76a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑丽文于去年底当选为台湾主要反对党国民党主席。</em></p>
 
-Search the ABC
+郑丽文于去年底当选为台湾主要反对党国民党主席。 ( Reuters: Ann Wang )
 
-Start typing for suggestions, press enter to search, or choose from a list of options below.
+上周五在北京的一场私人午宴上，一道菜显得格外意味深长：鸡汤蛤蜊。
 
-Cancel
+这一安排是有意的。这让人想起50多年前的一场晚宴。理查德·尼克松在会见了毛泽东主席之后，受到了北京的招待。彼时的北京与华盛顿正迈向建立正式外交关系。
 
-Appearance (BETA)
+这一次，来访者是一位台湾政治人物——中国国民党主席郑丽文，她在国民党内是一位重要人物，其党派在台湾立法院拥有最多席次，并长期主张与北京接触。
 
-Follow system settings
+而她此次访问的背景则更加复杂微妙。此行属于国民党代表团访问的一部分，其背景是两岸的官方交流自2016年以来长期冻结。
 
-Select an option
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d9c994d9466c3c99865b47f4404014b?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man and woman, both dressed in suits, shake hands formally as they face the camera.</em></p>
 
-* Always light * Always dark * Follow system settings
+习近平在会见郑丽文时表示：“两岸同胞走近、走亲、走向统一的大势不会改变。” ( AFP: The Office of Kuomintang (KMT) )
 
-ABC中文 布里斯班婴儿被泼热咖啡案：澳中关系的新考验
+没有宣布任何协议，也没有发布正式公报。但期间释放了一些信号。
 
-Share Share article
+就在上周霍尔木兹海峡的和平谈判受挫之际，另一场对话就台湾海峡展开，吸引了两岸数以百万计的关注。
 
-analysis
+在郑丽文访问的第六天，北京宣布了一揽子十项措施，旨在扩大与台湾的经济与文化交流——包括恢复航班、重启旅游通道、放宽农产品贸易以及扩大文化交流。
 
-* Topic:Law, Crime and Justice
+整体来看，这些措施更接近一个政治框架，而非单纯的技术性调整清单。
 
-Posted 2 Feb 2026 at 10:54pm 2 February 2026 at 10:54pm Mon 2 Feb 2026 at 10:54pm, updated 2 Feb 2026 at 10:57pm 2 February 2026 at 10:57pm Mon 2 Feb 2026 at 10:57pm
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/878462b3f49d3b885bc5b793dd15e6fe?w=1200&ssl=1&quality=75"></div><p align="center"><em>A black and white photo of Richard Nixon standing on the Great Wall of China</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d163b2dfad58ee1cc3ef2504f705a61&q=75"></div><p align="center"><em>Image 3: 一个头部被烫伤的婴儿</em></p>
+理查德·尼克松于1972年访华，改变了美中关系。 ( AP )
 
-中国驻澳大利亚大使表示，随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中方将派出一个工作组前往布里斯班。(Supplied)
+长期以来，中国对台湾采取的是双轨策略：一方面施压，另一方面利诱。
 
-abc.net.au/news/brisbane-baby-coffee-assault-australia-china-relations-beijing/106301230
+近年来的军事行动有所增加，但一种更为低调的接触方式也在推进——面向商界团体、地方群体，以及被视为更愿意对话的政治人物。
 
-Link copied
+其目标并非立即统一，而是逐步趋同：通过塑造激励、降低阻力，并影响台湾内部的政治氛围。
 
-整整16个月过去了，只有一点点进展。
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d6e14b04c1872742a8b676241e019686?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close up of a Chinese man's face</em></p>
+
+郑丽文回忆称，习近平曾表示，两党曾有“非常好的机会，但没有牢牢把握住”——这是对两岸互动中错失机会的一种少见承认。 ( Reuters: Athit Perawongmetha )
+
+这些措施经过精心设计，旨在提供实际利益，尤其面向那些历来对深化经济联系持开放态度的群体。
+
+它们强化了一个更广泛的信息：与北京接触能够带来成果，而对抗则不会。
+
+这并不是一套新的策略。但这一次的执行更加紧密地围绕一位具体政治人物展开。
+
+郑丽文的访问在大陆与岛内都经过精心安排。她的公开活动被广泛传播。
+
+更关键的是，她在大陆的出现并未被定位为象征性接触，而是被呈现为一种政治可行性的展示。
+
+她将此行称为“和平之旅”，并表示在多年紧张局势之后，接触依然是可能的。
+
+当郑丽文提及“中华民国”（台湾的官方名称）时，并未遭到明显反驳。
+
+在官方表述中，习近平更强调共同的文化认同，而非中华人民共和国的制度权威。
+
+这使北京能够在幕后维持其核心立场——台湾是中国的一部分——同时为与不完全接受这一框架的政治力量开展对话留下空间。
+
+这是一种中国式的战略模糊，用于实现政治效果。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/fe318862812d80b88a11d0666d92c27b?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman and a group of man visiting China</em></p>
+
+在上海，郑丽文观看了中国外卖平台美团的一架配送无人机降落。 ( AFP: Xinhua/Xing Guangli )
+
+台湾内部政治高度分裂，在如何处理与北京关系的问题上分歧明显。
+
+执政党民进党拒绝曾经支撑两岸对话的框架，而国民党则持续主张接触对于稳定至关重要。
+
+双方都没有主张立即改变台湾现状，两者在大方向上都支持维持现状。
+
+但在如何维持现状的问题上存在分歧——是通过威慑与疏离，还是通过对话与经济联系。
+
+这种分歧如今已成为台湾政治竞争的核心，北京似乎正在押注这一裂痕会被进一步扩大。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ebcf7024614b7143814051e0dee93c29?w=1200&ssl=1&quality=75"></div><p align="center"><em>China military drills</em></p>
+
+中国的陆军、空军和海军在台湾周边六个区域进行了军事演习。 ( Reuters: Eastern Theatre Command/Handout )
+
+多年来，围绕台湾的讨论一直聚焦于战争的可能性。
+
+中国领导层数十年来从未排除使用武力的可能，军事信号也在增强，但这样做的代价——在行动、经济和政治层面——仍然高昂且充满不确定性。
+
+北京不再试图强行解决问题，而是试图塑造决策发生的环境。
+
+目标并非迫使台湾统一，而是让更紧密的融合看起来既现实又有利——尤其是对那些既警惕冲突、又不愿放弃主权的选民而言。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/be1ae06318108518979de8ec9570be4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase.</em></p>
+
+赖清德（中）自称为“务实的台独工作者”，对中国采取了更强硬的立场，并将其称为“境外敌对势力”。 ( Reuters: Ann Wang )
+
+台湾政治大学的长期调查显示，台湾认同明显上升，尤其是在年轻选民中，同时认同中国人或双重认同的人数减少。
+
+支持统一的比例仍然很低，而大多数选民倾向维持现状。
+
+但这种偏好更多是务实考量，而非意识形态选择。对许多人来说，现状代表稳定——不是终点，而是一种规避风险的方式。
+
+与北京接触可以被描述为维持和平与经济机会的一种方式，但必须在政治影响、安全以及长期自主性之间取得平衡。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26703bf8ad4eb1c49c5a5df8a0499eb2?w=1200&ssl=1&quality=75"></div><p align="center"><em>Donald Trump frowns as he looks off camera while Xi Jinping stands behind him.</em></p>
+
+唐纳德·特朗普将于5月再次访问中国。 ( Reuters: Damir Sagolj )
+
+对北京而言，这提供了一种反叙事，用以回应外界对冲突不可避免的看法，并提出另一条路径——建立在对话、交流与渐进融合之上。
+
+这一信息既是对台湾发出，也是对华盛顿及其盟友发出，尤其是在美国总统特朗普即将于五月访问之际。
+
+习近平正在释放一个信号：接触仍然可能，台湾的政治走向并非既定事实。
+
+在当今独特的地缘政治时代，这也隐含提出一个问题：台湾有哪些声音值得接触，又应在什么条件下接触？
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7851532b7d88530c2a45b1cf58c39b0b?w=1200&ssl=1&quality=75"></div><p align="center"><em>Supporters raising banners at an airport.</em></p>
+
+上周郑丽文启程前往大陆前，其支持者在台北松山机场集结送行。 ( AFP: Cheng Yu-chen )
+
+郑丽文所属政党将此行称为两岸关系的里程碑。
+
+围绕主权、认同以及台湾未来的根本分歧依然无解，并且根深蒂固。
+
+无论是北京还是台北，都没有改变其核心立场。
+
+此次访问的安排、政策发布的时机以及信息传递的语气，都指向北京正在重新通过政治渠道接触台湾，而不仅仅依赖战略施压和军事威慑。
+
+这种努力是否能够产生效果，更多取决于台湾的回应——以及最终台湾民众如何理解这些举措。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/dc6b3dd456767dfc3756468217923e8e?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protesters against Cheng in Taipei</em></p>
+
+反对郑丽文的人士则就她访问大陆一事举行了抗议。 ( AFP: Cheng Yu-chen )
+
+目前来看，此次访问的意义不在于它取得了什么成果，而在于它所传递出的信号。
+
+在多年紧张局势不断升级之后，北京正在尝试一种不同的路径，这一点意义重大。
+
+这也是一场长期博弈。当年尼克松在北京吃到同一道菜后，又过了七年，美中才正式建立外交关系。
+
+而在台湾海峡，即便是策略上的细微变化，也可能带来深远影响。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、台湾、大陆、郑丽文、习近平
+
+
+---
+### 分析：伊朗石油持续经霍尔木兹海峡流向中国 战争重塑贸易格局
+
+*2026-03-31 01:39｜更新：2026-03-31 02:10｜Bang Xiao*
+
+伊朗允许“友好国家”通行霍尔木兹海峡的背后不只是一项运输安排，更是一种全球贸易与地缘政治的微妙平衡。而中国正处于这一空间的中心。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c132013c28d0f1f5e6ba2ce50d9a4293?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e622d2d3eae4b73d31c4ae663d178217?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位穿西装的中老年男子。</em></p>
+
+这些通过霍尔木兹海峡的油轮所承载的不仅仅是石油。它们还反映出伊朗与中国关系如何在现实需求推动下形成，在不断调整中得以维系，如今正面临压力的考验。 ( Reuters: Tingshu Wang )
+
+三月初，一艘由中国公司拥有的油轮穿越霍尔木兹海峡。当天通过这一海峡的船只仅有三艘。其中只有一艘载有伊朗原油，驶向了中国。
+
+这条本就全球最敏感的水道之一，在中东战争的压力下变得更加紧张。
+
+这场冲突始于特朗普领导下的美国展开的打击行动，以色列在总理内塔尼亚胡的带领下也参与其中。如今，战争正在迅速升级，给本已脆弱的全球能源市场带来新的冲击。
+
+全球约20%的石油供应通常要经过这一狭窄通道，任何中断都会迅速传导至全球市场。
+
+对中国而言，其大部分石油依赖进口，且很大一部分来自海湾地区。这道海峡始终是一条关键动脉。
+
+船只明显减少，风险持续上升，每一次通过都需要精细权衡。
+
+根据全球最大的船舶经纪公司之一Braemar Research的数据，自冲突爆发以来，穿越该海峡的运输量大幅下降，目前平均每天仅有约两艘满载的油轮离开海湾地区，而战前约为30艘。
+
+在仍然维持的有限运输中，超过一半来自伊朗，其中相当一部分流向中国。
+
+在当时的背景下，有的只是持续的航行，没有所谓的安全保证。
+
+伊朗外长阿巴斯·阿拉格奇表示，“友好国家”——包括中国、印度和俄罗斯——可以通过一条指定的安全通道。
+
+这看似是一项物流安排，但其意义远不止于此。
+
+这也意味着，这场冲突已不再只是军事对抗。
+
+世界正在被重新划分——依据各国的行为方式，以及越来越多地，依据其经济站位。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/04b1f645583ee7c99b9a56f110321c80?w=1200&ssl=1&quality=75"></div><p align="center"><em>Iran's Foreign Minister Abbas Araghchi</em></p>
+
+伊朗外交部长阿巴斯·阿拉格奇表示，“友好国家”——包括中国、印度和俄罗斯——可以通过一条指定的安全通道。 ( Reuters: Pierre Albouy )
+
+这种正在形成的分界，并不是正式的。没有条约，也没有公开的阵营声明。
+
+但现实中，已经出现一条清晰的界线：一边是施加压力的国家，另一边是仍在其边缘空间中运作的国家。
+
+中国正处于这一空间的中心。它没有参与对抗，但也没有退出支撑伊朗的经济关系。
+
+这种立场并非新出现，但战争让它变得更加清晰。
+
+在风险上升的背景下继续贸易，本身就成为一种姿态，无论是否被如此表述。
+
+“友好国家”这一说法，正体现了这种转变。
+
+这标志着一种变化——从基于意识形态的同盟，转向基于行为方式的分组。
+
+支撑这种关系的，并不是战争本身，而是早已存在的结构。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d0b6e73c21979112461cde8a6589e79f?w=1200&ssl=1&quality=75"></div><p align="center"><em>Two men sit smiling in the back of a car with black leather seats</em></p>
+
+印度和俄罗斯被伊朗允许通过一条指定的安全通道。 ( Sputnik/Grigory Sysoev/Pool via Reuters )
+
+在制裁之下，问题不在于是否能生产，而在于能否找到愿意并有能力在限制条件下购买的买家。
+
+石油约占伊朗出口收入的70%，持续销售对国家财政至关重要。
+
+中国已成为全球最大的原油进口国，而伊朗——尽管其供应通常以折扣形式出现且路径不透明——仍是其供应体系中的稳定组成部分。
+
+随着时间的推移，一种模式逐渐形成。在限制不断收紧的情况下，油船的航行没有中断，而是不断调整。
+
+在冲突爆发前数周，中国买家已在增加采购并囤积伊朗原油，以应对潜在的制裁压力——这一策略使得即便风险上升，贸易仍能持续。
+
+与此同时，中国也在加速减少对石油的依赖，大力发展电动车产业，并在全球太阳能制造领域占据主导地位。
+
+由此形成了一种结构：一方面降低长期依赖，另一方面保障短期供应。
+
+有估算显示，超过60%的伊朗海运原油最终流向中国，通常通过中间渠道转运，或被重新标注来源地。
+
+运输路径被调整，交易方式被重构，规模也被重新分配。
+
+最终形成了一套可以在压力下运作的体系，即使它并不完美。
+
+这种模式已持续十余年，尤其是在2012年美国加强二级制裁，以及2018年后伊朗出口一度大幅下滑、随后通过替代渠道逐步恢复的过程中表现明显。
+
+那艘穿越霍尔木兹海峡的油轮，正处于这一体系之中。它的航行并非例外，而是这一模式的延续——只是因战争而变得更加清晰。
+
+伊朗的这一声明，将一种长期存在但未被明说的区分正式化。它划分国家的方式，不在于其表态，而在于其持续的行为。
+
+在这样的语境下，贸易本身成为一种标志。压力施加到了什么程度、该在哪里收手，这本身也是一种信号。
+
+中国采取的做法与其在其他外部危机中的处理方式是一致的。它避免直接对抗，在可能的范围内维持渠道，并根据风险调整自身的暴露程度。
+
+在俄罗斯入侵乌克兰之后，也出现过类似模式：中国扩大与莫斯科的贸易，同时避免触发西方协调制裁的行为。
+
+不同之处在于，如今这种界线更加清晰。在战争状态下，得以例行的经济活动开始带有政治含义。
+
+中伊两国之所以表现出某种一致性，部分原因在于它们应对外部约束的方式相似。中国和伊朗都发展出了在不改变核心政治结构的前提下承受外部压力的机制。
+
+权力依然集中，国家在经济中的协调作用依然强大，承受压力的能力被当作一种需要长期维持的条件。
+
+在中国，这一结构以共产党对政治和经济体系的控制为核心；在伊朗则体现为由最高领袖主导、结合选举制度与宗教权威的混合体制。
+
+但在如何理解和承受外部压力方面，形成一种默契。正是这种默契，使得在外部环境收紧的情况下，经济往来仍得以维持。
+
+两国在体制运作方式上的这种一致性，也有其边界。
+
+伊朗的政治体系以宗教为基础，其政治权威源于什叶派伊斯兰教义，这深刻影响其治理方式与国家认同。
+
+中国则基于不同逻辑运作，其体系是世俗的，并在宗教与政治权威交汇时保持谨慎，甚至加以管控。这一差异在北京对穆斯林少数群体的政策中有所体现，并引发伊斯兰世界部分地区的批评，包括伊朗国内的一些声音。
+
+这种差异具有结构性，但并未成为决定性障碍，双方都未将其视为合作的障碍。战略考量仍然优先于意识形态差异。
+
+不过，中国的立场也受到现实条件的制约，其经贸关系远不止于伊朗，与全球市场的深度融合仍是其核心利益。这限制了其行动空间，即便利益一致，也难以无限推进。
+
+中国在贸易、金融和科技方面仍深深依赖西方市场，因此始终在避免成为协调性制裁的直接目标。由此形成的是一种经过权衡的姿态。接触仍在持续，但被控制在一定边界之内，以降低更大范围的反制风险。
+
+这种平衡并非固定不变，会随着风险变化不断调整，而当前的冲突正是其中一个节点。
+
+穿越霍尔木兹海峡的油轮，承载的不只是石油。它们体现的是一种出于现实需要形成、通过不断调整得以维持，并正在压力之下经受检验的关系。
+
+这些油轮所经过的不仅是地理通道，也是一个不断收紧的政治空间——仍有一些国家在其中运作。
+
+至少目前，这一通道仍然畅通。未来如何，将取决于这种平衡还能维持多久。
+
+標籤：伊朗、中国、石油、制裁、贸易、邮轮、霍尔木兹海峡、风险、战争
+
+
+---
+### 分析：为何布里斯班婴儿被泼热咖啡案已成为外交问题
+
+*2026-02-03 06:54｜更新：2026-02-03 06:57｜Bang Xiao*
+
+中国拥有基于国籍原则的司法权限。澳大利亚则承担为受害儿童与公众争取问责的责任。两国是否能在实践中形成合力，取决于持续合作与北京是否愿意落实行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d163b2dfad58ee1cc3ef2504f705a61&q=75"></div><p align="center"><em>一个头部被烫伤的婴儿</em></p>
+
+中国驻澳大利亚大使表示，随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中方将派出一个工作组前往布里斯班。 ( Supplied )
 
 16个月前，一名陌生男子在布里斯班的一个公园将滚烫的咖啡泼向一名仅9个月大的婴儿。此案长期受制于法律体系差异、地缘政治与公众舆论交织的影响。如今，中国政府决定派出工作组到澳大利亚，标志着这起案件首次出现实质性推进。
 
@@ -1642,9 +2330,9 @@ Link copied
 
 堪培拉无法强制北京遣返嫌疑人。在缺乏有效引渡协议的情况下，澳大利亚并没有法律机制要求中国交出其公民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c1adec9c5c6fa5ed485924fea83422f&q=75"></div><p align="center"><em>Image 4: Chinese Ambassador to Australia, Xiao Qian in Hobart</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c1adec9c5c6fa5ed485924fea83422f&q=75"></div><p align="center"><em>Chinese Ambassador to Australia, Xiao Qian in Hobart</em></p>
 
-肖千表示，中方对这起调查“非常重视”。(ABC News: Maren Preuss)
+肖千表示，中方对这起调查“非常重视”。 ( ABC News: Maren Preuss )
 
 澳大利亚与中国之间并不存在生效的引渡条约。
 
@@ -1655,8 +2343,6 @@ Link copied
 如果嫌疑人为中国公民，即便犯罪行为发生在海外，中国司法机关也视其属于本国司法权限范围。
 
 “总体来说，中国不会将嫌疑人引渡回犯罪发生地国家，因为中国优先维护自身司法主权，”中国跨境刑事案件律师张东硕表示。
-
-欢迎通过电子邮件 xiao.bang@pm.me 或加密通讯程序Signal上添加 @bang.99 联系记者萧邦。
 
 这并非政策弹性空间，而是写入中国刑法体系的制度安排。
 
@@ -1672,9 +2358,9 @@ Link copied
 
 即便案件推进，透明度也将有限，受害方参与空间极小。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F045effc5f6b66b64c0e70968e056a5be&q=75"></div><p align="center"><em>Image 5: A man looks up wearing a black hat, glasses and a blue long sleeve shirt.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F045effc5f6b66b64c0e70968e056a5be&q=75"></div><p align="center"><em>A man looks up wearing a black hat, glasses and a blue long sleeve shirt.</em></p>
 
-随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中国有关部门将派员前往布里斯班。(Supplied: Queensland Police)
+随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中国有关部门将派员前往布里斯班。 ( Supplied: Queensland Police )
 
 案件迟迟难以前行，部分原因在于跨境刑事案件本身就极难推进。
 
@@ -1693,16 +2379,6 @@ Link copied
 在缺乏引渡机制下，如果合作推进，最现实的路径仍是中国起诉，而非在澳大利亚审判。
 
 这依然意味着问责。但也意味着这名澳大利亚儿童要讨回的公道将在海外实现。
-
-订阅ABC中文周报 网罗每周精选内容
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 16个月后，这起案件处于法律与外交交汇点。
 
@@ -1728,55 +2404,121 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 中国拥有行动权力。澳大利亚承担施压责任。至于最终能否实现将犯罪者绳之以法，如今掌握在北京手中。
 
-如果您或身边的人需要寻求帮助，可以根据所在地区拨打以下热线：
-
-* 澳大利亚生命救助热线（ Lifeline ）13 11 14 * 澳大利亚预防自杀回电服务（ Suicide Call Back Service ）1300 659 467 * 澳大利亚抗击抑郁热线（ Beyond Blue ）1300 22 46 36 * 澳大利亚青少年心理健康帮助网络服务（ ReachOut ） * 中国（+86）：希望24热线 400 161 9995 * 香港（+852）：生命热线 2382 0000 * 澳门（+853）：明爱生命热线 2852 5222 * 台湾（+886）：生命线 1995 * 台湾（+886）：张老师服务专线 1980 * 台湾（+886）：卫福部安心专线 1925 * 新加坡（+65）：援人协会 1800 221 4444 * 马来西亚（+60）：心灵扶助协会 06-2250792（8pm – 11pm, 周一至周五） * 美国（+209）：988自杀和危机生命线 988或 1-800-273-TALK (8255) * 英国（+44）：撒玛利亚会 116123
-
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-* * *
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Wed 16 Dec Wed 16 Dec Wed 16 Dec 2026 at 7:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Wed 16 Dec Wed 16 Dec Wed 16 Dec 2026 at 4:22pm 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Tue 8 Dec Tue 8 Dec Tue 8 Dec 2026 at 6:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Mon 7 Dec Mon 7 Dec Mon 7 Dec 2026 at 1:43pm
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
-
-Close menu ABC
-
-Read our editorial guiding principles
-
-* * * * *
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、布里斯班、咖啡、婴儿、中国
 
 
 ---
-### 澳洲警方打击走私网络 华人消费者包裹清关受阻
+### 头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报
 
-*2026-08-26 04:01*
+*2026-09-02 02:17｜Xiaoning Mo*
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/36b69ad2ce5fbe935fdee7546fbd86dc?w=1200&ssl=1&quality=75"></div><p align="center"><em>COSCO 集装箱船</em></p>
+
+美国政府匿名官员称，船上配备的先进设备帮助中国收集“军事通信技术和加密技术发展”的信息。 ( Reuters: Rodrigo Garrido )
+
+每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是9月2日，星期三。
+
+据路透社独家报道，两名特朗普政府高级官员表示，中国国有航运巨头中远集团（COSCO）在其船只上使用隐蔽设备，监视包括美国在内的目标国家海岸线附近的军事通信。
+
+这两位官员在匿名的情况下讨论了美国对中国该项目的评估，他们表示，中远集团与北京有着长达数十年的情报收集合作关系。他们表示，这使得中国能够收集在欧洲、北美和亚洲活动的船只和飞机的通信信号。
+
+一位官员称，船上配备的先进设备旨在帮助中国收集有关“军事通信技术和加密技术发展”的信息。
+
+这位官员补充说，此举还使北京能够监控对贸易和军事航行至关重要的关键航道和海上航线。
+
+中国驻华盛顿大使馆表示，中国政府绝不会要求任何公司或个人“违反当地法律收集或提供位于境外的数据、信息或情报”。
+
+“我们反对散布所谓‘情报收集’的说法来妖魔化中国，这种说法完全没有根据，”大使馆发言人刘畅告诉路透社。
+
+美国总统特朗普和中国国家主席习近平计划于9月晚些时候在华盛顿举行峰会，预计双方将讨论一系列敏感的安全和贸易问题。
+
+这些官员没有详细说明中远集团船只据称使用的设备类型，但表示它们是“精密的信号情报收集”平台，而非常规通信硬件。
+
+他们表示，北京利用收集到的信息来巩固其在领土争端中的立场，并提供海上侦察和外国军事目标的预警信息。
+
+美国海军战争学院2025年4月发布的一份报告称，中国人民解放军很可能正在利用该国的渔船和商船队进行情报和监视活动。
+
+五角大楼于2025年1月将中远海运列入与中国军方有关联的公司名单。这一认定不仅会给公司带来严重的声誉损失，还会使其面临美国政府的采购禁令，但并不构成正式制裁。
+
+中国法律要求中国企业为政府情报工作提供支持。
+
+尽管如此，中远海运仍然是停靠美国港口的全球顶级航运公司之一，并在美国港口拥有多家集装箱船码头服务合资企业。
+
+去年，特朗普政府计划对包括中远海运在内的中国航运公司征收数十亿美元的港口费用，以振兴萎靡不振的美国造船业和海运业。
+
+然而，在特朗普去年10月与习近平达成为期一年的贸易战缓和协议后，该计划被搁置。该协议将于11月到期，预计两国领导人9月的会谈将讨论延长协议的可能性。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/db27cfca32c78fa1dd059c566bf86623?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photo of a smiling young woman with dark hair and nose ring</em></p>
+
+澳大利亚人卡拉·塞韦里诺周末在尼泊尔获救。 ( Supplied )
+
+在尼泊尔与西藏边境泥石流灾难中，又有四名澳大利亚人确认安全，但仍有38名澳大利亚人下落不明。
+
+加上周末安全获救的澳大利亚人卡拉·塞韦里诺（Cara Severino），目前已有五名此前失联的澳大利亚人确认安全。
+
+澳大利亚政府表示，这五人中，一人在尼泊尔境内，一人在中国一侧，另外三人在受灾地区之外被找到。
+
+澳大利亚广播公司（ABC）了解到，确认安全的部分澳大利亚人在灾难发生后一直没有与家人或近亲联系，因此此前无法确认他们的安危。
+
+澳大利亚外交部长黄英贤表示，对又有失联澳大利亚人获悉安全的消息感到非常欣慰。
+
+她说，很难想象他们的家人在过去几天经历了怎样的煎熬。她同时表示搜救工作仍面临严峻挑战。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a3333a59dee2c57cae6439d58bdef259?w=1200&ssl=1&quality=75"></div><p align="center"><em>mud in a valley.</em></p>
+
+救援队在许多难以抵达的地区展开艰难的搜救工作。 ( Reuters: Stringer )
+
+黄英贤表示，受灾地区目前仍有约4000人失踪，通讯困难、基础设施遭到破坏，加上许多地区仍难以抵达，都给搜救工作带来困难。
+
+她说，随着时间推移，政府对仍然失联人员的担忧也在加剧，澳大利亚政府将继续与当地政府及相关机构密切合作，寻找并协助受灾的澳大利亚人及其家属。
+
+澳大利亚工党前座议员帕特·康罗伊（Pat Conroy）今天接受ABC广播电台采访时表示，政府目前最重要的工作是确认这些失联澳大利亚人的下落，并为他们的家属提供支持，同时协助尼泊尔应对这场灾难。
+
+与此同时，中国外交部向ABC表示，该名在西藏被找到的澳大利亚人并不在受灾核心区域，目前已经与澳大利亚驻华使馆取得联系。
+
+中国外交部表示，中方正在全力搜寻和救援包括中国公民和外国公民在内的失踪人员，并将继续与在华外国使馆保持密切沟通，共同做好外籍失联人员摸排和善后处置等事宜。
+
+澳大利亚皇家空军一架搭载人道主义援助和灾害救援物资的飞机已于昨天启程，预计当地时间今天上午10点抵达尼泊尔。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9061fd58e2e93024c8e6f2cdf053a27f?w=1200&ssl=1&quality=75"></div><p align="center"><em>Piles of evidence bags full of drugs.</em></p>
+
+据澳大利亚联邦警察（AFP）称，今年以来澳大利亚已查获超过17吨可卡因和冰毒。 ( ABC News: Charlie McLean )
+
+澳大利亚政府预计将向一项新的太平洋计划投入六亿澳元，该计划旨在应对涌入该地区（包括澳大利亚）的毒品走私潮。
+
+此举正值各国领导人竭力处理犯罪集团将可卡因和甲基苯丙胺走私入境的日益猖獗的问题。
+
+澳大利亚总理阿尔巴尼斯将于今天在帕劳举行的太平洋岛国论坛上宣布这一投资计划。届时，各国领导人将批准“瓦卡·莫阿纳”（Waka Moana）倡议，旨在加强对广阔太平洋海域的监控，并协助当局拦截走私船只和“运毒潜艇”。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e91636b9ca1be5b050f1542df7d24bff?w=1200&ssl=1&quality=75"></div><p align="center"><em>A narco-sub on the sand at low tide.</em></p>
+
+一艘运毒潜艇冲上了所罗门群岛的一处海滩。 ( Foreign Correspondent: Kyle Taylor )
+
+这一新的计划将分几年实施，澳大利亚将增加对太平洋地区空中监视的投入，并为该地区警方提供额外的培训和支持。
+
+该计划还旨在帮助太平洋地区各国警方加强协调，共同打击毒品交易，同时加强澳大利亚联邦警察与南美及中美洲国家的合作，从源头上打击非法毒品。
+
+太平洋地区的毒品走私活动因澳大利亚对非法毒品的需求而愈演愈烈。
+
+澳大利亚和太平洋地区当局日益担忧，毒品交易不仅导致该地区部分地区社会秩序崩溃和警方腐败，还加剧了诸如斐济艾滋病危机等严重健康问题。
+
+政府也意识到，肆虐部分太平洋社区的毒品走私活动，正是源于澳大利亚对非法毒品的渴求，走私者们急于将毒品运往悉尼、布里斯班和墨尔本等大城市的利润丰厚的市场。
+
+今年早些时候，澳大利亚联邦警察局宣布，毒品走私的激增对澳大利亚和该地区都构成了严重的国家安全威胁，今年迄今已查获超过17吨的非法可卡因和甲基苯丙胺，较2025年的5.5吨大幅上升。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、头条
+
+
+---
+### “不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻
+
+*2026-08-26 04:01｜Xiaoning Mo*
+
+澳大利亚警方近期针对犯罪网络的打击行动波及部分华人消费者，他们从中国集运的合法包裹和货物滞留在受影响的监管仓，迟迟无法清关取出。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/33eaf716ea62982a0db28a1f2ec8fe1a?w=1200&ssl=1&quality=75"></div><p align="center"><em>一套橱柜打包前和打包后</em></p>
+
+张女士担心，她的橱柜可能被扣留在受影响的仓库。 ( Supplied: Amy Zhang )
 
 艾米·张（Amy Zhang）花了三十多万元人民币（约合6.2万澳元）从中国定制了一套厨房橱柜，准备安装在她位于墨尔本的新家。
 
@@ -1786,9 +2528,9 @@ Read our editorial guiding principles
 
 张女士认为，负责运输她的橱柜的物流公司可能受到了澳大利亚警方近期打击涉嫌进口非法烟草和电子烟行动的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb8ad3ff84d9ca95f0d7b99e61dac338f&q=75"></div><p align="center"><em>Image 1: A police officer checking some boxes</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb8ad3ff84d9ca95f0d7b99e61dac338f&q=75"></div><p align="center"><em>A police officer checking some boxes</em></p>
 
-多机构联合打击小组（MAST）表示，已捣毁两个犯罪网络。(Supplied: Australian Federal Police)
+多机构联合打击小组（MAST）表示，已捣毁两个犯罪网络。 ( Supplied: Australian Federal Police )
 
 本月早些时候，由新州警方和联邦执法机构组成的联合打击小组展开行动，捣毁了两个涉嫌涉及数千澳元的犯罪网络，并起诉了七人。
 
@@ -1806,9 +2548,9 @@ Read our editorial guiding principles
 
 她表示，现在完全没有头绪，不知道什么时候能够送到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9bff8bf92a6347e82626ce965a13ac&q=75"></div><p align="center"><em>Image 2: boxes of cigarettes</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9bff8bf92a6347e82626ce965a13ac&q=75"></div><p align="center"><em>boxes of cigarettes</em></p>
 
-警方在多次搜查行动中查获了价值超过250万澳元的非法烟草产品。(Supplied: Australian Federal Police)
+警方在多次搜查行动中查获了价值超过250万澳元的非法烟草产品。 ( Supplied: Australian Federal Police )
 
 澳大利亚边境执法局（ABF）发言人告诉ABC：“在‘博德代尔行动’（Strikeforce Borderdale）中，澳大利亚边境执法局已立即暂停了一家全国性货运代理公司在悉尼和布里斯班的监管仓许可证，并向其在墨尔本的许可证发出拟撤销通知。”
 
@@ -1816,9 +2558,9 @@ ABF在回复ABC的声明中没有透露这家公司的名称。
 
 ABC还询问ABF，目前受影响的仓库中有多少合法包裹被扣留，以及这些货物最终将如何处理。ABF以案件已经进入司法程序为由，拒绝置评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68872df08931022bc583111cd41e5553&q=75"></div><p align="center"><em>Image 3: Dozens of boxes piled up in a yard</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68872df08931022bc583111cd41e5553&q=75"></div><p align="center"><em>Dozens of boxes piled up in a yard</em></p>
 
-ABF暂停了一家物流公司的监管仓运营许可证。(Supplied: Australian Federal Police)
+ABF暂停了一家物流公司的监管仓运营许可证。 ( Supplied: Australian Federal Police )
 
 许多与张女士有类似经历的人纷纷在社交媒体上表达对包裹延误的担忧。
 
@@ -1828,9 +2570,9 @@ ABF暂停了一家物流公司的监管仓运营许可证。(Supplied: Australia
 
 游戏屋连同运费总共花费约四万元人民币（约合8300澳元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdddaaa0fd00192fbca9e118dd8f3d9cc&q=75"></div><p align="center"><em>Image 4: A cubby house before and after they were packed for shipping.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdddaaa0fd00192fbca9e118dd8f3d9cc&q=75"></div><p align="center"><em>A cubby house before and after they were packed for shipping.</em></p>
 
-赵女士说，她四岁的儿子一直盼着那座儿童游戏屋能早日送到。(Supplied: Mory Zhao)
+赵女士说，她四岁的儿子一直盼着那座儿童游戏屋能早日送到。 ( Supplied: Mory Zhao )
 
 这件商品于7月29日从中国发出，原计划于8月9日抵达悉尼，但自货物寄出后，物流公司网站上的追踪状态就再也没有更新。
 
@@ -1844,19 +2586,15 @@ ABF暂停了一家物流公司的监管仓运营许可证。(Supplied: Australia
 
 ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电子邮件询问。
 
-TLA在线客服仍在运营。
-
 总部位于悉尼的TLA在其网站上称，公司是“一站式物流解决方案提供商”。该公司位于悉尼、墨尔本和布里斯班的监管仓总面积超过1.5万平方米。
 
 西悉尼大学（Western Sydney University）犯罪学讲师郭绮雯博士（Sharon Kwok）表示，“一站式”物流公司能够提高供应链效率，但如果供应链中的某个环节遭到犯罪活动渗透，也可能为有组织犯罪创造机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c&q=75"></div><p align="center"><em>Image 5: Police officer arrests a person in black top.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c&q=75"></div><p align="center"><em>Police officer arrests a person in black top.</em></p>
 
-此次打击行动中，共有七人被起诉。(Supplied: Australian Federal Police)
+此次打击行动中，共有七人被起诉。 ( Supplied: Australian Federal Police )
 
 “如果一家物流公司能够一站式处理所有环节，甚至有持牌的监管仓，与传统物流公司相比，参与其中的第三方就会更少，”郭博士说。
-
-“这意味着被利用的风险很高。”
 
 郭博士认为，有组织犯罪集团可能利用物流公司，从非法烟草和电子烟产品中获取巨额利润。
 
@@ -1866,63 +2604,29 @@ TLA在线客服仍在运营。
 
 他说，涉及非法活动的物流公司也可能对合法经营的企业造成影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e9aeac2a0c57f34e1956f160fc4b0ca&q=75"></div><p align="center"><em>Image 6: A middle aged man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e9aeac2a0c57f34e1956f160fc4b0ca&q=75"></div><p align="center"><em>A middle aged man</em></p>
 
-刘先生是拼乐物流的总经理，在中澳货运行业已有十多年经验。(Supplied: Kevin Liu)
-
-> "他们可以通过非法活动获得巨额利润，因此不一定需要依靠合法业务赚钱。"
+刘先生是拼乐物流的总经理，在中澳货运行业已有十多年经验。 ( Supplied: Kevin Liu )
 
 “这使他们有能力以非常低的利润率、甚至亏损经营，从而严重扭曲市场竞争，并扰乱整个行业。”
 
 张女士表示，她支持警方打击犯罪集团的行动，但希望有关部门能够将非法货物与合法货物区分开来。
 
-> "他们（警方）要查，我们支持他们查，但是不要波及无辜，把无辜的包裹先放出来。"
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、物流、监管仓、新州、维州
 
 
 ---
-### “家庭不重要吗？” 澳洲签证新政生效 海外父母移民等待期恐再延长
+### 家庭签证新政生效 海外父母移民等待期恐再延长
 
 *2026-08-21 03:38*
 
-Skip to news navigation, settings and search
+澳洲政府决定优先处理境内签证申请，此举引发了一些家庭的批评，他们呼吁对境外申请人给予公平对待。
 
-More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298&q=75"></div><p align="center"><em>胡女士牵着女儿的手。</em></p>
 
-Search
-
-Search the ABC
-
-Start typing for suggestions, press enter to search, or choose from a list of options below.
-
-Cancel
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-ABC中文 “家庭不重要吗？” 澳洲签证新政生效 海外父母移民等待期恐再延长
-
-Share Share article
-
-* Topic:Community and Society
-
-Posted 20 Aug 2026 at 8:38pm 20 August 2026 at 8:38pm Thu 20 Aug 2026 at 8:38pm
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298&q=75"></div><p align="center"><em>Image 4: 胡女士牵着女儿的手。</em></p>
-
-胡女士牵着女儿的手。(Supplied: Amy Hu)
-
-abc.net.au/news/families-frustrated-as-government-changes-offshore-visas-policy/107062658
-
-Link copied
+胡女士牵着女儿的手。 ( Supplied: Amy Hu )
 
 艾米·胡（Amy Hu）生下第一个女儿时是单亲妈妈，因此她的母亲在抚养孩子方面发挥了重要作用。
-
-“我非常感谢我妈妈，”胡女士说。
 
 “她在照顾我女儿方面给了我巨大的帮助。”
 
@@ -1936,10 +2640,6 @@ Link copied
 
 “我女儿每次都问我，为什么外婆要回去，”胡女士说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc94a51227c1b233aba67bfcb05727649&q=75"></div><p align="center"><em>Image 5: A man wearing a blue and white button up shirt leans his elbow on a fence and looks out over the beach</em></p>
-
-今年3月，由联邦政府委托对澳大利亚移民系统进行的全面评估发现，澳大利亚过分依赖临时移民，并未为其提供明确的永久居留途径。最终的移民战略预计将于今年晚些时候发布。
-
 2019年，胡女士在中国境内的父母均申请了缴贡献金类型的父母签证。该签证允许澳大利亚公民、永久居民或符合条件的新西兰公民的父母获得永久居留权，前提是申请人同意支付超过50,000澳元的费用。
 
 不缴纳贡献金类型签证的费用为8,665澳元，但等待时间要长得多。
@@ -1952,17 +2652,11 @@ Link copied
 
 胡女士上周发起了一项在线请愿，呼吁联邦政府公平对待境外签证申请。
 
-该请愿目前已获得超过1800个签名。
-
 胡女士表示，她觉得决策者“并不关心下一代”。
 
-“我两个孩子都是澳大利亚公民，”她说。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0ccbbdd4e38abed175abd4166bee9b89&q=75"></div><p align="center"><em>An elderly man smiles widely as he squats to hug and play with three small children in front of an office building.</em></p>
 
-> "难道要告诉孩子，家庭不重要吗？还是说祖父母不重要？"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0ccbbdd4e38abed175abd4166bee9b89&q=75"></div><p align="center"><em>Image 6: An elderly man smiles widely as he squats to hug and play with three small children in front of an office building.</em></p>
-
-旅居海外的父母在等待获得永久居留签证方面，已经面临漫长等待。(AP: Andy Wong)
+旅居海外的父母在等待获得永久居留签证方面，已经面临漫长等待。 ( AP: Andy Wong )
 
 内政部一名发言人向澳大利亚广播公司（ABC）表示，一项于7月生效的部长级指示支持“有针对性地实施澳大利亚2026-27年度家庭移民计划，包括政府优先处理境内移民申请的承诺”。
 
@@ -1970,17 +2664,13 @@ Link copied
 
 “优先处理境内申请者将有助于缩短那些已经在澳大利亚生活、工作并为澳大利亚做出贡献的移民的等待时间，”该发言人说道。
 
-“父母签证申请的处理工作并未暂停。”
-
 “2026-27年度设有配额的移民计划的预计处理时间将在适当时候更新。”
 
 根据内政部网站的信息，在7月政策调整之前，今年提交的父母签证预计平均处理时间为15至33年。
 
-目前人们担心等待时间可能会大幅延长。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b6f1c00ecdec81b0acb63c71546ceaa&q=75"></div><p align="center"><em>asia family</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b6f1c00ecdec81b0acb63c71546ceaa&q=75"></div><p align="center"><em>Image 7: asia family</em></p>
-
-余女士父母的签证已经等了七年。(Supplied: Evon Yu)
+余女士父母的签证已经等了七年。 ( Supplied: Evon Yu )
 
 请愿书签署人之一伊凡·余（Evon Yu）也受到了这项政策调整的影响。
 
@@ -2002,9 +2692,7 @@ Link copied
 
 “我知道背后有很多原因，但这对所有身在海外的家庭签证申请人来说真的很不公平，”她说。
 
-“就我而言,是父母的签证问题。对其他人来说,可能是他们妻子、丈夫或孩子的签证。”
-
-一份呼吁改进签证处理系统、缩短伴侣签证过长等待时间的在线请愿书也已获得近1,500个签名。
+“就我而言,是父母的签证问题。对其他人来说,可能是他们妻子、丈夫或孩子的签证。” 一份呼吁改进签证处理系统、缩短伴侣签证过长等待时间的在线请愿书也已获得近1,500个签名。
 
 澳大利亚将2026-27财年的永久家庭签证配额上限设定为52,460个。
 
@@ -2030,9 +2718,9 @@ Link copied
 
 辛格先生表示，他认为境外父母签证申请仍将与境内申请一并处理，但处理速度会比以前慢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2ee5753d80da3d04f5a6be478bc308f&q=75"></div><p align="center"><em>Image 8: Migration Agent Rajwant Singh</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2ee5753d80da3d04f5a6be478bc308f&q=75"></div><p align="center"><em>Migration Agent Rajwant Singh</em></p>
 
-移民代理拉杰万特·辛格表示，受影响的家庭需要了解新政策的具体内容。(Supplied)
+移民代理拉杰万特·辛格表示，受影响的家庭需要了解新政策的具体内容。 ( Supplied )
 
 “受影响的家庭需要明确的答案和保证——保证没有人会受到不公平对待。”
 
@@ -2050,67 +2738,17 @@ Link copied
 
 “去年，超过1500个家庭面临着令人心碎的现实——他们在等待签证期间失去了父母，”他说。
 
-相关英文文章 声明
-
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-* * *
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa10999ee8a9d14e1193c68ac9bf6a2b5&q=75"></div><p align="center"><em>Image 9: A group of students wearing graduation gowns hold flowers.</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc50e6703ba4d442046cca88f88359094&q=75"></div><p align="center"><em>Image 11: A man in a surgical mask standing in a suburban backyard.</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F65803f9c2fee2ff58dc43269d863e05b&q=75"></div><p align="center"><em>Image 12: 近一年半来，赴澳就读的中国留学生人数再度出现下滑。</em></p>
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Wed 16 Dec Wed 16 Dec Wed 16 Dec 2026 at 7:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Wed 16 Dec Wed 16 Dec Wed 16 Dec 2026 at 4:22pm 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Tue 8 Dec Tue 8 Dec Tue 8 Dec 2026 at 6:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Mon 7 Dec Mon 7 Dec Mon 7 Dec 2026 at 1:43pm
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
-
-Close menu ABC
-
-Read our editorial guiding principles
-
-* * * * *
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、签证、父母移民、付费类
 
 
 ---
 ### 联邦预算案前瞻：负扣税、资产增值税和信托改革为何引发关注？
 
-*2026-05-12 05:13*
+*2026-05-12 05:13｜Jason Fang*
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/73e0217ed9cabc73ccd1e562593fc879?w=1200&ssl=1&quality=75"></div><p align="center"><em>彩色的画面上，美元钞票从议会大厦流出</em></p>
+
+联邦国库部长吉姆·查默斯将于今晚提交2026-27财年预算案。 ( ABC News: Luke Tribe )
 
 联邦国库部长吉姆·查默斯将于周二（5月12日）晚向国会提交2026-27财年预算案。
 
@@ -2122,9 +2760,11 @@ Read our editorial guiding principles
 
 资产增值税则是在出售资产时缴纳的税种，“增值”指资产自购买以来的增值部分（需经过一定调整）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc3179b3c504d4fb85e431e3c70e7b4c&q=75"></div><p align="center"><em>Image 1: moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc3179b3c504d4fb85e431e3c70e7b4c&q=75"></div><p align="center"><em>moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
 
-目前，澳大利亚]面对严峻的宏观经济环境：高通胀、高利率、消费者信心下降，以及政府收入预计会不稳定。(ABC News: Sharon Gordon)
+目前，澳大利亚面对严峻的宏观经济环境：高通胀、高利率、消费者信心下降，以及政府收入预计会不稳定。 ( ABC News: Sharon Gordon )
+
+目前，澳大利亚]面对严峻的宏观经济环境：高通胀、高利率、消费者信心下降，以及政府收入预计会不稳定。 ( ABC News: Sharon Gordon )
 
 1999年改革后，原有的通胀调整机制替换为统一的50%折扣——即资本增值的一半免税。
 
@@ -2138,9 +2778,9 @@ Read our editorial guiding principles
 
 然而就财政代价而言，仅2022-23财年，负扣税和资产增值税折扣合计令联邦预算少收约274亿澳元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F501e2c43761eb35ca9c37ae06fc41eee&q=75"></div><p align="center"><em>Image 2: 刘金侠是一位澳大利亚华裔注册会计师。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F501e2c43761eb35ca9c37ae06fc41eee&q=75"></div><p align="center"><em>刘金侠是一位澳大利亚华裔注册会计师。</em></p>
 
-会计师刘金侠认为涉及税收的提案预计会引发争议，关键在于具体细节。(Supplied: Lucius Yin)
+会计师刘金侠认为涉及税收的提案预计会引发争议，关键在于具体细节。 ( Supplied: Lucius Yin )
 
 信托在澳大利亚也是一种常见的资产管理、向受益人分配收入的法律结构，具有税务灵活性。
 
@@ -2156,7 +2796,9 @@ Read our editorial guiding principles
 
 在负扣税方面，工党可能选择全面废除，或限制可以负扣税的投资房数量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b47370b9e086d16fbc5a2d51435894c&q=75"></div><p align="center"><em>Image 3: Canberra Parliament House</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b47370b9e086d16fbc5a2d51435894c&q=75"></div><p align="center"><em>Canberra Parliament House</em></p>
+
+在政府推出预算案后，国会两院需要予以通过才能生效。
 
 在政府推出预算案后，国会两院需要予以通过才能生效。
 
@@ -2168,9 +2810,9 @@ Read our editorial guiding principles
 
 2019年，工党曾提议对18岁及以上受益人的信托分配收入征收最低30%的税率（部分特殊情况除外）。今年新预算案中是否将采纳类似政策也是人们关注的焦点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F943a3189c5d426088d99676fd135f0cf&q=75"></div><p align="center"><em>Image 4: 迪肯大学的李世基副教授</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F943a3189c5d426088d99676fd135f0cf&q=75"></div><p align="center"><em>迪肯大学的李世基副教授</em></p>
 
-迪肯大学的李世基副教授表示澳大利亚不少投资者都经常使用负扣税和资产增值税折扣。(Supplied: Lucius Yin)
+迪肯大学的李世基副教授表示澳大利亚不少投资者都经常使用负扣税和资产增值税折扣。 ( Supplied: Lucius Yin )
 
 2022年和2025年联邦大选期间，阿尔巴尼斯对修改负扣税和资产增值税政策持明确的否定立场，表示这些议题“不在考虑之列”。
 
@@ -2186,7 +2828,7 @@ Read our editorial guiding principles
 
 李博士表示，税改看起来是开源，节流则是以收紧全国残障社会保障计划（NDIS）支出来完成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75"></div><p align="center"><em>Image 5: Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75"></div><p align="center"><em>Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.</em></p>
 
 谁会是赢家与输家？
 
@@ -2204,15 +2846,13 @@ Read our editorial guiding principles
 
 “英文常见的‘devil's in the details’（魔鬼藏在细节中），具体改革方案究竟是什么，我们现在是不得而知的，所以影响的幅度它可以很大，也可以没有大家想象的大，” 魏先生说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c92b1f4c3f3f0c570be6c444b32681e&q=75"></div><p align="center"><em>Image 6: 投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c92b1f4c3f3f0c570be6c444b32681e&q=75"></div><p align="center"><em>投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。</em></p>
 
-魏睿昊指出，这些改革政策中信托改革的影响面是最广的。(Supplied: Lucius Yin)
+魏睿昊指出，这些改革政策中信托改革的影响面是最广的。 ( Supplied: Lucius Yin )
 
 魏睿昊认为信托改革影响面最广，因为拥有一定投资规模的人都可能受到波及。
 
 “不仅富裕人群在用[家庭信托]，许多中产只要手头有一定资金也通常会在会计或税务顾问的建议下建立家族信托架构。
-
-> "家族信托本身成本并不高，一旦相关税务政策出现重大变化，对所有人的冲击都将相当大。"
 
 李世基博士指出，新政策可能出现“祖父条款化”，即新规则不会影响已经投资房地产或股票市场的现有投资者，而是适用于新规实施之后的投资，这可能会缓冲新政策的冲击。
 
@@ -2226,53 +2866,19 @@ Read our editorial guiding principles
 
 “与许多国家相比，澳大利亚在这三个领域的税务政策相对更具吸引力，” 她说。
 
-> "如果澳洲本地房产的税务优势下降了，他们极有可能会开始进行全球资产的重新配置。这可能会影响到很多高净值家庭。"
+標籤：ABC中文、澳大利亚、澳洲、新闻、澳、广、头条、联邦、预算案、负扣税
 
 
 ---
 ### 澳洲自由党换帅 谁是安格斯·泰勒？
 
-*2026-02-13 05:43*
+*2026-02-13 05:43｜Ning Pan*
 
-Skip to news navigation, settings and search
+连月来的暗流涌动终于尘埃落定，澳大利亚自由党保守派领袖安格斯·泰勒击败该党首位女党魁苏珊·李成功当选该党新领袖。那么，安格斯·泰勒到底是一个什么样的人？
 
-More from ABC
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faa0abed134625784236cd2362976ada6&q=75"></div><p align="center"><em>一名穿西装的中年男子。</em></p>
 
-Close menu ABC
-
-Read our editorial guiding principles
-
-Follow the ABC
-
-* * * * *
-
-More
-
-Search
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-ABC中文 澳洲自由党换帅 谁是安格斯·泰勒？
-
-Share Share article
-
-* Topic:Liberals
-
-Posted Fri 13 Feb 2026 at 4:43pm Fri 13 Feb 2026 at 4:43pm Fri 13 Feb 2026 at 4:43pm
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faa0abed134625784236cd2362976ada6&q=75"></div><p align="center"><em>Image 3: 一名穿西装的中年男子。</em></p>
-
-谁是自由党新领导人安格斯·泰勒？(ABC News: Matt Roberts)
-
-abc.net.au/news/who-is-angus-taylor-new-leader-of-liberal-party/106342560
-
-Link copied
+谁是自由党新领导人安格斯·泰勒？ ( ABC News: Matt Roberts )
 
 连月来的暗流涌动终于尘埃落定，澳大利亚自由党保守派领袖安格斯·泰勒（Angus Taylor）在今天上午的党魁挑战投票中以34比17票击败该党首位女领袖苏珊·李（Sussan Ley）成功当选该党新领袖。
 
@@ -2288,17 +2894,15 @@ Link copied
 
 泰勒的妻子路易丝·克莱格（Louise Clegg）曾是一名出庭律师和法学讲师，后为了全力支持泰勒竞选议员而放弃了自己的职业。
 
-两人育有四名子女。
-
 进入政坛前，泰勒主要在管理咨询和农业企业领域工作，履历亮眼。
 
 他曾是全球咨询巨头麦肯锡的合伙人，因为项目关系，他在新西兰、韩国、美国、英国都有实地工作经历。
 
 泰勒曾与家人和其他投资者共同创办了多家企业，主要涉及灌溉和农业领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F001e395a0f39b084d73776ca27ae88d6&q=75"></div><p align="center"><em>Image 4: Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F001e395a0f39b084d73776ca27ae88d6&q=75"></div><p align="center"><em>Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks.</em></p>
 
-安格斯·泰勒一直是自由党保守派重要人物。(ABC News: Nick Haggarty)
+安格斯·泰勒一直是自由党保守派重要人物。 ( ABC News: Nick Haggarty )
 
 泰勒于26岁时加入了自由党，曾担任新州议员巴里·奥法雷尔（Barry O’Farrell）的助手。奥法雷尔后成为新州州长。
 
@@ -2336,9 +2940,11 @@ Link copied
 
 “太棒了。干得好。安格斯，做得好，”他用自己的官方认证议员的脸书账号在帖子下写道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd7923198ba1ed01325e2c6b15e084b9c&q=75"></div><p align="center"><em>Image 5: a facebook comment posted by angus taylor's account</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd7923198ba1ed01325e2c6b15e084b9c&q=75"></div><p align="center"><em>a facebook comment posted by angus taylor's account</em></p>
 
-安格斯·泰勒的社交媒体发帖乌龙。(Supplied)
+安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
+
+安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
 
 泰勒面临的第一道难题就是苏珊·李宣布将退出政坛，此举将引发她所在选区的议员补选。
 
@@ -2360,73 +2966,19 @@ Link copied
 
 除此之外，制定明确的经济政策以及应对生活成本难题也将成为泰勒上任后要面对的重要任务。
 
-至少最近几年不会。
-
 泰勒接手的自由党正处于历史最低谷，政治分析师 认为 要想在2028年大选中翻盘几乎毫无胜算。
 
 而现年59岁的泰勒，最早也要等到2031年才有机会当选总理。
 
 当然，前提是他要先挨得住来自党内同僚对其党魁职位的发难。
 
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
-
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
-
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
-
-* Chinese@abc.net.au
-
-Share options * *
-
-See more ABC coverage in your search results
-
-Make ABC a preferred source in Google
-
-Email address
-
-Subscribe
-
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
-
-* * *
-
-Topic:Analysis
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F354003778412dc024a8db083d42a8157&q=75"></div><p align="center"><em>Image 6: 在汉森的一国党推出候选人的绝大多数席位中，联盟党将建议选民将一国党列为第二选择。</em></p>
-
-Topic:Explainer
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34c3e9880277a4478db9958841473cfc&q=75"></div><p align="center"><em>Image 7: Side by side photos of politicians Lidia Thorpe, David Van, Peter Dutton and Brittany Higgins, all looking serious</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F582890bf4671bb390fcaa6bfac2d9edc&q=75"></div><p align="center"><em>Image 8: Dutton, Turnbull and Morrison.</em></p>
-
-Topic:Government and Politics
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1d966f6686ab94ca7e31e4fcc339c769&q=75"></div><p align="center"><em>Image 9: A composite image of Malcolm Turunbull and Tony Abbott.</em></p>
-
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
-
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
-
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
-
-* * * * * *
-
-Get the latest ABC News delivered to your email inbox
-
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
-
-Browse all ABC newsletters
-
-* * * *
-
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+標籤：自由党、领导人、安格斯、泰勒、政治
 
 
 ---
 ### 米兰冬奥会开幕式直播收看指南
 
-*2026-02-06 08:51*
+*2026-02-06 08:51｜Jason Fang*
 
 2026年冬季奥运会将于2月6日至22日在意大利北部举行，由米兰与科尔蒂纳丹佩佐联合主办。这将是历史上赛区分布最广的几届冬奥会之一，比赛横跨多座城市和阿尔卑斯山区多个雪场。
 
@@ -2434,13 +2986,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 冬奥会开幕式将于当地时间2月6日（周五）晚8点举行，地点设在米兰的圣西罗奥林匹克体育场。这也是冬奥会历史上少见的在大型城市足球场举行开幕式，而非传统雪上赛区。闭幕式将于2月22日举行。
 
-开幕式时间换算其他主要时区时间：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F17f4ce4fca24ae4b0599cfb061cb4e2b&q=75"></div><p align="center"><em>2026年米兰冬奥会将于当地时间周五拉开帷幕。</em></p>
 
-* 澳大利亚东部夏令时：2月7日早上6点 * 北京时间：2月7日凌晨3点 * 英国时间：2月6日晚上7点 * 北美东部时间：2月6日下午2点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F17f4ce4fca24ae4b0599cfb061cb4e2b&q=75"></div><p align="center"><em>Image 1: 2026年米兰冬奥会将于当地时间周五拉开帷幕。</em></p>
-
-2026年米兰冬奥会将于当地时间周五拉开帷幕。(Reuters: Denis Balibouse)
+2026年米兰冬奥会将于当地时间周五拉开帷幕。 ( Reuters: Denis Balibouse )
 
 由于意大利处于中欧时间，大多数比赛将安排在当地白天和傍晚进行。对亚太地区观众而言，这意味着许多重点赛事将在晚上至凌晨播出，而决赛时段则普遍落在亚太地区的黄金或次黄金时段。相比之下，北美观众需要在清晨或深夜观看。
 
@@ -2448,9 +2996,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 在传统强项方面，自由式滑雪、单板滑雪、短道速滑和速度滑冰仍是关注焦点。多位在北京冬奥会和近年世界大赛中表现突出的选手，预计将再次成为全球焦点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ca7db3b1eeb3f9b7bd18423b90f61db&q=75"></div><p align="center"><em>Image 2: A woman and a man standing in the snow with an Australian flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ca7db3b1eeb3f9b7bd18423b90f61db&q=75"></div><p align="center"><em>A woman and a man standing in the snow with an Australian flag.</em></p>
 
-马特·格雷厄姆（左）和贾卡拉·安东尼是澳大利亚代表队的旗手。(Getty Images: Cameron Spencer)
+马特·格雷厄姆（左）和贾卡拉·安东尼是澳大利亚代表队的旗手。 ( Getty Images: Cameron Spencer )
 
 澳大利亚观众可通过九频道、9Now和Stan Sport观看2026年冬奥会。部分比赛将在开幕式前开始，首场赛事于澳大利亚东部夏令时周四凌晨5点开赛，开幕式直播将于周六早上6点播出。
 
@@ -2458,43 +3006,47 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 如需观看完整赛事直播和点播内容，观众需订阅Stan Sport，该平台提供官方信号源和全量赛事回看。
 
-您可以在这里查看 完整赛程表 。
-
 与此同时， ABC体育新闻网 将在奥运会赛程期间每晚推出图文直播。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F361ba7e0a73b4d0227b4ce707d7bbd87&q=75"></div><p align="center"><em>Image 3: 中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F361ba7e0a73b4d0227b4ce707d7bbd87&q=75"></div><p align="center"><em>中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。</em></p>
 
-中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。(AP: Antonio Calanni)
+中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。 ( AP: Antonio Calanni )
 
 2026年冬奥会在中国大陆及澳门的独家全媒体转播权由中央广播电视总台（CCTV）获得。
 
 赛事将通过CCTV-5、CCTV-5+及央视频等平台进行直播，并计划制作8K超高清公用信号。
 
-重点赛事方面（以北京时间为准）:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7650f6b62f7e04e5248d67a1db76755d&q=75"></div><p align="center"><em>为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。</em></p>
 
-* 开幕式将于2月7日凌晨3点举行； * 短道速滑多场决赛预计集中在2月10日至15日晚间； * 自由式滑雪关键赛事在2月中旬进行；闭幕式将于2月23日凌晨3点举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7650f6b62f7e04e5248d67a1db76755d&q=75"></div><p align="center"><em>Image 4: 为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。</em></p>
-
-为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。(AP: Antonio Calanni)
+为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。 ( AP: Antonio Calanni )
 
 据冬奥会官网显示，香港的网络及手机应用平台相关版权由Infront公司负责分销。不过，截至目前，香港本地电视台（包括TVB、ViuTV和HOY TV）尚未公布直播安排。
 
 澳门方面，澳门广播电视股份有限公司（TDM）已获中央广播电视总台授权，确认转播2026年米兰冬奥会赛事。澳门目前没有运动员参加冬季奥运会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4fc933332e5f3b4ef5f3be1c82600f92&q=75"></div><p align="center"><em>Image 5: 就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4fc933332e5f3b4ef5f3be1c82600f92&q=75"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
 
-就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地热身中。(Reuters: Piroschka Van De Wouw)
+就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地热身中。 ( Reuters: Piroschka Van De Wouw )
 
 爱尔达科技取得2026年冬奥会在台湾的转播权，赛事将自2月4日起播出，开幕式于2月7日凌晨2时50分（台北时间）直播。观众可通过 爱尔达电视 （ELTA.tv）、中华电信MOD和Hami Video收看。
 
 中华台北队共有10名运动员参赛，取得5个项目的参赛资格。
 
+Winter Olympic Games
+
+標籤：ABC中文、澳大利亚、澳洲、新闻、冬奥会、奥运会
+
 
 ---
 ### 高额关税叠加进口配额：中国收紧牛肉进口对澳大利亚有何影响？
 
-*2026-01-02 04:24*
+*2026-01-02 04:24｜更新：2026-01-04 21:35｜Jason Fang*
+
+2025年的最后一天，中国商务部公布对进口牛肉实施保障措施的裁定，设定新的年度进口限额，并对超出限额的部分加征55%的关税。该措施自2026年1月1日起生效，为期三年。澳大利亚政商界人士对此表示不满。那么，新规是否违背2015年签署的《中澳自由贸易协定》？专家又是如何解读这一决定的？
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef08860d3a56df67c28ee69b5735e409?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chef cooking beef with China and Australian flags in the background</em></p>
+
+专家认为，中国收紧牛肉进口的新政策对澳大利亚的实质影响没有人们想象得那么大。 ( Supplied: MLA/ABC Landline )
 
 2025年的最后一天，中国商务部公布了对进口牛肉实施保障措施的 裁定 ，认定“进口牛肉数量增加，中国国内产业受到严重损害”。
 
@@ -2506,9 +3058,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 发言人强调：“中国市场始终是开放的，我们和贸易伙伴的牛肉贸易有着广阔的合作空间。中方愿和各方共同维护好健康稳定的国际贸易环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F99ea5cd942ec37c2a3feff3c73dbf349&q=75"></div><p align="center"><em>Image 1: 澳大利亚牛肉在2024年才全面恢复出口中国。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F99ea5cd942ec37c2a3feff3c73dbf349&q=75"></div><p align="center"><em>澳大利亚牛肉在2024年才全面恢复出口中国。</em></p>
 
-澳大利亚牛肉在2024年才全面恢复出口中国。(Reuters: Carlos Garcia Rawlins)
+澳大利亚牛肉在2024年才全面恢复出口中国。 ( Reuters: Carlos Garcia Rawlins )
 
 消息公布后，澳大利亚肉类产业协会（Australian Meat Industry Council，AMIC）首席执行官蒂姆·瑞安（Tim Ryan）表示，新的贸易安排具有很强的限制性，“既不公平、不恰当，也不符合澳大利亚与中国之间长期以来互利共赢的贸易关系”，他对此表示 “极度失望”。
 
@@ -2519,8 +3071,6 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 根据配额安排，澳大利亚2026年的对华牛肉出口配额约为20.5万吨，美国为16.4万吨，巴西的配额为110万吨，阿根廷约为其一半。一旦出口量超过配额，各国对华出口的牛肉将被加征额外55%的关税。
 
 澳大利亚面临的2026年配额约为20万吨。相比之下，美国为16.4万吨，巴西为110.6万吨，阿根廷为51.1万吨。各国一旦超过配额，就将被加征额外55%的关税。
-
-| 国家/地区 | 2025年1–11月实际进口 | 2026年配额 | 2027年配额 | 2028年配额 | | --- | --- | --- | --- | --- | | 巴西 | 132.9万吨 | 110.6万吨 | 112.8万吨 | 115.1万吨 | | 阿根廷 | 43.6万吨 | 51.1万吨 | 52.1万吨 | 53.2万吨 | | 乌拉圭 | 18.8万吨 | 32.4万吨 | 33.1万吨 | 33.7万吨 | | 新西兰 | 11万吨 | 20.6万吨 | 21万吨 | 21.4万吨 | | 澳大利亚 | 29.5万吨 | 20.5万吨 | 20.9万吨 | 21.3万吨 | | 美国 | 5.5万吨 | 16.4万吨 | 16.8万吨 | 17.1万吨 | | 其他国家/地区 | — | 17.2万吨 | 17.5万吨 | 17.9万吨 | | 合计 | — | 268.8万吨 | 274.2万吨 | 279.7万吨 |
 
 澳大利亚总理阿尔巴尼斯表示，澳方正在就新限制措施与中方沟通，并“像往常一样进行交涉”。
 
@@ -2540,9 +3090,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 不过，也有网友对这些措施表达了不满。“说好的自由贸易呢？牛肉自由呢？” 一位网友写道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f6748a75e087b77757c1fba8cde6038&q=75"></div><p align="center"><em>Image 2: 澳中自贸协议是于2015年正式签署的。2025年正值10周年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f6748a75e087b77757c1fba8cde6038&q=75"></div><p align="center"><em>澳中自贸协议是于2015年正式签署的。2025年正值10周年。</em></p>
 
-澳中两国2015年签署的自贸协议如今已走过十个年头。(Supplied)
+澳中两国2015年签署的自贸协议如今已走过十个年头。 ( Supplied )
 
 根据2015年签署的《澳中自由贸易协定》（ChAFTA），澳大利亚牛肉适用特殊保障机制（SSM）：在特定触发数量以内，澳洲牛肉可享受零关税；一旦超过触发数量，则需缴纳较高关税，税率最高为12%。
 
@@ -2550,9 +3100,11 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 2024年，澳洲牛肉恢复对华出口。 中国海关 数据显示，当年牛肉的关税触发数量为20.224万吨，2025年为20.830万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fabba0abda3926967bb5b646aa82d3517&q=75"></div><p align="center"><em>Image 3: 过去几年，澳大利亚及美国对华牛肉出口对比图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fabba0abda3926967bb5b646aa82d3517&q=75"></div><p align="center"><em>过去几年，澳大利亚及美国对华牛肉出口对比图。</em></p>
 
-(Reuters: Chiang Ying-ying)
+( Reuters: Chiang Ying-ying )
+
+( Reuters: Chiang Ying-ying )
 
 由于2025年中美贸易战，美国牛肉对华出口几乎归零，而澳大利亚牛肉填补了这一空缺，对华出口出现激增。今年前11个月的对华出口牛肉达到了29.5万吨。
 
@@ -2562,9 +3114,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 中国商务部贸易救济调查局负责人补充说，一旦进口量达到年度配额，自第三日起，将在现行税率基础上加征关税，且上一年度未使用的配额不结转至下一年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7594110874e6e07e032c9aaac7b73e63&q=75"></div><p align="center"><em>Image 4: A man wearing glasses smiles to the camera</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7594110874e6e07e032c9aaac7b73e63&q=75"></div><p align="center"><em>A man wearing glasses smiles to the camera</em></p>
 
-史鹤凌教授表示，澳中贸易近些年来一波三折。(Supplied)
+史鹤凌教授表示，澳中贸易近些年来一波三折。 ( Supplied )
 
 专家指出，全球保障措施（global safeguard measure）是世贸组织（WTO）规则下的一项合法贸易救济（trade remedy）工具，可在特定情况下实施。
 
@@ -2574,11 +3126,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 他指出，限制进口可能推高价格，但澳大利亚牛肉与巴西、阿根廷以及中国本土牛肉在定位上存在明显差异。
 
-> "澳大利亚出口到中国的主要是相对高端的牛肉，整体需求规模并不算大。"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6cb93c30f8822d1a0ff4f148a138dc39&q=75"></div><p align="center"><em>A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6cb93c30f8822d1a0ff4f148a138dc39&q=75"></div><p align="center"><em>Image 5: A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
-
-蒂姆·哈科特教授认为，牛肉关税的最大输家是中国消费者。(ABC News: Dan Irvine)
+蒂姆·哈科特教授认为，牛肉关税的最大输家是中国消费者。 ( ABC News: Dan Irvine )
 
 史鹤凌认为，澳大利亚政府很难推动中方在这一问题上改变政策方向。
 
@@ -2588,57 +3138,19 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 “因为澳大利亚牛肉出口商可以转向其他市场，” 他说。
 
-Email address
+標籤：ABC中文、澳大利亚、澳洲、新闻、头条、牛肉、中国、出口、关税
 
 
 ---
-### 三分之一澳洲人不确定美国会否在中国攻击时保护澳洲
+### 头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲
 
-*2026-09-03 01:53*
+*2026-09-03 01:53｜Xiaoning Mo*
 
-Skip to news navigation, settings and search
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92&q=75"></div><p align="center"><em>Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground.</em></p>
 
-More from ABC
-
-Close menu ABC
-
-Read our editorial guiding principles
-
-Follow the ABC
-
-* * * * *
-
-More
-
-Search
-
-Appearance (BETA)
-
-Follow system settings
-
-Select an option
-
-* Always light * Always dark * Follow system settings
-
-Share Share article
-
-头条
-
-* Topic:Government and Politics
-
-Posted Thu 3 Sep 2026 at 11:53am Thu 3 Sep 2026 at 11:53am Thu 3 Sep 2026 at 11:53am
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92&q=75"></div><p align="center"><em>Image 2: Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground.</em></p>
-
-尽管澳大利亚人对特朗普总统领导下的美澳联盟的持久性感到担忧，但对这个联盟的支持依然强劲。(AAP: Lukas Coch)
-
-abc.net.au/news/one-in-three-australians-unsure-us-would-defend-them/107110446
-
-Link copied
+尽管澳大利亚人对特朗普总统领导下的美澳联盟的持久性感到担忧，但对这个联盟的支持依然强劲。 ( AAP: Lukas Coch )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是9月3日，星期四。
-
-今天的新闻提要：、
 
 在澳新美安全条约签署75周年纪念日前夕所做的一项民调显示，只有68%的澳大利亚人相信，如果澳大利亚遭到中国攻击，美国会履行承诺保护澳大利亚，而特朗普的前任乔·拜登执政时期，这一比例为84%。
 
@@ -2648,13 +3160,9 @@ Link copied
 
 此次调查发现，仅有15%的人希望堪培拉退出美澳联盟，而认为退出联盟能够提升国家安全的比例也相对较低，为42%，较拜登政府执政中期下降22个百分点。
 
-四方安全对话
-
 在有关美日印澳四方安全对话（Quad）方面，澳大利亚年轻人更倾向于对美澳联盟和安全条约持怀疑态度，并且不太将中国视为威胁。
 
 数据还显示，尽管澳大利亚人对中国的看法有所缓和，但随着对该地区爆发战争的担忧加剧，仍有半数澳大利亚人支持将旨在制衡北京在印太地区的“四方安全对话”发展成为正式联盟。
-
-“奥库斯”协议
 
 就美英澳三国签署的“奥库斯”协议（AUKUS），澳大利亚人仍然对此持积极态度：48%的人认为澳大利亚拥有核动力潜艇是“好主意”，持反对意见的人仅占20%。
 
@@ -2662,13 +3170,9 @@ Link copied
 
 澳大利亚人对“奥库斯”项目的交付感到不确定，46%的人不确定澳大利亚是否会收到美国承诺的弗吉尼亚级潜艇。
 
-该民意调查的主要发现还有：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36caed00ff4b156915133e5da522dd04&q=75"></div><p align="center"><em>A drone view, looking down on damaged homes at the side of a swollen river.</em></p>
 
-* 澳大利亚人认为中国和美国在亚洲同样重要 * 澳大利亚人最关注未来的美国大选，大多数澳大利亚人仍然认为美国大选总体上仍将保持自由和公正 * 澳大利亚人支持对AI进行监管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36caed00ff4b156915133e5da522dd04&q=75"></div><p align="center"><em>Image 3: A drone view, looking down on damaged homes at the side of a swollen river.</em></p>
-
-无人机拍摄的尼泊尔特里苏里河沿岸山洪灾害过后的景象。(AP: Rajesh Kumar Singh)
+无人机拍摄的尼泊尔特里苏里河沿岸山洪灾害过后的景象。 ( AP: Rajesh Kumar Singh )
 
 据路透社报道，尼泊尔计划在与中国接壤的部分地区重建山体滑坡预警系统，安装地震传感器、摄像头和卫星通信设备。此前的预警系统已在8月26日的泥石流灾害中被摧毁。
 
@@ -2694,61 +3198,101 @@ Link copied
 
 根据尼泊尔政府的评估，这场洪水从中尼边境一路向下游席卷168公里，至少摧毁了四个监测站。洪水携带的水量约为5740万立方米，比正常水量多出一半以上。
 
-以上新闻来源：ABC/通讯社
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、头条
 
-订阅ABC中文周报 网罗每周精选内容
 
-Email address
+---
+### 头条：日本与菲律宾计划就海上边界谈判 中国在台湾以东巡逻
 
-Subscribe
+*2026-06-02 01:25｜Xiaoning Mo*
 
-Your information is being handled in accordance with the ABC Privacy Collection Statement .
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a1b67673583a85900e1d135b346ed7ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警在金厦海域开展执法巡查。</em></p>
 
-本文版权归澳大利亚广播公司（ABC）所有。转载请务必注明出处为“澳大利亚广播公司ABC中文”，并附上原文链接。任何侵犯ABC版权的行为都可能被追究法律责任。
+中国海警局称已在台湾以东海域开展了“执法”巡逻。 ( 中国海警微博 )
 
-澳大利亚广播公司（Australian Broadcasting Corporation, ABC）是澳大利亚全国公共广播机构，独立于政府、政治团体、商业或其他行业机构，不涉及任何利益关系，编辑自主，提供客观和公正的新闻报道。ABC中文遵循 ABC编辑方针 ，以澳大利亚视角，报道国内外重大新闻事件、深度分析时事要闻、多方展现观点碰撞。
+每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是6月2日，星期二。
 
-您知道吗？超过70%的澳大利亚人每周都会阅读、收看和收听ABC的内容。我们也希望您能参与到我们的报道之中，让ABC中文的内容反映多元、平等和包容的澳大利亚现代社会。 我们特地制作了一份参考指南 ，解答您在接受采访前的疑问。您可以 点此下载PDF版本 。
+中国海警局周一表示，针对日本和菲律宾计划启动海上边界划界谈判一事，该局已在台湾以东海域开展了“执法”巡逻。这些海域与中国主张的主权范围存在重叠。
 
-* Chinese@abc.net.au
+台湾谴责了这一举动，但表示仅在东南方向发现两艘中国船只，且这些船只并未进入限制水域。
 
-Share options * *
+日本和菲律宾上周表示，将“依据国际法”就两国专属经济区和大陆架的海洋边界划界问题启动正式谈判。
 
-See more ABC coverage in your search results
+划界是指通过法律和制图程序界定两个地区或国家之间边界的过程。
 
-Make ABC a preferred source in Google
+尽管未透露具体细节，但中国外交部周五表示，该区域涵盖台湾以东水域——北京方面视其为本国领土，并补充称此类谈判“完全非法，无效”。
 
-* * *
+中国海警局在一份声明中表示，一支舰队已依法在台湾以东海域执行巡逻任务，但未具体说明确切位置。
 
-Topic:Community and Society
+声明称：“这是针对日本和菲律宾单方面宣布启动中国台湾岛以东海域划界谈判、严重侵犯中国领土主权和海洋权益采取的必要行动。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36b69ad2ce5fbe935fdee7546fbd86dc&q=75"></div><p align="center"><em>Image 4: COSCO 集装箱船</em></p>
+台湾海巡署表示，其一艘巡逻船在太平洋花岛东南方向监测到两艘中国船只，并谴责中国声称正在进行“执法活动”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2fe7885e5888406ea818715c0030ea56&q=75"></div><p align="center"><em>Image 5: Nine men and women, wearing traditional outfits, stand in rows on a stage.</em></p>
+在东京，内阁官房长官木原稔表示，日本与菲律宾达成的任何海洋边界协议对“第三方”均不具有法律约束力。
 
-Topic:Disasters, Accidents and Emergency Incidents
+“因此，我们认为这在国际法上完全不存在任何问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd169225d11f1a9f793ac8cf7b9a3dc0c&q=75"></div><p align="center"><em>Image 6: Two people sit in the front scoop ofa tractor as it drives through mud.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/8896536cac04afa549bfe50393318f4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>林剑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd18e012eb5487a92808fec900955ea10&q=75"></div><p align="center"><em>Image 7: An elderly person sits in the scoop of a digger, covered in mud</em></p>
+林剑称，《纽约时报》为台湾当局散布“台独”分裂谬论提供平台。 ( Reuters: Tingshu Wang )
 
-1. 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟 Topic:Food Safety Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm Thu 17 Dec 2026 at 2:23pm 2. 中方称特朗普向习近平表态：愿对华出口更多芯片 Topic:World Politics Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am Thu 17 Dec 2026 at 11:22am 3. 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面 Topic:National Security Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm Wed 9 Dec 2026 at 1:54pm 4. 美中科技战扩展至人形机器人领域 中国企业主导全球市场 Topic:World Politics Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am Tue 8 Dec 2026 at 8:43am
+周一，中国外交部发言人林剑表示，中国坚决反对美国对新华社驻美记者进行“政治打压”。
 
-ABC News Contact ABC News Your home of Australian stories, conversations and events that shape our nation.
+中国外交部发言人林剑在例行记者会上称，“美方以所谓‘对等’为由，对在美合法工作的新华社记者进行政治打压，中方对此坚决反对”.
 
-This service may include material from Agence France-Presse (AFP), APTN, Reuters, AAP, CNN and the BBC World Service which is copyright and cannot be reproduced.
+此前，美国取消了中国官媒新华社一名驻美记者的签证，此举是对中国驱赶美国媒体记者的对等措施。
 
-* * * * * *
+此前，北京吊销了《纽约时报》驻华记者王月眉（Vivian Wang）的签证，并在今年2月将其驱逐出境。《纽约时报》称，去年该报采访了中华民国总统赖清德，随后王月眉就被驱逐，而王月眉并没有参与该报道。
 
-Get the latest ABC News delivered to your email inbox
+林剑称，《纽约时报》为台湾当局散布“台独”分裂谬论提供平台，并公然将中国台湾地区称为“国家”，严重违反一个中国原则和中美三个联合公报，向“台独”分裂势力发出严重错误信号。
 
-Stay informed and connected with the ABC. Covering a wide range of topics and brands including News, iview, listen, and more.
+林剑还说，王月眉在常驻中国期间“有确凿的骗访记录”，违反了中国有关外国记者采访的相关条例。 王月眉自2022年起驻北京，报道内容包括中国的审查制度以及北京应对新冠疫情的措施。
 
-Browse all ABC newsletters
+“中美媒体问题的是非曲直、来龙去脉一清二楚，根源是美方单方面挑起事端，将媒体问题‘政治化’，”林剑说。
 
-* * * *
+《纽约时报》执行主编约瑟夫·卡恩（Joseph Kahn）在该报发布的声明中表示，“中国政府驱逐王月眉的决定是错误的。在这一关键时刻，驱逐记者将使我们的全球受众更难获得关于中国的准确、独立且深入的报道”。
 
-We acknowledge Aboriginal and Torres Strait Islander peoples as the First Australians and Traditional Custodians of the lands where we live, learn and work.
+数年前，围绕媒体记者展开的冲突在澳大利亚与中国之间也发生过。
+
+2020年9月，前澳大利亚广播公司（ABC）驻华记者记者比尔·博图斯（Bill Birtles）和《澳大利亚金融时报》（AFR）驻华记者迈克尔·史密斯（Michael Smith）分别遭到中国国安部的问话。后来，博图斯在澳大利亚驻华大使馆接受保护度过了四天，史密斯则在澳大利亚驻上海总领事馆接受庇护。此间，澳方外交官与中方官员协商，允许两人安全离开中国。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6944245d8d334b008099d072160ade20?w=1200&ssl=1&quality=75"></div><p align="center"><em>Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal</em></p>
+
+2020年9月，AFR驻华记者迈克尔·史密斯（左）和ABC驻华记者比尔·博图斯撤离中国返回澳大利亚。 ( Supplied )
+
+这一事件发生不久前，中国政府证实拘留了中国环球电视网（CGTN）的澳籍记者成蕾。
+
+就在同一个月，中国官媒称，澳大利亚国家情报机构人员在当年6月26日凌晨“突袭”搜查中国驻澳记者住所，并进行了长时间盘问，之后还带走了中国记者的工作电脑、手机、移动U盘和文字手稿等物品。新华社称，澳情报人员要求中方记者对此次行动对外“保密”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc3179b3c504d4fb85e431e3c70e7b4c&q=75"></div><p align="center"><em>moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
+
+澳大利亚的亿万富翁人数达到历史新高。 ( ABC News: Sharon Gordon )
+
+国际扶贫发展机构乐施会（Oxfam）的最新分析显示，澳大利亚自去年以来新增17位亿万富翁（财富超过十亿澳元），达到创纪录的178位，总财​​富超过6860亿澳元。
+
+乐施会表示，澳大利亚亿万富翁的总财富在过去一年中增加了256.7亿澳元，相当于每分钟增加近五万澳元。
+
+这些令人瞠目结舌的数字是基于乐施会对《2026年澳大利亚金融评论报》富豪榜的分析得出的。
+
+分析发现，澳大利亚最富有的20人拥有的财富超过了最贫困的300万户家庭的总和。
+
+乐施会澳大利亚首席执行官詹妮弗·蒂尔尼（Jennifer Tierney）表示，这些数据凸显了澳大利亚最富裕人群与普通家庭之间日益扩大的差距。
+
+蒂尔尼指出，如果不进行税收制度的结构性改革，澳大利亚的贫富差距只会越来越大。
+
+“对巨额财富征税采取较为公平的方式，将有助于确保政府能够适当投资于经济适用房、医疗保健、气候行动以及支持国内外处境艰难的社区。”
+
+5月12日，联邦政府公布了对资本利得税、负扣税和家族信托的全面改革方案，引发部分投资者的强烈反对。一些研究人员认为，拟议的预算“或使所有澳大利亚人更加贫困，却对减少不平等毫无帮助”。
+
+独立研究中心执行主任迈克尔·斯塔奇伯里（Michael Stutchbury）表示，澳大利亚需要更多亿万富翁，因为富人缴纳的税款超出比例得高。
+
+“2021-22财年，收入最高的1%纳税人缴纳了近五分之一的个人所得税，”他援引澳大利亚税务局的数据说道。
+
+然而，墨尔本大学应用经济与社会研究教授罗杰·威尔金斯（Roger Wilkins）对此持不同意见，
+
+他认为很难看出亿万富翁人数增长会带来任何好处，而且亿万富翁能够且经常“破坏民主制度和民主本身”。
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、头条
 
 
 ---
@@ -2774,17 +3318,17 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 将澳大利亚的人口与历史转折点联系起来，是了解我们从哪里来的关键，也为我们绘制了一张通往未来的路线图。
 
-未来的澳大利亚会是什么样？
-
 要回答这个问题，重要的是要了解过去能给我们带来什么启示。
 
-那么，现代澳大利亚的故事从何说起呢？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F03bacaaf4cee6ba4632c6591257d24a8%3Fsrc&q=75"></div><p align="center"><em>Image 1: A sketch of a baby sitting in a green top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F03bacaaf4cee6ba4632c6591257d24a8%3Fsrc&q=75"></div><p align="center"><em>A sketch of a baby sitting in a green top</em></p>
 
 澳大利亚丰富的移民历史可以追溯到澳大利亚原住民的祖先们在北方严酷的海道上航行并成为这片大陆最初定居者的时候。
 
 五万多年前，原住民和托雷斯海峡岛民的祖先利用复杂而有规划的导航系统，从一处岛屿到另一处岛屿，最终来到澳大利亚这块“巨型大陆”。该地区被称为萨胡尔（Sahul），是由现在的新几内亚、澳大利亚大陆和塔斯马尼亚组成的巨大陆地块。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e7a0336a2e2e518d8eed13965b90ba16?w=1200&ssl=1&quality=75"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
+
+1860年，南澳大利亚，一位穿着袋鼠皮斗篷的原住民妇女抱着一个孩子。 ( Wikimedia Commons: Samuel Sweet/Library of Harry Grattan-Guinness )
 
 澳大利亚的第一批原住民在艰难的地形中航行，迅速建立了一个约有1000人的新族群。千百年来，这些族群在这里繁衍生息。农耕和贸易为原住民和托雷斯海峡岛民的生计做出了贡献，在殖民化之前，这里的人口已达到80万， 有些估计数字甚至更高。
 
@@ -2796,9 +3340,7 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 学术界称其为“人口接管”（population takeover）， 与当代社会的“人口大更替”（great replacement）言论不谋而合。
 
-图表：下图显示了每年的人口增长
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F703c8daaf559233e3d34fba27c770cc5%3Fsrc&q=75"></div><p align="center"><em>Image 2: A sketch of a man walking in a facemask and yellow top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F703c8daaf559233e3d34fba27c770cc5%3Fsrc&q=75"></div><p align="center"><em>A sketch of a man walking in a facemask and yellow top</em></p>
 
 随着以单身军人为主的殖民者人口的增长，英国在澳大利亚殖民初期的文化陷入了酗酒、耍流氓和性传播感染的泥潭。
 
@@ -2824,7 +3366,7 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 对那些来到这片充满机遇土地上的白人移民，高薪和有保障的就业是被强调的重点，即使原住民社区遭到边缘化并被谋杀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64d1e181190f1c4d46cddbe8c922f014%3Fsrc&q=75"></div><p align="center"><em>Image 3: Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64d1e181190f1c4d46cddbe8c922f014%3Fsrc&q=75"></div><p align="center"><em>Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
 
 当时的目标是每年人口增长2%，作为战后重建战略的一部分。根据计划，一半的人口增长来自移民，一半来自不断增长的后殖民地人口的出生。
 
@@ -2840,9 +3382,7 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 不久之后，澳大利亚开始接纳来自西南欧和东欧的移民。
 
-这永远改变了澳大利亚的面貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc35daa3cf9979dbde613102dcd006333%3Fsrc&q=75"></div><p align="center"><em>Image 4: A sketch a woman with a red top</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc35daa3cf9979dbde613102dcd006333%3Fsrc&q=75"></div><p align="center"><em>A sketch a woman with a red top</em></p>
 
 在继续努力促进移民的同时，养育子女的高昂费用使20世纪20年代的澳大利亚家庭处境尤为艰难。20世纪20年代澳大利亚人面临的许多问题都与当代人的担忧如出一辙，当时在1919年西班牙流感疫情后不久，生活成本压力便随之而来。
 
@@ -2850,9 +3390,9 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 社会对她们的期望也很高。第一次世界大战和第二次世界大战结束后，社会希望妇女通过生育来帮助战后重建的压力仍然很大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d2e4c0fa37fc195b90f2556eb42dd45%3Fsrc&q=75"></div><p align="center"><em>Image 5: A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d2e4c0fa37fc195b90f2556eb42dd45%3Fsrc&q=75"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
 
-一幅20世纪早期的提倡生育的宣传漫画。(Wikimedia Commons)
+一幅20世纪早期的提倡生育的宣传漫画。 ( Wikimedia Commons )
 
 但到了20世纪20年代初，生育率的下降引起了政府的注意。1921年，总和生育率为平均每名妇女生育3.1个孩子。政府非常希望进一步提高生育率，因此同年新州的基本工资专员开始关注养育子女的相关成本。
 
@@ -2864,11 +3404,7 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 据报道，该专员说：“男性对出生率下降的担忧让政客们更愿意为母婴医疗服务买单。”
 
-直到二十年后，女性才被征求意见。
-
 1925年成立的皇家委员会对出生率下降进行调查，并不是澳大利亚第一次进行此类调查。第一次调查是在1904年，当时称为“出生率下降问题皇家委员会”（Royal Commission on the Decline of the Birth-rate）。该委员会认为，手术干预——包括切除或刮除卵巢——是导致“大量女性退出生育行列的原因之一，而这些女性如果不采取任何措施，本来是有能力生育的”。
-
-但还有另一个原因。
 
 围绕出生率下降的许多说法都把女性视为享乐主义的人类守门人。生育率下降被视为一种社会弊病，并一直持续到20世纪30年代。在大萧条最严重的时期，平均每位妇女只生育了2.1个孩子。
 
@@ -2884,15 +3420,13 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 1945年二战结束后，结婚率开始攀升。到1946年，平均生育率为3.0，1961年达到顶峰3.6，然后在婴儿潮结束时回落到平均每名妇女生育3.0个孩子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F276a1b6bc2a8aab656704f900fc6a9ab%3Fsrc&q=75"></div><p align="center"><em>Image 7: White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
-
-但好景不长。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F276a1b6bc2a8aab656704f900fc6a9ab%3Fsrc&q=75"></div><p align="center"><em>White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
 
 到1976年，出生率再次下降，低于更替率，并一直保持至今。
 
 出生率的降低，加上预期寿命的延长，导致了另一个重大的人口变化：人口老龄化。
 
-随之而来的是新的经济挑战：澳大利亚的纳税人基数不断缩小，政府需要用更少的钱做更多的事。
+随之而来的是新的经济挑战： 澳大利亚的纳税人基数不断缩小，政府需要用更少的钱做更多的事。
 
 在新冠疫情期间，成千上万对夫妇被连续几天封锁在家中，生育问题再次出现。封城会导致婴儿潮吗？
 
@@ -2952,21 +3486,33 @@ We acknowledge Aboriginal and Torres Strait Islander peoples as the First Austra
 
 然而，历史并不是从我们出生那天开始的。过去的经验教训必须为今后的道路提供借鉴。这就意味着唯一限制我们的就是创新欲望。
 
-文字: Liz Allen
-
 插图: Lindsay Dunbar, Wikimedia Commons
 
 编辑: Catherine Taylor
 
-Odyssey format by ABC News Story Lab
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0835d334919fc08ee2a4ec76312166de?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lidia Thorpe yelling wearing a fur cloak.</em></p>
 
-1 of 2
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c655964a84f01eab7d101965bc535fed?w=1200&ssl=1&quality=75"></div><p align="center"><em>A group of Italian internees in Australia, WWII</em></p>
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2b63437ee121e7967db40cc6a718dce?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthony Albanese frowns during a press conference.</em></p>
+
+Indigenous Australians
+
+Pregnancy and Childbirth
+
+標籤：澳大利亚、人口、历史、变迁、原住民、移民、难民、殖民
 
 
 ---
-### 姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割 央视停播西甲比赛
+### 姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割
 
-*2026-10-27 23:53*
+*2026-10-27 23:53｜更新：2026-10-28 06:04*
+
+法国球星基利安·姆巴佩就一段涉及“毛泽东梗图”的旧采访公开道歉，称自己的言论“不妥”，并承认伤害了中国及世界各地华人社区的许多人。此前中国多家企业宣布终止与他的合作，中国央视已暂停转播西甲赛事以及涉及姆巴佩的所有比赛和其代言广告的播出。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/012c9debc6f7e65dcee3d8ed564e2a23?w=1200&ssl=1&quality=75"></div><p align="center"><em>这场风波恰逢金球奖颁奖典礼在伦敦举行。</em></p>
+
+这场风波恰逢金球奖颁奖典礼在伦敦举行。 ( Reuters: Juan Medina )
 
 法国足球巨星基利安·姆巴佩（Kylian Mbappé）因一段视频陷入风波，多家中国赞助商已终止与他的合作。视频中，他似乎在谈论一张把他的脸换到毛泽东身上的表情包。
 
@@ -2976,9 +3522,9 @@ Odyssey format by ABC News Story Lab
 
 片段中出现一张图片显示，姆巴佩的头像被合成到似乎是中华人民共和国开国领袖毛泽东的身体上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd2f7752adb9ebe7b3bad835bea125a9&q=75"></div><p align="center"><em>Image 1: 姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd2f7752adb9ebe7b3bad835bea125a9&q=75"></div><p align="center"><em>姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。</em></p>
 
-姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。(Supplied: Reddit)
+姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。 ( Supplied: Reddit )
 
 这段视频是法国网络访谈节目《The Bridge》今年4月的一次幕后采访。
 
@@ -2992,10 +3538,6 @@ Odyssey format by ABC News Story Lab
 
 他在声明中说：“我的言论欠妥，如今我明白，这些话伤害了中国以及世界各地华人社区的许多人。”
 
-“这绝非我的本意。”
-
-> "我对中国人民及其历史怀有深深的敬意，我真心感到抱歉。"
-
 这场风波发生的时间，与周一举行的国际足球盛事金球奖颁奖典礼大致重合。
 
 中国外交部发言人郭嘉昆表示：“伤害中国人民感情的言行自然会遭到中国社会各界的共同抵制。”
@@ -3008,15 +3550,11 @@ Odyssey format by ABC News Story Lab
 
 东鹏饮料的声明周二下午登上微博热搜榜首，相关话题页面的阅读量已超过六亿。
 
-但一些中国网民似乎并不清楚事件的起因。
-
 一名网民写道：“[他]到底说啥了？热搜上全是解约，搜不到一个他说了什么。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38e9e5c7446b3daac0c54f0f012ff7a3&q=75"></div><p align="center"><em>Image 2: A white plastic bottle with a label featuring a portrait of a man.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38e9e5c7446b3daac0c54f0f012ff7a3&q=75"></div><p align="center"><em>A white plastic bottle with a label featuring a portrait of a man.</em></p>
 
-东鹏饮料称，已终止与基利安·姆巴佩的合作。(Weibo: Yi Cheng Feng Xu)
-
-还有人用更隐晦的方式提及这场争议。
+东鹏饮料称，已终止与基利安·姆巴佩的合作。 ( Weibo: Yi Cheng Feng Xu )
 
 另一名网民写道：“说百元人民币[上的人]是‘堵猜’（谐音‘独裁’）。”
 
@@ -3024,9 +3562,9 @@ Odyssey format by ABC News Story Lab
 
 懂球帝在声明中说：“近日，效力于皇家马德里的法国球员姆巴佩在接受采访时发表涉中国的不当言论。由于他的发言涉及对中国和中国人民的伤害，我们不能进行翻译。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897&q=75"></div><p align="center"><em>Image 3: A portrait of Chairman Mao with masked people in the foreground</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897&q=75"></div><p align="center"><em>A portrait of Chairman Mao with masked people in the foreground</em></p>
 
-在中国，拿国家领导人开玩笑通常被视为禁忌。(Reuters:Tingshu Wang)
+在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
 
 ABC查看了多个中国社交媒体平台，均找不到该采访的原始视频。
 
@@ -3034,9 +3572,9 @@ ABC查看了多个中国社交媒体平台，均找不到该采访的原始视�
 
 YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助VPN才能访问这些平台上的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1311dced3ee3aa2bc6aaf8c7cd15e6e6&q=75"></div><p align="center"><em>Image 4: A poster with a portrait of a footballer</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1311dced3ee3aa2bc6aaf8c7cd15e6e6&q=75"></div><p align="center"><em>A poster with a portrait of a footballer</em></p>
 
-至少三家中国企业已终止与姆巴佩的合作。(Weibo: Mengniu)
+至少三家中国企业已终止与姆巴佩的合作。 ( Weibo: Mengniu )
 
 此事的影响不止于赞助合同。中国中央广播电视总台叫停了西班牙足球甲级联赛（La Liga）赛事以及涉及姆巴佩的所有比赛和其代言广告的播出。
 
@@ -3052,15 +3590,19 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 “被比作杀人的人，或者让数以百万计的人生活悲惨的人……我不认为我这辈子做过这种事。所以这件事很复杂。”
 
-ABC已联系皇家马德里置评。
-
-相关英文文章
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、姆巴佩、姆巴佩毛泽东、姆巴佩争议、足球
 
 
 ---
-### 澳洲议员海恩斯于办公室外被撞重伤 43岁男子被捕
+### 澳洲独立议员海恩斯遭汽车撞倒 伤势危重
 
-*2026-10-20 06:21*
+*2026-10-20 06:21｜更新：2026-10-23 03:33｜Michael Li*
+
+澳洲独立议员海伦·海恩斯在办公室外被汽车撞倒，目前已失去双腿，仍情况危急。一名43岁男子被控三项罪名，警方称这是一起有针对性的袭击，动机尚不明确。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/34001583035a380e5e9db4ce543ce645?w=1200&ssl=1&quality=75"></div><p align="center"><em>10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。</em></p>
+
+10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。 ( ABC News: Matt Roberts )
 
 遇袭四天后，澳大利亚联邦独立议员海伦·海恩斯（Helen Haines）仍情况危急。
 
@@ -3074,9 +3616,9 @@ ABC已联系皇家马德里置评。
 
 这起袭击在全国引发广泛震惊。海恩斯在旺加拉塔的办公室外，不断有人前来献花，当地居民和外地访客都难掩悲痛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75"></div><p align="center"><em>Image 1: Flowers outside Helen Haines's electorate office</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75"></div><p align="center"><em>Flowers outside Helen Haines's electorate office</em></p>
 
-海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。(ABC News: Dallas Freedman)
+海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。 ( ABC News: Dallas Freedman )
 
 菲尔·海恩斯周三说，妻子喜欢花，但很难照顾这么多花束，他希望大家如果愿意，可以改为向救助儿童会（Save the Children）捐款，支持海恩斯。
 
@@ -3094,9 +3636,9 @@ ABC已联系皇家马德里置评。
 
 此案由维州警方牵头，联合反恐小组提供支援，成员包括维州警方、联邦警察和澳大利亚安全情报局（ASIO）。ASIO局长伯吉斯（Mike Burgess）当时说，维州警方正在查明袭击动机，包括是否出于政治动机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474&q=75"></div><p align="center"><em>Image 2: 围着警戒带的办公室</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474&q=75"></div><p align="center"><em>围着警戒带的办公室</em></p>
 
-案发地点在海伦·海恩斯议员的办公室外。(ABC News: Annie Brown)
+案发地点在海伦·海恩斯议员的办公室外。 ( ABC News: Annie Brown )
 
 纽金特曾是反伐木环保人士，参加过环保组织“拯救我们的斯特拉斯博吉森林（Save our Strathbogie Forest）”。
 
@@ -3104,9 +3646,9 @@ ABC已联系皇家马德里置评。
 
 纽金特的一名邻居对ABC说，附近居民此前多次报警，担心他的心理健康。有消息人士向ABC确认，纽金特在羁押期间已接受心理健康评估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e&q=75"></div><p align="center"><em>Image 3: 身穿跑步服的老年欧裔女性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e&q=75"></div><p align="center"><em>身穿跑步服的老年欧裔女性</em></p>
 
-65岁的海伦·海恩斯热爱跑步等健身运动。(Supplied: Jaime Chubb)
+65岁的海伦·海恩斯热爱跑步等健身运动。 ( Supplied: Jaime Chubb )
 
 海伦·海恩斯在维州西南部科拉克（Colac）附近的一个奶牛场长大，从政前做了30年的乡村医疗卫生工作，当过护士、助产士和公共健康研究员，拥有瑞典乌普萨拉大学（Uppsala University）的博士学位。
 
@@ -3118,7 +3660,9 @@ ABC已联系皇家马德里置评。
 
 她在首次国会演讲中就主张设立强有力的联邦廉政机构。她提出的模式草案，被认为是2023年成立的国家反腐败委员会（NACC）的重要基础，她后来出任监督该机构的议会联合委员会副主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547&q=75"></div><p align="center"><em>Image 4: 年轻女子在摆放鲜花</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547&q=75"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
+
+海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
 海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
@@ -3146,11 +3690,19 @@ ABC已联系皇家马德里置评。
 
 澳大利亚联邦警察局（AFP）公布的数据显示，在2025–2026年度，警方收到了1067起针对国会议员、高官以及相关办公室和设施的威胁、骚扰、骚扰性及攻击性行为的举报，较上一年增长了12%。
 
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、helen haines、海伦·海恩斯、袭击、独立议员
+
 
 ---
 ### 中国推动AI数字人登记管理 相关企业已超过130万
 
 *2026-10-13 05:02*
+
+中国为AI数字人发放身份证，旨在追究相关企业的责任，确保国家监管延伸至虚拟世界。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/71a5f1adadca16fa45d9b395a3b04282?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国给AI数字人颁发了首批官方身份证。</em></p>
+
+中国给AI数字人颁发了首批官方身份证。 ( Douyin: Yuri )
 
 尤栗（Yuri）诞生仅一年多，就吸引了数千位粉丝聚集到上海来观看她的演唱会。
 
@@ -3164,9 +3716,9 @@ ABC已联系皇家马德里置评。
 
 在北京经济技术开发区的试点项目中，她也成为全国第一个拥有“数字艺人卡”的AI偶像。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb&q=75"></div><p align="center"><em>Image 1: The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb&q=75"></div><p align="center"><em>The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
 
-Yuri是中国第一个获得“数字艺人卡”的AI偶像。(AFP: CFoto)
+Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
 根据中国传媒大学2025年的报告，中国数字人领域相关企业至少有130万家。
 
@@ -3176,9 +3728,9 @@ Yuri是中国第一个获得“数字艺人卡”的AI偶像。(AFP: CFoto)
 
 支持者认为，这项举措有助于保护知识产权、遏制网络诈骗；但批评者认为，它加强了中国对于在虚拟空间开展的活动的监管。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c&q=75"></div><p align="center"><em>Image 2: A man poses for a photo with an AI-generated woman with pink hair</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c&q=75"></div><p align="center"><em>A man poses for a photo with an AI-generated woman with pink hair</em></p>
 
-在中国，超过100万家公司和数字人紧密相关。(Supplied: Johnsmith.ai)
+在中国，超过100万家公司和数字人紧密相关。 ( Supplied: Johnsmith.ai )
 
 数字人在中国的广播电视、网络直播、微短剧、电商和政治宣传等领域已得到广泛应用。
 
@@ -3194,9 +3746,9 @@ Yuri在中国社交媒体有10万左右粉丝，她是中国目前最受欢迎�
 
 根据《中国数字人影响力指数报告》，其他数字人网红的声音或面部形象大多取材于真人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75"></div><p align="center"><em>Image 3: Screenshots of an AI digital human's social media pages</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75"></div><p align="center"><em>Screenshots of an AI digital human's social media pages</em></p>
 
-Yuri在中国社交媒体平台拥有超过10万名粉丝。(Supplied: Douyin, Bilibili)
+Yuri在中国社交媒体平台拥有超过10万名粉丝。 ( Supplied: Douyin, Bilibili )
 
 AI数字人在中国蓬勃发展的直播行业迅速走红，因为他们能够以低成本提供全天候不间断的陪伴。
 
@@ -3214,9 +3766,9 @@ AI数字人在中国蓬勃发展的直播行业迅速走红，因为他们能够
 
 此前，一位AI演员代言隐形眼镜的广告被下架，因为网友质疑她如何能在视频中声称隐形眼镜戴起来很“舒服”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4&q=75"></div><p align="center"><em>Image 4: Screenshots of advertisement featuring an AI digital human</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4&q=75"></div><p align="center"><em>Screenshots of advertisement featuring an AI digital human</em></p>
 
-AI演员方桃子推广隐形眼镜的广告在中国引发争议。(Weibo: Lan Jing Xin Wen)
+AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: Lan Jing Xin Wen )
 
 中国名人明星的脸和声音也有很多被未经授权AI使用，用于深度伪造色情内容以及在线广告。
 
@@ -3236,8 +3788,8 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。(Weibo: Lan 
 
 他补充说，这意味着企业会面临更大的自我审查压力，进一步限制已经高度受控的网络环境中的言论自由。
 
-“这肯定会带来寒蝉效应，”他说。
-
 “即使私密空间里，人们也无法谈论那些敏感问题。”
 
 “在国家安全相关法律框架下，政府几乎可以为所欲为。”
+
+標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、人工智能、数字人、AI、AI电商
