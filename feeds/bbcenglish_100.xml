@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T15:59:49+00:00</updated>
+  <updated>2026-12-20T16:23:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,24 +21,24 @@
     <published>2026-12-20T15:59:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
+    <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
+    <updated>2026-12-20T16:23:27+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"/>
+    <summary>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</summary>
+    <published>2026-12-20T16:23:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
     <title>Briefings against King over Lords plan must stop, says No 10</title>
-    <updated>2026-12-20T11:56:22+00:00</updated>
+    <updated>2026-12-20T16:20:24+00:00</updated>
     <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
     <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
-    <published>2026-12-20T11:56:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
-    <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
-    <updated>2026-12-20T15:29:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
-    <summary>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.</summary>
-    <published>2026-12-20T15:29:13+00:00</published>
+    <published>2026-12-20T16:20:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
@@ -61,24 +61,14 @@
     <published>2026-12-20T15:50:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
-    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
-    <updated>2026-12-20T13:11:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
+    <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
+    <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
+    <updated>2026-12-20T15:29:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
-    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
-    <published>2026-12-20T13:11:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
-    <title>Root leads England to statement win in South Africa</title>
-    <updated>2026-12-20T14:42:37+00:00</updated>
-    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
-    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
-    <published>2026-12-20T14:42:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
+    <summary>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.</summary>
+    <published>2026-12-20T15:29:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
@@ -131,6 +121,16 @@
     <published>2026-12-20T00:51:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
+    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
+    <updated>2026-12-20T13:11:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
+    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
+    <published>2026-12-20T13:11:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lym3mzexzgo</id>
     <title>Doctors could have saved my husband's life - but they let him die</title>
     <updated>2026-12-20T07:27:37+00:00</updated>
@@ -139,26 +139,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6lym3mzexzgo"/>
     <summary>Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.</summary>
     <published>2026-12-20T07:27:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c60rrwgerpzno</id>
-    <title>Snow is on the way - but will it last until Christmas?</title>
-    <updated>2026-12-20T13:34:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c60rrwgerpzno"/>
-    <summary>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself</summary>
-    <published>2026-12-20T13:34:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo</id>
-    <title>Two men held after British man's death in Pakistan</title>
-    <updated>2026-12-20T12:48:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say any formal charges against the two men will depend on the outcome of their investigation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo"/>
-    <summary>Police say any formal charges against the two men will depend on the outcome of their investigation.</summary>
-    <published>2026-12-20T12:48:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyylvj20ldo</id>
@@ -171,6 +151,26 @@
     <published>2026-12-20T12:31:31+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/c60rrwgerpzno</id>
+    <title>Snow is on the way - but will it last until Christmas?</title>
+    <updated>2026-12-20T13:34:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/c60rrwgerpzno"/>
+    <summary>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself</summary>
+    <published>2026-12-20T13:34:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
+    <title>Root leads England to statement win in South Africa</title>
+    <updated>2026-12-20T14:42:37+00:00</updated>
+    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
+    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
+    <published>2026-12-20T14:42:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
     <title>Israeli PM Eisenkot says government 'will not surrender' as protests turn violent</title>
     <updated>2026-12-20T11:14:22+00:00</updated>
@@ -179,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
     <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
     <published>2026-12-20T11:14:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
-    <title>Jordan executes three men over deadly church shooting</title>
-    <updated>2026-12-20T11:32:25+00:00</updated>
-    <content type="html"><![CDATA[<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw144zz42exeo"/>
-    <summary>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</summary>
-    <published>2026-12-20T11:32:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckddd77d0769o</id>

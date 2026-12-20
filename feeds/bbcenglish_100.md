@@ -6,19 +6,19 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 
 
 ---
-### Briefings against King over Lords plan must stop, says No 10
+### Watch: BBC reports from Hezbollah protest in Beirut
 
-*2026-12-20 11:56*
+*2026-12-20 16:23*
 
-The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
 
 
 ---
-### 'Get yourself up here!': Vance calls out heckler after being booed during speech
+### Briefings against King over Lords plan must stop, says No 10
 
-*2026-12-20 15:29*
+*2026-12-20 16:20*
 
-The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
 
 ---
@@ -38,19 +38,11 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
-### Maldives says it has documents showing historic claim to Chagos Islands
+### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
-*2026-12-20 13:11*
+*2026-12-20 15:29*
 
-Its government releases documents dating back to the 16th Century it says support the historic claim.
-
-
----
-### Root leads England to statement win in South Africa
-
-*2026-12-20 14:42*
-
-England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 
 
 ---
@@ -94,27 +86,19 @@ The Australian star on recording with a children's choir and her plans to celebr
 
 
 ---
+### Maldives says it has documents showing historic claim to Chagos Islands
+
+*2026-12-20 13:11*
+
+Its government releases documents dating back to the 16th Century it says support the historic claim.
+
+
+---
 ### Doctors could have saved my husband's life - but they let him die
 
 *2026-12-20 07:27*
 
 Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
-
-
----
-### Snow is on the way - but will it last until Christmas?
-
-*2026-12-20 13:34*
-
-Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself
-
-
----
-### Two men held after British man's death in Pakistan
-
-*2026-12-20 12:48*
-
-Police say any formal charges against the two men will depend on the outcome of their investigation.
 
 
 ---
@@ -126,19 +110,27 @@ Kent Police appeals for witnesses and asks those who saw anything suspicious to 
 
 
 ---
+### Snow is on the way - but will it last until Christmas?
+
+*2026-12-20 13:34*
+
+Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself
+
+
+---
+### Root leads England to statement win in South Africa
+
+*2026-12-20 14:42*
+
+England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+
+
+---
 ### Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
 
 *2026-12-20 11:14*
 
 Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-
-
----
-### Jordan executes three men over deadly church shooting
-
-*2026-12-20 11:32*
-
-They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
 
 
 ---

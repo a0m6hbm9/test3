@@ -2032,11 +2032,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月19日星期六 09:47
-
-越南全国已搜寻并归集烈士遗骸 5100 多具【图表新闻】
-
-截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
+越共中央总书记、国家主席苏林出席国家主席办公厅2027年核心任务部署会议【组图】
 
 標籤：越南证券市场、'越南证券市场'
 

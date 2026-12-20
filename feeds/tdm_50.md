@@ -136,6 +136,18 @@
 
 
 ---
+### 澳門回歸紀念日逾68.3萬人次出入境
+
+*2026-12-21 00:20｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a0d85268c39885176c0f2cb27f1c228.jpg&q=75"></div>
+
+(澳門電台消息) 治安警公布，澳門回歸紀念日 (20日) 全日，本澳各口岸共錄得逾 68.3萬人次出入境，當中 32.1萬人次入境，36.1萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
+
+期內入境旅客 12.7萬人次，出境旅客 14.1萬人次。 (梁婉琦 黃彩嬋)
+
+
+---
 ### 王毅會見中亞3國外長 推動加強合作
 
 *2026-12-20 23:55｜澳廣視 TDM（澳門廣播電視）*
@@ -765,27 +777,3 @@
 氣象局預料受冬季季風影響，本澳未來兩天天氣持續寒冷，風勢頗大，天色良好及較為乾燥，展望本週中期氣溫略為回升，雲量增多，本週後期將受另一股冬季季風影響，氣溫將再度下降。(陳彩新 李芬艷)
 
 音頻：氣象局氣象技術員孫德浩講述天氣。
-
-
----
-### 西甲巴塞3球淨勝皇蘇穩居榜首
-
-*2026-12-20 13:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a76c6463db22a06edbfc905fe0f24ed.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F87bd9657d343fb2dacdc25b45b162a8f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcce7e18bfc195062b028cae900e5be46.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77177f5431329002ad3286159ff3ddf3.jpg&q=75"></div>
-
-(澳門電台消息) 西甲，巴塞隆拿憑拉菲拿梅開二度，主場 3:0擊敗皇家蘇斯達，賽後 18戰積 51分穩居榜首，領先次席踢少一場的皇家馬德里 11分。西維爾主場 4球淨勝桑坦德。
-
-德甲，利華古遜主場 4:1擊敗法蘭克福，取得六連勝，14戰有 31分，超越多蒙特升上榜首；9人應戰的多蒙特作客 0:2不敵 RB萊比錫，以 1分之差暫居次席。
-
-英超，曼城與利物浦雙雙主場取勝。其中曼城靠夏蘭特兩度建功，2:1擊敗侯城；加普亦攻入 2球，助利物浦 2:1戰勝熱刺。
-
-意甲，AC米蘭主場被科木逼和 1:1；羅馬主場 0:3不敵祖雲達斯，遭遇三連敗。
-
-蘇格蘭桌球公開賽，中國球手吳宜澤以局數 6:5險勝蘇格蘭名將希堅斯，晉級決賽，將與中國的周躍龍爭冠。 (何嘉敏 鄭婉英)

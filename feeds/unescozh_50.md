@@ -1604,8 +1604,6 @@ Last update:10 July 2026
 
 “联合国教科文组织—俄罗斯门捷列夫国际基础科学奖”于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续“化学元素周期表国际年”的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念“元素周期表之父”德米特里·伊万诺维奇·门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
@@ -1786,7 +1784,7 @@ Seoguipo Community Music Festival © UNESCO
 
 6 月 25 日，联合国教科文组织东亚地区办事处（教科文组织北京办）参与了一场由亚太地区非物质文化遗产国际信息与网络中心（ICHCAP）主办的平行论坛，主题为“活态遗产，可持续未来：基于非遗的教育与全球合作”。教科文组织北京办文化主管杨碧幸就“通过活态遗产开展学习”作了专题发言。她强调，将非遗融入教育有助于培育全球公民意识与文化理解，从而帮助青年人群掌握应对快速变化的环境所需的技能和价值观。嘉宾们分享了将非遗融入教学实践中的案例与经验，认为遗产教育对推动优质教育目标实现以及促进跨文化交流与理解具有重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FEast%2520Asia%2520ICH-Education%2520initiative%2520featured%2520as%2520the%2520focus%2520during%2520the%2520session.jpg.webp%3Fitok%3DRQ39Rc5y&q=1"></div><p align="center"><em>Image 23: East Asia ICH-Education initiative featured as the focus during the session © Jeju Forum</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FEast%2520Asia%2520ICH-Education%2520initiative%2520featured%2520as%2520the%2520focus%2520during%2520the%2520session.jpg.webp%3Fitok%3DRQ39Rc5y&q=75"></div><p align="center"><em>Image 23: East Asia ICH-Education initiative featured as the focus during the session © Jeju Forum</em></p>
 
 East Asia ICH-Education initiative featured as the focus during the session © Jeju Forum
 
@@ -1916,7 +1914,7 @@ Visitors viewing artworks at “The Brushstrokes of Time: Beautiful China throug
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E4%25B8%25AD%25E5%259B%25BD%25E7%25BB%25BF%25E8%2589%25B2%25E7%25A2%25B3%25E6%25B1%2587%25E5%259F%25BA%25E9%2587%2591%25E4%25BC%259A%25E5%2589%25AF%25E7%2590%2586%25E4%25BA%258B%25E9%2595%25BF%25E5%2585%25BC%25E7%25A7%2598%25E4%25B9%25A6%25E9%2595%25BF%25E5%2588%2598%25E5%25AE%25B6%25E9%25A1%25BA%25E8%2587%25B4%25E8%25BE%259E.jpg.webp%3Fitok%3D-0hvbDt9&q=75"></div><p align="center"><em>Image 3: Liu Jiashun, Vice Chairman and Secretary-General of China Green Carbon Foundation, delivering remarks. © UNESCO</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E4%25B8%25AD%25E9%2587%2591%25E5%2585%25AC%25E7%259B%258A%25E5%259F%25BA%25E9%2587%2591%25E4%25BC%259A%25E5%2589%25AF%25E7%2590%2586%25E4%25BA%258B%25E9%2595%25BF%25E9%259F%25A9%25E5%25B7%258D%25E5%25BC%25BA%25E8%2587%25B4%25E8%25BE%259E.JPG%3Fitok%3D8zQBYM3I&q=1"></div><p align="center"><em>Image 4: Han Weiqiang, Vice Chairman of CICC Charity Foundation, delivering remarks. © UNESCO</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E4%25B8%25AD%25E9%2587%2591%25E5%2585%25AC%25E7%259B%258A%25E5%259F%25BA%25E9%2587%2591%25E4%25BC%259A%25E5%2589%25AF%25E7%2590%2586%25E4%25BA%258B%25E9%2595%25BF%25E9%259F%25A9%25E5%25B7%258D%25E5%25BC%25BA%25E8%2587%25B4%25E8%25BE%259E.JPG%3Fitok%3D8zQBYM3I&q=75"></div><p align="center"><em>Image 4: Han Weiqiang, Vice Chairman of CICC Charity Foundation, delivering remarks. © UNESCO</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E5%258C%2597%25E4%25BA%25AC%25E4%25B8%2583%25E4%25B9%259D%25E5%2585%25AB%25E6%2596%2587%25E5%258C%2596%25E7%25A7%2591%25E6%258A%2580%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%2580%25BB%25E7%25BB%258F%25E7%2590%2586%25E4%25B8%25A5%25E6%2598%258E%25E4%25B8%25B9%25E8%2587%25B4%25E8%25BE%259E.jpg.webp%3Fitok%3D6atR9d5Y&q=75"></div><p align="center"><em>Image 5: Yan Mingdan, General Manager of Beijing 798 Culture & Technology Co., Ltd., delivering remarks. © UNESCO</em></p>
 

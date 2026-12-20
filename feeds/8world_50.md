@@ -22,10 +22,6 @@
 
 伊朗则计划增加国内炼油及开辟替代出口路线，以应对无法通过海运出口石油的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F5500mixueshandapikeqiu_with_title.jpg%3Fitok%3D7FKYWNJh&q=40"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
-
 標籤：伊朗遇袭、Attack on Iran、霍尔木兹海峡、Strait of Hormuz、美国、United States、卢比奥、marco rubio
 
 
@@ -127,10 +123,6 @@ OurCoop发言人受询时表示，超市此举是为了防止有人偷走价格�
 尽管零售商已加强闭路电视监控及增派保安人员，商店盗窃问题仍持续困扰英国零售业。
 
 根据英国零售商协会的数据，2024年至2025年期间，英国发生约550万起商店盗窃事件，给零售商造成近4亿英镑（约6亿9000万新元）的损失。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F5500mixueshandapikeqiu_with_title.jpg%3Fitok%3D7FKYWNJh&q=40"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
 
 標籤：英国、United Kingdom、超市、supermarket、牛肉、steak、盗窃、shop theft
 
@@ -1288,36 +1280,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 
 ---
-### 胡塞武装无人机袭击沙特液化石油气公司 联军誓言强硬回应
-
-*2026-12-20 15:55｜8world*
-
-摘要：沙特领导的联军称，也门胡塞武装以无人机袭击吉达一家液化石油气公司。
-
-联军表示已立即应对，并誓言强硬回应针对平民和民用基础设施的袭击。
-
-联军未公布伤亡或损毁；胡塞武装此前警告将袭击沙特红海港口，以报复拉斯伊萨港遇袭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_155516.png%3Fitok%3Dki84yNQY&q=75"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
-
-沙特阿拉伯领导的联军表示，也门胡塞武装发动无人机袭击，攻击沙特西部城市吉达（Jeddah）的一家液化石油气公司。联军誓言作出强硬回应。
-
-《法新社》报道，沙特领导的联军发言人表示，有关部门已立即展开应对工作。
-
-发言人也说，胡塞武装针对平民和民用基础设施的袭击，将遭到强硬回应。
-
-不过，联军尚未公布这次袭击造成的人员伤亡或设施损毁情况。
-
-胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
-
-標籤：阿拉伯联军、无人机袭击、袭击、Houthis
-
-
----
 ### 澳门庆祝回归27周年 特区政府金莲花广场举行升旗仪式
 
 *2026-12-20 18:19｜8world*
@@ -1783,3 +1745,47 @@ artificial intelligence
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
 
 標籤：华尔街股市
+
+
+---
+### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
+
+*2026-12-18 23:18｜8world*
+
+摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
+
+银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
+
+不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75"></div>
+
+本地三大银行 。（图：CNA/Jeremy Long）
+
+美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
+
+自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
+
+三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
+
+今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
+
+根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
+
+花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
+
+分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
+
+不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
+
+数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
+
+华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
+
+不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-20T23:55:00+00:00</updated>
+  <updated>2026-12-21T00:20:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -193,6 +193,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274904"/>
     <published>2026-12-20T12:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275183</id>
+    <title>澳門回歸紀念日逾68.3萬人次出入境</title>
+    <updated>2026-12-21T00:20:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a0d85268c39885176c0f2cb27f1c228.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 治安警公布，澳門回歸紀念日 (20日) 全日，本澳各口岸共錄得逾 68.3萬人次出入境，當中 32.1萬人次入境，36.1萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
+</p>
+<p>期內入境旅客 12.7萬人次，出境旅客 14.1萬人次。 (梁婉琦  黃彩嬋)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275183"/>
+    <published>2026-12-21T00:20:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275180</id>
@@ -1986,23 +2002,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274766"/>
     <published>2026-12-19T19:50:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274715</id>
-    <title>內地多省雨雪冰凍天氣持續</title>
-    <updated>2026-12-19T19:43:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>內地廣泛地區持續受雨雪冰凍天氣影響，中央氣象台同時發布暴雪、冰凍和低溫黃色預警。
-  </p>
-  <p>湖南、湖北、貴州和陜西等地，周五起出現大雪至暴雪，預料今日降雪範圍略有東移，安徽、湖北東部、湖南中部和東部、江西和浙江等地有大雪到暴雪，部分地區降雪量將高達25毫米，新增積雪深度5至12厘米，局部地區可達到20厘米以上。另外，貴州、湖南、江西、浙江和福建部分地區有凍雨或冰粒。
-  </p>
-  <p>中央氣象台預料，受連續冷空氣和雨雪天氣共同影響，今日起至下周二，新疆、西北、東北和華南等地最低氣溫，將較歷史同期偏低5度以上。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274715"/>
-    <published>2026-12-19T19:43:00+00:00</published>
   </entry>
 </feed>
