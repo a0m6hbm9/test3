@@ -1054,7 +1054,7 @@ AI仍然是重要的增长动力。尽管AI供应链有不少不确定性，不�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe443743c6796f88d9f9d70afccd3387f960e8f8a2c986c7d4db324abefe4df7c&q=75"></div><p align="center"><em>美元走强及晶片出口限制夹击 亚细安股市濒临熊市水平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1&q=75"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/zaobao/c2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
 
 虽然科技股带动大部分盈利增长，但新兴市场的投资机遇远不止于此。中东地缘政治局势紧张推高能源价格，而发达市场持续面对财政赤字，加上须要以较高利率为债务再融资，可能令债券孳息率维持高企。
 
@@ -1750,7 +1750,7 @@ NBA历史上，青少年球员仅有过五次单场至少攻下45分的表现，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56c602a0367db5816dec76d41ad8bebec78bc009431ba9f3027d4af101747ab9&q=75"></div><p align="center"><em>昔日英超双雄今朝排名首尾 曼联赴酋长球场面临严峻保级考验</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F948038064feb85d73616f78257f19c07e98e2f79f1e04ebcff6e15c98b8c7dc5&q=75"></div><p align="center"><em>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/zaobao/948038064feb85d73616f78257f19c07e98e2f79f1e04ebcff6e15c98b8c7dc5"></div><p align="center"><em>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</em></p>
 
 哈兰德本赛季出战16场英超比赛，打进15球，接近曼市全队32个联赛进球的一半，在争夺个人第四座英超金靴奖的竞争中稳居领先位置。
 
@@ -1900,7 +1900,7 @@ NBA历史上，青少年球员仅有过五次单场至少攻下45分的表现，
 
 圣安东尼奥马刺（San Antonio Spurs）则以107比111不敌芝加哥公牛（Chicago Bulls），六连胜告终。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11f839ca58d4d0c1d031136727734142de0cb4a50bd3587bdfa8b988053b5c3d&q=75"></div><p align="center"><em>马克西超远三分建功 76人险胜小牛终结NBA四连败</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/zaobao/11f839ca58d4d0c1d031136727734142de0cb4a50bd3587bdfa8b988053b5c3d"></div><p align="center"><em>马克西超远三分建功 76人险胜小牛终结NBA四连败</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4a3c074fcca56df8a69a51c656e6fe9442779528a04ffe0b2f6b1a1b752ee4b&q=75"></div><p align="center"><em>东契奇单节31分超科比 湖人NBA险胜残阵灰狼</em></p>
 
@@ -1944,7 +1944,7 @@ NBA历史上，青少年球员仅有过五次单场至少攻下45分的表现，
 
 “我对那次谈话感到满意，仅此而已。我认为分享你脑海中的所有想法很重要，外界的人可能会制造出一个问题来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F803fca1b9e1b829828892e95018217f2250db54a08caff47aa8133f7f534e5b0&q=75"></div><p align="center"><em>炮轰曼联球员像巨婴 鲁尼点名四球星该离队</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/zaobao/803fca1b9e1b829828892e95018217f2250db54a08caff47aa8133f7f534e5b0"></div><p align="center"><em>炮轰曼联球员像巨婴 鲁尼点名四球星该离队</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F202725d3c6d7801d900c5fd005025a2ddab956136083a383a88bc59c13fe47a4&q=75"></div><p align="center"><em>曼联与球迷信任“彻底破裂” 新球场计划支持率下滑</em></p>
 

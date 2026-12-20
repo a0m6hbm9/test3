@@ -212,7 +212,7 @@
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
@@ -330,7 +330,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -562,7 +562,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -712,7 +712,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -926,7 +926,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 在採用這些商業收入模式的國家，相關收入通常只是公共資金主要來源的補充，而非取而代之。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f02%2Flive%2Fb15d2b70-f927-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>BBC iplayer 功能表</em></p>
 

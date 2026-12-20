@@ -1,16 +1,72 @@
-### 入冬首波大陸冷氣團報到 今晚至明晨中部以北跌破14℃
+### 一週大事／通過普發1萬先動支 央行升息半碼（2026.12.14-12.20）
 
-*2026-12-20 12:38｜更新：2026-12-20 13:06｜林志堅*
+*2026-12-20 16:28｜更新：2026-12-20 16:29｜洪詩宸*
 
-鋒面已經通過台灣，今（20）日白天起雨勢趨緩，但大陸冷氣團影響下，氣溫將一路溜滑梯，今日晚上到明日清晨，中部以北及東北部低溫下探12至14℃，沿海空曠及近山地區甚至不排除出現8℃以下低溫。若水氣和溫度配合得當，3500公尺以上高山也會有降雪的機會。
+《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發1萬先行動支案通過、央行升息半碼、緊急事後避孕藥擬採雙軌制、中信金併安泰銀、川習四會、美商務部長出席聽證會
 
-保暖衣物上身，鋒面通過及大陸冷氣團南下，全台氣溫溜滑梯；新北市富貴角清晨僅有11.1℃是本島溫度最低。
+<div align="center"><img src="https://news-data.pts.org.tw/media/305457/conversions/nPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp"></div>
 
-前氣象局長鄭明典指出，週六深夜到週日清晨降溫相當快速，以台北站為例從19℃多直接跌破14℃，是入冬首次大陸冷氣團達標，印象中沒見過這麼快速降溫。
+<div align="center"><img src="https://news-data.pts.org.tw/media/305451/conversions/01MA992JGJEFEG5E0PR6Q67BSS-webp.webp"></div><p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em></p>
+
+明（2027）年度中央政府總預算案中，編列普發現金1萬元經費。國民黨團18日提案，將相關經費先行動支，最終在民眾黨團反對、民進黨立委不投票下，以45票贊成、8票反對、40票棄權的票數通過。
+
+總統賴清德表示，會請行政團隊做好各項準備，確保後續發放作業順利進行；行政院長卓榮泰則再度喊話立法院，應該也要讓總預算案如期通過。
+
+<div align="center"><img src="https://news-data.pts.org.tw/media/305452/conversions/01MA992JMNABPF7ZB0M4Z9NDDR-webp.webp"></div><p align="center"><em>央行宣布升息半碼。（圖／資料照）</em></p>
+
+為因應國內通膨壓力上升，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，中央銀行17日宣布升息半碼，終結2024年3月迄今的連10季利率凍漲紀錄。
+
+央行強調，這次升息 不代表台灣邁入升息循環 ，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。
+
+<div align="center"><img src="https://news-data.pts.org.tw/media/305453/conversions/01MA992JRNYWYTAKBXGK6GHKE1-webp.webp"></div><p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em></p>
+
+衛福部食藥署18日晚間公布緊急事後避孕藥試辦計畫，將採「處方藥許可證」、「附帶條件的指示藥許可證」，雙軌制並行。
+
+衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦。
+
+<div align="center"><img src="https://news-data.pts.org.tw/media/305454/conversions/01MA992JX32M6V4SKDH3W3BY7J-webp.webp"></div><p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em></p>
+
+中信金16日召開臨時董事會，宣布將以310億元收購安泰銀行所有股權。
+
+若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也將達到210家，全台第2多，總資產規模也將達8.1兆元，成為本國銀行第一。
+
+<div align="center"><img src="https://news-data.pts.org.tw/media/305455/conversions/01MA992K12G2ZKMFTKZZ01VEH0-webp.webp"></div><p align="center"><em>川普與習近平會晤。（圖／美聯社）</em></p>
+
+美國總統川普（Donald Trump）與中國國家主席習近平，在G20峰會期間舉行今年第4度會晤。
+
+川普在美東時間15日晚間，親自在川普國家多羅高爾夫俱樂部迎接習近平，並以私人晚宴形式進行約2個半小時的會談。
+
+中國官媒《新華社》在會後聲稱，川普表示美方不支持台灣地區領導人的想法和舉動；川普本人澄清「幾乎沒有討論到台灣問題」，美國國務院也表示中國外交部的引述不準確，並重申美國對台政策沒有改變。
+
+<div align="center"><img src="https://news-data.pts.org.tw/media/305456/conversions/01MA992K58JPPF220W7NFV1D33-webp.webp"></div><p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em></p>
+
+美國調查晶片出口措施以及是否流入中國，國會舉行「美國出口管制監督」聽證會，邀請美國商務部長盧特尼克（Howard Lutnick）出席。
+
+泰特先前曾於12月初赴眾議院接受閉門訪談，根據眾院後續公布的逐字稿顯示，泰特證詞中有多項細節與黃仁勳說法矛盾。
+
+
+---
+### 入冬首波大陸冷氣團報到 合歡山松雪樓降雪
+
+*2026-12-20 12:38｜更新：2026-12-20 17:36｜林志堅*
+
+鋒面已經通過台灣，但大陸冷氣團影響下，氣溫將一路探底，今（20）日晚上到明日清晨，中部以北及東北部低溫下探12至14℃，沿海空曠及近山地區甚至不排除出現8℃以下低溫。就在下午，合歡山松雪樓也降雪了，轄區警方呼籲上山追雪民眾務必注意安全，也不要違規停車。
+
+細雪紛飛，停車場地面已是一片雪白，合歡山松雪樓午後先是細雨夾雜冰霰，之後就開始飄雪。
+
+旅客開心撐傘走出戶外查看，車輛的擋風玻璃上也被點綴上銀白，旅客經過之處，也留下了明顯足跡。直到傍晚積雪已達3公分，而其實一大早，就已經有人專程上山來等雪。
+
+遊客說道，「從彰化來啊，臨時起意，樓下的賣香腸的說今天晚上有機會。」
+
+南投縣警局仁愛分局翠峰派出所副所長張丞軒呼籲，「請民眾確實配合員警指揮，切勿任意違停或占用道路。」
+
+鋒面通過及大陸冷氣團南下，全台氣溫溜滑梯；新北市富貴角清晨僅有11.1℃是本島溫度最低。
+
+前氣象局長鄭明典指出，週六深夜到週日清晨降溫相當快速，以台北站為例從19℃多直接跌破14℃，是入冬首次大陸冷氣團達標。
 
 中央氣象署預報員王品翔表示，「在今天清晨到今天晚間、到明天清晨，低溫都有機會來到大概是14度甚至是13度。」
 
-週日白天起是降溫過程，一直到週一北部、東北部及東部天氣還是偏冷，雖然各地水氣逐漸收乾，但迎風面大台北及東北部地區有局部短暫雨。
+一直到週一北部、東北部及東部天氣還是偏冷，雖然各地水氣逐漸收乾，但迎風面大台北及東北部地區有局部短暫雨。
 
 氣象署表示若水氣和溫度條件配合，3500公尺以上高山仍有降雪機率；氣象專家提醒，週日到週一是從濕冷轉變為乾冷的過程，空曠地須可能出現8℃左右低溫，平地的體感溫度也偏低。
 
@@ -26,7 +82,7 @@
 
 天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305432%2Fconversions%2FldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp"></div>
 
 鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
 
@@ -68,25 +124,23 @@
 ---
 ### 移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案
 
-*2026-12-20 12:42｜更新：2026-12-20 13:05｜陳柏諭*
+*2026-12-20 12:42｜更新：2026-12-20 17:41｜陳柏諭*
 
-家庭看護工薪資4年沒有調漲，移工團體也表示休假權益缺乏保障。台灣照顧勞動產業工會今（20）日和40多個移工組織、工會上街，要求建立定期調薪機制，並修法保障每月固定休假及連續24小時休息。雇主團體則擔憂人力不足、增加家庭負擔，呼籲中央建立輪替人力，減少照顧空窗期為雇主家庭帶來的衝擊。
+看護工雇主團體與移工團體，今（20）日分別到了台北車站的東西側門舉行集會，表達訴求。勞團喊話中央建立定期調薪機制，未來也希望將移工納入勞基法以及基本薪資的標準中。雇主團體則強調，不希望移工加薪的成本轉嫁到需要照顧的家庭，也要求政府先補足輪替人力。勞動部則回應，預計1月中提出政策修正案。
 
-「保障看護薪資、捍衛休假權利。」移工一早聚集在台北車站外高呼口號，要求調漲薪資，並依法保障休假權。
+「保障看護合理薪資、捍衛休假權利。」移工一早聚集在台北車站外高呼口號，要求調漲薪資，並依法保障休假權。
 
-桃園市家庭看護工職業工會區域負責人Jocelyn提及，「我們很多移工，每晚都要起來好幾次，去幫被照顧者換尿布、清理排泄物，照顧他們的需求，甚至還要幫雇主照顧他們家的新生兒和小孩。」
-
-台灣照顧勞動產業工會20日號召勞團與勞工上街遊行，也公布1200多份看護工的聯署。內容提及家庭看護工的月薪從2022年調整至2萬元，就一直沒再動過；台灣最低工資則是逐年調升，讓兩者的差異越來越大。因此呼籲能建立薪資調整機制，依據生活成本和經濟發展，定期調薪。
+台灣照顧勞動產業工會20日號召勞團與勞工上街遊行，指出家庭看護工的月薪從2022年調整至2萬元，就一直沒再動過，與台灣逐年調升的最低工資則差異越來越大。因此呼籲政府至少先建立薪資調整商議平台，讓看護工與勞動部及資方協商，依據生活成本和經濟發展定期調薪；後續朝適用台灣基本薪資標準的目標推進。
 
 台灣照顧勞動產業工會秘書Kevin說明，「第一，將家事勞工、家庭看護工納入《勞動基準法》。第二，工時必須明確，要有上限、要有休息時間。第三，休假必須確保，禁止勞工休假的雇主必須得到懲罰。」
 
 勞團也訴求，修法保障看護工每月固定且足夠的休假天數，每日休假也必須是完整、連續的24小時，並且不能以加班費取代法定休假。
 
-同樣在北車，雇主也出面訴說心聲，主張要先有足夠的輪替人力，避免照顧空窗期。另外針對調薪，雇主團體也喊話，不希望成本會轉嫁到需要照顧的家庭身上。
+同樣在台北車站，雇主也出面訴說心聲，主張要先有足夠的輪替人力，避免照顧空窗期。另外針對調薪，雇主團體也喊話，不希望成本會轉嫁到需要照顧的家庭身上。
 
 失能者家庭暨看護雇主協會理事長張姮燕認為，「我們只是按照政府給的基本薪資，能加薪水的，很多有錢的雇主也已經加了。所以我們覺得應該面對現實，今天並不是雇主不加，而是真的有人沒有辦法加，所以這樣子的薪資差距應該由政府來補，如果可能的話，但是也不能全部一視同仁的亂加，而是比如移工今天願意照顧重症、罕見疾病、三管的，我們用專業技能來判斷。」
 
-雇主團體指出，部分家庭經濟條件有限，無力負擔移工要求的加薪，因此認為中央應盡速建立的移工遞補人力，促成移工與雇主間的對話，面對雙方各有立場，勞動部則表示，會檢討移工政策，預計2027年1月中提出相關修正案。
+雇主團體認為中央應盡速建立的移工遞補人力，促成移工與雇主間的對話，也到行政院遞交陳情書。面對雙方各有立場，勞動部則表示，會檢討移工政策，預計2027年1月中提出相關修正案，包含免除家庭雇主30日法定空窗期，也強調會與衛福部跨部會精進公共照顧資源與人力銜接機制，緩解家庭雇主的照顧空窗壓力。
 
 
 ---
@@ -334,7 +388,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -356,7 +410,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -406,7 +460,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -660,7 +714,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 *2026-12-19 11:06｜更新：2026-12-19 11:06｜蘇聖文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp"></div>
 
 日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 
@@ -714,7 +768,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 日新版「安保三文件」修訂通過 暫不修無核三原則
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305394%2Fconversions%2FGxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305394/conversions/GxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp"></div>
 
 日本高市早苗內閣今（18）日正式通過修改後的新版「安保三文件」，其中，最受矚目的無核三原則，決定暫時不修改。但是將在2027財政年度內，評估是否引進核動力潛艦。
 
@@ -778,7 +832,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 蘇澳軍港「宜陽號」火警 1士官送醫搶救不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305357%2Fconversions%2FYuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305357/conversions/YuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp"></div>
 
 宜蘭蘇澳軍港，一艘正在維修的宜陽號巡防艦今（18）日下午傳出火警事故，軍艦先是冒出大量白煙，隨後疑似起火燃燒，警消獲報到場搶救。目前已知2人輕傷、1名官兵被救出時已無生命跡象。
 
@@ -1098,7 +1152,7 @@ Từ năm 2022, Đài Loan đã bãi bỏ quy định lao động nước ngoài
 
 Ngân hàng Trung ương Đài Loan chấm dứt chuỗi 10 lần liên tiếp giữ nguyên lãi suất, lần đầu tiên tăng thêm 0,125 điểm% sau 2 năm rưỡi, đưa lãi suất tái chiết khấu lên 2,125%/năm. Nguyên nhân chủ yếu là do áp lực lạm phát trong nước gia tăng. Đồng thời, nâng dự báo CPI cả năm nay lên 2,07% và tăng trưởng GDP lên 13,5%.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305350%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305350/conversions/cover-cover_lg.webp"></div>
 
 Tại cuộc họp quý IV, Ngân hàng Trung ương Đài Loan quyết định tăng lãi suất thêm 0,125 điểm phần trăm, đưa lãi suất tái chiết khấu lên 2,125% /năm. Đây là biện pháp phòng ngừa nguy cơ lạm phát tăng trở lại. Đồng thời, ngân hàng nâng dự báo tăng trưởng kinh tế năm nay lên 13,5% và CPI lên 2,07%. Tuy nhiên, ngân hàng nhấn mạnh đây không phải là dấu hiệu bắt đầu chu kỳ tăng lãi suất và sẽ tiếp tục theo dõi diễn biến lạm phát theo từng quý. Về việc đồng Đài tệ gần đây mất giá, Ngân hàng cho biết nguyên nhân chủ yếu là các nhà đầu tư nước ngoài chốt lời, không liên quan đến chênh lệch lãi suất. Nếu tỷ giá biến động bất thường, ngân hàng sẽ kịp thời can thiệp để ổn định thị trường.
 
@@ -1110,7 +1164,7 @@ Tại cuộc họp quý IV, Ngân hàng Trung ương Đài Loan quyết định 
 
 Sau cuộc gặp thượng đỉnh lần thứ tư giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình, Trung Quốc tuyên bố "ông Trump không ủng hộ quan điểm và hành động của nhà lãnh đạo Đài Loan". Tuy nhiên, Bộ Ngoại giao Mỹ khẳng định Trung Quốc dẫn lời không chính xác, đồng thời nhấn mạnh chính sách của Mỹ đối với Đài Loan không thay đổi. Ủy ban các vấn đề Trung Quốc của Đài Loan cũng chỉ trích chính quyền Trung Quốc thường xuyên diễn giải sai lệch, đồng thời khẳng định Đài Loan và Mỹ vẫn duy trì liên lạc chặt chẽ.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305349%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305349/conversions/cover-cover_lg.webp"></div>
 
 Ngay sau thượng đỉnh Mỹ - Trung lần thứ tư, phía Trung Quốc tuyên bố Tổng thống Donald Trump "không ủng hộ quan điểm và hành vi của nhà lãnh đạo Đài Loan". Tuy nhiên, trả lời phỏng vấn, ông Trump đính chính rằng hai bên "hầu như không đề cập đến vấn đề Đài Loan". Bộ Ngoại giao Mỹ cũng nhận định cách dẫn chiếu của Bắc Kinh là không chính xác, đồng thời tái khẳng định chính sách của Washington đối với Đài Loan không đổi.
 
@@ -1130,7 +1184,7 @@ Lo ngại an toàn hàng không bùng lên khi Sân bay Tường An tại Hạ M
 
 Liên minh châu Âu (EU) vừa phạt TikTok gần 68 tỷ Đài tệ, mức phạt cao nhất kể từ khi Đạo luật Dịch vụ Kỹ thuật số có hiệu lực. EU cho rằng các tính năng như "cuộn video vô hạn" và "tự động phát", dễ gây nghiện cho người dùng. Vì vậy, EU yêu cầu TikTok hạn chế các tính năng gây nghiện và cấm trẻ vị thành niên sử dụng nền tảng vào ban đêm. TikTok không đồng tình với quyết định này và tuyên bố sẽ kháng cáo.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305347%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305347/conversions/cover-cover_lg.webp"></div>
 
 Ngày 17/12, Liên minh châu Âu (EU) thông báo áp mức phạt kỷ lục 1,91 tỷ Euro đối với nền tảng TikTok do vi phạm Đạo luật Dịch vụ Kỹ thuật số. Ủy ban châu Âu (EC) kết luận nền tảng này đã sử dụng loạt thiết kế gây nghiện như cuộn video vô hạn, tự động phát video, liên tục gửi thông báo đẩy cùng thuật toán đề xuất cá nhân hóa cao độ, khiến người dùng khó dứt khỏi màn hình, đặc biệt tiềm ẩn nhiều rủi ro cho sức khỏe thể chất và tinh thần của trẻ em lẫn thanh thiếu niên.
 
@@ -1166,7 +1220,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 ธนาคารกลางไต้หวันยุติการตรึงอัตราดอกเบี้ยต่อเนื่อง 10 ครั้ง โดยมีมติปรับขึ้น 0.125% เป็นครั้งแรกในรอบ 2 ปีครึ่ง ส่งผลให้อัตราดอกเบี้ยขยับขึ้นสู่ระดับ 2.125% ธนาคารกลางเผยว่า จากแรงกดดันด้านเงินเฟ้อในประเทศที่เพิ่มขึ้น จึงปรับเพิ่มคาดการณ์ CPI ของไต้หวันปีนี้เป็น 2.07% และ GDP เพิ่มเป็น 13.5%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305345%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305345/conversions/cover-cover_lg.webp"></div>
 
 ในการประชุมธนาคารกลางไต้หวันไตรมาส 4 มีมติปรับขึ้นอัตราดอกเบี้ย 0.125% สู่ระดับ 2.125% และเพื่อสกัดความเสี่ยงเงินเฟ้อระลอกสองจากต้นทุนที่เพิ่มสูงขึ้น จึงปรับเพิ่มคาดการณ์ผลิตภัณฑ์มวลรวมภายในประเทศ (GDP) ปีนี้เป็น 13.5% และดัชนีราคาผู้บริโภค (CPI) เป็น 2.07% พร้อมกัน อย่างไรก็ตามธนาคารกลางย้ำว่านี่ไม่ใช่จุดเริ่มต้นวัฏจักรขาขึ้นของดอกเบี้ย และจะติดตามทิศทางเงินเฟ้อแบบรายไตรมาสต่อไป สำหรับเงินไต้หวันที่อ่อนค่าลงในช่วงนี้ ธนาคารกลางชี้ว่าเกิดจากแรงขายทำกำไรของต่างชาติเป็นหลัก ไม่เกี่ยวกับส่วนต่างอัตราดอกเบี้ย และหากผันผวนผิดปกติ ก็พร้อมเข้าดูแลเพื่อรักษาเสถียรภาพตลาด
 
@@ -1178,7 +1232,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 หลังการพบปะกันครั้งที่ 4 ของปีนี้ระหว่างผู้นำสหรัฐฯ และจีน ทางการจีนก็ได้ออกแถลงการณ์ระบุว่า “ทรัมป์ไม่เห็นด้วยกับแนวคิดและการกระทำของผู้นำไต้หวัน” ขณะที่กระทรวงการต่างประเทศของสหรัฐฯ โต้ทันควันว่า คำกล่าวอ้างดังกล่าวคลาดเคลื่อน พร้อมยืนยันว่านโยบายต่อไต้หวันยังคงไม่เปลี่ยนแปลง ด้าน MAC ไต้หวันระบุว่า จีนมักตีความเกินจริงหรือบิดเบือนข้อเท็จจริงอยู่เสมอ และย้ำว่าไต้หวันกับสหรัฐฯ ยังคงสื่อสารกันอย่างใกล้ชิด
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305344%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305344/conversions/cover-cover_lg.webp"></div>
 
 หลังการประชุมสุดยอดระหว่างประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ กับประธานาธิบดีสีจิ้นผิง ของจีน ครั้งที่ 4 ปิดฉากลง ทางการจีนได้ออกมาแถลงว่า ทรัมป์ไม่สนับสนุนมุมมองและพฤติกรรมของผู้นำไต้หวัน ขณะที่ทรัมป์ให้สัมภาษณ์ว่า แทบไม่ได้การหารือถึงประเด็นไต้หวัน ด้านกระทรวงการต่างประเทศสหรัฐฯ ชี้ว่า คำกล่าวของจีนนั้นไม่ถูกต้อง และย้ำว่านโยบายที่มีต่อไต้หวันยังไม่เปลี่ยนแปลง
 
@@ -1198,7 +1252,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 นักเรียนชั้น ม.4 ของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ ถูกสงสัยว่าใช้คำพูดไม่เหมาะสมต่อครูประจำชั้น จนสร้างความไม่พอใจให้กลุ่มนักเรียน ทำให้มีนักเรียนหลายร้อยคนรวมตัวกันภายในโรงเรียน เพื่อแสดงจุดยืนสนับสนุนครูและต่อต้านการบูลลี่ โรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน พร้อมขอความร่วมมือให้เปิดโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305343%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305343/conversions/cover-cover_lg.webp"></div>
 
 เมื่อช่วงเที่ยงของวันที่ 17 ธันวาคม ที่ผ่านมา นักเรียนหลายร้อยคนของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ มารวมตัวกันบริเวณลานของโรงเรียน เพื่อแสดงพลังสนับสนุนครูประจำชั้นที่ถูกนักเรียนชั้น ม.4 รายหนึ่ง พูดจาไม่เหมาะสมในช่วงพักกลางวัน จนสร้างความไม่พอใจให้กลุ่มนักเรียน โดยนักเรียนที่ประพฤติไม่เหมาะสมได้โพสต์ขอโทษแล้ว ขณะที่ทางโรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน แต่ขณะเดียวกันก็ขอโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว และหลีกเลี่ยงการรุมประณามหรือการแบ่งแยก ด้านสหภาพครูชี้ว่าเหตุการณ์นี้สะท้อนถึงอำนาจการดูแลและอบรมสั่งสอนของครูในปัจจุบันที่ค่อนข้างจำกัดและถูกตำหนิได้ง่าย จนทำให้นักเรียนต้องออกมาปกป้องแทน
 
@@ -1210,7 +1264,7 @@ EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu h
 
 สหภาพยุโรป (EU) สั่งปรับ TikTok เป็นเงินราว 68,000 ล้านเหรียญไต้หวัน ทุบสถิติสูงสุดนับตั้งแต่มีการบังคับใช้กฎหมายบริการดิจิทัล โดย EU ชี้ว่าการออกแบบที่ให้เลื่อนดูได้ไม่รู้จบและการเล่นอัตโนมัติทำให้เสพติดได้ง่าย พร้อมสั่งจำกัดฟีเจอร์ที่กระตุ้นการเสพติด รวมถึงห้ามผู้เยาว์ใช้งานช่วงกลางคืน ขณะที่ TikTok แสดงจุดยืนไม่เห็นด้วยและเตรียมยื่นอุทธรณ์
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305342%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305342/conversions/cover-cover_lg.webp"></div>
 
 เมื่อวันที่ 17 ธ.ค. ที่ผ่านมา สหภาพยุโรป (EU) ประกาศว่า ได้สั่งปรับ TikTok เป็นเงินสูงถึง 1,910 ล้านยูโร ฐานละเมิดกฎหมายบริการดิจิทัล คณะกรรมาธิการยุโรประบุว่า TikTok ใช้ฟีเจอร์ลักษณะกระตุ้นให้เกิดการเสพติด ได้แก่ การเลื่อนดูวิดีโอได้ไม่สิ้นสุด การเล่นวิดีโออัตโนมัติ การแจ้งเตือน รวมถึงระบบแนะนำเนื้อหา ที่ส่งผลให้ผู้ใช้รับชมวิดีโออย่างต่อเนื่องไม่หยุด ซึ่งมีความเสี่ยงต่อสุขภาพกายกับจิตใจของเด็กและเยาวชน
 
@@ -1246,7 +1300,7 @@ Penghapusan kewajiban surat persetujuan majikan sejak 2022 memberi kesetaraan ba
 
 Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase setelah 10 kali berturut-turut mempertahankannya, dalam dua setengah tahun, sehingga suku bunga rediskonto menjadi 2,125%. Pertimbangan utama adalah tekanan inflasi dalam negeri yang naik belakangan ini, sekaligus merevisi proyeksi IHK Taiwan tahun ini menjadi 2,07 persen, dan laju pertumbuhan PDB menjadi 13,5 persen.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305339%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305339/conversions/cover-cover_lg.webp"></div>
 
 Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga sebesar 0,125 poin persentase, sehingga suku bunga rediskonto naik menjadi 2,125%. Langkah preventif ini diambil untuk mencegah lonjakan biaya memicu inflasi putaran kedua, sekaligus menaikkan proyeksi pertumbuhan ekonomi tahun ini menjadi 13,5%, dan IHK menjadi 2,07%. Namun, Bank Sentral menekankan hal ini bukan berarti Taiwan memasuki siklus kenaikan suku bunga, dan ke depannya akan memantau perkembangan inflasi setiap kuartal. Terkait pelemahan dolar Taiwan belakangan ini, Bank Sentral menilai hal ini terutama dipicu oleh aksi ambil untung investor asing, bukan perbedaan suku bunga. Jika gejolak nilai tukar tidak terkendali, Bank Sentral akan turun tangan untuk menjaga stabilitas pasar.
 
@@ -1258,7 +1312,7 @@ Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga
 
 Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305338%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305338/conversions/cover-cover_lg.webp"></div>
 
 Tiongkok mengklaim Trump tak mendukung pemimpin Taiwan setelah pertemuan keempatnya dengan Xi Jinping. Namun, Trump membantah dengan menyebut isu Taiwan nyaris tak dibahas, sementara AS menegaskan kutipan Beijing keliru dan menegaskan kebijakan terhadap Taiwan tidak berubah.
 
@@ -1278,7 +1332,7 @@ Shen menegaskan komunikasi lintas selat tetap diperlukan. Urusan kesejahteraan w
 
 Seorang siswa SMA kelas satu di Chiayi diduga melontarkan kata tidak sopan kepada wali kelasnya, hingga membuat siswa lain geram. Ratusan siswa berkumpul di sekolah untuk menyerukan anti-perundungan. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar siswa yang bersalah diberi kesempatan memperbaiki diri, serta tidak dihakimi secara publik atau dikucilkan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305337%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305337/conversions/cover-cover_lg.webp"></div>
 
 Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untuk membela wali kelas. Guru tersebut dikenal tekun mengajar, ramah dan sangat disukai siswa. Namun ia diduga mendapat ucapan tidak pantas dari seorang siswa SMA satu saat jam istirahat siang, sehingga memicu kekecewaan siswa lain yang menyerukan anti-perundungan. Siswa terkait kemudian mengunggah permintaan maaf di medsos. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar jangan melakukan penghakiman publik atau pengucilan terhadap siswa tersebut. Sementara itu, serikat guru menyatakan insiden ini menyoroti lemahnya kewenangan pendisiplinan guru, yang khawatir dan serba salah, sehingga justru siswa lain yang turun tangan dan membela.
 
@@ -1290,7 +1344,7 @@ Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untu
 
 Uni Eropa menjatuhkan denda sebesar hampir 68 miliar dolar Taiwan terhadap TikTok, tertinggi sejak UU Layanan Digital diberlakukan. Uni Eropa menilai fitur platform seperti gulir tanpa batas dan pemutaran video otomatis mudah memicu kecanduan. TikTok diminta membatasi fitur adiktif, serta melarang anak di bawah umur menggunakan platform tersebut pada malam hari. Namun, TikTok menyatakan keberatan dan akan mengajukan banding.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305336%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305336/conversions/cover-cover_lg.webp"></div>
 
 Uni Eropa menjatuhkan denda 1,91 miliar euro kepada TikTok pada tanggal 17 atas pelanggaran Undang-Undang Layanan Digital, menyamai rekor denda tertinggi. Komisi Eropa menilai fitur yang memicu kecanduan seperti gulir tanpa batas, putar otomatis, notifikasi berulang hingga rekomendasi personal membuat pengguna sulit berhenti. Kondisi ini dinilai membahayakan kesehatan fisik dan mental, terutama bagi anak-anak dan remaja.
 
@@ -1308,7 +1362,7 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 美國商務部長盧特尼克17日出席聽證會，說明今（2026）年11月才把Megaspeed列入商務部黑名單的緣由，他也在證詞中提到，相信黃仁勳不知情輝達晶片遭走私，並認為黃樂很快就會被起訴。盧特尼克聽證會還有哪些重點？為什麼證詞會提及台灣？川普對此又是如何回應？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305293%2Fconversions%2F8HSj39NK46Qbyh662xOjfZzxAeBb46CqE4Nevjny-cover_lg.webp&q=75"></div><p align="center"><em>美國商務部長盧特尼克17日出席國會聽證會。（圖／美聯社）</em></p>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305293/conversions/8HSj39NK46Qbyh662xOjfZzxAeBb46CqE4Nevjny-cover_lg.webp"></div><p align="center"><em>美國商務部長盧特尼克17日出席國會聽證會。（圖／美聯社）</em></p>
 
 美國國會於當地時間17日舉行以「美國出口管制監督」為主題的聽證會，並邀請美國商務部長盧特尼克出席。 根據盧特尼克證詞 及外媒綜合報導，他除對美國商務部在今（2026）年11月才將Megaspeed列入黑名單一事做出回應外，也針對黃仁勳與黃樂等人可能涉及輝達晶片遭走私中國案發表自身看法。
 
@@ -1338,11 +1392,11 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 這也是史考特二度公開要求泰特出席作證，而泰特先前曾於12月初赴眾議院接受閉門訪談，根據眾院後續公布的逐字稿顯示，泰特證詞中有多項細節與黃仁勳說法矛盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304237%2FheviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx.jpg&q=75"></div><p align="center"><em>美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://news-data.pts.org.tw/media/304237/conversions/heviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx-og_jpg.jpg"></div><p align="center"><em>美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://news.pts.org.tw/favicon-96.png"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303844%2FlyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc.jpg&q=75"></div><p align="center"><em>美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://news-data.pts.org.tw/media/303844/conversions/lyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc-og_jpg.jpg"></div><p align="center"><em>美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN</em></p>
 
 
 ---
@@ -1526,7 +1580,7 @@ Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada
 
 屏東鹽埔一名女性居服員到日照中心上班時，遭陌生男子噴辣椒水並持甩棍毆打，導致右腿骨折。由於附近往來多為長者及師生，消息一出引起當地恐慌，警方獲報循線追查，目前已鎖定嫌犯身分，將全力查緝涉案嫌犯到案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305307%2Fconversions%2FQSk0X6Dhh2fYrjSPLW0QJTvBziThWueFCDJRlE1w-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305307/conversions/QSk0X6Dhh2fYrjSPLW0QJTvBziThWueFCDJRlE1w-cover_lg.webp"></div>
 
 居服員一下車，隨即有男子衝出噴辣椒水並以甩棍毆打她。事發在屏東鹽埔某日照中心外，吳姓女居服員14日一早上班就遭攻擊，導致右腿骨折。
 
@@ -1758,7 +1812,7 @@ TikTok在歐盟擁有1億8900萬名使用者，接近歐盟人口的一半，有
 
 英國政府16日宣布實施新的公共媒體改革方案，將BBC現行、以每戶收視行為繳納電視執照費，改成每戶都徵收的國家媒體執照費，無論是否收看電視或使用BBC服務，每年都要繳150英鎊（約新台幣6300元），較現行電視執照費的180英鎊少了30英鎊，新制預計2028年1月1日起正式生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305286%2Fconversions%2FYMQPfhshCPLZBLEsItw0lj5uvkxujc8Yzciye5SU-cover_lg.webp&q=75"></div><p align="center"><em>英國BBC電視執照費改成家戶普遍徵收的方式，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
+<div align="center"><img src="https://news-data.pts.org.tw/media/305286/conversions/YMQPfhshCPLZBLEsItw0lj5uvkxujc8Yzciye5SU-cover_lg.webp"></div><p align="center"><em>英國BBC電視執照費改成家戶普遍徵收的方式，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
 
 英國政府16日提出新的 公共媒體改革方案 ，將英國廣播公司（BBC）的電視執照費改為「國家媒體執照費」（National Media Licence），所有家戶不論是否使用BBC服務，都需繳納， 但電視執照年費現行為180英鎊，國家媒體執照費則調降至150英鎊，相當於每月12.5英鎊（約新台幣528元），新政策預計在2028年1月1日起正式生效。
 
@@ -2101,31 +2155,3 @@ DJ兼電子工程師松達爾說：「不用說晚安，而是說好好把握今
 民眾黨主席黃國昌提到，「我們要敞開大門，團結所有可以團結的力量，當然就不會排斥未來跟中國國民黨能夠有合作的機會。」
 
 黃國昌更拋出，續任黨主席後，將在明年1月中旬「全國黨代表大會」提案，把2028總統提名門票「捐給台灣社會」，要公開徵才一名總統候選人，並邀請前台大校長管中閔出任遴選委員會召集人，希望最慢3月完成提名。
-
-
----
-### 菲律賓副總統彈劾案 參議院投票通過免職
-
-*2026-12-17 20:15｜更新：2026-12-17 20:21｜沈祿珮*
-
-菲律賓參議院今（17）日以15票有罪、4票無罪、1票棄權，通過副總統薩拉杜特蒂的彈劾定罪案。薩拉遭到免職，並永久喪失擔任公職的資格。而參議院大樓周邊一早就有支持與反對陣營集結示威，當局部署約5000名警力戒備，這項判決也重創薩拉角逐2028年總統大位的計畫。
-
-歷經5個多月審理，參議院在台灣時間下午1時展開表決程序，具有投票資格的20名參議員，依照姓名順序逐一唱名表決，公開表明支持或反對定罪立場，投票過程全程公開，也讓每位參議員的政治立場攤在陽光下。薩拉杜特蒂本人並未出席。
-
-彈劾法庭審判長艾斯庫德羅指出，她連續4年申報的財產與實際資產都有落差。
-
-菲律賓彈劾法庭審判長艾斯庫德羅表示，「這構成不可原諒的失職，背叛公眾信任，也構成彈劾事由，基於這些理由，我投下有罪票。」
-
-裁決出爐前，正反兩派民眾一早就在參議院大樓周邊集會。反對陣營高喊「立即判薩拉有罪」，質疑她銀行帳戶中鉅額存款的來源，要求追究責任。
-
-另一頭，支持者高舉「判薩拉無罪」、「保護薩拉」等標語，還有人特地從澳洲趕回菲律賓聲援。
-
-薩拉杜特蒂支持者阿隆托指出，「我們知道她受到打壓的唯一原因，就是有人不希望她參加2028年總統大選。」
-
-為了防止雙方爆發衝突，當局部署超過3500名鎮暴警察，加強維安。
-
-眾議院今（2026）年5月通過彈劾案，指控薩拉杜特蒂涉嫌財產來源不明、濫用機密經費、行賄，還曾揚言，若自己遭到殺害，將派人暗殺總統小馬可仕等人。
-
-參議院7月正式開庭，控方為了加快審判進度，10月撤回其中3項指控，僅保留財產來源不明一項，指控她未依法申報超過8億1700萬披索的財產。薩拉杜特蒂否認指控，辯方則質疑控方證據不足。
-
-2022年，小馬可仕和薩拉杜特蒂搭檔，高票當選正副總統，兩人的政治聯盟卻迅速出現裂痕。2024年，薩拉杜特蒂辭去教育部長職務。去（2025）年3月，父親杜特蒂遭逮捕、移送荷蘭海牙的國際刑事法院，兩大家族關係進一步惡化。今年2月，薩拉杜特蒂宣布角逐2028年總統大選，在多項民調中居於領先地位，如今隨著彈劾案定罪，總統之路也遭到阻斷。

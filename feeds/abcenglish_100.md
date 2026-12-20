@@ -1,3 +1,13 @@
+### Black Caps deservedly in the box seat against injury-ravaged Australia
+
+*2026-12-20 08:52｜Russell Jackson*
+
+As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.
+
+標籤：Cricket、Sport
+
+
+---
 ### Quick hits: Unknown faces in the field as Aussies drop like flies
 
 *2026-12-20 08:32｜Henry Hanson*
@@ -68,11 +78,11 @@ The NSW far south coast community is "banding together" following the death of P
 
 
 ---
-### Warning to stay indoors as toxic smoke billows from Irymple industrial fire
+### Warnings downgraded after toxic smoke from industrial fire clears
 
 *2026-12-20 05:36｜Lua Ikenasio*
 
-The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.
+The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.
 
 標籤：Industrial Fires
 
@@ -235,13 +245,3 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.
 
 標籤：Cricket、Sport
-
-
----
-### 'Incredible' yield for WA farmers, despite fuel and fertiliser shortages
-
-*2026-12-20 00:02｜Callum Liddelow and Mark Bennett*
-
-West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.
-
-標籤：Harvesting、Agriculture、Farmers

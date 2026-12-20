@@ -1,3 +1,77 @@
+### https://www.threads.com/share/HfDWjlw9p
+
+*2026-12-20 09:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/HfDWjlw9p
+
+
+---
+### https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
+
+*2026-12-20 09:28｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
+
+
+---
+### 即日起就停止傳早安圖, 有事再親自傳信息問安
+
+*2026-12-20 09:27｜Cofacts 真的假的（社群查核資料）*
+
+即日起就停止傳早安圖, 有事再親自傳信息問安
+
+
+---
+### https://www.threads.com/share/EL1SweLu_
+
+*2026-12-20 09:25｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/EL1SweLu_
+
+
+---
+### 16:288 回
+
+*2026-12-20 09:08｜Cofacts 真的假的（社群查核資料）*
+
+16:288 回
+
+newtalk.tw
+
+LTE
+
+88%
+
+沈伯洋20年前放棄美高
+
+薪?劉靜怡洗臉:有考
+
+上美律師嗎?他還有公費
+
+生義務
+
+政治 / 林朝億 台北市報導
+
+發布 2026.11.30 13:05
+
+G
+
+彰化六星級婚宴餐廳
+
+開啟
+
+留言
+
+播放
+
+按讚
+
+分享
+
+更多
+
+
+---
 ### 大廟
 
 *2026-12-20 06:52｜Cofacts 真的假的（社群查核資料）*
@@ -1485,11 +1559,3 @@ https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
 *2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
 
 只有幫你申請辦理下來才需要給公司5趴服務費
-
-
----
-### 可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅

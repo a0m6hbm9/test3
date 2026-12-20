@@ -8,7 +8,7 @@ Romania has largely ended its notorious system of institutional childcare, but p
 
 
 ---
-### Australia's Home Affairs department hit in latest cyberattack
+### Australia's Home Affairs Department hit in latest cyberattack
 
 *2026-12-20 07:13*
 

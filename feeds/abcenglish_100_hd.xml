@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T08:32:00+00:00</updated>
+  <updated>2026-12-20T08:52:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882</id>
+    <title>Black Caps deservedly in the box seat against injury-ravaged Australia</title>
+    <updated>2026-12-20T08:52:30+00:00</updated>
+    <author>
+      <name>Russell Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882"/>
+    <summary>As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-20T08:52:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162</id>
     <title>Quick hits: Unknown faces in the field as Aussies drop like flies</title>
@@ -109,15 +124,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634</id>
-    <title>Warning to stay indoors as toxic smoke billows from Irymple industrial fire</title>
+    <title>Warnings downgraded after toxic smoke from industrial fire clears</title>
     <updated>2026-12-20T05:36:17+00:00</updated>
     <author>
       <name>Lua Ikenasio</name>
     </author>
-    <content type="html"><![CDATA[<p>The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.
+    <content type="html"><![CDATA[<p>The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/industrial-fire-in-irymple/107521634"/>
-    <summary>The fire, which is believed to involve potentially hazardous chemicals, was burning out-of-control as Mildura hit a high of 36C.</summary>
+    <summary>The fire, which was believed to involve potentially hazardous chemicals, was brought under control on Sunday evening.</summary>
     <category term="Industrial Fires"/>
     <published>2026-12-20T05:36:17+00:00</published>
   </entry>
@@ -347,21 +362,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-20T00:08:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320</id>
-    <title>'Incredible' yield for WA farmers, despite fuel and fertiliser shortages</title>
-    <updated>2026-12-20T00:02:34+00:00</updated>
-    <author>
-      <name>Callum Liddelow and Mark Bennett</name>
-    </author>
-    <content type="html"><![CDATA[<p>West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320"/>
-    <summary>West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.</summary>
-    <category term="Harvesting"/>
-    <category term="Agriculture"/>
-    <category term="Farmers"/>
-    <published>2026-12-20T00:02:34+00:00</published>
   </entry>
 </feed>

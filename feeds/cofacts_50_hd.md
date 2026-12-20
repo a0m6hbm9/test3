@@ -1,3 +1,77 @@
+### https://www.threads.com/share/HfDWjlw9p
+
+*2026-12-20 09:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/HfDWjlw9p
+
+
+---
+### https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
+
+*2026-12-20 09:28｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
+
+
+---
+### 即日起就停止傳早安圖, 有事再親自傳信息問安
+
+*2026-12-20 09:27｜Cofacts 真的假的（社群查核資料）*
+
+即日起就停止傳早安圖, 有事再親自傳信息問安
+
+
+---
+### https://www.threads.com/share/EL1SweLu_
+
+*2026-12-20 09:25｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/EL1SweLu_
+
+
+---
+### 16:288 回
+
+*2026-12-20 09:08｜Cofacts 真的假的（社群查核資料）*
+
+16:288 回
+
+newtalk.tw
+
+LTE
+
+88%
+
+沈伯洋20年前放棄美高
+
+薪?劉靜怡洗臉:有考
+
+上美律師嗎?他還有公費
+
+生義務
+
+政治 / 林朝億 台北市報導
+
+發布 2026.11.30 13:05
+
+G
+
+彰化六星級婚宴餐廳
+
+開啟
+
+留言
+
+播放
+
+按讚
+
+分享
+
+更多
+
+
+---
 ### 大廟
 
 *2026-12-20 06:52｜Cofacts 真的假的（社群查核資料）*
@@ -923,89 +997,3 @@ https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
 *2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
-
-
----
-### @All 封鎖再加入領咖啡！
-
-*2026-12-19 13:55｜Cofacts 真的假的（社群查核資料）*
-
-@All 封鎖再加入領咖啡！
-
-🎄❤️愛．Sharing聖誕好禮分享❤️🎄
-
-🔗https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=line-pm1217
-
-先封鎖官方Line，再點第2個連結，第2個連結會叫你解除封鎖，解除以後秒領到拿鐵
-
-
----
-### iSharing
-
-*2026-12-19 13:53｜Cofacts 真的假的（社群查核資料）*
-
-iSharing
-
-愛·Sharing
-
-2026
-
-贊助・最近瀏覽過.
-
-愛·Sharing 限時限量15萬杯咖· 查看更多
-
-愛·Sharing
-
-2026
-
-加入 愛·Sharing
-
-LINE官方帳號
-
-**CITY CAFE
-
-中杯熱拿鐵
-
-PRAGUE
-
-前往加入 ▶
-
-愛·Sharing 2026
-
-瞭解詳情
-
-
----
-### https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
-
-*2026-12-19 13:48｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
-
-
----
-### https://www.storm.mg/lifestyle/11192104
-
-*2026-12-19 13:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.storm.mg/lifestyle/11192104
-
-
----
-### 確保您的帳號不受限，請立即確認近期活動。
-
-*2026-12-19 13:25｜Cofacts 真的假的（社群查核資料）*
-
-確保您的帳號不受限，請立即確認近期活動。
-
-Apple 偵測到您的帳戶於 2026/12/19 有一筆 Apple 禮物卡訂單（規格：30 張，每張 3000 元，總額：NT$ 90,000）因扣款未果而處於待支付狀態，且登錄設備有異，與您的日常習慣不同。
-
-若您確實發起了此交易，請無需重複提交，系統將透過連結的「信用卡 / 簽帳金融卡」自動完成扣費與寄送。
-
-若此操作非您本人為之，您的帳密資料可能遭竊。請務必在 2026/12/19 23:59 前聯繫 Apple 客服部門以撤銷此扣款申請。
-
-諮詢窗口：
-
-客服 Line：https://line.me/ti/p/~@479nwrcr
-
-服務窗口 Line ID：@479nwrcr

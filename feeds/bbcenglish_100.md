@@ -6,9 +6,9 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Dozens injured as Israel anti-government protests turn violent
+### Eisenkot says government 'will not surrender' as Israel protests turn violent
 
-*2026-12-20 05:48*
+*2026-12-20 09:24*
 
 Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
@@ -19,6 +19,14 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 *2026-12-20 04:15*
 
 The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+
+
+---
+### Serbia seeks international help to investigate factory explosion
+
+*2026-12-20 02:00*
+
+Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
 
 
 ---
@@ -38,15 +46,7 @@ The three remaining couples took to the dance floor for the final of the BBC One
 
 
 ---
-### Romania accuses Russia of attacking three cargo ships in Nato country's waters
-
-*2026-12-19 17:22*
-
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
-
-
----
-### Discovering birdsong's secret language during my painful year
+### The remarkable science of birdsong - and how it helped me through a painful year
 
 *2026-12-20 00:17*
 
@@ -86,11 +86,35 @@ The Australian star on recording with a children's choir and her plans to celebr
 
 
 ---
+### Doctors could have saved my husband's life - but they let him die
+
+*2026-12-20 07:27*
+
+Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
+
+
+---
+### Australia's Home Affairs department hit in latest wave of cyber-attacks
+
+*2026-12-20 05:26*
+
+A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
+
+
+---
 ### First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
 *2026-12-19 20:38*
 
 Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+
+
+---
+### Iran bans sale of GTA 6 over violence and nudity
+
+*2026-12-20 09:37*
+
+The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
 
 
 ---
@@ -102,19 +126,11 @@ Several newspaper front pages cover Andy Burnham condemning attacks on the King 
 
 
 ---
-### Jack Lowden would have made a tremendous Bond, says Slow Horses author
+### Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
-*2026-12-20 01:06*
+*2026-12-19 17:22*
 
-Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
-
-
----
-### Australia's Home Affairs department hit in latest wave of cyber-attacks
-
-*2026-12-20 05:26*
-
-A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 
 ---
@@ -190,6 +206,14 @@ Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from a
 
 
 ---
+### New Zealand declare to set up thrilling finish v Australia
+
+*2026-12-20 09:05*
+
+New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
+
+
+---
 ### Pochettino was once his 'protection', now Arteta is the benchmark
 
 *2026-12-19 22:30*
@@ -198,11 +222,11 @@ Mikel Arteta has overseen a big transformation at Arsenal since taking charge in
 
 
 ---
-### Two-goal Gakpo offers Liverpool timely reminder of quality
+### From Achilles rupture to gold - Sawyers' remarkable comeback
 
-*2026-12-19 21:58*
+*2026-12-20 09:03*
 
-Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.
+After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.
 
 
 ---
@@ -211,14 +235,6 @@ Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset 
 *2026-12-19 23:39*
 
 Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.
-
-
----
-### 'I don't bounce any more' - Whitaker still jumping at 71
-
-*2026-12-20 06:08*
-
-At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.
 
 
 ---

@@ -1,3 +1,89 @@
+### 以色列間諜接觸白宮幕僚　FBI示警慎防美人計 - 國際
+
+*2026-12-20 17:40｜華視新聞網*
+
+以色列間諜接觸白宮幕僚 FBI示警慎防美人計
+
+輝達執行長黃仁勳，與疑似中國間諜黃樂發生婚外情，引發美國國安擔憂。美國「紐約郵報」報導，白宮在此之前，就一直在因應美人計威脅。「紐約郵報」指出，美國官方代表團去年訪問以色列時，一名被視為外國情報人員的以色列女性，被目擊對一名年輕白宮幕僚施展魅力，促使FBI聯邦調查局向白宮幕僚提出警告，慎防海外美人計。
+
+輝達執行長黃仁勳(12/03)說：「關於黃樂，我從未提供任何敏感或機密資訊給她，在我與黃樂互動期間，我不認為她是中國情報人員或間諜，此外，我也從未收到美國政府，針對她所提供的防禦性情報簡報。」
+
+輝達執行長黃仁勳，與疑似中國間諜黃樂發生婚外情，引發美國國安擔憂，更因此多次前往美國國會作證，紐約郵報17日報導，其實白宮在此之前，就一直在因應美人計威脅。
+
+Firstpost主播說：「據報導，一名疑似以色列情報人員，曾鎖定一位在官方訪問以色列期間的年輕白宮幕僚，此事在美國多個情報機構間，引發了高度警覺，聯邦調查局甚至因此向白宮高層官員發出警告，提醒他們注意外國「美人計」行動所帶來的危險。」
+
+紐約郵報引述多位美國官員報導，美國官方代表團，2025年訪問以色列，參與加薩和平進程行程時，這位以色列情報人員，被目擊與20多歲川普政府幕僚共飲。
+
+Firstpost主播說：「這名女子先前已被美國官員鎖定，懷疑她是外國情報機構人員，據稱，她過去也曾接觸過其他造訪當地的美國人，一名美國大使館官員注意到他們的互動，隨即向CIA示警。」
+
+知情美國官員透露，這起事件促使FBI，針對隨團出訪海外的白宮官員，尤其是年輕又狀況外的菜鳥，進行安全培訓，這位白宮幕僚，並未被指控有任何不當行為，他也否認自己曾落入美人計圈套。
+
+不過川普政府證實，確實有一名外國間諜，曾試圖接近美方人員，紐約郵報指出，以色列雖然是美國的親密盟友，但他們的情報機構，向來密切監控美國政壇動態，而這起事件並沒有對美以關係，造成負面影響。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093109947.jpg"></div>
+
+標籤：白宮、幕僚、間諜、以色列
+
+
+---
+### 冷氣團襲！　農民防寒大作戰　小豬點燈.小雞吹暖風 - 綜合
+
+*2026-12-20 17:35｜華視新聞網*
+
+冷氣團襲！ 農民防寒大作戰 小豬點燈.小雞吹暖風
+
+入冬首波冷氣團報到，各地氣溫明顯下滑，雲林身為畜牧大縣，不少剛出生的小豬和小雞特別怕冷，為了不讓牠們受寒，豬農在豬舍上方架起保溫燈、降下帆布阻擋冷風；雞農則出動恆溫柴油暖風機搭配科技監測，把室內控制在舒適的35度，全天候細心照護。
+
+抗寒大作戰畜舍降帆布小豬照燈小雞吹暖風，剛出生不到一週的粉嫩小豬，窩在一起，在溫暖燈光下睡得超香甜，入冬冷空氣報到，小豬相當怕冷豬農不敢大意，全天候巡視緊盯牠們的睡姿，只要發現小豬開始層層疊睡在一起，就代表溫度太低。
+
+豬農周小姐說：「你就看小豬睡覺牠們會疊在一起，你就會知道保溫燈可能要再放低一點。」為了給小豬最舒適的環境，豬農在上方架起保溫燈，把溫度精準控制在25度左右，四周也降下帆布阻擋冷風，同時保留適度通風，避免悶出呼吸道疾病。
+
+鏡頭轉到養雞場，剛出生約1到2週的小雞，活力十足跑來跑去，這階段的小雞同樣特別怕冷，雞農全天候把關，定期巡場觀察小雞活力。
+
+雞農覺毓篆說：「基本溫度設定26度的時候，加溫機就會自動啟動。」恆溫柴油暖風機搭配科技監測，將室內維持在舒適的35度，隨著小雞週齡增長逐步下調溫度，不能低於24度。
+
+雞農覺毓篆說：「(小雞出生)十幾天後，我溫度會設定在大約26度左右，讓小雞比較不會容易冷到。」從定時巡場觀察到自動化精準控溫，業者用最細心的照護，替這群怕冷的小生命築起最溫暖的防線，平安度過低溫考驗。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090835.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113966.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113964.jpg"></div>
+
+標籤：農民、冷氣團、小豬、小雞
+
+
+---
+### 台東南王部落「少年祭」！　打赤膊少年衝超商「驅邪除穢」 - 綜合
+
+*2026-12-20 17:15｜華視新聞網*
+
+台東南王部落「少年祭」！ 打赤膊少年衝超商「驅邪除穢」
+
+日前在台東，有民眾錄下一群少年打赤膊、拿著芭蕉葉衝進超商內撲跪在地的畫面，好奇他們在做什麼？原來這是當地南王部落的「少年祭」，由於現在是部落「歲時祭儀」期間，他們才會挨家挨戶驅邪除穢，希望把霉運通通帶走！另外隔天一早，青年們還要進行「猴祭」儀式，用長矛刺向草編假猴，象徵戰勝恐懼。
+
+好幾名少年打赤膊，身上塗抹炭灰，手上拿「芭蕉葉」不斷搖擺，大陣仗衝進超商撲跪在地，原來這群充滿活力的小孩，是台東卑南族的青少年，這是他們的傳統文化。
+
+每年12月底到隔年1月，是各部落「歲時祭儀」期間，其中台東市「南王普悠瑪」部落的「少年祭」，搶頭香率先在18日晚間開始，挨家挨戶驅邪除穢，透過「少年祭」年終除穢儀式，希望將過去霉運還有晦氣，通通掃出門外。
+
+台東市南王部落祭師李逢春說：「這個是我們一年一度的年祭，我們這個活動，祭典是從少年開始，今天就是要除穢，迎接新的一年。」
+
+少年們經過一晚考驗後，還需迎戰隔天一早的「猴祭」儀式，孩子們臉上看似完全沒有疲態，精神煥發地跑到祭場，用長矛刺向草編假猴象徵戰勝恐懼。
+
+台東市南王部落長青會副會長林光雄說：「我們又不是祭拜它(草猴)，我們只是把它當成假想敵人，(部落青少年)一定要經過的(祭典)，國小六年級一直到高二，高二的時候要Miyabutan(晉升青年)。」
+
+一場祭典不只是為部落除舊布新，更讓年輕一代在親身體驗中，認識自己文化延續部落傳統。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103300.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113957.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113955.jpg"></div>
+
+標籤：台東、部落、少年祭
+
+
+---
 ### 川普稱古巴將有「戲劇性正面變化」　外界揣測恐動武 - 國際
 
 *2026-12-20 13:00｜華視新聞網*
@@ -46,9 +132,9 @@
 
 律師表示長期將鋼琴放在大廳彈奏是否屬於非經常性活動，未來將成為法律重要爭點，若演奏人無法主張合理使用，除了刑事責任，還可能面臨侵權行為的高額賠償金，提醒前來體驗的旅客自行注意，以免觸法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095767.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610303095767.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F54%2Fb7%2Fd1%2F3254b7d1a5af722e241b35efc8c94130.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/32/54/b7/d1/3254b7d1a5af722e241b35efc8c94130.webp"></div>
 
 標籤：鋼琴、台南、台鐵、著作權、爭議
 
@@ -72,7 +158,7 @@
 
 商場美食吸引人潮，週末車多，所幸當下沒有車輛打滑相撞，造成意外，不過這爆管狀況，可得趕快處理，以免再有車輛被波及。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610173090819.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090819.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113908.jpg"></div>
 
@@ -128,11 +214,11 @@
 
 活動中出現的各種情況，主辦單位也會一併記錄檢討，讓未來辦的活動規劃更完善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611203103461.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611203103461.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113901.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
 
 標籤：屏東、亂象、跨海大橋、大鵬灣
 
@@ -160,7 +246,7 @@
 
 2027立委補選牽動2028立委與總統大選，民進黨嚴陣以待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107372.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107372.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113910.jpg"></div>
 
@@ -234,11 +320,11 @@
 
 冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113914.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113914.jpg"></div>
 
 川普稱古巴將有「戲劇性正面變化」 外界揣測恐動武
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113913.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113913.jpg"></div>
 
 台鐵台南站鋼琴「面臨限演」著作權爭議引熱議
 
@@ -268,7 +354,7 @@
 
 一場突如其來的強風大雨，打亂民眾週末出遊計畫，雖然行程被迫喊卡，所幸整起強風沒有造成人員受傷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106584.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106584.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113909.jpg&q=75"></div>
 
@@ -318,11 +404,11 @@ UBA台師大男籃19歲林姓球員，日前騎車行經新北市永和區民有
 
 UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學的體育館，要來進行的就是由台灣師大，跟中信學院賽事的交手。」大專盃開打，但林姓球員再也無法與隊友並肩作戰，19日賽事，球隊特地在板凳上空出一個位置，安排5名，同為東山校友的球員先發，來悼念他們永遠的隊友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112431.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112431.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113902.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113901.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
 
 標籤：車禍、球員、台師大、不治、UBA
 
@@ -334,7 +420,7 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -380,15 +466,15 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=60"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=65"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -408,11 +494,41 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110661.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100197.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100197.jpg"></div>
 
 標籤：綠鬣蜥、人行道、農業局、水溝蓋
+
+
+---
+### 強浪！　麗星郵輪玻璃裂.走廊積水　業者：已緊急應變 - 綜合
+
+*2026-12-20 17:55｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113975.jpg"></div><p align="center"><em>強浪！ 麗星郵輪玻璃裂.走廊積水 業者：已緊急應變</em></p>
+
+東北季風發威，探索星號郵輪三天兩夜之旅，發生船上的餐廳玻璃破損、船艙進水的狀況。所幸郵輪啟動緊急應變、最終順利平安回到基隆港。郵輪業者表示，並未影響到船體結構與航行安全，也同步協助受影響房客。專家則說，一般大型客輪，如果遇到海上有6到7級風，就不會出港航行，否則也會影響到旅客舒適性。
+
+郵輪艙內走廊上，水一波一波靠近，水量多到積成小水漥，不少旅客趕緊從房間跑出來，看究竟發生什麼事，而且不只這裡有狀況，12樓餐廳座位旁玻璃出現裂痕，相關單位趕緊將受損玻璃撤下，換上木板加固貼上警示膠帶，進水的區域也緊急出動人力器具排除狀況，所幸最後沒人受傷郵輪也安全靠岸。
+
+搭船民眾說：「下次可能在夏天再搭吧，根本就不知道冬天風會那麼大。」搭船民眾說：「聽說這艘船(探索星號)是第一次玻璃破掉，所以是二十幾年來的第一次，風浪大，可是有的人怕暈，我是不怕暈，就OK，(船身)上下起伏，大概一百公分。」
+
+從船艙內看出去波濤洶湧，大浪一波又一波打在玻璃上，船身也上下晃動，不少遊客出現暈船的情形，疑似因此造成五樓的客艙以及12樓的餐廳，都受到波及，這次探索星號的行程，是三天兩夜基隆到公海行程。
+
+針對這起事件郵輪業者也表示，在第一時間啟動應變機制，迅速完成現場隔離，清潔與安全檢測，未影響結構與航行安全，受影響客房旅客也第一時間提供協助。
+
+氣象署預報員王品翔說：「今天(20日)晚間到明天(21日)，也是持續受冷氣團的這個比較強的風力影響，在各地沿海都是比較風強浪大的一個狀況。」
+
+高科大航運技術系教授黃振邦說：「顧慮到舒適性，大概都最多就是，(出航限制)六，七級風浪而已啦，不會太高，因為那個客輪，還講究舒適性，還有那船上有這些設施，它是移動性的，那如果風浪太大的話，就不太可能安全。」東北季風強勁海象多變，近期搭船出遊務必留意天候，安全第一才能玩得盡興。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113970.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113966.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113967.jpg"></div>
+
+標籤：積水、走廊、麗星郵輪、強浪
 
 
 ---
@@ -440,53 +556,13 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 
 ---
-### 台鐵APP增「花東優惠常客設定」　明年可實名制訂票 - 綜合
-
-*2026-12-20 14:20｜華視新聞網*
-
-台鐵APP增「花東優惠常客設定」 明年可實名制訂票
-
-台鐵E訂通APP再升級，新增花東優惠「選擇常用乘客」功能，旅客預先設定證號，未來免重複輸入，明年3月更將推出花東實名制加班車可在APP訂票。
-
-台鐵公司說明，這次APP改版主要優化2項功能，首先新增花東優惠常用乘客設定，讓旅客可預先輸入乘客證號，以後申請優惠時直接選取，不必反覆填寫資料。台鐵預告，預計於116年3月底前，在APP新增花東常態及連假加班車實名制訂票功能，並整合花東會員點數倍數回饋優惠，讓旅客未來透過手機就能更便利地完成訂票及優惠申請。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-中國機器人將採實名制 明年2月實施「一機一碼」
-
-台鐵APP訂票新制！ 11/10起「開車前5分鐘」仍可購票
-
-SpaceX星艦第16次試飛 再拚上下節完整回收
-
-東北季風影響桃園以北偏涼 北涼南暖注意溫差
-
-當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
-
-熱帶性低氣壓最快23日成颱 28、29日桃園以北及宜蘭有雨
-
-蔣萬安拋松山機場遷移 侯友宜：配套要做好
-
-國泰爆資安漏洞「智能阿發」急暫停 官方：調查中
-
-強風引發揚塵 雲林麥寮罕見空氣品質褐紅警報
-
-中秋各地有望賞月 颱風舒力基最快24日生成、25日增強中颱
-
-颱風薔琵遠離花東防較大雨勢 10/27迎東北季風轉涼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F2e%2F13%2F27%2F5c2e132757f0cef9ee1c337aaa4cd30e.webp&q=1"></div>
-
-標籤：花東、台鐵、訂票、明年、實名制
-
-
----
 ### 國票證券啟動全台愛心列車　從北到南接力送暖實踐在地共好 - 產業
 
 *2026-12-16 16:56｜華視新聞網*
 
 國票證券啟動全台愛心列車 從北到南接力送暖實踐在地共好
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F12%2Fa6%2F15%2Ff8%2F12a615f8524ca2cc466f3d8f664ae88f.webp&q=75"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/12/a6/15/f8/12a615f8524ca2cc466f3d8f664ae88f.webp"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
 
 歲末年終之際，國票證券【年末送暖・在地共好】公益行動，以「全台愛心列車」為概念，由總公司發起，帶領各地分公司接力參與，串聯各地社福機構與公益團體，將關懷延伸至兒少照顧、身心障礙者支持、高齡服務與家庭扶助等領域。此次活動結合國票證券遍布全台的服務據點，鼓勵分公司深入了解地方需求，透過物資捐贈與實際關懷，將企業資源送往有需要的地區與族群，讓歲末送暖不再侷限於單一善舉，而是由北到南共同響應的公益行動。
 
@@ -494,19 +570,19 @@ SpaceX星艦第16次試飛 再拚上下節完整回收
 
 國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe7%2F22%2F6f%2F60%2Fe7226f60409c0918452a06d7adf7dc8e.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e7/22/6f/60/e7226f60409c0918452a06d7adf7dc8e.webp"></div>
 
 隨著總公司從台灣頭啟動的「愛心列車」，國票證券從北到南超過25家分公司也一一投入善舉，依據不同地區的需求，與合適的公益機構合作。各地分公司接洽機構涵蓋多元社福領域，包括台北衡山基金會、台北伯大尼之家、南崁的衛生福利部北區兒童之家、桃園的景仁殘障教養院、台南麻豆普門仁愛之家，以及台東柏林老人養護中心...等，依照機構實際需要捐贈生活用品及相關物資。從台灣北部、中部、南部的兒少關懷，遠到東台灣的長者照護，以各地分公司作為愛心節點，用深耕地方的形式投入公益，讓愛心列車沿著企業服務網絡，串聯在地資源，將關懷送至台灣各個地方，真正送到有需求的族群手中。
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f4/97/1d/0f/f4971d0fce249c8950ea71359bf92f1d.webp"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203113953.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113953.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113952.jpg"></div>
 
@@ -536,11 +612,11 @@ SpaceX星艦第16次試飛 再拚上下節完整回收
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -582,11 +658,11 @@ MLB持續支持驕傲之夜 惟場上禁穿特殊主題球衣
 
 大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -598,25 +674,25 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -698,13 +774,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 台灣肉牛榮登米其林！青農新畜牧方程式 為永續鋪路｜華視新聞雜誌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -724,11 +800,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -760,13 +836,53 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 輝達晶片走私風波愈擴愈大，台廠如果以身試法想圖謀暴利，恐怕只會踩上紅線得不償失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113814.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113813.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113812.jpg"></div>
 
 標籤：美國、名單、封殺、輝達
+
+
+---
+### 台鐵APP增「花東優惠常客設定」　明年可實名制訂票 - 綜合
+
+*2026-12-20 14:20｜華視新聞網*
+
+台鐵APP增「花東優惠常客設定」 明年可實名制訂票
+
+台鐵E訂通APP再升級，新增花東優惠「選擇常用乘客」功能，旅客預先設定證號，未來免重複輸入，明年3月更將推出花東實名制加班車可在APP訂票。
+
+台鐵公司說明，這次APP改版主要優化2項功能，首先新增花東優惠常用乘客設定，讓旅客可預先輸入乘客證號，以後申請優惠時直接選取，不必反覆填寫資料。台鐵預告，預計於116年3月底前，在APP新增花東常態及連假加班車實名制訂票功能，並整合花東會員點數倍數回饋優惠，讓旅客未來透過手機就能更便利地完成訂票及優惠申請。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+中國機器人將採實名制 明年2月實施「一機一碼」
+
+台鐵APP訂票新制！ 11/10起「開車前5分鐘」仍可購票
+
+SpaceX星艦第16次試飛 再拚上下節完整回收
+
+東北季風影響桃園以北偏涼 北涼南暖注意溫差
+
+當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
+
+熱帶性低氣壓最快23日成颱 28、29日桃園以北及宜蘭有雨
+
+蔣萬安拋松山機場遷移 侯友宜：配套要做好
+
+國泰爆資安漏洞「智能阿發」急暫停 官方：調查中
+
+強風引發揚塵 雲林麥寮罕見空氣品質褐紅警報
+
+中秋各地有望賞月 颱風舒力基最快24日生成、25日增強中颱
+
+颱風薔琵遠離花東防較大雨勢 10/27迎東北季風轉涼
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5c/2e/13/27/5c2e132757f0cef9ee1c337aaa4cd30e.webp"></div>
+
+標籤：花東、台鐵、訂票、明年、實名制
 
 
 ---

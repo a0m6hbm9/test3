@@ -1,8 +1,250 @@
+### 柔佛州务大臣走访新山拉庆车站 促持续提升卫生与设施
+
+*2026-12-20 17:18｜8world*
+
+摘要：柔佛州务大臣翁哈菲兹18日视察新山拉庆中央车站，称车站环境和设施已有改善。
+
+已落实的改善包括厕所维修、重铺巴士通道、改善照明，以及提升候车区和市场区清洁与设施。
+
+翁哈菲兹促请相关单位持续提升服务，并强调车站是马国南部主要交通枢纽，影响柔佛形象。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zyNlZW1P--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral.jpg?itok=FSBsUKCP"></div>
+
+柔佛州务大臣翁哈菲兹视察新山拉庆中央车站的卫生及设施维修情况。（图：Facebook/Onn Hafiz Ghazi）
+
+马来西亚柔佛州务大臣翁哈菲兹（Onn Hafiz）走访新山拉庆中央车站（Larkin Sentral），视察环境卫生及设施维修情况。他指出，车站整体情况已有所改善，并促请相关单位持续提升设施。
+
+翁哈菲兹前天（18日）在社交媒体Facebook发贴文说，拉庆中央车站已落实多项改善措施，包括完成厕所维修、重新铺设巴士进出通道、改善照明系统，以及提升候车区和市场区域的清洁水平与设施。
+
+翁哈菲兹认为，尽管公众对改善措施给予正面反馈，但相关工作仍须持续进行，确保车站设施和服务达到令人满意的水平。
+
+翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常使用公共交通的重要场所，也是马国南部主要交通枢纽之一，车站设施和环境也反映了柔佛州在国内外游客眼中的形象。
+
+他也强调，定期重访曾经视察的地点十分重要，除了能亲自了解实际情况，也能确保早前发现的问题获得解决，并维持改善成果。
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ntRR80R7--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_2.jpg?itok=_05BfODE"></div>
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--4LimT_B3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_3.jpg?itok=lG848X-V"></div>
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--paxxYV-Z--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_5.jpg?itok=kMudSQVa"></div>
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--h3NKSXgb--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_1.jpg?itok=P4Psj0sp"></div>
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--XmfJ_1gz--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_4.jpg?itok=fgY346tY"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：马来西亚、Malaysia、柔佛州、Johor、拉庆中央车站、Larkin Terminal、翁哈菲兹、Onn Hafiz Ghazi
+
+
+---
+### 印度煤矿爆炸增至50死 军方潜水员加入搜救
+
+*2026-12-20 17:15｜8world*
+
+摘要：印度西孟加拉邦奇纳库里煤矿13日爆炸，死亡人数升至50人。
+
+矿井严重积水阻碍搜救，军方潜水员20日加入；约8名矿工仍失踪。
+
+事故引发煤矿安全和私营企业运营国有煤矿争议；今年印度煤矿事故死亡人数接近100人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--bs19YfgO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_170808.png?itok=0taM8cAO"></div><p align="center"><em>事发现场。（图：路透社）</em></p>
+
+印度东部一座煤矿发生爆炸 ，死亡人数升至50人。由于矿井内积水严重影响搜救，印度军方潜水员今天（20日）加入搜救队伍，在矿井内展开搜寻工作。目前约有八名矿工仍下落不明。
+
+路透社报道，西孟加拉邦的奇纳库里（Chinakuri）煤矿上个星期天（13日）因矿井内甲烷气体积聚引发爆炸，导致至少58名工人被困井下。
+
+然而，外界日益担心失踪矿工人数可能更高。印度媒体披露，部分矿工可能未登记姓名就进入矿坑内工作。
+
+拥有事发煤矿的东方煤田公司（Eastern Coalfields Ltd，简称ECL）说，严重积水一直阻碍着搜救行动。“积水使遗体打捞工作变得极其困难。我们正请求军方潜水员协助这项工作。”
+
+ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司。
+
+此次致命爆炸事故不仅暴露了印度煤矿安全管理的漏洞，也引发了对私营企业参与国有煤矿运营模式的广泛讨论。
+
+据报道，今年印度煤矿事故死亡人数接近100人，几乎是2022年同期的三倍。事故频发引发工会和专家呼吁，要求停止私营企业运营国有煤矿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：煤矿、煤矿爆炸、coal mine
+
+
+---
+### 以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
+
+*2026-12-20 16:57｜8world*
+
+以色列前总理内坦亚胡的支持者举行的反政府示威，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
+
+摘要：以色列前总理内坦亚胡支持者在特拉维夫反政府示威，演变成暴力冲突。
+
+冲突造成43名警员受伤，其中13人送院；警方逮捕45名示威者。
+
+总理艾森科特表明政府绝不向暴力屈服；国家安全部长指责内坦亚胡煽动仇恨。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--74XT_tNY--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_165638.png?itok=4KE_Q_ql"></div><p align="center"><em>示威者。（图：法新社）</em></p>
+
+，演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）表示，政府绝不会向暴力屈服。
+
+以色列前总理内坦亚胡的支持者举行的反政府示威
+
+昨天在第二大城市特拉维夫爆发的反政府示威，造成43名警员受伤，其中13人送院治疗。警方逮捕了45名示威者。
+
+以色列国家安全部长戈兰指责内坦亚胡煽动仇恨，危及警员的生命安全。
+
+内坦亚胡昨天号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。
+
+他通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。
+
+总理艾森科特今天在内阁会议上表示，绝不会向暴力屈服。他也呼吁反对党以负责任的态度行事。
+
+以色列反政府示威演变暴力冲突 新任总理誓言不向暴力屈服
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--nS7-jt1U--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_165638.png?itok=GaGjdoGT"></div>
+
+内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--d7OCzvMX--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/20/2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg?itok=DQZbuRTq"></div>
+
+以色列右翼示威抗议新政府 与警冲突五警伤30人被捕
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--7c-pVx2X--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/12/14/2026-12-12T214748Z_105741554_RC2K6PAO4X6J_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-RALLY.JPG?itok=v17O7w2p"></div>
+
+【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Uq_b_fyZ--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/29/screenshot_2026-11-29_065712.png?itok=bq91gz_A"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+標籤：内坦亚胡、艾森科特、示威者、protests
+
+
+---
+### 约旦绞刑处决九名恐怖主义罪犯 近十年来最大规模
+
+*2026-12-20 16:43｜8world*
+
+摘要：约旦20日绞刑处决9名涉恐罪犯，是当地近十年来最大规模集体处决。
+
+其中3人涉及今年10月教堂袭击，事件造成10人死亡、25人受伤；其余6人涉袭击安全人员。
+
+约旦甚少执行死刑，但近年来主要针对涉恐和严重暴力罪犯；当地仍有逾100名死囚。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FcW9B9Xo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_jordan_greek_orthodox_church_shooting.jpg?itok=q60d_zk0"></div>
+
+约旦一座希腊东正教教堂今年10月发生枪击事件后，民众和安全部队人员聚集在教堂外。（图：法新社）
+
+中东国家约旦对九名涉及恐怖主义罪行的罪犯执行绞刑，其中三人涉及今年 10 月造成十人死亡的教堂袭击。这也是当地近十年来最大规模的集体处决。
+
+法新社报道，约旦政府发言人穆马尼（ Mohammed Al-Momani ）表示，九人今天（ 20 日）在首都安曼以南约 70 公里的萨瓦卡监狱（ Sawaqa Prison ）被处决。
+
+九名罪犯当中， 三人涉及今年 10 月针对一座希腊东正教教堂发动的袭击 。这起事件造成 10 人死亡、 25 人受伤。
+
+其余六人则涉及多起针对警察、军人和安全部队人员的袭击，其中包括一名同极端组织伊斯兰国有联系的叙利亚籍男子。
+
+一名不愿具名的安全部门消息人士透露，由于这些罪犯的家属已同他们断绝关系，当局将负责安葬遗体，也不会允许为他们举行送葬仪式或守灵。
+
+穆马尼昨天（ 19 日）接受当地国营电视台访问时表示，约旦政府将继续把涉及恐怖主义活动的人绳之以法。
+
+约旦甚少执行死刑，近年来主要处决涉及恐怖主义和严重暴力罪行的罪犯。
+
+据报道，这是当地自 2017 年 3 月以来最大规模的集体处决。当时共有 15 名涉及恐怖主义及其他刑事罪行的罪犯被处决。
+
+约旦今年较早前也处决六名罪犯，涉及的罪行包括杀害安全部队人员。
+
+穆马尼今年 6 月曾透露，当地仍有超过 100 名死囚，并表示当局将陆续执行死刑。
+
+约旦曾一度暂停执行死刑。国王阿卜杜拉二世 2005 年表示，希望当地效仿多数欧洲国家，成为中东首个停止执行死刑的国家。
+
+当地法院之后虽然继续判处死刑，但多年没有实际执行。直到 2014 年，约旦恢复执行死刑，一次过绞刑处决 11 名谋杀罪犯，当时曾引起人权组织批评。
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--2mQREZwh--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/27/w_2.jpg?itok=-pB6oRlO"></div><p align="center"><em>约旦打击叙利亚武装分子匿藏点 为教堂遇袭报复</em></p>
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--vuP5op61--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/10/26/2026-10-26_11h52_48.png?itok=pKMvZmvN"></div><p align="center"><em>约旦教堂发生枪击案 安全部队逮捕三名嫌犯</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：约旦、Jordan、死刑、Death Sentence、恐怖袭击、教堂、terrorist attacks、church
+
+
+---
+### 乌再以无人机和导弹袭克里米亚大桥 铁路交通两天内二度中断
+
+*2026-12-20 16:40｜8world*
+
+摘要：俄方称乌克兰再以无人机和导弹攻击俄占克里米亚大桥，铁路交通两天内第二度中断。
+
+俄任命的克里米亚行政长官称，乌军在最新袭击中发射逾200个无人机和导弹。
+
+俄方未公布伤亡和大桥损毁情况；大桥公路交通早前受袭后仍未恢复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--k413aB0E--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_163809.png?itok=N7QX_8oj"></div><p align="center"><em>克里米亚大桥。（图：法新社）</em></p>
+
+俄罗斯官员表示，乌克兰再次使用无人机和导弹，攻击俄军占领的克里米亚半岛的大桥，导致铁路交通两天内第二度中断。
+
+俄罗斯任命的克里米亚行政长官阿克肖诺夫（Sergei Aksyonov）在通讯平台Max发文表示，乌克兰在最新一轮袭击中发射的无人机和导弹超过200个。
+
+俄方还未公布这次袭击造成的人员伤亡和大桥损毁情况。这座大桥早前已在乌克兰的袭击中严重受损，公路交通至今仍未恢复。
+
+克里米亚大桥在2018年由俄罗斯总统普京主持开通，是连接俄罗斯本土与克里米亚半岛的重要交通通道。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
+
+
+---
 ### 贵州女子结婚八次 三名“前夫”追讨逾41万人民币彩礼
 
 *2026-12-20 16:32｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+摘要：贵州30岁陈姓女子3年多内结婚8次，3名男子向她追讨合计约41万3000元人民币彩礼。
+
+山东张姓男子称9月登记结婚并支付11万5000元后，女方在其家住两晚便离开；湖南、安徽男子也涉彩礼纠纷。
+
+法院审理她与第八任丈夫离婚案时，认为行为涉嫌诈骗，驳回起诉并移交警方调查；女子否认故意骗婚。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--iaWRlqmE--/c_crop,h_394,w_701,x_10,y_92/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?itok=85wQXaG5"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -32,7 +274,7 @@
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--7wpCQPcA--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/canva_67.png?itok=JAR3Lb7f"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -49,6 +291,14 @@
 法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
@@ -68,7 +318,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_bandar_seri_alam_man_found_with_gun.jpg%3Fitok%3DdifzYhlG&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--akt9tWU5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_bandar_seri_alam_man_found_with_gun.jpg?itok=difzYhlG"></div>
 
 一名男子手持疑似手枪的物件在街头行走，引起民众关注。（图：Threads/@jsnrgn）
 
@@ -83,6 +333,14 @@
 初步调查显示，男子患有健康问题，过去曾在甘拔士柏迈医院（Hospital Permai）接受治疗。警方随后将他送往该医院接受进一步检查。
 
 警方呼吁公众不要妄加揣测或散播未经证实的消息，以免引起不必要的恐慌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：马来西亚、柔佛州、新山、Malaysia、Johor、Johor Bahru、手枪、玩具枪、pistol
 
@@ -102,7 +360,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_162808.png%3Fitok%3DPZQWNECo&q=75"></div><p align="center"><em>《侠盗猎车手6》。（图：路透社）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--PIg_liLo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_162808.png?itok=PZQWNECo"></div><p align="center"><em>《侠盗猎车手6》。（图：路透社）</em></p>
 
 伊朗下令禁止出售和发行《侠盗猎车手6》（GTA 6），理由是游戏含有暴力、裸露、色情内容，以及吸毒和酗酒情节。
 
@@ -111,6 +369,14 @@
 他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
 
 此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：侠盗猎车手6、GTA VI、暴力、裸露、吸毒
 
@@ -130,7 +396,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_161609.png%3Fitok%3DBq058kff&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--sBoFa1cu--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_161609.png?itok=Bq058kff"></div>
 
 工作人员正在清除桥面上的积雪。（图：新华社）
 
@@ -143,6 +409,14 @@
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
 
@@ -162,7 +436,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_155516.png%3Fitok%3Dki84yNQY&q=75"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--E4bGYmIN--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_155516.png?itok=ki84yNQY"></div><p align="center"><em>被炸毁的油槽车。（图：法新社）</em></p>
 
 沙特阿拉伯领导的联军表示，也门胡塞武装发动无人机袭击，攻击沙特西部城市吉达（Jeddah）的一家液化石油气公司。联军誓言作出强硬回应。
 
@@ -173,6 +447,14 @@
 不过，联军尚未公布这次袭击造成的人员伤亡或设施损毁情况。
 
 胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：阿拉伯联军、无人机袭击、袭击、Houthis
 
@@ -192,7 +474,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_152957_0.png%3Fitok%3D8167Fgl5&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--m-pROboC--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_152957_0.png?itok=8167Fgl5"></div>
 
 印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡。（图：阿鲁纳恰尔时报）
 
@@ -218,6 +500,14 @@
 
 当地警方已针对其中两起非自然死亡事件立案调查，并完成验尸工作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：印度、India、大象、elephant、踩死
 
 
@@ -236,7 +526,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_66.png%3Fitok%3DluyW2wjm&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s---xrGzWok--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva_66.png?itok=luyW2wjm"></div>
 
 英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
 
@@ -246,7 +536,67 @@
 
 史密斯也向英国《每日电讯报》声称，校方对他采取的行动，与剑桥大学教授阿尔戴（Jason Arday）早前引发的争议有关。 阿尔戴早前因博士论文被指涉及抄袭，以及个人成就受到外界质疑而辞职，随后被发现身亡。不过，利物浦约翰摩尔斯大学并未认定有关博士论文的抄袭指控成立。 BBC了解到，剑桥大学强烈否认针对史密斯的调查与阿尔戴事件有任何关联。 史密斯曾于1983年至2005年担任英国国会议员，并于1997年至2001年在英国前首相布莱尔领导的政府中担任文化部长。 他于去年当选剑桥大学校监。校监是不支薪的职位，主要承担礼仪及代表大学的职责。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：英国、UK、剑桥大学、Cambridge、不正当关系、校监
+
+
+---
+### 牛车水年货市场1月8日起开市 腊味商6000元标下两个旺摊
+
+*2026-12-20 17:32｜蔡可涵*
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jb6dwa8H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/chinatown01.jpeg?itok=LT8CEUvf"></div>
+
+腊味商叶伟强以约6000元成功标下位于史密斯街与丁加奴街交界处的两个“旺摊”。
+
+牛车水羊年三大年货市场将从明年1月8日起陆续开市，共设近290个摊位。有经营年货生意约40年的腊味商，以约6000元成功标下两个旺摊，中标价比2024年低逾一半。
+
+明年牛车水将设有三个年货市场，分别位于珍珠坊前广场、硕莪街等四条街，以及登婆街。所有摊位都已全数租出。
+
+牛车水节庆筹委会联合主席白清富答复《8视界新闻网》询问时说，明年年货市场的摊位数量同今年相近，公众到时可选购各式年货、传统美食、新春装饰品和礼品。
+
+其中，位于史密斯街的S1和S2两个旺摊由腊味商叶伟强的公司S&MW Pte. Ltd.标得。
+
+在牛车水经营年货生意约40年的叶伟强接受《8视界新闻网》访问时透露，这次的中标价约为6000元。
+
+他上一次成功标下两个旺摊是在2024年，当时的中标价约1万3000元。2025年的两个旺摊由其他年货商以约1万3000元标下，2026年则由夜市业者Singapore Night Bazaar标得。
+
+叶伟强说，近年来参与竞标的商家有所减少，部分摊贩因生意不如预期或年事已高，选择不再参与竞标。
+
+“这几年会比较少人标，我们标的价钱会比较低一点，也会比较容易标到。”
+
+除了标下两个旺摊，叶伟强也向牛车水商联会租下两个摊位，每个摊位月租2000元，并从本月11日起提前售卖年货。
+
+叶伟强原本期望今年初的年货市场生意能同比增长三成，结果却不如预期，反而下跌约两成。
+
+“大家看完放鞭炮就回家了，没有再买东西。往年到一、两点都还很热闹，今年还早就很静了，没有以前人挤人的景象。”
+
+尽管生意面对挑战，叶伟强仍打算继续经营年货生意。
+
+他明年将继续售卖腊味、花生和瓜子等年货，除非原材料价格上涨，否则会尽量维持售价。
+
+珍珠坊前广场的年货市场将从明年1月8日起率先开市，每天上午10点营业到晚上10点。
+
+硕莪街、史密斯街、丁加奴街和宝塔街一带的年货市场，以及登婆街的年货市场，将在1月15日开市。
+
+登婆街每天下午2点到晚上11点封路。其余四条街的年货摊位每天上午11点开始营业，星期一到四营业到晚上10点半，星期五到日则延长到晚上11点半。
+
+标下珍珠坊前广场年货市场的夜市业者TLK Trade Fairs & Events负责人郑坤华受访时透露，市集将设有16个售卖年货的摊位。
+
+他说，这个地点已有一段时间没有举办节庆市集，因此来临的年货市场有望吸引更多公众前来消费。
+
+此外，人民协会透露，明年牛车水新春街头灯饰的主灯将以一家羊迎春为主题，设计由社区居民创作和选出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+標籤：年货市场、牛车水、chinatown cny bazaar
 
 
 ---
@@ -264,7 +614,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fchristmas.jpeg%3Fitok%3DZk-59X6r&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--LYno3y2H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/christmas.jpeg?itok=Zk-59X6r"></div>
 
 本地未来两周预计将会出现更多雷阵雨，受访户外圣诞市集摊贩表示，生意在下雨天有所减少。
 
@@ -284,6 +634,12 @@
 
 户外圣诞市集主办方林琳丽表示：“我们设有可容纳约80到100人的冷气休息区，每个摊位也都装有防雨帘。我们还增设了一些摊位，让访客在下雨时可以到那里避雨。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：圣诞节、圣诞市集、Christmas market、雨天
 
 
@@ -302,13 +658,21 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fred_cross_charity.jpeg%3Fitok%3DNey2IaLq&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--mikE29Ef--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/red_cross_charity.jpeg?itok=Ney2IaLq"></div>
 
 新加坡红十字会在年底佳节期间，通过为公众包装礼物的方式筹款。
 
 距离2026年结束还有不到两个星期，本地一些慈善机构正加紧筹款，争取在年底前达到筹款目标。面对筹款环境充满挑战，一些机构尝试开拓新的筹款渠道，包括鼓励公众每月定期捐款，以及动员更多年轻人参与筹款活动。 本地慈善机构The Red Pencil趁年底举办义卖会，通过出售各类商品，为有需要的群体筹集善款。不过，由于一些企业削减捐款，机构自2011年成立以来，首次面对捐款额显著下滑的情况。 机构执行董事沈秀青接受访问时说：“我们收到的捐款减少了近50%，这可能同目前的经济环境有关。” 她指出，不少企业和家庭都感受到经济压力，这可能是捐款减少的原因之一。 与此同时，越来越多人希望通过艺术治疗寻求心理健康支援，机构因此正探讨申请政府津贴，以维持服务并应付日益增长的需求。 机构也观察到，越来越多年轻人主动参与筹款，通过举办义跑活动、制作手工贺卡等方式筹集善款。
 
 另一方面，新加坡红十字会今年收到的捐款额与去年大致持平。不过，随着我国人口老龄化，机构的乐龄人士服务需求增加了约一成。 新加坡红十字会资源开发主任邓永胜指出，筹款活动的成效越来越难以预测，捐助者的捐款方式也在改变，因此机构必须尝试更多元化的筹款方式。 为了筹集善款，支持医疗接送和居家安全监测等服务，红十字会也趁年底佳节期间，通过为公众包装礼物的方式筹款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：慈善机构、捐款
 
@@ -328,7 +692,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot1.jpeg%3Fitok%3DK5Hyvlce&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--InbLVajd--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot1.jpeg?itok=K5Hyvlce"></div>
 
 企业希望借助吉祥物吸引顾客拍照，并通过顾客在社交媒体分享的照片，增加品牌曝光率。
 
@@ -346,11 +710,11 @@
 
 有受访家庭认为，吉祥物不仅能同孩子互动，为他们留下美好回忆，也反映酒店在营造节日气氛方面花了不少心思。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchristmasmascot_0.jpeg%3Fitok%3DPfONcJJU&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--pLe4U4dw--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/christmasmascot_0.jpeg?itok=PfONcJJU"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot2.jpeg%3Fitok%3DnyveH21R&q=75"></div><p align="center"><em>酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--d26LcgAe--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot2.jpeg?itok=nyveH21R"></div><p align="center"><em>酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot.jpeg%3Fitok%3DukYTHoY_&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IMC1U1O9--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/xmasmascot.jpeg?itok=ukYTHoY_"></div>
 
 除了传统吉祥物，人工智能技术也开始融入一些家庭的节日布置。
 
@@ -362,11 +726,11 @@
 
 家人也考虑在农历新年为立牌换装，以便在不同节日继续使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm.jpeg%3Fitok%3DCePAGYdz&q=75"></div><p align="center"><em>家人考虑在农历新年为立牌换装，以便在不同节日继续使用。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--f895CR9r--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.13_pm.jpeg?itok=CePAGYdz"></div><p align="center"><em>家人考虑在农历新年为立牌换装，以便在不同节日继续使用。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.24_pm.jpeg%3Fitok%3Dy6-DqKNc&q=75"></div><p align="center"><em>圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--w13WwWKR--/c_crop,h_900,w_1600,x_0,y_171/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.24_pm.jpeg?itok=y6-DqKNc"></div><p align="center"><em>圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm_1.jpeg%3Fitok%3DXXpdQwPn&q=75"></div><p align="center"><em>家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--q7tpsQnx--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/14/whatsapp_image_2026-12-14_at_3.10.13_pm_1.jpeg?itok=XXpdQwPn"></div><p align="center"><em>家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌。（图：黄韵霓）</em></p>
 
 科技公司Evolvex今年开始推出人工智能互动立牌，并由吉祥物租赁公司Ministry of Costumes代理推广。
 
@@ -380,77 +744,9 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 业者观察到，目前客户以家庭为主，不少顾客家中有小孩，或希望庆祝特别场合，因此更倾向直接购买，而不是租用。
 
-標籤：圣诞节、吉祥物、Christmas
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
-
----
-### 日本关东甲信地区及静冈县料迎降雪
-
-*2026-12-20 14:06｜8world*
-
-摘要：受低气压系统影响，关东甲信地区和静冈县预计20日下午至21日早上降雪，山区将有大雪。
-
-甲信地区降雪量可能达30厘米，东京都23区可能达5厘米；若气温低于预期，可能出现警报级大雪。
-
-气象厅提醒防范积雪和路面结冰造成交通受阻；日本政府已设情报联络室，国土交通省呼吁避免非必要外出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"></div>
-
-关东甲信地区预计迎来降雪。（图：彭博社）
-
-受日本本州以南的低气压系统影响，包括东京都在内的关东甲信地区，以及静冈县，预计从今天（20日）午后到明天（21日）早上迎来降雪。
-
-《日本放送协会NHK》报道，气象厅的预报显示，关东地区和静冈县的山区将出现大雪。包括东京都23区在内的关东南部平原地区也可能出现积雪。
-
-当局预计，甲信地区的降雪量可能高达30厘米。关东北部山区可能达到25厘米；北部及南部低洼地区的降雪量则可能多达10厘米；东京都23区可能达到5厘米。
-
-气象厅警告，如果气温低于预期，可能会触发警报级别的大雪天气。
-
-气象厅呼吁民众警惕积雪或路面结冰造成的交通受阻情况，同时留意电线和树木积雪的情况。
-
-《共同网》报道，日本政府为防备降雪，已在首相官邸的危机管理中心设置了情报联络室。
-
-国土交通省呼吁可能积雪地区的民众避免非必要不紧急的外出，不得不开车出行时采取安装雪地胎或防滑链等措施。
-
-標籤：日本、降雪
-
-
----
-### 马国东运会新增三项运动 奖牌项目增至494项
-
-*2026-12-20 13:58｜8world*
-
-摘要：明年马来西亚东运会新增健美、运动攀岩和铁人三项，正式运动增至46个。
-
-奖牌项目从473项增至494项，涵盖75个分项。
-
-匹克球和啦啦队获准列为表演项目，不计入正式奖牌榜。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-72f457ca.jpg%3Fitok%3DyraOadRe&q=75"></div>
-
-明年在马来西亚举行的东南亚运动会的项目增加到46个。（图：马新社）
-
-明年在马来西亚举行的东南亚运动会的赛事规模进一步扩大，健美、运动攀岩及铁人三项正式获准纳入，使所涵盖的运动项目增加到46个。
-
-《星洲网》报道，东运会联合会执行委员会前天（18日）举行会议，并正式批准修订后的比赛计划。新增的三项运动共设14个奖牌项目，另外7个奖牌项目则加入现有运动项目。
-
-这使明年的东运会奖牌项目从原定的473项，增加到494项，涵盖46个运动项目及75个分项，也为各国运动员提供更多争夺奖牌的机会。
-
-另一方面，匹克球及啦啦队也获批准成为东运会的表演项目，但这两项运动不会计入正式奖牌榜。
-
-根据最新比赛计划，494个奖牌项目当中，男子项目占239项；女子项目203项；混合项目则有52项。
-
-马国东运会定明年9月18日到29日举行，赛事分布在吉隆坡、砂拉越、槟城及柔佛四个主办区域。
-
-標籤：马来西亚、东运会、seagames
+標籤：圣诞节、吉祥物、Christmas、mascots
 
 
 ---
@@ -492,6 +788,8 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 这名嫌犯干案后不久就离开新加坡，当时警方还未查明他的身份。警方目前正同外国当局合作，追查他的下落。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：破门行窃、housebreaking、Theft、武吉知马、Bukit Timah
 
 
@@ -518,6 +816,8 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 为了应对网络安全威胁，黄伟中提出五项建议，包括加快部署利用人工智能技术的网络安全防御系统、隔离存在安全隐患的老旧科技基础设施并加快更换这些设施。他也建议为关键金融服务建立可靠的备用系统、对整个金融系统展开网络安全压力测试，以及加强国内外金融机构之间的实时网络威胁情报共享。 他强调，金融机构必须转变思维，从力求预防网络攻击，转向确保金融系统遭网络攻击后仍能继续运作。 黄伟中指出，信任、安全和可靠性是新加坡作为全球金融中心的立足之本，我国必须持续投入资源，提前做好应对威胁的准备。 他说：“最大的弱点，或许不在于对手的攻击手段有多高明，而在于我们的应对速度。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 
 ---
 ### 宜家第三方供应商遭入侵 部分本地顾客个人资料外泄
@@ -536,13 +836,15 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2Fistock-458591757.jpg%3Fitok%3DgbFWEiA3&q=75"></div><p align="center"><em>宜家。（图：iStock）</em></p>
 
-再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。 据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。 新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。 外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。 宜家表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。 不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。
+再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。 据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。 新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。 外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。 宜家答复《8视界新闻网》询问时表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。 不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Funtitled_design_14.png%3Fitok%3DdqYAEGPg&q=75"></div>
+宜家已向有关当局通报事件，目前正在检讨Yotpo提供的服务，并采取额外的安全措施。 宜家也表示，公司重视顾客个人资料的保护，并对事件造成的不便表示歉意。
 
-据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。
+个人资料保护委员会受询时表示，已经获悉宜家海外服务供应商的数据泄露书简，并与其取得联系。
 
-宜家已向有关当局通报事件，目前正在检讨Yotpo提供的服务，并采取额外的安全措施。 宜家表示，公司重视顾客个人资料的保护，并对事件造成的不便表示歉意。 《8视界新闻网》目前正联系宜家和个人资料保护委员会，以了解更多详情。
+网络安全局也表示已经知晓此事，并向宜家提供了补救建议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：宜家
 
@@ -660,6 +962,8 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 “不一定要一直挑战自己，不过趁我们还年轻，还能做的话就去做吧，别等太迟了。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：hiking、pickleball、喜马拉雅山、Mount Yala、匹克球
 
 
@@ -716,6 +1020,8 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1015_0.jpeg%3Fitok%3Diqtb3oB9&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：义顺东、nee soon east、圣诞、Christmans
 
 
@@ -745,6 +1051,8 @@ Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_100223.png%3Fitok%3DYmRCKYJs&q=75"></div>
 
 一家四口经济支柱遭车撞伤，妻子发文寻目击者。（图：Facebook/Carmen Pang）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：交通事故、目击者
 
@@ -840,6 +1148,8 @@ OC Queen Street董事总经理许嘉麟律师表示，误收他人的款项本�
 
 这将为转错账的公众提供费用较低的追讨途径。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：paynow、一文看懂
 
 
@@ -906,33 +1216,45 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 不过，他预计，即使产季延长，整体产量仍不会明显增加。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：烟霾、雨季、马来西亚、榴梿、Uncle Sam Durian、VLACK
 
 
 ---
-### 六个小贩中心本周关闭清洗 榜鹅海岸小贩中心关闭三天
+### 马国东运会新增三项运动 奖牌项目增至494项
 
-*2026-12-20 08:07｜8world*
+*2026-12-20 13:58｜8world*
 
-摘要：全岛六个小贩中心和巴刹将在12月21日到27日期间陆续关闭，进行例常清洗工作。
+摘要：明年马来西亚东运会新增健美、运动攀岩和铁人三项，正式运动增至46个。
 
-武吉坎贝拉、亚历山大村、白桥和榜鹅海岸小贩中心及巴刹将从21日起陆续关闭，其中榜鹅海岸小贩中心关闭时间最长，为期三天。
+奖牌项目从473项增至494项，涵盖75个分项。
 
-红山中熟食中心和马吉街熟食中心则将在12月26日至27日暂停营业，进行清洗工作。
+匹克球和啦啦队获准列为表演项目，不计入正式奖牌榜。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F04%2Fspacious_seating_areas_at_punggol_coast_hawker_centre.jpg%3Fitok%3DhkbMIlMo&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_UPkC7Ia--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-72f457ca.jpg?itok=yraOadRe"></div>
 
-榜鹅海岸小贩中心。（图：永续发展与环境部）
+明年在马来西亚举行的东南亚运动会的项目增加到46个。（图：马新社）
 
-全岛未来一个星期（12月21日至27日）共有六个小贩中心和巴刹将陆续关闭进行例常清洗工作。其中，榜鹅海岸小贩中心将关闭三天。 国家环境局在网站上公布的消息说，为了确保环境卫生，当局会定期在小贩中心展开清洗大扫除以及维修和翻新工程。 下个星期将关闭的小贩中心和巴刹包括：武吉坎贝拉小贩中心（Bukit Canberra Hawker Centre）、亚历山大村美食中心（Alexandra Village Food Centre）、白桥巴刹熟食中心（Pek Kio Market and Food Centre）、榜鹅海岸小贩中心（Punggol Coast Hawker Centre）、红山中熟食中心（Bukit Merah Central Food Centre）以及马吉街熟食中心（Market Street Hawker Centre）。
+明年在马来西亚举行的东南亚运动会的赛事规模进一步扩大，健美、运动攀岩及铁人三项正式获准纳入，使所涵盖的运动项目增加到46个。
 
-另外，武吉知马巴刹与熟食中心（Bukit Timah Market）原址已从2024年10月关闭进行重建，工程暂定2029年底竣工。巴刹与熟食中心的临时营业地点位于惹兰裕廊克基（Jalan Jurong Kechil）和惹兰树群（Jalan Seh Chuan）交界处。
+《星洲网》报道，东运会联合会执行委员会前天（18日）举行会议，并正式批准修订后的比赛计划。新增的三项运动共设14个奖牌项目，另外7个奖牌项目则加入现有运动项目。
 
-標籤：小贩中心、巴刹、例常清洗
+这使明年的东运会奖牌项目从原定的473项，增加到494项，涵盖46个运动项目及75个分项，也为各国运动员提供更多争夺奖牌的机会。
+
+另一方面，匹克球及啦啦队也获批准成为东运会的表演项目，但这两项运动不会计入正式奖牌榜。
+
+根据最新比赛计划，494个奖牌项目当中，男子项目占239项；女子项目203项；混合项目则有52项。
+
+马国东运会定明年9月18日到29日举行，赛事分布在吉隆坡、砂拉越、槟城及柔佛四个主办区域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
+標籤：马来西亚、东运会、seagames
 
 
 ---
@@ -957,6 +1279,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 马来西亚一名19岁少女前往台湾后失联，网上近日传出她已被寻获、人在台湾警察局的消息。不过，少女的父亲接连发布两段视频辟谣，强调女儿至今仍下落不明，呼吁公众继续协助寻人。 马国《中国报》报道，失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获， 也没有被台湾警方扣留 。 在第一段视频中，黄进华手持报案纸，指有人在网上分享女儿已被寻获的消息，但他当时无法确认消息的真实性，并怀疑有关照片是诈骗集团制作的。 他随后再次发布视频，强调网上流传女儿已被寻获、人在警察局的消息及照片都是假的，并呼吁网民继续分享寻人帖文。
 
 据报道，篮球运动员黄鑫汇疑于本月6日与一名来自加亨的男子离家，声称要到吉隆坡受训，实际上却前往台湾。 她在台湾期间曾与父亲短暂进行视频通话，其余时间则通过手机信息与家人联系。 黄鑫汇曾告诉家人，她在台湾找到工作，但抵达后才发现自己被骗。她声称已成功逃脱，并告知家人将在本月17日回家，却于16日与家人完全失去联系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：马来西亚、Malaysia、失踪、诈骗、黄鑫汇、台湾
 
@@ -996,6 +1320,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 除了柔佛，吉打、霹雳和吉兰丹各有一个关税局站点的毒品侦测率偏低。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：马来西亚、缉毒犬
 
 
@@ -1028,6 +1354,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 泰国政府已指示疾病控制厅及地方防疫官员密切监测疫情，识别高风险地区，并加快流行病学调查及防控工作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：泰国、骨痛热症、dengue
 
 
@@ -1059,6 +1387,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 此外，富力广场（R&F Mall）的停车设施也将配合新山市中心的交通需求，方便民众停车后转乘公共交通工具。
 
 为进一步便利新山市中心的交通往来，当局也提供免费市区接驳巴士服务，供马国公民乘搭。 接驳巴士从零公里地标巴士候车亭出发，衔接新山中央车站（JB Sentral）及富力广场。 有关服务每天从早上6点至晚上10点运作，每十分钟一趟。 当局也将兼顾残障人士及年长者的出行需求，同时关注行人安全，确保不同群体都能便利地使用公共交通设施。 至于新柔地铁的票价，目前仍由马国交通部及陆路公共交通机构研究及协调。当局也将持续加强宣传，让民众了解各项交通选择及车站设施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia
 
@@ -1116,6 +1446,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 陈书贤也指出，持续产量歉收和价格波动，导致部分以兴趣或兼职方式经营果园的种植者逐渐疏于管理果树。未来他们可能退出行业，导致马来西亚榴梿种植业面临一轮洗牌。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：马来西亚、Malaysia、榴梿、durian、柔佛州
 
 
@@ -1153,6 +1485,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F937593090_1797117175747160_2701929764590432162_n.jpg%3Fitok%3Dr83Sp_Lm&q=75"></div>
 
 尽管收到的公众反馈相当正面，但翁哈菲兹坦言，车站仍有不少需要改善的地方，相关工作必须持续进行，确保设施及服务水平达到令人满意的标准。 他也强调，亲自到现场了解实际情况十分重要，因此他经常重访早前视察过的地点，确保之前提出的问题得到处理，改善成果也能持续维持。 翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常出行所依赖的公共交通枢纽，也是马国南部主要交通枢纽之一，车站设施及服务水平也反映柔佛州在国内外旅客眼中的形象。 他希望各方继续致力于改善车站设施及服务，履行职责，为柔佛民众提供更舒适的公共交通环境。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：马来西亚、Malaysia、翁哈菲兹、拉庆中央车站、Larkin Terminal、Onn Hafiz Ghazi
 
@@ -1193,6 +1527,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 目前，警方已援引1948年煽动法令第4（1）条文，以及1998年通讯与多媒体法令第233条文调查此案。
 
 根据《东方日报》报道，一旦罪成，煽动法令初犯者可被判罚款最高5000令吉（约1555新元）、监禁不超过三年，或两者兼施；重犯者则可面对最长五年监禁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：马来西亚、Malaysia、Tunku Ismail Sultan Ibrahim、东姑依斯迈
 
@@ -1246,6 +1582,8 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：失联、求职骗局、马来西亚、台湾
 
 
@@ -1282,45 +1620,47 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 泰国基层警员的基本起薪为8610泰铢，约相等于327新元；初级警官的基本起薪则为1万2530泰铢，约相等于476新元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：泰国警察、负债、debts、警务人员
 
 
 ---
-### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
+### 日本关东甲信地区及静冈县料迎降雪
 
-*2026-12-19 17:12｜8world*
+*2026-12-20 14:06｜8world*
 
-摘要：BTS本月12日和13日在吉隆坡办两场演唱会后，有观众确诊流感或冠病。
+摘要：受低气压系统影响，关东甲信地区和静冈县预计20日下午至21日早上降雪，山区将有大雪。
 
-马国卫生部说，病例不能直接归因于演唱会，患者可能在演唱会前后的其他时间感染。
+甲信地区降雪量可能达30厘米，东京都23区可能达5厘米；若气温低于预期，可能出现警报级大雪。
 
-卫生部指流感和冠病未达警戒水平；有症状者应留家、避开人群，高风险群体应尽早求医。
+气象厅提醒防范积雪和路面结冰造成交通受阻；日本政府已设情报联络室，国土交通省呼吁避免非必要外出。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"></div>
 
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
+关东甲信地区预计迎来降雪。（图：彭博社）
 
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会，有民众在观赏演出后确诊流感或冠病。马国卫生部指出，这些病例不能直接归因于演唱会，患者也有可能是在演唱会之前或之后感染病毒。
+受日本本州以南的低气压系统影响，包括东京都在内的关东甲信地区，以及静冈县，预计从今天（20日）午后到明天（21日）早上迎来降雪。
 
-马国媒体《星报》报道，马国卫生部今天（19日）发表文告指出，流感和冠病病毒全年都在传播，在人群密集及人与人近距离接触的环境下更容易传播。
+《日本放送协会NHK》报道，气象厅的预报显示，关东地区和静冈县的山区将出现大雪。包括东京都23区在内的关东南部平原地区也可能出现积雪。
 
-BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场大型演唱会，共吸引超过18万人到场。
+当局预计，甲信地区的降雪量可能高达30厘米。关东北部山区可能达到25厘米；北部及南部低洼地区的降雪量则可能多达10厘米；东京都23区可能达到5厘米。
 
-卫生部呼吁民众保持冷静，并指出本月6日至12日的监测数据显示，流感和冠病疫情均未达到警戒水平。
+气象厅警告，如果气温低于预期，可能会触发警报级别的大雪天气。
 
-其中，流感样病例及严重急性呼吸道感染病例的检测样本中，流感检测呈阳性的比率从24.86%降至18.48%。冠病检测呈阳性的比率虽然从前一周的1.08%略升至1.12%，但仍维持在较低水平。
+气象厅呼吁民众警惕积雪或路面结冰造成的交通受阻情况，同时留意电线和树木积雪的情况。
 
-卫生部表示，出席演唱会后没有出现症状的民众，可照常生活，但应留意自身健康状况。
+《共同网》报道，日本政府为防备降雪，已在首相官邸的危机管理中心设置了情报联络室。
 
-出现发烧、咳嗽、喉咙痛或流鼻涕等症状的人，则应尽量留在家中，避免前往人多的场所及接触高风险群体，同时保持良好的个人卫生习惯，外出时佩戴口罩。
+国土交通省呼吁可能积雪地区的民众避免非必要不紧急的外出，不得不开车出行时采取安装雪地胎或防滑链等措施。
 
-年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
-標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
+標籤：日本、降雪
 
 
 ---
@@ -1355,6 +1695,8 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。
 
 外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：西班牙、西班牙国营铁路、Renfe
 
@@ -1414,6 +1756,8 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_105308.png%3Fitok%3DxSusHzRB&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 
 ---
 ### 古巴总统强硬回应特朗普威胁 称仍愿同美国展开对话
@@ -1444,155 +1788,9 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DMo2Qlpr5&q=75"></div><p align="center"><em>美媒：美军高层正制定古巴军事打击方案</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：古巴、美国、特朗普
-
-
----
-### 美国医保巨头总裁被杀案 联邦法院判枪手监禁逾35年
-
-*2026-12-20 10:06｜8world*
-
-摘要：美国联合健康保险公司总裁汤普森被枪杀案，枪手曼吉奥内18日被联邦法院判监35年零5个月。
-
-曼吉奥内承认两项跟踪并导致死亡的联邦罪名，庭上道歉并称自己不是英雄。
-
-死者家属认为刑罚过轻；曼吉奥内明年2月还将在纽约州法院面对谋杀罪审讯。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F31%2Fscreenshot_2026-01-24_093442_0.png%3Fitok%3DIolMQcUm&q=75"></div><p align="center"><em>路易吉·曼吉奥内。（图：路透社）</em></p>
-
-美国联合健康保险公司（UnitedHealthcare）总裁汤普森两年前在纽约遭枪杀，现年28岁的枪手 曼吉奥内 被联邦法院判处监禁35年零5个月。他在庭上向死者家属道歉，但家属认为刑罚不足以反映罪行的严重性。
-
-《今日美国》报道，美国联邦地区法院法官星期五（18日）在听取死者家属及 曼吉奥内 （Luigi Mangione）的陈词后，作出上述判决。
-
-曼吉奥内 于2024年12月枪杀时年50岁的汤普森（Brian Thompson），案件引发美国社会对医疗保险行业的广泛讨论。
-
-法官在宣判前指出，这起案件摧毁了两个家庭，一人失去生命，另一人则须面对漫长的牢狱生涯。
-
-曼吉奥内 在庭上为自己的行为道歉，并表示自己必须为所作所为负上全部责任，不能归咎于任何人。
-
-他说，有些人将他视为英雄，却把汤普森视为坏人，这种看法完全颠倒是非，对死者极不公平。
-
-曼吉奥内 于今年8月承认两项跟踪他人并导致对方死亡的联邦罪名。检方要求判处他终身监禁， 辩方律师则要求刑期不超过25年 。
-
-汤普森的妻子波莱特（Paulette Thompson）在庭上含泪要求法官判处曼焦内终身监禁。
-
-她说，丈夫生前也承认医疗保健行业存在严重问题，但这并不能成为曼焦内犯案的理由。
-
-“凶手杀害的不是一个象征，而是布赖恩。我们的儿子失去的不是一名企业高管，而是他们的父亲。”
-
-汤普森的家属在宣判后发表声明，认为联邦法院判处的刑期未能充分反映罪行的严重性，以及家属所承受的无法弥补的损失。
-
-家属希望接下来的州法院审讯能让 曼吉奥内 受到应有的惩罚，为汤普森伸张正义。
-
-除了联邦案件， 曼吉奥内 还须在纽约州法院面对谋杀罪审讯。
-
-辩方律师早前援引禁止双重追诉原则，要求撤销纽约州的案件，但有关申请于本月10日遭法官驳回。
-
-案件定于明年2月开审。一旦谋杀罪名成立， 曼吉奥内 还可能面对25年至终身监禁的刑罚。
-
-此外，他也在宾夕法尼亚州面对其他刑事控状。
-
-標籤：美国、United States、枪杀、Luigi Mangione、联合健康保险公司、murder
-
-
----
-### 澳洲内政部遭网络攻击 部分线上服务受影响
-
-*2026-12-20 09:42｜8world*
-
-澳大利亚内政部证实遭到网络攻击，影响一些非核心线上服务。澳洲内政部在官方网站发表声明说，作为预防措施，当局在调查期间，已暂时关闭部分线上表格及门户网站，并在可行的情况下，作出替代安排，让民众能够继续使用受影响的服务。不过，声明没有具体说明哪些服务受到影响。澳大利亚多家大型企业，以及联邦和州政府机构近期接连遭受网络攻击。
-
-摘要：澳大利亚内政部证实遭网络攻击，部分非核心线上服务受影响。
-
-内政部在调查期间暂时关闭部分线上表格和门户网站，并尽量安排替代服务。
-
-声明未说明受影响服务；澳洲近期多家大型企业和政府机构接连遭网络攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-澳大利亚内政部证实遭到网络攻击，影响一些非核心线上服务。
-
-澳洲内政部在官方网站发表声明说，作为预防措施，当局在调查期间，已暂时关闭部分线上表格及门户网站，并在可行的情况下，作出替代安排，让民众能够继续使用受影响的服务。
-
-不过，声明没有具体说明哪些服务受到影响。
-
-澳大利亚多家大型企业，以及联邦和州政府机构近期接连遭受网络攻击。
-
-標籤：澳大利亚、网络攻击
-
-
----
-### 内坦亚胡支持者举行反政府示威爆发冲突 29名警员受伤
-
-*2026-12-20 09:39｜8world*
-
-摘要：以色列前总理内坦亚胡支持者在特拉维夫反政府示威，演变成暴力冲突。
-
-冲突造成29名警员受伤，逾20人被捕；滋事者焚烧轮胎、投掷石块并燃放烟火。
-
-内坦亚胡号召全国示威，誓言在国会和街头对抗新总理艾森科特政府。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DLH7J1N4x&q=75"></div>
-
-内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威。（图：路透社）
-
-以色列前总理内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威，结果演变成暴力冲突，造成29名警员受伤、超过20人被逮捕。
-
-《法新社》记者估计，集会开始时，现场聚集了约7000、8000人。滋事者到了晚上在高速公路上焚烧轮胎、拆除防撞护栏、燃放烟火、并向警员投掷石块。
-
-内坦亚胡号召支持者在全国各地举行示威，推翻新总理艾森科特领导的政府。
-
-他昨天（19日）通过视频向示威群众发言时，抨击艾森科特依赖以色列阿拉伯少数族裔议员执政，并誓言会在国会、街头，以及各个地方对抗新政府，以捍卫以色列的身份认同和生存。
-
-標籤：以色列、内坦亚胡、示威
-
-
----
-### 特朗普延长白宫工作组任期 继续调查中国是否干预2020年美国大选
-
-*2026-12-20 09:05｜8world*
-
-摘要：特朗普宣布把调查中国是否干预2020年美国总统选举的白宫工作小组任期延至明年1月28日。
-
-特朗普称工作小组发现“极为敏感”文件，将在未来几周争取完成解密并准备公布。
-
-特朗普也指国家档案馆仍有一项涉及奥巴马与所谓“通俄门骗局”的重要申请待处理。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
-
-美国总统特朗普宣布把调查中国是否干预2020年美国总统选举的白宫工作小组的任期，延长到明年1月底。
-
-《路透社》报道，特朗普在自家社交平台发文说，白宫政府透明度工作组最近发现一些极为敏感的文件，而这些文件必须公诸于世。
-
-此外，特朗普指国家档案馆目前还有一项重要申请有待处理，涉及前总统奥巴马在策划所谓“通俄门骗局”中扮演的角色。
-
-特朗普说，工作组将争取在未来几个星期内，完成这些文件的解密工作，并做好对外公布的准备。
-
-有鉴于此，他已要求延长工作组的任期，直到下个月28日。
-
-特朗普在今年7月表示，中央情报局公布的解密情报显示，中国干预了美国的选举，以阻止他在2020年总统选举中胜出。
-
-特朗普称解密情报显示中国干预2020年美国大选
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F17%2Fimage_-_2026-07-17t145235.857.png%3Fitok%3DcJEYsS7m&q=75"></div>
-
-標籤：特朗普、干预选举、美国、中国
 
 
 ---
@@ -1670,6 +1868,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1702,6 +1902,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：人工智能、中国、世界人工智能合作组织
 
 
@@ -1729,6 +1931,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 在今年7月成立的世界人工智能合作组织，目前有38个成员国。
 
 artificial intelligence
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
 
@@ -1758,6 +1962,8 @@ artificial intelligence
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：妈祖、mazu、曼谷、Bangkok
 
 
@@ -1785,6 +1991,8 @@ artificial intelligence
 院方指出，误用的配方奶脂肪含量较高，但不会对女童的身体造成即时或长远影响。女童接受详细检查和验血后，结果未见异常，也没有出现任何不良症状。
 
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：加护病房、女童、formula milk、配方奶粉
 
@@ -1820,6 +2028,8 @@ artificial intelligence
 
 事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：哈尔滨、非法屠宰、food safety、猪肉
 
 
@@ -1835,6 +2045,8 @@ artificial intelligence
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -1867,6 +2079,8 @@ artificial intelligence
 不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：中国海南、免税、free trade、经济转型
 
@@ -1910,6 +2124,8 @@ artificial intelligence
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1942,6 +2158,8 @@ artificial intelligence
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
 
@@ -1969,6 +2187,8 @@ artificial intelligence
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：华尔街股市
 
@@ -2013,5 +2233,7 @@ artificial intelligence
 华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
