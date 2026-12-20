@@ -2522,9 +2522,11 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
 
-2026年12月19日星期六 22:08
+2026年12月16日星期三 22:44
 
-中国全国政协主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
+越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+
+越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩一行。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 

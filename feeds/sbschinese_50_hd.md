@@ -90,7 +90,7 @@ The company apologised to customers affected by the breach. Source: AAP / Mick T
 
 Published 19 December 2026 11:38 am
 
-Updated 23 hrs ago, 11:43 am
+Updated 1 day ago, 11:43 am
 
 繼澳洲金融服務集團 AMP 旗下的 AMP Bank 周五（12 月 18 日）披露發生網絡安全事故，大型零售商 Kmart 周六（12 月 19 日）早上發電郵通知顧客，指因第三方平台 Yotpo 發生安全事故，部分顧客資料遭到未經授權存取。
 
@@ -376,6 +376,42 @@ Share this with family and friends
 
 
 ---
+### 【SBS学英语】夏日特别系列之日常时刻
+
+*2026-12-18 18:00｜Kate Onomichi*
+
+《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75" alt="Chasing a good time"></div><p align="center"><em>Chasing a good time</em></p>
+
+Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
+
+Published 18 December 2026 6:00 pm
+
+Updated 23 hrs ago, 12:20 pm
+
+《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
+
+加入我们，一起回顾描述日常活动的实用表达，比如吃东西、呼吸和走路。
+
+在第一集，我们将学习如何用不同的动词描述吃喝的方式。无论是在海滩上“大口大口地喝着”（gulping）冰镇啤酒，还是在烧烤派对上“津津有味地啃着”（munching）多汁的牛排，这个夏天，我们总会有很多机会用上这些英语！
+
+现在，让我们暂时屏住呼吸，准备收听这集有趣的节目，主题就是关于呼吸。从“气喘吁吁”（panting）到“打鼾”（snoring），我们将一起探讨描述不同呼吸方式的实用表达。
+
+走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
+
+想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。
+
+欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+
+---
 ### 難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」
 
 *2026-12-12 13:32｜Jack Revell*
@@ -463,42 +499,6 @@ Skip to article content
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
-### 【SBS学英语】夏日特别系列之日常时刻
-
-*2026-12-18 18:00｜Kate Onomichi*
-
-《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75" alt="Chasing a good time"></div><p align="center"><em>Chasing a good time</em></p>
-
-Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
-
-Published 18 December 2026 6:00 pm
-
-Updated 22 hrs ago, 12:20 pm
-
-《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
-
-加入我们，一起回顾描述日常活动的实用表达，比如吃东西、呼吸和走路。
-
-在第一集，我们将学习如何用不同的动词描述吃喝的方式。无论是在海滩上“大口大口地喝着”（gulping）冰镇啤酒，还是在烧烤派对上“津津有味地啃着”（munching）多汁的牛排，这个夏天，我们总会有很多机会用上这些英语！
-
-现在，让我们暂时屏住呼吸，准备收听这集有趣的节目，主题就是关于呼吸。从“气喘吁吁”（panting）到“打鼾”（snoring），我们将一起探讨描述不同呼吸方式的实用表达。
-
-走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
-
-想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
 
 ---
 

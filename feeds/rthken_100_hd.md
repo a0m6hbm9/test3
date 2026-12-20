@@ -1,3 +1,23 @@
+### City edge closer to Arsenal; Newcastle crush Brentford
+
+*2026-12-20 07:54*
+
+added by RTHK
+
+City edge closer to Arsenal; Newcastle crush Brentford
+
+2026-12-20 HKT 07:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882191_1_20261220075446.jpg&q=75" alt="Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters"></div>
+
+Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters
+
+Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on Saturday. Haaland put City ahead late in the first half and netted again in the closing stages at the Etihad Stadium. The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season. Haaland's heroics ensured second-placed City won for just the second time in their last nine league games, lifting them to within three points of Arsenal. It was an uplifting end to another difficult week for City, whose appeal against a guilty verdict for breaching Premier League financial rules got underway on Monday. City are likely to be hit with a massive points deduction that could lead to relegation if they lose the appeal. Arsenal can re-establish a six-point lead over Enzo Maresca's side if they beat struggling Manchester United at the Emirates Stadium on Sunday. After labouring for much of the first half, City took the lead in the 42nd minute. Josko Gvardiol clipped the ball back from the byline to Erling Haaland, whose header just crossed the goal-line before Hull keeper Konstantinos Tzolakis could claw it away. Haaland struck again to put the result beyond doubt in the 76th minute. Iliman Ndiaye picked out Enzo Fernandez and the Argentine's superb cross allowed Haaland the easiest of tap-ins. City keeper Gianluigi Donnarumma gifted Hull a late present in their final game before Christmas. Donnarumma, who has endured an error-prone season, passed straight to Ilyas Ansah who slotted home in the 86th minute, but City held on. Leeds moved into fourth place as Dominic Calvert-Lewin's late double inspired a 3-0 win against 10-man Fulham at Elland Road. Fulham defender Antonee Robinson was sent off in first half stoppage-time for a second booking after fouling Jayden Bogle. Kenny Tete's 78th-minute handball conceded a penalty and although Calvert-Lewin's spot-kick was saved by Bernd Leno, the striker followed up to score the rebound for his fifth goal in his last six games. Daniel James finished emphatically from Harry Wilson's 86th-minute pass and Calvert-Lewin scored his second with a deft flick in stoppage-time. Newcastle crushed 10-man Brentford 4-1 as they took advantage of Caoimhin Kelleher's red card to extend their impressive run to four wins from their last five matches. Matthias Jaissle's side ran riot in west London after Brentford goalkeeper Kelleher was sent off for a foul on Joelinton in the first half. Newcastle trailed to Dango Ouattara's early goal but after Kelleher saw red, the visitors levelled through Harvey Barnes. Joelinton put Newcastle ahead after the interval and Barnes bagged his second before Matias Fernandez-Pardo wrapped up the rout. Newcastle moved up to seventh place in the Premier League, level on points with sixth-placed Brentford, who lost for the first time in six matches. The Magpies' fifth away league win this season bolstered their bid to qualify for the Champions League and continued their recovery after the frustration of losing to arch rivals Sunderland on December 6. Coventry rescued a late 1-1 draw at Bournemouth. Antonio Silva put Bournemouth ahead in first half stoppage-time, rising to meet James Hill's cross with a powerful header. But Frank Lampard's side stole a point in the 89th minute when Japan winger Tatsuhiro Sakamoto headed in from Gustavo Hamer's corner. In the late game, Liverpool forward Cody Gakpo's double secured a 2-1 home win against Tottenham Hotspur to move Andoni Iraola's side up to provisional third spot in the Premier League. Dutchman Gakpo poked the ball past goalkeeper Antonin Kinsky in the 37th minute after being played in by Florian Wirtz and headed the winner late on from Bradley Barcola's cross. James Maddison had equalised for Spurs from a tight angle shortly after halftime. Tottenham's second defeat this week left them in 12th place. (AFP/Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Israel gets US$7bn weapons ahead of new Congress
 
 *2026-12-20 06:13*
@@ -1955,25 +1975,5 @@ Claims of leaked data for sale are false: HK Electric
 The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK
 
 HK Electric on Wednesday said suspected customer data being offered for sale are not authentic, after reports that someone was trying to hawk the firm's customer data through illegal means. Responding to media enquiries, the company said it had carried out a comprehensive review of its systems and the integrity of the related data, and confirmed that everything remained normal. It also reviewed the "customer data" listed and verified that the information is not genuine. A spokesman said that in the face of increasingly severe cybersecurity threats, the company has adopted multi-layered protection measures, including round-the-clock monitoring and enhanced risk assessment, to keep raising its cybersecurity defences. The company also attached great importance to the cybersecurity of its power system, and was continuously strengthening the resilience of critical infrastructure against cyber attacks, so as to ensure the power system operated safely and stably and to maintain a reliable electricity supply. It added that it highly valued the security of customer data and was committed to protecting the personal data of more than 600,000 customers against unauthorised access or leakage.
-
-Edited by Tony Sabine
-
-
----
-### Woolworths online down till 2027 due to hack
-
-*2026-12-16 16:07*
-
-added by RTHK
-
-Woolworths online down till 2027 due to hack
-
-2026-12-16 HKT 16:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881762_1_20261216160714.jpg&q=75" alt="Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters"></div>
-
-Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters
-
-A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said on Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
 
 Edited by Tony Sabine

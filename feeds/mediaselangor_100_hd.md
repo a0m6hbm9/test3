@@ -1,3 +1,101 @@
+### 益山慈悯市集今移师4地点 附近居民切勿错过
+
+*2026-12-20 00:30｜雪兰莪媒体团队*
+
+益山慈悯市集今日（20日）将在雪州4个地点举行，让居民就近选购各类新鲜食材。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75" alt="益山慈悯市集今移师4地点 附近居民切勿错过"></div><p align="center"><em>益山慈悯市集今移师4地点 附近居民切勿错过</em></p>
+
+（莎阿南20日讯）益山慈悯市集今日将在雪州4个地点举行，让居民就近选购各类新鲜食材。
+
+雪州农业发展机构（PKPS）在脸书发文指出，市集营业时间为上午9时30分至下午1时。
+
+今日设摊的州选区包括莲花苑、双溪侨华、淡江和摩立。
+
+由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
+
+市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
+
+至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2ee947935b6845e8b4ed967b61d4d5f7.jpg&q=75"></div>
+
+不必一早赶巴刹！慈悯市集明雪州4地点开市
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe67721dfcd7d9242eb5044a235b5830f.jpg&q=75" alt="不必一早赶巴刹！慈悯市集明雪州4地点开市"></div>
+
+雪州4地点今日大平卖 12种超值商品待采购
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+
+益山慈悯市集今早5地促销 附近居民切勿错过
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdbb5cf483b61d21a89aefacd91265844.png&q=75" alt="益山慈悯市集今早5地促销 附近居民切勿错过"></div>
+
+標籤：益山慈悯市集、PKPS
+
+
+---
+### 雪州拨240万修复太平村土崩 增建挡土墙防泥土流失
+
+*2026-12-20 00:00｜刘淑美*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3ef0d169b008b564e6609feadf9e37ee.jpg&q=75" alt="雪州拨240万修复太平村土崩 增建挡土墙防泥土流失"></div><p align="center"><em>雪州拨240万修复太平村土崩 增建挡土墙防泥土流失</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b50171ec44286066a2eca5c7ed4f2e6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffa097b55402a428a86037b226626f965.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7bc980fd150f94162e1e9b878facbd80.jpg&q=75"></div>
+
+（莎阿南20日讯）雪兰莪州政府拨款240万令吉，修复双溪毛糯太平村土崩地点，包括增建挡土墙、巩固斜坡及提升排水系统，以解决当地泥土流失问题。
+
+武吉兰樟州议员潘佩玲接受《雪兰莪媒体》电访时指出，太平村于今年7月15日发生土崩，波及6户村民，其中3户受影响最为严重。
+
+她说，雪州大臣拿督斯里阿米鲁丁随后于7月29日召开的雪州行政议会会议上，批准240万令吉拨款进行修复工程。有关工程于8月5日动工，预计明年1月22日竣工。
+
+“土崩地点下方就是村民住家，上方则是工业区。事发后，士拉央市议会也立即动用紧急拨款采取初步应对措施，包括将斜坡处的排水改道，以暂时减缓泥土流失。”
+
+她指出，州政府批准的拨款主要用于修复长约70公尺的土崩地段，工程包括打桩，深度达12公尺，以确保结构稳固，并增建两面挡土墙。
+
+“此外，修复工程也包括巩固现有斜坡及提升排水道，希望能从根本上解决土崩问题，避免泥土再次流失。”
+
+潘佩玲感谢州政府迅速批准拨款，让相关单位能够及时展开修复工程。
+
+潘佩玲指出，土崩修复工程竣工后，士拉央市议会斜坡小组仍会持续密切监测有关地点，防范出现裂缝或漏水等问题，并视情况研究修补方案。
+
+她说，工程质保期为两年，至2029年届满，相关单位将在工程完成后继续关注斜坡状况，确保安全。
+
+“土崩发生后，大马矿物及地球科学局（JMG）曾派员到场视察，并提供地质报告，公共工程局也提出相关建议，可见有关斜坡需要受到高度关注。”
+
+至于受土崩严重影响的3户住家，她指出，施工承包商将负责修复倒塌的围墙及房屋外部主体结构，至于屋内装修则由屋主自行承担。
+
+她说，其服务中心将协助受影响屋主向政府申请贷款，以支付房屋内部装修费用。
+
+潘佩玲指出，原本希望受影响村民能在农历新年前返回家园，但目前工程进度仅达45%，预计无法如期完工。
+
+“虽然工程进度稍有延误，但我们更重视工程的安全与品质，也已与受影响村民沟通，他们都理解目前的情况。”
+
+她说，土崩发生后，基于安全考量，3户受影响家庭必须暂时撤离，包括2户华裔及1户印裔家庭，并在外租屋暂住，直至工程完成。
+
+她指出，雪州行政议会已批准每户每月1000令吉、为期6个月的援助金，并以一次性方式发放总额6000令吉予每户家庭，3户村民共获得1万8000令吉援助。
+
+“士拉央市议会将把工程延误一事提呈小组会议讨论，探讨是否有必要延长工程期限，同时我们也会考虑增加对受影响村民的援助。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe83450c17fc62d90f285d05963595276.png&q=75" alt="获17.6万提升沟渠铺路 太平村30户告别水患"></div><p align="center"><em>获17.6万提升沟渠铺路 太平村30户告别水患</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F345b803327eb558b5e1a7d071c7d64b6.jpg&q=75" alt="雪州农历新年购物券开放申请 加影与武吉兰樟选民受惠"></div><p align="center"><em>雪州农历新年购物券开放申请 加影与武吉兰樟选民受惠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F7d2f8cf9e85e9260a1c891f86e016a1a.png&q=75" alt="【雪州议会】潘佩玲：设一站式咨询中心 助中小企渡经营难关"></div><p align="center"><em>【雪州议会】潘佩玲：设一站式咨询中心 助中小企渡经营难关</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fcd7d07e52704f52f1e557255f3c2541b.png&q=75" alt="【雪州议会】潘佩玲吁“雪州速度”纳入投诉管理 加速解决民瘼"></div><p align="center"><em>【雪州议会】潘佩玲吁“雪州速度”纳入投诉管理 加速解决民瘼</em></p>
+
+標籤：潘佩玲、太平村、土崩、修复、雪州政府
+
+
+---
 ### 黄瑞林：拟引入新技术防洪 强化甘榜斯里圣淘沙防潮堤耐力
 
 *2026-12-19 12:14｜蔡琦淮*
@@ -1569,106 +1667,6 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="外籍女子遭男友泼酸灼伤 警方追缉涉案男子"></div><p align="center"><em>外籍女子遭男友泼酸灼伤 警方追缉涉案男子</em></p>
 
 標籤：八打灵再也、无障碍建设、残疾人士
-
-
----
-### 雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展
-
-*2026-12-18 08:54｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbac99affa174d9f96aae60903162f277.jpg&q=75" alt="雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展"></div><p align="center"><em>雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F07486687aece5c4ed4765419b4c7923e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6768857b84d2e9d4605b30bc809edd25.jpg&q=75"></div>
-
-（瓜拉雪兰莪18日讯）雪兰莪媒体私人有限公司与雪兰莪大学（UNISEL）签署战略合作备忘录，通过专业知识交流、人才培育及研究合作，加强传播与媒体领域的发展。
-
-雪兰莪媒体总执行长莫哈末法立指出，这项合作让双方有机会发挥各自的专业优势与经验，尤其是结合学术界与媒体业界的资源。
-
-他说，雪兰莪媒体可借助学术领域专家的专业知识，而UNISEL则能从媒体从业人员身上汲取实务经验，双方合作将带来互惠效益。
-
-“这是一个良好的合作起点，希望未来能进一步扩大合作范围，不局限于教育领域。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F814f33397d2aa356ad7606f4b8fc0f1c.jpg&q=75"></div>
-
-他今日在UNISEL最佳再也校区出席雪兰莪媒体与UNISEL签署合作备忘录仪式后，接受媒体访问时这么表示。有关备忘录由他与UNISEL校长兼副校长哈山巴斯里教授共同签署。
-
-谈及公司2027年的规划，莫哈末法立表示，雪兰莪媒体计划扩大与各方的合作网络，包括创意产业从业者，以探索更多合作机会。
-
-他说，雪兰莪媒体过去已与多个单位及教育机构建立合作关系，未来将继续拓展相关网络，尤其是与创意产业领域的合作。
-
-另一方面，哈山巴斯里指出，面对媒体业日益复杂的挑战，包括人工智能（AI）快速发展，学术界与媒体业界合作变得更加重要。
-
-他说，这项合作不仅有助提升专业媒体从业人员的能力，也能协助培养公众成为重视传播伦理的传播参与者。
-
-“我们希望教育专业媒体从业人员，也将传播伦理的理念推广至社会，让公众成为具备道德意识的传播参与者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2a3a1e5e22cca124f3923cad21fa70e9.jpg&q=75"></div>
-
-“科技发展迅速，我们必须共同应对，并尽可能结合教育、研究与当前产业需求。”
-
-这项为期5年的合作备忘录自12月18日起生效，合作范围包括推动及支持传播领域的教学与研究活动。
-
-双方也将合作开展媒体数据分析研究、学术出版及相关领域文章撰写，并涉及部分指定学院。
-
-此外，双方也同意探讨提供专业知识支援，以及参与行业讲座、工作坊和企业社会责任（CSR）活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed4376813a6dc11117995689cca15f9e.jpg&q=75" alt="MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖"></div><p align="center"><em>MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbad4ffe1ca241c45e9effab4bb6ecd0d.png&q=75" alt="雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力"></div><p align="center"><em>雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fee66ea9eb0ff038e02da90879f156739.jpg&q=75" alt="不再局限传统新闻报道 雪兰莪媒体明年拓展业务"></div><p align="center"><em>不再局限传统新闻报道 雪兰莪媒体明年拓展业务</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa86199568da353824ee9e3dc1c0d9a8e.jpg&q=75" alt="媒体下乡2.0走进乌鲁音 多机构携手服务乡民"></div><p align="center"><em>媒体下乡2.0走进乌鲁音 多机构携手服务乡民</em></p>
-
-標籤：雪兰莪媒体、UNISEL
-
-
----
-### 阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
-
-*2026-12-18 08:10｜Suhaila Shahrul Annuar*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75" alt="阿米鲁丁促加强执法 取缔无认证鸡只屠宰场"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb53b2151652c2c6e2958c7fcb5cb20c6.jpg&q=75"></div>
-
-（沙白安南18日讯）雪兰莪州大臣阿米鲁丁促请当局加强执法，严厉取缔没有获得认证及资格的屠宰场，确保业者遵守既定条例。
-
-阿米鲁丁指出，遵守相关规定不仅涉及商业盈利，也关系到宗教教义，以及穆斯林消费者的权益。
-
-他赞扬雪州伊斯兰宗教局（JAIS）采取行动，并呼吁各单位加强合作，对违规业者采取更严厉措施。
-
-“我也呼吁所有食品经营者，尤其是涉及鸡只等动物屠宰的业者，必须申请执照，并聘用具备认证资格的屠宰员。
-
-“这不仅是商业盈亏的问题，也涉及穆斯林的宗教教义，而当地大部分穆斯林都从有关地区获取鸡肉供应。”
-
-阿米鲁丁今日巡视沙白安南县应对大涨潮现象的准备工作后，接受媒体访问时这么表示。
-
-他认为，当局应更频密地展开提醒及执法行动，确保所有业者遵守既定规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e41b0bfec1f71014171a07d16db93ce.jpg&q=75"></div>
-
-其中包括一家位于蒲种的屠宰场，该场所于今年10月 遭突击检查 ，当时怀疑其屠宰程序不符合伊斯兰教法。
-
-调查发现，鸡只在遭受超过允许电压的电击、死亡后才被屠宰。
-
-此外，雪州伊斯兰宗教局与莎阿南市政厅（MBSA）及国内贸易及生活成本部雪州分局（KPDN） 展开联合执法行动 后，另有4家没有获得认证及资格的鸡只屠宰场被勒令立即停业。
-
-所有涉事场所也因违反2007年莎阿南市政厅食品场所执照小条例而接获罚单，执法人员同时充公相关物品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75" alt="NADMA与各机构紧密合作 强化天气雷达监测系统"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe35fe66f0be78203fad9a1aa22eeb644.jpg&q=75" alt="阿米鲁丁：人民比政治重要 雪州全力投入救灾"></div><p align="center"><em>阿米鲁丁：人民比政治重要 雪州全力投入救灾</em></p>
-
-標籤：雪州大臣、阿米鲁丁、宰鸡场
 
 
 ---

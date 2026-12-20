@@ -1,3 +1,53 @@
+### Roger Cook vows to double down on housing after his 'toughest' year
+
+*2026-12-20 00:15｜Courtney Withers*
+
+Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.
+
+標籤：State and Territory Government、State and Territory Parliament、Government and Politics
+
+
+---
+### Live: Aussies desperate for wickets as Black Caps build lead on day four
+
+*2026-12-20 00:08｜Chris De Silva and Dean Bilton*
+
+Having survived a tricky period late on day three, Kiwi openers Tom Latham and Devon Conway will be looking to kick on as day four gets underway in Adelaide. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
+### 'Incredible' yield for WA farmers, despite fuel and fertiliser shortages
+
+*2026-12-20 00:02｜Callum Liddelow and Mark Bennett*
+
+West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.
+
+標籤：Harvesting、Agriculture、Farmers
+
+
+---
+### Netanyahu urges toppling of new Israeli government amid violent protests
+
+*2026-12-19 23:51*
+
+Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.
+
+標籤：Unrest, Conflict and War、World Politics、Activism
+
+
+---
+### Aged care homes warn of more hospital trips as rural GP service closes
+
+*2026-12-19 23:44｜Kelly Fuller and Grace Crivellaro*
+
+Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.
+
+標籤：Aged Care、Emergency Care、Regional Communities、Doctors and Medical Professionals
+
+
+---
 ### Last-ball drama as Thunder upsets Sixers in BBL derby
 
 *2026-12-19 23:28*
@@ -8,7 +58,7 @@ A rain-affected Sydney BBL derby ends with a contentious decision over a wide de
 
 
 ---
-### NSW expands vape recycling network amid battery fire threat
+### NSW rolls out vape recycling plan as battery fires plague rubbish trucks
 
 *2026-12-19 23:12｜Jessica Kidd*
 
@@ -18,7 +68,7 @@ The NSW government has announced residents can now safely dispose of old vapes a
 
 
 ---
-### Restaurant apologises for upset caused by AI images of guests and staff
+### Restaurant removes images after backlash over AI-altering of woman's ethnicity
 
 *2026-12-19 23:05｜Madeleine Rojahn*
 
@@ -48,7 +98,7 @@ Brandon Newton's quick thinking and makeshift tourniquet helped save his father'
 
 
 ---
-### Fence installed around historic cathedral in Darwin over crime concerns
+### Bishop urges compassion after fence installed around historic NT cathedral
 
 *2026-12-19 22:41｜Matt Garrick*
 
@@ -68,7 +118,7 @@ A new wave of AI toys are being marketed ahead of Christmas, raising concerns ab
 
 
 ---
-### Advocates say partners staying on maternity wards overnight 'necessary, needed'
+### Baby's death sparks call for better maternity ward support for mothers
 
 *2026-12-19 22:32｜Grace Atta*
 
@@ -195,53 +245,3 @@ The bottles of Brown Brothers prosecco were labelled as not containing alcohol w
 A "terrible injustice" in the 19th century is finally exposed in a cemetery in central Victoria.
 
 標籤：History、Crime、Death and Dying、Ethics
-
-
----
-### Antisemitism royal commission 'vindicates' fears over online hate
-
-*2026-12-19 19:33｜Phoebe Pin and Gavin Coote*
-
-As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.
-
-標籤：Royal Commissions
-
-
----
-### Houthis threaten Red Sea ports after Saudi strikes
-
-*2026-12-19 19:28*
-
-Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.
-
-標籤：Unrest, Conflict and War
-
-
----
-### William Tyrrell mystery reaches a defining moment after 12 years
-
-*2026-12-19 19:21｜Lia Harris*
-
-After more than a decade, this week could finally provide some answers to one of the country's most baffling mysteries.
-
-標籤：Missing Person、Courts、Police
-
-
----
-### Liz Bullen works seven days a week to help others but food charities need support
-
-*2026-12-19 19:12｜James Oaten*
-
-Liz Bullen works tirelessly to support people in need with Ben's Place, as food charities face rising demand with fewer donations.
-
-標籤：Charities
-
-
----
-### Romania blames Russia for Black Sea drone strikes on ships
-
-*2026-12-19 18:51*
-
-Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.
-
-標籤：Unrest, Conflict and War

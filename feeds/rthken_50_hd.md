@@ -1,3 +1,23 @@
+### City edge closer to Arsenal; Newcastle crush Brentford
+
+*2026-12-20 07:54*
+
+added by RTHK
+
+City edge closer to Arsenal; Newcastle crush Brentford
+
+2026-12-20 HKT 07:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882191_1_20261220075446.jpg&q=75" alt="Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters"></div>
+
+Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters
+
+Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on Saturday. Haaland put City ahead late in the first half and netted again in the closing stages at the Etihad Stadium. The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season. Haaland's heroics ensured second-placed City won for just the second time in their last nine league games, lifting them to within three points of Arsenal. It was an uplifting end to another difficult week for City, whose appeal against a guilty verdict for breaching Premier League financial rules got underway on Monday. City are likely to be hit with a massive points deduction that could lead to relegation if they lose the appeal. Arsenal can re-establish a six-point lead over Enzo Maresca's side if they beat struggling Manchester United at the Emirates Stadium on Sunday. After labouring for much of the first half, City took the lead in the 42nd minute. Josko Gvardiol clipped the ball back from the byline to Erling Haaland, whose header just crossed the goal-line before Hull keeper Konstantinos Tzolakis could claw it away. Haaland struck again to put the result beyond doubt in the 76th minute. Iliman Ndiaye picked out Enzo Fernandez and the Argentine's superb cross allowed Haaland the easiest of tap-ins. City keeper Gianluigi Donnarumma gifted Hull a late present in their final game before Christmas. Donnarumma, who has endured an error-prone season, passed straight to Ilyas Ansah who slotted home in the 86th minute, but City held on. Leeds moved into fourth place as Dominic Calvert-Lewin's late double inspired a 3-0 win against 10-man Fulham at Elland Road. Fulham defender Antonee Robinson was sent off in first half stoppage-time for a second booking after fouling Jayden Bogle. Kenny Tete's 78th-minute handball conceded a penalty and although Calvert-Lewin's spot-kick was saved by Bernd Leno, the striker followed up to score the rebound for his fifth goal in his last six games. Daniel James finished emphatically from Harry Wilson's 86th-minute pass and Calvert-Lewin scored his second with a deft flick in stoppage-time. Newcastle crushed 10-man Brentford 4-1 as they took advantage of Caoimhin Kelleher's red card to extend their impressive run to four wins from their last five matches. Matthias Jaissle's side ran riot in west London after Brentford goalkeeper Kelleher was sent off for a foul on Joelinton in the first half. Newcastle trailed to Dango Ouattara's early goal but after Kelleher saw red, the visitors levelled through Harvey Barnes. Joelinton put Newcastle ahead after the interval and Barnes bagged his second before Matias Fernandez-Pardo wrapped up the rout. Newcastle moved up to seventh place in the Premier League, level on points with sixth-placed Brentford, who lost for the first time in six matches. The Magpies' fifth away league win this season bolstered their bid to qualify for the Champions League and continued their recovery after the frustration of losing to arch rivals Sunderland on December 6. Coventry rescued a late 1-1 draw at Bournemouth. Antonio Silva put Bournemouth ahead in first half stoppage-time, rising to meet James Hill's cross with a powerful header. But Frank Lampard's side stole a point in the 89th minute when Japan winger Tatsuhiro Sakamoto headed in from Gustavo Hamer's corner. In the late game, Liverpool forward Cody Gakpo's double secured a 2-1 home win against Tottenham Hotspur to move Andoni Iraola's side up to provisional third spot in the Premier League. Dutchman Gakpo poked the ball past goalkeeper Antonin Kinsky in the 37th minute after being played in by Florian Wirtz and headed the winner late on from Bradley Barcola's cross. James Maddison had equalised for Spurs from a tight angle shortly after halftime. Tottenham's second defeat this week left them in 12th place. (AFP/Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Israel gets US$7bn weapons ahead of new Congress
 
 *2026-12-20 06:13*
@@ -971,25 +991,5 @@ No serious negotiations with US underway: Iran
 Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
 
 Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign Minister Abbas Araghchi said in an interview with state TV on Thursday. Reiterating Iran's position that no solution for the Iran-US war can be achieved without Tehran's conditions being met, Araghchi added Iran could adopt stricter conditions if the pressure on Tehran, which is facing a US naval blockade, becomes stronger. The United States and Israel attacked Iran on February 28, prompting Tehran to launch strikes against Israel and Gulf states hosting US military bases. The conflict has drawn in countries across the region, disrupted shipping and pushed up global energy prices. Iran has insisted the US must meet seven conditions set out in a June interim agreement before the Strait of Hormuz can reopen and negotiations resume. Araghchi said on Thursday that no serious negotiation process is underway currently with the US, due to two reasons: "They depend to a big extent on these sanctions, in which they will soon be disappointed and that there is confusion in the White House." "Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change," the Iranian diplomat added. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### India mine blast death toll rises to 36
-
-*2026-12-18 07:19*
-
-added by RTHK
-
-India mine blast death toll rises to 36
-
-2026-12-18 HKT 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881961_1_20261218021533.jpg&q=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
-
-Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
-
-The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope faded for the other miners still feared trapped. The blast struck late on Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. State-run Eastern Coalfields Limited, the Coal India subsidiary which owns the mine near the industrial city of Asansol, said three more bodies had been found by the rescue teams. "Toll reaches 36. Efforts are underway to recover the bodies and bring them to the surface," it said in a statement posted on social media. Earlier in the day rescuers found 15 bodies, a day after 18 others were pulled from the mine. Rescuers, including army personnel, have battled extreme heat and poisonous gases in a desperate search for the missing miners. "Five members of the rescue team had to be hospitalised due to the effects of the chemicals, which is why their safety remains our absolute priority," coal minister G Kishan Reddy told reporters. Distraught relatives have camped outside the mine since Sunday, awaiting news of their loved ones. Some were taken to a government hospital on Thursday to provide DNA samples to match with the recovered bodies. Eastern Coalfields Limited said efforts were underway to restore ventilation along underground passages. With hope fading of finding any survivors, criticism mounted from several quarters, including labour unions. The New Trade Union Initiative argued that handing over the operations of a state-owned mine to a private player had diluted safety standards. The union said the change amounted to "the withdrawal of the state from its duty to protect workers' lives," it said in a statement. Some survivors have accused Coal India of ignoring safety warnings and reports of gas building up inside the mine. State Chief Minister Suvendu Adhikari announced a monetary compensation of 9.7 million Indian rupees (HK$823,000) for the victims' families, after meeting some of them in Asansol. Rahul Gandhi, leader of the opposition Congress party, called for an investigation into the accident, recalling the deaths of 176 workers at the same mine in 1958. "Coal India and the government must conduct an impartial investigation, establish accountability, and put robust measures in place for gas monitoring, emergency evacuation, and worker safety," he said on social media. Two officials with the private mine operator were detained on negligence charges earlier this week and a third suspect was arrested on Thursday, a senior state police official, Partha Roy, said. (AFP)
 
 Edited by Cecil Wong

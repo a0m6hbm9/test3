@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-20T07:37:00+00:00</updated>
+  <updated>2026-12-20T07:51:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -27,6 +27,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274841"/>
     <published>2026-12-20T06:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274574</id>
+    <title>岑浩輝週日赴京述職</title>
+    <updated>2026-12-19T16:06:12.231299+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F71b122b208571fc532b6dcd7197d15ce.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 新聞局表示，行政長官岑浩輝將於 12月 20日至 22日前往北京述職，向國家領導人匯報澳門特區政府過去一年的施政工作和 2027年的施政重點。
+</p>
+<p>行政長官不在澳門期間，由經濟財政司司長吳惠嫻臨時代理行政長官的職務。
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274574"/>
+    <published>2026-12-19T11:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274586</id>
@@ -87,20 +103,22 @@
     <published>2026-12-19T19:28:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274574</id>
-    <title>岑浩輝週日赴京述職</title>
-    <updated>2026-12-19T16:06:12.231299+00:00</updated>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274856</id>
+    <title>今晨低見7.9℃  未來2天仍寒冷</title>
+    <updated>2026-12-20T07:51:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F71b122b208571fc532b6dcd7197d15ce.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9829d6d8924cd69b833a1b999afb794c.jpg&q=75"/>
 </p>
-<p>(澳門電台消息) 新聞局表示，行政長官岑浩輝將於 12月 20日至 22日前往北京述職，向國家領導人匯報澳門特區政府過去一年的施政工作和 2027年的施政重點。
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e3f6bd3369c74fb8d63cac286efc61a.jpg&q=75"/>
 </p>
-<p>行政長官不在澳門期間，由經濟財政司司長吳惠嫻臨時代理行政長官的職務。
+<p>(澳門電台消息) 黃色低溫提示仍然生效。氣象局實時監測顯示，截至早上 7時半，大炮台氣象站錄得最低溫 7.9℃，其餘各區最低約 8至 9℃。
+</p>
+<p>氣象局表示，受冬季季風影響，預測未來 2日天氣持續寒冷，風勢頗大，天色逐漸好轉及較為乾燥；展望本週中期氣溫略為回升，本週後期再度降溫，當局呼籲市民適時添衣，注意保暖。根據天氣預報，明日 (21日) 最低溫 8℃，週二冬至介乎 11至18℃。 (何嘉敏  歐婉姍)<br/>
 </p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274574"/>
-    <published>2026-12-19T11:00:00+00:00</published>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274856"/>
+    <published>2026-12-20T07:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274739</id>
@@ -1066,25 +1084,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274685"/>
     <published>2026-12-19T16:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274637</id>
-    <title>德甲：拜仁慕尼黑 2-0 雲達不萊梅</title>
-    <updated>2026-12-19T16:03:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>德國甲組足球聯賽，拜仁慕尼黑主場2比0擊敗雲達不萊梅，多打一場之下，暫列積分榜第二。
-  </p>
-  <p>聯賽第十四輪亦是進入歇冬期前的最後一輪，紅衫主場的拜仁慕尼黑開賽不久有破門良機，連拿特卡爾搶到皮球後突破入禁區左腳勁射，中楣彈出。拜仁慕尼黑缺兵少將，包括夏利卡尼、梅斯亞拿、甘美治及門將紐亞今場都未能上陣，球隊近期亦表現低迷，各項賽事遭遇兩連敗，急需勝仗止頹，上半場13分鐘，路爾斯迪亞斯接連用假動作避過防守球員後起腳射入，這位哥倫比亞前鋒攻入個人今季聯賽第五球，協助主隊領先1比0。
-  </p>
-  <p>雲達不萊梅近況亦不佳，過去兩輪分別不敵法蘭克福及利華古遜，賽前排在積分榜第七，稍後有扳平機會，但祖斯甸尼馬未能把握。
-  </p>
-  <p>半場領先一球的拜仁慕尼黑，換邊後21分鐘再有入球進帳，今場擔任隊長的烏柏美卡奴接應角球頭鎚一頂入網，最後拜仁慕尼黑主場贏2比0，多打一場之下落後榜首的多蒙特1分，暫列積分榜第二。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274637"/>
-    <published>2026-12-19T16:03:00+00:00</published>
   </entry>
 </feed>

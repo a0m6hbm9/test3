@@ -38,6 +38,14 @@ The King often spends time at the private residence in Gloucestershire in the da
 
 
 ---
+### Watch: Why thousands of protesters have taken to streets of Tel Aviv
+
+*2026-12-20 00:16*
+
+Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.
+
+
+---
 ### Glasgow carnival ride accident 'was like watching a car crash'
 
 *2026-12-19 17:16*
@@ -46,11 +54,11 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 
 
 ---
-### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+### Discovering birdsong's secret language during my painful year
 
-*2026-12-19 13:17*
+*2026-12-20 00:17*
 
-The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
 
 
 ---
@@ -75,14 +83,6 @@ From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, t
 *2026-12-19 05:57*
 
 Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-
-
----
-### You love your partner, but whose family gets you for Christmas?
-
-*2026-12-19 01:09*
-
-From alternating between families to going separate ways - couples tell us how they're spending it.
 
 
 ---
@@ -222,11 +222,11 @@ Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugl
 
 
 ---
-### Donnarumma slips up again to leave questions over Man City keeper
+### Cacace beats Ball in thriller to retain world title
 
-*2026-12-19 18:46*
+*2026-12-19 23:39*
 
-Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
+Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.
 
 
 ---

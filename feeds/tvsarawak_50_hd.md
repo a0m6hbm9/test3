@@ -194,34 +194,6 @@ Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan
 
 
 ---
-### Bahasa pribumi dicadang diajar enam tahun di sekolah rendah - Baru Bian
-
-*2026-12-18 23:41｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-19-2.jpg&q=75"></div>
-
-MIRI, 19 Dis: Pendidikan bahasa ibunda secara berstruktur selama enam tahun di sekolah rendah dicadangkan diperkenalkan di Sarawak bagi memperluas peluang masyarakat pribumi mempelajari dan mewarisi bahasa masing-masing.
-
-Cadangan itu dikemukakan Ahli Dewan Undangan Negeri (ADUN) Ba’kelalan, Baru Bian yang menggesa Kerajaan Sarawak mempertimbangkan pelaksanaannya dengan mengambil kira pembangunan kurikulum, ketersediaan tenaga pengajar serta rundingan bersama masyarakat terlibat.
-
-Menurutnya, walaupun bahasa Iban sudah diajar di sekolah-sekolah di Sarawak, peluang sama perlu diperluas kepada masyarakat pribumi lain termasuk Lun Bawang, Bidayuh, Kayan, Kenyah, Kelabit, Penan dan Melanau.
-
-“Saya mencadangkan supaya Kerajaan Sarawak mempertimbangkan secara serius pelaksanaan program pembelajaran bahasa ibunda secara berstruktur di sekolah rendah, meliputi tempoh enam tahun pendidikan, tertakluk kepada pembangunan kurikulum yang sesuai, ketersediaan tenaga pengajar dan rundingan bersama masyarakat terlibat.
-
-“Kita boleh memulakannya menerusi program rintis di sekolah-sekolah yang mempunyai minat dan sokongan mencukupi daripada masyarakat setempat, selain ketersediaan penutur yang berkemahiran,” katanya ketika berucap merasmikan Persidangan Bahasa Pribumi Borneo Ke-2 2026 di sini, semalam.
-
-Baru Bian turut mencadangkan Kerajaan Sarawak menyediakan peruntukan tahunan khusus bagi pemeliharaan dan pembangunan bahasa pribumi termasuk pendokumentasian, pembangunan kurikulum, latihan tenaga pengajar serta penyediaan bahan pembelajaran bercetak dan digital.
-
-Selain itu, beliau mengesyorkan penubuhan atau pengukuhan Majlis Bahasa Pribumi sebagai badan penyelaras yang menghimpunkan wakil masyarakat, ahli linguistik, pendidik, universiti dan jabatan kerajaan berkaitan.
-
-“Kita perlu mengenal pasti penutur fasih, bekas guru dan golongan tua yang mempunyai pengetahuan mendalam, memberikan latihan bersesuaian kepada mereka serta mengiktiraf dan menyediakan imbuhan atas sumbangan mereka,” katanya.
-
-Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti dan institusi kebudayaan menerusi pemberian geran bagi melaksanakan kelas bahasa serta aktiviti yang menggalakkan pewarisan bahasa antara generasi.
-
-“Saya ingin menegaskan bahawa tanpa peruntukan belanjawan kerajaan yang khusus dan mampan, banyak idea yang baik mungkin hanya tinggal sebagai cadangan,” katanya lagi. – TVS
-
-
----
 ### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
 
 *2026-12-19 08:54｜Muqri Aziz*
@@ -245,6 +217,32 @@ Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kera
 “Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
 
 Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
+
+
+---
+### 45 hotel di Sarawak miliki restoran, dapur bersijil halal
+
+*2026-12-19 09:04｜Zai Fradaus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-KUCHING-TVS-MISNUTAHA-HALAL-01.jpg&q=75"></div>
+
+KUCHING, 19 Dis: Sebanyak 45 hotel di tujuh bahagian di Sarawak mempunyai restoran atau dapur bersijil halal setakat 16 Disember lalu, dengan Kuching mencatatkan jumlah tertinggi membabitkan 20 hotel.
+
+Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha, berkata Miri pula mencatatkan 10 hotel, diikuti Bintulu (enam), Sibu (lima), Limbang (dua), manakala Mukah dan Sri Aman masing-masing satu hotel.
+
+“Taburan ini memperlihatkan ruang yang luas untuk mempertingkatkan penyertaan pengusaha hotel, khususnya di bahagian lain yang belum mempunyai rekod dalam data ini,” katanya ketika ditemui pada majlis penyerahan Sijil Pengesahan Halal Malaysia (SPHM) kepada Hotel Voco dan Hotel Everly Lhesson, di sini, hari ini.
+
+Misnu berkata, sebanyak 1,347 permohonan SPHM direkodkan di Sarawak sehingga 7 Disember lalu, membabitkan enam skim pensijilan.
+
+Daripada jumlah itu, Skim Premis Makanan mencatatkan permohonan tertinggi, iaitu 678 atau 50.3 peratus daripada keseluruhan permohonan, diikuti Skim Produk (593), Skim Pengilangan Kontrak (OEM) (38), Skim Rumah Sembelihan (25), Skim Logistik (11) dan Skim Barang Gunaan (dua).
+
+Katanya, MIS turut memperkenalkan garis panduan khusus permohonan pensijilan halal bagi hotel bajet sejak 2024 bagi memudahkan pengusaha hotel berskala kecil memenuhi syarat pensijilan.
+
+Sejak garis panduan itu diperkenalkan, enam hotel bajet berjaya memperoleh SPHM, manakala pengusaha hotel tanpa penarafan bintang turut digalakkan memanfaatkan kemudahan berkenaan.
+
+Misnu berkata, penyertaan lebih banyak hotel dalam pensijilan halal penting sebagai persediaan menghadapi Sukan SEA Ke-34 pada September 2027 yang dijangka menarik kehadiran atlet, pegawai, delegasi dan pelancong ke Sarawak.
+
+“Marilah kita menjadikan Sukan SEA 2027 sebagai pemangkin kepada pembangunan ekosistem halal yang inklusif, berdaya saing dan mampan, serta memperkukuh kedudukan Sarawak sebagai destinasi pelancongan mesra,” katanya.
 
 
 ---
@@ -365,32 +363,6 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 安华是今日到浮罗交怡展开工作访问时，这么表示。
 
 他强调，各方必须进一步加强合作与团结，确保政府能够履行人民赋予的重任。
-
-
----
-### 45 hotel di Sarawak miliki restoran, dapur bersijil halal
-
-*2026-12-19 09:04｜Zai Fradaus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-KUCHING-TVS-MISNUTAHA-HALAL-01.jpg&q=75"></div>
-
-KUCHING, 19 Dis: Sebanyak 45 hotel di tujuh bahagian di Sarawak mempunyai restoran atau dapur bersijil halal setakat 16 Disember lalu, dengan Kuching mencatatkan jumlah tertinggi membabitkan 20 hotel.
-
-Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha, berkata Miri pula mencatatkan 10 hotel, diikuti Bintulu (enam), Sibu (lima), Limbang (dua), manakala Mukah dan Sri Aman masing-masing satu hotel.
-
-“Taburan ini memperlihatkan ruang yang luas untuk mempertingkatkan penyertaan pengusaha hotel, khususnya di bahagian lain yang belum mempunyai rekod dalam data ini,” katanya ketika ditemui pada majlis penyerahan Sijil Pengesahan Halal Malaysia (SPHM) kepada Hotel Voco dan Hotel Everly Lhesson, di sini, hari ini.
-
-Misnu berkata, sebanyak 1,347 permohonan SPHM direkodkan di Sarawak sehingga 7 Disember lalu, membabitkan enam skim pensijilan.
-
-Daripada jumlah itu, Skim Premis Makanan mencatatkan permohonan tertinggi, iaitu 678 atau 50.3 peratus daripada keseluruhan permohonan, diikuti Skim Produk (593), Skim Pengilangan Kontrak (OEM) (38), Skim Rumah Sembelihan (25), Skim Logistik (11) dan Skim Barang Gunaan (dua).
-
-Katanya, MIS turut memperkenalkan garis panduan khusus permohonan pensijilan halal bagi hotel bajet sejak 2024 bagi memudahkan pengusaha hotel berskala kecil memenuhi syarat pensijilan.
-
-Sejak garis panduan itu diperkenalkan, enam hotel bajet berjaya memperoleh SPHM, manakala pengusaha hotel tanpa penarafan bintang turut digalakkan memanfaatkan kemudahan berkenaan.
-
-Misnu berkata, penyertaan lebih banyak hotel dalam pensijilan halal penting sebagai persediaan menghadapi Sukan SEA Ke-34 pada September 2027 yang dijangka menarik kehadiran atlet, pegawai, delegasi dan pelancong ke Sarawak.
-
-“Marilah kita menjadikan Sukan SEA 2027 sebagai pemangkin kepada pembangunan ekosistem halal yang inklusif, berdaya saing dan mampan, serta memperkukuh kedudukan Sarawak sebagai destinasi pelancongan mesra,” katanya.
 
 
 ---
