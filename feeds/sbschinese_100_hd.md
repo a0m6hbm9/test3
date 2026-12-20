@@ -90,7 +90,7 @@ The company apologised to customers affected by the breach. Source: AAP / Mick T
 
 Published 19 December 2026 11:38 am
 
-Updated 22 hrs ago, 11:43 am
+Updated 23 hrs ago, 11:43 am
 
 繼澳洲金融服務集團 AMP 旗下的 AMP Bank 周五（12 月 18 日）披露發生網絡安全事故，大型零售商 Kmart 周六（12 月 19 日）早上發電郵通知顧客，指因第三方平台 Yotpo 發生安全事故，部分顧客資料遭到未經授權存取。
 

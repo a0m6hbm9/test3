@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T23:00:00+00:00</updated>
+  <updated>2026-12-19T23:28:10+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018</id>
+    <title>Last-ball drama as Thunder upsets Sixers in BBL derby</title>
+    <updated>2026-12-19T23:28:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018"/>
+    <summary>A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.</summary>
+    <category term="Sport"/>
+    <category term="Cricket"/>
+    <published>2026-12-19T23:28:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200</id>
+    <title>NSW expands vape recycling network amid battery fire threat</title>
+    <updated>2026-12-19T23:12:39+00:00</updated>
+    <author>
+      <name>Jessica Kidd</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"/>
+    <summary>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.</summary>
+    <category term="Vaping"/>
+    <category term="State and Territory Government"/>
+    <category term="Fires"/>
+    <category term="Batteries"/>
+    <published>2026-12-19T23:12:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864</id>
+    <title>Restaurant apologises for upset caused by AI images of guests and staff</title>
+    <updated>2026-12-19T23:05:35+00:00</updated>
+    <author>
+      <name>Madeleine Rojahn</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"/>
+    <summary>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.</summary>
+    <category term="AI"/>
+    <category term="Social Media"/>
+    <category term="Hospitality Industry"/>
+    <published>2026-12-19T23:05:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092</id>
     <title>When Christmas means spreading love and joy to those who need it most</title>
@@ -328,49 +373,5 @@
     <summary>Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-19T18:51:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782</id>
-    <title>As New York mourns a chef, an 'invisible' community rises up</title>
-    <updated>2026-12-19T18:45:30+00:00</updated>
-    <author>
-      <name>Phoebe Hosier, Echo Hui, and Lia Walsh</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782"/>
-    <summary>Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.</summary>
-    <category term="Juvenile Crime"/>
-    <category term="Race Relations"/>
-    <category term="Immigration"/>
-    <published>2026-12-19T18:45:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102</id>
-    <title>Matthew Dellavedova's 100-win season earns him a place among the greats</title>
-    <updated>2026-12-19T18:43:00+00:00</updated>
-    <author>
-      <name>Jon Healy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102"/>
-    <summary>Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.</summary>
-    <category term="Sport"/>
-    <category term="Tennis"/>
-    <published>2026-12-19T18:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652</id>
-    <title>I'm back! Are you ready to play, HARD?</title>
-    <updated>2026-12-19T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652"/>
-    <summary>Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.</summary>
-    <category term="TV Comedy"/>
-    <category term="Human Interest"/>
-    <category term="Comedy"/>
-    <published>2026-12-19T18:30:00+00:00</published>
   </entry>
 </feed>

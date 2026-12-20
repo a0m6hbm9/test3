@@ -320,21 +320,73 @@
 
 
 ---
-### 印度煤礦場爆炸增至50死　約8名礦工受困地下
+### 早安世界》賴總統：推AI新十大建設　智慧醫院提升智慧國力
 
-*2026-12-19 21:51｜更新：2026-12-19 22:05｜洪培英*
+*2026-12-20 07:23｜更新：2026-12-20 07:24*
 
-印度煤礦場爆炸增至50死 約8名礦工受困地下
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000071.jpg&q=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1024x682_wmkn_685139651243_0.jpg&q=75" alt="印度西孟加拉邦阿散索爾的一座煤礦場日前發生爆炸，至少造成50人死亡。（美聯社）"></div><p align="center"><em>印度西孟加拉邦阿散索爾的一座煤礦場日前發生爆炸，至少造成50人死亡。（美聯社）</em></p>
+總統賴清德19日出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。賴總統細數，政府自去年起推動為期5年、經費新台幣489億元的「健康台灣深耕計畫」，導入生成式AI減輕醫護負擔，並建置次世代數位醫療平台；去年底已有3家機構完成FHIR跨院病歷互通示範，今年目標年底前實現全國醫學中心互通，使台灣成為國際率先落實的國家之一。北榮院長陳威明指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人 陳志鴻 補充，賴總統已指示將檢討公立醫院績效獎金辦法，研議鬆綁。（ 看完整報導 ）
 
-（中央社阿散索爾19日綜合外電報導）印度東部一座煤礦場日前發生爆炸，事發至今已過6天，死亡人數攀升至50人。救援人員受到積水與局部積聚的有毒氣體阻礙，今天依然難以深入礦坑最深處，目前約有8名礦工仍下落不明。
+美國商務部工業暨安全局公布新一波出口管制措施，將 47個實體 列入出口管制清單，其中台灣名下有10家企業及2名個人。企業包括上櫃公司德晉科技；瑞仕通科技、阿普洛科技面臨更嚴格出口管制。經濟部表示，這些企業與個人部分已因相關案件遭台灣地檢署起訴，未來會與美方共同合作打擊違規轉運。 專家 分析，未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。（ 看完整報導 ）
 
-路透社報導，負責監督救援行動的官員表示，救援隊伍已深入西孟加拉邦（West Bengal）阿散索爾（Asansol）這座煤礦場的大部分地下坑道網絡，但仍未能抵達據信有失蹤礦工受困的區域。
+2020年台灣遭遇百年大旱，催生「石門水庫至新竹聯通管工程」，成為全台調度工程「珍珠串計劃」的其中一環。耗資113億元的「石門水庫至新竹聯通管工程」2023年開工，預計於2028年完工，綿延25.2公里的輸水管以桃園石門水庫為起點，最後匯入寶山第二水庫，每日最高可輸送30萬噸的原水，相當於目前新竹地區每日公共用水量約42%，為新竹地區用水提供的堅強的備援能力。水利署副署長 王藝峰 表示，珍珠串計畫完成後，台灣將擁有完整的供水網，也會進一步引進AI技術，提升水資源調度效率。（ 看完整報導 ）
 
-印度官方初步判斷，礦場開採過程中可能因甲烷氣體累積引發爆炸，造成58名礦工受困。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
 
-然而，外界日益擔心失蹤礦工人數可能更高。印度媒體披露，部分礦工可能未登記姓名就進入礦坑內工作。（編譯：）1151219
+台積電赴德設廠帶動台德交流升溫，德國薩克森邦政府18日公布由21家機構共同簽署的合作意向書，盼以半導體產業為基礎，將對台合作拓展至人才培育、學術研究及文化交流等領域，攜手打造德國「台灣樞紐」。根據意向書，合作目標除了吸引更多台灣企業及機構進駐，也包括協助薩克森企業開拓台灣市場、深化雙方科研與技術移轉合作，並招募台灣專業人才、技職培訓生及大學生，而改善台灣人在當地的生活體驗也被列為長期合作目標之一（ 看完整報導 ）
+
+輝達推動「只租不賣」、「由售轉租」新商業模式以遏止晶片非法轉運。專家指出，輝達嚴格追溯機制與合規措施，將會延伸至台灣伺服器組裝和代工供應鏈，短期內因多道驗證關卡，可能拉長交貨和驗證週期，交付節奏可能有磨合陣痛期；中長期可過濾不合規或灰色背景客戶，產能更精準集中至大型雲端業者和合規主權AI專案，避免出口和斷鏈風險。另外， 「紐約時報」 引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳就已強烈反對實施晶片出口管制。（ 看完整報導 ）
+
+美國總統 川普 18日談及晶片出口管制議題時多次表示，「晶片是在中國製造的」，之後又說，「是在台灣製造的」，引起關注。美國官員澄清，美國的晶片或半導體出口政策沒有改變，對台政策也沒有改變。外交部回應，「台灣製造」代表台灣長期累積的技術實力、卓越品質及值得信賴、安全的國際聲譽，且台美雙方溝通管道順暢、互信良好，美方高層多次重申對台政策不變。另外美國聯邦眾、參兩院院會近日先後通過2026年美國國家航空暨太空總署授權法案， 外交部 表示，將密切關注法案後續進展，持續與美國國會及行政部門保持緊密溝通，進一步拓展台美在太空科技及其他領域的實質合作。（ 看完整報導 ）
+
+地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11縣市的13名縣市議員當選人與3名鄉鎮長當選人遭羈押，包含成功連任的國民黨籍台北市議員汪志冰、國民黨籍彰化縣議會議長謝典霖等人。法務部19日表示，檢察機關不分黨派、客觀中立執法。民眾黨19日舉行第3屆黨主席選舉投票，現任黨主席 黃國昌 勝出。 民進黨 立委補選協調小組成員透露，23日將召開會議討論8席立委補選布局。（ 看完整報導 ）
+
+中國再現 中東呼吸症候群冠狀病毒感染症（MERS）病例 ，新疆烏魯木齊市3人確診、1人死亡。疾管署宣布，即起中國新疆MERS國際旅遊疫情建議等級提升至第一級「注意」。MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，嚴重者可能發生肺炎、呼吸衰竭、腎衰竭，甚至死亡。台灣出現史上首例本土茲卡病毒感染症， 疾管署 表示，於個案居住地及活動地發現4個陽性孳生源，幼蟲經鑑定皆為白線斑蚊，另捕獲10隻白線斑蚊成蚊，將檢驗是否感染茲卡病毒。（ 看完整報導 ）
+
+氣象署表示，19日晚間至20日清晨鋒面通過，降雨明顯，北部留意局部大雨，而大陸冷氣團南下，各地氣溫將明顯下降，最冷時間點將出現在21日清晨，台南以北與宜蘭低溫下探攝氏11度。22日大陸冷氣團減弱，不過25日、26日另一波大陸冷氣團南下，預估屆時強度與目前這波類似。（ 看完整報導 ）
+
+在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手風佑築19日與搭檔劉泰宇挺過加射考驗，如願摘下反曲弓U21混雙金牌，更締造連兩屆混雙奪金紀錄。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+
+---
+### 日本通過新版安保3文書　美國務院：推進共同安全強化同盟
+
+*2026-12-20 07:16｜更新：2026-12-20 07:37｜侯姿瑩*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250723%2F1024x710_wmkn_141945543267_0.jpg&q=75" alt="圖為美國和日本國旗。（路透社）"></div><p align="center"><em>圖為美國和日本國旗。（路透社）</em></p>
+
+（中央社記者 侯姿瑩 華盛頓19日專電）日本政府通過新版「國家安全保障戰略」等安保3文書，未來5年防衛費將增至約66兆3000億日圓。美國國務院樂見此舉並表示，日本加強防衛能力的承諾有助推進共同安全及強化美日同盟；美國對防衛日本的承諾依然堅若磐石。
+
+日本政府18日通過新版「國家安全保障戰略」、「國家防衛戰略」及「防衛力整備計畫」等安保3文書。
+
+美國國務院發言人皮戈特（Tommy Pigott）今天發布聲明表示，美國樂見日本通過這3項戰略文書。日本強化防衛能力的承諾，是推進雙方共同安全及強化美日同盟的積極一步，美日同盟「正是印太地區和平與安全的基石」。
+
+他指出，美國讚揚日本首相高市早苗在強化日本防衛及承擔更多區域安全責任方面的領導力。「這些投資將增強我們的集體嚇阻、提升同盟應對區域威脅的能力」，並推進美國總統川普（Donald Trump）以實力求和平的願景。
+
+皮戈特還說，美國對防衛日本的承諾依然堅若磐石，「我們將攜手繼續推進一個自由且開放印太地區的和平、穩定與繁榮」。
+
+日本政府通過新版安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
+
+另外，日媒報導，日本未來5年防衛費將增至約66兆3000億日圓（約新台幣13兆4500億元），是現行的1.5倍。
+
+日本防衛費大幅增加的原因之一，是為因應俄羅斯入侵烏克蘭後凸顯的「新型態作戰方式」。文書納入運用人工智慧（AI）加速決策、大規模運用無人機，以及建立生產基礎以強化「持續作戰能力」等措施。（編輯：唐聲揚）1151220
 
 ---
 
@@ -352,19 +404,71 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：西孟加拉邦、甲烷、印度
+標籤：美日同盟、人工智慧、美國國務院、高市早苗、川普、中國
+
+
+---
+### 最後一記反拍畫下句點　瓦林卡揮別24年職業網球生涯
+
+*2026-12-20 07:03｜徐崇哲*
+
+（中央社日內瓦19日綜合外電報導）生涯拿下3座大滿貫金盃的41歲瑞士網球名將瓦林卡（Stan Wawrinka），今天在日內瓦Palexpo展覽中心展現「最後一記反拍」後，正式高掛球拍退休，結束24年的職業生涯。
+
+法新社報導，瓦林卡昔日老對手費德瑞（Roger Federer）、莫瑞（Andy Murray）及蒙菲爾斯（Gaël Monfils）今天均到場相伴，向這位網壇傳奇致敬。
+
+瓦林卡生涯世界排名最高曾達第3，在同胞費德瑞、納達爾（Rafael Nadal）與喬科維奇（Novak Djokovic）「三巨頭」稱霸的網球黃金年代，憑藉堅強實力突破重圍，與莫瑞成為少數能多次奪得大滿貫冠軍的球員。
+
+他在2014年澳洲網球公開賽擊敗納達爾，首度贏得大滿貫殊榮；2015年法國網球公開賽及2016年美國網球公開賽，他兩度力克喬科維奇，累計拿下3座大滿貫金盃。其中，2015年在法網紅土封王，更被他視為生涯最重要的成就。
+
+瓦林卡表示，今天在日內瓦（Geneva）Palexpo展覽中心舉行、名為「最後一記反拍」（One Last Backhand）的告別活動，是為了感謝一路支持他職業生涯的球迷。瓦林卡的單手反拍是他的招牌武器，兼具暴力球速、角度與穿透力，是他能在三巨頭時代拿下3座大滿貫的最重要本錢。
+
+瓦林卡曾與費德瑞合力在2008年北京奧運奪得男雙金牌，並於2014年攜手為瑞士贏得台維斯盃冠軍。
+
+回顧最後一年的巡迴賽生涯，瓦林卡坦言體能與心理都面臨極大挑戰，因此希望與幾位老朋友一起以輕鬆的方式告別。退休後，他打算暫時遠離網球，花時間陪伴家人、休息充電，也期待重新享受過去25年為避免受傷而放棄的滑雪活動。
+
+瓦林卡生涯最後一次參加正式比賽，是10月在家鄉巴塞爾（Basel）出賽，首輪便遭淘汰。
+
+過去29年間，拜辛吉絲（Martina Hingis）、費德瑞與瓦林卡所賜，除了2003年有幾個月例外，瑞士始終有大滿貫冠軍得主活躍於職業網壇。隨著瓦林卡退役，這段歲月也正式落幕。（編譯： 徐崇哲 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：日內瓦、瓦林卡、喬科維奇、納達爾、北京奧運、費德瑞、法國網球公開賽
 
 
 ---
 ### 川普：調查中國是否介選尋獲敏感文件　專案小組續運作至明年
 
-*2026-12-20 05:52｜徐崇哲*
+*2026-12-20 05:52｜更新：2026-12-20 07:24｜徐崇哲*
 
 川普：調查中國是否介選尋獲敏感文件 專案小組續運作至明年
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F1080x720_wmkn_920963301302_0.jpg&q=75" alt="美國總統川普。（路透社）"></div><p align="center"><em>美國總統川普。（路透社）</em></p>
 
 （中央社華盛頓19日綜合外電報導）美國總統川普（Donald Trump）今天表示，他已要求調查中國是否干預2020年大選的白宮專案小組，持續工作至2027年1月28日。
 
 川普在自家社群平台「真實社群」（Truth Social）發文寫道：「這個小組最近找到一些極為敏感的文件，必須公諸於世。」但他並未提供細節。（編譯：）1151220
+
+川普全國演說 控中國干預2020美總統大選、竊選民資料[影]
+
+美智庫：中國假消息干擾全球選舉內政 高市與川普遭鎖定
+
+回顧》紐時：中國網軍假扮川粉攻擊拜登 北京干預手法變
+
+九合一落幕 賴清德：密切掌握境外勢力訊息操作
 
 ---
 
@@ -545,70 +649,6 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：達恩、羅馬尼亞、北大西洋公約組織、黑海、柯斯塔、俄羅斯
-
-
----
-### 氣象署發布大雨特報　範圍涵蓋北台灣8縣市
-
-*2026-12-19 23:47*
-
-氣象署發布大雨特報 範圍涵蓋北台灣8縣市
-
-（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。
-
-大雨地區涵蓋基隆市、台北市、新北市、桃園市、新竹市、新竹縣、苗栗縣和宜蘭縣。
-
-中央氣象署還指出，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。（編輯：陳彥鈞）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中央氣象署、鋒面、宜蘭、大雨特報
-
-
----
-### 今彩539第115306期　頭獎4注中獎
-
-*2026-12-19 22:03*
-
-今彩539第115306期 頭獎4注中獎
-
-（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。
-
-3星彩中獎號碼807，壹獎87注中獎，每注獎金5000元。
-
-4星彩中獎號碼9721，壹獎13注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩公司、今彩539、4星彩、3星彩
 
 
 ---
@@ -950,6 +990,42 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 
 
 ---
+### 印度煤礦場爆炸增至50死　約8名礦工受困地下
+
+*2026-12-19 21:51｜更新：2026-12-19 22:05｜洪培英*
+
+印度煤礦場爆炸增至50死 約8名礦工受困地下
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1024x682_wmkn_685139651243_0.jpg&q=75" alt="印度西孟加拉邦阿散索爾的一座煤礦場日前發生爆炸，至少造成50人死亡。（美聯社）"></div><p align="center"><em>印度西孟加拉邦阿散索爾的一座煤礦場日前發生爆炸，至少造成50人死亡。（美聯社）</em></p>
+
+（中央社阿散索爾19日綜合外電報導）印度東部一座煤礦場日前發生爆炸，事發至今已過6天，死亡人數攀升至50人。救援人員受到積水與局部積聚的有毒氣體阻礙，今天依然難以深入礦坑最深處，目前約有8名礦工仍下落不明。
+
+路透社報導，負責監督救援行動的官員表示，救援隊伍已深入西孟加拉邦（West Bengal）阿散索爾（Asansol）這座煤礦場的大部分地下坑道網絡，但仍未能抵達據信有失蹤礦工受困的區域。
+
+印度官方初步判斷，礦場開採過程中可能因甲烷氣體累積引發爆炸，造成58名礦工受困。
+
+然而，外界日益擔心失蹤礦工人數可能更高。印度媒體披露，部分礦工可能未登記姓名就進入礦坑內工作。（編譯：）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：西孟加拉邦、甲烷、印度
+
+
+---
 ### 俄羅斯南部軍醫院火警　造成7名軍人喪命
 
 *2026-12-19 21:39｜陳彥鈞*
@@ -1015,46 +1091,6 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聯合國難民署、查德
-
-
----
-### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
-
-*2026-12-19 20:51｜洪培英*
-
-（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
-
-法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
-
-法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
-
-海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
-
-自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
-
-法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
-
-然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
-
-國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
 
 
 ---

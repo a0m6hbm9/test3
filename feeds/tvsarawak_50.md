@@ -368,6 +368,32 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
+### 45 hotel di Sarawak miliki restoran, dapur bersijil halal
+
+*2026-12-19 09:04｜Zai Fradaus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-KUCHING-TVS-MISNUTAHA-HALAL-01.jpg&q=75"></div>
+
+KUCHING, 19 Dis: Sebanyak 45 hotel di tujuh bahagian di Sarawak mempunyai restoran atau dapur bersijil halal setakat 16 Disember lalu, dengan Kuching mencatatkan jumlah tertinggi membabitkan 20 hotel.
+
+Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha, berkata Miri pula mencatatkan 10 hotel, diikuti Bintulu (enam), Sibu (lima), Limbang (dua), manakala Mukah dan Sri Aman masing-masing satu hotel.
+
+“Taburan ini memperlihatkan ruang yang luas untuk mempertingkatkan penyertaan pengusaha hotel, khususnya di bahagian lain yang belum mempunyai rekod dalam data ini,” katanya ketika ditemui pada majlis penyerahan Sijil Pengesahan Halal Malaysia (SPHM) kepada Hotel Voco dan Hotel Everly Lhesson, di sini, hari ini.
+
+Misnu berkata, sebanyak 1,347 permohonan SPHM direkodkan di Sarawak sehingga 7 Disember lalu, membabitkan enam skim pensijilan.
+
+Daripada jumlah itu, Skim Premis Makanan mencatatkan permohonan tertinggi, iaitu 678 atau 50.3 peratus daripada keseluruhan permohonan, diikuti Skim Produk (593), Skim Pengilangan Kontrak (OEM) (38), Skim Rumah Sembelihan (25), Skim Logistik (11) dan Skim Barang Gunaan (dua).
+
+Katanya, MIS turut memperkenalkan garis panduan khusus permohonan pensijilan halal bagi hotel bajet sejak 2024 bagi memudahkan pengusaha hotel berskala kecil memenuhi syarat pensijilan.
+
+Sejak garis panduan itu diperkenalkan, enam hotel bajet berjaya memperoleh SPHM, manakala pengusaha hotel tanpa penarafan bintang turut digalakkan memanfaatkan kemudahan berkenaan.
+
+Misnu berkata, penyertaan lebih banyak hotel dalam pensijilan halal penting sebagai persediaan menghadapi Sukan SEA Ke-34 pada September 2027 yang dijangka menarik kehadiran atlet, pegawai, delegasi dan pelancong ke Sarawak.
+
+“Marilah kita menjadikan Sukan SEA 2027 sebagai pemangkin kepada pembangunan ekosistem halal yang inklusif, berdaya saing dan mampan, serta memperkukuh kedudukan Sarawak sebagai destinasi pelancongan mesra,” katanya.
+
+
+---
 ### PETRA落实5防洪工程 降低砂水灾风险
 
 *2026-12-19 09:30｜Mui Chin Tay*

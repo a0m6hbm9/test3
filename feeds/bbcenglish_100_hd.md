@@ -1,3 +1,11 @@
+### Briefings against King over Lords plan must stop, says No 10
+
+*2026-12-19 23:21*
+
+The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+
+
+---
 ### Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
 *2026-12-19 17:22*
@@ -30,14 +38,6 @@ The King often spends time at the private residence in Gloucestershire in the da
 
 
 ---
-### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
-
-*2026-12-19 10:21*
-
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
-
-
----
 ### Glasgow carnival ride accident 'was like watching a car crash'
 
 *2026-12-19 17:16*
@@ -51,6 +51,14 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 *2026-12-19 13:17*
 
 The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+
+
+---
+### His stunning exam results sparked suspicions of AI cheating - then he was found dead
+
+*2026-12-19 23:05*
+
+Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
 
 
 ---
@@ -70,19 +78,19 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
-### I make unsettling, spiky outfits out of the tools I used as a child labourer
-
-*2026-12-19 01:13*
-
-Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
-
-
----
 ### You love your partner, but whose family gets you for Christmas?
 
 *2026-12-19 01:09*
 
 From alternating between families to going separate ways - couples tell us how they're spending it.
+
+
+---
+### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+
+*2026-12-19 10:21*
+
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
 
 ---
@@ -99,14 +107,6 @@ Cinemas in several Chinese cities have also pulled advance screenings.
 *2026-12-19 15:59*
 
 Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
-
-
----
-### Cambridge chancellor denies misconduct towards students after university investigation
-
-*2026-12-19 14:49*
-
-The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
 
 
 ---
@@ -198,14 +198,6 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Match of the Day
-
-*2026-12-19 23:37*
-
-Five games from the Premier League, including high-flying Hull’s trip to Manchester City.
-
-
----
 ### Pochettino was once his 'protection', now Arteta is the benchmark
 
 *2026-12-19 22:30*
@@ -235,6 +227,14 @@ Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugl
 *2026-12-19 18:46*
 
 Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
+
+
+---
+### India's Kumar extends record return for Asian darts
+
+*2026-12-19 22:21*
+
+India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
 
 
 ---

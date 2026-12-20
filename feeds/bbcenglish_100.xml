@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T23:37:55+00:00</updated>
+  <updated>2026-12-19T23:21:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Briefings against King over Lords plan must stop, says No 10</title>
+    <updated>2026-12-19T23:21:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
+    <published>2026-12-19T23:21:26+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
@@ -51,16 +61,6 @@
     <published>2026-12-19T22:02:29+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
-    <updated>2026-12-19T10:21:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".</summary>
-    <published>2026-12-19T10:21:20+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
     <updated>2026-12-19T17:16:57+00:00</updated>
@@ -79,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
     <published>2026-12-19T13:17:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
+    <updated>2026-12-19T23:05:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.</summary>
+    <published>2026-12-19T23:05:29+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -101,16 +111,6 @@
     <published>2026-12-19T05:57:02+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
-    <updated>2026-12-19T01:13:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
-    <published>2026-12-19T01:13:58+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>You love your partner, but whose family gets you for Christmas?</title>
     <updated>2026-12-19T01:09:04+00:00</updated>
@@ -119,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
     <published>2026-12-19T01:09:04+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
+    <updated>2026-12-19T10:21:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".</summary>
+    <published>2026-12-19T10:21:20+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
@@ -139,16 +149,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</summary>
     <published>2026-12-19T15:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Cambridge chancellor denies misconduct towards students after university investigation</title>
-    <updated>2026-12-19T14:49:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
-    <published>2026-12-19T14:49:15+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -261,16 +261,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Match of the Day</title>
-    <updated>2026-12-19T23:37:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Five games from the Premier League, including high-flying Hull’s trip to Manchester City.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Five games from the Premier League, including high-flying Hull’s trip to Manchester City.</summary>
-    <published>2026-12-19T23:37:55+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Pochettino was once his 'protection', now Arteta is the benchmark</title>
     <updated>2026-12-19T22:30:48+00:00</updated>
@@ -309,6 +299,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
     <published>2026-12-19T18:46:10+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>India's Kumar extends record return for Asian darts</title>
+    <updated>2026-12-19T22:21:09+00:00</updated>
+    <content type="html"><![CDATA[<p>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.</summary>
+    <published>2026-12-19T22:21:09+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss]]></id>

@@ -1,3 +1,33 @@
+### Last-ball drama as Thunder upsets Sixers in BBL derby
+
+*2026-12-19 23:28*
+
+A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.
+
+標籤：Sport、Cricket
+
+
+---
+### NSW expands vape recycling network amid battery fire threat
+
+*2026-12-19 23:12｜Jessica Kidd*
+
+The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.
+
+標籤：Vaping、State and Territory Government、Fires、Batteries
+
+
+---
+### Restaurant apologises for upset caused by AI images of guests and staff
+
+*2026-12-19 23:05｜Madeleine Rojahn*
+
+A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.
+
+標籤：AI、Social Media、Hospitality Industry
+
+
+---
 ### When Christmas means spreading love and joy to those who need it most
 
 *2026-12-19 23:00*
@@ -215,33 +245,3 @@ Liz Bullen works tirelessly to support people in need with Ben's Place, as food 
 Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.
 
 標籤：Unrest, Conflict and War
-
-
----
-### As New York mourns a chef, an 'invisible' community rises up
-
-*2026-12-19 18:45｜Phoebe Hosier, Echo Hui, and Lia Walsh*
-
-Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.
-
-標籤：Juvenile Crime、Race Relations、Immigration
-
-
----
-### Matthew Dellavedova's 100-win season earns him a place among the greats
-
-*2026-12-19 18:43｜Jon Healy*
-
-Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.
-
-標籤：Sport、Tennis
-
-
----
-### I'm back! Are you ready to play, HARD?
-
-*2026-12-19 18:30*
-
-Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.
-
-標籤：TV Comedy、Human Interest、Comedy
