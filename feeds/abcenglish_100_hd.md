@@ -1,4 +1,14 @@
-### Aussie Paro outclassed by home favourite in world title bout
+### Two young girls mauled by dog on NSW Central Coast
+
+*2026-12-20 06:47*
+
+Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.
+
+標籤：Dog Attacks
+
+
+---
+### Paro outclassed by home favourite in world title bout
 
 *2026-12-20 06:36*
 
@@ -8,7 +18,7 @@ Australia's Liam Paro loses his IBF boxing welterweight title against former spa
 
 
 ---
-### Pacific Highway closed as crews clear toxic hazard after truck rollover
+### Pacific Highway traffic delays as crews clear toxic hazard after truck rollover
 
 *2026-12-20 06:18｜Marina Trajkovich*
 
@@ -48,11 +58,11 @@ The fire, which is believed to involve potentially hazardous chemicals, was burn
 
 
 ---
-### Australia's Home Affairs hit by cyber attack affecting online services
+### Cyber attack hits 'security focussed government agency'
 
 *2026-12-20 04:59｜Rachel Carbonell*
 
-The department's website says it is "responding to a cyber incident affecting a limited number of non-core online services".
+The department says alternative arrangements have been put in place to allow people to continue accessing affected services.
 
 標籤：Cyber Security
 
@@ -198,11 +208,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Boland strikes after tea to keep Aussies in hunt amid injury carnage
+### Live: Head and Renshaw make it to stumps after horror day of injuries
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Scott Boland adds a third wicket immediately after the tea break on day four as Australia fights on despite losing both Alex Carey and Mitchell Starc to injury. Follow live.
+Travis Head and Matt Renshaw reach stumps on 0-9, chasing 351 with New Zealand having declared late on day four. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue de
 Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.
 
 標籤：Aged Care、Emergency Care、Regional Communities、Doctors and Medical Professionals
-
-
----
-### Last-ball drama as Thunder upsets Sixers in BBL derby
-
-*2026-12-19 23:28*
-
-A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.
-
-標籤：Sport、Cricket

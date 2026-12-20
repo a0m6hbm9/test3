@@ -10,7 +10,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 3 hrs ago, 2:05 pm
+Updated 5 hrs ago, 2:05 pm
 
 Presented by Aaron Wan
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 5 hrs ago, 12:58 pm
+Updated 6 hrs ago, 12:58 pm
 
 Presented by Aaron Wan
 
@@ -464,40 +464,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 皇家调查委员会否决增设媒体外部监察专员
-
-*2026-12-19 09:32*
-
-皇家调查委员会的报告否决了反犹太主义事务特使提出的对公共广播机构设立外部监察专员的建议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2Ff6%2Ff5a5367a4a3c82f56f84b431da0d%2F20260504157926827510-original.jpg&q=75"></div><p align="center"><em>ANTISEMITISM ROYAL COMMISSION</em></p>
-
-The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion, Sydney, Monday, May 4, 2026. (AAP Image/Dean Lewins) NO ARCHIVING Source: AAP / DEAN LEWINS/AAPIMAGE
-
-Published 19 December 2026 9:32 am
-
-Updated 1 day ago, 9:44 am
-
-在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
-
-最终报告对此予以否定，认为两家广播机构的内部监察专员制度已经足够，另设外部监察专员可能会影响新闻报道的公正性。
-
-报告指出，公共广播机构是澳大利亚社会资本的重要组成部分。
-
-在听证会期间，反犹太主义事务特使西格尔（Jillian Segal）曾建议，由一名外部监察专员监督 SBS 和 ABC 对以色列及中东地区的报道，以避免媒体报道助长反犹太主义。
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。
-
-您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram，微博和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 【SBS学英语】夏日特别系列之日常时刻
 
 *2026-12-18 18:00｜Kate Onomichi*
@@ -621,6 +587,40 @@ Skip to article content
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+
+---
+### 皇家调查委员会否决增设媒体外部监察专员
+
+*2026-12-19 09:32*
+
+皇家调查委员会的报告否决了反犹太主义事务特使提出的对公共广播机构设立外部监察专员的建议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2Ff6%2Ff5a5367a4a3c82f56f84b431da0d%2F20260504157926827510-original.jpg&q=75"></div><p align="center"><em>ANTISEMITISM ROYAL COMMISSION</em></p>
+
+The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion, Sydney, Monday, May 4, 2026. (AAP Image/Dean Lewins) NO ARCHIVING Source: AAP / DEAN LEWINS/AAPIMAGE
+
+Published 19 December 2026 9:32 am
+
+Updated 1 day ago, 9:44 am
+
+在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
+
+最终报告对此予以否定，认为两家广播机构的内部监察专员制度已经足够，另设外部监察专员可能会影响新闻报道的公正性。
+
+报告指出，公共广播机构是澳大利亚社会资本的重要组成部分。
+
+在听证会期间，反犹太主义事务特使西格尔（Jillian Segal）曾建议，由一名外部监察专员监督 SBS 和 ABC 对以色列及中东地区的报道，以避免媒体报道助长反犹太主义。
+
+欢迎下载应用程序SBS Audio，订阅Mandarin。
+
+您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram，微博和微信平台关注SBS中文，了解更多澳洲新闻。
 
 ---
 

@@ -1,90 +1,8 @@
-### 议员揣测川普否决法案护妻　梅兰妮亚斥谎促道歉
-
-*2026-12-20 02:05｜更新：2026-12-20 02:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92573168.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿19日电） 美国第一夫人梅兰妮亚．川普今天要求共和党联邦众议员马西道歉。马西先前揣测，总统川普否决一项要求公开更多艾普斯坦档案的法案，是担心里头有对梅兰妮亚不利的难堪内容。
-
-梅兰妮亚（Melania Trump）在社群平台X发文，直接喊话马西（Thomas Massie），说马西的「指控与影射都是谎言。我针对这件事的声明，早在几个月前就已公开」。
-
-她说：「如果你真敢为自己毫无根据的谎言负责，就随便引述一段来证明你的说法。」
-
-「拿出点风度，澄清事实，并为把我当成你幼稚政治游戏的棋子道歉。」
-
-川普16日深夜在午夜生效大限前几分钟，否决「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）；然而，国会参众两院17日以压倒性票数，推翻了川普的否决。这项法案将迫川普政府公布更多与已故性犯罪者艾普斯坦（Jeffrey Epstein）有关的档案。
-
-带头推动强制公开档案、即将于下个月离开国会的马西，在17日录制的专访中表示，他认为「里头有些让梅兰妮亚非常难堪的东西，川普不希望那些内容曝光」。
-
-Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦众议员说：「也许她曾替这些人当中的某些人工作。」
-
-马西接着提到，梅兰妮亚4月曾无预警现身白宫记者会，罕见面对镜头发表谈话，否认知悉艾普斯坦的任何侵害行为，也否认自己是受害者。
-
-外界不清楚梅兰妮亚为何选在当时发表声明，她也未具体说明任何指控。
-
-马西表示，他本月17日在国会议场发言时，曾引述第一夫人当时的谈话：「她说国会必须采取行动，而且艾普斯坦并非独自行事。」
-
-他在专访中说：「我认为她当时是想在某则始终没曝光的报导刊出前，先发制人。」
-
-梅兰妮亚与川普都曾被拍到与艾普斯坦同框，但她曾表示，自己在认识艾普斯坦的两年前，就已认识丈夫。
-
-川普否认自己涉及任何与艾普斯坦有关的不法行为。艾普斯坦生前是富裕金融家，在因联邦性贩运罪名被捕之前，曾与川普及其他政商名流往来数十年。他2019年在狱中候审期间死亡，死因被判定为自杀。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 塞尔维亚炸药工厂大爆炸　纽时：美情报指俄是幕后黑手
-
-*2026-12-20 00:05｜更新：2026-12-20 00:41｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92573087.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿19日电） 「纽约时报」报导，美国情报体系评估认为，俄罗斯军事情报局（G.R.U.）是塞尔维亚一座炸药工厂发生剧烈爆炸的幕后主使者。这起爆炸造成16人死亡。
-
-这起发生于本月12日的爆炸，重创距离塞尔维亚首都贝尔格勒（Belgrade）西南方约30公里的一座小镇，造成超过1800人受伤。
-
-检察官办公室上周表示，已与军方和警方共同展开调查，并着手扣押监视器画面。
-
-纽时报导，若证实这起爆炸是俄罗斯蓄意破坏所致，就等同俄方攻击一个表面上是克里姆林宫盟友、却在俄乌战争中两面讨好的国家。塞尔维亚的工厂一直悄悄将武器运交欧洲中间商，供乌克兰用于对抗俄罗斯。
-
-美国中央情报局（CIA）及国家情报总监办公室（ODNI）尚未立即回应置评或确认相关报导的请求。
-
-塞尔维亚内政部上周表示，救援人员已从爆炸现场瓦砾堆中救出约48人，将持续搜索遭摧毁的民宅和工厂残骸。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美国可能入侵推翻政权？古巴总统：侵略者将面临人间炼狱
-
-*2026-12-19 20:35｜更新：2026-12-19 21:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92572974.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那19日电） 古巴总统狄亚士－卡奈（Miguel Diaz-Canel）今天表示，他不希望与美国发生任何军事冲突，但警告，任何人若攻击古巴，都将面临「人间炼狱」。
-
-狄亚士－卡奈在古巴国会会期最后一天向议员发表上述谈话。就在前一天，美国总统川普（Donald Trump）预测，古巴未来两年将发生「非常重大且正面的事」。
-
-川普昨天在佛罗里达州接受记者询问，提及推翻古巴领导阶层的可能性时说：「也可能更快发生。」
-
-狄亚士－卡奈强调，「古巴不希望与美国对抗」，而且仍「真诚愿意透过严肃且负责任的对话，寻求化解双方部分歧见的办法」。
-
-不过，他强调，古巴已加强准备，因应美国可能发动的攻击，并已做好「战场」整备，要让这里「成为任何侵略者的人间炼狱」。
-
-美国有线电视新闻网（CNN）先前报导，根据消息人士说法，美国战争部长赫格塞斯（Pete Hegseth）的幕僚长布里亚（Ricky Buria）本周主持一场会议，讨论对古巴采取军事行动相关事宜，与会者包括美军南方司令部（US Southern Command）司令杜诺文（Frank Donovan）和美国联合特种作战司令部（Joint Special Operations Command）司令布拉加（Jonathan Braga）。
-
-美国于今年初推翻委内瑞拉总统马杜洛（Nicolas Maduro）后，加强对古巴施压。马杜洛是古巴的重要盟友。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 联合国难民署：今年逾9万名苏丹难民逃往查德
 
 *2026-12-19 13:20｜更新：2026-12-19 13:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571905.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571905.jpg%3Fver%3D8b5f77c1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加彭自由市18日电） 联合国难民署（UNHCR）今天表示，今年已有超过9万人逃离战火蹂躏的苏丹，前往邻国查德。该署并赞扬查德当局持续开放边境。
 
@@ -108,7 +26,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 德国高速列车与汽车平交道相撞 造成2人死亡
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571919.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571919.jpg%3Fver%3Da43f94be&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林19日电） 德国警方今天表示，一列高速列车在首都柏林附近的波茨坦市（Potsdam）一处平交道与一辆汽车相撞，造成2人死亡。
 
@@ -130,7 +48,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 12:50｜更新：2026-12-19 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571787.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571787.jpg%3Fver%3De82e1922&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦19日电） 根据航运业消息人士、专家及法新社分析，伊朗一再声称船只在荷莫兹海峡触及水雷，这样的说法似乎缺乏事实根据；相关证据反而显示，船只是遭到无人机及飞弹攻击。
 
@@ -156,7 +74,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 08:05｜更新：2026-12-19 08:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571109.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571109.jpg%3Fver%3Da44906e5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎18日电） 法新社汇整的事故通报资料显示，自中东战争爆发以来，荷莫兹海峡（Strait of Hormuz）及周边海域已发生至少200起经确认的商船遇袭事件。
 
@@ -188,7 +106,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 北海道规模7.2强震后 日本警告仍有地震风险
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571095.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571095.jpg%3Fver%3D3c8558c6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京19日电） 日本北海道东方外海昨天发生规模7.2强震，虽未造成灾损，日本当局今天警告民众，仍有可能发生进一步的大规模地震。
 
@@ -208,7 +126,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 07:35｜更新：2026-12-19 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570977.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570977.jpg%3Fver%3Dc651e6f8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基多18日电） 南美洲国家厄瓜多持续受到圣婴现象影响，当地紧急救援单位表示，西部城镇圣维森特及曼塔今天遭受强烈洪水侵袭，至少造成11人死亡，另有12人失踪。
 
@@ -230,7 +148,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 07:20｜更新：2026-12-19 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570889.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570889.jpg%3Fver%3D45ad1a1a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎18日电） 法国国会今天完成2027年国家预算案的立法程序。在此之前，极左派提出的4项不信任动议未能获得足够票数支持而闯关失败。
 
@@ -260,7 +178,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570917.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570917.jpg%3Fver%3D87070e74&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 美国检方表示，一名美军士兵因押注委内瑞拉前总统马杜洛（Nicolas Maduro）在今年一场军事突袭中遭推翻，获利40万美元，今天经陪审团裁定有罪。这名士兵也参与执行这场行动。 范戴克（Gannon Ken van Dyke）是美军特种部队的资深士兵，参与策划及执行1月那场震撼各界的行动，将马杜洛（Nicolas Maduro）及其妻子带往美国受审。
 
@@ -280,7 +198,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570903.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570903.jpg%3Fver%3D05e59498&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩18日电） 外界盛传美国可能会对古巴采取军事行动，美国总统川普今天表示，未来2年内古巴将发生「非常戏剧性且正面的事情」。
 
@@ -306,7 +224,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570774.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570774.jpg%3Fver%3Dbbf69413&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国国务院今天表示，居住在美国但未取得永久居留权的索马利亚难民可能遭到遣返，因为他们「对外交政策造成严重不利后果」。
 
@@ -330,7 +248,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570788.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570788.jpg%3Fver%3De9a1b02b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎19日电） 法国今天部署大批维安人力，以因应新一波抗议活动，担忧在耶诞节采购潮的最后一个周末，两个月前震撼全法的暴动与抢劫事件恐将重演。
 
@@ -360,7 +278,7 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 
 *2026-12-19 05:35｜更新：2026-12-19 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570704.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570704.jpg%3Fver%3De82fe955&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部18日电） 联合国安理会今天同意，驻黎巴嫩维和部队在2027年底前分阶段撤离完成之前，可继续执行部分任务。
 
@@ -406,7 +324,7 @@ UNIFIL长期扮演以色列与黎巴嫩之间的缓冲角色，但仍未能阻�
 
 *2026-12-19 05:35｜更新：2026-12-19 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570690.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570690.jpg%3Fver%3Dbfec1f7a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林18日电） 德国今天表示，已签署协议收购主力战车制造商KNDS防务集团的50%股份，使德国政府在KNDS的持股比例与法国政府平起平坐。
 
@@ -434,7 +352,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-19 03:05｜更新：2026-12-19 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570615.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570615.jpg%3Fver%3D39e53cd3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 美国联合健康保险公司（UnitedHealthcare）执行长汤普森（Brian Thompson）2024年在纽约曼哈顿遭当街枪杀，犯嫌曼吉昂（Luigi Mangione）今天因2项跟踪致死罪名遭判处425个月联邦徒刑。这起命案凸显美国民众对医疗保险制度的深层不满。
 
@@ -454,7 +372,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-19 03:05｜更新：2026-12-19 03:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570629.jpg%3Fver%3D798e6dbc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦法官今天裁定，川普政府不得在古巴关达那摩湾（Guantanamo Bay）美国海军基地，拘留等待遣返的无证移民。
 
@@ -478,7 +396,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570410.jpg%3Fver%3D29d7e6e7&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院民主党领袖舒默（Chuck Schumer）今天承诺，民主党将致力于降低一般美国民众的生活成本、遏止普遍不受欢迎的伊朗战争，并对人工智慧（AI）设下限制，同时公布新一届国会的施政优先事项。
 
@@ -504,7 +422,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-18 18:35｜更新：2026-12-18 19:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570167.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570167.jpg%3Fver%3Da117a816&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院今天以压倒性票数通过一项跨党派农业法案，将农业相关计画延长5年，并将食品补助制度部分改革延后2年实施，以减轻低收入家庭负担。这项法案已送交总统川普签署。
 
@@ -532,7 +450,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-18 15:05｜更新：2026-12-18 15:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92569211.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92569211.jpg%3Fver%3D971ab701&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 中国移民厨师梁杰财最近在纽约地铁遇害，引发社区强烈不满，北京当局也予以谴责，纽约今天起举行一系列梁杰财丧葬仪式，民众大排长龙进入殡仪馆，馆外则有人留下各式花束。
 
@@ -556,7 +474,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92568770.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92568770.jpg%3Fver%3D26bc49a7&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷18日电） 以色列新总理艾森科特（Gadi Eisenkot）今天表示，以军在「可预见的未来」将继续留在加萨，这场历时3年的大规模战争仍未实现瓦解哈玛斯（Hamas）的目标。
 
@@ -576,7 +494,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 以色列总理与乌克兰总统通话 同意近期会面
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92567080.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92567080.jpg%3Fver%3Dbdb524f0&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷17日电） 以色列总理办公室表示，总理艾森科特（Gadi Eisenkot）今天与乌克兰总统泽伦斯基（Volodymyr Zelenskyy）通话，双方同意近期会面。
 
@@ -596,7 +514,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-18 10:50｜更新：2026-12-18 11:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566724.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566724.jpg%3Fver%3D048d942d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社洛杉矶17日电） Netflix今天证实，已取得未来两届国际足球总会（FIFA）世界杯在美国的转播权。这笔协议金额据报导最高达40亿美元，意味美国首度所有世足赛事都将付费才能收看。
 
@@ -618,7 +536,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 09:50｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566056.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566056.jpg%3Fver%3D01c3800a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国司法部今天表示，前美国陆战队军官杜甘（Daniel Duggan）已从澳洲引渡至美国，将面临涉嫌非法训练中国军方飞行员的指控。
 
@@ -644,7 +562,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 09:20｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566042.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566042.jpg%3Fver%3Df7c345c3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社罗马18日电） 义大利红十字会表示，一艘载运移民的小艇今天摸黑航行时撞上兰佩杜萨岛（Lampedusa Island）外海岩石，至少14人溺毙。
 
@@ -662,7 +580,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 洛桑大学牵头的一项国际研究发现，只要 基本需求 得到满足，即使 收入 不高，人们也能感到生活 幸福 。该研究认为，减少生产和 消费 未必需要牺牲 幸福感 ，但摆脱对 经济增长 的依赖仍是一大挑战。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg%3Fver%3D614bcf17&q=75"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
 
 研究发现，高收入并非幸福的必要条件。 Keystone-SDA
 
@@ -672,7 +590,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 对于消费水平尚不足以满足基本需求的国家，经济增长应优先用于满足这些需求。洛桑大学指出，研究结果强调了直接关注民众需求的重要性，而不是不惜一切代价追求经济增长。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/07/5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F07%2F5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg%3Fver%3D0fa9b952&q=75"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
 
 此内容发布于 2025年07月21日 根据一项调研，瑞士德语区和法语区的居民对自己的生活总体表示满意。线上比价服务平台Moneyland的这项调研也发现，受访者对政治状况和个人财务的评价则较低。
 
@@ -690,7 +608,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -706,7 +624,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 初次为人父母，看到小宝宝在怀里咿咿呀呀是不是心都化了？可别小看他们哼哼呀呀发出的几个声音，日内瓦大学的研究告诉你，那是他们使尽浑身解数要表达自己的需求和情绪呢。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg%3Fver%3D3f55640c&q=75"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
 
 日内瓦研究团队揭开婴儿发声的秘密。 Keystone-SDA
 
@@ -718,7 +636,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 在一项听力测试中，研究团队向79位成年受试者播放了采集的录音，但并未说明声音收集时的具体场景。测试结果显示：仅凭声音，所有受试者均可准确判断出婴儿当时感到满足还是不开心。从6个月大开始，婴儿传递情感信号变得更加清晰，因为他们的发声在声学特征上逐渐变得更加丰富和细腻。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/290486325_highres.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿的手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2F290486325_highres.jpg%3Fver%3D24d38280&q=75"></div><p align="center"><em>新生儿的手</em></p>
 
 此内容发布于 2026年07月10日 “不婚不育保平安”“养娃太贵了”-这些年，类似的话在中国社交媒体上越来越常见。年轻人为何不愿结婚生子，已经成为中国社会热议的话题。而放眼全球，低生育率同样困扰着越来越多国家。
 
@@ -730,7 +648,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -746,7 +664,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92565195.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92565195.jpg%3Fver%3Dd3779fdf&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
 
@@ -766,7 +684,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 07:50｜更新：2026-12-18 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564975.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564975.jpg%3Fver%3Dcb9a86d8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷18日电） 泰国今年冬天异常炎热，白天气温高达摄氏35至36度，比往年高出约2度；政府气象专家指出，强烈的圣婴现象是一大主因。
 
@@ -790,7 +708,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 07:20｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564813.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564813.jpg%3Fver%3Da65a0264&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔18日电） 印度东部西孟加拉邦一座煤矿场13日晚间发生爆炸后，最新统计资料显示罹难人数今天增加6人至42人，救难人员在充斥有毒气体的高温地下坑道内持续搜救。
 
@@ -820,7 +738,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:50｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564827.jpg%3Fver%3D4a1dbf57&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科18日电） 亲俄罗斯地方领导人表示，乌克兰今天对乌克兰东部俄罗斯控制的卢甘斯克地区发动攻击，造成3人死亡、8人受伤。
 
@@ -840,7 +758,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564683.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564683.jpg%3Fver%3Df1ec238a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎17日电） 法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。
 
@@ -876,7 +794,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564711.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564711.jpg%3Fver%3Dc695d308&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁克林17日电） 中国厨师梁杰财在纽约地铁遇害将举行告别式。这起在纽约地铁发生的谋杀案，引发社区公愤与北京谴责。
 
@@ -914,7 +832,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564669.jpg%3Fver%3Df3050dba&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 一名美国官员今天告诉法新社，在有报导称川普政府施压古巴官员离境、否则恐面临入侵后，古巴共产政府部分成员已向华府求助，希望能流亡海外。
 
@@ -944,7 +862,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 古巴批美加强侦察飞行 控监控军事设施与航运
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564697.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564697.jpg%3Fver%3D0c4698d8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那17日电） 古巴武装部队今天谴责美军过去10个月来在古巴岛附近加强侦察飞行，指控美方无人机与侦察机监控军事设施与海上航运。
 
@@ -962,7 +880,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:20｜更新：2026-12-18 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564605.jpg%3Fver%3Da746a24b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克（Howard Lutnick）今天就辉达（Nvidia）丑闻出席听证会作证，遭联邦参议员接连炮轰。他反驳外界指控他轻忽国家安全、应该辞职的声浪。
 
@@ -988,7 +906,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564432.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564432.jpg%3Fver%3D641e324e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰17日电） 据伊朗官方媒体报导，伊斯兰革命卫队今天表示，4艘油轮试图通过荷莫兹海峡（Strait of Hormuz）时触雷爆炸。
 
@@ -1003,3 +921,235 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 澳洲邦代枪击案调查出炉　警告犹太人仍面临威胁
+
+*2026-12-18 04:35｜更新：2026-12-18 05:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564374.jpg%3Fver%3Dfef3ff1c&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨18日电） 澳洲针对去年邦代（Bondi）枪击案进行的调查今天认定，情报机关无须为此负责，但指出在反犹太主义氛围下，澳洲犹太人面临「重大且持续」的威胁。
+
+一对父子档去年12月涉嫌在雪梨知名的邦代海滩（Bondi Beach）一场犹太节庆活动中开枪，造成15人死亡，其中包括一名10岁女童及年迈的大屠杀幸存者，另有数十人受伤。
+
+一名在这起攻击中受伤的年长妇女上月死于并发症，使得死亡人数增至16人。
+
+这起杀戮发生在象徵澳洲人热爱海洋的海滩上，因未能保护澳洲犹太人免受伤害而引发众怒。
+
+枪击案发生后，澳洲总理艾班尼斯（Anthony Albanese）责成皇家委员会，调查这起杀戮事件与相关情况，以及澳洲的反犹太主义问题，并探讨可以采取哪些措施强化社会凝聚力。
+
+这项高层级调查是由前高等法院法官贝尔（Virginia Bell）主持，听取数百名证人的证词，并收到超过2万份意见书。
+
+调查今天认定，「没有合理依据」指称情报疏失导致攻击发生，但警告澳洲犹太人面临「持续存在的」威胁。
+
+这份报告提出74项建议，包括澳洲所有警察机关都应建立武装快速反应能力，并为员警提供反犹太主义相关训练。
+
+艾班尼斯向媒体表示，这份报告揭露澳洲「反犹太主义的规模」，并承诺将采纳报告中的建议。
+
+加萨冲突爆发后，澳洲校园出现数起持续多时的亲巴勒斯坦抗议活动，报告建议大学采取措施禁止扎营抗议，并将与校园生活无关的人士排除在外。
+
+报告指出：「接受学生抗议为大学生活的一部分，并不代表有权在大学财产上扎营。」报告补充表示，校园社运活动与犹太学生及学者遭受辱骂和威胁的情况有关。
+
+皇家委员会也指出，已身亡的枪手阿克拉姆（Sajid Akram）得以取得枪枝执照，是因为程序「有瑕疵」。
+
+报告提到，新南威尔斯州（New South Wales）警方「在决定核发枪枝执照给这名已故枪手一事上，未能发挥最大效能」。
+
+报告也将矛头指向科技巨擘，证人表示，社群媒体上充斥「令人发指的反犹辱骂」。
+
+脸书（Facebook）与Instagram的母公司Meta已放宽内容移除政策，而这些平台的信任与安全事务人员「通常不在澳洲，整体而言，他们对极端反犹内容的容忍度很高」。
+
+报告补充表示，尽管澳洲在寻求监管社群媒体方面居全球领先地位，但有效执法仍是「需要解决的挑战」。
+
+艾班尼斯也宣布，澳洲情报机构将获得3.1亿澳币（约新台币70亿元）的经费挹注，以因应包括网路威胁在内的各种新型态激进化现象。
+
+艾班尼斯在攻击案后宣布全国枪枝回购计画（Gun Buy-Back Scheme），委员会敦促拒绝参与的澳洲各州接受这项计画。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 升息抗通膨又担忧消费疲弱　日本央行面临政策两难
+
+*2026-12-18 04:35｜更新：2026-12-18 05:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564388.jpg%3Fver%3D29a30b2a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京18日电） 日本通膨压力持续升高，日圆疲弱与能源价格飙涨更推升物价，日本中央银行日本银行（BoJ）今天决议升息，将基准利率调高至1.5%。市场预期日银明年可能持续升息，但国内消费疲弱及金融市场波动，也为后续货币政策增添变数。
+
+日银这次将利率调高1码（0.25个百分点）至1.5%，为今年第三度升息，使得借贷成本升至1995年以来最高水准。
+
+日本政府今天公布数据显示，由于能源成本攀升，11月通货膨胀大幅加速。
+
+根据日本总务省资料，去除波动较大的生鲜食品价格后，11月核心通膨率从10月的2.2%攀升至2.6%。
+
+今天公布的数据显示，电费、瓦斯费，以及卫生纸等家庭日用品价格飙涨，是推升通膨的主要因素。然而，推升物价的关键因素仍是日圆疲弱，以及中东冲突导致能源成本飙高。
+
+此外，日本政府为因应物价飙涨而推出的水电瓦斯费补贴，也已逐步缩减。
+
+日银今天升息后，日圆几乎没有明显波动，目前徘徊在1美元兑161日圆附近。这个价位距离今夏日本与美国官员罕见联手干预汇市以支撑日圆时的水准不远。
+
+分析师预期，日银2027年将持续升息以抑制通膨，但也有部分人士指出，国内消费疲弱可能使得政策操作更加复杂。
+
+野村综合研究所（Nomura Research Institute）执行经济学家、前央行官员木内登英（Takahide Kiuchi）在升息决策公布前表示，日银「强烈倾向于在2027年进一步调高政策利率」。
+
+木内登英指出，尽管货币紧缩的步调仍不明朗，但日银明年3月政策会议可能提供下一次升息的机会。
+
+不过，他也表示，金融市场波动可能阻碍升息，例如人工智慧（AI）投资放缓，或AI相关股票大幅下跌，都可能使升息计画受阻，甚至促使央行降息。
+
+数十年来，日本历届政府一直努力让经济摆脱通货紧缩循环。通缩意味物价持续下跌，可能不利经济成长。
+
+日银在2013年启动大规模货币宽松措施时，设定2%通膨目标。但随着通膨再度升温，日银于2024年3月开始升息。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美国会通过法案　至少15年禁中国车进口、制造及销售
+
+*2026-12-18 01:05｜更新：2026-12-18 01:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564232.jpg%3Fver%3Dd91f9440&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿17日电） 美国联邦众议院今天最终通过一项禁止进口中国车的法案，在获得跨党派压倒性支持后，法案将送交总统川普签署。
+
+这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）法案受到中国强烈批评。这项法案规定，至少15年内禁止进口、制造及销售与中国有关车辆，同时也禁止使用与中国有关的技术。
+
+法案支持者主张，由于北京政府提供补贴，美国企业在与中国车制造商竞争时，面临几乎不可能克服的劣势。这项法案也受到部分环保人士批评。
+
+美国国会各委员会目前正在调查辉达（Nvidia）丑闻，以及半导体晶片转运至中国的相关问题。华府普遍希望藉此向北京传达讯息，也成为推动法案的力量之一。
+
+由于美国祭出高额关税，目前中国进口车实际上几乎无法在美国市场销售。密西根州及其他车业重镇的国会议员认为，任何中国进口车进入美国市场的可能性，都对美国车业构成生存威胁。
+
+密西根州民主党籍联邦众议员丁格尔（Debbie Dingell）表示：「今天是美国汽车工人及国内车业未来的历史性一天。我们已经迈出关键一步，确保次世代车辆将在美国本土由美国工人生产。」
+
+她说：「我们拥有全球最优秀的制造商，只要有公平竞争的环境，美国汽车工人就能在全球与任何对手竞争。」
+
+这项法案上周已在众议院通过，但在参议院一度遭遇阻碍，最初受到肯塔基州共和党籍参议员保罗（Rand Paul）阻挡。
+
+保罗后来撤回反对立场。他在社群平台X发文表示：「在他们反对我的修正案、试图迫使我让步之后，法案起草者终于在最后一刻妥协，被迫删除其中涉及大型工会的条文。」
+
+俄亥俄州共和党籍参议员莫雷诺（Bernie Moreno）在记者会上表示，法案已经修改，提高中国相关实体持有美国资产股权的上限，使其符合豁免资格。
+
+根据修改后的法案，到2030年1月1日，汽车制造商所持有的股权不得超过20%，比原版的15%提高5个百分点。
+
+这项调整有助于降低法案对宾士（Mercedes-Benz）的影响。目前中国相关利益方持有宾士近20%的股权。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 川普称范斯卢比欧搭档参选将会很棒　但未说谁领军
+
+*2026-12-18 00:50｜更新：2026-12-18 01:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564187.jpg%3Fver%3Ddcff8a99&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密17日电） 美国总统川普今天表态支持副总统范斯（JD Vance）和国务卿卢比欧（Marco Rubio）搭档角逐2028年总统大选，但未表明两人应由谁领军。
+
+共和党籍的川普目前正处于他第2个也是最后1个总统任期。他今天在迈阿密一场商业论坛上表示：「如果他们两人搭档参选将会很棒。谁能打败这个组合？」
+
+他还说：「坦白说，我不认为这个组合会落败。不过优秀的人很多，还有其他优秀的人。我的意思是我们人才济济。」
+
+川普被问到是否会支持「卢比欧与范斯搭档参选」，或「范斯与卢比欧搭档参选」，但他并未点出正副手人选。
+
+现年42岁的范斯与55岁的卢比欧都尚未正式宣布投入2028年美国总统大选。卢比欧曾公开表示，如果范斯参选，他就不会出马。
+
+然而外界普遍认为两人都在考虑角逐白宫大位，近期也分别发表演说，阐述后川普时代的政治愿景，颇有准备投入选战的架势。不过共和党在11月期中选举惨败，引发外界揣测选民可能希望由与川普政府没有关联的人选出马。
+
+与此同时，川普展现左右局势的「造王者」姿态。这场选举对共和、民主两党而言，可能成为记忆中选情最难捉摸的一役。
+
+现年80岁的川普最近在白宫柱廊的历任总统肖像陈列中增添一个空画框，当中可见「谁是下一位？」的字样。
+
+此举让人联想到川普过去担任实境节目「谁是接班人」（The Apprentice）主持人的经历。他在节目中从一群怀抱希望的参赛者里挑选未来的事业伙伴。
+
+川普过去曾提出可能寻求第3个总统任期，此举违反宪法规定，但近几周他似乎暗示将依规定于2029年卸任。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美两院压倒性推翻川普否决　要求公开更多艾普斯坦档案
+
+*2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564046.jpg%3Fver%3Dc752b863&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
+
+川普第2个总统任期一直笼罩在已故性犯罪富豪艾普斯坦（Jeffrey Epstein）丑闻阴影下。他在「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）即将于午夜正式生效前几分钟行使否决权，称这项法案「违宪」。
+
+然而，联邦众议院与参议院都投票推翻总统否决权，这是5年来首见，也意味「艾普斯坦法案」如今已自动生效成为法律。
+
+川普先前表示，公开档案可能危及艾普斯坦性犯罪受害者的隐私，也会使司法部不堪负荷。司法部去年为了公开相关档案，耗费大量人力检视数以百万计相关文件。
+
+不过，众院以415票赞成、5票反对推翻否决案，参院随后也以98票赞成、1票反对跟进，双双跨过推翻总统否决所需的2/3门槛。
+
+众院民主党领袖杰福瑞斯（Hakeem Jeffries）向记者表示：「总统还没搞清楚状况，两党多数议员今天已经给了他一大教训。」
+
+民主党籍联邦参议员范霍伦（Chris Van Hollen）说，这项表决向川普传达一个讯息：「你无处可逃，也无处可躲。受害者与美国人民有权知道真相，而我们会让真相公诸于世。」
+
+川普否认与艾普斯坦的不法行为有关。艾普斯坦2019年被依贩运未成年人卖淫罪遭联邦起诉后，于候审期间在纽约监狱身亡。
+
+美国当局并未指控川普参与艾普斯坦的犯罪行为。
+
+根据众院数据，自1789年以来，国会仅推翻过112次总统否决权。
+
+目前正在佛罗里达州过耶诞假期的川普今天两度在自家社群平台「真实社群」（Truth Social）发文，说他会「一次又一次」否决这项法案。但根据美国宪法，川普已无法再这么做。
+
+川普多次将国会对此案的审查斥为浪费时间，抱怨国会议员与司法部还有更重要的事要处理。
+
+民主党将于明年1月全面掌控国会，矢言将加强调查艾普斯坦的人脉网络，以及政府对相关档案的处理方式。
+
+共和党籍联邦众议员马西（Thomas Massie）与民主党籍众议员肯纳（Ro Khanna）共同推动这项艾普斯坦法案。马西表示，这是一场「善与恶之战」。
+
+川普昨天表示，这项法案「不会让资讯更加透明，反而会伤害艾普斯坦案受害者和无辜证人」。
+
+这项立法将进一步强化川普2025年11月在国会压力下签署的一项透明法案，该法案要求公开政府持有的艾普斯坦相关纪录。
+
+尽管已有数百万份文件对外公开，司法部仍以涉及隐私疑虑和法律特权为由，扣留另外数以百万计文件。
+
+他透过电话连线参与迈阿密一场商业论坛时表示：「我没有任何事情需要隐瞒。我要做的是捍卫宪法。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英相提重塑国家10年计画　拟以民选参议院取代传统上议院
+
+*2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564060.jpg%3Fver%3D3de7a4c1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
+
+柏南承诺要为国家「注入新动力」，重现英国2012年主办奥运时的乐观氛围。他表示，这项计画将确保英国从根本上重新整顿。
+
+自今年7月上任以来，柏南领导的工党（Labour Party）政府承诺将以一个代表英国各构成国与各地区的「参议院」来取代历史悠久的国会上议院。
+
+参议院成员将由下一次大选的投票产生，英国下一次大选预计要到2029年才会举行。
+
+英国上议院目前由800名「贵族」成员组成，其中大多数是由卸任首相任命的终身职。
+
+唐宁街（Downing Street）表示，这项改革将带来「更公平、更强健的民主制度」，因为现行上议院「未经选举产生，也无须向选民负责」。
+
+这项改革可能在国会引发旷日持久的争论，也促使白金汉宫罕见出面表态，关切如何保留上议院现有优势，包括议员专业经验与对法案的审查能力。
+
+柏南提出长达200页的「英国希望」（Hope for Britain）计画，声称相关政策已有完整财源支应，但未提出具体细节。
+
+现年56岁的柏南在上任首日便承诺，将于今年底前提出这项10年计画，并表示该计画将有助英国实现40年来最大幅度变革。
+
+英国保守党（Conservative Party）党魁巴登诺克（Kemi Badenoch）批评这项计画，说这「只不过是空想」。
+
+巴登诺克表示，这项计画根本没有正视英国面临的主要问题和其严重程度，例如国家安全与日益膨胀的社会福利支出。她说，柏南提出的计画不仅无法提高国防支出，也无法阻止福利支出拖垮国家。
+
+柏南提出的政策还包括增加社会住宅供给、调降火车票价，以及允许政府接管经营不善的自来水公司。他说，取消一项碳捕捉计画可释出200亿英镑，用于住宅政策，此外政府已编列400亿英镑改善住宅部门。
+
+在英国与欧盟（EU）关系方面，这项计画提出几种不同选项，包括维持现行模式，在可行范围内改善双边关系、加入欧盟单一市场或关税同盟，或寻求重新加入欧盟。政府将在下届大选前公布优先采取的方向。
+
+柏南也宣布打算投入数十亿英镑，建立一套民众使用时无须自付费用的社会照护制度。
+
+此外，唐宁街表示，英国将建立人工智慧（AI）自主能力，并「成为全球主要晶片制造国之一，生产AI运作所仰赖的晶片。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

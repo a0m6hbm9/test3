@@ -1,3 +1,209 @@
+### 印度发情公象脱逃 掀翻多辆汽车致三人死亡
+
+*2026-12-20 15:52｜8world*
+
+摘要：印度阿鲁纳恰尔邦一头发情期圈养公象14日脱逃肆虐，据报导致3人死亡。
+
+死者包括象夫及两名男子；大象还撞坏、掀翻多辆汽车，当局一度封路。
+
+森林部门16日早上出动专家，以麻醉剂制伏大象；警方已调查其中两起非自然死亡事件。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_152957_0.png%3Fitok%3D8167Fgl5&q=75"></div>
+
+印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡。（图：阿鲁纳恰尔时报）
+
+印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡，包括负责照料它的象夫。当局最终出动专家，以麻醉剂将大象制伏。
+
+综合印度《阿鲁纳恰尔时报》及《阿鲁纳恰尔观察报》（Arunachal Observer）报道，这头公象于本月14日逃出圈养地点，在阿鲁纳恰尔邦南赛县（Namsai）一带游荡。
+
+据报，这头公象当天袭击负责照料它的象夫，导致象夫死亡，随后脱逃。
+
+当地森林部门当天发布警示，提醒公众提高警惕，并派员全天候追踪大象的动向。
+
+然而，大象于星期二（15日）晚上7点左右，在滕加帕尼（Tengapani）金塔附近的一处农场踩死一名50岁男子。
+
+隔天早上，大象又在金塔附近的15号国道上袭击另一名男子，导致对方死亡。死者身份尚未确认。
+
+为确保道路使用者的安全，当局一度封锁有关路段，但仍有多辆汽车遭大象撞坏或掀翻。
+
+印度媒体DY365报道，《阿鲁纳恰尔观察报》的一名当地记者到场采访时，乘坐的汽车也遭大象掀翻，所幸他及时脱身。
+
+当地森林部门随后调派专家及相关设备，于星期三（16日）早上10点45分左右，成功以麻醉剂将大象制伏，事发路段随后恢复通车。
+
+据报道，这头公象脱逃时正处于俗称发情期的狂暴期（Musth）。这是成年公象特有的一种周期性生理状态。在这段期间，公象体内的睾酮水平会显著升高，性欲和攻击性也可能随之增强。
+
+当地警方已针对其中两起非自然死亡事件立案调查，并完成验尸工作。
+
+標籤：印度、India、大象、elephant、踩死
+
+
+---
+### 剑桥大学校监被指与学生关系不当 暂停履行部分职务
+
+*2026-12-20 15:32｜8world*
+
+摘要：剑桥大学校监史密斯被指曾与学生存在不当关系，校方已暂停他履行部分官方职务。
+
+投诉涉及他2015年至2025年任彭布罗克学院院长期间的行为；校方委任独立资深大律师调查，并于10月收到报告。
+
+史密斯承认2018年曾与一名男研究生接吻并表示后悔，但否认不当行为，已就调查结果上诉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_66.png%3Fitok%3DluyW2wjm&q=75"></div>
+
+英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
+
+英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。他承认多年前曾与一名研究生接吻，但坚称双方是自愿的，并强烈否认涉及任何不当行为。 英国广播公司（BBC）报道，剑桥大学及旗下彭布罗克学院（Pembroke College）今年4月分别接获投诉，指75岁的克里·斯史密斯（Chris Smith）于2015年至2025年担任学院院长期间涉及不当行为。 投诉涉及多项严重不当行为，包括涉嫌与学生存在不当关系，以及违反学院行为准则。 校方表示，高度重视有关指控，并委任一名独立资深大律师展开调查，于今年10月收到调查报告。 剑桥大学及彭布罗克学院本周五（18日）发表联合声明指出，调查过程严谨且公平，史密斯起初也接受有关调查安排，直到调查报告出炉后，才对校方的处理程序提出质疑。 校方证实，史密斯目前已暂停履行部分官方职务。为确保程序公平，校方不愿进一步置评。
+
+英国《太阳报》报道，史密斯承认，他于2018年担任彭布罗克学院院长期间，曾与一名当时25岁的男研究生接吻。据他忆述，当时是对方主动吻他。 但是独立调查报告认定，这名研究生当时并未同意接吻。不过，史密斯否认这一说法，并已针对调查结果提出上诉。 史密斯发表声明，对多年前与这名研究生接吻一事表示后悔，并为自己当时的判断失误承担全部责任。 不过，他认为，这起事件并不影响他履行校监职务的能力，也不足以成为校方启动罢免程序的理由。 他说：“我强烈否认曾对剑桥大学学生或任何其他人作出任何不当行为。” 他也表示，将继续抗争，反对校方对他采取他认为过于严厉的行动。
+
+史密斯也向英国《每日电讯报》声称，校方对他采取的行动，与剑桥大学教授阿尔戴（Jason Arday）早前引发的争议有关。 阿尔戴早前因博士论文被指涉及抄袭，以及个人成就受到外界质疑而辞职，随后被发现身亡。不过，利物浦约翰摩尔斯大学并未认定有关博士论文的抄袭指控成立。 BBC了解到，剑桥大学强烈否认针对史密斯的调查与阿尔戴事件有任何关联。 史密斯曾于1983年至2005年担任英国国会议员，并于1997年至2001年在英国前首相布莱尔领导的政府中担任文化部长。 他于去年当选剑桥大学校监。校监是不支薪的职位，主要承担礼仪及代表大学的职责。
+
+標籤：英国、UK、剑桥大学、Cambridge、不正当关系、校监
+
+
+---
+### 雨天客流量减三至四成 户外圣诞市集出招吸引访客
+
+*2026-12-20 15:07｜8world*
+
+摘要：年底前多数午后预料会有雷阵雨，有户外圣诞市集摊贩表示，雨天人潮可能减少三到四成。
+
+为了吸引公众前来市集，一些市集主办方灵活调整入场时间或设置遮雨区，确保活动在雨天也能继续进行。
+
+随着圣诞节临近，摊贩还是希望天公作美，让前来欢庆佳节的人潮络绎不绝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fchristmas.jpeg%3Fitok%3DZk-59X6r&q=75"></div>
+
+本地未来两周预计将会出现更多雷阵雨，受访户外圣诞市集摊贩表示，生意在下雨天有所减少。
+
+年底前多数午后预料会有雷阵雨，有户外圣诞市集摊贩表示，雨天人潮可能减少三到四成。一些市集主办方灵活调整入场时间或设置遮雨区，希望留住人潮。
+
+从璀璨夺目的灯饰，到在空中飞翔的圣诞老人，滨海湾花园的圣诞仙境洋溢着浓厚的佳节气氛。尽管12月下半个月预计会有更多降雨，但受访公众表示，并没有被雨天影响兴致。
+
+“我们知道雨是时下时停的，所以觉得完全不会影响我们的计划。”
+
+“我们还是决定傍晚5点30分左右过来，于是就订了票。我很庆幸我们来了，因为其实雨也还好。”
+
+在福康宁公园的户外圣诞市集，摊贩则担心雨天会导致客流量减少。
+
+“下雨时的客流量可能比晴天少30%到40%。”
+
+不过市集主办方已采取应对措施，确保佳节庆祝活动不受雨天影响，能够继续进行。
+
+户外圣诞市集主办方林琳丽表示：“我们设有可容纳约80到100人的冷气休息区，每个摊位也都装有防雨帘。我们还增设了一些摊位，让访客在下雨时可以到那里避雨。”
+
+標籤：圣诞节、圣诞市集、Christmas market、雨天
+
+
+---
+### 经济环境影响企业捐款 慈善机构捐款额锐减近五成
+
+*2026-12-20 15:15｜8world*
+
+摘要：受经济环境影响，部分企业削减捐款，本地慈善机构The Red Pencil收到的捐款减少近50%，是机构自2011年成立以来首次面对捐款额显著下滑。
+
+随着艺术治疗和心理健康支援需求增加，The Red Pencil正探讨申请政府津贴，同时开拓筹款渠道，鼓励公众定期捐款及动员年轻人参与筹款。
+
+新加坡红十字会今年收到的捐款与去年大致持平，但乐龄人士服务需求增加约一成。面对捐款模式改变，机构也积极尝试更多元化的筹款方式。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fred_cross_charity.jpeg%3Fitok%3DNey2IaLq&q=75"></div>
+
+新加坡红十字会在年底佳节期间，通过为公众包装礼物的方式筹款。
+
+距离2026年结束还有不到两个星期，本地一些慈善机构正加紧筹款，争取在年底前达到筹款目标。面对筹款环境充满挑战，一些机构尝试开拓新的筹款渠道，包括鼓励公众每月定期捐款，以及动员更多年轻人参与筹款活动。 本地慈善机构The Red Pencil趁年底举办义卖会，通过出售各类商品，为有需要的群体筹集善款。不过，由于一些企业削减捐款，机构自2011年成立以来，首次面对捐款额显著下滑的情况。 机构执行董事沈秀青接受访问时说：“我们收到的捐款减少了近50%，这可能同目前的经济环境有关。” 她指出，不少企业和家庭都感受到经济压力，这可能是捐款减少的原因之一。 与此同时，越来越多人希望通过艺术治疗寻求心理健康支援，机构因此正探讨申请政府津贴，以维持服务并应付日益增长的需求。 机构也观察到，越来越多年轻人主动参与筹款，通过举办义跑活动、制作手工贺卡等方式筹集善款。
+
+另一方面，新加坡红十字会今年收到的捐款额与去年大致持平。不过，随着我国人口老龄化，机构的乐龄人士服务需求增加了约一成。 新加坡红十字会资源开发主任邓永胜指出，筹款活动的成效越来越难以预测，捐助者的捐款方式也在改变，因此机构必须尝试更多元化的筹款方式。 为了筹集善款，支持医疗接送和居家安全监测等服务，红十字会也趁年底佳节期间，通过为公众包装礼物的方式筹款。
+
+標籤：慈善机构、捐款
+
+
+---
+### 圣诞布置不再千篇一律 定制吉祥物需求增 AI立牌走入家庭
+
+*2026-12-14 15:08｜黄韵霓*
+
+摘要：圣诞佳节临近，更多企业为自家吉祥物定制节日服装，有业者的定制订单比去年增加约两成，客户主要来自酒店、学校、慈善机构和活动主办方等。
+
+业者表示，随着拉布布等玩偶换装风潮兴起，加上一些知名品牌旗下角色走红，越来越多企业希望打造专属吉祥物，吸引顾客拍照并分享到社交媒体，以提高品牌曝光率。
+
+也有家庭利用人工智能互动立牌庆祝佳节。其中一个家庭定制圣诞老人立牌，让它除了唱圣诞歌曲，也能为在圣诞前夕迎来96岁生日的母亲唱生日歌。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot1.jpeg%3Fitok%3DK5Hyvlce&q=75"></div>
+
+企业希望借助吉祥物吸引顾客拍照，并通过顾客在社交媒体分享的照片，增加品牌曝光率。
+
+圣诞佳节临近，越来越多企业选择为自家吉祥物定制圣诞服装，有业者的定制订单比去年增加约两成。除了传统吉祥物，也有家庭利用人工智能（AI）互动立牌庆祝佳节。
+
+吉祥物设计和制作公司Mascot Enterprise观察到，随着拉布布（Labubu）等玩偶换装风潮兴起，加上一些知名品牌旗下角色走红，越来越多企业也希望打造自己的吉祥物。
+
+公司文化总监梁丝娜表示，今年定制订单比去年增加约20%，客户主要来自酒店、学校、慈善机构和活动主办方等。
+
+她指出，企业希望借助吉祥物吸引顾客拍照，并通过顾客在社交媒体分享的照片，增加品牌曝光率。同一个吉祥物也能通过换装，在不同节日重复使用。
+
+新加坡香格里拉酒店从去年圣诞节开始，就为松鼠吉祥物Squeaky定制圣诞精灵服装，今年还安排圣诞树和姜饼人等角色作伴。
+
+酒店市场营销总监邱淑芬受访时说，酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。不同节日的服装设计也有助加深宾客对吉祥物的印象。
+
+有受访家庭认为，吉祥物不仅能同孩子互动，为他们留下美好回忆，也反映酒店在营造节日气氛方面花了不少心思。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchristmasmascot_0.jpeg%3Fitok%3DPfONcJJU&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot2.jpeg%3Fitok%3DnyveH21R&q=75"></div><p align="center"><em>酒店发现更多宾客会主动同吉祥物拍照，小朋友也喜欢同它们互动。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fxmasmascot.jpeg%3Fitok%3DukYTHoY_&q=75"></div>
+
+除了传统吉祥物，人工智能技术也开始融入一些家庭的节日布置。
+
+柯宝珠和家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌，同时为在圣诞前夕迎来96岁生日的母亲庆生。
+
+柯宝珠说，圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。
+
+她说：“我们不必等圣诞老人从烟囱滑下来，因为他已经在那里了。客人到访时，他还能说‘Ho Ho Ho，圣诞快乐！’我想这会给客人带来很大的惊喜。”
+
+家人也考虑在农历新年为立牌换装，以便在不同节日继续使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm.jpeg%3Fitok%3DCePAGYdz&q=75"></div><p align="center"><em>家人考虑在农历新年为立牌换装，以便在不同节日继续使用。（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.24_pm.jpeg%3Fitok%3Dy6-DqKNc&q=75"></div><p align="center"><em>圣诞老人除了会唱圣诞歌曲，也能为母亲唱生日歌。（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fwhatsapp_image_2026-12-14_at_3.10.13_pm_1.jpeg%3Fitok%3DXXpdQwPn&q=75"></div><p align="center"><em>家人通过社交媒体认识人工智能互动立牌后，决定定制一个圣诞老人立牌。（图：黄韵霓）</em></p>
+
+科技公司Evolvex今年开始推出人工智能互动立牌，并由吉祥物租赁公司Ministry of Costumes代理推广。
+
+这类立牌能够侦测路过的人，主动打招呼或唱歌。顾客也能根据不同场合调整讯息内容，并选择不同的声音。
+
+Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但圣诞树不会说话，也不会唱歌。现在，当孩子经过时，圣诞老人可以突然开口和他们说话，还能根据各个家庭的需求，询问孩子今年有没有乖乖听话。”
+
+这类立牌的基本款售价为799元，定制款为999元，月租则从299元起。
+
+业者预计，今年圣诞节期间可售出约50个互动立牌，其中十个是定制款。
+
+业者观察到，目前客户以家庭为主，不少顾客家中有小孩，或希望庆祝特别场合，因此更倾向直接购买，而不是租用。
+
+標籤：圣诞节、吉祥物、Christmas
+
+
+---
 ### 日本关东甲信地区及静冈县料迎降雪
 
 *2026-12-20 14:06｜8world*
@@ -12,7 +218,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-c4fa8461.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"></div>
 
 关东甲信地区预计迎来降雪。（图：彭博社）
 
@@ -48,7 +254,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-72f457ca.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-72f457ca.jpg%3Fitok%3DyraOadRe&q=75"></div>
 
 明年在马来西亚举行的东南亚运动会的项目增加到46个。（图：马新社）
 
@@ -82,7 +288,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fa82f801e-e56f-4180-ae6c-d48a3950e63a.jpg%3Fitok%3DX7BgDm2z&q=75"></div>
 
 警方在其中一起破门行窃案起获总值超过2800新元的现金和外币以及多件首饰。
 
@@ -98,7 +304,7 @@
 
 警方将申请继续还押男子助查。破门行窃罪一旦罪成，可被判最长十年监禁，并可另处罚款。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/hero_image_34suibeigaolin_fuping.tuliuweicong.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fhero_image_34suibeigaolin_fuping.tuliuweicong.jpeg%3Fitok%3DBO3G30Oj&q=75"></div>
 
 中国籍男子被押回现场重组案情。（图：刘伟聪）
 
@@ -126,7 +332,7 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/afp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fafp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg%3Fitok%3Dje7wP3IG&q=75"></div>
 
 西班牙国营铁路运营商Renfe。（图：法新社）
 
@@ -160,7 +366,7 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着人工智能技术迅速发展，全球金融机构加强网络安全防御能力的步伐恐怕难以跟上。财政部兼人力部高级政务次长黄伟中认为，未来几个月可能会发生更多更复杂的网络攻击，甚至可能出现更大规模的服务中断。 黄伟中在Facebook发文说，一些全球规模最大的金融机构，目前已面对加强网络安全防御能力的巨大压力。他举例说，汇丰银行已重新调配科技资源，加强网络安全，渣打银行早前也暂时停止多个市场的网上银行服务。欧洲央行则透露，近半数接受评估的银行在达到数码韧性要求方面进展不足。
 
@@ -184,7 +390,7 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -262,7 +468,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
 
 失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获，也没有被台湾警方扣留。（图：Facebook/Wong Chin Wah）
 
@@ -271,44 +477,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 据报道，篮球运动员黄鑫汇疑于本月6日与一名来自加亨的男子离家，声称要到吉隆坡受训，实际上却前往台湾。 她在台湾期间曾与父亲短暂进行视频通话，其余时间则通过手机信息与家人联系。 黄鑫汇曾告诉家人，她在台湾找到工作，但抵达后才发现自己被骗。她声称已成功逃脱，并告知家人将在本月17日回家，却于16日与家人完全失去联系。
 
 標籤：马来西亚、Malaysia、失踪、诈骗、黄鑫汇、台湾
-
-
----
-### 马国关税局耗资200万令吉购入20只缉毒犬 审计发现成效不如预期
-
-*2026-12-20 12:28｜8world*
-
-马来西亚关税局购入的20只缉毒犬，因审计发现实际表现不如预期，成效受到质疑。《新海峡时报》报道，这20只拉布拉多犬在2024年从印度引进。关税局当时以大约200万令吉，向一家公司采购。它们过后被部署在九个地点，包括关税局总部、以及位于新山、浮罗交怡、亚庇等地的站点执勤。一项涵盖去年到今年10月的审计发现，九个执勤地点使用缉毒犬进行的检查次数有所下降，成功侦测毒品的次数也未达到既定目标。去年的记录显示，只有少数关税局站点达到使用缉毒犬进行检查的年度目标。今年则只有一个站点达标。此外，鉴于柔佛州的关税局站点每天都有大量国内外旅客出入境，但今年至今没有任何通过缉毒犬侦破的毒品案件，引发外界担忧这些缉毒犬能否有效协助当局在入境关卡侦查毒品走私活动。除了柔佛，吉打、霹雳和吉兰丹各有一个关税局站点的毒品侦测率偏低。
-
-摘要：马来西亚关税局以约200万令吉购入的20只缉毒犬，审计发现实际成效不如预期。
-
-审计涵盖去年至今年10月，显示九个执勤地点的缉毒犬检查次数下降，毒品侦测次数未达目标。
-
-柔佛站点旅客量大，但今年至今未通过缉毒犬侦破毒品案，引发外界对入境关卡缉毒效能的担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-d5327234.jpg?w=800&ssl=1&quality=75"></div>
-
-缉毒犬在吉隆坡国际机场执勤。（图：新海峡时报）
-
-马来西亚关税局购入的20只缉毒犬，因审计发现实际表现不如预期，成效受到质疑。
-
-《新海峡时报》报道，这20只拉布拉多犬在2024年从印度引进。关税局当时以大约200万令吉，向一家公司采购。
-
-它们过后被部署在九个地点，包括关税局总部、以及位于新山、浮罗交怡、亚庇等地的站点执勤。
-
-一项涵盖去年到今年10月的审计发现，九个执勤地点使用缉毒犬进行的检查次数有所下降，成功侦测毒品的次数也未达到既定目标。
-
-去年的记录显示，只有少数关税局站点达到使用缉毒犬进行检查的年度目标。今年则只有一个站点达标。
-
-此外，鉴于柔佛州的关税局站点每天都有大量国内外旅客出入境，但今年至今没有任何通过缉毒犬侦破的毒品案件，引发外界担忧这些缉毒犬能否有效协助当局在入境关卡侦查毒品走私活动。
-
-除了柔佛，吉打、霹雳和吉兰丹各有一个关税局站点的毒品侦测率偏低。
-
-標籤：马来西亚、缉毒犬
 
 
 ---
@@ -453,52 +621,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 “不一定要一直挑战自己，不过趁我们还年轻，还能做的话就去做吧，别等太迟了。”
 
 標籤：hiking、pickleball、喜马拉雅山、Mount Yala、匹克球
-
-
----
-### 英超：曼市击败赫尔市暂居积分榜第二 利物浦力挫托特纳姆
-
-*2026-12-20 11:48｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-98cdd4ba.jpg%3Fitok%3DYaahFqFN&q=75"></div>
-
-曼彻斯特市队以2比1，击败赫尔市。（图：法新社）
-
-英格兰超级足球联赛消息:曼彻斯特市队以2比1，击败赫尔市后，累计31分，在积分榜上暂列第二，落后少赛一场的领头羊阿申纳3分。利物浦以2比1，打败托特纳姆。利兹联队以3比0，轻取富勒姆。布伦特福德以1比4，不敌纽卡斯尔。伯恩茅斯以1比1，踢和考文垂。
-
-標籤：英格兰超级足球联赛
-
-
----
-### 泰国今年56人死于骨痛热症 当局警告年底假期病例或增加
-
-*2026-12-20 11:31｜8world*
-
-摘要：泰国今年已有56人死于骨痛热症，死亡人数超过去年全年。
-
-截至本月9日，全国通报4万1515起病例，比去年全年少28%；曼谷死亡人数最多。
-
-政府加大防控，警告年底假期病例可能增加，尤其是南部、中部和曼谷。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F202608901_bangkok_istock.jpg%3Fitok%3D5SLrL9L_&q=75"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
-
-泰国今年已有56人死于骨痛热症，当地政府加大防控力度，并警告年底假期期间，感染病例可能增加，尤其是在南部和中部地区、以及首都曼谷。
-
-《曼谷邮报》报道，截至这个月9日，泰国全国今年来共通报4万1515起骨痛热症病例，比去年全年的5万7440起少28%，但死亡人数已达56人，超越去年的47人。
-
-其中，曼谷是累计骨痛热症死亡人数最多的地区。
-
-尽管泰国多个地区的雨季已经结束，但骨痛热症感染情况仍令人担忧。在截至这个月2日的过去四个星期内，平均每星期新增约1300起病例。
-
-报道说，南部和中部地区、以及曼谷的感染病例呈上升趋势。在这段期间，感染率最高的10个府区包括普吉、宋卡、北大年、曼谷、暖武里等。
-
-泰国政府已指示疾病控制厅及地方防疫官员密切监测疫情，识别高风险地区，并加快流行病学调查及防控工作。
-
-標籤：泰国、骨痛热症、dengue
 
 
 ---
@@ -774,189 +896,73 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 
 ---
-### “没笑不代表没礼貌” 小贩吁顾客多体谅勿随意差评
+### 马国关税局耗资200万令吉购入20只缉毒犬 审计发现成效不如预期
 
-*2026-12-19 23:31｜8world*
+*2026-12-20 12:28｜8world*
 
-小贩没有笑脸迎人，就是服务态度不好？本地一名小贩在社交媒体发布视频，指小贩长时间在闷热的环境下工作，难免疲惫，没有笑容不代表没有礼貌，希望顾客多一分体谅，不要因为一点小事就在网上给差评。这番言论引起网民热议，有人表示认同，也有人认为基本的服务态度不可少。在宏茂桥Northstar经营小贩摊位的女摊主，星期三（16日）通过摊位账号“8889鸡公煲”在社交媒体TikTok发布一段长达1分18秒的视频，分享她对顾客给予差评的看法。她说，小贩的工作环境闷热，工作时间又长，到了晚上已筋疲力尽，少了些笑容也是人之常情。不过，如果员工真的对顾客态度恶劣，例如大声说话、把钱丢给顾客或丢碗盘等，她也会出面训诫员工。有建设性的反馈才会转达员工摊主认为，小贩最重要的是确保食物美味、新鲜及卫生。每当收到顾客的反馈，她都会从中筛选，将有助于改善服务的意见转达给员工，至于一些没有建设性、可能伤害员工的反馈，她则选择不告诉员工。她说，小贩并非高薪的专业人士，不能要求员工事事完美，还要时刻笑脸迎人。她也特别提到，一些年长小贩已经辛劳工作了大半辈子，随着年纪渐长，难免感到疲累，希望顾客能够多加体谅。“我们做人要心大一点，善良一点，体谅人家，不要一点点就上网给差评。”截至今天（19日）晚上11点，视频已累计约2万7400次观看，获得1167个赞、74则留言，并被转发88次。网民意见两极 有人力挺有人强调基本礼貌视频引起网民热议，不少人留言力挺摊主，也有人认为，小贩和顾客之间应该相互体谅。有网民指出，有些人本来就不爱笑，只要没有对顾客无礼，就不必过于计较。也有人认为，到小贩中心用餐，不应该以高级餐厅的服务标准来要求小贩。一名曾在餐饮业工作的网民也感同身受，透露自己过去也经常遭到顾客投诉，无奈地说：“我也不知道我是卖吃的还是卖笑的。”不过，也有网民认为，顾客同样辛苦工作了一整天，花钱购买餐食，也希望得到应有的诚意与尊重。另一名网民则指出，顾客并不要求小贩时刻笑脸迎人，只希望在提出询问时，能够得到礼貌的回应。也有网民表示，如果员工态度恶劣，自己连吃饭的胃口都没了。
+马来西亚关税局购入的20只缉毒犬，因审计发现实际表现不如预期，成效受到质疑。《新海峡时报》报道，这20只拉布拉多犬在2024年从印度引进。关税局当时以大约200万令吉，向一家公司采购。它们过后被部署在九个地点，包括关税局总部、以及位于新山、浮罗交怡、亚庇等地的站点执勤。一项涵盖去年到今年10月的审计发现，九个执勤地点使用缉毒犬进行的检查次数有所下降，成功侦测毒品的次数也未达到既定目标。去年的记录显示，只有少数关税局站点达到使用缉毒犬进行检查的年度目标。今年则只有一个站点达标。此外，鉴于柔佛州的关税局站点每天都有大量国内外旅客出入境，但今年至今没有任何通过缉毒犬侦破的毒品案件，引发外界担忧这些缉毒犬能否有效协助当局在入境关卡侦查毒品走私活动。除了柔佛，吉打、霹雳和吉兰丹各有一个关税局站点的毒品侦测率偏低。
 
-摘要：本地一名小贩指出，小贩长时间在闷热的环境下工作，难免疲惫，没有笑容不代表没有礼貌。
+摘要：马来西亚关税局以约200万令吉购入的20只缉毒犬，审计发现实际成效不如预期。
 
-摊主认为，小贩应确保食物美味、新鲜及卫生，并呼吁顾客尤其要体谅年长小贩，不要因为小事就在网上给差评。
+审计涵盖去年至今年10月，显示九个执勤地点的缉毒犬检查次数下降，毒品侦测次数未达目标。
 
-网民意见两极，有人认同不应以餐厅的服务标准要求小贩，也有人认为顾客同样辛苦工作，理应获得基本的诚意与尊重。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fchicken_pot.png%3Fitok%3DbZecgiUN&q=75"></div>
-
-本地一名小贩发布视频分享，小贩工作辛苦，希望顾客多体谅，勿随意上网给差评。（截图：TikTok/8889 Chicken Pot）
-
-本地一名小贩在社交媒体发布视频，指小贩长时间在闷热的环境下工作，难免疲惫，没有笑容不代表没有礼貌，希望顾客多一分体谅，不要因为一点小事就在网上给差评。这番言论引起网民热议，有人表示认同，也有人认为基本的服务态度不可少。
-
-在宏茂桥Northstar经营小贩摊位的女摊主，星期三（16日）通过摊位账号“8889鸡公煲”在社交媒体TikTok发布一段长达1分18秒的视频，分享她对顾客给予差评的看法。
-
-她说，小贩的工作环境闷热，工作时间又长，到了晚上已筋疲力尽，少了些笑容也是人之常情。
-
-不过，如果员工真的对顾客态度恶劣，例如大声说话、把钱丢给顾客或丢碗盘等，她也会出面训诫员工。
-
-摊主认为，小贩最重要的是确保食物美味、新鲜及卫生。
-
-每当收到顾客的反馈，她都会从中筛选，将有助于改善服务的意见转达给员工，至于一些没有建设性、可能伤害员工的反馈，她则选择不告诉员工。
-
-她说，小贩并非高薪的专业人士，不能要求员工事事完美，还要时刻笑脸迎人。
-
-她也特别提到，一些年长小贩已经辛劳工作了大半辈子，随着年纪渐长，难免感到疲累，希望顾客能够多加体谅。
-
-“我们做人要心大一点，善良一点，体谅人家，不要一点点就上网给差评。”
-
-截至今天（19日）晚上11点，视频已累计约2万7400次观看，获得1167个赞、74则留言，并被转发88次。
-
-视频引起网民热议，不少人留言力挺摊主，也有人认为，小贩和顾客之间应该相互体谅。
-
-有网民指出，有些人本来就不爱笑，只要没有对顾客无礼，就不必过于计较。也有人认为，到小贩中心用餐，不应该以高级餐厅的服务标准来要求小贩。
-
-一名曾在餐饮业工作的网民也感同身受，透露自己过去也经常遭到顾客投诉，无奈地说：“我也不知道我是卖吃的还是卖笑的。”
-
-不过，也有网民认为，顾客同样辛苦工作了一整天，花钱购买餐食，也希望得到应有的诚意与尊重。
-
-另一名网民则指出，顾客并不要求小贩时刻笑脸迎人，只希望在提出询问时，能够得到礼貌的回应。
-
-也有网民表示，如果员工态度恶劣，自己连吃饭的胃口都没了。
-
-標籤：小贩、笑容、礼貌、hawker、smile、rude
-
-
----
-### 神童耀眼天赋的背后 孩子和家庭需付多少代价？
-
-*2026-12-19 23:37｜8world*
-
-摘要：资优教育专家指出，神童往往在十岁之前便能在特定领域达到成年专业人士的水平，并普遍具备三大特质，即出色的工作记忆能力、持久的专注力及自我提升的渴望。
-
-栽培神童往往涉及整个家庭在事业、经济及生活安排方面作出取舍，其他兄弟姐妹的需求也可能在无形中被忽略，而神童本身也可能面对社交及心理压力。
-
-专家指出，要让神童的天赋得到长远发展，必须给予他们自由选择人生道路的空间，社会在欣赏他们过人天赋的同时，也不应忽略他们的成长需求及脆弱的一面。
+柔佛站点旅客量大，但今年至今未通过缉毒犬侦破毒品案，引发外界对入境关卡缉毒效能的担忧。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Funtitled_design.jpg%3Fitok%3DH6GcjpkG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-d5327234.jpg%3Fitok%3DwS2M24Il&q=75"></div>
 
-亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长。（图：亚洲新闻台）
+缉毒犬在吉隆坡国际机场执勤。（图：新海峡时报）
 
-九岁便登上滨海艺术中心舞台演奏高难度钢琴曲、八岁击败国际象棋特级大师、十岁在国际中学普通教育考试中考获A等成绩……
+马来西亚关税局购入的20只缉毒犬，因审计发现实际表现不如预期，成效受到质疑。
 
-这些年纪轻轻便崭露头角的孩子，凭借过人的天赋及能力，取得不少成年人望尘莫及的成就。
+《新海峡时报》报道，这20只拉布拉多犬在2024年从印度引进。关税局当时以大约200万令吉，向一家公司采购。
 
-然而，在耀眼的成绩背后，不仅有孩子日复一日的努力，也涉及整个家庭在教育、事业、经济及生活安排方面作出的种种取舍。
+它们过后被部署在九个地点，包括关税局总部、以及位于新山、浮罗交怡、亚庇等地的站点执勤。
 
-随着孩子在各自领域越走越远，另一个问题也随之浮现：这些被誉为“神童”的孩子，究竟有多少自由选择自己的人生道路？
+一项涵盖去年到今年10月的审计发现，九个执勤地点使用缉毒犬进行的检查次数有所下降，成功侦测毒品的次数也未达到既定目标。
 
-亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长，让他们分享栽培孩子天赋背后的挑战与心路历程。
+去年的记录显示，只有少数关税局站点达到使用缉毒犬进行检查的年度目标。今年则只有一个站点达标。
 
-不过，资优教育专家Inderbir Kaur Sandhu指出，资优儿童与神童之间存在一定区别。
+此外，鉴于柔佛州的关税局站点每天都有大量国内外旅客出入境，但今年至今没有任何通过缉毒犬侦破的毒品案件，引发外界担忧这些缉毒犬能否有效协助当局在入境关卡侦查毒品走私活动。
 
-资优儿童通常学习能力较强，并能在多个学科中表现出色。神童则往往在十岁之前，就能在某一个特定领域达到成年专业人士的水平。
+除了柔佛，吉打、霹雳和吉兰丹各有一个关税局站点的毒品侦测率偏低。
 
-专家也归纳出神童普遍具备的三大特质，即出色的工作记忆能力、持久的专注力，以及精益求精的强烈渴望。
-
-本地14岁钢琴少年李研恺（Mikkel Lee）九岁时便登上滨海艺术中心的舞台，演奏肖邦的24首前奏曲。如今，他正挑战在三年内完成贝多芬全部32首钢琴奏鸣曲的演出。
-
-为了达到理想的演奏效果，他甚至可以花上一整天反复练习两、三个音符，父母反而经常劝他早点休息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_01_58_21.still128.jpg%3Fitok%3DhX0r6MYW&q=75"></div>
-
-本地14岁钢琴少年李研恺（Mikkel Lee）。（图：亚洲新闻台）
-
-不过，拥有过人天赋，并不意味着孩子在各方面都能表现出色。
-
-本地少年Mohamed Mikail Mohamed Shahrom十岁时便在国际普通中等教育证书综合科学考试中考获A等成绩，却在拼写和书写方面面对困难。
-
-Mikail的母亲回忆道，儿子曾问她:“我是不是一个很奇怪的人？”
-
-如今14岁的他接受居家教育，得以按照自己的学习能力，探索课程大纲以外的知识。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_14_46_18.still067.jpg%3Fitok%3DiuJKxsKz&q=75"></div>
-
-本地少年Mohamed Mikail Mohamed Shahrom（图：亚洲新闻台）
-
-栽培天才儿童，往往意味着整个家庭必须重新调整生活步伐。
-
-专家指出，一些家庭可能为了栽培神童的天赋，重新安排日程、调整财务开支，甚至为了寻找合适的导师而搬迁，部分家长也会重新规划自己的事业。
-
-本地国际象棋少年Ashwath Kaushik的家庭便是一个例子。
-
-Ashwath八岁时便成为了击败国际象棋特级大师的最年轻棋手。
-
-为了尽心栽培他，母亲辞去工作，成为全职妈妈。夫妻俩也须轮流陪伴儿子出国参赛及照顾年幼的二儿子。
-
-专家还指出，当家庭的大部分时间、金钱及关注都集中在一名孩子身上，其他兄弟姐妹的需求可能在无形中被忽略。
-
-Ashwath并非家中唯一具有过人天赋的孩子。他七岁的弟弟Atharv也在奥林匹克数学竞赛中表现出色，展现出远超同龄人水平的数学能力。然而，母亲坦言，一家人的生活大多围绕国际象棋及相关赛事展开。
-
-虽然母亲陪Ashwath出国参赛期间，Atharv也能享受和父亲相处的时光，但母亲回国后，Atharv有时会变得更加黏人，渴望得到母亲更多的关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_05_34_09.still085_0.jpg%3Fitok%3Dk3M_Y7oe&q=75"></div>
-
-本地国际象棋少年Ashwath Kaushik（右）和七岁的弟弟Atharv（左）。（图：亚洲新闻台）
-
-Ashwath在学校与朋友关系融洽，不过，他的父亲透露，为了更好地融入同龄人的圈子，儿子在学校鲜少谈及国际象棋。
-
-Ashwath说：“有时候，我觉得自己和他们不太一样，因为他们喜欢的东西，我不感兴趣；而我喜欢的东西，他们也不喜欢。”
-
-专家指出，一些神童为了融入同龄人的社交圈，会刻意隐藏自己的能力，而导师和教练也无法取代同龄伙伴的陪伴。
-
-现年48岁的本地前体操运动员Eileen Chai，七岁时已成为代表我国参加东南亚运动会最年轻的运动员。
-
-她九岁时在中国接受每天长达八小时的训练。训练期间，她有时甚至整整一个星期都不必开口说话。
-
-童年的孤独感也延续至成年，让她一度难以适应社交场合。
-
-神童面对的压力，并不一定来自父母或教练，有时也源于自身。
-
-专家指出，从小因表现出众而备受赞扬的孩子，可能因害怕变得平凡而不断追求完美。他们一旦遭遇重大挫折，便可能更容易质疑自身价值。
-
-随着年龄增长，这些孩子的兴趣和人生目标也可能发生变化。
-
-Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未来的兴趣可能会改变。
-
-钢琴少年李研恺则相信，自己会一直弹奏钢琴。不过，他的母亲表示，即使儿子有一天决定不再弹钢琴，她也会尊重他的选择。
-
-专家还指出，如果要让神童的天赋得到长远发展，就必须给予他们自由选择人生道路的空间。
-
-“每个天赋过人的孩子，终究还是一个需要成长的孩子。”
-
-社会在欣赏他们过人天赋的同时，也不应忽略他们的成长需求及脆弱的一面。
-
-標籤：神童、prodigy、孩子、天赋异秉、raising children
+標籤：马来西亚、缉毒犬
 
 
 ---
-### 樟宜机场迎海航新航线 每周四趟经海口飞山西太原
+### 泰国今年56人死于骨痛热症 当局警告年底假期病例或增加
 
-*2026-12-19 22:02｜8world*
+*2026-12-20 11:31｜8world*
 
-摘要：中国海南航空正式开通新航线，衔接新加坡樟宜机场与中国山西太原武宿机场。
+摘要：泰国今年已有56人死于骨痛热症，死亡人数超过去年全年。
 
-这条于上个星期五（11日）开通的新航线经由海口，每个星期运营四趟航班，使用的是波音737 MAX 8客机。
+截至本月9日，全国通报4万1515起病例，比去年全年少28%；曼谷死亡人数最多。
 
-太原古称晋阳，是山西省会，有着2500多年的建城历史和深厚的文化底蕴。旅客可通过太原探索中国古代建筑瑰宝和深厚的文化遗产，并品尝地道的山西美食。
+政府加大防控，警告年底假期病例可能增加，尤其是南部、中部和曼谷。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fhainan_airlines_plane_boeing_737.jpg%3Fitok%3DVZrWWGHa&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F202608901_bangkok_istock.jpg%3Fitok%3D5SLrL9L_&q=75"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
 
-海南航空的波音737 MAX 8客机将服务新航线。（图：Facebook/樟宜机场）
+泰国今年已有56人死于骨痛热症，当地政府加大防控力度，并警告年底假期期间，感染病例可能增加，尤其是在南部和中部地区、以及首都曼谷。
 
-中国海南航空正式开通新航线，衔接新加坡樟宜机场与中国山西太原武宿机场。樟宜机场今天（19日）在Facebook发文时也表示，这条于上个星期五（11日）开通的新航线经由海口，每个星期运营四趟航班，使用的是波音737 MAX 8客机。《8视界新闻网》查询海南航空的订票网站后发现，新航线的航班是从樟宜机场第四搭客大厦出发，并至少在海口美兰机场转机一次，再飞往山西太原武宿机场。也有航班需要转机两次，先从樟宜机场飞往贵阳龙洞堡国际机场（KWE），转机之后再飞海口，经第二次转机后才飞往山西太原。太原古称晋阳，是山西省会，有着2500多年的建城历史和深厚的文化底蕴。樟宜机场也说，旅客可通过太原探索中国古代建筑瑰宝和深厚的文化遗产，并品尝地道的山西美食。
+《曼谷邮报》报道，截至这个月9日，泰国全国今年来共通报4万1515起骨痛热症病例，比去年全年的5万7440起少28%，但死亡人数已达56人，超越去年的47人。
 
-標籤：樟宜机场、新航线、中国、海南航空、Changi Airport、Hainan Airlines、山西、太原、山西太原武宿机场、转机
+其中，曼谷是累计骨痛热症死亡人数最多的地区。
+
+尽管泰国多个地区的雨季已经结束，但骨痛热症感染情况仍令人担忧。在截至这个月2日的过去四个星期内，平均每星期新增约1300起病例。
+
+报道说，南部和中部地区、以及曼谷的感染病例呈上升趋势。在这段期间，感染率最高的10个府区包括普吉、宋卡、北大年、曼谷、暖武里等。
+
+泰国政府已指示疾病控制厅及地方防疫官员密切监测疫情，识别高风险地区，并加快流行病学调查及防控工作。
+
+標籤：泰国、骨痛热症、dengue
 
 
 ---
@@ -974,7 +980,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_101921.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3D_mjIcLA_&q=75"></div>
 
 新山市区接驳巴士服务已于12月12日投入运作。（图：星洲网）
 
@@ -1006,9 +1012,9 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cover_image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcover_image.jpg%3Fitok%3DPoeBzUlm&q=75"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/ce90cb99-8cf4-445c-91cd-b52500eadb96/image.jpg?w=800&ssl=1&quality=25"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Fce90cb99-8cf4-445c-91cd-b52500eadb96%2Fimage.jpg%3Ft%3D1797690586%26size%3DMedium&q=65"></div>
 
 烟霾和连日降雨重创马来西亚这一季的榴梿收成，部分果园减产高达九成，有的甚至完全失收，导致榴梿价格明显高于去年同期。
 
@@ -1028,7 +1034,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 他表示，目前只有柔佛和彭亨部分地区有少量榴梿供应，其他产区的产量也难以弥补缺口。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DUo1uDwFf&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 产量减少势必将推高价格。陈书贤指出，目前的榴梿价格已明显高于去年同期，消费者恐怕难以买到便宜的榴梿。
 
@@ -1062,23 +1068,23 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/932577592_1797117379080473_3130591606894138170_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932577592_1797117379080473_3130591606894138170_n.jpg%3Fitok%3DK8Eqzmzk&q=75"></div>
 
 柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）
 
 马来西亚柔佛州新山拉庆中央车站经过多项维修及提升工程后，设施和卫生环境已有所改善。柔佛州务大臣翁哈菲兹再次到车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。 翁哈菲兹星期五（18日）在Facebook页面发文指出，他早前曾针对拉庆中央车站的设施状况提出多项意见，这次再次到访是为了亲自了解修复及维修工作的进展。 他说， 与上一次视察相比 ，车站整体情况已有所改善。 已落实的措施包括维修厕所、重新铺设巴士出入通道的路面、改善照明系统，以及提升候车区和巴刹的卫生环境及设施。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938125483_1797117292413815_8430294569868893085_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938125483_1797117292413815_8430294569868893085_n.jpg%3Fitok%3D15EPoBsL&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938104289_1797117422413802_3378843887043299095_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938104289_1797117422413802_3378843887043299095_n.jpg%3Fitok%3DrCb0YJy1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/932969683_1797117562413788_1803312596406084242_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932969683_1797117562413788_1803312596406084242_n.jpg%3Fitok%3D2Mp_81sG&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/961468007_1797117489080462_4823308221943317767_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F961468007_1797117489080462_4823308221943317767_n.jpg%3Fitok%3DVzMGXkt0&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/938394203_1797117542413790_104702396664218750_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938394203_1797117542413790_104702396664218750_n.jpg%3Fitok%3DUHBjY8gS&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/937593090_1797117175747160_2701929764590432162_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F937593090_1797117175747160_2701929764590432162_n.jpg%3Fitok%3Dr83Sp_Lm&q=75"></div>
 
 尽管收到的公众反馈相当正面，但翁哈菲兹坦言，车站仍有不少需要改善的地方，相关工作必须持续进行，确保设施及服务水平达到令人满意的标准。 他也强调，亲自到现场了解实际情况十分重要，因此他经常重访早前视察过的地点，确保之前提出的问题得到处理，改善成果也能持续维持。 翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常出行所依赖的公共交通枢纽，也是马国南部主要交通枢纽之一，车站设施及服务水平也反映柔佛州在国内外旅客眼中的形象。 他希望各方继续致力于改善车站设施及服务，履行职责，为柔佛民众提供更舒适的公共交通环境。
 
@@ -1100,7 +1106,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/04/4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2F4.png%3Fitok%3DUdofHNT9&q=75"></div>
 
 柔佛州摄政王兼王储东姑依斯迈。（图：星报）
 
@@ -1140,7 +1146,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3D_k2OA0qz&q=75"></div>
 
 马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
 
@@ -1192,7 +1198,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
 
 调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
 
@@ -1228,7 +1234,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_171353.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75"></div>
 
 韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
@@ -1266,7 +1272,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.35.05_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.35.05_pm.png%3Fitok%3DRMQOzWUx&q=75"></div>
 
 男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
 
@@ -1290,7 +1296,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/29/000_a4zw2ke.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>000 a4zw2ke</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F29%2F000_a4zw2ke.jpg%3Fitok%3DFjk1lAHo&q=40"></div><p align="center"><em>000 a4zw2ke</em></p>
 
 民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
 
@@ -1310,7 +1316,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 至于日本北部地区，樱花花芽解除休眠的时间预计与往年相近，加上随后气温偏高，花芽生长速度将明显加快，促使樱花比往年显著提早绽放。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/download.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fdownload.png%3Fitok%3DB_fG2h6t&q=75"></div>
 
 根据预测，东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。（图：日本气象株式会社）
 
@@ -1328,7 +1334,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 北海道札幌的樱花预计于4月20日绽放，比往年提早11天，并于4月23日迎来盛开期。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_105308.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_105308.png%3Fitok%3DxSusHzRB&q=75"></div>
 
 
 ---
@@ -1346,7 +1352,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/22/trump-cuba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国持续对古巴施压。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2Ftrump-cuba.jpg%3Fitok%3D_hK9ThBN&q=75"></div><p align="center"><em>美国持续对古巴施压。（图：法新社）</em></p>
 
 古巴总统迪亚斯-卡内尔（Miguel Diaz-Canel）强硬回应美国总统特朗普发出的威胁，誓言任何攻击古巴的人都将面对“人间地狱”。
 
@@ -1358,7 +1364,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 另外，据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/18/2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：美军高层正制定古巴军事打击方案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DMo2Qlpr5&q=75"></div><p align="center"><em>美媒：美军高层正制定古巴军事打击方案</em></p>
 
 標籤：古巴、美国、特朗普
 
@@ -1378,7 +1384,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/31/screenshot_2026-01-24_093442_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>路易吉·曼吉奥内。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F31%2Fscreenshot_2026-01-24_093442_0.png%3Fitok%3DIolMQcUm&q=75"></div><p align="center"><em>路易吉·曼吉奥内。（图：路透社）</em></p>
 
 美国联合健康保险公司（UnitedHealthcare）总裁汤普森两年前在纽约遭枪杀，现年28岁的枪手 曼吉奥内 被联邦法院判处监禁35年零5个月。他在庭上向死者家属道歉，但家属认为刑罚不足以反映罪行的严重性。
 
@@ -1432,7 +1438,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚内政部证实遭到网络攻击，影响一些非核心线上服务。
 
@@ -1460,7 +1466,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-20t000322z_793281850_rc2bbpastwnv_rtrmadp_3_israel-protests.jpg%3Fitok%3DLH7J1N4x&q=75"></div>
 
 内坦亚胡的支持者在第二大城市特拉维夫举行反政府示威。（图：路透社）
 
@@ -1490,7 +1496,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普宣布把调查中国是否干预2020年美国总统选举的白宫工作小组的任期，延长到明年1月底。
 
@@ -1506,7 +1512,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 特朗普称解密情报显示中国干预2020年美国大选
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/17/image_-_2026-07-17t145235.857.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F17%2Fimage_-_2026-07-17t145235.857.png%3Fitok%3DcJEYsS7m&q=75"></div>
 
 標籤：特朗普、干预选举、美国、中国
 
@@ -1526,7 +1532,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/Screenshot%202026-12-13%20204237.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2FScreenshot%25202026-12-13%2520204237.png%3Fitok%3DoHplUXIB&q=75"></div>
 
 塞尔维亚发生爆炸的军工炸药厂。（图：路透社）
 
@@ -1560,7 +1566,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/2026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_3_france-protest.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F2026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_3_france-protest.jpg%3Fitok%3DERnrqof8&q=75"></div>
 
 法国多座城市再爆发示威活动。（图：路透社）
 
@@ -1572,109 +1578,9 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 不过，仍有示威团体违抗庭令，警方发射催泪弹驱散示威者，并逮捕了662人。大部分示威活动则和平进行。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法国周末预计将举行新一轮大规模示威活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_3.png%3Fitok%3DxQipDbYU&q=75"></div><p align="center"><em>法国周末预计将举行新一轮大规模示威活动</em></p>
 
 標籤：法国、示威
-
-
----
-### 美国扩大出口管制名单 13家新加坡公司被列入
-
-*2026-12-19 22:02｜8world*
-
-摘要：美国商务部把全球47个实体列入出口管制名单，包括13家新加坡公司。
-
-美国称这些实体涉及或可能涉及把先进计算产品转供给美方关注的终端用户或用途。
-
-被卷入英伟达晶片风波的超速国际印尼分公司也被列入；其新加坡总部及马来西亚、泰国分公司早前已被管制。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/28/2026-09-28_16h44_50.png?w=800&ssl=1&quality=65"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-美国商务部将全球47个实体列入出口管制名单，当中包括13家新加坡公司，以及被卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
-
-根据美国商务部工业与安全局发布的文告，这些实体来自巴西、中国大陆、法国、日本、马来西亚、巴基斯坦、新加坡、韩国、台湾、泰国和阿拉伯联合酋长国。
-
-其中，被列入名单的13家新加坡企业包括：
-
-• Aolani Cloud Pte Ltd. • Aperia International Pte. Ltd. • A-Speed Infotech Pte. Ltd. • Aurica Pte. Ltd. • DSPA-Asia Pte. Ltd. • Greaterheat Pte. Ltd. • ICool Pte. Ltd. • IP Management Service Pte. Ltd. • Metacarbon Pte. Ltd. • Novagate Cloud Pte. Ltd. • Pilot Cloud Pte. Ltd. • Titan AI Tech Pte Ltd. • ZData Cloud Technology Pte. Ltd.
-
-美国商务部表示，这些实体涉及或可能涉及将先进计算产品转供给美方关注的终端用户，或用于美方关注的用途，风险相当高。
-
-较早前，超速国际因涉嫌将英伟达晶片转运到中国大陆，美国已将这家公司的新加坡总部、马来西亚和泰国分公司列入出口管制名单。
-
-美国商务部长卢特尼克前天（17日）就英伟达风波到国会作证时，受到多名参议员的严厉批评。
-
-卢特尼克也透露，被部分美国官员指控为中国从事间谍活动的超速国际前高管黄乐（Alice Huang）很快就会被提控。不过，美国司法部长布兰奇表示，他并不知情。
-
-標籤：美国商务部、出口管制名单、新加坡公司
-
-
----
-### 一改强硬作风 黄敏珊助父亲黄仁勋重塑形象
-
-*2026-12-19 21:59｜8world*
-
-摘要：英伟达首席执行官黄仁勋陷入婚外情风波后，其女儿黄敏珊在公司的角色和影响力受到关注。
-
-彭博社称，黄敏珊影响力已超出营销职务范围，被内部人士形容为黄仁勋的“幕僚长”，但快速晋升和强硬作风引发两极评价。
-
-父亲重返公司后，知情人士称黄敏珊近期管理作风转趋温和；她目前年薪已逾100万美元。
-
-黄仁勋称，首席执行官的职位不能世袭；英伟达接班安排不明仍引发外界担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/20261111_madison_huang_yonhap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋的女儿黄敏珊。（图：韩联社）</em></p>
-
-英伟达首席执行官黄仁勋陷入婚外情风波后，其家族在公司的角色备受关注。据了解，黄仁勋的女儿黄敏珊（Madison Huang）在公司的影响力日益扩大，更被内部人士形容为父亲的“幕僚长”。黄仁勋重返公司后，她的管理作风也据报有所转变。
-
-彭博社报道，黄仁勋本月初在华盛顿举行的英伟达GTC大会上，出人意料地现身一场座谈会。35岁的黄敏珊在保安、营销人员及多名公司高管的陪同下巡视展区，随行人员也包括她的哥哥黄胜斌（Spencer Huang）。
-
-黄敏珊与在场的合作伙伴合影寒暄，在外界看来，这些举动是在传递“黄氏家族回归”的信号。
-
-彭博社引述十多名英伟达现任与前任员工及知情人士报道，黄仁勋的女儿黄敏珊近年来在公司的影响力日益扩大，远超其负责活动策划和市场营销的职务范围。
-
-据知情人士透露，她牢牢掌控公司的对外公关，甚至亲自审批父亲的宣传照，还经常陪同父亲出席公开活动，而她也是公司内部接触黄仁勋的重要桥梁。不少人形容，她实际上扮演着父亲“幕僚长”的角色。
-
-不过，黄敏珊迅速晋升，加上强硬的管理作风，也让公司内部对她的评价两极分化。
-
-有人赞赏她对工作的热忱和营销能力，以及跟上父亲工作节奏的本领；也有人质疑她的影响力并非凭自身实力获得，且认为她对技术领域的理解有所不足。
-
-知情人士透露，黄敏珊与父亲一样，对员工的工作投入程度要求极高，包括要求员工不分昼夜地工作，以及在周末开会。她也曾公开斥责资深高管和基层员工，引发部分员工不满。
-
-黄仁勋今年秋季被曝涉及婚外情后，黄氏家族受到前所未有的关注。
-
-据知情人士透露，在黄仁勋离开公司11天前后，黄敏珊与同为英伟达高管的丈夫卡普雷兹（Nico Caprez）均保持低调，专注于机器人领域技术工作的黄胜斌则向来远离镁光灯。
-
-不过，自父亲重返公司后，与黄敏珊共事的员工发现，她近几个星期明显收敛了往日的严厉批评，有时甚至毫不吝啬地称赞员工，让一些人大感意外。
-
-《纽约时报》早前也报道，由于接获员工投诉，黄敏珊曾接受有关管理风格的辅导。
-
-黄敏珊早年并未追随父母修读工程学，而是先后在伦敦蓝带厨艺学院深造，并在欧洲奢侈品巨头路威酩轩（LVMH）工作三年，负责高端酒店、香水和糕点的营销工作。
-
-据报道，黄敏珊于2022年担任英伟达营销经理时，年薪约为16万美元（约20万8416新元）。根据公司提交的文件，她目前的年薪已超过100万美元（约130万2605新元）。
-
-除了负责营销工作，她也参与维护英伟达与西门子等工业客户的关系，并多次随父亲与科技业重量级人物会面，包括台积电创办人张忠谋。
-
-和她共事过的人士表示，黄敏珊很少直接提及父亲，但有时公司还没向全体员工宣布策略有变，她就先透露相关内容，让人知道她掌握公司内情。
-
-黄敏珊的哥哥黄胜斌及丈夫卡普雷兹（Nico Caprez）也在英伟达任职。彭博社查阅的公司文件显示，三人均向直接隶属于黄仁勋的高管汇报工作。
-
-黄敏珊今年较早前在韩国首尔与学生交流时，曾形容英伟达是一家“家族企业”，不仅因为自己的家人在公司任职，也因为她认为英伟达员工就像一个大家庭。
-
-随着黄敏珊在公司内部的影响力不断扩大，也有人猜测她可能成为父亲的接班人。
-
-不过，黄仁勋今年10月明确表示，首席执行官的职位并非世袭的。如果子女有意接班，就必须凭自己的努力争取。
-
-英伟达缺乏明确接班计划的问题，多年来一直令外界感到担忧。黄仁勋重新出任首席执行官后，要求他明确交代接班安排的声浪变得更大，但他在国会作证时仍未作出任何承诺。
-
-標籤：黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄敏珊、Madison Huang
 
 
 ---
@@ -1694,7 +1600,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1742,7 +1648,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1758,7 +1664,7 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
@@ -1780,7 +1686,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1808,7 +1714,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1832,7 +1738,7 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -1890,7 +1796,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -1934,7 +1840,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
 
 台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
 
@@ -1964,7 +1870,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/wuhan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75"></div>
 
 两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
 
@@ -2020,7 +1926,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=800&ssl=1&quality=75"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -2067,3 +1973,47 @@ artificial intelligence
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
 
 標籤：华尔街股市
+
+
+---
+### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
+
+*2026-12-18 23:18｜8world*
+
+摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
+
+银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
+
+不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75"></div>
+
+本地三大银行 。（图：CNA/Jeremy Long）
+
+美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
+
+自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
+
+三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
+
+今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
+
+根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
+
+花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
+
+分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
+
+不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
+
+数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
+
+华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
+
+不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T06:27:29.285000+00:00</updated>
+  <updated>2026-12-20T06:52:45.206000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/ITk5kqIBEY7yIwhpZ-Eh</id>
+    <title>大廟</title>
+    <updated>2026-12-20T06:52:45.206000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>大廟
+</p>
+<p>廟 大廟
+</p>
+<p>厚切牛排
+</p>
+<p>蘑菇醬
+</p>
+<p>沐浴乳
+</p>
+<p>SHOWER GEL
+</p>
+<p>洗出牛排的美味!
+</p>
+<p>厚切牛排
+</p>
+<p>黑胡椒醬
+</p>
+<p>沐浴乳
+</p>
+<p>SHOWER GEL
+</p>
+<p>洗出牛排的美味!
+</p>
+<p>C
+</p>
+<p>濃郁
+</p>
+<p>蘑菇香
+</p>
+<p>經典
+</p>
+<p>黑胡椒
+</p>]]></content>
+    <link href="https://cofacts.tw/article/ITk5kqIBEY7yIwhpZ-Eh"/>
+    <summary>大廟</summary>
+    <published>2026-12-20T06:52:45.206000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/mrio5t9m16mk</id>
     <title>https://www.facebook.com/share/r/1G5rdyuEC6/</title>
@@ -1228,18 +1273,5 @@
     <link href="https://cofacts.tw/article/2o1p3pscgvbim"/>
     <summary>確保您的帳號不受限，請立即確認近期活動。</summary>
     <published>2026-12-19T13:25:36.897000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3rkt2p8fex9vg</id>
-    <title>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc</title>
-    <updated>2026-12-19T13:19:54.506000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3rkt2p8fex9vg"/>
-    <summary>https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc</summary>
-    <published>2026-12-19T13:19:54.506000+00:00</published>
   </entry>
 </feed>

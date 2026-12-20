@@ -46,14 +46,6 @@ The King often spends time at the private residence in Gloucestershire in the da
 
 
 ---
-### Glasgow carnival ride accident 'was like watching a car crash'
-
-*2026-12-19 17:16*
-
-Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
-
-
----
 ### Discovering birdsong's secret language during my painful year
 
 *2026-12-20 00:17*
@@ -62,15 +54,15 @@ BBC's Victoria Gill reflects on the science behind how birdsong can provide huma
 
 
 ---
-### Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
+### This family share a home with young offenders - and say it's tougher than regular prison
 
-*2026-12-20 00:51*
+*2026-12-20 00:49*
 
-The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+Can some young men be stopped from reoffending if they experience family life rather than prison life?
 
 
 ---
-### His stunning exam results sparked suspicions of AI cheating - then he was found dead
+### His stunning exam results sparked suspicions of cheating - then he was found dead
 
 *2026-12-19 23:05*
 
@@ -86,11 +78,11 @@ AI bots are making phone calls on behalf of humans in their millions - but there
 
 
 ---
-### This family share a home with young offenders - and say it's tougher than regular prison
+### Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
 
-*2026-12-20 00:49*
+*2026-12-20 00:51*
 
-Can some young men be stopped from reoffending if they experience family life rather than prison life?
+The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
 
 
 ---
@@ -110,11 +102,11 @@ Several newspaper front pages cover Andy Burnham condemning attacks on the King 
 
 
 ---
-### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+### Glasgow carnival ride accident 'was like watching a car crash'
 
-*2026-12-19 10:21*
+*2026-12-19 17:16*
 
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
 
 
 ---
@@ -126,27 +118,11 @@ Mick Herron says the actor's career will not be hindered after the 007 role went
 
 
 ---
-### Hiking boom draws more Kenyans to the mountains despite safety concerns
-
-*2026-12-20 01:15*
-
-As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
-
-
----
 ### Serbia seeks international help to investigate factory explosion
 
 *2026-12-20 02:00*
 
 Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-
-
----
-### When is the 2026 winter solstice, and what does it mean?
-
-*2026-12-20 03:20*
-
-This year the winter solstice occurs on 21 December - but what does it mean?
 
 
 ---
@@ -206,6 +182,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Man Utd's January signings need 'mentality for a relegation battle'
+
+*2026-12-20 06:37*
+
+Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
+
+
+---
 ### Pochettino was once his 'protection', now Arteta is the benchmark
 
 *2026-12-19 22:30*
@@ -222,14 +206,6 @@ Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset 
 
 
 ---
-### Brook defended after ugly dismissal in first Test
-
-*2026-12-19 18:09*
-
-Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.
-
-
----
 ### Cacace beats Ball in thriller to retain world title
 
 *2026-12-19 23:39*
@@ -238,16 +214,8 @@ Anthony Cacace retains the WBA super-featherweight title with a unanimous points
 
 
 ---
-### India's Kumar extends Asia record as Aspinall shines
+### 'I don't bounce any more' - Whitaker still jumping at 71
 
-*2026-12-20 00:22*
+*2026-12-20 06:08*
 
-India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
-
-
----
-### Donnarumma slips up again to leave questions over Man City keeper
-
-*2026-12-20 00:01*
-
-Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
+At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.

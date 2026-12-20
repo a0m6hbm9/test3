@@ -1,3 +1,23 @@
+### Australia's Home Affairs department hit in latest cyberattack
+
+*2026-12-20 07:13*
+
+Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.
+
+標籤：News
+
+
+---
+### India news: Army divers join rescue efforts at coal mine
+
+*2026-12-20 06:45*
+
+Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.
+
+標籤：News
+
+
+---
 ### Israel protests turn violent as Netanyahu seeks Eisenkot ouster
 
 *2026-12-20 03:30*
@@ -168,16 +188,6 @@ The Chinese premiere of the new "Dune" movie has been canceled, according to the
 
 
 ---
-### India news: Watchdog proposes social media curbs for children
-
-*2026-12-19 08:44*
-
-The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.
-
-標籤：News
-
-
----
 ### Viktor Orban weaved a repressive web of state surveillance in Hungary
 
 *2026-12-19 07:24*
@@ -185,16 +195,6 @@ The proposed guidelines could force social media platforms to redesign how child
 According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.
 
 標籤：World
-
-
----
-### Trump administration moves to deport 4,400 Somali refugees
-
-*2026-12-19 07:00*
-
-The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."
-
-標籤：News
 
 
 ---

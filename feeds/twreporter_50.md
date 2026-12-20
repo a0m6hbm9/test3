@@ -292,7 +292,7 @@
 
 不論從普師、特師、普通生、特教生，每個身處融合教育現場的人，都希望自己的立場和觀點，能被聽見和看見。如同黃亮齊說的，「每一個特教生，他都有需要協助的地方。」不同需求的孩子要共同生活，找到彼此支持方式，真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -594,7 +594,7 @@
 
 感謝您的收聽！邀請您透過 Apple Podcast 、 Spotify 或其他收聽平台免費訂閱《The Real Story》，及早接收更新通知，節目資訊不漏接！
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>當家屬以為找到出口──斷食只是一種方法，善終是另外一回事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg&q=75"></div><p align="center"><em>當家屬以為找到出口──斷食只是一種方法，善終是另外一回事</em></p>
 
 有人不願再反覆送醫，有人希望撤除鼻胃管，也有人想透過停止飲食飲水，讓生命提前結束。當不同的臨床處境都在台灣民間被稱為「斷食善終」，但，斷食就等於善終嗎？真正需要解決的問題是什麼？
 
@@ -602,19 +602,19 @@
 
 善終不是簽署一份預立醫療決定，就能安排好所有事情。從健康時與家人討論醫療意願，到生病後尋求緩和醫療、安寧共照與居家安寧資源，本文整理生命不同階段可採取的行動，幫助病人與家屬在病況改變時，持續溝通照護選擇，不必獨自面對難題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
 
 女兒替失能母親選好斷食日期；母親堅持停止飲食，卻在過程中不斷喊痛、喊餓；父親反覆拔除鼻胃管，家人才逐漸理解他的需求。記者走進三組家庭，記錄病人與照顧者在斷食抉擇中的疑惑、掙扎，以及醫療團隊介入後，生命最後一程出現的轉變。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>斷食是選擇，還是沒有選擇？病人「自主」的真實意願如何分辨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg&q=75"></div><p align="center"><em>斷食是選擇，還是沒有選擇？病人「自主」的真實意願如何分辨</em></p>
 
 當病人說「我不想再吃了」，如何確認這是充分理解後果、不受壓力影響的自主決定？如果病人已無法表達意願，家屬又能否代為決定？從高齡長者的斷食選擇，到失能者的餵食爭議，醫師與法學者探討自主意願如何辨識，以及尊重選擇的界線。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出版4本「斷食善終」相關書籍，畢柳鶯為什麼不認為自己在倡議斷食？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg&q=75"></div><p align="center"><em>出版4本「斷食善終」相關書籍，畢柳鶯為什麼不認為自己在倡議斷食？</em></p>
 
 復健科醫師畢柳鶯被外界視為台灣「斷食善終」最積極的倡議者，也成為醫療倫理爭議焦點。專訪中，她不認為自己只倡議斷食，其實是倡議「善終」。但當病人無法表達意願、也未必處於生命末期，家屬能否代為決定停止餵食？《報導者》請她回應醫界與障礙團體的質疑。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>翻譯美國「自主斷食」專書的醫師，為何對台灣現行「斷食善終」有疑慮？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg&q=75"></div><p align="center"><em>翻譯美國「自主斷食」專書的醫師，為何對台灣現行「斷食善終」有疑慮？</em></p>
 
 翻譯美國《自主斷食》專書，卻不認同台灣現行部分「斷食善終」作法？神經內科醫師汪漢澄指出，承認病人希望提前結束生命的需求，不代表醫護就能直接參與。從決策能力的專業評估、醫療照護的必要條件，到醫護人員可能面臨的法律風險，他認為台灣仍缺乏完整的討論與保障。
 
@@ -972,7 +972,7 @@
 
 城市裡空氣汙濁、環境擁擠、景觀單一，人們為了增添綠意而種植行道樹， 行道樹在難以生長的水泥叢林中奮力求生 ，樹根竄進圍牆、建築、破壞人行道，忍受強風豪雨、遮蔽高溫艷陽，最終樹木枯老凋萎，人類擔心倒伏風險而需將其移除，在樹木移除前如何好好向人們告別，是城市行道樹治理的最後一程。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg&q=75"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
@@ -2098,7 +2098,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 《報導者》使用3D取景技術，重建小學通學區場景，希望讀者能透過小學生POV，體驗到全台各地通學路上潛藏哪些各種道路工程不足造成的車禍風險？
 
-<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
@@ -3116,23 +3116,23 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 ※本文依據黃勝堅、黃曉峰醫師以及奇美與亞東安寧病房的訪談整理。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>當家屬以為找到出口──斷食只是一種方法，善終是另外一回事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg&q=75"></div><p align="center"><em>當家屬以為找到出口──斷食只是一種方法，善終是另外一回事</em></p>
 
 有人不願再反覆送醫，有人希望撤除鼻胃管，也有人想透過停止飲食飲水，讓生命提前結束。當不同的臨床處境都在台灣民間被稱為「斷食善終」，但，斷食就等於善終嗎？真正需要解決的問題是什麼？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>斷食是選擇，還是沒有選擇？病人「自主」的真實意願如何分辨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg&q=75"></div><p align="center"><em>斷食是選擇，還是沒有選擇？病人「自主」的真實意願如何分辨</em></p>
 
 當病人說「我不想再吃了」，如何確認這是充分理解後果、不受壓力影響的自主決定？如果病人已無法表達意願，家屬又能否代為決定？從高齡長者的斷食選擇，到失能者的餵食爭議，醫師與法學者探討自主意願如何辨識，以及尊重選擇的界線。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>翻譯美國「自主斷食」專書的醫師，為何對台灣現行「斷食善終」有疑慮？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg&q=75"></div><p align="center"><em>翻譯美國「自主斷食」專書的醫師，為何對台灣現行「斷食善終」有疑慮？</em></p>
 
 翻譯美國《自主斷食》專書，卻不認同台灣現行部分「斷食善終」作法？神經內科醫師汪漢澄指出，承認病人希望提前結束生命的需求，不代表醫護就能直接參與。從決策能力的專業評估、醫療照護的必要條件，到醫護人員可能面臨的法律風險，他認為台灣仍缺乏完整的討論與保障。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
 
 女兒替失能母親選好斷食日期；母親堅持停止飲食，卻在過程中不斷喊痛、喊餓；父親反覆拔除鼻胃管，家人才逐漸理解他的需求。記者走進三組家庭，記錄病人與照顧者在斷食抉擇中的疑惑、掙扎，以及醫療團隊介入後，生命最後一程出現的轉變。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出版4本「斷食善終」相關書籍，畢柳鶯為什麼不認為自己在倡議斷食？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg&q=75"></div><p align="center"><em>出版4本「斷食善終」相關書籍，畢柳鶯為什麼不認為自己在倡議斷食？</em></p>
 
 復健科醫師畢柳鶯被外界視為台灣「斷食善終」最積極的倡議者，也成為醫療倫理爭議焦點。專訪中，她不認為自己只倡議斷食，其實是倡議「善終」。但當病人無法表達意願、也未必處於生命末期，家屬能否代為決定停止餵食？《報導者》請她回應醫界與障礙團體的質疑。
 
@@ -3348,7 +3348,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
-<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
 
@@ -3564,7 +3564,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 *2026-12-12 16:00*
 
-<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg&q=75"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
@@ -3874,7 +3874,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75"></div>
 

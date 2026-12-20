@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T05:48:41+00:00</updated>
+  <updated>2026-12-20T06:37:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,16 +71,6 @@
     <published>2026-12-19T22:02:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq98x89164weo</id>
-    <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
-    <updated>2026-12-19T17:16:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo"/>
-    <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
-    <published>2026-12-19T17:16:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c933gxxexlkpo</id>
     <title>Discovering birdsong's secret language during my painful year</title>
     <updated>2026-12-20T00:17:49+00:00</updated>
@@ -91,18 +81,18 @@
     <published>2026-12-20T00:17:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq702dgxz9wdo</id>
-    <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
-    <updated>2026-12-20T00:51:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+    <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
+    <title>This family share a home with young offenders - and say it's tougher than regular prison</title>
+    <updated>2026-12-20T00:49:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Can some young men be stopped from reoffending if they experience family life rather than prison life?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq702dgxz9wdo"/>
-    <summary>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.</summary>
-    <published>2026-12-20T00:51:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjy5x549lenro"/>
+    <summary>Can some young men be stopped from reoffending if they experience family life rather than prison life?</summary>
+    <published>2026-12-20T00:49:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwgklldrp8lko</id>
-    <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
+    <title>His stunning exam results sparked suspicions of cheating - then he was found dead</title>
     <updated>2026-12-19T23:05:29+00:00</updated>
     <content type="html"><![CDATA[<p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
 </p>]]></content>
@@ -121,14 +111,14 @@
     <published>2026-12-20T00:40:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
-    <title>This family share a home with young offenders - and say it's tougher than regular prison</title>
-    <updated>2026-12-20T00:49:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Can some young men be stopped from reoffending if they experience family life rather than prison life?
+    <id>https://www.bbc.co.uk/news/articles/cq702dgxz9wdo</id>
+    <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
+    <updated>2026-12-20T00:51:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjy5x549lenro"/>
-    <summary>Can some young men be stopped from reoffending if they experience family life rather than prison life?</summary>
-    <published>2026-12-20T00:49:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq702dgxz9wdo"/>
+    <summary>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.</summary>
+    <published>2026-12-20T00:51:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo</id>
@@ -151,14 +141,14 @@
     <published>2026-12-20T05:37:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo</id>
-    <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
-    <updated>2026-12-19T10:21:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+    <id>https://www.bbc.co.uk/news/articles/cq98x89164weo</id>
+    <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
+    <updated>2026-12-19T17:16:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo"/>
-    <summary>The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".</summary>
-    <published>2026-12-19T10:21:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo"/>
+    <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
+    <published>2026-12-19T17:16:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c623j3r4g120o</id>
@@ -171,16 +161,6 @@
     <published>2026-12-20T01:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crgj3p62pw05o</id>
-    <title>Hiking boom draws more Kenyans to the mountains despite safety concerns</title>
-    <updated>2026-12-20T01:15:27+00:00</updated>
-    <content type="html"><![CDATA[<p>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgj3p62pw05o"/>
-    <summary>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.</summary>
-    <published>2026-12-20T01:15:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo</id>
     <title>Serbia seeks international help to investigate factory explosion</title>
     <updated>2026-12-20T02:00:53+00:00</updated>
@@ -189,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"/>
     <summary>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</summary>
     <published>2026-12-20T02:00:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no</id>
-    <title>When is the 2026 winter solstice, and what does it mean?</title>
-    <updated>2026-12-20T03:20:28+00:00</updated>
-    <content type="html"><![CDATA[<p>This year the winter solstice occurs on 21 December - but what does it mean?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no"/>
-    <summary>This year the winter solstice occurs on 21 December - but what does it mean?</summary>
-    <published>2026-12-20T03:20:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy0er9xd207o</id>
@@ -271,6 +241,16 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do</id>
+    <title>Man Utd's January signings need 'mentality for a relegation battle'</title>
+    <updated>2026-12-20T06:37:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do"/>
+    <summary>Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.</summary>
+    <published>2026-12-20T06:37:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo</id>
     <title>Pochettino was once his 'protection', now Arteta is the benchmark</title>
     <updated>2026-12-19T22:30:48+00:00</updated>
@@ -291,16 +271,6 @@
     <published>2026-12-19T21:58:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro</id>
-    <title>Brook defended after ugly dismissal in first Test</title>
-    <updated>2026-12-19T18:09:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro"/>
-    <summary>Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.</summary>
-    <published>2026-12-19T18:09:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o</id>
     <title>Cacace beats Ball in thriller to retain world title</title>
     <updated>2026-12-19T23:39:27+00:00</updated>
@@ -311,23 +281,13 @@
     <published>2026-12-19T23:39:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o</id>
-    <title>India's Kumar extends Asia record as Aspinall shines</title>
-    <updated>2026-12-20T00:22:01+00:00</updated>
-    <content type="html"><![CDATA[<p>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
+    <id>https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o</id>
+    <title>'I don't bounce any more' - Whitaker still jumping at 71</title>
+    <updated>2026-12-20T06:08:12+00:00</updated>
+    <content type="html"><![CDATA[<p>At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o"/>
-    <summary>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.</summary>
-    <published>2026-12-20T00:22:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o</id>
-    <title>Donnarumma slips up again to leave questions over Man City keeper</title>
-    <updated>2026-12-20T00:01:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o"/>
-    <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
-    <published>2026-12-20T00:01:36+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o"/>
+    <summary>At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.</summary>
+    <published>2026-12-20T06:08:12+00:00</published>
   </entry>
 </feed>

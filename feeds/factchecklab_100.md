@@ -1,3 +1,49 @@
+### 網傳帖文虛構、扭曲黃仁勳受美國國會質詢內容
+
+*2026-12-20 07:33｜kayue*
+
+黃仁勳出席美國參議院聽證會後，有帖文指他被問到「貓王死亡是否跟NVIDIA有關」，說法純屬虛構。會上他被問到「你覺得貓王還活著嗎？」，有關議員實為諷刺、質疑黃仁勳的回應過於天真。
+
+自2026年10月起，輝達（NVIDIA）創辦人及行政總裁黃仁勳（Jensen Huang）被揭發跟輝達客戶Megaspeed的前高層黃樂及一名公司員工有婚外情，前者被指涉嫌跟中國情報機關合作。黃仁勳在11月一度辭去行政總裁一職，11天後重新上任。2026年12月1日及2日，黃仁勳出席美國國會多個委員會的聽證會接受質詢，其中在參議院銀行委員會（Senate Banking Committee）聽證會公開作證。 [1-4]
+
+其後社交媒體流傳黃仁勳出席聽證會的片段及對答，有部分帖文宣稱有美國國會議員問黃仁勳「貓王（指已故歌星皮禮士利，Elvis Presley）的死亡是否跟NVIDIA有關」，例如Threads用戶「K town 海賊 💲」及Facebook用戶「羅小嫻」的帖文，其中前者獲得4.3萬個讚好、477個留言、5,667次分享及逾106萬次瀏覽。 [5,6]
+
+另外，Threads用戶「楊林」於12月6日發佈影片，影片顯示文字「黃仁勛聽證會最魔幻問題：你覺得貓王還活著嗎？晚上出發能登陸太陽嗎」（應為「勳」而非「勛」），內容為黃仁勳被問到該兩條問題。「楊林」在該帖文中設想了對有關問題的回應。帖文獲得363個讚好、51個留言、103次分享及7萬次瀏覽。 [7]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FTheads-rollingwithflow_123.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook----------.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-yang41235.png&q=75"></div>
+
+圖1-3：Threads用戶「K town 海賊 💲」、Facebook用戶「羅小嫻」及Threads用戶「楊林」帖文截圖。
+
+上述帖文均沒有提供出處。「楊林」發佈的影片右上角有「月旦港事」的標誌。在Google搜尋「月旦港事」可找到同名Instagram帳戶，檢視其發佈內容可找到該帳戶於12月4日發佈的相同影片，帖文內容指「黃仁勳正兒八經地坐在那裡接受質詢，結果對面的共和黨參議員約翰·肯尼迪張口就是一句：“無意冒犯，但你覺得貓王還活著嗎？”」，其後亦批評「這位參議員用脫口秀的方式搞質詢」。 [8]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FInstagram-datetodsayhk.png&q=45"></div><p align="center"><em>圖4：Instagram帳戶「月旦港事」帖文截圖。</em></p>
+
+在「月旦港事」的影片中，可見該名國會議員的名牌上寫著「MR. KENNEDY」。在Google搜尋「Kennedy Jensen Huang」並檢視影片結果，可找到《美國公共電視網》（PBS）節目《新聞時刻》（NewsHour）發佈於YouTube的質詢片段，顯示提問者為美國參議員甘迺迪（John N. Kennedy）。 [9] 該影片長約8分鐘，首7分28秒為甘迺迪質詢黃仁勳的片段（其後為《PBS》介紹贊助其新聞工作的內容）。
+
+「月旦港事」影片首19秒中，甘迺迪問了「我沒有不尊重的意思，但你認為貓王仍在生嗎？」及「你認為晚上出發能登陸太陽嗎？」兩個問題，影片餘下部分為另一段對答，黃仁勳問：「你的問題是甚麼？」甘迺迪則回應：「我認為你聽到了我的問題」。兩部分均可見於《PBS》該段質詢影片，但出現在不同位置。換言之，黃仁勳問「你的問題是甚麼？」時，並非回應甘迺迪那兩條問題。 [10,11]
+
+從《PBS》的影片查看整段對答，可見甘迺迪當時主要質疑黃仁勳為何沒注意到黃樂的可疑之處，包括其公司主要客戶與中國國防部有關，而且想跟他發生性行為，黃仁勳表示從他們跟Megaspeed的合作中沒留意到任何警號（red flags）。甘迺迪認為，黃仁勳應該知道自己會是中國情報活動的首要目標，質疑他為何沒有發現黃樂可疑。該段對答中，黃仁勳表明不相信黃樂是特務、沒有引起警覺，並指他應該更小心。甘迺迪進一步問他的安全團隊有沒有對黃樂進行背景審查，黃仁勳回應：「我不知道有沒有人曾審查她的背景，我應該更小心」，甘迺迪同時反問：「你想我們相信你如此天真嗎？」，兩句聲音重疊。 [12]
+
+在這句之後，就是甘迺迪「你認為貓王仍在生嗎？」及「你認為晚上出發能登陸太陽嗎？」兩條問題，即「月旦港事」影片的起首。而且在該段質詢中，甘迺迪最後表明黃仁勳的回應難以置信，並反問：「你這麼聰明，怎可能完全沒起疑心？」 [13] 由此可見，甘迺迪該兩條問題是諷刺、質疑黃仁勳的回應過於天真，而非要求他回答這兩條問題。「月旦港事」的影片把該兩條問題抽離原有脈絡，其帖文亦沒有解釋甘迺迪的質疑，屬誤導內容。
+
+在美國參議院銀行、住房與城市事務委員會（Senate Committee on Banking, Housing, and Urban Affairs）的網站上，可找到當日聽證會的完整影片。甘迺迪的部分在影片第1小時32分32秒至1小時40分08秒，他沒有在其他部分發言。[14]透過搜尋影片的字幕，可見「Elvis」只出現在甘迺迪該段質詢中，而且沒有其他議員提及「Presley」。[15]由此可判斷，網傳帖文宣稱有議員問黃仁勳「貓王的死亡是否跟NVIDIA有關」的說法純屬虛構。
+
+2026年12月3日，黃仁勳出席美國參議院聽證會，公開接受質詢。
+
+其後社交媒體流傳帖文，指黃仁勳被問的問題包括「貓王（指已故歌星皮禮士利，Elvis Presley）的死亡是否跟NVIDIA有關」。另外，「月旦港事」發佈影片顯示黃仁勳被問「你覺得貓王還活著嗎？」。
+
+翻查新聞片段，美國參議員甘迺迪（John N. Kennedy）在質詢中曾問「你覺得貓王還活著嗎？」，但從完整脈絡可見，該反問用意為諷刺、質疑黃仁勳的回應過於天真，而非要求他回答。「月旦港事」的影片抽離脈絡，屬誤導內容。
+
+檢視聽證會完整影片字幕，黃仁勳並無被問到「貓王的死亡是否跟NVIDIA有關」，有關帖文屬錯誤訊息。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳「黑人母親在節目上為梁傑財案疑犯辯護」片段挪用無關舊影片
 
 *2026-12-19 09:24｜kayue*
@@ -5913,61 +5959,5 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 其後社交媒體流傳帖文，宣稱普雷蒂「穿戴女人衣服」及附上照片。另有帖文宣稱任職護士的普雷蒂因不當行為被解僱，同樣附上類似照片，顯示為一名男子身穿女裝。
 
 多家事實查核機構指出，三張有關照片中均非普雷蒂。而宣稱普雷蒂被解僱的文章引述不存在的人，並有多處錯誤。
-
-標籤：事實查核報告
-
-
----
-### 網傳帖文提及中國連續兩次發射火箭失敗，惟附上俄美舊片段
-
-*2026-01-30 09:50｜更新：2026-04-02 11:50｜kayue*
-
-2026年1月初，中國兩次發射火箭失敗，有社交媒體流傳帖文提及此事，惟附上剪接俄羅斯及美國過去火箭發射失敗的片段。
-
-2026年1月17日，中國兩次發射火箭失敗。其一為西昌衛星發射中心使用長征3號乙運載火箭發射實踐32號衛星，火箭飛行異常，發射任務失利。另一宗為民營航天公司「星河動力」旗下的「穀神星2」號商業運載火箭在酒泉衛星發射中心點火升空，火箭飛行異常，首次飛行試驗任務失利。 [1]
-
-2026年1月18日，Threads用戶「yang_yang_op」發佈帖文，提到「中國連續一天發射二次火箭🚀接連失敗」並分享一段影片，影片包括兩段火箭發射後在空中燃燒解體的片段。帖文獲得約1.8萬個讚好、1,478個留言、1,685次轉發分享以及約32萬次瀏覽。 [2]
-
-相同影片在其他社交媒體亦有流傳。同日，Facebook專頁「938集團喇低塞事業部」發佈該影片，獲得約465個表情反應、88個留言、15次分享以及約1,200次觀看。 [3] X用戶「LuJun Quan」亦於同日發佈同一影片，獲得647個讚好、178個留言、106次轉發、44次收藏以及約5.6萬次查看。 [4]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-1-Threads---yang_yang_op---.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-2-Facebook---938---------.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-3-X---LuJun-Quan-.png&q=75"></div>
-
-圖1-3：Threads用戶「yang_yang_op」、Facebook專頁「938集團喇低塞事業部」及X用戶「LuJun Quan」帖文截圖。
-
-網傳影片包括兩段火箭發射失敗的片段，依序為首27秒（下稱片段一）以及第28至46秒（下稱片段二）。
-
-上述帖文均未提及影片來源。在Google逆向搜尋片段一截圖，可發現《巴西利亞郵報》（Correio Braziliense）發佈的圖片集。對比可發現圖片集第9及第11張圖片依序與網傳影片第1秒及第19秒中的火箭、火焰一致。 [5] 《巴西利亞郵報》在第9張圖片上標註有「Proton-M」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-4---------------.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-5---------------.jpg&q=75"></div>
-
-圖4-5：片段一截圖（兩圖左方）與《巴西利亞郵報》圖片（兩圖右方）對比，由Factcheck Lab合併。
-
-在Google搜尋「Proton-M」，可發現《BBC》新聞（BBC News）2013年7月2日發佈的影片報導。影片引述俄羅斯媒體報導指俄羅斯火箭「Proton-M」在發射升空後數秒內墜毀。對比BBC新聞報導影片的第8至18秒與片段一的第13至23秒，可發現畫面中的火箭、火焰一致，而《BBC》的影片為水平格式。 [6]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-6-----BBC----.jpg&q=75"></div><p align="center"><em>圖6：片段一（左）與BBC新聞影片（右）截圖對比，由Factcheck Lab合併。</em></p>
-
-在Google搜尋「Proton-M」還可以找到《法新社》事實查核（AFP Fact Check）於2019年2月25日發佈的事實查核報告，同一段「Proton-M」發射失敗影片曾被挪用作宣稱顯示印度導彈實驗發射失敗。 [7]
-
-在Google逆向搜尋片段二截圖，可發現YouTube頻道「Mark Woodland」2014年10月29日發佈的影片。對比「Mark Woodland」影片第14至33秒與片段二中，可發現畫面中的火箭、火焰、建築物一致。 [8]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-7-----YouTube--.png&q=75"></div><p align="center"><em>圖7：片段二（左）與YouTube影片（右）截圖對比，由Factcheck Lab合併。</em></p>
-
-在Google搜尋「Mark Woodland」影片標題「Antares Explosion」，可找到美國太空總署科學視覺化工作室（NASA Scientific Visualization Studio）同日發佈的文章。文章提及「天蠍火箭」（Antares）在發射不久後發生災難性異常，並提供了不同角度的火箭爆炸墜毀影片。 [9] 對比NASA的文章中的第一段影片和片段二，可發現畫面中白色建築物、火箭的尾部爆炸點等都一致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-8-NASA----.png&q=75"></div><p align="center"><em>圖8：NASA影片（左）與片段二（右）截圖對比，由Factcheck Lab合併。</em></p>
-
-綜上所述，網傳影片剪輯、拼湊自其他國家舊片段，與中國無關。
-
-2026年1月初，中國兩次發射火箭失敗，有社交媒體流傳帖文提及此事，並附上一段影片。
-
-經查證，影片中兩段火箭墜毀片段均於2026年1月前已在網絡傳播，分別為俄羅斯及美國過去火箭發射失敗的片段。
-
-網傳影片挪用其他國家的舊片段，並非中國發射火箭失敗影片。
 
 標籤：事實查核報告

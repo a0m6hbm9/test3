@@ -4,7 +4,7 @@
 
 前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv6rtp.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv6rtp.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
 
 數以千計右翼示威者周六（12月19日）走上特拉維夫（Tel Aviv）街頭，投擲石塊、縱火及燃放煙花，抗議以色列新任總理加迪·艾森科特（Gadi Eisenkot）。
 
@@ -22,11 +22,9 @@
 
 他在向集會人群發表的視像講話中說：「我們會在國會、街頭及各處，為我們的身份認同和生存本身而抗爭。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 他在集會上表示：「一個由左派人士和恐怖主義支持者組成的政府已在以色列掌權，他們正試圖摧毀以色列。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 圖像加註文字， 示威者在特拉維夫一條遭封鎖的道路上圍着營火聚集，抗議右翼活動人士反對以色列新組成的政府。
 
@@ -50,7 +48,7 @@
 
 他又補充，示威是民主制度下的「基本權利」，而他支持這項權利。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d48c/live/25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd48c%2Flive%2F25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp&q=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
 
 圖像加註文字， 以色列反對派領袖本雅明·內塔尼亞胡的支持者聚集在以色列特拉維夫的卡普蘭街。
 
@@ -72,7 +70,7 @@
 
 「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv24vt.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv24vt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
 
 在週五（12月18日），數百人出席追悼會，悼念上月在紐約地鐵遭暴力襲擊身亡的中國廚師梁傑財（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官員、其他移民，以及許多素未謀面的民眾。
 
@@ -80,7 +78,7 @@
 
 11月25日，梁傑財下班乘搭地鐵回家途中，在列車上與人發生衝突，其後據稱在地鐵月台遭兩名少年襲擊。他於12月4日傷重不治。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F81f2%2Flive%2F8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
 
 圖像加註文字， 追悼會上擺放的梁傑財照片。
 
@@ -92,11 +90,9 @@
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv4q78.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
 
 梁傑財的部分家人，包括他11歲的兒子，從中國趕赴美國，出席週五的追悼會。
 
@@ -134,7 +130,7 @@
 
 這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bdbf/live/b79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbdbf%2Flive%2Fb79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
 
 圖像加註文字， 亞馬遜和沃爾瑪正積極推廣各自的快速送貨服務。
 
@@ -170,7 +166,7 @@
 
 他說：「速度是昂貴的⋯⋯（但）你不會希望自己的公司被認為是做不到這一點的企業。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6b88/live/ae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b88%2Flive%2Fae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
 
 圖像加註文字， 沃爾瑪和亞馬遜正投資發展無人機送貨服務。
 
@@ -194,7 +190,7 @@
 
 亞馬遜行政總裁安迪·賈西（Andy Jassy） 在最新一封致股東信中 解釋公司投資的原因時寫道，超快速送貨服務「無論我們參與與否，都將會出現」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6307/live/2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6307%2Flive%2F2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
 
 圖像加註文字， 亞馬遜物流中心內，小型藍色機械人正在搬運貨箱。
 
@@ -238,7 +234,7 @@
 
 與此同時，沃爾瑪的工人主要從門市貨架上揀選訂單商品，再交給同樣屬於零工經濟的司機配送。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb38/live/289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb38%2Flive%2F289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
 
 圖像加註文字， 由傑耶什·卡尼克（Jayesh Karnik）領導的亞馬遜物流中心每天處理約10萬件貨品。
 
@@ -268,7 +264,7 @@
 
 侯勇指出，「水星計劃」將令亞馬遜付出高昂成本，而能否帶來預期效益仍存在不確定性。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b76b/live/b05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb76b%2Flive%2Fb05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
 
 圖像加註文字， 據報導，亞馬遜正考慮大規模擴展即日送貨服務。
 
@@ -316,13 +312,11 @@
 
 該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b63f/live/755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
 
 圖像來源， Press Association
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
@@ -358,7 +352,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 *2026-12-20 03:24｜貝莉·伯格（Bailey Berg）*
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3402/live/e194ae80-fb02-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一名女子在家中整理放在床上的旅行行李箱。她因收到航班或住宿取消的壞消息而感到難過</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3402%2Flive%2Fe194ae80-fb02-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一名女子在家中整理放在床上的旅行行李箱。她因收到航班或住宿取消的壞消息而感到難過</em></p>
 
 圖像加註文字， 從護照號碼到醫療資訊，預訂假期可能令我們生活中一些出乎意料的私密資料面臨外洩風險。
 
@@ -378,15 +372,13 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 前旅行社職員、現任美國公民自由組織「身份計劃」（The Identity Project）顧問愛德華·哈斯布魯克（Edward Hasbrouck），數十年來一直研究航空業所稱的旅客訂位紀錄（Passenger Name Records, PNR）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b898/live/0e960300-fb00-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：晴朗天空下，游泳池旁擺放著附有遮陽傘的躺椅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb898%2Flive%2F0e960300-fb00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：晴朗天空下，游泳池旁擺放著附有遮陽傘的躺椅</em></p>
 
 圖像加註文字， 預訂假期可能需要與遠比大多數旅客想像中更多的公司分享個人資料。
 
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -402,7 +394,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 維斯特說：「這些資訊不僅讓任何第三方網站得知你的旅行計劃，還能讓它們登入你的酒店預訂帳戶、更改或取消預訂，以及存取你可能上傳到該處的任何個人資料。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06b9/live/7de3d110-fb00-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：從肩膀後方拍攝的畫面，一名年輕亞洲男子正使用智能手機預訂機票及規劃假期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06b9%2Flive%2F7de3d110-fb00-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：從肩膀後方拍攝的畫面，一名年輕亞洲男子正使用智能手機預訂機票及規劃假期</em></p>
 
 圖像加註文字， 旅遊公司可能收集超出實際需要的個人資料，並在假期結束後長期保存。
 
@@ -434,7 +426,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 雖然旅客幾乎無法自行評估這些系統，但公司的私隱聲明仍可提供一些線索，儘管這恐怕不是規劃假期時最引人入勝的閱讀材料。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2fea/live/2a4d15b0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一名女子在機場航班出發資訊顯示板前打電話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2fea%2Flive%2F2a4d15b0-fb01-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一名女子在機場航班出發資訊顯示板前打電話</em></p>
 
 圖像加註文字， 旅客可以透過限制分享的個人資料，降低資料外洩的風險。
 
@@ -498,7 +490,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptv5qw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv5qw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
 
 美國國會罕有發生跨黨派譴責總統場面：參眾兩院推翻了唐納德·特朗普（Donald Trump；川普）對一項法案的否決，該法案要求公開更多與已故性犯罪者傑里·愛潑斯坦（Jeffrey Epstein）相關的檔案。
 
@@ -520,8 +512,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
 路易斯安那州共和黨參議員約翰·肯尼迪（John Kennedy）對盧特尼克說：「部長先生，我認為你正在真正傷害美國總統，也正在傷害你的國家。」
@@ -530,7 +520,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptws92.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
 
 乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
 
@@ -546,7 +536,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0myjxdq.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
 
 美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
 
@@ -556,7 +546,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 然而，這次感覺更像是一場「越獄」。隨著民主黨將在明年1月掌控國會，這可能只是未來情況的一個預告。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptpx09.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptpx09.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -570,7 +560,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d3a/live/3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -588,11 +578,9 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46ed/live/852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -608,11 +596,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttggw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -626,7 +614,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c8bb/live/66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -652,7 +640,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/967b/live/af9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -680,7 +668,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f4d6/live/ac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -736,11 +724,9 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0lk4lmz.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
@@ -768,7 +754,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
 
@@ -780,7 +766,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 這份全面計劃涵蓋多個領域，以下是部分重點新措施：
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2ff/live/3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2ff%2Flive%2F3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp&q=75"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
 
 圖像加註文字， 這項為期十年的計畫包括投入600億英鎊用於建造公屋。
 
@@ -798,7 +784,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a51%2Flive%2F7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp&q=75"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
 
 美國人口增長率降至有紀錄以來最低水平，離開美國的人數超過入境人數。
 
@@ -815,8 +801,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 但是，也有許多經濟學家擔心，人口成長停滯甚至下降，將導致繳稅的勞動人口減少，而社會卻須支撐日益老化的人口結構。
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
@@ -840,7 +824,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「學生簽證、常規綠卡審批、以就業為基礎的簽證計畫——農業除外——全都下滑，」華生強調「這是非常重要的部分。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0kdjml2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0kdjml2.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
 
 布魯金斯學會人口學家威廉·弗雷（William Frey）指出，他對已有17個州加上華盛頓特區面臨人口下降感到震驚。
 
@@ -874,7 +858,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f5a/live/34757440-faea-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，工作人員在遇害華人梁傑財遺照後面進出大樓（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2F34757440-faea-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，工作人員在遇害華人梁傑財遺照後面進出大樓（18/12/2026）</em></p>
 
 圖像加註文字， 梁傑財靈柩於星期五出殯。
 
@@ -886,7 +870,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 這宗命案引發的公憤遠遠超出紐約，促使市政府官員宣布新措施，旨在改善地鐵安全。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttg8h.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttg8h.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
 
 布魯克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令將少女交由母親監護，並要求她在家接受教育。
 
@@ -895,8 +879,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
 
 少女案件的下一次聆訊定於1月11日舉行。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -910,17 +892,17 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 據哥倫比亞廣播公司（CBS）報導，少女的律師辯稱，作出攻擊行為的「不只是孩子們」，而且「梁先生一次又一次令事態升級」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/20d9/live/8390f5d0-faeb-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，遇害華人梁傑財家屬在其遺照前舉行儀式（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F20d9%2Flive%2F8390f5d0-faeb-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，遇害華人梁傑財家屬在其遺照前舉行儀式（18/12/2026）</em></p>
 
 圖像加註文字， 梁傑財喪禮以中式禮儀舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6adf/live/dc9bc290-faeb-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女子手持以英文寫著「梁傑財安息」字樣的花束等待（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6adf%2Flive%2Fdc9bc290-faeb-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女子手持以英文寫著「梁傑財安息」字樣的花束等待（18/12/2026）</em></p>
 
 圖像加註文字， 一些本地亞裔社群居民來到殯儀館外守候。
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/71f6/live/f00a4720-faeb-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，紐約市警察警員為遇害華人梁傑財喪禮部署（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71f6%2Flive%2Ff00a4720-faeb-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，紐約市警察警員為遇害華人梁傑財喪禮部署（18/12/2026）</em></p>
 
 圖像加註文字， 紐約市警察在梁傑財治喪處外部署警力。
 
@@ -967,8 +949,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 其他一些國家也採用牌照費制度，規定擁有電視機或收音機的家庭必須繳費。
 
 牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
 
@@ -1077,8 +1057,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -1266,8 +1244,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -1349,8 +1325,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1470,8 +1444,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1566,8 +1538,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1647,8 +1617,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1799,8 +1767,6 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 俄羅斯總統普京並未親身出席，而是透過視像連線向各國領導人發表講話，呼籲解除因戰爭而對俄羅斯實施的制裁。
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -2010,8 +1976,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
@@ -2210,8 +2174,6 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
 克拉克的言論也受到其他人工智能專家的質疑。
@@ -2265,8 +2227,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2456,8 +2416,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
@@ -2624,8 +2582,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2719,8 +2675,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2817,8 +2771,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2954,8 +2906,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3081,8 +3031,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 當莉迪雅還是胎兒時，她在母親的子宮內發育時吸收了另一枚受精卵的細胞，也就是所謂的「消失雙胞胎」。
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -3210,8 +3158,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3271,8 +3217,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3432,8 +3376,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3509,8 +3451,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架亞馬遜送貨無人機</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

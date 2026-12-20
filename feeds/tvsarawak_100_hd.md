@@ -1,8 +1,30 @@
+### 沈桂贤拨款近50万 石角逾20条沟渠获清理
+
+*2026-12-20 07:38｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-14.10.21.jpeg&q=75"></div>
+
+（古晋20日讯）为应对年终雨季，降低强降雨期间发生水患的风险，砂副总理拿督阿玛沈桂贤今年拨出近50万令吉，清理石角地区超过20条土渠及河道，累计清理长度约50公里，以确保排水系统保持畅通。
+
+沈桂贤日前展开巡视行动，实地了解石角地区沟渠、天然水道及河流的清理进度，确保相关工程落实，为即将到来的雨季做好准备。
+
+他说，此次清理工作由砂水利灌溉局配合进行，范围涵盖石角多个地区，主要针对土沟、天然水道及河流进行清理，清除杂草、淤泥及其他阻塞物，改善整体排水情况。
+
+他感谢砂水利灌溉局积极配合，落实相关清理工程，并强调，定期维护排水系统是地方防洪工作的重要一环，尤其在雨季来临前，更必须提前做好准备。
+
+沈桂贤指出，地方基础设施发展不仅在于兴建新设施，现有设施的日常维护与持续改善同样重要。
+
+他说，通过地方议员与政府部门紧密合作，并定期展开实地巡视，有助于及早发现及解决排水问题，提升社区应对强降雨的能力，保障居民的生活环境与安全。
+
+此次获得清理的地区包括新山肚路、原创花园、新山肚中公、金珠盛路、金珠盛中公、金僧巷、民中路、思故邦路、石角老巴刹、石角至马当路、西里益路、顺和路、莫源砂卡路、三晋花园、味源港路、石山路、味源巷、义顺路、德莎威拉及新纳布迪等地。
+
+
+---
 ### 廖玉樱：幼小衔接重独立 培养自理促成长
 
 *2026-12-20 04:59｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg&q=75"></div>
 
 （古晋20日讯）七哩商联幼儿园园长廖玉樱指出，幼小衔接不应着重于提前学习学术知识，更重要的是培养孩子的独立能力、自信心及学习兴趣，帮助他们适应小学生活。
 
@@ -32,7 +54,7 @@
 
 *2026-12-20 04:57｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg&q=75"></div>
 
 （古晋20日讯）七哩商联幼儿园校董会主席本固鲁赖文麒表示，幼儿教育有赖于校方、家长及社会各界共同努力，为孩子营造安全、快乐且充满关爱的学习与成长环境。
 
@@ -60,7 +82,7 @@
 
 *2026-12-20 04:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
 
 （古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
 
@@ -82,7 +104,7 @@
 
 *2026-12-20 04:37｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
 
 （美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
 
@@ -101,38 +123,6 @@
 “民众切勿在未经核实的情况下，轻信任何承诺丰厚回酬的投资计划。”
 
 他强调，民众在参与任何投资计划前，必须核实有关投资项目的真实性及合法性，以免成为诈骗集团的受害者。
-
-
----
-### 诗巫圣诞大游行 2万人齐庆展团结
-
-*2026-12-20 04:30｜更新：2026-12-20 04:31｜Bong Yi Sien*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4709.jpg?w=1200&ssl=1&quality=75"></div>
-
-（诗巫20日讯）2026年诗巫联合教会圣诞大游行昨晚热闹登场，吸引约2万名来自不同种族与宗教背景的民众共襄盛举。游行队伍带着欢乐与祝福走上街头，沿途洋溢着浓厚的圣诞气息，展现诗巫多元族群和谐共融的景象。
-
-这场由砂联合教会诗巫分会主催、婆罗洲福音教会主办的圣诞大游行，汇集65间教会、14辆花车及10支乐队，不仅为诗巫增添佳节气氛，也充分展现砂拉越独有的团结精神与宗教和谐。
-
-尽管圣诞大游行是一项宗教庆典，但活动同样吸引大批非基督徒民众参与。不同族群及宗教背景的民众齐聚一堂，共享节庆喜悦，进一步拉近彼此的距离。
-
-受访民众苏菲雅西尔伊卡表示，今年的圣诞大游行反应十分热烈，参与人数众多，甚至连停车位都一位难求。
-
-“无论是华裔、伊班裔还是巫裔，大家都齐聚一堂，共同庆祝圣诞节，充分展现团结精神与爱。”
-
-另一名受访民众罗伯特（Robert Teoh）表示，这项活动充分体现砂多元种族与宗教的团结，也吸引来自不同地区的民众，包括内陆地区及诗巫市区居民参与。
-
-他认为，除了促进各族团结，圣诞大游行也有助于提升诗巫作为旅游目的地的吸引力。
-
-学生伊丝特艾薇保罗则表示，现场气氛十分热闹，不仅让她结识许多新朋友，也有机会与久未见面的朋友重聚。
-
-“团结精神确实存在于我们砂人民之间。游行期间，我看到穆斯林和佛教徒在旁为我们加油打气，支持这场圣诞游行。”
-
-今年的圣诞大游行以“以马内利，神与我们同在”为主题，游行队伍从敦端姑部长广场第一期出发，途经诗巫市中心多条主要道路，最终返回起点。
-
-活动也安排各教派领袖共同点燃“合一蜡烛”，象征团结与共融。
-
-出席嘉宾包括柏拉旺区候任议员拿督程明智、武吉阿瑟区候任议员钱进一、诗巫区国会议员林财耀，以及诗巫市议会主席丁永豪。
 
 
 ---
@@ -170,7 +160,7 @@
 
 *2026-12-19 12:30｜更新：2026-12-20 04:48｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ZFrTFCJn90w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZFrTFCJn90w%2Fhqdefault.jpg&q=75"></div>
 
 KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
 
@@ -206,32 +196,6 @@ Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi
 
 
 ---
-### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
-
-*2026-12-19 08:54｜Muqri Aziz*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=1200&ssl=1&quality=75"></div>
-
-MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
-
-Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
-
-“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
-
-“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
-
-Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
-
-Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
-
-Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
-
-“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
-
-Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
-
-
----
 ### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
 
 *2026-12-19 09:34｜TVS*
@@ -254,11 +218,37 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 
 ---
+### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
+
+*2026-12-19 08:54｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
+
+MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
+
+Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
+
+“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
+
+“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
+
+Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
+
+Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
+
+Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
+
+“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
+
+Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
+
+
+---
 ### 中华文化大乐园首进砂 逾300名学子体验传统文化
 
 *2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg&q=75"></div>
 
 （古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
 
@@ -286,11 +276,43 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 
 ---
+### 诗巫圣诞大游行 2万人齐庆展团结
+
+*2026-12-20 04:30｜更新：2026-12-20 04:31｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4709.jpg&q=75"></div>
+
+（诗巫20日讯）2026年诗巫联合教会圣诞大游行昨晚热闹登场，吸引约2万名来自不同种族与宗教背景的民众共襄盛举。游行队伍带着欢乐与祝福走上街头，沿途洋溢着浓厚的圣诞气息，展现诗巫多元族群和谐共融的景象。
+
+这场由砂联合教会诗巫分会主催、婆罗洲福音教会主办的圣诞大游行，汇集65间教会、14辆花车及10支乐队，不仅为诗巫增添佳节气氛，也充分展现砂拉越独有的团结精神与宗教和谐。
+
+尽管圣诞大游行是一项宗教庆典，但活动同样吸引大批非基督徒民众参与。不同族群及宗教背景的民众齐聚一堂，共享节庆喜悦，进一步拉近彼此的距离。
+
+受访民众苏菲雅西尔伊卡表示，今年的圣诞大游行反应十分热烈，参与人数众多，甚至连停车位都一位难求。
+
+“无论是华裔、伊班裔还是巫裔，大家都齐聚一堂，共同庆祝圣诞节，充分展现团结精神与爱。”
+
+另一名受访民众罗伯特（Robert Teoh）表示，这项活动充分体现砂多元种族与宗教的团结，也吸引来自不同地区的民众，包括内陆地区及诗巫市区居民参与。
+
+他认为，除了促进各族团结，圣诞大游行也有助于提升诗巫作为旅游目的地的吸引力。
+
+学生伊丝特艾薇保罗则表示，现场气氛十分热闹，不仅让她结识许多新朋友，也有机会与久未见面的朋友重聚。
+
+“团结精神确实存在于我们砂人民之间。游行期间，我看到穆斯林和佛教徒在旁为我们加油打气，支持这场圣诞游行。”
+
+今年的圣诞大游行以“以马内利，神与我们同在”为主题，游行队伍从敦端姑部长广场第一期出发，途经诗巫市中心多条主要道路，最终返回起点。
+
+活动也安排各教派领袖共同点燃“合一蜡烛”，象征团结与共融。
+
+出席嘉宾包括柏拉旺区候任议员拿督程明智、武吉阿瑟区候任议员钱进一、诗巫区国会议员林财耀，以及诗巫市议会主席丁永豪。
+
+
+---
 ### 马当路轿车翻覆坠沟 男女受困双双丧命
 
 *2026-12-20 04:26｜更新：2026-12-20 04:27｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-7.22.53-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-7.22.53-AM.jpeg&q=75"></div>
 
 （古晋20日讯）古晋马当路今天凌晨发生致命车祸，一辆轿车疑失控冲出路面，翻覆坠入路旁沟渠，导致车内一男一女双双丧命。
 
@@ -310,7 +332,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
 
 （美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
@@ -336,7 +358,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
 
 （古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
 
@@ -358,11 +380,33 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 
 ---
+### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
+
+*2026-12-19 13:45｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01-1.jpg&q=75"></div>
+
+LAWAS, 19 Dis: Fasa kedua pembinaan surau Kampung Ladang Baru, Lawas yang melibatkan kerja-kerja pembangunan tanah dan penyediaan infrastruktur asas dijangka mengambil masa sehingga Januari tahun depan untuk disiapkan.
+
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata projek berkenaan merupakan sebahagian daripada usaha menyediakan kemudahan lebih selesa dan lengkap bagi memenuhi keperluan masyarakat setempat.
+
+Menurut beliau, apabila siap kelak, surau itu mampu menampung kira-kira 400 jemaah pada satu-satu masa, selain beberapa kemudahan sokongan lain.
+
+“Pelaksanaannya akan dibuat secara berperingkat mengikut keperluan. Kawasan ini juga agak luas, iaitu lebih daripada satu ekar dan kita turut mencadangkan pembinaan sebuah dewan bagi kemudahan masyarakat setempat,” katanya ketika ditemui pada Lawatan Ke Tapak Projek Surau Kampung Ladang Baru di sini, hari ini.
+
+Beliau berkata, fasa kedua projek itu sepatutnya disiapkan pada Ogos lalu, namun berdepan masalah teknikal dan masa tambahan diberikan bagi memastikan projek berkenaan dapat diselesaikan dalam tempoh ditetapkan.
+
+Katanya, pembangunan fasa ketiga pula akan melibatkan pembinaan bilik pejabat dan kemudahan tambahan bersesuaian dengan keperluan pengurusan serta operasi surau berkenaan dan dijangka bermula awal tahun depan.
+
+Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan infrastruktur asas dan merupakan projek di bawah Program Tranformasi Luar Bandar (RTP).
+
+
+---
 ### 14食材列圣诞统制品 价格管制为期5天
 
 *2026-12-19 10:23｜更新：2026-12-19 10:23｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-31.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-31.jpg&q=75"></div>
 
 （吧巴19日讯）配合圣诞节来临，国内贸易及生活成本部宣布，从本月23日起至27日，一连5天将14种食材列为佳节统制品。
 
@@ -390,7 +434,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:53｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg&q=75"></div>
 
 （古晋19日讯）大马华校教师会总会（教总）第一副主席拿督黄天良指出，华校不仅是让学生通过母语获取知识的场所，更是传承中华文化及优良传统价值观的重要平台。
 
@@ -416,7 +460,7 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 
 *2026-12-19 09:46｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg&q=75"></div>
 
 （古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
 
@@ -431,53 +475,3 @@ Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam 
 他强调，尽管时代不断变迁，宗亲情谊却不能淡化。
 
 他也呼吁会员在追思祖德的同时，积极鼓励年轻宗亲加入公会，认识自身文化根源，接棒传承尊贤育才的优良传统，让中华传统美德薪火相传。
-
-
----
-### 国防部拟组建网络部队 强化国家网络防御能力
-
-*2026-12-19 09:43｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-35.jpg?w=1200&ssl=1&quality=75"></div>
-
-（甲抛峇底19日讯）国防部正进一步加强我国的网络防御能力，以应对日益复杂的网络安全威胁，其中包括组建大马武装部队旗下的网络部队。
-
-国防部副部长阿德里表示，该部正制定多项策略，以强化国家网络防御能力，避免国家关键信息基础设施受到网络攻击的威胁。
-
-他说，国防部也将根据大马武装部队的实际需求，按照原定计划继续采购各类战略资产。
-
-“我们将竭尽所能，确保国防部队时刻做好准备，捍卫国家主权。”
-
-阿德里今日在槟城甲抛峇底为2026年槟城军民合作（CIMIC）嘉年华主持开幕仪式时，如是表示。
-
-与此同时，他指出，如今国家安全及主权面临各种形式的威胁，包括边境入侵、网络攻击、极端思想传播，以及破坏种族团结的颠覆性活动。
-
-他说，应对国家安全挑战不仅是军方的责任，也需要社会各界的积极参与和支持。
-
-阿德里强调，人民本身就是国家的重要防线，因此民众应提高国防意识，增强社会韧性及抵御安全威胁的能力，共同维护国家安全与主权。
-
-
----
-### 扎希否认倒政府指控 巫统最高理事会未曾讨论
-
-*2026-12-19 09:39｜更新：2026-12-19 10:30｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-28-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡19日讯）巫统主席拿督斯里阿末扎希否认该党曾讨论通过“戳穿屋顶”行动推翻政府的指控，并强调巫统最高理事会从未在任何会议上讨论此事，包括本月15日召开的会议。
-
-他说，巫统总秘书已明确说明，党内从未讨论有关事项，并质疑相关消息的来源。
-
-“巫统总秘书已经非常明确地说明，此事从未被讨论过。那么，这些消息究竟从何而来？难道就这么容易听信他人的言论吗？”
-
-“我认为，身为任何组织的主要领导人，尤其是政府领导人，不应该听信或传播未经证实的消息，因为这会让自己蒙羞。”
-
-阿末扎希今日为大马橡胶产业赋能工作坊主持开幕后，在新闻发布会上如是表示。
-
-与此同时，他也对有关方面质疑相关解释的真实性，甚至要求出示巫统最高理事会会议记录的做法提出质疑。
-
-巫统总秘书阿斯拉夫于周五证实，巫统最高理事会日前召开的每月例会上，仅讨论迎战大选的准备工作。
-
-他说，这符合巫统在国会任期迈入第五年时，讨论选举筹备工作的惯例。
-
-较早前，首相拿督斯里安华证实，近期有人企图通过“戳穿屋顶”行动推翻政府，但由于未能获得多数支持，最终以失败告终。

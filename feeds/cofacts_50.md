@@ -1,3 +1,43 @@
+### 大廟
+
+*2026-12-20 06:52｜Cofacts 真的假的（社群查核資料）*
+
+大廟
+
+廟 大廟
+
+厚切牛排
+
+蘑菇醬
+
+沐浴乳
+
+SHOWER GEL
+
+洗出牛排的美味!
+
+厚切牛排
+
+黑胡椒醬
+
+沐浴乳
+
+SHOWER GEL
+
+洗出牛排的美味!
+
+C
+
+濃郁
+
+蘑菇香
+
+經典
+
+黑胡椒
+
+
+---
 ### https://www.facebook.com/share/r/1G5rdyuEC6/
 
 *2026-12-20 06:27｜Cofacts 真的假的（社群查核資料）*
@@ -969,11 +1009,3 @@ Apple 偵測到您的帳戶於 2026/12/19 有一筆 Apple 禮物卡訂單（規�
 客服 Line：https://line.me/ti/p/~@479nwrcr
 
 服務窗口 Line ID：@479nwrcr
-
-
----
-### https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc
-
-*2026-12-19 13:19｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc

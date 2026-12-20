@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.factchecklab.org/</id>
   <title>Factcheck Lab 事實查核實驗室</title>
-  <updated>2026-12-19T09:24:36+00:00</updated>
+  <updated>2026-12-20T07:33:07+00:00</updated>
   <author>
     <name>Factcheck Lab 事實查核實驗室</name>
   </author>
@@ -10,6 +10,58 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.factchecklab.org.ico</icon>
   <subtitle>Factcheck Lab 事實查核實驗室 自動轉載 ─ 授權：CC BY-ND 4.0</subtitle>
+  <entry>
+    <id>https://www.factchecklab.org/20261220/</id>
+    <title>網傳帖文虛構、扭曲黃仁勳受美國國會質詢內容</title>
+    <updated>2026-12-20T07:33:07+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>黃仁勳出席美國參議院聽證會後，有帖文指他被問到「貓王死亡是否跟NVIDIA有關」，說法純屬虛構。會上他被問到「你覺得貓王還活著嗎？」，有關議員實為諷刺、質疑黃仁勳的回應過於天真。
+</p>
+<p>自2026年10月起，輝達（NVIDIA）創辦人及行政總裁黃仁勳（Jensen Huang）被揭發跟輝達客戶Megaspeed的前高層黃樂及一名公司員工有婚外情，前者被指涉嫌跟中國情報機關合作。黃仁勳在11月一度辭去行政總裁一職，11天後重新上任。2026年12月1日及2日，黃仁勳出席美國國會多個委員會的聽證會接受質詢，其中在參議院銀行委員會（Senate Banking Committee）聽證會公開作證。 [1-4]
+</p>
+<p>其後社交媒體流傳黃仁勳出席聽證會的片段及對答，有部分帖文宣稱有美國國會議員問黃仁勳「貓王（指已故歌星皮禮士利，Elvis Presley）的死亡是否跟NVIDIA有關」，例如Threads用戶「K town 海賊 💲」及Facebook用戶「羅小嫻」的帖文，其中前者獲得4.3萬個讚好、477個留言、5,667次分享及逾106萬次瀏覽。 [5,6]
+</p>
+<p>另外，Threads用戶「楊林」於12月6日發佈影片，影片顯示文字「黃仁勛聽證會最魔幻問題：你覺得貓王還活著嗎？晚上出發能登陸太陽嗎」（應為「勳」而非「勛」），內容為黃仁勳被問到該兩條問題。「楊林」在該帖文中設想了對有關問題的回應。帖文獲得363個讚好、51個留言、103次分享及7萬次瀏覽。 [7]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FTheads-rollingwithflow_123.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook----------.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-yang41235.png&q=75"/>
+</p>
+<p>圖1-3：Threads用戶「K town 海賊 💲」、Facebook用戶「羅小嫻」及Threads用戶「楊林」帖文截圖。
+</p>
+<p>上述帖文均沒有提供出處。「楊林」發佈的影片右上角有「月旦港事」的標誌。在Google搜尋「月旦港事」可找到同名Instagram帳戶，檢視其發佈內容可找到該帳戶於12月4日發佈的相同影片，帖文內容指「黃仁勳正兒八經地坐在那裡接受質詢，結果對面的共和黨參議員約翰·肯尼迪張口就是一句：“無意冒犯，但你覺得貓王還活著嗎？”」，其後亦批評「這位參議員用脫口秀的方式搞質詢」。 [8]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FInstagram-datetodsayhk.png&q=45"/>
+</p>
+<p align="center"><em>圖4：Instagram帳戶「月旦港事」帖文截圖。</em>
+</p>
+<p>在「月旦港事」的影片中，可見該名國會議員的名牌上寫著「MR. KENNEDY」。在Google搜尋「Kennedy Jensen Huang」並檢視影片結果，可找到《美國公共電視網》（PBS）節目《新聞時刻》（NewsHour）發佈於YouTube的質詢片段，顯示提問者為美國參議員甘迺迪（John N. Kennedy）。 [9] 該影片長約8分鐘，首7分28秒為甘迺迪質詢黃仁勳的片段（其後為《PBS》介紹贊助其新聞工作的內容）。
+</p>
+<p>「月旦港事」影片首19秒中，甘迺迪問了「我沒有不尊重的意思，但你認為貓王仍在生嗎？」及「你認為晚上出發能登陸太陽嗎？」兩個問題，影片餘下部分為另一段對答，黃仁勳問：「你的問題是甚麼？」甘迺迪則回應：「我認為你聽到了我的問題」。兩部分均可見於《PBS》該段質詢影片，但出現在不同位置。換言之，黃仁勳問「你的問題是甚麼？」時，並非回應甘迺迪那兩條問題。 [10,11]
+</p>
+<p>從《PBS》的影片查看整段對答，可見甘迺迪當時主要質疑黃仁勳為何沒注意到黃樂的可疑之處，包括其公司主要客戶與中國國防部有關，而且想跟他發生性行為，黃仁勳表示從他們跟Megaspeed的合作中沒留意到任何警號（red flags）。甘迺迪認為，黃仁勳應該知道自己會是中國情報活動的首要目標，質疑他為何沒有發現黃樂可疑。該段對答中，黃仁勳表明不相信黃樂是特務、沒有引起警覺，並指他應該更小心。甘迺迪進一步問他的安全團隊有沒有對黃樂進行背景審查，黃仁勳回應：「我不知道有沒有人曾審查她的背景，我應該更小心」，甘迺迪同時反問：「你想我們相信你如此天真嗎？」，兩句聲音重疊。 [12]
+</p>
+<p>在這句之後，就是甘迺迪「你認為貓王仍在生嗎？」及「你認為晚上出發能登陸太陽嗎？」兩條問題，即「月旦港事」影片的起首。而且在該段質詢中，甘迺迪最後表明黃仁勳的回應難以置信，並反問：「你這麼聰明，怎可能完全沒起疑心？」 [13] 由此可見，甘迺迪該兩條問題是諷刺、質疑黃仁勳的回應過於天真，而非要求他回答這兩條問題。「月旦港事」的影片把該兩條問題抽離原有脈絡，其帖文亦沒有解釋甘迺迪的質疑，屬誤導內容。
+</p>
+<p>在美國參議院銀行、住房與城市事務委員會（Senate Committee on Banking, Housing, and Urban Affairs）的網站上，可找到當日聽證會的完整影片。甘迺迪的部分在影片第1小時32分32秒至1小時40分08秒，他沒有在其他部分發言。[14]透過搜尋影片的字幕，可見「Elvis」只出現在甘迺迪該段質詢中，而且沒有其他議員提及「Presley」。[15]由此可判斷，網傳帖文宣稱有議員問黃仁勳「貓王的死亡是否跟NVIDIA有關」的說法純屬虛構。
+</p>
+<p>2026年12月3日，黃仁勳出席美國參議院聽證會，公開接受質詢。
+</p>
+<p>其後社交媒體流傳帖文，指黃仁勳被問的問題包括「貓王（指已故歌星皮禮士利，Elvis Presley）的死亡是否跟NVIDIA有關」。另外，「月旦港事」發佈影片顯示黃仁勳被問「你覺得貓王還活著嗎？」。
+</p>
+<p>翻查新聞片段，美國參議員甘迺迪（John N. Kennedy）在質詢中曾問「你覺得貓王還活著嗎？」，但從完整脈絡可見，該反問用意為諷刺、質疑黃仁勳的回應過於天真，而非要求他回答。「月旦港事」的影片抽離脈絡，屬誤導內容。
+</p>
+<p>檢視聽證會完整影片字幕，黃仁勳並無被問到「貓王的死亡是否跟NVIDIA有關」，有關帖文屬錯誤訊息。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261220/"/>
+    <summary>黃仁勳出席美國參議院聽證會後，有帖文指他被問到「貓王死亡是否跟NVIDIA有關」，說法純屬虛構。會上他被問到「你覺得貓王還活著嗎？」，有關議員實為諷刺、質疑黃仁勳的回應過於天真。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-12-20T07:33:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.factchecklab.org/20261219/</id>
     <title>網傳「黑人母親在節目上為梁傑財案疑犯辯護」片段挪用無關舊影片</title>
@@ -3173,87 +3225,5 @@
     <summary>網上流傳一段影片，顯示挪威足球員夏蘭特（Erling Haaland）吃飯時被鏡中自己嚇到。經查證，該影片經AI換臉，原為搞笑影片。</summary>
     <category term="事實查核報告"/>
     <published>2026-07-18T05:14:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.factchecklab.org/20260715/</id>
-    <title>網傳「委內瑞拉地震影片」實為2023年影片及遊戲模擬片段</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026年6月委內瑞拉發生地震後，網絡流傳帖文，錯誤宣稱影片為有關地震畫面。
-</p>
-<p>2026年6月24日委內瑞拉發生7級以上地震，導致逾2500人遇難，過萬人受傷。 [1,2] Threads用戶「I’m Carolyn✨」於2026年6月26日轉發一段影片，由三段建築物倒塌的片段組成，帖文宣稱「委內瑞拉地震好嚴重」。 [3] 第一段片段顯示白色建築物，第二段為紅色和藍色建築物，第三段則為航拍畫面。帖文獲得逾1.7萬次讚好、1,258個留言及5,379次分享。
-</p>
-<p>Facebook專頁「中華微視」於2026年6月26日發佈另一建築物倒塌的影片，畫面與Threads影片中的第二段一致，帖文宣稱「委內瑞拉一場僅持續幾秒的地震造成巨大破壞」。 [4] Facebook用戶「陳昶」同一日發佈相同片段並作類似聲稱。 [5] 以上帖文共獲得2,455個讚好、105個回應及449次分享。
-</p>
-<p>相同片段亦於Instagram傳播。Instagram用戶「延昶陳」發佈的影片獲得635個讚好、48個回應及4次分享。 [6]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4.png&q=75"/>
-</p>
-<p>圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。
-</p>
-<p>Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至24秒及25至56秒，以下僅查核前兩個片段，下文稱為「片段一」和「片段二」。
-</p>
-<p>點擊上述Threads影片，可前往Instagram用戶「НОВОСТИ КЫРГЫЗСТАНА」於2026年6月26日發佈之片段。使用Google翻譯理解，該帖文使用俄語撰寫，意為委內瑞拉發生強震。 [7] 惟帖文下方顯示第三方查證「部分不實」的標註，點擊可見愛沙尼亞媒體《Delfi》的事實查核文章連結。使用Google翻譯理解，文章指出影片實際顯示2023年土耳其一建築物被清拆的畫面。 [8]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F5.png&q=75"/>
-</p>
-<p align="center"><em>圖5：Instagram用戶「НОВОСТИ КЫРГЫЗСТАНА」帖文截圖。</em>
-</p>
-<p>使用Google逆向搜尋片段截圖，可發現《土耳其國際媒體新聞社》（İhlas Haber Ajansı）發佈於2023年10月的報導。文中包含相同畫面片段，使用Google翻譯理解，2023年2月6日土耳其城市卡赫拉曼馬拉什（Kahramanmaraş）發生地震，巴蒂謝希爾公園（Batı Şehir Park Sitesi）一棟15層高的建築物嚴重受損需要拆除，片段顯示該建築物在拆除中坍塌的過程。 [9]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6.png&q=75"/>
-</p>
-<p align="center"><em>圖6：《土耳其國際媒體新聞社》報導截圖。</em>
-</p>
-<p>在Google地圖搜尋「Batı Şehir Park Sitesi」並查看附近街景，可發現一處建築物2022年的實際景觀與網傳片段一致。 [10]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8.png&q=75"/>
-</p>
-<p>圖7-8：Google地圖截圖和網傳片段截圖（紅框為Factcheck Lab所加）
-</p>
-<p>使用關鍵詞「Batı Şehir Park Sitesi」（巴蒂謝希爾公園 拆除）在Google搜尋，可見土耳其卡赫拉曼馬拉什市電視台「Aksu Haber」發佈於2023年10月的影片，顯示另一角度拍攝的相同拆除事件。 [11]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F9.png&q=75"/>
-</p>
-<p align="center"><em>圖9：YouTube頻道「Aksu Haber」影片截圖。</em>
-</p>
-<p>《法新社》（AFP）發佈事實查核報告，同樣指網傳片段實際顯示2023年土耳其一建築物的拆除現場。 [12]
-</p>
-<p>觀察片段二可發現其中存在若干可疑細節，例如兩棟建築物像橡膠一樣震動和扭曲變形；高層建築物倒塌之後應引發強大衝擊和氣浪，對附近拍攝者造成生命威脅，但片段中的鏡頭卻保持過於平穩。
-</p>
-<p>使用Google逆向搜尋片段截圖，可發現YouTube頻道「Apung Pinung Plays」發佈於2023年9月24日的影片。 [13] 經比對，YouTube影片顯示畫面更完整且清晰，片段二截取自該影片約第5至19秒處。結合影片標題和簡介可知，這是一款名為《Teardown》的遊戲中模擬地震的畫面。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F11.png&q=75"/>
-</p>
-<p>圖10-11：YouTube頻道「Apung Pinung Plays」影片和網傳片段截圖。
-</p>
-<p>查看「Apung Pinung Plays」過往發佈影片可見，多數為使用電子遊戲模擬爆炸或地震的內容。該頻道於2023年2月發佈一段使用《Teardown》模擬建築物爆破的片段，其中可見與片段二相似設計的紅藍色建築物和天空背景。 [14]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F12.png&q=75"/>
-</p>
-<p align="center"><em>圖12：YouTube頻道「Apung Pinung Plays」影片截圖。</em>
-</p>
-<p>《Teardown》是一款可以使用豐富模組的動作遊戲，玩家可用不同方式拆毀建築物。 [15] 該遊戲的開發公司向《路透社》表示，網傳片段似乎是以《Teardown》為基礎製作再經過後製而成。 [16]
-</p>
-<p>2026年6月24日委內瑞拉發生地震，已造成逾2500人遇難，過萬人受傷。其後網絡流傳兩段建築物倒塌的影片，相關帖文宣稱片段顯示委內瑞拉地震。
-</p>
-<p>經查證，兩個片段均於委內瑞拉地震之前已在網絡傳播。一段為2023年土耳其地震拆除建築物的畫面，另一段為使用遊戲《Teardown》模擬地震的畫面。
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20260715/"/>
-    <summary>2026年6月委內瑞拉發生地震後，網絡流傳帖文，錯誤宣稱影片為有關地震畫面。</summary>
-    <category term="事實查核報告"/>
-    <published>2026-07-15T08:52:59+00:00</published>
   </entry>
 </feed>
