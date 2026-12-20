@@ -6,11 +6,11 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### Police officers injured as Israel anti-government protests turn violent
 
-*2026-12-19 17:22*
+*2026-12-20 00:05*
 
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
 
 ---
@@ -30,19 +30,19 @@ The three remaining couples took to the dance floor for the final of the BBC One
 
 
 ---
+### Romania accuses Russia of attacking three cargo ships in Nato country's waters
+
+*2026-12-19 17:22*
+
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+
+
+---
 ### King's Christmas message to come from Highgrove for first time
 
 *2026-12-19 22:02*
 
 The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
-
-
----
-### Watch: Why thousands of protesters have taken to streets of Tel Aviv
-
-*2026-12-20 00:16*
-
-Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.
 
 
 ---
@@ -62,6 +62,14 @@ BBC's Victoria Gill reflects on the science behind how birdsong can provide huma
 
 
 ---
+### Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
+
+*2026-12-20 00:51*
+
+The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+
+
+---
 ### His stunning exam results sparked suspicions of AI cheating - then he was found dead
 
 *2026-12-19 23:05*
@@ -70,19 +78,19 @@ Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in
 
 
 ---
-### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
+### I asked an AI bot to make my phone calls. Here's what happened
 
-*2026-12-19*
+*2026-12-20 00:40*
 
-From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 
 
 ---
-### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
+### This family share a home with young offenders - and say it's tougher than regular prison
 
-*2026-12-19 05:57*
+*2026-12-20 00:49*
 
-Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+Can some young men be stopped from reoffending if they experience family life rather than prison life?
 
 
 ---
@@ -230,16 +238,16 @@ Anthony Cacace retains the WBA super-featherweight title with a unanimous points
 
 
 ---
-### India's Kumar extends record return for Asian darts
+### India's Kumar extends Asia record as Aspinall shines
 
-*2026-12-19 22:21*
+*2026-12-20 00:22*
 
 India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
 
 
 ---
-### McClaren takes interim charge of Rotherham after Bruce sacking
+### Donnarumma slips up again to leave questions over Man City keeper
 
-*2026-12-19 20:35*
+*2026-12-20 00:01*
 
-League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.
+Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.

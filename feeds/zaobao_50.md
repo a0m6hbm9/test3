@@ -440,6 +440,28 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 
 ---
+### 西安赛格商场再发坠亡事件 警方：与商场经营行为无关
+
+*2026-12-20 08:41｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国陕西西安赛格商场半年内再发生坠亡事件。当地警方通报称，死者自行翻越栏杆后坠楼，与商场经营行为无关。
+
+西安市公安局雁塔分局星期六（12月19日）晚间通过微信公众号“雁塔公安”通报，当天下午5时34分，赛格国际购物中心一顾客坠楼。经核实，齐姓死者（男，52岁）从该商场六楼自行翻越栏杆后坠楼死亡。
+
+通报称，警方经现场勘查和初步调查，目前已排除刑事案件，并表示事件与商场经营行为无关。相关调查及善后工作正在进一步开展中。
+
+红星新闻报道，星期六下午6时左右，多名网民在社媒平台发布视频和照片，称西安赛格商场发生一起人员坠亡事故。现场照片和视频显示，事件发生以后，商场工作人员在四周架起围栏，用布将坠落人员覆盖。
+
+这不是赛格商场今年发生的首起坠亡事件。今年7月1日，一名严姓商户负责人在商场坠楼。西安雁塔区8月5日通报称，商场此前因这名商户负责人存在违约套券行为，向其开出超过1154.6万元（人民币，下同，约224.8万新元）的违约金，金额明显过高。
+
+通报还披露，这名商户此前有抑郁症就诊及轻生记录。
+
+標籤：西安、坠楼
+
+
+---
 ### 王毅：愿同肯尼亚加强多边协作 维护好中非和全球南方权益
 
 *2026-12-20 07:42｜联合早报*
@@ -454,7 +476,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 王毅进一步说，要以两国元首重要共识为根本遵循，继续在涉及彼此核心利益和重大关切问题上坚定相互支持，不断深化发展战略对接，发挥好“零关税”举措对双边贸易投资的牵引作用，携手打造蒙内铁路繁荣带，推动两国各领域合作迈上新台阶，共同实现现代化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77189c0343c8255cfc3005209d38c67771ad11ce45ebcaf91cc5d20ec360e2f1&q=75" alt="王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争"></div><p align="center"><em>王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77189c0343c8255cfc3005209d38c67771ad11ce45ebcaf91cc5d20ec360e2f1?w=800&ssl=1&quality=75" alt="王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争"></div><p align="center"><em>王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争</em></p>
 
 王毅也表示，中国支持肯尼亚发挥联合国四大总部之一所在地的独特优势，在国际和地区事务中发挥更大作用，愿同肯尼亚加强多边协作，维护好中非和全球南方正当权益。
 
@@ -476,11 +498,11 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 纳瓦罗称特朗普政府担心中国介入美国中期选举
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b094c1992077a468b59690938c5509c6cc20bdb2d73ff82b4eaf383275870d4&q=75" alt="纳瓦罗称特朗普政府担心中国介入美国中期选举"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b094c1992077a468b59690938c5509c6cc20bdb2d73ff82b4eaf383275870d4?w=800&ssl=1&quality=75" alt="纳瓦罗称特朗普政府担心中国介入美国中期选举"></div>
 
 特朗普重炒2020选举争议 指中国窃取2.2亿选民资料
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64093ba83a37316a9fe2626768ec4a4120b92926dbe90959f2231a782247494e&q=75" alt="特朗普重炒2020选举争议 指中国窃取2.2亿选民资料"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64093ba83a37316a9fe2626768ec4a4120b92926dbe90959f2231a782247494e?w=800&ssl=1&quality=75" alt="特朗普重炒2020选举争议 指中国窃取2.2亿选民资料"></div>
 
 中国特稿：发展机遇多生活开销低 港青北上就业渐升温
 
@@ -494,7 +516,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-20 05:00｜戴庆成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F227f8a5852ad32daf80771bd9cee2be1b1cdb8a48b9bb4b58d804e3d55dff588%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）"></div><p align="center"><em>随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/227f8a5852ad32daf80771bd9cee2be1b1cdb8a48b9bb4b58d804e3d55dff588?w=800&ssl=1&quality=75" alt="随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）"></div><p align="center"><em>随着近年中国大陆经济持续发展，陆港两地薪酬差距逐步收窄，一些香港年轻人选择了北上就业。图为香港街头的行人。 （法新社）</em></p>
 
 “虽然在大陆企业工作的收入暂时还比不上香港，但我仍然倾向到大陆打工。”
 
@@ -504,7 +526,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 她说：“如果我要在香港的中环、尖沙咀这些地方上班，租房的压力是很大的。在深圳或者广州的话，基本上只须支付香港三分之一的租金，就可以有一个比较宽敞、舒适的居住环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34bd309fdad17b4c0af461fb4908309735f35de44eb42caeee54b8693f509d52&q=75" alt="香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）"></div><p align="center"><em>香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34bd309fdad17b4c0af461fb4908309735f35de44eb42caeee54b8693f509d52?w=800&ssl=1&quality=75" alt="香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）"></div><p align="center"><em>香港“90后”青年尹嘉宝在中国大陆念完本科和硕士后没有回港发展，而是到深圳一家私企工作，过后又跳槽到另一家大型科技企业，从事公关工作。（受访者提供）</em></p>
 
 尹嘉宝透露，目前她在大陆企业工作，实际到手的收入相信不及香港，但公司提供住房补贴、员工食堂及接驳班车等福利，加上当地餐饮和交通开销较低，综合计算下来，在大陆工作对她反而更具吸引力。
 
@@ -526,7 +548,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 例如公司每月允许员工累计迟到30分钟，请假也能以小时为单位，无须每次请一整天假。她说：“我觉得香港公司可能会更严格地跟随规章制度，而大陆公司在处理上会更有人情味一些。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0e254234f22510aa885c6077e7cba9880e9c2bc773c3bcb813653ed366736e0&q=75" alt="23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）"></div><p align="center"><em>23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0e254234f22510aa885c6077e7cba9880e9c2bc773c3bcb813653ed366736e0?w=800&ssl=1&quality=75" alt="23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）"></div><p align="center"><em>23岁的香港人陈晋菲今年中到广州一家大陆企业工作，负责一个服装品牌的市场推广，包括新媒体活动策划及英文翻译等。（受访者提供）</em></p>
 
 另一方面，广州的生活开销比香港低，也在一定程度上弥补了薪酬差距。陈晋菲举例说，以往在香港上班，每天交通费接近50港元（约8.32新元），在广州每天来回公司的交通费则不足10元人民币（约1.94新元）。
 
@@ -572,7 +594,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 首先是大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c98fbd75529dd4d2a74b69ef00123a348f44a742cc2bbbfeebded137e1cca92&q=75" alt="香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）"></div><p align="center"><em>香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c98fbd75529dd4d2a74b69ef00123a348f44a742cc2bbbfeebded137e1cca92?w=800&ssl=1&quality=60" alt="香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）"></div><p align="center"><em>香港中文大学通识学部讲师蔡思行指出，大陆科创产业的庞大潜力，不仅提供了香港目前缺乏的科创职位，这些企业更背靠14亿人口的庞大市场，让怀抱科创点子的港青有足够的试错空间。（受访者提供）</em></p>
 
 其次是香港部分专业领域的竞争白热化。蔡思行以大专学界为例说，近年香港助理教授或以上职位，基本上已呈现非英美名校博士难以成功申请到的局面。
 
@@ -586,13 +608,13 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 他说：“若当局能穿针引线，由已在大陆扎根的港青以过来人身份，分享真实的职场文化、租房避坑和生活经验，并建立跨行业的港青导师制，提供实质的职场引导，将有助于建立品牌效应，进一步打造港青在大陆就业的快速通道。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6a247038d9e8403ea5638f5264c1979531907fcc42b5d5ac25f4931500211ae&q=75" alt="香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）"></div><p align="center"><em>香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6a247038d9e8403ea5638f5264c1979531907fcc42b5d5ac25f4931500211ae?w=800&ssl=1&quality=75" alt="香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）"></div><p align="center"><em>香港中文大学政务与政策科学学院讲师孔永乐指出，两地政府可以更主动邀请大陆企业走进香港的大学举办更多讲座，让港青掌握充分的资讯，作出更合适的职业选择。（受访者提供）</em></p>
 
 香港中文大学政务与政策科学学院讲师孔永乐接受《联合早报》访问时指出，“大湾区青年就业计划”对参与机构、工作地点、工时及职务性质等均有不少限制。但香港“Z世代”青年对工作有着截然不同的定义与追求，他们普遍渴望拥有更高的自由度与弹性，抗拒繁琐的制度束缚，部分青年也倾向在求职过程中掌握更大的自主权，因而宁愿选择自行寻找合适的工作。
 
 他认为，香港大学生毕业后随即到大陆工作是一项重大的转变。“过去几年我在大学期间观察到，不少大学生均希望有机会参访大陆知名企业，但真正亲身走访过这些企业的学生并不多。两地政府可以更主动邀请大陆企业走进香港的大学举办更多专题讲座，让港青掌握充分的资讯，作出更合适的职业选择。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eda0225d2360bca5fce27127fd8ff730d7ee77f406b4dc43bb235fe399bd3bc&q=75" alt="（插图：张进培）"></div><p align="center"><em>（插图：张进培）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eda0225d2360bca5fce27127fd8ff730d7ee77f406b4dc43bb235fe399bd3bc?w=800&ssl=1&quality=75" alt="（插图：张进培）"></div><p align="center"><em>（插图：张进培）</em></p>
 
 標籤：香港、中国、深圳
 
@@ -778,37 +800,31 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 
 ---
-### 台陆委会报告指首例国安案引发言论自由担忧 澳门批造谣抹黑
+### 万斯保守派集会遭嘘 2028选情受考验
 
-*2026-12-19 18:15｜联合早报*
+*2026-12-20 08:43｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4deb2b1555e0f27c32416df1d27ab04172a243a96f5aaa42e9bbc0320d69434%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳门初级法院11月6日就当地首起《维护国家安全法》案件宣判，前立法会议员区锦新被裁定颠覆国家政权、与境外组织建立联系危害国家安全及违反保密等罪名成立，被判处监禁12年半。 （互联网）"></div><p align="center"><em>澳门初级法院11月6日就当地首起《维护国家安全法》案件宣判，前立法会议员区锦新被裁定颠覆国家政权、与境外组织建立联系危害国家安全及违反保密等罪名成立，被判处监禁12年半。 （互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3e8a98538a37a6d8f3055723c50cb74fcbad848cad2196f336748087e997b21?w=800&ssl=1&quality=75" alt="12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）"></div><p align="center"><em>12月19日，美国副总统万斯在凤凰城“美国节”演讲时遭嘘声打断并当场反击。 （路透社）</em></p>
 
-台湾政府的大陆委员会星期五（12月18日）发布报告指出，前立法会议员区锦新被以国安罪行判刑，引发外界对澳门政治及言论自由存续的担忧。澳门官方指此言论是干预澳门司法，造谣抹黑。
+美国副总统万斯星期六（12月19日）亮相年轻保守派盛会“美国转折点”（Turning Point USA）主办的“美国节”（AmericaFest）。他以职业摔角风格登场，在造势短片、频闪灯、配乐与烟火中走上主舞台，却在数分钟内遭遇疑似有组织的嘘声。
 
-台陆委会在官网发布的上述报告，对澳门回归27周年情势进行观察研析。
+万斯当场回击起哄者，呛对方“有本事上台发言”，并斥责这群人是没有勇气正面辩论的“脚踝咬人者”。
 
-对于澳门经济发展，陆委会说，澳门经济虽持续正向增长，观光旅游人次也明显增长，但整体经济成长幅度有逐渐趋缓迹象；2026年下半年博彩收入持续走跌，后续发展有待观察。有国际报告评析，澳门经济多元发展虽已展现动能，但成效尚属有限。
+这一插曲折射出共和党年轻基本盘的裂痕。上月中期选举受挫后，会场内外弥漫反思情绪，保守派追问当年助特朗普拿下普选票的联盟为何两年间松动，围绕万斯能否接棒也出现分歧。
 
-在社会运作方面，陆委会指出，澳门政府推动“社团法律制度”修订，将国家安全列为社团运作及设立准驳的重要审查标准。“天眼”系统及相关智能通关措施持续增设，令政治监控疑虑难消，国家安全已成澳门社会运作重要准则，社会维稳密度也日趋升高。
+得州27岁选民马斯克（Jake Maaske）告诉美国有线电视新闻网（CNN），万斯若想争取2028年竞选支持，须展现独立锋芒，即便与特朗普起摩擦也在所不惜，甚至直言他“需要再硬气一点”。
 
-此外，陆澳融合定调“国家优先”，琴澳一体化等成澳门政府施政要项，澳门政府主要官员陆续率团访陆，就各项施政向相关机关汇报交流，北京对澳门施政指导态势不言而喻。
+对这位首位千禧一代副总统而言，在仍具主导力却民望承压的总统光环外建立独立人设，是迈向白宫的核心课题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae20817945c402dcae9b231cd2bca2bcba4fcaf3743939a738256d7ffa4037d2&q=75" alt="欧洲议会涉区锦新案动议 中国驻欧盟使团批干涉中国内政"></div><p align="center"><em>欧洲议会涉区锦新案动议 中国驻欧盟使团批干涉中国内政</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/55073d86598722c05c79c63d39eaec67e35d7850e0068e983380b3ea767d8c12?w=800&ssl=1&quality=75" alt="万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”"></div><p align="center"><em>万斯宣告全球主义时代终结 要求企业奉行“经济爱国主义”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa059ac647f4c64be6a44f0717447f7cafdb81d6eb6f6d4d91a3350b62ff786b3&q=75" alt="澳门国安首案前立法会议员区锦新被判监禁12年半"></div><p align="center"><em>澳门国安首案前立法会议员区锦新被判监禁12年半</em></p>
+多场辩论暴露出保守派在伊朗战事、对以色列态度，以及处理爱泼斯坦文件上的不满。民调变化也引起关注。据耶鲁青年民调，万斯在23至29岁受访者中占21%，高于国务卿鲁比奥的15%。但在整体初选调查中，鲁比奥以28%微幅领先万斯的26%，选情胶着。
 
-至于澳门在国际社会的待遇，陆委会表示，澳门政府持续与国际保持交流互动，特首岑浩辉率团出访欧洲与东南亚多国，但欧美等国发表报告持续关切澳门人口贩运、自由人权及政治权利受压迫等问题。因陆方对美官员签证限制问题，美国对澳门维持三级旅游警示，并拒派高层级官员赴澳出席亚太经济合作组织（APEC）旅游部长会议。
+万斯近来也在加快调整路线。选后他把失利归咎于伊朗战事，呼吁重视医疗、住房和生活成本。周六又提出要延续强硬移民执法、在初选挑战支持无证移民入籍的党内人，并主张共和党与大企业划清界限。
 
-澳门政府星期六（12月19日）在新闻局官网发布声明驳斥陆委会报告，并指报告对澳门政治经济社会发展歪曲事实、诋毁污蔑，指手划脚，充分暴露其顽固坚持“台独”立场、制造两岸对抗，蓄意政治操弄、欺瞒台湾民众，抹黑“一国两制”、抗拒统一的真实面目和险恶用心。澳门特区严厉谴责、坚决反对。
+不过，纽约奥尔巴尼26岁选民优素福（Layla Yousef）说，万斯能不能拿下初选还很难说，只有真正透明、说到做到的“美国优先”人选，才能把大家重新凝聚起来。
 
-声明指出，台湾方面妄加评论特区审理有关国安案件，是对澳门司法的粗暴干涉。有关人员长期勾连外部势力从事反中乱澳活动，证据确凿，澳门特区依法审理。台湾方面蓄意无端指责、造谣抹黑。
-
-声明提到，澳门特区进行社团法律制度立法，在充分保障澳门居民结社自由的前提下，促进社团依法健康有序、可持续发展，筑牢基层治理根基，维护国家主权、安全、发展利益。这充分体现澳门特区依照基本法实行高度自治，充分体现澳门“一国两制”成功实践。台湾方面无理攻击抹黑，编造谎言，充分暴露破坏澳台关系的真实面目。
-
-声明强调，澳门特区继续坚持一个中国原则、坚定反对“台独”，并正告台湾当局认清两岸关系发展大势，停止非议干预澳门特区事务。
-
-標籤：澳门、台湾
+標籤：万斯、总统选举、美国、美国总统选举
 
 
 ---
@@ -818,7 +834,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 土耳其东部5.7级地震 17次余震后展开搜救
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bec5a1f01af4240beb5c542e938a7046b2ad693b1e09edbc453c7f8123ad60c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bec5a1f01af4240beb5c542e938a7046b2ad693b1e09edbc453c7f8123ad60c?w=800&ssl=1&quality=75" alt="2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）"></div>
 
 2023年2月18日，救援人员在安塔基亚市一座倒塌建筑的废墟下搜寻遇难者。2月6日凌晨，土耳其加济安泰普附近发生7.8级地震，午后不久再发7.5级强震。双震重创土叙边境一带，当时统计已逾4.4万人丧命。 （法新社档案照片）
 
@@ -840,7 +856,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-20 07:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9c4fd3b381fde4f656b7fe09f451d336a6e863a1db65a2fe00d02698d484acd%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）"></div><p align="center"><em>12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9c4fd3b381fde4f656b7fe09f451d336a6e863a1db65a2fe00d02698d484acd?w=800&ssl=1&quality=75" alt="12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）"></div><p align="center"><em>12月19日，巴黎抗议现场气氛紧张。当局派7万警力防骚乱，当晚共逮捕662人。 （彭博社）</em></p>
 
 法国多座城市星期六（12月19日）爆发针对生活成本的抗议活动，打乱一年中最繁忙的购物时段之一。警方动用催泪瓦斯遏制示威，并逮捕662人。
 
@@ -868,7 +884,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 特拉维夫抗议再爆冲突 内坦亚胡促推翻新政府
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbeb66d12b4ba752e5021a6cc408172ee0d47bb87b9d5fdb4ad01d554f18668c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbeb66d12b4ba752e5021a6cc408172ee0d47bb87b9d5fdb4ad01d554f18668c?w=800&ssl=1&quality=75" alt="12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）"></div>
 
 12月19日，示威者在特拉维夫参与右翼集会，抗议艾森科特新政府。 （法新社）
 
@@ -876,7 +892,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 据以色列警方通报，抗议者在现场投掷石块、燃放烟花并在道路上纵火。路透社画面显示，示威者一度在特拉维夫主干道点燃火堆，警方则动用水炮试图驱散人群。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2814df8e374bdc027cdf55bbbf9c4dbfa1169dc5c7fb82fe166cf236b167c0&q=75" alt="示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）"></div><p align="center"><em>示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b2814df8e374bdc027cdf55bbbf9c4dbfa1169dc5c7fb82fe166cf236b167c0?w=800&ssl=1&quality=75" alt="示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）"></div><p align="center"><em>示威者在特拉维夫主干道纵火，警方随即出动水炮驱散。（路透社）</em></p>
 
 内坦亚胡周六通过视频向集会群众喊话，敦促支持者持续示威，直至推翻总理艾森科特领导的政府，并痛斥新执政团队“充满谎言、欺骗与背弃信任”。示威人群随后高喊“打倒恐怖分子”，扬言要拉下刚组建的艾森科特执政联盟。
 
@@ -886,11 +902,11 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F818ed972cff9339f8342b3c83a9847f902e757da91496fa6ddecf5e9edff9aff&q=75" alt="内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/818ed972cff9339f8342b3c83a9847f902e757da91496fa6ddecf5e9edff9aff?w=800&ssl=1&quality=75" alt="内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧"></div>
 
 特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27&q=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27?w=800&ssl=1&quality=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div>
 
 AI深伪假扮安全局行骗 乌克兰崛起为欧洲最大电诈之都
 
@@ -1111,34 +1127,6 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 法新社根据加沙卫生部数据统计，自2025年停火协议生效以来，以军已打死至少1756名巴勒斯坦人。同期，以军称有七名士兵和一名文职承包商丧生。
 
 標籤：以色列、加沙、哈马斯、艾森科特
-
-
----
-### 柏林圣诞市集恐袭10周年 默茨誓言全力确保安全
-
-*2026-12-19 21:50｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）"></div><p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em></p>
-
-德国 柏林圣诞市集遭遇恐怖袭击10周年之际，德国总理 默茨 向这起事件中的13名遇难者致哀，并誓言将竭尽全力确保圣诞市集的安全。
-
-2016年12月19日，“伊斯兰国”组织支持者、24岁的突尼斯籍激进分子阿姆里（Anis Amri）驾卡车冲撞柏林圣诞市集，导致12人死亡；第13名受害者则在五年后因袭击造成的伤势不治身亡。这起事件被视为德国最严重的圣战分子袭击事件。
-
-法新社报道，默茨星期六（12月19日）说，这场袭击留下了“深深的伤痛”，并缅怀“所有没能回家的人，以及所有不得不承受后果的人”。
-
-默茨补充说：“圣诞市集是我们文化的一部分。我们正竭尽全力确保它们的安全。”
-
-这起袭击的纪念碑于九年前设立在事发地、地标性建筑威廉皇帝纪念教堂外的广场上，地面上的一道裂缝被填入了金色合金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d09467cf98251d601dac060893e1d8401ec58968f8dcd874cdf8fa2daefef2f&q=75" alt="防圣诞前示威演变成骚乱 法国全国部署7万警力"></div><p align="center"><em>防圣诞前示威演变成骚乱 法国全国部署7万警力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e&q=75" alt="数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
-
-柏林市长和德国总统将于星期六晚些时候，出席在首都举行的纪念仪式。
-
-两年前，马格德堡一个圣诞市集也发生汽车冲撞事件，造成六人死亡、300多人受伤，肇事者是一名沙特阿拉伯裔精神科医生。这名男子今年被判处终身监禁。
-
-標籤：德国、柏林、恐怖袭击
 
 
 ---

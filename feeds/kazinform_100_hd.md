@@ -262,8 +262,6 @@ GamePreneurs项目旨在打造专业的电子游戏开发者社区，并为哈�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 镜头记录G20峰会：托卡耶夫总统迈阿密之行精彩回顾
@@ -462,6 +460,8 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦跻身全球劳动力市场效率前20强
@@ -493,6 +493,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 哈萨克斯坦劳动和社会保障部表示，未来将继续把推进高质量就业、提升工作岗位质量、完善劳动立法、推动劳动关系数字化以及开发公民专业潜力作为工作重点。核心目标是构建一个顺应经济发展需求、切实保障劳动权益、并助力每位公民实现职业抱负与增收的现代化、高竞争力劳动力市场。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -565,6 +567,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 日本海洋研究开发机构今年2月宣布，深海探测船“地球”号成功从南鸟岛近海水深约5600米的海底采集到含稀土的淤泥。计划通过精炼试验等，到2028年3月包括经济效益在内进行评估。高市今年6月在综合海洋政策总部会议上指示相关阁僚等称：“希望迅速推进产业规模的开发验证。”
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -666,6 +670,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 战略研究所欧美研究部主任：托卡耶夫访问美国为哈萨克斯坦带来了哪些机遇？
@@ -735,6 +741,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2218,6 +2226,8 @@ Photo credit: dimashnews.com
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 曼格斯套州建成三所特殊儿童康复中心
@@ -2986,44 +2996,6 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 
 ---
-### 托卡耶夫总统会见约旦国王阿卜杜拉二世
-
-*2026-12-06 22:12*
-
-22:12, 06 12月 2026
-
-（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
-
-托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
-
-国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp?w=1200&ssl=1&quality=75" alt="Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
-
-Фото: Ақорда
-
-托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
-
-国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp?w=1200&ssl=1&quality=75" alt="Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-Фото: Акорда
-
-托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
-
-阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
-
-约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp?w=1200&ssl=1&quality=75" alt="Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
-
-此外，双方还就两国合作的一系列议题交换了意见。
-
-
----
 ### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
 
 *2026-10-28 10:58*
@@ -3112,7 +3084,13 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 七大政党竞逐库鲁尔泰选举：聚焦经济、民生与改革，各自提出施政蓝图
 
-*2026-07-28 11:13*
+*2026-07-28 11:13｜更新：2026-07-28 11:20｜木合塔尔 木拉提*
+
+（哈萨克国际通讯社讯）随着8月23日哈萨克斯坦库鲁尔泰选举竞选活动全面展开，参选的七个政党陆续公布竞选纲领，勾勒出未来数年的施政愿景。尽管各党普遍将经济增长、社会保障、医疗卫生和国家治理列为重点议题，但在发展理念、政策重点和改革路径上各具特色，反映出不同政治力量对国家未来发展的不同思考。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125931im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-28/e23f6b13-8891-4524-b35f-2b243cb7de85.webp?w=1200&quality=75" alt="құрылтай сайлау 2026"></div><p align="center"><em>құрылтай сайлау 2026</em></p>
+
+Фото: Kazinform
 
 “公正党”（Adilet）公布了面向2031年的竞选纲领，提出七大战略目标和十项重点任务，强调以可量化的发展成果取代政治口号。
 

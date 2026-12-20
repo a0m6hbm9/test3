@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T00:17:49+00:00</updated>
+  <updated>2026-12-20T00:51:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-19T23:21:26+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T17:22:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Police officers injured as Israel anti-government protests turn violent</title>
+    <updated>2026-12-20T00:05:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
-    <published>2026-12-19T17:22:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
+    <published>2026-12-20T00:05:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss]]></id>
@@ -51,6 +51,16 @@
     <published>2026-12-19T21:49:01+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
+    <updated>2026-12-19T17:22:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
+    <published>2026-12-19T17:22:40+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss]]></id>
     <title>King's Christmas message to come from Highgrove for first time</title>
     <updated>2026-12-19T22:02:29+00:00</updated>
@@ -59,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.</summary>
     <published>2026-12-19T22:02:29+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Watch: Why thousands of protesters have taken to streets of Tel Aviv</title>
-    <updated>2026-12-20T00:16:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.</summary>
-    <published>2026-12-20T00:16:54+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
@@ -91,6 +91,16 @@
     <published>2026-12-20T00:17:49+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
+    <updated>2026-12-20T00:51:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.</summary>
+    <published>2026-12-20T00:51:47+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss]]></id>
     <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
     <updated>2026-12-19T23:05:29+00:00</updated>
@@ -101,24 +111,24 @@
     <published>2026-12-19T23:05:29+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Your ultimate guide to 2026's best albums and songs - plus the stories behind them</title>
-    <updated>2026-12-19T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>I asked an AI bot to make my phone calls. Here's what happened</title>
+    <updated>2026-12-20T00:40:33+00:00</updated>
+    <content type="html"><![CDATA[<p>AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
-    <published>2026-12-19T00:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>AI bots are making phone calls on behalf of humans in their millions - but there's a warning.</summary>
+    <published>2026-12-20T00:40:33+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
-    <updated>2026-12-19T05:57:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>This family share a home with young offenders - and say it's tougher than regular prison</title>
+    <updated>2026-12-20T00:49:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Can some young men be stopped from reoffending if they experience family life rather than prison life?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
-    <published>2026-12-19T05:57:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Can some young men be stopped from reoffending if they experience family life rather than prison life?</summary>
+    <published>2026-12-20T00:49:44+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -302,22 +312,22 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>India's Kumar extends record return for Asian darts</title>
-    <updated>2026-12-19T22:21:09+00:00</updated>
+    <title>India's Kumar extends Asia record as Aspinall shines</title>
+    <updated>2026-12-20T00:22:01+00:00</updated>
     <content type="html"><![CDATA[<p>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.</summary>
-    <published>2026-12-19T22:21:09+00:00</published>
+    <published>2026-12-20T00:22:01+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>McClaren takes interim charge of Rotherham after Bruce sacking</title>
-    <updated>2026-12-19T20:35:02+00:00</updated>
-    <content type="html"><![CDATA[<p>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Donnarumma slips up again to leave questions over Man City keeper</title>
+    <updated>2026-12-20T00:01:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.</summary>
-    <published>2026-12-19T20:35:02+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
+    <published>2026-12-20T00:01:36+00:00</published>
   </entry>
 </feed>

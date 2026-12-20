@@ -1,3 +1,19 @@
+### https://www.expertrition.tw/
+
+*2026-12-20 00:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.expertrition.tw/
+
+
+---
+### https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fb…
+
+*2026-12-20 00:21｜Cofacts 真的假的（社群查核資料）*
+
+https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW
+
+
+---
 ### https://www.instagram.com/reel/DhIOaFRxdYm/?cnvx=MWN4cG5uMW9zc3MwNw==
 
 *2026-12-20 00:06｜Cofacts 真的假的（社群查核資料）*
@@ -981,19 +997,3 @@ https://www.threads.com/@maomoremore/post/DhHmh5mCFwe
 *2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
 
 公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的
-
-
----
-### 只有幫你申請辦理下來才需要給公司5趴服務費
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-只有幫你申請辦理下來才需要給公司5趴服務費
-
-
----
-### 可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅
-
-*2026-12-19 08:23｜Cofacts 真的假的（社群查核資料）*
-
-可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅

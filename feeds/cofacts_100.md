@@ -1,3 +1,19 @@
+### https://www.expertrition.tw/
+
+*2026-12-20 00:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.expertrition.tw/
+
+
+---
+### https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fb…
+
+*2026-12-20 00:21｜Cofacts 真的假的（社群查核資料）*
+
+https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW
+
+
+---
 ### https://www.instagram.com/reel/DhIOaFRxdYm/?cnvx=MWN4cG5uMW9zc3MwNw==
 
 *2026-12-20 00:06｜Cofacts 真的假的（社群查核資料）*
@@ -1549,11 +1565,3 @@ https://www.facebook.com/share/r/1DPoakhhNe/
 *2026-12-19 01:19｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
-
-
----
-### https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
-
-*2026-12-19 01:06｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp

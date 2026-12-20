@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T00:15:20+00:00</updated>
+  <updated>2026-12-20T00:33:08+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026</id>
+    <title>The 89-year-old knitter defying gender roles</title>
+    <updated>2026-12-20T00:33:08+00:00</updated>
+    <author>
+      <name>Isabella Garrido</name>
+    </author>
+    <content type="html"><![CDATA[<p>Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026"/>
+    <summary>Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.</summary>
+    <category term="Older People"/>
+    <category term="Regional Communities"/>
+    <category term="Support Services"/>
+    <category term="Volunteering"/>
+    <published>2026-12-20T00:33:08+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530</id>
     <title>Roger Cook vows to double down on housing after his 'toughest' year</title>
@@ -28,15 +45,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090</id>
-    <title>Live: Aussies desperate for wickets as Black Caps build lead on day four</title>
+    <title>Live: Aussies off to perfect start on day four as Neser strikes immediately</title>
     <updated>2026-12-20T00:08:01+00:00</updated>
     <author>
       <name>Chris De Silva and Dean Bilton</name>
     </author>
-    <content type="html"><![CDATA[<p>Having survived a tricky period late on day three, Kiwi openers Tom Latham and Devon Conway will be looking to kick on as day four gets underway in Adelaide. Follow live.
+    <content type="html"><![CDATA[<p>Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"/>
-    <summary>Having survived a tricky period late on day three, Kiwi openers Tom Latham and Devon Conway will be looking to kick on as day four gets underway in Adelaide. Follow live.</summary>
+    <summary>Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-20T00:08:01+00:00</published>
@@ -367,22 +384,5 @@
     <summary>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.</summary>
     <category term="Alcoholic Drinks"/>
     <published>2026-12-19T20:16:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582</id>
-    <title>Murder victim gets graveside justice 163 years after cover-up</title>
-    <updated>2026-12-19T19:35:24+00:00</updated>
-    <author>
-      <name>Fiona Parker and Fiona Parker</name>
-    </author>
-    <content type="html"><![CDATA[<p>A "terrible injustice" in the 19th century is finally exposed in a cemetery in central Victoria.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582"/>
-    <summary>A "terrible injustice" in the 19th century is finally exposed in a cemetery in central Victoria.</summary>
-    <category term="History"/>
-    <category term="Crime"/>
-    <category term="Death and Dying"/>
-    <category term="Ethics"/>
-    <published>2026-12-19T19:35:24+00:00</published>
   </entry>
 </feed>

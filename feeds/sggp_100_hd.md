@@ -278,13 +278,41 @@
 
 
 ---
+### 越中智慧城市合作的潜力
+
+*2026-12-20 07:30*
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/potal-tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-viet-9225815-758-1053.jpeg?w=1200&ssl=1&quality=75" alt="中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。"></div><p align="center"><em>中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。</em></p>
+
+据越通社报道，中国与越南在智慧城市领域的合作已具备坚实基础，涵盖政策、产业能力和具体项目。这是中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成在接受越通社驻北京记者采访时提出的看法。
+
+刘宝成指出，两国在城市治理、绿色转型、韧性安全以及数字经济等领域的发展方向高度契合。2025年，中国与越南签署了深化人工智能合作谅解备忘录。中国—越南人工智能应用合作中心河内展示中心已正式投入运行，展示了越南语大模型、智慧通关、智慧交通和智慧农业等应用。
+
+刘宝成认为，未来越中合作可优先从四个领域展开。
+
+一是共同开发人工智能应用场景和智慧治理方案，围绕智能运营中心、交通信号优化、城市安全预警系统和数字政府等领域开展试点项目。重点是帮助越南建立自身的城市数字能力，以本地数据、本地语言和本地特有的治理流程为基础。
+
+二是共同建设绿色韧性城市解决方案。双方可在智慧水务、城市防洪排涝、城市生命线监测、公共交通以及应急指挥系统等领域开展合作。
+
+三是建设越中跨境智慧物流和智慧口岸示范区。中国广西、云南两省区与越南北部地区可推动电子单证、货物追踪、智能查验、通关规划和跨境支付等应用。智慧口岸建设不仅有助于促进贸易便利化，也将为两国产业链和供应链合作提供更加稳定、透明和高效的基础设施支撑。
+
+四是构建涵盖技术研发、本地集成、实际场景应用和人才培养等方面的合作生态。双方高校、科研机构、企业和政府部门可共同开展人工智能、数据治理、网络安全、城市规划和智能制造等领域的人才培训。
+
+刘宝成强调，越中智慧城市合作需要将数据主权、网络安全、隐私保护和遵守当地法律法规置于重要位置。技术标准应确保开放兼容，避免形成排他性依赖或对不可替代技术的依赖。
+
+刘宝成表示，在上述原则的指引下，越中智慧城市合作有望进一步深化拓展：从单纯采购设备转向共同建设能力，从单个项目转向推动全产业协同，从城市间合作延伸至区域互联互通。
+
+標籤：越中关系、智慧城市、绿色转型、数字经济、人工智能、智慧交通、智慧农业、数字政府、智慧物流、智慧口岸
+
+
+---
 ### 越南唯一大象保护区：深林中的野生象群
 
 *2026-12-20 02:06*
 
 在岘港市西面连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg&q=75" alt="通过红外相机发现的象群。"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/dan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg?w=1200&ssl=1&quality=75" alt="通过红外相机发现的象群。"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
 
 据越通社报道，在岘港市西部连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
 
@@ -294,7 +322,7 @@
 
 在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA%2Fmot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif&q=75" alt="通过红外相机发现的大象。"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=1200&ssl=1&quality=75" alt="通过红外相机发现的大象。"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
 
 在一次巡护中，护林力量发现了疑似幼象留下的小脚印。意识到这可能是反映象群繁衍状况的重要迹象，该单位建议在合适点位增设红外相机进行监测。幼象的出现表明该象群在自然环境中仍具备繁殖能力，这对岘港市维持野生象种群的努力而言是一个积极信号。
 
@@ -312,7 +340,7 @@
 
 据越通社报道， 12月17日，越南驻瑞士大使馆与瑞越经济论坛（SVEF）在苏黎世联合举行“2027年越南商业与投资前景”（Vietnam Business & Investment Outlook 2027）活动，旨在介绍越南经济形势与投资环境，推动两国企业界对接，尤其是在越南—欧洲自贸联盟（EFTA）自贸协定刚签署的背景下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fsvef-7910-4590.jpeg&q=75" alt="出席活动的国内外代表。"></div><p align="center"><em>出席活动的国内外代表。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/svef-7910-4590.jpeg?w=1200&ssl=1&quality=75" alt="出席活动的国内外代表。"></div><p align="center"><em>出席活动的国内外代表。</em></p>
 
 越南驻瑞士大使周梅英在开幕致辞中概述了越南营商环境及2027年经济积极前景，重申越南正聚焦体制改革、创新、数字化转型、绿色增长、基础设施发展以及提升民营经济部门竞争力。
 
@@ -334,13 +362,13 @@
 
 12月19日，落实关于提高防打毒品弊端与罪犯工作效果、力争到2030年建成无毒品胡志明市的第2号《决议》的指委会（简称"胡志明市第26号指委会"）举行2026年胡志明市毒品防打宣传、普及和法律教育会议。会议集中传授识别传统毒品、合成毒品和新型毒品的知识，并介绍将毒品伪装成食品、饮料和电子烟的手段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-99-3221-8980-8226-5669.jpg&q=75" alt="出席会议的代表。图：建文"></div><p align="center"><em>出席会议的代表。图：建文</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-99-3221-8980-8226-5669.jpg?w=1200&ssl=1&quality=75" alt="出席会议的代表。图：建文"></div><p align="center"><em>出席会议的代表。图：建文</em></p>
 
 会议于12月19日、22日和24日分三天在本市3个地点举行，约1444名代表参加。参会者包括市领导以及各厅、部门代表，乡、坊、特区第26号指委会代表，胡志明共青团干部、妇女会员、共青团员、青年，以及各所大学、高等院校代表。
 
 会上，胡志明市公安厅通报了毒品犯罪形势、犯罪分子的活动方式和手段的资讯，并指引与会代表识别各类毒品及其常见伪装形式。会议还向代表们普及法律规定， 2025年《禁毒法》和2026年《刑法》的新内容，同时分析毒品对健康、家庭和社会治安秩序的危害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611-9466-2034.jpg&q=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611-9466-2034.jpg?w=1200&ssl=1&quality=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-919-9764-1611.jpg</em></p>
 
 胡志明市公安干部通报关于毒品犯罪的活动方式和手段的资讯。图：建文
 
@@ -348,7 +376,7 @@
 
 胡志明市第26号指委会襄理小组副组长范国泰少校强调，宣传工作要创新内容和方式，注重传授识别、防范和自我保护技能，以应对日益隐蔽的诱导吸毒手法。胡志明共青团、妇女联合会和基层第26号指委会要发挥骨干作用，把毒品防打知识送到每个家庭、每个居民区，尤其是青少年群体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823-8471-5669.jpg&q=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823-8471-5669.jpg?w=1200&ssl=1&quality=75" alt="tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg"></div><p align="center"><em>tphcm-day-manh-nhan-biet-ma-tuy-tra-hinh-6667-1823.jpg</em></p>
 
 向在了解毒品知识竞赛中获奖者颁发奖品。图：建文
 
@@ -438,13 +466,13 @@
 
 胡志明市党委、司令部12月19日举行2026年军政会议。胡志明市市委常务委员、市司令部司令武文田少将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6282-5378-9531-5897-6224.jpg&q=75" alt="胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新"></div><p align="center"><em>胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6282-5378-9531-5897-6224.jpg?w=1200&ssl=1&quality=75" alt="胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新"></div><p align="center"><em>胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新</em></p>
 
 胡志明市人委会副主席陈文柒在会议上发表指导意见时记取，并高度评价武装力量在胡志明市2026年各项共同成就中取得的成果和作出的重要贡献。
 
 关于2027年的任务，胡志明市人委会副主席建议胡志明市司令部继续主持，并与各厅、部门、地方配合，为本市市委、市人委会作参谋，有效组织开展有关新形势下祖国保卫战略的主张与决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6304-4471-3479-2485-1026.jpg&q=75" alt="ale6304-4471-3479.jpg"></div><p align="center"><em>ale6304-4471-3479.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6304-4471-3479-2485-1026.jpg?w=1200&ssl=1&quality=75" alt="ale6304-4471-3479.jpg"></div><p align="center"><em>ale6304-4471-3479.jpg</em></p>
 
 出席会议的代表。图：友新
 
@@ -452,7 +480,7 @@
 
 他建议胡志明市司令部主动与各厅、部门协调，加快由该单位担任投资商的工程和项目开展进度；重视为军官、专业军人建设社会住房和公务住房，为干部、战士安心履职创造条件。胡志明市领导将与相关单位同行，辅助排除项目开展过程中遇到的困难与障碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fale6297-5768-935-5250-3967.jpg&q=75" alt="ale6297-5768-935.jpg"></div><p align="center"><em>ale6297-5768-935.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6297-5768-935-5250-3967.jpg?w=1200&ssl=1&quality=75" alt="ale6297-5768-935.jpg"></div><p align="center"><em>ale6297-5768-935.jpg</em></p>
 
 武文田少将作会议总结。图：友新
 
@@ -469,32 +497,6 @@
 会议上，胡志明市司令部所属多个在2026年军事、国防任务执行中取得出色成绩的集体和个人荣获国防部、胡志明市人委会及市司令部颁发的奖状。
 
 標籤：武装力量、军政会议、党委、军事、国防、祖国保卫战略、公民入伍、征兵指标、民兵力量、自卫力量
-
-
----
-### 成功救活一名因绳圈缠颈导致窒息的男童
-
-*2026-12-19 18:30｜玉威*
-
-乂安省边防部队指挥处12月19日表示，该单位军医力量及时急救，成功救回一名因绳圈缠颈导致窒息的男童G.Ng.M.（9岁，寓居乂安省知礼乡怀赛村）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825361-3234326977340521281-3234326977340521281-a8ed6aec326de9701138e3f191f44a65-26-2799-4646-7325.jpg&q=75" alt="乂安省边防部队军医力量抢救男童。图：英柏"></div><p align="center"><em>乂安省边防部队军医力量抢救男童。图：英柏</em></p>
-
-此前，男童M.在家门口玩耍挂钥匙的绳子时，不慎被绳圈缠住颈部。家人发现后，迅速解开绳子，并联系在附近值守的边防军医力量求助。
-
-闻讯后，正在芒隆（Mường Lống）工作组执行增援任务的知礼边防哨所军医黎文龙中校立即通过电话指引家属实施初步急救，并与一名干部一同赶到现场。两名干部冒着雨天路滑，翻越10多公里山路，30多分钟后抵达男童家中。
-
-此时，男童M.已全身青紫，失去反射，没有明显的呼吸迹象。黎文龙中校迅速采取复苏急救措施，同时劝说家属停止祭拜仪式，不要点火、喷洒燃油，并保持空间通风，以便集中施救。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756-1044-2756.jpg&q=75" alt="1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg"></div><p align="center"><em>1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg</em></p>
-
-门锁绳索导致男童M.的脖子被缠住，引发窒息。图：英柏
-
-经过50多分钟的急救，男童M.恢复心跳，出现肌肉收缩反射，有了呼吸，肤色逐渐红润。
-
-随后，边防干部与家属骑摩托车，带着孩子穿越30多公里山林道路，前往与救护车约定的地点，再将其转送至上线医疗单位继续观察和治疗。
-
-標籤：乂安省、边防部队、军医力量、男童、窒息、绳圈、急救、边防哨所、初步急救、复苏急救措施
 
 
 ---
@@ -745,6 +747,32 @@
 目前，胡志明市公安厅调查警察机关正继续扩大调查范围，查明制作、表演、拍摄、剪辑、上传和传播该影片过程中相关人员各自的角色、行为及责任。
 
 標籤：胡志明市公安厅、艺人、演员、网络空间、刑警科、音乐电影、暴力行为、江湖生活方式、赞助、广告内容
+
+
+---
+### 成功救活一名因绳圈缠颈导致窒息的男童
+
+*2026-12-19 18:30｜玉威*
+
+乂安省边防部队指挥处12月19日表示，该单位军医力量及时急救，成功救回一名因绳圈缠颈导致窒息的男童G.Ng.M.（9岁，寓居乂安省知礼乡怀赛村）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825361-3234326977340521281-3234326977340521281-a8ed6aec326de9701138e3f191f44a65-26-2799-4646-7325.jpg&q=75" alt="乂安省边防部队军医力量抢救男童。图：英柏"></div><p align="center"><em>乂安省边防部队军医力量抢救男童。图：英柏</em></p>
+
+此前，男童M.在家门口玩耍挂钥匙的绳子时，不慎被绳圈缠住颈部。家人发现后，迅速解开绳子，并联系在附近值守的边防军医力量求助。
+
+闻讯后，正在芒隆（Mường Lống）工作组执行增援任务的知礼边防哨所军医黎文龙中校立即通过电话指引家属实施初步急救，并与一名干部一同赶到现场。两名干部冒着雨天路滑，翻越10多公里山路，30多分钟后抵达男童家中。
+
+此时，男童M.已全身青紫，失去反射，没有明显的呼吸迹象。黎文龙中校迅速采取复苏急救措施，同时劝说家属停止祭拜仪式，不要点火、喷洒燃油，并保持空间通风，以便集中施救。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756-1044-2756.jpg&q=75" alt="1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg"></div><p align="center"><em>1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg</em></p>
+
+门锁绳索导致男童M.的脖子被缠住，引发窒息。图：英柏
+
+经过50多分钟的急救，男童M.恢复心跳，出现肌肉收缩反射，有了呼吸，肤色逐渐红润。
+
+随后，边防干部与家属骑摩托车，带着孩子穿越30多公里山林道路，前往与救护车约定的地点，再将其转送至上线医疗单位继续观察和治疗。
+
+標籤：乂安省、边防部队、军医力量、男童、窒息、绳圈、急救、边防哨所、初步急救、复苏急救措施
 
 
 ---
@@ -1075,48 +1103,6 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 另一方面，中东地缘政治紧张局势持续复杂化，维持了市场对黄金的避险需求。此外，各国中央银行持续购金，仍是长期支撑黄金市场的重要因素。
 
 標籤：国际金价下跌、SJC金条价格、越南黄金市场、9999金戒指、PNJ金价、美元走强、美国国债收益率、日本央行加息、中东地缘政治局势、各国央行购金
-
-
----
-### 2026年12月18日越南经济十大要闻
-
-*2026-12-19 08:58｜秋恒*
-
-回顾2026年12月18日越南经济领域的重要资讯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9076-4853-9216.jpeg&q=75" alt="Kte"></div><p align="center"><em>Kte</em></p>
-
-兴安省税务部门力争于2026年12月完成“清理税号——消除经营障碍”专项行动，确保数据准确、畅通、透明。图片：秋怀／越通社
-
-一、从税制改革到增长动力 ：2026年，免税、减税及延长纳税期限政策总规模约达360万亿元，其中免税、减税240万亿元，延长纳税期限120万亿元。这些政策帮助中小企业积累资金、更新技术、扩大生产，为实现两位数增长目标作出贡献。
-
-二、RCEP协定为越南企业拓展贸易与投资空间 ：12月18日上午，越南工商部在河内举行《区域全面经济伙伴关系协定》（RCEP）2022—2026年实施总结会议，评估该协定拓展贸易与投资空间的作用，并与《全面与进步跨太平洋伙伴关系协定》（CPTPP）及其他大型自由贸易协定进行比较。
-
-三、进出口总额突破1万亿美元，越南巩固贸易地位 ：越南货物进出口总额首次突破1万亿美元，标志着贸易规模和经济融入国际进程迈上新台阶，同时也对扩大市场、提升竞争力以应对全球关税变动提出新要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9077-95-5019.jpeg&q=75"></div>
-
-榕桔炼油厂。图片：范强／越通社
-
-四、尽早实施特殊机制，吸引大型能源项目落户榕桔： 12月18日上午，《新能源》杂志（PetroTimes）举行座谈会，探讨在广义省榕桔经济区建设国家级炼油化工与能源中心的解决方案及特殊机制。
-
-五、农产品溯源不能只登记，更须有真实数据： 12月18日，河内举行“农产品溯源——确保符合出口要求”论坛。论坛由农业与环境部所属单位主办。专业机构强调，必须建立真实数据，以便进口市场发出警报时，迅速确定产品来源及受影响范围。
-
-六、广安沿海经济区逾3.8万亿元港口项目动工 ：12月18日上午，HATECO集团与DEEP C工业园区联合体在广宁省莲和坊动工兴建峥河3号港口项目，并启动北前锋工业园区港口系统。项目总投资约3万8228亿元，占地124.65公顷，设有6个泊位，可接纳载重5万吨级船舶，年吞吐能力约1200万吨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9078-6139-3636.jpeg&q=75"></div>
-
-新港工业基础设施投资股份公司正为项目施工做好人力和设备准备。图片：越黄／越通社
-
-七、新港清化工业园区基础设施项目动工： 12月18日上午，清化省人委会与新港工业基础设施投资股份公司在广平乡举行新港清化工业园区基础设施项目动工仪式。项目占地近161公顷，总投资近2万亿元。
-
-八、三方合作，为现代铁路培养运营人才： 12月18日，越南国家铁路集团（VNR）与交通运输技术大学（UTT）举行政府、学校与企业对接研讨会，旨在建立人才供应链，为老街—河内—海防铁路及电气化铁路线路培养运营和维护人才。
-
-九、芹苴批准两项社会住房项目，开通审批“绿色通道”： 12月18日，芹苴市人委会批准两项社会住房项目的投资主张，并指定投资商。项目分别位于富利坊和寿诺坊，共建1234个住房单位，总投资近1万6500亿元。同时，市人委会要求采用优先“绿色通道”审批程序，尽量缩短手续办理时间。
-
-十、辣椒红遍田野，农民却为销路发愁： 尽管清化省2026年辣椒种植面积约2603公顷，预计产量达3万804吨，但新季鲜辣椒价格已跌至每公斤9000至1万元，较去年大幅下降，农民销路持续受阻。
-
-標籤：税制改革、RCEP协定、进出口贸易、贸易投资、炼油化工、农产品溯源、广宁港口、新港清化、清化工业园、国家铁路集团
 
 
 ---

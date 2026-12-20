@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T00:06:58.726000+00:00</updated>
+  <updated>2026-12-20T00:23:09.991000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3usou83obgqx5</id>
+    <title>https://www.expertrition.tw/</title>
+    <updated>2026-12-20T00:23:09.991000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.expertrition.tw/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3usou83obgqx5"/>
+    <summary>https://www.expertrition.tw/</summary>
+    <published>2026-12-20T00:23:09.991000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2r3rmf0055xsr</id>
+    <title>https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fb…</title>
+    <updated>2026-12-20T00:21:02.107000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2r3rmf0055xsr"/>
+    <summary><![CDATA[https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW]]></summary>
+    <published>2026-12-20T00:21:02.107000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/pjhwmnwtwjdm</id>
     <title>https://www.instagram.com/reel/DhIOaFRxdYm/?cnvx=MWN4cG5uMW9zc3MwNw==</title>
@@ -1961,18 +1987,5 @@
     <link href="https://cofacts.tw/article/19zum7f9la18g"/>
     <summary>https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr</summary>
     <published>2026-12-19T01:19:10.180000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/uo8zz3l55ktk</id>
-    <title>https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp</title>
-    <updated>2026-12-19T01:06:45.691000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
-</p>]]></content>
-    <link href="https://cofacts.tw/article/uo8zz3l55ktk"/>
-    <summary>https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp</summary>
-    <published>2026-12-19T01:06:45.691000+00:00</published>
   </entry>
 </feed>

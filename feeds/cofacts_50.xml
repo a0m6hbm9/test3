@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T00:06:58.726000+00:00</updated>
+  <updated>2026-12-20T00:23:09.991000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3usou83obgqx5</id>
+    <title>https://www.expertrition.tw/</title>
+    <updated>2026-12-20T00:23:09.991000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.expertrition.tw/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3usou83obgqx5"/>
+    <summary>https://www.expertrition.tw/</summary>
+    <published>2026-12-20T00:23:09.991000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2r3rmf0055xsr</id>
+    <title>https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fb…</title>
+    <updated>2026-12-20T00:21:02.107000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2r3rmf0055xsr"/>
+    <summary><![CDATA[https://www.expertrition.tw/products/double-stick-idol-diet-secret?utm_source=fbig&utm_medium=display&utm_campaign=DD_conversion_nt&utm_content=v558_Mjya_PA&fbclid=PAYW9leAWT-jdleHRuA2FlbQEwAHBkb2YCYW]]></summary>
+    <published>2026-12-20T00:21:02.107000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/pjhwmnwtwjdm</id>
     <title>https://www.instagram.com/reel/DhIOaFRxdYm/?cnvx=MWN4cG5uMW9zc3MwNw==</title>
@@ -1237,31 +1263,5 @@
     <link href="https://cofacts.tw/article/1mtdyiaij6n67"/>
     <summary>公司幫你申請的是全球免息創業貸款 現在撥款地點設立在澳洲政府 你問台灣政府或者我們本台都是不會有人知道的</summary>
     <published>2026-12-19T08:23:17.349000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/27e7f9ebqdbw8</id>
-    <title>只有幫你申請辦理下來才需要給公司5趴服務費</title>
-    <updated>2026-12-19T08:23:17.347000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>只有幫你申請辦理下來才需要給公司5趴服務費
-</p>]]></content>
-    <link href="https://cofacts.tw/article/27e7f9ebqdbw8"/>
-    <summary>只有幫你申請辦理下來才需要給公司5趴服務費</summary>
-    <published>2026-12-19T08:23:17.347000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2psb0oaqmunrw</id>
-    <title>可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅</title>
-    <updated>2026-12-19T08:23:17.346000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2psb0oaqmunrw"/>
-    <summary>可是我問了做警察的朋友 他說你傳的是詐騙集團常用的圖片😅</summary>
-    <published>2026-12-19T08:23:17.346000+00:00</published>
   </entry>
 </feed>

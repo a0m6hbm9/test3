@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T21:30:00+00:00</updated>
+  <updated>2026-12-20T00:26:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf</id>
+    <title>Melania Trump accuses lawmaker of 'lies' about Epstein files</title>
+    <updated>2026-12-20T00:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.
+</p>]]></content>
+    <link href="https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.</summary>
+    <category term="News"/>
+    <published>2026-12-20T00:26:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf</id>
     <title>Chile suspends Anglo American copper mine after pollution spill</title>
@@ -218,17 +229,6 @@
     <summary>Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.</summary>
     <category term="News"/>
     <published>2026-12-19T03:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf</id>
-    <title>US soldier convicted of fraud for Polymarket bets on Maduro's capture</title>
-    <updated>2026-12-19T01:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.</summary>
-    <category term="News"/>
-    <published>2026-12-19T01:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>

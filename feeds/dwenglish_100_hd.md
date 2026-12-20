@@ -1,3 +1,13 @@
+### Melania Trump accuses lawmaker of 'lies' about Epstein files
+
+*2026-12-20 00:26*
+
+The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.
+
+標籤：News
+
+
+---
 ### Chile suspends Anglo American copper mine after pollution spill
 
 *2026-12-19 21:30*
@@ -183,16 +193,6 @@ The US is moving to deport Somalis who arrived as refugees but who have not yet 
 *2026-12-19 03:22*
 
 Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
-
-標籤：News
-
-
----
-### US soldier convicted of fraud for Polymarket bets on Maduro's capture
-
-*2026-12-19 01:54*
-
-A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
 
 標籤：News
 

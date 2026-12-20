@@ -1,3 +1,13 @@
+### The 89-year-old knitter defying gender roles
+
+*2026-12-20 00:33｜Isabella Garrido*
+
+Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.
+
+標籤：Older People、Regional Communities、Support Services、Volunteering
+
+
+---
 ### Roger Cook vows to double down on housing after his 'toughest' year
 
 *2026-12-20 00:15｜Courtney Withers*
@@ -8,11 +18,11 @@ Roger Cook sits down for an interview with ABC's state political reporter Courtn
 
 
 ---
-### Live: Aussies desperate for wickets as Black Caps build lead on day four
+### Live: Aussies off to perfect start on day four as Neser strikes immediately
 
 *2026-12-20 00:08｜Chris De Silva and Dean Bilton*
 
-Having survived a tricky period late on day three, Kiwi openers Tom Latham and Devon Conway will be looking to kick on as day four gets underway in Adelaide. Follow live.
+Michael Neser removes Tom Latham with his first delivery of day four as Australia looks to restrict New Zealand's lead at Adelaide Oval. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ A Sydney diver goes to unusual lengths under the sea in a bid to improve his fav
 The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
 
 標籤：Alcoholic Drinks
-
-
----
-### Murder victim gets graveside justice 163 years after cover-up
-
-*2026-12-19 19:35｜Fiona Parker and Fiona Parker*
-
-A "terrible injustice" in the 19th century is finally exposed in a cemetery in central Victoria.
-
-標籤：History、Crime、Death and Dying、Ethics
