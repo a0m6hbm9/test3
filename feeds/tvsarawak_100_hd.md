@@ -2,7 +2,7 @@
 
 *2026-12-19 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
 
@@ -28,7 +28,7 @@
 
 *2026-12-19 10:23｜更新：2026-12-19 10:23｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-31.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-31.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吧巴19日讯）配合圣诞节来临，国内贸易及生活成本部宣布，从本月23日起至27日，一连5天将14种食材列为佳节统制品。
 
@@ -56,7 +56,7 @@
 
 *2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
 
@@ -88,7 +88,7 @@
 
 *2026-12-19 09:53｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）大马华校教师会总会（教总）第一副主席拿督黄天良指出，华校不仅是让学生通过母语获取知识的场所，更是传承中华文化及优良传统价值观的重要平台。
 
@@ -114,7 +114,7 @@
 
 *2026-12-19 09:48｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）砂政府持续重视教育发展，通过提供教育拨款、推动数码教育及落实免费高等教育计划，减轻家庭教育负担，同时培育具备专业知识、文化素养及国际视野的新一代人才。
 
@@ -144,7 +144,7 @@
 
 *2026-12-19 02:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-23-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 SIBU, 19 Dis: Projek menaik taraf Jalan Ling Kai Cheng Fasa 2 di sini berjaya disiapkan 16 hari lebih awal daripada tarikh siap yang dijadualkan selepas lebih tiga bulan kerja pembinaan dilaksanakan.
 
@@ -172,7 +172,7 @@ Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan
 
 *2026-12-19 04:01｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-23-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （诗巫19日讯）历经逾3个月的施工，诗巫林开臻路第二期道路提升工程顺利竣工，比原定完工日期提前16天。
 
@@ -194,11 +194,37 @@ Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan
 
 
 ---
+### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
+
+*2026-12-19 08:54｜Muqri Aziz*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=1200&ssl=1&quality=75"></div>
+
+MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
+
+Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
+
+“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
+
+“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
+
+Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
+
+Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
+
+Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
+
+“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
+
+Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
+
+
+---
 ### Impian bergelar pelakon dorong orang ramai cuba nasib sertai uji bakat Gerak Khas 2.0
 
 *2026-12-19 12:30｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-KL-TVS-GERAKKHAS-UJIBAKAT.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-KL-TVS-GERAKKHAS-UJIBAKAT.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
 
@@ -234,37 +260,11 @@ Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi
 
 
 ---
-### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
-
-*2026-12-19 08:54｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
-
-MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
-
-Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
-
-“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
-
-“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
-
-Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
-
-Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
-
-Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
-
-“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
-
-Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
-
-
----
 ### 砂舜祖公办冬至祭祖 冀青年传承中华传统
 
 *2026-12-19 09:46｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
 
@@ -286,7 +286,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:43｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-35.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-35.jpg?w=1200&ssl=1&quality=75"></div>
 
 （甲抛峇底19日讯）国防部正进一步加强我国的网络防御能力，以应对日益复杂的网络安全威胁，其中包括组建大马武装部队旗下的网络部队。
 
@@ -310,7 +310,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:39｜更新：2026-12-19 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-28-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡19日讯）巫统主席拿督斯里阿末扎希否认该党曾讨论通过“戳穿屋顶”行动推翻政府的指控，并强调巫统最高理事会从未在任何会议上讨论此事，包括本月15日召开的会议。
 
@@ -336,7 +336,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:36｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FAFP__20261017__D3LE8F2__v1__HighRes__FranceSocialDemo.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/AFP__20261017__D3LE8F2__v1__HighRes__FranceSocialDemo.jpg?w=1200&ssl=1&quality=75"></div>
 
 （巴黎19日讯）适逢圣诞节前最后一个购物周末，法国周六大规模部署维安人员，应对新一波示威浪潮，防止两个月前的骚乱及抢劫事件重演。法国内政部长洛朗努涅斯表示，当局将在全国各地部署7万名维安人员，维持公共秩序。
 
@@ -364,7 +364,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:32｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （浮罗交怡19日讯）首相拿督斯里安华感谢团结政府各盟党，尤其是来自砂拉越和沙巴的盟友，一直以来坚定支持他所领导的政府。
 
@@ -384,7 +384,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:30｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F09%2FWATERMARK-TVS-DO-NOT-DELETE-66.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/09/WATERMARK-TVS-DO-NOT-DELETE-66.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城19日讯）能源及水务转型部持续加强砂的水利基础设施建设，通过落实多项策略性工程，降低水灾风险、应对海岸侵蚀问题，同时确保水供的永续性，保障人民福祉。
 
@@ -416,7 +416,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 09:23｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-19-172243.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-19-172243.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）古晋南市市政局将继续在辖区内举办“昌明慈悯促销活动”，让民众以更实惠的价格购买日常必需品，减轻生活开销负担。
 
@@ -442,7 +442,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 04:14｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg?w=1200&ssl=1&quality=75"></div>
 
 （怡保19日讯）怡保高庭周五择定本月21日，聆审控辩双方正对3名涉及大马教育文凭（SPM）泄题男教师所提交的保释申请。
 
@@ -468,7 +468,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 04:10｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-17-3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-17-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （诗巫19日讯）2026年“跨越界限的关怀”活动，为本地11个非政府组织提供交流与展示平台，同时凝聚社会力量，进一步支持各组织的慈善工作，帮助有需要的群体。柏拉旺区候任议员拿督程明智表示，圣诞节不只是亲友欢聚的日子，更是分享爱心、伸出援手照顾有需要群体的美好时刻。
 
@@ -492,7 +492,7 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 *2026-12-19 04:08｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-21-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-21-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）砂土地保管发展局（LCDA）自1981年成立以来，通过推行土著习俗地（NCR）发展计划、人民园丘及幸福园丘计划，累计向2万7993名参与者派发9亿2800万令吉的奖励金及股息。
 

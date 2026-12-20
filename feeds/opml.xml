@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Global Voices 全球之聲（繁體中文） 等 82 個來源 Atom Feed</title>
+    <dateCreated>Sun, 20 Dec 2026 02:22:29 GMT</dateCreated>
+    <dateModified>Sun, 20 Dec 2026 02:22:29 GMT</dateModified>
+    <ownerName>rss_sources pipeline</ownerName>
+  </head>
+  <body>
+    <outline text="Global Voices 全球之聲（繁體中文）" title="Global Voices 全球之聲（繁體中文）" type="rss" xmlUrl="/globalvoices_50.xml" />
+    <outline text="法庭線 The Witness" title="法庭線 The Witness" type="rss" xmlUrl="/thewitness_50.xml" />
+    <outline text="集誌社 The Collecture" title="集誌社 The Collecture" type="rss" xmlUrl="/thecollectivehk_50.xml" />
+    <outline text="Factcheck Lab 事實查核實驗室" title="Factcheck Lab 事實查核實驗室" type="rss" xmlUrl="/factchecklab_50.xml" />
+    <outline text="Annie Lab" title="Annie Lab" type="rss" xmlUrl="/annielab_50.xml" />
+    <outline text="Cofacts 真的假的" title="Cofacts 真的假的" type="rss" xmlUrl="/cofacts_50.xml" />
+    <outline text="大城誌" title="大城誌" type="rss" xmlUrl="/hkcitycreation_50.xml" />
+    <outline text="報導者 The Reporter" title="報導者 The Reporter" type="rss" xmlUrl="/twreporter_50.xml" />
+    <outline text="莽莽 Mangmang" title="莽莽 Mangmang" type="rss" xmlUrl="/mangmang_50.xml" />
+    <outline text="MyGoPen 麥擱騙" title="MyGoPen 麥擱騙" type="rss" xmlUrl="/mygopen_50.xml" />
+    <outline text="台灣事實查核中心 TFC" title="台灣事實查核中心 TFC" type="rss" xmlUrl="/tfc_50.xml" />
+    <outline text="沃草 Watchout" title="沃草 Watchout" type="rss" xmlUrl="/watchout_50.xml" />
+    <outline text="美國之音中文網 VOA Chinese" title="美國之音中文網 VOA Chinese" type="rss" xmlUrl="/voachinese_50.xml" />
+    <outline text="美国之音粤语网 VOA Cantonese" title="美国之音粤语网 VOA Cantonese" type="rss" xmlUrl="/voacantonese_50.xml" />
+    <outline text="自由亞洲電台普通話 RFA Mandarin" title="自由亞洲電台普通話 RFA Mandarin" type="rss" xmlUrl="/rfamandarin_50.xml" />
+    <outline text="聯合國新聞 UN News（中文）" title="聯合國新聞 UN News（中文）" type="rss" xmlUrl="/unnews_50.xml" />
+    <outline text="香港獨立媒體網 inmediahk.net" title="香港獨立媒體網 inmediahk.net" type="rss" xmlUrl="/inmediahk_50.xml" />
+    <outline text="香港電台 RTHK 中文新聞" title="香港電台 RTHK 中文新聞" type="rss" xmlUrl="/rthkch_50.xml" />
+    <outline text="RTHK English News (Hong Kong public broadcaster)" title="RTHK English News (Hong Kong public broadcaster)" type="rss" xmlUrl="/rthken_50.xml" />
+    <outline text="公視新聞網 PTS News" title="公視新聞網 PTS News" type="rss" xmlUrl="/ptsnews_50.xml" />
+    <outline text="NHK WORLD-JAPAN 中文新聞" title="NHK WORLD-JAPAN 中文新聞" type="rss" xmlUrl="/nhkworldzh_50.xml" />
+    <outline text="ABC 中文（澳洲廣播公司）" title="ABC 中文（澳洲廣播公司）" type="rss" xmlUrl="/abcchinese_50.xml" />
+    <outline text="中央社 CNA 全球書面語新聞" title="中央社 CNA 全球書面語新聞" type="rss" xmlUrl="/cna_50.xml" />
+    <outline text="SBS 中文（澳洲特別廣播服務）" title="SBS 中文（澳洲特別廣播服務）" type="rss" xmlUrl="/sbschinese_50.xml" />
+    <outline text="德國之聲中文網 Deutsche Welle 中文" title="德國之聲中文網 Deutsche Welle 中文" type="rss" xmlUrl="/dwchinese_50.xml" />
+    <outline text="KBS World 韓國廣播公司中文新聞" title="KBS World 韓國廣播公司中文新聞" type="rss" xmlUrl="/kbschinese_50.xml" />
+    <outline text="8world 新傳媒中文新聞" title="8world 新傳媒中文新聞" type="rss" xmlUrl="/8world_50.xml" />
+    <outline text="BBC News 中文（繁體）" title="BBC News 中文（繁體）" type="rss" xmlUrl="/bbcchinese_50.xml" />
+    <outline text="BBC News 中文（简体）" title="BBC News 中文（简体）" type="rss" xmlUrl="/bbcsimp_50.xml" />
+    <outline text="澳廣視 TDM 新聞（澳門廣播電視股份有限公司）" title="澳廣視 TDM 新聞（澳門廣播電視股份有限公司）" type="rss" xmlUrl="/tdm_50.xml" />
+    <outline text="自由亞洲電台粵語 RFA Cantonese" title="自由亞洲電台粵語 RFA Cantonese" type="rss" xmlUrl="/rfacantonese_50.xml" />
+    <outline text="SBS Cantonese（澳洲特別廣播服務粵語頻道）" title="SBS Cantonese（澳洲特別廣播服務粵語頻道）" type="rss" xmlUrl="/sbscantonese_50.xml" />
+    <outline text="NHK World Radio Japan News（English）" title="NHK World Radio Japan News（English）" type="rss" xmlUrl="/nhkenglish_50.xml" />
+    <outline text="Deutsche Welle English（德國之聲英文）" title="Deutsche Welle English（德國之聲英文）" type="rss" xmlUrl="/dwenglish_50.xml" />
+    <outline text="BBC News English（英國廣播公司英文）" title="BBC News English（英國廣播公司英文）" type="rss" xmlUrl="/bbcenglish_50.xml" />
+    <outline text="ABC News English（澳洲廣播公司英文）" title="ABC News English（澳洲廣播公司英文）" type="rss" xmlUrl="/abcenglish_50.xml" />
+    <outline text="韓聯社中文網 Yonhap News（韓國國家通訊社）" title="韓聯社中文網 Yonhap News（韓國國家通訊社）" type="rss" xmlUrl="/yna_50.xml" />
+    <outline text="原視新聞網 TITV News（財團法人原住民族文化事業基金會）" title="原視新聞網 TITV News（財團法人原住民族文化事業基金會）" type="rss" xmlUrl="/titv_50.xml" />
+    <outline text="客新聞 HakkaNews（客家公共傳播基金會）" title="客新聞 HakkaNews（客家公共傳播基金會）" type="rss" xmlUrl="/hakkanews_50.xml" />
+    <outline text="聯合早報（新報業媒體信託 SPH Media）" title="聯合早報（新報業媒體信託 SPH Media）" type="rss" xmlUrl="/zaobao_50.xml" />
+    <outline text="紅螞蟻 RedAnts（新報業媒體信託 SPH Media）" title="紅螞蟻 RedAnts（新報業媒體信託 SPH Media）" type="rss" xmlUrl="/redants_50.xml" />
+    <outline text="馬新社中文網 BERNAMA（馬來西亞國家新聞社）" title="馬新社中文網 BERNAMA（馬來西亞國家新聞社）" type="rss" xmlUrl="/bernama_50.xml" />
+    <outline text="砂拉越電視台 TVS 華語（Sarawak Media Group）" title="砂拉越電視台 TVS 華語（Sarawak Media Group）" type="rss" xmlUrl="/tvsarawak_50.xml" />
+    <outline text="VietnamPlus 中文（越南通訊社 VNA）" title="VietnamPlus 中文（越南通訊社 VNA）" type="rss" xmlUrl="/vietnamplus_50.xml" />
+    <outline text="越南人民報網中文 Nhan Dan（越共中央機關報）" title="越南人民報網中文 Nhan Dan（越共中央機關報）" type="rss" xmlUrl="/nhandan_50.xml" />
+    <outline text="華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）" title="華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）" type="rss" xmlUrl="/sggp_50.xml" />
+    <outline text="柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）" title="柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）" type="rss" xmlUrl="/akp_50.xml" />
+    <outline text="巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）" title="巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）" type="rss" xmlUrl="/appchinese_50.xml" />
+    <outline text="RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）" title="RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）" type="rss" xmlUrl="/rnzchinese_50.xml" />
+    <outline text="蒙通社中文 MONTSAME（蒙古國家通訊社）" title="蒙通社中文 MONTSAME（蒙古國家通訊社）" type="rss" xmlUrl="/montsame_50.xml" />
+    <outline text="卡巴爾國家通訊社中文 Kabar（吉爾吉斯）" title="卡巴爾國家通訊社中文 Kabar（吉爾吉斯）" type="rss" xmlUrl="/kabar_50.xml" />
+    <outline text="烏茲別克國家通訊社中文 UzA" title="烏茲別克國家通訊社中文 UzA" type="rss" xmlUrl="/uza_50.xml" />
+    <outline text="亞美尼亞通訊社中文 ARMENPRESS" title="亞美尼亞通訊社中文 ARMENPRESS" type="rss" xmlUrl="/armenpress_50.xml" />
+    <outline text="白通社中文 BelTA（白俄羅斯國家通訊社）" title="白通社中文 BelTA（白俄羅斯國家通訊社）" type="rss" xmlUrl="/belta_50.xml" />
+    <outline text="TRT 中文（土耳其國家公共廣播電視公司）" title="TRT 中文（土耳其國家公共廣播電視公司）" type="rss" xmlUrl="/trtchinese_50.xml" />
+    <outline text="阿爾及利亞新聞社中文 APS（Algérie Presse Service）" title="阿爾及利亞新聞社中文 APS（Algérie Presse Service）" type="rss" xmlUrl="/apsdz_50.xml" />
+    <outline text="世界銀行中文 World Bank（國際復興開發銀行）" title="世界銀行中文 World Bank（國際復興開發銀行）" type="rss" xmlUrl="/shihang_50.xml" />
+    <outline text="羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）" title="羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）" type="rss" xmlUrl="/rri_50.xml" />
+    <outline text="越南之聲 VOV5 中文（越南國家廣播電台對外部）" title="越南之聲 VOV5 中文（越南國家廣播電台對外部）" type="rss" xmlUrl="/vovworld_50.xml" />
+    <outline text="瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）" title="瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）" type="rss" xmlUrl="/swissinfo_50.xml" />
+    <outline text="deutschland.de 中文版（德國聯邦外交部資助）" title="deutschland.de 中文版（德國聯邦外交部資助）" type="rss" xmlUrl="/deutschland_50.xml" />
+    <outline text="公視台語台 PTS Taigi（公視基金會台語頻道）" title="公視台語台 PTS Taigi（公視基金會台語頻道）" type="rss" xmlUrl="/ptstaigi_50.xml" />
+    <outline text="客家電視台 Hakka TV（客家委員會／公視基金會）" title="客家電視台 Hakka TV（客家委員會／公視基金會）" type="rss" xmlUrl="/hakkatv_50.xml" />
+    <outline text="華視新聞網 CTS（中華電視公司）" title="華視新聞網 CTS（中華電視公司）" type="rss" xmlUrl="/ctsnews_50.xml" />
+    <outline text="中央廣播電臺 Rti（國家對外廣播）" title="中央廣播電臺 Rti（國家對外廣播）" type="rss" xmlUrl="/rtinews_50.xml" />
+    <outline text="復興廣播電臺 FHBS（國防部政戰局）" title="復興廣播電臺 FHBS（國防部政戰局）" type="rss" xmlUrl="/fhbs_50.xml" />
+    <outline text="漢聲廣播電臺 VOH（國防部）" title="漢聲廣播電臺 VOH（國防部）" type="rss" xmlUrl="/voh_50.xml" />
+    <outline text="金門日報（金門縣政府）" title="金門日報（金門縣政府）" type="rss" xmlUrl="/kinmennews_50.xml" />
+    <outline text="馬祖日報（連江縣政府）" title="馬祖日報（連江縣政府）" type="rss" xmlUrl="/matsunews_50.xml" />
+    <outline text="雪蘭莪媒體 Media Selangor 中文（州政府 MBI）" title="雪蘭莪媒體 Media Selangor 中文（州政府 MBI）" type="rss" xmlUrl="/mediaselangor_50.xml" />
+    <outline text="越南畫報中文網（越通社 VNA）" title="越南畫報中文網（越通社 VNA）" type="rss" xmlUrl="/vietnampictorial_50.xml" />
+    <outline text="北寧報網中文版（北寧省媒體）" title="北寧報網中文版（北寧省媒體）" type="rss" xmlUrl="/bacninhnews_50.xml" />
+    <outline text="廣寧報中文網（廣寧省官方報業）" title="廣寧報中文網（廣寧省官方報業）" type="rss" xmlUrl="/quangninhnews_50.xml" />
+    <outline text="太原廣播電視報中文版（太原省媒體）" title="太原廣播電視報中文版（太原省媒體）" type="rss" xmlUrl="/thainguyennews_50.xml" />
+    <outline text="哈通社 Kazinform 中文（哈薩克總統事務部）" title="哈通社 Kazinform 中文（哈薩克總統事務部）" type="rss" xmlUrl="/kazinform_50.xml" />
+    <outline text="俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）" title="俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）" type="rss" xmlUrl="/sputnikzh_50.xml" />
+    <outline text="RT 中國（RT 中文網，TV-Novosti）" title="RT 中國（RT 中文網，TV-Novosti）" type="rss" xmlUrl="/rtchina_50.xml" />
+    <outline text="法廣 RFI 華語（France Médias Monde）" title="法廣 RFI 華語（France Médias Monde）" type="rss" xmlUrl="/rfichinese_50.xml" />
+    <outline text="加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）" title="加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）" type="rss" xmlUrl="/rcichinese_50.xml" />
+    <outline text="金磚國家電視台 TV BRICS 中文（多國官媒聯營）" title="金磚國家電視台 TV BRICS 中文（多國官媒聯營）" type="rss" xmlUrl="/tvbrics_50.xml" />
+    <outline text="聯合國教科文組織 UNESCO 中文（跨國政府組織）" title="聯合國教科文組織 UNESCO 中文（跨國政府組織）" type="rss" xmlUrl="/unescozh_50.xml" />
+    <outline text="聯合國開發計劃署 UNDP 中文（多國政府捐助）" title="聯合國開發計劃署 UNDP 中文（多國政府捐助）" type="rss" xmlUrl="/undpzh_50.xml" />
+  </body>
+</opml>

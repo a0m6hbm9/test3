@@ -4,7 +4,7 @@
 
 三款用于治疗乳腺癌、胃癌、肠道肿瘤及血液系统恶性肿瘤的国产药物已在俄罗斯联邦完成注册。医生表示，这些新药在俄上市，不仅能够让更多患者获得治疗，同时也有助于加深对相关疾病本身的研究。俄罗斯卫生部国家放射医学研究中心的权威专家向RT介绍了这几款新抗癌药的作用机制，以及它们为患者带来的治疗契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254999cbc9e416f907f8d9.jpg&q=75" alt="“不仅要延长生命，更要争取生命质量”：俄罗斯卫生部批准三款抗癌治疗药物"></div><p align="center"><em>“不仅要延长生命，更要争取生命质量”：俄罗斯卫生部批准三款抗癌治疗药物</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254999cbc9e416f907f8d9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“不仅要延长生命，更要争取生命质量”：俄罗斯卫生部批准三款抗癌治疗药物</em></p>
 
 俄罗斯已注册三款治疗肿瘤的药物。这些药品用于多种不同分期癌症的治疗，均为外国产品的国产替代药。
 
@@ -14,7 +14,7 @@
 
 俄罗斯卫生部国家放射医学研究中心下属以赫尔岑命名的肿瘤研究所成人综合治疗与医学康复科主任安娜·派恰泽在接受RT采访时强调，特拉苏米特的适用范围相当广。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25422696ffde18680ef1f6.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25422696ffde18680ef1f6.png?w=1200&ssl=1&quality=75"></div>
 
 她介绍道：“它可用于局限性癌、局部广泛扩散癌以及转移性病灶的治疗。如果在其他实体瘤中检出HER2特定基因表达，我们也会使用这款药。这就使我们能够进一步扩大该药的应用范围，包括治疗转移性结直肠癌、转移性胃癌以及其他一些实体瘤。”
 
@@ -30,7 +30,7 @@
 
 最后是替加氟（商品名“韦尔法姆替加氟”），用于胃癌、结直肠癌以及乳腺癌的治疗。其片剂剂型可大幅简化患者的治疗过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254131cbc9e416f907f8d4.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254131cbc9e416f907f8d4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 安东·斯涅戈沃伊指出，该药也可用于发生转移的患者；未来（开展临床试验后），还有望与靶向药物联合使用。
 
@@ -40,7 +40,7 @@
 
 与此同时，安娜·派恰泽表示，含有相同活性成分的药物此前就已投入临床，疗效良好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254170e4e9923e760d62f2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254170e4e9923e760d62f2.jpg?w=1200&ssl=1&quality=75"></div>
 
 安娜·派恰泽说：“替加氟这个活性成分，我们几十年前就已经在用了。以我的经验来看，这或许是它在治疗转移性结直肠癌方面的第三次迭代。”
 
@@ -50,23 +50,9 @@
 
 安东·斯涅戈沃伊则认为，新药在俄罗斯上市，将有助于为更多患者提供治疗，并对疾病本身的深入研究产生积极影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2542778f57b8d3260837c6.png&q=75" alt="安东·斯涅戈沃伊"></div><p align="center"><em>安东·斯涅戈沃伊</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2542778f57b8d3260837c6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安东·斯涅戈沃伊</em></p>
 
 这位专家总结说：“将它们投入临床应用，有助于我们获得新数据。我们可以探索此前没有试过的联合用药方案……一方面，药物对靶点的作用机制我们已经清楚；但当我们使用这些新药、搭建不同联合方案时，这套组合疗法本身无疑就是一种创新。”
-
-
----
-### 俄军队列新增苏-30SM2战斗机
-
-*2026-12-18 18:56*
-
-12月18日，俄罗斯国家技术集团向俄罗斯武装力量交付一批经过现代化升级的苏-30SM2多用途战斗机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25112b3a3ca98400068164.png&q=75" alt="俄军队列新增苏-30SM2战斗机"></div><p align="center"><em>俄军队列新增苏-30SM2战斗机</em></p>
-
-这批战机配备了改进型无线电电子设备与全新数字计算系统，载弹量得到提升，高精度武器弹药库也进一步扩充。
-
-俄技集团表示：“升级后的战机已经获得飞行员的高度评价，并在实战环境下验证了自身效能。该战斗机可胜任广泛任务，包括有效对抗敌方无人艇。”
 
 
 ---
@@ -76,7 +62,7 @@
 
 12月18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。上一版文件于2022年通过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25124fb28a4f66ea036942.png&q=75" alt="日本批准新版安保三文件 日本拒绝修改无核三原则"></div><p align="center"><em>日本批准新版安保三文件 日本拒绝修改无核三原则</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25124fb28a4f66ea036942.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本批准新版安保三文件 日本拒绝修改无核三原则</em></p>
 
 ·日本重申坚持“无核三原则”，即不拥有、不制造、不运进核武器；·日本计划在2027至2031财年拨款66.3万亿日元（约合4100亿美元），用于加强防卫力量；·到2031年，日本防卫及国家安全相关支出将达到国内生产总值（GDP）的约3%；·日本正式明确将研究为海上自卫队配备核潜艇的可能性，计划最迟于2027财年内作出决定；·该文件将结合人工智能、无人机等新技术，进一步提升军事能力。
 
@@ -88,7 +74,7 @@
 
 当地时间12月17日，据美国福克斯新闻网报道，以色列前总理、反对派领袖内塔尼亚胡号召支持者推翻新总理艾森科特组建的政府。几小时后，以色列国内的42个地点爆发了激烈的反政府游行示威活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25104096ffde18680ef1f2.png&q=75" alt="美媒：内塔尼亚胡呼吁推翻现政府引发暴乱"></div><p align="center"><em>美媒：内塔尼亚胡呼吁推翻现政府引发暴乱</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25104096ffde18680ef1f2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：内塔尼亚胡呼吁推翻现政府引发暴乱</em></p>
 
 在耶路撒冷，抗议者封锁了城市入口（靠近“琴弦桥”），警方动用水炮和震爆弹驱散了人群。据《耶路撒冷邮报》报道，至少有15名示威者在与警方发生冲突后被捕，因为他们试图封锁主要道路。
 
@@ -102,7 +88,7 @@
 
 欧盟理事会在对俄第22轮制裁方案中，限制俄罗斯运动员在欧盟境内参赛，仅允许少数运动员以中立个人身份参与赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b250f49105d6f9f1d02c592.png&q=75" alt="欧盟禁止俄运动员参赛遭批：“连希特勒都不如！”"></div><p align="center"><em>欧盟禁止俄运动员参赛遭批：“连希特勒都不如！”</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b250f49105d6f9f1d02c592.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟禁止俄运动员参赛遭批：“连希特勒都不如！”</em></p>
 
 当地时间12月17日，欧盟对外行动署在其X账号上表示：“我们这套新制裁方案禁止俄罗斯代表参加欧盟境内体育赛事：赛场不允许出现俄罗斯代表队、俄罗斯标识以及俄罗斯政府官员。”
 
@@ -118,7 +104,7 @@
 
 12月10日，俄罗斯总统普京的年度直播连线与大型新闻发布会在莫斯科的戈斯蒂尼·德沃尔会展中心举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1ac96b3e6baa65f608746d.png&q=75" alt="RT汇总 | 普京年度直播连线回答了哪些重点问题"></div><p align="center"><em>RT汇总 | 普京年度直播连线回答了哪些重点问题</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1ac96b3e6baa65f608746d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>RT汇总 | 普京年度直播连线回答了哪些重点问题</em></p>
 
 普京谈欧洲优越感： “看看中国吧。他们欧洲人视亚洲人为二等公民。专家认为，中国的文化和国家发展历史已有5000年。”
 
@@ -164,23 +150,23 @@
 
 近日，俄罗斯《共青团真理报》战地记者亚历山大·科茨最早在写作平台Medium注意到据称涉及法国总统马克龙与英国首相伯纳姆的秘密通话记录，原文为日语。英法领导人通话内容涉及“乌克兰坚持到2029年”“到那时俄罗斯将变得非常虚弱，以至于不使用核武器就无法自卫”“说服德国向乌克兰转交‘金牛座’巡航导弹”“需要把俄罗斯人赶回草原，让他们远离欧洲”“我们的目标——让俄罗斯认为我们已准备好谈论和平”“这将是一场大战”等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1295f310a5797b8101fb88.jpg&q=75" alt="“与希特勒并无二致”：网传英法领导人通话记录更多细节"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
 
 他指出，如果相关内容属实，那么当今欧洲的掌权者在对待俄罗斯的意识形态立场上，与希特勒并无二致。他还提到，2024年，RT今日俄罗斯总编辑玛格丽塔·西蒙尼扬曾公布过一段录音，内容是德国联邦国防军军官讨论袭击克里米亚大桥的计划。起初，有些人对此持怀疑态度，但柏林方面后来正式承认了这段被截获对话的真实性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1293d8324499fb6c091862.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12949119cbb7fd230758e6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294be10a5797b8101fb82.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294d9e50cfb56450779e2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294f3d4568f7062005f32.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12951719cbb7fd230758e9.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12953210a5797b8101fb85.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -190,7 +176,7 @@
 
 日前，APEC会议期间，中央广播电视总台中国国际电视台（CGTN）新媒体记者李菁菁接受RT采访，就亚太地区合作、深圳发展以及俄中美三方会晤等话题分享了自己的观察与看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6b03e4bd38c85a537f0e8742.png&q=75" alt="CGTN记者李菁菁做客RT演播室：合作与开放能够让所有人受益"></div><p align="center"><em>CGTN记者李菁菁做客RT演播室：合作与开放能够让所有人受益</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b03e4bd38c85a537f0e8742.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>CGTN记者李菁菁做客RT演播室：合作与开放能够让所有人受益</em></p>
 
 中国领导人呼吁加强合作、降低关税、减少贸易壁垒。但与此同时，美国仍在不断对中国施加贸易限制。您认为，这样的合作愿景在现实中有多大可能实现？
 
@@ -250,7 +236,7 @@
 
 11月11日，俄美乌三方谈判俄方代表团团长、俄罗斯总统助理梅金斯基在谈及欧洲媒体关于“乌克兰不愿就领土问题进行谈判”的报道时强调，“我们的每一寸土地都将回归俄罗斯，无论通过何种方式”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6af470d805ddd1577008bbe7.jpg&q=75" alt="RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯"></div><p align="center"><em>RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6af470d805ddd1577008bbe7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>RT独家 | 梅金斯基强调每一寸土地都将回归俄罗斯</em></p>
 
 在俄美乌阿布扎比三方谈判期间，泽连斯基再次发表声明，“拒绝为和平作出任何领土让步”。此外，他声称，“除了加入北约外，乌克兰不接受任何其他形式的安全保障”。
 
@@ -264,7 +250,7 @@
 
 全球化智库（CCG）副主任高志凯在江西卫视与今日俄罗斯电视台RT联合出品节目《世界新声场》中指出，在美国持续将美元“武器化”的背景下，中国和俄罗斯应建立替代性金融机制。高志凯警示，中国要做好准备，以防西方将对俄金融手段用于对付中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6af451b2b1cb6e1b1e0a98a4.png&q=75" alt="高志凯：谨防西方将对俄金融手段用于对付中国"></div><p align="center"><em>高志凯：谨防西方将对俄金融手段用于对付中国</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6af451b2b1cb6e1b1e0a98a4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>高志凯：谨防西方将对俄金融手段用于对付中国</em></p>
 
 高志凯表示，中俄深化经济合作，有助于建立一套国际贸易的替代性框架。
 
@@ -292,7 +278,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 近日，一名中国留学生在莫斯科国立大学历史系课堂上身披日本军国主义旭日旗的画面在网络传播，引发关注。事件发生后，该校学生联名起草请愿书，要求院方启动调查程序，核实这名陈姓学生的相关行为。RT记者特此采访了该校历史系硕士一年级中国学生张同学，她正是此次联名信的发起者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.10%2Farticle%2F6ad74af2c51d58b1b107f584.png&q=75" alt="RT独家｜莫大旭日旗事件联名信发起者发声"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.10/article/6ad74af2c51d58b1b107f584.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
 
 张同学表示，事发当天，同班同学在下课后上前制止涉事学生，但对方用俄语辱骂同学并拒绝摘下旗帜，直到其他学生赶来后才“被迫道歉”。她还提到，涉事学生于10月16日再次发布道歉视频，并以自己是“历史学家”为由试图为自身行为开脱，这令历史系学生更加难以接受。
 
@@ -312,7 +298,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 按照新自由主义教科书制定的货币政策，欧洲中央银行希望通过进一步加息来抑制通货膨胀。然而，这种做法无助于解决战争和原材料短缺问题，反而会削弱内部市场，使更多民众陷入贫困。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b7ae4e9923e760d62f7.png&q=75" alt="欧洲的货币政策如何使大批民众陷入贫困"></div><p align="center"><em>欧洲的货币政策如何使大批民众陷入贫困</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b7ae4e9923e760d62f7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧洲的货币政策如何使大批民众陷入贫困</em></p>
 
 全球经济体系内部的矛盾正在日益激化。西方“盟友”正以越来越具有战争色彩的方式，争夺对原材料和市场的影响力。这推动物价不断上涨，并加剧了贫困化进程。今年，德国遭遇断电和停气的家庭数量创下历史纪录。
 
@@ -396,7 +382,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 12月14日至15日，世界主要发达经济体与新兴经济体领导人齐聚迈阿密特朗普国家多拉尔度假村，出席二十国集团（G20）峰会，有一个席位却始终空着。本届2026年峰会东道主、美国总统特朗普没有邀请南非参会。而南非是G20创始成员国，也是该论坛中唯一拥有独立成员身份的非洲国家。G20成立于1999年，是一个将全球主要发达经济体和新兴经济体汇聚一堂以协调经济政策的国际论坛。该集团经济体量约占全球GDP的85%，人口占世界总人口的三分之二。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25462a96ffde18680ef1fb.png&q=75" alt="这把空椅子，是在向所有G20成员发出警告吗？"></div><p align="center"><em>这把空椅子，是在向所有G20成员发出警告吗？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25462a96ffde18680ef1fb.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>这把空椅子，是在向所有G20成员发出警告吗？</em></p>
 
 南非主办了2025年的G20峰会，但美国对这次峰会予以了抵制。特朗普总统此前指控南非当局涉嫌虐待南非白人阿非利卡群体。南非方面称这项指控不实、毫无依据。
 
@@ -404,7 +390,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 拉莫拉表示，南非驻美国使团已受命重启南非与美国的关系，并且南非仍对对话持开放态度，致力于以互利的方式寻找共同点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254ff296ffde18680ef1fd.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254ff296ffde18680ef1fd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 声明写道：“在与美国的所有交往中，维护本国国家利益与主权必须始终放在首位。”在回复美国国务卿鲁比奥时，拉莫拉指出，没有任何一个G20成员拥有单方面将南非排除在峰会之外的权利。
 
@@ -416,7 +402,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 斯图尔曼提出疑问：假如有朝一日俄罗斯或者其他国家举办G20峰会、不让美国参会，美国会作何反应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b255052e2ff97a553073b17.jpg&q=75" alt="2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b255052e2ff97a553073b17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
 
 她强调：“2025年南非主办峰会时，尽管双方存在双边与地缘政治分歧，依然向美国发出了邀请，只是特朗普选择不出席。美方本该照此行事，把是否出席的决定权留给南非。”
 
@@ -426,7 +412,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 他提出，G20设立的初衷，是让新兴经济体和传统大国都拥有话语权；如果东道主的主观好恶就能重塑这个机制，它将失去意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2550a122fcfd8d5402c025.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2550a122fcfd8d5402c025.jpg?w=1200&ssl=1&quality=75"></div>
 
 这位专家对RT表示：“非洲必须发声反对这种双重标准。南非不是在寻求同情。我们想要的是坚守原则。”
 
@@ -436,83 +422,11 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 穆纽说：“G20成员必须抵制美国正在推行的、冲击多边主义的做法。峰会的成员资格，不能取决于一个国家是否与另一个国家关系良好。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25513c96ffde18680ef200.jpg&q=75" alt="2025年5月21日，南非总统拉马福萨（左）与美国总统特朗普在白宫举行会晤 Gettyimages.ru"></div><p align="center"><em>2025年5月21日，南非总统拉马福萨（左）与美国总统特朗普在白宫举行会晤 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25513c96ffde18680ef200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年5月21日，南非总统拉马福萨（左）与美国总统特朗普在白宫举行会晤 Gettyimages.ru</em></p>
 
 他补充道，非盟拥有G20成员身份、其他非洲非成员国也收到邀请，不能以此为借口，无视一名创始成员遭到排挤这件事。
 
 穆纽总结：“G20不是朋友间的聚会。它存在的意义，是让全球规模最大的经济体，无论敌友，同坐一张谈判桌。如果一个东道主把邀请名单当作对忠诚的奖赏，那这张圆桌就会沦为私人饭局。”
-
-
----
-### 德国是否将在对俄战争中发挥领导作用？
-
-*2026-12-18 23:03*
-
-在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75" alt="德国是否将在对俄战争中发挥领导作用？"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
-
-德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
-
-这是一份“未来15年的军备扩张总体规划”。在下文中，作者将概述亨肯关于德国战争准备的演讲。文章末尾则是在第33届和平论坛期间对吕尔·亨肯进行的采访，主题是德国在可能发生的对俄战争中所扮演的领导角色。
-
-亨肯在演讲中表示，德国新的军备发展规划还引用了德国联邦国防军总监察长卡斯滕·布罗伊尔的言论。这位德国将军强调，德国将在北约内部发挥领导作用。
-
-亨肯引用了总体规划中布罗伊尔的如下表述：“这一军事战略遵循这样一种理念：德国必须而且将会在北约内部发挥领导作用，包括在军事领域。”
-
-布罗伊尔还以来自俄罗斯的威胁为依据，论证了德国在北约内部发挥领导作用的必要性：“因此，这一军事战略尤其关注来自俄罗斯的威胁。”
-
-根据这一总体规划，德国联邦国防军将在“迈向欧洲最强大常规军队的道路上”继续发展，使其能够在北约联盟内部承担新的欧洲领导角色。
-
-按照德国军方自己的说法，德国军队希望扩大其“远程精确打击能力”。亨肯解释说，在德国联邦国防军的语境中，这意味着具备深入打击俄罗斯腹地的能力。
-
-为此，德国军方将从美国获得“战斧”巡航导弹。亨肯认为，这些武器将使德国具备对俄罗斯纵深地区实施战略打击的能力，而德国从美国采购的这些战略进攻性武器，未来将真正掌握在德国自己手中。
-
-亨肯还指出，德国海军装备此类武器，将对俄罗斯的战略核威慑力量构成潜在威胁。从俄罗斯的角度来看，德国拥有的“战斧”巡航导弹属于针对俄罗斯的战略进攻性武器，与防御无关。
-
-同样与防御无关的，还有美国—以色列初创企业Covenant公司在莱比锡建设的新武器工厂。
-
-该工厂计划于2027年生产1000枚“Anthem”巡航导弹，并从2028年开始将年产量提高至5000枚。亨肯认为，这些相对廉价的巡航导弹与价格更高、精度和打击能力更强的“战斧”巡航导弹，将共同构成德国针对俄罗斯的进攻性军事能力。
-
-亨肯认为，正是通过包括这一战略在内的军事规划，德国将自己置于北约对抗核大国俄罗斯的最前沿。
-
-然而，德国大多数民众反对军备扩张以及德国承担军事领导角色，目前这一比例为64%。
-
-亨肯在演讲中呼吁：“欧洲的未来绝不能建立在德国妄自尊大的权力幻想之上。……从大西洋到乌拉尔山脉的欧洲安全，只有在裁减军备、各方享有平等安全的状态下才能得到保障。让我们推动德国政府，终于能够以这一目标为基础，与俄罗斯展开认真的谈判。让我们竭尽全力，使和平运动继续在德国社会中掌握舆论主导权，并让这一点在公众面前得到体现。”
-
-在采访中，RT向长期从事和平运动的活动人士兼评论家吕尔·亨肯询问，他如何评估德国在对俄战争中独立发挥领导作用的实际可能性。
-
-对于欧洲能否在德国领导下，独立于美国、自主地发动一场针对俄罗斯的战争这一问题，亨肯解释道：“欧洲北约成员国希望将其经济资源投入军事化进程，这符合美国的利益。”
-
-美国已经同意，由欧洲国家自行承担常规军备建设的责任。如果所有欧洲国家都将其经济产出中规定比例的资金用于军备建设，那么凭借德国的经济实力，德国所作出的贡献将是最大的。
-
-在亨肯看来，德国的主导地位正是建立在其对欧洲大规模扩军所作出的最大财政贡献之上。
-
-具体而言，到2030年，德意志联邦共和国的军备支出将超过英国和法国的总和。
-
-从根本上说，欧洲的大规模扩军，是试图以德国为中心，将欧洲武装到足以迫使俄罗斯卷入军备竞赛的程度，并最终使俄罗斯在这场军备竞赛中陷入经济崩溃。
-
-然而，通过军备竞赛促使俄罗斯经济崩溃的做法，也会增加战争爆发的危险。
-
-美国没有能力同时通过军备竞赛压垮中国和俄罗斯。正因如此，美国将冻结其在欧洲的军备扩张，并将自身资源用于对抗中国。
-
-亨肯指出，欧洲的北约成员国绝非真正独立。在进行战争方面，它们仍然依赖美国。他解释道：“欧洲人依赖美国的核武器、预警系统、卫星系统、运输系统以及美国提供的武器。”
-
-因此，在一场针对俄罗斯的战争中，德国仍然存在对美国的依赖。
-
-不过，德国并非美国无条件服从的附庸，而是同样追求自身的资本利益和权力利益。
-
-此外，美国总体上正在缩减其跨大西洋战略的比重，并将重点放在成为一个太平洋强国上。
-
-中国的经济增长可能最迟在25年内，使美国失去其享有的特殊特权——美元作为全球主导货币的地位。
-
-除了军事力量之外，美元也是美国外交政策中最核心的胁迫工具。
-
-根据德国的军事战略，目前最优先的任务是采购能够对俄罗斯腹地构成威胁的中程导弹。
-
-为了大规模生产此类巡航导弹，军工企业Covenant目前正在莱比锡建设一座工厂。
-
-亨肯认为，这在德国是“前所未有的、危险的，而且具有进攻性”。
 
 
 ---
@@ -522,7 +436,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 据Politico报道，乌克兰和欧盟签署了一项加强国防工业和无人机生产的协议。在此之前，泽连斯基再次批评美国总统特朗普，公开拒绝在乌克兰举行选举，并侮辱俄罗斯领导人普京。专家认为，泽连斯基正变得越来越难以预测。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25479f3a3ca98400068171.png&q=75" alt="“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25479f3a3ca98400068171.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
 
 美国政治新闻网（Politico）报道，泽连斯基和欧盟委员会主席冯德莱恩签署了一项防务协议，旨在加强欧盟与基辅的工业合作，并为无人机生产领域的协议奠定基础。
 
@@ -544,7 +458,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “对泽连斯基来说，这项协议是将乌克兰国防工业与其欧洲伙伴国防部门更紧密联系起来的机会，尽管文件某些条款目前仅以草案形式存在。”Politico指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25482c3a3ca98400068173.jpg&q=75" alt="泽连斯基和欧盟委员会主席冯德莱恩 AP"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25482c3a3ca98400068173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
 
 俄罗斯国家杜马议员奥列格·马特维切夫在接受RT采访时对新的乌克兰—欧洲协议的实施前景持怀疑态度。
 
@@ -564,7 +478,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “那就让他做吧。让他举行选举。那里根本没有选举。我们经历过许多战争，我们没有推迟选举……”美国总统说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25484d11d4b369970b1c48.jpg&q=75" alt="美国总统特朗普 AP"></div><p align="center"><em>美国总统特朗普 AP</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25484d11d4b369970b1c48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 AP</em></p>
 
 俄罗斯常驻欧安组织代表德米特里·波良斯基将泽连斯基不愿举行选举与意图继续军事冲突联系起来。
 
@@ -582,7 +496,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 奥列格·马特维切夫则推测，基辅政权头目公开反对特朗普，也是试图迎合欧洲的反特朗普情绪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25487ba91e2002410193b7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25487ba91e2002410193b7.jpg?w=1200&ssl=1&quality=75"></div>
 
 “泽连斯基反对特朗普和普京，把他们归入同一个阵营。从而为反对特朗普的媒体——首先在欧洲和美国——提供信息理由和叙事。按照泽连斯基、欧洲当局和美国民主党的看法，特朗普应该放弃自己的政策。这就是泽连斯基所追求的主要目标。”马特维切夫说。
 
@@ -598,7 +512,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 西方媒体承认，欧洲试图把二十国集团会议变成对俄罗斯施压场合的努力失败了。据欧盟观察家和美国广播公司新闻记者评估，峰会核心人物是普京，他通过视频向与会者发表讲话，而弗拉基米尔·泽连斯基则遭到羞辱。《周刊》指出美国和欧洲在乌克兰问题上立场不一致。《每日电讯报》嘲讽英国首相安迪·伯纳姆无能。与此同时，MS Now对俄罗斯代表团团长谢尔盖·拉夫罗夫所受关注感到愤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25404e96ffde18680ef1f4.png&q=75" alt="“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25404e96ffde18680ef1f4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
 
 美国和欧洲媒体数周来一直竭力炒热对迈阿密二十国集团会议的关注。但显然有些事情偏离了计划：峰会结束后，西方媒体中充斥着委屈和愤怒。
 
@@ -620,7 +534,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “给人的印象是他并不完全了解情况，他第一次读到某些东西，并对内容感到惊讶。”斯坦利嘲讽伯纳姆说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254200111c1d43520f4ff4.png&q=75" alt="“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254200111c1d43520f4ff4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
 
 与此同时，塞浦路斯记者亚历克斯·赫里斯托福鲁认为，当晚“最大的明珠”是默茨说出的，当时他声称：“在乌克兰，你们不是在跟纳粹作战。我们也不是纳粹。请不要诉诸我们已经留在过去的那部分历史。”
 
@@ -638,7 +552,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 文章作者声称，特朗普团队如此友好的接待破坏了西方“投入金钱、精力和资源孤立俄罗斯”的“关键战略目标”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25423748aebb6b4d0ebbe4.png&q=75" alt="“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25423748aebb6b4d0ebbe4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
 
 据《华盛顿邮报》援引一名匿名高级外交官的话报道，在公开会议后的简短私人午餐期间，特朗普与领导人交谈，并称泽连斯基是解决冲突道路上的主要障碍。据消息源说，美国总统表示，弗拉基米尔·泽连斯基的要求过于激进。
 
@@ -656,7 +570,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧盟向乌克兰追加30亿欧元援助，用于支持该国国家机构运转。当地时间12月17日，欧盟委员会主席冯德莱恩在其社媒账号发布了这一消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b250ebb41ddc470740d8c82.jpg&q=75" alt="冯德莱恩：欧盟向乌克兰追加30亿欧元新援助"></div><p align="center"><em>冯德莱恩：欧盟向乌克兰追加30亿欧元新援助</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b250ebb41ddc470740d8c82.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冯德莱恩：欧盟向乌克兰追加30亿欧元新援助</em></p>
 
 冯德莱恩在社交平台写道：“亲爱的弗拉基米尔・泽连斯基，我们与你同在。”她表示：“今天我们再划拨30亿欧元，用以保障战时乌克兰国家机器正常运转，同时助力建设能够在和平时期为本国人民服务的各类机构。”
 
@@ -672,7 +586,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 作为与加拿大共同开展的一项倡议的一部分，乌克兰已经着手筹建一座核燃料生产工厂。基辅是否可能通过与渥太华的合作获得核武器？俄罗斯和国际社会又将如何作出反应？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23ffdbde1ddc54e60dbd67.png&q=75" alt="威胁全世界？乌克兰与加拿大的核项目"></div><p align="center"><em>威胁全世界？乌克兰与加拿大的核项目</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23ffdbde1ddc54e60dbd67.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>威胁全世界？乌克兰与加拿大的核项目</em></p>
 
 乌克兰能源部长杰尼斯·什梅加尔宣布，基辅已经开始筹建一座核燃料生产工厂。什梅加尔在与世界银行常务副行长安娜·比耶尔德共同出席活动时表示，铀精矿的浓缩加工将由加拿大卡梅科公司在加拿大境内完成。
 
@@ -730,7 +644,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 西方主流媒体大肆渲染G20迈阿密峰会诸多戏剧性场面中的一幕。来自北约和欧盟的几位领导人借机公开表演了一出对俄罗斯、俄总统普京和俄外长拉夫罗夫的强硬姿态。某种意义上，这场欧洲主导的表演——很可能是事先协调好的——透着几分“酸葡萄”心理。从德国的默茨到意大利的梅洛尼，他们既没能阻止特朗普邀请普京，也未能避免不得不以基本的礼貌态度聆听俄罗斯总统普京以视频连线方式发表的讲话——因为特朗普要求他们这样做。他们同样没能说服特朗普邀请泽连斯基。特朗普的理由其实很直白：乌克兰并非G20成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23e2a70c83515b270da824.png&q=75" alt="对俄措辞“变软”，英国当权派显露怯意"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23e2a70c83515b270da824.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
 
 这本质上又是一次外交挫败，它证明了长期孤立俄罗斯的尝试全面失败。为挽回颜面，一场颇为奇特的"空手道"随之上演，时而声势汹汹，时而只是满腹牢骚。就连立场一贯偏西方的《纽约时报》都承认，这是“一场超现实的场面：一众西方领导人对着俄方领导人的幻影大加抨击，而普京既没有线上参会，也不在他们所在的房间里”。报道举例称，加拿大的卡尼独自发表长篇抨击时，“仿佛正在当面和普京对话”。
 
@@ -738,7 +652,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 英国首相伯纳姆是赴迈阿密参会的欧洲领导人之一。外界对他期待很高，其中一部分期望是他自己制造的，一部分期望由主流媒体推波助澜，指望他当众对“俄方”放狠话。就伯纳姆而言，这番操作不仅有些愚蠢和完全徒劳，而且弄巧成拙了。请注意，问题并不出在俄罗斯方面。伯纳姆正在国内遭受抨击，颇具讽刺意味的是，批评的理由竟是他态度不够强硬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b23fd93f18dc15aa4039074.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b23fd93f18dc15aa4039074.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 英国前首相鲍里斯·约翰逊与前国防大臣本·华莱士一直在猛烈抨击伯纳姆对俄软弱。他们的核心指责，针对伯纳姆的表态——无论这番话是否可信：英国并不谋求让俄罗斯遭遇“战略失败”。伯纳姆同时还称，英国总体上并不寻求局势升级。
 
@@ -748,7 +662,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 伯纳姆的支持者已经集结起来。例如，一贯坚定站在北约立场的《卫报》外交编辑帕特里克·温特尔便辩称，伯纳姆没有做错任何事，因为他没有提出任何新主张。温特尔称，英国的政策本来就不谋求对俄罗斯实施战略失败。换言之，约翰逊所说的政策转向，其实根本不存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240cc9aa1183784c0a4e69.jpg&q=75" alt="英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240cc9aa1183784c0a4e69.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
 
 但温图尔的辩护有着非常奇怪的地方。按温特尔自己的说法，这项据称早已存在的政策，却是在2026年12月初，也就是几乎就在昨天，才被首次明确提出来的。
 
@@ -758,7 +672,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 然而，问题的症结在于：约翰逊非常清楚自己在说什么，他清楚英国真实的战略，而不只是对外宣称的那套说辞。在整场冲突中，英国的行动一直符合一种策略：积极推动政权更迭，从根本上削弱俄罗斯的地缘政治地位，换而言之，就是谋求让俄罗斯遭遇“战略失败”。这一次，作者倾向相信约翰逊。伯纳姆的表态，和英国长期实际执行的政策是相悖的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240e805f28126411038ead.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240e805f28126411038ead.jpg?w=1200&ssl=1&quality=75"></div>
 
 这也意味着，我们从伯纳姆、布莱斯·梅特雷韦利以及英国联合情报委员会刚刚发布的表态，都在传递同一个信息，即俄罗斯不大可能进攻北约国家。而这实际上是他们开始打退堂鼓了。不知为何，英国建制派的部分人士似乎终于对他们自己那套好战的言辞感到了一丝恐惧。他们或许在暗自思忖：“万一俄罗斯人把我们那些极度好战的话当真了怎么办？”鉴于这些言辞与英国的实际行动如此高度契合，这种情况发生的可能性就更大了。
 
@@ -774,7 +688,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75" alt="“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -810,7 +724,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75" alt="英国议会 Gettyimages.ru"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -830,7 +744,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75" alt="俄罗斯驻荷兰大使馆 Gettyimages.ru"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -858,7 +772,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -916,7 +830,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲正在转入攻势：埃马纽埃尔·马克龙与安迪·伯纳姆在一次电话交谈中谈到要将乌克兰冲突至少拖延至2029年。与此同时，德国正在赋予联邦情报局新的权限。这就引出了两个问题：为什么要做这一切？又为什么偏偏选择现在？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1968c4d31e5623e70f8a14.png&q=75" alt="俄罗斯说对了：惊人丑闻震撼欧洲"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1968c4d31e5623e70f8a14.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
 
 在埃马纽埃尔·马克龙与安迪·伯纳姆的谈话记录因一起引发轩然大波的泄密事件而公之于众后，俄罗斯外交部长谢尔盖·拉夫罗夫表示，“鉴于法国和英国领导层私下达成的协议，俄罗斯认为与欧洲方面保持接触已经毫无意义”，因为“他们之间的对话实际上等于自我揭露”。与此同时，这位俄罗斯外长推测，柏林或许还保留着“一丝理智”。
 
@@ -954,7 +868,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1965ccd8961fc5fb03a306.png&q=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -980,7 +894,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 英国在可能与俄罗斯发生对抗的问题上表现得较为谨慎，而对法国外交部长来说，反俄主义似乎成了启动其个人政治计划的工具。与往常一样，他在攻击俄罗斯方面得到了“卡娅·斯帕罗”卡拉斯的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1821670f4c885974096774.png&q=75" alt="英国退了一步 法国则迈出三步"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1821670f4c885974096774.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
 
 如果国际上举办一场争夺反俄头号鹰派称号的竞赛，那么根据过去一周的表现，法国外交部长让-诺埃尔·巴罗完全有可能夺冠。他在这条战线上表现出了非同寻常的热情。
 
@@ -1028,7 +942,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在与德国自由民主党关系密切的弗里德里希·瑙曼基金会的协助下，一家伦敦智库发布了一份有关加里宁格勒的战略报告。该报告质疑这块飞地是否应继续归属俄罗斯，并建议动用情报机构开展秘密颠覆活动。在俄罗斯，这被视为战争准备的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1812085bb4717bc709d932.png&q=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
 
 英国智库“波罗的海国际安全中心”（BISC）以《脆弱的堡垒：加里宁格勒2050》（Fragile Fortress: Kaliningrad 2050）为题，发布了一份长达125页、针对俄罗斯波罗的海飞地的战略报告。德国“弗里德里希·瑙曼自由基金会”驻维尔纽斯办事处参与资助了这份报告的出版及相关媒体监测工作。
 
@@ -1080,27 +994,11 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 
 ---
-### 梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子
-
-*2026-12-07 18:01*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1683c8a05ebd692f079025.jpg&q=75" alt="梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子"></div><p align="center"><em>梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子</em></p>
-
-当地时间12月6日，俄罗斯联邦安全会议副主席、统一俄罗斯党主席梅德韦杰夫在莫斯科举行的该党第24次代表大会上表示，俄罗斯不会宽恕欧洲政客的恐俄言论与行动。
-
-梅德韦杰夫称：“我们会永远记住他们那些卑劣图谋与行径，我们都亲眼见证了，比如不久前两名极端激进的欧洲恐俄分子的通话。我们绝不会宽恕他们，这种事不能原谅。他们必将在历史的审判面前消亡，淹没在自己恶臭的泥潭之中，而俄罗斯会留存下来。”
-
-梅德韦杰夫表示，对俄罗斯施压的种种企图无法改变俄罗斯的发展路线，也不能迫使俄方放弃既定目标。梅德韦杰夫补充道：“无论那些仇视我们祖国的极端势力如何百般破坏，他们徒劳的挣扎终将落空。”
-
-此前，写作平台Medium公布了一份据称涉及法国总统马克龙与英国首相伯纳姆的秘密通话记录。克里姆林宫发言人佩斯科夫12月3日表示，这份所谓对话记录显示，二人计划筹备针对俄罗斯的核战争，还打算推动克里米亚、加里宁格勒脱离俄罗斯，切断俄罗斯通往地中海的通道。12月4日，英法两国外交官向记者表示，这份流出的通话记录是伪造的。但克里姆林宫方面称，俄方相信这份材料属实，并不采信英法两国的说法。
-
-
----
 ### 普京：削弱摧毁俄罗斯的企图永远不会得逞
 
 *2026-12-07 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1675fe06a736c7fa0d32f2.png&q=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1675fe06a736c7fa0d32f2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
 
 12月6日，俄罗斯总统普京在统一俄罗斯党第二十四次代表大会上表示，“12月1日，统一俄罗斯党庆祝成立25周年。这25年来，发生了许多变化。俄罗斯不仅挺了过来，而且变得更加强大。俄罗斯开始增强自身实力。正因如此，才会有成千上万的制裁，以及针对我们而发动的战争。那些真正的侵略者和战争挑唆者正利用他人之手来发动这场战争。这一切的目的，无非是为了削弱俄罗斯，进而摧毁俄罗斯。这种情况过去没有发生过，将来也不会发生”。与会者对总统的普京总统的讲话报以雷鸣般的掌声。
 
@@ -1114,7 +1012,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲领导人不断发表咄咄逼人的反俄言论。然而，这种言辞上的升级，会不会与欧洲各国即将举行的选举关系更大，而非源于真正的战争威胁？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12e28d563e9b14a20c2169.png&q=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12e28d563e9b14a20c2169.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
 
 近来，尤其是在深圳峰会之后，人们很难不注意到，那些被挡在历史大门之外的人，其言辞中的敌意又升级了。欧洲领导人以及更广泛意义上的欧洲全球主义集团正不断发表反俄言论，鼓吹战争。
 
@@ -1172,7 +1070,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在据称泄露的马克龙与伯纳姆通话录音曝光后，俄方要求欧洲国家领导人澄清其真实意图。克里姆林宫对“欧盟+”小组参与旨在解决乌克兰冲突的和平谈判的价值提出了质疑。这个所谓欧洲小组由法国、德国、英国、波兰、意大利、北约以及欧洲理事会组成，该小组此前已经拒绝赴莫斯科与俄罗斯总统普京会面的邀请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12c801986dd9478405f753.png&q=75" alt="克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12c801986dd9478405f753.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
 
 本周三，一份据称外泄的法国总统马克龙与英国首相伯纳姆的通话文字记录流出，记录显示两位领导人都希望乌克兰冲突持续到2029年。在这份备受质疑的记录中，伯纳姆提出，即便不使用核武器，俄罗斯也会被充分削弱。
 
@@ -1204,7 +1102,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b11860861729423f90523a4.png&q=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -1254,7 +1152,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 渥太华计划首次建立自己的对外情报体系，并加强情报工作的独立性。在加拿大将俄罗斯视为安全威胁之际，莫斯科警告加拿大政府的对抗性政策可能带来的后果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22b96d9d546d64870c5178.png&q=75" alt="加拿大扩建对外情报体系——剑指俄罗斯？"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22b96d9d546d64870c5178.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
 
 加拿大希望今后能够更加独立地搜集有关外国政治、经济和地缘政治发展的情报。加拿大总理马克·卡尼宣布，将扩大本国的对外情报搜集能力。相关能力最初将在加拿大国内情报机构——加拿大安全情报局内部发展。从长远来看，这可能演变为一个仿照美国中央情报局或英国军情六处建立的独立机构。
 
@@ -1344,7 +1242,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 超过100万乌克兰人生活在德国。这是一个成功的移民融入案例。然而，其阴暗面在于：他们当中只有极少数人会返回祖国。德国的政治阶层正在竭尽全力维持这一局面，从而给乌克兰帮了一个可能带来致命后果的倒忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a366dc11cd5e2e0ab6c5.png&q=75" alt="德国的难民政策：一场带来致命后果的倒忙"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a366dc11cd5e2e0ab6c5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
 
 自2022年以来，数百万乌克兰人逃往西方，其中至少120万人来到德国。在人与人交往的层面上，他们所受到的热情接待或许是真诚的。然而，在政治层面上，占据主导地位的却是冷酷的算计。因为德国通过其移民和难民政策给乌克兰造成的伤害，甚至超过俄罗斯所能造成的伤害。
 
@@ -1418,7 +1316,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 2025年底和2026年初，欧盟为国防用途拨付了迄今规模最大的资金。波兰成为“欧洲安全行动”（SAFE）贷款计划的最大受益者，获得约430亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a29a9e1655f8030fce97.png&q=75" alt="波兰与欧盟的军备战略背道而驰"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a29a9e1655f8030fce97.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
 
 按照发起者的设想，“欧洲安全行动”计划将与《欧洲国防工业战略》（EDIS）及《欧洲国防工业计划》（EDIP）相结合，使欧盟成为一个独立自主的军备生产者，并减少对外部供应商（尤其是美国）的依赖。然而，积极谋求欧洲军事领导地位的波兰，在其国家军工产业战略中采取了不同的方针，从而再次引发了有关大西洋主义与欧洲主义的争论。
 
@@ -1538,7 +1436,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 美国和欧盟企业为争夺乌克兰矿藏和企业展开激烈厮杀——西方陷入了一场真正的淘金热。RT统计，在泽连斯基的轻率推动下，这个国家正被廉价拍卖——如今基辅一个月举行的拍卖会数量相当于过去半年。该国最大的钛联合企业之一——杰穆里诺采矿选矿联合企业——当局准备以起拍价四分之一的价格出售。RT研究拍卖文件后发现：基辅要求矿藏权利购买者考虑美国国家利益，并给予美国国有公司购买所开采原料的特殊权利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22633a418ba6abd2024252.png&q=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22633a418ba6abd2024252.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
 
 12月21日，乌克兰将第三次尝试出售杰穆里诺采矿选矿联合企业——该国最大的钛锆原料生产商之一。前两次拍卖均告失败，当局已将起拍价降低一半——18.24亿格里夫纳（4030万美元），还可能再降一半——至4.561亿格里夫纳（1000万美元）。该厂位于第聂伯罗彼得罗夫斯克州东部，靠近泽廖内盖村，距前线30公里，已停产一年，今年4月23日遭炮击：矿石初级选矿设施受损。RT发现的乌克兰国家财产基金命令表明，这排除了2026年任何开采的可能性。
 
@@ -1560,7 +1458,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22636218caafdb70089d62.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=1200&ssl=1&quality=75"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -1574,7 +1472,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263aa10cd131da8044f52.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=1200&ssl=1&quality=75"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -1596,7 +1494,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 拍卖数据显示，“GBL-1”获胜——仅领先1万格里夫纳（220美元）。RT研究的与“GBL-1”协议草案显示，除许可证费用5.55亿格里夫纳（1225万美元）外，公司还需支付3330万（73.5万美元）地质信息费，包括苏联地质学家1967年和1970年的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263dfe464b1fa830113c3.jpg&q=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263dfe464b1fa830113c3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
 
 实质上，该矿床落入利沃夫州行政长官马克西姆·科济茨基家族手中。其父齐诺维·科济茨基与靠彩票发家的捷克美元亿万富翁卡雷尔·科马雷克共同拥有“GBL-1”。后者获得大部分份额——80%。这从乌克兰登记册可以看出。但如前所述，奥斯特罗夫矿床开发者也有义务考虑美国国家利益，即那里开采的一切可优先被美国人购买。
 
@@ -1620,7 +1518,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 对联合国关于人类可持续发展目标进展报告进行分析，会得出一个看似矛盾的结论。2015年，联合国大会在注意到2000年通过的千年发展目标所取得的成功之际，批准通过可持续发展目标：包含17项全球目标以及与之配套的169项具体目标，作为一份“为所有人打造更美好、更可持续未来的行动蓝图”，计划于2030年前完成。而如今我们看到，正是在2015年前后，全球趋势发生了转折：世界进入了一个动荡加剧、社会总体福祉不断下滑的阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2260fe4018d2a9880b63e2.png&q=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2260fe4018d2a9880b63e2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
 
 在《2026年可持续发展目标报告》中，联合国监测部门对各项成果总结如下：在有历史变化数据的139项可持续发展目标具体目标中，仅有15%按计划推进，另有21%取得了适度进展。接近半数指标（49%）进展微弱（32%）或是完全没有进展（17%）。与2015年的基线相比，15%的具体目标甚至出现了倒退。
 
@@ -1632,7 +1530,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 这种奇特的优先事项排序，同样体现在消除贫困、保障经济增长的相关战略之中。这类战略本旨在改善贫困人口处境、缩小贫富差距。实现这些社会目标的一项重要手段，被认为是增强金融机构服务能力，推动所有人，尤其是贫困人口获得银行、保险以及小额信贷（微型金融）等各类金融服务。相应地，联合国机构在全球范围内追踪每10万名成年人拥有的自动取款机（ATM）数量、拥有金融账户的成年人比例，以及诸如资本充足率、不良贷款率和资产回报率等银行业指标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2144205340e6fe000aa316.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2144205340e6fe000aa316.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 金融化对于消除贫困、缩小不平等的作用，充其量就像使用现代避孕方法对加强全球生殖健康的帮助一样。这并非我们的主观推断，而是《2026年可持续发展目标报告》所公布的全球统计数据推导出的结论。金融资本的地缘经济扩张与盈利水平持续走高，现代避孕方式也在全球不断普及。两项指标都改善了各国和国际上关于实现可持续发展目标的报告数据——这些指标恰恰属于那些“按计划推进”的目标范畴。然而，这些具体目标所从属的社会宏观目标，却并未得到实现。
 
@@ -1644,7 +1542,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 报告原文：“全球主要健康相关目标仍难以实现。”自2015年以来，孕产妇死亡率、新生儿死亡率以及5岁以下儿童死亡率有所下降，但进展速度过慢，无法在2030年前实现相关目标。结核病与疟疾的的趋势依然令人担忧。与此同时，有21亿人因医疗支出而面临经济困境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2147769ced17c0850f5019.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2147769ced17c0850f5019.jpg?w=1200&ssl=1&quality=75"></div>
 
 报告原文：仍有2.73亿人无法获得教育机会；自2015年以来，低收入国家的失学儿童数量增长了29%。随着教育阶段提升，贫困家庭子女被层层淘汰——最贫困20%与最富裕20%人口之间的教育公平指数，小学阶段为0.91，初中降至0.68，高中进一步下滑至0.34。
 
@@ -1654,7 +1552,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 不妨来看一个例子，欧洲、北美、澳大利亚和新西兰在全球自杀率方面位居世界榜首，这又作何解释呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2146f7da34828a33034523.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2146f7da34828a33034523.jpg?w=1200&ssl=1&quality=75"></div>
 
 我们一贯认为，欧洲国家、北美国家、澳大利亚和新西兰在生活质量、人类发展指数榜单上名列前茅。但现在它们却在自杀率上领跑全球！这一现象有力印证了我们研究方法的合理性，并与我们对世界各国社会福祉的评估结果相吻合。
 
@@ -1670,7 +1568,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 俄罗斯记者彼得·阿科波夫认为，2027年4月举行的法国总统选举可能会让身在布鲁塞尔的欧盟官僚们感到恐惧，因为届时法国、西班牙和意大利这三个南欧拉丁语族国家可能结成联盟，从而损害德国的利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256852fda8a52a00deaa3.png&q=75" alt="危险并非来自东方：欧盟面临“拉丁弧线”威胁"></div><p align="center"><em>危险并非来自东方：欧盟面临“拉丁弧线”威胁</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256852fda8a52a00deaa3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>危险并非来自东方：欧盟面临“拉丁弧线”威胁</em></p>
 
 当欧洲将目光投向东方、集中关注俄罗斯时，它不得不将注意力转向南方的时刻正在日益临近。不，这里所说的并不是地中海地区和中东。明年，欧盟面临的主要问题将来自其自身的南部，更准确地说，是西南部。
 
@@ -1726,7 +1624,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75" alt="乌克兰如何削弱了西方的海上霸权？"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 
@@ -1784,85 +1682,13 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 
 ---
-### 如何加强加里宁格勒的防御能力？
-
-*2026-12-16 17:13*
-
-西方一再就袭击加里宁格勒州发出威胁，这是普京年度记者会上讨论的议题之一。俄罗斯总统已下令加强该地区的防御潜力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22562b070a5152b002e022.png&q=75" alt="如何加强加里宁格勒的防御能力？"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
-
-俄罗斯总统弗拉基米尔·普京表示，俄罗斯将在加里宁格勒部署相应的军事力量和装备，使“任何人甚至都不敢产生制定吞并该地区计划的念头”。这番话并非无缘无故。近年来，西方围绕这块俄罗斯飞地采取了大量挑衅行动。
-
-有时甚至可以听到有关封锁加里宁格勒州乃至夺取该地区的言论。北约各级司令部毫不掩饰，相应的军事行动方案已经制定完毕。不仅如此，就在不久前，北约还举行了此类军事演习。近期引发最大丑闻的，是法国和英国领导人之间的一段谈话被公开，其中毫不避讳地讨论了进攻加里宁格勒的计划。
-
-我们的潜在敌人之所以对该地区特别感兴趣，不仅是因为它具有重大的战略意义。由于该地区与俄罗斯本土相隔绝，西方抱有一种幻想，认为一旦与俄罗斯发生武装冲突，就能够相对迅速而轻松地夺取该地区。
-
-例如，2026年10月，北约欧洲盟军最高司令、美国将军亚历克萨斯·格林克维奇提出了一项名为“胜利理论”的对俄战争构想，其中明确包含对加里宁格勒发动攻击的内容。
-
-12月9日，法国退役将军米歇尔·雅科夫列夫宣称，加里宁格勒州容易遭到北约的炮火攻击。他表示，这块俄罗斯飞地是邻国炮兵部队的一个“容易攻击的”目标，而这些部队随时准备对任何“活动迹象”作出反应：“只要雷达一开机，我们就会将其摧毁。”
-
-加里宁格勒州一直具有特殊的军事战略意义。不过，在苏联时期，很难将其称为西部边境的前哨，因为华沙条约组织最前沿的防线位于更靠西的地方，即德意志民主共和国的西部边境。
-
-对于东方集团而言，加里宁格勒州甚至算不上第二道防线，而更接近第三道防线。那里不仅驻扎着军队，还设有仓库、军事基地、训练场以及基干部队。
-
-当时驻扎在该地区最重要的军事力量是近卫第11集团军，下辖两个摩托化步兵师和两个坦克师。荣获红旗勋章的波罗的海舰队主力、岸防部队以及三个海军航空兵团也驻扎在加里宁格勒州。
-
-该地区的领空由第27防空军的部队负责保卫，包括四个防空炮兵旅、一个无线电技术旅、一个无线电技术团以及一个防空歼击航空兵团。
-
-俄罗斯战略火箭军近卫第24导弹师当时也驻扎在那里，装备有R-12型中程导弹。该师在《中程核力量条约》（INF条约）签署后被解散。
-
-如今，加里宁格勒州的驻军规模已经大幅缩减。俄罗斯武装力量在该地区最重要、甚至堪称传奇的军事力量之一，就是波罗的海舰队。不过，该舰队并不属于俄罗斯海军中战斗力最强的舰队之列。
-
-俄罗斯在该地区部署的军事力量总规模属于军事机密。不过，根据公开资料推测，驻军人数可能不超过数万人。而北约国家在该地区俄罗斯边境附近部署的军事力量，则远远超过这一规模。
-
-根据公开信息，目前驻扎在加里宁格勒州的部队包括第11军团，以及拥有“比亚韦斯托克”荣誉称号的近卫第336独立海军陆战旅。第11军团于2016年4月1日组建，取代了曾经驻扎在这里的近卫第11集团军。
-
-特别军事行动开始后，第11军团的部分部队被调往特别军事行动区域，至今仍在那里执行任务。
-
-此外，该地区还驻扎着第44防空师。由于飞地面积有限，该师同时承担国土防空和野战防空任务。该师下辖六个S-400防空导弹营、两个S-300PS防空导弹营，以及负责近程防御的“道尔-M2U”和“铠甲-S1”防空系统分队。
-
-此外，装备有空域监视雷达的第81无线电技术团驻扎在佩列斯拉夫斯科耶。
-
-该地区还部署了近卫第152导弹旅，装备有12套“伊斯坎德尔-M”战役战术导弹系统发射装置，以及第25独立岸防导弹团装备的“舞会”（Bal）和“堡垒”（Redut）岸基导弹系统。
-
-这些军事力量共同构成了西方军事分析人士所称的A2/AD区域，即“反介入／区域拒止”区域：一个敌方难以进入、机动自由受到限制的区域。
-
-所谓“反介入”，是指利用远程导弹、作战飞机和攻击系统，从一开始就阻止敌方进入该区域。“区域拒止”则意味着，即使敌方成功进入，也将遭到近程防空系统、电子战系统、水雷和炮兵的打击。
-
-换言之，这是一个敌方一旦进入并展开军事行动，就可能面临无法承受的损失风险的区域。
-
-不过，一旦与北约发生冲突，对于加里宁格勒而言，与俄罗斯其他任何地区一样，最可靠的保护仍然是俄罗斯的核盾牌。当然，也可以设想一些无需采取如此极端措施的情形。
-
-大幅增加驻扎在该地区的地面部队数量，恐怕并不十分明智。因为加里宁格勒州最大的薄弱环节就是后勤保障。
-
-即使在和平时期，为了保障当地驻军的供应并维持其战备状态，也需要大量燃料、弹药、零部件、食品和其他资源。
-
-此外，只要特别军事行动仍在继续，就很难将具备作战能力的部队调往这里。因此，更现实的选择可能是组建新的军事单位。
-
-作者认为，与扩大地面部队规模相比，加强导弹威慑力量能够更快、更有效地提升该地区的防御能力，并建议进一步强化现有导弹装备、航空力量及岸防力量。
-
-与此同时，这块飞地的防空能力也有相当大的提升空间。作者特别强调了加强多层次防空体系、应对大规模空袭以及提高反无人机能力的重要性。
-
-对于炮击和地面入侵的威胁，作者认为，无人作战系统部队也能够发挥一定的防御作用，并指出俄罗斯无人机部队已经积累了相关作战经验。
-
-在短时间内显著增强波罗的海舰队的实力并非易事。不过，作者认为，无人艇部队的发展有助于增强波罗的海的海上防御能力，并进一步保障海上后勤运输的安全。
-
-上述大部分措施可以在数周至一年的时间内实施。而这些措施的落实，可能会让西方那些头脑发热的人大大冷静下来。
-
-作者：鲍里斯·杰列利耶夫斯基，俄罗斯军事专家。
-
-本文于2026年12月10日首次发表于俄罗斯《观点报》网站。
-
-
----
 ### “与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划
 
 *2026-12-16 00:08*
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2165c389adf569e9015757.png&q=75" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -1880,7 +1706,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2161079d52dd0543004d66.jpg&q=75" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -1888,7 +1714,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21613689adf569e9015754.jpg&q=75" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -1914,7 +1740,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21616a21badc69b90b22c9.jpg&q=75" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
@@ -1928,7 +1754,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 波兰外长西科尔斯基表示，北约应华沙请求并在多数成员国支持下，正在考虑在乌克兰上空摧毁俄罗斯导弹和无人机的可能性。此前，波兰前总理马特乌什·莫拉维茨基反对这一倡议，称其危险且欠考虑。克里姆林宫警告说，波兰此举将迫使俄罗斯作出对等回应。专家指出，从波兰或其他北约国家直接使用西方防空武器对抗俄军，可能引发失控升级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fec3011bf0b358b006356.png&q=75" alt="“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fec3011bf0b358b006356.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
 
 波兰外长拉多斯瓦夫·西科尔斯基对TVN24电视台表示，北大西洋联盟正在考虑在乌克兰领空、即俄罗斯无人机和导弹飞近波兰边境之前将其摧毁的可能性。
 
@@ -1952,7 +1778,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 据他所说，随着欧洲向基辅供应的无人机增加，无人机袭击的威胁依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fec5f4a4b81bd890d0cb3.jpg&q=75" alt="北约旗帜 Gettyimages.ru"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fec5f4a4b81bd890d0cb3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
 
 接受RT采访的专家评估了北约在乌克兰领土上空击落俄罗斯导弹的计划。
 
@@ -1974,7 +1800,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 在乌克兰领土上击落俄罗斯导弹和无人机的想法之所以危险，是因为在这种情况下北约国家将更深地陷入俄乌冲突。但即使它们决定迈出这一步，此类措施的有效性也大可质疑，因为从技术上讲这不会带来多少结果：西方防空系统的射程不够，甚至无法在应有程度上保护乌克兰最靠近波兰边境的地区。西方很可能也明白这一切，但想通过此类讨论在道义上支持目前处境艰难的基辅政权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fed3d20c520419809fbf7.jpg&q=75" alt="北大西洋公约组织总部 Gettyimages.ru"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fed3d20c520419809fbf7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
 
 ——这一倡议对整个地区安全领域带来哪些风险和后果？
 
@@ -1988,7 +1814,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 俄乌冲突前线看似静止的态势具有欺骗性。战斗往往围绕农业区和小居民点展开，这些地名对公众来说鲜为人知。但如果不是按几天、而是按整整一年来评估地图上的变化，画面就完全不同了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bf1055b142b125d0183d4.jpg&q=75" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不显眼的重要胜利</em></p>
 
 俄罗斯军队继续成功推进。普京总统在年度记者会上谈到了这一点。一年内，他们解放了超过8000平方公里土地。
 
@@ -2020,7 +1846,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 美国国防部长赫格塞思宣布，美国打算加速转向“北约3.0”模式，这意味着降低华盛顿在保障欧洲安全方面的参与度。与此同时，伦敦在武装力量资金短缺的背景下，提议将海军部分职能交给私营部门。专家认为，由于美国的计划，欧洲国家正试图寻找出路，尤其关注可能加强自身核力量。分析人士指出，此类行动会在安全领域制造紧张，并迫使俄罗斯作出反应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b16d3b6355f75877a03bdc5.png&q=75" alt="“一切可能迅速改变”：美国计划加速向北约新架构过渡"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b16d3b6355f75877a03bdc5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
 
 美国国防部长赫格塞思表示，华盛顿打算加速转向“北约3.0”模式，并降低自己在保障欧洲安全方面的参与度。他在加利福尼亚州一个论坛上发言时宣布了这一消息，并解释说，北约1.0存在于冷战时期，而北约2.0存在于冷战结束后。
 
@@ -2040,7 +1866,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “国防领域缺乏资金，会危及我们的能力，例如加强乌克兰在谈判桌上的立场。国会通过总统预算，对于确保不仅对我们自身武装力量和盟友、而且对乌克兰的持续支持至关重要。尤其是在拦截弹等方面。”美国防长表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d3f8fc46438e4807e004.jpg&q=75" alt="美国国防部长赫格塞思 Gettyimages.ru"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d3f8fc46438e4807e004.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
 
 据路透社报道，皮特·赫格塞思在发言中将美国的军事力量与工业力量联系起来。他说，增加预算应吸引更多公司进入国防领域。
 
@@ -2058,7 +1884,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 预计皇家海军将保留对该系统的控制，但会节省资金，因为不必自费更换老旧装备和技术。记者指出，斯特里廷的倡议是在需要弥补英国武装力量资金短缺的背景下提出的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d457d22e79f97c0a65d5.jpg&q=75" alt="英国国防大臣韦斯·斯特里廷 AP"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d457d22e79f97c0a65d5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
 
 《每日电讯报》指出，因此英国海军自身能力正处于衰退。
 
@@ -2080,7 +1906,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “美国正逐步减少自己的存在。因此，正在考虑加强法国、英国核力量，甚至建立联合全欧核力量的方案。例如德国对此非常感兴趣，因为这样联邦德国可能获得核武器准入。”希罗科拉德指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d491ff198e1875050c52.jpg&q=75" alt="英国海军军舰 Gettyimages.ru"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d491ff198e1875050c52.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
 
 然而，据军事分析人士、《国家防务》杂志主编伊戈尔·科罗琴科称，对美国当局在这一方向上的声明应保持一定谨慎。
 
@@ -2106,7 +1932,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 据《华尔街日报》报道，西方情报界正在发出警告。据称，俄罗斯正在协助伊朗开发卫星技术，而这些技术也可用于洲际弹道导弹，从而使欧洲和美国进入伊朗导弹弹头的打击范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b16b929355f75877a03bdc2.png&q=75" alt="俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？"></div><p align="center"><em>俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b16b929355f75877a03bdc2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯与伊朗的导弹合作：莫斯科对华盛顿的非对称回应？</em></p>
 
 美国《华尔街日报》于2026年12月2日援引西方政府及情报界人士的消息报道称，在俄罗斯专家的帮助下，美国本土可能首次进入伊朗洲际弹道导弹的射程。一方面，俄罗斯为伊朗开发卫星并将其送入太空提供技术援助，本身并无任何不妥。
 
@@ -2158,7 +1984,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 朝鲜最高领导人金正恩在访华前不久就发展朝鲜国家核计划作出新指示。如今将把更多精力投向发展各种用途的战术核武器并扩大其使用能力。朝鲜领导人的话值得倾听，因为该国已用实际行动证明了自己的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0ff35d594bdcdb790e3f25.png&q=75" alt="朝鲜核武库与俄罗斯的立场"></div><p align="center"><em>朝鲜核武库与俄罗斯的立场</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b0ff35d594bdcdb790e3f25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜核武库与俄罗斯的立场</em></p>
 
 正式而言，朝鲜并不属于“核俱乐部”成员，但对其拥有核武器早已无人怀疑。几年前，朝鲜核潜力的基础还是陆基弹道导弹。如今平壤还在发展战术核武器、巡航导弹、其水下和水面载具，包括建造自己的第一艘核潜艇。此外还宣布了空军的核角色。
 
@@ -2180,7 +2006,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 从班加西到萨赫勒，基辅不断在非洲大陆打击俄罗斯的利益。这些行动所涉及的，不仅是俄乌冲突本身，还包括非洲国家是否有权自主开展安全合作，而不沦为他国战争的战场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0efb2bfe7cd1de7204a6f8.png&q=75" alt="面对基辅挑衅，非洲如何捍卫自身主权？"></div><p align="center"><em>面对基辅挑衅，非洲如何捍卫自身主权？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b0efb2bfe7cd1de7204a6f8.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>面对基辅挑衅，非洲如何捍卫自身主权？</em></p>
 
 11月22日，乌克兰海军无人艇在班加西港内击沉了停泊在码头的俄罗斯轻型护卫舰“水星”号。货船“安加拉”号也在班加西近海遭到袭击。次日，弗拉基米尔·泽连斯基宣称对这两次袭击负责。基辅将这两艘船描述为与莫斯科战争行动有关的目标。然而，有一个事实并不能被这种辩解抹去：此次行动发生在利比亚，而利比亚并非冲突当事方。
 
@@ -2238,7 +2064,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 11月29日，芬兰开始举行Lapland Steel军事演习。此次演习成为该国境内一系列训练的一部分。同时，北约在波罗的海国家举行数场演习：爱沙尼亚的Pikne 2026、立陶宛的Freedom Shield 26-II和Grand Eagle 26。专家认为，北约这些演习具有进攻性质，旨在挑衅与俄罗斯的冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0da497a858c0dbd20d0dd5.png&q=75" alt="“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始"></div><p align="center"><em>“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b0da497a858c0dbd20d0dd5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“挑衅冲突”：北约Lapland Steel 26演习在俄罗斯边境附近开始</em></p>
 
 11月29日，芬兰开始举行又一场军事演习。这场名为Lapland Steel 26的演习将在拉普兰地区由猎兵旅指挥举行。
 
@@ -2262,7 +2088,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 芬兰军队新闻处称，演习期间将演练波罗的海北部和沿岸地区的联合海军行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da4f016c85fa5ce003c9f.jpg&q=75" alt="芬兰军人 Gettyimages.ru"></div><p align="center"><em>芬兰军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b0da4f016c85fa5ce003c9f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰军人 Gettyimages.ru</em></p>
 
 此前莫斯科曾关注芬兰军事演习数量增加。俄罗斯驻该国大使帕维尔·库兹涅佐夫指出，当地武装力量训练活动趋于密集。
 
@@ -2280,7 +2106,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “演习由德国第10装甲师指挥，该师将从所属旅组建并准备执行任务之时起负责指挥，直到所有部队返回常驻地。两场演习的目标是加强部队战备、完善指挥控制程序、作战规划，以及改善北约盟国立陶宛和波兰之间的协同。”国际文传电讯社援引立陶宛国防部消息报道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da52a1a483da2ba082dc3.jpg&q=75" alt="爱沙尼亚军人 Gettyimages.ru"></div><p align="center"><em>爱沙尼亚军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b0da52a1a483da2ba082dc3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>爱沙尼亚军人 Gettyimages.ru</em></p>
 
 俄罗斯常驻欧安组织代表德米特里·波良斯基关注北约在俄罗斯边境附近的军事活动。
 
@@ -2300,7 +2126,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “演习在时间上被拉长。一个月演练登陆，过一个月演练航空行动，然后再演练舰艇行动等等。可能看起来演习规模不大，只是训练，但如果汇总全年规模，就会形成非常不愉快的图景。在北约，此类演习已成常态：以前多少还算隐蔽，现在则公开进行。而所有这些行动的主要目标是挑衅与俄罗斯的冲突。”分析人士强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b0da57336d701b956008787.jpg&q=75" alt="榛树导弹系统 © 俄新社"></div><p align="center"><em>榛树导弹系统 © 俄新社</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b0da57336d701b956008787.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>榛树导弹系统 © 俄新社</em></p>
 
 至于联盟可能封锁加里宁格勒等俄罗斯边境地区的步骤，亚历山大·希罗科拉德确信，俄罗斯拥有充分能力对此类行动作出适当回应。
 

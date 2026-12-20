@@ -4,7 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75" alt="塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75" alt="倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=75"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -20,7 +20,7 @@
 
 重建之路路迢迢──因為受損的不僅有房屋、道路和橋樑，還有農田和商家。 共同社 、 美聯社 的一篇聯合報導就 指出 ：〔八月份的那場洪災共造成〕7,500 棟房屋受損或是全毀，災後復原的費用更是高達 47.7 億美元（新臺幣 1,550 多億）。尼泊爾政府〔的救災重點〕現在已從急難救助 轉向修復 和重建；他們也意識到了 冰川湖潰決 以及其他天然災害可能對當地帶來的威脅。橋梁毀壞、交通阻斷，不但讓倖存下來的社區處境堪憂，也拖緩了重建的進度，讓災民遲遲無法脫離險境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FBuildings-left-standing.webp&q=75" alt="僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FBuildings-left-standing.webp&q=75"></div><p align="center"><em>僅存的建築，人去樓空／怒瓦闊特縣比德爾市（Bidur）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市僅存的建築，目前已人去樓空／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75" alt="空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=75"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -36,31 +36,31 @@
 
 現在，全球之聲想邀請各位讀者，親眼來看看這場天災究竟對尼泊爾當地的居民帶來了什麼樣的影響。以下所有照片都是由作者本人 在 2026 年 10 月 7 日，拍攝於怒瓦闊特縣的 比德爾 市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FTara-Devi-Tamang.webp&q=75" alt="Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FTara-Devi-Tamang.webp&q=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75" alt="散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75"></div><p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75" alt="半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75"></div><p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=75" alt="破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=75"></div><p align="center"><em>破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75" alt="蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FNothing-is-literally-left-.webp&q=75"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75" alt="一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -72,7 +72,7 @@
 
 來自全球之聲的 Sangita Swechcha 在 2026 年倫敦書展期間，採訪了來自印度的文學經紀人 Ambar Sahil Chatterjee，雙方就文學經紀的角色與出版業的種種展開了對談。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee.webp&q=75" alt="印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者"></div><p align="center"><em>印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee.webp&q=75"></div><p align="center"><em>印度作家經紀人Ambar Sahil Chatterjee於2026倫敦書展。圖片來源：原文作者</em></p>
 
 來自印度的文學經紀人 Ambar Sahil Chatterjee／攝於 2026 倫敦書展（照片由作者提供；經授權使用）
 
@@ -104,7 +104,7 @@ ASC： 就我所知，出版商確實對來自南亞的作品很感興趣，因�
 
 個別的編輯也許能夠察覺箇中差異，但〔要不要出版一本書〕通常不是編輯可以自行決定的。銷售團隊、選書團隊都會參與其中，市場接受度、物流安排等現實考量也會被拿出來討論。所以即使南亞作品確實受到關注，我們還是有許多結構性的問題需要克服。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FLondon-Book-Fair.webp&q=75" alt="2026倫敦書展。圖片來源：Sangita Swechcha"></div><p align="center"><em>2026倫敦書展。圖片來源：Sangita Swechcha</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FLondon-Book-Fair.webp&q=75"></div><p align="center"><em>2026倫敦書展。圖片來源：Sangita Swechcha</em></p>
 
 2026 倫敦書展（照片由作者提供；經授權使用）
 
@@ -148,7 +148,7 @@ ASC： 我不認為翻譯的價值有被低估。出版商和讀者其實都漸�
 
 整體上，大家對於翻譯的看法都還滿正面的。最大的挑戰其實是在為每部作品找到合適的譯者；一旦譯者與作品不夠契合，那些原本就存在的限制和難題，就很容易被放大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2Famber-saahil.webp&q=75" alt="Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha"></div><p align="center"><em>Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2Famber-saahil.webp&q=75"></div><p align="center"><em>Ambar Sahil Chatterjee於倫敦書展。 圖片來源：Sangita Swechcha</em></p>
 
 Ambar Sahil Chatterjee 於倫敦書展（照片由作者提供；經授權使用）
 
@@ -178,7 +178,7 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 *2026-04-14 08:17｜更新：2026-05-14 08:29｜Exile Hub*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya.webp&q=75" alt="Thapyay"></div><p align="center"><em>Thapyay</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya.webp&q=75"></div><p align="center"><em>Thapyay</em></p>
 
 2022 年底，Thapyay 與家人一起跨越邊界，來到美索尋求庇護（照片來自全球之聲的內容合作夥伴 Exile Hub，經授權使用）
 
@@ -264,7 +264,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 *2025-08-04 15:39｜Malka Older*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF6810.jpg&q=75" alt="Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024."></div><p align="center"><em>Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF6810.jpg&q=75"></div><p align="center"><em>Members of the Global Voices community at the GV summit in Kathmandu, Nepal in December 2024.</em></p>
 
 全球之聲社群成員（攝於 2024 年十二月／尼泊爾加德滿都／全球之聲高峰會）（照片來自：Jer Clarke／經許可使用）
 
@@ -466,7 +466,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -1588,7 +1588,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 全球之聲東南亞編輯 Mong Palatino 談東南亞言論自由的現況、挑戰與前景
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FMyanmarFlashMob.jpg&q=75" alt="Myanmar Flash Mob"></div><p align="center"><em>Myanmar Flash Mob</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FMyanmarFlashMob.jpg&q=75"></div><p align="center"><em>Myanmar Flash Mob</em></p>
 
 不滿軍政府統治的年輕人發起快閃抗議（照片來自 Yangon Revolution Force ，經許可使用）
 
@@ -1606,7 +1606,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 在泰國，青年學生也發起了民主運動，決心不讓軍方繼續干政。回顧 2023 年在野陣營所取得的 勝利 ，在很大程度上要歸功於年輕人願意挺身而出，持續呼籲政府恢復公開選舉、重回民主法治；他們不但透過網路組織街頭抗議，也透過網路來放大要求改革的聲量。泰國政府仗著有軍方撐腰，打壓起批評的聲音是 毫不手軟 ，但由年輕人所主導的反抗運動也並未因此停歇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2.jpg&q=75" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2.jpg&q=75"></div><p align="center"><em>Mong Palatino</em></p>
 
 2022 年二月，作者在一場於柬埔寨所舉行的和平會議中發表演說（照片來自 Karlos Manlupig，經許可使用）
 
@@ -1694,7 +1694,7 @@ GV: 請問您 如何看待台灣政府處理香港事務。
 
 跨領域藝術家 Firi Rahman 的作品，目前正在可倫坡的藝廊進行展出；Firi 希望透過這些作品，讓大家看見奴隸島居民在仕紳化的威脅面前，所經歷到的各種掙扎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080.jpg&q=75" alt="Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div><p align="center"><em>Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080.jpg&q=75"></div><p align="center"><em>Photo of an art installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
 
 Firi Rahman 的裝置藝術（照片來自 Groundviews ，由 Saskia Fernando 藝廊 提供／經授權使用）
 
@@ -1704,7 +1704,7 @@ Firi Rahman 生於可倫坡（斯里蘭卡首都），是位跨領域的藝術�
 
 Firi 的作品現今正於可倫坡的 Saskia Fernando 藝廊 進行展出，展覽名稱為《 如葉飄零 》。他在這一系列的作品之中，刻意選用了灰色調來呈現原本斑斕多彩的鸚鵡──這些鸚鵡有的困居籠中，有的卻成群結隊自由飛翔；有些木籠之中不見了鸚鵡，有些鸚鵡則丟失了翅膀或雙腳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01165-copy-2.jpeg&q=75" alt="Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div><p align="center"><em>Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01165-copy-2.jpeg&q=75"></div><p align="center"><em>Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission.</em></p>
 
 Firi Rahman 的作品（圖片來自 Groundviews ，由 Saskia Fernando 藝廊提供／經授權使用）
 
@@ -1752,7 +1752,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75"></div><p align="center"><em>Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -1766,7 +1766,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1780,7 +1780,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1992,7 +1992,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 在 2022 年初，我們曾經試圖向那些俄羅斯的主戰派說明我們的立場，但我們的努力卻終告失敗；事到如今，「說俄語」帶給我們的不過是傷痛而已──那種全然不被理解、被狠狠否定的傷痛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888.png&q=75" alt="Palianytsia"></div><p align="center"><em>Palianytsia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888.png&q=75"></div><p align="center"><em>Palianytsia</em></p>
 
 在 2022 年初，親克里姆林宮的國家電視台主播 Olga Skabeyeva 曾經試圖為俄國觀眾解釋在烏克蘭人之間流行的一種網路新梗：讓來自俄羅斯的俄語使用者試著讀出烏克蘭語的 palianytsia 這個字──它是一種烏克蘭的傳統麵包，也是一個俄語使用者不容易唸對的字。Skabeyeva 自己也挑戰了一下，卻因為發音不行、翻譯也不對而以失敗告終，還招來了一波相關迷因。（ YouTube 截圖）
 
@@ -2018,7 +2018,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 從 蒙古人佔領基輔 （1240）到 烏克蘭獨立 （1991），烏克蘭文化在幾個世紀的動盪之中（逐漸成形卻）從來不是哪個國家的專屬；一直到 1945 年、 二戰結束以前 ，這片土地都長期是處在一種四分五裂的狀態底下──而神奇的是，這片土地上的人們卻不曾停止相互交流。沙俄時期，當局對於烏克蘭語的重重打壓，導致印刷業者紛紛出走，轉往（對於多元文化相對寬容的） 哈布斯堡 領地；經歷過波蘭〔第二共和〕的 強力殖民 （ 1921-1939 ），烏西的知識分子對於 烏克蘭蘇維埃早期 所推行的文化（復興）運動也特別積極──只不過，這批知識分子並未得善終；他們多數都在三〇年代、於史達林所主導的〔 大清洗 〕之中，（因 政策逆轉 ）或自殺、或被殺；這就是（烏克蘭歷史上）所謂「 被處決的文藝復興 」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2F2018-07-31-12.08.11-scaled-e1686048029161.jpg&q=75" alt="Zbruch"></div><p align="center"><em>Zbruch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2F2018-07-31-12.08.11-scaled-e1686048029161.jpg&q=75"></div><p align="center"><em>Zbruch</em></p>
 
 這條 茲布魯奇河 的兩側，分別坐落著烏克蘭的 帖爾諾匹爾 和 赫梅利尼茨基 兩州；但在 18 世紀晚期一直到 1939 年之間，它也曾是哈布斯堡與沙俄、以及後來的波蘭共和國與蘇聯之間的國界。從地圖上看來，這條分界線確實還頗有點戲劇性：至今在河的兩岸，仍有不少同名的村鎮──像這張照片，便是從赫梅利尼茨基一個名為 Husiatyn 的村莊所拍攝的；而照片中的，即是位於帖爾諾匹爾的同名城鎮。（攝影：Yulia Abibok／合理使用）
 
@@ -2338,7 +2338,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75" alt="Photo by Jana Ašenbrennerová via Nepali Times. Used with permission."></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75"></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2368,7 +2368,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=75" alt="Image by Kunda Dixit via Nepali Times. Used with permission."></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=75"></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2490,7 +2490,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75" alt="A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission."></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=75"></div><p align="center"><em>A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.</em></p>
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2688,7 +2688,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 孟加拉的茶工們發動罷工，要求把每日最低工資調漲到 300 塔卡（3.16 美元）；而最終為自己爭取到每日 170 塔卡（1.80 美元）的微幅調漲。但這樣對他們來說，足夠了嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75"></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission.</em></p>
 
 茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
 
@@ -2722,7 +2722,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 國家都已經發展到了如今這個階段，為什麼我們還會看到這樣的海報？（編按：海報上寫的是「每日工資三百塔卡，餐餐都有麵包米飯」）就算將 每日最低工資調漲到 170 塔卡（1.80 美元），茶工們每月也只能拿到 5100 塔卡（54 美元）。 一家子只有 這麼點錢，不要說肉和菜了， 只怕連米飯和麵包都不一定吃得上！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg&q=75" alt="Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0."></div><p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg&q=75"></div><p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
 
 孟加拉 錫爾赫特縣 的一處茶園（圖片： Shahnoor Habib Munmun ／維基百科／ CC BY 3.0 ）
 
@@ -2950,7 +2950,7 @@ African Development Bank President @akin_adesina addressing private sector opera
 
 誠如 2020 年疫情伊始，世界銀行拉美暨加勒比區副總裁 Carlos Felipe Jaramillo 所言 ：「加勒比的農業要能跟得上當地不斷增長的糧食需求⋯⋯同時也要避免危害到我們的環境。有了政策與科技的支持，這片土地的農糧體系不但將有助於區域發展，也能幫助我們擺脫貧困、同時滿足糧食安全以及營養方面的需求。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -3044,7 +3044,7 @@ Humberto Cuc 補充說，雖然大家已經不再將長老們視為山丘與河�
 
 Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動手的人不但不讓她回家，還說要在 5 月 18 日開會、打算將她逐出這個地方。這名精神導師已向公部門提出投訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.prensacomunitaria.org%2Fwp-content%2Fuploads%2F2022%2F05%2Fphoto_2022-05-17_16-25-39.jpg&q=75" alt="攝影／Juan Bautista Xol／經授權使用"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.prensacomunitaria.org%2Fwp-content%2Fuploads%2F2022%2F05%2Fphoto_2022-05-17_16-25-39.jpg&q=75"></div>
 
 原民律師事務所 的律師 Juan Castro 評論道，政府對於情節重大的類似案件，多數都是輕輕放過；他還說，所謂的「巫術犯罪」這種事情並不存在。
 
@@ -3060,7 +3060,7 @@ Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動�
 
 七月九日，斯里蘭卡迎來了一場人民起義的勝利；民眾要求總統為物價飆升、加之以燃油／食物／藥品的嚴重短缺辭職下台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2Famaliniphoto1-1.jpg&q=75" alt="People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission."></div><p align="center"><em>People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2Famaliniphoto1-1.jpg&q=75"></div><p align="center"><em>People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission.</em></p>
 
 群眾齊集總統官邸外，要為自己討回公道（照片係由 Amalini 於 2022 年 7 月 9 日攝於斯里蘭卡首都可倫坡；經許可使用）
 
@@ -3176,7 +3176,7 @@ And once we clear the last vestiges of the former regime from the seats of power
 
 而在將前任政府的最後一絲痕跡也從權位之上抹去之後，我們還有很多工作要做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75" alt="A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission."></div><p align="center"><em>A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75"></div><p align="center"><em>A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
 
 抗爭群眾以肉身搭成一座「紀念碑」（照片係由 Amalini 於 2022 年 7 月 9 日攝於可倫坡，並分享於推特；經許可使用）
 
@@ -3232,13 +3232,13 @@ Desmond 主修國際發展，長期關注和平進程及轉型正義。
 
 這個專為印度農村家庭設計的潔淨能源方案，不但價格低廉、保養也容易
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-6-1.jpg&q=75" alt="A beneficiary is being trained on the installation and use of MSD in Tripura’s Bikrampur village. Image credit: NBIRT. Used with permission."></div><p align="center"><em>A beneficiary is being trained on the installation and use of MSD in Tripura’s Bikrampur village. Image credit: NBIRT. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-6-1.jpg&q=75"></div><p align="center"><em>A beneficiary is being trained on the installation and use of MSD in Tripura’s Bikrampur village. Image credit: NBIRT. Used with permission.</em></p>
 
 在特里普拉邦的 Bikrampur 村，一名婦女正在學習如何安裝及使用 MSD 裝置（照片：NB 農村技術研究所／經許可使用）
 
 現年 98 歲的 Usha Rani Das 住在印度東北部的 特里普拉邦 ；活了大半輩子，「家裡有電可用」對她而言仍是奢侈的渴望。她的家在 西特里普拉縣 、一處名為 Bikrampur 的偏遠村莊；雖然也接了電，但不時陷入黑暗、又不知何時復電，實是家常便飯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-2-1.jpg&q=75" alt="98 year old Usha Rani Das from the remote Bikrampur village of Tripura flaunts a micro solar dome that brought a sea of change to her life. Image credit: NBIRT. Used with permission."></div><p align="center"><em>98 year old Usha Rani Das from the remote Bikrampur village of Tripura flaunts a micro solar dome that brought a sea of change to her life. Image credit: NBIRT. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-2-1.jpg&q=75"></div><p align="center"><em>98 year old Usha Rani Das from the remote Bikrampur village of Tripura flaunts a micro solar dome that brought a sea of change to her life. Image credit: NBIRT. Used with permission.</em></p>
 
 特里普拉邦、Bikrampur 村，98 歲的 Usha Rani Das 秀出這個為她帶來光明的 MSD 裝置（照片：NB 農村技術研究所／經許可使用）
 
@@ -3252,7 +3252,7 @@ Desmond 主修國際發展，長期關注和平進程及轉型正義。
 
 這個特殊的照明裝置，是印度「太陽能達人」 Santipada Gon Chaudhuri 的創意之作；只有 350 克重，卻能日夜為人帶來光明。只要把這個裝置安在房頂上，側邊兩片三瓦特的太陽能板就會將日光轉換為電力，供人使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-1-1.jpg&q=75" alt="A Micro Solar Dome (MSD) typically installed on the roof of a beneficiary home. Image credit: NB Institute of Rural Technology (NBIRT). Used with permission."></div><p align="center"><em>A Micro Solar Dome (MSD) typically installed on the roof of a beneficiary home. Image credit: NB Institute of Rural Technology (NBIRT). Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-1-1.jpg&q=75"></div><p align="center"><em>A Micro Solar Dome (MSD) typically installed on the roof of a beneficiary home. Image credit: NB Institute of Rural Technology (NBIRT). Used with permission.</em></p>
 
 村民通常會把 MSD 裝置安裝在自家屋頂（照片：NB 農村技術研究所／經許可使用）
 
@@ -3262,7 +3262,7 @@ Desmond 主修國際發展，長期關注和平進程及轉型正義。
 
 但現在有了這個 MSD 裝置，這些過去負擔不起電力的家庭，也能輕易擁抱光明了。這項耗資 1.1 億盧比（約當 140 萬美元）的補助計畫，是由 Chaudhuri 領軍、專攻潔淨能源的 NB 農村技術研究所 和 （克勒格布爾）印度理工學院 共同負責。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-4-1.jpg&q=75" alt="Beneficiaries in West Bengal’s Surgidanga village photographed working under MSD light. Image credit: NBIRT. Used with permission."></div><p align="center"><em>Beneficiaries in West Bengal’s Surgidanga village photographed working under MSD light. Image credit: NBIRT. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-4-1.jpg&q=75"></div><p align="center"><em>Beneficiaries in West Bengal’s Surgidanga village photographed working under MSD light. Image credit: NBIRT. Used with permission.</em></p>
 
 多虧了有了這個 MSD 裝置，西孟加拉邦 Surgidanga 村的人們才得以在燈下工作（照片：NB 農村技術研究所／經許可使用）
 
@@ -3278,7 +3278,7 @@ Desmond 主修國際發展，長期關注和平進程及轉型正義。
 
 在一封電郵裡，印度理工學院 MSD 研究團隊的負責人──人文社科教授 Priyadarshi Patnaik──為全球之聲〔說明了他們的分工〕：NB 農村技術研究所負責裝置開發；印度理工學院則負責「推廣並教導民眾使用這個裝置」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-5-1.jpg&q=75" alt="A child from West Bengal’s Kharujhor village pictured studying under MSD light. Image credit: NBIRT. Used with permission."></div><p align="center"><em>A child from West Bengal’s Kharujhor village pictured studying under MSD light. Image credit: NBIRT. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-5-1.jpg&q=75"></div><p align="center"><em>A child from West Bengal’s Kharujhor village pictured studying under MSD light. Image credit: NBIRT. Used with permission.</em></p>
 
 在西孟加拉邦的Kharujhor村，一名兒童在MSD的燈光下學習。圖片經 NBIRT 授權使用。
 
@@ -3290,7 +3290,7 @@ Desmond 主修國際發展，長期關注和平進程及轉型正義。
 
 而技術團隊也會依民眾的需求來進行設計上的修改──比方說，在裝置裡附上 FM 收音機。Patnaik 教授告訴我們，這個收音機對 奧迪沙邦 沿海容易受災的村莊來說非常有用，可以讓他們及早收到天氣警報，幫助他們為緊急狀況做好準備。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-7-1.jpg&q=75" alt="Micro Solar Dome (MSD) lighting up faces with smiles. Image credit: NBIRT. Used with permission. Image credit: NBIRT. Used with permission."></div><p align="center"><em>Micro Solar Dome (MSD) lighting up faces with smiles. Image credit: NBIRT. Used with permission. Image credit: NBIRT. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-7-1.jpg&q=75"></div><p align="center"><em>Micro Solar Dome (MSD) lighting up faces with smiles. Image credit: NBIRT. Used with permission. Image credit: NBIRT. Used with permission.</em></p>
 
 MSD 裝置讓民眾展露歡顏（照片：NB 農村技術研究所／經許可使用）
 
@@ -3764,7 +3764,7 @@ Nigina 也有同感。在和幾名記者同鄉暫時棲身的公寓裡，她對�
 
 烏克蘭東南部的馬立波遭俄軍包圍已逾一週；一起聽聽、來自城內的聲音。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2Fmariupol_11032022.png&q=75" alt="A residential building in Mariupol, south-eastern Ukraine, hit by Russian artillery fire. Screenshot from video, SkyNews, March 11, 2022."></div><p align="center"><em>A residential building in Mariupol, south-eastern Ukraine, hit by Russian artillery fire. Screenshot from video, SkyNews, March 11, 2022.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2Fmariupol_11032022.png&q=75"></div><p align="center"><em>A residential building in Mariupol, south-eastern Ukraine, hit by Russian artillery fire. Screenshot from video, SkyNews, March 11, 2022.</em></p>
 
 俄羅斯砲火擊中（烏克蘭東南部）馬立波的一處民宅（ 天空新聞台影片 截圖，2022/03/11）
 
@@ -3866,7 +3866,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 亞塞拜然媒體Report News Agency在2022年五月份的 報導 指出，過去四年來，亞美尼亞因為疫情及戰爭（2020年七月再燃至今與亞塞拜然的 領土爭端 、2022年烏俄戰爭），國家負債攀升37.6%，達到25.8億美元，光是2022年第一季就已暴增2.22億美元。多數舉債都是用於穩定該國物價，緩解通膨衝擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -4488,7 +4488,7 @@ They weren’t satisfied, now they are forcing workers to work(either you come t
 
 公眾對中國飲食習慣和挪用當地傳統文化的關注，反映更深層的中埃關係和碰撞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FDonkey-Power-Ethiopia.jpg&q=75" alt='"Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0'></div><p align="center"><em>"Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FDonkey-Power-Ethiopia.jpg&q=75"></div><p align="center"><em>"Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0</em></p>
 
 在埃塞俄比亞，驢子只用於運輸，與狗和貓等家畜相似，不用於食用。圖片來源：Rod Waddington，經 CC BY-SA 2.0 授權。
 
@@ -4686,7 +4686,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 儘管南亞的禿鷹數量有所下降，但隨著法規日趨周延、加之以當地社群的努力，在尼泊爾境內，這瀕危的食腐動物似是復育有望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture.jpg&q=75" alt="Image by Krishna Mani Baral via Nepali Times. Used with permission."></div><p align="center"><em>Image by Krishna Mani Baral via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture.jpg&q=75"></div><p align="center"><em>Image by Krishna Mani Baral via Nepali Times. Used with permission.</em></p>
 
 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用
 
@@ -4696,7 +4696,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 這些季節性的暴雨來勢洶洶，不僅為尼泊爾中部帶來 水患 ，也常常引發土石流、導致交通癱瘓。因此，對於人類來說，暴雨就是麻煩的預告；但對這些猛禽來說，它卻預示了一場盛宴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture-river.jpg&q=75" alt="A dog chases away a flock of Himalayan griffon and White-rumped vultures on the bank of Pokhara’s Fhusre River."></div><p align="center"><em>A dog chases away a flock of Himalayan griffon and White-rumped vultures on the bank of Pokhara’s Fhusre River.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture-river.jpg&q=75"></div><p align="center"><em>A dog chases away a flock of Himalayan griffon and White-rumped vultures on the bank of Pokhara’s Fhusre River.</em></p>
 
 博卡拉，忽歇爾河畔，追逐 高山兀鷲 和 白背兀鷲 的狗兒（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
 
@@ -4704,7 +4704,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 這裡對禿鷹來說，是理想的覓食之地──山谷的地形，方便牠們乘風而上、盤旋而下，尋找地面上的可食之物。滑翔翼的玩家們也愛仿效禿鷹的翱翔、常常和牠們一起徜徉在 薩朗科 的天空之中；這也讓博卡拉成了深受全球玩家喜愛的 滑翔翼勝地 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-paragliding.jpg&q=75" alt="Vulture and paragliders on one frame in Pokhara’s Sarangkot."></div><p align="center"><em>Vulture and paragliders on one frame in Pokhara’s Sarangkot.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-paragliding.jpg&q=75"></div><p align="center"><em>Vulture and paragliders on one frame in Pokhara’s Sarangkot.</em></p>
 
 博卡拉，薩朗科，禿鷹和滑翔翼玩家一同翱翔天際（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
 
@@ -4724,7 +4724,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 如今卡斯基縣 甘卓村 的禿鷹食堂，每天總有五至六種禿鷹在此出沒。這家設置於 2006 年的禿鷹食堂是由當地社群自行運作，除了為禿鷹準備安全無虞的食物之外，他們也會針對 禿鷹保護區 的概念進行宣導。近年來，從 Nirmal Pokhari 到 Bharat Pokhari ，都可以發現到（本已 極度瀕危的 ）細嘴兀鷲和白背兀鷲在此築巢、哺育幼鳥的跡象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-vulture-river-2.jpg&q=75" alt="Vultures feeding on a carcass of an ox by the Fhusre River."></div><p align="center"><em>Vultures feeding on a carcass of an ox by the Fhusre River.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-vulture-river-2.jpg&q=75"></div><p align="center"><em>Vultures feeding on a carcass of an ox by the Fhusre River.</em></p>
 
 忽歇爾河畔，正在啄食牛屍的的禿鷹（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
 
@@ -5054,7 +5054,7 @@ GV：你認為孟加拉獨立電影人當下面對的挑戰為何？
 
 ZM：我認為要說挑戰的話，著重在個人層面比起專注於整體產業來說要公平的多。一個好故事或想法/題材的呈現方式為何？拍攝的風格要如何選擇？這些都是每個電影人獨有的課題。我想我們需要更深入的檢視我們需要報導些什麼，又想要如何描繪這些內容，這些是非常重要的。另外，資金問題一直在那；這也仍舊是一大挑戰。關於這點我也不用說些甚麼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -5634,7 +5634,7 @@ Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂
 
 2、原文為 Amateur Models ，指被隔離在家的俄國民眾，由於他們出現於再創作的藝術作品中，因此以業餘模特兒比喻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -5750,7 +5750,7 @@ Con himno y tutti #SuenaUru guay #uruguay #montevideo #cacerolazo pic.twitter.co
 
 正當全球民眾為了對抗新冠肺炎的這場戰役而聯合，現在要發動街頭抗爭幾乎是不可能的事情，但透過敲擊鍋碗瓢盆的抗議手段，也讓他們得以團結在一起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -6030,7 +6030,7 @@ A post shared by Maca Torres – ilustración (@macattorres)
 
 我們雖在隔離，但我們並不非孤單無助。我們以加入 #RUIDAZO 的行動，訴求 #一個都不能少(#NiUnaMenos)、 #建立居家隔離的安全聯絡網路( #AislamientoEnRed ) 、 #緊密的團結在一起( #EstamosCerca )。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -6188,7 +6188,7 @@ Repeal/amend laws that arbitrarily stifle speech!
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 

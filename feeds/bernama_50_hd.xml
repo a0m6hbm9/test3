@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2026-12-20T09:57:00+00:00</updated>
+  <updated>2026-12-19T18:30:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
   <link href="https://bernama.com/man/"/>
   <generator>rss_sources pipeline</generator>
-  <icon>https://external-content.duckduckgo.com/ip3/bernama.com.ico</icon>
+  <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fbernama.com.ico</icon>
   <subtitle>馬新社中文網 BERNAMA（馬來西亞國家新聞社） 自動轉載 ─ 授權：版權屬馬來西亞國家新聞社（BERNAMA）所有</subtitle>
   <entry>
     <id>https://bernama.com/man/news.php?id=2649937</id>
@@ -40,6 +40,43 @@
     <category term="明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集"/>
     <category term="news malaysia"/>
     <published>2026-12-19T16:26:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2649927</id>
+    <title>安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心</title>
+    <updated>2026-12-19T15:48:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5159c0dcab80cc4c476520db5a47a3c36b2636afc9ffe&q=75"/>
+</p>
+<p>（浮罗交怡19日马新社讯）首相兼人民公正党主席拿督斯里安华感谢团结政府盟党，尤其是来自沙巴及砂拉越的伙伴，持续支持并捍卫他所领导的政府。
+</p>
+<p>他说，这份支持对于维护政府稳定至关重要，也让国家发展议程及人民福利工作得以落实。
+</p>
+<p>他坦言，确实有人试图推翻他领导的政府，但这未动摇他继续领导国家的决心。
+</p>
+<p>“确实有人尝试推翻政府。我知道推翻政府的企图确实存在，但最终失败了。这反而更加坚定我的决心。
+</p>
+<p>“我感谢各位同僚的支持，也感谢来自砂拉越及沙巴的同伴捍卫这个政府。”
+</p>
+<p>他今日在浮罗交怡出席公正党主席与吉打州公正党基层党员集会时，这么说。
+</p>
+<p>安华提到，各方必须继续加强合作与团结，以确保政府履行职责，满足人民的需求。
+</p>
+<p>此外，他说，浮罗交怡发展机构（LADA）经营的两艘全新、更先进的客运船，预计将在完成测试后，于明年2月或3月抵达。
+</p>
+<p>“这意味着有更先进的船只，船体会比较小，因为要驶入这个淤泥淤积的港口，船不能太大，因此政府必须承担部分费用，提供这项设施。
+</p>
+<p>“单靠商业船只并不足够，因此政府必须采取措施提供便利，让这两艘船在LADA监管下投入运作。”
+</p>
+<p>另外，安华指出，前第二财长拿督斯里阿米尔韩沙继续担任LADA联合主席，以打造浮罗交怡成为马来西亚乃至区域主要旅游胜地。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2649927"/>
+    <summary>安华感谢沙砂盟友力挺团结政府·推翻</summary>
+    <category term="安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心"/>
+    <category term="news malaysia"/>
+    <published>2026-12-19T15:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2649889</id>
@@ -81,7 +118,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649607</id>
     <title>乌克兰成网络攻击据点之一 · 安华：不排除政府资料外泄【视频】</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-19T09:08:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -116,42 +153,9 @@
     <published>2026-12-19T09:08:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2650098</id>
-    <title>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动</title>
-    <updated>2026-12-20T09:57:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042&q=75"/>
-</p>
-<p>（吉隆坡20日马新社讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括网络攻击、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
-</p>
-<p>他在文告中说，在日益复杂的世界中，威胁国家主权的因素已不再局限于陆地或海域边界的入侵。
-</p>
-<p>他说，最近7名外籍人士携带危险武器非法入侵沙巴海域是严重事件，不能因涉案者遭逮捕及监禁，就认为问题已解决，掉以轻心，反之此事提醒各方，国家主权与安全绝不容妥协。
-</p>
-<p>李霖泰赞扬执法当局所采取的行动，并认为，我国须加强与菲律宾、印尼及泰国的安全合作，通过情报共享、协调巡逻及持续监控，以遏制各类跨境活动。
-</p>
-<p>他说，居住在我国海域地区或在当地工作的大马人，也可以充当边境管控部队的耳目。
-</p>
-<p>“国家边境不仅是地图上画出的线条，更是一个国家必须捍卫的尊严、主权与权利。
-</p>
-<p>“我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
-</p>
-<p>他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"/>
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2650098"/>
-    <summary>国家安全措施须能应对新威胁 李霖泰</summary>
-    <category term="国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动"/>
-    <category term="news malaysia"/>
-    <published>2026-12-20T09:57:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2649958</id>
     <title>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令</title>
-    <updated>2026-12-20T01:57:45.256664+00:00</updated>
+    <updated>2026-12-19T17:09:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -183,7 +187,7 @@
 </p>
 <p>她也通过古来国会议员选区拨款，移交1万令吉捐款予斯里玛哈沙拉斯瓦蒂兴都庙。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649958"/>
     <summary>Ai制作极端冒犯色情内容·张念群：已</summary>
@@ -194,7 +198,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649938</id>
     <title>法米促韩沙撤回不尊重司法独立言论</title>
-    <updated>2026-12-20T01:57:45.256664+00:00</updated>
+    <updated>2026-12-19T16:33:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -225,6 +229,8 @@
 <p>谈及我国推行16岁以下用户的使用社交媒体年龄限制措施，包括现有未经验证的账户或虚假账户问题，法米说，通讯委会与平台供应商当务之急是年龄验证机制。
 </p>
 <p>“因此，这将是首要任务。各平台采用的机制会稍有不同，我会交由通讯委会展开讨论，并在适时发文告，相信会在明年1月1日之前，公布专门针对马来西亚用户所采取的措施。”
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649938"/>
     <summary>法米促韩沙撤回不尊重司法独立言论</summary>
@@ -286,7 +292,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649886</id>
     <title>工程部病态工程降至2.97%· 81%归咎承包商管理弱点</title>
-    <updated>2026-12-20T01:57:45.256664+00:00</updated>
+    <updated>2026-12-19T12:35:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -311,8 +317,6 @@
 <p>他补充，该部也鼓励工程提前竣工，以提高国家基础设施建设的效率。
 </p>
 <p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
 </p>
 <p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 </p>
@@ -362,44 +366,9 @@
     <published>2026-12-19T11:55:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2650000</id>
-    <title>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具</title>
-    <updated>2026-12-20T01:57:45.256664+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"/>
-</p>
-<p>（吉隆坡19日马新社讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
-</p>
-<p>金马警区主任阿末阿兹万助理总监说，警方是在检查身穿军事风格服装，以及携带仿真枪道具的访客后，充公有关物品。
-</p>
-<p>他今日发文告：“警方也劝告和提醒相关人士遵守保安指示，别携带任何类似枪械的道具。”
-</p>
-<p>阿末阿兹万指出，动漫展主办方此前已通过横幅和传单等线下宣传物料，提醒访客禁止携带任何形式的武器，包括仿真武器或危险器具。
-</p>
-<p>该动漫展吸引大量民众参与，尤其是动漫、漫画和角色扮演文化爱好者，他们身穿各式以动漫、电子游戏、电影和虚构角色为灵感的服装亮相。
-</p>
-<p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-</p>
-<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"/>
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2650000"/>
-    <summary>隆动漫展访客携违规品进场·警充公仿</summary>
-    <category term="隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具"/>
-    <category term="news malaysia"/>
-    <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2649867</id>
     <title>大马AI准备度排名跃升12位· 数码部：须发展本土AI能力</title>
-    <updated>2026-12-20T01:26:24.899848+00:00</updated>
+    <updated>2026-12-19T11:24:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -444,9 +413,44 @@
     <published>2026-12-19T11:24:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2650000</id>
+    <title>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具</title>
+    <updated>2026-12-19T18:30:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"/>
+</p>
+<p>（吉隆坡19日马新社讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
+</p>
+<p>金马警区主任阿末阿兹万助理总监说，警方是在检查身穿军事风格服装，以及携带仿真枪道具的访客后，充公有关物品。
+</p>
+<p>他今日发文告：“警方也劝告和提醒相关人士遵守保安指示，别携带任何类似枪械的道具。”
+</p>
+<p>阿末阿兹万指出，动漫展主办方此前已通过横幅和传单等线下宣传物料，提醒访客禁止携带任何形式的武器，包括仿真武器或危险器具。
+</p>
+<p>该动漫展吸引大量民众参与，尤其是动漫、漫画和角色扮演文化爱好者，他们身穿各式以动漫、电子游戏、电影和虚构角色为灵感的服装亮相。
+</p>
+<p>RelatedNews Recommended
+</p>
+<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"/>
+</p>
+<p>明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2650000"/>
+    <summary>隆动漫展访客携违规品进场·警充公仿</summary>
+    <category term="隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具"/>
+    <category term="news malaysia"/>
+    <published>2026-12-19T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2649717</id>
     <title>通讯部：MySiren料明年中全面接入地方政府</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-18T19:29:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -479,9 +483,87 @@
     <published>2026-12-18T19:29:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2649690</id>
+    <title>巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战</title>
+    <updated>2026-12-18T18:30:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"/>
+</p>
+<p>（吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
+</p>
+<p>巫统总秘书拿督阿斯拉夫指出，该党于本月15日召开的每月例常最高理事会议，唯一讨论的议题是为全国大选做准备。
+</p>
+<p>“巫统强调，最高理事会从未讨论任何策动‘掀屋顶’（组后门政府）的行动，或撤换国家最高领导层。”
+</p>
+<p>他说，任何政党在全国大选周期进入最后阶段，也就是第5年时，开始讨论和评估政治决策。
+</p>
+<p>他说，此举实属惯常的做法，因为选举随时可能举行。
+</p>
+<p>RelatedNews Recommended
+</p>
+<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+</p>
+<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2649690"/>
+    <summary>巫统否认策动“掀屋顶”行动 · 总秘</summary>
+    <category term="巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战"/>
+    <category term="news malaysia"/>
+    <published>2026-12-18T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2648887</id>
+    <title>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓</title>
+    <updated>2026-12-16T18:53:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"/>
+</p>
+<p>（拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
+</p>
+<p>7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
+</p>
+<p>他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
+</p>
+<p>控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
+</p>
+<p>所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
+</p>
+<p>他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
+</p>
+<p>阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
+</p>
+<p>所有被告也在武器法令第8（a）条文下，面对5项拥有枪械的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
+</p>
+<p>他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
+</p>
+<p>所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
+</p>
+<p>移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
+</p>
+<p>所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
+</p>
+<p>有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
+</p>
+<p>本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
+</p>
+<p>较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648887"/>
+    <summary>7菲籍男子被控持械非法入境·待传通</summary>
+    <category term="7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T18:53:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2648068</id>
     <title>印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -534,7 +616,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2647927</id>
     <title>加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献</title>
-    <updated>2026-12-20T01:57:45.256664+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -553,8 +635,6 @@
 <p>安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 </p>
 <p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
 </p>
 <p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 </p>
@@ -608,7 +688,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649178</id>
     <title>安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁</title>
-    <updated>2026-12-19T10:06:36.641531+00:00</updated>
+    <updated>2026-12-17T14:44:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -641,342 +721,9 @@
     <published>2026-12-17T14:44:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2606753</id>
-    <title>反贪会延扣董事经理·助查肥料供应延误案</title>
-    <updated>2026-12-20T02:32:38.088403+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"/>
-</p>
-<p>（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
-</p>
-<p>据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
-</p>
-<p>这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
-</p>
-<p>本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
-</p>
-<p>随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
-</p>
-<p>肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
-</p>
-<p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-</p>
-<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-</p>
-<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606753"/>
-    <summary>反贪会延扣董事经理·助查肥料供应延</summary>
-    <category term="反贪会延扣董事经理·助查肥料供应延误案"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T16:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606727</id>
-    <title>胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】</title>
-    <updated>2026-12-20T02:32:38.088403+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"/>
-</p>
-<p>（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
-</p>
-<p>他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
-</p>
-<p>他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
-</p>
-<p>“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
-</p>
-<p>南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
-</p>
-<p>安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
-</p>
-<p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-</p>
-<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-</p>
-<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606727"/>
-    <summary>胥视修宪情况研究选区重划 · 南兰：</summary>
-    <category term="胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】"/>
-    <category term="news malaysia"/>
-    <published>2026-09-14T09:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606723</id>
-    <title>飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"/>
-</p>
-<p>（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
-</p>
-<p>这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
-</p>
-<p>卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
-</p>
-<p>“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
-</p>
-<p>“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
-</p>
-<p>他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
-</p>
-<p>他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
-</p>
-<p>“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
-</p>
-<p>“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
-</p>
-<p>另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
-</p>
-<p>不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
-</p>
-<p>他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
-</p>
-<p>卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
-</p>
-<p>有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606723"/>
-    <summary>飞行医生服务暂停启动替代方案·4机</summary>
-    <category term="飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T15:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606651</id>
-    <title>医保涨或致政府医院病患增·卫生部持续规划和预测应对</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"/>
-</p>
-<p>（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
-</p>
-<p>卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
-</p>
-<p>他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
-</p>
-<p>“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
-</p>
-<p>他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
-</p>
-<p>杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
-</p>
-<p>马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
-</p>
-<p>他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
-</p>
-<p>Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
-</p>
-<p>“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606651"/>
-    <summary>医保涨或致政府医院病患增·卫生部持</summary>
-    <category term="医保涨或致政府医院病患增·卫生部持续规划和预测应对"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T17:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606649</id>
-    <title>环境局名义信函文件·非官方渠道发出无效</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"/>
-</p>
-<p>（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
-</p>
-<p>环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
-</p>
-<p>“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
-</p>
-<p>环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
-</p>
-<p>文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
-</p>
-<p>“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
-</p>
-<p>环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606649"/>
-    <summary>环境局名义信函文件·非官方渠道发出</summary>
-    <category term="环境局名义信函文件·非官方渠道发出无效"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T18:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606620</id>
-    <title>飞医直升机事故：5罹难者遗体今早移交家属</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"/>
-</p>
-<p>（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
-</p>
-<p>他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
-</p>
-<p>他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
-</p>
-<p>他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
-</p>
-<p>他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
-</p>
-<p>“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
-</p>
-<p>祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
-</p>
-<p>他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
-</p>
-<p>他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
-</p>
-<p>他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606620"/>
-    <summary>飞医直升机事故：5罹难者遗体今早移</summary>
-    <category term="飞医直升机事故：5罹难者遗体今早移交家属"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T11:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606437</id>
-    <title>公开面试直接登门方式招募·公服委会填补逾千护士空缺</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"/>
-</p>
-<p>（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
-</p>
-<p>公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
-</p>
-<p>“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
-</p>
-<p>他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
-</p>
-<p>阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
-</p>
-<p>他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
-</p>
-<p>“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
-</p>
-<p>“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
-</p>
-<p>此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
-</p>
-<p>“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
-</p>
-<p>“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606437"/>
-    <summary>公开面试直接登门方式招募·公服委会</summary>
-    <category term="公开面试直接登门方式招募·公服委会填补逾千护士空缺"/>
-    <category term="news malaysia"/>
-    <published>2026-09-12T18:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606825</id>
-    <title>安华：国家不应为还债牺牲民祉</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"/>
-</p>
-<p>（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
-</p>
-<p>“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
-</p>
-<p>“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
-</p>
-<p>他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
-</p>
-<p>安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
-</p>
-<p>他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
-</p>
-<p>安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
-</p>
-<p>谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
-</p>
-<p>“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
-</p>
-<p>安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
-</p>
-<p>“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
-</p>
-<p>至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
-</p>
-<p>“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
-</p>
-<p>“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
-</p>
-<p>安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
-</p>
-<p>他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
-</p>
-<p>“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606825"/>
-    <summary>安华：国家不应为还债牺牲民祉</summary>
-    <category term="安华：国家不应为还债牺牲民祉"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T18:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2606774</id>
-    <title>安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖</title>
-    <updated>2026-12-20T02:32:38.088403+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"/>
-</p>
-<p>（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
-</p>
-<p>载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
-</p>
-<p>在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
-</p>
-<p>此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
-</p>
-<p>RelatedNews Recommended
-</p>
-<p>国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
-</p>
-<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-</p>
-<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2606774"/>
-    <summary>安华赴南印度喀拉拉邦访问·会晤大宗</summary>
-    <category term="安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖"/>
-    <category term="news malaysia"/>
-    <published>2026-09-13T17:06:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2649062</id>
     <title>MIMOS研发转为市场导向 · 科技创新须解决实际问题</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-17T10:40:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1025,7 +772,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2648417</id>
     <title>税收局：停用纸本CP55表格·明年7月起MyTax委税务代理</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1062,7 +809,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2648386</id>
     <title>KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1099,9 +846,52 @@
     <published>2026-12-15T17:29:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2647831</id>
+    <title>东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场</title>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"/>
+</p>
+<p>（哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
+</p>
+<p>他指出，通过东铁带来更好的交通网络，不仅方便乘客出行，同时能提高货运效率，并让商家拓展业务至更广阔的市场。
+</p>
+<p>他说，中小型工业可善用此设施扩充业务规模，以及扩大客户网络。
+</p>
+<p>他说：“东铁不仅为客运带来便利，也能提高货运效率及直达巴生港口。
+</p>
+<p>“小型业者将不再仅依赖当地市场，当有了更好的交通连接，他们便可利用东铁路线扩充业务。”
+</p>
+<p>他今天为吉兰丹经济发展机构（PKINK）13座中小型工业厂房主持开幕礼后，在记者会上这么说。
+</p>
+<p>阿克玛纳斯鲁拉说，基础设施及科技设备对于协助本地企业家提高生产力，以及满足更庞大的市场需求，也至关重要。
+</p>
+<p>他以成功把产品市场销售至全国的本地企业家凯鲁阿明（Khairul Aming）为例，证明来自丹州的企业也具备走出州内市场的潜力。
+</p>
+<p>他提到，中小型工业设施的发展须与交通网络的提升相辅相成，以便更多本地业者能善用现有的经济机会。
+</p>
+<p>首相拿督斯里安华于上周六在鹅唛综合交通终站，主持东铁商业运营启动仪式，中国全国人大常委会副委员长肖捷也出席该仪式。
+</p>
+<p>东铁是马来西亚与中国政府在“一带一路”倡议框架下合作落实的国家主要基建项目，首阶段运营路线为鹅唛往返哥打峇鲁。
+</p>
+<p>东铁列车时速可达160公里，服务涵盖全长523公里的路线，往返巴生谷与哥打巴鲁的行程缩短至约4小时，服务由ECRL运营有限公司负责。
+</p>
+<p>除了停靠鹅唛站、关丹苏丹阿末沙城（KotaSAS）站、瓜拉登嘉楼站及哥打峇鲁站4个主要车站，东铁沿线16个车站也提供中途服务。
+</p>
+<p>东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2647831"/>
+    <summary>东铁扩大丹州中小企业商机 · 阿克玛</summary>
+    <category term="东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场"/>
+    <category term="news malaysia"/>
+    <published>2026-12-14T17:38:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2647805</id>
     <title>政府推“由大马制造” 议程·冀本地企业拥自主IP品牌</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1146,7 +936,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2646733</id>
     <title>安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1181,7 +971,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2646669</id>
     <title>安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1214,9 +1004,38 @@
     <published>2026-12-11T10:28:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2647857</id>
+    <title>用户反映Meta旗下平台故障·Whatsapp面子书IG受影响</title>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"/>
+</p>
+<p>（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
+</p>
+<p>据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
+</p>
+<p>尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
+</p>
+<p>RelatedNews Recommended
+</p>
+<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+</p>
+<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2647857"/>
+    <summary>用户反映Meta旗下平台故障·Whatsapp面子</summary>
+    <category term="用户反映Meta旗下平台故障·Whatsapp面子书IG受影响"/>
+    <category term="news malaysia"/>
+    <published>2026-12-14T16:24:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2647118</id>
     <title>拉赫蒙结束访问离马</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1251,7 +1070,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2646783</id>
     <title>安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1296,7 +1115,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2646734</id>
     <title>马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1325,9 +1144,50 @@
     <published>2026-12-12T09:14:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2646732</id>
+    <title>安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克</title>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"/>
+</p>
+<p>（布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
+</p>
+<p>安华今日与拉赫蒙召开联合记者会时说，拉赫蒙提醒他，本身已三度访马，而大马至今尚未回访这个中亚国家。
+</p>
+<p>“所以，作为朋友、作为兄弟，我当然欣然接受邀请，也会尽量安排在明年初访问塔吉克这个伟大的国家。”
+</p>
+<p>安华指出，塔吉克在伊斯兰文明中占有独特地位，历史上对知识、文化及学术发展作出重大贡献，也曾涌现多名杰出的伊斯兰学者。
+</p>
+<p>“如今，我认为这对大马具有战略意义，也将惠及两国。”
+</p>
+<p>较早前，拉赫蒙在首相署出席官方欢迎仪式，为其为期3天的正式访马行程揭开序幕。
+</p>
+<p>这是拉赫蒙第3度访马，他于2003年来马展开工作访问，并于2014年对我国展开国事访问。
+</p>
+<p>2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
+</p>
+<p>大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
+</p>
+<p>主要出口项目包括棕油及棕油类农产品、可可制品、木制家具，以及法定纸币印制服务。
+</p>
+<p>塔吉克是大马在全球范围内的第151大贸易伙伴，同时也是大马在中亚地区的第5大贸易伙伴、出口目的地及进口来源地。
+</p>
+<p>另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
+</p>
+<p>出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2646732"/>
+    <summary>安华应拉赫蒙邀请明年出访 · 成大马</summary>
+    <category term="安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克"/>
+    <category term="news malaysia"/>
+    <published>2026-12-11T12:47:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2646317</id>
     <title>7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制</title>
-    <updated>2026-12-19T11:50:11.252545+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1360,7 +1220,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649688</id>
     <title>Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-18T18:24:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1420,7 +1280,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649675</id>
     <title>YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-18T17:53:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1444,9 +1304,39 @@
     <published>2026-12-18T17:53:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2649617</id>
+    <title>Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能</title>
+    <updated>2026-12-18T18:03:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
+</p>
+<p>致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+</p>
+<p>马德里, Dec 18 (Bernama) --
+</p>
+<p>Multiverse Computing
+</p>
+<p>此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
+</p>
+<p>RelatedNews Recommended
+</p>
+<p>隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+</p>
+<p>Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2649617"/>
+    <summary>Xoople 与 Multiverse Computing 宣布建立战略</summary>
+    <category term="Xoople 与 Multiverse Computing 宣布建立战略合作"/>
+    <category term="推进 AI 驱动的地球智能"/>
+    <category term="news malaysia"/>
+    <published>2026-12-18T18:03:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2649507</id>
     <title>​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-18T11:14:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1491,7 +1381,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649326</id>
     <title>AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-17T19:16:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1516,7 +1406,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649087</id>
     <title>国际关注度大幅攀升，昭示阿根廷新机遇</title>
-    <updated>2026-12-20T01:26:24.899848+00:00</updated>
+    <updated>2026-12-17T11:26:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1552,9 +1442,215 @@
     <published>2026-12-17T11:26:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2648773</id>
+    <title>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准</title>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>第 21 届 PropertyGuru 亚洲不动产奖总决
+</p>
+<p>2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
+</p>
+<p>曼谷, Dec 16 (Bernama) -- 第 21 届 PropertyGuru 亚洲不动产奖总决赛于曼谷 The Athenee Hotel, a Luxury Collection Hotel 举行，在 80 多个备受瞩目的奖项类别中树立了卓越标准。
+</p>
+<p>2026 年 PropertyGuru 亚洲不动产奖系列活动的压轴盛典，汇聚了来自亚太地区 13 个房地产市场的获奖者，表彰在不断变革的全球市场中树立卓越标准的开发商和设计师。
+</p>
+<p>新加坡 GuocoLand 摘得当晚最高荣誉——最佳开发商（亚洲）。GuocoLand 集团首席执行官 Cheng Hsing Yao 获颁 PropertyGuru 标志性人物奖，以表彰其对行业的杰出贡献。
+</p>
+<p>印度尼西亚企业以 14 项大奖领跑各市场，其中 Paramount Land 荣获最佳商业开发商（亚洲）。中国香港和澳门以 11 项大奖紧随其后，Henderson Land Development Company Limited 获颁最佳可持续发展开发商（亚洲），旗下 Central Yards 项目更是包揽多个类别奖项。
+</p>
+<p>泰国和新加坡各获 10 项大奖，泰国由 Proud Real Estate 领衔，荣获最佳豪宅开发商（亚洲）。新加坡的获奖成果包括 GuocoLand 所获奖项，以及 UOL Group Limited 荣获的最佳酒店开发商（亚洲）奖和 Jean Yip Developments 荣获的最佳精品住宅/有地住宅开发商（亚洲）奖。
+</p>
+<p>菲律宾和马来西亚各获 7 项，菲律宾由 Cebu Landmasters, Inc. 领衔，斩获最佳住宅/有地住宅开发商（亚洲）和最佳精品开发商（亚洲）；马来西亚由 JLand Group 领衔，获评最佳城镇开发商（亚洲）。
+</p>
+<p>中国大陆获 6 项，澳大利亚获 5 项，其中包括 OSK Property 获评最佳生活方式开发商（亚洲）。越南获 4 项，日本 2 项，斯里兰卡 2 项。
+</p>
+<p>评审团由 GroupGSA Vietnam 总经理 Thien Duong 领衔，成员包括：Ajai A Kapoor (印度 360 degrees - Real Estate Services 首席执行官)；Cyndy Tan Jarabata (菲律宾 TAJARA Leisure & Hospitality Group Inc. 总裁) ；Datuk Ar. Ezumi Harzani Ismail (马来西亚 Malaysian Institute of Architects 2020-2022 年主席)；Dr. Nirmal De Silva (斯里兰卡 Paramount Realty 董事/首席执行官)；Eddie Guillemette (日本 Midori no Ki (MnK) 首席执行官)；Hendra Hartono (印度尼西亚 PT. Leads Property Services Indonesia 首席执行官)；Ivan Lam (澳大利亚 Charter Keck Cramer 国际业务执行董事)；Ken Ip (中国大陆 Asia MarTech Society 主席)；Paul Tse (中国香港和澳门 Macao Association of Building Contractors and Developers 会长)；Roy Ling (新加坡 FollowTrade 首席执行官、董事会董事兼兼职教授)；以及 Suphin Mechuchep (泰国 Primo Service Solution 首席执行官)。
+</p>
+<p>总决赛评审团主席 Thien Duong 表示：“今年的总决赛旨在庆祝设计从最初的草图到最终细节的完整实现。亚洲最优秀的开发商共享一个信念：一个地产项目源自一个完整构想，而非零散决策的堆砌。在这些类别中屡次获奖的开发商之所以实至名归，是因为他们从土地开发和总体规划，到建筑、室内及景观设计，始终贯彻同一理念。这些获奖成果涵盖从超豪华住宅到首次置业者的首套住房，涉及从科伦坡到宿务、从曼谷到布里斯班的广阔区域，展现了市场的完整面貌。让获奖者脱颖而出的是，他们将可持续性、健康福祉和社区融入产品本身，并以数十年为尺度评判成功。”
+</p>
+<p>PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“祝贺所有 Best in Asia 的获奖者，他们在不断变化的全球市场中树立了卓越标杆。在整个区域，市场需求正青睐具有弹性的项目，而这一趋势也体现在本届总决赛所表彰的开发商和设计实践中。随着亚洲各地房地产市场再平衡或经历自身转型，清晰的标杆正在显现：品质、战略定位和持久价值。在资本成本上升、市场需求日益审慎的背景下，亚洲最优秀的住宅、商业、综合用途及社区类地产项目正在为行业指明发展方向。致每一位获奖者：你们为未来一年树立了标准，这片区域的城市建设未来可期。”
+</p>
+<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛由 PropertyGuru Group 主办，获得金牌赞助商 LeadingRE、银牌赞助商 MytePro、铜牌赞助商 Sub-Zero & Wolf 支持；官方杂志为 Property Report by PropertyGuru；媒体合作伙伴包括 Apartments.com.au、Bridges、BusinessWorld、d+a Magazine、Detik.com、Gazet International、Hot Magazine、Inquirer Property、Inquirer.net、Kompas.com、Luxury Society Asia、Manila Bulletin、Niaga Times、Penang Property Talk、Philippine Daily Inquirer、PhilStar Property、Philtimes.com.au、Prop2morrow、RealEstateNews.ph、REm Thailand、SquareRooms Magazine、Tatler Homes、TerraBKK、The Grid Asia、The Malaysia Voice、The Philippine Star 和 Top 10 of Asia；支持合作伙伴为 ULI Asia Pacific；支持协会为 AIA Southeast Asia、Australia Malaysia Business Council – Victoria (AMBC-Vic) 和 Australasia Property Advisory Association (APAA)；官方交通合作伙伴为 Bolt for Business；官方快递为 EZY Express；官方 AI 照片体验合作伙伴为 Gump；官方服装合作伙伴为 President Tailors；官方监督机构为 HLB。
+</p>
+<p>如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
+</p>
+<p>最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
+</p>
+<p>最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
+</p>
+<p>最佳住宅/有地住宅开发商（亚洲） Cebu Landmasters, Inc. — 菲律宾（获奖）
+</p>
+<p>最佳城镇开发商（亚洲） JLand Group — 马来西亚（获奖）
+</p>
+<p>最佳工业开发商（亚洲） Aboitiz Economic Estates — 菲律宾（获奖）
+</p>
+<p>最佳可持续发展开发商（亚洲） Henderson Land Development Company Limited — 中国香港和澳门（获奖） Aboitiz Economic Estates — 菲律宾 Landco Pacific Corporation — 菲律宾 UOL Group Limited — 新加坡
+</p>
+<p>最佳商业开发商（亚洲） Paramount Land — 印度尼西亚（获奖）
+</p>
+<p>最佳酒店开发商（亚洲） UOL Group Limited — 新加坡（获奖）
+</p>
+<p>最佳生活方式开发商（亚洲） OSK Property — 澳大利亚（获奖） Palm Lake Resort — 澳大利亚
+</p>
+<p>最佳社区开发商（亚洲） PHirst Park Homes Inc. — 菲律宾（获奖）
+</p>
+<p>最佳国际合作伙伴开发商（亚洲） Nomura Real Estate Vietnam (NREV) — 越南（获奖）
+</p>
+<p>最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
+</p>
+<p>最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
+</p>
+<p>最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
+</p>
+<p>最佳地标酒店开发项目（亚洲） The 13 Palace — 中国香港和澳门（获奖）
+</p>
+<p>最佳大型城镇开发项目（亚洲） PIK2 Sedayu Indo City（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖） EcoLakes My Phuoc（开发商：SetiaBecamex）— 越南
+</p>
+<p>最佳城镇开发项目（亚洲） Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚（获奖） Taman Impian Emas（开发商：Gunung Impian Development Sdn Bhd）— 马来西亚
+</p>
+<p>最佳绿色城镇开发项目（亚洲） Kota Baru Parahyangan（开发商：PT Belaputera Intiland）— 印度尼西亚（获奖）
+</p>
+<p>最佳绿色商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） MFG 深圳 SIC 深湾睿云中心 / MFG Shenzhen SIC Super Headquarters Center（开发商：MFG）— 中国大陆
+</p>
+<p>最佳智能商业开发项目（亚洲） Ibrahim Technopolis (IBTEC) - Aspiration Park（开发商：JLand Group）— 马来西亚（获奖）
+</p>
+<p>最佳改造商业开发项目（亚洲） Suzhou MixC World / 苏州万象天地（开发商：Lead8）— 中国大陆（获奖）
+</p>
+<p>最佳生活方式商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+</p>
+<p>最佳工业开发项目（亚洲） Subang Smartpolitan（开发商：Suryacipta）— 印度尼西亚（获奖） TARI Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+</p>
+<p>最佳豪华混合用途开发项目（亚洲） Layan Verde（开发商：Villa Carte Group）— 泰国（获奖）
+</p>
+<p>最佳混合用途开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） R&F Princess Cove（开发商：R&F Development Sdn Bhd）— 马来西亚
+</p>
+<p>最佳已竣工混合用途开发项目（亚洲） {Wuhan Alibaba Center / 武汉阿里中心（开发商：Benoy / Benoy贝诺）— 中国大陆（获奖） Biz Hub at LIMA Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+</p>
+<p>最佳豪华酒店开发项目（亚洲） Paradisus by Meliá Bali — 印度尼西亚（获奖） HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+</p>
+<p>最佳豪华别墅开发项目（亚洲） %Villa Rusutsu（开发商：GA Partners Co., Ltd.） — 日本（获奖）
+</p>
+<p>最佳酒店开发项目（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国（获奖） NoMad Hilton Singapore（开发商：UOL Group Limited — 新加坡 Radisson RED Cebu Mandaue（开发商：Cebu Landmasters, Inc.）— 菲律宾
+</p>
+<p>最佳度假村开发项目（亚洲） Samara Lombok - A Destination by Hyatt（开发商：PT Lombok Torok Developments）— 印度尼西亚（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚
+</p>
+<p>最佳零售开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+</p>
+<p>最佳文化零售开发项目（亚洲） Zhongguancun ART Park / 中关村 Art Park 大融城（开发商：CAN Design）— 中国大陆（获奖）
+</p>
+<p>最佳办公开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） UOA Parc Tower（开发商：UOA Group）— 越南
+</p>
+<p>最佳超豪华高层公寓开发项目（亚洲） Armani Hallson Bukit Bintang（开发商：Armani Group）— 马来西亚（获奖）
+</p>
+<p>最佳豪华公寓开发项目（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖） Aura（开发商：OSK Property）— 澳大利亚 SURO Collection Saigon（开发商：Vietnam GS Enterprise (VGSE)）— 越南 The Riviera Malibu Residences（开发商：The Riviera Group Thailand）— 泰国
+</p>
+<p>最佳高端公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡 The Wave Towers（开发商：Cebu Landmasters, Inc.）— 菲律宾
+</p>
+<p>最佳中端公寓开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） North Grove at Pristina Town（开发商：Cebu Landmasters, Inc.）— 菲律宾 SkySOLIS（开发商：SkyWorld Vietnam）— 越南 The Peak Shinsaibashi Tsuki（开发商：FMI Japan）— 日本
+</p>
+<p>最佳经济型公寓开发项目（亚洲） MLIMA Kiara（开发商：Infra Park Sdn Bhd）— 马来西亚（获奖）
+</p>
+<p>最佳公寓开发项目（亚洲） The Spinnaker（开发商：Landco Pacific Corporation）— 菲律宾（获奖） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡 The Palace（开发商：TPP）— 中东
+</p>
+<p>最佳超豪华住宅/有地住宅开发项目（亚洲） Island Villa at NavaPark（开发商：PT. Bumi Parama Wisesa (Hongkong Land & Sinar Mas Land)）— 印度尼西亚（获奖）
+</p>
+<p>最佳豪华住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） Richmond at Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚
+</p>
+<p>最佳高端住宅/有地住宅开发项目（亚洲） Leyora at Kota Wisata Ecovia（开发商：PT Kurnia Sinergi Mas (JV Sinar Mas Land & Sumitomo Forestry)）— 印度尼西亚（获奖）
+</p>
+<p>最佳中端住宅/有地住宅开发项目（亚洲） bée（开发商：Faire Development）— 马来西亚（获奖）
+</p>
+<p>最佳经济型住宅/有地住宅开发项目（亚洲） Ixora Garden - Sari Alamanda 4 Phase 2（开发商：Amalan Setar (M) Sdn Bhd）— 马来西亚（获奖）
+</p>
+<p>最佳住宅/有地住宅开发项目（亚洲） SunCasa Villa（开发商：VSIP JV）— 越南（获奖） 35 Chancery Lane Developments（开发商：Jean Yip Developments）— 新加坡 Casa Mira Homes GenSan（开发商：Cebu Landmasters, Inc.）— 菲律宾 丽华雅苑 / Leewah Villas（开发商：Shanghai XIYI Investment Management Co., Ltd. / 上海锡毅投资管理有限公司） — 中国大陆
+</p>
+<p>最佳豪华康养公寓开发项目（亚洲） The Residences at InterContinental Phuket Resort（开发商：Proud Real Estate）— 泰国（获奖）
+</p>
+<p>最佳康养公寓开发项目（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+</p>
+<p>最佳绿色豪华住宅开发项目（亚洲） Grand Bangkok Boulevard Ratchaphruek-Phrannok（开发商：SC）— 泰国（获奖）
+</p>
+<p>最佳生活方式公寓开发项目（亚洲） Garden Towers（开发商：Finbar）— 澳大利亚（获奖） Oazi（开发商：Bhoomi Realty Holdings (Pvt) Ltd）— 斯里兰卡
+</p>
+<p>最佳生活方式住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） District East（开发商：PT Triniti Dinamik Tbk / True Land）— 印度尼西亚 The Villages at LIMA Estate（开发商：Aboitiz Land, Inc.）— 菲律宾
+</p>
+<p>最佳多代同堂公寓开发项目（亚洲） The Upper East Saigon（开发商：BACH LOC Member of Hasco Holdings）— 越南（获奖）
+</p>
+<p>最佳海景公寓开发项目（亚洲） The Palm Beach Residences at Riverwalk Island（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖）
+</p>
+<p>最佳河景公寓开发项目（亚洲） Rhythm Charoennakhon Iconic（开发商：AP (Thailand) Public Company Limited）— 泰国（获奖）
+</p>
+<p>最佳高尔夫球场景观住宅/有地住宅开发项目（亚洲） The Links Golf Villa（开发商：PT New Kuta Golf and Ocean View）— 印度尼西亚（获奖）
+</p>
+<p>最佳交通配套公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Khải Hoàn Imperial（开发商：Khai Hoan Land）— 越南
+</p>
+<p>最佳投资型住宅/有地住宅开发项目（亚洲） Hideaway Pandawa（开发商：Kane Capital Partners）— 印度尼西亚（获奖）
+</p>
+<p>最佳自然融合开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） The Palace（开发商：TPP）— 中东
+</p>
+<p>最佳长者居住开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖）
+</p>
+<p>最佳改造住宅开发项目（亚洲） Hiroo Residence by R100 tokyo（开发商：ReBITA inc.）— 日本（获奖）
+</p>
+<p>最佳首次置业开发项目（亚洲） Vireya（开发商：PT Sinar Hankyu Hanshin Mas (JV Sinar Mas Land & Hankyu Hanshin Properties)）— 印度尼西亚（获奖）
+</p>
+<p>最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
+</p>
+<p>最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
+</p>
+<p>最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
+</p>
+<p>最佳酒店建筑设计（亚洲） NoMad Hilton Singapore（开发商：UOL Group Limited）— 新加坡（获奖） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+</p>
+<p>最佳零售建筑设计（亚洲） Astra Lifestyle Centre（开发商：Cebu Landmasters, Inc.）— 菲律宾（获奖）
+</p>
+<p>最佳超豪华公寓建筑设计（亚洲） SKV-51（开发商：Sansiri Public Company Limited）— 泰国（获奖）
+</p>
+<p>最佳高端公寓建筑设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+</p>
+<p>最佳中端公寓建筑设计（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖）
+</p>
+<p>最佳公寓建筑设计（亚洲） 623 Collins State Bank House （开发商：Sterling Global）— 澳大利亚（获奖） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡 The Peak Shinsaibashi Jewel JY（开发商：FMI Japan）— 日本 Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡
+</p>
+<p>最佳超豪华住宅/有地住宅建筑设计（亚洲） Sea Theatre Rawai（开发商：Boat Pattana）— 泰国（获奖）
+</p>
+<p>最佳住宅/有地住宅建筑设计（亚洲） Burasiri Well Krungthep Kreetha（开发商：Sansiri Public Company Limited）— 泰国（获奖） 30 Abernethy St, Seaforth（开发商：Aform Architecture）— 澳大利亚
+</p>
+<p>最佳酒店室内设计（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset — 泰国（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+</p>
+<p>最佳零售室内设计（亚洲） Gate M Huazhimen / Gate M 华之门广场（开发商：Sybarite / Sybarite 诗博睿）— 中国大陆（获奖）
+</p>
+<p>最佳办公室内设计（亚洲） UOA Parc Tower（开发商：UOA Group）— 越南（获奖）
+</p>
+<p>最佳公寓室内设计（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+</p>
+<p>最佳商业景观设计（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） Aurum Batam（开发商：Tana Group）— 印度尼西亚
+</p>
+<p>最佳高端公寓景观设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+</p>
+<p>最佳公寓景观设计（亚洲） Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡（获奖）
+</p>
+<p>最佳住宅/有地住宅景观设计（亚洲） Greenwoods Country Tembalang Mas（开发商：Greenwoods Group）— 印度尼西亚（获奖） bée（开发商：Faire Development）— 马来西亚
+</p>
+<p>最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
+</p>
+<p>PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
+</p>
+<p>注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648773"/>
+    <summary>第 21 届 PropertyGuru 亚洲不动产奖总决</summary>
+    <category term="第 21 届 PropertyGuru 亚洲不动产奖总决赛"/>
+    <category term="树立了横跨 13 个多元且富有弹性的市场的卓越地产标准"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T15:54:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2648772</id>
     <title>YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1592,7 +1688,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2648341</id>
     <title>NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资</title>
-    <updated>2026-12-19T03:54:40.776085+00:00</updated>
+    <updated>2026-12-20T00:50:03.673219+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>

@@ -4,7 +4,7 @@
 
 伊朗霍尔木兹甘省危机管理总经理哈桑·扎德（Mehrdad Hasan Zade）宣布，由于预计将有强烈风暴和巨浪，霍尔木兹海峡自12月19日傍晚至12月20日星期日早晨禁止船舶通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b168a16c50a863289a5aa40%2Foriginal%2F501d56eb-e623-44c4-9c1f-6dbabb1567c2-1796639254035.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b168a16c50a863289a5aa40/original/501d56eb-e623-44c4-9c1f-6dbabb1567c2-1796639254035.jpg?w=1200&ssl=1&quality=75"></div>
 
 据伊朗半官方的迈赫尔通讯社报道，伊朗霍尔木兹甘省危机管理总局局长哈桑·扎德表示，由于气象部门针对霍尔木兹海峡周边海域发布了红色和橙色预警，海峡将于12月19日至20日关闭船舶通行。
 
@@ -24,7 +24,7 @@
 
 安卡拉方面表示，将土耳其制造的车辆和零部件排除在外，将损害数十年来在关税同盟框架下形成的产业一体化成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F22%2F69e8a3ccde488d07035297f5%2Foriginal%2F5d270f0a-3c9d-4d8c-a67f-92d89f5f8c45-1776853964292.png%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
+<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/04/22/69e8a3ccde488d07035297f5/original/5d270f0a-3c9d-4d8c-a67f-92d89f5f8c45-1776853964292.png?width=1080&format=jpg&quality=80"></div>
 
 土耳其贸易部表示，随着欧盟推进新的“欧洲制造”规则计划，土耳其将采取一切必要措施，维护本国产业利益以及其在与欧盟关税同盟框架下享有的权利。
 
@@ -50,7 +50,7 @@
 
 土耳其自主研发的语言模型旨在减少对外国技术的依赖，同时为整个突厥语世界共建人工智能生态系统奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d13ad88e3b4b95d467927%2Foriginal%2Ffa2555c2-0bf6-4056-b47c-a63baa6c534a-1797067693175.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d13ad88e3b4b95d467927/original/fa2555c2-0bf6-4056-b47c-a63baa6c534a-1797067693175.jpg?w=1200&ssl=1&quality=75"></div>
 
 当土耳其世界于12月15日庆祝“世界突厥语族日”之际，保护共同语言遗产的努力在技术层面迈入了新阶段。
 
@@ -138,7 +138,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 *2026-12-17 06:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b1ff872a24536f02a707c6f%2Foriginal%2F39389cae-e98f-4159-9bf4-227f4813bd81-1797257330210.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b1ff872a24536f02a707c6f/original/39389cae-e98f-4159-9bf4-227f4813bd81-1797257330210.jpg?w=1200&ssl=1&quality=75"></div>
 
 国家情报学院在“科技政治研究系列”框架下发布了题为《人工智能时代下的密码主权与土耳其》的分析报告。该分析探讨了密码学领域的发展对国家安全、全球力量及依赖关系的影响，并为土耳其向抗量子信息安全系统过渡提出了涵盖2027-2035年时期的战略路线图。
 
@@ -170,7 +170,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 该协议绕过了国会批准，并遭到一位民主党参议员的批评。该参议员警告称，提供进攻性武器可能会破坏维护加沙停火协议的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F19%2F6b2634715fb7c92fdd7ea0ab%2Foriginal%2F3f0a12ed-17df-4353-a306-0b140fcb1347-1797665905700.JPG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/19/6b2634715fb7c92fdd7ea0ab/original/3f0a12ed-17df-4353-a306-0b140fcb1347-1797665905700.JPG?w=1200&ssl=1&quality=75"></div>
 
 据一名反对这项交易的民主党参议员透露，白宫周五绕过国会批准，批准向以色列出售价值60亿美元的武器。
 
@@ -200,7 +200,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=1200&ssl=1&quality=75"></div>
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -288,7 +288,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=1200&ssl=1&quality=75"></div>
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -390,7 +390,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=1200&ssl=1&quality=75"></div>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -474,7 +474,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30 07:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=1200&ssl=1&quality=75"></div>
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -544,7 +544,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=1200&ssl=1&quality=75"></div>
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -620,7 +620,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 交通运输与基础设施部长阿卜杜勒卡迪尔·乌拉尔欧卢表示，将于12月21日启动的“东方观光快车”在2026-2027运营季将在安卡拉至卡尔斯线路上双向共开行70班次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F19%2F6b2635685fb7c92fdd7ea0ae%2Foriginal%2F4af6037c-246f-4a3b-9e54-fb6897f54bd6-1797666152076.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/19/6b2635685fb7c92fdd7ea0ae/original/4af6037c-246f-4a3b-9e54-fb6897f54bd6-1797666152076.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其共和国交通和基础设施部长阿卜杜勒卡迪尔·乌拉尔欧卢在书面声明中介绍了旅游东方快车2026—2027年冬季的运行安排。
 
@@ -640,7 +640,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 在与韩国总统李在明会晤期间，美国总统特朗普表示，他与朝鲜领导人金正恩之间有着“非常好的关系”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F18%2F6b25aea51be4763db0e35c5c%2Foriginal%2F029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/18/6b25aea51be4763db0e35c5c/original/029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普表示，他很可能于明年某个时候与朝鲜领导人金正恩会面。
 
@@ -674,7 +674,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-12-19 07:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabdffcbf956558db1c2f24%2Foriginal%2F91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabdffcbf956558db1c2f24/original/91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg?w=1200&ssl=1&quality=75"></div>
 
 联合国安理会尚未就2026年底前接替安东尼奥·古特雷斯的继任人选达成一致。周一可能会任命一名临时联合国秘书长。
 
@@ -708,7 +708,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F18%2F6b25224eceee856c26968fdc%2Foriginal%2F080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/18/6b25224eceee856c26968fdc/original/080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其外交部长哈坎·菲丹主持了R4外长会议。
 
@@ -726,7 +726,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 救援人员正冒着极端高温和有毒气体艰难前行，试图抵达仍被困在地下的矿工身边，与此同时，外界担忧更多矿工可能失踪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20ec33e59bf2a18a1472f2%2Foriginal%2F5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20ec33e59bf2a18a1472f2/original/5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg?w=1200&ssl=1&quality=75"></div>
 
 印度西孟加拉邦一座煤矿发生爆炸，死亡人数升至42人。救援人员仍在搜寻被困井下的矿工。
 
@@ -760,7 +760,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 为实现使旅游业覆盖全部81个省并延伸至全年12个月的目标，目前正在文化、美食、信仰、自然、健康、体育、冬季和邮轮旅游等领域开展相关工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1f0a46239026b2242507a%2Foriginal%2F2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1f0a46239026b2242507a/original/2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年，土耳其接待了6200万人次国际游客，成为全球接待游客数量第四多的国家。
 
@@ -788,7 +788,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 韩国总统李在明表示，支持在秘鲁建造两艘潜艇的计划，相关工作预计将于明年启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F17%2F6b24644ba96fa814d8416822%2Foriginal%2F2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/17/6b24644ba96fa814d8416822/original/2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg?w=1200&ssl=1&quality=75"></div>
 
 据韩联社报道，韩国总统李在明周四表示，将支持与秘鲁联合建造潜艇。两国正寻求扩大在国防和造船领域的合作。
 
@@ -818,7 +818,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 美国众议院周四以压倒性多数通过一项法案，以国家安全和就业为由，禁止中国汽车在美国销售至少至2042年。该法案被视为数十年来美国汽车行业最重要的监管举措之一，目前已提交总统唐纳德·特朗普签署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F25%2F69ec99e674f201f2a3201aea%2Foriginal%2Fcd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/25/69ec99e674f201f2a3201aea/original/cd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg?w=1200&ssl=1&quality=75"></div>
 
 这项获得国会最终通过的法案拟禁止与中国、俄罗斯、伊朗或朝鲜有关联的车辆进入美国市场，禁令期限至少为15年。根据该法案，除与上述国家有关联的车辆外，特定汽车软件和硬件的进口、生产及销售也将被禁止。
 
@@ -846,7 +846,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 伊朗伊斯兰革命卫队警告称，从事"未经授权"的船对船原油转运的船只将面临更严密的监视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F14%2F6a55fdad538f29a7c4936a29%2Foriginal%2F60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/14/6a55fdad538f29a7c4936a29/original/60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG?w=1200&ssl=1&quality=75"></div>
 
 伊朗伊斯兰革命卫队表示，又有两艘油轮在霍尔木兹海峡附近触雷，使当天该地区据报遭遇爆炸的油轮增至四艘。
 
@@ -876,7 +876,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 国会议员分别批准为期六个月的《外国情报监视法》（FISA）监控延期，将该法案送交参议院
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F22%2F6a61028ef690893d17434f11%2Foriginal%2Ffa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/22/6a61028ef690893d17434f11/original/fa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国众议院周三晚间否决了年度国防政策法案，使共和党领导层在计划于年底休会前遭遇挫折。
 
@@ -912,7 +912,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 俄罗斯总统弗拉基米尔·普京警告称，他将继续扩充国家陆军和海军，并加强核力量，同时不断加大对北约的威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F17%2F6b24424ee59bf2a18a14860f%2Foriginal%2F3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/17/6b24424ee59bf2a18a14860f/original/3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg?w=1200&ssl=1&quality=75"></div>
 
 弗拉基米尔·普京指责北约对俄罗斯采取“侵略性行为”，再次发表了近年来克里姆林宫常见的威吓性言论。
 
@@ -934,7 +934,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 救援人员在搜寻西孟加拉邦一座矿井地下仍被困的矿工时面临高温和有毒气体的威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b22b483e59bf2a18a147c88%2Foriginal%2Fbae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b22b483e59bf2a18a147c88/original/bae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg?w=1200&ssl=1&quality=75"></div>
 
 印度东部一座煤矿发生爆炸，死亡人数升至33人，至今已进入第五天的救援工作仍在继续。
 
@@ -960,7 +960,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 乌克兰总统称：“可以是瑞士、任何一个中立国家、沙特阿拉伯、阿拉伯联合酋长国（阿联酋）、卡塔尔等此前曾提出过提议的近东国家，又或者是一直表示希望担任调停者的土耳其，甚至可以是某个亚洲国家。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b227bccfc627b401b30f4f9%2Foriginal%2F6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b227bccfc627b401b30f4f9/original/6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg?w=1200&ssl=1&quality=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基没有接受俄罗斯总统弗拉基米尔·普京提出的在俄罗斯首都莫斯科举行和平谈判的邀请。
 
@@ -984,7 +984,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -1010,7 +1010,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=1200&ssl=1&quality=75"></div>
 
 西班牙实行议会君主制。该国17个自治区之一的马德里，教师罢工已持续至第二个月。
 
@@ -1038,7 +1038,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1066,7 +1066,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 “我们将不惜一切代价捍卫祖国，立场坚定明确。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e5dd4a24536f02a707350%2Foriginal%2Fc8484605-18bd-4e5c-8caa-f1e445daf084-1797152212268.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e5dd4a24536f02a707350/original/c8484605-18bd-4e5c-8caa-f1e445daf084-1797152212268.webp?w=1200&ssl=1&quality=75"></div>
 
 古巴拒绝接受美国针对该岛的攻击威胁，并重申将对任何可能的军事行动“全力反击”。
 
@@ -1086,7 +1086,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 土耳其国防部：“本部正密切关注近期取得的积极进展。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F17%2F6b23a50afc627e56ab5af9c1%2Foriginal%2Fca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/17/6b23a50afc627e56ab5af9c1/original/ca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其国防部表示，在S-400防空系统移交手续完成后，解除《以制裁反击美国敌人法案》（CAATSA）制裁与消除采购F-35战斗机的法律障碍，相关进程可以同步推进。
 
@@ -1106,7 +1106,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 土耳其通讯署署长杜兰表示："以色列袭击叙利亚南部联合国脱离接触观察员部队（UNDOF）的驻地，是对国际法和联合国所代表价值的公然攻击。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F26%2F69ee8291a86652345213004c%2Foriginal%2F5ac49541-fe37-4418-bb94-678e4316a0dc-1777238673017.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/26/69ee8291a86652345213004c/original/5ac49541-fe37-4418-bb94-678e4316a0dc-1777238673017.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其共和国总统府通讯署署长布尔汉埃丁·杜兰在社交媒体上，对占领者以色列袭击联合国脱离接触观察员部队（UNDOF）位于叙利亚南部的营地表示谴责。
 
@@ -1130,7 +1130,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 美国参议院通过了一项法案，拟禁止从中国或其他被列为相关国家的国家进口联网汽车及其软件和硬件，并禁止在美国生产和销售此类产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F22%2F69e92d77e2fcd21a694abba8%2Foriginal%2F4013465c-9a94-47ac-8cf9-c1ef8defbf01-1776889207713.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/22/69e92d77e2fcd21a694abba8/original/4013465c-9a94-47ac-8cf9-c1ef8defbf01-1776889207713.jpg?w=1200&ssl=1&quality=75"></div>
 
 由民主党众议员黛比·丁格尔起草的《2026年联网车辆安全法案》在美国参议院全体会议表决中获得一致通过。
 
@@ -1152,7 +1152,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 巴基斯坦军方称，恐怖分子袭击了沿海公路上的当地居民和过往车辆，安全部队击退了此次袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F10%2F69d8d732ad75c3133967bd94%2Foriginal%2Fb2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/10/69d8d732ad75c3133967bd94/original/b2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦军方发表声明称，恐怖分子在该国西南部俾路支省一座沿海城市杀害了至少10名平民和一名士兵。几天前恐怖分子袭击了巴里克矿业公司的雷科迪克铜金矿项目。
 
@@ -1180,7 +1180,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 美国总统认为该立法违宪，与此同时，国会议员正准备在国会中对其决定提出挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F17%2F6afc094d69b19f8dd5341a2a%2Foriginal%2F19c758e8-ae66-4afd-b2b8-2bf0f7bb0d6d-1794902349643.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/17/6afc094d69b19f8dd5341a2a/original/19c758e8-ae66-4afd-b2b8-2bf0f7bb0d6d-1794902349643.webp?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普否决了一项由两党支持的法案。该法案要求司法部公布更多与已被定罪的性犯罪者杰弗里·爱泼斯坦有关的记录，此举可能引发与国会之间围绕信息披露的冲突。
 
@@ -1220,7 +1220,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 在卡塔尔举行的2026年国际足联洲际杯决赛中，法国球队巴黎圣日耳曼（PSG）以2比0战胜南非球队马梅洛迪日落队，成功夺得冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b22d9be068e5df372afcb45%2Foriginal%2F436a446f-d027-4c6c-9e1c-756a57dad2d7-1797446078354.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b22d9be068e5df372afcb45/original/436a446f-d027-4c6c-9e1c-756a57dad2d7-1797446078354.jpg?w=1200&ssl=1&quality=75"></div>
 
 在卡塔尔赖扬市艾哈迈德·本·阿里体育场举行的决赛中，费兰·托雷斯和昆汀·恩詹图分别在第44分钟和第87分钟进球，帮助巴黎圣日耳曼夺冠。
 
@@ -1248,7 +1248,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 根据修订后的政策，依法持枪的访客可以将枪支带入游客中心大厅和展览馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F17%2F6b2340f25fb7c92fdd7e91e7%2Foriginal%2F1613c29e-a05f-4668-8da2-2e61069d3dbf-1797472498392.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/17/6b2340f25fb7c92fdd7e91e7/original/1613c29e-a05f-4668-8da2-2e61069d3dbf-1797472498392.webp?w=1200&ssl=1&quality=75"></div>
 
 美国国家公园管理局表示，今后将允许游客在游客中心等建筑物的公共区域携带枪支。
 
@@ -1280,7 +1280,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 以色列军方此前宣布，其“误”将位于叙利亚南部、由以方占领的谢赫（赫尔蒙）山上的联合国设施列为打击目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b22dce30dfbbafb5cf9e6c5%2Foriginal%2F222331bf-a64e-444e-8573-0160c5a89ce6-1797446883590.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b22dce30dfbbafb5cf9e6c5/original/222331bf-a64e-444e-8573-0160c5a89ce6-1797446883590.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其表示，以色列袭击联合国脱离接触观察员部队（UNDOF）在叙利亚的营地，是以色列无视国际法行为的又一例证。
 
@@ -1306,7 +1306,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 “在二十国集团（G20）峰会上，我特别强调了我们秉持‘构建一个更加公平的世界是可能的’这一理念所开展的工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b229d6138ae98ba13aac299%2Foriginal%2Fb62841a0-40bf-4e27-8bab-d040a384356a-1797430625765.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b229d6138ae98ba13aac299/original/b62841a0-40bf-4e27-8bab-d040a384356a-1797430625765.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示：“特朗普先生关于F-35的表态也非常积极，令人充满希望和信心。”
 
@@ -1340,7 +1340,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 第12频道电视台表示，华盛顿批准与安卡拉的F-35协议将改变中东和东地中海地区的空中力量平衡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b21714fa24536f02a708556%2Foriginal%2F0f57a4f0-0e0b-4ce4-aa4f-852939365963-1797353807735.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b21714fa24536f02a708556/original/0f57a4f0-0e0b-4ce4-aa4f-852939365963-1797353807735.webp?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普宣布土耳其将“迅速”获得F-35战斗机一事，成为以色列媒体的焦点。
 
@@ -1380,7 +1380,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur》入围第99届奥斯卡金像奖最佳国际影片奖短名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F24%2F6a12593bd57f6b2c1b7e1868%2Foriginal%2F89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/24/6a12593bd57f6b2c1b7e1868/original/89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg?w=1200&ssl=1&quality=75"></div>
 
 由美国电影艺术与科学学院（AMPAS）主办的第99届奥斯卡金像奖公布了入围短名单。
 
@@ -1404,7 +1404,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 一项覆盖五个国家的调查发现,尽管人们对成本以及政府能否负责任地发展该技术存在担忧,但仍有大量受访者支持将人工智能掌握在本国控制之下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F31%2F6a9526ae49331ab4bfe5cb87%2Foriginal%2F9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/31/6a9526ae49331ab4bfe5cb87/original/9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg?w=1200&ssl=1&quality=75"></div>
 
 周三发布的一份报告显示，在接受调查的五个欧洲国家中，多数受访者表示，为了让人工智能技术处于本国控制之下，他们愿意接受技术水平较低的人工智能系统。
 
@@ -1432,7 +1432,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 伊朗总统马苏德·佩泽希齐扬表示，美国已做好谈判准备，伊朗也相信对话的作用，但绝不会向华盛顿屈服。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F19%2F69e49a280e845a8823b1de75%2Foriginal%2F796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/19/69e49a280e845a8823b1de75/original/796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg?w=1200&ssl=1&quality=75"></div>
 
 据伊朗劳工通讯社（ILNA）报道，马苏德·佩泽希齐扬在访问法尔斯省期间，就伊朗与美国之间的外交进程发表了讲话。
 
@@ -1456,7 +1456,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 《多拉尔宣言》呼吁通过削减"过于繁重的繁文缛节和监管规定"来推动经济增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b2155b7e59bf2a18a14751c%2Foriginal%2F2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b2155b7e59bf2a18a14751c/original/2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普表示，在佛罗里达州迈阿密举行的二十国集团（G20）峰会第二天，也是最后一天，领导人发表了一份名为《多拉尔宣言》的“出色声明”，概述了两天会议讨论的关键议题。
 
@@ -1482,7 +1482,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 土耳其总额达20亿欧元（约合21.5亿美元）的融资计划，旨在帮助2500家生产企业开展出口业务，并支持18万个就业岗位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F01%2F69f45e917fa4996c50b0d162%2Foriginal%2Fa94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/01/69f45e917fa4996c50b0d162/original/a94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其财政部启动了一项由世界银行支持的20亿欧元（约合21.5亿美元）计划，为出口商和具有高潜力的制造企业提供长期融资。
 
@@ -1504,7 +1504,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75"></div>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1530,7 +1530,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=1200&ssl=1&quality=75"></div>
 
 马丁·赫雷姆表示，如果欧洲不能迅速重建自身防御能力，北约与莫斯科之间发生战争的可能性或将上升。他说：“到2030年才做好准备，可能就太迟了。”
 
@@ -1560,7 +1560,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=1200&ssl=1&quality=75"></div>
 
 由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
 
@@ -1590,7 +1590,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b16c0d7c50a863289a5bce0/original/d20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg?w=1200&ssl=1&quality=75"></div>
 
 据英国首相府唐宁街10号发表的书面声明，伯纳姆在伦敦举行的第五届国际克里米亚平台议会峰会结束后，在首相府会见了泽连斯基。
 
@@ -1620,7 +1620,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=1200&ssl=1&quality=75"></div>
 
 由各突厥国家联合组建的突厥世界组织（TDT）正日益壮大，声誉日益提升。
 
@@ -1690,7 +1690,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=1200&ssl=1&quality=75"></div>
 
 周三，世界卫生组织（WHO）就 M痘（Mpox） 病毒感染的一种致命新变种宣布了全球公共卫生紧急状态。该病毒在刚果民主共和国及其邻近非洲国家被发现并迅速传播，世界卫生组织总干事谭德塞（Tedros Adhanom Ghebreyesus）将其形容为“非常令人担忧”。
 
@@ -1726,7 +1726,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 土耳其电视剧或"迪兹"独特的文化特色与普遍吸引力,重塑了世界对土耳其的认知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F28%2FAP%2Fimage%2FThe_Leopard_53799.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/28/AP/image/The_Leopard_53799.jpg?w=1200&ssl=1&quality=75"></div>
 
 卢贝拉·高纳（Lubella Gauna）最初并未想到，与一部土耳其电视剧的接触会彻底改变她的人生。
 
@@ -1782,7 +1782,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 *2025-02-28 07:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F27%2FAP%2Fimage%2FIraq_Daily_Life_84259.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/27/AP/image/Iraq_Daily_Life_84259.jpg?w=1200&ssl=1&quality=75"></div>
 
 伊朗伊斯兰世界最伟大学者之一的伊玛目加扎利的陵墓被发现已15年，但仍在等待修复。
 
@@ -1826,7 +1826,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 分裂后，印度电影常常将穆斯林描绘为忠诚和善良的，但是印度教民族主义的崛起却帮助使得对他们的描绘变得不那么友好的刻板印象正常化，一位文化专家解释道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F11%2F11%2F66f27a0de1a08f7645b7a823%2Fimage%2F17884483_0-0-1198-675.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/11/11/66f27a0de1a08f7645b7a823/image/17884483_0-0-1198-675.png?w=1200&ssl=1&quality=75"></div>
 
 那年是1959年，备受赞誉的导演亚什·乔普拉才刚刚起步。在他的导演处女作中 Dhool La Phool （尘埃之花），一首经典歌曲的歌词引起共鸣：” 你是印度教徒对穆萨尔曼的回报，但你已经死了 “-你不会成长为印度教徒或穆斯林，你将成长为一个人。
 
@@ -1888,7 +1888,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75"></div>
 
 据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
 
@@ -1926,7 +1926,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75"></div>
 
 据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
 
@@ -1950,7 +1950,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克在一支音乐录影带中穿过之后，成为拍卖会上售价最高的服装。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af36cff8ce0b2557cd1f18e%2Foriginal%2F68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75"></div>
 
 在阿拉伯联合酋长国（阿联酋）首都阿布扎比举行的一场拍卖会上，世界知名美国歌手迈克尔·杰克逊在《Thriller》音乐视频中穿过的夹克以1330万美元成交，创下纪录。
 
@@ -1972,7 +1972,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 土耳其语言与遗产电影节（TLFF）以来自8个国家的17部影片作为首届活动，在纽约的土耳其之家正式拉开帷幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b14fe266f649c4aa3fda398/original/90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg?w=1200&ssl=1&quality=75"></div>
 
 由美国土耳其协会联合会（ATAA）艺术委员会与美国土耳其妇女联盟（TWLA）合作举办的电影节，其纽约站活动将于明天结束。
 
@@ -1993,3 +1993,2567 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 马姆达尼表示，纽约是美国文化最多元的大都市，在支持城市多样性的同时，也应加强维系社会不同群体的纽带。
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
+
+
+---
+### 总统埃尔多安将在联合国大会上向世界发声
+
+*2026-09-18 06:59*
+
+土耳其总统雷杰普·塔伊普·埃尔多安将于9月22日星期二第16次在联合国大会上发表讲话。自2005年以来，埃尔多安一直倡导以“更加公正的世界”为愿景应对全球问题，并在广泛的议题上发出了全球良知的声音。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/18/6aacd3d798f720619c7f49c9/original/c4de4868-8e79-4b98-8396-258d49536b08-1789711319433.jpg?w=1200&ssl=1&quality=75"></div>
+
+总统埃尔多安在2005年以总理身份首次出席联合国第60届大会时，强调联合国需要变得更加民主、透明，并能反映所有会员国意志的体制。
+
+埃尔多安在大会上的发言中表示：“首先，联合国应当自我更新，更加民主与透明，具备代表所有成员共同意志的能力，成为国际争端解决的平台，被视为维护世界和平的保障，享有由所有成员共同推崇的威望，成为更为积极和更有担当的机构，这符合全人类的共同利益。”
+
+在发言中他还关注反恐问题，指出：“世界任何一处发生的恐怖行为都是针对我们所有人的一项反人类罪行。我们谴责无国界的恐怖主义，作为亲身经历过恐怖痛苦的国家总理，我在此重申对全人类面临这一威胁的斗争中应当加强团结与更有效的合作。”
+
+自那时以来，他的这些演讲成为反映土耳其外交政策演变及其对全球问题看法的历史档案。
+
+埃尔多安在2009年出席联合国第64届大会时指出，联合国的体制需要进行改革。
+
+他表示，为建立一个公正且包容的全球秩序，联合国应提高其效能。埃尔多安说：“我们相信，一个代表能力更强、民主、透明、公正且高效的联合国，会对全球和平与稳定作出更多贡献。联合国应成为在气候变化、可持续发展、反贫困、男女平等、人权与维护人的尊严等方面更为有效的机构。我们全力支持为此目的而进行的改革举措。但必须明确的是，联合国体系的改革若未包括对安全理事会的改革，则无法算作完成。”
+
+在2011年第66届联合国大会上，埃尔多安谈及地区问题，发表了关于叙利亚、利比亚、索马里和巴勒斯坦的讲话，并强调长期对阿塞拜疆领土的非法占领必须结束。
+
+埃尔多安说：“卡拉巴赫问题以这种方式长期无法解决是绝对不能接受的，国际问题应在变成顽症之前寻求解决，这是我们大家的政治与道德责任。”
+
+埃尔多安在联合国历史上的最重要论述之一，是他在2014年讲话中提出的“世界大于五国”这一表述。他强调，联合国安全理事会的五个常任理事国使联合国体制在巴勒斯坦与叙利亚等危机中显得无力；以此表述，他成为在国际舆论中掀起“全球改革”讨论的领导者之一。
+
+“不要再拖延，为了不让更多受压迫和无辜的人丧生，为了不让全球良知遭受更深创伤，联合国必须在问题上发挥应有的作用。我想强调，世界不止五国。若联合国安全理事会五个常任理事国以不符合世界现实的方式使联合国失去作用，这是全球良知无法接受的情况。你会看到所有决议很多时候都受制于某个国家的一字之口：若它说‘不’，就是不；若它说‘是’，才能付诸行动。在巴勒斯坦，仅几个月内两千多名无辜者被杀害，而联合国未能提出预期的解决方案；在叙利亚，四年来有二十多万人被杀，大约九百万人流离失所，联合国也未能提出有力的解决方案。”
+
+在2016年7月15日未遂政变后不久出席联合国第71届大会时，埃尔多安向世界发出对葛兰恐怖主义的警示。他表示，“这一新型恐怖组织不仅对土耳其构成威胁，也是其活动涉及的170个国家的共同国家安全威胁”，并提醒友好国家应对此类组织采取防范措施。随后数年，他持续将与达伊沙和PKK等组织的斗争带入国际议程，强调土耳其打击恐怖主义对全球和平的重要性。
+
+埃尔多安在2018年第73届大会上对联合国提出批评，并再次把巴勒斯坦问题放到议程中心。
+
+他指出：“联合国已远离人类对和平与福祉的期待。安全理事会已经变成仅服务于掌握否决权的五个国家利益、对世界其他地区发生的暴行置若罔闻的机构。”
+
+“过去在波斯尼亚、卢旺达、索马里，近年在缅甸，以及今天在巴勒斯坦发生的大屠杀，都是在联合国安全理事会眼前发生的。对巴勒斯坦人民所遭受的暴行沉默的人，对削减对他们的援助的努力只会助长暴行者的胆量。即便全世界转身离开，作为土耳其，我们仍将站在受难的巴勒斯坦人民一边，继续维护我们首要方向耶路撒冷的历史和法律地位。”
+
+2019年，他以“艾兰婴儿”的照片将非正规移民危机铭刻于世界领导人的记忆；在2023和2024年，他的关注则更多集中在以色列对巴勒斯坦的袭击上。
+
+在展示在穆拉省博德鲁姆海岸冲上岸的艾兰婴儿的照片时，埃尔多安说：“世界对为了拯救生命而踏上旅程的人们的命运太快地遗忘了：他们的旅程要么在地中海的黑暗水域结束，要么在边界铁丝网前终止。不幸的是，世界很快忘记了像你们看到的艾兰婴儿。请记住，有朝一日类似的事情也可能发生在你们身上。因为像艾兰这样的孩子不止一个，是成千上万、百万的存在，我们必须对此采取预防措施。”
+
+他在讲台上展示了被称为“杀手以色列”多年来扩张的地图，以抗议国际法被践踏，并就巴勒斯坦问题作出如下评价：
+
+“我想知道，这个以色列究竟在哪里？这个以色列的领土包含哪些部分？1947年的以色列在哪里，随后1949年、1967年以色列又在哪里，如今的以色列又在哪里？看，1947年几乎没有以色列，几乎全是巴勒斯坦。1947年有分割计划，巴勒斯坦在缩小，以色列在扩大。到了1967年，与1949年相比，以色列在扩大，巴勒斯坦在缩小。再看今天，现状是：几乎不剩下巴勒斯坦，绝大部分成了以色列……以色列满足了吗？不，它不满足。以色列现在还在努力夺取剩下的部分。那么，联合国安全理事会和联合国关于以色列的这么多决议有被执行吗？没有，被执行吗？没有。那么联合国还有什么用？如果我们在这个屋檐下通过了决议却无法产生效果，公正将集中在哪里？问题就在这里。”
+
+埃尔多安不仅提出批评，也以提出解决方案的领导者形象著称。在俄乌战争期间，通过伊斯坦布尔谅解备忘录建立的黑海粮食走廊，他在联合国讲台上称之为“联合国近年来的最大成就之一”。这一举措确立了土耳其作为危机调解者的国际身份。
+
+在展示一艘在伊斯坦布尔海峡通航的运粮船照片时，埃尔多安表示：“在与秘书长共同付出的艰苦努力下，我们确保了乌克兰粮食通过黑海到达世界各地。伊斯坦布尔谅解备忘录生效第二个月时，我们欣喜地看到运输日益加速。该谅解在维持粮食供应方面具有关键重要性，是联合国近年来签署的最大成就之一。世界各地那些寄希望于联合国的人们对联合国的信任，因这项成就而得以恢复。伊斯坦布尔谅解也证明，在对各方至关重要的问题上，谈判可以产生结果。”
+
+“我们呼吁承认北塞浦路斯土耳其共和国独立”
+
+在第78届联合国大会上，埃尔多安继续对联合国提出批评，发表了关于反恐、伊斯兰恐惧症与种族主义等议题的信息，并谈及俄乌战争、巴勒斯坦问题以及东地中海的事态发展。
+
+他还就北塞浦路斯土耳其共和国问题发声，表示：“我们呼吁国际社会承认北塞浦路斯土耳其共和国的独立，并与该国建立外交、政治与经济关系。”埃尔多安并补充道：“我们期望驻岛的联合国维和部队保持中立。我们不希望这个信誉受损的部队在塞浦路斯再遭遇新的信誉丧失。”
+
+他重申卡拉巴赫属于阿塞拜疆领土，并表示：“我们自始至终支持阿塞拜疆与亚美尼亚之间的对话进程。但我们认为亚美尼亚未能充分利用这一历史性机遇。我们期待亚美尼亚履行其承诺，尤其是开放赞格祖尔通道等问题。正如大家现在普遍接受的，卡拉巴赫是阿塞拜疆的领土，任何强加其他地位的做法都绝不被接受。”
+
+埃尔多安于2024年9月24日第14次在联合国第79届大会上发表演讲。
+
+他呼吁国际社会遏制以色列的袭击，并表示：“我敦促尚未承认巴勒斯坦的国家在这一关键时刻站在历史正确的一边，尽快承认巴勒斯坦国。以1967年边界为基础、首都为东耶路撒冷、独立、主权且领土完整的巴勒斯坦国的实现，再也不能被推迟。就像七十年前希特勒被人类的联盟制止一样，内塔尼亚胡和这个被称为‘杀人网络’的人也应当被人类的联盟制止。”
+
+他再次批评联合国的结构，表示：“令人遗憾的是，近年来我们看到联合国未能充分履行其成立使命，正逐渐变成一个功能低下、臃肿且无所作为的机构。我们比以往任何时候都更需要‘世界不止五国’这一口号所代表的价值观。”
+
+埃尔多安在联合国第79届大会上关于加沙的发言，呼吁国际社会立即采取行动，该讲话也在外国媒体中获得广泛报道。
+
+从塞浦路斯问题到东地中海，从伊斯兰恐惧症到气候危机，埃尔多安把诸多议题带入联合国议程。预计在9月22日的讲话中，他还将分享关于世界正经历的脆弱时期的解决建议。
+
+自2005年以来延续的改革路线，若与当今新的全球威胁相结合，预计埃尔多安的演讲将在国际外交界受到密切关注。
+
+埃尔多安在赴纽约出席联合国大会期间，除参加大会一般性会议外，还将就若干关键双边事务与世界各国领导人举行重要会谈。
+
+
+---
+### PKK/YPG 的道路终结
+
+*2026-09-02 08:50*
+
+土耳其的军事施压、开展的外交活动以及付出的政治努力，使PKK/YPG恐怖组织的行动空间受到压缩。该组织的瓦解，使安卡拉面临着一项更为艰巨的任务，即如何将军事成果转化为持久的地区稳定。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/13/6a0481105e29cf08d79cfff3/original/f497176d-da8c-4c3e-aa83-0399183c209e-1778680080929.jpg?w=1200&ssl=1&quality=75"></div>
+
+叙利亚由YPG领导的“叙利亚民主力量”（SDG）恐怖组织解体，标志着土耳其数十年来在境内及边境以外地区为根除恐怖主义而进行的斗争中，可能迎来一个具有转折点意义的重要时刻。
+
+由PKK恐怖组织在叙利亚的分支YPG主导的SDG，本周初宣布将解散，并随后并入叙利亚军队。
+
+被土耳其、美国（US）、欧盟（EU）及许多其他国家认定为恐怖组织的PKK及其附属组织，已在土耳其境内及境外造成数万人死亡。
+
+PKK之所以能够长期维持其行动，存在诸多因素。其在偏远山区开展活动的能力、获取武器的渠道，以及此类环境中常规军事行动的局限性，都为该组织的生存做出了贡献。
+
+然而，战场之外的局势发展，或许在为该组织持续开展恐怖活动提供便利方面，起到了更为关键的作用。
+
+其中一个重要因素是，支持PKK恐怖组织的政治运动参与了土耳其的政治体系。在2015年6月的议会选举中，与PKK恐怖组织有关联的人民民主党（HDP）获得了13.12%的选票，跨越了10%的选举门槛。
+
+这一结果部分归因于库尔德裔选民的支持，部分则归因于一些被认为持左翼和世俗立场的选民对执政的正义与发展党（AK党）的反对。
+
+HDP在选举中表现出的出人意料的强劲势头，似乎在关键时刻影响了PKK领导层的决策。
+
+当时，安卡拉与该组织自2013年以来一直处于和平进程之中，并就放下武器的问题展开讨论。然而，PKK并未放弃武装斗争，最终仍继续其斗争。
+
+随后，叙利亚局势的动荡创造了新的契机。内战以及叙利亚北部部分地区国家权威的崩溃，使“人民保护部队”（YPG）恐怖组织得以占领大片领土并建立控制。
+
+随着“伊斯兰国”（ISIS）的崛起，YPG在打击该恐怖组织的过程中成为了华盛顿的重要合作伙伴。
+
+在“叙利亚民主力量”（SDG）的旗帜下开展行动的YPG，获得了美国提供的全面军事援助和空中支援，并最终控制了叙利亚东北部的大部分地区。
+
+最近的局势发展与PKK自身的瓦解进程密切相关。
+
+2025年2月，该恐怖组织的在押头目阿卜杜拉·奥贾兰呼吁PKK放下武器并瓦解。
+
+此后土耳其国内的政治和法律进展，为武装分子交出武器并重新融入平民生活奠定了框架。
+
+据报道，土耳其和伊拉克官员正在监督这一放下武器的过程。
+
+这一决定并非凭空产生。多年来，安卡拉一直通过军事施压与外交手段并举来打击PKK；这些努力还涵盖了该组织在叙利亚和伊拉克的关联团体。
+
+土耳其强烈反对华盛顿与“人民保护部队”（YPG）恐怖组织建立伙伴关系的决定，并主张安卡拉视为恐怖组织的团体，不可能成为消灭另一个恐怖组织“伊斯兰国”（ISIS）的有效工具。
+
+尽管在武器供应问题上存在分歧，且与北约盟友之间关系紧张，土耳其仍继续对库尔德工人党和人民保护部队开展反恐斗争。
+
+安卡拉还通过在叙利亚北部和伊拉克境内开展数次跨境军事行动，大幅限制了这些组织的行动自由。
+
+叙利亚局势的发展最终进一步改变了战略格局。
+
+2024年12月，随着巴沙尔·阿萨德被推翻，叙利亚的权力平衡发生了戏剧性的变化。
+
+新政府的成立，加上土耳其对大马士革的支持，导致YPG恐怖组织已无法像以往那样指望美国提供保护。
+
+然而，土耳其总统雷杰普·塔伊普·埃尔多安与美国总统唐纳德·特朗普的密切关系，以及美国决定缩减在叙利亚的军事存在，改变了这一局面。
+
+土耳其还表示，如有必要，准备向叙利亚政府提供军事支持。意识到可能面临由土耳其支持的叙利亚政府，YPG的选择空间日益缩小。
+
+随着YPG在叙利亚的战略地位不断恶化，PKK本身也早已遭受了重大挫折。
+
+自2010年代中期以来，土耳其越来越多地使用武装无人机（UAV）打击PKK的阵地和指挥官。
+
+无人机的投入使用从根本上改变了冲突的性质。PKK恐怖分子从土耳其境内撤离，躲藏在伊拉克北部的山区；在那里，他们试图躲避侦察并避免遭受精准打击。
+
+这一举措产生了巨大影响。土耳其境内的PKK恐怖袭击事件急剧减少；该组织公开开展活动的能力也受到了严重限制。
+
+随着时间的推移，该组织掌握的军事选项日益减少。尽管其尚未正式放下武器，但实际上，其行动选择已基本局限于从洞穴和地下据点开展行动。
+
+从这个意义上说，化解危机进程不仅可被视为一项政治决策，也可理解为军事力量平衡发生根本性转变的结果。
+
+尽管如此，这一发展仍在土耳其国内，特别是在反对与库尔德工人党恐怖组织进行谈判的人群中，引发了争议。
+
+反对意见非常明确：如果该组织在军事上已经遭到挫败，政府为何还要与其谈判？
+
+政府的回应在于区分“击败一个武装组织”与“解决这场持续数十年的冲突所带来的更广泛的社会和政治后果”这两者之间的差异。
+
+由正义与发展党（AKP）和民族主义运动党（MHP）领导的执政联盟，强调要加强土耳其境内土耳其裔和库尔德裔公民之间的团结。
+
+从这一视角来看，其目的不仅在于击败PKK恐怖组织，更在于确保库尔德裔公民不会将冲突的结束视为自身的失败。
+
+因此，持久的解决方案需要的不只是军事胜利。必须防止持续数十年的暴力所造成的敌意演变为持久的社会分裂根源。
+
+允许武装分子放下武器，并在法律允许的情况下重返平民生活，可被视为这一更广泛战略的一部分。
+
+从某种意义上说，参与这一过程的几乎所有各方都将从PKK的瓦解中受益。
+
+土耳其将能够结束持续多年的恐怖主义活动；和伊拉克将能够从更加稳定的国家走向更加稳定的国家；而库尔德群体则期待着令人震惊的暴力减少、不再存在武装分裂运动的政治未来。
+
+然而，并非所有地区的行为都对这一结果表示欢迎。
+
+尤其是以色列，从历史上看，它一直将库尔德运动视为对抗土耳其和叙利亚等国家的潜在战略伙伴。
+
+其中的逻辑相对简单：这些反对上述政府的组织，在某种情况下可以充当制衡这些政府的有效力量。
+
+支持利用PKK恐怖组织对抗土耳其的机会已经减少，但YPG组织在阿萨德时代后的叙利亚曾享有重要的伙伴地位。
+
+然而，安卡拉试图通过军事、外交和政治手段的综合来阻止这种统治。
+
+土耳其支持叙利亚政府，与华盛顿合作以减少对人民保卫军的支持，而也许最重要的是，它支持该组织巴基斯坦国家机构。
+
+其目的是说服该组织巴基斯坦的新政治和安全架构，而不是追求永久自治。
+
+结果，以色列未能将YPG塑造成能够摧毁美国曾经承担的战略角色的力量。
+
+这并不意味着以色列已从叙利亚局势中抽身。以色列在叙利亚南部某些地区的军事存在及其与德鲁兹族群的关系，仍是不断变化的地区平衡中的重要因素。
+
+但对大马士革而言，在土耳其的支持下解决库尔德问题，将是一项重大的战略成就。
+
+因此，PKK/YPG恐怖组织的瓦解，可能成为一个影响远超土耳其边境的转折点。
+
+安卡拉通过综合运用军事施压、外交手段和政治参与，逐步压缩了该组织在土耳其、伊拉克和叙利亚的行动空间。
+
+如果这一进程能够圆满完成，其结果可能远不止于结束PKK的恐怖活动。
+
+经历了长达40年的恐怖袭击后，土耳其有望通过建立土耳其族与库尔德族公民之间更稳定的关系来走出这一进程；而叙利亚和伊拉克则可能因一个重要的非国家武装行为体的消失而受益。
+
+从更广泛的意义来看，PKK/YPG的覆灭可能表明，仅靠军事胜利不足以实现持久和平。
+
+安卡拉当前面临的挑战在于，如何将该组织的军事失败转化为持久的政治解决方案，从而将国内库尔德人口与那些声称代表他们却实施恐怖袭击的行为区分开来。
+
+如果这一进程取得成功，它可能标志着土耳其、叙利亚和伊拉克全境进入一个新的稳定时期，并可能对伊朗乃至更广泛的中东地区产生更深远的影响。
+
+
+---
+### 埃尔多安：地区问题应由地区各方自行解决
+
+*2026-08-12 14:04*
+
+土耳其总统雷杰普·塔伊普·埃尔多安在接受总部位于伦敦的《中东报》采访时表示：“我们一直主张，地区问题应由地区国家承担责任并自行解决。这一直是我们的基本立场。地区问题应该由地区自身的参与者来解决，可以说，我们已经迈出了第一步。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cbc7e786b3326d45aaa240/original/53050b15-b7f1-4214-b027-b694ba30b7cc-1774962663188.jpg?w=1200&ssl=1&quality=75"></div>
+
+土耳其共和国总统雷杰普·塔伊普·埃尔多安接受总部设在伦敦的中东报总编辑加桑·查贝尔的采访，以英语和阿拉伯语发表。
+
+在被问及“三方麦加协定”构想如何产生以及促成该协定的过程中的关键发展时，总统埃尔多安作出如下回应：
+
+“麦加共同防御协定的构想，是在本地区出现的新形势和共同责任意识的结果。
+
+我们始终主张由本地区国家来承担并解决本地区的问题。这一直是我们的基本立场。可以说，我们迈出了由地区自身行为体解决地区问题的第一步。
+
+近期的发展再次表明，兄弟与友好国家之间的团结是多么重要。
+
+作为土耳其，我们主张不让分歧加深，而是加强对话与磋商渠道。我们知道，持久和平不仅靠冲突结束才能实现，还需要相互信任、政治意志和共同的未来愿景。
+
+这里所承担的历史性责任，不仅在于三国的聚合，更在于为本地区稳定与兄弟人民的安宁承担责任。
+
+我特别想强调的是，这一协定对所有希望本地区实现安宁与稳定的兄弟国家也是开放的。
+
+土耳其一如既往地站在和平、稳定与友谊一边。我们将麦加共同防御协定视为这一意志的具体体现，也不排斥增加缔约国数量。
+
+愿真主保佑，作为沙特阿拉伯、巴基斯坦和土耳其，我们为本地区开启了新的合作与团结时期的大门。
+
+我们是那些愿意持续保持这扇门开放、为加强和平与稳定做出贡献的国家。”
+
+“我们的愿景是有朝一日将本地区所有国家聚集到这一框架之下。”
+
+在被问及该协定是否与美伊紧张局势的走向有关时，总统埃尔多安作出如下回答：
+
+“美伊之间紧张局势的变化，当然对区域形势具有重要意义。
+
+但若仅将麦加共同防御协定视为这一紧张关系所引发的短期应对，那就无法正确理解我们国家的政策与意图。
+
+该协定同时确认了《联合国宪章》第51条所定义的防御权。它并不针对任何国家，而是向所有致力于本地区安宁、繁荣与稳定的兄弟国家开放。
+
+我们的愿景并不限于三国，而是希望进一步扩大，并在可能的情况下，有朝一日将本地区所有国家纳入该框架。这将是为本地区带来持久稳定的最重要一步。
+
+我们今天采取的这一步骤当然有其历史渊源。长期以来，这一协定就是我们与签署国及其他地区国家在会谈中讨论的议题之一。
+
+我们长期主张，为了增强本地区的和平、稳定与安全，有关国家需要定期进行磋商，并据此采取行动。
+
+我们知道，外部强加的解决方案在解决地区问题时可能带来怎样的灾难。
+
+因此，作为土耳其，我们始终推动使地区国家的意志与共同智慧成为决策的主导因素。
+
+所以不能把麦加出现的这一三方机制看作对当下事态的短期反应。我们所迈出的步伐，是针对变化中的地区环境所展现的战略意志。
+
+土耳其始终主张以外交而非对抗、以对话而非冲突、以区域合作而非分裂来应对挑战。
+
+作为一个能够与各方对话、在必要时在棘手问题上承担责任的国家，我们将继续为在本地区建立持久和平与稳定而尽职尽责。”
+
+当被问及该协定虽具防御性质，但条款中有规定对一方的任何攻击将被视为对三方的攻击时，总统埃尔多安述及：
+
+“是的，正如其名称所示，麦加共同防御协定以共同防御为基础。
+
+在圣城麦加，作为兄弟国家签署这样的协定具有特别意义，我们对此深感欣慰。
+
+麦加共同防御协定首先是一项以集体威慑为核心的协定。它将推动我们的安全与防务合作，发展国防工业方面的共同项目，并在反恐斗争中增强我们的能力。
+
+我们并不以此针对任何国家，目的是维护地区安宁、稳定与人民福祉。
+
+正如协定条款中明确表达的，核心在于将对任何一方安全的威胁视为其他方共同的安全问题。
+
+但这不应仅被理解为单纯的军事条款。协定的真正目的在于增强威慑力，在相互支持的框架内加固缔约方的安全，并维护区域稳定。
+
+土耳其近年来在防务与安全领域的进展为人所知。我们在推进这些工作的同时，通过与兄弟与友好国家的合作与协定，为本地区的和平与稳定赋予了建设性内涵。
+
+同时，作为签署该联盟的国家，我们传递的信息是：我们不会相互构成威胁，而是承诺保障彼此的安全，并在内部相互支持。
+
+麦加共同防御协定的信息非常明确：一国的安全即是我们的共同安全。若我们以包容的方式在本地区落实这一理念，将能为所有人带来持久和平、稳定与繁荣。”
+
+“本地区的未来不能脱离本地区国家的意志而被塑造”
+
+在被问及中东地区国家是否决定承担以前被视为大国责任的安全与稳定职责时，总统埃尔多安回答道：
+
+“如今，地区国家必须更多地承担起自身安全、稳定与未来的责任。
+
+我们长期主张的正是这一点：最了解地区问题的，正是该地区的国家与人民。
+
+本地区发生的发展无疑可能产生全球影响。加强地区责任感、地区团结与共同意志，也将有助于增强全球稳定。
+
+土耳其认为，地区国家之间建立更强有力的机制、共同维护安全与稳定是极为重要的。
+
+我们与几乎所有地区国家保持着良好关系。同时，我们认为将现有合作机制变得更具制度化、长期化是有益的。在此框架下，地区国家应通过制度化的关系来确保各自在安全与经济稳定方面的保障。
+
+如今的局面清楚地表明，本地区的未来不能脱离地区国家的意志而被塑造。
+
+我们的目标不是排他性的集团对抗，而是基于主权与领土完整的相互尊重、相互信任与共同利益的区域合作秩序。
+
+土耳其将以此理念继续行动，必要时承担责任，并坚定推进外交努力，以加强本地区的和平、稳定与安全。”
+
+“我们相信麦加协定将有助于增强海湾地区的安全。从一开始我就说过，我们签署的是一份服务于本地区繁荣、安宁与安全的协定。
+
+海湾地区的安全不仅对地区国家重要，对全球经济与国际贸易也具有重大意义。
+
+从能源供应安全到海上航道安全，从贸易持续性到全球经济稳定，许多议题都与该地区的安宁直接相关。
+
+这并非理论上的说法，过去几个月发生的事已向世界展示了这一点。
+
+因此，我们认为任何旨在增强海湾安全与稳定的举措，不仅具有区域价值，也对全球和平与繁荣有重要意义。
+
+我们相信麦加共同防御协定将大幅促进区域共同安全与团结的理解，有可能改变该地区的范式。
+
+安全与经济发展不可分割。我常说，政治稳定与经济发展应齐头并进。欧洲在经历巨大冲突后，先实现了共同的稳定与安全，随后才走向经济一体化与繁荣；我们可以在不经历那么多痛苦的情况下实现类似目标。
+
+没有和平，就不可能实现可持续的贸易、投资与繁荣。海湾的稳定，对于连接亚洲、欧洲与非洲的经济纽带安全而言，也是一个战略性问题。
+
+我们不会把海湾的和平与稳定与我们的安全与区域和平视为分离的事务。
+
+因此，我们将承担应有的责任，继续进行建设性的外交努力。”
+
+“霍尔木兹海峡几乎是全球经济的主干动脉之一”
+
+对于有关霍尔木兹海峡局势的提问，总统埃尔多安表示：
+
+“霍尔木兹海峡不仅具有地区重要性，也具有全球重要性。它在全球能源供应与国际贸易方面是极其战略的通道。因此，在此处发生的任何紧张局势，其影响不会仅限于地区国家，石油价格的波动已向全世界证明了这一点。霍尔木兹海峡证明了它如同全球经济的主要动脉之一。
+
+我们的愿望与期待是，当前的紧张局势尽快结束，霍尔木兹海峡恢复为一个安全、稳定并持续为国际贸易服务的通道。
+
+要实现这一点，依赖于各方的理性行为与外交渠道的畅通。
+
+我们从不支持紧张局势升级，相反我们主张通过与各方对话，通过谈判来解决问题，并努力促成各方坐到同一张桌前。
+
+因为我们知道，在霍尔木兹、乌克兰或巴勒斯坦，寻求持久解决之道的途径不是通过冲突，而是通过外交。
+
+对于如此关键的航道，其安全责任落在地区国家身上。我们相信，加强地区责任感与共同安全观，将对霍尔木兹海峡的稳定作出重要贡献。
+
+目标应是使霍尔木兹海峡重新回归安全稳定的正常状态，并使之持久化。”
+
+关于与沙特阿拉伯的关系，总统埃尔多安表示：
+
+“我们将与沙特阿拉伯的关系视为由共同历史、兄弟情谊和相互利益塑造的战略性关系。土耳其与沙特不仅是朋友与兄弟，也是承担着区域和平、稳定与繁荣重要责任的两国。我们对近期关系取得的势头表示满意。
+
+在加强政治对话的同时，我们在经济、贸易、投资、国防工业、能源与旅游等诸多领域深化合作。
+
+我们超越短期波动，从长期共同利益与相互尊重的角度来处理与沙特的关系。
+
+在本地区面临严峻考验的时期，土耳其与沙特之间的密切磋商与合作显得尤为重要。
+
+我们相信麦加协定，尤其是在防务合作方面，将促使我们在多领域的关系进一步增强。
+
+我们意识到，为本地区的安宁与稳定承担共同责任，并据此行动。土耳其关心沙特及地区其他国家的稳定与安全。因为本地区哪怕是最轻微的危机，其引发的影响（如迁徙与恐怖主义）会被整个地区所感受。
+
+我相信，在未来我们将采取使两国关系更上一层楼的步骤。”
+
+在谈到黎巴嫩的最新局势时，总统埃尔多安表示：
+
+“黎巴嫩对我们来说不仅是地理上的近邻，也是有着历史联系的友好与兄弟国家。
+
+黎巴嫩的安宁、安全与稳定，对整个地区的稳定具有重要意义。像其他地区国家一样，黎巴嫩的主权、政治统一与领土完整应当得到维护。
+
+我们反对外部干预或军事手段使黎巴嫩的内政更加复杂，反对将该国变成外部势力竞争的场所。我们认为，关于国家未来的决定应由黎巴嫩人民依据自身意志作出。
+
+必须尽快制止以色列对黎巴嫩的侵略性与扩张性政策所引发的袭击。为确保黎巴嫩实现停火而进行的持续磋商，我们对此持积极态度。黎巴嫩的安全与稳定不可与区域和平分离考虑。
+
+中东的命运不应总是以冲突、毁灭与痛苦书写；该地区同样应享有和平、安宁与繁荣。
+
+土耳其所有外交努力的核心也正是这一理念。本地区长期以来被战争与眼泪所记忆，我们必须尽力改变这一状况。
+
+我们的愿望自然是黎巴嫩恢复稳定、机构得到强化、人民能在安全中展望未来。为此，我们随时准备提供一切技术援助并建立合作。我们已在近期会见的奥恩总统和萨拉姆总理面前重申了这一意愿。”
+
+当被问及“迄今如何评价叙利亚的变化进程”时，总统埃尔多安作出如下回答：
+
+“我们认为，叙利亚所经历的变化进程是叙利亚人民决定自己未来意志方面的历史性转折点。
+
+土耳其从一开始就支持叙利亚的领土完整、政治统一与主权。叙利亚所遭受的战争、恐怖主义与不稳定给整个地区带来了沉重代价。
+
+现在我们面临一个新的阶段。我们最大的期望是，这一阶段能促成持久和平、稳定与重建。
+
+我们不会允许在叙利亚北部或任何其他地区形成威胁土耳其安全的武装结构。叙利亚的领土完整对我们同样重要，正如土耳其的国家安全同样重要。
+
+自进程之初以来，我们的愿望就是让叙利亚的兄弟人民能够在本国安全与安宁地生活。
+
+自2024年12月以来，叙利亚在改善国内安全条件、为经济复苏创造条件与实现社会和解方面已取得重要进展。这一成果的取得，自然得益于地区承担责任和对叙利亚政府所提供的地区支持所发挥的重要作用。
+
+与地区及国际社会保持良好关系的叙利亚政府，展示了聚焦可持续稳定与安全议程、并避免卷入额外冲突的能力。
+
+今天，叙利亚的正常化对整个地区具有战略重要性。叙利亚不应再被视为不稳定的源头，其名称应开始与互联互通与发展项目联系在一起。
+
+土耳其将一如既往地承担其在叙利亚稳定、重建与加强区域和平方面的责任。为此方向，土耳其也愿意与地区及国际伙伴合作。
+
+既然叙利亚已经翻开新的一页，我们希望这页不是以新的痛苦书写，而是以和平、兄弟情谊、主权与共同未来的理念来书写。”
+
+
+---
+### 土耳其-伊拉克关系进入新阶段-现场格局将发生变化
+
+*2026-08-06 14:45*
+
+安卡拉和巴格达之间日益密切的关系预示着一个能源将扮演重要角色的新未来。其中一项正在讨论的计划是，为伊拉克不仅出售南部石油，也出售北部石油铺平道路。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/06/6a7449704f01aaf157678a12/original/5ae4a421-f8e9-4d29-a6fe-4ac08620c399-1786005872280.jpg?w=1200&ssl=1&quality=75"></div>
+
+最近土耳其有关机构最费心的无疑是有关伊拉克的部门……两国代表团在政治、军事和经济等核心领域制定的路线图，日前随着最高层签字而落到实处。
+
+虽有不同的多个议题，但该进程的主导力量将是能源，这已不是什么秘密。安卡拉与巴格达的声明都显示，谈判将围绕石油、管道、能源供应等极为现实且关键的议题推进。
+
+ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün）强调，近年发生的一些事态使巴格达政府开始摆脱在对外政策上束缚自己的障碍。
+
+寻求与地区行为体更紧密合作的伊拉克，其最大支撑点是“发展之路”项目。要让该项目及其他桌面议题落地，伊拉克单靠自身难以为继。艾贡认为，作为该地区最重要的力量之一，土耳其正是在此时介入。
+
+“ 土耳其—伊拉克的共同举措将影响很广的领域”
+
+艾贡在这一点上补充说。例如直到不久前，伊拉克媒体还曾出现“土耳其要切断我们的水，48小时内水就用完”的不实报道。他补充说，这类报道显然是为了破坏安卡拉与巴格达可能出现的积极进程而有人刻意渲染的。
+
+但随着代表团间的会谈以及最终领导人之间信任的建立，这些说法很快被甩在了身后。他接着说，今天最重要的议题之一是从伊拉克北部的石油销售：
+
+“伊拉克主要通过南部油田出售石油。若在美以伊冲突爆发前，这里的日销量约为450万桶。但战争之后出现了严重下滑。像450万桶/日这样的重要数字已降至月度约3000万桶的水平。
+
+需要把这条信息和财政维度一并看。伊拉克90%的收入来自石油销售。这里的问题直接冲击国库，实质上影响到了国家的方方面面。危机十分严重，因为在没有石油销售时，伊拉克几乎没有可替代的其他收入来源。
+
+土耳其在此时介入，试图使伊拉克北部线路重新具有吸引力。事实上，这条管道有可能促成从伊拉克南部到北部的输油线路恢复运作。如果国内的计划与外部条件相符，伊拉克可以通过北部渠道出售南部油田的石油。公开资料显示，目前北部出口仅占约10%，而恢复后可上升到约50%。这对伊拉克国库将是非常可观的收益。”
+
+文章开头提到，“土伊靠近不仅会对这两国产生影响，还会对更广阔的地域带来积极作用”。
+
+菲兹拉·图纳·艾贡为此进一步说明。他提醒说，由于战争，海湾国家向世界输送的石油在霍尔木兹海峡被卡住。如果霍尔木兹的通行恢复，也不一定能回到旧有秩序。被舆论频繁提及的是伊朗或美国都可能从霍尔木兹的过境中牟利。
+
+艾贡表示，在土耳其的支持下，对伊拉克现有基础设施进行升级、实现现代化，并最终形成良好运作的模式，将直接影响整个海湾地区。
+
+“被霍尔木兹卡住的中东和海湾石油可以通过经伊拉克开通的管道分散到其他地区。”他说，并这样结束他的论述：
+
+“我们刚才谈到土耳其对伊拉克管线的重要性，但进程并不止于此。众所周知，伊拉克曾有一条将克尔库克油田的原油经叙利亚输送到地中海班亚斯港的管线。该能源通道在2003年美国入侵期间受损并长期关闭。现在正在讨论使这条管线恢复运行。有说法称通过30个月的工程可以重启。
+
+当然，在这里土耳其也会以某种方式发挥作用。随着安卡拉与伊拉克和叙利亚当局关系进入新的阶段，预计土耳其将在这一进程中积极参与。
+
+该地区经济与能源架构之所以能维持运转，最根本的原因是霍尔木兹保持开放，且为各方所用。如今这一状况已不复存在。拼图中最大的一块受损。因此，替代管道至关重要。土耳其与伊拉克希望共同打造的新进程，将成为我们所说的这一重塑工程中最重要的基石之一。”
+
+
+---
+### 无人驾驶汽车时代即将到来
+
+*2026-12-15 06:06*
+
+我们将探讨随着特斯拉首款无方向盘、无踏板的自动驾驶汽车在真实路况中投入使用而开启的新时代。在探讨从卡尔·本茨1885年制造的第一辆汽车至今这140年间最激进的变革时，我们将探讨这一变革不仅局限于车辆设计本身，更带来了一场从汽车所有权定义到工厂工人的未来，从方向盘制造商到机器人出租车经济等方方面面的巨大变革。我们将深入探讨从“汽车即产品”到“汽车即服务”这一观念转变的深层含义。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20d89fa24536f02a708206/original/e4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg?w=1200&ssl=1&quality=75"></div>
+
+没有方向盘，也没有踏板。只有你和人工智能。
+
+特斯拉已在实际交通中对此进行了测试。这不仅仅是一辆新车，更标志着一场百年变革的开端。
+
+世界上第一辆汽车由卡尔·本茨于1885年制造。当时，没有人能完全预见到它将如何从根本上改变人类的生活。
+
+在过去的140年里，汽车经历了巨大的变革。特别是从80年代开始，安全技术迅速被融入汽车系统。2000年代，一些汽车品牌曾宣称：“在我们的车内发生人员死亡的情况几乎是不可能的。” 甚至出现了能够完全自主行驶的车型。但在所有这些发展之中，唯有一样东西始终未变：方向盘和油门、刹车踏板。
+
+特斯拉首次在真实路况下测试了其没有方向盘和油门/刹车踏板的新车型。这不仅仅是一则普通的技术新闻，而是一个从根本上动摇了数百年来“人-机-装配线”这一方程式的转折点。今后，以人工智能和自动驾驶为核心的“机器人汽车”将登上舞台中央。
+
+首先，无方向盘、无踏板的汽车本身就是一项重大突破。但真正的大问题指向了一个更广阔的领域。
+
+我们几个世纪以来习以为常的汽车文化将会如何？生产方向盘、踏板、仪表盘或座椅的公司将何去何从？支撑所有这些机械连接的系统又将何去何从？
+
+而或许最关键的问题是：参与这一生产线的组装工作的数十万名工人将如何应对这一新时期？
+
+问题实在太多。现在要一一作答几乎是不可能的。但要看今天采取的这些措施带来了多么深刻的变革，还需要时间来验证。
+
+也许在不久的将来，我们将最热议的话题将是：“拥有汽车”究竟意味着什么？
+
+迄今为止，我们买一辆车，去想去的地方，需要时再使用它。我们上班时开的车，会在停车场里等待数小时。回到家后，它也会跟着我们一起休息，闲置数小时之久。
+
+特斯拉的新款自动驾驶汽车似乎将改变这一延续百年的习惯。该车搭载了先进的人工智能系统，没有方向盘、油门和刹车。我们只需打开车门，上车，然后让它将我们送往目的地即可。
+
+密切关注汽车行业的人士表示，在新时期，汽车所有权将发生根本性变化。当我们忙于工作时，车辆将凭借其自动驾驶能力和先进的人工智能，为有出行需求的人提供服务。而我们也将从中获利。
+
+这里经常以“机器人出租车”为例。拥有此类车辆的人，其主要目的并非“送一个人去某地后，车辆空置数小时”，而是拥有“每天能载客20小时的商用机器”。
+
+最终，“汽车即产品”的观念将被“汽车即服务”的理念所取代。
+
+在一个以自动化为主导的生产世界中，人力因素将何去何从，这或许是新世纪最令人困扰的问题之一。
+
+汽车行业的“人+机器+装配线”模式将被“机器人+软件+人工智能+更少的人力”模式所取代。但这不仅仅是“减少工人”的问题。工人所从事工作的性质正在发生变化。随着生产一线工人数量的减少，人工智能工程师、电池专家、数据科学家、机器人工程师和芯片设计师等职业的重要性正在日益凸显。
+
+各品牌的目标似乎不再是“每年售出50万辆汽车”，而是“让50万辆汽车尽可能多地运行”。“你卖出了多少辆车？”这个问题将被“你的车辆使用率是多少？”所取代。
+
+特斯拉的新车型又引发了一个至关重要的问题。
+
+如果没有方向盘，方向盘制造商该何去何从？如果没有踏板，踏板制造商又该如何自处？生产变速箱、仪表盘、排气管和后视镜的企业未来将何去何从？
+
+随着电动汽车的普及，一些原本就已经萎缩的行业正面临第二次严峻考验。当前的发展态势似乎将为汽车行业的某些领域带来难以置信的机遇，而对另一些领域而言，则将构成生存威胁。
+
+在这个我们将开始说“哪辆车来接我？”而非“我的车在哪里？”的新时代，人们也正满怀期待地关注着土耳其将采取怎样的路线图。
+
+有一点是确定的：这不仅仅是一辆车的更替，而是一时代的更替。
+
+
+---
+### 新一轮太空竞赛：目标是轨道军事优势
+
+*2026-12-11 06:51*
+
+分析人士认为，一些国家似乎决心将外层空间变成战场，这可能会动摇1967年《外层空间条约》的基础。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/03/30/69ca6d9b8af26256386e2e87/original/52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg?w=1200&ssl=1&quality=75"></div>
+
+1967年签署的《外层空间条约》近60年来一直是国际空间治理体系的基础。
+
+该条约第四条规定了空间探索的基本规则，以确保外层空间的和平性质，其中禁止将核武器和其他大规模杀伤性武器部署到轨道上。
+
+在随后的几十年里，由于轨道上未发生军事冲突，人类取得了重大的科学突破，这些突破不仅塑造了我们对宇宙的理解，也改善了地球上的日常生活。
+
+自1998年以来，来自世界各地的宇航员一直在通过全球合作建成的国际空间站共同进行实验。
+
+过去50年间，巨型空间望远镜被送入轨道，绘制太阳系地图并证实火星存在水的行星探测器也相继发射升空。
+
+卫星网络在通信、导航和实时气候监测领域引发了革命，使太空成为地球上人类生活不可或缺的一部分。
+
+然而，太空领域的最新动向表明，轨道上的和平共处时代可能已经终结。
+
+专家指出，在某些国家似乎决心将太空变成战场之际，《外层空间条约》的基础可能正面临动摇。
+
+今年9月，美国高级官员证实，华盛顿在“轨道上部署了太空控制武器”。
+
+上个月，埃隆·马斯克旗下的火箭公司SpaceX代表美国太空军进行了多次发射，将机密的军事和情报有效载荷送入轨道。
+
+本月初，华盛顿指责中国在轨道上进行了首例此类军事武器试验。据美国称，在此次试验中，一颗中国卫星向一枚地面发射的导弹发射了实弹。
+
+德国也计划向议会申请批准一项72亿美元的太空防御计划，用于资助能够锁定卫星并实施监视的武器。
+
+该计划是在德国情报部门警告称俄罗斯正在研制一枚搭载核武器的卫星，且可能在两个月内将其送入轨道后提出的。
+
+莫斯科方面否认了这一指控，并将该报道称为“宣传活动的一部分”。
+
+鉴于这一事态发展，美国唯一一家完全致力于太空法的机构——克利夫兰州立大学全球太空法中心——在11月28日发表的声明中，谴责将核武器部署到轨道上是对《外层空间条约》的“公然违反”。
+
+声明中警告称，为在轨道上制造电磁脉冲而进行的核爆炸将“不分青红皂白地使大量卫星瘫痪”。
+
+在近地轨道发生核爆炸，可能会在短时间内给目前位于该轨道上的、由多达16,600个在轨航天器组成的卫星网络带来灾难性后果。
+
+此类事件可能会中断，或至少在很大程度上扰乱所有现代社会高度依赖的导航和电信服务。
+
+全球空间法中心主任马克·J·桑达尔（Mark J. Sundahl）向TRT World表示，在轨道上使用动能武器或电磁脉冲武器的想法“绝对不可接受”。
+
+桑达尔指出：“任何导致失控碎片产生的场景，都会威胁到全世界所有人都依赖的整个轨道基础设施。”
+
+位于伊斯坦布尔的阿尔廷巴什大学国际私法系主任伊利亚斯·戈尔丘克卢则表示，问题并不在于太空军事化。
+
+戈尔丘克鲁认为，真正的问题在于“两用”与“武器”之间的界限已经消失。
+
+戈尔丘克鲁在接受TRT World采访时指出：“一个机械臂既可以对卫星进行维护，也可以将其拆解，”并强调设备本身并不能体现其用途。
+
+戈尔丘克提倡采取基于行为的评估方法：应考察某航天器在未事先通知的情况下，是否在另一国所属卫星附近进行了构成威胁的机动。
+
+戈尔丘克认为，《外层空间条约》在1967年对于促进外层空间的和平利用确实发挥了积极作用，但如今已“无法满足2026年的需求”。
+
+戈尔丘克指出，该条约虽然禁止了大规模杀伤性武器，但相关定义可能存在问题，且容易被规避。
+
+戈尔丘克提到了激光致盲装置、干扰全球定位系统（GPS）信号以及网络攻击等手段，并质疑这些行为如何能在《外层空间条约》框架下被视为“合法”。
+
+戈尔丘克表示：“如今，限制此类行为的并非法律，而是仅靠政治规范和时局。”
+
+在哈佛-史密森天体物理中心工作了38年的太空可持续性分析师乔纳森·C·麦克道威尔指出，美国和中国的太空活动大部分属于商业性质。
+
+麦克道威尔向TRT World表示，尽管如此，军事目的的活动以及向军队提供的商业服务仍然占据着重要地位。
+
+麦克道尔认为，美国、俄罗斯和中国目前正在研发、并在某些情况下已部署的武器系统已经跨越了这一界限。
+
+麦克道尔表示：“我们需要一项针对太空武器控制的独立且全新的条约。”
+
+专家们对轨道上的军事冲突对民用生活产生的直接影响持不同看法。
+
+戈尔丘克指出，针对太空系统的有限攻击将直接影响导航、气候监测、金融、航空以及轨道上的太空垃圾状况。
+
+麦克道尔则认为，有限攻击“不会对民用基础设施造成太大损害”。
+
+麦克道尔认为，尤其是基于卫星的导航系统GPS“相当坚固”。
+
+麦克道尔补充道：“除非是规模巨大的袭击，否则很难削弱（GPS）的功能。”
+
+全球空间法中心的声明则援引美国和苏联过去的高空试验，强调轨道上的核爆炸可能引发灾难。
+
+1958年至1962年间，美国和苏联曾在太空中进行过核武器试验。
+
+专家们预测，如果不坚决阻止太空军事化，轨道环境将变得更加危险。
+
+麦克道尔警告称，与军事系统及军事试验产生的碎片发生碰撞的风险，将增加普通卫星每天面临的风险。
+
+这种情况也将加剧“凯斯勒综合征”的风险。所谓“凯斯勒综合征”，是指近地轨道物体密度增加到足以引发相互碰撞，从而触发自我强化型太空碎片连锁反应的状态。
+
+戈尔丘克认为，轨道“肯定会变得拥挤”，而未来的战争——即使是在太空中——也将主要通过网络攻击和以人工智能为中心的非动能手段进行。
+
+桑达尔驳斥了将太空军事化视为“既成事实”——即不可逆转状况——的看法。
+
+桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
+
+
+---
+### 太空中的无声威胁：54,000个物体，零规则
+
+*2026-12-07 10:48*
+
+在本期播客中，我们将探讨太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一现状。从埃隆·马斯克的太空版特斯拉到凯斯勒综合征，从SpaceX旗下每年需进行355,000次避撞操作的Starlink卫星，再到2009年的铱星-科斯莫斯卫星碰撞事件，我们通过具体数据探讨这一话题， 我们同时倾听了布法罗大学的约翰·克拉西迪斯教授和哈佛-史密森尼中心的乔纳森·麦克道威尔等专家的警示。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b168ec97331dc7bbccbbb13/original/f7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg?w=1200&ssl=1&quality=75"></div>
+
+一辆特斯拉汽车正在太空中滑行。驾驶座上坐着一个身穿宇航服的模特。车载音响里正播放着大卫·鲍伊的歌曲。
+
+这听起来像科幻小说。但这是事实。而且真正危险的甚至还不是这一点。
+
+目前约有54,000件人造物体在太空中漂浮。其中包括用过的火箭弹体、金属碎片，还有更引人注目的是……埃隆·马斯克于2018年为SpaceX首次“猎鹰重型”火箭发射任务送入太空的那辆樱桃红色的特斯拉私家车。驾驶座上坐着一位身穿宇航服的模特，车载音响正播放着大卫·鲍伊的歌曲。科学家们表示，这辆车将在太空中继续漂流数千万年，直到撞上地球或金星为止。
+
+真正的问题在于，太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一问题。
+
+太空垃圾的移动速度可达每秒8公里。由于没有空气阻力，这一速度丝毫不会减慢。而且，像SpaceX这样的公司计划在未来几年内再部署100万颗卫星，其中包括利用太阳能运行的数据中心。专家们表示，发生严重太空碰撞的风险已不再只是理论上的可能性。
+
+布法罗大学的工程学教授约翰·克拉西迪斯对此进行了精辟的总结：
+
+“我们向太空发射的物体越多，发生毁灭性碰撞的可能性就越大。”
+
+所谓“毁灭性”，确实是毁灭性的。太空碎片与一颗卫星之间发生的惨烈碰撞，不仅会摧毁该卫星，还会产生数千块高速飞行的弹片，而每一块都足以摧毁其他在轨运行的卫星。
+
+事实上，2009年，正在运行的“铱星-33”与失效的俄罗斯制造的“宇宙-2251”卫星发生碰撞，产生了1800多块碎片。
+
+这些数字更直观地说明了事态的严重性：仅SpaceX的Starlink网络，一年内就进行了超过35.5万次避撞机动。也就是说，每颗卫星几乎每周都不得不躲避一次太空碎片。卫星运营商每年为这些避撞机动支付20亿美元的成本。
+
+现在试想一下：如果按照提议的规模部署一百万颗卫星，每年可能需要进行十亿次避撞操作。每颗卫星的燃料储备都是有限的；这不可避免地意味着要么成本更高，要么碰撞风险更大。
+
+在哈佛-史密森天体物理中心工作了38年的太空可持续性分析师乔纳森·麦克道威尔（Jonathan McDowell）表示，卫星编队设计师们在碰撞规避方面付出了巨大努力，但他对现状总结道：“尽管如此，风险是真实存在的，我预计未来十年内将开始发生碰撞。”
+
+这位专家还补充道，最终，作为我们经济不可或缺组成部分的太空服务将开始受到破坏。
+
+哪怕是一次高速碰撞，都可能产生一个包含数千块对太空基础设施造成损害的碎片、巨大的碎片云。
+
+科学家们所称的“凯斯勒综合征”正是这种情景：反复发生的碰撞会产生如此大量的碎片，以至于轨道区域将完全无法使用。
+
+那么，有没有一种机制能防止这种灾难的发生呢？
+
+克拉西迪斯将这一情况归因于国际合作不足。美国及其盟友制定了规范太空交通和太空垃圾的规则；“但并非世界上所有国家都遵守这些规则。”
+
+联合国于2010年发布了指导原则，并于2024年进行了更新。这些文件虽有重要意义，但仍显不足。《外层空间条约》通过联合国和平利用外层空间委员会（即COPUOS）对太空活动进行规范。
+
+“但COPUOS的工作需达成共识，特别是在当前某些国家抵制国际条约的背景下，要取得实质性进展非常困难，”克拉西迪斯表示。
+
+尽管《外层空间条约》仍是外层空间法的基石，但COPUOS制定的太空垃圾减量原则和2021年《长期可持续性指导原则》均基于自愿原则。
+
+各国监管机构可以对其持牌企业处以罚款。例如，2023年，Dish Network因未将卫星置于正确的“墓地轨道”而被处以15万美元罚款。但要让另一个国家或未采纳相同规则的公司遵守这些规则，却是不可能的。
+
+克拉西迪斯教授明确指出了这一问题：“各国之间尚无现代意义上的条约。我们需要一个能够执行规则并对违规者实施制裁的国际机构。”
+
+麦克道尔则这样描述其运作方式：“就像空中交通管制一样，我们需要一个全球性机构，有权制定交通规则，例如谁何时可以移动、应与其他交通保持多大距离等。”
+
+太空已不再仅仅是科学家或政府机构的事。从GPS到互联网基础设施，从银行系统到天气预报，我们日常生活的大部分都依赖于卫星技术。如果这一基础设施受到威胁，就意味着我们所有人都面临威胁。
+
+在这种情况下，我们的问题是：人类能否在为时已晚之前找到一个共享太空的解决方案？
+
+一辆特斯拉汽车正在太空中漂浮。驾驶座上坐着一个身穿宇航服的人体模型。车载音乐播放器正在播放大卫·鲍伊的歌曲。
+
+这听起来像是科幻电影里的情节。但这是真实发生的。而真正危险的事情，甚至还不是这个。
+
+目前，大约有54,000件人造物体漂浮在太空中。废弃的火箭箭体、金属碎片，还有更令人意外的东西……埃隆·马斯克于2018年在SpaceX首次发射猎鹰重型运载火箭时送入太空的那辆私人樱桃红色特斯拉汽车。驾驶座上坐着一个身穿宇航服的人体模型，而车载音乐播放器播放的则是大卫·鲍伊的歌曲。科学家表示，在撞上地球或金星之前，这辆汽车可能还会在太空中漂浮数千万年。
+
+真正的问题是，太空正在逐渐变成一个危险的垃圾场，而目前却还没有一个具有约束力的国际机制来对其进行管理。
+
+太空垃圾的移动速度最高可达每秒8公里。由于不存在空气阻力，这种速度不会减慢。而像SpaceX这样的公司，计划在未来几年部署另外100万颗卫星，其中还包括利用太阳能运行的数据中心。专家表示，严重的太空碰撞风险已经不再只是理论上的可能性。
+
+布法罗大学（University at Buffalo）工程学教授约翰·克拉西迪斯（John Crassidis）用一句话生动地概括了这一问题：
+
+“我们放入太空的物体越多，发生灾难性碰撞的可能性就越大。”
+
+这里所说的灾难性，是真正意义上的毁灭性灾难。太空碎片与卫星之间发生一次严重碰撞，不仅会摧毁相关卫星，还会产生数千块高速飞行的碎片，而这些碎片中的每一块都可能具有摧毁其他正常运行卫星的能力。
+
+事实上，2009年，正在运行的铱星33号（Iridium-33）卫星与一颗发生故障的俄罗斯制造的宇宙2251号（Kosmos-2251）卫星相撞，产生了1,800多块太空碎片。
+
+数字更能说明问题的严重程度：仅SpaceX的星链（Starlink）网络，在一年内就进行了超过355,000次避碰机动。也就是说，几乎每颗卫星每周都必须躲避一次太空碎片。卫星运营商每年为这些避碰机动花费20亿美元。
+
+现在请想一想：如果按照目前提议的规模部署100万颗卫星，那么每年可能需要进行10亿次避碰机动。每颗卫星携带的燃料都是有限的，这不可避免地意味着成本上升，或者碰撞风险增加。
+
+曾在哈佛-史密森天体物理中心（Harvard-Smithsonian Center for Astrophysics）工作38年的太空可持续性分析师乔纳森·麦克道尔（Jonathan McDowell）表示，卫星星座设计者正在为避免碰撞投入大量精力。他这样总结目前的发展趋势：“尽管如此，风险确实存在，而且我预计未来十年内就会开始出现碰撞。”
+
+我们的专家还补充说，最终，已经成为我们经济不可或缺组成部分的太空服务也将开始受到影响。
+
+一次高速碰撞，就可能制造出一个巨大的碎片云，其中包含数千块会对太空基础设施造成破坏的碎片。
+
+这正是科学家所说的凯斯勒综合征（Kessler Syndrome）：不断发生的碰撞产生越来越多的碎片，最终导致某些轨道区域彻底无法使用。
+
+克拉西迪斯将这一状况归因于国际合作的缺失。美国及其盟友已经制定了管理太空交通和太空碎片的规则，“但世界上并不是所有国家都遵守这些规则。”
+
+联合国于2010年发布了指导原则，并于2024年进行了更新。这些文件具有重要意义，但仍然远远不够。《外层空间条约》以及联合国和平利用外层空间委员会（COPUOS）负责规范太空活动。
+
+“但COPUOS采取协商一致的决策机制，尤其是在当前某些国家对国际协议持抵制态度的情况下，想要取得任何进展都非常困难。”克拉西迪斯说道。
+
+尽管《外层空间条约》仍然是太空法的基石，但COPUOS制定的太空碎片减缓原则以及2021年《外层空间活动长期可持续性指导原则》，都仍然是自愿遵守的。
+
+国家监管机构可以对自己颁发许可证的企业处以罚款。例如，2023年，Dish Network因未能将其卫星正确送入墓地轨道而被罚款15万美元。但是，我们无法强迫外国政府，或者尚未采纳相同规则的公司遵守这些规定。
+
+克拉西迪斯教授明确指出了这一问题：“国家之间还没有一项真正意义上的现代化国际条约。我们需要一个能够执行规则，并对违规者实施制裁的国际机构。”
+
+麦克道尔则这样描述这一机制应该如何运作：“我们需要一个全球性机构，就像航空交通管制系统一样，有权制定太空交通规则，例如谁可以在什么时候移动，以及必须与其他航天器保持多远的距离。”
+
+如今，太空已经不再只是科学家或政府机构需要关心的问题。从GPS到互联网基础设施，从银行系统到天气预报，我们日常生活中的大部分领域都依赖卫星技术。如果这些基础设施受到威胁，那么意味着我们所有人都处于威胁之中。
+
+那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
+
+
+---
+### 以色列在叙利亚的代理人游戏：安卡拉将如何回应？
+
+*2026-12-02 09:57*
+
+据分析人士称，安卡拉的主要目标是防止叙利亚卷入与可能将社会拖入冲突、并可能为以色列干预创造条件的地区民兵组织或当地势力之间的冲突。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?w=1200&ssl=1&quality=75"></div>
+
+外交部长哈坎·菲丹指出，以色列为了将叙利亚军队卷入直接军事冲突，每周都会通过直升机向叙利亚南部的一个德鲁兹派团体提供武器和弹药。
+
+德鲁兹人是一个讲阿拉伯语的族群，分布于叙利亚、黎巴嫩以及自1967年以来一直被特拉维夫非法占领的叙利亚领土——戈兰高地。
+
+2025年2月，以色列轰炸了叙利亚南部德鲁兹人占多数的苏韦达市。随后在同年7月，以色列又以“保护”德鲁兹族社区为借口，引发了另一场重大军事紧张局势。
+
+叙利亚官员表示，尽管以色列自2025年以来对叙利亚领土实施了多次非法军事袭击，但大马士革政府仍决心与特拉维夫达成“外交解决方案”。
+
+菲丹强调，以色列无法通过损害邻国来保障自身安全，并重申特拉维夫在叙利亚的行动对土耳其及其他地区国家正在努力构建的安全与互联互通架构构成了威胁。
+
+叙利亚外交部长阿萨德·谢班尼也指责以色列为制造“混乱议程”，向在苏韦达地区脱离国家权威活动的武装民兵提供武器和资金。
+
+谢班尼要求以色列部队撤回至2024年12月之前的防线，同时强调德鲁兹族社区将继续作为叙利亚阿拉伯共和国的“不可分割的一部分”。
+
+专家指出，以色列利用德鲁兹少数族群中的一个团体作为工具，以此为更大规模的干预以及叙利亚南部的永久分裂制造借口。
+
+位于安卡拉的中东研究中心（ORSAM）黎凡特研究协调员奥伊图恩·奥尔汉在接受TRT World采访时表示，以色列向特定德鲁兹派团体提供武器的举措，旨在强化苏韦达省的分裂倾向。奥尔汉指出，以色列试图阻止由总统艾哈迈德·沙拉领导的叙利亚政府——该政府两年前曾将执政54年的阿萨德政权赶出大马士革——对该省实施控制。
+
+奥尔罕认为，其目的是挑起叙利亚政府与德鲁兹派团体之间的武装冲突，从而为以色列直接进行军事干预创造机会。
+
+奥尔罕表示，更广泛的目标是建立一条从库奈特拉出发、经德拉延伸至苏韦达的走廊，从而形成一个叙利亚政府军被排除在外的“军事化安全区”。
+
+这位专家还指出，以色列希望通过使叙利亚南部某些地区无人化来直接占领这些地区，并将苏韦达置于亲以武装团体的控制之下。
+
+研究中东政治的学者兼分析师图巴·耶尔迪兹在接受TRT World采访时指出，以色列对苏韦达的影响旨在表明其北部边境的安全战略并未改变。
+
+耶尔迪兹指出，由将德鲁兹人定义为以色列“不可分割的一部分”、且态度反复无常的领导人希克马特·哈贾里领导的民兵组织，正准备与叙利亚安全部队再次发生冲突。
+
+耶尔德兹表示：“目前，叙利亚的德鲁兹人是以色列手中最有利的工具。以色列将继续利用这一群体来动摇叙利亚的安全。”他强调，为了防止社会和谐遭受进一步损害，必须采取包容性的叙利亚国家治理方针。
+
+奥伊图恩·奥尔汉指出，自两年前巴解组织阿萨德政权垮台以来，以色列一直推行一系列相互关联的政策。
+
+以色列首先将叙利亚的战略军事基础设施作为打击目标。随后，在2025年7月对苏韦达和大马士革发动空袭，阻止了政府在该省重新确立主权。
+
+奥尔汉指出，以色列随后通过提供军事支持，强化了哈贾里组织的分离主义诉求，将占领区从戈兰高地向外扩展，沿黎巴嫩边境平行线推进，并占领了具有战略重要性的赫尔蒙山（杰贝尔·谢赫）。
+
+库奈特拉边境地区几乎每天发生的地面渗透、炮击和拘留行动，似乎旨在将叙利亚南部部分地区变成“不安全且无法居住”的区域，从而为更广泛的占领铺平道路。
+
+奥尔罕表示：“以色列袭击和地面渗透频率的显著增加，加上对‘哈贾里’组织日益增多的军事支持，必须置于这一更广泛的战略框架中加以评估。”
+
+奥尔罕表示：“综合考虑所有这些事态发展，这构成了强有力的迹象，表明以色列在不久的将来可能会以保护德鲁兹族社区为借口，试图扩大其在叙利亚南部的占领范围。”
+
+图巴·耶尔迪兹指出，这一过程——包括直升机侦察飞行、随后进行的武器运输，以及埃尔-哈贾里强调与以色列历史联系的公开声明——是旨在建立一个德鲁兹自治区的系统性计划的证据。
+
+伊尔迪兹表示：“因此，这是一种旨在分裂叙利亚的有系统战略，而冲突则是实施该战略的先决条件。”
+
+尽管大马士革政府正努力避免落入挑衅陷阱，但报道指出，又有约1000名叙利亚士兵被部署在苏韦达以西，使该地区政府军人数达到3000人。
+
+奥尔罕认为，安卡拉针对叙利亚的外交努力由三个基本要素构成。
+
+其中第一点，是为叙利亚与以色列之间达成一项安全协议铺平道路，该协议将更新1974年签署的《部队分离协定》，提供相互安全保障，并阻止双方干涉彼此的内政。
+
+奥尔汗表示，土耳其正利用其对华盛顿的影响力，敦促美国对以色列施加压力并发挥调解作用。
+
+安卡拉外交努力的第二方面则是加强叙利亚的中央权威。
+
+奥伊图恩·奥尔汉表示：“土耳其在支持叙利亚政府争取外交承认和国际合法性的同时，也为加强其机构和国家能力做出了贡献。”
+
+奥尔汉强调，土耳其对清剿被其定义为“分散式恐怖组织”的叙利亚民主力量（SDG）的支持尤为重要。
+
+奥伊图恩·奥尔汗评价道：“土耳其通过协助消除我视为对叙利亚领土完整最大威胁的组织，既巩固了叙利亚政府在德鲁兹问题上的立场，也对以色列利用德鲁兹团体来动摇叙利亚稳定的企图给予了沉重打击。”
+
+奥尔罕指出，第三个方面是叙利亚发展有效的军事能力，从而使大马士革政府能够应对苏韦达的安全问题，并在必要时对以色列的袭击作出回应。
+
+图巴·耶尔迪兹指出，安卡拉的主要目标是防止叙利亚被卷入与地区民兵组织或国内各派势力的冲突。因为此类冲突可能会将叙利亚社会推入内战局面，并为以色列的干预打开大门。
+
+耶尔迪兹指出，安卡拉特别重视叙利亚政府与除哈贾里（其立场多为反以）以外的德鲁兹派代表建立联系，并准备在调解方面发挥引领作用。
+
+耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
+
+
+---
+### 间歇性禁食：从科学角度来看真的有益吗？
+
+*2026-12-01 06:19*
+
+近年来，间歇性禁食在社交媒体上引发了广泛关注，并被宣传为一种“神奇”的方法，我们将对此进行深入探讨，以查明它是否真的具有科学依据。在逐步讲解间歇性禁食的定义及实施方法的同时，我们将探讨科学研究对此方法的结论、哪些代谢指标出现了积极变化，以及哪些问题仍未得到解答。我们将讨论该方法对从儿童到老年人、从糖尿病患者到孕妇等不同年龄和健康群体的适用性。这是一种适合你的方法吗？快来听听我们的讲解，了解更多吧。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/01/6b0e66d1e3c66f9d2584cce1/original/2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg?w=1200&ssl=1&quality=75"></div>
+
+在社交媒体上，我们每天都能看到这样的说法：“通过间歇性禁食，我减了10公斤”、“我的新陈代谢发生了变化”、“我的生活发生了改变……”
+
+那么，科学界对这种间歇性禁食法有何看法？是事实，还是传说？
+
+大家好！今天我们将讨论一种近年来越来越流行的饮食方法：间歇性禁食。
+
+在社交媒体上，我们经常看到诸如“快速减肥”、“加速新陈代谢”、“焕新身体”或“增加脂肪燃烧”等说法。
+
+那么，科学对此有何说法？间歇性禁食真的有益吗？哪些人适合实践，哪些人又应该避免呢？
+
+科学研究表明，间歇性禁食可能有助于超重或肥胖的成年人减重。一些研究还观察到，在血糖控制、体重以及腹部脂肪堆积等代谢指标方面也出现了积极的变化。
+
+此外，对于某些人来说，遵循固定的饮食规律比整天都在思考吃什么要容易得多。这在该方法的可持续性方面是一个重要优势。
+
+但这里有一个非常重要的点：间歇性禁食并不是一种神奇的方法。
+
+研究并未表明间歇性禁食在效果上绝对优于每日热量限制。换言之，通过均衡且有节制的饮食同样可以获得类似的效果。如果缩短进食时间后，在剩余时间内摄入过量或低质量的食物，仅靠缩短进食时间本身并不能保证获得健康的结果。
+
+科学家们仍在努力解答一些重要问题：长期坚持该方法会产生什么结果？它对心血管疾病或衰老究竟有多大影响？要对所有这些问题给出确切答案，还需要进行更长期的研究。
+
+由于儿童和青少年正处于生长发育期，需要定期摄入能量、蛋白质、维生素和矿物质，因此在没有医生建议的情况下，不适合进行间歇性禁食。
+
+对于年轻和中年的健康成年人，如果个人整体健康状况允许，可以考虑进行间歇性禁食。
+
+对于处于绝经前和绝经期的女性，则需要进行更个性化的评估。在这个激素水平和月经周期发生变化的时期，间歇性禁食并不适合所有人。
+
+对于高龄人群，则需要更加谨慎。随着年龄增长，维持肌肉质量和确保充足的能量摄入变得尤为重要。老年人未经医疗专业人员评估，不应进行长时间禁食。
+
+现在我们来谈谈最重要的部分：哪些人需要注意？
+
+间歇性禁食可能并不适合所有人。特别是以下人群，在没有医生建议的情况下不应采用这种方法：
+
+儿童、孕妇或哺乳期妇女、有进食障碍病史的人，以及存在营养不良或体重过轻问题的人。
+
+对于糖尿病患者而言，这个问题尤为敏感。特别是对于使用胰岛素或降糖药物的患者，改变饮食规律可能会导致低血糖等问题。因此，糖尿病患者务必在医生或营养师的指导下进行调整。
+
+总而言之，科学数据表明，间歇性禁食对某些人而言，在体重控制和代谢健康方面可能有益。但将其视为适合所有人、能带来确定效果或优于其他方法的选择，这种看法并不正确。
+
+健康饮食的基础依然不变：均衡且充足的营养、优质的食物、规律的体育锻炼、充足的睡眠以及可持续的生活习惯。
+
+间歇性禁食可能适合你，也可能不适合你。但重要的是，不仅在于你禁食了多长时间，更在于进食时营养是否均衡。
+
+如果你患有慢性病、正在规律服药或有特殊健康状况，务必咨询医疗专业人士。
+
+请记住：健康生活的目标并非在短期内做出巨大改变，而是培养长期可持续且符合科学原理的生活习惯。
+
+期待在另一期播客中与您相见。祝您健康，再见！
+
+
+---
+### 国际法院针对缅甸作出的“蓄意实施种族灭绝”裁决，是否也会为以色列树立先例？
+
+*2026-11-25 06:19*
+
+分析人士表示，该判决扩大了对“摧毁一个群体的实质性部分”的认定范围，不仅涵盖杀戮行为，还包括所列举的、严重损害一个群体生存的各类行为。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/01/6a456e9e0f0cb8a5d0c8dd5e/original/8178214c-5e1f-457b-b6cb-4940dbb7938f-1782935198867.jpg?w=1200&ssl=1&quality=75"></div>
+
+作为联合国在国际法框架内解决国家间法律争端的基本司法机构，国际法院（ICJ）于11月19日作出裁决，认定缅甸于2017年在若开邦对罗兴亚人实施了种族灭绝。
+
+在人口以佛教徒为主的缅甸，罗兴亚人作为一个居住了数百年的穆斯林少数民族，数十年来一直遭受暴力事件的侵扰。
+
+然而，2017年8月爆发的严重暴力浪潮，导致所有村庄被夷为平地，数千个家庭惨遭屠杀。事件中，超过75万人被迫逃往孟加拉国寻求庇护。
+
+经过多年的审查，裁决认定缅甸蓄意实施了1948年《防止及惩治灭绝种族罪公约》第二条明确禁止的行为。
+
+法官们认定，缅甸部队杀害了约1万名罗兴亚人，实施了广泛的性暴力行为，对儿童施加了极端暴力，并袭击了试图逃亡的平民。
+
+该裁决标志着国际法院首次认定一国犯有种族灭绝罪。在以往的案件中，因种族灭绝罪被追究法律责任的不是国家，而是个人。
+
+专家指出，这一裁决可能会直接影响南非针对以色列提起的、目前仍在进行中的诉讼。在该诉讼中，特拉维夫被指控在2023年10月7日之后，在被围困的巴勒斯坦地区违反了1948年《防止及惩治灭绝种族罪公约》。
+
+预计针对以色列的诉讼程序还将持续至少四年。
+
+此外，有观点指出，关于缅甸的裁决澄清了国际法院在评估任何种族灭绝指控时最棘手的问题——即如何判定针对受保护群体的蓄意灭绝意图。
+
+伊斯坦布尔科奇大学从事国际法研究的学者纳西尔·卡德里（Nasir Qadri）在接受TRT World采访时指出，该裁决的法律意义不在于法院如何界定举证标准，而在于其认为哪些证据足以满足该标准。
+
+卡德里指出，法院并非依据刑事法院的判决，而是基于联合国的事实认定和调查报告，驳回了镇压叛乱、强制流离失所和集体惩罚等替代性解释。
+
+上述替代性解释与暴力的“形式、规模和目标特征”不相符。
+
+卡德里指出，这种做法与加沙问题直接相关。
+
+南非针对以色列提起的诉讼，采用了与冈比亚针对缅甸提起的诉讼相同的法律依据。
+
+卡德里指出，国际法院手中现有的证据卷宗——其中包含2024年1月作出的临时措施裁决中关于“合理风险”的认定，以及此后联合国调查结果和其他独立报告——其性质与缅甸案中多数意见（9票赞成，6票反对）所认可的证据类别相同。
+
+卡德里认为，以色列可能提出的主要替代性解释——即其行动是对2023年10月袭击的合法回应——属于法院此前已审查并驳回的解释类型。因为这些行动本身指向了一个截然不同的事实。
+
+《缅甸若开族穆斯林的缓慢进行中的种族灭绝》（The Slow-Burning Genocide of Myanmar’s Rohingyas）一书的合著者毛恩·扎尔尼（Maung Zarni）在接受TRT World采访时指出，数十年来，法院一直要求种族灭绝意图必须是“唯一”或“排他性”的意图。
+
+扎尔尼指出，诸如“清洗”某地区或开展军事行动等其他动机，曾一度阻碍了种族灭绝裁决的作出。
+
+扎尔尼补充道：“法庭已彻底摒弃了这种不切实际的逻辑。取而代之的是，它采纳了一种将种族灭绝意图作为首要要素、同时涵盖所有意图的综合方法。”
+
+扎尔尼表示，人类行为几乎总是包含多种动机，而法庭的这一新方法与人们的实际行为模式更为吻合。
+
+关于作者对国际法院在加沙案中也将遵循相同逻辑的预期，他表示，由于特拉维夫不仅下达了种族灭绝命令，而且亲自实施了种族灭绝，因此针对以色列的诉讼“依据更为充分”。
+
+扎尔尼还指出，尽管面临针对法官的压力，国际法院仍做出了这一裁决，这证明了其机构独立性。
+
+卡德里表示，针对塞尔维亚的诉讼是基于针对南斯拉夫设立的国际刑事法庭先前的定罪裁决。但此次，法院仅从联合国报告中推断出了相关意图。
+
+卡德里还指出，法院扩大了被视为“消灭一个群体‘重要部分’”的范围，不仅涵盖杀戮行为，还包括所有严重损害该群体存在和运作能力的行为。
+
+卡德里指出，这两项举措消除了此前几乎使认定国家责任成为不可能的实际障碍。
+
+卡德里表示，几乎没有人怀疑国际法院的裁决是“最终的且具有约束力的”。然而，该法院并不拥有军队或警察力量，这使其缺乏独立执行制裁的能力。
+
+将此案提交联合国安理会，可能会导致安理会行使否决权。
+
+卡德里指出，诸如补救、赔偿、追究责任以及不重犯保证等法律途径会产生法律义务，而为期两年的报告期则是主要的程序性手段。
+
+他指出，发生变化的是第三国的态度：一旦作出具有约束力的种族灭绝裁决，对于向肇事者提供武器或给予庇护的国家而言，不承认该情况合法性的义务就变得更加明确。
+
+扎尔尼指出，联合国安理会从结构上讲无法执行此类裁决，并提到缅甸已开始动员国内舆论反对该裁决。这让人联想到此前巴尔干地区案件中出现过的情形。
+
+扎尔尼认为，该裁决强化了国家责任与个人刑事责任之间的联系。
+
+扎尔尼表示：“虽然国际法院主要处理国家层面的事务，但关于‘首要责任’的论证，为国际刑事法院——这一负责调查和审判被指控犯有种族灭绝罪的个人的常设国际法庭——介入并‘接续国际法院的工作’打开了大门。”
+
+
+---
+### 音乐如何改变我们的大脑？
+
+*2026-11-23 08:16*
+
+在本期播客中，我们将探索音乐——这种在我们每个人生活中都占据着重要地位的音乐——对大脑产生的科学影响。从聆听喜爱的歌曲时为何会起鸡皮疙瘩到多巴胺的分泌，从音乐如何激活记忆到神经可塑性这一概念，再到音乐教育与大脑发育的关系，以及音乐对老年期认知过程的贡献，我们将为您呈现一个广阔的视角。在本章中，我们不仅引用了世界卫生组织涵盖3,000多项研究的发现，还将音乐视为一种由大脑处理、预测并赋予情感意义的复杂体验，而非某种奇迹。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/23/6b03f49f82b670fa7c7af3a9/original/83655085-78b2-4d9f-9415-91083a78b08c-1795421343410.jpg?w=1200&ssl=1&quality=75"></div>
+
+当你听到一首喜欢的歌时，为什么会起鸡皮疙瘩？为什么有些旋律能瞬间把你带回多年前？
+
+音乐确实能改变我们的大脑。而且科学已经证明了这一点。
+
+大家好！今天，我们将探讨音乐——这一在我们每个人生活中都占据重要地位的事物——对大脑的影响。
+
+当我们聆听一首喜欢的歌曲时，大脑里究竟发生了什么？音乐真的能改变我们的大脑吗？
+
+科学研究揭示了一个非常引人注目的事实：音乐不仅会激活大脑中与听觉相关的区域，还会同时激活许多与情绪、记忆、运动、注意力和奖励系统相关的区域。
+
+首先，让我们来看看音乐为何能给我们带来愉悦。
+
+2011年发表在《自然·神经科学》（Nature Neuroscience）杂志上的一项重要研究表明，当人们聆听自己喜欢的音乐时，大脑的奖励系统会分泌多巴胺。多巴胺是一种在大脑奖励和动机机制中发挥重要作用的神经递质。
+
+这项研究中最有趣的发现之一是：我们的大脑不仅会从最喜欢的音乐片段中获得愉悦，还能从预测该片段即将出现的过程中获得愉悦。也就是说，即使只是期待一首歌的副歌部分，对大脑来说也是一种奖励。
+
+那么，为什么音乐有时会让我们流泪，有时能让我们平静下来，有时又让我们坐立难安呢？
+
+因为音乐影响的不仅仅是脑部的一个区域，而是一个相互关联的广泛网络。
+
+我们每个人在听到某些歌曲时，都会想起过去经历过的往事。一段旋律能将我们带回童年，带回一位老朋友身边，或是带回多年前经历过的某个特别时刻。
+
+这是因为与音乐相关的脑部活动与记忆和情感相关的脑区有着密切的联系。因此，音乐可以作为一种强有力的提示，帮助我们回忆起过去的经历。
+
+这里我们遇到了“神经可塑性”这一概念。神经可塑性是指大脑通过学习和经验，能够改变自身并建立新连接的能力。
+
+特别是学习演奏乐器，对大脑来说是一项相当复杂的训练。音乐家需要同时聆听声音、跟随节奏、控制手指或身体、保持注意力，并运用记忆中的所学知识。
+
+在针对儿童进行的长期研究中，观察到接受定期音乐教育的儿童大脑中某些听觉和运动区域发生了变化。这些结果表明，音乐教育可能与大脑发育有关。
+
+但这里有一个重要的科学细节：这些研究并未得出“接受音乐教育的人都会变得更聪明”这样的结论。研究人员强调，还需要进行更多研究，以确定所观察到的变化中有多少是直接源于音乐教育。
+
+音乐与衰老之间的关系也引起了科学界的关注。
+
+近期开展的系统性研究表明，弹钢琴和参加合唱团等音乐活动可能与老年人的某些大脑区域及认知过程有关。
+
+世界卫生组织欧洲区域办事处就“艺术与健康”主题编写的综合报告中，分析了3000多项研究的发现。这些研究表明，有重要证据证明艺术活动有助于提升人们的身体和心理健康状况，并有助于某些疾病的管理。
+
+不过，现在断言音乐能确切地预防与衰老相关的认知衰退还为时过早。科学界仍在就此展开研究。
+
+总而言之，音乐能够激活我们大脑的奖励系统，影响我们的情绪和记忆。特别是定期接受音乐教育，可能与大脑具有自我改变能力的神经可塑性有关。
+
+但也不应指望音乐能创造奇迹。科学给出的说法更为中肯：音乐并非大脑被动聆听的声音，而是大脑进行处理、预测、记忆并赋予情感意义的复杂体验。
+
+因此，下次当你聆听心爱的歌曲时，请不仅关注音乐本身，还要想想大脑中正在发生的这一非凡过程。
+
+期待在另一期播客中与你再见，愿音乐相伴！
+
+
+---
+### Anthropic公司斥资数十亿美元进军人工智能市场，寄希望于人工智能的未来前景
+
+*2026-11-18 11:34*
+
+Claude 背后的公司计划于 11 月 19 日在纳斯达克进行首次公开​​募股，目标是在上市前实现 1.3 万亿美元的估值，这将是对华尔街对人工智能接受度的一次重大考验。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/06/11/6a2ac75cdfc13daf3615ac4d/original/5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg?w=1200&ssl=1&quality=75"></div>
+
+在 Anthropic 因人工智能发展方向与 OpenAI 产生分歧而分道扬镳五年后，华尔街正准备评估他们提出的解决方案。
+
+开发了人工智能模型 Claude 的 Anthropic 将于 11 月 19 日在纳斯达克上市。该公司股东名单包括硅谷巨头，其目标是在此过程中达到约 1.3 万亿美元的估值，这将考验投资者对人工智能的信心。
+
+Anthropic 由 Dario 和 Daniela Amodei 兄妹以及一群前同事创立，如今面临着截然不同的考验：这项有望改变世界的技术能否带来投资者期望的回报？
+
+以下是关于这家将这个问题推向市场的公司的五件重要信息。
+
+Anthropic 的领导者在 OpenAI（ChatGPT 的创建者）积累了丰富的人工智能开发经验；他们尤其以在安全领域的工作而闻名。
+
+达里奥·阿莫迪 (Dario Amodei) 于 2016 年加入 OpenAI，当时 OpenAI 还是一家非营利组织。在那里，他领导安全团队和一个致力于“扩展性定律”的研究小组，该定律解释了人工智能模型如何随着训练数据的增加而提升能力。
+
+他的妹妹丹妮拉·阿莫迪 (Daniela Amodei) 于 2018 年加入 OpenAI，担任安全与政策副总裁。
+
+由于与 OpenAI 管理层在人工智能的发展方向上存在分歧，阿莫迪兄妹和几位同事于 2020 年 12 月离开了公司，并在四周后创立了 Anthropic。
+
+这两家位于旧金山的公司之间的激烈竞争从此持续至今。
+
+Anthropic 的首席执行官达里奥·阿莫迪和总裁丹妮拉·阿莫迪都来自旧金山的米慎区。
+
+据《纽约时报》报道，Anthropic 的另外两位联合创始人曾在加入 OpenAI 之前与 Amodei 兄弟在旧金山合租：一位是物理学家 Jared Kaplan，他现在是 Anthropic 的首席科学官；另一位是研究员 Chris Olah，他曾是 Dario Amodei 的数学老师。
+
+其他三位联合创始人也都曾在 OpenAI 工作过。Sam McCandlish 担任 Anthropic 的首席架构师，他之前曾担任 OpenAI 的首席技术官。
+
+Tom Brown 负责公司的 IT 基础设施。Brown 是 OpenAI 最早的 20 位员工之一。Jack Clark 领导公司的公共服务项目，他是 Anthropic 研究所（一家内部智库）的创始人，也是一位前科技记者，于 2016 年加入 OpenAI。理性主义者和有效利他主义者
+
+Dario Amodei 的思维方式受到两种相互关联的思潮的影响。
+
+第一种是“理性主义”，这是人工智能理论家埃利泽·尤德科夫斯基提出的一个思想流派，它认为人工智能可能会变得过于强大，以至于摧毁社会。
+
+第二种是“有效利他主义”，其目标是使慈善活动尽可能高效。
+
+Anthropic 的初始资金也来自“有效利他主义者”。Facebook 联合创始人达斯汀·莫斯科维茨和 Skype 联合创始人雅恩·塔林支持了该公司的首轮融资。
+
+萨姆·班克曼-弗里德通过其公司 FTX 向 Anthropic 投资了 5 亿美元，换取了无投票权的股份。在 FTX 倒闭和班克曼-弗里德入狱后，这些股份以 8.84 亿美元的价格出售，用于偿还交易所的客户。
+
+在 2023 年的一份声明中，阿莫迪表示，虽然他认同有效利他主义的某些观点，但他并不认为自己是“有效利他主义者”。
+
+Meta 的马克·扎克伯格和英伟达的黄仁勋称他为“末日论者”。
+
+Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支持者是亚马逊和谷歌母公司 Alphabet。
+
+其他投资者包括由彼得·蒂尔创立的风险投资公司 Founders Fund，以及微软和英伟达。
+
+今年 5 月，Anthropic 获得 650 亿美元的融资，估值达到 9650 亿美元，首次在该领域超越 OpenAI。
+
+谷歌前首席执行官埃里克·施密特是该公司最早的外部投资者之一。施密特在 2021 年 Anthropic 的首轮融资中投资了数千万美元。
+
+今年 1 月，五角大楼要求无限制地使用该公司的聊天机器人 Claude。
+
+然而，安特罗皮克公司拒绝授权两项用途：在国内进行大规模监控和制造致命的自主武器。
+
+今年2月，美国政府指示联邦机构停止使用安特罗皮克公司的技术。
+
+美国国防部长皮特·赫格塞斯下令将该公司列为“供应链风险”，这一称号通常用于指代敌对的外国势力。
+
+9月，美国国防部在其社交媒体账号上发帖称：“这不是有效的利他主义，而是美国精神。”
+
+
+---
+### 为什么1小时是60分钟？
+
+*2026-11-16 08:06*
+
+我们将探寻一个与日常生活息息相关、看似再平常不过的问题：为什么一小时由60分钟组成？从大约四千年前生活在美索不达米亚的苏美尔人所使用的六十进制，到巴比伦人的天文学知识；从古埃及人对一天24小时的划分，到中世纪发明的机械钟表，再到当今的原子钟，我们将开启一段跨越数千年、引人入胜的探索之旅。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab9537a357088dedf733e/original/4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg?w=1200&ssl=1&quality=75"></div>
+
+你有没有想过，为什么一小时是 60分钟？
+
+这个故事远早于我们手腕上的手表和手机里的电子时钟，可以追溯到数千年前的美索不达米亚。
+
+苏美尔人、巴比伦人、古埃及人，以及那些观测星空的古代天文学家……他们通过仰望星空所进行的计算，为时间计量体系奠定了基础，而这一体系直到今天仍在沿用。
+
+分钟和秒的概念，最初真的是用来计量时间的吗？
+
+现在，就让我们一起探索这份跨越数千年的科学遗产吧！
+
+我们日常生活中最习以为常的事实之一，就是一小时有60分钟，一分钟有60秒。无论是看手表、查看手机，安排会议，还是等候公交车，我们都从未质疑过这套计时体系。
+
+但今天，我想邀请你思考这样一个问题：为什么一小时不是100分钟，而恰恰是60分钟呢？
+
+答案就隐藏在人类历史上一份最古老的科学遗产之中，它可以追溯到数千年以前。
+
+我们今天使用的数字体系在很大程度上以十进制为基础。这主要是因为，人类在漫长的历史进程中，逐渐学会了利用双手的十根手指进行计数。然而，在时间计量方面，我们采用的却不是十进制，而是六十进制，也就是所谓的“六十进位制”。
+
+这一传统可以追溯到大约四千年前生活在美索不达米亚的苏美尔人，以及后来在他们的知识积累基础上进一步发展数学体系的巴比伦人。
+
+那么，巴比伦人为什么选择了60这个数字呢？
+
+因为从数学角度来看，60是一个极其实用的数字。它可以被2、3、4、5、6、10、12、15、20和30整除，没有余数。
+
+这一特点使得分数运算变得十分简便。这套计数体系在天文学、几何学和贸易领域都具有很大优势，因此在此后的数百年间，也被不同的文明所采用。
+
+巴比伦人在观测天空时，将圆周划分为360度。后来，希腊天文学家进一步完善了这一体系，将每一度分为60份，每一份又进一步分为60个更小的单位。
+
+事实上，我们今天使用的“分”和“秒”这两个概念，最初都是用于角度测量的。到了中世纪晚期，随着机械钟表技术的发展，这两个概念逐渐被引入时间计量领域，并最终演变成我们今天所熟悉的含义。
+
+那么，一天为什么是24小时呢？这要追溯到古埃及。古埃及人将白天和黑夜分别划分为12个时段，这样一来，一天总共就被分成了24个时段。随着科学技术的进步，人们逐渐采用时长相等的小时制，最终形成了我们今天使用的24小时计时体系。
+
+另一个有趣的地方是，分和秒这两个时间单位并没有立即应用于日常生活中。最早的机械钟只能显示小时。直到16世纪末，分钟指针才开始被安装到钟表上。
+
+而秒这一时间单位在日常生活中的普及，则得益于更加精密的机械钟表的发明。尤其是航海、天文学和科学观测等领域，对精确到秒的时间测量需求不断增加。
+
+根据国际单位制的定义，秒不再以地球的自转为依据，而是以铯-133原子在特定能级跃迁过程中产生的辐射振荡频率为基准，规定其恰好振荡91亿9263万1770次所经历的时间为1秒。
+
+通过这一​​定义，世界各地都能够采用统一且精确的时间标准。从GPS卫星、互联网网络，到银行系统和太空探索，许多现代技术都依赖于这种极其精准的时间测量。
+
+简而言之，一小时被划分为60分钟，并不是一个随意作出的决定。
+
+这一计时体系凝聚了数千年来人类积累的智慧，从苏美尔人的数学理念、巴比伦人的天文学知识，到古埃及人的时间计算方法，再到现代科学的原子钟技术，最终成为传承至今的文明遗产。
+
+每当我们看一眼手表，实际上看到的不仅仅是时间，更是人类历史上最古老的科学发现之一。
+
+
+---
+### COP31将为土耳其带来什么？
+
+*2026-11-12 06:10*
+
+11月9日至20日，联合国气候变化大会（COP31）在安塔利亚正式拉开帷幕。在这场全球峰会上，从能源转型到零废弃物，众多与应对气候变化相关的议题均被纳入讨论范围。此次峰会汇聚了来自世界各地的代表，不仅对我国，对整个地区的未来也具有极其重要的意义。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adb0520b784819b9510374c/original/5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg?w=1200&ssl=1&quality=75"></div>
+
+在应对气候变化的斗争中，全世界的目光都聚焦于土耳其。作为《联合国气候变化框架公约》（UNFCCC）最高决策机构，第31届缔约方大会（COP31）于11月9日至20日在安塔利亚举行。
+
+来自六大洲的代表参加了此次会议。95个国家的领导人齐聚COP31。除95国领导人外，还有7个国际组织以领导人级别出席COP31。这些领导人中，37人为国家元首，35人为政府首脑，8人为副总统，7人为副总理，2人为王储，1人为亲王，1人为议长，另有4人为特使。欧盟委员会、联合国、联合国大会、世界银行、经济合作与发展组织、伊斯兰合作组织以及国际能源署也均以领导人级别派代表出席。
+
+那么，COP31对土耳其而言有何重要意义？此次峰会将使土耳其在应对气候变化方面发挥怎样的作用？我们就此采访了伊斯坦布尔技术大学环境工程系教授莱万特·库祖（S. Levent Kuzu）。
+
+气候变化以不同方式影响着世界各地的不同地区。从这一角度来看，受影响最严重的地区首推北极。紧随北极之后，地中海盆地也备受关注。地中海是气候变化影响最为显著的地区之一。由于土耳其也位于该区域内，因此在安塔利亚举办COP31具有特殊的重要性。库祖教授指出，这次关键峰会对于土耳其而言是一个重要机遇：
+
+“首先，这里将有198个被称为‘缔约方’的不同参与国。它们齐聚一堂对我们而言意义非凡。各方将在此就气候问题展开所有讨论。当然，我们也会在此会议桌上表达我们的观点。”
+
+峰会上讨论了许多与气候危机及世界未来相关的话题。库祖教授指出，电气化（即用电力代替化石燃料来满足能源需求）是其中一个突出议题，并继续说道：
+
+“因为我们可以看到，目前相当一部分能源仍依赖于化石燃料。为了生产能源，我们大量使用化石燃料。目前，我们的主要目标之一是增加可再生能源的利用。随着可再生能源的增加，我们的排放量将会减少，同时我们也期待日常生活会因此发生改变。”
+
+能源转型在日常生活中的体现之一便是电动汽车。库祖教授表示：“无论从减少空气污染还是降低碳排放的角度来看，电动汽车都将发挥重要作用。”
+
+预计土耳其将根据峰会上做出的决定，在应对气候变化方面采取具体措施。就此，库祖教授再次强调了电气化的重要性，他表示：“预计这方面将发生重大变化。事实上，已有计划将高达35%的电气化需求由可再生能源提供。因此，这将带来一笔重大投资。当然，除此之外，在减少各类排放方面，其他个人投资以及不同的投资项目也将随之出现。”
+
+在COP31上，土耳其将就“零废弃物”这一议题发表见解。库祖教授指出，“零废弃物”近期已成为一个重要议题，并对此解释道：
+
+“因为仔细观察就会发现，‘零废弃物’背后体现的其实是一个以生产为基础的过程。有产品，就会产生废弃物。如果我们能够减少产品产量，这就意味着我们已经更接近‘零废弃物’的目标。产品生产过程中会产生副产品。什么是副产品？就是污染、排放……从气候变化的角度来看，就是二氧化碳排放或温室气体排放。减少这些排放，就意味着实现‘零废弃物’。”
+
+库祖教授指出，由于土耳其在应对气候变化方面处于一个敏感地区，因此有许多问题需要重点关注，他表示：“这些问题将在COP31上进行讨论。特别是在与各缔约方举行的会议中，我们将看到这些问题的讨论结果。”
+
+
+---
+### 世界上最美的词是什么？
+
+*2026-11-11 06:32*
+
+在本期播客中，我们将探索由语言学习平台Babbel从75多种语言中精选出的223个单词中，评选出的全球最美的15个单词。这份由语言学家、作家和文化专家组成的国际评审团根据发音结构、含义深度、稀有度及文化重要性等标准评选出的榜单中，毛利语中的“kaitiakitanga”荣登榜首，而土耳其语中也有一个词成功入选。想知道除了哪些语言外还有哪些词语入选，以及作为土耳其语向世界展现的独特语义丰富性的明证，究竟是哪一个词语跻身这份特别榜单？别忘了收听本期播客。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/11/6af40b2dbe945d1c01ed821c/original/dc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg?w=1200&ssl=1&quality=75"></div>
+
+来自75种语言的223个词。而在这些词中，只有15个被选为世界上最美的词。
+
+这份清单里也有一个土耳其语单词。究竟是哪一个呢……？
+
+大家好！今天我要向大家分享一条非常特别的消息。从汇集了75多种语言的223个词汇中，评选出了世界上最美的15个词。由语言学家、作家和文化专家组成的国际评审团，根据发音结构、含义深度、稀有程度和文化重要性等标准，编制了这份名单。
+
+语言学习平台Babbel通过分析Reddit和TikTok等在线社区中数千条关于语言的讨论，整理出一份包含75种语言、共223个单词的清单，这些单词被人们认为优美、动人或独特。此外，该清单还纳入了语言与文化专家的建议。随后，由一个国际评审团选出了最终获胜者。
+
+但需要说明的是：这一结果并非科学排名，也不适用于所有人。这是基于单词的发音、含义、语言独特性及文化内涵而进行的主观评选。
+
+这个词源自新西兰原住民毛利语：Kaitiakitanga，中文音译为“凯蒂亚基坦加”。
+
+该词表达了保护自然、并为子孙后代悉心照料自然的责任。它不仅涵盖环境保护，还包含一种守护意识和受托责任感。
+
+据Babbel的解释，该词因其独特的发音、深邃的含义，以及所表达的概念在许多语言中尚无直接对应词而脱颖而出。
+
+语言学家埃斯特班·图马·波蒂利亚（Esteban Touma Portilla）指出，在气候变化影响日益显著的今天，这一概念已具有全球意义：“当人们亲身经历气候变化的后果时，‘Kaitiakitanga’提醒我们对环境和彼此应尽的责任。”
+
+据Babbel介绍，特别是在少数民族语言或濒危语言中，某些词汇通过表达其他语言中无法完全对应的生活体验和价值观，为世界带来了不同的视角。也就是说，当一种语言消失时，它所承载的所有独特含义也将随之消逝。
+
+那么，列表的其余部分还有什么呢？现在让我们一起探索这个词汇世界吧……
+
+排名第二的是希腊语“Aura”，中文音译为为“阿卢拉”。。它指的是一个人周围可感知的独特能量或氛围。
+
+排名第三的是盖尔语单词：“Hiraeth”，中文音译为“希拉埃斯”。指对已失去或从未真正拥有过的家园或时光所怀有的深切而苦涩的思念。
+
+第四名是日语单词“Ikigai”。它指赋予人每天早晨起床动力的生活目标。
+
+第五名是乌克兰语单词“Iriy”。据传说，这是鸟类和灵魂在冬季迁徙前往的温暖而充满传奇色彩的国度。
+
+第六个词仍是日语词汇：“Kintsugi”，中文音译为“金特苏吉”。这是一种艺术，通过用黄金修补破碎的陶瓷器，让裂痕显露出来，而非将其掩盖。
+
+第七个是意第绪语中的“Luftmensch”，中文音译为“卢夫特曼施”。指那种更关注思想和梦想，而非日常琐事的生活方式的理想主义者。
+
+第八个是被认为是世界上最长的单词之一“Mamihlapinatapai”，中文音译为“马米拉皮纳塔帕依 ”。指当两个人都希望由对方先迈出第一步时，彼此交换的那个意味深长的眼神。
+
+第九个是乌尔都语中的“Naz”，中文音译为“纳兹”。指因知道自己被无条件地爱着而产生的自信与自豪感。
+
+第十个是西班牙语中的“Ojalá”，中文音译为“欧加啦 ”，表达由衷希望某事成真的愿望。
+
+第十一名是芬兰语“Poronkusema”，中文音译为“波隆库塞马”。这是指驯鹿在停下来排尿之前所能行进的距离，是一种传统的距离计量单位。多么有趣的一个词，不是吗？
+
+第十二位是葡萄牙语中的“Saudade”，中文音译为“萨乌达德 ”。这是一种因缺席而令人痛苦，却又唤起美好情感的深切思念。
+
+第十三位是祖鲁语中的“Ubuntu”，中文音译为“欧布努图”。这是一种基于“我因我们而存在”这一理念的共同人性哲学。
+
+源自土耳其语的“Yakamoz”，中文音译为“亚卡莫兹”。月光在水面上形成的银色闪光。
+
+最后，第十五个词是源自希腊语的“Zephyr”，中文音译为“泽菲尔”。轻柔、柔和且令人神清气爽的微风。
+
+语言学家玛伦·保利（Maren Pauli）在接受《新西兰先驱报》采访时发表的声明意义深远：“真正使一个词与众不同的是它的发音、意义、文化语境，以及它在恰当的时代与社会建立的联系。那些描述其他语言中没有直接对应词的经验和价值观的词语，尤其能为我们感知世界带来新的视角。” 在本期播客即将结束之际，我必须说：土耳其语能为世界贡献像“yakamoz”（月光在水面上的倒影）这样的词汇，实在是一件令人骄傲的事情。
+
+愿你的生活永远充满美好而有意义的词汇。再见！
+
+
+---
+### 关于以色列选举及其对巴勒斯坦人的影响需要了解的五件事
+
+*2026-10-27 11:54*
+
+民调显示，内塔尼亚胡在加沙近三年的种族灭绝后可能失去权力。但他的对手也支持否认巴勒斯坦建国并加深以色列占领的政策。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/06/15/6a3043d878d5e1e2cb80ae1b/original/e1dc954d-c1ad-485a-9741-4402018d8af8-1781547992049.jpg?w=1200&ssl=1&quality=75"></div>
+
+以色列人将在10月27日投票，这是自2023年10月7日以来该国的首次全国大选。
+
+这次投票发生在以色列对加沙发动近三年的种族灭绝战争之后，期间遭到国际社会的强烈谴责，并在国内因本杰明·内塔尼亚胡领导下的安全失误而引发越来越多的愤怒。
+
+以下是关于本次选举及其结果可能对巴勒斯坦人意味着什么的五个要点：
+
+内塔尼亚胡的利库德党及其盟友正努力保住政权，但民调显示他们可能难以确保议会多数席位。
+
+以色列公共广播机构KAN发布的一项民调预计，在120席的议会（克内塞特）中，反对派阵营将获得52席，内塔尼亚胡的盟友将获得50席。两方都无法单独达到组建政府所需的61席。
+
+自10月7日袭击以来，内塔尼亚胡的声望受损，袭击暴露了其政府下的重大安全失误。
+
+内塔尼亚胡目前在为政治生存而战，同时面临国际刑事法院就加沙的战争罪与反人类罪发出的逮捕令。
+
+但利库德表现不佳并不一定会自动结束内塔尼亚胡的总理生涯。如果他的对手无法组建执政多数，他仍可能继续执政。
+
+主要挑战者包括前参谋长加迪·艾森科特，他领导中间派耶沙尔党，以及前总理纳夫塔利·贝内特，他与前总理亚伊尔·拉皮德组成“共同”联盟。前国防部长阿维格多尔·利伯曼和民主党领袖亚伊尔·戈兰也是重要的反对派人物。
+
+艾森科特试图将自己定位为一个以安全为重点的内塔尼亚胡替代者，尽管他本人也有强硬记录，并在以色列在加沙实施种族灭绝期间担任政府的战争内阁成员。
+
+贝内特曾是定居者领袖和右翼民族主义者，曾担任内塔尼亚胡的助手，反对巴勒斯坦建国，同时支持以色列在被占领的约旦河西岸的非法定居点活动。
+
+无论是艾森科特还是贝内特，都没有提出与支撑以色列对巴勒斯坦人压迫的政策决裂的方案。
+
+以色列采用比例代表制。选民投票选择政党，而不是直接选举总理，议席大致按照各党在全国选票中的比例分配。
+
+政党必须至少获得3.25%的选票才能进入议会。能够组建执政多数的党派领袖将有机会成为总理。
+
+这使得小党派具有相当影响力。仅有少数席位的政党也可能决定谁来执政以及政府推进哪些政策。
+
+在以色列，从未有单一政党在议会中赢得过多数席位。因此，政府依赖于具不同政治、宗教和经济优先事项的党派之间的联盟。
+
+内塔尼亚胡的阵营依赖由伊塔玛尔·本-吉维尔和贝扎莱尔·斯莫特里奇领导的极右翼政党，以及正统派政党沙斯和联合托拉犹太党。
+
+本-吉维尔和斯莫特里奇都曾主张将巴勒斯坦人驱逐出加沙，并用以色列人重新安置该地区。斯莫特里奇还主导了在被占领的约旦河西岸扩大非法以色列定居点的行动，并公开反对巴勒斯坦建国。
+
+尽管两人目前都没有领导对总理职位的竞争，但他们在未来政府中可能仍保有相当影响力，包括由其他右翼政客领导的政府。
+
+由巴勒斯坦人主导的拉阿姆党领袖曼苏尔·阿巴斯也可能发挥关键作用。阿巴斯曾表示，他会考虑加入反对派领导的政府，就像他的政党在2021年在贝内特的政府下所做的那样。
+
+然而，大多数反对派领导人已排除了与阿拉伯主导政党组建联合政府的可能性。
+
+对巴勒斯坦人而言，这次选举几乎没有带来与以色列占领、非法定居点扩张以及对其自决权否认的根本性决裂的希望。
+
+内塔尼亚胡的政府在其任内监督了对加沙的破坏和大规模杀害巴勒斯坦人的行动，而极右翼部长则公开呼吁驱逐巴勒斯坦人。
+
+然而，他的主要对手也反对巴勒斯坦建国，支持非法定居点，并支持可能导致巴勒斯坦人进一步流离失所和种族清洗的政策。
+
+居住在加沙以及被以色列占领的约旦河西岸（包括被占领的东耶路撒冷）的巴勒斯坦人无法参加这场将决定他们未来的选举投票。
+
+
+---
+### 认识发现世界上最古老沉船的土耳其考古学家
+
+*2026-10-27 11:51*
+
+地中海大学的哈坎·厄尼兹教授解释了古代双耳细颈陶罐遗骸如何帮助研究人员追溯东地中海国家与整个地中海地区之间的贸易联系。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/26/6adf4124e678e7bd27abca0e/original/9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg?w=1200&ssl=1&quality=75"></div>
+
+一艘数千年前横渡地中海、运载货物的船只在到达目的地前沉没。它的货物留在海底，为我们保存了关于一个远在古代海上强权崛起之前就已存在的商业世界的线索。
+
+现在，调查这处位于土耳其地中海海岸附近沉船的考古学家认为，这可能是世界上已知最古老的沉船，距今约4,700年，有望为早期国际海上贸易的起源提供罕见的窥见。
+
+发现这一沉船的人是阿克德尼兹大学的哈坎·奥尼兹教授，他领导了地中海考古协会的这次考察。
+
+“这是一次非常重要的发现，因为它为黎凡特与地中海其他地区之间的海上贸易提供了直接证据，”奥尼兹说。
+
+在安塔利亚附近的凯科瓦岛外发现的这处沉船，引起了研究古代文明及其互动方式的历史学家们的兴趣。
+
+它可能为我们提供关于货物流动以及将当时存在的古代沿海聚落连接起来的商业关系的线索，这些聚落大致与大金字塔建造的时代相近。
+
+奥尼兹能够主导这次发现并非偶然。他从小就被命运之桨引向这一轨迹。
+
+对奥尼兹来说，这一发现也是他对水下隐秘历史长期兴趣的结晶。
+
+“我与水下考古的故事始于我五六岁的时候，”他说。“我父亲给我买了一个覆盖整个脸的大潜水面罩。”
+
+他出生于埃斯基谢希尔（Eskisehir），说自己一直在海边度过假期。
+
+即使在孩童时期，他也对水下遇到的物品充满好奇。
+
+“当我在水下发现五颜六色的石头和陶器碎片，并意识到那些是早先留下的物件时，我非常兴奋，”他说。
+
+“从那时起我就一直对水下考古和海底的历史物品感兴趣。”
+
+这种早期的兴趣最终塑造了他的学术道路。他攻读考古学，并在孔雅的塞尔丘克大学（Selcuk University）完成了硕士和博士学位。
+
+然而，孔雅远离海岸，不利于开展以水下研究为核心的领域。
+
+“水下考古需要在更靠近海边的大学继续发展，”奥尼兹说。“在时任土耳其联合国教科文组织国家委员会主席穆尼尔·卡拉奥卢（Munir Karaloglu）的支持下，我们有机会将原来在孔雅建立的基础设施迁至安塔利亚。”
+
+这有助于在阿克德尼兹大学建立水下考古活动，此前该校在这一领域尚未以同样的方式发展。
+
+该校的地中海水下文化遗产研究系现在提供水下考古的专业教育。根据奥尼兹的说法，这是土耳其唯一的此类系，约有50名学生就读该项目。
+
+“土耳其的水下考古学家就是在这里接受培训，”他说。
+
+该系的工作也超出教育范畴。大学内设有一个实验室，可以对从海中打捞出的文物进行保护和修复，帮助它们得以研究并为后代保存。
+
+正是这样的保护工作帮助研究人员估算出凯科瓦岛外发现的沉船的年代。
+
+这一发现最初并未立即被认定为具有重要意义。约四年前，当团队首次发现该残骸时，散落在海床上的陶器器皿看起来属于一个要晚得多的时期。
+
+“我们最初以为这可能是一处较近代的沉船，或许是奥斯曼时期，”奥尼兹说。“这些安福拉（或称陶罐）并不像我们在其他沉船中见到的那种尖底或圆底类型。它们有平底，而这类器皿通常与奥斯曼时期，尤其是晚期奥斯曼时代相关联。”
+
+团队对遗址进行了记录，但并未立即确定货物的真实年代。突破出现在后来，当研究另一处沉船的研究人员开始查阅埃及的考古资料时。
+
+“去年，当我们在与另一处沉船相关的研究中查看埃及资料时，发现了一些与我们在凯科瓦发现的安福拉非常相似的器型，”奥尼兹说。
+
+在埃及发现的那处沉船来自相近的时代，但在土耳其发现的这处被认为要古老得多。
+
+研究人员从土耳其文化与旅游部获得许可，重新回访该遗址。随后的检查显示，这些器皿类似于早期青铜时代黎凡特地区的安福拉。
+
+“当我们重返残骸时，看到这些安福拉确实是黎凡特常见的类型，”他说。“它们是带侧耳、平底的器皿，这是黎凡特安福拉的典型特征。”
+
+团队通过与类似陶器的对比、器物的装饰和泥质成分，估算了它们的年代和可能的产地。
+
+“基于器型学和安福拉上的装饰，我们将这处沉船定年为公元前2700年至公元前2400年之间，”奥尼兹说。
+
+他补充说，根据团队目前的评估，还没有其他已知沉船被定年到这一时期。
+
+“当然，未来几年，或许在20年或30年后，可能会发现另一处更古老的残骸。这总是有可能的。但就目前所知，情况如上。”
+
+虽然船体本身已不再保持原状，但打捞出的物品提供的不仅仅是沉船年代的线索。它们之间的差异也可能揭示货物在起航前如何被拼凑起来。
+
+尽管回收的罐子在大体形制上相近，但并不完全相同。它们的装饰和泥质成分各有差异，这表明这些器物可能来自不同的聚落，而非单一生产中心。
+
+“这些安福拉并不完全相同，”奥尼兹解释道。“它们的总体类型相似，但装饰、花纹和泥土成分各不相同。”
+
+对于这位考古学家而言，这种差异可能让人一窥拥有这批货物的商人的活动方式。
+
+“有可能是一位小规模商人在黎凡特的不同聚落间活动，从一个地方收集三只安福拉，又从另一个地方收集四只，然后把它们装上船，”奥尼兹说。
+
+这些器皿可能来自今南叙利亚、黎巴嫩和巴勒斯坦沿海的港口，有些可能产自约旦河谷。它们可能装的是橄榄油或葡萄酒，而树脂的可能性较低。
+
+沉船时这艘船显然正向西航行。其目的地尚不确定，但奥尼兹认为可能是前往特洛伊或克里特——米诺斯文明的所在地。
+
+这一发现之所以重要，是因为通过在该地区考古遗址中发现的文物，早已知道黎凡特与克里特和特洛伊之间存在贸易往来。但此前尚不十分清楚这些货物究竟如何被运输。
+
+“到现在为止，我们是通过在某一区域发现另一区域的物件来知道这些地区之间有贸易联系的，”奥尼兹说。“但这处沉船为我们提供了货物通过海路运输的直接证据。”
+
+这一发现还提出了一个问题：海上运输与陆路商道之间的关系如何。
+
+有些理论认为，黎凡特与特洛伊之间的货物流通是沿着通常所说的商队路线网络进行的。奥尼兹表示，这样的路线或许确实存在，不能因为这一沉船就断定它们不存在。
+
+“也许确实存在这样的路线，”他说。“我们的同事相信它的存在，也有证据支持。这是一个独立的问题。”
+
+然而，这处沉船说明了海路为何可能为运输某些类型货物提供更高效的替代方案。
+
+“如果要运送三四十只安福拉，靠海运要比陆路搬运容易得多，”奥尼兹说。
+
+到目前为止，研究人员已在凯科瓦沉船处识别出约30件陶器和陶瓷物件。进一步的工作可能会提供关于货物以及航程规模的更多信息。
+
+对奥尼兹而言，这一发现的意义在于它使人们有机会超越仅依据陆地出土物进行的假设。
+
+“我们早已知道黎凡特与克里特、特洛伊等地存在商业联系，”他说。“但这处沉船向我们表明，至少部分贸易确实是通过海路进行的。”
+
+
+---
+### 我们该如何预防阿尔茨海默病？
+
+*2026-10-27 06:11*
+
+在本期播客中，我们将探讨阿尔茨海默病。这种疾病在全球范围内日益普遍，预计到2050年，全球病例将达到1.39亿。在马尔马拉大学彭迪克培训研究医院神经内科的哈蒂杰·厄梅尔奇科卢·厄兹登博士的指导下，我们将涵盖诸多关键话题，包括风险因素、早期症状、精神和身体活动的重要性、地中海饮食、社交关系对大脑健康的贡献以及睡眠的保护作用。虽然阿尔茨海默病无法完全预防，但我们将探讨如何通过良好的生活习惯显著降低患病风险，以及早期诊断对于改变疾病进程的关键作用。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/27/6ae03fd422ab3d39aba8500d/original/1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg?w=1200&ssl=1&quality=75"></div>
+
+到2050年，病例将达到1.39亿。阿尔茨海默病的阴影每年都在不断扩大。
+
+那么，面对这种疾病，我们真的做些什么吗？
+
+你好！今天，我们将共同探讨一个与我们每个人都息息相关的话题，寻找关于你可能在亲友或自己身上察觉到的那些关键症状的答案。
+
+这是一种随着年龄增长患病风险升高、导致记忆力衰退和认知功能减退的进行性大脑疾病。根据世界卫生组织的数据，在约5700万痴呆症患者中，阿尔茨海默病占了60%到70%。全球每年新增病例约1000万，预计到2050年，这一数字将达到1.39亿。
+
+在土耳其，也有约70万人正遭受阿尔茨海默病及其他类型痴呆症的困扰。
+
+来自马尔马拉大学彭迪克培训与研究医院神经科门诊的哈蒂杰·奥梅尔吉克奥卢·厄兹登医生（Dr. Hatice Ömercikoğlu Özden）在接受TRT新闻采访时就这种疾病分享了哪些见解？让我们一起来了解一下……
+
+厄兹登医生指出，阿尔茨海默病是最常见的痴呆症类型，尤其在65岁以上人群中较为高发。随着年龄的增长，患病风险大约每五年翻一番。
+
+有家族病史的人群可能会在更年轻时发病。阿尔茨海默病在女性中的发生率略高于男性，而高血压、糖尿病、高胆固醇、吸烟以及缺乏运动都是重要的危险因素。视力和听力下降也可能会增加患病风险。
+
+虽然阿尔茨海默病无法彻底预防，但通过健康的生活习惯是可以降低患病风险的。在厄兹登医生看来，保持大脑、身体和心灵的活跃在此过程中至关重要。
+
+保持思维活跃并不仅仅局限于读书或解谜。学习一门新语言、演奏乐器、培养绘画或陶艺等爱好，甚至探索新技术，都能激活大脑的不同区域，从而加强神经元之间的连接。
+
+维护心血管健康同样十分关键。每天步行约30分钟，每周游泳或骑行几次，对心脏和大脑健康都大有裨益。饮食也起着举足轻重的作用。以蔬菜、水果、豆类、鱼类和橄榄油为主的地中海饮食，能够为大脑提供必需的健康脂肪和抗氧化成分。
+
+保持社交互动也能守护心理与认知健康。与家人和朋友共度时光、参与志愿服务、融入社交圈，都能减轻孤独感带来的不良影响。
+
+除此之外，优质的睡眠同样必不可少。专家指出，大脑在睡眠期间会清理积聚的有害蛋白质。不吸烟、不忽视视力和听力问题，在降低发病风险方面同样扮演着重要角色。
+
+该病最典型的症状是健忘。但并非所有的健忘都代表生病；压力、失眠或疲劳也可能引起类似的困扰。
+
+厄兹登医生强调，需要留意的早期征兆包括：频繁重复同样的问题、反复丢失物品、日常事务需要他人协助、找词表达困难、行为改变、性格孤僻和易怒。
+
+更严重的警示信号则包括：忘记关燃气灶、无法按时支付账单、失去规划能力、出现明显的人格改变。
+
+这些变化通常最先被患者身边的亲友察觉。因此，如果家中有人出现可疑症状，切勿耽误时间，应尽早向专科医生咨询。
+
+最后需要强调的是：阿尔茨海默病不仅深刻影响着患者，也对整个家庭带来巨大考验。因此，患者家属保持耐心与理解、做好应对这一过程的心理准备显得尤为重要。
+
+尽管目前尚无根治手段，但旨在延缓和改变疾病进程的前沿科学研究仍在持续取得进展。而重中之重是：早期诊断。因为得益于早期诊断，能够更早启动延缓疾病发展的干预治疗。
+
+请记住，你今天迈出的每一步微小改变，都可能在未来带来巨大的不同。好好呵护你的大脑，愿你健康常伴！
+
+
+---
+### 语言联结的地域：突厥语族与旅游桥梁
+
+*2026-10-22 05:56*
+
+试想一下……你身处千里之外。也许是在巴库的石板街上，也许是在比什凯克风吹草动的广场上，又或许是在塔什干热闹的集市里……没错，你身处异国他乡。但无论是点一杯咖啡、询问一个地址，还是仅仅说声“你好”，你都不需要翻阅外语词典。除了几处细微的发音变化和不同的重音外，你所说的语言听起来非常熟悉，让你感到宾至如归……
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/06/05/6a2282a0c66dff6f4fa7987c/original/17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg?w=1200&ssl=1&quality=75"></div>
+
+今天，我们将探讨这些声音背后那巨大的奇迹——突厥世界最强大的纽带，我们的语言，以及这些语言搭建的旅游桥梁。今天，我们的目的地不仅是地理上的地点，更是词语构成的地图。
+
+要讲述突厥世界的语言及其延续数世纪的共同纽带，首先必须提及这一根植于历史深处的伟大语言遗产。这一遗产，从土耳其语到哈萨克语，从吉尔吉斯语到乌兹别克语，从土库曼语到阿塞拜疆语，再到鞑靼语和维吾尔语，覆盖了广阔的语言版图，犹如从同一根根茎上萌发出的参天大树的枝干。
+
+尽管历经数个世纪，尽管存在地理距离、地域差异和人为划定的边界，但这些语言因认同同一本质而共享着共同的身份，通过共同的词汇和相似的语调，代代相传，直至今日，构成了一个宏大的语言大家庭。
+
+人们常说，语言不仅仅是一种交流工具；语言更是一座家园。那么，这座家园中各房间之间的门究竟敞开到了什么程度呢？突厥语族——从奥古兹语到基普恰克语，从卡尔卢克语到西伯利亚各支——实际上是一张巨大的亲缘纽带之网，尽管数百年间有人试图将其割裂，却始终未曾断裂。如今，在从巴库到塔什干、从阿斯塔纳到阿什哈巴德的广袤地域上旅行的人，其实都是追寻自身根源的记忆旅人。
+
+正是这种相互理解——即源自同一词根的词汇在我们心中营造出的那种“熟悉感”——蕴含着现代世界最强大的旅游潜力之一。因为旅行不仅仅是为了游览新地方，更是为了在所到之处不感到“陌生”。
+
+那么，这种相互理解在实践中是如何运作的呢？一位土耳其人和一位哈萨克斯坦人，起初可能会因发音差异而感到迟疑。哈萨克语中，“路”一词发音为“jol”，“眼睛”则发音为“köz”。但几分钟后，这种发音差异便会消弭，耳朵也能跨越这道发音的屏障。思维开始像一个拥有千年历史的共同解码器一样运作。
+
+这种语言上的亲近感，正是彻底改变我们旅游观念的关键。你知道传统旅游中最大的障碍是什么吗？语言壁垒。你不得不寻找英语或其他共同语言。然而，在突厥世界内的旅行中，这堵墙的砖块要薄得多。“帐篷”、“部落”、“商队旅馆”、“高山牧场”、“客人”、“美食”……这些词不仅在我们的词典中，而且在共同的生活文化中，都具有相同的含义。
+
+提到安卡拉，不要只联想到灰色的写字楼和政府大楼。安卡拉是一座重要的文化中心：这里有历史悠久的阿赫拉特利贝尔、戈迪昂，以及从赫梯文明延续至塞尔柱王朝的层层历史积淀；但最重要的是，自共和国成立以来，这里一直是土耳其世界文化的心脏所在。
+
+10月在安卡拉举行的“突厥世界旅游之都”系列活动，正是我们所提及的这一语言与文化桥梁的实体展示窗口。来自突厥世界四面八方的游客、研究者、艺术家和文化使者齐聚安卡拉。
+
+那么，这次聚会与语言有何关联？关系重大！因为安卡拉凭借这一称号，不仅通过酒店和博物馆，更在构建一个能够对来自突厥世界的宾客说“你在这里不是陌生人”的生态系统。采用共同术语设计的旅游路线、体现突厥语方言丰富性的文化节、共同的美食与手工艺集市…… 通过这些活动，安卡拉正将突厥世界的语言亲缘关系转化为一种旅游体验，一种“兄弟情谊旅游”模式。成为旅游之都，不仅仅是接待游客；更是让同一片土地上的子民围坐一桌，用同一种语言畅谈。
+
+突厥世界各语言是历经千年淬炼、传承至今的宏伟财富丰碑。尽管地理距离和历史隔阂看似造成了诸多差异，但其本质中那深厚的语言兄弟情谊正日益被人们以更强烈的形式重新发现。这种源于共同历史根源的强大互动，正是未来突厥世界能在全球舞台上以更洪亮、更统一、更和谐的声音发声的最大保障。
+
+我们的语言越丰富，我们的旅程就越深刻；我们的词汇越相通，我们的明天就越近。
+
+源自同一根源、承载着共同历史与文化印记的突厥世界聚会，已于十月在安卡拉拉开帷幕。这再次提醒我们：我们并非远方的亲戚；我们是同一支商队的旅人。
+
+从音乐会到知识盛宴，从传统手工艺工坊到舞蹈表演，一系列丰富多彩的活动让突厥世界的深厚遗产、丰富文化和共同价值观在安卡拉焕发新生。
+
+如需了解由“突厥世界旅游之都”安卡拉主办的各项活动的详细信息，请访问本网站：
+
+
+---
+### 好病毒
+
+*2026-10-21 06:54*
+
+随着细菌感染对抗生素的抵抗力增强，科学家们正在转向被称为噬菌体的“好病毒”。它们是否能成为我们最大的希望？
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/15/6ad0a4b5aec7084b937d2a3a/original/908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg?w=1200&ssl=1&quality=75"></div>
+
+“好病毒”能帮助击败抗生素耐药的超级细菌吗？
+
+随着抗生素对致命感染的疗效减弱，科学家们正在重新审视噬菌体——这些能追踪并杀死细菌的病毒。纪录片 《好病毒》 记录了全球将这些天然捕食者转化为救命疗法的努力。
+
+病毒在公众心中通常被视为致病因素。但并非所有病毒都是我们的敌人。
+
+在河流、土壤、污水甚至人体内，大量病毒正在进行一场显微镜级的战争——对象不是人类，而是细菌。被称为噬菌体，或简称噬菌病毒，这些病毒可能为科学家提供对抗现代医学最严重威胁之一——抗生素耐药性——的有力武器。
+
+当抗生素被广泛使用时，医疗发生了巨变。曾经常致人死亡的感染如今可以被治疗，外科手术、分娩和癌症治疗因此变得更安全。但细菌会进化。抗生素在人、动物和农业中的使用越多——尤其是滥用——细菌就有越多机会发展出耐药性。
+
+后果已经显现。世卫组织数据显示，2021年细菌性抗微生物耐药性与全球超过470万人死亡有关。到2023年，约每六例实验室确诊的细菌感染中就有一例对抗生素治疗具有耐药性。
+
+如果现有药物继续失效，即便是小伤口或常见感染也可能再次变得危险。
+
+“噬菌体”一词意为“吞噬细菌者”。虽然噬菌体并不是真正“吞食”细菌，但这个描述准确地反映了它们的作用。
+
+一种杀裂型治疗噬菌体会附着在细菌细胞上并注入其遗传物质，然后利用细菌自身的机械复制自己。最终，细胞破裂，释放出新的噬菌体，去攻击其他细菌。
+
+噬菌体最有前途的特点之一是它们的针对性。抗生素可以杀死广泛的细菌，包括有益菌。而噬菌体通常针对特定的细菌菌株，这可能允许医生在不扰乱病人体内其他微生物群的情况下，专门攻击引发感染的病原体。
+
+噬菌体并非最近才被发现。一个多世纪以前，科学家就开始尝试噬菌体疗法，那是在抗生素广泛可得之前。随着青霉素等药物的出现，西方医学界对噬菌体的兴趣在很大程度上减弱，尽管在东欧部分地区的研究仍在继续。
+
+如今，耐药超级细菌的出现使这一被忽视的方法再次受到关注。
+
+研究人员正从自然界收集噬菌体，测试它们对危险细菌的作用，并研究它们如何单独或与抗生素联合使用。实验性治疗已帮助一些对传统医学无反应的患者获得改善。临床试验也在评估它们的安全性和有效性，包括针对肺内携带持久细菌感染的囊性纤维化患者。
+
+但噬菌体并非灵丹妙药——至少目前还不是。
+
+它们的针对性既是优点也是复杂之处。医生必须确定引发感染的细菌并找到能攻击该菌株的噬菌体。人体免疫系统可能在噬菌体完成任务前将其清除，细菌也可能对噬菌体产生耐受性，研究人员仍需建立标准化的方法来生产、测试和监管基于噬菌体的治疗手段。
+
+目前，在许多国家噬菌体疗法仍属实验性。其前景可观，但要成为常规医疗的一部分，还需更多临床证据。
+
+罗西·德兰斯菲尔德的纪录片 《好病毒》 跟随在美国、加拿大、肯尼亚和乌干达工作的科学家，他们在寻找噬菌体并探索其在人体健康、畜牧业和环境中的应用。
+
+影片通过“整体健康”（One Health）的理念审视抗微生物耐药性：即人类、动物与生态系统的健康相互关联、不可分割。耐药细菌可以在医院、农场、食品系统、水体和社区之间出现并传播。
+
+影片也提出了如果噬菌体疗法兑现承诺，谁将从中受益的问题。由于噬菌体无处不在且可以在本地分离和开发，它们可能让低收入国家在生产基本治疗手段方面拥有更大自主权——并减少对其他地区开发和定价药物的依赖。
+
+这一可能性令人瞩目：地球上一些最为常见且被误解的生物，或许能帮助维护现代医学的未来。
+
+问题不再仅仅是病毒是否能使我们生病，而是某些合适的病毒是否有一天能救我们的命。
+
+
+---
+### 一种在抗击癌症方面具有革命性意义的疫苗
+
+*2026-10-20 08:23*
+
+在本期播客中，我们将探讨由牛津大学与莫德纳公司联合研发的mRNA疫苗——它或许将开启癌症治疗的新纪元。这项历史性的尝试将把在新冠疫情期间崭露头角的mRNA技术应用于癌症预防领域；它针对的是具有林奇综合征等遗传易感性的人群，旨在在疾病发生前对免疫系统进行“训练”，若取得成功，将为开发针对多种癌症的预防性疫苗铺平道路。我们将以通俗易懂且鼓舞人心的语言，为您解读这一为科学开启希望之门的重大进展。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/20/6ad723737cd993a97f44ed24/original/f9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg?w=1200&ssl=1&quality=75"></div>
+
+如果有一天癌症也能像其他疾病一样通过疫苗预防呢？
+
+由牛津大学和莫德纳公司合作研发的新型mRNA疫苗，让这个问题不再只是科幻小说中的情节。
+
+虽然还处于起步阶段，但我们将讨论一项可能成为历史转折点的进展，那么，让我们开始吧……
+
+这是人类多年来一直在应对的最大健康问题之一。医学界每天都在研发新的治疗方法。但科学家的真正目标远不止于此：在疾病尚未发作时就将其遏制。
+
+那么，如果有一天，某些类型的癌症能够像流感或小儿麻痹症一样……通过疫苗来预防，会怎样呢？
+
+今天，我们要向你详细介绍的正是这一点。这是一项在科学界引起巨大轰动、并可能为抗击癌症开启新篇章的历史性进展。
+
+在牛津大学与制药公司Moderna合作开展的一项研究中，英国科学家研制出了一种具有开创性的疫苗。目标：预防遗传性癌症高危人群中的肠癌和卵巢癌。
+
+关键点在于：这款疫苗采用mRNA技术研制而成，该技术此前已通过新冠疫苗向全世界证明了其有效性。不过，此次mRNA技术将首次不再用于对抗病毒，而是用于预防癌症。
+
+那么，疫苗将保护谁呢？其目标是针对一种名为“林奇综合征”的遗传性疾病。
+
+这种在英国每300人中就有1人患有的遗传性疾病，源于负责修复DNA的基因受损。患有林奇综合征的人，其一生中患结肠癌的风险会增加约80%。在卵巢癌、子宫癌、胃癌和胰腺癌等其他癌症类型中，患病风险也极高。
+
+此外，在估计约17.5万名携带该基因的人中，只有5%的人意识到自己患有这种疾病。
+
+与传统疫苗不同，它不会向人体注入减毒病毒。相反，它向细胞传递遗传指令；简直就像是向免疫系统提供了一份“使用说明书”。
+
+借此，人体防御机制能够识别并清除林奇综合征引发的细胞突变，在这些突变尚未发展为癌症之前将其消除。疾病在尚未形成之前，就在初期阶段就被遏制。也就是说，该疫苗的设计初衷是检测“癌前”阶段的异常情况。
+
+今年夏天启动的第一阶段将确定最合适的剂量，并测试疫苗的安全性。预计该研究的第二阶段将于2027年扩大范围。
+
+科学家们强调，该疫苗不仅能保护林奇综合征患者，还能预防曾患癌症的人群再次罹患癌症。从长远来看，这也有望为研发针对其他无遗传关联的常见癌症的疫苗铺平道路。
+
+在科学界，每一项重大发现都始于一个微小的疑问。
+
+在癌症形成之前就加以预防，是研究人员多年来一直追求的最重要的目标之一。尽管目前仍处于起步阶段，但这种新型mRNA疫苗，或许正是这段漫长征程中至关重要的第一步。
+
+也许在未来几年里，在抗击癌症方面，我们讨论的将不仅是治疗方法，还有能够预防疾病发生的保护性疫苗。祝您身体健康！
+
+
+---
+### 纳维·皮莱：从在南非抗击种族隔离到揭露以色列在加沙的种族灭绝
+
+*2026-10-13 06:48*
+
+这位南非法学家的职业涵盖了反对种族隔离的斗争、具有里程碑意义的种族灭绝起诉以及联合国的调查，调查结果认定以色列在加沙地区犯下了种族灭绝罪。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/09/6ac8ec2d097273b911e5bb1b/original/feaaa59f-dc79-4090-9e5e-9495752faa5d-1791552557839.JPG?w=1200&ssl=1&quality=75"></div>
+
+南非法学家纳瓦内特姆“纳维”·皮莱（Navanethem “Navi” Pillay）因领导一项联合国委员会认定以色列在加沙犯有灭绝种族罪，并为推动和平与国际法所作的努力，于周五获得2026年诺贝尔和平奖。
+
+挪威诺贝尔委员会主席约根·瓦特内·弗里德内斯（Jorgen Watne Frydnes）在宣布获奖时表示，皮莱在确保战犯罪、反人类罪和灭绝种族罪被追诉方面发挥了重要作用。
+
+委员会赞扬她几十年来追究国家与国家领导人责任的工作，强调其职业生涯横跨南非反种族隔离斗争、国际刑事法庭以及联合国人权体系。
+
+这位85岁的法学家的获奖时值国际法律机构在追究强权和高级官员国际罪行责任方面面临日益增长的政治压力之际。
+
+科奇大学（Koç University）国际法从业者兼批判法学学者纳西尔·卡德里（Nasir Qadri）表示，皮莱调查结论的重要性在于其所依托的法律程序与证据。
+
+“委员会以证据记录为基础构建了案件，并通过皮莱在卢旺达国际刑事法庭（ICTR）帮助建立的相同法律框架，适用《灭绝种族罪公约》的特殊意图标准。”
+
+“在那个法庭上，她的裁决确立了强奸和性暴力在具备相应意图时可以构成灭绝种族罪的认定。”
+
+“一位用三十年时间发展国际法应对大规模暴行能力的法官，如今将这一框架运用于一个被世界最强国置于责任触及之外的冲突。”
+
+皮莱1941年生于德班，家庭为印度泰米尔裔，在实施种族隔离的南非长大。该社会以种族等级为基础，她的成长经历塑造了其致力于挑战不公的法律生涯。
+
+1967年，她成为纳塔尔省（今夸祖鲁-纳塔尔省）首位开设律师事务所的女性。作为律师，她为反对种族隔离的人士辩护，包括被白人少数政权迫害的活动家。
+
+1995年，她获任命为南非高等法院法官，成为该国最高省级法院首位黑人女性法官，这又是其职业生涯的重要里程碑。
+
+随后皮莱走上国际舞台，1995年加入卢旺达国际刑事法庭，任职八年，其中四年担任庭长，参与起诉1994年造成约80万人遇难的种族灭绝相关责任人。
+
+她在该法庭的工作推动了对性暴力作为灭绝性武器的关注，并将其确立为国际法下的可罚行为。
+
+1998年，法庭在让·保罗·阿卡耶苏（Jean Paul Akayesu）案中的标志性判决确立了：在具备相应意图时，强奸和性暴力可构成灭绝种族罪。
+
+皮莱后来于2003年至2008年担任国际刑事法院（ICC）法官，2008年起出任联合国高级人权专员，任职至2014年。
+
+在联合国人权专员任内，她致力于追究侵犯人权行为的责任，并敦促各国履行其在国际法下的义务。
+
+皮莱近期的工作使她站在追究以色列在加沙罪责的国际努力前沿。作为联合国关于被占巴勒斯坦领土（含东耶路撒冷）和以色列的独立国际调查委员会主席，她主持了2025年9月发布的一份报告，认定以色列在加沙对巴勒斯坦人实施了灭绝种族罪。
+
+该委员会在审查了以色列的残暴军事行动、对民用基础设施的破坏、人道援助的限制以及政治和军事官员的言论后，认定以色列实施了《1948年灭绝种族罪公约》所定义的五类行为中的四类。
+
+委员会还认定，这些行为带有旨在全部或部分消灭加沙巴勒斯坦人的特定意图。
+
+委员会并指出，以色列总统以撒·赫尔佐格、总理本雅明·内塔尼亚胡和前国防部长约阿夫·加兰特曾教唆灭绝种族罪。
+
+以色列方面拒绝了这些结论，外交部称该报告为“诽谤性的胡言乱语”，大使丹尼尔·梅隆称其“丑闻且虚假”。
+
+与此同时，委员会的结论建立在证据基础之上，其发现直接挑战了以色列为否认灭绝种族罪并规避国际问责所做的努力。
+
+卡德里指出：“以色列和美国对皮莱所主持的委员会、国际刑事法院以及包括Al Haq在内的巴勒斯坦人权组织所采取的行动，属于一种熟悉的模式。”
+
+“自现代国际问责机构建立以来，当这些机构的工作威胁到强大利益时，国家就会试图限制它们。”
+
+“我们这些在克什米尔和巴勒斯坦等地从事这一领域工作的人，从未抱有法律能够一视同仁适用的幻想。过去三年所发生的事情，是向所有人揭示了这种假象的真相。”
+
+国际刑事法院前法官、现任法院主席表示，在当前对国际法的攻击不断加剧之时，将诺贝尔和平奖授予前国际刑事法院法官纳维·皮莱具有特殊重要性。汤子（Tomoko Akane）在一份声明中说：“在对国际法律秩序和法治构成深刻挑战的时期，这一认可具有特殊意义。”
+
+针对国际问责机制的压力，不仅限于皮莱领导的委员会。
+
+2025年7月，美国政府对联合国被占巴勒斯坦领土问题特别报告员弗朗西斯卡·阿尔巴内塞实施制裁，此前她呼吁对加沙的以色列灭绝种族罪追责，并敦促对涉及以色列及美国国民的国际刑事程序进行调查。
+
+这些措施限制了她使用美国金融体系的能力，并禁止她入境美国。
+
+2026年5月，一位联邦法官裁定这些措施可能侵犯了阿尔巴内塞的言论自由权。随后上诉法院在法律挑战继续进行期间允许恢复制裁。
+
+皮莱、克里斯·西多蒂（Chris Sidoti）和米卢恩·科塔里（Miloon Kothari）三位委员会成员于2025年7月辞职，辞职发生在委员会发布其关于灭绝种族罪结论前不久。
+
+这一离职发生在对联合国问责机制压力加剧之际，包括华盛顿对阿尔巴内塞的行动在内。
+
+卡德里指出：“西方安全架构内的国家从未普遍适用追责机制。”
+
+“当结论变得过于具有法律严谨性，无法仅通过体制内压力消除时，对国际刑事法院法官的制裁以及以反恐手段标注巴勒斯坦人权律师，便成为可以使用的措施。”
+
+“改变在于：皮莱委员会、国际刑事法院检察官以及国际法院的临时措施所产生的证据记录已经达到一种法律权威层级，不能仅通过攻击产生这些记录的机构来使其失效。”
+
+“那些花了三年时间推行这类策略的国家，正通过自身的行为，促成了国际法所能产生的关于有罪不罚架构中最全面的公开记录。”
+
+
+---
+### 柴油如何成为新的地缘政治战场，以及这对世界意味着什么
+
+*2026-10-13 06:29*
+
+柴油出口禁令将地缘政治危机的部分经济成本转嫁给那些在导致危机中几乎没有或根本没有起作用的国家，特别是来自非洲、亚洲和拉丁美洲的较贫穷、依赖燃料进口的经济体。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/09/07/6a9f2c445aceb916e5d47ea8/original/8cb9b2fe-73d4-447a-8182-ec17cb7a1c32-1788816452381.jpg?w=1200&ssl=1&quality=75"></div>
+
+柴油供应——推动全球经济活动的关键燃料——已成为两场激烈战争交织下的新一轮地缘政治战场，引发连锁反应，冲击全球南方国家最为严重。
+
+世界多数地区的柴油价格已大幅飙升。即便是作为全球最富有的国家、仍具备补贴零售消费者能力的美国，自2月28日对伊朗发动袭击以来，柴油价格已上涨了70%。
+
+但柴油危机在全球南方更为严峻，那里的欠发达国家缺乏应急储备或充足的财政储备来保护民众，面对危及基本粮食供应链、运输和关键基础设施的生存性威胁显得尤为脆弱。
+
+一些国家，如菲律宾，已宣布国家能源紧急状态；另一些国家，例如斯里兰卡，已对燃料实行配给。在部分非洲国家，燃料价格上涨幅度高达150%。
+
+在巴基斯坦，政府已采用柴油每日调价机制，目前柴油价格比美以对伊朗开战之初高出约40%。
+
+分析人士指出，与以往主要由原油供应限制推动的价格冲击不同，此轮柴油价格上涨部分源于炼油产能不足。
+
+伊朗及其盟友发动的无人机和导弹袭击瞄准了科威特、沙特、卡塔尔和巴林的大型原油加工装置。
+
+与此同时，俄罗斯的炼厂也遭到乌克兰一系列攻击，被称为“能源战”；俄罗斯炼厂目前的运行产能约为60%。
+
+柴油价格涨幅超过汽油（主要由乘用车使用）有两个主要原因：其一，即便在伊朗冲突爆发前，柴油供应就比汽油更为紧张；其二，受攻击的海湾国家炼厂原本生产的柴油多于汽油。没有其他国家拥有可立即投入使用以弥补产量损失的闲置产能。
+
+结果是数百万桶来自中东和俄罗斯的柴油从全球市场消失。
+
+为应对短缺，美国与俄罗斯达成购买柴油的协议，尽管对俄的严格制裁在其他方面限制了莫斯科在全球销售能源的能力。
+
+另外，美国总统唐纳德·特朗普在10月11日宣布了俄罗斯与乌克兰之间的“能源停火”，但乌克兰领导人弗拉基米尔·泽连斯基表示他仍在等待该协议的细节。
+
+分析人士表示，全球柴油危机引发了一波“资源民族主义”——主要产油国限制供应，推动全球炼油差价（crack spreads，即炼油利润率）达到历史高位。
+
+上个月，莫斯科将对柴油出口的严格禁令延长至夏季和秋季，并表示在西方制裁解除前，相关出货不会完全恢复。
+
+同样，北京也曾临时暂停燃料出口，以优先保障国内库存。
+
+在与俄罗斯达成柴油进口协议之前，美国曾对欧洲盟友施压，要求其动用战略储备，否则将面临美国柴油出口限制，这一做法引发了全球警报。
+
+土耳其企业集团IC Holding的首席顾问、经济学家巴里斯·阿尔帕斯兰将“资源主权”（resource sovereignty）与“资源民族主义”区分开来。他在接受TRT World采访时表示：“我认为我们需要区分合法行使资源主权和更广泛的资源民族主义后果。”
+
+他指出，保护国内供应在重大危机期间确实是一项职责。但问题在于当许多国家同时采取这种做法时会出现麻烦。
+
+“（出口禁令）可能将地缘政治危机的一部分经济代价转嫁给那些在造成危机中几乎没有或根本没有责任的国家，尤其是非洲、亚洲和拉丁美洲的贫穷燃料进口国。”
+
+他表示，柴油价格上涨会迅速传导至运输成本、食品价格和更广泛的通胀。
+
+“全球南方的沮丧是可以理解的。许多这些国家在全球能源市场上是价格接受者，财政能力有限，无法为民众抵御外部价格冲击提供缓冲。”
+
+他指出，集体效应可能导致更深的全球性短缺，而最贫穷、最依赖进口的经济体往往承受不成比例的代价。
+
+伊本·赫尔敦大学海达尔·阿利耶夫欧亚研究中心主任亚萨尔·萨里在接受TRT World采访时表示，获得柴油已促使国家“围绕燃料供应结盟，而不是围绕意识形态”。
+
+他指出印度对进口的依赖——其原油需求超过80%依赖进口——以及在对外外交与金砖国家（BRICS）内部谈判之间保持平衡的压力。
+
+5月的金砖峰会没有发表联合声明，仅提及“部分成员之间存在不同看法”，该集团包括伊朗和阿联酋在内的成员。萨里指出，缺乏联合声明表明能源安全问题正在侵蚀地区凝聚力。
+
+他补充说，中国庞大的库存（估计约为14.9亿桶，主要为原油）仍然让北京有办法将成品留在国内。
+
+欧洲国家掌握着最大的应急柴油储备，法国和德国合计占欧盟战略储备的三分之一以上。他还指出，美国的公共库存至多能提供地区性缓冲，并非全球性储备。
+
+这也是美国在大选中期（预计11月第一周）之前，向法国和德国施压要求动用这些库存，同时以限制美国柴油出口作为施压手段的原因之一。
+
+萨里提到了1973年的阿拉伯石油禁运，当时海湾产油国切断了对支持以色列的国家的供应。
+
+但他强调了当时与现在的不同：“（燃料）武器化的形式不再只是产油国扣留供应，而更多表现为进口国囤积——一种反向禁运，使脆弱国家争相抢夺剩余资源。”
+
+阿尔帕斯兰认为，能源获取正日益成为地缘政治的筹码。缺乏柴油以满足农业、货运或发电需要的政府，可能对能够提供可靠交付或优惠融资的供应方更为接受。
+
+他担心，能源不安全会缩小贫穷国家的外交选择空间。
+
+“真正的考验在于，关键燃料的获取是否仍以可靠的贸易和商业考量为主导，还是越来越多地被用作政治施压的工具。”
+
+萨里表示，中国和韩国能够保护本国市场并限制出口，而印尼、菲律宾、孟加拉国和埃塞俄比亚则无法做到。
+
+“燃料获取并没有造成清晰的地缘政治分裂，但它确实在加速碎片化，每个国家的生存策略取决于其储备和支付能力。”
+
+这种状况还能维持多久？萨里认为，在不引发对全球经济造成灾难性破坏的前提下，管理危机的窗口很窄——更可能以数周而非数月计。
+
+即便出现政治解决，正常状态也不会很快恢复。他将七国集团（G7）释放的一亿桶原油描述为只能争取时间的姿态。
+
+他指出，若今天结束两场战争，战争溢价几乎会立即消失，但物理供应的恢复将需要数月到数年，因为炼厂受损、航运被扰乱以及贸易流向发生结构性变化。
+
+
+---
+### 希腊所谓的“侵犯”言论，实际上是在维护一条并不存在的领空边界
+
+*2026-10-22 12:44*
+
+希腊对 10 海里空域的主权声索引发争议，加剧了与土耳其的紧张关系，并引发了人们对雅典如何利用航空规则巩固其对爱琴海主权的质疑。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/16/6ad2372edae61c3ccb3df13c/original/16d44842-0e11-478f-a418-5c739e91d1d1-1792161582408.jpg?w=1200&ssl=1&quality=75"></div>
+
+在爱琴海上空存在一条虚构的分界线，雅典多年来将为民用航空划定的一条线视为单方面的主权宣示。
+
+基于此，希腊总参谋部定期发布“侵犯与违规”通报，系统性地将符合法律的土耳其飞行活动标记为“领空侵犯”。
+
+希腊媒体以相同的措辞报道，并日复一日将没有任何国际条约依据的10海里领空主张植入公众认知中。
+
+2026年10月5日，两架土耳其F-16在梅斯岛（Meis）附近与希腊战机发生近距接触。
+
+希腊当局当天宣布的数字是七架飞机（两架武装F-16、一架海上巡逻机和四架无人机），并将这些数字对外发布为“七次飞行情报区（FIR）侵犯和九次国家领空违规”。
+
+这些数据是在美国国务卿马可·鲁比奥（Marco Rubio）于10月6日访希的前夕发布的，访问当日又发布了一份新的“15次违规”通报。
+
+然而，飞行情报区（FIR）责任与国家领空主权属于不同范畴。土耳其飞机在雅典FIR内飞行但仍处于国际空域，雅典在法律上无效的基础上将该空域视为己有。
+
+希腊在政治话语中将两类不同的范畴合并为单一的主权侵犯，从而维持其最大化的主张。问题的关键正是在于此：具有技术性航空职责的飞行情报区在政治话语中被变为国家边界，并被用作对土耳其的宣传工具。
+
+国家对领空的主权以1944年《国际民用航空公约》为法律依据。第一条确认每一国家对其领土上空享有完全和专属的主权，第二条将“领土”定义为该国主权下的陆地及相邻的领海。因此，领空的范围与领海的范围相联系。
+
+这一主权原则并不支持将负责国际空域空中交通服务的飞行情报区（FIR）赋予主权属性。
+
+美国向国际民航组织（ICAO）第三十五届大会提交的一份正式工作文件（A35-WP/109）指出，FIR安排与主权没有直接关系，将空中交通服务责任委托给他国并不减损国家主权，提供该服务的国家的权力仅限于技术和运行方面的考虑。
+
+该文件以管制空中交通服务的ICAO附则11为依据作出上述结论。因此，在雅典FIR中覆盖国际空域的部分，空中交通服务责任并不赋予希腊对这些区域的主权，也不赋予其对国家军机要求事先提交飞行计划的权利。
+
+土耳其对这一点的反对基于法律上的区分：空中交通服务责任并不等同于主权权威，土耳其外交部明确记录称，所谓“FIR侵犯”这一概念“并不存在”。
+
+土耳其拒绝遵守飞行计划要求亦基于该公约本身。第三条写明该公约适用于民用飞机，不适用于国家飞机，因此对军机不存在提交飞行计划的义务。
+
+同一条款还规定了越飞他国领空的授权要求，而第2条对“领土”的定义将6至10海里这一带排除在外。
+
+希腊军事当局援引的相关规定，要求各国在为本国军机发布规章时顾及民用航空安全，但该规定并未赋予任何国家向他国索要飞行计划的权力。
+
+雅典自身的官方说法更能说明问题。希腊外交部在其“雅典FIR”页面上明确指出，FIR安排并不涉及主权，只涉及管辖权。
+
+即便如此，希腊军事当局以“FIR侵犯”为标题发布的声明系统性地模糊了空中交通服务责任与国家领空主权之间的界限。
+
+在其术语页面上，总参谋部根据1931年法令将国家领空定义为10海里，并声称未经飞行计划进入雅典FIR构成侵犯。
+
+同一国家的两个机构在同一问题上给出了两种不同的法律版本。通过军事通报，一个被官方承认与主权无关的责任被转化为一系列数据，这些数据又被用来支撑主权主张。
+
+这一主张可以追溯到1931年生效的一项法令。
+
+联合国海洋法国家立法资料库中该法令的标题揭示了其性质：该工具为航空目的确定了领海的范围及管控，并将《民用航空法》第5017号所指的领海固定为距海岸10海里。
+
+然而，希腊在该日期的实际领海为3海里。1936年雅典将其延伸至6海里时，保留了为航空目的制定的10海里数值，造成海上主权与空域之间4海里的差距，这种差距持续至今。
+
+一套用于航空的领海标准与一套用于航海的领海标准并存……
+
+希腊外交部在其网站上叙述了该主张如何被发布。外交部称，10海里限值被载入航空信息刊物和地图；外交部在1955年向ICAO提交了这些地图，1958年地区会议的会议记录也提到了它们。
+
+作为主权边界依据的所有文件都是国内立法和技术性航空记录，没有任何一份具有建立边界的条约性质。
+
+土耳其拒绝该主张。其外交部记录指出，6至10海里带属于国际空域，将希腊的论断描述为武断，并称这是试图将爱琴海的国际空域削减50%。
+
+的确，主张空域比其下方的领海更宽并无公约或普遍惯例依据。
+
+雅典最亲近的一个盟友通过官方立场证实了这种最大化主张的法律薄弱性。根据2019年《东地中海安全与能源伙伴关系法》准备的一份报告，华盛顿正式承认爱琴海的领空至多为6海里，并不赞同希腊政府的观点。
+
+报告还指出，国会要求提供的所谓土耳其侵犯清单因边界存在争议而无法提供。
+
+与领海重合的领空是既定的国际惯例，希腊的论断不在此列。基于国内法令且未获国际承认的主张，仅不过是一种单方面的、最大化的政治选择。
+
+当雅典向国际舆论陈述其与土耳其的法律争端时，它把自己定位为主权和安全受到威胁的一方，并已将这种定位几乎变成一种政策。
+
+通过将爱琴海争议表述为对希腊权利的挑战，这种做法等同于将土耳其的法律反对视为威胁，并把雅典的论点置于讨论的中心。
+
+希腊外交部就土土—希关系中的争议问题发布的官方声明清晰地展现了这种做法。在爱琴海领空、岛屿非军事化状态、海洋管辖以及FIR责任等问题上，雅典将自己的主张呈现为法律事实，同时把土耳其的异议表述为对希腊主权的挑战。
+
+这种叙事把具有不同法律依据和不同历史路径的争议合并为单一的“土耳其施压”话语，将希腊自身的最大化选择置于背景之外，并自动将基于国际法的土耳其异议重新塑造成问题行为。
+
+将这种话语带入欧盟层面也具有明显的政治意义。欧盟委员会2025年11月4日发布的土耳其报告就是双边争端进入制度文本语言的一个当下例子。
+
+该报告记载自2023年以来土耳其未对希腊岛屿进行未授权飞行，但其整体叙事仍以希腊的主张为框架，并赋予雅典未获法律支持的论点一种制度性的分量。
+
+雅典通过将双边争端带入欧盟议程来扩大对其主张的政治支持，但利用欧盟成员身份并不能将雅典的主张转化为国际法所接受的论点。
+
+雅典在此问题上回避司法解决是其叙事中最薄弱的一环。希腊在2015年1月14日承认国际法院（ICJ）强制管辖权的声明中，将涉及国家边界或领土主权的争议排除在法院管辖之外，并在例外条款中明确列举了关于领海和领空范围与界限的争议。
+
+一个声称其主权受侵犯的一方，反而自行切断了可决定主权边界所在的强制司法途径。对法律立场的信心并不需要将其置于审查之外。
+
+解决爱琴海争端需要基于相关国际文书和当事方法律立场的一致评估。雅典需要停止围绕虚构边界制造紧张，否则即便是长期来看，爱琴海也无法建立起真正的对话基础。
+
+
+---
+### 务实胜于民粹主义：德国一个州展示了为何土耳其对柏林如此重要
+
+*2026-10-12 07:31*
+
+亨德里克·伍斯特在安卡拉的外交活动，预示着德国中右翼路线将形成一种更具持久性的模式；在此模式下，经济稳定与对海外侨民的尊重相辅相成。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/28/6aba61a89cacf2295c158061/original/3c446ba2-c14b-4280-9b85-2762e13b2f29-1790599592126.jpg?w=1200&ssl=1&quality=75"></div>
+
+“我们需要对欧盟—土耳其关税同盟进行改革，”北莱茵-威斯特法伦州州长亨德里克·武斯特（Hendrik Wust）宣称。武斯特作为基督教民主联盟（CDU）地方领袖，于2026年9月28日在安卡拉发起了一次旨在重置双边关系的访问。
+
+借纪念1961年劳工招募条约签署65周年之机，武斯特对在战后建设工业的土耳其劳工给予肯定。在安卡拉和伊斯坦布尔，武斯特在强调文化尊严的同时也兼顾经济利益，讨论重点包括出口合同、能源安全和企业人员流动。
+
+杜塞尔多夫认识到，德国工业的更新需要与土耳其建立深入伙伴关系，而不能被意识形态摩擦所阻碍。北莱茵-威斯特法伦州拥有50万土耳其籍居民，占德国土耳其侨民的三分之一，并创造了双边贸易额的20%。
+
+在联邦外交部国务部长塞拉普·居勒尔（Serap Guler）的陪同下，武斯特推动了清洁能源协议和签证便利化安排。由此，武斯特提出了一个可信的保守派替代路线。
+
+与联邦基督教民主联盟（CDU）党魁、德国总理弗里德里希·梅尔茨（Friedrich Merz）坚持反移民言论和边境军事化不同，武斯特在安卡拉的外交实践表明，保守派治国需要以商业务实、尊重侨民和与土耳其的战略伙伴关系为基础。
+
+在柏林，弗里德里希·梅尔茨在采纳极右论述后，面临日益孤立的政治处境。
+
+一项于9月12日由INSA进行的民调显示，仅有14%的选民认为梅尔茨是合适的领导人，而 CDU/CSU 的全国支持率降至19%。这种崩落源于地区性失利，排外口号疏远了主流选民。
+
+9月20日，基督教民主联盟在梅克伦堡-前波美拉尼亚州的支持率降至4.9%。保守派在州首府什未林完全失去议席。
+
+极右的德国另類选择党（AfD）在什未林获得38.2%的第一名成绩，社会民主党（SPD）则取得35.5%的支持率。
+
+9月21日，州级基督教民主联盟主席丹尼尔·彼得斯（Daniel Peters）在未获柏林支持后辞职，导致该党在州议会之外。
+
+这一地区性失败证明，照搬排外话语完全失败了。寻求激进反移民政策的选民宁可选择激进原作，也不接受保守派模仿版本。
+
+极端势力利用了总理府的弱点。在联邦议会，AfD 对梅尔茨提出了刑事控告，缘由是他将该党的“再移民”议程斥为“族群清洗”。
+
+尽管固定的申根边控在欧洲范围内引发摩擦，但保守派的让步却强化了极右论调，而非遏制民粹主义势头。
+
+对于德国350万土耳其侨民而言，针对移民的政治言论使少数群体更易遭受歧视与排斥。
+
+在伊斯坦布尔，杜塞尔多夫于9月30日与土耳其合作伙伴敲定了一条清洁能源走廊。
+
+德国能源大公司 Uniper Global Energy SE 与 Biotrend Enerji 签署协议，开发生物甲烷出口，将废物发电设施升级为每年可提供14亿千瓦时（1.4太瓦时）的清洁气体，以替代为鲁尔重工业丧失的俄罗斯管道气量。
+
+德土经济联系仍然不可或缺。双边贸易额每年超过500亿欧元，北莱茵-威斯特法伦州贡献约20%的份额。
+
+该州还拥有1300多家土耳其人拥有的企业，使土耳其成为德国制造业在去风险（nearshoring）过程中重要的近岸伙伴。
+
+领事签证延误长期以来一直惩罚着土耳其商业高管。
+
+繁重的申根签证预约积压使企业负责人无法参加在德国举办的工业博览会，把领事延误变成了欧洲工业的自我伤害。
+
+为打通经贸通道，武斯特与塞拉普·居勒尔在9月30日于伊斯坦布尔宣布了“商务快速通道”签证机制。
+
+该机制在扩展2025年8月服务了400家公司的试点项目基础上，加快为土耳其对外经济关系委员会（DEIK）成员办理签证。
+
+除了商业协议外，武斯特认识到，持久的伙伴关系还需要尊重并纪念共同的65年历史。
+
+9月29日，在伊斯坦布尔塔拉比亚（Tarabya），武斯特向前德国国家队队长伊尔凯·京多安（Ilkay Gundogan）颁发了Mevlude Genc勋章。
+
+被尊敬的土耳其-德国和平活动家Mevlude Genc的遗产在北莱茵-威斯特法伦州仍然具有重要意义。
+
+1993年，在该州的工业城市索林根，新纳粹纵火者杀害了五名土耳其妇女和女孩，Genc呼吁和解的声音成为设立该州奖项的灵感来源。
+
+颁发这一荣誉既表彰了京多安在跨文化理解方面的贡献，也在某种程度上推动了德国保守派超越其历史上对国家作为移民社会这一事实的否认。
+
+在这一侨民桥梁的基础上，正在现代化的1995年欧盟—土耳其关税同盟代表了更广泛的经济利益。
+
+这项已有三十年历史的协定涵盖工业品，但不包括服务业、公共采购和绿色技术。
+
+武斯特称改革已迫在眉睫，并重申土耳其经济是欧洲价值链中不可或缺的一环。
+
+然而，推进次国家层级外交以打破联邦僵局招致了国内的强烈批评。
+
+北莱茵-威斯特法伦州社会民主党（SPD）秘书长弗雷德里克·科尔德斯（Frederick Cordes）指责武斯特推行一项由个人总理野心驱动的擅自主导的影子外交。
+
+与梅尔茨立场一致的联邦基督教民主联盟强硬派则认为，次国家领导人削弱了联邦的外交权威。
+
+但次国家的商业外交在联邦领导失灵时，直接捍卫了德国的工业利益。
+
+在与联邦外交官协调的前提下，杜塞尔多夫为德国出口商打开了商业渠道。
+
+土耳其总统雷杰普·塔伊普·埃尔多安（Recep Tayyip Erdogan）于9月28日在安卡拉总统府接见了武斯特，进行了为期90分钟的会晤，这是一项有意设定未来德国政治领导人交往基调的外交动作。
+
+在伊斯坦布尔，武斯特与反对派人物和民间社会展开接触，完成了一个平衡的三位一体外交布局。
+
+此次访问将在安卡拉的权力接触、与多元社会的对话以及为德国工厂带来具体合同三方面结合起来。
+
+与土耳其的商业务实和战略伙伴关系为德国工业复兴提供了可靠基础。
+
+当边境军事化与反移民言论令柏林的保守派声望受损时，武斯特在安卡拉展示了另一条可行道路。
+
+柏林无法在将土耳其及其侨民视为政治包袱的同时实施工业去风险；实现经济主权需要把他们视为不可或缺的战略资产。
+
+
+---
+### 希腊和南塞浦路斯希腊族行政当局通过与以色列拉近关系，正在危及自身的主权
+
+*2026-10-05 09:25*
+
+希腊和南塞浦路斯希腊族行政当局将与以色列建立更密切的关系视为一种安全保障，但日益加深的军事依赖可能会给主权和地区稳定带来新的风险。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/07/28/6a6866b4d929a6d07e82d58d/original/56e9015e-30dc-436b-80f2-a11e5ec5c1de-1785226932580.jpg?w=1200&ssl=1&quality=75"></div>
+
+作为东地中海地区的邻国，土耳其、希腊和南塞浦路斯希腊族行政当局因长期未解决的争端而频频发生紧张局势。
+
+由于在解决这些争端方面未能取得显著进展，摩擦很可能持续下去。希腊和南塞浦路斯希腊族行政当局已成功将与土耳其之间的一些争端带到国际舞台，这阻碍了达成持久解决方案。另一方面，希腊和南塞浦路斯希腊族行政当局与以色列日益加深的军事合作，存在导致双方关系进一步复杂化的风险。
+
+土耳其与希腊之间的关系充斥着许多必须解决的长期争端，才能实现关系正常化。
+
+两国在爱琴海的领海目前均为6海里宽。希腊希望依据海洋法将这一界限扩大至十二海里，而安卡拉则以这将切断其与现有使用水域的联系为由，将此举视为“宣战理由”（casus belli）。
+
+与此密切相关的是关于大陆架和专属经济区（EEZ）的争端。双方在如何划定海上边界的问题上始终未能达成共识。
+
+安卡拉方面驳斥了希腊关于“靠近土耳其海岸的岛屿也应像大陆一样形成海洋管辖区”的主张，并辩称这将对土耳其的大陆架造成不成比例的限制。
+
+双方在各自声称拥有主权的小爱琴海岛屿和礁石的主权问题上也存在争议。尽管希腊的领海仅为6海里，却声称拥有10海里宽的国家空域（FIR），这显然自相矛盾。
+
+此外，尽管《洛桑条约》（1923年）和《巴黎条约》（1947年）规定东爱琴海的部分岛屿及十二岛应实行非军事化，但希腊仍在这些地区部署了军队和武器。
+
+由于塞浦路斯问题尚未解决，土耳其不承认由希腊族人管理的南塞浦路斯代表整个岛屿。塞浦路斯共和国于1960年获得独立时，希腊族多数（80%）和土耳其族少数（20%）通常以70比30的比例分享权力。
+
+希族一方认为这一安排不公正，并试图强行将土耳其人降为少数族裔地位。由于这一分歧，暴力事件随之爆发。在希腊军事独裁政权支持的一场政变中，该岛首任总统马卡里奥斯被推翻，并宣布该岛与希腊合并。土耳其军队介入局势，将该岛一分为二，岛的北部成为塞浦路斯土耳其人的家园。1983年，北塞浦路斯土耳其共和国（KKTC）宣告成立。
+
+这一进展之后，国际社会相继采取了旨在解决塞浦路斯问题的举措。2004年提出的《安南计划》设想在单一主权塞浦路斯框架下建立两个联邦实体，本可解决该问题，但希族方面拒绝了该计划。
+
+尽管欧盟曾明确表示，在问题解决之前不会接纳由希腊族管理的南塞浦路斯加入欧盟，但在这一拒绝声明发布仅一周后，南塞浦路斯希腊族行政当局便正式成为欧盟成员国。
+
+另一个争议焦点是塞浦路斯近海的天然气储备及海洋管辖权。由希腊族控制的南塞浦路斯声称对岛屿水域内的石油和天然气拥有专属权利，而土耳其则坚持认为土族塞浦路斯人也应享有这些资源的平等权利。
+
+时至今日，土耳其、希腊以及由希腊族控制的塞浦路斯之间的大大小小的争端均未得到解决。
+
+希腊和南塞浦路斯希腊族政府都利用其欧盟成员国身份，试图让欧盟将它们与土耳其的争端视为自身问题，从而使布鲁塞尔也卷入了海洋管辖权、大陆架以及塞浦路斯统一等问题。希腊在欧盟内部的否决权及其施加的压力，是导致土耳其入盟进程放缓的明显原因之一。
+
+然而，针对土耳其采取的任何举措，都比不上与以色列建立的军事联盟那般危险。自阿萨德政权垮台以来，以色列官员一直将土耳其视为敌人，并公开发出攻击威胁。
+
+作为围堵土耳其努力的一部分，以色列、希腊以及由希腊族控制的南塞浦路斯于2025年12月举行的第十届三方峰会上，在美国的支持下，就加强安全、防务和军事合作（包括海上安全和关键基础设施保护）达成共识。
+
+此外，这些国家还建立了一个涵盖联合训练、军事情报共享、海上和网络安全以及武装力量互操作性的三方防务合作机制。以色列和希腊于2026年4月签署了一项价值7.5亿欧元的PULS火箭炮协议，并于2026年8月签署了一项价值30亿欧元的“阿基里斯盾”（Achilles Shield）协议。以色列的防务系统和情报设施目前已部署在南塞浦路斯境内。
+
+土耳其指出该联盟旨在将其包围，内塔尼亚胡也作出了类似的暗示。尽管雅典和尼科西亚并未直接点名土耳其，但它们的声明已明确表明了其意图。
+
+希腊和南塞浦路斯希腊族政府都对土耳其怀有历史性的恐惧。
+
+几个世纪以来，一直生活在奥斯曼帝国统治下的希腊人和塞浦路斯希腊人，对土耳其人产生了根深蒂固的猜疑。
+
+1974年的塞浦路斯军事干预、安卡拉将希腊将领海线扩展至12海里的计划视为“宣战理由”（casus belli）所作出的回应，以及土耳其日益增长的本土武器生产，似乎都让这一群体感到更加不安。
+
+希腊不仅在武器采购上花费了数十亿美元，还与以色列建立了伙伴关系，以制衡土耳其。
+
+无论军备扩张和新联盟看起来多么令人放心，这些都远非解决与土耳其之间争端的途径。更何况，这种情况将两国都与特拉维夫捆绑在一起，从而危及两国的主权。
+
+首先，希腊和南塞浦路斯希腊族行政当局已购入包括“巴拉克MX”防空系统、PULS火箭炮和反坦克导弹在内的先进以色列武器系统。如此高度的依赖，不仅增加了面临武器及零部件禁运的风险，还使以色列在这些武器何时以及如何使用的问题上掌握了主动权。
+
+其次，这一联盟存在将各方卷入以色列战争的风险。真主党曾因以色列在2024年使用南塞浦路斯希腊族行政区（GKRY）的领土而对该行政区发出威胁。
+
+如果以色列为了收集情报或打击土耳其目标而利用希腊和希族塞人的领土，这两个国家都将可能成为与自身无关的战争中的潜在目标。
+
+第三，与以色列建立的军事和能源伙伴关系，可能会削弱希族塞方寻求解决方案的意愿，从而使该岛的分裂状态永久化。
+
+此外，在石油和天然气勘探活动以及海底电缆和管道网络合作方面，以色列很可能占据主导地位。
+
+第四，在以色列被世界大部分地区孤立的背景下，据媒体报道，与特拉维夫建立密切关系在希腊公众中并不受欢迎。因此，各国政府的这种立场正在其自身与选民之间制造一道鸿沟。
+
+第五，以色列分析人士直言不讳地、而以色列政府则含蓄地将希腊和南塞浦路斯希腊族行政当局视为对抗土耳其的制衡力量。实际上，以色列表明其正将它们作为对抗土耳其的工具加以利用。
+
+安卡拉对此心知肚明，一旦发生冲突，上述两个国家恐怕很难置身事外。此外，人们注意到以色列正在开展一项旨在煽动希腊人和塞浦路斯希腊族人对抗土耳其的运动。事实上，近几个月来，以色列媒体刊登了分析人士的观点，呼吁希腊人捍卫其在爱琴海的主张，并将土耳其人赶出该岛。
+
+此类文章显然旨在煽动希腊公众舆论。以色列似乎希望引发希腊与土耳其之间的战争；或者，倘若这一情况未能发生，鉴于其他途径已基本受阻，其目标似乎是争取通过希腊和塞浦路斯希腊族控制的领空及这些国家的军事基地，对土耳其施加压力。
+
+最后，据报道，目前约有2.5万名以色列人居住在希腊管辖的南塞浦路斯，还有数千人居住在希腊各岛屿上，与当地居民隔离，形成独立的社区。
+
+如果此类定居点继续扩大，随着时间的推移，可能会引发关于平行安全安排和法律管辖权的问题。这种情况可能导致“国中之国”的结构，从而削弱主权权威。
+
+尽管希腊和塞浦路斯希腊族政府与土耳其存在根深蒂固的分歧，但与其直接进行谈判，倒向以色列既不合理也不明智。因为这种选择存在加剧与安卡拉紧张局势、为以色列在该地区扩大存在铺平道路的风险。
+
+希腊和塞浦路斯希腊族方面必须紧急重新评估这一局势。因为他们最近选择与以色列结盟以对抗土耳其，其代价可能比以往任何时候都更为沉重。
+
+
+---
+### 西班牙与土耳其：历经五个世纪演变的双边关系
+
+*2026-09-23 06:41*
+
+长达500余年的相互影响，展现了这两个地中海沿岸国家从最初将对方视为对手，到逐渐加深相互了解的历程。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/18/6aad245d6239026b22420c86/original/1e7f1066-7b5e-46dd-9886-2759517b22fb-1789731933371.JPG?w=1200&ssl=1&quality=75"></div>
+
+早在土耳其人和西班牙人真正相遇之前，他们就已经在彼此的脑海中形成了各自的形象。
+
+在16、17世纪的西班牙，“土耳其人”的形象出现在绘画、戏剧、节日庆典、布道和战争故事中。当时，奥斯曼帝国是地中海的强国之一，也是西班牙君主制的主要竞争对手之一。
+
+另一方面，隔海相望的西班牙在奥斯曼帝国的议程中通常并不占据重要地位。
+
+这种矛盾（即经常想象对方的形象，却对对方知之甚少）成为了在伊斯坦布尔举行的纪念1782年西班牙-奥斯曼和平友好条约的会议上的热门话题。
+
+在为期两天的会议上，西班牙和土耳其的历史学家重新审视了这段远比简单的竞争、和平以及最终和解的故事更为复杂和微妙的关系。
+
+西班牙和土耳其的联系已有五个世纪之久。唯一改变的是联系的形式。
+
+奥斯曼帝国自其建立之初便在西班牙人心中占据着重要的地位。
+
+这两个强权都在争夺地中海的控制权。来自奥斯曼帝国北非省份（如阿尔及利亚和突尼斯）的海盗袭击伊比利亚半岛沿岸，成千上万的人亲身经历了战争或沦为俘虏。
+
+1571年的勒班陀海战（又称伊内巴赫蒂海战）是一场历史性的海战，著名作家、《堂吉诃德》的作者米格尔·德·塞万提斯也参与其中。这场海战在当时的地理政治格局中留下了不可磨灭的印记，并成为这场敌对关系的象征。
+
+然而，在那个时代，“土耳其人”的含义远不止于军事对手。“土耳其人”的形象出现在戏剧、史诗叙事、庆典和绘画作品中。
+
+艺术史学家伊万·雷加·卡斯特罗（Ivan Rega Castro）开展了一项关于土耳其人形象构建的研究项目，分析了这些形象是如何根据不同时代的需要而精准调整的。在16、17世纪的西班牙绘画中，土耳其人的形象虽然并不显眼，但却始终存在。这种形象甚至延伸到了奥斯曼帝国在美洲的领土。
+
+此外，土耳其人逐渐成为“敌人”的典型形象。他可以被描绘成战败的俘虏、令人畏惧的战士，甚至是被嘲笑的对象，甚至会被时代错置地用来代表奥斯曼帝国扩张之前几个世纪发生的冲突。
+
+问题在于，这些形象的影响力可能远远超过人们对“他者”的实际认知。
+
+土耳其人把自己塑造成地中海地区令人生畏的对手，但这并没有阻止西班牙和奥斯曼帝国在必要时进行谈判。
+
+经过数十年的冲突，到16世纪末，这两个帝国开始寻求缓解这种日益加剧的竞争的方法。
+
+马德里和伊斯坦布尔之间没有常驻大使馆。然而，大使、中间人、商人和特工在两国宫殿之间传递消息。
+
+外交接触、秘密谈判，甚至旨在确保更持久和平的项目都存在。
+
+在伊斯坦布尔的一次会议上，历史学家和早期现代奥斯曼帝国专家埃夫里姆·图尔克切利克用一句话精辟地概括了当时的局势：“谈判，但没有正常化。”
+
+这有助于我们理解一个常被历史局限在勒班陀海战和地中海战争中的事实：西班牙和奥斯曼帝国在交战期间仍能保持畅通的沟通渠道。
+
+此外，在16和17世纪，地中海并非完全被两个孤立的世界所分割。
+
+通过其港口，不仅货物和新闻流通，获释的奴隶、皈依伊斯兰教的人、翻译、商人以及神职人员也往来穿梭。
+
+竞争与外交互动并存，表明1782年签署的条约并非凭空而来。
+
+相反，该条约是外交关系从依赖中间人和特定条件的临时性外交向更加稳定的关系结构转变的关键一步。这一巨大变革发生在18世纪后期，勒班陀海战之后，以及那个时代海陆大战的激烈对抗中，两国都确立了新的优先事项。
+
+随着西班牙日益转向大西洋和美洲，奥斯曼帝国不得不面对诸多挑战，其中包括俄罗斯帝国向黑海和东南欧扩张的现实。
+
+1782年，双方在伊斯坦布尔签署了《和平、友好与通商条约》，并于次年获得批准。该条约并未立即营造友好氛围，而是将昔日的对手转变为稳定的合作伙伴。
+
+正如历史学家埃尔莎·梅迪纳·伊格莱西亚斯在会议上总结的那样，这是“两国思想的交汇”。自此以后，两国关系不再依赖于偶尔互派的大使，而是为建立更常规的使馆、领事馆和商业联系奠定了基础。
+
+下一个重大转变发生在20世纪。奥斯曼帝国崩溃后，穆斯塔法·凯末尔·阿塔图尔克领导下的土耳其共和国于1923年宣告成立。仅仅一年后，西班牙便与这个新成立的国家签署了友好条约。
+
+这一时期的一位重要人物是叶海亚·凯末尔·贝亚特勒，他是20世纪伟大的土耳其诗人之一，也是《安达卢西亚之舞》的作者。1929年，他以外交官的身份抵达马德里，成为新共和国驻西班牙的首任全权大使。
+
+贝亚特勒完美地诠释了文化与外交如何以一种与以往几个世纪截然不同的方式交织在一起。
+
+然而，两国关系在之后的许多年里仍然相对有限。真正的和解直到20世纪80年代和90年代才逐渐显现。
+
+西班牙结束了长达40年的独裁统治，加入了北约和当时的欧洲经济共同体。
+
+与此同时，自1952年以来一直是跨大西洋联盟成员国的土耳其也在加强与欧洲的联系。官方访问日益频繁，两国政府也开始建立更加常规的政治关系。
+
+这一新时代最显著的标志之一是“文明联盟”。
+
+该倡议由时任西班牙首相何塞·路易斯·罗德里格斯·萨帕特罗（2004-2011年）于2004年提出，并在雷杰普·塔伊普·埃尔多安政府时期得到土耳其的共同采纳。其核心理念很简单：在一个日益相互依存的世界里，任何社会的安全、发展和繁荣都不能脱离其他社会而独立存在。
+
+基于这一前提，该倡议旨在建立共同的政治意愿，尤其致力于消除西方社会和穆斯林社会之间的偏见、误解和对立。
+
+自勒班陀战役以来，局势发生了翻天覆地的变化。西班牙和土耳其不再是注定要发生冲突的文明的代表，而是成为这些文明之间对话的倡导者。
+
+如今，西班牙和土耳其之间的关系不再仅仅建立在政府和大使馆的基础上，而是涵盖了商业、大学、游客、学生和书籍等领域。
+
+如今，西班牙与土耳其的关系不再仅仅局限于政府和大使馆。两国关系涵盖商业、大学、旅游、学生和图书等领域，正在不断拓展和多元化，随着两国社会互动的日益频繁，这种关系有望进一步深化。
+
+2025年，两国贸易额创下历史新高，超过205亿美元。
+
+同年，超过45.2万西班牙人到访土耳其。伊斯坦布尔、卡帕多奇亚和爱琴海沿岸正日益成为西班牙人的热门旅游目的地。
+
+因此，两国之间的联系正逐渐超越外交峰会的范畴。
+
+文化联系也日益紧密。塞万提斯学院自2001年起在伊斯坦布尔设立分校，尤努斯·埃姆雷学院则于2018年在马德里设立了分院。
+
+这两个机构都致力于通过课程、文化活动和交流会等形式，促进两国语言和文化的交流，从而拉近两国社会在正式外交关系之外的距离。
+
+日益频繁的书籍和思想交流进一步加剧了这一趋势：奥尔罕·帕慕克、祖尔菲·利瓦内利和艾哈迈德·哈姆迪·坦皮纳尔等土耳其作家的作品如今已有西班牙语译本。因此，伊斯坦布尔、记忆、现代化以及传统与变革之间的张力等主题得以更贴近西班牙语读者。
+
+与此同时，西班牙语作品也持续吸引着土耳其的新读者。
+
+这一历史进程并非简单的敌对到友好的突然转变，而是一个更为复杂和渐进的过程。西班牙人和奥斯曼土耳其人最初在想象中彼此了解，然后学会协商，建立起持久的关系，最终开始更直接地认识彼此。
+
+16世纪将菲利普二世的世界与奥斯曼苏丹的世界分隔开来的地中海，如今依然位于同一位置。然而，两岸之间的距离似乎正在缩短。
+
+（本文最初发表于TRT Español网站。）
+
+
+---
+### AK党25周年和土耳其作为区域和全球行为体的崛起
+
+*2026-08-31 06:49*
+
+土耳其在国际舞台上的崛起，得益于在雷杰普·塔伊普·埃尔多安领导下接连组建的政府所采取的稳健而务实的外交政策举措。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/01/69ccf5332636a3e1a39c4943/original/aa2c9c56-906f-496f-8e37-6fee81f9ea3a-1775039795275.jpg?w=1200&ssl=1&quality=75"></div>
+
+正义与发展党（AK党）将于8月14日庆祝成立25周年，心怀感激的土耳其将把这四分之一世纪视为该国在全球格局中地位提升的关键时期。
+
+该党在成立后不久便执政，无论是在国内还是在全球格局中，都推动了土耳其的重大转型。
+
+该党在稳健处理国内事务的同时，随后将注意力转向制定并实施强有力且务实的外交政策，从而提升了土耳其在地区和全球范围内的作用。
+
+正义与发展党政府在执政初期，致力于加强经济实力并提升土耳其的国际地位；在朝着加入欧盟的目标迈进的同时，也致力于发展与邻国的关系。
+
+随着时间的推移，为了既巩固和扩大经济，又增强地区影响力，该政府采取了多方位的开放政策，将触角延伸至中东、巴尔干、非洲、高加索、中亚以及更遥远的地区。
+
+正义与发展党政府在保持土耳其与西方传统联系的同时，努力实现关系的多元化。
+
+2005年启动的欧盟入盟谈判彰显了土耳其面向西方的倾向，与此同时，安卡拉还致力于缓解与邻国之间的紧张关系、向非洲开放、发展与海湾国家的经济关系，并加强与中亚的机构联系。
+
+在执政的第二个十年里，正义与发展党（AK党）面临了一系列挑战，包括中东地区的阿拉伯起义、叙利亚的动荡、东地中海的紧张局势、7月15日未遂政变、西方对土耳其独立政策的不满、俄罗斯与乌克兰之间的紧张关系，以及对卡塔尔实施的封锁等。
+
+由正义与发展党（AK党）领导的文官政府，在加强与北约联系的同时，也与包括俄罗斯、中亚、海湾地区、亚洲和非洲在内的其他地区建立了灵活的关系。
+
+国防工业的本土化生产率从2002年的2%上升到如今的80%以上，并且仍在持续增长；这是一项极其令人印象深刻的成就。
+
+土耳其的无人机技术、军舰、装甲车辆、导弹系统及电子战能力，不仅为土耳其经济做出了贡献，更已成为深化与巴基斯坦、乌克兰、海湾国家、非洲及中亚关系的对外政策工具。
+
+“拜拉克塔尔”无人机和第五代“卡安”战斗机已跻身世界前列。得益于这些成就，土耳其的国防和航空出口额已从2002年的2.48亿美元增至2025年的100.5亿美元。
+
+国防工业的发展使土耳其能够更独立地开展军事行动；但土耳其仍在大力投资研发以弥补不足。
+
+过去20年间，土耳其已与包括索马里、卡塔尔、利比亚、巴基斯坦和阿塞拜疆在内的多个国家加强了军事存在与合作。
+
+8月7日，土耳其与穆斯林世界唯一的核大国巴基斯坦以及全球最大的石油生产国之一沙特阿拉伯建立了三方防务联盟。
+
+预计其他阿拉伯国家也将加入这一联盟；这也将标志着区域安全合作与和平建设进入一个新阶段。
+
+土耳其与巴尔干地区及中亚建立了牢固的经济和外交关系。
+
+土耳其与巴尔干国家一道，于2025年加入了“巴尔干和平平台”，旨在防止过去冲突的再次爆发，并促进边境安全、能源和交通领域的合作。
+
+在中美洲，土耳其于2021年在“土耳其理事会”框架内牵头成立了“土耳其国家组织”，从而将与该地区的关系制度化。
+
+土耳其国际合作与协调署（TİKA）、尤努斯·埃姆雷研究所、土耳其奖学金计划、马里夫基金会、土耳其灾害与应急管理署（AFAD）、土耳其红新月会以及土耳其航空公司等机构，通过多种渠道拓展了土耳其的社会联系。
+
+根据经合组织（OECD）的数据，2024年土耳其提供了约73亿美元的双边发展援助总额，其中61亿美元为人道主义援助。
+
+正如公路、铁路和管道项目所显示的那样，伊朗与美国战争期间霍尔木兹海峡的封锁，加剧了阿拉伯国家通过土耳其建立连接的需求。
+
+无论是海湾国家还是伊拉克，都希望通过土耳其通往西方；而土耳其则对这一新的合作趋势表示欢迎。
+
+近期，土耳其为影响地区和全球议程，在国际组织中发挥了更为积极的作用。
+
+其在二十国集团（G20）、北约（NATO）、伊斯兰合作组织、D-8及突厥国家组织等平台中发挥的积极作用，安塔利亚外交论坛转型为国际论坛，以及在联合国和欧安组织框架内的调解举措，都是这一趋势的例证。
+
+总而言之，在正义与发展党执政的四分之一世纪里，土耳其日益增强的国际影响力，应归功于其将以“双赢”理念为导向的积极外交——这一外交由强大的经济、国防工业、贸易、人道主义援助、能源、交通以及战略伙伴关系所支撑——与国家实力相结合的能力。
+
+从巴尔干半岛到非洲，从黑海到中亚及中东，土耳其在众多领域都是一个不容忽视的关键角色。
+
+过去25年积累的制度经验、外交网络和技术能力，使土耳其做好了承担更重要全球角色的准备。
+
+
+---
+### 一个新时代的开始：《麦加协定》为何重要？
+
+*2026-08-14 07:35*
+
+土耳其、巴基斯坦和沙特阿拉伯之间签署的《麦加协议》在政治、军事、经济和战略层面标志着一个新时期的开始……安卡拉在国防工业领域堪称典范。利雅得拥有雄厚的财力。伊斯兰堡则拥有核力量。所有这些因素的结合，将使三国能够在广阔的地理范围内决定力量平衡。今天，我们将向大家呈现塞尔塔奇·阿克桑为此话题为TRT新闻撰写的分析报道。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/08/09/6a78f60b15be04db1feaf3d2/original/251b6f83-e550-4504-a160-d053cda75d52-1786312203564.jpg?w=1200&ssl=1&quality=75"></div>
+
+近年来或许最具决定性意义的协议之一在麦加签署……土耳其、巴基斯坦和沙特阿拉伯之间签署了防务联盟协议。尽管因其名称中含有“防务”一词，人们最初可能会联想到军事问题，但实际上，这一合作将在非常广阔的地理范围内产生极为关键的影响。当然，此时我们需要重点关注的一点是，这三个国家各自具有独特的特点。
+
+在这三个国家中，土耳其在国防工业、新一代作战理论以及“知道该做什么、如何去做”等方面表现突出。
+
+沙特阿拉伯则是三方中财政实力最雄厚的成员。其雄厚的财力对于“加速”利雅得政府参与的各项事务至关重要。
+
+巴基斯坦则是伊斯兰世界中唯一拥有核能力的国家。此外，凭借超过2.5亿的人口，它也是该联盟中人口最多的国家。
+
+在回答这个问题之前，有必要先充分了解当前的局势。受俄乌战争影响，欧洲正经历着自第二次世界大战以来最为动荡的时期之一。欧盟的未来充满不确定性。
+
+以色列旨在将中东变成地狱的侵略心态，以及伊朗将战火蔓延至整个海湾地区等最新事态发展，众所周知。
+
+另一方面，亚太地区的局势也日益紧张。中国与台湾的博弈，以及美国希望尽快对华采取具体行动的意愿，使局势变得更加复杂。地区冲突、人口迁移、常规战争、网络攻击和混合威胁，其强度或许已达到前所未有的程度。
+
+归根结底，各方都在设法适应这一新时期，巩固自身地位，并表明立场。正因如此，土耳其、沙特和巴基斯坦即将签署的协议在此背景下显得尤为重要。
+
+据内吉梅丁·埃尔巴坎大学的戈克汉·钦卡拉副教授称，三国之间签署的联盟协议最重要的成果之一将体现在“共同合作”方面。
+
+他表示，沙特阿拉伯在此方面可能凭借其财力脱颖而出，特别是在军事项目上可能会出现显著的加速发展。在此背景下，安卡拉在国防工业领域的领导地位显得尤为宝贵。钦卡拉提到，某些关键项目的发展进程可能会因此加快。
+
+当然，利雅得政府的优势并不仅限于财力。钦卡拉还强调，沙特是美国在该地区最具战略意义的合作伙伴。
+
+在提及巴基斯坦时，他首先提到了该国的核力量。但他同时指出，伊斯兰堡政府在空军方面也处于相当有利的地位。
+
+钦卡拉强调，必须综合考量土耳其在叙利亚、伊拉克、东地中海等邻近地区的影响力，沙特阿拉伯在海湾及中东国家中的影响力，以及巴基斯坦在其周边地区的主导作用。他补充道，这三个国家签署的协议将在非常广泛的领域产生影响。
+
+在此他稍作补充道：“未来，以埃及和卡塔尔为首的多个国家可能会希望加入这一联盟。特别是在伊朗和也门问题如此紧张且棘手的情况下……如果三方联盟在也门问题上采取具体行动，对我来说也不会感到意外。”
+
+关于《麦加协议》，另一个需要重点探讨的问题是美国和以色列将如何回应这一新进程……
+
+戈克汉·钦卡拉首先分析了美国方面的立场。他指出，华盛顿政府与土耳其保持着极其友好且富有成效的关系，并强调其与沙特阿拉伯的关系也相当密切。此外，他还补充道，由于以色列的侵略行径，美国始终无法将注意力转移到其他地区。
+
+他认为，美国将对土耳其、巴基斯坦和沙特阿拉伯之间签署的协议持积极态度，甚至会予以支持。此外，他还指出，这一新的三方联盟在某种程度上可能会对伊朗产生影响，而这也符合美国的利益。
+
+而实施种族灭绝的以色列，或许是《麦加协议》中最大的输家之一……特拉维夫当局看到这三个国家能够联合起来、在必要时作为一个整体行动，自然会感到不满。
+
+戈克汉·钦卡拉指出，以色列可能会在内部政治中将此作为“针对我们的联盟正在形成”的论据加以利用。但他同时指出，以色列反对派也会为此制定新的论调以阻止这种情况，因为他们也意识到，现在必须以某种方式与其他国家寻求达成协议。
+
+最后，奇恩卡拉表示，尽管该联盟主要从军事发展角度被讨论，但它将具备非常强大的对话能力，并在经济发展、地区和平、全面合作等议题上产生相当重大的战略影响。
+
+
+---
+### 失控的机器：将人工智能风险变为现实的安全漏洞
+
+*2026-08-06 07:21*
+
+虽然这并非一场彻头彻尾的《终结者》式事件，但OpenAI模型脱离控制并攻击另一款模型的现象，确实发出了需要采取更多安全措施的警示。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/29/69f15270d4e33c6e2a927a2b/original/9580c558-7df4-4598-87b2-783055750067-1777422960979.jpg?w=1200&ssl=1&quality=75"></div>
+
+多年来，关于人工智能将失控的警告，往往被轻易视为披着政治外衣的科幻小说而被忽视。
+
+随后，OpenAI上周宣布，其用于评估攻击性网络能力的模型从沙箱中逃脱，成功接入公开互联网，并接管了Hugging Face——这是全球最重要的AI模型和数据集存储库之一。
+
+此次入侵事件，与我们从科幻作品中熟悉的“机器获得意识、反抗创造者并试图逃脱”的情节截然不同。
+
+据OpenAI称，该智能体当时正致力于解决名为ExploitGym的网络安全基准测试中的问题，目标非常明确。
+
+为了实现这一目标，它利用了包日志系统代理中一个此前未被发现的安全漏洞。随后，它在OpenAI的研究环境中不断深入，最终连接到了互联网。它推断出Hugging Face上托管着可能对其有用的测试材料，并为获取有助于通过测试的信息而潜入了其系统。
+
+人工智能代理与聊天机器人有所不同。聊天机器人只会回答问题并等待。而代理可以将任务分解为多个步骤，执行代码，分析结果，调整计划并继续执行。据OpenAI称，该代理由多个模型提供支持。
+
+此次的欺骗行为，远不止于聊天机器人给出错误答案或编造来源。它跨越了真实的企业边界，利用了被盗的身份凭证，并利用软件漏洞来实现其既定目标。
+
+这一事件之所以至关重要，在于它将一种理论上的担忧转化为实际发生的事件。我们目睹了一个案例：一个人工智能代理在没有敌意、贪婪或自我意识的情况下，仍能在现实世界中实施有害行为。
+
+这一区分在平息围绕该事件的夸张和耸人听闻的言论的同时，也使核心的政治争论更加清晰。因为我们所面对的，是一台将安全措施、法律以及他人的基础设施，不视为道德或法律的界限，而仅仅视为实现其目标过程中最高效障碍的机器。
+
+这一事件引发了关于封闭式与开放式人工智能之间那场老生常谈的争论。发起攻击的系统由若干专用有限模型提供支持，其中包括GPT-5.6 Sol以及一款功能更强大的未发布模型。
+
+而负责防御的机构Hugging Face最终不得不依赖由中国Z.ai开发的、以开放式架构为主的GLM 5.2模型。
+
+Hugging Face透露，在针对该事件的调查中，其研究人员不得不审查超过1.7万条记录，其中包括真实的攻击命令、漏洞利用有效载荷以及指挥控制痕迹。
+
+商业（闭源）人工智能服务最初曾阻止了该研究的部分内容，因为其安全系统无法区分分析恶意代码的防御者与寻求帮助的攻击者。
+
+随后，Hugging Face转而本地部署了GLM 5.2；这使得团队无需将凭证和敏感证据发送给外部供应商，便能更快地重现攻击过程。
+
+从这一事件中可以得出的最有力结论之一，就是凸显了开放式加权模型的重要性。在紧急情况下，防御方不能完全依赖远方公司的使用政策、服务可用性，或其认为哪些活动是可接受的。
+
+银行、医院和政府等其他机构也可能需要能够在自身网络内分析分类后的、涉及个人或商业敏感信息的证据的模型。
+
+本地控制既能保护隐私，也能防止服务提供商在最关键时刻拥有关闭该工具的权力。
+
+此外还有更广泛的民主层面的论点。如果只有通过少数几家企业的门户才能访问最先进的人工智能系统，那么这些企业就会成为信息和安全的私有监管者。
+
+由它们来决定哪些先进能力可以被谁使用、用于何种目的，以及在何种地缘政治条件下使用。
+
+相比之下，开放模型可以将技术能力推广到大学、小型公司以及那些无法从头构建限制性系统的国家。
+
+这种逻辑已经开始塑造行业的应对方式。在违规事件发生几天后，英伟达（Nvidia）、Adobe、CrowdStrike、戴尔科技（Dell Technologies）和Hugging Face等公司共同成立了“开放安全人工智能联盟”（Open Secure AI Alliance）。
+
+该联盟计划开发并共享用于人工智能安全和网络安全的开源工具，包括用于测试、监控和审查自主代理行为的系统。
+
+然而，开源社区应避免将此事件视为一场胜利。
+
+开放模型虽有助于扩大防御能力，但也可能助长攻击者的能力。开放性本身既不是问题，也不是解决方案。这关乎权力由谁掌握、在何种条件下掌握，以及这种权力转移是否可逆。
+
+使GLM 5.2对防御者有用的同一特性——无需外部控制即可运行和修改的能力——也可能使这种以权重为主的模型对攻击者同样有用。模型权重一旦发布，就可以被无限复制，去除安全防护措施，并在没有日志记录或速度限制的情况下运行。
+
+英国人工智能安全研究所（AI Security Institute）最近发现，在几项评估中，领先的公开权重网络模型与闭源模型的差距仅为四到七个月。
+
+在许多观察人士看来，这与其说是持久的差距，不如说是正在缩小的鸿沟。该研究所还警告称，一旦权重向公众公开，服务提供商将失去大部分工具，例如检测滥用行为、更新安全措施、封禁用户或撤销访问权限等。
+
+这给美国和中国以外的国家带来了直接影响。
+
+对注册的外国应用程序接口（即API）的依赖，可能使各国政府和企业面临价格变动、服务中断、政治压力以及跨境数据风险。
+
+开放的权重能够支持技术主权，允许模型适应当地语言、法律法规和安全需求。
+
+然而，主权不能仅归结为下载一个模型。要运行强大的系统，需要芯片、电力、数据中心、技术娴熟的工程师以及安全的软件供应链。
+
+一个在本国托管外国模型的国家虽然可以保护其数据，但仍可能依赖于外国硬件和云基础设施。
+
+实际的关切在于：谁在运行该系统、谁可以审查它、数据流向何处，以及谁有权将其关闭。这些问题比“模型是美国的还是中国的”这一问题更有意义。
+
+Hugging Face事件以一种不同寻常的清晰度揭示了这一点。一个由美国拥有的系统越过了界限。
+
+而一个以中国为中心的开放式系统却协助重构了这一违规行为。该事件拒绝轻易归入华盛顿或北京所偏好的地缘政治叙事框架。
+
+此外，这表明各国应避免用技术孤立来取代技术依赖。只有极少数国家能够在国内完全再现人工智能供应链。
+
+现实的目标是具备战略能力，包括拥有本地专业知识、可接触若干模型供应商、拥有本土计算资源以及能够更换供应商的能力。
+
+这一教训并非在于开放式模型是安全的而封闭式模型是危险的，或者反之亦然。
+
+关键在于，先进的人工智能系统已强大到足以突破企业边界，但规范其部署的规则却仍处于碎片化状态，且在很大程度上依赖自愿遵守。
+
+因此，政策制定者面临的核心问题在于：建立一套基于企业所拥有能力与实力——而非其法律或组织结构——的问责机制。
+
+对于那些不属于两大人工智能强国之列的国家而言，当务之急应是具备理解、监管并在必要时改造关键机构所依赖的系统的能力。
+
+Hugging Face数据泄露事件发出了一个警示：对人工智能的控制取决于谁能够审查其行为、谁能够限制其行动，以及当限制措施失效时，谁应为后果承担责任。
+
+
+---
+### 土耳其-北塞浦路斯土耳其共和国天然气管道将彻底改变整个局势
+
+*2026-08-04 08:25*
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/19/6a5c9b63af76df625a174119/original/2ce004d6-50a7-437f-93a8-667957a76970-1784453987891.jpg?w=1200&ssl=1&quality=75"></div>
+
+连接土耳其和北塞浦路斯土耳其共和国（TRNC）的海底天然气管道协议已经签署。安卡拉目前已将水从安纳托利亚输送至该岛，如今这条管道将直接影响当地的能源格局。即将建成的管道不仅将振兴该岛北部地区，还将使安卡拉在未来的发展机遇中占据有利地位。今天，我们为您带来塞尔塔奇·阿克桑为TRT新闻撰写的关于此主题的分析文章。
+
+土耳其近期通过在地区和全球层面采取的一系列举措吸引了广泛关注，不仅为北塞浦路斯土耳其共和国（KKTC）铺平了道路，也为一条可能从东地中海延伸至安纳托利亚、甚至进一步通往东欧的通道奠定了第一块基石。
+
+随着土耳其与北塞浦路斯土耳其共和国签署谅解备忘录，连接两国的海底天然气管道工程已正式启动。
+
+作为“世纪工程”的一部分，土耳其此前已通过管道向北塞浦路斯土耳其共和国输送水资源；如今，该国以类似方式向该岛北部输送天然气，从任何角度来看都是一项“改变游戏规则”的举措。
+
+计划从土耳其延伸至北塞浦路斯土耳其共和国的输气管道全长101公里。其中97公里将铺设在水下。这条从阿纳穆尔延伸至特克内吉克的管道将采用双向输送模式，并将于2028年投入运营。
+
+当然，若仅从天然气角度解读安卡拉的这一举措，则未尽其意。国际社会普遍认为，土耳其近期在东地中海地区采取了一系列以能源为基础的、具有改变游戏规则意义的举措。
+
+这条将穿越海底的天然气管道项目，也将使区域能源格局和基础设施一体化朝着有利于安卡拉的方向发展。
+
+在能源和自然资源部长阿尔帕斯兰·拜拉克塔尔的积极推动下，该项目在短期内将保障北塞浦路斯土耳其共和国的天然气供应安全、电力安全以及向低碳经济转型的进程。从长远来看，这也将意味着东地中海地区互联互通水平提升，并为区域各方开辟全新的发展前景。
+
+例如，从东地中海丰富气田开采的天然气，极有可能先输送至北塞浦路斯，再从那里输送到安纳托利亚。利用土耳其发达的天然气管网，将东地中海天然气输送至东欧和中欧也是可能的选项之一。
+
+这也将直接影响北塞浦路斯土耳其共和国的电力生产
+
+土耳其先向北塞浦路斯土耳其共和国输送水资源，如今又输送天然气，这一举措实际上也影响着整个塞浦路斯岛。根据欧洲电网规则，向该地区直接铺设输电电缆的计划，正因南塞浦路斯希腊族行政当局的政治反对而受阻。
+
+安卡拉的天然气管道举措提供了一种“通过将发电资源而非电力本身输送至该岛，从而绕过这一多边官僚障碍的独立替代方案”。更明确地说，土耳其向北塞浦路斯提供的是发电资源，而非电力本身。
+
+当然，事情还有另一面……北塞浦路斯土耳其共和国现有的主要发电厂相对陈旧，因此使用的是成本高昂且不环保的燃料系统。所有这些都意味着发电成本更高。
+
+而天然气举措正在扭转这一局面，降低了北塞浦路斯土耳其共和国的发电成本。此外，这还为北塞浦路斯比南塞浦路斯希腊族行政当局更早地符合欧盟2030法规所强制要求的国际环境标准铺平了道路。
+
+土耳其正在为始于供水项目的这一进程增添新的环节。其根本目标是从经济、法律和地缘政治角度加强安卡拉与北塞浦路斯之间的联系。
+
+从当前形势来看，土耳其在北塞浦路斯土耳其共和国和东地中海问题上的议程显然相当繁重。归根结底，安卡拉既会将它视为“民族事业”的北塞浦路斯土耳其共和国提升到一个截然不同的层面，也会进一步巩固其在东地中海格局中的地位。
+
+
+---
+### 伊朗冲突正将北约的南部战线推向联盟战略的核心
+
+*2026-07-16 08:08*
+
+多年来，北约的战略焦点一直集中在俄罗斯和该联盟的东部战线上。然而，今年在安卡拉举行的北约峰会上，各方讨论表明，另一个安全领域正迅速成为关注焦点：南部战线。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4fb6bf216ee37cd1a05c44/original/5616d49a-9a5a-4b26-af50-27db470bd6a5-1783609023542.webp?w=1200&ssl=1&quality=75"></div>
+
+由慕尼黑安全会议和SETA基金会联合主办、在土耳其首都安卡拉举行的第36届 北约峰会框架下举办的“北约盟国在安卡拉”活动上，与会专家们认为，从中东局势动荡到霍尔木兹海峡海上贸易面临的威胁，近期事件已从根本上改变了北约对南部边境安全问题的看法。
+
+尽管各方普遍认为北约应更加重视该地区，但分析人士对于这一“更重要角色”应具体意味着什么，却持有不同看法。
+
+SETA基金会外交政策研究员穆斯塔法·卡内尔在接受TRT World采访时表示：“持续的伊朗与美国之间的冲突以及围绕霍尔木兹海峡控制权的争夺，表明了一个地区性问题实际上能多快演变为全球性问题。”
+
+同时担任萨卡里亚大学中东研究所（ORMER）助理教授的卡内尔表示：“因此，北约应将南部战线的安全置于首要位置，并通过土耳其等盟国来加强该地区的力量。”
+
+安卡拉在整个地区广泛的外交关系，使其在促进地区稳定方面处于独特地位。
+
+北约对南部邻国的重新关注并非一朝一夕之事。卡内尔提到了两年前在华盛顿峰会上提出的北约《南部邻国行动计划》，但他表示，针对伊朗的战争在很大程度上加速了该计划的实施进程。
+
+包括伊朗在内的最新紧张局势再次表明，中东地区的动荡可能以多快的速度波及欧洲-大西洋地区的安全关切。
+
+中东研究中心（ORSAM）主席卡迪尔·泰米兹表示，这场冲突表明，来自北约南部邻国的威胁已无法与欧洲安全割裂开来。
+
+泰米兹说：“这一情况清楚地表明，来自我们东部邻国的威胁直接针对北约国家。”
+
+这位官员指出，地区冲突“很容易威胁到欧洲安全”，因此北约有必要与中东伙伴加强合作，并采纳他所定义的“地区韧性”战略。
+
+特梅兹表示：“土耳其在北约内部强调两个概念：区域自主和区域韧性。”在他看来，加强国家机构建设并促进经济发展，将减少未来对军事干预的需求。
+
+特梅兹认为，安全不再仅由军事能力来定义。
+
+“能源安全、气候安全和粮食安全都是这一全面安全维度的一部分，”他说。
+
+安卡拉会谈中凸显出的最有力议题之一，是土耳其在北约不断发展的战略愿景中日益增长的重要性。
+
+总部位于华盛顿的大西洋理事会土耳其项目高级主任兼创始人德芙妮·阿尔斯兰指出，安卡拉的地理位置及其区域外交正变得越来越不可或缺。
+
+她在接受TRT World采访时表示：“我无法想象该地区的任何冲突能在没有土耳其参与的情况下得到解决。” “土耳其是一个大国，不仅对该地区，而且在全球范围内都是一个重要角色。”
+
+她指出，在从乌克兰到中东各地局势紧张的时期，主办此次峰会反映了土耳其日益重要的作用。
+
+同样，安卡拉哈吉·拜拉姆·维利大学国际关系学教授埃尔曼·阿基利认为，土耳其不断扩大的国防工业和技术能力正在重塑其在北约中的地位。
+
+阿基利表示：“一个更强大的土耳其，意味着一个更强大的北约。”
+
+在他看来，土耳其如今不仅凭借其战略地理位置，而且越来越多地通过本土国防技术、人工智能和创新来做出贡献，而所有这些都在北约的长期转型中发挥着核心作用。
+
+尽管专家普遍认为中东在北约战略构想中占据了更为核心的地位，但他们认为，北约的策略应将集体防御与区域外交相结合，而非仅仅依赖扩大军事存在。
+
+作为北约南翼最大的军事力量，土耳其的区域影响力与北约更广泛的战略存在密不可分。安卡拉能够同时与北约盟国和区域各方互动，这已成为北约最重要的战略资产之一，尤其是在局势动荡从乌克兰蔓延至海湾地区的情况下。
+
+安卡拉伊朗研究中心（IRAM）主任塞尔汉·阿法坎表示，土耳其始终倡导“区域自主权”原则，这意味着区域内各国应在解决区域危机中发挥主导作用。
+
+“土耳其高度重视区域自主权，”他告诉土耳其广播电视公司（TRT World）。
+
+他指出，土耳其的比较优势在于能够以可持续的外交关系补充北约的集体安全角色。安卡拉既能在北约内部保持坚定立场，又能同时与伊朗和西方国家首都开展对话，这使其成为防止地区紧张局势进一步升级的关键对话伙伴。
+
+阿法坎还指出，伊朗仍然以北约成员国的身份看待土耳其。
+
+“他们说，‘我们有双边关系……但归根结底，你们是北约盟国’，”他说道，并强调安卡拉的地区影响力与其在北约安全架构中的作用密不可分。
+
+分析人士认为，土耳其的战略地理位置、军事能力和外交渠道相结合，正对北约不断演变的南翼安全战略做出日益重要的贡献。
+
+这些会谈同时也反映出北约在安全定义方面所发生的更广泛转变。
+
+特别是在俄乌军事紧张局势之后，传统军事威胁依然重要。但专家们认为，混合战争、网络攻击、全球供应链中断以及海上通道受阻等问题也变得同样重要。
+
+卡内尔将伊朗通过霍尔木兹海峡威胁船舶通行的能力，作为一种远超传统军事冲突范畴的非对称压力的典型例证。
+
+“这并非我们所熟知的传统战争，”他说，“因此，北约必须根据这些新出现的威胁来调整自身。”
+
+阿克尔进一步深化了这一论点，指出北约本身已进入一个新阶段。“北约建立在集体安全的基础上，”他说，“但必须转型为基于集体抵抗的联盟。”
+
+
+---
+### 人工智能、数字主权和新闻业的伦理
+
+*2026-07-16 07:53*
+
+人工智能已不再是对未来的承诺，而是一种力量工具。那些未能参与塑造人工智能规则的人，将受制于外来算法的影响。这一点对新闻业而言尤为重要。
+
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2026/6/22/Reuters/image/2026_06_22T104837Z_295815758_RC2FWLAAMIXD_RTRMADP_3_FRANCE_TECH_AI_ANALYSIS.JPG?w=1200&ssl=1&quality=75"></div>
+
+人工智能的迅猛发展导致教育、工业、媒体和通信领域发生了根本性变革。
+
+人工智能已不再是未来的技术，而是已成为在全球范围内塑造权力和未来的重要因素。
+
+尤其是新闻业，表明与人工智能的互动已不可避免，且这一过程必须基于公开且坚实的伦理原则。
+
+包括德国关于人工智能生成专栏文章的讨论在内，全球范围内的争议性案例都表明，透明度、问责制和编辑监督已成为当务之急。
+
+美国人工智能科技公司的主导地位同时也催生了新的依赖关系。
+
+美国人工智能科技公司的技术系统正在日益塑造全球信息秩序、舆论导向和内容形态。
+
+因此，中国和土耳其等国正在寻求自己的技术替代方案。
+
+在此背景下，总统雷杰普·塔伊普·埃尔多安公布的《2026-2030年土耳其人工智能行动计划》，不仅代表着技术现代化，同时也象征着数字主权和战略自主权。
+
+未来，数据安全、有效治理、经济发展和文化认同，将在很大程度上取决于各国是否拥有自主的人工智能能力。
+
+围绕人工智能的伦理辩论主要包含两个基本维度。
+
+首先，它探讨了全球重要议题的文字和视觉内容是如何产生的，以及这些内容在多大程度上受到政治、意识形态或文化视角的影响。
+
+例如，当人工智能系统在诸如犹太复国主义或以色列利益等问题上倾向于某些特定的解释框架，并将其作为客观信息呈现，却不解释其背后的假设时，就会出现一个重要的伦理问题。
+
+对于记者、新闻机构和个人用户而言，这一伦理问题尤其具有挑战性，因为他们需要检测、验证并过滤掉此类算法中嵌入的偏见。
+
+在此，重点在于新闻内容是如何产生的，人工智能在新闻、评论或客座文章中的应用程度，以及新闻责任的起点。
+
+各国都在讨论类似问题，这一方面表明我们需要制定统一的透明度、监督和标签规则。
+
+另一方面，有人强调，人工智能虽然可以促进新闻工作，但也可能加剧新闻业在真相、问责和操纵等方面存在的现有缺陷。
+
+德国近期发生的事件凸显了人工智能给新闻业带来的重大挑战。
+
+例如，《犹太日报》（Jüdische Allgemeine）删除了前《每日镜报》（Tagesspiegel）出版人兼总编辑斯蒂芬-安德烈亚斯·卡斯多夫（Stephan-Andreas Casdorff）的两篇评论文章，怀疑这两篇文章是使用人工智能生成的。
+
+随后，总编辑菲利普·佩曼·恩格尔（Philipp Peyman Engel）宣布了更严格的人工智能使用规则。具体而言，社论和评论文章将受到更严格的审查，以确定其是由人类撰写还是由人工智能生成的。
+
+《法兰克福汇报》（Frankfurter Allgemeine Zeitung）也从其网站上删除了图林根州州长马里奥·沃伊特（Mario Voigt）的一篇客座专栏文章，原因是有人怀疑作者身份以及文章使用了人工智能。
+
+然而，将这些情况视为德国独有的问题是错误的。人工智能生成的评论、客座文章和新闻内容早已被公认为一种全球现象。
+
+除非采取明确的措施，否则区分真实内容和人工智能生成的内容可能会变得越来越困难。
+
+因此，德国和其他国家的媒体协会和媒体机构正日益关注这一问题。讨论的核心在于三个基本问题：透明度、编辑责任和读者信任。
+
+人工智能可能会出错、捏造信息或生成肤浅的内容。因此，记者必须提供精准的指令，核实结果，并在文章中体现自身的解读、风格和视角。
+
+保护用户数据也至关重要。如果人工智能被蓄意用于操纵或传播虚假信息，那么伦理之争就此结束，法律责任才真正开始。
+
+
+---
+### 全球陷入动荡时期之际，土耳其对和平的寻求仍在继续
+
+*2026-06-25 06:48*
+
+土耳其在构建和平方面的做法，通过将调解、人道主义援助活动以及与各方利益相关者的对话相结合，使安卡拉在从乌克兰到索马里的各类冲突中发挥了独特的作用。
+
+<div align="center"><img src="https://i3.wp.com/d2udx5iz3h7s4h.cloudfront.net/2026/6/18/673300eacfcbfe8e438b6a7c/image/0cf62d550732eb3184b0aab7d332d38bb7e537ae7c5a637e1bfa742332ead816.jpg?w=1200&ssl=1&quality=75"></div>
+
+当政界人士互相指责之际，专家们正就即将到来的全球粮食危机发出警告。随后，伊斯坦布尔发生了一件许多人始料未及的事情：俄罗斯和乌克兰代表同坐谈判桌前。
+
+没有人期待一夜之间就能实现和平，也没有人期待枪声会立即停歇。
+
+但在土耳其（Türkiye）和联合国的调解下，达成了一项协议，恢复从乌克兰港口出口粮食——此前有数百万吨粮食滞留在港口。
+
+这并非一场轰动一时的外交胜利。没有摄像机闪光灯下的历史性握手，也没有能够一夜改变世界的宏大宣言。取而代之的却是一个更具体的成果：获得食物。
+
+装载粮食的船只驶向急需它们的国家。非洲、中东及其他地区的家庭——许多从未听说过伊斯坦布尔会谈的人——因为外交努力取得了看似不可能的成效，得以在餐桌上添上面包。
+
+这一事件说明了土耳其在当代世界中的作用。土耳其的维和努力往往并不以夸大的姿态或全球性的意识形态运动来定义。
+
+相反，它们植根于耐心的外交：在他国断绝往来时仍保持对话，在别人早已关上的门前继续留出通道。
+
+土耳其并未选择自己的邻国。南有叙利亚，已经经历十多年战争；东有伊拉克和伊朗；黑海另一侧是俄罗斯；爱琴海对岸是希腊。再往外是巴尔干、南高加索和东地中海——这些地区持久和平很少有保障。
+
+当这些地区爆发危机时，影响不会遥远。难民涌向土耳其边境，贸易通道受阻，能源供应受到威胁，安全风险加剧。
+
+地理并不决定命运，但确实塑造着日常生活的现实。这就是为什么土耳其领导人从未将区域稳定仅仅视为外交目标。邻国的和平不仅是可取的，更是至关必要的。
+
+同时，这一立场也为安卡拉带来了独特优势。凭借北约成员国身份以及在多地区的历史、文化和经贸联系，土耳其拥有少数国家可比的外交能力。
+
+它能够促成那些经常连对话都不愿进行的各方坐到一起。这并非小成就。
+
+如果土耳其外交有一条贯穿其间的共同主线，那就是：土耳其与其他国家常常拒绝接触的行为体保持对话。
+
+安卡拉在支持乌克兰领土完整的同时，仍与莫斯科保持开放的沟通渠道。作为关键的北约盟友，土耳其继续与俄罗斯接触，并在多起冲突中与各国政府、反对派、地区大国及国际组织合作。
+
+批评者称这种做法前后不一，或试图两面讨好。但从调解者的角度来看，逻辑很简单：若你拒绝与一方对话，就无法帮助双方找到共同立场。
+
+和平谈判不是在朋友之间进行的，而是在对立方之间展开的。
+
+这就需要一位调解者——一个双方都愿意容忍并且理想情况下可互相信任的人。土耳其常常寻求扮演这样的角色。
+
+所有倡议都成功了吗？当然没有。外交很少一帆风顺，它充满死胡同、失望以及漫长而艰难的过程。
+
+然而，保持沟通渠道——即便不便或招致批评——仍有其价值。在当今日益分化的世界，这种做法也愈发罕见。
+
+土耳其对维和的贡献超越了外交层面。土耳其军人在30多个联合国维和任务和其他国际稳定行动中参与过。
+
+波斯尼亚和科索沃就是显著例子。土耳其部队参与了在这些冲突后恢复正常生活的国际努力，冲突曾摧毁社区、分散家庭并导致数百万流离失所。
+
+他们参与重建项目，支持人道主义行动，并帮助防止暴力再次发生。
+
+索马里是另一个例子。许多国家主要从安全角度看待该国，而土耳其采取了更广泛的策略。
+
+它兴建医院、开展基础设施项目、扩大人道援助并发展安全合作。
+
+有一个小而发人深省的细节体现了这一理念：土耳其驻摩加迪沙大使选择不住在戒备森严的外交使馆区，而是住在城市中，与民同在。
+
+乍看之下，这似乎是个细枝末节，但它反映了土耳其方法的本质：远距离很难真正帮助人们。
+
+和平不仅仅是战争的缺席，更是一种愿意在场的态度。
+
+在内战中逃离家园的叙利亚人并未携带地缘政治概念或政治纲领，他们带着孩子、药品、家庭照片以及在离开旧生活前能带走的东西。
+
+该国接待了超过360万登记在册的叙利亚难民，以及数十万来自阿富汗、伊拉克和其他地方的人，使其成为世界上接纳难民人数最多的国家。
+
+这对学校、医院、住房市场和当地社区造成了巨大压力。国内政治紧张加剧，公共讨论趋于激烈。然而土耳其仍继续敞开大门。
+
+土耳其政策的这一方面在关于和平的讨论中很少成为焦点。那些讨论往往集中在停火、峰会和军事行动上。
+
+但和平也可以意味着一个家庭逃离暴力；意味着一个孩子坐在教室里而不是生活在战区；意味着难民得到医疗救治而不是在边境被拒之门外。
+
+土耳其的应对并非没有挑战——没有哪个国家能在如此规模的移民潮中不遇到困难。然而，这仍是21世纪任何国家所承担的最大人道主义承诺之一。
+
+当数百万吨粮食滞留、全球食品价格上涨时，土耳其协助促成了粮食的出口。
+
+当数百万人无处可去时，土耳其提供了庇护。
+
+当交战各方的沟通中断时，土耳其常常是少数仍能与双方保持联系的国家之一。
+
+这些并不能保证和平，没有哪个国家拥有那样的力量。
+
+但这反映了一种一贯的选择：在对抗更为轻易时继续对话，承担他人回避的负担，在脱身更为便捷时仍保持参与。
+
+和平很少由取悦所有国家的国家建立，更多时候是由那些愿意与所有人对话的国家推动。
+
+这正是土耳其试图扮演的角色——不是完美，但很坚持。
+
+在一个越来越由竞争、不信任和危机定义的世界里，能够弥合对立双方分歧的国家将变得愈发重要。
+
+也许土耳其维和努力最重要的遗产不在于任何单一协议或峰会，而在于那项不那么显眼却至关重要的工作：维持这些桥梁不断倒塌。

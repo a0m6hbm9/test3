@@ -168,7 +168,7 @@
 
 当天下午，国家主席陈青敏前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂，向名将阮知方、各位义士及岘港市英雄烈士敬香献花，缅怀先烈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmaAmW7OLybYz3ZgmfDqJDI_jFhz_MXxGtTChHpqVHn7hJ_qCQ0WvAxDacU64z4HPug%2Fvnanet-da-nang.jpg.avif&q=75" alt="国家主席陈青敏率团前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂。"></div><p align="center"><em>国家主席陈青敏率团前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmaAmW7OLybYz3ZgmfDqJDI_jFhz_MXxGtTChHpqVHn7hJ_qCQ0WvAxDacU64z4HPug%2Fvnanet-da-nang.jpg.avif&q=75"></div><p align="center"><em>国家主席陈青敏率团前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂。</em></p>
 
 国会主席陈青敏在此留下纪念题词时强调，奠海城是特殊的历史见证，记录了岘港军民抗击法西联军（1858—1860年）的英勇斗争，是越南民族爱国精神、不屈意志和保卫祖国斗争传统的象征。国会主席陈青敏要求岘港市党委、政府和人民保护、传承并弘扬遗址的价值，将其建设成为爱国主义传统和民族自豪感教育的红色基地。
 
@@ -214,13 +214,13 @@
 
 据越通社报道，出席活动的老方有老挝人民革命党中央政治局委员、政府副总理、国防部长、中央国防与治安委员会常务副主席坎良·奥萨宋（Khamliang Outhakaysone）大将，老挝人民革命党中央书记处书记、公安部长万通·贡马尼（Vanthong Kongmany）上将以及老挝人民武装力量领导代表。越方有越南驻老挝大使阮明心、越南驻老挝国防武官潘有胜大校。各国驻老挝国防武官也出席招待会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL4K2gfAeWKlOcJaXHsGagsZjXhPyVRnUJt-7q0ehvW5S3zjWh4UPxkxpfDoSkaE5Y4z95zWlKuzlzlIDohXiE9ofNWZgqr8fmbjdykjyqMImPnUUh0vsA27KUe0Pe94RU%2Fvnanet-potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi.jpg.avif&q=75" alt="越南驻老挝大使阮明心发表讲话。（图片来源：越通社）"></div><p align="center"><em>越南驻老挝大使阮明心发表讲话。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL4K2gfAeWKlOcJaXHsGagsZjXhPyVRnUJt-7q0ehvW5S3zjWh4UPxkxpfDoSkaE5Y4z95zWlKuzlzlIDohXiE9ofNWZgqr8fmbjdykjyqMImPnUUh0vsA27KUe0Pe94RU%2Fvnanet-potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi.jpg.avif&q=75"></div><p align="center"><em>越南驻老挝大使阮明心发表讲话。（图片来源：越通社）</em></p>
 
 阮明心大使在致辞中强调，贯彻落实越共十四大决议，越南人民军继续朝着革命化、正规化、精锐化、现代化的方向推进“精、简、强”军队建设，同时积极参与国际防务合作和联合国维和行动。
 
 阮明心大使指出，2026年具有特殊意义，越老两党、两国迈入新任期，深入推进“战略对接”内涵。其中，防务合作继续发挥重要支柱作用，取得诸多务实成果，如成功举办第六次越老国防政策对话、第三届越老边境国防友好交流活动、第十届越老柬三国国防部长会议和第五次联合民防演习。值得一提的是，双方正密切配合开展“500个昼夜行动”，努力搜寻、归集和鉴定在老挝牺牲的越南志愿军和专家烈士遗骸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL4K2gfAeWKlOcJaXHsGagsZjXhPyVRnUJt-7q0ehvW5S3zjWh4UPxkxpfDoSkaE5Y4z95zWlKuzlzlIDohXiE9ofNWZgqr8fmbjdykjyqMImmcRrHE8d_FOA4sgxWzE1rwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi-8671.jpg.avif&q=75" alt="出席招待会的老方代表。（图片来源：越通社）"></div><p align="center"><em>出席招待会的老方代表。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL4K2gfAeWKlOcJaXHsGagsZjXhPyVRnUJt-7q0ehvW5S3zjWh4UPxkxpfDoSkaE5Y4z95zWlKuzlzlIDohXiE9ofNWZgqr8fmbjdykjyqMImmcRrHE8d_FOA4sgxWzE1rwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi-8671.jpg.avif&q=75"></div><p align="center"><em>出席招待会的老方代表。（图片来源：越通社）</em></p>
 
 老挝国防部长坎良大将在致辞中祝贺越南党、国家和越南人民军82年来取得的成就，高度评价越南成功举办2026年第三届国际防务展并吸引老挝人民军企业携产品参展，认为这彰显了越南在维护地区与世界和平稳定方面的积极作用和负责任担当。
 
@@ -262,7 +262,7 @@
 
 越共中央总书记、国家主席苏林要求，必须赢得民心，发挥全民族大团结的力量。每个党委、每个国家机关、每名干部和党员，特别是主要负责人，都必须了解人民在担忧什么、期盼什么，哪些有利于人民的事情尚未落实，哪些给人民造成不便和损失的问题尚未纠正。属于哪个层级、哪个个人职责范围内的事情，就必须彻底解决。向人民作出的承诺，就必须兑现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75" alt="15.jpg"></div><p align="center"><em>15.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
 
 越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
 
@@ -270,7 +270,7 @@
 
 越共中央总书记、国家主席苏林强调，秉持全国抗战日的意志和精神，我们决心维护独立与自由，维护和平，建设和发展强盛国家，让越南国土上的每一个家庭都能安宁、富足、幸福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75" alt="13-8969.jpg"></div><p align="center"><em>13-8969.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
 
 越南青年一代代表杨燕如在纪念典礼上发言。
 
@@ -286,59 +286,59 @@
 
 12月19日上午，在河内，越共中央总书记、国家主席苏林同党和国家领导人、原领导人以及各位代表出席全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJW2Mtsdxm7rIUz-iMLxERp%2F2-1466.jpg.avif&q=75" alt="2-1466.jpg"></div><p align="center"><em>2-1466.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJW2Mtsdxm7rIUz-iMLxERp%2F2-1466.jpg.avif&q=75"></div><p align="center"><em>2-1466.jpg</em></p>
 
 仪仗队在纪念典礼上执行任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBK_DTfVEX10moHSGIWLunIV%2F3-8403.jpg.avif&q=75" alt="3-8403.jpg"></div><p align="center"><em>3-8403.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBK_DTfVEX10moHSGIWLunIV%2F3-8403.jpg.avif&q=75"></div><p align="center"><em>3-8403.jpg</em></p>
 
 原越共中央总书记农德孟前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1O-mcNZbysI9ZnkGOkeSq%2F4-2007.jpg.avif&q=75" alt="4-2007.jpg"></div><p align="center"><em>4-2007.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1O-mcNZbysI9ZnkGOkeSq%2F4-2007.jpg.avif&q=75"></div><p align="center"><em>4-2007.jpg</em></p>
 
 原国家主席梁强前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL8uqabw_A2ALFHHNXjiX6P%2F5-2577.jpg.avif&q=75" alt="5-2577.jpg"></div><p align="center"><em>5-2577.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL8uqabw_A2ALFHHNXjiX6P%2F5-2577.jpg.avif&q=75"></div><p align="center"><em>5-2577.jpg</em></p>
 
 原政府总理范明正出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL7EH3IIGbLzZqaCvIcnX9_%2F6-9101.jpg.avif&q=75" alt="6-9101.jpg"></div><p align="center"><em>6-9101.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL7EH3IIGbLzZqaCvIcnX9_%2F6-9101.jpg.avif&q=75"></div><p align="center"><em>6-9101.jpg</em></p>
 
 国会主席陈青敏前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLquPkXz1hEWbwzQCIQY1NJ%2F7-918.jpg.avif&q=75" alt="7-918.jpg"></div><p align="center"><em>7-918.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLquPkXz1hEWbwzQCIQY1NJ%2F7-918.jpg.avif&q=75"></div><p align="center"><em>7-918.jpg</em></p>
 
 越共中央书记处常务书记陈锦秀前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLXsW7D7_MGyNYdYuJn5jAn%2F8-3236.jpg.avif&q=75" alt="8-3236.jpg"></div><p align="center"><em>8-3236.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLXsW7D7_MGyNYdYuJn5jAn%2F8-3236.jpg.avif&q=75"></div><p align="center"><em>8-3236.jpg</em></p>
 
 政府副总理兼国防部长潘文江大将前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLDGCEo1HU0MJGi99O6MC2N%2F9-8432.jpg.avif&q=75" alt="9-8432.jpg"></div><p align="center"><em>9-8432.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLDGCEo1HU0MJGi99O6MC2N%2F9-8432.jpg.avif&q=75"></div><p align="center"><em>9-8432.jpg</em></p>
 
 越共中央宣教部部长郑文决前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIHgK-YP6tfwHtEyy7_qlUY%2F10-1092.jpg.avif&q=75" alt="10-1092.jpg"></div><p align="center"><em>10-1092.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIHgK-YP6tfwHtEyy7_qlUY%2F10-1092.jpg.avif&q=75"></div><p align="center"><em>10-1092.jpg</em></p>
 
 河内市委书记陈德胜前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKszToaWUMT5mE9Io4QYm9E%2F11-7998.jpg.avif&q=75" alt="11-7998.jpg"></div><p align="center"><em>11-7998.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKszToaWUMT5mE9Io4QYm9E%2F11-7998.jpg.avif&q=75"></div><p align="center"><em>11-7998.jpg</em></p>
 
 各国驻越南大使及外国机构、组织代表前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJbu77pOzsYv-3KuWImC3NJ%2F12-491.jpg.avif&q=75" alt="12-491.jpg"></div><p align="center"><em>12-491.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJbu77pOzsYv-3KuWImC3NJ%2F12-491.jpg.avif&q=75"></div><p align="center"><em>12-491.jpg</em></p>
 
 与会代表前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJ7NST1hpCUgOpSEJ0Hm5Kq%2F13.jpg.avif&q=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJ7NST1hpCUgOpSEJ0Hm5Kq%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
 
 出席纪念典礼的与会代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1kEGVydVIxC5FYXWMwqaf%2F14-4597.jpg.avif&q=75" alt="14-4597.jpg"></div><p align="center"><em>14-4597.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1kEGVydVIxC5FYXWMwqaf%2F14-4597.jpg.avif&q=75"></div><p align="center"><em>14-4597.jpg</em></p>
 
 与会代表前来出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75" alt="15.jpg"></div><p align="center"><em>15.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
 
 越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
 
@@ -358,49 +358,49 @@
 
 出席纪念典礼的还有越共中央政治局委员、原政治局委员；越共中央书记处书记、原书记处书记；国家副主席、原国家副主席；政府副总理、原政府副总理；国会副主席、原国会副主席；越共中央委员、原越共中央委员；各部委、行业、团体及中央直辖省市领导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7%2F2-8841.jpg.avif&q=75" alt="2-8841.jpg"></div><p align="center"><em>2-8841.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7%2F2-8841.jpg.avif&q=75"></div><p align="center"><em>2-8841.jpg</em></p>
 
 越共中央总书记、国家主席苏林同党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd%2F3-4065.jpg.avif&q=75" alt="3-4065.jpg"></div><p align="center"><em>3-4065.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd%2F3-4065.jpg.avif&q=75"></div><p align="center"><em>3-4065.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM%2F4-5524.jpg.avif&q=75" alt="4-5524.jpg"></div><p align="center"><em>4-5524.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM%2F4-5524.jpg.avif&q=75"></div><p align="center"><em>4-5524.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV%2F5-5099.jpg.avif&q=75" alt="5-5099.jpg"></div><p align="center"><em>5-5099.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV%2F5-5099.jpg.avif&q=75"></div><p align="center"><em>5-5099.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a%2F6-5051.jpg.avif&q=75" alt="6-5051.jpg"></div><p align="center"><em>6-5051.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a%2F6-5051.jpg.avif&q=75"></div><p align="center"><em>6-5051.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag%2F7-9354.jpg.avif&q=75" alt="7-9354.jpg"></div><p align="center"><em>7-9354.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag%2F7-9354.jpg.avif&q=75"></div><p align="center"><em>7-9354.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H%2F8-2916.jpg.avif&q=75" alt="8-2916.jpg"></div><p align="center"><em>8-2916.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H%2F8-2916.jpg.avif&q=75"></div><p align="center"><em>8-2916.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o%2F9-8527.jpg.avif&q=75" alt="9-8527.jpg"></div><p align="center"><em>9-8527.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o%2F9-8527.jpg.avif&q=75"></div><p align="center"><em>9-8527.jpg</em></p>
 
 青年一代代表出席纪念典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F%2F10-3592.jpg.avif&q=75" alt="10-3592.jpg"></div><p align="center"><em>10-3592.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F%2F10-3592.jpg.avif&q=75"></div><p align="center"><em>10-3592.jpg</em></p>
 
 庆祝纪念典礼文艺演出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1%2F11-8362.jpg.avif&q=75" alt="11-8362.jpg"></div><p align="center"><em>11-8362.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1%2F11-8362.jpg.avif&q=75"></div><p align="center"><em>11-8362.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI%2F12-5847.jpg.avif&q=75" alt="12-5847.jpg"></div><p align="center"><em>12-5847.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI%2F12-5847.jpg.avif&q=75"></div><p align="center"><em>12-5847.jpg</em></p>
 
 越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75" alt="13-8969.jpg"></div><p align="center"><em>13-8969.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
 
 越南青年一代代表杨燕如在纪念典礼上发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN%2F14-2664.jpg.avif&q=75" alt="14-2664.jpg"></div><p align="center"><em>14-2664.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN%2F14-2664.jpg.avif&q=75"></div><p align="center"><em>14-2664.jpg</em></p>
 
 全国抗战日80周年纪念典礼全景。
 
@@ -488,25 +488,25 @@
 
 1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战开始。响应胡志明主席发出的《全民抗战号召书》，全国军民团结一心，以“决死为祖国决生”的坚定信念，毅然投身抗战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI62iUaGkcuvw0GDnIkkp813GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-01-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）"></div><p align="center"><em>1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI62iUaGkcuvw0GDnIkkp813GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-01-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLYGvTa9YUaTSTVm9XZkiWd13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-02-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）"></div><p align="center"><em>1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLYGvTa9YUaTSTVm9XZkiWd13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-02-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKBUOri-BywRYhR3bCfAi3s13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）"></div><p align="center"><em>1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKBUOri-BywRYhR3bCfAi3s13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKq_kLs003-YYD-1olWgwZT13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-04-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）"></div><p align="center"><em>1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKq_kLs003-YYD-1olWgwZT13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-04-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLlETXcZ-ap3a02MIbvh8rF13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-05-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）"></div><p align="center"><em>1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLlETXcZ-ap3a02MIbvh8rF13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-05-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI04jasPoUDgQB7O1TUJuaL13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-06-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）"></div><p align="center"><em>越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI04jasPoUDgQB7O1TUJuaL13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-06-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLmY6kWG4-RmZRhfhEtDe5d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-07-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）"></div><p align="center"><em>建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLmY6kWG4-RmZRhfhEtDe5d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-07-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLKsl9ZUVbw5aiBmLgpQuQs13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-08-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）"></div><p align="center"><em>越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLKsl9ZUVbw5aiBmLgpQuQs13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-08-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI8LQlykrJJkxVal232xpkG13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-09-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）"></div><p align="center"><em>今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI8LQlykrJJkxVal232xpkG13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-09-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKUFVoCSf_TrrpPuxRn2S4d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-10-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）"></div><p align="center"><em>革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKUFVoCSf_TrrpPuxRn2S4d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-10-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div><p align="center"><em>革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）</em></p>
 
 標籤：越南革命、国家发展、全国抗战、'越南革命、全国抗战'
 
@@ -572,7 +572,7 @@
 
 12月16日，越南驻保加利亚大使馆在首都索非亚举办了文化、艺术、时尚和美食交流活动，主题为“跨越国界之美——致敬女性、艺术创造与友谊”。保加利亚外交部副部长伊万卡·塔舍娃、各国女大使、大使夫人、外交使团代表、企业界人士、艺术创意界人士及保加利亚友人出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h4GZ-QGQfWwCi4Rn71OS5Pm%2Fbun3.jpg.avif&q=75" alt="越南驻保加利亚大使阮氏明月在开幕上发言。"></div><p align="center"><em>越南驻保加利亚大使阮氏明月在开幕上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h4GZ-QGQfWwCi4Rn71OS5Pm%2Fbun3.jpg.avif&q=75"></div><p align="center"><em>越南驻保加利亚大使阮氏明月在开幕上发言。</em></p>
 
 越南驻保加利亚大使阮氏明月在开幕致辞中强调，外交不仅是正式会晤和达成协议，更是一个促进人与人之间相互了解、建立联系并以共同价值观为基础发展关系的过程。时尚、艺术和美食能够跨越国界与文化差异，拉近彼此之间的距离。此次活动不仅是展示女性才华、创造力和创业精神的平台，也是介绍越南与保加利亚企业合作模式的契机。
 
@@ -580,11 +580,11 @@
 
 活动现场展示了三个品牌的产品：在越南生产的Lissé手袋系列、体现保加利亚艺术特色的Décollage Studio围巾设计，以及越南 Cela 咖啡产品。设计师德西·洛佐娃还现场展示丝绸绘画技艺，并向嘉宾介绍围巾搭配技巧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h59txRc7UJzslqTzYHD7URH%2Fbun4.jpg.avif&q=75" alt="保加利亚外交部副部长伊万卡·塔舍娃在活动上发言。"></div><p align="center"><em>保加利亚外交部副部长伊万卡·塔舍娃在活动上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h59txRc7UJzslqTzYHD7URH%2Fbun4.jpg.avif&q=75"></div><p align="center"><em>保加利亚外交部副部长伊万卡·塔舍娃在活动上发言。</em></p>
 
 活动还延续了2026年越南河粉周的推广活动，向国际嘉宾介绍越南鸡肉河粉、越南蒸米卷和传统素食菜肴，以及越南咖啡和茶。阮氏明月大使表示，美食不仅体现文化特色，也传递情感与好客之道。一起用餐、品茶或品尝咖啡，是增进相互了解、培育友谊的有效方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h7nZY-PsQY3FPnXmd-RT2FF%2Fbun2.jpg.avif&q=75" alt="各位代表合影留念。"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBoiRYuGzHHm7QTRPQRG1h7nZY-PsQY3FPnXmd-RT2FF%2Fbun2.jpg.avif&q=75"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 1957年，胡志明主席曾经访问保加利亚，2027年将是此事件纪念70周年。阮氏明月大使希望两国进一步开展文化交流、企业对接和创新合作，拉近两国人民之间的距离，巩固传统友谊，深化越南与保加利亚战略伙伴关系。
 
@@ -608,7 +608,7 @@
 
 贯彻落实胡志明主席1946年12月19日发出的《全国抗战号召》后，富安省党部、军队和人民实施既建设战斗村、巩固自由区，又在多个地区组织打击敌军的方针。地方武装力量与主力部队密切配合，在人民群众的支持下，抗击法国军队发动的进攻、扫荡和蚕食行动。富安省境内发生的多场典型战役充分体现了当地军民在战斗中的主动精神和创造性，同时为巩固自由区、保护交通线路和抗战根据地作出了贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBySuA4K99nKOOCeh6tJcUnuAeQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBySuA4K99nKOOCeh6tJcUnuAeQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
 
 抗法战争初期的富安省武装力量。（资料图片）
 
@@ -618,7 +618,7 @@
 
 人民武装力量英雄、胡德盛中校直接同富安军民参与的显赫战功之一是在当地打败法殖民者的亚特兰大战役。胡德盛中校回忆说，16岁时，他参军，成为原富安省军事指挥部第389连的一名战士。该连驻扎在安宁西（现为绥安），负责布防，防止敌军在省内重要地区登陆。亚特兰大战役打响后，1954年2月25日，第五军区决定组建第375营，驻扎在富安省。当时，驻扎在广义省巴丝县的第一连和第二连奉命紧急行军至同春拉海（同春），与奉调前来的原富安省军事指挥部389连合编。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByfuQ7Mvm9ib5rJFO1sTX8EYeQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByfuQ7Mvm9ib5rJFO1sTX8EYeQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
 
 1949年7月27日，来自富安省的第80、83联团一个营在宁马山口打击敌军。（资料图片）
 
@@ -630,7 +630,7 @@
 
 据人民武装力量英雄、胡德盛中校介绍，亚陵大战役是法国殖民者根据纳瓦尔计划，企图平定南义平富自由区的一项阴谋。因此，击败法国殖民者发动的亚陵大军事行动不仅仅是挫败一场扫荡战役，而且是富安军民还与全国军民一道，为奠边府战场“分担压力”，为抗法战争的共同胜利作出了贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByQsUCpCyFX-7lzQ69XsucwgeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByQsUCpCyFX-7lzQ69XsucwgeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
 
 人民武装力量英雄、胡德盛中校介绍由武元甲大将颁发给参加击败亚陵大战役战士的奠边战士纪念章。（功李 摄）
 
@@ -640,13 +640,13 @@
 
 越共中央委员、得乐省委常务副书记、省人民议会主席高氏和安同志表示，在抗击法国殖民者和美国帝国主义的两场战争中，凭借独特的地形条件、山区与平原及沿海地区之间的紧密联系，以及富安人民的爱国传统和团结精神，富安逐步构建起广泛的人民战争阵势，实现了边战斗、边生产、边支援各战场。富安大地在两场抗法、抗美战争中形成的革命传统和一系列典型战功成为富安一代代干部、战士和人民爱国情怀与坚韧不屈意志的象征。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVV6MwXUd6xberD7RYchw2keQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVV6MwXUd6xberD7RYchw2keQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75"></div><p align="center"><em>5.jpg</em></p>
 
 现年90岁、巴拿族人、革命老干部、现居住在革命根据地富肥乡富利村的勒莫斯先生讲述了巴拿族同胞抗击法国殖民者的峥嵘岁月。（功李 摄）
 
 2025年7月1日，根据党和国家关于合并行政单位、实行两级地方政府体制的主张，富安省并入得乐省，开启了连接“森林与海洋”的广阔发展空间。如今，富安故地曾经的革命根据地和历史遗迹已成为红色教育基地，是开展爱国主义教育、增强民族自豪感和培养当代各代人责任感的宝贵史料。在地方建设与发展进程中，得乐省始终重视历史遗迹的保护与修缮、地方历史研究以及红色教育基地价值的挖掘和弘扬工作，将其与传统教育活动、历史文化旅游发展相结合，将家乡建设得更加富裕、美丽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBybPxcrPVdg1BME-F4D8Ua-YeQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBybPxcrPVdg1BME-F4D8Ua-YeQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75"></div><p align="center"><em>6.jpg</em></p>
 
 今日的得乐省绥和坊。（功李 摄）
 
@@ -664,45 +664,45 @@
 
 越共中央书记处书记、国家副主席武氏映春出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div><p align="center"><em>02.jpg</em></p>
 
 国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div><p align="center"><em>03.jpg</em></p>
 
 越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div><p align="center"><em>04.jpg</em></p>
 
 国家主席办公厅法律司司长阮越德在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div><p align="center"><em>05.jpg</em></p>
 
 国家主席办公厅对外司司长阮武河黎在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div><p align="center"><em>06.jpg</em></p>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div><p align="center"><em>07.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div><p align="center"><em>08.jpg</em></p>
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div><p align="center"><em>09.jpg</em></p>
 
 国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
 
 国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
 
 国家主席办公厅副主任潘氏金莺在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
 
 標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
@@ -726,7 +726,7 @@
 
 广宁市积极保护和弘扬国家级特殊遗迹的价值。其中，下龙湾已被列入世界遗产名录，安子、白藤以及东朝陈朝遗迹区等则是安子—永严—昆山—劫泊遗迹群的重要组成部分。该遗迹群正继续申报联合国教科文组织相关世界遗产称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S325EVm6M-Gb2BSf4V46iYF%2F1280-1.jpg.avif&q=75" alt="1280-1.jpg"></div><p align="center"><em>1280-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S325EVm6M-Gb2BSf4V46iYF%2F1280-1.jpg.avif&q=75"></div><p align="center"><em>1280-1.jpg</em></p>
 
 下龙湾已被列入世界遗产名录。
 
@@ -738,7 +738,7 @@
 
 2017年11月，岘港有幸承办了亚太经合组织第二十五次领导人会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S1mFSa_dl10UVA2xA0_E0wx%2F1280-2.jpg.avif&q=75" alt="1280-2.jpg"></div><p align="center"><em>1280-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S1mFSa_dl10UVA2xA0_E0wx%2F1280-2.jpg.avif&q=75"></div><p align="center"><em>1280-2.jpg</em></p>
 
 2025年7月1日，宁顺省与庆和省正式合并，组建新的庆和省，标志着该省发展历程中的一个重要里程碑，也为其开辟了更加广阔、多元且潜力巨大的发展空间。
 
@@ -746,7 +746,7 @@
 
 凭借优越的自然条件、地理位置以及深厚的历史文化底蕴，庆和省在地区贸易、国防安全和国际合作方面一直发挥着重要的战略作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2rLw0S_wxNXjPqiT63J0G-%2F1280-3.jpg.avif&q=75" alt="1280-3.jpg"></div><p align="center"><em>1280-3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2rLw0S_wxNXjPqiT63J0G-%2F1280-3.jpg.avif&q=75"></div><p align="center"><em>1280-3.jpg</em></p>
 
 如今的嘉莱省汇聚了两片土地的特色：一片是位于阳光充沛、海风习习的中部沿海地区，发展迅速、作风果敢、勇于创新的平定；另一片则是以原生态自然风光和西原各民族丰富多彩的传统文化著称的嘉莱。
 
@@ -754,7 +754,7 @@
 
 嘉莱省位于西原和南中部沿海地区的中心地带，拥有广阔的发展空间和综合发展潜力，能够充分发挥沿海地区与高原地区的互补优势，推动农业、工业、贸易、服务业和旅游业协同发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2M8nsnrtZO7ffBpoUsHSKJ%2F1280-4.jpg.avif&q=75" alt="1280-4.jpg"></div><p align="center"><em>1280-4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2M8nsnrtZO7ffBpoUsHSKJ%2F1280-4.jpg.avif&q=75"></div><p align="center"><em>1280-4.jpg</em></p>
 
 2025年7月1日，新的胡志明市由原来的胡志明市、平阳省和巴地—头顿省三个省级行政单位合并组建而成。
 
@@ -762,63 +762,19 @@
 
 秉持团结、开放的精神，汇聚亚洲和世界的先进价值，胡志明市不仅是越南的经济火车头，也将成为全球城市网络中具有影响力的现代化都市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2JcrDRd3uw52UU7_8V6Xz3%2F1280-5.jpg.avif&q=75" alt="1280-5.jpg"></div><p align="center"><em>1280-5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S2JcrDRd3uw52UU7_8V6Xz3%2F1280-5.jpg.avif&q=75"></div><p align="center"><em>1280-5.jpg</em></p>
 
 新安江省由原来的安江省和坚江省合并组建而成，兼具海洋、边境和内陆等多方面优势，具备实现全面、协调、可持续发展的有利条件。该省重点发展海洋经济、边境贸易经济和农业经济三大支柱产业。
 
 随着越南迈入民族奋发图强的新纪元，安江省也迎来了新的发展机遇。依托更加广阔的发展空间、更大的发展潜力和不断完善的经济社会基础设施，该省正逐步形成一系列新的经济轴线和经济走廊，包括朱笃—龙川—芹苴轴线、富国—河仙—静边—朱笃—新州轴线、河仙—迪石—薄寮轴线，以及富国—迪石—河仙发展三角区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S0VxwjQvBSbVfhRnMlQ4r3e%2F1280-6.jpg.avif&q=75" alt="1280-6.jpg"></div><p align="center"><em>1280-6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S0VxwjQvBSbVfhRnMlQ4r3e%2F1280-6.jpg.avif&q=75"></div><p align="center"><em>1280-6.jpg</em></p>
 
 安江省富国特区荣幸地被选为2027年APEC会议各项正式活动的举办地。
 
 安江省富国特区荣幸地被选为2027年APEC会议各项正式活动的举办地。（完）
 
 標籤：2027年APEC会议、主办省市、河内、广宁、岘港、庆和、嘉莱、胡志明市、安江富国、'2027年APEC会议
-
-
----
-### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
-
-*2026-12-17 16:20｜Nhan Dan Online*
-
-12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75" alt="17122.jpg"></div><p align="center"><em>17122.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75" alt="17123.jpg"></div><p align="center"><em>17123.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75" alt="17124.jpg"></div><p align="center"><em>17124.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75" alt="17125.jpg"></div><p align="center"><em>17125.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀及与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75" alt="17126.jpg"></div><p align="center"><em>17126.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀与各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75" alt="17127.jpg"></div><p align="center"><em>17127.jpg</em></p>
-
-越南电视台台长阮青林在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75" alt="17128.jpg"></div><p align="center"><em>17128.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀在会议上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75" alt="17129.jpg"></div><p align="center"><em>17129.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75" alt="171210.jpg"></div><p align="center"><em>171210.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀以及与会代表合影留念。
-
-標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
 
 
 ---
@@ -838,7 +794,7 @@
 
 越共中央总书记、国家主席苏林出席二十国集团峰会各场讨论会。在首场讨论会上，苏林总书记、国家主席以简明扼要的语言指出，尽管世界拥有巨大的资源，但经济增长正在放缓，增速可能降至60多年来的最低水平。目前，世界面临三大挑战：国际环境动荡不安；数字技术和新兴技术发展缺乏有效监管所带来的风险；由管理规定等制度性壁垒造成的增长“瓶颈”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByTkRGSmRFfoWZPo0bn-WJSvitZza3GamILFZmZazqVedQF5R2dpNEbBtiOt6FL7bg9PenFZcitlKsI9cnuVdd4vvnF485QNgHqirdhcSkQIIqjqaJpkehi0fze8fHJ1pLfFxvHwkplSoISjD_SzM7s0%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam.jpg.avif&q=75" alt="vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam.jpg"></div><p align="center"><em>vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByTkRGSmRFfoWZPo0bn-WJSvitZza3GamILFZmZazqVedQF5R2dpNEbBtiOt6FL7bg9PenFZcitlKsI9cnuVdd4vvnF485QNgHqirdhcSkQIIqjqaJpkehi0fze8fHJ1pLfFxvHwkplSoISjD_SzM7s0%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam.jpg.avif&q=75"></div><p align="center"><em>vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam.jpg</em></p>
 
 美国总统唐纳德·特朗普与越共中央总书记、国家主席苏林以及其他出席二十国集团峰会的代表团团长合影留念。（图片来源：越通社）
 
@@ -856,7 +812,7 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 此次出访的一项重要成果是越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于结束越美互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByUfXgMFiBIFGx8EguLJG88kJ7kSnA9KkIqkPcPoR9aJS%2F1-tbt.jpg.avif&q=75" alt="1-tbt.jpg"></div><p align="center"><em>1-tbt.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByUfXgMFiBIFGx8EguLJG88kJ7kSnA9KkIqkPcPoR9aJS%2F1-tbt.jpg.avif&q=75"></div><p align="center"><em>1-tbt.jpg</em></p>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普（图片来源：越通社）
 
@@ -894,13 +850,57 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 
 ---
+### 越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
+
+*2026-12-17 16:20｜Nhan Dan Online*
+
+12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5kpO7TDRR6PxT9F2Vf6fH0%2F17122.jpg.avif&q=75"></div><p align="center"><em>17122.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5srt8-TLMTbAeDPYM-cMI-%2F17123.jpg.avif&q=75"></div><p align="center"><em>17123.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀与各位代表参观越南电视台展示区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5usMX3bwEXvvBiB3Pa6ytL%2F17124.jpg.avif&q=75"></div><p align="center"><em>17124.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀听取有关越南电视台新闻制作区的介绍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj6x2FQK_DtZ-1ROPZ6611jV%2F17125.jpg.avif&q=75"></div><p align="center"><em>17125.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀及与会代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5hd1LK2UN6OalP0WdfKXe3%2F17126.jpg.avif&q=75"></div><p align="center"><em>17126.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀与各位代表出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5nwqcPFn_BjXMwCowAGzrc%2F17127.jpg.avif&q=75"></div><p align="center"><em>17127.jpg</em></p>
+
+越南电视台台长阮青林在会议上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj5gRW6XxgZLU7evsopCpqMK%2F17128.jpg.avif&q=75"></div><p align="center"><em>17128.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀在会议上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj4DtA8fUJSR4x6jt0xjMAwL%2F17129.jpg.avif&q=75"></div><p align="center"><em>17129.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_Zs6XhcABQBaNkSrGuw-Dj7kqMG-jn-3m6YUvjg8Yp2H%2F171210.jpg.avif&q=75"></div><p align="center"><em>171210.jpg</em></p>
+
+越共中央书记处常务书记陈锦秀以及与会代表合影留念。
+
+標籤：越共中央书记处常务书记陈锦秀、越南电视台、部署会议、'越共中央书记处常务书记陈锦秀、部署会议'
+
+
+---
 ### 林同省美奈坊加大面向海外市场的旅游宣传推广力度
 
 *2026-12-19 21:00｜更新：2026-12-19 22:54｜Nhan Dan Online*
 
 12月18日，林同省美奈坊人民委员会表示，2027年至2030年，该坊将进一步加大旅游宣传推广力度，向国内外游客推介美奈旅游目的地形象、特色旅游产品、自然和文化资源、美食、体验式活动及旅游节庆活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtao6Sld70yCn6fBMDxtgRmqRk_YUDNj0ZNvcDmlK0kwxik9bKatrUWRvSP0YicIHgJsBdsBWSB-Gz6gz5IFzJODQ%2F2aobork7j6w8fhlgnjvhoztymp0aajen4vw9pwce.jpg.avif&q=75" alt="游客在Pandanus度假村与圣诞老人合影。（青海 摄）"></div><p align="center"><em>游客在Pandanus度假村与圣诞老人合影。（青海 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtao6Sld70yCn6fBMDxtgRmqRk_YUDNj0ZNvcDmlK0kwxik9bKatrUWRvSP0YicIHgJsBdsBWSB-Gz6gz5IFzJODQ%2F2aobork7j6w8fhlgnjvhoztymp0aajen4vw9pwce.jpg.avif&q=75"></div><p align="center"><em>游客在Pandanus度假村与圣诞老人合影。（青海 摄）</em></p>
 
 据此，有关单位将梳理审视和汇总当地旅游景点、名胜风景区、旅游资源、旅游产品、住宿设施、餐饮经营场所、休闲娱乐场所及各类旅游服务设施等信息。同时，重点推介美奈的优势和特色旅游产品，包括滨海旅游、休闲度假旅游、海上运动、渔村体验、当地文化、美食、娱乐活动及夜间旅游产品等。
 
@@ -908,7 +908,7 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 此外，美奈坊将与省文化、体育与旅游厅以及省投资、贸易与旅游促进中心加强协调，提供相关信息、资料和图片，推介当地特色旅游产品，为海外旅游宣传推广活动提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtapAVD58MlcVA-k7aRO0fBwDAoPwVUSCDddO1KO9eoMBA%2Fimg-6586.jpg.avif&q=75" alt="游客体验包方粽。（青海 摄）"></div><p align="center"><em>游客体验包方粽。（青海 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtapAVD58MlcVA-k7aRO0fBwDAoPwVUSCDddO1KO9eoMBA%2Fimg-6586.jpg.avif&q=75"></div><p align="center"><em>游客体验包方粽。（青海 摄）</em></p>
 
 美奈坊各单位将推介适合接待国际游客的特色旅游产品，重点关注滨海旅游、休闲度假旅游、体育旅游、文化旅游、美食旅游、社区体验旅游及夜间旅游等产品。
 
@@ -936,7 +936,7 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 2026年旅游季，太原省以“山中湖泊，云间茶香”为主题，突出当地两大特色资源。据此，该省着力打造串联茶区体验、湖泊和山林探索、当地文化体验以及社区住宿等活动的旅游产品。这种组织方式有助于延长游客停留时间，提高消费水平，增加旅游活动的经济价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIfcuCGEKmFS8nmWRRljNQj%2Fho-ba-be.jpg.avif&q=75" alt="太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。（图片来源：越通社）"></div><p align="center"><em>太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIfcuCGEKmFS8nmWRRljNQj%2Fho-ba-be.jpg.avif&q=75"></div><p align="center"><em>太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。（图片来源：越通社）</em></p>
 
 太原省旅游开发与促进中心代理副主任朱氏杜表示，今年旅游季的总体方向是从单一发展转向联动发展，打造特色鲜明的旅游体验线路，以更加有效地挖掘当地发展潜力。
 
@@ -950,7 +950,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 在三海湖地区，许多居民家庭已投资发展社区旅游，将住宿服务与传统文化体验活动相结合。三海Farmstay民宿经营者邓文雄表示，天曲演唱、弹奏天琴、了解岱依族人的生活以及品尝当地美食等活动受到游客的欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL0yc9K87QsmcHVwZebdiYHf9XVbVNjNTSDPqyv15KuZ7lMIpGyCfp8r3oZEWx0QrPwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-dac-sac-le-hoi-long-tong-ba-be.jpg.avif&q=75" alt="三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。（图片来源：越通社）"></div><p align="center"><em>三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBL0yc9K87QsmcHVwZebdiYHf9XVbVNjNTSDPqyv15KuZ7lMIpGyCfp8r3oZEWx0QrPwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-dac-sac-le-hoi-long-tong-ba-be.jpg.avif&q=75"></div><p align="center"><em>三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。（图片来源：越通社）</em></p>
 
 今年4月30日至5月1日假期期间，该民宿的客房入住率达到100%，高于往年60%-70%的水平。邓文雄认为，游客了解和体验本土文化的需求日益增长，正成为三海旅游业的一大优势。
 
@@ -998,7 +998,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 越中“两国一赛道”国际自行车赛是具有务实意义的活动之一，体现了双方推动友好合作关系日益走向深入、务实的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBI6-kT25hdPERO6LPzgzDY8%2F2-4262.jpg.avif&q=75" alt="2-4262.jpg"></div><p align="center"><em>2-4262.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBI6-kT25hdPERO6LPzgzDY8%2F2-4262.jpg.avif&q=75"></div><p align="center"><em>2-4262.jpg</em></p>
 
 两国运动员代表团参赛。（T.T 摄）
 
@@ -1048,7 +1048,7 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 专题网页的亮点在于采用互动式信息获取方式，以用户查询和利用政策信息的需求为中心。内容系统集成了人工智能问答工具，帮助用户便捷地了解决议及相关问题。互动论坛板块为专家、企业家和各经济主体参与交流、建言献策、分享生产经营实践中的观点创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCzH62Tv-MDYZvjy-k7en5s%2Fbnd1.jpg.avif&q=75" alt="bnd1.jpg"></div><p align="center"><em>bnd1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCzH62Tv-MDYZvjy-k7en5s%2Fbnd1.jpg.avif&q=75"></div><p align="center"><em>bnd1.jpg</em></p>
 
 内容系统集成了人工智能问答工具，帮助用户便捷地了解决议及相关问题。（网页截图）
 
@@ -1074,7 +1074,7 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 越南驻印度大使郑明孟在研讨会上强调：越印关系建立在悠久的文化纽带基础之上，由胡志明主席和贾瓦哈拉尔·尼赫鲁总理共同培育，并以相互尊重、政治互信以及对独立与发展的共同追求为基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfPxp0kGz3H1CnVpOQ8yrW6%2Fad2.jpg.avif&q=75" alt="与会代表合影。"></div><p align="center"><em>与会代表合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfPxp0kGz3H1CnVpOQ8yrW6%2Fad2.jpg.avif&q=75"></div><p align="center"><em>与会代表合影。</em></p>
 
 郑明孟大使认为，在两国均致力于实现各自独立百年之际跻身发达国家行列（越南的目标年份为2045年，印度为2047年），双方在未来可将战略互信转化为战略联通，将传统友谊转化为推动共同发展与繁荣的务实伙伴关系，为越印关系开启新时代奠定坚实基础。
 
@@ -1292,35 +1292,35 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS%2F20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS%2F20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3%2F20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3%2F20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY%2F20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif&q=75" alt="党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY%2F20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif&q=75"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1%2F20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1%2F20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif&q=75"></div>
 
 越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe%2F20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe%2F20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif&q=75"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz%2F20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif&q=75" alt="国防部、中央军委代表团缅怀瞻仰胡志明主席。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz%2F20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif&q=75"></div>
 
 国防部、中央军委代表团缅怀瞻仰胡志明主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e%2F20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif&q=75" alt="公安部、中央公安党委代表团缅怀瞻仰胡志明主席。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e%2F20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif&q=75"></div>
 
 公安部、中央公安党委代表团缅怀瞻仰胡志明主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww%2F20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww%2F20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif&q=75"></div>
 
 越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。
 
 当天上午，越共中央总书记、国家主席苏林率领越共中央委员会、国家主席、国会、政府、越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu%2F20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif&q=75" alt="党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu%2F20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif&q=75"></div>
 
 党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
@@ -1328,19 +1328,19 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMeaTR88ODqk76lMvw5exJWlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPCL3aHGTswy24V2kS2EddFZq3eb2AgrVyhSkADknk3bou95arkfiWInnOgaP1zqzq%2F20261218-1797558397886-1697477754107832443-g2818417892742433768-f93c6102ee8f5e4cc62681dd5ea1f2cb.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV%2F20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV%2F20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif&q=75"></div>
 
 越南祖国阵线中央委员会代表缅怀各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK%2F20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif&q=75" alt="中央军委、国防部代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK%2F20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif&q=75"></div>
 
 中央军委、国防部代表团缅怀各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e%2F20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif&q=75" alt="中央公安党委、公安部代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e%2F20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif&q=75"></div>
 
 中央公安党委、公安部代表团缅怀各位英雄烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb%2F20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb%2F20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif&q=75"></div>
 
 越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。
 
@@ -1566,7 +1566,7 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 在两国即将迎来建立外交关系60周年之际，总领事强调了此次活动的重要意义，并表示相信，活动中共同分享的友谊之味将有助于进一步巩固团结情谊，同时为班迭棉吉省与越南各地方之间开展更多务实合作创造机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG%2Famp1.jpg.avif&q=75" alt="amp1.jpg"></div><p align="center"><em>amp1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG%2Famp1.jpg.avif&q=75"></div><p align="center"><em>amp1.jpg</em></p>
 
 各位代表参观活动现场的美食展位。
 
@@ -1580,7 +1580,7 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 在介绍为此次活动准备的菜肴时，班迭棉吉省省长乌姆·列特雷(Oum Reatrey)表示，通过介绍每道菜肴的制作方法、食材和独特风味，该省希望向各位代表和国际友人展示高棉传统美食文化的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib%2Fcamp1.jpg.avif&q=75" alt="camp1.jpg"></div><p align="center"><em>camp1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib%2Fcamp1.jpg.avif&q=75"></div><p align="center"><em>camp1.jpg</em></p>
 
 出席活动的各位代表合影留念。
 

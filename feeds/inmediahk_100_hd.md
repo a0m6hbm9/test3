@@ -10,7 +10,7 @@
 
 《秒跳熟女》演出形式多樣，除戲劇外，還有舞蹈、觀眾互動及獨白等，內容涵蓋多個少女長大成人後要面對的人生課題，如生育、家庭、愛情、友情、夢想、生死及容貌焦慮等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75" alt="DSCF8069"></div><p align="center"><em>DSCF8069</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75"></div><p align="center"><em>DSCF8069</em></p>
 
 ICU病房外延續與故友約定 合力籌備演出
 
@@ -26,29 +26,29 @@ ICU病房外延續與故友約定 合力籌備演出
 
 阿妹長大後，發現沒有甚麼比所愛的人可以健康的陪在身邊更重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75" alt="DSCF7945"></div><p align="center"><em>DSCF7945</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75"></div><p align="center"><em>DSCF7945</em></p>
 
 長大沒有清單 拒被「中女」定義
 
 劇名《秒跳熟女》意思是由少女一秒跳轉成為熟女的瞬間。但至於是哪一秒才變得成熟，三人認為沒有一條明確界線，而是可能由很多個驚覺「啊，我大個咗」的瞬間累積而成。Fannie是她們當中最擁抱女性身份的人。她把女性描述得像藝術品一樣，又指女人是世界上最美麗的生物，富有層次和質感，不同年齡的女性均有其獨特之美。在她的描述中，30多歲的女性未完全褪去少女特質，同時添上少許大人的成熟，格外珍貴美麗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75" alt="DSCF7956"></div><p align="center"><em>DSCF7956</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75"></div><p align="center"><em>DSCF7956</em></p>
 
 Fannie指出社會對男女存在雙重標準：「男人老係冇嘢，女人老少少、多條紋都畀人放大。」她坦言雖會受社會氛圍影響，但最重要是聽從自己內心：「我仍然都可以在意我自己條紋，但我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
 Fannie認為最重要是聽從自己內心：「我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75" alt="DSCF7797"></div><p align="center"><em>DSCF7797</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75"></div><p align="center"><em>DSCF7797</em></p>
 
 身處其中，三人都不願以中女定義自己，Buber表示自己甚至講不出「我是女人」，更認同自己是一個「大人、成年人」。長大對她來說並不是完成項目清單，而是不知不覺由一個狀態變成另一個狀態。Buber自言童年是「唔係好叻、蠢蠢哋、匿埋喺後邊自己同自己玩」的小孩，在長洲長大，每次出市區去陌生地方總會蕩失路，更曾因此錯過試鏡而「喊足兩個鐘」。
 
 後來她開始不再蕩失路，就算獨遊外地走錯路也不會再哭，甚至懂得享受行錯路的風景時，她就知道自己不再是「細路女」，正慢慢變成大人。現在，她是兒童戲劇導師，工作需要接觸很多不同性格的小朋友，令她想起小時候不被看見、無助的自己。課後，她會花很多時間與家長溝通，希望每個小朋友都能夠被看見、被欣賞。Buber享受現時的工作，希望能成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75" alt="DSCF8023"></div><p align="center"><em>DSCF8023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75"></div><p align="center"><em>DSCF8023</em></p>
 
 Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小朋友都被看見，成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75" alt="DSCF7839"></div><p align="center"><em>DSCF7839</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75"></div><p align="center"><em>DSCF7839</em></p>
 
 寄語同路人 勇敢為自己作選擇
 
@@ -58,7 +58,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75" alt="DSCF8057"></div><p align="center"><em>DSCF8057</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75"></div><p align="center"><em>DSCF8057</em></p>
 
 小Mag曾在劇目宣傳文案裡寫下「離卦」、「九運」，還按四人的生肖留下「赤馬紅羊金猴，中女必紅」的祝福。對於未來會否真的大紅大紫，三人並無很大執着，只盼隨着當下的節奏，繼續走自己的路。Buber指出，相比過去女性常處於被動位置，隨着社會開放、資訊流通，現代女性除了結婚生子外，還能看到更多可能，不再被困於社會對自己的期望之中，她鼓勵大家勇敢為自己作選擇：「除咗所謂最傳統結婚生仔嗰條路，我可唔可以揀我去working holiday、我去旅居、我去環遊世界，定係我要再讀多個 master，我去唔知邊度做啲咩？」她相信，只要「敢揀、敢做」，未來便充滿可能。
 
@@ -66,15 +66,15 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 場地支援：香港演藝人協會 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75" alt="20261202_175154_PLhxoJFq12_p"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75" alt="DSCF7813"></div><p align="center"><em>DSCF7813</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75"></div><p align="center"><em>DSCF7813</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75" alt="DSCF7843"></div><p align="center"><em>DSCF7843</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75"></div><p align="center"><em>DSCF7843</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75" alt="DSCF8051"></div><p align="center"><em>DSCF8051</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75"></div><p align="center"><em>DSCF8051</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75" alt="DSCF8066"></div><p align="center"><em>DSCF8066</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75"></div><p align="center"><em>DSCF8066</em></p>
 
 
 ---
@@ -94,7 +94,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75" alt="005"></div><p align="center"><em>005</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75"></div><p align="center"><em>005</em></p>
 
 王敏超、邱達根等任副會長 黃寶基成義務秘書長
 
@@ -102,7 +102,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75" alt="001"></div><p align="center"><em>001</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75"></div><p align="center"><em>001</em></p>
 
 霍啟剛：加強體育界與其他界別跨界合作
 
@@ -110,7 +110,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75" alt="006"></div><p align="center"><em>006</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75"></div><p align="center"><em>006</em></p>
 
 
 ---
@@ -124,7 +124,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 本身是九巴母公司載通昨日稱，系統全程收費料約6元，亦將於九巴設轉乘優惠。全程行車時間將為10分鐘，每日服務時間為早上6時至凌晨1時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713052941_56981692da_b.jpg&q=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713052941_56981692da_b.jpg&q=75"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
 
 啟德系統採用中國中車提供的膠輪式智能軌道快運系統，毋須鋪設路軌及架設架空電纜。綠色智軌將負責系統的融資、設計、建造、營運及維修。當局同時批出沿線三幅用地的物業發展權，作為項目的財務資助。
 
@@ -206,9 +206,9 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 （獨媒報導）有網民昨日在社交網站圖文並茂，稱「食中午飯，見到個人好面善，但又講唔出口咩名」，圖中人疑為民政及青年事務局局長麥美娟。不過，麥美娟昨晚上澄清，指該兩張圖片均由AI虛構而成，並稱「其實我是不喝凍奶茶的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
 
 麥美娟昨晚以「有圖有真相？」為題發文，稱今日接獲不少朋友訊息「約食飯」，更喚其不要再一個人吃午飯，兼且有圖為證。
 
@@ -228,7 +228,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 陳文宜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75"></div>
 
 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
 
@@ -374,7 +374,7 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 何韻詩社交媒體圖片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709754399_b677b967aa_b.jpg&q=75" alt="957943963_1110073915441694_6916464370427136726_n"></div><p align="center"><em>957943963_1110073915441694_6916464370427136726_n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709754399_b677b967aa_b.jpg&q=75"></div><p align="center"><em>957943963_1110073915441694_6916464370427136726_n</em></p>
 
 呼籲支持者支持吳靄儀新書
 
@@ -382,7 +382,7 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 何韻詩最後提到，吳靄儀已間接成為其這趟旅程的最好導師及教練，「沒有她從旁的鼓勵和打氣，整個過程以至成品，也許又很不一樣了」，並呼籲支持者支持吳靄儀、同樣在下周六出版的新書《光影流年》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709967920_c501840e2a_b.jpg&q=75" alt="958292493_1033470239802866_8276631756832748025_n"></div><p align="center"><em>958292493_1033470239802866_8276631756832748025_n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709967920_c501840e2a_b.jpg&q=75"></div><p align="center"><em>958292493_1033470239802866_8276631756832748025_n</em></p>
 
 
 ---
@@ -418,9 +418,9 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 eClass昨日起出現大規模死機，有家長昨日在社交網站Threads表示，未能登入eClass，多間學校今早發公告，指eClass系統遭到網絡攻擊，今日全日停用，更有學校要用紙本點名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709232436_d90683fcc4_b.jpg&q=75" alt="signal-2026-12-15-104653"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709232436_d90683fcc4_b.jpg&q=75"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709643350_dc849fd01a_b.jpg&q=75" alt="signal-2026-12-15-110105"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709643350_dc849fd01a_b.jpg&q=75"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
 
 eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，經進一步調查及風險評估後，為保障學校系統及資料安全，需要更多時間進行保安檢查及相關處理工作。
 
@@ -460,7 +460,7 @@ eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，�
 
 Skye
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408318_6d10bf859a_b.jpg&q=75" alt="2"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408318_6d10bf859a_b.jpg&q=75"></div><p align="center"><em>2</em></p>
 
 出席記者會的青年 Skye 指，家人看到自己「捱夜」，第一句便是問「做咩咁夜都唔瞓」、「你已經係大人黎」。她坦言自己還有其他事情處理，對被家人責罵亦感到不開心，認為在家中得不到理解，故漸漸減少跟家人談心事。
 
@@ -478,7 +478,7 @@ Skye
 
 駐校社工嚴家詠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706294937_828cc21a77_b.jpg&q=75" alt="3"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706294937_828cc21a77_b.jpg&q=75"></div><p align="center"><em>3</em></p>
 
 資深駐校社工嚴家詠指，青年捱夜並非欠缺時間管理，亦非紀律不足，更多是情緒問題的結果。她指現今學生課業壓力嚴重，部分學生下課後亦需「兼職」補習，面對時間被切碎的處境。嚴家詠強調，青年渴望有自己的 Me Time，家長過多的說教往往令對話無法開始。
 
@@ -490,11 +490,11 @@ Skye
 
 香港浸會大學中醫藥學院助理教授陳錦華
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707290321_14fd0176a4_b.jpg&q=75" alt="4"></div><p align="center"><em>4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707290321_14fd0176a4_b.jpg&q=75"></div><p align="center"><em>4</em></p>
 
 香港浸會大學中醫藥學院助理教授陳錦華指，抑鬱、煩躁會令肝氣不舒、鬱而化火，肝火擾動心神，而飲食不節則「胃不和則臥不安」。此外，思慮勞倦過度或長期睡眠不足，會耗傷心脾陰血，導致心神不安。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408303_9e423fed4c_b.jpg&q=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408303_9e423fed4c_b.jpg&q=75"></div><p align="center"><em>IMG_3215</em></p>
 
 
 ---
@@ -518,7 +518,7 @@ Skye
 
 徐女士和患嚴重關節炎的兒子，租住200多呎僭建天台屋。今年12月4日，她發現家門貼上政府告示，要求她在12月18日前遷出，她主動聯絡有關部門後方獲安排社工跟進。徐女士任職地盤散工，收入不穩，擔憂無法負擔日後的租金，亦憂慮搬遷帶來的額外開支，例如搬屋費用、需重新購買傢具等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273301_2f41617328_b.jpg&q=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273301_2f41617328_b.jpg&q=75"></div><p align="center"><em>IMG_3139</em></p>
 
 跨區搬遷代價沉重
 
@@ -528,7 +528,7 @@ Skye
 
 街坊阿禮（大會圖片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707391443_f599f42dfd_b.jpg&q=75" alt="３"></div><p align="center"><em>３</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707391443_f599f42dfd_b.jpg&q=75"></div><p align="center"><em>３</em></p>
 
 街坊阿禮批評「依家成日兩日後搬，叫人點算？」他指如果公屋政策完善，便不會出現劏房，促請政府「唔好淨係執法，要有跟進。」
 
@@ -538,4 +538,4 @@ Skye
 
 執法流程方面，團體望「先安置、後清拆」，包括在行動前廣泛發放資訊，執法時設立即時轉介機制及居民熱線。此外設立專責社工隊，或將現時「分間單位區域服務隊」擴展至涵蓋天台屋、工廈、寮屋及無家者範圍，協助他們獲得適切安置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75" alt="４"></div><p align="center"><em>４</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75"></div><p align="center"><em>４</em></p>

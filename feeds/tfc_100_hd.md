@@ -10,7 +10,7 @@
 
 然而，每逢調薪，「本外勞薪資脫鉤」便再度成為討論焦點。近期網路出現不少言論，稱「本勞三萬、外勞也三萬、外傭也三萬」，甚至批評外籍看護年年調薪的情況下，「台灣勞工賺的錢，剛好拿去付給外籍看護」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-2.jpg&q=75" alt="圖片來源／翻攝勞動部官網"></div><p align="center"><em>圖片來源／翻攝勞動部官網</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖片來源／翻攝勞動部官網</em></p>
 
 圖片來源／翻攝勞動部 官網
 
@@ -24,7 +24,7 @@
 
 過去也曾流傳「 移工來台10年就能領退休金 ，台灣勞工卻得工作到65歲」的說法。實際上，移工僅適用條件嚴苛的勞退舊制（須在同一事業單位，累計達法定年資與年齡門檻），最終能請領退休金的人數微乎其微。 這類傳言刻意塑造政府「對待本籍勞工不如外籍」的錯誤印象 ，進一步激化對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-3.png&q=75" alt="產業移工若想要請領勞保退休金，條件相當嚴苛。"></div><p align="center"><em>產業移工若想要請領勞保退休金，條件相當嚴苛。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>產業移工若想要請領勞保退休金，條件相當嚴苛。</em></p>
 
 近期的討論則聚焦於移工團體即將在台北車站舉行的抗議活動。該活動訴求提高家事移工薪資及落實休假權益，但部分媒體 錯誤理解舉辦地點 ，讓網路討論失焦； 甚至有網友聲稱「家事移工隨《勞基法》調薪，長照家庭的薪水全流向外籍看護」 。
 
@@ -38,7 +38,7 @@
 
 不過，這類例外的佔比極低。據勞動部 統計專網 資料，截至2026年9月底，全台「家庭看護工及家庭幫傭」移工總數為222,485名，其中泰國籍僅有210名。換言之，會隨著基本工資調漲而加薪的家事移工，僅佔整體的0.094%，不到千分之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-4.png&q=75" alt="台灣家庭看護工與家庭幫傭人數（2026年9月底），其中泰國加總約210名。（圖／翻攝勞動部統計專網）"></div><p align="center"><em>台灣家庭看護工與家庭幫傭人數（2026年9月底），其中泰國加總約210名。（圖／翻攝勞動部統計專網）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣家庭看護工與家庭幫傭人數（2026年9月底），其中泰國加總約210名。（圖／翻攝勞動部統計專網）</em></p>
 
 由此可見，網路「長照家庭賺的錢因調薪全給外籍看護」的說法，與現行法規及統計數據皆不相符，也容易加深台灣民眾與移工之間的對立。
 
@@ -52,13 +52,13 @@
 
 再將本國受惠勞工（219.72萬人）扣除時薪制人數（78.46萬人），即可得出 約有141.26萬名的本國全職勞工受惠——也就是目前月薪未達基本工資30,900元的人數 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-9.png&q=75" alt="2027年調整基本薪資，受惠總人數約有一半是本國月薪制勞工。資料來源／行政院記者會、勞動部回應、主計總處"></div><p align="center"><em>2027年調整基本薪資，受惠總人數約有一半是本國月薪制勞工。資料來源／行政院記者會、勞動部回應、主計總處</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年調整基本薪資，受惠總人數約有一半是本國月薪制勞工。資料來源／行政院記者會、勞動部回應、主計總處</em></p>
 
 進一步對照勞動市場規模，根據行政院主計總處 統計 ，截至今年9月底，台灣工業及服務業的本國籍全時受僱員工約為753.9萬人。將上述經勞動部確認的141.26萬名本國月薪制受惠勞工對照此規模，大致相當於近兩成的量級。
 
 此外，主計總處資料也 顯示 ，2026年1至9月工業及服務業本國籍全時受僱員工的經常性薪資，第20百分位數（PR20）為30,630元，低於2027年30,900元的最低工資門檻。 這也顯示，本國籍全時受僱員工中，約有兩成的經常性薪資低於明年的最低工資標準。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-5.jpg&q=75" alt="全台目前約有兩成本國全時勞工，可在明年基本薪資調整受惠。圖／翻攝主計處網站"></div><p align="center"><em>全台目前約有兩成本國全時勞工，可在明年基本薪資調整受惠。圖／翻攝主計處網站</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>全台目前約有兩成本國全時勞工，可在明年基本薪資調整受惠。圖／翻攝主計處網站</em></p>
 
 換言之，此次基本工資調漲共有近220萬名本國勞工受惠，佔受惠人數逾8成；其中更超過141萬名本國月薪制的全職勞工，約佔全體勞工兩成，並非傳言所稱「只有移工受惠」。
 
@@ -68,7 +68,7 @@
 
 即便早在70多年前，國際社會便已確立「同工同酬、不歧視」的共識，但台灣關於「本外勞薪資脫鉤」的爭議，每隔數年仍會捲土重來——從2001年的經發會、2003年的自由貿易港區、2008年的經貿特區、2012年的基本工資調漲，到2017年的《最低工資法》草案，皆曾掀起激辯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-6.png&q=75" alt="台灣「本外勞薪資脫鉤」議題歷史爭議時間軸。資料來源／聯合報全文資料庫、中央社"></div><p align="center"><em>台灣「本外勞薪資脫鉤」議題歷史爭議時間軸。資料來源／聯合報全文資料庫、中央社</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣「本外勞薪資脫鉤」議題歷史爭議時間軸。資料來源／聯合報全文資料庫、中央社</em></p>
 
 2001年8月，經濟發展諮詢會議就曾經討論過類似議題，但過程中委員意見分歧，營造公會、勞工團體也各有立場。
 
@@ -76,7 +76,7 @@
 
 2003年，行政院為了因應台灣加入世界貿易組織（WTO），開始規劃自由貿易港區。根據《聯合報》當年7月報導，有立委在審議時提案「港區外勞薪資與基本工資脫鉤」並放寬移工比率，以吸引台商回流，但遭勞工團體及勞委會反對，最終相關脫鉤條文並未通過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-7.jpg&q=75" alt="2001年、2003年都有提出本外勞薪資脫鉤的構想，但最後都沒有完成。圖／聯合報全文資料庫"></div><p align="center"><em>2001年、2003年都有提出本外勞薪資脫鉤的構想，但最後都沒有完成。圖／聯合報全文資料庫</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2001年、2003年都有提出本外勞薪資脫鉤的構想，但最後都沒有完成。圖／聯合報全文資料庫</em></p>
 
 2008年，為因應台商回台需求，行政院提出貿易港區轉型為「經濟特區」的構想。據《經濟日報》2008年9月報導，經濟部再度將放寬移工比例與本外勞薪資脫鉤列入優惠項目，引發爭議。
 
@@ -86,7 +86,7 @@
 
 當時立法院、政黨，產業間都有分歧 ，時任國民黨立委羅淑蕾、丁守中加入 修法連署 ，主張移工薪資交由市場機制決定；台灣國民會議與台聯黨也在當年 不分區立委選舉 中，將相關主張列入政見。全國工業總會、全國商業總會表態支持，但大高雄產業總工會等勞團則強烈反對。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-8.jpg&q=75" alt="2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
 
 時任總統馬英九隨後於3月21日 表態 ，強調台灣長遠競爭力在於創新與品牌，而非壓低薪資，明確反對脫鉤；時任行政院長陳冲雖曾 提議 在自由經濟示範區試行脫鉤，但隔天行政院發言人即 改口 重申「脫鉤不可行」。
 
@@ -102,7 +102,7 @@
 
 *2026-12-18 06:38｜更新：2026-12-19 08:31｜spring*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157640_2.png?w=1200&ssl=1&quality=75"></div>
 
 2026年，台灣社會持續關注移工議題，本專區聚焦移工政策、勞動權益、生育補助與生活治安等網路傳言，透過事實查核報告釐清各類誤導訊息。（最後更新：2026年12月18日）
 
@@ -134,137 +134,137 @@
 
 有 2 年門檻。 合法移工必須先自費或靠民間捐助服藥滿 2 年後，才適用健保給付。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4446-7-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4446-7-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 「台印直航」重啟是業者開發轉乘航線商機，目前乘客有半數轉機，無法推論「直航是為了引進印度移工」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4420-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 印度移工尚未開放來台，社群討論挪用舊新聞容易引發誤解
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F06%2F4199-0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/06/4199-0.jpg?w=1200&ssl=1&quality=75"></div>
 
 勞動部說引進印度移工沒有時間表，並非網傳「最快今年引進」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4114-5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4114-5.jpg?w=1200&ssl=1&quality=75"></div>
 
 賴清德選前否認開放印度移工、選後政策轉彎？ 還原政見會談話脈絡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4115-0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4115-0.jpg?w=1200&ssl=1&quality=75"></div>
 
 誰開放印度移工? 政府簽訂MOU且經立院跨黨派審查通過
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 家事移工薪資不隨基本工資調漲，本外勞薪資制度有哪些差異？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4461-7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4461-7.jpg?w=1200&ssl=1&quality=75"></div>
 
 網路謠言捏造勞動部針對移工失聯之回應。無論移工適不適用《勞基法》，移工曠職、行蹤不明時，雇主均可依相關法律或勞動契約約定，行使契約終止權
 
 網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4297-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/4297-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「移工起薪3.9萬」是錯誤訊息，這是需要學歷、語言與技術門檻的「外籍碼頭技術工」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4142-0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/05/4142-0.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「移工只要工作1年能領老人年金」是過度簡化的誤導訊息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4143-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/05/4143-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 產業移工適用勞退舊制，更換雇主年資就要重新計算，並非網傳「工作10年就能領退休金」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4404-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4404-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 產假、陪產假天數延長，本勞、產業及機構移工均適用。網傳「台灣人一項都沒有」刻意誤導、製造對立
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4369-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/4369-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/07/4233-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4129-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4129-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 移工請領家屬死亡津貼於法有據，網路傳言提供片面資訊誤導影響勞健保財務
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4125-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4125-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣遠洋漁船長期「通訊真空」有違勞權，政府鼓勵裝設WIFI，沒有強制性
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4402-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4402-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4394-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4333-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/4333-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 社群謠言挪用過時且錯誤的新聞，誤導移工小孩每天可領600元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4087-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4087-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網路傳言誇大懷孕移工生育補助及小孩安置費用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F03%2F4069-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/03/4069-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「懷孕移工可領高額補助、政府養小孩到6歲」為不實訊息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4133-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/05/4133-1-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 聯合國公約禁止歧視懷孕移工，網傳「日本、韓國、香港發現移工懷孕即遣返」並非事實
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4104_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4104_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網路流傳片面資訊，誤導雇主需照護懷孕移工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4460-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4460-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 持有居留許可的移工，依法可參與合法的集會遊行，並無網傳違法疑慮
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4456-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4456-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4452-7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4452-7.jpg?w=1200&ssl=1&quality=75"></div>
 
 檢舉逃逸移工須附上具體違法事項，網傳檢舉一人可賺最高7萬，是錯誤訊息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4453-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4453-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 移工獲永久居留有高門檻，即便取得也不能投票，網傳「洗人口」推論過於簡化
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4450-7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4450-7.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4447-0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4447-0.jpg?w=1200&ssl=1&quality=75"></div>
 
 社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4442-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4442-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「菲籍移工吸毒拒絕遣返，勞動部協助安置」為錯誤訊息。移工先因勞資糾紛被安置，後續才被通報疑似涉毒
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4110-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/04/4110-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳「加拿大設告示牌禁止印度人隨地便溺」為變造圖片，實為迦納公衛宣導看板
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4449-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4449-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 台北車站黑白格大廳可席地而坐，但禁止躺臥
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4388-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4388-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 印尼在台宗教紀念日活動，被誤傳為「印尼閱兵」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/4272-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 「移工免費健康檢查」已經舉辦20多年，跟印尼國慶無關，且僅限持合法身份者參加
 
@@ -278,7 +278,7 @@
 
 投資AI就像養小孩？科技變革下的人才需求
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156835.jpg&q=75" alt="台灣微軟總經理卞志祥接受查核中心Podcast訪問。"></div><p align="center"><em>台灣微軟總經理卞志祥接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156835.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣微軟總經理卞志祥接受查核中心Podcast訪問。</em></p>
 
 當員工比老闆更會使用AI，對企業來說究竟是危機，還是轉型契機？微軟在台資料中心將擴建至四座，除了基礎建設，台灣微軟總經理卞志祥更看重人才培育。他以養小孩為喻，說明企業導入新科技不能只追求短期投資報酬率，管理者更需要改變思維，重新設計工作流程，而非一味要求員工提升效率。
 
@@ -298,7 +298,7 @@
 
 【2026年12月1日／三立新聞・島嶼解方】大家都在防 AI 深偽，但選舉造謠抹黑只要幾行文字。刑事局統計顯示，選前受理的網路選舉假訊息近四分之三為文字形式，Threads 是主要散布平台之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmjKJGrzi2Yk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/mjKJGrzi2Yk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 【2026年12月1日／三立新聞・島嶼解方】
 
@@ -314,7 +314,7 @@
 
 【2026年11月28日／TBS NEWS DIG】台灣九合一地方選舉完成投票，警方受理的社群假訊息較上屆增加約八成，並出現 AI 偽造的候選人照片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Ftbsnewsdig-huang-interview-bar.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/tbsnewsdig-huang-interview-bar.jpg?w=1200&ssl=1&quality=75"></div>
 
 【2026年11月28日／TBS NEWS DIG】
 
@@ -332,7 +332,7 @@
 
 【2026年11月27日／西日本新聞】台灣地方選舉 28 日投開票，中國介入情形嚴重；報導指出 AI 使候選人假訊息更為巧妙，造成個人資訊外洩，也可能以諷刺手法造成傷害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fnishinippon-report-screenshot.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/nishinippon-report-screenshot.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣地方選舉將於 28 日投開票，中國的介入情形嚴重。報導指出，有心人士利用 AI 技術製作候選人的虛假資訊，手法日益巧妙，除造成個人資訊外洩，也可能透過諷刺內容對候選人造成傷害。（原文為付費會員限定，完整內容請見出處。）
 
@@ -348,7 +348,7 @@
 
 近日社群也流傳「新興病毒」來襲，這是子虛烏有，每年冬天都有類似手法的傳言徒增民眾焦慮。日前消基會發佈洗沐產品驗出甲醛的新聞，但檢驗品項其實都符合法規，難謂有健康疑慮。沒有清楚說明相關風險，可能導致無謂的恐慌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157588_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157588_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 近日社群流傳訊息，宣稱出現新的傳染性病毒，也稱最強的新冠變異株已經擴散。這是錯誤訊息，根據台灣疾管署及世界衛生組織（WHO）的監測資料，近期國內、外均未發現新興病毒，目前台灣社區流行的呼吸道病原體以流感病毒為主。 新冠疫情自10月以來也都處於低點，目前台灣有一例新冠病毒變異株「PJ.2.1」，根據世衛評估，此變異株對全球公共衛生造成的額外風險為低。
 
@@ -382,7 +382,7 @@
 
 從辨識二手網拍真偽到比對 AI 生成報告！2026青年查證挑戰賽國際賽集結台日泰蒙四國菁英，台灣隊伍強勢包辦冠亞軍，考驗開放來源情報（OSINT）與當代 AI 識讀關鍵能力。中央大學「CHASER」與女中跨校聯隊包辦冠亞軍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157587-1.jpg&q=75" alt="第6屆青年查證挑戰賽國際賽成績揭曉，代表台灣出賽的中央大學、跨校高中生聯隊分別奪下第一、第二名。"></div><p align="center"><em>第6屆青年查證挑戰賽國際賽成績揭曉，代表台灣出賽的中央大學、跨校高中生聯隊分別奪下第一、第二名。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157587-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第6屆青年查證挑戰賽國際賽成績揭曉，代表台灣出賽的中央大學、跨校高中生聯隊分別奪下第一、第二名。</em></p>
 
 2026年第六屆青年查證挑戰賽（se4rch.net）國際賽於12月12日登場，台灣隊伍表現亮眼，包辦冠、亞軍！第一名由來自國立中央大學的「CHASER」奪下，隊員為蕭筠蓁、蘇于涵、鄭旭宸；第二名則是由高雄女中、嘉義女中及聖心女中學生組成的跨校隊伍「學姊們不要再笑了」，隊員為李圯甄、吳翊婕、吳悠；第三名由蒙古隊伍「GerCrew」獲得。國際賽前三名分別獲得1,000美元（約新台幣3萬2,000元）、600美元（約新台幣1萬9,200元）及400美元（約新台幣1萬2,800元）獎金。
 
@@ -390,7 +390,7 @@
 
 由台灣事實查核教育基金會與日本新創教育團隊Classroom Adventure、日本事實查核中心、蒙古事實查核中心及泰國Cofact共同打造的「se4rch.net」，今年全面升級改版，以「搜尋」為核心，將整個網路化為解謎舞台。參賽者必須運用開放來源情報（OSINT）技巧，包括以圖反搜、地理定位、音訊辨識及進階資訊檢索等方法，在限時挑戰中尋找線索、交叉比對，逐步推導答案。因應生成式AI快速發展，今年也進一步納入AI內容辨識與資訊判讀考驗，讓參賽者面對更貼近當代資訊環境的挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157587-2-1.jpg&q=75" alt="台日泰蒙各國前五強隊伍同場競技，較量OSINT開放來源情報（以圖反搜、地理定位、音訊辨識）與當代關鍵的「AI生成內容辨識與查證」。"></div><p align="center"><em>台日泰蒙各國前五強隊伍同場競技，較量OSINT開放來源情報（以圖反搜、地理定位、音訊辨識）與當代關鍵的「AI生成內容辨識與查證」。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157587-2-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台日泰蒙各國前五強隊伍同場競技，較量OSINT開放來源情報（以圖反搜、地理定位、音訊辨識）與當代關鍵的「AI生成內容辨識與查證」。</em></p>
 
 本屆題目也特別融入青年日常生活。例如，透過二手網拍情境，考驗參賽者能否從商品圖片追查來源、辨識真偽，避免買到仿冒商品；另一道題目則要求參賽者比較三篇AI生成報告，判斷內容的可靠性與差異。面對AI生成內容愈來愈逼真，參賽者除了熟悉AI工具的使用方式，也必須理解其生成特性與可能的錯誤，並練習利用外部資料交叉驗證，而非直接採信AI提供的答案。
 
@@ -400,7 +400,7 @@
 
 為延續賽事影響力並進一步深化數位素養教育，台灣事實查核教育基金會將陸續走訪校園，採訪獲獎隊伍，邀請參與者分享競賽過程中的實戰技法。相關專訪內容將於基金會官方 Podcast 頻道 播出，透過經驗分享，啟發更多年輕世代關注數位資訊判讀。歡迎聽眾訂閱收聽，一同掌握最新數位素養！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157587-3.jpg&q=75" alt="2026青年查證挑戰賽國際賽限時挑戰AI報告辨識與查證"></div><p align="center"><em>2026青年查證挑戰賽國際賽限時挑戰AI報告辨識與查證</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157587-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026青年查證挑戰賽國際賽限時挑戰AI報告辨識與查證</em></p>
 
 國際賽題型緊扣AI應用與識讀能力，參賽隊伍必須在分秒必爭的限時挑戰中，確認AI報告正確性，提交「教授看不出是AI生成的報告」。
 
@@ -412,7 +412,7 @@
 
 呼應 108 課綱！台灣事實查核中心「台灣媒體素養計畫 2.0」推出 20 小時青少年媒體識讀與防詐實戰教材。從破解演算法、辨識 AI 深偽影音到防範網路交友與求職詐騙，由第一線名師與資安專家共同研發，提供國高中教師 20 小時完整媒體素養與防詐教案簡報，前往專區免費下載使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fwatermarked_img_6785288892412101916.webp&q=75" alt="呼應108課綱「科技資訊與媒體素養」，30%事實查核技能、70%防詐騙教育、20小時完整教案與簡報，歡迎全國教師推廣使用"></div><p align="center"><em>呼應108課綱「科技資訊與媒體素養」，30%事實查核技能、70%防詐騙教育、20小時完整教案與簡報，歡迎全國教師推廣使用</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/watermarked_img_6785288892412101916.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>呼應108課綱「科技資訊與媒體素養」，30%事實查核技能、70%防詐騙教育、20小時完整教案與簡報，歡迎全國教師推廣使用</em></p>
 
 短影音演算法推播、AI 生成與深偽（Deepfake）技術快速演進的當下，「眼見為憑」已成為過去式。面對真假難辨的資訊洪流與層出不窮的網路詐騙陷阱，如何落實 108課綱核心素養中的「科技資訊與媒體素養」 ——培養學生善用科技與媒體、進行批判思辨、識破資訊偏差並具備數位倫理與公民責任，成為當代教育的首要課題。
 
@@ -446,7 +446,7 @@
 
 我們在找這樣的人： 1. 大學部與研究所在學生或應屆畢業生，傳播相關科系優先 2.對傳播、新聞、事實查核，以及社群平台生態感興趣 3.積極主動、善於溝通，流暢的文字架構能力 工作內容： 1.整理民眾回傳的傳言，回報與初步查核。 2.回覆讀者訊息。 3.協助彙整事實查核報告資料
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157451-0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157451-0.png?w=1200&ssl=1&quality=75"></div>
 
 1. 大學部與研究所在學生或應屆畢業生，傳播相關科系優先
 
@@ -476,7 +476,7 @@
 
 【2026年12月10日／莒光園地】本集節目邀請台灣事實查核教育基金會陳柏樺主任，說明生成式 AI 讓短影音製作門檻大幅降低，有心人士常以真實新聞搭配 AI 生成畫面製造真假混雜的內容，閱聽人必須重視資訊來源的可信度，並留意演算法造成的資訊同溫層。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAwE2rrSQeG0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AwE2rrSQeG0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 本集節目邀請台灣事實查核教育基金會陳柏樺主任，說明生成式 AI 技術快速發展後，短影音的製作成本大幅下降，有心人士經常以真實新聞事件搭配 AI 生成畫面，製作出真假混雜的內容，藉此獲取流量、利益，或影響觀眾的認知。
 
@@ -492,7 +492,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 【Live Podcast 下集】為什麼查核真相，反而被貼標籤？當立場凌駕事實，如何靠「被討厭的勇氣」深化社會信任？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157139.jpg&q=75" alt="新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。"></div><p align="center"><em>新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157139.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。</em></p>
 
 明明證據完整呈現、查證過程完全透明，為什麼只要查核結果不符合自己的立場，人們就難以接受？在兩極對立，AI科技帶來大量造假訊息的時代裡，事實查核該如何面對挑戰，鞏固民主社會最重要的「信任」？
 
@@ -524,13 +524,13 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 報名人數創新高！585名青年參與2026青年查證挑戰賽台灣賽（se4rch.net），結合生活情境與AI工具展開限時搜尋解謎。師大附中「67大王隊」奪冠、輔大「小眾夜」亞軍，前五強將代表台灣出征國際賽對決日泰蒙好手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157283-2.jpg&q=75" alt="12月5日，台灣事實查核教育基金會舉辦2026青年查證挑戰賽，585名青年共同響應。"></div><p align="center"><em>12月5日，台灣事實查核教育基金會舉辦2026青年查證挑戰賽，585名青年共同響應。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157283-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月5日，台灣事實查核教育基金會舉辦2026青年查證挑戰賽，585名青年共同響應。</em></p>
 
 面對生成式AI崛起與網路假訊息氾濫，青年世代該如何掌握關鍵線索、突破資訊迷霧？由台灣事實查核教育基金會與日本新創教育團隊Classroom Adventure、日本事實查核中心、蒙古事實查核中心及泰國Cofact聯手打造的「2026第六屆青年查證挑戰賽（se4rch.net）」，於12月5日舉行台灣大賽，這場聚焦數位辨識力的實戰，最終由國立臺灣師範大學附屬高級中學的「67大王隊」與「美麗雅雯隊」包辦冠軍與季軍，來自輔仁大學的「小眾夜」則榮獲亞軍。
 
 連續舉辦六年的台灣賽，今年報名人數再創新高！共計234組、585名好手參與。本屆賽事全面升級改版，以「搜尋」為核心，將整個網路化為解謎舞台。參賽者需運用以圖反搜、地理定位、音樂辨識、AI圖片識別與進階檢索等技巧，在限時挑戰中抽絲剝繭推導答案。開辦六年來，台灣已成為串聯亞洲青年查證社群的領航者，並持續獲得 LINE台灣、Google.org等企業與科技平台肯定，挹注資源讓台灣事實查核教育基金會引領新世代善用AI工具與數位辨識力，展現數位素養。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157283-3.jpg&q=75" alt="2026年台灣賽結果揭曉，由國立臺灣師範大學附屬高級中學「67大王隊」奪冠。"></div><p align="center"><em>2026年台灣賽結果揭曉，由國立臺灣師範大學附屬高級中學「67大王隊」奪冠。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157283-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年台灣賽結果揭曉，由國立臺灣師範大學附屬高級中學「67大王隊」奪冠。</em></p>
 
 本屆台灣賽前五名隊伍將晉級12月12日舉辦的國際賽。晉級隊伍包括第一名「67大王隊」（隊員：林廷翰、詹博智、林嵩智）；第二名「小眾夜」（隊員：姚妤宣、林伯諭）；第三名「美麗雅雯隊」（隊員：王品喆、周士宬、江宜展）；第四名為北中南三所女中學生組成的「學姊們不要再笑了」（隊員：李圯甄、吳翊婕、吳悠）；第五名為來自中央大學的「CHASER」（隊員：蕭筠蓁、蘇于涵、鄭旭宸）。前三名隊伍另可分別獲得新台幣15,000元、9,000元及6,000元獎金。
 
@@ -552,7 +552,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 過去一週，各社群熱傳傳言仍與九合一大選有高度相關。全台投開票所都有不少民眾自發性監票，多則選務監票影像、圖卡在社群流傳，質疑選務瑕疵，有作票疑慮。查核中心收到上百則傳言通報，並實際經手數十則查核後發現，有部分投開票所確實發生開票瑕疵（ 1 、 2 、 3 ）；也有部分唱票、記票錯誤，但經當場指正均已修正，並無票數疑義；也有一類是計票紙張數認定落差，被質疑特定候選人少記100票；最大宗則是認為選務人員唱票前違規整票，認為整票就是作票證據。 什麼樣的行為就是「整票」？根據中選會作業手冊，開票依循「檢、唱、記、整」，選務人員應從票箱逐張拿出選票、唱票記票後交給整票員分類整理。過去有選務人員檢票時先整理整疊選票，或把票全部倒在桌上整理、甚至依據候選人分類分好，這都是明確違規；但今年被質疑的「整票」樣態又跟往昔不同，有選務人員手上拿著未整理的複數張票即被質疑整票，也有人在票箱內先把選票攤開、方便拿取，也被說整票。 為了釐清整票定義和法規與實務的落差，查核中心撰發 「整票」爭議背後：選務違規不等於作票，現場實務困境待解 ，提供更多選務知識給民眾參考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157272_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157272_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 有多則網傳監票影片顯示，台北、台中均有投開票所發生「唱票A候選人」但「記票B候選人」的狀況，例如「台北第808投開票所，沈伯洋得票劃成蔣萬安」、「嘴喊江啓臣、卻記給何欣純」等。實際檢視影片可知，這些投開票所確實都曾發生劃記錯誤，但經現場人員（選務或監票人員）反映後，均有立即更正，並沒有影響最終得票數。 現場開票瑕疵確實存在，也不應該發生，但其他環節仍系統性的補強，並無作票疑慮。網傳影片擷取劃記錯誤部分並加以傳散，卻忽略現場已經更正的完整脈絡，誤導選舉不公。
 
@@ -582,7 +582,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 今年的選務傳言以「整票」為最大宗，根據查核中心觀察，目前蒐集到64則選務傳言中，高達37則與「整票」有關。例如民眾看見有選務人員手持一疊選票，也有民眾拍攝到檢票員整個上半身都埋進票匭疑似在整票等，都在社群引發熱烈討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157158-1.jpg&q=75" alt="2026年選務傳言以「整票」為最大宗（擷圖自社群平台）"></div><p align="center"><em>2026年選務傳言以「整票」為最大宗（擷圖自社群平台）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年選務傳言以「整票」為最大宗（擷圖自社群平台）</em></p>
 
 立委張智倫11月30日於立法院質詢時 提出 ，有新聞指出，選務人員先整票再唱票，疑似有疏失，整票後再唱票是符合規定的嗎？中選會主委游盈隆回應，先整票是禁止的，選前跟工作人員的講習也都禁止整票後唱票，哪些投票所有該狀況會深入調查。
 
@@ -614,7 +614,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 賴宗佑表示，中選會曾委託 台灣設計研究院研究票匭改良方案 ，目前仍未找到合適的解決方式，但未來仍會將票匭設計納入改進考量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157158-3.png&q=75" alt="中選會曾委託台灣設計研究院研究票匭改良方案（圖／台灣設計研究院 TDRI Facebook）"></div><p align="center"><em>中選會曾委託台灣設計研究院研究票匭改良方案（圖／台灣設計研究院 TDRI Facebook）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中選會曾委託台灣設計研究院研究票匭改良方案（圖／台灣設計研究院 TDRI Facebook）</em></p>
 
 中選會曾委託台灣設計研究院研究票匭改良方案（圖／ 台灣設計研究院 TDRI Facebook ）
 
@@ -622,7 +622,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 例如台中市1873投開票所被質疑「檢票員上半身都埋在票匭裡整票」；主任管理員林小姐在回覆查核中心詢問時表示，由於檢票員需要不斷彎腰取票，工作相當辛苦，因此後來請另一名工作人員協助取票，但由於票匭較深，加上不少民眾會將選票折疊多次，協助取票的工作人員須將選票攤開再交給原本的檢票員，因此才會看起來像是上半身幾乎探入票匭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157158-4.jpg&q=75" alt="台中市1873投開票所被民眾質疑「檢票員上半身都埋在票匭裡整票」（擷圖自Threads）"></div><p align="center"><em>台中市1873投開票所被民眾質疑「檢票員上半身都埋在票匭裡整票」（擷圖自Threads）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台中市1873投開票所被民眾質疑「檢票員上半身都埋在票匭裡整票」（擷圖自Threads）</em></p>
 
 林小姐說明，當天開票結果均正確，沒有發生計票錯誤，所有無效票也都有當場展示給民眾查看，其中多數是因使用私章蓋印而被判定為無效票。民眾監票過程中若有任何意見，都可以當場提出，以便立刻改進，但網傳影片所質疑的檢票方式，當天並未有民眾提出異議。 也有影片拍到彰化縣第0136投開票所的選務人員「 開票超速 」，並質疑計票速度是否能跟上。查核中心查證發現，影片拍攝的是里長開票作業，疑似因為該里只有一人參選，因此選務人員先整票，把選票區分有效、無效票後，再一次快速開票、亮票帶過。
 
@@ -654,7 +654,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 各投開票所必須填寫投開票報告表，記票管理員與整票計票管理員在相互核對正確無誤後，在表中填入各候選人得票數及無效票數。且應注意各項統計是否無誤，例如「有效票數＋無效票數=投票數」、「投票數＋已領未投票數=發出票數」、「發出票數＋用餘票數=原領票數」等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157158-5.jpg&q=75" alt="選票開票是經「檢票、唱票、記票、整票」四項流程，分別有不同管理員負責，最後整票程序是按候選人別、無效票分類放置。（擷圖自中選會「圖解投開票所工作人員手冊」）"></div><p align="center"><em>選票開票是經「檢票、唱票、記票、整票」四項流程，分別有不同管理員負責，最後整票程序是按候選人別、無效票分類放置。（擷圖自中選會「圖解投開票所工作人員手冊」）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選票開票是經「檢票、唱票、記票、整票」四項流程，分別有不同管理員負責，最後整票程序是按候選人別、無效票分類放置。（擷圖自中選會「圖解投開票所工作人員手冊」）</em></p>
 
 即便開票過程中有所疏漏，發生「 計票錯誤導致候選人得票數被誤植 」情形，中選會系統也設有防呆機制，讓錯誤數字不會成功登錄。文山區公所民政課表示，選務人員將各候選人的得票數登錄至中選會系統時，若得票數加總超過實際領票人數，系統便會自動鎖定，不允許送出，必須附上經主管蓋章的相關紀錄，才能重新開啟系統。
 
@@ -682,7 +682,7 @@ AI 假訊息與資訊極化加劇，事實查核為何反遭貼標籤？《新�
 
 【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157139.jpg&q=75" alt="新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。"></div><p align="center"><em>新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157139.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新聞真假掰Live Podcast，左起為公視董事長胡元輝、台大新聞所名譽教授張錦華、台灣事實查核教育基金會董事長黃兆徽、前教育部長鄭瑞城、監察委員賴鼎銘、中正大學傳播學系教授羅世宏。</em></p>
 
 一篇讓你鼻酸的感人故事、一段引人入勝的歷史秘辛——明明不知道粉專是誰經營，卻還是忍不住按讚分享？小心，這些貼文背後，可能正有「不會累的 AI 大軍」在反覆測試你的大腦弱點！
 
@@ -720,7 +720,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 沈伯洋後續回應主持人提問「跟區域性有關嗎或哪個環節？」時又表示，「說真的因為我們手上沒有數據，所以我們只能用猜的」。一句「用猜的」引起外界議論，多名藍營立委及側翼粉專均發文表示，虐兒案最多的縣市不是台北市，而是高雄市，並附上《 自由時報 》2025年8月的報導擷圖，稱據審計部統計指出，2024年高雄市兒虐致死達12人，為六都最多。 此外，沈伯洋過去接受訪問也曾提到「兒虐在台北市很嚴重，有100多個小孩受害，有600多件的不當對待」，外界也質疑數據是否真有所本？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612011.jpg&q=75" alt="社群平台流傳訊息擷圖"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612011.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
 
 兒虐成為藍綠政治攻防議題，但雙方針對兒虐嚴重度、統計數字解讀不一。沈伯洋的發言似乎是跟著主持人所提「幼托機構不當照護」脈絡而來，而藍營立委提出的數據則是衛生福利部對於兒少「遭父母、照顧者或其他家庭成員施虐致死」的統計。 也就是說，一方講的是「家外」，另一方講的則是「家內」，雙方可能不是在同一基準上比較。 為釐清沈伯洋口中的兒虐數據，查核中心分別向教育部、衛福部詢問。查核中心於11月9日行文衛福部保護服務司，索取113-114年各縣市「0-未滿3歲」幼兒於不同場域受到不當對待的統計資料，但截至發稿均未提供；也在11月9日向教育部索取各縣市幼兒園不當對待統計數據，但教育部不願直接提供，而是稱可於「全國教保資訊網」查詢裁罰紀錄。
 
@@ -732,7 +732,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 針對林月琴列出台北市8起重大兒虐事件共有115名幼兒受害，查核中心也透過關鍵字搜尋公開媒體報導，並根據報導中提及受害者人數加總，合計人數117人，與林月琴公布數據相近，但由於部分案件尚未定讞，確切受害人數、不當對待次數可能會有所變動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612012.jpg&q=75" alt="2026年7月31日立委林月琴召開記者會關注台北市兒虐案件（擷圖自民視新聞直播影片）"></div><p align="center"><em>2026年7月31日立委林月琴召開記者會關注台北市兒虐案件（擷圖自民視新聞直播影片）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612012.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年7月31日立委林月琴召開記者會關注台北市兒虐案件（擷圖自民視新聞直播影片）</em></p>
 
 不過，這8起兒虐案件並不能直接等於「台北市兒虐為六都之首」的說法。 為釐清台北市兒虐案件是否為六都之首，查核中心於11月9日行文衛福部保護服務司，索取113-114年各縣市「0-未滿3歲」幼兒於不同場域受到不當對待的統計資料，但截至目前（12月1日）為止，仍尚未接獲回函；查核中心也在同日向教育部索取各縣市幼兒園不當對待統計數據，但教育部並未提供，稱可於「全國教保資訊網」查詢裁罰紀錄。
 
@@ -744,17 +744,17 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 檢視衛福部2019-2026上半年「 兒童及青少年保護_受虐人數 」統計，可發現單純就累計人數而言，新北市最多（1萬5491人），台中市次之（1萬1143人），高雄市再次之（1萬649人），台北市（7169人）則是排名第五。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612013.png&q=75" alt="衛福部2019-2026上半年「兒童及青少年保護_受虐人數」統計 （台灣事實查核中心製表）"></div><p align="center"><em>衛福部2019-2026上半年「兒童及青少年保護_受虐人數」統計 （台灣事實查核中心製表）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612013.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛福部2019-2026上半年「兒童及青少年保護_受虐人數」統計 （台灣事實查核中心製表）</em></p>
 
 國民籍立委徐巧芯也擷取衛福部2025年「六都未滿6歲受虐人數」統計，聲稱高雄市兒虐情況為六都最嚴重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612014.jpg&q=75" alt="藍營立委社群平台發文擷圖"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612014.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>藍營立委社群平台發文擷圖</em></p>
 
 不過，衛福部原始數據並非只有「未滿6歲」族群，而是包括所有未滿18歲的兒少，以3年為區間分別統計「0-未滿3歲」、「3-未滿6歲」、「6-未滿9歲」、「9-未滿12歲」、「12-未滿15歲」以及「15-未滿18歲」的受虐人數。如果加計2025年「6-未滿18歲」區間，則人數最多的不是高雄市（1283人），而是新北市（2147人）。
 
 由此可知，刻意擷取的片面資訊，極有可能無法反應真實統計結果，也有可能改變民眾對某些議題的觀感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612015.png&q=75" alt="依衛福部統計，新北市2025年受虐兒少（0-未滿18歲）人數共2147人，多於高雄市的1283人。"></div><p align="center"><em>依衛福部統計，新北市2025年受虐兒少（0-未滿18歲）人數共2147人，多於高雄市的1283人。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612015.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>依衛福部統計，新北市2025年受虐兒少（0-未滿18歲）人數共2147人，多於高雄市的1283人。</em></p>
 
 兒虐嚴重程度無法只用通報件數或致死人數衡量，因為官方統計未必能完整呈現受虐的程度與實際規模，且採用任何一項單一數據也無法反映兒虐情況的全貌。
 
@@ -780,13 +780,13 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 上週六結束今年九合一地方選舉，近日社群與選舉有關的傳言明顯增加。選前，網路流傳源於美國的選務謠言，要大家注意選票不得畫線、註記；選舉開票當日，社群也湧現多則監票影片，宣稱計票失誤、整票等疑作票的訊息，查核中心正檢視多支熱傳影片，並將即時公開查核結果。讀者可至 2026 選舉工具箱｜地方選舉與公投查核專區 ，查閱最新的選務查核報告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75" alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
 
 選舉專題網頁： 台灣九合一選舉事實查核與資訊專區
 
 選務以外，有多則熱傳訊息與近日時事有關，包含立法院通過普發現金2萬元提案，社群關心財務來源、是否需舉債因應；金馬獎宣傳，也被扣連到文化部媒宣費被刪。另外，社會持續關注印度移工來台進度，一則舊新聞擷圖，也在近日被重新流傳，引發新一波焦慮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F157075-0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/157075-0.jpg?w=1200&ssl=1&quality=75"></div>
 
 選舉投開票日往往都會出現大量選務謠言，統整近日傳言類型，投票當日出現大量「公投票主動要才給」、「選務人員沒主動問」等說法。依照「 115年地方公職人員選舉及全國性公⺠投票投開票所作業程序動畫教材-投開票作業篇 」，各種類選舉票和公投票應一次發給，若投票人只想領取部分選舉票或公投票時，應在名冊備註欄註記；政大選舉研究中心研究員蔡佳泓表示，依規定（流程）都應該要發公投票，沒有詢問要不要領票的過程。
 
@@ -824,7 +824,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 下一場災難來臨前，台灣準備好了嗎？《新聞真假掰》專訪韌性國家醫療計畫總主持人陳瑞杰，探討醫療體系整備與民眾自救技能，榮獲115年臺灣醫療報導獎新媒體類佳作！台灣事實查核教育基金會《新聞真假掰》連兩年獲臺灣醫療報導獎！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1D5A5355.jpg&q=75" alt="圖說： 台灣事實查核教育基金會Podcast節目《新聞真假掰》連續兩年榮獲臺灣醫療報導獎新媒體類佳作，本節目由台灣事實查核教育基金會與國立教育廣播電臺合製。（中華民國醫師公會全國聯合會提供）"></div><p align="center"><em>圖說： 台灣事實查核教育基金會Podcast節目《新聞真假掰》連續兩年榮獲臺灣醫療報導獎新媒體類佳作，本節目由台灣事實查核教育基金會與國立教育廣播電臺合製。（中華民國醫師公會全國聯合會提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1D5A5355.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖說： 台灣事實查核教育基金會Podcast節目《新聞真假掰》連續兩年榮獲臺灣醫療報導獎新媒體類佳作，本節目由台灣事實查核教育基金會與國立教育廣播電臺合製。（中華民國醫師公會全國聯合會提供）</em></p>
 
 台灣事實查核教育基金會Podcast節目《新聞真假掰》再獲肯定！「115年臺灣醫療報導獎」於2026年11月7日頒獎，台灣事實查核教育基金會以作品〈下一場災難來臨前，我們準備好了嗎？從急診醫師到打造台灣「醫療救命網」〉榮獲新媒體類佳作，連續兩年獲得臺灣醫療報導獎肯定。
 
@@ -834,7 +834,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 從花蓮0403大地震、馬太鞍溪堰塞湖水災，到地緣政治下潛在的軍事衝突風險，面對可能造成大量傷亡的天災或戰爭，台灣的醫療體系能否維持運作？一般民眾又該如何準備？帶著這些問題，台灣事實查核教育基金會董事長黃兆徽與製作團隊邀請韌性國家醫療計畫總主持人、台北醫學大學董事長陳瑞杰，從醫療體系的災難整備出發，帶領聽眾認識建立全民醫療韌性的內涵，以及每個人在災難發生前可預做的準備。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F157053-1.jpg&q=75" alt="圖說：韌性國家醫療計畫總主持人陳瑞杰（右）接受國立教育廣播電台節目及Podcast節目《新聞真假掰》主持人黃兆徽（左）專訪。"></div><p align="center"><em>圖說：韌性國家醫療計畫總主持人陳瑞杰（右）接受國立教育廣播電台節目及Podcast節目《新聞真假掰》主持人黃兆徽（左）專訪。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/157053-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖說：韌性國家醫療計畫總主持人陳瑞杰（右）接受國立教育廣播電台節目及Podcast節目《新聞真假掰》主持人黃兆徽（左）專訪。</em></p>
 
 節目中，陳瑞杰以豐富的臨床及醫療管理經驗，深入淺出地說明醫療韌性的概念，從民眾應具備的止血、傷患搬運等急救技能，到醫療機構如何在斷水、斷電及大量傷患湧入的情況下維持運作，並以雙和醫院的災害演習為例，介紹台灣醫療體系的災難整備工作。
 
@@ -860,9 +860,9 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 11月28日九合一選舉投票日，除了要投縣市長、縣市議員、里長等選舉票外，還有一張公投票。根據查核中心監測，28日一早，多個縣市民眾陸續在Threads、Facebook等平台，宣稱領公投票時，選務人員沒有主動詢問是否要領公投票，導致民眾錯過公投票投票；也有人反映選務人員主動詢問要不要領公投票，質疑本來就應該發、為何還要問？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156989-1.jpg&q=75" alt="民眾質疑選務人員主動詢問「是否要領公投票」。"></div><p align="center"><em>民眾質疑選務人員主動詢問「是否要領公投票」。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156989-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾質疑選務人員主動詢問「是否要領公投票」。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156989-2.jpg&q=75" alt="民眾質疑選務人員未主動詢問「是否要領公投票」，質疑使民眾錯失投公投票機會。"></div><p align="center"><em>民眾質疑選務人員未主動詢問「是否要領公投票」，質疑使民眾錯失投公投票機會。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156989-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾質疑選務人員未主動詢問「是否要領公投票」，質疑使民眾錯失投公投票機會。</em></p>
 
 針對社群兩種截然不同的說法，究竟公投票發放的標準作業流程是什麼？選務人員是否應該主動告知、開口詢問？民眾若錯過領取公投票，還可以補領嗎？
 
@@ -876,7 +876,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 蔡佳泓認為，選務人員應該要主動給所有選票，以免有民眾因被動詢問而沒領公投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156989-3.jpg&q=75" alt="依照投票流程，民眾先經選舉票領票處，原則上應一次領取各選舉票，後續經路線引導，才會進入公投票領票處領票，但須再度確認身分證和投票通知書。（擷取自全國性公民投票案第22案公民投票公報）"></div><p align="center"><em>依照投票流程，民眾先經選舉票領票處，原則上應一次領取各選舉票，後續經路線引導，才會進入公投票領票處領票，但須再度確認身分證和投票通知書。（擷取自全國性公民投票案第22案公民投票公報）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156989-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>依照投票流程，民眾先經選舉票領票處，原則上應一次領取各選舉票，後續經路線引導，才會進入公投票領票處領票，但須再度確認身分證和投票通知書。（擷取自全國性公民投票案第22案公民投票公報）</em></p>
 
 2022年九合一選舉已有「選務人員不主動給修憲複決 公投票 」的爭議。中選會 當時澄清 ，投票所選務工作人員不會詢問領票意願，會依選務作業程序辦理，也會尊重選舉人、投票權人的意願。此外，選舉人或投票權人應一次進入投票所投票，離開投票所後不得再次進入投票所投票。
 
@@ -892,7 +892,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 綜上所述， 選務人員發放選票，但不應主動詢問民眾領票意願，民眾若聲明不領則不發放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156989-4.jpg&q=75" alt="網傳選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票。"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156989-4.jpg?w=1200&ssl=1&quality=75"></div>
 
 網傳選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票。
 
@@ -910,7 +910,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 *2026-11-28 07:54｜更新：2026-11-28 07:54｜spring*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156977-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156977-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 感謝大家近期對台灣公民社會與非營利組織運作的討論，我們也留意到大眾對於事實查核中心經費來源的關心。
 
@@ -934,7 +934,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 台灣事實查核教育基金會誠徵全職「綜合行政暨人資管理專員」！地點位於台北中正區，月薪 36,000 元起（依經歷面議），享彈性上下班與每週 1 天遠距工作，歡迎熟悉行政、人資與 Excel 報表人才應徵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F%E7%B6%9C%E5%90%88%E8%A1%8C%E6%94%BF.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/%E7%B6%9C%E5%90%88%E8%A1%8C%E6%94%BF.png?w=1200&ssl=1&quality=75"></div>
 
 負責日常行政事務、總務管理、行政資料彙整及跨部門溝通協調。
 
@@ -988,7 +988,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156835.jpg&q=75" alt="台灣微軟總經理卞志祥接受查核中心Podcast訪問。"></div><p align="center"><em>台灣微軟總經理卞志祥接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156835.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣微軟總經理卞志祥接受查核中心Podcast訪問。</em></p>
 
 📌編輯台編按：本集節目錄製於2026年11月20日。美東時間11月23日，輝達（NVIDIA）董事會正式宣布黃仁勳即刻恢復總裁、執行長與董事職務，激勵股價單日暴漲逾31%。走過震撼全球的11天人事風暴，回頭聽台灣微軟總經理卞志祥在市場波動當下，如何拆解「短期衝擊 vs. 長期結構」，更能穿透市場情緒，看懂AI產業真正的變化。
 
@@ -1012,7 +1012,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 因氣溫變化，社群也流傳養生、心肌梗塞急救法等訊息，不乏錯誤資訊夾雜其中，轉傳分享要先查證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156801-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156801-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 近日社群流傳「今年將是60年來最反常的冬季」文章，這是引用中國的冬季氣象資訊，不宜直接套用在台灣。氣象署也提醒，傳言將聖嬰現象直接與「忽冷忽熱」、「斷崖式降溫」等極端天氣特徵連結，也缺乏充分科學依據。
 
@@ -1038,13 +1038,13 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 *2026-11-23 11:17｜更新：2026-11-23 11:24｜tsai.rowan945*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF1.jpg&q=75" alt="烏山頭水庫浮動式光電板示意圖。（截自星能股份有限公司）"></div><p align="center"><em>烏山頭水庫浮動式光電板示意圖。（截自星能股份有限公司）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏山頭水庫浮動式光電板示意圖。（截自星能股份有限公司）</em></p>
 
 網路流傳台北市長蔣萬安阻擋翡翠水庫設光電板等言論，帶動水面型光電板系列話題，包含水質安全、水庫設光電板要不要環評、相關修法誰贊成誰反對等，都成討論焦點。
 
 台北市長蔣萬安競總總幹事、藍委羅智強18日發文 表示 ，2025年立法院表決《環評法》等三法修法，要求面積達 5 公頃，或裝置容量達 1 萬瓩（10 MW）的水面型光電必須環評時，民進黨立委沈伯洋等人投下「反對票」。沈伯洋18日接受媒體聯訪時則回應，「本來我們大家都說在水庫上面就是不能設，但當時表決還有國民黨團的發言，他們的意思就是只要通過環評就可以，這樣不是跟他們這幾天講的完全不一樣嗎？」 兩方的攻防到底誰說得對？查核中心檢視過去至今，水面型光電環評的認定標準，以及2025年三讀通過《環評法》修正案的主要核心爭議，發現台灣現設有水面型光電板的6座水庫，過去設置時均無環評。2025年7月因風災導致水面型光電板災情，外界關注光電廢棄物對環境破壞，立法院因此加速審查相關法案，並於當年11月三讀通過修法，水庫設置或累積設置裝置容量1萬瓩以上或是面積5公頃以上，須經環評。 台灣目前有6座水庫設有水面型光電板，最後一座在2022年併聯發電後，截至目前再無新增。依據新版水面型光電板的環評標準，6座水庫中僅烏山頭和阿公店水庫規模達到需環評標準。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 立法院 2025年11月14日三讀通過《環境影響評估法》 第5條修正案，增設太陽光電系統條款，規定特定種類案場開發前應經環評，該修法使原本由環境部透過子法認定應實施環評的光電開發類型，部分提升至法律位階，其中增設「水面型光電系統」，就是外界關注的水庫設置光電類型。
 
@@ -1062,7 +1062,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 第三階段 就是目前光電設施的環評標準，未來水庫光電只要「設置或累積設置裝置 容量1萬瓩 以上，或設置或累積設置 面積5公頃 以 上 」必須環評。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF2.png?w=1200&ssl=1&quality=75"></div>
 
 回顧《環評法》三讀背景， 立法院民眾黨團 、 國民黨立委盧縣ㄧ等16人 2025年先提出《環評法》第5條修正草案，民眾黨團版本明定「設置水面型太陽光電系統，且設置或累積設置裝置容量一萬瓩以上，或設置或累積設置面積五公頃以上」應環評；盧縣ㄧ等人版本列「於溼地、埤塘、滯洪池、水庫及魚塭等水域空間，進行太陽光電發電系統之開發」對環境有不良影響之虞者，應環評。
 
@@ -1076,7 +1076,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 換句話說，民進黨版本是將民生用水庫開發光電列在必須要環評的項目，但是標準是什麼，多寬鬆、多嚴謹，都授權由環境部的子法訂定，環境部有自主權決定是否隨時調整，以及多大發電量或面積的民生水庫需接受環評。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF3.png&q=75" alt="民進黨團的再修正動議版本，增列「於濕地、埤塘、滯洪池、民生用水庫及魚塭等水域空間，進行太陽能光電發電系統之開發」，在母法定出環評類別，再授權環境部子法訂定實際標準。"></div><p align="center"><em>民進黨團的再修正動議版本，增列「於濕地、埤塘、滯洪池、民生用水庫及魚塭等水域空間，進行太陽能光電發電系統之開發」，在母法定出環評類別，再授權環境部子法訂定實際標準。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>民進黨團的再修正動議版本，增列「於濕地、埤塘、滯洪池、民生用水庫及魚塭等水域空間，進行太陽能光電發電系統之開發」，在母法定出環評類別，再授權環境部子法訂定實際標準。</em></p>
 
 環境部於黨團協商時指出，若直接修改《環評法》母法，將使子法失去彈性，未來遇到環境變遷議題，想要修正時，就須回到立法院處理，因此希望可以在子法標準內完備法令即可。
 
@@ -1084,7 +1084,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 三讀法規上路後，水庫設置或累積設置裝置容量1萬瓩以上或是面積5公頃以上，須經環評。新法不溯及既往，但若以 目前有設置浮動式光電的6座水庫來看 ，僅有烏山頭水庫（裝置容量13.7MW、光電設置面積11.5公頃）、阿公店（光電設置面積14公頃）需依法環評，其餘水庫皆低於容量或面積門檻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF4.png&q=75" alt="若以現行對水面型光電的環評標準，審視現已設置浮動式光電的水庫，僅有烏山頭水庫和阿公店水庫，依法需環評。"></div><p align="center"><em>若以現行對水面型光電的環評標準，審視現已設置浮動式光電的水庫，僅有烏山頭水庫和阿公店水庫，依法需環評。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>若以現行對水面型光電的環評標準，審視現已設置浮動式光電的水庫，僅有烏山頭水庫和阿公店水庫，依法需環評。</em></p>
 
 台灣自2022年起也未有水庫增設浮動式光電計畫，水利署近期也表示，目前水域光電的裝置容量已經達標，不會再推動該計畫。
 
@@ -1110,7 +1110,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 【2026年11月23日／美國之音 VOA】九合一選戰倒數，各黨訴求回到市政與民生，統獨與「抗中保台」退居背景；但北京仍透過假訊息與資金介選，刑事局統計選舉假訊息 251 件、近半集中在選前兩個多月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fvoa_cover.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/voa_cover.jpg?w=1200&ssl=1&quality=75"></div>
 
 【2026年11月23日／美國之音 VOA】
 
@@ -1128,7 +1128,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 *2026-11-21 13:39｜更新：2026-11-21 13:56｜ykhsu*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-1.jpg&q=75" alt="翡翠水庫空拍景色／來源：翡翠水庫官網"></div><p align="center"><em>翡翠水庫空拍景色／來源：翡翠水庫官網</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>翡翠水庫空拍景色／來源：翡翠水庫官網</em></p>
 
 「翡翠水庫能否設置光電」成了近期台北選戰焦點，也帶動飲用水安全的討論。查核中心先回顧水庫光電此一政策，還原當時背景，包括如何挑選水庫場址等關鍵議題，再探討翡翠水庫事件核心，檢視法規限制，釐清中央與台北市府的爭執。
 
@@ -1144,7 +1144,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 但實際執行後，有部分地點因地方反對或者環保限制而中止。目前全台有阿公店、內埔子、鹽水埤、金湖、鳳山、烏山頭等 6座水庫 設有水面型光電，從2017年到2022年陸續完工發電，2022年後就無新增設置。而在寶山第二、湖山、尖山埤、曾文等水庫，另設置地面型光電（水利署提供資料）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-2.png&q=75" alt="全國目前有6座水庫設置水面型光電，2022年後就無新增。"></div><p align="center"><em>全國目前有6座水庫設置水面型光電，2022年後就無新增。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>全國目前有6座水庫設置水面型光電，2022年後就無新增。</em></p>
 
 目前設有光電的6座水庫，包括烏山頭水庫在內，就有3座屬於農田水利署嘉南管理處。該處企劃室主任蔡宗勳表示，阿公店水庫是第一個水面光電的「示範區」，全國水庫雖然分屬不同管理單位，但都受經濟部水利署列管，後來配合《太陽光電2年推動計畫》，各地開始有計畫推動。選址主要考慮為日照長度，因此優先在陽光充足的南部水庫推動，此外還要有台電饋線配合，方便日後併聯發電。
 
@@ -1164,7 +1164,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 簡振源也說，發函僅是光電潛力調查， 目前水域光電的裝置容量已經達標，水利署不會再推動計畫 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-6.jpg&q=75" alt="2022至2024連續3年水利署發函全國各水庫單位，調查增設光電潛力。"></div><p align="center"><em>2022至2024連續3年水利署發函全國各水庫單位，調查增設光電潛力。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022至2024連續3年水利署發函全國各水庫單位，調查增設光電潛力。</em></p>
 
 「翡翠水庫設置光電」在2026年台北市長選舉重新成為焦點，蔣萬安 強調 自己擋下3次公文，守護飲水安全；經濟部 重申 是盤點水庫潛力，沒有要求設置，而且已經結束調查。民進黨台北市長候選人沈伯洋 表示 ，因為經濟部沒規劃，因此就尊重經濟部。
 
@@ -1182,9 +1182,9 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 另外，台北市府2023年、2024年回函皆是以「都市計畫土地使用分區管制要點」，強調 僅得設置水庫運作管理必要的設施 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-4.jpg&q=75" alt="2022年北市翡翠水庫管理局回函水利署，稱水域型光電易受颱風影響損壞，架設光電不可行。"></div><p align="center"><em>2022年北市翡翠水庫管理局回函水利署，稱水域型光電易受颱風影響損壞，架設光電不可行。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年北市翡翠水庫管理局回函水利署，稱水域型光電易受颱風影響損壞，架設光電不可行。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-5.jpg&q=75" alt="2023、2024年北市翡翠水庫管理局回函水利署，表示因法規限制無法架設光電。"></div><p align="center"><em>2023、2024年北市翡翠水庫管理局回函水利署，表示因法規限制無法架設光電。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023、2024年北市翡翠水庫管理局回函水利署，表示因法規限制無法架設光電。</em></p>
 
 
 ---
@@ -1202,7 +1202,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 實際檢索《衛報》網站，也並未找到傳言所稱的報導；進一步檢視川普2018年5月15日的行程可知，當天川普並未接見挪威國王或其他皇室成員。另根據挪威王室官網及圖庫網站Alamy，挪威國王護衛隊制服顏色為深藍色，並非網傳的紅衣，網傳畫面與事實不符。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611205.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611205.jpg?w=1200&ssl=1&quality=75"></div>
 
 Meta AI除了辨識AI影像可能「翻車」，真正令人擔心的是，當它回答與政治、政策、法規相關的議題時也不精準，甚至在發問人的引導下，給出足以激化網友情緒的錯誤回答。
 
@@ -1212,11 +1212,11 @@ Meta AI除了辨識AI影像可能「翻車」，真正令人擔心的是，當�
 
 然而，查核中心在追溯傳言的過程中發現，有不少Threads網友標記Meta AI，並提出問題，例如「哪些國家以3.0ppm當作標準？平均國家標準是多少？」，Meta AI的回答卻錯把「芬普寧」講成「芬普尼」，並基於此錯誤前提回答「3.0ppm目前是台灣衛福部草案提出的蘋果芬普尼殘留標準」。Meta AI還言之鑿鑿地說「主要進口國普遍都遠低於3.0ppm，3.0是相對寬鬆的值」，最後甚至順著發問者的引導，得出「台灣本土蘋果禁用芬普尼，農藥最大容許殘留量只規範進口蘋果」的錯誤結論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611206.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611206.jpg?w=1200&ssl=1&quality=75"></div>
 
 也有人問Meta AI「為什麼政府要放寬？人民吃毒有比較好嗎？」並要求列出各國蘋果殘留芬普寧標準；根據Meta AI的回答，台灣訂3.0ppm高於美國、歐盟、日韓、紐西蘭。但查核中心實際檢視國際間蘋果芬普寧殘留容許量數值，發現美國高於台灣，AI回答與實際數據不符。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611207.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611207.jpg?w=1200&ssl=1&quality=75"></div>
 
 Meta AI的錯誤回答不但有可能混淆政策及法規，還有可能扭曲民眾認知、加深誤解，進而造成選民對選舉制度的不信任，傷害民主社會韌性。
 
@@ -1224,7 +1224,7 @@ Meta AI的錯誤回答不但有可能混淆政策及法規，還有可能扭曲�
 
 查核中心早在2021年就 查證 過，為了維護投票權人投票秘密，台灣從未使用過透明壓克力票匭，並自2014年起陸續採用紙製票匭，逐步汰換傳統票匭。政大選研中心主任蔡佳泓當時也指出，雖然傳統票匭確實是塑膠、鋁合金、玻璃纖維等材質，基於投票匿名原則，設計上也是封閉式，並非透明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611208.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611208.jpg?w=1200&ssl=1&quality=75"></div>
 
 美國內華達大學拉斯維加斯分校政治系教授王宏恩也觀察到網友利用Meta AI做事實查核所衍生的問題。
 
@@ -1254,7 +1254,7 @@ Meta AI的錯誤回答不但有可能混淆政策及法規，還有可能扭曲�
 
 問題是，語言模型的回答高度仰賴輸入資料，它比較像在「整理大家怎麼說」，因此，如果網路上充斥相同的謠言，AI就可能將謠言整理成看似有條理的懶人包，反而助長錯誤資訊傳播。Meta AI官方也 提醒 ，AI的回覆可能會不準確或不適當，因此不該用於做出重要決策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611202.jpg&q=75" alt="語言模型的回答高度仰賴輸入資料，如果AI引用的資料本身就有問題，得出的答案也可能有誤（圖片來源：Canva）"></div><p align="center"><em>語言模型的回答高度仰賴輸入資料，如果AI引用的資料本身就有問題，得出的答案也可能有誤（圖片來源：Canva）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611202.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>語言模型的回答高度仰賴輸入資料，如果AI引用的資料本身就有問題，得出的答案也可能有誤（圖片來源：Canva）</em></p>
 
 此外，許志仲引用國外研究說明，AI可能出現迎合提問者的傾向。他表示，西班牙查核組織Maldita.es與哈恩大學在2026年10月針對社群平台X的AI聊天機器人Grok進行 研究 ，發現當使用開放式問法時，回答錯誤率約為59.7%；若直接詢問內容是否正確，錯誤率則降至17.4%。研究者認為，這可能與AI傾向迎合提問者的預設立場有關。
 
@@ -1268,7 +1268,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 許志仲提醒，AI聊天機器人並非完全不能用，但文字型、已經有查核報告的訊息，通常比較容易找到可靠資料；相較之下，圖片、影片、人物辨識、剛發生的新聞，以及高度在地化的台灣議題，都可能出現判斷錯誤的情況，而且AI即使答錯或出現幻覺，依然可能使用肯定語氣回覆，讓使用者難以察覺異狀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611203.jpg&q=75" alt="AI聊天機器人易受提問方式影響，也有迎合提問者預設立場的傾向（圖片來源：Canva）"></div><p align="center"><em>AI聊天機器人易受提問方式影響，也有迎合提問者預設立場的傾向（圖片來源：Canva）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI聊天機器人易受提問方式影響，也有迎合提問者預設立場的傾向（圖片來源：Canva）</em></p>
 
 對一般使用者而言，許志仲建議，應把AI的回答當作進一步查證的線索，而非直接視為真假判決，尤其在查證圖片、影片時，不要相信AI說「這是真的」或「這是AI做的」，因為這部分的辨別就連使用專業工具都不容易做到，聊天機器人的判斷更不可靠。
 
@@ -1286,7 +1286,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156680.jpg&q=75" alt="賴師賴芳玉接受查核中心Podcast訪問。"></div><p align="center"><em>賴師賴芳玉接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156680.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>賴師賴芳玉接受查核中心Podcast訪問。</em></p>
 
 名人婚變新聞總能掀起全民討論，但聳動標題與情緒性發言，往往讓人只看到表面的爭執，卻忽略了事件背後最關鍵的法律爭點。在真假難辨的時代裡，與其跟著網路風向選邊站，不如從別人的故事裡，看懂保護自己的真實規則！
 
@@ -1306,7 +1306,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 台灣事實查核教育基金會（查核中心）八週年舉辦 AI 論壇，彙整公視與 NOWnews 共 4 篇報導，從平台監管、查證挑戰、演算法心理到媒體素養，一次掌握 AI 時代防範假訊息關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Ftfc-8th-anniversary-media-coverage-v2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/tfc-8th-anniversary-media-coverage-v2.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣事實查核中心於 2026 年 11 月 14 日舉辦「AI幫你思考，還是幫你洗腦？真假難辨的 AI 時代，我們還需要追求真實嗎？」論壇／研討會，邀集新聞、醫學、科技與資訊領域專家，討論生成式 AI 錯假影像、平台監管、事實查核的實務困境與媒體素養。以下彙整外部媒體報導 4 篇。
 
@@ -1352,7 +1352,7 @@ AI時代假訊息怎麼防？學者揭養成「肥沃土壤」關鍵 （NOWnews 
 
 美國杜克大學記者實驗室（Duke Reporters’ Lab）的普查亦發現，全球事實查核組織數量近年來雖然不再蓬勃成長，甚至在2025年呈現消退，但整體而言尚稱運作穩定。這項今年中所完成的普查顯示，去年關閉的事實查核計畫數量（超過30個）是新成立計畫數量（10個）的三倍，乃有史以來首次出現的現象。此一趨勢延續至今年上半年，事實查核計畫的總數從2025年底的441個下降到2026年6月1日的437 個。即使如此，絕大多數計畫仍在繼續運作，而且其數量仍然是10 年前的兩倍多。2016 年底大約有180 個事實查核計畫，如今則已接近440 個。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156616-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 正好就是距今10 年之前的2016 年，尚未誕生的台灣事實查核中心開始有了芻議。為何會在這個時刻出現一個新組織的胎動呢？那一年，全球有兩個重大事件：英國脫歐公投及美國總統選舉。投票前，民調顯示相對多數的英國人不支持脫歐，美國民主黨總統候選人希拉蕊亦獲得較高的支持，但投票結果卻呈現戲劇性逆轉，許多人認為是假新聞（fake news）造成了這項改變。無論是早先習稱的假新聞，或是後來所稱的假訊息（misinformation / disinformation），其實早已受到媒體與學術界的關注，但發生在2016 年的兩個事件確實引發全球性的關注。
 
@@ -1374,7 +1374,7 @@ AI時代假訊息怎麼防？學者揭養成「肥沃土壤」關鍵 （NOWnews 
 
 台灣事實查核中心成立8 年多以來，雖然AI 科技益趨廣泛應用，大型科技平台越來越操控資訊生態，但從宏觀的角度來看，資訊環境的發展趨勢並沒有發生劇烈變化。換句話說，整體環境在接踵而至的挑戰中持續惡化，假訊息仍以多元形式與面貌瀰漫在資訊環境之中，民眾對新聞的信賴度持續下降，社會兩極化的程度也仍在擴大之中。事實查核的工作顯然仍有其重要性，只是必須隨環境的變化與時俱進。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156616-3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156616-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 相對而言，台灣事實查核中心成立的時候，有其破解假訊息的急迫性任務，需要針對最直接、最核心的假訊息進行查核，並提供辨識假訊息的媒體素
 
@@ -1454,7 +1454,7 @@ AI時代假訊息怎麼防？學者揭養成「肥沃土壤」關鍵 （NOWnews 
 
 結果，大量錯誤訊息沒有演變成對選舉結果的廣泛否定， 各政黨均理性的接受選舉結果，和平順利的完成了此次大選 。多個主要民主國家和國際觀察機構事後也紛紛加以肯定，將台灣描述為一個成功抵抗選舉假訊息的案例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156615-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156615-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 最後，回到本文最前面的問題，那事實查核在AI時代，雖然很挫折，但對民主社會的持續仍很關鍵，那麼應如何進化？
 
@@ -1506,7 +1506,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 除了選舉議題，上週多則傳言與生活消費、醫療養生有關。長年佔據謠言熱傳榜的「蘑菇配茄子會中毒」也再度出現，另一則「礦泉水瓶蓋顏色辨識水源」的謠言，也是老謠言再變形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156607_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156607_1.png?w=1200&ssl=1&quality=75"></div>
 
 有網傳影片宣稱，穿聚酯纖維衣流汗時，皮膚會吸收微塑膠和其他化學物質，進而致癌或影響荷爾蒙。拍影片者，是美國健康網紅「Drew Canole」，他不是紡織或醫學毒物專家，只有美國國家運動醫學學會的營養教練認證。國際食品查核機構 foodfacts 指出，他發布涉及醫學和營養的說法需要格外謹慎解讀。
 
@@ -1536,7 +1536,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 《新聞真假掰》Live Podcast登場，專家共議AI查核。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2FDSC00594-2.jpg&q=75" alt="台灣事實查核教育基金會成立八週年，今（14）日《新聞真假掰》首度走出錄音室，在集思台大會議中心柏拉圖廳舉辦Live Podcast"></div><p align="center"><em>台灣事實查核教育基金會成立八週年，今（14）日《新聞真假掰》首度走出錄音室，在集思台大會議中心柏拉圖廳舉辦Live Podcast</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/DSC00594-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣事實查核教育基金會成立八週年，今（14）日《新聞真假掰》首度走出錄音室，在集思台大會議中心柏拉圖廳舉辦Live Podcast</em></p>
 
 台灣事實查核教育基金會成立八週年，今（14）日《新聞真假掰》首度走出錄音室，在集思台大會議中心柏拉圖廳舉辦Live Podcast，以「AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求『真實』嗎？——給下一輪盛世的事實查核備忘錄」為題，從查核中心的創立談起，討論生成式AI如何改變大眾取得資訊、辨別真偽與進行判斷的方式。
 
@@ -1546,7 +1546,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 黃兆徽表示，AI深偽影片可能三秒鐘就一鍵生成，查核團隊卻可能得花上三天甚至三週都未必查得出真相。雖然AI影音的氾濫讓查核更具挑戰，但她引用張錦華教授的文章強調：「AI年代，事實查核必須越挫越勇。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2FDSC00610.jpg&q=75" alt="與談人：公視董事長暨台灣事實查核中心共同創辦人暨首任董事長胡元輝（左起），台灣大學新聞研究所名譽教授暨事實查核基金會董事張錦華，台灣事實查核教育基金會第三屆董事長暨《新聞真假掰》主持人黃兆徽，教育部前部長暨查核中心創辦人鄭瑞城、事實查核中心共同創辦人暨籌備期董事長、第六屆監察委員、前世新大學校長賴鼎銘，中正大學傳播學系教授、查核基金會第二屆董事長羅世宏"></div><p align="center"><em>與談人：公視董事長暨台灣事實查核中心共同創辦人暨首任董事長胡元輝（左起），台灣大學新聞研究所名譽教授暨事實查核基金會董事張錦華，台灣事實查核教育基金會第三屆董事長暨《新聞真假掰》主持人黃兆徽，教育部前部長暨查核中心創辦人鄭瑞城、事實查核中心共同創辦人暨籌備期董事長、第六屆監察委員、前世新大學校長賴鼎銘，中正大學傳播學系教授、查核基金會第二屆董事長羅世宏</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/DSC00610.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>與談人：公視董事長暨台灣事實查核中心共同創辦人暨首任董事長胡元輝（左起），台灣大學新聞研究所名譽教授暨事實查核基金會董事張錦華，台灣事實查核教育基金會第三屆董事長暨《新聞真假掰》主持人黃兆徽，教育部前部長暨查核中心創辦人鄭瑞城、事實查核中心共同創辦人暨籌備期董事長、第六屆監察委員、前世新大學校長賴鼎銘，中正大學傳播學系教授、查核基金會第二屆董事長羅世宏</em></p>
 
 談到台灣事實查核中心的成立初衷，共同創辦人、籌備期董事長賴鼎銘回憶，2018年「三器新聞」（行車記錄器、電腦瀏覽器、街口監視器）氾濫，媒體偏好引用社群議題，他與時任優質新聞發展協會理事長胡元輝有心推動優質新聞與媒體素養教育，進而催生台灣事實查核中心。
 
@@ -1586,7 +1586,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 查核中心觀察到，近期網路流傳「喝香菜水能清洗腎臟」、「吃黑巧克力可以降血壓」、「紫蘇油能讓肺結節消失」等保健養生類訊息，以及「為睡眠呼吸中止症患者研發的醫療級枕頭」等神奇產品。傳言內容往往以看似專業的健康知識包裝，宣稱某種食物或生活用品具有神奇功效，再順勢附上導購連結。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F2026111302.jpg&q=75" alt="社群平台流傳訊息擷圖"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/2026111302.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
 
 然而，這類傳言多為似是而非的內容，並不可信。例如「香菜水護腎」傳言至少從2017年就已在社群平台流傳，也多次被查證為錯誤訊息，但近期再度熱傳，還加入網購導購連結，販售商品包括食療養生、醫藥保健類書籍，以及香菜種子。
 
@@ -1608,11 +1608,11 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 查核中心還發現，利用錯誤健康資訊導購產品的多個帳號中，至少有4個帳號都是某個臉書社團的管理員，可見這些帳號背後可能存在關聯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F2026111303.jpg&q=75" alt="利用不實健康訊息導購的不同帳號背後可能互有關聯（紅框為台灣事實查核中心所加）"></div><p align="center"><em>利用不實健康訊息導購的不同帳號背後可能互有關聯（紅框為台灣事實查核中心所加）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/2026111303.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>利用不實健康訊息導購的不同帳號背後可能互有關聯（紅框為台灣事實查核中心所加）</em></p>
 
 此外，以「神奇枕頭」貼文為例，可發現社群平台有數個不同帳號均分享這篇以第一人稱講述的故事，無論用字遣詞、文中主角的名字都完全相同，顯示這類故事可能是透過固定模板改寫或轉傳，其情節真實度相當可疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F2026111304.jpg&q=75" alt="發文帳號不同，但第一人稱故事情節與文中主角名字卻完全相同（紅框為台灣事實查核中心所加）"></div><p align="center"><em>發文帳號不同，但第一人稱故事情節與文中主角名字卻完全相同（紅框為台灣事實查核中心所加）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/2026111304.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>發文帳號不同，但第一人稱故事情節與文中主角名字卻完全相同（紅框為台灣事實查核中心所加）</em></p>
 
 在商品連結方面，多數健康養生傳言會將讀者導向網購賣場，例如「黑巧克力可降血壓」貼文雖然由不同帳號發布，但都是連結到同一個賣場。而以夫妻故事包裝的「神奇枕頭」，則是導向一頁式廣告網站，這類頁面內容通常是誇大的產品介紹、使用者故事或商品功效，直接引導消費者購買。
 
@@ -1630,7 +1630,7 @@ AI修圖如何改變審美觀？整形外科醫師林靜芸解析容貌焦慮、
 
 美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155512.jpg&q=75" alt="整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155512.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接受「真實的自己」。當國高中生開始將人生的不順遂歸咎於外貌，甚至深陷容貌焦慮時，我們究竟該如何看待「美」？
 
@@ -1674,17 +1674,17 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 隨後於下午1點開始表決國民黨、民眾黨共同提案，直播的表決畫面顯示（ 4:03:51 ），民進黨立委多退席未投，僅有莊瑞雄按下反對，該提案最終以贊成57票大於反對1票，提案通過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_1.jpg&q=75" alt="立法院10月30日三讀通過國民黨、民眾黨當日提出的修法版本，該版本全面提高毒駕（基本犯、加重結果犯、10年內再犯）刑責。"></div><p align="center"><em>立法院10月30日三讀通過國民黨、民眾黨當日提出的修法版本，該版本全面提高毒駕（基本犯、加重結果犯、10年內再犯）刑責。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156444_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>立法院10月30日三讀通過國民黨、民眾黨當日提出的修法版本，該版本全面提高毒駕（基本犯、加重結果犯、10年內再犯）刑責。</em></p>
 
 《刑法》第185條之3修正案三讀後，社群平台掀起不少討論，尤其台北市長候選人辯論會，沈伯洋被質疑其在毒駕修法是站在加害者立場後，社群開始質疑其缺席表決、不投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_2.jpg&q=75" alt="網路流傳貼文截圖"></div><p align="center"><em>網路流傳貼文截圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156444_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網路流傳貼文截圖</em></p>
 
 檢視立法院的提案紀錄，沈伯洋沒有提出該法修正草案，但是有連署同黨立委提案，像是立委 劉建國 、 何欣純 、 陳亭妃 的提案，這三項提案皆未將毒駕刑責提高到死刑，但刑責皆有提升。
 
 至於沈伯洋在毒駕修法表決是否皆未參與表決，依據院會當日表決畫面，沈伯洋對行政院提出的版本表決有投下同意票；但對國民黨、民眾黨當日提出的版本，沈退席未投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_3.jpg&q=75" alt="沈伯洋對行政院版本修正案投下贊成票。（截自立法院115年10月30日院會直播）"></div><p align="center"><em>沈伯洋對行政院版本修正案投下贊成票。（截自立法院115年10月30日院會直播）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156444_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈伯洋對行政院版本修正案投下贊成票。（截自立法院115年10月30日院會直播）</em></p>
 
 沈伯洋對行政院版本修正案投下贊成票。（ 截自立法院115年10月30日院會直播 ）
 
@@ -1726,7 +1726,7 @@ Podcast新聞真假掰專訪黃哲斌探討AI對新聞媒體的衝擊與流量�
 
 Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154585.jpg&q=75" alt="專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問"></div><p align="center"><em>專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154585.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問</em></p>
 
 過去，人們說「新聞是歷史的初稿」，但在這個生成式AI爆發的年代，新聞成為「AI的初稿」！
 
@@ -1752,7 +1752,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 另一則熱傳的訊息捏造了虛構的政論節目情境，且偽冒媒體報導，意圖吸引讀者加入可疑的投資平台。現在詐騙手法變化多端、案例層出不窮，民眾看到任何與金錢往來相關的網路資訊，都應該停、看、聽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F2026%E9%81%B8%E8%88%89-Top10_FB-LINE.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/2026%E9%81%B8%E8%88%89-Top10_FB-LINE.png?w=1200&ssl=1&quality=75"></div>
 
 近期社群媒體流傳貼文和報導擷圖，指出《少康戰情室》節目邀請律師謝震武、經濟部長龔明鑫兩人，主題是「AI科技」的相關投資議題，但三人激烈爭吵，最終不歡而散，節目因此下架。
 
@@ -1788,7 +1788,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 台灣學生每週上網61小時！如何避免演算法偷走你的人生？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156250.jpg&q=75" alt="白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156250.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
 
 國立政治大學與白絲帶關懷協會的最新調查顯示，學生每週上網時間高達61小時，運動卻不到10小時。害怕錯過社群話題、最新資訊的「FOMO」焦慮，正讓大人與小孩都在不知不覺中，錯過了無可取代的「真實人生」！
 
@@ -1812,7 +1812,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 除了選舉攻防話題，社群也流傳「各國呼籲儲備緊急物資」、「美國FDA禁止日本蘋果進口」等營造社會恐慌的訊息。在國際時事和AI運用方法，也觀察到法國動亂的社群討論出現多則經AI生成或強化的影像，可能加深誤解、對立和刻板印象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156236_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156236_1.png?w=1200&ssl=1&quality=75"></div>
 
 近日網路流傳訊息稱多國政府政呼籲民眾儲備緊急避難物資，擔憂可能即將發生大事。防範未然是應該要及早準備，多國提醒民眾儲備緊急物資是為了提升未來面對天災等危急情況的應變能力；但目前並無證據顯示近期即將發生重大事件，傳言說法過度解讀且易引發恐慌。
 
@@ -1844,7 +1844,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 *2026-10-31 14:06｜更新：2026-11-03 08:53｜maxchiu*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156167-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156167-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 查證結果：資料符合，但僅提供部分資訊，無法瞭解全貌
 
@@ -1860,7 +1860,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 沈伯洋是以連勝文的發言為基礎，稱如果真的噴出石油，「不獨立豈不可惜」，並說：「希望以後有台北獨立公投，這樣ROC國會可以拼過半，兩全其美」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156167-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156167-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 連式幽默？ 連勝文：北市噴石油，我會做得比汶萊好 – 政治
 
@@ -1872,7 +1872,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 沈伯洋今年4月曾稱雙城論壇不必要、很多時候造成滲透破口。10月回應相關提問時則表示，可保留既有行政框架，在無政治前提、具有實益且做好風險控管的條件下交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F25_%E8%94%A3%E8%90%AC%E5%AE%89_%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/25_%E8%94%A3%E8%90%AC%E5%AE%89_%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87.jpg?w=1200&ssl=1&quality=75"></div>
 
 「雙城論壇是滲透的破口」原始發言出自2026年4月5日《雅琴看世界》節目訪問，沈伯洋被問到當選台北市長後是否取消雙城論壇（1:21:58起），他當時回答雙城論壇不但不必要、很多時候造成滲透破口，他也說應與東京、紐約、巴黎等先進的一流大城市交流來個「無限城論壇」。
 
@@ -1894,7 +1894,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 台北市府於2022年12月底至今年9月底，公共債務減少近430億元，且減債金額確實是六都最多，與蔣萬安所述資料相符
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156153-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156153-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 依台北市財政局今年5月22日 「北市雙冠王! 營利事業銷售額連4年成長創新高 4年減債400億元達標」新聞稿 ，內文提及，北市府今年5月執行債務還本106億元，債務未償餘額實際數由111年底的898億元下降至498億元，蔣萬安上任迄今累計減債金額達400億元，是全國地方政府之冠。
 
@@ -1906,11 +1906,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 根據台北市財政局資料，截至2022年12月底，「一年以上未償債務」為89,800,000,000元、短期債務為0元、自償性債務為47,423,094,408元；截至2026年9月底，「一年以上未償債務」為46,800,000,000元、短期債務為0元，自償性債務為59,550,315,123元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156153_100.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156153_100.png?w=1200&ssl=1&quality=75"></div>
 
 依據財政部國庫署公布的「截至111年12月底止各級政府公共債務統計表」的六都公共債務（一年以上+短期），對比財務部國庫署「 最新地方政府債務鐘 」最新的公共債務對比（僅台南市統計至10月6日，其餘為9月底），高雄市減債約246億元、新北市約244億元、台中市約170億元、台南市約273億元、桃園市期間債務幾乎相同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156153-3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156153-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1920,7 +1920,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 台北市研考會5月針對2處無菸城市試辦區進行民調，確實滿意度達9成，但這是針對兩處試辦場所、不是針對無菸城市政策。另一份研考會9月進行的民調，有53％認為邊走邊吸菸有減少，也無法驗證滿意度達9成的說法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F02_%E8%94%A3%E8%90%AC%E5%AE%89_%E7%84%A1%E8%8F%B8%E5%9F%8E%E5%B8%82.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/02_%E8%94%A3%E8%90%AC%E5%AE%89_%E7%84%A1%E8%8F%B8%E5%9F%8E%E5%B8%82.jpg?w=1200&ssl=1&quality=75"></div>
 
 台北市研考會今年5月7日曾公布「 年貨大街、台北燈節西門燈區推無菸示範 逾9成市民滿意」 新聞稿，其指出，市民對於市府大型活動場域推行「無菸環境」措施高度肯定，滿意度均突破9成。
 
@@ -1948,7 +1948,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 圖說範例 說明 查證結果：資料雖符合，但僅提供部分資訊，無法瞭解全貌 2024年台北市寶林茶室食品中毒案造成35人中毒、6人死亡。台北市政府雖採集關鍵檢體並於事後增派稽查人力，但監察院認定市府未及時稽查、阻斷問題食品供應，也未採集可疑食材及餐點檢體，錯失採樣時機，導致病原菌來源至今未明，因而糾正市府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F16%E6%96%B0re_%E8%94%A3%E8%90%AC%E5%AE%89_%E5%AF%B6%E6%9E%97%E8%8C%B6%E5%AE%A4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/16%E6%96%B0re_%E8%94%A3%E8%90%AC%E5%AE%89_%E5%AF%B6%E6%9E%97%E8%8C%B6%E5%AE%A4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2024年3月，台北市寶林茶室發生35人食品中毒案，造成6人死亡。 根據 衛福部食藥署新聞稿 ，寶林茶室A13店疑似食品中毒案件後，台北市衛生局於24日及25日連續稽查作業場所，並採集作業人員手部檢體及環境檢體，針對可疑食材啟動跨縣市溯源稽查，並於人體檢體檢出邦克列酸後，積極探詢各界檢驗的可行性，也特別感謝臺灣大學法醫學研究所第一時間協助衛生局進行檢驗，於本案作業人員手部跡證檢出邦克列酸陽性，為本次檢調起訴的關鍵證據，也確認寶林茶室最終的責任。 台北市政府也在事件發生後增加稽查人力、成立食因性疾病檢驗組 防堵 ，但監察院認為台北市政府專業警覺性不足，未能及時阻斷問題食品供應，也錯失採樣黃金期，因此監院於2025年1月22日通過糾正台北市政府。
 
@@ -1978,19 +1978,19 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 沈伯洋曾針對「亞亞案」的武統言論發表言論自由觀點。他認為「敵國配偶」與台灣國民的言論自由保障起點不同，前者應受更嚴格限制，並以比例原則及當前國際安全情勢作為判斷條件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F26_%E8%94%A3%E8%90%AC%E5%AE%89%E6%B2%88%E4%BC%AF%E6%B4%8B_%E9%99%B8%E9%85%8D.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/26_%E8%94%A3%E8%90%AC%E5%AE%89%E6%B2%88%E4%BC%AF%E6%B4%8B_%E9%99%B8%E9%85%8D.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋於2025年3月24日在個人社群針對「亞亞案」的武統言論，發表其對言論自由的觀點。他認為，取得台灣居留的「敵國配偶」與台灣國民，其言論自由保障起點不同，前者應受更嚴格限制，但限制須符合比例原則，並考量當前國際安全情勢。 原始貼文中，他表示：
 
 「第一，敵國配偶取得台灣居留，其言論自由與一般台灣國民本就存在起跑點的差異。將一般國民享有的言論自由，直接套用在原屬敵國的配偶身上，我認為是錯的。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156113_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156113_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 3月25日再次貼文，他進一步分類武統言論的界線，將發言者的身分、時機、受眾、密度等做為分類，認為武統發言應受限制的嚴格程度順序為：
 
 「敵國人士 > 敵國申請歸化人士> 一般外籍人士> 一般外籍申請歸化人士 > 本國國民」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156113_3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156113_3.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋今年10月7日接受《少康戰情室》專訪時，主持人趙少康及其他與談者詢問，他過去的反滲透法修法主張，是否造成陸配等族群遭到標籤化（55:04起）。
 
@@ -2006,7 +2006,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 蔣萬安稱「樹冠減少不等於市府砍樹」，在科學概念上正確；但目前尚無公開的資料證實「絕大部分都是私人用地開發」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F12_%E8%94%A3%E8%90%AC%E5%AE%89_%E6%A8%B9%E5%86%A0%E9%9D%A2%E7%A9%8D.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/12_%E8%94%A3%E8%90%AC%E5%AE%89_%E6%A8%B9%E5%86%A0%E9%9D%A2%E7%A9%8D.jpg?w=1200&ssl=1&quality=75"></div>
 
 中研院生物多樣性研究中心沈聖峰研究員今年9月25日於臉書發文，指出研究團隊利用歐洲太空總署（ESA）的 Sentinel-2 衛星影像，把每年同一季節的多幅影像合成，判讀北市樹冠面積，結果發現光是市街內部，樹冠面積就從 2024 年的 628 公頃降到 2026 年的 615 公頃，兩年淨減少 13.7 公頃，而且第二年減少的幅度比第一年更大。若以每棵樹冠約 10 平方公尺粗略換算，這相當於1.3萬多棵樹的樹冠從市區消失。
 
@@ -2022,7 +2022,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 *2026-10-31 11:14｜更新：2026-11-03 10:07｜maxchiu*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F10_%E8%94%A3%E8%90%AC%E5%AE%89_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/10_%E8%94%A3%E8%90%AC%E5%AE%89_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 經市府採檢，成淵高中（國中部）熱食部便當檢出金黃色葡萄球菌腸毒素B，其餘5校餐點或食材檢驗結果皆為合格，但金華國中採檢有爭議。
 
@@ -2070,7 +2070,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 今年營養午餐招標時程確實較慢，8月底才全數完成招標作業；2025年「生生有鮮乳」的兌換率在計劃後期呈現下降趨勢，弱勢學生的兌換率也低於整體兌換率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F09_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/09_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋提到的「營養午餐頻頻流標、險些斷炊」，是出自於今年7月31日台北市議員闕枚莎的質詢內容（ 影片36:25起 ）。
 
@@ -2092,7 +2092,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 內湖康樂街136巷案屬於575專案，並非7599專案；7599首案為信義區虎林街60巷案。內湖區部分里受松山機場航高限制，老宅都更不易；但大同斯文里二期都更困難因素眾多，涉及產權複雜、住戶整合不易、開發財務及營建成本等，並非只受松山機場航高限制影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F05%E6%96%B0re_%E8%94%A3%E8%90%AC%E5%AE%89_%E9%83%BD%E6%9B%B47599.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/05%E6%96%B0re_%E8%94%A3%E8%90%AC%E5%AE%89_%E9%83%BD%E6%9B%B47599.jpg?w=1200&ssl=1&quality=75"></div>
 
 根據台北市都市更新處 官網 資料可知，內湖康樂街136巷案屬於「臺北市危險建築物575專案」，而非蔣萬安在辯論會中所說的「公辦都市更新7599專案計畫」。「內湖康樂街136巷公辦都更案」為海砂屋575專案第1案，已在2026年6月29日完成實施者 簽約儀式 。
 
@@ -2118,7 +2118,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 公辦都更7599專案目前沒有動工案件，今年8月、9月有兩個計畫完成7599程序，向建商簽約。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F04_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E9%83%BD%E6%9B%B47599.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/04_%E6%B2%88%E4%BC%AF%E6%B4%8B_%E9%83%BD%E6%9B%B47599.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋提到的是「 公辦都更7599專案計畫 」，北市府於2023年3月3日正式公佈實施。
 
@@ -2142,7 +2142,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 參選人的發言可能引用正確數據，但推論不一定成立；也可能只呈現部分事實，忽略影響判斷的重要資訊。查核結果因此區分為「資料相符類」及「沒有提出證據或資料不符類」，共7種情境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-demo-article2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004-demo-article2.jpg?w=1200&ssl=1&quality=75"></div>
 
 參選人提出的數據或事實主張，經查與可靠資料一致，且沒有影響判斷的重要資訊遭到忽略。
 
@@ -2182,7 +2182,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 延伸觀看「台灣九合一選舉事實查核與資訊專區」： https://tfc-taiwan.org.tw/election2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75" alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
 
 
 ---
@@ -2190,35 +2190,35 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 *2026-10-30 09:19｜更新：2026-10-31 15:08｜spring*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年九合一地方選舉，台北市選情激烈、備受外界關注。現任市長、國民黨候選人蔣萬安及民進黨候選人沈伯洋，於10月31日中午12時至下午2時，在TVBS攝影棚進行由TVBS與三立電視聯合舉辦的台北市長候選人辯論會。
 
 台灣事實查核中心將以公共利益為優先，針對兩位候選人在辯論會中涉及重大市政議題、影響市民權益，且具有可驗證事實基礎的發言進行查核。查核工作不以候選人的政黨或政治立場作為選題依據，且對不同候選人採取一致的證據標準，協助選民掌握正確資訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-demo-article1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004-demo-article1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-demo-article2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004-demo-article2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo1_ogimage_.png10.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo1_ogimage_.png10.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo2_ogimage10.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo2_ogimage10.jpg?w=1200&ssl=1&quality=75"></div>
 
 蔣萬安說：「康樂街案是第一個7599專案……內湖、斯文里二期等案例，都因為松山機場航高限制，讓都更困難重重」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo1_ogimage_.png7_.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo1_ogimage_.png7_.jpg?w=1200&ssl=1&quality=75"></div>
 
 沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo2_ogimage9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo2_ogimage9.jpg?w=1200&ssl=1&quality=75"></div>
 
 蔣萬安說：「你（沈伯洋）剛提到很多問題…其實我們推動營養午餐，免費不是等於品質打折…金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？
 
 蔣萬安說：「樹冠減少不等於砍樹，……這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo1_ogimage_.png11.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo1_ogimage_.png11.jpg?w=1200&ssl=1&quality=75"></div>
 
 蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？
 
@@ -2226,7 +2226,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004_demo1_ogimage_.png12.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004_demo1_ogimage_.png12.jpg?w=1200&ssl=1&quality=75"></div>
 
 蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投…這些話是誰說的」？
 
@@ -2244,7 +2244,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 台灣事實查核中心將以公共利益為優先，針對兩位候選人在辯論會中涉及重大市政議題、影響市民權益，且具有可驗證事實基礎的發言進行查核。查核工作不以候選人的政黨或政治立場作為選題依據，且對不同候選人採取一致的證據標準，協助選民掌握正確資訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-demo-article1_1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/156004-demo-article1_1.jpg?w=1200&ssl=1&quality=75"></div>
 
 查核中心針對候選人發言中的事實主張進行驗證，包括政策數據、施政成果、政府預算、法規制度及其他可客觀查證的內容。
 
@@ -2272,7 +2272,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 延伸觀看「台灣九合一選舉事實查核與資訊專區」： https://tfc-taiwan.org.tw/election2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75" alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
 
 
 ---
@@ -2284,7 +2284,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 這項拒絕深偽自律公約，第一波發起，已有 12 家橫跨法律、媒體監督、網路治理、科技產業與青年領域的民間組織共同響應。多家民間團體代表，以及台灣事實查核中心既有的「緊急事件應對機制」媒體夥伴主管均親自出席記者會，展現查核組織、新聞媒體與公民社會攜手防堵政治深偽的決心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155951_6.jpg&q=75" alt="自律公約發起查核組織、響應民間組織、台灣事實查核聯盟緊急事件應變機制媒體夥伴（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、MyGoPen創辦人葉子揚、中央廣播電臺總台長張瑞昌、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問賴鼎銘、台灣事實查核教育基金會顧問林樂群、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事長黃兆徽、公視新聞部經理屠乃瑋、台灣媒體觀察教育基金會媒素組專員鄭皓允、台灣事實查核教育基金會董事郭政弘、華視新聞台台長蔡莞瑩、Taiwan Plus代理執行長何國華、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩、客家電視台新聞部經理林玟伶、公視台語台新聞部經理許恆慈、台灣事實查核教育基金會顧問何美鄉）"></div><p align="center"><em>自律公約發起查核組織、響應民間組織、台灣事實查核聯盟緊急事件應變機制媒體夥伴（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、MyGoPen創辦人葉子揚、中央廣播電臺總台長張瑞昌、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問賴鼎銘、台灣事實查核教育基金會顧問林樂群、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事長黃兆徽、公視新聞部經理屠乃瑋、台灣媒體觀察教育基金會媒素組專員鄭皓允、台灣事實查核教育基金會董事郭政弘、華視新聞台台長蔡莞瑩、Taiwan Plus代理執行長何國華、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩、客家電視台新聞部經理林玟伶、公視台語台新聞部經理許恆慈、台灣事實查核教育基金會顧問何美鄉）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155951_6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>自律公約發起查核組織、響應民間組織、台灣事實查核聯盟緊急事件應變機制媒體夥伴（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、MyGoPen創辦人葉子揚、中央廣播電臺總台長張瑞昌、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問賴鼎銘、台灣事實查核教育基金會顧問林樂群、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事長黃兆徽、公視新聞部經理屠乃瑋、台灣媒體觀察教育基金會媒素組專員鄭皓允、台灣事實查核教育基金會董事郭政弘、華視新聞台台長蔡莞瑩、Taiwan Plus代理執行長何國華、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩、客家電視台新聞部經理林玟伶、公視台語台新聞部經理許恆慈、台灣事實查核教育基金會顧問何美鄉）</em></p>
 
 自律公約發起查核組織、響應民間組織、台灣事實查核聯盟緊急事件應對機制媒體夥伴（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、MyGoPen創辦人葉子揚、中央廣播電臺總台長張瑞昌、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問賴鼎銘、台灣事實查核教育基金會顧問林樂群、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事長黃兆徽、公視新聞部經理屠乃瑋、台灣媒體觀察教育基金會媒素組專員鄭皓允、台灣事實查核教育基金會董事郭政弘、華視新聞台台長蔡莞瑩、Taiwan Plus代理執行長何國華、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩、客家電視台新聞部經理林玟伶、公視台語台新聞部經理許恆慈、台灣事實查核教育基金會顧問何美鄉）
 
@@ -2298,7 +2298,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 黃兆徽進一步強調，這份公約並非具備罰則的法律，也不是要求政黨因噎廢食、停止使用 AI 輔助選務；自律公約更無意限制政治嘲諷、漫畫、梗圖或明顯可知為虛構的創意表達。「民主政治本就容許辛辣的諷刺，我們反對的，是用AI深偽技術來以假亂真、捏造對手言行、客觀上足以使選民誤認為真，進而干擾選舉公平的『惡意欺騙性深偽造假』。」此外，考量選戰攻防可能出現善意誤傳，公約也透過「二要原則」建立負責任的除錯機制：簽署者若不慎誤信而轉傳，關鍵不在於永不犯錯，而是得知錯誤後，是否願意立即移除原內容，並讓曾接觸錯誤資訊的受眾看見同等醒目的更正。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155951_1.jpg&q=75" alt="台灣事實查核教育基金會董事長黃兆徽"></div><p align="center"><em>台灣事實查核教育基金會董事長黃兆徽</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155951_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣事實查核教育基金會董事長黃兆徽</em></p>
 
 近年國內外已出現多起利用 AI 假造政治人物言行、企圖影響選舉的案例，受害者橫跨不同政治陣營：
 
@@ -2334,7 +2334,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 「 AI 深偽千變萬化，但變不出新聞真相。拒絕 AI 深偽影像的使用，是新聞媒體共同的責任。」中華民國衛星廣播電視事業商業同業公會（衛星同業公會）主委沈建宏表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155951_7.jpg&q=75" alt="自律公約發起查核組織、響應民間組織（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、MyGoPen創辦人葉子揚、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問林樂群、台灣事實查核教育基金會董事長黃兆徽、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事郭政弘、台灣媒體觀察教育基金會媒素組專員鄭皓允、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩）"></div><p align="center"><em>自律公約發起查核組織、響應民間組織（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、MyGoPen創辦人葉子揚、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問林樂群、台灣事實查核教育基金會董事長黃兆徽、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事郭政弘、台灣媒體觀察教育基金會媒素組專員鄭皓允、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155951_7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>自律公約發起查核組織、響應民間組織（圖左而右：台灣網路新聞自律聯盟副召集人陳俍任、台灣事實查核中心國際事務主任何蕙安（代拿Cofacts牌子）、MyGoPen創辦人葉子揚、卓越新聞獎基金會執行長陳靜雲、台灣事實查核教育基金會顧問林樂群、台灣事實查核教育基金會董事長黃兆徽、台灣媒體觀察教育基金會研發專員梁慧善、台灣事實查核教育基金會董事郭政弘、台灣媒體觀察教育基金會媒素組專員鄭皓允、財團法人民間司法改革基金會董事長黃旭田、台灣新聞記者協會會長吳柏軒、臺灣網路治理論壇理事長曾更瑩）</em></p>
 
 台灣事實查核中心自2023年起持續處理政治人物遭 AI 合成聲音、影像或影音變造的案例。截至2026年第三季，事實查核中心已發布53則政治與選舉AI與深偽查核報告，涉及台灣政治、選舉議題與其他國家的選舉、冒用政治人物的詐騙等。
 
@@ -2348,7 +2348,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 台灣事實查核中心「台灣九合一選舉事實查核與資訊專區」網址： https://tfc-taiwan.org.tw/election2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75" alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
 
 
 ---
@@ -2362,7 +2362,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 過去幾週，移工待遇、福利、健康狀況、懷孕等各種議題，被細分成多個不同的傳言或圖卡，在社群引發討論。相關政策可受公評，但應建立在事實基礎討論。查核中心觀察發現，有移工的社群貼文被擷圖轉傳，誤導工作11年即可領百萬退休金；也有圖卡宣傳明年將上路的「移工零付費」政策，卻刻意放入根本沒納入政策的「家事移工」，可能引發誤解、增加社會對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155921_0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155921_0.png?w=1200&ssl=1&quality=75"></div>
 
 近日社群有影片宣稱，萬聖節糖果可能被藏針，建議可用一般磁鐵吸附外包裝、檢查。影片的原始來源是美國社群帳號2025年10月底發布的影片，但檢索外媒，當時並無萬聖節糖果發現針頭的相關新聞。
 
@@ -2404,7 +2404,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 2026青年查證挑戰賽「se4rch.net」開放報名至11月20日，邀請15至24歲青年組隊參賽，透過線上即時對戰提升查證能力，爭取台灣賽與國際賽獎金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155812-1.png&q=75" alt="2026青年查證挑戰賽「se4rch.net」"></div><p align="center"><em>2026青年查證挑戰賽「se4rch.net」</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155812-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026青年查證挑戰賽「se4rch.net」</em></p>
 
 報名期間：2026/10/27（二）～2026/11/20（五）
 
@@ -2472,139 +2472,139 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 參與九合一地方選舉投票需年滿 20 歲，公投則須年滿 18 歲；投票當天記得帶身分證、印章、投票通知單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4454-1.jpg&q=75" alt="網路流傳AI生成的「壓克力透明票匭圖片」誤導視聽"></div><p align="center"><em>網路流傳AI生成的「壓克力透明票匭圖片」誤導視聽</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4454-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網路流傳AI生成的「壓克力透明票匭圖片」誤導視聽</em></p>
 
 九合一選舉過後，針對選務討論不斷。近期網路流傳，台灣過去投票就是用「透明壓克力票匭」，並附上一張2008年投票的照片佐證。事實上，基於秘密投票原則，台灣從未使用過透明票匭，2014年會改為紙製票匭，主要是為了搬運及成本考量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4441-1.jpg&q=75" alt="網傳「台中市藍綠候選人得票交叉相同，必定有人犯罪」是錯誤解讀統計結果"></div><p align="center"><em>網傳「台中市藍綠候選人得票交叉相同，必定有人犯罪」是錯誤解讀統計結果</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4441-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「台中市藍綠候選人得票交叉相同，必定有人犯罪」是錯誤解讀統計結果</em></p>
 
 九合一選舉結束，近日網路流傳台中市長選舉有多組投開票所出現藍綠候選人得票數「交叉相同」情形，並聲稱「必定是有人犯罪」；經查證，在數學上，此「多重比較」現象並不罕見，台中市出現33組交叉配對仍屬正常範圍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4436-1.jpg&q=75" alt="網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果"></div><p align="center"><em>網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4436-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果</em></p>
 
 台中市長選舉結果備受關注，近期網傳一段開票影片，指出唱票者喊出「江啟臣一票」時，記票者卻劃記在何欣純的欄位中，質疑是重大違規、公然作票。台中市選委會指出，這是記票管理員一時疏忽導致，已在現場被民眾指正，主任管理員當下也介入處理，並未影響到最終結果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4435-1.jpg&q=75" alt="高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目"></div><p align="center"><em>高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4435-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目</em></p>
 
 近期網路流傳一張高雄投票所的開票照片，兩位選務人員將記票用紙放在桌上，並手拿著簽字筆劃記，疑似是在桌上執行開票作業。高雄市選委會表示，當時是開公投票，選務人員便宜行事所致，事後已經加強教育訓練，並強調公投以外項目的開票，皆遵守選務規定進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4434-7.jpg&q=75" alt="網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑"></div><p align="center"><em>網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4434-7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑</em></p>
 
 有網傳貼文搭配照片指出，台北市信義區廣居里第775投票所的計票紙張數有誤，沈伯洋和蔣萬安張數都是4張，但沈的計票張數只寫3張，整整少了100票，質疑有人從中作票。經確認現場選票報吿單，發出票數和有效、無效票加總相符，沒有網傳「少票」的問題，且當天現場監票民眾也沒有質疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157158-9.jpg&q=75" alt="「整票」爭議背後：選務違規不等於作票，現場實務困境待解"></div><p align="center"><em>「整票」爭議背後：選務違規不等於作票，現場實務困境待解</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「整票」爭議背後：選務違規不等於作票，現場實務困境待解</em></p>
 
 2026年九合一選舉落幕，全台投開票所都有不少民眾自發性監票。在Threads、Facebook等網路社群傳出不少監票影片，看起來有一些投開票所的選務人員似乎先整票才唱票，網友質疑不符合開票流程，更質疑可能有暗中做票。 今年的選務傳言以「整票」為最大宗，根據查核中心觀察，目前蒐集到64則選務傳言中，高達37則與「整票」有關。例如民眾看見有選務人員手持一疊選票，也有民眾拍攝到檢票員整個上半身都埋進票匭疑似在整票等，都在社群引發熱烈討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4429-1.jpg&q=75" alt="網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票"></div><p align="center"><em>網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4429-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票</em></p>
 
 網路流傳台南市第1224投開票所開票影片，指謝龍介的名字被喊了10次、記票僅畫5次，質疑作票。經查，聲音分屬唱票員與記票員，依規定記票員會在唱票員唱出候選人姓名後複誦一次，因此實際得票為5票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4428-5.jpg&q=75" alt="網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數"></div><p align="center"><em>網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數</em></p>
 
 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F202612010.jpg&q=75" alt="哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解"></div><p align="center"><em>哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/202612010.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解</em></p>
 
 兒虐議題在2026年台北市長選舉攻防中備受矚目。9月時民進黨台北市長候選人沈伯洋接受「遠見On Air」節目專訪，回應主持人關於幼托機構不當照護情況時表示：「兒虐的問題在台北市看起來是越來越嚴重，所以這就變得很麻煩，它現在應該是兒虐的不當事件、應該是六都居首。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4427-1.jpg&q=75" alt="板橋1377投開票所確有開票瑕疵，但民眾反映後已現場更正"></div><p align="center"><em>板橋1377投開票所確有開票瑕疵，但民眾反映後已現場更正</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4427-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>板橋1377投開票所確有開票瑕疵，但民眾反映後已現場更正</em></p>
 
 近期網路流傳，板橋1377的投票所在進行開票作業時，選務人員沒有唱票、記名，廢票也不予計算。新北市選委會回應，有關亮票與唱名的情況在民眾反應當下已經立即更正，後續開票作業順利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4426-1.jpg&q=75" alt="彰化「開票超速」是選務人員在里長開票作業上便宜行事，該投票所其他公職開票皆正常"></div><p align="center"><em>彰化「開票超速」是選務人員在里長開票作業上便宜行事，該投票所其他公職開票皆正常</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4426-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>彰化「開票超速」是選務人員在里長開票作業上便宜行事，該投票所其他公職開票皆正常</em></p>
 
 本次選舉除了地方首長、民代，也包括里長全面改選。近期網傳影片指出，彰化投開票所的選務人員「開票超速」，並質疑計票速度是否能跟上。經查，影片拍攝的是里長開票作業，疑似因為該里只有一人參選，因此選務人員便宜行事，但其餘各項公職選舉的開票皆依規定正常進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4425-1.jpg&q=75" alt="「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數"></div><p align="center"><em>「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數</em></p>
 
 2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4423-1.jpg&q=75" alt="網傳文山區投票所「蔣萬安多算100票」，民眾反映當下就已更正，並未登錄至中選會系統"></div><p align="center"><em>網傳文山區投票所「蔣萬安多算100票」，民眾反映當下就已更正，並未登錄至中選會系統</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4423-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳文山區投票所「蔣萬安多算100票」，民眾反映當下就已更正，並未登錄至中選會系統</em></p>
 
 有網傳貼文指出，文山區投票所計算市長得票數時，將蔣萬安得票數「461票」誤植成「561票」，並指出這種錯誤可能會影響選舉的正確性，應驗票。經查，投開票所確實偶有計算錯誤情事，但中選會系統有相關的防呆機制，若得票數加總超過實際領票人數，無法成功登錄，不致影響計票正確性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4424-0.jpg&q=75" alt="台北第808投票所發生沈伯洋得票劃給蔣萬安，但已及時發現並更正"></div><p align="center"><em>台北第808投票所發生沈伯洋得票劃給蔣萬安，但已及時發現並更正</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4424-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北第808投票所發生沈伯洋得票劃給蔣萬安，但已及時發現並更正</em></p>
 
 九合一選舉落幕後，社群流傳台北信義區第808投開票所影片，內容顯示唱出3號沈伯洋1票，記票員卻劃記蔣萬安得1票，引發網友質疑作票。查證發現，當時確實劃記有誤，但當場就已發現並更正。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4422-1.jpg&q=75" alt="台中市南屯國小有選務人員自行整理原住民議員票數，但經糾正後，重新按開票流程進行，未影響選舉票數和結果"></div><p align="center"><em>台中市南屯國小有選務人員自行整理原住民議員票數，但經糾正後，重新按開票流程進行，未影響選舉票數和結果</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4422-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台中市南屯國小有選務人員自行整理原住民議員票數，但經糾正後，重新按開票流程進行，未影響選舉票數和結果</em></p>
 
 2026年九合一選舉落幕，網傳台中市南屯國小0909投開票所選務人員自行將原住民議員票數取出整票做紀錄，並未照開票流程唱票、亮票。查證後發現，該選務人員確實有自行整理原住民議員票數，後續經糾正，有重新按流程唱票、開票，選舉票數和結果並未受影響，選委會表示將加強教育訓練。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4419-1.jpg&q=75" alt="網傳「土城民眾選票遭冒領」，當天確實有發生選務糾紛，但與冒領無關"></div><p align="center"><em>網傳「土城民眾選票遭冒領」，當天確實有發生選務糾紛，但與冒領無關</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4419-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「土城民眾選票遭冒領」，當天確實有發生選務糾紛，但與冒領無關</em></p>
 
 網路流傳民眾在土城第2054投票所投票時，發生選票被冒領，並宣稱官方回應是「選務人員疏失」。經向土城區公所，以及該投票所主任管理員、主任監察員及警局查證，當天並沒有接獲民眾反映；新北市選委會也指出，沒有接到選票冒領通報，且也沒有對外回應「選務人員疏失」。
 
 11月28日九合一選舉投票日，除了要投縣市長、縣市議員、里長等選舉票外，還有一張公投票。根據查核中心監測，28日一早，多個縣市民眾陸續在Threads、Facebook等平台，宣稱領公投票時，選務人員沒有主動詢問是否要領公投票，導致民眾錯過公投票投票；也有人反映選務人員主動詢問要不要領公投票，質疑本來就應該發、為何還要問？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4418-1.jpg&q=75" alt="網傳「屏東里港選務人員教導民眾公投投同意」，但里港投開票所沒有相關通報"></div><p align="center"><em>網傳「屏東里港選務人員教導民眾公投投同意」，但里港投開票所沒有相關通報</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4418-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「屏東里港選務人員教導民眾公投投同意」，但里港投開票所沒有相關通報</em></p>
 
 網路流傳屏東里港投票所，有男性工作人員向民眾建議「不知道怎麼投，公投可以投同意」，並稱已向屏東選委會通報。屏東選委會指出，今日確實也接獲民眾通報，但發生地點不在里港，而是屏東市，且情境也跟網傳內容不太一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4417-1.jpg&q=75" alt="新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4417-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
 
 今日是九合一選舉投票日，Threads一早流傳，新北市福和國中7時55分仍大門緊閉，不讓民眾入內投票。經查證，校方總務主任誤會開放時間，投票所與區公所即時協調，7點55分後開放民眾入內。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4416-1.jpg&q=75" alt="投票日前，網路流傳「選票有隱形墨水」老謠言"></div><p align="center"><em>投票日前，網路流傳「選票有隱形墨水」老謠言</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4416-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>投票日前，網路流傳「選票有隱形墨水」老謠言</em></p>
 
 投票日前，網路流傳影片宣稱「投票要記得帶UV燈，以檢查選票」，後續又有傳言提醒民眾應於特定時段投票，以免選票有隱形墨水、會作票。經查，傳言引用多個舊謠言誤導作票。選票用紙及圈選工具均有法定規格，並由各地選委會統一製備，網傳隱形墨水手法不切實際，攜入UV燈投開票可能影響選務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4415-1.jpg&q=75" alt="蔣友青社群留言稱「不投票」，被延伸解讀拒投特定人"></div><p align="center"><em>蔣友青社群留言稱「不投票」，被延伸解讀拒投特定人</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4415-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蔣友青社群留言稱「不投票」，被延伸解讀拒投特定人</em></p>
 
 九合一大選陷入激戰，近期網傳蔣友青表態「拒投蔣萬安」。這應是擷取蔣友青日前的社群回應，當時他表示「不會投票」，並沒有明確表達支持誰、拒投誰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4414-7.jpg&q=75" alt="中選會計票系統採封閉網路、內部電腦禁連外網，且採人工計票，民眾可公開檢視"></div><p align="center"><em>中選會計票系統採封閉網路、內部電腦禁連外網，且採人工計票，民眾可公開檢視</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4414-7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中選會計票系統採封閉網路、內部電腦禁連外網，且採人工計票，民眾可公開檢視</em></p>
 
 網路近期流傳，中共駭客可能會竄改中選會選票系統的數字。經查證，中選會計票程序是封閉網路，且內部電腦均禁止連線至外網，降低駭客透過網際網路入侵及植入後門程式的風險。台灣選舉採人工計票，過程全程公開，且票數需多次統計核對，民眾均可驗證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4413-1.jpg&q=75" alt="金馬獎宣傳與舉辦由電影基金會負責，近年經費未顯著縮減"></div><p align="center"><em>金馬獎宣傳與舉辦由電影基金會負責，近年經費未顯著縮減</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4413-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金馬獎宣傳與舉辦由電影基金會負責，近年經費未顯著縮減</em></p>
 
 第63屆金馬獎甫落幕。網路流傳訊息宣稱，今年典禮聲量不如以往，是因立法院刪減文化部媒宣費。經查證，金馬獎自1990年起已改由中華民國電影事業發展基金會籌辦，負責頒獎典禮及系列活動，亦包含宣傳工作，金馬籌辦費用也沒有大幅縮減。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4412-0.jpg&q=75" alt="網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債"></div><p align="center"><em>網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4412-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「超徵破兆」源自錯誤算法，普發現金2萬仍須舉債</em></p>
 
 國民黨提出普發現金2萬法案且11月20日三讀通過，行政院認為須舉債3857億，但國民黨主張今年稅收預估破兆，普發現金不用舉債，相關說法在網路普遍流傳。查證發現，「超徵破兆」算法有誤，要普發現金仍須舉債。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4411-1.jpg&q=75" alt="網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關"></div><p align="center"><em>網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4411-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「確保選務人員沒有在選票上寫字」是美國期中選舉謠言，與台灣九合一選舉無關</em></p>
 
 近期網路流傳訊息，聲稱投票時要注意選票有無被工作人員劃記，否則可能變廢票。經查證，傳言挪用自美國期中選舉期間流傳的不實訊息，與台灣即將進行的九合一選舉無關。針對「選務人員作票」相關傳言，中選會強調，選務人員主要由公教人員、警察、跨政黨監察員組成，過程公開透明可受監督。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=75" alt="查核報告封面"></div><p align="center"><em>查核報告封面</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4409_5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>查核報告封面</em></p>
 
 網路近期流傳「輝達總部確定不來 松南基地開發變了」的圖卡，貼文附上的文章引用台北市議員許淑華質詢北市產發局的內容，指稱「松南基地」將轉作AI產業聚落。經查證，網傳連結文章出自內容農場，且引用今年4月22日舊新聞，當時已確認輝達總部落址北士科，松南營區變更用途並非受輝達近況影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4405-1.jpg&q=75" alt="網傳免費贈送台北安可選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北安可選舉小物的訊息是假冒詐騙</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4405-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳免費贈送台北安可選舉小物的訊息是假冒詐騙</em></p>
 
 市長選戰倒數，近期網路持續出現「競選小物贈送」的貼文，聲稱民眾只要私訊、填寫資料並負擔運費，就可以領到免費的小熊、飄帶、鑰匙圈。小心！對方如果要求「實名認證」，就可能是詐騙，如果按照詐團指示操作，民眾帳戶內的款項可能會被轉出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4406-1.jpg&q=75" alt="2024年總統大選開票劃記錯誤已當場更正，並非作票"></div><p align="center"><em>2024年總統大選開票劃記錯誤已當場更正，並非作票</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4406-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年總統大選開票劃記錯誤已當場更正，並非作票</em></p>
 
 近期網路流傳2024年總統大選開票影像，宣稱「唱票柯文哲卻畫記賴清德得票」，認為是作票證據；原始影片攝於桃園一處開票所，當天記票員確實曾劃記錯誤，但經現場指正，隨即修正錯誤才繼續開票，並非作票。
 
 網傳照片顯示蔣萬安、沈伯洋文宣品塞滿公用垃圾桶。查核結果顯示，照片高機率由AI生成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF7.jpg&q=75" alt="水庫設光電，誰說要環評？藍綠攻防爭議釐清"></div><p align="center"><em>水庫設光電，誰說要環評？藍綠攻防爭議釐清</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156806%EF%BC%BF7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水庫設光電，誰說要環評？藍綠攻防爭議釐清</em></p>
 
 網路流傳台北市長蔣萬安阻擋翡翠水庫設置光電板等言論，引發水面型光電是否須環評、修法誰贊成誰反對等討論。查核中心整理環評標準沿革與2025年修法爭議；目前設有水面型光電板的6座水庫中，烏山頭與阿公店水庫達到新法環評門檻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-0.jpg&q=75" alt="翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制"></div><p align="center"><em>翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/1121-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制</em></p>
 
 「翡翠水庫能否設置光電」成了近期台北選戰焦點，也帶動飲用水安全的討論。查核中心先回顧水庫光電此一政策，還原當時背景，包括如何挑選水庫場址等關鍵議題，再探討翡翠水庫事件核心，檢視法規限制，釐清中央與台北市府的爭執。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611204.jpg&q=75" alt="用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611204.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
 
 社群平台Threads內建Meta AI後，不少網友標記AI協助查證，但Meta AI多次錯把AI生成影像判定為真，混淆農藥名稱與標準，甚至把選舉老謠言當成正解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4395%EF%BC%BF5.jpg&q=75" alt="網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4395%EF%BC%BF5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
 
 網傳影片聲稱，中國建造的「平潭海峽大橋」即將通往台灣，透過高鐵只要30分鐘就可抵達。經查證，中國片面宣稱有連接台灣規劃，但未有實質進展，陸委會也否認稱兩岸未就此議題討論，檢視近期平潭島靠台灣一側的衛星圖也未見到橋體結構或工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4396-0.jpg&q=75" alt="網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關"></div><p align="center"><em>網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4396-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳「蔣萬安反對前瞻預算」照片，實為2017年杯葛前瞻計畫條例草案，與輝達預算無關</em></p>
 
 近日流傳台北市長蔣萬安站上會議桌影像，聲稱2017年時任立委蔣萬安在立院阻擋給輝達（NVIDIA）的補助預算。經查證，當時蔣萬安杯葛的是前瞻計畫條例草案，不是預算；而且補助輝達預算是2021年才編列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156444_4.jpg&q=75" alt="曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看"></div><p align="center"><em>曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156444_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾酒駕、再毒駕致死也可能判死刑？毒駕加重刑責修法爭議一次看</em></p>
 
 立法院10月30日三讀通過《刑法》第185條之3修正案，加重毒駕致死再犯可處死刑，引起社群不同立場的廣泛討論，也成為10月31日台北市長辯論會的議題之一。
 
@@ -2626,7 +2626,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 民進黨籍立委賴惠員10月14日因評論台北101董事長賈永婕服裝，引發大眾熱議後，賴惠員拍攝影片致歉並承諾檢討。網路接著流傳一段「立委賴惠員致歉」影片，但畫面中人像臉部帶著濃妝，引發網友討論。經影像鑑識專家分析，網傳影片經過美妝特效後製，並非原始真實畫面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4354-1.jpg&q=75" alt="網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙"></div><p align="center"><em>網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/4354-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳免費贈送台北市長候選人洋流選舉小物的訊息是假冒詐騙</em></p>
 
 近期社群出現「洋流選舉小物」詐騙，假借免費贈送競選小物誘導民眾私訊、填寫寄送資料，並以實名認證等話術騙取帳戶款項。
 
@@ -2770,7 +2770,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 災後一年，台灣事實查核教育基金會重返花蓮光復國中，帶領師生認識AI假訊息與網路詐騙，學習查證資訊、重建信任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155774-1-1.jpg&q=75" alt="台灣事實查核教育基金會至花蓮光復國中，與全體師生分享AI時代的媒體素養。"></div><p align="center"><em>台灣事實查核教育基金會至花蓮光復國中，與全體師生分享AI時代的媒體素養。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155774-1-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣事實查核教育基金會至花蓮光復國中，與全體師生分享AI時代的媒體素養。</em></p>
 
 洪水退去一年，花蓮光復國中的校園逐步重建，但牆壁與禮堂布幔上，仍可見泥水留下的痕跡，提醒人們這場災害曾帶來的衝擊。2026年10月16日，大眾全球投資控股股份有限公司（大眾控）、花蓮縣立光復國中、花蓮光復自造教育及科技中心與台灣事實查核教育基金會，共同舉辦「AI時代的媒體素養：看見真實，才能打造美好台灣」講座，帶領師生從災害資訊、AI生成內容到網路詐騙，認識數位時代的資訊風險，學習如何辨識與查證訊息。
 
@@ -2778,7 +2778,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 主講的查核教育基金會資深教育專員張育騰，從水災相關資訊切入，延伸至各式AI生成內容，說明不實訊息如何利用科技，影響人們對事件的理解與判斷。他指出，AI不僅讓假訊息更容易製作，也讓內容能針對不同對象量身打造。「因為有AI，假訊息現在非常分眾，可以為每個人量身打造專屬於你的劇本。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155774-2.jpg&q=75" alt="光復國中校長黃建榮提醒大家，AI時代難辨真偽，要小心AI「一本正經胡說八道」。"></div><p align="center"><em>光復國中校長黃建榮提醒大家，AI時代難辨真偽，要小心AI「一本正經胡說八道」。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155774-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>光復國中校長黃建榮提醒大家，AI時代難辨真偽，要小心AI「一本正經胡說八道」。</em></p>
 
 光復國中校長黃建榮分享，災情發生時資訊混亂；如今AI發展更添辨識難度。他舉例， 近期即有教師帳號遭盜用，傳送「請協助投票」的訊息進行詐騙。
 
@@ -2800,7 +2800,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 選舉網站也將持續更新選戰期間的重要查核內容，並配合選舉進程推出相關資訊。民眾可善用專區資源，遇到可疑訊息先查證再分享，共同維護良好的選舉資訊環境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75" alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em></p>
 
 查核中心選舉網站以「2026 選舉工具箱」為概念，規劃多元內容，讓民眾可以依照需求，快速找到查核資訊與選舉知識。
 
@@ -2812,7 +2812,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 除了闢謠，正知識的傳播也是重要的預防針。網站規劃「選舉怎麼運作」及「資訊怎麼查」等單元，介紹選前準備、投票與開票流程、監督機制，以及可靠的選舉資訊來源，協助民眾不只辨識錯誤訊息，也能主動查證、理解選務制度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_4.jpg&q=75" alt="台灣九合一選舉事實查核與資訊專區提供多樣的選務資訊，提供多元吸收形式"></div><p align="center"><em>台灣九合一選舉事實查核與資訊專區提供多樣的選務資訊，提供多元吸收形式</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣九合一選舉事實查核與資訊專區提供多樣的選務資訊，提供多元吸收形式</em></p>
 
 台灣九合一選舉事實查核與資訊專區 提供多樣的選務資訊，提供多元吸收形式
 
@@ -2826,7 +2826,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 台灣事實查核中心邀請民眾將選舉網站分享給親友，遇到可疑的選舉訊息時，先停下來查證，不急著轉傳。如果發現尚未查證的可疑訊息，也歡迎透過 查核中心的 LINE 管道 提供線索，與查核中心共同維護選舉期間的資訊品質。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_2.jpg&q=75" alt="10 月 31 日，蔣萬安與沈伯洋兩位台北市長參選人將進行辯論，查核中心也將展開相關查核工作"></div><p align="center"><em>10 月 31 日，蔣萬安與沈伯洋兩位台北市長參選人將進行辯論，查核中心也將展開相關查核工作</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155869_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>10 月 31 日，蔣萬安與沈伯洋兩位台北市長參選人將進行辯論，查核中心也將展開相關查核工作</em></p>
 
 選舉專區： 台灣九合一選舉事實查核與資訊專區
 
@@ -2840,7 +2840,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否經過改寫，都有更多線索可以查證。 台灣事實查核中心
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FDSC4015.jpg&q=75" alt="台灣事實查核教育基金會攜手真核科技打造內容溯源工具，資訊從哪裡來、是否經改寫有更多線索可查證。"></div><p align="center"><em>台灣事實查核教育基金會攜手真核科技打造內容溯源工具，資訊從哪裡來、是否經改寫有更多線索可查證。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/DSC4015.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣事實查核教育基金會攜手真核科技打造內容溯源工具，資訊從哪裡來、是否經改寫有更多線索可查證。</em></p>
 
 當錯假資訊不再只是憑空捏造，而是混合真實資料與虛假敘述、透過斷章取義誤導，讀者如何確認資訊來源、是否保有原始內容，成為AI時代重要挑戰。為強化查核內容的可信度與可追溯性， 台灣事實查核教育基金會攜手技術夥伴真核科技股份有限公司 ，推動 「查核內容數位信任與防竄改驗證計畫」 ，透過文字隱碼與內容比對技術，讓查核報告的來源、版本及修改紀錄有跡可循。
 
@@ -2858,7 +2858,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 第三層則是「內容驗證服務」，整合來源查詢、版本紀錄與逐句差異分析，讓使用者不必仰賴人工比對，就能集中檢視原文與轉載內容的差異。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8194.jpeg&q=75" alt="圖說：真核科技資訊長鄭富方代表台灣事實查核教育基金會、真核科技於「數位信任各業同行」跨產業場域驗證結案成果發表會說明計畫成果。"></div><p align="center"><em>圖說：真核科技資訊長鄭富方代表台灣事實查核教育基金會、真核科技於「數位信任各業同行」跨產業場域驗證結案成果發表會說明計畫成果。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/IMG_8194.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖說：真核科技資訊長鄭富方代表台灣事實查核教育基金會、真核科技於「數位信任各業同行」跨產業場域驗證結案成果發表會說明計畫成果。</em></p>
 
 不過，這套機制並非自動判定所有網路資訊的真偽，當隱碼遺失、來源資料不足或比對結果不明確時，仍須透過交叉查證。
 
@@ -2878,7 +2878,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155768.jpg&q=75" alt="南洋台灣姊妹會秘書長陳雪慧接受查核中心Podcast訪問。"></div><p align="center"><em>南洋台灣姊妹會秘書長陳雪慧接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155768.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南洋台灣姊妹會秘書長陳雪慧接受查核中心Podcast訪問。</em></p>
 
 註：受訪者提供的數據「移工犯罪率0.3%」引用自2018年內政部警政署。
 
@@ -2908,7 +2908,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 此外，主計總處公布的物價指數被曲解、立委道歉影片被變造等，也都意圖增加民眾不滿情緒、激化社會對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155724_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155724_1.png?w=1200&ssl=1&quality=75"></div>
 
 中華職棒「台灣大賽」10月17日開打，近期網路出現讓票文，宣稱可利用售票平台轉帳、讓票；但實際上，味全龍、中信兄弟的售票平台都沒有經手轉票金流，也不會協助代收款項。
 
@@ -2942,7 +2942,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 青年數位倡議大使錄取通知，感謝所有報名的同學，謝謝大家關注數位素養、資訊辨識與網路安全議題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155650.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155650.jpg?w=1200&ssl=1&quality=75"></div>
 
 感謝所有報名「青年數位倡議大使」的同學，謝謝大家對數位素養、資訊辨識與網路安全議題的關注與支持！
 
@@ -2970,7 +2970,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 2026年，節目更推出專題〈看不見的煙硝：一支AI假影片，與台灣的大腦保衛戰〉，從一則「台南女大生車禍」AI假影片出發，還原查核記者追查來源、比對監視器畫面及分析傳播路徑的過程，並深度採訪多位產官學研專家，剖析生成式AI與跨境認知作戰帶來的挑戰，將複雜的國安與科技議題轉化為易於理解的知識，協助民眾在真假難辨的資訊環境中，建立更有韌性的判斷力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155635-2.jpg&q=75" alt="《新聞真假掰》影音編導蔡東棧（左二）出席聲音媒體年會「Radiodays Asia」。"></div><p align="center"><em>《新聞真假掰》影音編導蔡東棧（左二）出席聲音媒體年會「Radiodays Asia」。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155635-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《新聞真假掰》影音編導蔡東棧（左二）出席聲音媒體年會「Radiodays Asia」。</em></p>
 
 除了在國內新聞獎項屢獲肯定，《新聞真假掰》製播團隊更於九月受邀參與全亞洲最大的聲音媒體年會「Radiodays Asia」，代表出席的影音編導蔡東棧，成為本次年會中唯一的台灣講者，向國際媒體與音頻同業分享台灣面對AI假訊息與認知作戰的查核實戰經驗與成果，這不僅讓世界看見台灣在資訊識讀與打擊假訊息上的努力，也彰顯團隊的國際級專業水準，展現台灣在對抗假訊息與深化資訊素養的影響力。
 
@@ -2986,7 +2986,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 中國短劇95%全由AI生成！當「數位分身」取代真人演員，法律能保護你的臉和聲音？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155628.jpg&q=75" alt="萬國法律事務所資深合夥人林發立接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>萬國法律事務所資深合夥人林發立接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155628.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>萬國法律事務所資深合夥人林發立接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 你是否曾在YouTube等社群平台上，看到過模仿知名歌手的「AI翻唱」，或是讓聲優「講出」特定台詞的「AI配音」內容？這些其實都已經侵犯了「聲音權」！心血成為免費的AI訓練素材，法律的紅線到底在哪？
 
@@ -3008,7 +3008,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 【2026年10月13日／不好意思請問一下by致昕】節目回到高雄股東大會現場，邀請台灣事實查核中心總編輯陳偉婷，談資訊爆炸時代事實查核者的工作日常：每天數百則民眾通報、前鎮漁港爭議、政治標籤與人身威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fpodcast-live-fact-checking-chen-weiting.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/podcast-live-fact-checking-chen-weiting.jpg?w=1200&ssl=1&quality=75"></div>
 
 【2026年10月13日／不好意思請問一下by致昕】
 
@@ -3030,7 +3030,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 此外， F-16V 抵台、俄羅斯不明肺炎事件、與法國學運抗爭等時事議題，也都產生相對應的謠言，擾亂大眾視聽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155574_2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155574_2.png?w=1200&ssl=1&quality=75"></div>
 
 近日一則熱傳的訊息宣稱，流感疫苗有黑暗內幕，並稱加強型針劑加入mRNA技術，會造成基因變異。但仔細檢視可知，傳言通篇沒有引述可信消息來源，且「人口滅絕」主張已被科學實證數據和事實查核推翻，加強版的流感疫苗也沒有mRNA成份，遑論導致基因變異。
 
@@ -3068,7 +3068,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 韓國電影《希望：為愛重生》（소원），描繪小女孩「素媛」在經歷性暴力傷害後，與家人、社會一同走過艱辛療傷之路，上映之後引發廣大觀眾迴響。電影取材自真實案件，歷經加害人趙斗淳的審判、服刑與出獄，以及受害者「娜英」（化名）艱辛的復健與成長歷程，這起事件始終未曾離開大眾視野。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-2.jpg&q=75" alt="電影《希望：為愛重生》感動觀眾，全球票房突破4億台幣。（翻攝SBS NEWS）"></div><p align="center"><em>電影《希望：為愛重生》感動觀眾，全球票房突破4億台幣。（翻攝SBS NEWS）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/Sowon-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《希望：為愛重生》感動觀眾，全球票房突破4億台幣。（翻攝SBS NEWS）</em></p>
 
 電影《希望：為愛重生》感動觀眾，全球票房突破4億台幣。（翻攝 SBS NEWS ）
 
@@ -3082,7 +3082,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 而「娜英」父親最後一次接受媒體訪問，則是在趙斗淳出獄前夕，為了搬家一事募款。他在2020年11月接受韓國Channel A 採訪時 ，除了提到擔心被趙斗淳報復、會有人身安全隱憂外，也希望「社會不要再持續關注此事」，就此淡出公共視野。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-3.jpg&q=75" alt="娜英父親在2020年接受最後一次訪問，就此不再公開透露女兒近況。（翻攝Channel A）"></div><p align="center"><em>娜英父親在2020年接受最後一次訪問，就此不再公開透露女兒近況。（翻攝Channel A）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/Sowon-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>娜英父親在2020年接受最後一次訪問，就此不再公開透露女兒近況。（翻攝Channel A）</em></p>
 
 查核中心協請駐韓獨立記者楊虔豪檢視近年韓媒報導，他綜合各家媒體報導後指出，關於「娜英」升學、職涯的公開資訊，目前只有2017年希望考取醫科大學，以及2019年想往心理諮商的目標努力兩項。換句話說， 目前沒有可信賴的正式來源提到她「讀哪個科系」、「正式成為醫師」的消息。
 
@@ -3092,13 +3092,13 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 查核中心追查謠言源頭，發現這則消息於9月 28日起迅速在台灣社群傳播，除了Threads上的貼文之外，YouTube也有許多短影音。 對於這一波傳言，最早可以追溯到9月25日晚上，有網友在中國社群「小紅書」的發文（已刪文），他的貼文宣稱「素媛的原型已經成為醫生」。 接著，類似訊息就在中國各個社群媒體廣泛傳播，甚至一度成為中國社群「微博」的 熱點話題 ，截至10月5日為止，微博已經超過1.3萬則討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-4.jpg&q=75" alt="「素媛原型成為醫師」一度成為中國微博的熱點話題。"></div><p align="center"><em>「素媛原型成為醫師」一度成為中國微博的熱點話題。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/Sowon-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「素媛原型成為醫師」一度成為中國微博的熱點話題。</em></p>
 
 許多台灣網友看到中國社群抖音、小紅書的影片後，開始在台灣使用的Threads、Facebook等社群開始討論，討論熱度在9月28日達到高峰。
 
 此外，也有許多YouTube頻道以短影音的規格傳散相關訊息，並搭配電影劇照，以及「頂天立地」等類似用語傳播。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-5.jpg&q=75" alt="Threads、YouTube等社群媒體流傳「素媛原型當上醫師」的消息。"></div><p align="center"><em>Threads、YouTube等社群媒體流傳「素媛原型當上醫師」的消息。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/Sowon-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Threads、YouTube等社群媒體流傳「素媛原型當上醫師」的消息。</em></p>
 
 至於韓國的社群媒體，是否也有類似討論？楊虔豪檢視韓國社群後指出，當年案件發生後確實造成社會極大恐慌，不過事件引起較高討論度的反而是加害者趙斗淳。
 
@@ -3114,7 +3114,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 此外，東亞文化深植著「苦盡甘來」的理想化觀念，讓民眾無意識地將「巨大的苦難」與「未來的非凡成就」進行連結。蘇絢慧表示，當曾經需要被救助的人，最終成為能救助他人的醫師，正好完美滿足了大眾對於「好人終將戰勝苦難」的英雄式想像。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2FSowon-6.jpg&q=75" alt="電影《希望：為愛重生》中，韓國演員薛景求（左）、嚴智苑（右）分別飾演素媛的父母。（翻攝SBS NEWS）"></div><p align="center"><em>電影《希望：為愛重生》中，韓國演員薛景求（左）、嚴智苑（右）分別飾演素媛的父母。（翻攝SBS NEWS）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/Sowon-6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《希望：為愛重生》中，韓國演員薛景求（左）、嚴智苑（右）分別飾演素媛的父母。（翻攝SBS NEWS）</em></p>
 
 電影《希望：為愛重生》中，韓國演員薛景求（左）、嚴智苑（右）分別飾演素媛的父母。（翻攝 SBS NEWS ）
 
@@ -3134,7 +3134,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 當超人醫師失智了⋯林靜芸溫柔告白：照護者不要犧牲自己。謝謝你留下來陪我！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155512.jpg&q=75" alt="整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155512.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>整形外科醫師林靜芸接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 當曾經的醫界巨擘、前衛生署長林芳郁醫師確診失智症時，身為台灣第一位女性外科醫師的林靜芸，如何從震驚、陪伴一路走到釋懷？
 
@@ -3158,7 +3158,7 @@ Apple Podcasts｜LIVE PODCAST｜在急著選邊站的時代如何做事實查核
 
 另有多則國際時事有關的傳言，舉世關注「川習會」，台灣社群則大量討論「梅蘭尼亞有沒有和習近平握手」，其實梅蘭尼亞有和習近平握手，社群特定角度的影像是透過剪輯、放大片段產生「拒絕握手」的誤導。有趣的是，有些人也說，「梅蘭尼亞拒絕握手」的影片是AI，可能是「覺得奇怪就是AI」，太快做出錯誤推論了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155443-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/10/155443-1.png?w=1200&ssl=1&quality=75"></div>
 
 一則訊息稱有人接到「調查是否打過疫苗」的電話，依據電話指示操作按鍵後，手機就被駭。這是利用民眾擔憂詐騙的假提醒。資安專家表示，通話中按指示輸入數字，並不會使手機被駭客入侵。
 
@@ -3200,7 +3200,7 @@ AI與演算法如何影響我們接收資訊？成大電機李忠憲解析認知
 
 「什麼都不信」反而是極端訊號？演算法如何把我們餵成「假訊息偏執狂」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155329.jpg&q=75" alt="成大電機系教授李忠憲接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>成大電機系教授李忠憲接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155329.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>成大電機系教授李忠憲接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵成「假訊息偏執狂」？專訪李忠憲（成大電機系教授）
 
@@ -3228,7 +3228,7 @@ EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵
 
 選前社群會大量出現操作對立、不滿情緒的敘事。近期社群討論「2400億無人機預算」和「電價暴漲」，利用民生、政策議題，夾雜錯誤推論，誤導視聽。另有 陰謀論錯誤解讀數據 ，誤導中國新移民近兩三年暴增，意圖引導「選舉有殭屍部隊」的錯誤推論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2FTop10_FB-LINE.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/Top10_FB-LINE.png?w=1200&ssl=1&quality=75"></div>
 
 「畫畫比賽投票」的詐騙老招，近期又重出江湖，不少民眾的LINE帳號因此被盜。資安專家說，許多投票活動為了避免網友灌票，的確會要求用戶登入臉書等社群平台帳號再投票，但並不會要求用戶提供「認證碼」，若有此要求，極有可能為詐騙。
 
@@ -3264,7 +3264,7 @@ EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵
 
 本文介紹的烏克蘭案例則呈現了另一種操弄方式：不需要捏造民調，只要拿掉一個關鍵前提，就能讓真實數據說出完全不同的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155300_2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155300_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 網路流傳「多數烏克蘭人要求總統澤倫斯基立即下台」的說法，是操弄並扭曲民調結果。
 
@@ -3272,7 +3272,7 @@ EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵
 
 報導聲稱，經歷4年多的全面戰爭後，烏克蘭民眾對政府的不滿已達臨界點，社會要求對國家領導階層進行「全面改組」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155300_4.jpg&q=75" alt="俄羅斯媒體文章截圖。（kp.ru）"></div><p align="center"><em>俄羅斯媒體文章截圖。（kp.ru）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155300_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯媒體文章截圖。（kp.ru）</em></p>
 
 然而，該宣傳報導其實嚴重扭曲了基輔國際社會學研究所在2026年5月至6月進行的 民調 的內容與脈絡。研究人員詢問受訪者「戰爭結束後」是否有必要更換政府領導階層，而非「現在」是否應該換人。
 
@@ -3280,7 +3280,7 @@ EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵
 
 此外，根據該研究所先前的 另一項調查 1 ，61%的烏克蘭受訪者表示信任澤倫斯基，34%表示不信任；對絕大多數民眾而言，在戒嚴期間，澤倫斯基仍是具有正當性的國家元首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155300_5.jpg&q=75" alt="基輔國際社會學研究所的長期民調顯示，烏克蘭民眾對總統澤倫斯基的信任度在全面戰爭期間有所起伏；截至2026年5月，61%受訪者表示信任澤倫斯基，34%表示不信任。（kiis.com.ua）"></div><p align="center"><em>基輔國際社會學研究所的長期民調顯示，烏克蘭民眾對總統澤倫斯基的信任度在全面戰爭期間有所起伏；截至2026年5月，61%受訪者表示信任澤倫斯基，34%表示不信任。（kiis.com.ua）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155300_5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基輔國際社會學研究所的長期民調顯示，烏克蘭民眾對總統澤倫斯基的信任度在全面戰爭期間有所起伏；截至2026年5月，61%受訪者表示信任澤倫斯基，34%表示不信任。（kiis.com.ua）</em></p>
 
 基輔國際社會學研究所執行長安東．赫魯謝茨基（Anton Hrushetskyi）在說明民調結果時指出，「67%」的數字反映了民眾希望和平時期全面更新政治菁英的期待，而不是要求政府立即換人。為了贏得選舉，烏克蘭民眾願意在這場攸關國家存亡的戰爭中持續與總統團結一致，將政治分歧與選舉留待戰後處理。
 
@@ -3290,7 +3290,7 @@ EP263｜「什麼都不信」反而是極端訊號？演算法如何把我們餵
 
 StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%的烏克蘭人準備結束戰爭，以挽救生命 」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155300_3.jpg&q=75" alt="基輔國際社會學研究所2026年5月民調詢問民眾，戰爭結束後是否需要更換中央政府領導階層。83%受訪者支持更換國會、74%支持更換政府，67%支持更換總統；僅5%認為三者都不需要更換。值得注意的是，這項問題明確以「戰爭結束後」為前提。（kiis.com.ua）"></div><p align="center"><em>基輔國際社會學研究所2026年5月民調詢問民眾，戰爭結束後是否需要更換中央政府領導階層。83%受訪者支持更換國會、74%支持更換政府，67%支持更換總統；僅5%認為三者都不需要更換。值得注意的是，這項問題明確以「戰爭結束後」為前提。（kiis.com.ua）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155300_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基輔國際社會學研究所2026年5月民調詢問民眾，戰爭結束後是否需要更換中央政府領導階層。83%受訪者支持更換國會、74%支持更換政府，67%支持更換總統；僅5%認為三者都不需要更換。值得注意的是，這項問題明確以「戰爭結束後」為前提。（kiis.com.ua）</em></p>
 
 
 ---
@@ -3302,7 +3302,7 @@ StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%�
 
 「失智權威失智」？劉秀枝本人闢謠！80歲後有20%人會失智？如何活出幸福壽命？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155172.jpg&q=75" alt="醫師劉秀枝、記者吳雨潔接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>醫師劉秀枝、記者吳雨潔接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155172.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>醫師劉秀枝、記者吳雨潔接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 台灣已步入超高齡社會，2025年底65歲以上人口高達20%，國人平均壽命更超過80歲！當我們越活越久、「長壽」成了社會常態，圍繞老化、失智症發生的「健康焦慮」卻成為假訊息的溫床，甚至出現「名醫失智」的謠言。
 
@@ -3324,7 +3324,7 @@ StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%�
 
 徵求教育部門影音人才，負責影音企劃、採訪、拍攝與剪輯，以及教育推廣活動執行。具備影音製作、文字與社群能力者歡迎應徵，並請附作品集。 【徵才】教育部門 - 影音編導／助理影音編輯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155167.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155167.png?w=1200&ssl=1&quality=75"></div>
 
 影音內容製作（企劃／採訪／撰稿／拍攝／剪輯）
 
@@ -3358,11 +3358,11 @@ StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%�
 
 *2026-09-23 04:03｜更新：2026-09-23 04:19｜minyutsai*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F1.-%E5%A4%A7%E5%90%88%E7%85%A7.jpg&q=75" alt="台灣事實查核教育基金會與午營聚樂部共同舉辦Live Podcast「怎麼辦我的眼睛有點痛」。"></div><p align="center"><em>台灣事實查核教育基金會與午營聚樂部共同舉辦Live Podcast「怎麼辦我的眼睛有點痛」。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/1.-%E5%A4%A7%E5%90%88%E7%85%A7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣事實查核教育基金會與午營聚樂部共同舉辦Live Podcast「怎麼辦我的眼睛有點痛」。</em></p>
 
 台灣事實查核教育基金會與午營聚樂部於9月19日共同舉辦Live Podcast「怎麼辦我的眼睛有點痛」，由Podcast《不好意思請問一下》主持人劉致昕擔綱主持。除了查核中心總編輯陳偉婷分享第一線查核經驗，亦跨界邀請地球公民基金會董事長李根政、Podcast《心身難路上的身心科》主持人Amy，分別從環境倡議、媒體素養與身心健康等視角多方對話，探討在資訊爆炸與情緒高漲的時代，大眾該如何理性面對並妥善照顧個人身心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F2.-%E5%81%89%E5%A9%B7%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg&q=75" alt="查核中心總編輯陳偉婷（右）與主持人劉致昕（左）分享查核實務，說明事實查證的流程與社會溝通之難。"></div><p align="center"><em>查核中心總編輯陳偉婷（右）與主持人劉致昕（左）分享查核實務，說明事實查證的流程與社會溝通之難。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/2.-%E5%81%89%E5%A9%B7%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>查核中心總編輯陳偉婷（右）與主持人劉致昕（左）分享查核實務，說明事實查證的流程與社會溝通之難。</em></p>
 
 陳偉婷提到，查核中心每天透過LINE官方帳號接獲數百則民眾通報。談及如何決定優先查核順序，她說明，編務部門每天早上開會討論，會依據傳播廣度、對社會的危害程度以及是否具可查證性，來決定是否啟動查核。
 
@@ -3372,13 +3372,13 @@ StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%�
 
 「網路極化立場與無端攻擊不僅讓人眼睛痛，也著實令人心痛。」陳偉婷坦言。她特別提醒，每個人都有認知局限，面對立場差異，更應理解彼此對於「讓生活變好」的共同渴望，試著走出同溫層、與不同立場對話，才能為公共討論奠定堅實的事實基礎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F3.-%E6%9D%8E%E6%A0%B9%E6%94%BF%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg&q=75" alt="地球公民基金會董事長李根政（右）分享數十年社運心路歷程，強調安定身心中軸才能走得長遠。"></div><p align="center"><em>地球公民基金會董事長李根政（右）分享數十年社運心路歷程，強調安定身心中軸才能走得長遠。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/3.-%E6%9D%8E%E6%A0%B9%E6%94%BF%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地球公民基金會董事長李根政（右）分享數十年社運心路歷程，強調安定身心中軸才能走得長遠。</em></p>
 
 李根政從自身的「八二三砲戰」童年記憶切入，分享於高雄推動環境運動的心路歷程。他表示，當初毅然放下小學美術教師的穩定工作投入社會運動，深刻體會到行動者面對紛雜資訊、立場衝突與龐大社會議題時，極易累積憤怒與悲傷，造成身心疲憊。
 
 為此，李根政分享自己持續19年的「立如松」靜心經驗。他指出，面對外界大量刺激與資訊紛擾，唯有讓心安靜下來、穩住「身心中軸」，才能過濾雜訊、消化負面情緒，讓倡議行動走得長遠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4.-Amy%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg&q=75" alt="Podcast《心身難路上的身心科》主持人Amy（右），分享「同溫層取暖」的補血哲學。"></div><p align="center"><em>Podcast《心身難路上的身心科》主持人Amy（右），分享「同溫層取暖」的補血哲學。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/4.-Amy%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Podcast《心身難路上的身心科》主持人Amy（右），分享「同溫層取暖」的補血哲學。</em></p>
 
 Podcast主持人Amy同時也是台灣同志諮詢熱線的工作人員，她以2018年婚姻平權公投的挫敗經驗為例，分享倡議者如何在強烈的無力感中自我照顧、進行跨越立場的社會溝通，進而凝聚長期堅持的力量。
 
@@ -3394,7 +3394,7 @@ Podcast主持人Amy同時也是台灣同志諮詢熱線的工作人員，她以2
 
 你對事實查核、資訊素養、網路安全、防詐議題有興趣嗎？2026「青年查證挑戰賽」系列活動開跑！招募15～24歲學生，成為青年數位倡議大使！加入我們前進資訊月，在世貿一館與民眾互動，帶大家玩防詐遊戲、破解網路謠言，學習保護個資與辨識詐騙。參與即可獲得交通補助、午餐、專屬T-shirt、徽章及參與證明，還能累積公共參與＆溝通經驗
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155110-1.jpg&q=75" alt="【2026青年查證挑戰賽】系列活動——青年數位倡議大使"></div><p align="center"><em>【2026青年查證挑戰賽】系列活動——青年數位倡議大使</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155110-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【2026青年查證挑戰賽】系列活動——青年數位倡議大使</em></p>
 
 為培養青年學子的數位素養、提升辨識虛假訊息與防範網路詐騙的能力，台灣事實查核中心與LINE Taiwan、iWIN網路內容防護機構攜手合作，配合「2026青年查證挑戰賽」開展系列實體宣導活動。
 
@@ -3420,7 +3420,7 @@ Podcast主持人Amy同時也是台灣同志諮詢熱線的工作人員，她以2
 
 AI科技也提升了此類訊息的可信度，透過快速生成、大量堆疊的影像，編造「牙膏是牛骨製成」「信用卡會被隔空盜刷」等虛擬情境，渲染的說詞和誇大的影像，讓錯誤的說法看起來更具體、更加可信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F155096_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/155096_1.png?w=1200&ssl=1&quality=75"></div>
 
 中秋將至，謠言排行榜具體反映民眾關心的生活議題，「吃柚子不能配香蕉/優酪乳」的老謠言，已經盤踞多週排行榜冠軍。 謠言說法當然沒有任何學理根據，不管是柚子搭配香蕉或優酪乳，都不會引發中毒反應。
 
@@ -3446,7 +3446,7 @@ AI科技也提升了此類訊息的可信度，透過快速生成、大量堆疊
 
 在這個案例中，被引用的中國文章並非真實新聞報導，甚至不是出自一個媒體（只是一個發文平台）。造謠者還刻意混淆不同的幣別，把人民幣的單位直接換成美元，大幅灌水烏克蘭的債務規模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154995_2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154995_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至2024年6月，烏克蘭對中國的實際債務規模約為8.3億美元，遠低於網傳數字。此外，也沒有任何資料顯示烏克蘭總統澤倫斯基曾如傳言所稱、透過外交管道向北京要求延後償債。
 
@@ -3456,7 +3456,7 @@ AI科技也提升了此類訊息的可信度，透過快速生成、大量堆疊
 
 然而， 多項證據顯示，上述的說法是虛假的 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154995_3.jpg&q=75" alt="俄羅斯媒體報導宣稱中國拒絕烏克蘭延後償還高達308億美元的債務。（aif.ru）"></div><p align="center"><em>俄羅斯媒體報導宣稱中國拒絕烏克蘭延後償還高達308億美元的債務。（aif.ru）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154995_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯媒體報導宣稱中國拒絕烏克蘭延後償還高達308億美元的債務。（aif.ru）</em></p>
 
 首先，俄羅斯媒體所稱的「中國新聞媒體搜狐」（sohu.com），並非類似BBC或路透社、具有編輯把關機制的新聞媒體。搜狐是一家中國大型網路企業，旗下包括網路搜尋、影音平台、線上遊戲與新聞內容聚合服務等，其規模與服務性質更接近Google的多元網路服務。
 
@@ -3496,13 +3496,13 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 俄羅斯媒體利用真實存在的公共衛生議題，建構「烏克蘭軍隊爆發衛生災難」的敘事，弱化烏克蘭戰力形象與打擊士氣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154989_2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154989_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 烏克蘭官方數據顯示，自2025年起，烏克蘭漢他病毒（Hantavirus）確診病例的確增加，主要集中於蘇梅州（Sumy Oblast）。然而，這些數據並不支持網路流傳關於「烏克蘭軍人大量感染」、「非戰鬥傷亡大幅增加」、「軍方拒絕提供醫療」，與「烏克蘭出現可人傳人的安地斯病毒（Andes virus）」等說法。
 
 俄羅斯媒體今年5月 宣稱 ，烏克蘭軍中爆發大規模漢他病毒疫情，且已擴散至蘇梅、哈爾科夫（Kharkiv）、切爾尼戈夫（Chernihiv）及利維夫（Lviv）等多個地區的武裝部隊，導致非戰鬥傷亡激增。部分媒體甚至 表示 ，烏克蘭軍方拒絕治療感染士兵，指控其裝病逃避服役。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154989_3.jpg&q=75" alt="宣稱烏克蘭士兵開始大規模感染漢他病毒的俄羅斯媒體報導。（dzen.ru）"></div><p align="center"><em>宣稱烏克蘭士兵開始大規模感染漢他病毒的俄羅斯媒體報導。（dzen.ru）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154989_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宣稱烏克蘭士兵開始大規模感染漢他病毒的俄羅斯媒體報導。（dzen.ru）</em></p>
 
 這個說法並沒有官方數據支持。烏克蘭2025年起確實有漢他病毒病例增加的情況，尤其是在蘇梅州——但現有數據並未顯示疫情在烏克蘭軍隊中大規模傳播，也沒有證據顯示非戰鬥傷亡增加或醫療遭拒。
 
@@ -3550,7 +3550,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 政府為什麼限制小紅書？台灣成為AI詐騙的「實驗場」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154974.jpg&q=75" alt="內政部政務次長、行政院打擊詐欺指揮中心指揮官馬士元接受查核中心Podcast《新聞真假掰》訪問。"></div><p align="center"><em>內政部政務次長、行政院打擊詐欺指揮中心指揮官馬士元接受查核中心Podcast《新聞真假掰》訪問。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154974.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>內政部政務次長、行政院打擊詐欺指揮中心指揮官馬士元接受查核中心Podcast《新聞真假掰》訪問。</em></p>
 
 小紅書的限制令，對台灣社會意味著什麼？當社群平台成為詐騙溫床，該如何自保？ 2025年12月4日，內政部宣布對小紅書發布「停止解析及限制接取」命令，暫定一年。為什麼政府要限制接取小紅書？同樣有詐騙問題，為什麼其他社群平台可以、小紅書卻被政府出手管制？
 
@@ -3576,7 +3576,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 本週傳言從日常生活一路延伸到政治、名人與AI，但不少訊息都有相似的套路：傳言往往不是憑空捏造，而是從人們熟悉的事物出發，再加入一個看似合理的錯誤情節，增強可信度。 例如餐桌上常見的蔬菜、環境裡可能出現的昆蟲，甚至除濕機的水要倒哪裡，都被賦予了不存在或過於誇大的危險。另外，已逝的金馬影帝陳松勇與其外籍看護Yuli的感人故事，也被加上虛構的敘事，錯稱Yuli敗光遺產，羅織負面刻板印象。 AI時代，愈來愈多人懂得使用查證工具，但「埃及『歡迎習近平』看板」的相關討論，得以見證AI與數位查證工具也有侷限，使用仍需多方比對、才能更接近真相。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154843_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154843_1.png?w=1200&ssl=1&quality=75"></div>
 
 日前中國大白菜泡甲醛事件也帶動台灣社群食安焦慮，除了 娃娃菜傳言 ，近期社群也流傳影片聲稱，金針菇、蓮藕、豆芽、蒜苔及娃娃菜是「最常泡藥水」的5種蔬菜，甚至宣稱「菜販自己都不敢吃」。 專家表示，台灣蔬菜運輸距離短，靠採後處理及冷鏈即可保鮮，傳言所述可能是中國或東南亞等地情形，不宜直接套用於台灣。傳言內容放在台灣社會的脈絡流傳，容易引人誤解，造成食安恐慌。
 
@@ -3610,7 +3610,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 手遊廣告為何搶電視版面？揭密40毫秒個資拍賣與AI流量陷阱！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154787.jpg&q=75" alt="台北市媒體服務代理商協會理事長盧人瑞接受查核中心Podcast《新聞真假掰》訪談。"></div><p align="center"><em>台北市媒體服務代理商協會理事長盧人瑞接受查核中心Podcast《新聞真假掰》訪談。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154787.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北市媒體服務代理商協會理事長盧人瑞接受查核中心Podcast《新聞真假掰》訪談。</em></p>
 
 你也有過這種經驗嗎？才跟朋友聊到某項商品東西，手機立刻跳出相關廣告，難道它真的在「偷聽」？
 
@@ -3640,7 +3640,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 日前中國爆出不肖業者以甲醛溶液浸泡大白菜根部保鮮，台灣社群也颳起一陣討論，不少民眾也拍出自家娃娃菜，擔心同樣泡過甲醛、標示越南進口但害怕是中國洗產地。查核中心也發佈〈 娃娃菜冰3週不壞的秘密 關鍵是採後處理、冷鏈技術 〉供讀者參考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154697_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154697_1.png?w=1200&ssl=1&quality=75"></div>
 
 近期一則訊息稱，柚子和香蕉或搭配優酪乳一起吃會中毒；這是流傳多年的謠言，每年9月中秋前後必定熱傳，查核中心在2018年時已經發佈查核報告。
 
@@ -3670,7 +3670,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 不過，農業專家指出，娃娃菜本身就是適合冷藏保存的蔬菜，只要採收後做好預冷處理及冷鏈運輸，冷藏3週仍維持良好品質並不罕見，不能因此推論曾使用甲醛防腐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2Fcabbage02.jpg&q=75" alt="社群平台流傳訊息擷圖"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/cabbage02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群平台流傳訊息擷圖</em></p>
 
 中國大白菜泡甲醛事件傳出後，民眾人心惶惶。即便衛福部食藥署已 澄清 ，台灣並未允許中國大白菜進口，今年迄今也沒有中國白菜輸入查驗紀錄，但民眾仍擔心市售蔬菜的食安問題。其中，外型神似縮小版大白菜、又具有耐冷藏特性的「娃娃菜」，更被推到風暴前線。
 
@@ -3708,7 +3708,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154585.jpg&q=75" alt="專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問"></div><p align="center"><em>專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154585.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>專欄作家黃哲斌接受查核中心Podcast《新聞真假掰》訪問</em></p>
 
 從法律白話文運動、哈哈台、志祺七七，到國外擁有數千萬訂閱的知識型YouTuber，網路創作者正在成為新一代最重要的資訊入口。他們不一定自稱記者，也不一定遵循傳統新聞媒體的工作方式，卻比傳統媒體更貼近年輕人的日常語言與觀看習慣。「你相信新聞媒體，還是網紅？」成爲當代社會的大哉問。
 
@@ -3728,7 +3728,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 歡迎對事實查核有興趣、具備基本新聞素養、有新聞敏銳度的朋友加入我們！ 【徵才】台灣事實查核中心 - 誠徵資深查核記者 / 特約查核記者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154539_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154539_1.png?w=1200&ssl=1&quality=75"></div>
 
 具備基本新聞素養、有新聞敏銳度、對事實查核有興趣，有議題闡釋能力者尤佳。
 
@@ -3754,7 +3754,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 過去一週，台灣社群傳言以災害事件、健康資訊與公共安全為主要題材。日前尼泊爾及西藏發生罕見的洪災，社群流傳大量災情影像，其中不乏AI生成、挪用其他地區災害影片等，利用真實災情搭配虛假的影像或敘述，增加可信度。另外，社群也出現泥水中有屍體殘骸的影像畫面，提醒大家，盡量不要轉傳此類災難畫面，降低心理負擔。 健康類謠言會以民眾關心的議題吸引注意，例如孩童的過動症、年長者的肌少症，將研究中的有限發現或完全無關的資訊，簡化成單一食物、成分與疾病之間的因果關係。 此外，過去一週也大量流傳中國傳出甲醛白菜、越南娃娃菜洗產地等說法，查核中心也正在查核相關議題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154477_1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154477_1.png?w=1200&ssl=1&quality=75"></div>
 
 ｜尼泊爾洪災 AI生成、無關的災情影像瘋傳 8月26日尼泊爾與中國西藏邊境發生嚴重土石泥流災情， 社群隨即出現多則分享災情資訊、解析災難原因的貼文，並搭配災害影像；但有些災難影像卻是移花接木而來。
 
@@ -3780,7 +3780,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 「EZ WAY」APP因個資與產權爭議，最終被延伸為「癱瘓海關、毒品入侵」的陰謀論。專家澄清，系統只是實名委任工具，停擺僅影響行政效率，海關仍會透過分流、X光與緝毒犬層層把關；邊境真正的考驗，其實是暴增的包裹量與走私大宗化。然而，當一項行政工具的爭議，遇上滑坡謬誤與大眾恐懼，究竟是如何一步步被塑造成「國安門戶洞開」的陰謀論？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage-1-2.jpg&q=75" alt="圖片來源／Canva示意圖合成"></div><p align="center"><em>圖片來源／Canva示意圖合成</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/image-1-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖片來源／Canva示意圖合成</em></p>
 
 隨著跨境購物普及，海外包裹數量暴增，帶來不少報關亂象。財政部於2018年與關貿網路合作推出「EZ WAY 易利委」APP，希望透過實名認證遏止冒名報關、提升效率。不過，近期卻牽扯出EZ WAY 是 民間公司 、 蒐集民眾個資 等質疑。 事實上，政府擁有關貿公司超過4成股份，且只要具備通關網路經營資格的業者，都可以加入開發系統。在相關爭議延燒的氛圍下，社群媒體也出現了「中國意圖癱瘓台灣海關系統」的陰謀論。
 
@@ -3788,7 +3788,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 有網友發文認為，社會大眾積極討論關貿網路、EZ WAY的最終目的，就是要讓EZ WAY收歸國營後，再透過立法院砍預算的方式停止運作，進而讓台灣的海關門戶大開，最終達到進口毒品（如喪屍煙彈、芬太尼），或者活體動物、軍火等違禁品的效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage-1-1.jpg&q=75" alt="社群流傳貼文截圖"></div><p align="center"><em>社群流傳貼文截圖</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/image-1-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳貼文截圖</em></p>
 
 民進黨籍立委林岱樺今年7月29日 質詢 （1:20:53起）時，確實提出EZ WAY回歸公有相關議題，但財政部關務署接受查核中心詢問時表示說，署內經過研議後，但目前並無任何定論。
 
@@ -3796,7 +3796,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 即使極端假設，EZ WAY 真的因此暫停服務，影響的層面大多集中在民眾與報關業者的便利性，而非報關層面。關務署解釋，作業模式頂多回歸以往的「紙本委任」，海關接收報關資料後仍可透過內部管道進行風險管控，邊境查緝違禁物品的措施與法規，不會因此受到影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2FEZ-WAY-N.png&q=75" alt="EZ WAY是委任管道，就算停擺依舊能夠以紙本委任方式報關，查驗不受影響。"></div><p align="center"><em>EZ WAY是委任管道，就算停擺依舊能夠以紙本委任方式報關，查驗不受影響。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/EZ-WAY-N.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>EZ WAY是委任管道，就算停擺依舊能夠以紙本委任方式報關，查驗不受影響。</em></p>
 
 傳言容易讓民眾誤解「EZ WAY就是海關查驗的全部」；實務上，報關認證與實體查驗是兩個不同層次的流程。
 
@@ -3804,7 +3804,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 柯雨瑞表示，篩選分類主要有以下核心依據，包括進出口人的過往紀錄、報關行信譽、貨物屬性，以及來源國家。此外，為了防止不肖份子算出篩選邏輯，系統也內建一定比例的隨機抽樣比例，被抽到的貨物就會轉入C3查驗程序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage.jpg&q=75" alt="進口貨物通關流程。（翻攝 財政部關務署臺北關 ）"></div><p align="center"><em>進口貨物通關流程。（翻攝 財政部關務署臺北關 ）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>進口貨物通關流程。（翻攝 財政部關務署臺北關 ）</em></p>
 
 關務署也補充，上述只是通關流程的分類，無論海外包裹被歸類在哪一個風險等級， 入境之前一律都需要通過X光檢測才可放行 。此外，海關也會在過程中安排隨機抽驗，並輔以緝毒犬隨時巡視，透過科技與人力的交互運用，多道把關確保邊境安全。
 
@@ -3816,7 +3816,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 跳脫陰謀論的敘事，海關近年面臨的真正挑戰，來自於龐大的通關壓力與走私型態的改變。海關近年所面臨的真正挑戰，其實來自於巨幅成長的通關壓力，以及毒品走私型態的轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage-1.jpg&q=75" alt="近年國外貨物進口的報單數量，以及查獲毒品的案件數都呈現增加趨勢。（資料來源／財政部關稅署）"></div><p align="center"><em>近年國外貨物進口的報單數量，以及查獲毒品的案件數都呈現增加趨勢。（資料來源／財政部關稅署）</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/image-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近年國外貨物進口的報單數量，以及查獲毒品的案件數都呈現增加趨勢。（資料來源／財政部關稅署）</em></p>
 
 近年國外貨物進口的全年進口快遞報單量，以及全年查獲毒品的案件數都呈現增加趨勢。（資料來源／財政部關稅署）
 
@@ -3832,7 +3832,7 @@ AI時代的生存遊戲！網紅喊「感謝乾爹」更有信任？
 
 【2026年8月26日／BBC中文】AI 生成影片在台灣長者社群間廣泛流傳，常由虛擬「醫師」或「專家」主持，內容虛實參半；長者上手機課學習用 AI 查核，有人直呼「感到被騙了」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fbbc-ai-fake-doctors-elderly.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/bbc-ai-fake-doctors-elderly.jpg?w=1200&ssl=1&quality=75"></div>
 
 近一年來，AI 生成影片在台灣長者社群與通訊軟體群組間廣泛流傳。最常見的形式是由一名自稱「醫師」或「專家」的虛擬人物主持，內容虛實參半。台北市一間老人日照中心為長者開手機應用課，要學員把常看的 AI 影片上傳，用 AI 助手查核真偽；81 歲的何一清上完課說：「我每天都發很多影片到群組，現在才發覺，原來有些不是真實。」
 
@@ -3852,7 +3852,7 @@ AI帶動輝達營收暴增，台灣科技供應鏈成關鍵。黃欽勇認為與
 
 從輝達AI帝國到5美元鍵盤，台灣憑什麼通吃全球？知識工作者如何建立不可取代性？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154228.jpg&q=75" alt="DIGITIMES創辦人黃欽勇接受查核中心Podcast《新聞真假掰》專訪。"></div><p align="center"><em>DIGITIMES創辦人黃欽勇接受查核中心Podcast《新聞真假掰》專訪。</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DIGITIMES創辦人黃欽勇接受查核中心Podcast《新聞真假掰》專訪。</em></p>
 
 當網紅憑口條盤據排行榜、AI迎來「零點擊時代」，傳統媒體陷入流量焦慮，擁有40年資歷的DIGITIMES電子時報創辦人黃欽勇，從台灣科技供應鏈談起，帶大家思考新時代的「媒體定位」。
 
@@ -3876,7 +3876,7 @@ AI帶動輝達營收暴增，台灣科技供應鏈成關鍵。黃欽勇認為與
 
 此外，近期張雪機車遭查扣事件也引發兩岸社群高度討論。查核中心撰文釐清，台灣法規至少自1989年起即禁止中國製重型機車整車及引擎輸入，本案業者疑似將機車、引擎拆解後分批輸入台灣再組裝，政府目前扣車調查。中國官方媒體則大量報導此事，將其包裝為台灣政府阻礙兩岸交流的政治議題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2FTop10_FB-LINE-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/Top10_FB-LINE-1.png?w=1200&ssl=1&quality=75"></div>
 
 8月12日歐洲出現近30年來最壯觀的日食景象，網路掀起一波天文熱。臉書、X、Threads等社群平台紛紛流傳一段長約9秒的影片，並搭配文字聲稱這是真實拍攝到的日偏食日出影像，指火紅的太陽看起來就像惡魔之角。
 
@@ -3908,7 +3908,7 @@ AI生成內容的另一個應用，是近期社群出現多支「台東十大地
 
 台灣事實查核中心誠徵教育專員／助理教育專員。 （已徵得）【徵才】教育部門 - 教育專員／助理教育專員（約聘）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154174-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154174-1.png?w=1200&ssl=1&quality=75"></div>
 
 2026年8月28日更新，原「教育專員／助理教育專員（特約）」職缺，為避免求職者誤解為接案性質，更新為「教育專員／助理教育專員（約聘）」。 本職缺為全職月薪制（享完整勞健保與員工福利），聘期為一年專案。專案期滿將視專案延續性及個人表現，優先評估轉任正式職缺。
 
@@ -3932,7 +3932,7 @@ AI生成內容的另一個應用，是近期社群出現多支「台東十大地
 
 台灣事實查核中心教育部門誠徵影音編輯工讀生，歡迎全台大專院校傳播相關科系，或未來想從事相關產業工作的人！ 【徵才】教育部門 - 影音編輯工讀生
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154165.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154165.png?w=1200&ssl=1&quality=75"></div>
 
 熟練使用影音與音訊剪輯軟體（如 Adobe Premiere、Audition 等），具備基礎剪輯能力（敬請隨附作品）。
 
@@ -3960,7 +3960,7 @@ AI生成內容的另一個應用，是近期社群出現多支「台東十大地
 
 【2026年8月20日／莒光園地】本集邀請事實查核中心陳柏樺主任，從「認知吝嗇」與「確認偏誤」談資訊超載，並歸納「看來源、看橫向資訊、搜尋關鍵字、善用查核工具、讓資訊止於自己」五項微查核方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fb4VewJzhpXU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/b4VewJzhpXU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在數位時代裡，各種資訊充斥日常生活，常人難以辨識假新聞、偽科學、變造影片或詐騙訊息。本集「事實觀測所：識讀加油站」以「日常生活中的微查核」為題，邀請台灣事實查核中心陳柏樺主任，從心理學的「認知吝嗇」及「確認偏誤」解析資訊超載現象——大腦為了節省思考資源，容易依靠直覺判斷訊息真偽，進而增加「誤信」與「轉傳」錯假訊息的可能性。
 
@@ -3978,7 +3978,7 @@ AI時代，學校該教什麼？教育部長用「AI人才方舟計劃」，提�
 
 AI時代，該教什麼？「人才方舟計畫」解鎖四大能力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154005-1.jpg&q=75" alt="教育部長鄭英耀接受查核中心Podcast《新聞真假掰》訪問"></div><p align="center"><em>教育部長鄭英耀接受查核中心Podcast《新聞真假掰》訪問</em></p>
+<div align="center"><img src="https://i3.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154005-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育部長鄭英耀接受查核中心Podcast《新聞真假掰》訪問</em></p>
 
 EP257｜AI時代，學校該教什麼？教育部推百億「人才方舟計畫」，能解鎖未來四大關鍵能力？專訪鄭英耀（教育部長）
 

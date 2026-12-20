@@ -710,88 +710,88 @@ From food relief to trauma-informed support for children — Australia's communi
 
 
 ---
-### SBS 晚間新聞 (2026 年 12 月 9 日)
+### 【文化360】《廣州十三行》（三）
 
-*2026-12-09 18:30*
+*2026-12-06 10:00*
+
+曾經商船雲集、富商輩出的廣州十三行，隨著鴉片戰爭及對外貿易制度的改變，逐漸走向衰落。1842 年《南京條約》簽訂，清朝開放五口通商，十三行的貿易壟斷制度隨之瓦解。1856 年，十三行商館區更在第二次鴉片戰爭期間被大火焚毀。究竟廣州十三行如何由盛轉衰？昔日富甲一方的行商又有何下場？本集《文化360》，陳玉清將為《廣州十三行》系列作結，回顧這段商貿傳奇如何走向終結。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【美人計玩心術重於姿色】俄羅斯前特務揭秘技俘虜目標
+
+*2026-11-27 10:00*
+
+一名自稱曾任俄羅斯女特務的 Aliia Roza，近日接受媒體訪問，聲稱當年接受過「美人計」訓練。她表示要成功接近目標，關鍵並非單靠美貌，而是運用心理戰術。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 11 月 27 日)
+
+*2026-11-27 09:30*
+
+2026 年 11 月 27 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS 晚間新聞 (2026 年 11 月 26 日)
+
+*2026-11-26 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
+### 【光影會客室】不只打鬥套路 雪梨教練：功夫是文化傳承
 
-*2026-12-09 15:07*
+*2026-11-26 15:37*
 
-聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 黑斑、雀斑點樣去？拆解美白護膚迷思
-
-*2026-12-09 12:00*
-
-臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese
+不少人認識功夫，可能是透過香港電影中飛簷走壁的場面。對在雪梨教授功夫的謝智銓 (Angus) 而言，功夫是一種身體鍛鍊、品格修養，以及承載文化的傳統。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
+### 維州選舉工黨面臨重大考驗 結果會否牽動新州政局？
 
-*2026-12-09 11:43*
+*2026-11-26 12:13*
 
-前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【派對小食之選】越式炸春卷
-
-*2026-12-09 11:12*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+根據一項民調顯示，工黨在維州議會選舉中將會慘敗。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### SBS廣東話新聞 (2026 年 12 月 9 日)
+### SBS廣東話新聞 (2026 年 11 月 26 日)
 
-*2026-12-09 11:02*
+*2026-11-26 11:04*
 
-2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
-
-*2026-12-09 10:16*
-
-超市巨頭 Woolworths 繼上周五發生客戶資料外洩事件後，再次受網絡攻擊，導致 Woolworths 及 Big W 網上購物和獎勵計劃服務暫停。另外，澳洲郵政證實發生客戶資料外洩事件。接連出現網絡安全事故，市民應如何保障個人資料？ #sbsaudiopodcast #sbscantonese #cantonese
+2026 年 11 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 一夜限定 粵語流行金曲爵士新演繹
+### 美國擬再向14個主要貿易夥伴加徵新關稅
 
-*2026-12-09 10:00*
+*2026-11-26 10:51*
 
-這場音樂會不單是一次懷舊之旅，更希望透過不同音樂文化的融合，連結身處海外的港人，讓觀眾重新思考爵士樂與香港文化之間的共通之處，並在熟悉旋律中，重新建構記憶，思考昔日回憶如何在今天賦予新意義。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 9 日)
-
-*2026-12-09 09:38*
-
-2026 年 12 月 9 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+美國總統特朗普 (Donald Trump) 宣布向 14 個主要貿易夥伴徵收新一輪關稅，包括中國、日本及歐盟在內。澳洲暫時不在新名單，但長遠影響仍有待觀察。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
+### 【美股看不透？】華爾街看好明年底走勢 途中會否跌入熊市？
 
-*2026-12-09 09:00*
+*2026-11-26 10:08*
 
-儲銀 (RBA) 昨日公布今年最後一次議息結果，維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
+有調查指，標普 500 的 2027 年底預測中位數為 8,150 點。即使華爾街看好年底，美股仍有可能在之前先跌入熊市嗎？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
-### Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
+### 【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平
 
-*2026-12-09 07:00*
+*2026-11-26 10:00*
 
-Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese
+英國政府於今年 10 月 22 日推出「Be Ready」緊急應變宣傳活動，提醒民眾為應對惡劣天氣、停電或網絡攻擊等突發情況做好準備，建議每個家庭儲備至少 3 天的必需物資。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 11 月 26 日)
+
+*2026-11-26 09:33*
+
+2026 年 11 月 26 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

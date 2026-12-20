@@ -1,164 +1,58 @@
-### 亞馬遜對決沃爾瑪：一場送貨速度的競賽
+### 《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉
 
-*2026-12-20 02:01｜佐伊·科爾賓（Zoe Corbyn）*
+*2026-12-19 09:01｜更新：2026-12-19 11:52｜海倫·戴維森（Helen Davidson）*
 
-這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？
+首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbdbf%2Flive%2Fb79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
+圖像來源， AFP via Getty Images
 
-圖像加註文字， 亞馬遜和沃爾瑪正積極推廣各自的快速送貨服務。
+電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
 
-圖像來源， Bloomberg via Getty Images
+電影的中國發行方傳奇東方表示，對於該電影的服裝設計師的言論引發關注深表重視，並「對由此給觀眾帶來的不便深表歉意」。
 
-我正在等待一雙節日趣味襪子送到。我比較了亞馬遜（Amazon）和沃爾瑪（Walmart）的網站，看看哪一家能最快送貨，結果亞馬遜勝出，這主要是因為我居住的地點。
+該設計師近日曾在接受訪問時表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服裝，靈感來自流亡藏人領袖達賴喇嘛。
 
-我住在舊金山（San Francisco；三藩市）市中心，而市內沒有任何沃爾瑪門市。
+劇組在中國社交媒體平台微博發佈公告稱，原定於週一和週二在北京舉行的首映禮及相關觀影活動「因活動安排調整」而取消。中國多個城市的電影院也證實，該片的提前點映場次已取消，但目前仍可購買正式上映後的電影票。
 
-我查詢時，沃爾瑪可以在明天把襪子寄給我；如果我願意開車20英里（32公里）過去，也可以在一小時內備妥，讓我自行領取。
+中國政府對任何承認達賴喇嘛地位的行為都高度敏感。1959年，西藏爆發反抗中國以軍事手段吞併當地的起義，失敗後，達賴喇嘛逃離西藏，此後一直被北京斥為分裂主義者。西藏是受到中國政府最嚴密監控和管制的地區之一。
 
-相比之下，亞馬遜承諾只要支付額外費用，就能在三小時內把襪子送到我家門口。
+美國娛樂媒體《好萊塢報導》（The Hollywood Reporter）稱，由於有人觸碰了「紅線」，中國監管部門下令電影院取消放映。該媒體引述匿名消息人士稱，事件與服裝設計師賈桂琳·韋斯特（Jacqueline West）在12月11日刊登於時尚雜誌《W》的訪問中發表的言論有關。
 
-對這兩家美國零售巨頭而言，今年是加快送貨速度的重要一年，而這也是它們爭奪零售市場主導地位的更廣泛競爭的一部分。
+該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
 
-在幾小時內送達食品雜貨並不是新鮮事，但隨着節日購物旺季到來，兩家公司如今都在更廣泛的商品種類上推廣快速送貨服務。
+傳奇東方週六（12月19日）發聲明表示，對電影的服裝設計師受訪時的個人表述可能引發誤解感到遺憾，而該表述「並不代表片方立場⋯⋯影片本身不涉及任何與現實政治相關的議題」。
 
-亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
-今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
+聲明指：「我們始終尊重中國的法律法規、文化傳統與觀眾情感，高度重視中國市場」。
 
-5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
 
-兩家公司今年亦宣布計劃擴展仍處於起步階段、但送貨速度迅速的無人機配送服務。
+圖像來源， Press Association
 
-它們並非唯一參與這場競賽的企業：競爭對手塔吉特（Target）也一直在擴展快速送貨服務。
+北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
-印度商學院海得拉巴校區（Indian School of Business, Hyderabad）的策略學客座教授尼爾馬利亞·庫馬爾（Nirmalya Kumar）說：「對某些顧客而言，在特定情況下購買某些種類的商品時，速度很重要。」他曾撰寫一本關於這兩家零售商競爭的書。
+北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
-弗吉尼亞大學達頓商學院（Darden School of Business, University of Virginia）助理教授侯勇（Prof Young Hou，音譯）也曾研究兩家公司的競爭。他認為，兩家公司都必須提供快速送貨的選擇。
+北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
 
-他說：「速度是昂貴的⋯⋯（但）你不會希望自己的公司被認為是做不到這一點的企業。」
+據報，一個有關取消點映的話題週五一度登上微博熱搜榜首，其後消失，顯示該話題可能遭到屏蔽。BBC在微博上仍可見的留言中看到，不少《沙丘》系列的影迷對此感到震驚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b88%2Flive%2Fae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
+一名北京網民在微博上寫道：「什麼叫《沙丘3》沒了？？」
 
-圖像加註文字， 沃爾瑪和亞馬遜正投資發展無人機送貨服務。
+另一名浙江網民說：「不要啊，非要撤一部的話，就撤《復仇者聯盟5》吧，別撤《沙丘3》。」他指的是漫威最新推出的電影，該片雖然廣受批評，但仍於本週末在中國上映。
 
-圖像來源， Houston Chronicle via Getty Images
+中國電影監管部門每年批准在國內上映的外國電影數量寥寥可數，近年尤其如此。為了進入這個擁有龐大觀眾群、利潤豐厚的市場，電影公司似乎不惜千方百計避免觸怒中國政府。
 
-但它們如何實現更快的送貨速度？科技在當中扮演甚麼角色？兩家公司之中，又有哪一家佔上風？
+2019年，當時尚未上映的電影《壯志凌雲：獨行俠》（Top Gun: Maverick，台譯《捍衛戰士：獨行俠》）發佈預告片。片中由湯姆·克魯斯（Tom Cruise）飾演的主角所穿的飛行夾克，與原版電影中的有所不同， 原本繡有日本和台灣旗幟的布章被移除 。該片因此被指迎合中國，但最終仍未能在中國上映。電影於2022年正式上映時，夾克上的兩面旗幟已經恢復。
 
-兩家公司正透過截然不同的模式追求更快的送貨速度。
+2021年，《速度與激情》（Fast and Furious，港譯《狂野時速》、台譯《玩命關頭》）系列電影的演員之一約翰·塞納（John Cena，中文暱稱趙喜娜），因在接受訪問時將台灣稱為一個國家，其後在社交媒體上發佈一段以普通話錄製的影片，向中國民眾作出長篇道歉。
 
-沃爾瑪依靠其龐大的門市網絡，全美約有4,600家門市，約90%的美國人口居住在距離其中一家門市10英里（16公里）以內的地方。
-
-根據沃爾瑪行政總裁約翰·弗納（John Furner）的說法 ，該公司超過80%的美國網上訂單由門市處理，並能在三小時內將商品送達96%的美國家庭，在30分鐘內送達60%的美國家庭。
-
-如果我住在美國其他地方，我的節日襪子很可能就會由沃爾瑪送來。
-
-與此同時，亞馬遜營運着龐大的物流中心網絡。這些倉庫專門處理網上訂單，並配有相關配送基礎設施。
-
-為提供一小時及三小時送貨服務，亞馬遜利用現有的所謂即日送貨站點網絡。這些規模較小的物流中心專門處理即日及隔夜送貨訂單。
-
-此外，亞馬遜正推出規模更小、距離顧客更近的微型物流中心，以提供30分鐘送貨服務。
-
-亞馬遜行政總裁安迪·賈西（Andy Jassy） 在最新一封致股東信中 解釋公司投資的原因時寫道，超快速送貨服務「無論我們參與與否，都將會出現」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6307%2Flive%2F2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp&q=75" alt="小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
-
-圖像加註文字， 亞馬遜物流中心內，小型藍色機械人正在搬運貨箱。
-
-我向亞馬遜訂購的襪子在1小時26分鐘後送達。送貨員駕駛自己的汽車，把襪子從舊金山南部市界外的一個即日送貨站點送來。這是舊金山灣區少數幾個同類站點之一。
-
-我在一個較為清閒的日子參觀這個設施。它於2024年啟用，面積相當於一家大型超市，全天候運作。當天部分區域因季度維修而暫停運作。
-
-設施負責人傑耶什·卡尼克（Jayesh Karnik）解釋，當地訂單通常會在三至四小時內送達。
-
-今年較早時，亞馬遜為居住地點足夠接近設施的顧客新增了一小時及三小時送貨選項，但須視乎配送時段是否有空位。
-
-卡尼克指出，設施在全面運作時，平均每天會向顧客送出約10萬件商品。
-
-設施的核心部分位於一道高高的鐵絲圍欄後方，是一個巨大的機械人作業區。近3000個儲物「貨架艙」在當中自主移動。這些立方體形狀的儲物架安裝在亞馬遜的藍色赫丘利（Hercules）機械人上，像大型俄羅斯方塊遊戲中的方塊一樣，移動並填入空置位置。
-
-這些貨架艙存放着設施的庫存，約有75萬件商品，涵蓋超過9萬種不同產品，從尿片到珠寶首飾都有，庫存配置旨在滿足當地需求。
-
-卡尼克說：「我們稱它為『貨架艙農場』（pod farm）。」
-
-圍欄外，工人正在進行「上架」工作，把商品放入貨架艙內可用的儲物格。
-
-我看着剃鬚刀、芝士零食、膠布和貓砂被放入儲物格，而上方配備電腦視覺技術的攝影機則以數碼方式記錄商品的位置。
-
-其他工人通常負責「揀貨」，即從貨架艙取出商品，以完成訂單，但這項作業今天暫停。
-
-正如卡尼克解釋，貨架艙會移動到工人面前，而不是由工人走到貨架艙前。
-
-接着，其他工人會將訂單商品包裝，再透過輸送帶送往下一個環節，由系統自動按配送路線分組，交給亞馬遜的「Flex 司機」配送。這些司機屬於零工經濟的合約工作者，使用自己的車輛送貨。
-
-卡尼克解釋，使用 Flex 司機對提升送貨速度至關重要，而這個設施完全依靠他們進行配送。
-
-如果在早上把貨物裝上一輛亞馬遜貨車，讓它按照全天的配送路線送貨，就會耗費太長時間。
-
-一小時及三小時送貨訂單則會在設施內經過加快處理的流程。
-
-卡尼克指出，快速送貨面臨的一些最大挑戰來自設施以外，包括交通狀況、司機是否足夠，以及不同配送路線的受歡迎程度。
-
-目標是在不影響安全的情況下，盡可能加快設施內的處理速度，讓司機有最多時間完成配送。
-
-他說：「在講求速度的業務中，我們不能行動遲緩。」他補充說，幾乎所有訂單都能在承諾的時間範圍內送達。
-
-與此同時，沃爾瑪的工人主要從門市貨架上揀選訂單商品，再交給同樣屬於零工經濟的司機配送。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb38%2Flive%2F289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
-
-圖像加註文字， 由傑耶什·卡尼克（Jayesh Karnik）領導的亞馬遜物流中心每天處理約10萬件貨品。
-
-沃爾瑪也廣泛使用機械人和自動化技術，但庫馬爾指出，當中大部分技術主要用於把貨物從倉庫運送到門市，而不是處理個別顧客的訂單。
-
-沃爾瑪龐大的門市網絡，也讓它能提供一項亞馬遜難以匹敵的快速服務：「網上訂購、門市取貨」（click and collect），或「路邊取貨」（curbside pickup）。
-
-沃爾瑪最近在部分指定門市新增一小時取貨選項，同樣須視乎供應情況而定。
-
-庫馬爾指出，顧客可以在方便自己的時間取貨，無須擔心包裹何時送達，也不用承擔包裹無人看管、被放在家門口的風險。
-
-沃爾瑪不一定需要在送貨速度上擊敗亞馬遜，才能滿足顧客對速度的要求。
-
-庫馬爾說：「最聰明的競爭方式，就是不去競爭。」
-
-他指出，從門市貨架揀選商品，效率可能不及自動化物流中心，尤其是包含多件商品的訂單。
-
-他說：「當網上業務變得非常龐大時，從門市送貨的模式在某程度上就會開始難以運作。」
-
-與此同時，亞馬遜面臨的挑戰，是如何讓庫存商品足夠接近顧客。
-
-今年9月， 《商業內幕》（Business Insider）報導 ，亞馬遜正考慮斥資數十億美元，大規模擴展其即日送貨物流網絡，計劃在2031年前將設施數量從約85個增加至超過1,000個。
-
-據報導，這項內部稱為「水星計劃」（Project Mercury）的擴展方案，將使80%的美國 Prime 會員居住在距離其中一個設施10英里以內的地方，可能削弱沃爾瑪在地理位置上的優勢。
-
-亞馬遜表示，這些內部預測仍屬初步階段，可能會作出修訂，不應被視為已敲定的計劃。
-
-侯勇指出，「水星計劃」將令亞馬遜付出高昂成本，而能否帶來預期效益仍存在不確定性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb76b%2Flive%2Fb05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
-
-圖像加註文字， 據報導，亞馬遜正考慮大規模擴展即日送貨服務。
-
-但紐約州立大學水牛城分校（University at Buffalo）市場學教授迪內什·高里（Dinesh Gauri）認為，如果亞馬遜推進計劃，沃爾瑪很可能必須作出回應。他曾研究這兩家零售商的配送策略。
-
-他說：「沃爾瑪可能需要把部分門市改建成物流中心。」
-
-庫馬爾警告，這可能會令沃爾瑪增加另一層成本。他認為，沃爾瑪最好發揮現有優勢，例如門市取貨服務。
-
-與此同時，高里預計，消費者可能需要支付更高級別的訂閱費用，才能享用最快的送貨服務。
-
-他說，可以想像未來出現 Prime Plus 和 Walmart Plus Plus 等服務。
-
-侯勇則質疑，消費者對他所稱的「低成本精簡」營運模式是否感到放心。這種模式由獨立承包商駕駛私人車輛送貨。
-
-他並指出，兩家零售商都會在部分最快速的送貨服務中邀請顧客支付小費，這可能令消費者卻步，不願經常使用有關服務。
-
-就目前而言，專家認為這場速度競賽尚未出現明確贏家。不過，侯勇和高里指出，這場競爭可能令塔吉特等規模較小的競爭對手面臨越來越大的壓力。高里說：「對其他零售商而言，這是一場追趕亞馬遜和沃爾瑪的競賽。」
+中國政府聲稱台灣是中國的一個省，並經常反對任何將台灣視為主權國家的做法。
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-標籤：金融財經、International business、Technology of business、技術新知、亞馬遜公司、Walmart、網絡購物、零售、美國、電子商務
+標籤：中國、審查、達賴喇嘛、電影、娛樂、亞洲
 
 
 ---
@@ -168,7 +62,7 @@
 
 「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv24vt.jpg.webp&q=75" alt="音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv24vt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
 
 在週五（12月18日），數百人出席追悼會，悼念上月在紐約地鐵遭暴力襲擊身亡的中國廚師梁傑財（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官員、其他移民，以及許多素未謀面的民眾。
 
@@ -176,7 +70,7 @@
 
 11月25日，梁傑財下班乘搭地鐵回家途中，在列車上與人發生衝突，其後據稱在地鐵月台遭兩名少年襲擊。他於12月4日傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F81f2%2Flive%2F8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp&q=75" alt="追悼會上擺放的梁傑財照片。"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F81f2%2Flive%2F8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
 
 圖像加註文字， 追悼會上擺放的梁傑財照片。
 
@@ -190,7 +84,7 @@
 
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
 
 梁傑財的部分家人，包括他11歲的兒子，從中國趕赴美國，出席週五的追悼會。
 
@@ -204,7 +98,7 @@
 
 紐約州總檢察長詹樂霞（Letitia James）和康涅狄格州總檢察長湯偉麟（William Tong）也在追悼會上發言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 兩名分別為17歲和13歲的少年因梁傑財之死被控謀殺罪，其中13歲的少年在案發時年僅12歲。
 
@@ -228,7 +122,7 @@
 
 美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv5qw.jpg.webp&q=75" alt="音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv5qw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
 
 美國國會罕有發生跨黨派譴責總統場面：參眾兩院推翻了唐納德·特朗普（Donald Trump；川普）對一項法案的否決，該法案要求公開更多與已故性犯罪者傑里·愛潑斯坦（Jeffrey Epstein）相關的檔案。
 
@@ -240,7 +134,7 @@
 
 以下是來自BBC北美記者安東尼‧澤克爾（Anthony Zurcher）的分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -258,7 +152,7 @@
 
 幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75" alt="音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
 
 乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
 
@@ -274,7 +168,7 @@
 
 他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75" alt="音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
 
 美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
 
@@ -284,7 +178,7 @@
 
 然而，這次感覺更像是一場「越獄」。隨著民主黨將在明年1月掌控國會，這可能只是未來情況的一個預告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptpx09.jpg.webp&q=75" alt="音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptpx09.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -298,7 +192,7 @@
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75" alt="肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -316,9 +210,9 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -334,11 +228,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75" alt="特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75" alt="音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -352,7 +246,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -378,7 +272,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75" alt="一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -406,7 +300,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -462,11 +356,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75" alt="音頻加註文字， 中國電動車產業為何崛起？"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -492,8 +386,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
-
 圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
 
 英國首相貝安德（Andy Burnham） 公布了他的十年計劃 。他表示，這份計劃將為一個「漂流太久」的國家確立清晰願景。
@@ -504,7 +396,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 這份全面計劃涵蓋多個領域，以下是部分重點新措施：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2ff%2Flive%2F3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp&q=75" alt="一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2ff%2Flive%2F3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp&q=75"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
 
 圖像加註文字， 這項為期十年的計畫包括投入600億英鎊用於建造公屋。
 
@@ -522,7 +414,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a51%2Flive%2F7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp&q=75" alt="紐約曼哈頓時代廣場附近，行人正在過馬路"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a51%2Flive%2F7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp&q=75"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
 
 美國人口增長率降至有紀錄以來最低水平，離開美國的人數超過入境人數。
 
@@ -562,7 +454,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「學生簽證、常規綠卡審批、以就業為基礎的簽證計畫——農業除外——全都下滑，」華生強調「這是非常重要的部分。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0kdjml2.jpg.webp&q=75" alt="音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0kdjml2.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
 
 布魯金斯學會人口學家威廉·弗雷（William Frey）指出，他對已有17個州加上華盛頓特區面臨人口下降感到震驚。
 
@@ -596,7 +488,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2F34757440-faea-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，工作人員在遇害華人梁傑財遺照後面進出大樓（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，工作人員在遇害華人梁傑財遺照後面進出大樓（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2F34757440-faea-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，工作人員在遇害華人梁傑財遺照後面進出大樓（18/12/2026）</em></p>
 
 圖像加註文字， 梁傑財靈柩於星期五出殯。
 
@@ -608,7 +500,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 這宗命案引發的公憤遠遠超出紐約，促使市政府官員宣布新措施，旨在改善地鐵安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttg8h.jpg.webp&q=75" alt="音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttg8h.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
 
 布魯克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令將少女交由母親監護，並要求她在家接受教育。
 
@@ -617,8 +509,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
 
 少女案件的下一次聆訊定於1月11日舉行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -632,21 +522,21 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 據哥倫比亞廣播公司（CBS）報導，少女的律師辯稱，作出攻擊行為的「不只是孩子們」，而且「梁先生一次又一次令事態升級」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F20d9%2Flive%2F8390f5d0-faeb-11f1-857b-116d6e26972c.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，遇害華人梁傑財家屬在其遺照前舉行儀式（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，遇害華人梁傑財家屬在其遺照前舉行儀式（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F20d9%2Flive%2F8390f5d0-faeb-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，遇害華人梁傑財家屬在其遺照前舉行儀式（18/12/2026）</em></p>
 
 圖像加註文字， 梁傑財喪禮以中式禮儀舉行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6adf%2Flive%2Fdc9bc290-faeb-11f1-b462-6bbda1ac84cb.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，一位女子手持以英文寫著「梁傑財安息」字樣的花束等待（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女子手持以英文寫著「梁傑財安息」字樣的花束等待（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6adf%2Flive%2Fdc9bc290-faeb-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女子手持以英文寫著「梁傑財安息」字樣的花束等待（18/12/2026）</em></p>
 
 圖像加註文字， 一些本地亞裔社群居民來到殯儀館外守候。
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71f6%2Flive%2Ff00a4720-faeb-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，紐約市警察警員為遇害華人梁傑財喪禮部署（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，紐約市警察警員為遇害華人梁傑財喪禮部署（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71f6%2Flive%2Ff00a4720-faeb-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，紐約市警察警員為遇害華人梁傑財喪禮部署（18/12/2026）</em></p>
 
 圖像加註文字， 紐約市警察在梁傑財治喪處外部署警力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
 
 梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
 
@@ -672,7 +562,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 許多人表示，在沒有對食物的強烈渴望下，他們的重心便轉向了家庭；但也有人坦言，若聖誕節少了盡情享樂的環節，感覺會有些奇怪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
 
 對愈來愈多服用「猛健樂」（Mounjaro；滿健樂）和「週纖達」（Wegovy）等減重藥物的人來說，今年這個充滿美食的節日季節將會大不相同。
 
@@ -692,7 +582,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff23e%2Flive%2F0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp&q=75" alt="一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff23e%2Flive%2F0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp&q=75"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
 
 圖像加註文字， 今年聖誕節，食物在尼克·夏農腦海中佔據的空間少了很多。
 
@@ -710,7 +600,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 她說：「你必須學會與食物和平共處，因為說到底，總會有生日、周年紀念日、復活節、聖誕節，還有每個周末需要應對。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3a7%2Flive%2F30f0b880-f3d2-11f1-b3ea-7d6e4c523b25.jpg.webp&q=75" alt="艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。"></div><p align="center"><em>艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3a7%2Flive%2F30f0b880-f3d2-11f1-b3ea-7d6e4c523b25.jpg.webp&q=75"></div><p align="center"><em>艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。</em></p>
 
 圖像加註文字， 減重教練艾瑪·霍爾茲沃思表示，聖誕節其實是改善你與食物之間關係的絕佳時機。
 
@@ -738,7 +628,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 斯圖爾特的研究發現，許多使用減重藥物的人選擇不向他人透露，因為他們擔心受到負面評論或批判，又或者歸根究柢，這屬於個人健康私事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c00%2Flive%2Fc9666720-f32f-11f1-bdf3-0bcad70d3196.jpg.webp&q=75" alt="健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。"></div><p align="center"><em>健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c00%2Flive%2Fc9666720-f32f-11f1-bdf3-0bcad70d3196.jpg.webp&q=75"></div><p align="center"><em>健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。</em></p>
 
 圖像加註文字， 莎拉-珍·斯圖爾特建議，如果有人不想談論自己的減重話題，請給予尊重。
 
@@ -762,7 +652,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 公共廣播機構透過電視、廣播及數位平台，製作新聞、教育及娛樂節目。BBC Verify深入研究了其他國家如何為公共廣播服務籌措經費。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc03f%2Flive%2Fda0c0b60-f948-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="藍色BBC Verify邊框內，分別有白、紅、黑、藍四色的美國全國公共廣播電台（NPR）標誌、紅白色的BBC標誌、藍白色的德國公共廣播聯盟（ARD）標誌，以及綠黑色的加拿大廣播公司（CBC）標誌。"></div><p align="center"><em>藍色BBC Verify邊框內，分別有白、紅、黑、藍四色的美國全國公共廣播電台（NPR）標誌、紅白色的BBC標誌、藍白色的德國公共廣播聯盟（ARD）標誌，以及綠黑色的加拿大廣播公司（CBC）標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc03f%2Flive%2Fda0c0b60-f948-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>藍色BBC Verify邊框內，分別有白、紅、黑、藍四色的美國全國公共廣播電台（NPR）標誌、紅白色的BBC標誌、藍白色的德國公共廣播聯盟（ARD）標誌，以及綠黑色的加拿大廣播公司（CBC）標誌。</em></p>
 
 在政府提出強制徵收150英鎊（192美元；1,281元人民幣；6,350元新台幣）費用的計劃後，英國首相貝安德（Andy Burnham）表示：「每個人都將被要求為英國廣播公司（BBC）的經費作出貢獻。」
 
@@ -802,7 +692,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 批評者則指出，這是一種相對粗略的收費機制，難以充分考量不同家庭的財務狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5388%2Flive%2Fac1c40b0-fa26-11f1-b462-6bbda1ac84cb.png.webp&q=75" alt="一張題為「公共媒體主要收入來源」的歐洲地圖，以不同顏色標示各國公共廣播服務的主要資金來源，包括稅收或政府撥款、牌照費，以及家庭徵費。"></div><p align="center"><em>一張題為「公共媒體主要收入來源」的歐洲地圖，以不同顏色標示各國公共廣播服務的主要資金來源，包括稅收或政府撥款、牌照費，以及家庭徵費。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5388%2Flive%2Fac1c40b0-fa26-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張題為「公共媒體主要收入來源」的歐洲地圖，以不同顏色標示各國公共廣播服務的主要資金來源，包括稅收或政府撥款、牌照費，以及家庭徵費。</em></p>
 
 部分國家透過一般稅收為公共廣播服務提供資金，而非向家庭徵收專項費用或牌照費。
 
@@ -846,9 +736,9 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 在採用這些商業收入模式的國家，相關收入通常只是公共資金主要來源的補充，而非取而代之。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f02%2Flive%2Fb15d2b70-f927-11f1-8195-9b194497d3ab.png.webp&q=75" alt="BBC iplayer 功能表"></div><p align="center"><em>BBC iplayer 功能表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f02%2Flive%2Fb15d2b70-f927-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>BBC iplayer 功能表</em></p>
 
 牌照費也用於支持向全球廣播新聞資訊的 BBC國際部（BBC World Service） 。
 
@@ -856,7 +746,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 尼古拉斯・巴雷特（Nicholas Barrett）補充報導；貝琪・戴爾（Becky Dale）提供數據報導
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc41%2Flive%2Fc31db310-18a5-11f1-801d-ed3cff6bf876.png.webp&q=75" alt="BBC Verify logo"></div><p align="center"><em>BBC Verify logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc41%2Flive%2Fc31db310-18a5-11f1-801d-ed3cff6bf876.png.webp&q=75"></div><p align="center"><em>BBC Verify logo</em></p>
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -870,7 +760,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
 
 圖像加註文字， 韋恩·布朗自2022年起擔任奧克蘭市長。
 
@@ -922,7 +812,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 在上週一場美國國會機密聽證會中，輝達黃仁勳坦承，發生婚外性關係的數量超出先前說法，涉及多國女性，包含一名台灣女性。該公司與晶片出口監管問題也再度受質疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 圖像加註文字， 《紐約時報》與路透社均引述熟悉證詞的消息人士報導，黃仁勳承認曾與多位外籍人士發生性關係。一名熟悉程序的消息人士向BBC證實，這些報導屬實。
 
@@ -938,7 +828,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 上週，黃仁勳出席美國眾議院情報委員會的閉門聽證會，並在會中承認還有其他性關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcdfb%2Flive%2F3e3fdc00-e103-11f1-b441-2b33b063138f.jpg.webp&q=75" alt="台灣COMPUTEX電腦展上，黃仁勳身穿標誌性的黑色皮夾克，留著灰髮並戴著眼鏡。畫面中他側身站立，一隻手搭在黃愛麗絲的肩膀上。黃愛麗絲留著黑色長髮、戴金色耳環，身穿黃色無袖洋裝。兩人似乎身處一個燈光昏暗且人群擁擠的室內場所。（2/6/2024）"></div><p align="center"><em>台灣COMPUTEX電腦展上，黃仁勳身穿標誌性的黑色皮夾克，留著灰髮並戴著眼鏡。畫面中他側身站立，一隻手搭在黃愛麗絲的肩膀上。黃愛麗絲留著黑色長髮、戴金色耳環，身穿黃色無袖洋裝。兩人似乎身處一個燈光昏暗且人群擁擠的室內場所。（2/6/2024）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcdfb%2Flive%2F3e3fdc00-e103-11f1-b441-2b33b063138f.jpg.webp&q=75"></div><p align="center"><em>台灣COMPUTEX電腦展上，黃仁勳身穿標誌性的黑色皮夾克，留著灰髮並戴著眼鏡。畫面中他側身站立，一隻手搭在黃愛麗絲的肩膀上。黃愛麗絲留著黑色長髮、戴金色耳環，身穿黃色無袖洋裝。兩人似乎身處一個燈光昏暗且人群擁擠的室內場所。（2/6/2024）</em></p>
 
 圖像加註文字， 黃仁勳婚外情醜聞在引發全球震撼，圖為2024年台北COMPUTEX他被傳媒拍到與黃樂（Alice Huang）在一起。
 
@@ -956,7 +846,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 在媒體報導他在閉門聽證會中承認還有其他性關係後，黃仁勳的發言人表示：「黃仁勳在眾議院外交事務委員會的證詞——即他在2023年之後未與其他外籍人士有外遇——是準確的。他在任何國會證詞中的說法都沒有與之矛盾。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pm8fjy.jpg.webp&q=75" alt="音頻加註文字， 「台灣之光」形象重挫？民間如何看黃仁勳婚外情風波"></div><p align="center"><em>音頻加註文字， 「台灣之光」形象重挫？民間如何看黃仁勳婚外情風波</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pm8fjy.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「台灣之光」形象重挫？民間如何看黃仁勳婚外情風波</em></p>
 
 事實上，在2023年之前，輝達還不是如今這般的人工智慧巨頭。
 
@@ -974,7 +864,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 部分美國官員指控黃樂與中國情報機構有關聯。但BBC一直無法聯繫到她本人取得評論，北京方面則否認這些指控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff01d%2Flive%2F0ef4c1d0-eeec-11f1-99b6-a35a62fa4264.png.webp&q=75" alt="折線圖顯示，英偉達從2018年全球市值排名第95位的公司躍升至2026年排名第3位，並在2025年短暫成為全球市值最高的公司。英偉達的成長以一條急劇上升的綠線表示，背景是一系列灰色線條，代表全球市值排名前100的公司。"></div><p align="center"><em>折線圖顯示，英偉達從2018年全球市值排名第95位的公司躍升至2026年排名第3位，並在2025年短暫成為全球市值最高的公司。英偉達的成長以一條急劇上升的綠線表示，背景是一系列灰色線條，代表全球市值排名前100的公司。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff01d%2Flive%2F0ef4c1d0-eeec-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>折線圖顯示，英偉達從2018年全球市值排名第95位的公司躍升至2026年排名第3位，並在2025年短暫成為全球市值最高的公司。英偉達的成長以一條急劇上升的綠線表示，背景是一系列灰色線條，代表全球市值排名前100的公司。</em></p>
 
 黃仁勳辭職一事，也與他和輝達醫療保健副總裁金伯莉·鮑威爾（Kimberly Powell）的關係曝光有關。這起醜聞讓輝達陷入動盪，並引發外界對美國政府監督敏感技術出口的質疑。
 
@@ -996,7 +886,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptlc65.jpg.webp&q=75" alt="音頻加註文字， BBC新資助方案對一般民眾有何影響？（英文影片）"></div><p align="center"><em>音頻加註文字， BBC新資助方案對一般民眾有何影響？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptlc65.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC新資助方案對一般民眾有何影響？（英文影片）</em></p>
 
 英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨極大挑戰。
 
@@ -1016,7 +906,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptj0fm.jpg.webp&q=75" alt="音頻加註文字， 拉扎爾談BBC資助方案「混亂且倉促的決策過程」。（英文影片）"></div><p align="center"><em>音頻加註文字， 拉扎爾談BBC資助方案「混亂且倉促的決策過程」。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptj0fm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 拉扎爾談BBC資助方案「混亂且倉促的決策過程」。（英文影片）</em></p>
 
 作為政府改革方案的一部分，BBC在新的《皇家特許狀》中作出了一些值得關注的承諾。
 
@@ -1048,7 +938,7 @@ BBC會強調，它仍然是英國最受信賴、最受歡迎的廣播機構；BB
 
 政府的理據是，即使沒有子女，人們也要繳稅資助學校；即使沒有生病，也要繳稅支持英國國民保健署（NHS）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pthwyy.jpg.webp&q=75" alt="音頻加註文字， 前文化大臣稱BBC新方案「肯定會極不受歡迎」。（英文影片）"></div><p align="center"><em>音頻加註文字， 前文化大臣稱BBC新方案「肯定會極不受歡迎」。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pthwyy.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 前文化大臣稱BBC新方案「肯定會極不受歡迎」。（英文影片）</em></p>
 
 至於如何執行新收費制度，目前同樣存在不少疑問。
 
@@ -1178,7 +1068,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
 
@@ -1202,7 +1092,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="習近平和特朗普對視"></div><p align="center"><em>習近平和特朗普對視</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
 
 據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
 
@@ -1222,7 +1112,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="習近平和特朗普面對鏡頭"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
 
 中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
 
@@ -1238,7 +1128,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="G20會場"></div><p align="center"><em>G20會場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>G20會場</em></p>
 
 新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
 
@@ -1260,7 +1150,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 圖像加註文字， Nvidia行政總裁黃仁勳因醜聞被美國國會傳召，接受議員質詢。
 
@@ -1288,7 +1178,7 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電腦芯片時，也會使用「矽」（silicon；硅）這個廣義術語，指的是製造芯片所用的微小矽片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb763%2Flive%2F5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="電路板上的一枚Nvidia晶片"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb763%2Flive%2F5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
 
 圖像加註文字， Nvidia長期主導人工智能晶片市場。
 
@@ -1306,7 +1196,7 @@ Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電�
 
 但這些處理器通常會與 Nvidia 的 GPU 配合使用。梁洛仁解釋說：「我們實際上可以騰出 Nvidia 芯片，讓它們處理你想用它們做的其他所有事情，例如訓練數學和物理模型，以及高頻交易。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb2b1%2Flive%2F10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb2b1%2Flive%2F10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
 
 圖像加註文字， Nvidia未來的伺服器機架耗電量可能與一家超級市場相當。
 
@@ -1350,7 +1240,7 @@ Positron 的芯片正獲甲骨文雲（Oracle Cloud）採用，法國遊戲公�
 
 Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其「逐分鐘捕捉金融交易統計數據中的微小變化，然後便能修改和微調其演算法」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b3f%2Flive%2F3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b3f%2Flive%2F3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
 
 圖像加註文字， 向台積電等晶片製造商預訂生產時段是一項挑戰。
 
@@ -1378,7 +1268,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75" alt="音頻加註文字， 梁傑財遇害引發紐約民眾上街：「我們都是梁傑財。」"></div><p align="center"><em>音頻加註文字， 梁傑財遇害引發紐約民眾上街：「我們都是梁傑財。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財遇害引發紐約民眾上街：「我們都是梁傑財。」</em></p>
 
 兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
@@ -1398,7 +1288,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -1430,7 +1320,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 第八名被告則在審訊後被裁定誤殺罪成。八人均未被判處超過羈押候審期間以外的額外監禁刑期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F664b%2Flive%2Fe24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F664b%2Flive%2Fe24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
 
 圖像加註文字， 因刑事年齡分野，兩名被控謀殺梁傑財的嫌犯將由不同法庭審理，亦將面對不同刑期。
 
@@ -1468,7 +1358,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4673%2Flive%2F45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4673%2Flive%2F45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
 
 圖像加註文字， G20峰會前席，一群華人民眾站在路邊迎接習近平。
 
@@ -1496,7 +1386,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「接機不接機，雖然有一些象徵意義，但並不能取代實際意義。上兩回親自接機，也沒有重大突破。」他向BBC中文表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe415%2Flive%2F7dac68e0-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div><p align="center"><em>APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe415%2Flive%2F7dac68e0-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75"></div><p align="center"><em>APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。</em></p>
 
 圖像加註文字， APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。
 
@@ -1546,7 +1436,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1cba%2Flive%2Fe49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。"></div><p align="center"><em>一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1cba%2Flive%2Fe49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3026%2Flive%2F0329a020-effd-11f1-a094-5fdc692f3e33.png.webp&q=75"></div>
 
@@ -1560,7 +1450,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 特朗普更公開居功，稱自己促成了黃仁勳的復職（這發生在輝達董事會明確表示他不會回歸公司僅一週後），以及科技股隨之回升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a22%2Flive%2F33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。"></div><p align="center"><em>2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a22%2Flive%2F33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。</em></p>
 
 圖像加註文字， 黃仁勳在國會被問及他與特朗普（川普）的溝通情況。
 
@@ -1594,7 +1484,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 現在，他正尋求合併特斯拉與SpaceX，這需要華盛頓的監管批准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4ca5%2Flive%2F0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。"></div><p align="center"><em>2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4ca5%2Flive%2F0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。</em></p>
 
 圖像加註文字， 祖克柏、貝佐斯和馬斯克等科技界高層出席了2025年1月舉行的特朗普的就職典禮。
 
@@ -1622,7 +1512,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 儘管如此，民主黨政治人物已要求這些公司保存與我所獲悉的、已規劃但尚未宣布的調查相關的記錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56ba%2Flive%2F81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。"></div><p align="center"><em>2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56ba%2Flive%2F81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。</em></p>
 
 圖像加註文字， 馬斯克是2024年總統大選期間特朗普的堅定支持者。
 
@@ -1642,7 +1532,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「考慮到特朗普的工作風格，仍要直接找到他才能發揮影響力，」奧蒂奧向BBC解釋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef9%2Flive%2F1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp&q=75" alt="圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。"></div><p align="center"><em>圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef9%2Flive%2F1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp&q=75"></div><p align="center"><em>圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。</em></p>
 
 但在公司戰情室中，已有人開始談論2028年總統選舉會發生什麼，兩位熟悉此類對話的人士表示。
 
@@ -1656,7 +1546,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「我正在假設，很快就會有來自公眾與政治人物的強烈壓力，說讓我們監管……所有這一切，」這位高管告訴我說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ad5%2Flive%2F61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。"></div><p align="center"><em>2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ad5%2Flive%2F61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。</em></p>
 
 圖像加註文字， 特朗普的白宮宴會廳改建計畫已獲得多家科技公司的資助。
 
@@ -1700,7 +1590,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptgpxp.jpg.webp&q=75" alt="音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptgpxp.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）</em></p>
 
 美國總統特朗普（Donald Trump，川普）在二十國集團（G20）峰會落幕之際，為自己與俄羅斯總統普京（Vladimir Putin）的關係辯護，稱這是一件好事。此次峰會凸顯華盛頓與盟友在烏克蘭戰爭問題上的嚴重分歧。
 
@@ -1710,7 +1600,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉行。英國首相貝安德（Andy Burnham）形容，這是「令英國引以為傲的時刻」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 圖像加註文字， 2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。
 
@@ -1734,7 +1624,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 「我相信普京想達成協議。我不相信澤連斯基想達成協議。」特朗普說，「我可能是錯的，但我就是不相信。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2cb0%2Flive%2Fa7fc8650-f915-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="普京"></div><p align="center"><em>普京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2cb0%2Flive%2Fa7fc8650-f915-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>普京</em></p>
 
 圖像加註文字， 特朗普在峰會期間一直強調，他在這場衝突中保持中立，唯一關心的是促成結束戰爭的協議。他不時為普京辯護，稱「一個巴掌拍不響」，而烏克蘭總統澤連斯基在這場持續近五年的衝突中也有一定責任。
 
@@ -1754,7 +1644,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 澤連斯基也感謝歐洲領導人在峰會上公開表達對烏克蘭的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc51%2Flive%2Fcc576de0-f914-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="高市早苗與習近平"></div><p align="center"><em>高市早苗與習近平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc51%2Flive%2Fcc576de0-f914-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>高市早苗與習近平</em></p>
 
 圖像來源， Anna Moneymaker/Getty Images
 
@@ -1770,7 +1660,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 台灣政治大學國際關係研究中心，資深研究員宋國誠近日接受台媒《自由時報》時，借用經濟學的「雁行理論」分析高市在G20發言是在重塑印太地緣政治上的「雁行效應」，意旨高市希望日本在印太作為防衛的帶領者角色，連鎖帶動盟友一同阻擋防範區域間可能的武力威脅行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0910%2Flive%2Ff7c5bef0-f914-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="黃仁勳。"></div><p align="center"><em>黃仁勳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0910%2Flive%2Ff7c5bef0-f914-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>黃仁勳。</em></p>
 
 根據美媒CNBC 報導 ，峰會閉幕後，特朗普親自向當地傳媒透露自己剛與習近平談過黃仁勳。
 
@@ -1782,7 +1672,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他最後喊話：「他已經學到教訓了，讓他回去繼續造晶片、再創5兆美元價值吧！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptczfv.jpg.webp&q=75" alt="音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓"></div><p align="center"><em>音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptczfv.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓</em></p>
 
 在峰會期間，英國首相貝安德與人工智能業界高層會面後警告，一宗危險的人工智能事故可能在數週內發生。
 
@@ -1832,7 +1722,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
 
 圖像加註文字， 貝安德在邁阿密舉行的G20峰會期間首次會見了習近平主席。
 
@@ -1910,7 +1800,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -1932,7 +1822,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -1952,7 +1842,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -1984,7 +1874,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -2014,7 +1904,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -2036,7 +1926,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -2062,7 +1952,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -2108,7 +1998,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 人工智能巨頭Anthropic（安特羅匹克公司）的共同創辦人傑克·克拉克（Jack Clark）表示，「奇點」已經到來——這是一個假設性的時刻，指科技的智能超越人類。
 
@@ -2162,7 +2052,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75" alt="音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -2182,11 +2072,11 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
 
 圖像加註文字， 小曬找不到工作，父母於是花錢請招聘中介幫忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
 
 圖像加註文字， 小曬在「中食物產」的辦公室工作，但實際情況與預期有落差。圖為該公司辦公室所在大樓。
 
@@ -2198,7 +2088,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 為了方便通勤，小曬在公司附近的一個老社區裡，租了一間狹小、破舊的出租屋。日子越過越拮据，他也越來越憤怒：「每天早上起床，我其實都對公司的一些領導心懷敵意和怨恨。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6118%2Flive%2Fb8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6118%2Flive%2Fb8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
 
 圖像加註文字， 小曬實際拿到的薪金不足原先承諾的一半，只能負擔得起這間狹小的住所。
 
@@ -2214,7 +2104,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬的母親看到一則這樣的廣告後，就聯絡了中介。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8303%2Flive%2F99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp&q=65" alt="一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8303%2Flive%2F99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp&q=65"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
 
 圖像加註文字， 中國青年失業率高企，傳統意義上的穩定工作競爭激烈。
 
@@ -2228,7 +2118,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 權衡之下，小曬一家人決定找招募中介試試。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F243d%2Flive%2F17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F243d%2Flive%2F17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp&q=75"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
 
 圖像加註文字， 社交媒體上充斥着這類廣告，向為子女就業前景憂心的家長聲稱，只要付費，就能協助大學畢業生找到國企工作。
 
@@ -2244,7 +2134,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬表示，他在職的期間，銷售部門沒有談幾單生意。即便如此，他仍工作得十分賣力。小曬說他當時整理的業務資料也被公司用來培訓新人。BBC向「中食物產」詢問小曬的具體工作內容，但沒有得到回應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0d94%2Flive%2F21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0d94%2Flive%2F21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
 
 圖像加註文字， 天津是中國重要的工業中心，人口約1400萬，距離北京120公里（75英里）。
 
@@ -2264,7 +2154,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 同時，小曬尋求退款的決心並沒有動搖。他趁著午休悄悄溜出工位，撥打熱線電話檢舉張越偉。到家後，他又向市長信箱寫信，並在網路上講述他的經歷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c9e%2Flive%2Fb3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp&q=75" alt="一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c9e%2Flive%2Fb3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
 
 圖像加註文字， 小曬開始在社交媒體上分享自己的遭遇，提醒其他人不要重蹈他的覆轍。
 
@@ -2286,7 +2176,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 網友的聲援讓小曬備受鼓舞，也成了他繼續維權的動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1ec%2Flive%2F5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1ec%2Flive%2F5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
 
 圖像加註文字， 招聘中介龍娟向一名臥底記者表示，她在這一行幹了「十幾年還沒進過（監獄）」。
 
@@ -2310,7 +2200,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 當BBC向龍娟提出相關證據時，龍娟表示不了解上述情況，並稱如報道不實對其公司和個人造成負面影響和經濟損失，她將會按法律報警和起訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F629a%2Flive%2Fd9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F629a%2Flive%2Fd9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp&q=75"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
 
 圖像加註文字， 在投遞了數百份求職申請後，小曬如今在離家不遠的一家工廠找到了一份新工作。
 
@@ -2350,7 +2240,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="洋流"></div><p align="center"><em>洋流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>洋流</em></p>
 
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
@@ -2368,7 +2258,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
 
@@ -2384,7 +2274,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 他續說，這次選舉讓他在其年齡層間「有一種找不到同溫層的幻覺」，「可能如同大罷免一樣，蔣萬安的支持者深怕被出征，而選擇低調不表態」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a15%2Flive%2Fb1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="洋流支持者"></div><p align="center"><em>洋流支持者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a15%2Flive%2Fb1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>洋流支持者</em></p>
 
 圖像加註文字， 沈伯洋落敗，支持者落淚
 
@@ -2398,7 +2288,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pllr5c.jpg.webp&q=75" alt="音頻加註文字， 政治人物「大改造」？從台灣「九合一」選舉看候選人「形象工程」"></div><p align="center"><em>音頻加註文字， 政治人物「大改造」？從台灣「九合一」選舉看候選人「形象工程」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pllr5c.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 政治人物「大改造」？從台灣「九合一」選舉看候選人「形象工程」</em></p>
 
 但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
 
@@ -2414,7 +2304,7 @@ Lillian對這種支持者熱情引起的爭議並不陌生，她談到去年的�
 
 不過，她也說面對看來「過份完美」的政治人物，她其實不無戒心——因為她曾兩度投票給柯文哲，後來失望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1569%2Flive%2Fdbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="柯文哲"></div><p align="center"><em>柯文哲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1569%2Flive%2Fdbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>柯文哲</em></p>
 
 柯文哲是台大醫院外科醫師出身，2014年在民進黨禮讓下以無黨籍參選台北市長，憑藉直率的政治素人形象，打出「白色力量」旗號，主張超越藍綠兩黨對立，以逾85萬票當選，成為政壇新星。
 
@@ -2430,7 +2320,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「那當然裡面有真實的，也可能有被捏造的，但是目前為止，我也沒辦法完全相信他是完全的清白，或者是完全沒有任何做錯。」Jason說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F30be%2Flive%2Fb0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="沈伯洋在競選期間車掃"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F30be%2Flive%2Fb0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
 
 圖像加註文字， 沈伯洋在競選期間車掃
 
@@ -2444,7 +2334,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 今年65歲的他說，自己從1980年代在日本留學就接觸反對國民黨威權統治的黨外運動，多年來判斷政治人物主要看對方是否言行一致，如果承諾難以兌現，就是警號。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1d85%2Flive%2Fe8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2018年韓國瑜參選高雄市長選舉掀起「韓流」"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1d85%2Flive%2Fe8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
 
 圖像加註文字， 2018年韓國瑜參選高雄市長選舉掀起「韓流」
 
@@ -2476,7 +2366,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 劉正山指出，有別於過往由外界命名的「韓流」，「洋流」是沈陣營給自己運動的稱呼，有助動員支持者的氣勢；而沈陣營成功改造了他在大罷免時的強悍形象，「把『真誠』當作是一種道德」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbf1%2Flive%2F3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp&q=75" alt="沈伯洋支持者製作飄帶"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbf1%2Flive%2F3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
 
 圖像加註文字， 沈伯洋支持者製作飄帶
 
@@ -2514,7 +2404,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-05 00:14｜威克里夫·穆亞（Wycliffe Muia）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75" alt="一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
 
 圖像加註文字， 調查發現，加納、利比里亞和尼日利亞的年輕人最有可能考慮移居海外。
 
@@ -2568,7 +2458,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 然而，分析人士指出，中非經濟關係仍嚴重偏向北京一方。去年，非洲對中國的貿易逆差增加65%，達到約1020億美元（790億英鎊）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d21%2Flive%2Fe7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp&q=75" alt="2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d21%2Flive%2Fe7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp&q=75"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
 
 圖像加註文字， 在2024年於北京舉行的中非合作論壇峰會上，中國承諾向非洲提供6萬個研修培訓名額。
 
@@ -2610,7 +2500,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75" alt="螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
 
 圖像加註文字， 專為手機觀看而設計、以肥皂劇形式呈現的微短劇，近年在中國迅速走紅。
 
@@ -2696,7 +2586,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F832e%2Flive%2Fa99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp&q=75" alt="2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。"></div><p align="center"><em>2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F832e%2Flive%2Fa99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp&q=75"></div><p align="center"><em>2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。</em></p>
 
 圖像加註文字， 2026年10月22日，一艘油輪正在中國山東省青島港石油碼頭卸載進口原油。
 
@@ -2710,7 +2600,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 對德黑蘭而言，問題在於一旦封鎖解除，昔日的客戶是否會回來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9a99%2Flive%2F95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2026年7月，中國山東省萊州市石油儲罐區的航拍景象。"></div><p align="center"><em>2026年7月，中國山東省萊州市石油儲罐區的航拍景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9a99%2Flive%2F95ce7f30-e789-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>2026年7月，中國山東省萊州市石油儲罐區的航拍景象。</em></p>
 
 圖像加註文字， 2026年7月，中國山東省萊州市石油儲罐區的航拍景象。
 
@@ -2756,7 +2646,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 不過，Kpler認為這類轉運活動不太可能大規模進行，理由是目前並無投入運作的輸油管道連接伊朗與伊拉克的石油出口碼頭，而經陸路運送大量石油則需要數百輛卡車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1710%2Flive%2F25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。"></div><p align="center"><em>2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1710%2Flive%2F25e8c170-e78a-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。</em></p>
 
 圖像加註文字， 2026年4月，伊拉克南部納赫爾本奧馬爾（Nahr Bin Umar）油氣田的巴士拉石油公司員工。
 
@@ -2784,7 +2674,7 @@ Kpler在10月22日發佈的一份評估報告中指出，該公司確認的最�
 
 隨著市場競爭加劇，加上因制裁而出現的價格折扣消失，中國獨立煉油企業購買的伊朗石油可能會比以往少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4683%2Flive%2F85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。"></div><p align="center"><em>2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4683%2Flive%2F85289b10-e78a-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。</em></p>
 
 圖像加註文字， 2026年9月，一艘油輪正在中國山東省一處石油碼頭卸載原油。
 
@@ -2838,7 +2728,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde0c%2Flive%2Fe16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp&q=75" alt="在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。"></div><p align="center"><em>在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde0c%2Flive%2Fe16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp&q=75"></div><p align="center"><em>在熙熙攘攘的餐廳裡，食客們圍坐在有內置燒烤架的餐桌旁。一位身穿紅色制服的服務生正在將食物放在燒烤架上，兩位身著裝飾華麗的軍裝的老人與一位身穿傳統韓服的孩子坐在桌旁。</em></p>
 
 圖像加註文字， 朝鮮官媒10月報導了位於西南部沙里院市（Sariwon）的一家新烤肉店開幕的消息。
 
@@ -2860,7 +2750,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
 
 圖像加註文字， 朝鮮官方媒體10月報導了位於沿海城市元山的一家新燒烤店開幕的消息。
 
@@ -2884,7 +2774,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她表示，雖然平壤的餐廳文化在疫情前已「開始蓬勃發展」，但首都各地新開的餐廳越來越華麗，也「更向這個新興中產階級開放」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcbd2%2Flive%2Fe23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp&q=75" alt="人們在平壤三革命展覽館參觀全國服裝鞋帽展。"></div><p align="center"><em>人們在平壤三革命展覽館參觀全國服裝鞋帽展。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcbd2%2Flive%2Fe23051e0-e4bf-11f1-87df-79d8910e0f29.jpg.webp&q=75"></div><p align="center"><em>人們在平壤三革命展覽館參觀全國服裝鞋帽展。</em></p>
 
 圖像加註文字， 一位常客表示，在平壤，炫耀性消費正變得越來越普遍。
 
@@ -2908,7 +2798,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「他們會說『我記不起上次在這種地方吃飯是什麼時候了』，他們會一再向我道謝。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb405%2Flive%2F939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp&q=75" alt="在平壤郊區，一對夫婦在一間棚屋旁工作。"></div><p align="center"><em>在平壤郊區，一對夫婦在一間棚屋旁工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb405%2Flive%2F939920b0-e4ac-11f1-b0cf-f191d4983320.jpg.webp&q=75"></div><p align="center"><em>在平壤郊區，一對夫婦在一間棚屋旁工作。</em></p>
 
 圖像加註文字， 根據聯合國世界糧食計劃署的數據，朝鮮超過40%的人口仍然營養不良。
 
@@ -2966,7 +2856,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 圖像來源， BBC/ Emmanuel Lafont
 
@@ -2998,7 +2888,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「這真是很酷的科學！」美國聖母大學生殖生物學與演化實驗室主任克里斯蒂娜·蔡（Kristine Chua）告訴BBC。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10cd%2Flive%2F34a8ecd0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一名孩童正蹲在女性的腹部，為她剖腹產留下的疤痕貼上膠布。"></div><p align="center"><em>插畫中，一名孩童正蹲在女性的腹部，為她剖腹產留下的疤痕貼上膠布。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10cd%2Flive%2F34a8ecd0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>插畫中，一名孩童正蹲在女性的腹部，為她剖腹產留下的疤痕貼上膠布。</em></p>
 
 圖像加註文字， 剖腹產留下的疤痕往往含有數量驚人的胎兒細胞，這些細胞被認為可能有助於傷口癒合。
 
@@ -3092,7 +2982,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae21%2Flive%2F561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae21%2Flive%2F561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
 
 聖誕節邀請親友到家中聚會，開支可能相當高昂，從準備節日小食和飲品，到烹調豐盛的聖誕大餐，都需要花錢。
 
@@ -3114,7 +3004,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7a6%2Flive%2Fcfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp&q=75" alt="一家人圍坐在餐桌旁，享用聖誕晚餐。"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7a6%2Flive%2Fcfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp&q=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
 
 不過，有些人認為，開口要求親友付錢實在太過分。
 
@@ -3126,7 +3016,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不過，他指出，重要的是大家事先商定各自負責帶甚麼，因為「沒有人希望為了誰做的乳脂鬆糕（trifle）或聖誕樹幹蛋糕（yule log）最好吃而吵起來」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psk41k.jpg.webp&q=75" alt="音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psk41k.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
 
 如果打算要求客人分擔費用，最好在聖誕節前先商定金額，並請大家把款項轉入你的銀行戶口。這樣便可避免由自己先墊付所有開支，然後等待數個月才能收回款項。
 
@@ -3146,7 +3036,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 跟隨BBC健康記者克洛伊·海沃德（Chloe Hayward）十週的生活，看她能否設法應對老化過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 圖像加註文字， 我接受了數次高壓氧治療，在高壓環境下吸入高濃度氧氣。為了接受治療，我必須坐在一個金屬艙內，戴上氧氣面罩。
 
@@ -3164,7 +3054,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他提醒：「生物駭客技術並非極樂世界。如果落入不當的人手中，可能非常危險。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F90f6%2Flive%2Fb32b9aa0-f318-11f1-88b9-059a8c8889e3.jpg.webp&q=75" alt="一名金髮女子坐在醫療椅上，一台名為「exomind」的裝置位於她頭部的右上方。"></div><p align="center"><em>一名金髮女子坐在醫療椅上，一台名為「exomind」的裝置位於她頭部的右上方。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F90f6%2Flive%2Fb32b9aa0-f318-11f1-88b9-059a8c8889e3.jpg.webp&q=75"></div><p align="center"><em>一名金髮女子坐在醫療椅上，一台名為「exomind」的裝置位於她頭部的右上方。</em></p>
 
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
@@ -3172,7 +3062,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5735%2Flive%2Faa1c48f0-ef18-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="一張合成圖片展示克柔伊接受生理年齡檢測的情況。左側是GlycanAge檢測結果，主要評估免疫系統指標。置中影像：克柔伊身穿黑色運動上衣及運動緊身褲，站在一部身體成分分析儀上，測量肌肉、骨骼及脂肪比例。旁邊有一名身穿白色襯衫及深色長褲的臨床醫護人員。右側顯示Whoop穿戴式追蹤裝置的檢測結果，估計她的生理年齡為41.4歲，比實際年齡年輕1.4歲。結果以黑色背景呈現，生理年齡數字外圍有一個綠色圓圈，螢幕底部顯示老化速度為1.0。"></div><p align="center"><em>一張合成圖片展示克柔伊接受生理年齡檢測的情況。左側是GlycanAge檢測結果，主要評估免疫系統指標。置中影像：克柔伊身穿黑色運動上衣及運動緊身褲，站在一部身體成分分析儀上，測量肌肉、骨骼及脂肪比例。旁邊有一名身穿白色襯衫及深色長褲的臨床醫護人員。右側顯示Whoop穿戴式追蹤裝置的檢測結果，估計她的生理年齡為41.4歲，比實際年齡年輕1.4歲。結果以黑色背景呈現，生理年齡數字外圍有一個綠色圓圈，螢幕底部顯示老化速度為1.0。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5735%2Flive%2Faa1c48f0-ef18-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>一張合成圖片展示克柔伊接受生理年齡檢測的情況。左側是GlycanAge檢測結果，主要評估免疫系統指標。置中影像：克柔伊身穿黑色運動上衣及運動緊身褲，站在一部身體成分分析儀上，測量肌肉、骨骼及脂肪比例。旁邊有一名身穿白色襯衫及深色長褲的臨床醫護人員。右側顯示Whoop穿戴式追蹤裝置的檢測結果，估計她的生理年齡為41.4歲，比實際年齡年輕1.4歲。結果以黑色背景呈現，生理年齡數字外圍有一個綠色圓圈，螢幕底部顯示老化速度為1.0。</em></p>
 
 圖像加註文字， 我的初始生理年齡透過一系列檢測釐定，每項檢測分別評估不同的生物及身體替代指標，得出的生理年齡介乎41.4歲至47歲。
 
@@ -3190,11 +3080,11 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 因此，我決定探索這三個方面會如何影響我的生理年齡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b3b%2Flive%2F7e5f5040-f7ab-11f1-a11e-7d1d67700488.png.webp&q=75" alt="一張呈現第一週追蹤數據的圖表。圖表中包含多項數據指標，例如生理年齡與實際年齡、平均每日步數、平均睡眠時數，以及恢復分數。"></div><p align="center"><em>一張呈現第一週追蹤數據的圖表。圖表中包含多項數據指標，例如生理年齡與實際年齡、平均每日步數、平均睡眠時數，以及恢復分數。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b3b%2Flive%2F7e5f5040-f7ab-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>一張呈現第一週追蹤數據的圖表。圖表中包含多項數據指標，例如生理年齡與實際年齡、平均每日步數、平均睡眠時數，以及恢復分數。</em></p>
 
 首先，我與私人健身教練亨利·巴雷特（Henry Barratt）進行訓練。他為我制定了一套以延緩衰老為目標的阻力訓練計劃，讓我日後只需在家使用幾件負重器材，便能繼續練習。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa693%2Flive%2F178fc6d0-ef1b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="一張廣角照片顯示克柔伊與教練亨利·巴雷特（Henry Barratt）進行私人健身訓練。兩人均身穿黑色運動服。畫面左側設有大型多功能重量訓練架、槓鈴、槓鈴片及阻力訓練器材。克柔伊跪在軟墊上，面向亨利，按照他的指示拉動阻力訓練器材，以鍛鍊上臂力量。"></div><p align="center"><em>一張廣角照片顯示克柔伊與教練亨利·巴雷特（Henry Barratt）進行私人健身訓練。兩人均身穿黑色運動服。畫面左側設有大型多功能重量訓練架、槓鈴、槓鈴片及阻力訓練器材。克柔伊跪在軟墊上，面向亨利，按照他的指示拉動阻力訓練器材，以鍛鍊上臂力量。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa693%2Flive%2F178fc6d0-ef1b-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>一張廣角照片顯示克柔伊與教練亨利·巴雷特（Henry Barratt）進行私人健身訓練。兩人均身穿黑色運動服。畫面左側設有大型多功能重量訓練架、槓鈴、槓鈴片及阻力訓練器材。克柔伊跪在軟墊上，面向亨利，按照他的指示拉動阻力訓練器材，以鍛鍊上臂力量。</em></p>
 
 圖像加註文字， 我的私人健身訓練課程突顯力量訓練的重要性。
 
@@ -3208,7 +3098,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我會拍下每餐的照片，再利用人工智能估算當中的蛋白質和膳食纖維含量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6de6%2Flive%2Fecd52370-ef1c-11f1-99b6-a35a62fa4264.png.webp&q=75" alt="克柔伊正用手機拍攝午餐，並將照片上載至人工智能應用程式。手機螢幕顯示，這份餐點含有41至56克蛋白質。午餐是一大盤淋上醬汁的綠葉蔬菜沙律，上面放有兩塊雞胸肉。"></div><p align="center"><em>克柔伊正用手機拍攝午餐，並將照片上載至人工智能應用程式。手機螢幕顯示，這份餐點含有41至56克蛋白質。午餐是一大盤淋上醬汁的綠葉蔬菜沙律，上面放有兩塊雞胸肉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6de6%2Flive%2Fecd52370-ef1c-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>克柔伊正用手機拍攝午餐，並將照片上載至人工智能應用程式。手機螢幕顯示，這份餐點含有41至56克蛋白質。午餐是一大盤淋上醬汁的綠葉蔬菜沙律，上面放有兩塊雞胸肉。</em></p>
 
 圖像加註文字， 我利用人工智能分析餐點照片，估算蛋白質、膳食纖維含量及植物性食物的種類。
 
@@ -3216,7 +3106,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她說，如果不喝一杯酒會令我感到壓力，那當然可以喝。不過，她還說，酒精是一種需要由身體代謝的毒性物質，因此減少飲酒是明智的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F69c5%2Flive%2F512ec080-f2ef-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="Kernel Holding SA創辦人兼執行長布萊恩·約翰遜（Bryan Johnson），於 2021 年10月20日週三在美國加州比佛利山莊出席米爾肯研究院全球會議（Milken Institute Global Conference）。"></div><p align="center"><em>Kernel Holding SA創辦人兼執行長布萊恩·約翰遜（Bryan Johnson），於 2021 年10月20日週三在美國加州比佛利山莊出席米爾肯研究院全球會議（Milken Institute Global Conference）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F69c5%2Flive%2F512ec080-f2ef-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>Kernel Holding SA創辦人兼執行長布萊恩·約翰遜（Bryan Johnson），於 2021 年10月20日週三在美國加州比佛利山莊出席米爾肯研究院全球會議（Milken Institute Global Conference）。</em></p>
 
 圖像加註文字， 布萊恩·約翰遜（Bryan Johnson）以砸下數百萬美元試圖降低生理年齡而聞名的「生物駭客」，對他而言，睡眠至關重要。
 
@@ -3232,7 +3122,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 到了第五週，我接受了一項睡眠檢測。醫護人員在我的頭部、下巴、胸口及眼睛周圍貼上電極。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F68df%2Flive%2Fb654f160-f258-11f1-96a0-edd3735fea89.jpg.webp&q=75" alt="克柔伊躺在床上，以一隻手臂支撐上身，身穿栗紅色長袖上衣。她身上裝有一套複雜的睡眠監測設備，多條電極導線從頭部延伸至胸前的白色裝置，另有多條較粗的導線從裝置連接至胸口及手臂，鼻部亦裝有呼吸監測管。頭部和下巴的電極以白色彈性繃帶固定。"></div><p align="center"><em>克柔伊躺在床上，以一隻手臂支撐上身，身穿栗紅色長袖上衣。她身上裝有一套複雜的睡眠監測設備，多條電極導線從頭部延伸至胸前的白色裝置，另有多條較粗的導線從裝置連接至胸口及手臂，鼻部亦裝有呼吸監測管。頭部和下巴的電極以白色彈性繃帶固定。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F68df%2Flive%2Fb654f160-f258-11f1-96a0-edd3735fea89.jpg.webp&q=75"></div><p align="center"><em>克柔伊躺在床上，以一隻手臂支撐上身，身穿栗紅色長袖上衣。她身上裝有一套複雜的睡眠監測設備，多條電極導線從頭部延伸至胸前的白色裝置，另有多條較粗的導線從裝置連接至胸口及手臂，鼻部亦裝有呼吸監測管。頭部和下巴的電極以白色彈性繃帶固定。</em></p>
 
 圖像加註文字， 我接受了一整晚的睡眠檢測，監測腦電波、呼吸及血氧水平。
 
@@ -3242,7 +3132,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我終於切身明白，為甚麼自己需要更多睡眠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3f6%2Flive%2F9ed4f1e0-f7ab-11f1-a177-cdd300155b36.png.webp&q=75" alt="一張顯示第七週追蹤數據的圖表。圖表中包含多項數據點，涵蓋生理年齡與實際年齡、每日步數，以及平均睡眠與恢復分數。"></div><p align="center"><em>一張顯示第七週追蹤數據的圖表。圖表中包含多項數據點，涵蓋生理年齡與實際年齡、每日步數，以及平均睡眠與恢復分數。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3f6%2Flive%2F9ed4f1e0-f7ab-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>一張顯示第七週追蹤數據的圖表。圖表中包含多項數據點，涵蓋生理年齡與實際年齡、每日步數，以及平均睡眠與恢復分數。</em></p>
 
 在掌握基本原則後，我開始嘗試各種生物駭客裝置和噱頭。
 
@@ -3254,7 +3144,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 完成注射療程後，我轉而體驗紅外線桑拿。加熱板及特定波長的光線從內部加熱身體。對我而言，這項療程令人放鬆，也讓我恢復活力，但其長期健康益處的科學證據仍存在爭議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2cb3%2Flive%2F766bc3a0-ef1d-11f1-a094-5fdc692f3e33.png.webp&q=75" alt="克柔伊躺在紅外線桑拿房內，身上裹着一條深色毛巾，雙臂露在外面。"></div><p align="center"><em>克柔伊躺在紅外線桑拿房內，身上裹着一條深色毛巾，雙臂露在外面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2cb3%2Flive%2F766bc3a0-ef1d-11f1-a094-5fdc692f3e33.png.webp&q=75"></div><p align="center"><em>克柔伊躺在紅外線桑拿房內，身上裹着一條深色毛巾，雙臂露在外面。</em></p>
 
 圖像加註文字， 使用桑拿與改善心血管健康及提升身心健康有關。
 
@@ -3270,7 +3160,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他補充說：「這是一個充滿欺騙手法的行業，專門利用那些只是想做點甚麼來改善自身健康的人。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F63ca%2Flive%2F14e81f10-ef1e-11f1-99b6-a35a62fa4264.png.webp&q=75" alt="克洛伊坐在電台錄音室內，對著手機說話。她面前放著一支麥克風，另一隻手則放在手提電腦的鍵盤上。她將金色頭髮束起，身穿白色V領上衣，椅背上搭著一件米色毛衣和一件外套。"></div><p align="center"><em>克洛伊坐在電台錄音室內，對著手機說話。她面前放著一支麥克風，另一隻手則放在手提電腦的鍵盤上。她將金色頭髮束起，身穿白色V領上衣，椅背上搭著一件米色毛衣和一件外套。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F63ca%2Flive%2F14e81f10-ef1e-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>克洛伊坐在電台錄音室內，對著手機說話。她面前放著一支麥克風，另一隻手則放在手提電腦的鍵盤上。她將金色頭髮束起，身穿白色V領上衣，椅背上搭著一件米色毛衣和一件外套。</em></p>
 
 圖像加註文字， 十週過後，我接到一通電話，揭曉我努力的成果。
 
@@ -3288,7 +3178,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 10星期結束時，根據Whoop本身的評估指標，我的估計生理年齡已降至30多歲。雖然未能年輕10歲，但至少已經跨進另一個年齡層！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3576%2Flive%2Fb707dc50-f7ab-11f1-a177-cdd300155b36.png.webp&q=75" alt="一張顯示第十週追蹤數據的圖表。圖表中包含多項數據點，例如生理年齡與實際年齡、每日步數、平均睡眠時數以及恢復分數。"></div><p align="center"><em>一張顯示第十週追蹤數據的圖表。圖表中包含多項數據點，例如生理年齡與實際年齡、每日步數、平均睡眠時數以及恢復分數。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3576%2Flive%2Fb707dc50-f7ab-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>一張顯示第十週追蹤數據的圖表。圖表中包含多項數據點，例如生理年齡與實際年齡、每日步數、平均睡眠時數以及恢復分數。</em></p>
 
 我們使用了人工智慧協助翻譯這篇文章，原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
@@ -3302,7 +3192,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0eb3%2Flive%2F1663cd10-f4c5-11f1-9328-4b2948afd13d.jpg.webp&q=75" alt="設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著"></div><p align="center"><em>設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0eb3%2Flive%2F1663cd10-f4c5-11f1-9328-4b2948afd13d.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著</em></p>
 
 圖像加註文字， 一夜宿醉，吃甚麼能解酒；去喝酒前如何先「打底」，同樣重要。
 
@@ -3316,9 +3206,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他表示，避免宿醉的唯一方法就是不喝酒，但他也建議透過一些食物替代方案，避免讓原本已經十分難受的症狀進一步惡化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prb01m.jpg.webp&q=75" alt="音頻加註文字， 你常吃的「解酒餐」也許正讓你越吃越糟糕。（英語影片）"></div><p align="center"><em>音頻加註文字， 你常吃的「解酒餐」也許正讓你越吃越糟糕。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prb01m.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 你常吃的「解酒餐」也許正讓你越吃越糟糕。（英語影片）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9645%2Flive%2F28a61890-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9645%2Flive%2F28a61890-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。</em></p>
 
 在諾森比亞大學（Northumbria University）教授人類精神藥理學的斯科利教授說，如果你正準備參加一場狂歡派對，「先墊胃」很重要。
 
@@ -3334,7 +3224,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 如果再搭配雞肉、魚類、鷹嘴豆和扁豆等低脂蛋白質來源，則有助啟動飽足機制，讓人感到更飽，也可能減少飲酒量。此外，搭配色彩鮮豔的蔬菜，也有助於發揮抗發炎作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9d5%2Flive%2F7abe06b0-f4c3-11f1-a11e-7d1d67700488.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9d5%2Flive%2F7abe06b0-f4c3-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。</em></p>
 
 斯科利表示，在研究中，當飲酒量相同時，混合不同種類的酒精飲品通常不會對宿醉嚴重程度造成太大影響。
 
@@ -3348,7 +3238,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 原因在於洋芋片通常使用高度飽和脂肪烹調，可能刺激胃部；堅果則含有天然油脂，相對溫和。此外，堅果還富含蛋白質和纖維，有助於墊胃，並延長飽足感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9720%2Flive%2F90767b40-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9720%2Flive%2F90767b40-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。</em></p>
 
 回家途中感到深夜飢餓時，你可能很容易被外賣吸引。
 
@@ -3360,7 +3250,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 雖然選擇可能有限，但斯科利表示，外賣店販售的烤雞肉串配沙拉，會是更好的選擇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F146c%2Flive%2Fa34871b0-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75" alt="資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F146c%2Flive%2Fa34871b0-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。</em></p>
 
 斯科利表示，目前幾乎沒有證據顯示解宿醉軟糖或藥片有效。相較之下，補充含有電解質的水，則有助於緩解頭痛並補充流失的維生素。
 
@@ -3384,7 +3274,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 *2026-12-13 10:07｜大衛·羅伯森（David Robson）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="一個人坐在長椅上，望向大海。"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F25f3%2Flive%2Febcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>一個人坐在長椅上，望向大海。</em></p>
 
 「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。
 
@@ -3398,7 +3288,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 值得慶幸的是，研究也歸納出一些簡單的方法，能將負面的觀點轉化為正面的視角。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2853%2Flive%2F9c4d84c0-f6dc-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="一位男性坐在咖啡桌前，望著窗外"></div><p align="center"><em>一位男性坐在咖啡桌前，望著窗外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2853%2Flive%2F9c4d84c0-f6dc-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一位男性坐在咖啡桌前，望著窗外</em></p>
 
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
@@ -3420,7 +3310,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 如果您也受到啟發，希望改變對獨處的心態，你可以觀看由我的同事梅麗莎·霍根布姆（Melissa Hogenboom）製作的影片，她在片中詳述了許多獨處的好處：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2Facf659a0-f6dc-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="一位女性在沙發上看手機"></div><p align="center"><em>一位女性在沙發上看手機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f5a%2Flive%2Facf659a0-f6dc-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>一位女性在沙發上看手機</em></p>
 
 尼基廷的研究呈現出非常相似的圖像。總數超過200 人的參與者首先閱讀了一段簡短的文字，解釋每個人都會有獨處的時候，而這些時刻或許能提供機會，讓人以正面的方式善用獨處的時光。
 
@@ -3450,7 +3340,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「我鼓勵人們將獨處視為一種需要透過時間來培養的技能，」羅德里格斯表示。她推薦莎拉·梅特蘭（Sara Maitland）所著的《如何獨處》（How to Be Alone）一書，認為這是一個很好的入門。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0klhv3w.jpg.webp&q=75" alt="音頻加註文字， 獨處的好處（英文影片）"></div><p align="center"><em>音頻加註文字， 獨處的好處（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0klhv3w.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 獨處的好處（英文影片）</em></p>
 
 顯然，我們必須小心避免將此觀點過度延伸。長期缺乏社會支援會對身心健康造成負面影響。尼基廷強調，重新詮釋獨處只是「多了一項心理工具」，若要應對長期的孤立狀態以及導致孤獨感的深層社會問題，我們仍需仰賴其他介入措施。
 

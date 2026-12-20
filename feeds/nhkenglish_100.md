@@ -1,28 +1,24 @@
 ### Snow forecast for Tokyo's 23 wards
 
-*2026-12-19 23:31*
+*2026-12-20 08:30*
 
-Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.
+Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday morning.
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94389_E0000293019_L.jpg?w=800&ssl=1&quality=75"></div>
 
-The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas.
+The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas. The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
 
-The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
+Up to 30 centimeters of snow is expected to fall in the 24 hours through Monday morning in the Koshin region. Up to 25 centimeters is expected in mountains of northern Kanto. Low-lying areas of northern and southern Kanto could see up to 10 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
 
-Up to 20 centimeters of snow is expected to fall in the 24 hours through Monday evening in mountainous areas of northern Kanto and the areas of Hakone, Tama and Chichibu in Kanto, as well as in the Koshin region. Up to 15 centimeters is expected in mountainous areas of Shizuoka.
-
-Level areas of northern and southern Kanto could see up to 7 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
-
-The agency warns if temperatures fall lower than expected, there could be alert-level, heavy snowfall.
+The agency warns if temperatures fall lower than expected, there could be alert level, heavy snowfall.
 
 It is calling on people to be vigilant for traffic disruptions caused by accumulated snow or icy roads. People are also being advised to watch out for snow building up on power lines and trees.
 
-If 1 centimeter or more of snow accumulates in central Tokyo, it will be the first such event for December since 2004.
+If 1 centimeter or more of snow accumulates in central Tokyo in December, it will be the first time since 2004.
 
 Drivers are being advised to make sure they have winter tires installed and to carry a set of tire chains.
 
-Traffic could be disrupted Sunday afternoon and during Monday's peak commuting times. People are being urged to check the latest weather and traffic information.
+Traffic could be disrupted on Sunday and Monday. People are being urged to check the latest weather and traffic information.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -30,7 +26,7 @@ Traffic could be disrupted Sunday afternoon and during Monday's peak commuting t
 ---
 ### JMA issues advisory for possible large quake
 
-*2026-12-19 17:10*
+*2026-12-20 08:50*
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000292229_L.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -49,6 +45,20 @@ The officials are also calling on residents in seven prefectures in northern and
 They should have emergency evacuation kits on hand, secure home furniture, and confirm they have backup food and water supplies as well as portable toilets.
 
 People should recheck their evacuation routes and reassess what they should do in the event of snowy or icy weather.
+
+A Japanese government panel is urging people to prepare for a possible large earthquake after a magnitude 7.4 quake jolted northern Japan on Friday.
+
+The government's Earthquake Research Committee met on Saturday in response to the quake that occurred off the eastern coast of Hokkaido the previous day.
+
+Experts indicate that the quake originated within a shallow stratum of the Pacific Plate, which subducts beneath Japan offshore. They say when such a quake has happened in the past, records show an earthquake of a similar intensity occurred nearby within a few days.
+
+The committee is warning of an earthquake with an intensity of upper five on the Japanese scale of zero to seven or even stronger, and tsunami over the next week or so.
+
+Committee chair Obara Kazushige said caution is advised against continued seismic activities as the affected area had successive earthquakes in a short period of time in the past.
+
+Obara said the possibility is rising of an earthquake even larger in scale than Friday's quake.
+
+He urged people in affected areas to be fully prepared for another major quake in the coming days.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -80,7 +90,7 @@ Police are also analyzing voices in the video to find out exactly what occurred.
 
 *2026-12-20 06:28*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000292762_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000293177_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The US Department of Commerce has placed an additional 47 corporations and individuals, including three Japanese AI firms, under tighter export restrictions.
 

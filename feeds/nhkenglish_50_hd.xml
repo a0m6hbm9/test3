@@ -2,42 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/</id>
   <title>NHK World Radio Japan News（English）</title>
-  <updated>2026-12-20T07:58:22+09:00</updated>
+  <updated>2026-12-20T08:50:00+09:00</updated>
   <author>
     <name>NHK World Radio Japan News（English）</name>
   </author>
   <link href="https://www3.nhk.or.jp/nhkworld/"/>
   <generator>rss_sources pipeline</generator>
-  <icon>https://external-content.duckduckgo.com/ip3/www3.nhk.or.jp.ico</icon>
+  <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww3.nhk.or.jp.ico</icon>
   <subtitle>NHK World Radio Japan News（English） 自動轉載 ─ 授權：版權屬日本放送協會（NHK）及公眾</subtitle>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261219de94389/</id>
     <title>Snow forecast for Tokyo's 23 wards</title>
-    <updated>2026-12-19T23:31:00+09:00</updated>
-    <content type="html"><![CDATA[<p>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.
+    <updated>2026-12-20T08:30:00+09:00</updated>
+    <content type="html"><![CDATA[<p>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday morning.
 </p>
 <p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94389_E0000293019_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas.
+<p>The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas. The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
 </p>
-<p>The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
+<p>Up to 30 centimeters of snow is expected to fall in the 24 hours through Monday morning in the Koshin region. Up to 25 centimeters is expected in mountains of northern Kanto. Low-lying areas of northern and southern Kanto could see up to 10 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
 </p>
-<p>Up to 20 centimeters of snow is expected to fall in the 24 hours through Monday evening in mountainous areas of northern Kanto and the areas of Hakone, Tama and Chichibu in Kanto, as well as in the Koshin region. Up to 15 centimeters is expected in mountainous areas of Shizuoka.
-</p>
-<p>Level areas of northern and southern Kanto could see up to 7 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
-</p>
-<p>The agency warns if temperatures fall lower than expected, there could be alert-level, heavy snowfall.
+<p>The agency warns if temperatures fall lower than expected, there could be alert level, heavy snowfall.
 </p>
 <p>It is calling on people to be vigilant for traffic disruptions caused by accumulated snow or icy roads. People are also being advised to watch out for snow building up on power lines and trees.
 </p>
-<p>If 1 centimeter or more of snow accumulates in central Tokyo, it will be the first such event for December since 2004.
+<p>If 1 centimeter or more of snow accumulates in central Tokyo in December, it will be the first time since 2004.
 </p>
 <p>Drivers are being advised to make sure they have winter tires installed and to carry a set of tire chains.
 </p>
-<p>Traffic could be disrupted Sunday afternoon and during Monday's peak commuting times. People are being urged to check the latest weather and traffic information.
+<p>Traffic could be disrupted on Sunday and Monday. People are being urged to check the latest weather and traffic information.
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/news/20261219de94389/"/>
-    <summary>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.</summary>
+    <summary>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday morning.</summary>
     <category term="News"/>
     <category term="Japan"/>
     <category term="Asia"/>
@@ -48,12 +44,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-19T23:31:00+09:00</published>
+    <published>2026-12-20T08:30:00+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261218de94028/</id>
     <title>JMA issues advisory for possible large quake</title>
-    <updated>2026-12-19T17:10:00+09:00</updated>
+    <updated>2026-12-20T08:50:00+09:00</updated>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000292229_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>Japanese officials say there is a chance of another large earthquake hitting northern and eastern Japan. This comes after a magnitude 7.4 quake struck Hokkaido on Friday night.
@@ -71,6 +67,20 @@
 <p>They should have emergency evacuation kits on hand, secure home furniture, and confirm they have backup food and water supplies as well as portable toilets.
 </p>
 <p>People should recheck their evacuation routes and reassess what they should do in the event of snowy or icy weather.
+</p>
+<p>A Japanese government panel is urging people to prepare for a possible large earthquake after a magnitude 7.4 quake jolted northern Japan on Friday.
+</p>
+<p>The government's Earthquake Research Committee met on Saturday in response to the quake that occurred off the eastern coast of Hokkaido the previous day.
+</p>
+<p>Experts indicate that the quake originated within a shallow stratum of the Pacific Plate, which subducts beneath Japan offshore. They say when such a quake has happened in the past, records show an earthquake of a similar intensity occurred nearby within a few days.
+</p>
+<p>The committee is warning of an earthquake with an intensity of upper five on the Japanese scale of zero to seven or even stronger, and tsunami over the next week or so.
+</p>
+<p>Committee chair Obara Kazushige said caution is advised against continued seismic activities as the affected area had successive earthquakes in a short period of time in the past.
+</p>
+<p>Obara said the possibility is rising of an earthquake even larger in scale than Friday's quake.
+</p>
+<p>He urged people in affected areas to be fully prepared for another major quake in the coming days.
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/news/20261218de94028/"/>
     <summary>Japanese officials say there is a chance of another large earthquake hitting northern and eastern Japan. This comes after a magnitude 7.4 quake struck Hokkaido on Friday night.</summary>
@@ -84,7 +94,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-19T17:10:00+09:00</published>
+    <published>2026-12-20T08:50:00+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261220de94465/</id>
@@ -121,8 +131,8 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261220de94452/</id>
     <title>3 Japanese AI firms added to list under US export curbs</title>
-    <updated>2026-12-20T06:28:02+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000292762_L.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-20T06:28:00+09:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000293177_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>The US Department of Commerce has placed an additional 47 corporations and individuals, including three Japanese AI firms, under tighter export restrictions.
 </p>
@@ -146,7 +156,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-20T06:28:02+09:00</published>
+    <published>2026-12-20T06:28:00+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261219de94106/</id>
