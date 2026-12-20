@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-20T08:33:00+08:00</updated>
+  <updated>2026-12-20T11:58:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,16 +11,206 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882208-20261220.htm</id>
+    <title>天文台料今晚明早寒冷市區最低9度左右　新界部分地區嚴寒</title>
+    <updated>2026-12-20T11:58:00+08:00</updated>
+    <content type="html"><![CDATA[<p>天文台料今晚明早寒冷市區最低9度左右 新界部分地區嚴寒 - RTHK
+</p>
+<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>天文台料今晚明早寒冷市區最低9度左右 新界部分地區嚴寒
+</p>
+<p>2026-12-20 HKT 11:58
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882208-20261220.htm"/>
+    <summary>天文台料今晚明早寒冷市區最低9度左右　新界部分地區嚴寒 - RTHK</summary>
+    <published>2026-12-20T11:58:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882207-20261220.htm</id>
+    <title>網絡攻擊　生產力局黎少斌籲企業設輪班制應對長假或周末事故</title>
+    <updated>2026-12-20T11:39:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>網絡攻擊 生產力局黎少斌籲企業設輪班制應對長假或周末事故
+</p>
+<p>2026-12-20 HKT 11:39
+</p>
+<p>政府提出修訂《私隱修例》，設立強制個人資料外洩通報機制，建議資料使用者通報指明時限訂在48小時，違者可被罰款最高800萬元或全年營業額10%。 生產力局總裁黎少斌在一個電台節目表示，企業要考慮在周末或長假期時的應對，建議企業設輪班制度，即時應對一旦發生的事故。 黎少斌認為，要考慮企業與第三方服務提供者之間的溝通，企業亦可考慮將合規要求，轉化成為自身的競爭優勢。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882207-20261220.htm"/>
+    <summary>政府提出修訂《私隱修例》，設立強制個人資料外洩通報機制，建議資料使用者通報指明時限訂在48小時，違者可被罰款最高800萬元或全年營業額10%。 生產力局總裁黎少斌在一個電台節目表示，企業要考慮在周末或長假期時的應對，建議企業設輪班制度，即時...</summary>
+    <published>2026-12-20T11:39:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882206-20261220.htm</id>
+    <title>國家安全部指多間機構官網遭攻擊　被注入惡意程式碼</title>
+    <updated>2026-12-20T11:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>國家安全部指多間機構官網遭攻擊 被注入惡意程式碼
+</p>
+<p>2026-12-20 HKT 11:32
+</p>
+<p>國家安全部在微信公眾號發表題為「正牌官網也會藏毒」的文章，指出近日有攻擊者利用網站優化平台的漏洞，向英國廣播公司、美國有線電視新聞網、滙豐銀行、Zoom及宜家等178間機構的官網，注入了惡意程式碼。 文章指這些網站的伺服器未被攻破，但惡意編碼卻會隨著網站正常調用的第三方服務，進入使用者的瀏覽器。區塊鏈上的交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，而有多少銀行卡號及登錄憑據流向攻擊者的伺服器，目前不得而知。 文章又指，今次被波及的機構覆蓋金融、科技、零售、傳媒、航空、醫療等行業，受害網站大多是公眾耳熟能詳的官方平台，用戶鑑於是官網才放心登入及付款，一旦這類針對上游平台的手法，被用於攻擊政務平台或關鍵資訊基礎設施，危害就會從個人錢包，擴散到公共服務乃至國家安全。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882206-20261220.htm"/>
+    <summary>國家安全部在微信公眾號發表題為「正牌官網也會藏毒」的文章，指出近日有攻擊者利用網站優化平台的漏洞，向英國廣播公司、美國有線電視新聞網、滙豐銀行、Zoom及宜家等178間機構的官網，注入了惡意程式碼。 文章指這些網站的伺服器未被攻破，但惡意編...</summary>
+    <published>2026-12-20T11:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882205-20261220.htm</id>
+    <title>中國經濟年會在京舉行　韓文秀稱明年中國實施更積極有效財政政策</title>
+    <updated>2026-12-20T11:29:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>中國經濟年會在京舉行 韓文秀稱明年中國實施更積極有效財政政策
+</p>
+<p>2026-12-20 HKT 11:29
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882205_1_20261220122657.jpg&q=75"/>
+</p>
+<p>韓文秀在年會上表示，財政政策要更積極，亦要更有效。（央視新聞截圖）
+</p>
+<p>第18屆中國經濟年會在北京舉行。中央財辦分管日常工作的副主任、中央農辦主任韓文秀表示，明年中國將實施更積極有效的財政政策，要從量和質兩方面更好發力。 韓文秀在年會上表示，財政政策既要更積極，又要更有效，一方面要維持必要的財政支出強度，合理安排財政赤字率和債務規模、增加財政支出規模，加強對重點領域的支持；另一方面要提高財政政策效果，提高資金使用效率和效益，增強財政政策對經濟成長的撬動、風險化解的支撐和基本民生的保障。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882205-20261220.htm"/>
+    <summary>第18屆中國經濟年會在北京舉行。中央財辦分管日常工作的副主任、中央農辦主任韓文秀表示，明年中國將實施更積極有效的財政政策，要從量和質兩方面更好發力。 韓文秀在年會上表示，財政政策既要更積極，又要更有效，一方面要維持必要的財政支出強度，合理安...</summary>
+    <published>2026-12-20T11:29:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882204-20261220.htm</id>
+    <title>元旦夜　陳茂波：紅磡海濱無人機匯演加入煙火元素</title>
+    <updated>2026-12-20T11:16:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>元旦夜 陳茂波：紅磡海濱無人機匯演加入煙火元素
+</p>
+<p>2026-12-20 HKT 11:16
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882204_1_20261220112054.jpg&q=75"/>
+</p>
+<p>陳茂波表示，元旦當晚，紅磡海濱無人機匯演會加入煙火元素，進一步豐富視覺層次和效果。（司長隨筆截圖）
+</p>
+<p>財政司司長陳茂波表示，聖誕新年將至，維港兩岸已亮起節日燈飾。本月30日，紅磡海濱預計將首次動用5000架無人機舉行匯演，元旦當晚，有關匯演更會加入煙火元素，進一步豐富視覺層次和效果。市民亦可到灣仔海濱，體驗維港首個充氣水上匹克球場。 陳茂波在網誌表示，「冬日中環海濱聖誕市集」除了有大型聖誕樹，現場設有70多個美食和文創攤檔，以及舞台表演。首批4個輕食飲品攤檔將於在中環和尖沙咀海濱試業，提供港式麵食、懷舊鹹甜小食和精品咖啡。今年除夕的倒數煙花匯演，將以慶祝香港特區成立30周年為主題。 他提到，優化海濱的工作延展至九龍西，連接西九文化區和大角咀，長近1公里的行人通道將於本月28日開放，步行約15分鐘便可往來兩處海濱。陳茂波說，當局按各區實際情況發展不同的海濱主題，務求做到「段段有特色」。當局為此預留了65億元專項撥款，支持各項目穩步推展。現時，港島北約13公里的海濱已經貫通，維港兩岸的海濱長廊總長約33公里。 他指出，當局期望海濱成為大家樂享的公共空間，成為盛載美好回憶的香港地標，正善用市場力量，在海濱引入餐飲、零售和大型活動，讓海濱既有休憩的寧靜，也有多姿多采的生活氣息。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882204-20261220.htm"/>
+    <summary>財政司司長陳茂波表示，聖誕新年將至，維港兩岸已亮起節日燈飾。本月30日，紅磡海濱預計將首次動用5000架無人機舉行匯演，元旦當晚，有關匯演更會加入煙火元素，進一步豐富視覺層次和效果。市民亦可到灣仔海濱，體驗維港首個充氣水上匹克球場。 陳茂波...</summary>
+    <published>2026-12-20T11:16:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882203-20261220.htm</id>
+    <title>生產力局說網安事故續升　人均已流失一次個人資料數據</title>
+    <updated>2026-12-20T11:09:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>生產力局說網安事故續升 人均已流失一次個人資料數據
+</p>
+<p>2026-12-20 HKT 11:09
+</p>
+<p>生產力促進局表示，根據公開資料，上月本港有25宗網絡安全事故，而本月截至中下旬已遠超上月數字，趨勢仍在上升。涉及個人資料人次已超過750多萬，每人平均已流失過一次數據。 政府為合資格中小企業及非政府機構的高風險系統，提供單次免費人工智能保安掃描及整改後複檢。負責的生產力局、數字信任及人工智能轉型部總經理林浩諾在一個電台節目呼籲企業和機構盡快申請，截至昨晚已接獲850宗申請，正進行掃描的有逾100宗，另有20多宗即將完成。他說，會在首次掃描後提供報告，標示風險級別，給予3至4個月時間修改，再安排掃描複檢。 林浩諾說，人工智能加速網絡攻擊速度，並大幅降低門檻，包括在找出漏洞和攻擊手法方面，認為對企業而言是內憂外患，因它們自身亦未必做好系統防護，而外面攻擊就越來越厲害。 生產力局總裁黎少斌指出，很多公司並無專人負責網絡安全事宜，建議先做好基本步，檢視應否收集某些資料或刪除舊有數據。他表示，局方提供最新免費指引予企業，檢視在管理網絡供應商時要考慮的地方，亦將推出用來培訓員工的電子學習平台，以及提供認證課程予企業負責人或員工。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882203-20261220.htm"/>
+    <summary>生產力促進局表示，根據公開資料，上月本港有25宗網絡安全事故，而本月截至中下旬已遠超上月數字，趨勢仍在上升。涉及個人資料人次已超過750多萬，每人平均已流失過一次數據。 政府為合資格中小企業及非政府機構的高風險系統，提供單次免費人工智能保安...</summary>
+    <published>2026-12-20T11:09:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882201-20261220.htm</id>
+    <title>澳門回歸27周年　岑浩輝：國安放首位　會迎難而上</title>
+    <updated>2026-12-20T10:58:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>澳門回歸27周年 岑浩輝：國安放首位 會迎難而上
+</p>
+<p>2026-12-20 HKT 10:58
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882201_1_20261220111130.jpg&q=75"/>
+</p>
+<p>澳門行政長官岑浩輝在慶祝特區成立27周年酒會上致辭。（鄭月明攝）
+</p>
+<p>今日是澳門回歸27周年，澳門行政長官岑浩輝在慶祝特區成立27周年酒會致辭時表示會迎難而上，破局開新，帶領澳門特區政府和社會各界，更好融入和服務國家發展大局。 岑浩輝強調，會以底線思維將國家安全放在首位，加強維護國家安全的制度機制和執法能力建設，全面落實「愛國者治澳」原則，鞏固愛國愛澳社會根基，守護澳門社會安寧。 他又說，會堅持以行政主導，深化公共行政改革，建設高效有為的特區政府。岑浩輝提到，經濟適度多元發展始終是澳門的核心目標，會攻堅破局，希望用好政府較早前成立的引導基金，集中資源培育四大重點產業，吸引有特色和潛力的項目落戶澳門及橫琴，持續推進落實澳琴一體化，讓橫琴發展更好惠及澳門各界。 岑浩輝指出，青年是澳門未來，政府會持續搭建廣闊平台，支持青年服務國家和澳門。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882201-20261220.htm"/>
+    <summary>今日是澳門回歸27周年，澳門行政長官岑浩輝在慶祝特區成立27周年酒會致辭時表示會迎難而上，破局開新，帶領澳門特區政府和社會各界，更好融入和服務國家發展大局。 岑浩輝強調，會以底線思維將國家安全放在首位，加強維護國家安全的制度機制和執法能力建...</summary>
+    <published>2026-12-20T10:58:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882200-20261220.htm</id>
+    <title>大帽山低見1度　多區氣溫10度以下</title>
+    <updated>2026-12-20T10:19:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-20 HKT 10:19
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882200_2_20261220103756.jpg&q=75"/>
+</p>
+<p>根據天文台網站，大帽山早上9時半左右跌至1度。（天文台網頁截圖）
+</p>
+<p>強烈冬季季候風帶來寒冷天氣，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。根據天文台網站，大帽山今早接近4時低見2.8度，至早上9時半左右更跌至1度。 本港多個地區在10度以下，大老山曾低至4.1度，昂坪最低4.5度，大美督最低7.7度，打鼓嶺曾低至8.4度。 天文台科學主任黃子鈞表示，今日會漸轉天晴乾燥，但受季候風持續影響，今明兩日早晚仍然寒冷，市區最低氣溫在10度左右，新界部分地區嚴寒，大約7度以下，而高地氣溫更會接近冰點，由於風勢頗大，預計高地及空曠地方風寒效應會比較明顯，提醒市民注意保暖。 天文台預計，冬至早上仍然會相當清涼，隨住季後風稍為緩和，本周中期氣溫會略為回升，但本周後期受一股乾燥的東北季候風補充影響，氣溫會再度下降，預料聖誕假期早晚清涼。 編輯：汪溟曦
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882200-20261220.htm"/>
+    <summary>強烈冬季季候風帶來寒冷天氣，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。根據天文台網站，大帽山今早接近4時低見2.8度，至早上9時半左右更跌至1度。 本港多個地區在10度以下，大老山曾低至4.1度，昂坪最低4.5度，大美督最低7.7...</summary>
+    <published>2026-12-20T10:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882198-20261220.htm</id>
+    <title>法國總統安全組車輛涉撞死行人　檢察機關展開調查</title>
+    <updated>2026-12-20T10:04:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>法國總統安全組車輛涉撞死行人 檢察機關展開調查
+</p>
+<p>2026-12-20 HKT 10:04
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882198_1_20261220100725.jpg&q=75"/>
+</p>
+<p>兩名總統安全組成員將馬克龍（圖）送至朗泰訥官邸後，涉嫌駕車撞倒一名男子。（法新社資料圖片）
+</p>
+<p>法國傳媒報道，載有兩名法國總統安全組成員的公務車，涉嫌在巴黎以西的伊夫林省撞死一名行人，當地檢察機關展開調查。 事發在當地時間前晚，兩名總統安全組成員將總統馬克龍送至朗泰訥官邸後，駕車離開途中撞倒一名男子，他其後傷重不治，報道指事發時他衝紅燈橫過馬路。 檢察當局正循存在過失殺人嫌疑的方向調查。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882198-20261220.htm"/>
+    <summary>法國傳媒報道，載有兩名法國總統安全組成員的公務車，涉嫌在巴黎以西的伊夫林省撞死一名行人，當地檢察機關展開調查。 事發在當地時間前晚，兩名總統安全組成員將總統馬克龍送至朗泰訥官邸後，駕車離開途中撞倒一名男子，他其後傷重不治，報道指事發時他衝紅...</summary>
+    <published>2026-12-20T10:04:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882199-20261220.htm</id>
+    <title>塞爾維亞將尋求國際專家協助調查炸藥廠爆炸事故</title>
+    <updated>2026-12-20T09:50:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>塞爾維亞將尋求國際專家協助調查炸藥廠爆炸事故
+</p>
+<p>2026-12-20 HKT 09:50
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882199_1_20261220095254.jpg&q=75"/>
+</p>
+<p>當日的爆炸導致大批民房受損。（路透社資料圖片）
+</p>
+<p>塞爾維亞國家安全委員會開會後決定應檢察當局請求，尋求國際專家協助調查早前的炸藥廠爆炸事故。 代行總統職權的塞爾維亞國會議長丘皮奇在會後向傳媒表示，塞方已收到多項國際協助提議，將交由主管檢察機關自主決定所需協助的形式與進度，相信有關決定有助提升調查公信力。 丘皮奇說炸藥廠廠區內部勘查已啟動幾日，打擊有組織犯罪檢察院亦持續取證，扣查服務器、電腦及手機等，並錄取相關人員的口供。 位於貝爾格萊德西南郊巴里奇地區的涉事炸藥廠，本月12日凌晨爆炸，官方指造成最少16人喪生，超過1700人受傷。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882199-20261220.htm"/>
+    <summary>塞爾維亞國家安全委員會開會後決定應檢察當局請求，尋求國際專家協助調查早前的炸藥廠爆炸事故。 代行總統職權的塞爾維亞國會議長丘皮奇在會後向傳媒表示，塞方已收到多項國際協助提議，將交由主管檢察機關自主決定所需協助的形式與進度，相信有關決定有助提...</summary>
+    <published>2026-12-20T09:50:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882194-20261220.htm</id>
     <title>澳門特區政府舉行升旗儀式慶祝回歸祖國27周年</title>
-    <updated>2026-12-20T08:33:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>澳門特區政府舉行升旗儀式慶祝回歸祖國27周年
 </p>
 <p>2026-12-20 HKT 08:33
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882194_1_20261220083507.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882194_1_20261220083507.jpg&q=75"/>
 </p>
 <p align="center"><em>中式隊列步操亮相升旗儀式。（新華社）</em>
 </p>
@@ -33,12 +223,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882193-20261220.htm</id>
     <title>李家超抵達機場　啟程前往北京述職</title>
-    <updated>2026-12-20T08:12:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-20 HKT 08:12
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882193_1_20261220081741.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882193_1_20261220081741.jpg&q=75"/>
 </p>
 <p>李家超上午抵達機場，出發前往北京述職，會向國家領導人匯報香港各方面最新情況。（陳韋丞攝）
 </p>
@@ -51,18 +241,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882192-20261220.htm</id>
     <title>截至早上7時半天文台錄得最低10.3度　入冬以來最低紀錄</title>
-    <updated>2026-12-20T07:57:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>截至早上7時半天文台錄得最低10.3度 入冬以來最低紀錄
 </p>
 <p>2026-12-20 HKT 07:57
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882192_2_20261220083835.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>天文台預測，本港今早市區氣溫普遍下降至10度左右，而新界再低一、兩度。（任浩鋒攝）
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882192_1_20261220082545.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882192_1_20261220082545.jpg&q=75"/>
 </p>
 <p>截至早上7時半，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。（天文台網頁圖片）
 </p>
@@ -75,14 +261,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882190-20261220.htm</id>
     <title>截至6時半天文台錄得最低氣溫10.4度　是入冬以來最低</title>
-    <updated>2026-12-20T06:50:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>截至6時半天文台錄得最低氣溫10.4度 是入冬以來最低
 </p>
 <p>2026-12-20 HKT 06:50
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882190_1_20261220065022.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882190_1_20261220065022.jpg&q=75"/>
 </p>
 <p>天文台錄得最低氣溫10.4度，是入冬以來的最低紀錄。（天文台網站截圖）
 </p>
@@ -95,14 +281,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm</id>
     <title>以色列特拉維夫數千人示威抗議新政府觸發警民衝突　六名警員受傷</title>
-    <updated>2026-12-20T06:21:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>以色列特拉維夫數千人示威抗議新政府觸發警民衝突 六名警員受傷
 </p>
 <p>2026-12-20 HKT 06:21
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882189_1_20261220062140.jpg?w=800&ssl=1&quality=70"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882189_1_20261220062140.jpg&q=75"/>
 </p>
 <p align="center"><em>警方出動水砲車驅散示威者。（路透社）</em>
 </p>
@@ -115,14 +301,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882188-20261220.htm</id>
     <title>截至清晨5時半　天文台錄得最低10.5度的入冬最低紀錄</title>
-    <updated>2026-12-20T05:55:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>截至清晨5時半 天文台錄得最低10.5度的入冬最低紀錄
 </p>
 <p>2026-12-20 HKT 05:55
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882188_1_20261220055532.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882188_1_20261220055532.jpg&q=75"/>
 </p>
 <p>寒冷天氣警告和強烈季候風信號生效。截至清晨5時半，天文台錄得最低氣溫10.5度，是入冬以來的最低紀錄。 天文台在特別天氣提示中表示，受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動人士請留意天氣變化，注意安全及天氣警告和提示信息。 編輯：許敬軒
 </p>]]></content>
@@ -133,12 +319,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882187-20261220.htm</id>
     <title>美軍在東太平洋打擊販毒船　船上三人獲救</title>
-    <updated>2026-12-20T05:51:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-20 HKT 05:51
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882187_1_20261220055131.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882187_1_20261220055131.jpg&q=75"/>
 </p>
 <p align="center"><em>美軍在東太平洋打擊販毒船 船上三人獲救</em>
 </p>
@@ -151,14 +337,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882186-20261220.htm</id>
     <title>金正恩在勞動黨中央委員會全體會議發表重要講話</title>
-    <updated>2026-12-20T05:47:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>金正恩在勞動黨中央委員會全體會議發表重要講話
 </p>
 <p>2026-12-20 HKT 05:47
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882186_1_20261220054739.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882186_1_20261220054739.jpg&q=75"/>
 </p>
 <p>朝鮮勞動黨第九屆中央委員會第三次全會，星期六舉行第二日會議。（路透社）
 </p>
@@ -171,14 +357,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm</id>
     <title>沙特打擊也門胡塞武裝控制的港口　胡塞威脅襲擊沙特吉達港等地</title>
-    <updated>2026-12-20T05:13:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>沙特打擊也門胡塞武裝控制的港口 胡塞威脅襲擊沙特吉達港等地
 </p>
 <p>2026-12-20 HKT 05:13
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882185_1_20261220051340.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882185_1_20261220051340.jpg&q=75"/>
 </p>
 <p>也門胡塞武裝指，沙特吉達港（圖），以及沙特在紅海沿岸的所有港口，都會成為組織的打擊目標。（央視新聞圖片）
 </p>
@@ -191,12 +377,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882184-20261220.htm</id>
     <title>強烈季候風信號生效　預料本港吹偏北強風</title>
-    <updated>2026-12-20T04:52:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-20 HKT 04:52
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882184_1_20261220045255.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882184_1_20261220045255.jpg&q=75"/>
 </p>
 <p align="center"><em>強烈季候風信號生效 預料本港吹偏北強風</em>
 </p>
@@ -209,12 +395,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882183-20261220.htm</id>
     <title>內塔尼亞胡呼籲民眾抗衡艾森科特新政府</title>
-    <updated>2026-12-20T04:49:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-20 HKT 04:49
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882183_1_20261220044927.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882183_1_20261220044927.jpg&q=75"/>
 </p>
 <p>內塔尼亞胡透過視像向民眾發表講話。（法新社）
 </p>
@@ -227,14 +413,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882182-20261220.htm</id>
     <title>王毅：中方始終認為人工智能應當以人為本、向上向善、安全可靠</title>
-    <updated>2026-12-20T04:14:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅：中方始終認為人工智能應當以人為本、向上向善、安全可靠
 </p>
 <p>2026-12-20 HKT 04:14
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882182_1_20261220041428.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882182_1_20261220041428.jpg&q=75"/>
 </p>
 <p>王毅在上海出席世界人工智能合作組織理事會全體會議並致辭。（新華社）
 </p>
@@ -247,14 +433,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882181-20261220.htm</id>
     <title>李家超今赴北京向國家領導人述職　匯報香港各方面最新情況</title>
-    <updated>2026-12-20T03:46:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>李家超今赴北京向國家領導人述職 匯報香港各方面最新情況
 </p>
 <p>2026-12-20 HKT 03:46
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882181_1_20261220034644.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882181_1_20261220034644.jpg&q=75"/>
 </p>
 <p>習近平去年在中南海會見李家超。（新華社資料圖片）
 </p>
@@ -267,14 +453,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882180-20261220.htm</id>
     <title>法國周末再有示威抗議生活成本高漲　至少660人被捕</title>
-    <updated>2026-12-20T03:32:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>法國周末再有示威抗議生活成本高漲 至少660人被捕
 </p>
 <p>2026-12-20 HKT 03:32
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882180_1_20261220033240.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882180_1_20261220033240.jpg&q=75"/>
 </p>
 <p align="center"><em>巴黎有大批警員戒備。(路透社)</em>
 </p>
@@ -287,14 +473,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882179-20261220.htm</id>
     <title>加保梅開二度　協助利物浦英超主場2:1擊敗熱刺</title>
-    <updated>2026-12-20T03:28:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>加保梅開二度 協助利物浦英超主場2:1擊敗熱刺
 </p>
 <p>2026-12-20 HKT 03:28
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882179_1_20261220032841.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882179_1_20261220032841.jpg&q=75"/>
 </p>
 <p align="center"><em>加保今場攻入兩球。(路透社)</em>
 </p>
@@ -307,14 +493,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882178-20261220.htm</id>
     <title>俄羅斯副外長稱願在條件成熟時參加下輪俄美烏三方談判</title>
-    <updated>2026-12-20T03:19:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯副外長稱願在條件成熟時參加下輪俄美烏三方談判
 </p>
 <p>2026-12-20 HKT 03:19
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882178_1_20261220031902.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882178_1_20261220031902.jpg&q=75"/>
 </p>
 <p>加盧津重申，俄方並未拒絕與歐洲對話，亦未對整個歐洲關閉大門。(央視新聞圖片)
 </p>
@@ -327,14 +513,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882177-20261220.htm</id>
     <title>法國多處再多示威抗議生活成本高漲　至少370人被捕</title>
-    <updated>2026-12-20T02:52:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>法國多處再多示威抗議生活成本高漲 至少370人被捕
 </p>
 <p>2026-12-20 HKT 02:52
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882177_1_20261220025238.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882177_1_20261220025238.jpg&q=75"/>
 </p>
 <p>巴黎有示威者以單車和雜物堵路。(路透社)
 </p>
@@ -347,14 +533,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882176-20261220.htm</id>
     <title>強烈季候風信號生效　長洲錄得最高陣風為每小時97公里</title>
-    <updated>2026-12-20T02:18:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>強烈季候風信號生效 長洲錄得最高陣風為每小時97公里
 </p>
 <p>2026-12-20 HKT 02:18
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882176_1_20261220021807.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882176_1_20261220021807.jpg&q=75"/>
 </p>
 <p>強烈季候風信號生效，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。 天文台表示，在凌晨1時30分的過去一小時，長洲錄得的最高持續風速為每小時59公里，最高陣風為每小時97公里。 編輯：許敬軒
 </p>]]></content>
@@ -365,14 +551,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882175-20261220.htm</id>
     <title>羅馬尼亞指控俄羅斯要為黑海三宗無人機襲擊商船事件負責</title>
-    <updated>2026-12-20T02:14:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>羅馬尼亞指控俄羅斯要為黑海三宗無人機襲擊商船事件負責
 </p>
 <p>2026-12-20 HKT 02:14
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882175_1_20261220021459.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882175_1_20261220021459.jpg&q=75"/>
 </p>
 <p>達恩說，根據無人機飛行路徑，毫無疑問它們是從俄羅斯控制的克里米亞發射。（路透社）
 </p>
@@ -385,14 +571,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882174-20261220.htm</id>
     <title>孟加拉安全部隊與前總理哈西娜支持者衝突　據報至少6死逾50傷</title>
-    <updated>2026-12-20T01:41:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>孟加拉安全部隊與前總理哈西娜支持者衝突 據報至少6死逾50傷
 </p>
 <p>2026-12-20 HKT 01:41
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882174_1_20261220014129.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882174_1_20261220014129.jpg&q=75"/>
 </p>
 <p>馬達里普爾有示威者焚燒雜物堵路。（法新社）
 </p>
@@ -405,14 +591,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882173-20261220.htm</id>
     <title>英超曼城2:1侯城　賓福特十人應戰倒輸紐卡素1:4</title>
-    <updated>2026-12-20T01:24:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>英超曼城2:1侯城 賓福特十人應戰倒輸紐卡素1:4
 </p>
 <p>2026-12-20 HKT 01:24
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882173_1_20261220012450.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882173_1_20261220012450.jpg&q=75"/>
 </p>
 <p align="center"><em>夏蘭特為曼城包辦兩個入球。(路透社)</em>
 </p>
@@ -425,14 +611,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882172-20261220.htm</id>
     <title>澳門特區成立27周年　岑浩輝同日赴北京向國家領導人述職</title>
-    <updated>2026-12-20T00:54:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>澳門特區成立27周年 岑浩輝同日赴北京向國家領導人述職
 </p>
 <p>2026-12-20 HKT 00:54
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882172_1_20261220005418.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882172_1_20261220005418.jpg&q=75"/>
 </p>
 <p>今日是澳門特別行政區成立27周年，金蓮花廣場早上會舉行升旗儀式。（澳門新聞局FB圖片）
 </p>
@@ -445,14 +631,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882171-20261220.htm</id>
     <title>劍橋校監受查已暫停部分職責　稱願為失誤承責但否認作出不當行為</title>
-    <updated>2026-12-20T00:22:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>劍橋校監受查已暫停部分職責 稱願為失誤承責但否認作出不當行為
 </p>
 <p>2026-12-20 HKT 00:22
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882171_1_20261220002253.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882171_1_20261220002253.jpg&q=75"/>
 </p>
 <p>校方表示，極度重視有關指控，為確保程序公平，暫時不會再作評論。（路透社資料圖片）
 </p>
@@ -465,14 +651,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882170-20261220.htm</id>
     <title>寒冷天氣警告生效　天文台下調今日最低氣溫至10度</title>
-    <updated>2026-12-20T00:12:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>寒冷天氣警告生效 天文台下調今日最低氣溫至10度
 </p>
 <p>2026-12-20 HKT 00:12
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882170_1_20261220001216.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882170_1_20261220001216.jpg&q=75"/>
 </p>
 <p>午夜時份，本港多區氣溫只有12度或以下。(天文台網站截圖)
 </p>
@@ -485,14 +671,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882169-20261219.htm</id>
     <title>王毅：共同構築保障人工智能安全護欄　避免無節制發展和競爭</title>
-    <updated>2026-12-19T22:35:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅：共同構築保障人工智能安全護欄 避免無節制發展和競爭
 </p>
 <p>2026-12-19 HKT 22:35
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882169_1_20261219223509.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882169_1_20261219223509.jpg&q=75"/>
 </p>
 <p>王毅在上海出席世界人工智能合作組織理事會全體會議並致辭。（外交部）
 </p>
@@ -505,14 +691,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882167-20261219.htm</id>
     <title>海關在落馬洲支線管制站檢獲80隻非法進口活鳥　拘捕一名男子</title>
-    <updated>2026-12-19T21:32:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>海關在落馬洲支線管制站檢獲80隻非法進口活鳥 拘捕一名男子
 </p>
 <p>2026-12-19 HKT 21:32
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882167_1_20261219213205.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882167_1_20261219213205.jpg&q=75"/>
 </p>
 <p>海關檢獲的懷疑非法進口活雀鳥。（政府新聞處）
 </p>
@@ -525,14 +711,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882165-20261219.htm</id>
     <title>女司機被捕酒精超標近5倍　警聖誕元旦加強打擊酒後駕駛及藥駕等</title>
-    <updated>2026-12-19T21:24:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>女司機被捕酒精超標近5倍 警聖誕元旦加強打擊酒後駕駛及藥駕等
 </p>
 <p>2026-12-19 HKT 21:24
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882165_1_20261219212428.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882165_1_20261219212428.jpg&q=75"/>
 </p>
 <p>一名外籍女司機未能通過酒精呼氣測試，涉嫌「酒後駕駛」及「不小心駕駛」被捕。（港台圖片）
 </p>
@@ -545,14 +731,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882164-20261219.htm</id>
     <title>美國把47個實體列管制名單　包括Megaspeed印尼分公司</title>
-    <updated>2026-12-19T21:10:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國把47個實體列管制名單 包括Megaspeed印尼分公司
 </p>
 <p>2026-12-19 HKT 21:10
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882164_1_20261219211014.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882164_1_20261219211014.jpg&q=75"/>
 </p>
 <p>Nvidia據報要求AI 雲端服務供應商，通報疑似違反晶片出口規定的行為，並審查下游客戶。（路透社資料圖片）
 </p>
@@ -565,14 +751,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882163-20261219.htm</id>
     <title>天文台：傍晚新界氣溫降至約12度　明早市區最低約11度</title>
-    <updated>2026-12-19T21:02:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台：傍晚新界氣溫降至約12度 明早市區最低約11度
 </p>
 <p>2026-12-19 HKT 21:02
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882163_1_20261219210236.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882163_1_20261219210236.jpg&q=75"/>
 </p>
 <p>天文台表示，傍晚新界氣溫下降至12度左右。（港台圖片）
 </p>
@@ -585,12 +771,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882161-20261219.htm</id>
     <title>法國賽峰集團一個廠區起火造成4人輕傷</title>
-    <updated>2026-12-19T20:26:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 20:26
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882161_1_20261219202613.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882161_1_20261219202613.jpg&q=75"/>
 </p>
 <p align="center"><em>法國賽峰集團一個廠區起火造成4人輕傷</em>
 </p>
@@ -603,14 +789,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882160-20261219.htm</id>
     <title>友邦嘉年華預計如期周二開幕　部分機動遊戲組件較原定時間遲抵港</title>
-    <updated>2026-12-19T20:22:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>友邦嘉年華預計如期周二開幕 部分機動遊戲組件較原定時間遲抵港
 </p>
 <p>2026-12-19 HKT 20:22
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882160_1_20261219202442.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882160_1_20261219202442.jpg&q=75"/>
 </p>
 <p>友邦嘉年華主辦單位公布，按目前進度，預計嘉年華如期於下星期二開幕。（友邦嘉年華社交專頁）
 </p>
@@ -623,7 +809,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882158-20261219.htm</id>
     <title>【重溫】2026年12月19日新聞天地</title>
-    <updated>2026-12-19T19:21:00+08:00</updated>
+    <updated>2026-12-19T11:21:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -639,7 +825,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882159-20261219.htm</id>
     <title>明年起議員提無立法效力議案須附初步調研成果</title>
-    <updated>2026-12-19T18:59:00+08:00</updated>
+    <updated>2026-12-19T10:59:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -657,7 +843,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882153-20261219.htm</id>
     <title>土木工程拓展署：啟德智慧綠色集體運輸系統有機制調整票價</title>
-    <updated>2026-12-19T18:56:00+08:00</updated>
+    <updated>2026-12-19T10:56:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -675,12 +861,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882157-20261219.htm</id>
     <title>民政事務總署已開放18間臨時避寒中心</title>
-    <updated>2026-12-19T17:35:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 17:35
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882157_1_20261219173550.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882157_1_20261219173550.jpg&q=75"/>
 </p>
 <p align="center"><em>民政事務總署已開放18間臨時避寒中心</em>
 </p>
@@ -693,14 +879,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882155-20261219.htm</id>
     <title>麥美娟稱特區政府重視愛國主義教育　培育愛國愛港下一代</title>
-    <updated>2026-12-19T17:17:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>麥美娟稱特區政府重視愛國主義教育 培育愛國愛港下一代
 </p>
 <p>2026-12-19 HKT 17:17
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882155_1_20261219171724.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882155_1_20261219171724.jpg&q=75"/>
 </p>
 <p align="center"><em>麥美娟在活動上致辭。（政府新聞處）</em>
 </p>
@@ -713,12 +899,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882154-20261219.htm</id>
     <title>再有駐日本沖繩美軍涉嫌酒駕被捕</title>
-    <updated>2026-12-19T17:13:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 17:13
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882154_1_20261219171342.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882154_1_20261219171342.jpg&q=75"/>
 </p>
 <p align="center"><em>再有駐日本沖繩美軍涉嫌酒駕被捕</em>
 </p>
@@ -731,14 +917,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882152-20261219.htm</id>
     <title>天文台：冷鋒已橫過廣東沿岸　本港下午氣溫普遍較昨日低5至7度</title>
-    <updated>2026-12-19T16:43:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台：冷鋒已橫過廣東沿岸 本港下午氣溫普遍較昨日低5至7度
 </p>
 <p>2026-12-19 HKT 16:43
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882152_1_20261219165015.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882152_1_20261219165015.jpg&q=75"/>
 </p>
 <p>天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）
 </p>
@@ -751,14 +937,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882151-20261219.htm</id>
     <title>國際奧運會女性運動員須進行基因篩查以確定為生理女性</title>
-    <updated>2026-12-19T16:30:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>國際奧運會女性運動員須進行基因篩查以確定為生理女性
 </p>
 <p>2026-12-19 HKT 16:30
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882151_1_20261219163028.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882151_1_20261219163028.jpg&q=75"/>
 </p>
 <p>自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）
 </p>
@@ -771,14 +957,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882149-20261219.htm</id>
     <title>14歲少女離開隆亨邨住所後懷疑失蹤　警方呼籲提供資料</title>
-    <updated>2026-12-19T16:11:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>14歲少女離開隆亨邨住所後懷疑失蹤 警方呼籲提供資料
 </p>
 <p>2026-12-19 HKT 16:11
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882149_1_20261219161353.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882149_1_20261219161353.jpg&q=75"/>
 </p>
 <p>警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）
 </p>
@@ -791,7 +977,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882147-20261219.htm</id>
     <title>陳國基：建和諧共融社會及推動青年發展成長一直是政府施政重點</title>
-    <updated>2026-12-19T15:36:00+08:00</updated>
+    <updated>2026-12-19T07:36:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -809,14 +995,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882146-20261219.htm</id>
     <title>華貴邨華孝樓火警一度傳出爆炸聲　約10人疏散無人受傷</title>
-    <updated>2026-12-19T15:32:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷
 </p>
 <p>2026-12-19 HKT 15:32
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882146_1_20261219154039.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882146_1_20261219154039.jpg&q=75"/>
 </p>
 <p>香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙
 </p>]]></content>
@@ -827,14 +1013,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882144-20261219.htm</id>
     <title>李在明訪美晤特朗普　談及貿易與駐韓美軍等議題</title>
-    <updated>2026-12-19T12:52:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>李在明訪美晤特朗普 談及貿易與駐韓美軍等議題
 </p>
 <p>2026-12-19 HKT 12:52
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882144_1_20261219125904.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882144_1_20261219125904.jpg&q=75"/>
 </p>
 <p>特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）
 </p>
@@ -847,14 +1033,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882143-20261219.htm</id>
     <title>陳健波：醫管局重視保障病人私隱　確保科研機構取用數據符合法規</title>
-    <updated>2026-12-19T12:27:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>陳健波：醫管局重視保障病人私隱 確保科研機構取用數據符合法規
 </p>
 <p>2026-12-19 HKT 12:27
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882143_1_20261219123225.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882143_1_20261219123225.jpg&q=75"/>
 </p>
 <p>陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）
 </p>
@@ -867,14 +1053,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882140-20261219.htm</id>
     <title>天文台發出寒冷天氣警告　明天及後天市區最低氣溫約10、11度</title>
-    <updated>2026-12-19T11:49:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台發出寒冷天氣警告 明天及後天市區最低氣溫約10、11度
 </p>
 <p>2026-12-19 HKT 11:49
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882140_1_20261219120651.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882140_1_20261219120651.jpg&q=75"/>
 </p>
 <p>天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 </p>
@@ -887,12 +1073,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm</id>
     <title>屯門山景邨發生火警　100人疏散無人傷</title>
-    <updated>2026-12-19T11:37:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 11:37
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882139_1_20261219115924.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882139_1_20261219115924.jpg&q=75"/>
 </p>
 <p>屯門山景邨早上發生火警，100人疏散，無人受傷。
 </p>
@@ -905,12 +1091,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882136-20261219.htm</id>
     <title>李家超明日至下周二到北京述職</title>
-    <updated>2026-12-19T11:04:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 11:04
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882136_1_20261219111434.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882136_1_20261219111434.jpg&q=75"/>
 </p>
 <p>李家超將於明日至下星期二到北京述職。（港台圖片）
 </p>
@@ -923,14 +1109,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882135-20261219.htm</id>
     <title>港鐵今天起加強東鐵綫港島綫班次　平安夜除夕大部分路綫通宵行駛</title>
-    <updated>2026-12-19T10:59:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>港鐵今天起加強東鐵綫港島綫班次 平安夜除夕大部分路綫通宵行駛
 </p>
 <p>2026-12-19 HKT 10:59
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882135_1_20261219110621.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882135_1_20261219110621.jpg&q=75"/>
 </p>
 <p>港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）
 </p>
@@ -943,14 +1129,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882134-20261219.htm</id>
     <title>兒童醫院女童疑被錯餵配方奶　院方初步調查職員未有核對病人資料</title>
-    <updated>2026-12-19T10:49:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>兒童醫院女童疑被錯餵配方奶 院方初步調查職員未有核對病人資料
 </p>
 <p>2026-12-19 HKT 10:49
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882134_1_20261219110703.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882134_1_20261219110703.jpg&q=75"/>
 </p>
 <p>院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）
 </p>
@@ -963,14 +1149,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882133-20261219.htm</id>
     <title>Nvidia據報獲美國政府高層保證不涉國安才同意黃仁勳回巢</title>
-    <updated>2026-12-19T10:47:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>Nvidia據報獲美國政府高層保證不涉國安才同意黃仁勳回巢
 </p>
 <p>2026-12-19 HKT 10:47
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882133_1_20261219113953.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882133_1_20261219113953.jpg&q=75"/>
 </p>
 <p>路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）
 </p>
@@ -983,14 +1169,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882132-20261219.htm</id>
     <title>李慧琼：某些政策政府無向議員「摸底」　冀行政立法更好良性互動</title>
-    <updated>2026-12-19T10:46:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>李慧琼：某些政策政府無向議員「摸底」 冀行政立法更好良性互動
 </p>
 <p>2026-12-19 HKT 10:46
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882132_1_20261219111725.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882132_1_20261219111725.jpg&q=75"/>
 </p>
 <p>李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）
 </p>
@@ -1003,14 +1189,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882129-20261219.htm</id>
     <title>eClass：昨早起分批恢復全港學校系統服務　今日仍持續進行</title>
-    <updated>2026-12-19T10:38:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>eClass：昨早起分批恢復全港學校系統服務 今日仍持續進行
 </p>
 <p>2026-12-19 HKT 10:38
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882129_1_20261219105903.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882129_1_20261219105903.jpg&q=75"/>
 </p>
 <p>平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）
 </p>
@@ -1023,14 +1209,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882128-20261219.htm</id>
     <title>政府擬修例收緊狗隻管束措施等　黎堅明：冀做到人寵共融</title>
-    <updated>2026-12-19T10:36:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>政府擬修例收緊狗隻管束措施等 黎堅明：冀做到人寵共融
 </p>
 <p>2026-12-19 HKT 10:36
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882128_1_20261219104956.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882128_1_20261219104956.jpg&q=75"/>
 </p>
 <p>政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）
 </p>
@@ -1043,14 +1229,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882127-20261219.htm</id>
     <title>陳美寶稱洪水橋已建好低空經濟展示區　屬「北都速度」最佳示範</title>
-    <updated>2026-12-19T10:23:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>陳美寶稱洪水橋已建好低空經濟展示區 屬「北都速度」最佳示範
 </p>
 <p>2026-12-19 HKT 10:23
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882127_1_20261219103203.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882127_1_20261219103203.jpg&q=75"/>
 </p>
 <p>陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）
 </p>
@@ -1063,14 +1249,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882125-20261219.htm</id>
     <title>以國總理稱計劃予哈馬斯4個月解除武裝　否則有大規模軍事行動</title>
-    <updated>2026-12-19T10:04:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>以國總理稱計劃予哈馬斯4個月解除武裝 否則有大規模軍事行動
 </p>
 <p>2026-12-19 HKT 10:04
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882125_1_20261219123806.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882125_1_20261219123806.jpg&q=75"/>
 </p>
 <p>艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）
 </p>
@@ -1083,14 +1269,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882123-20261219.htm</id>
     <title>特朗普稱商務部長與財長涉對華出口高科技晶片的分歧已理順</title>
-    <updated>2026-12-19T09:54:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>特朗普稱商務部長與財長涉對華出口高科技晶片的分歧已理順
 </p>
 <p>2026-12-19 HKT 09:54
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882123_1_20261219114218.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882123_1_20261219114218.jpg&q=75"/>
 </p>
 <p>特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）
 </p>
@@ -1103,7 +1289,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882122-20261219.htm</id>
     <title>有議員被指「刷發言」　李慧琼：已作提醒惟合理重複可以理解</title>
-    <updated>2026-12-19T09:49:00+08:00</updated>
+    <updated>2026-12-19T01:49:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -1121,14 +1307,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882120-20261219.htm</id>
     <title>天文台料今晚市區最低氣溫13度　多區寒冷氣溫再低兩三度</title>
-    <updated>2026-12-19T09:03:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台料今晚市區最低氣溫13度 多區寒冷氣溫再低兩三度
 </p>
 <p>2026-12-19 HKT 09:03
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882120_1_20261219095438.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882120_1_20261219095438.jpg&q=75"/>
 </p>
 <p>天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）
 </p>
@@ -1141,14 +1327,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882118-20261219.htm</id>
     <title>東壩破邊洲段聖誕節起引入預約懲罰機制　黎堅明冀減少爽約</title>
-    <updated>2026-12-19T08:55:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>東壩破邊洲段聖誕節起引入預約懲罰機制 黎堅明冀減少爽約
 </p>
 <p>2026-12-19 HKT 08:55
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882118_1_20261219091004.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882118_1_20261219091004.jpg&q=75"/>
 </p>
 <p>西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）
 </p>
@@ -1161,14 +1347,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882115-20261219.htm</id>
     <title>《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭</title>
-    <updated>2026-12-19T07:24:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭
 </p>
 <p>2026-12-19 HKT 07:24
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882115_1_20261219074044.jpg&q=75"/>
 </p>
 <p>莎拉被免去副總統職務。（路透社資料圖片）
 </p>
@@ -1181,12 +1367,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882114-20261219.htm</id>
     <title>港股ADR個別發展</title>
-    <updated>2026-12-19T06:58:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:58
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882114_1_20261219065537.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882114_1_20261219065537.jpg&q=75"/>
 </p>
 <p>港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）
 </p>
@@ -1199,12 +1385,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882113-20261219.htm</id>
     <title>意甲國際米蘭作客5:1擊敗萊切</title>
-    <updated>2026-12-19T06:52:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:52
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882113_1_20261219065724.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882113_1_20261219065724.jpg&q=75"/>
 </p>
 <p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em>
 </p>
@@ -1217,12 +1403,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882112-20261219.htm</id>
     <title>日本加息後日圓一度上升　其後偏軟</title>
-    <updated>2026-12-19T06:51:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:51
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882112_1_20261219062255.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882112_1_20261219062255.jpg&q=75"/>
 </p>
 <p>日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）
 </p>
@@ -1235,14 +1421,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882111-20261219.htm</id>
     <title>美股高收　納指升逾1.9%　美光績後挫逾6%</title>
-    <updated>2026-12-19T06:16:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美股高收 納指升逾1.9% 美光績後挫逾6%
 </p>
 <p>2026-12-19 HKT 06:16
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882111_1_20261219061003.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882111_1_20261219061003.jpg&q=75"/>
 </p>
 <p>美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）
 </p>
@@ -1255,14 +1441,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882110-20261219.htm</id>
     <title>中國駐法國使領館提醒在法中國公民遠離遊行示威</title>
-    <updated>2026-12-19T06:15:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>中國駐法國使領館提醒在法中國公民遠離遊行示威
 </p>
 <p>2026-12-19 HKT 06:15
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882110_1_20261219055520.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882110_1_20261219055520.jpg&q=75"/>
 </p>
 <p>中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）
 </p>
@@ -1275,14 +1461,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882109-20261219.htm</id>
     <title>金價跌逾1%　現貨金跌至3660美元以下</title>
-    <updated>2026-12-19T05:54:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>金價跌逾1% 現貨金跌至3660美元以下
 </p>
 <p>2026-12-19 HKT 05:54
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882109_1_20261219055022.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882109_1_20261219055022.jpg&q=75"/>
 </p>
 <p>美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）
 </p>
@@ -1295,12 +1481,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882108-20261219.htm</id>
     <title>油價全星期升逾5%至6%以上</title>
-    <updated>2026-12-19T05:46:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 05:46
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882108_1_20261219054203.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882108_1_20261219054203.jpg&q=75"/>
 </p>
 <p>布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）
 </p>
@@ -1313,14 +1499,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882107-20261219.htm</id>
     <title>歐洲3大指數升逾0.8%至1%以上　德股表現較好</title>
-    <updated>2026-12-19T05:45:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>歐洲3大指數升逾0.8%至1%以上 德股表現較好
 </p>
 <p>2026-12-19 HKT 05:45
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882107_1_20261219053444.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882107_1_20261219053444.jpg&q=75"/>
 </p>
 <p>德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）
 </p>
@@ -1333,14 +1519,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882105-20261219.htm</id>
     <title>華裔廚師梁傑財葬禮在紐約舉行　大批市民及政界人士到場悼念</title>
-    <updated>2026-12-19T05:33:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>華裔廚師梁傑財葬禮在紐約舉行 大批市民及政界人士到場悼念
 </p>
 <p>2026-12-19 HKT 05:33
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75"/>
 </p>
 <p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em>
 </p>
@@ -1353,12 +1539,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm</id>
     <title>塞爾維亞軍工廠爆炸事故增至16人死亡</title>
-    <updated>2026-12-19T04:52:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 04:52
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882104_1_20261219014114.jpg?w=800&ssl=1&quality=70"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75"/>
 </p>
 <p align="center"><em>居民修復因爆炸受損的房屋。（路透社）</em>
 </p>
@@ -1371,7 +1557,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882103-20261219.htm</id>
     <title>王毅同塔吉克外長會談　稱願深化合作構建更緊密命運共同體</title>
-    <updated>2026-12-19T04:11:00+08:00</updated>
+    <updated>2026-12-18T20:11:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -1389,12 +1575,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882102-20261219.htm</id>
     <title>克里米亞大橋遇襲後部分恢復通行</title>
-    <updated>2026-12-19T03:55:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 03:55
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882102_1_20261219015153.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882102_1_20261219015153.jpg&q=75"/>
 </p>
 <p>在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）
 </p>
@@ -1407,14 +1593,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882101-20261219.htm</id>
     <title>俄羅斯批評歐盟對俄實施非法單邊限制不可接受</title>
-    <updated>2026-12-19T01:55:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯批評歐盟對俄實施非法單邊限制不可接受
 </p>
 <p>2026-12-19 HKT 01:55
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882101_1_20261219015527.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882101_1_20261219015527.jpg&q=75"/>
 </p>
 <p>俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）
 </p>
@@ -1427,14 +1613,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882096-20261219.htm</id>
     <title>美國消費者信心改善　惟憂經濟前景仍不確定</title>
-    <updated>2026-12-19T01:37:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國消費者信心改善 惟憂經濟前景仍不確定
 </p>
 <p>2026-12-19 HKT 01:37
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882096_1_20261218235838.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882096_1_20261218235838.jpg&q=75"/>
 </p>
 <p>數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）
 </p>
@@ -1447,14 +1633,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882100-20261219.htm</id>
     <title>俄羅斯指日本正推進新一輪軍事化　稱會全面評估「安保三文件」</title>
-    <updated>2026-12-19T01:28:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯指日本正推進新一輪軍事化 稱會全面評估「安保三文件」
 </p>
 <p>2026-12-19 HKT 01:28
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882100_1_20261219015301.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882100_1_20261219015301.jpg&q=75"/>
 </p>
 <p>扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）
 </p>
@@ -1467,14 +1653,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882095-20261219.htm</id>
     <title>美國第3季經常帳赤字增至3614億美元　AI帶動商品進口額</title>
-    <updated>2026-12-19T00:48:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國第3季經常帳赤字增至3614億美元 AI帶動商品進口額
 </p>
 <p>2026-12-19 HKT 00:48
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882095_1_20261218225810.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882095_1_20261218225810.jpg&q=75"/>
 </p>
 <p>美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）
 </p>
@@ -1487,12 +1673,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882099-20261219.htm</id>
     <title>哥倫比亞首都發生爆炸襲擊　1死4傷</title>
-    <updated>2026-12-19T00:11:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 00:11
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882099_1_20261219004242.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882099_1_20261219004242.jpg&q=75"/>
 </p>
 <p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em>
 </p>
@@ -1505,14 +1691,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882098-20261219.htm</id>
     <title>入境處連日打擊非法勞工行動　突擊600多處地點拘逾百人</title>
-    <updated>2026-12-19T00:09:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>入境處連日打擊非法勞工行動 突擊600多處地點拘逾百人
 </p>
 <p>2026-12-19 HKT 00:09
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882098_1_20261219010227.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882098_1_20261219010227.jpg&q=75"/>
 </p>
 <p>入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)
 </p>
@@ -1525,14 +1711,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882097-20261218.htm</id>
     <title>發展局局長指示支援及服務局向交驗樓顧問預審名單公司發招標文件</title>
-    <updated>2026-12-18T23:59:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>發展局局長指示支援及服務局向交驗樓顧問預審名單公司發招標文件
 </p>
 <p>2026-12-18 HKT 23:59
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882097_1_20261219000536.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882097_1_20261219000536.jpg&q=75"/>
 </p>
 <p>發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）
 </p>
@@ -1545,14 +1731,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882090-20261218.htm</id>
     <title>獨立投票顧問ISS籲新世界股東投票贊成供股</title>
-    <updated>2026-12-18T22:59:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>獨立投票顧問ISS籲新世界股東投票贊成供股
 </p>
 <p>2026-12-18 HKT 22:59
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882090_1_20261218224033.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882090_1_20261218224033.jpg&q=75"/>
 </p>
 <p>ISS報告指，供股計劃為新世界發展未來2至3年爭取喘息空間。（港台圖片）
 </p>
@@ -1565,14 +1751,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882091-20261218.htm</id>
     <title>道指初段升逾200點　標普500指數及納指反覆向上</title>
-    <updated>2026-12-18T22:51:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>道指初段升逾200點 標普500指數及納指反覆向上
 </p>
 <p>2026-12-18 HKT 22:51
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882091_1_20261218224251.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882091_1_20261218224251.jpg&q=75"/>
 </p>
 <p>道瓊斯指數較早時報49231點，升257點，升幅0.53%。（法新社資料圖片）
 </p>
@@ -1585,14 +1771,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882093-20261218.htm</id>
     <title>友邦嘉年華強調配合檢查及審批程序　取得許可後才開放機動遊戲</title>
-    <updated>2026-12-18T22:49:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>友邦嘉年華強調配合檢查及審批程序 取得許可後才開放機動遊戲
 </p>
 <p>2026-12-18 HKT 22:49
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882093_1_20261218225109.jpg?w=800&ssl=1&quality=60"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882093_1_20261218225109.jpg&q=60"/>
 </p>
 <p>設於中環海濱的友邦嘉年華場地。（友邦嘉年華網站截圖）
 </p>
@@ -1605,14 +1791,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882092-20261218.htm</id>
     <title>外交部：強烈不滿和堅決反對日本新版「安保三文件」炒作中國威脅</title>
-    <updated>2026-12-18T22:47:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>外交部：強烈不滿和堅決反對日本新版「安保三文件」炒作中國威脅
 </p>
 <p>2026-12-18 HKT 22:47
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882092_1_20261218224717.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882092_1_20261218224717.jpg&q=75"/>
 </p>
 <p>發言人說，各方必須高度警惕、堅決遏止日本再軍事化圖謀。(港台圖片)
 </p>
@@ -1625,20 +1811,20 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882088-20261218.htm</id>
     <title>國常會：加強財政資源及預算統籌　做好地震災區抗震救災工作</title>
-    <updated>2026-12-18T21:38:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>國常會：加強財政資源及預算統籌 做好地震災區抗震救災工作
 </p>
 <p>2026-12-18 HKT 21:38
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882088_1_20261219094431.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882088_1_20261219094431.jpg&q=75"/>
 </p>
 <p>李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）
 </p>
 <p>國務院總理李強主持召開國務院常務會議，進一步健全預算管理體制機制，加強財政資源及預算統籌，嚴格預算編制管理，硬化預算約束，強化預算公開及監督，加快形成現代預算制度。 會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制，不斷增強財政可持續性。 對於近期內地部分地方出現大範圍雨雪冰凍天氣，會議指出，要高度重視防災減災救災工作，加強動態監測及預警，保障交通暢通、電力穩定運行、重要物資供應，做好地震災區抗震救災各項工作。 會議亦強調，堅持醫療、醫保、醫藥協同發展及治理，優化藥品耗材集採、醫保支付及資金使用政策，健全藥品供應保障及使用管理機制。 編輯：方嘉莉
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/news_feature_images/news_feature_330_20230811123134.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75"/>
 </p>
 <p align="center"><em>透視中國經濟</em>
 </p>
@@ -1651,12 +1837,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882087-20261218.htm</id>
     <title>日本北海道東部近海發生7.2級地震</title>
-    <updated>2026-12-18T21:12:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-18 HKT 21:12
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882087_1_20261218211228.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882087_1_20261218211228.jpg&q=75"/>
 </p>
 <p align="center"><em>日本北海道東部近海發生7.2級地震</em>
 </p>
@@ -1669,14 +1855,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882086-20261218.htm</id>
     <title>醫衞局轄下研究基金系統本月初疑遭入侵　約5千個帳戶受影響</title>
-    <updated>2026-12-18T21:08:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>醫衞局轄下研究基金系統本月初疑遭入侵 約5千個帳戶受影響
 </p>
 <p>2026-12-18 HKT 21:08
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882086_1_20261218215440.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882086_1_20261218215440.jpg&q=75"/>
 </p>
 <p>醫衞局重申，高度重視網絡安全及個人資料保障，已全面檢視事件，積極加強系統的監察及保護措施。（港台圖片）
 </p>
@@ -1689,14 +1875,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882085-20261218.htm</id>
     <title>一艘載有非法移民的橡皮艇在意大利蘭佩杜薩島觸礁至少14死</title>
-    <updated>2026-12-18T20:40:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>一艘載有非法移民的橡皮艇在意大利蘭佩杜薩島觸礁至少14死
 </p>
 <p>2026-12-18 HKT 20:40
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882085_1_20261218204002.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882085_1_20261218204002.jpg&q=75"/>
 </p>
 <p align="center"><em>搜救工作繼續。（法新社）</em>
 </p>
@@ -1709,14 +1895,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882084-20261218.htm</id>
     <title>新疆烏魯木齊確診三宗中東呼吸綜合症個案　其中一名患者死亡</title>
-    <updated>2026-12-18T20:24:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>新疆烏魯木齊確診三宗中東呼吸綜合症個案 其中一名患者死亡
 </p>
 <p>2026-12-18 HKT 20:24
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882084_1_20261218202414.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882084_1_20261218202414.jpg&q=75"/>
 </p>
 <p>新疆烏魯木齊確診三宗中東呼吸綜合症個案，其中一名患者死亡。 烏魯木齊市疾控中心表示，當地自上月30日起先後發現三名原因不明肺炎患者，樣本經實驗室檢測，送往中國疾控中心複核，由國家、自治區、烏魯木齊市專家組診斷，確診為中東呼吸綜合症。 其中一名79歲有嚴重基礎疾病的女患者，出現多種嚴重併發症，搶救無效死亡。一名83歲女患者住院，病情已經好轉，另一名54歲男患者已經康復。 烏魯木齊市自上月30日起展開全面排查，至今無發現新增病例。 編輯：許敬軒
 </p>]]></content>
@@ -1727,14 +1913,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882083-20261218.htm</id>
     <title>為有保障　政府提醒內地來港看演唱會人士切勿乘非法跨境出租車</title>
-    <updated>2026-12-18T20:20:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>為有保障 政府提醒內地來港看演唱會人士切勿乘非法跨境出租車
 </p>
 <p>2026-12-18 HKT 20:20
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882083_1_20261218204145.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882083_1_20261218204145.jpg&q=75"/>
 </p>
 <p>運輸署提醒內地來港觀看演唱會的人士，切勿乘坐非法跨境出租車。（港台圖片）
 </p>
@@ -1747,14 +1933,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882082-20261218.htm</id>
     <title>甄沾記椰子雪糕有樣本大腸菌群超標　食安中心籲業界停售相關批次</title>
-    <updated>2026-12-18T20:13:00+08:00</updated>
+    <updated>2026-12-20T04:28:13.045622+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>甄沾記椰子雪糕有樣本大腸菌群超標 食安中心籲業界停售相關批次
 </p>
 <p>2026-12-18 HKT 20:13
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882082_1_20261218204043.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882082_1_20261218204043.jpg&q=75"/>
 </p>
 <p>食安中心表示，業界如持有受影響批次的產品，應立即停止使用或出售。（港台圖片）
 </p>
@@ -1763,189 +1949,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882082-20261218.htm"/>
     <summary>食物安全中心從銅鑼灣一個展覽的食品攤檔抽取甄沾記椰子雪糕樣本檢測，發現該雪糕樣本的大腸菌群含量為每克240個，超出每克100個法例上限。 涉事的雪糕產自香港，淨容量473毫升，生產商為森永貿易有限公司。 食安中心表示，業界如持有受影響批次的...</summary>
     <published>2026-12-18T20:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882081-20261218.htm</id>
-    <title>香港非遺代表名錄傳承人及群體　將獲頒證書並拍片介紹技藝</title>
-    <updated>2026-12-18T20:05:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>香港非遺代表名錄傳承人及群體 將獲頒證書並拍片介紹技藝
-</p>
-<p>2026-12-18 HKT 20:05
-</p>
-<p>非物質文化遺產辦事處早前公布首批「香港非物質文化遺產代表作名錄」，共確認21名個人及15個群體為傳承人，涵蓋非遺代表作名錄18個項目，包括粵劇、大澳端午龍舟遊涌、香港潮人盂蘭勝會、長洲太平清醮、中秋節大坑舞火龍等。非遺辦總監吳雪君表示，將向獲確認的傳承人及群體頒發證書，並把名單上載至非遺網頁，未來亦會拍攝一系列短片介紹傳承人，讓社會各界認識相關技藝。 吳雪君說，今次共收到71個申請，包括48個人和23個群體，強調只要符合所有準則就會獲確認為傳承人。在社區主導項目下，獲確認的傳承人及群體以申請者名義提交教育、傳承培訓及推廣計劃時，可按需要申請連續兩年舉辦相關活動及課程。 至於為何評審準則要求傳承人在香港傳承實踐累計超過20年，吳雪君說，國家及廣東省的傳承實踐分別要求25年及20年，而香港屬省級行政區，本地傳承人有機會成為國家級非遺代表作傳承人候選名單，因此應與國家及廣東省相關要求保持一致。 編輯：黃佩珊
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882081-20261218.htm"/>
-    <summary>非物質文化遺產辦事處早前公布首批「香港非物質文化遺產代表作名錄」，共確認21名個人及15個群體為傳承人，涵蓋非遺代表作名錄18個項目，包括粵劇、大澳端午龍舟遊涌、香港潮人盂蘭勝會、長洲太平清醮、中秋節大坑舞火龍等。非遺辦總監吳雪君表示，將向...</summary>
-    <published>2026-12-18T20:05:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882079-20261218.htm</id>
-    <title>屯馬綫洪水橋站主體結構明年接駁高架橋</title>
-    <updated>2026-12-18T19:50:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>2026-12-18 HKT 19:50
-</p>
-<p>港鐵於屯馬綫天水圍站與兆康站之間加建的洪水橋站，屬全球首次以「先建站、後平移」方式，在營運中的鐵路高架橋加建車站。港鐵表示，往烏溪沙方向的車站主體結構，已經成形，準備明年平移接駁入屯馬綫高架橋。 至於整個工程項目，目標於2030年完成。 編輯：梁家奇
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882079-20261218.htm"/>
-    <summary>港鐵於屯馬綫天水圍站與兆康站之間加建的洪水橋站，屬全球首次以「先建站、後平移」方式，在營運中的鐵路高架橋加建車站。港鐵表示，往烏溪沙方向的車站主體結構，已經成形，準備明年平移接駁入屯馬綫高架橋。 至於整個工程項目，目標於2030年完成。 編...</summary>
-    <published>2026-12-18T19:50:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882080-20261218.htm</id>
-    <title>任志剛：可於大灣區試行閉環管理不同互聯互通</title>
-    <updated>2026-12-18T19:49:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>任志剛：可於大灣區試行閉環管理不同互聯互通
-</p>
-<p>2026-12-18 HKT 19:49
-</p>
-<p>金管局首任總裁任志剛接受本台節目《廣播道會客室》訪問，指香港作為國際金融中心，未來能否做大做強，視乎國家會否放寬對內地投資者參與香港市場的限制。 任志剛又建議，在粵港澳大灣區試行閉環管理不同的互聯互通渠道，認為有助推動香港經濟發展。 編輯：梁家奇
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882080-20261218.htm"/>
-    <summary>金管局首任總裁任志剛接受本台節目《廣播道會客室》訪問，指香港作為國際金融中心，未來能否做大做強，視乎國家會否放寬對內地投資者參與香港市場的限制。 任志剛又建議，在粵港澳大灣區試行閉環管理不同的互聯互通渠道，認為有助推動香港經濟發展。 編輯：...</summary>
-    <published>2026-12-18T19:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882078-20261218.htm</id>
-    <title>洪水橋／厦村智慧綠色集運系統招標</title>
-    <updated>2026-12-18T19:49:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>2026-12-18 HKT 19:49
-</p>
-<p>行政長官會同行政會議，批准洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線項目的財務安排，項目今日起公開招標，明年6月18日中午12時截止。 招標合約包括為該運輸系統進行融資、設計、建造、測試和運作，以及在20年的專營期內營運和維修系統。合約預計在2027年展開，目標是洪水橋西線，由2031年起分階段竣工及通車。另外，政府將以私人協約方式及象徵式地價，將一幅位於洪水橋鄰近田心路主要作住宅用途的用地物業發展權，批予專營公司，為項目提供財務資助。 編輯：梁家奇
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882078-20261218.htm"/>
-    <summary>行政長官會同行政會議，批准洪水橋／厦村新發展區智慧綠色集體運輸系統洪水橋西線項目的財務安排，項目今日起公開招標，明年6月18日中午12時截止。 招標合約包括為該運輸系統進行融資、設計、建造、測試和運作，以及在20年的專營期內營運和維修系統。...</summary>
-    <published>2026-12-18T19:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882077-20261218.htm</id>
-    <title>政府推出「長者健齡服務」　80元可接受健康篩查</title>
-    <updated>2026-12-18T19:48:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>政府推出「長者健齡服務」 80元可接受健康篩查
-</p>
-<p>2026-12-18 HKT 19:48
-</p>
-<p>基層醫療署本月30日起，在地區康健中心推出「長者健齡服務」，65至69歲長者及衞生署長者健康中心會員，支付80元就可以接受認知、行動、泌尿問題及心理等方面的初步篩查及評估，計劃首年提供12萬個名額。 編輯：梁家奇
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882077-20261218.htm"/>
-    <summary>基層醫療署本月30日起，在地區康健中心推出「長者健齡服務」，65至69歲長者及衞生署長者健康中心會員，支付80元就可以接受認知、行動、泌尿問題及心理等方面的初步篩查及評估，計劃首年提供12萬個名額。 編輯：梁家奇</summary>
-    <published>2026-12-18T19:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882072-20261218.htm</id>
-    <title>【重溫】2026年12月18日新聞天地</title>
-    <updated>2026-12-18T19:44:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>2026-12-18 HKT 19:44
-</p>
-<p>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882072-20261218.htm"/>
-    <summary>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。</summary>
-    <published>2026-12-18T19:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm</id>
-    <title>在岸人民幣兌美元高收近百點子</title>
-    <updated>2026-12-18T19:39:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-18 HKT 19:39
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882074_1_20261218193333.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>在岸人民幣收報6.70269元兌1美元，較昨日收市價升96點子。（港台圖片）
-</p>
-<p>在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm"/>
-    <summary>在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑</summary>
-    <published>2026-12-18T19:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882073-20261218.htm</id>
-    <title>友邦嘉年華下周二舉行　政府稱未完成審批前機動遊戲不予使用</title>
-    <updated>2026-12-18T19:13:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>友邦嘉年華下周二舉行 政府稱未完成審批前機動遊戲不予使用
-</p>
-<p>2026-12-18 HKT 19:13
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882073_1_20261218194658.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>友邦嘉年華宣傳品展示活動將於本月22日起至明年2月在中環海濱舉行。（友邦嘉年華網站截圖)
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882073_2_20261218194658.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>在嘉年華現場，下午可見工作人員正在為下周開幕的活動作準備。（孔令輝攝）
-</p>
-<p>友邦嘉年華下周二起在中環海濱舉行，主辦單位上月的新聞稿表示設有機動遊戲。政府發言人回應傳媒查詢時說，據了解，部分組件昨天才運抵現場。當局說，公眾安全是政府的首要考慮。現時距離活動開幕日期只有數天，機電工程署已向主辦單位表明，在活動開幕日期前全數完成場內機動遊戲機使用及操作許可證審批工作技術上並不可行。 政府發言人表示，機電署在12月初接獲活動主辦單位通知，由於主辦單位船期延誤，場內的機動遊戲機組件會較原訂時間延遲到達香港。相關的機動遊戲機須在主辦單位進行組裝、測試等工作後，由機電署按照《機動遊戲機（安全）條例》進行檢查及發出使用及操作許可證。 當局說，完成審批前，這些機動遊戲機是不能提供給市民使用。機電署亦向主辦單位表明，主辦單位應及早向訪客及相關持分者說明有關機動遊戲機的情況，並做好相關票務安排。 機電署會繼續和主辦單位保持聯繫，按照法例的規定，在確保公眾安全的大前提下，檢查及審批相關機動遊戲機的使用及操作許可證申請。 編輯：黃佩珊
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882073-20261218.htm"/>
-    <summary>友邦嘉年華下周二起在中環海濱舉行，主辦單位上月的新聞稿表示設有機動遊戲。政府發言人回應傳媒查詢時說，據了解，部分組件昨天才運抵現場。當局說，公眾安全是政府的首要考慮。現時距離活動開幕日期只有數天，機電工程署已向主辦單位表明，在活動開幕日期前...</summary>
-    <published>2026-12-18T19:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882070-20261218.htm</id>
-    <title>中學文憑試實施防作弊措施不得佩戴智慧眼鏡　違規將取消全部成績</title>
-    <updated>2026-12-18T18:36:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>中學文憑試實施防作弊措施不得佩戴智慧眼鏡 違規將取消全部成績
-</p>
-<p>2026-12-18 HKT 18:36
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882070_1_20261218184834.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>考評局公布，由2027年香港中學文憑試起 ，所有本地及內地文憑試試場將實施強化防作弊措施，包括考生不得在試場範圍內佩戴智慧眼鏡。（港台圖片）
-</p>
-<p>考評局公布，由2027年香港中學文憑試起，所有本地及內地文憑試試場將實施強化防作弊措施，包括考生不得在試場範圍內佩戴智慧眼鏡，例如配備人工智能或擴增實境等功能的眼鏡或者其他智能穿戴式裝置，亦不得將有關裝置放在桌上、抽屜內或身上。不論裝置是否已關掉，違規考生均會被取消全部考試成績。 另外，考評局將於各筆試及口試試場加強檢查，防止考生在試場內違規使用電子器材。考生應在第一節筆試開考前45分鐘到達試場學校。進入試場後毋須自行簽到，監考員會於開考後核實考生身分，並記錄出席情況。 考評局將加重在試場內使用手提電話的罰則。筆試、口試及實習考試期間，考生必須在進入試場前完全關掉手提電話，並在整段考試期間保持關機；不論是考試開始前、考試期間或完畢後於試場內，包括筆試試場、口試報到室、備試室、考室及實習考試試場，進行攝影、錄影或錄音，其科目成績會被降級。考生如以電子、公開形式展示或與他人分享有關相片、錄像或錄音，其科目成績會被取消。 考評局亦收緊考生早退的時間限制，開考後60分鐘內及考試完結前15分鐘不可提早離場。除指定時間外，考生必須經監考員允許才可提早離開試場，所有早退考生不可將試卷或任何由考評局提供的物品帶離試場。涉及選擇題或作答時間較短的卷別考試，考生不會獲准提早離開試場。 考評局秘書長魏向東表示，隨着智能穿戴式裝置及其他電子科技日益普及，考評局有需要進一步加強試場管理及防作弊措施，並加重違規使用電子器材的罰則，以降低作弊風險，確保考試公平。考評局會因應科技發展及考試保安需要，持續檢視並完善防作弊措施，經證實作弊的考生會被取消全部考試成績；如涉嫌違法，將交由相關執法機構處理。 編輯：黃佩珊
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882070-20261218.htm"/>
-    <summary>考評局公布，由2027年香港中學文憑試起，所有本地及內地文憑試試場將實施強化防作弊措施，包括考生不得在試場範圍內佩戴智慧眼鏡，例如配備人工智能或擴增實境等功能的眼鏡或者其他智能穿戴式裝置，亦不得將有關裝置放在桌上、抽屜內或身上。不論裝置是否...</summary>
-    <published>2026-12-18T18:36:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882069-20261218.htm</id>
-    <title>國泰與快運上月客運量按年升4%　對聖誕旅遊高峰需求前景樂觀</title>
-    <updated>2026-12-18T18:12:00+08:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>國泰與快運上月客運量按年升4% 對聖誕旅遊高峰需求前景樂觀
-</p>
-<p>2026-12-18 HKT 18:12
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882069_1_20261218192639.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>國泰航空與香港快運11月合共接載乘客超過320萬人次，按年增加4%。（港台圖片）
-</p>
-<p>國泰航空與香港快運11月合共接載乘客超過320萬人次，按年增加4%。 國泰航空上月載客量近260.7萬人次，按年增3%；首11個月載客量2932.8萬人次，按年增長12.2%。快運上月載客量67.8萬人次，按年增長6%；首11個月載客量近762.4萬人次，增長6.9%。 另外，國泰貨運上月載貨量約15.8萬公噸，按年升0.2%；首11個月載貨量約164.4萬公噸，升7.8%。 集團說，客運需求在上月傳統淡季仍保持強健，對聖誕旅遊高峰需求前景樂觀，又指出上月半導體及汽車相關貨物運輸需求，帶動「特殊貨物運送」及「優先運送」方案業務持續增長，預期本月上半月貨運需求保持強健，將隨年末臨近而逐步放緩。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882069-20261218.htm"/>
-    <summary>國泰航空與香港快運11月合共接載乘客超過320萬人次，按年增加4%。 國泰航空上月載客量近260.7萬人次，按年增3%；首11個月載客量2932.8萬人次，按年增長12.2%。快運上月載客量67.8萬人次，按年增長6%；首11個月載客量近7...</summary>
-    <published>2026-12-18T18:12:00+08:00</published>
   </entry>
 </feed>

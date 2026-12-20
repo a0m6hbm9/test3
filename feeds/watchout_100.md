@@ -72,7 +72,7 @@
 
 其實只要開始踏出第一步，沒有你想像得那麼困難～我們整理了簡易的圖卡，你可以儲存下來，對照著一步步進行！（也記得給自己一點鼓勵，開始準備的你已經很棒了！）
 
-<div align="center"><img src="https://i3.wp.com/i.waa.tw/Q0DK7lI.jpeg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fi.waa.tw%2FQ0DK7lI.jpeg&q=75"></div>
 
 如果你人在現場，可彈性運用以下 6 原則，點圖片看完整內容
 

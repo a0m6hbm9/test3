@@ -272,7 +272,7 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 *2026-10-12 15:01*
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75"></div>
 
 在东亚与太平洋地区动员私人资本，利用数字化、人工智能和创新解决方案
 
@@ -286,7 +286,7 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 从小型人工智能到1120亿美元私人资本，了解2026年年会如何为12亿年轻人解决就业缺口。阅读亮点点。
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F18%2Fmedia_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif%3Foptimize%3Dmedium&q=75"></div>
 
 就业、小型人工智能与私营资本: 世界银行集团2026年年会亮点
 
@@ -432,7 +432,7 @@ AI尚未显著影响可自动化的工作，但已经在重新塑造技能需求
 
 *2026-09-16 20:14*
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/zh/news/press-release/2026/09/16/media_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fpress-release%2F2026%2F09%2F16%2Fmedia_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif%3Foptimize%3Dmedium&q=75"></div>
 
 世界银行集团任命迈克尔·克雷默为首席经济学家
 

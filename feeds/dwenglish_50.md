@@ -1,3 +1,13 @@
+### Israel protests turn violent as Netanyahu seeks Eisenkot ouster
+
+*2026-12-20 03:30*
+
+Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.
+
+標籤：News
+
+
+---
 ### Melania Trump accuses lawmaker of 'lies' about Epstein files
 
 *2026-12-20 00:26*
@@ -183,16 +193,6 @@ According to a recently declassified national security report, Hungary's domesti
 *2026-12-19 07:00*
 
 The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."
-
-標籤：News
-
-
----
-### NYC subway killing: Jacky Liang's family demands tougher juvenile laws
-
-*2026-12-19 03:22*
-
-Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
 
 標籤：News
 

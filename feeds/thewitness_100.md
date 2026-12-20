@@ -4,43 +4,43 @@
 
 蔡天鳳案 3被告全提上訴
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/09/0269_01_link_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蔡天鳳 鄺港傑 鄺港智 鄺球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_link_01-copy.jpg&q=75"></div><p align="center"><em>蔡天鳳 鄺港傑 鄺港智 鄺球</em></p>
 
 膳心小館被控無牌食品製造廠等4罪
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/07/2026-07-07-06.png?w=800&ssl=1&quality=75"></div><p align="center"><em>膳心小館</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-07-06.png&q=75"></div><p align="center"><em>膳心小館</em></p>
 
 721白衣人王志榮暴動等判囚7年 刑罰上訴得直減刑至6年半
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/0359_03_link_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>721白衣人王志榮暴動等判囚7年 刑罰上訴得直 減刑至6年半</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_03_link_01-copy.jpg&q=75"></div><p align="center"><em>721白衣人王志榮暴動等判囚7年 刑罰上訴得直 減刑至6年半</em></p>
 
 宏福苑大維修｜7棚工追逾53萬元欠薪 官裁宏業非直接僱主惟大判須代付工資
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/08/2026-08-12-01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>宏福苑 棚網</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-12-01.png&q=75"></div><p align="center"><em>宏福苑 棚網</em></p>
 
 大律師蘇信恩否認非禮及襲擊開審
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/11/0324_02_link_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蘇信恩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0324_02_link_01-copy.jpg&q=75"></div><p align="center"><em>蘇信恩</em></p>
 
 警員涉隱瞞銀行將物業放租 認欺詐按揭貸款 判240小時社服令
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/03/DSC07504-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警察 男警 警員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2FDSC07504-2.jpg&q=75"></div><p align="center"><em>警察 男警 警員</em></p>
 
 民政總署工程督察與承建商東主職員共6人 被控小型工程合約賄賂 准保釋候訊
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/0357_02_link_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>D1 廖錦昌、D2 劉灶培、D3 劉換晨、D4 田君妮、D5 陳律敦、D6 莊恭益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0357_02_link_01-copy.jpg&q=75"></div><p align="center"><em>D1 廖錦昌、D2 劉灶培、D3 劉換晨、D4 田君妮、D5 陳律敦、D6 莊恭益</em></p>
 
 陳朗昇阻差罪成申終極上訴許可 終院要求提出不應駁回原因
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/11/2026-11-06-01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>陳朗昇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-06-01.png&q=75"></div><p align="center"><em>陳朗昇</em></p>
 
 警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/0359_05_link_01-copy.jpg?w=800&ssl=1&quality=75" alt="警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_05_link_01-copy.jpg&q=75" alt="警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定"></div>
 
 Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/0359_06_link_02-copy.jpg?w=800&ssl=1&quality=75" alt="Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_06_link_02-copy.jpg&q=75" alt="Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑"></div>
 
 標籤：法庭、焦點、一周焦點、宏福苑、王志榮、膳心小館、蔡天鳳、蘇信恩、鄺港傑、鄺港智
 
@@ -56,7 +56,7 @@ Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食�
 
 同年 4 月 1 日，申索人入稟小額錢債審裁處，向被告人追討 8,000 元購買犬隻的費用及 17,804 元獸醫費。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/pet-02.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法律101｜店舖賣生病寵物，顧客有權追究嗎？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fpet-02.png&q=75"></div><p align="center"><em>法律101｜店舖賣生病寵物，顧客有權追究嗎？</em></p>
 
 根據申索人的立場，被告人的店舖經理（下稱「經理」）在交易前作出失實陳述，稱狗隻沒有犬瘟熱，並已接種兩劑疫苗。申索人又指，被告人所出售的狗隻不具可商售品質（merchantable quality），違反 《貨品售賣條例》第 16(2) 條 ：
 
@@ -64,7 +64,7 @@ Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食�
 
 根據 《 貨品售賣 條例》第 2(5) 條 ，判斷貨品是否具可商售品質，須考慮貨品說明、價格及其他相關情況，並衡量其用途、外觀和修飾、無缺點程度、安全及耐用程度是否達到合理水平。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/pet-03.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fpet-03.png&q=75"></div>
 
 被告人則認為，申索人當時只問及狗隻是否健康，並無提及犬瘟熱。經理僅向申索人提出兩個選擇：購買前帶狗隻檢查，或於購買後 24 小時內帶狗隻檢查，如發現問題，可換另一隻。申索人最後選擇後者。
 
@@ -74,13 +74,13 @@ Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食�
 
 被告人依賴上述的免責條款，申索人則認為該條款在法律上無效。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/pet-04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fpet-04.png&q=75"></div>
 
 經審訊後，審裁官裁定經理並無向申索人表示狗隻沒有犬瘟熱。審裁官亦裁定，被告人在交易前已提醒申索人，狗隻可能有隱疾，申索人其後或須支付獸醫費用，因此根據《貨品售賣條例》第 16(2)(a) 條，被告人已獲免除確保所售狗隻具可商售品質的責任。
 
 審裁官又認為，雙方經合約同意分擔狗隻可能有隱疾的風險。申索人選擇在購買後才帶狗隻檢查，卻未有遵從相關條件，包括在 24 小時內安排檢查，以及在發現健康問題後即時交回狗隻。審裁官因此駁回申索人的申索，並下令她支付被告人的訟費。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/pet-05.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fpet-05.png&q=75"></div>
 
 申索人不服原審裁決，上訴至高等法院，在時任原訟庭法官（現任上訴法庭副庭長）朱芬齡席前處理。雙方均由私人聘請的大律師和事務律師樓代表。
 
@@ -98,7 +98,7 @@ Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食�
 
 然而，網上未有資料顯示重審的過程或結果。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/pet-06.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fpet-06.png&q=75"></div>
 
 標籤：法律101、焦點、小額錢債審裁處、民事101、索償
 
@@ -124,7 +124,7 @@ Y 周五繼續接受辯方盤問。辯方引述 Y 庭上供稱案發時遭被告
 
 辯方引述 Y 的證供，指被告在 2014 年 10 月，以不同理由指責他，提出懲罰要求，例如打屁股 5 下，辯方質疑，訊息紀錄並沒顯示被告要求打 Y 的臀部。Y 不同意。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/11/0324_02_content_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蘇信恩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0324_02_content_01-copy.jpg&q=75"></div><p align="center"><em>蘇信恩</em></p>
 
 庭上讀出兩人在 2014 年 10 月的訊息紀錄，顯示被告要求 Y 在每一個訊息後都加上「師傅」二字，而 Y 在部分訊息未有依循：
 
@@ -192,7 +192,7 @@ Y 周五繼續接受辯方盤問。辯方引述 Y 庭上供稱案發時遭被告
 
 姜嘉偉另被懸紅 20 萬元通緝，涉及「顛覆國家政權」罪，指於 2025 年 2 月至 6 月期間，聯同他人參與「香港議會」的政權機關而發動「公投」選舉，以圖實施「自決」及顛覆國家政權。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2025/08/%E5%A7%9C%E5%98%89%E5%81%89.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%E5%A7%9C%E5%98%89%E5%81%89.jpg&q=75"></div>
 
 ---
 
@@ -220,7 +220,7 @@ Y 周五繼續接受辯方盤問。辯方引述 Y 庭上供稱案發時遭被告
 
 控方最後補充，2020 年，515 室的商業登記證提及有包裝業務，因此該處所並非單純的貨倉。控方不同意 515 室內有大量寵物用品，認為在 2024 年 8 月 22 日，515 室至少處理過以銷售為目的的食物。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/06/0176_03_content_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>膳心小館</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F06%2F0176_03_content_01-copy.jpg&q=75"></div><p align="center"><em>膳心小館</em></p>
 
 辯方指，根據傳票第一項控罪僅涉及第 612 章第 27 條，而非控方所指的第 21 、26 條，而第 612 章監管對象是食物進口商或分銷商。控方沒證據證明被告進口食物來港或有分銷業務。「香港文網有限公司」的商業經營名稱是「膳心小館」，即涉案月餅是「自己賣畀自己，唔係賣畀第三人」，不符合分銷商定義。
 
@@ -248,7 +248,7 @@ Y 周五繼續接受辯方盤問。辯方引述 Y 庭上供稱案發時遭被告
 
 大律師蘇信恩被指在 2014 至 2017 年、尚未執業時，在西營盤住所非禮和襲擊兩人。蘇否認 5 項非禮及普通襲擊罪，案件周四（17 日）在東區裁判法院開審。案發時 14 至 15 歲的 Y 供稱，蘇多番邀請他做「徒弟」，條件是接受體罰，並指其他隊員都有接受體罰。 Y 又稱，蘇威脅若拒絕，他便不能當辯論隊副隊長及出賽。案發時他應蘇要求做掌上壓，隨後被指示拉高短褲露出臀部，蘇突然用藤條打其臀部數下，Y 感震驚，「嗰下唔係好識反應，我淨係好想快啲完咗件事佢」，最終服從被告要求跪下，被扭耳朵約 10 秒。 控方另提及，蘇以拜師儀式為由邀請成年事主 X 到住所，用藤條打其臀部 30 下，事主每被打一下須講「多謝師傅」。審訊周五續。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/12/0360_05_content_01-copy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>被告蘇信恩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0360_05_content_01-copy.jpg&q=75"></div><p align="center"><em>被告蘇信恩</em></p>
 
 被告蘇信恩（被起訴時 32 歲，大律師）由資深大律師郭棟明代表，控方代表為律政司署理助理刑事檢控專員李希哲。案件由總裁判官蘇惠德審理。
 
@@ -390,7 +390,7 @@ Y 不同意其口供「言過其實」，解釋在報案後，需要花時間回
 
 去年 12 月，記協主席鄭嘉如私人檢控前僱主案開審，45 歲美籍男子承認在庭內拍攝，被判罰款 2,000 元。男子提出推翻認罪答辯及判刑上訴，周四（17 日）在高等法院審理。 上訴人指，當時索取的法律意見不夠全面，亦要趕回美國工作、處理個人仲裁案件，「受到資本主義壓逼，你唔返去（仲裁）你就係東亞病夫」，又指因曾任記者，以為有權拍攝。官押後裁決。
 
-<div align="center"><img src="https://i3.wp.com/thewitnesshk.com/wp-content/uploads/2026/01/IMG_4917-%E6%8B%B7%E8%B2%9D.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_4917-%E6%8B%B7%E8%B2%9D.png&q=75"></div>
 
 美國籍上訴人 Kwok, Max（郭揚），被控時 45 歲，報稱自由撰稿者，無律師代表，提出推翻認罪答辯、判刑上訴，案件由暫委法官王詩麗審理。
 

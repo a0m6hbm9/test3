@@ -1,8 +1,26 @@
-### 第26屆兒少優質節目評選 公視水果奶奶等逾十節目入圍【涉己新聞】
+### 法國7.3萬人上街抗議 巴黎多店家憂暴動重演提早打烊
 
-*2026-12-19 18:47｜更新：2026-12-19 19:51｜謝政霖*
+*2026-12-20 11:01｜更新：2026-12-20 12:09｜彭耀祖*
 
-媒體觀察基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。
+法國迎來耶誕節前最後一個黃金購物週末，街頭氣氛卻緊繃到極點，因為不滿生活成本高漲，全國大約有7萬3000人走上街頭抗議，巴黎警方更朝群眾發射催淚瓦斯、強力驅離，擔心重演10月暴動搶劫的惡夢，不少市中心的店家也只能提早拉下鐵門，業績大受衝擊。
+
+煙霧瀰漫的巴黎街頭，防暴警察全副武裝，朝抗議群眾發射催淚瓦斯，隨即展開強力驅離，這是法國耶誕節前最後一個黃金購物週末，但街頭氣氛卻緊繃到極點，為了防止之前10月17日暴動搶劫的惡夢重演，法國當局如臨大敵，在全國部署了7萬名警力維安。
+
+精品店老闆皮耶塔拉蒙表示，「這並不讓人意外，在今天受到示威活動影響的區域裡，抗議民眾跟滋事分子有點混在一起了，受影響的商家的業績至少掉了7成。」
+
+受到示威影響，香榭麗舍大道上的奢華精品店全都架起防護圍籬，服飾店原本該擺滿商品的櫥窗與貨架，現在空蕩蕩一片，市中心不少商店被迫在窗外釘上木板，甚至貼出公告，提早拉下鐵門，讓店家欲哭無淚，但消費者也有不同看法。
+
+巴黎餐廳顧客認為，「因為這是耶誕節前的週末，正是他們衝高業績的時候，但同時這就是目的，要癱瘓整個失靈的體制。」
+
+根據法國內政部統計，全國大約有7萬3000人走上街頭，抗議生活成本高漲，由於當局禁止示威遊行進入市中心，市區多條公車路線被迫停駛，抗議群眾也只好轉移陣地，雖然警方這回逮捕了數百人，但所幸沒有傳出重大搶劫與暴力事件，只是法國民眾對高物價的不滿，依舊難平。
+
+
+---
+### 第26屆兒少優質節目評選 公視水果冰淇淋等逾十節目入圍【涉己新聞】
+
+*2026-12-19 18:47｜更新：2026-12-20 11:28｜謝政霖*
+
+台灣媒體觀察教育基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。
 
 不想讓家中寶貝死背ㄅㄆㄇ，宋美瑤做起Podcast節目，化身瑤姊姊，說起「水蜜桃太郎大戰垃圾魔王」的故事，
 
@@ -12,13 +30,13 @@
 
 瑤姊姊說故事主持人宋美瑤說：「我編一個故事然後讓他潛移默化的、無壓力的學到注音，他其實是在聽故事，所以他在聽故事的時候，就不小心學到了一些東西。」
 
-瑤姊姊說故事獲選第26屆兒少年優質節目推薦，此次公廣集團《新聞超小號》、《水果奶奶》也有共十多個節目入圍，主辦的媒觀基金會再次邀請兒少擔任評審，延續兒少共評。
+瑤姊姊說故事獲選第26屆兒少年優質節目推薦，此次公廣集團《新聞超小號》、《水果冰淇淋》也有共十多個節目入圍，主辦的台灣媒體觀察教育基金會再次邀請兒少擔任評審，延續兒少共評。
 
 兒少評審代表黃子儇說：「好的兒童節目就是讓兒少的聲音被聽見、想法被看見，要讓更多人了解我們兒少在幹嘛，就是要從兒少的角度去觀看每一件事情。」
 
-媒觀基金會認為好節目不只帶來娛樂與知識，也可能成為孩子理解社會的起點，因此多年來持續鼓勵台灣原創的內容。
+台灣媒體觀察教育基金會認為好節目不只帶來娛樂與知識，也可能成為孩子理解社會的起點，因此多年來持續鼓勵台灣原創的內容。
 
-台灣媒觀基金會董事長洪貞玲指出，「回到文化或傳播這個事情，本來就應該是根植在我們所生長的土地，跟我們周遭的人。」
+台灣媒體觀察教育基金會洪貞玲指出，「回到文化或傳播這個事情，本來就應該是根植在我們所生長的土地，跟我們周遭的人。」
 
 「數位信任」是本屆主題，由於兒少現今更容易接觸到各種訊息與影音，基金會也認為，教育孩子辨識資訊來源、尊重隱私，在數位環境建立安全互動關係等，是重要課題。
 
@@ -1011,23 +1029,3 @@ Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305339%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga sebesar 0,125 poin persentase, sehingga suku bunga rediskonto naik menjadi 2,125%. Langkah preventif ini diambil untuk mencegah lonjakan biaya memicu inflasi putaran kedua, sekaligus menaikkan proyeksi pertumbuhan ekonomi tahun ini menjadi 13,5%, dan IHK menjadi 2,07%. Namun, Bank Sentral menekankan hal ini bukan berarti Taiwan memasuki siklus kenaikan suku bunga, dan ke depannya akan memantau perkembangan inflasi setiap kuartal. Terkait pelemahan dolar Taiwan belakangan ini, Bank Sentral menilai hal ini terutama dipicu oleh aksi ambil untung investor asing, bukan perbedaan suku bunga. Jika gejolak nilai tukar tidak terkendali, Bank Sentral akan turun tangan untuk menjaga stabilitas pasar.
-
-
----
-### Tak dukung pemimpin Taiwan? Trump bantah pernyataan Tiongkok
-
-*2026-12-18 17:05｜Shantina*
-
-Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305338%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tiongkok mengklaim Trump tak mendukung pemimpin Taiwan setelah pertemuan keempatnya dengan Xi Jinping. Namun, Trump membantah dengan menyebut isu Taiwan nyaris tak dibahas, sementara AS menegaskan kutipan Beijing keliru dan menegaskan kebijakan terhadap Taiwan tidak berubah.
-
-Kementerian Luar Negeri Taiwan (MOFA) membantah klaim Tiongkok, sementara Dewan Urusan Daratan (MAC) menilai Beijing memelintir pernyataan Trump.
-
-==Shen Yu-chung// Wakil Menteri Dewan Urusan Daratan (MAC)== Kami juga memperhatikan bahwa Dalam pernyataan Gedung Putih dan sejumlah pejabat terkait Secara khusus menyebutkan Mereka menentang tindakan sepihak yang mengubah status quo Jadi menurut saya, jika mengikuti penafsiran berlebihan Kantor Berita Xinhua Atau Kementerian Luar Negeri Tiongkok Pernyataan tersebut bisa diterjemahkan menjadi Amerika Serikat menentang segala pandangan, niat, maupun tindakan Pemimpin Tiongkok yang ingin mengubah status quo
-
-Bandara Xiang’an Xiamen yang berjarak 10 kilometer dari Kinmen dijadwalkan beroperasi Januari depan. Wakil Menteri MAC Shen Yu-zhong menyebut jalur dan ketinggian terbang sudah disepakati. Namun usulan “penggunaan bersama” masih rencana sepihak Tiongkok.
-
-Shen menegaskan komunikasi lintas selat tetap diperlukan. Urusan kesejahteraan warga tak perlu selalu dikaitkan dengan Konsensus 1992, seperti kesepakatan keselamatan penerbangan kali ini. Ia menegaskan bahwa berbagai persoalan yang dihadapi oleh kedua pihak pada dasarnya tidak seharusnya terganggu oleh persyaratan atau prasyarat politik.

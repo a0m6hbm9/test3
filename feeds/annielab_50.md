@@ -746,7 +746,7 @@ During the alleged crash landing, the aircraft’s right landing gear bends unna
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3-1024x517.gif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3.gif?w=800&ssl=1&quality=1"></div>
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
@@ -1068,7 +1068,7 @@ The kepi-style service cap worn by the purported selfie-taker lacks vertical red
 
 The cap worn by the corresponding man in a news photo used by the Chosun Daily clearly has those stripes.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_4-1024x654.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>Comparison of the cap in the video (left) and in the Chosun Daily photo ( right ).</em></p>
+<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/08/20260806_4.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>Comparison of the cap in the video (left) and in the Chosun Daily photo ( right ).</em></p>
 
 At 12 seconds into the video, a man in a business suit appears and pushes the uniformed man away.
 

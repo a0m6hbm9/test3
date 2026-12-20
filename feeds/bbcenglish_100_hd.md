@@ -62,6 +62,14 @@ BBC's Victoria Gill reflects on the science behind how birdsong can provide huma
 
 
 ---
+### Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
+
+*2026-12-20 00:51*
+
+The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+
+
+---
 ### His stunning exam results sparked suspicions of AI cheating - then he was found dead
 
 *2026-12-19 23:05*
@@ -78,11 +86,11 @@ AI bots are making phone calls on behalf of humans in their millions - but there
 
 
 ---
-### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
+### This family share a home with young offenders - and say it's tougher than regular prison
 
-*2026-12-19*
+*2026-12-20 00:49*
 
-From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+Can some young men be stopped from reoffending if they experience family life rather than prison life?
 
 
 ---
@@ -94,19 +102,35 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 
 ---
-### Dune distributor apologises for costume designer's comments after China premiere cancelled
+### The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
 
-*2026-12-19 12:37*
+*2026-12-20 03:11*
 
-Cinemas in several Chinese cities have also pulled advance screenings.
+Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
 
 
 ---
-### Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+### Jack Lowden would have made a tremendous Bond, says Slow Horses author
 
-*2026-12-19 15:59*
+*2026-12-20 01:06*
 
-Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
+
+
+---
+### Hiking boom draws more Kenyans to the mountains despite safety concerns
+
+*2026-12-20 01:15*
+
+As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
+
+
+---
+### Serbia seeks international help to investigate factory explosion
+
+*2026-12-20 02:00*
+
+Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
 
 
 ---
@@ -118,27 +142,11 @@ Police said three adults died at the scene, with two more taken to hospital for 
 
 
 ---
-### West End star 'unnerved' after hotel staff entered room
+### When is the 2026 winter solstice, and what does it mean?
 
-*2026-12-19 13:45*
+*2026-12-20 03:20*
 
-Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
-
-
----
-### Nandy's business class flights to World Cup cost £25,000, BBC learns
-
-*2026-12-19 11:30*
-
-The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-
-
----
-### Sydney to host William's environmental Earthshot Prize in 2027
-
-*2026-12-19 13:01*
-
-The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+This year the winter solstice occurs on 21 December - but what does it mean?
 
 
 ---
@@ -238,8 +246,8 @@ India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for 
 
 
 ---
-### McClaren takes interim charge of Rotherham after Bruce sacking
+### Donnarumma slips up again to leave questions over Man City keeper
 
-*2026-12-19 20:35*
+*2026-12-20 00:01*
 
-League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.
+Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
