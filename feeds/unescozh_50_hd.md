@@ -1418,9 +1418,51 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-07-27 10:37*
 
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2F43i022jlzym9gwh.png.webp%3Fitok%3DsEjett_K&q=75"></div><p align="center"><em>Image 22: Poster</em></p>
+
+Poster
+
+27 July 2026
+
 时间：2026年12月6日至15日（共10天）
 
+地点：中国澳门特别行政区
+
+申请截止日期：2026年9月15日
+
+主办单位
+
+中国澳门特别行政区文化局
+
 联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心（WHITR-AP Shanghai）
+
+承办单位
+
+澳门故宫文化遗产保护传承中心
+
+协办单位澳门大学
 
 全球各类世界遗产地正面临多重挑战，包括城市化进程加快、开发建设压力增大、自然灾害频发，以及管理体系存在结构性短板。据世界遗产中心分析，当前全球 86% 的世界遗产地正受到不同程度的管理问题困扰。在这一背景下，为回应全球遗产保护的新形势，并落实《亚太地区第三轮定期报告行动计划框架（2023-2030）》与《世界遗产能力建设战略（2025-2035）》提出的各项战略要求，联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心联合澳门特别行政区文化事务局，共同举办主题为“世界遗产管理：从理论到实践”的能力建设活动。
 
@@ -1440,17 +1482,27 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 2. 所在世界遗产地需依据世界遗产委员会大会决议，推进管理体系或管理规划的整改完善工作，且本人为该项工作的在岗负责人或核心执行人员；
 
+3. 为亚太地区遗产行业在岗从业人员；
+
+4. 具备良好的英语沟通与应用能力。
+
+工作语言
+
+英语
+
+结业证书
+
 完成全部课程并达到相关学习要求的学员，将获得由联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心和澳门特别行政区政府文化局联合颁发的结业证书。
 
 学费全免。 活动期间将为学员统一提供住宿及午餐，学员需自行承担国际差旅、晚餐、保险、签证及其他个人费用。
 
-完整填写 申请表 APPLICATION FORM ；
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.whitr-ap.org%2Fkindeditor%2Fskins%2Fdefault%2Fdoc.gif&q=75"></div>
+申请人需提交以下材料：
 
 专题报告：提交一份 不超过2000字的简要报告 ，介绍所在国家世界遗产管理体系现状，内容应包括该国世界遗产相关法律体系、治理框架，以及国家层面和遗产地层面的资源配置情况。
 
 请将全部申请材料以电子邮件形式提交，邮件主题请注明“2026 MWH”。
+
+李泓女士
 
 中国上海四平路1239号同济大学文远楼3楼
 
@@ -1459,6 +1511,30 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 电话：+86 21 65987687 转 8010
 
 电子邮箱：training@whitr-ap.org
+
+网站：www.whitr-ap.org
+
+Copied to clipboard
+
+新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 27: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+Decline 接受
 
 
 ---
@@ -1482,17 +1558,73 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-07-09 18:01*
 
-科学在联合国教科文组织备受瞩目。两位杰出科学家将因对基础科学发展的贡献而受到表彰。潘建伟教授（中国）和谢尔盖 · 谢伊科（ Sergei S. Sheiko ）教授（美国和俄罗斯）是第三届联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖的获奖者。
+UNESCO
 
-“ 我要向两位获奖者潘教授和谢伊科教授表示最热烈的祝贺。基础科学是我们一切知识的基石，它是一种共同语言，能够促进跨学科、跨国家的国际科研合作与对话。在分裂或动荡的时期，基础科学带来团结感，并为人们创造更多新发现的机会， ” 联合国教科文组织总干事哈立德 · 阿纳尼（ Khaled El-Enany ）表示。
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 2: 主页</em></p>
 
-潘建伟教授 是中国科学技术大学的量子光学、量子通信和量子计算领域的世界顶尖专家。他因在大型安全量子通信和可扩展量子计算方面做出的开创性贡献而受认可。他的团队研制了 “ 墨子号 ” 卫星，实现了数千公里范围内的量子密钥分发和量子隐形传态，并验证了量子计算优势，将全球量子网络的愿景从理论变为现实。
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 3: 主页</em></p>
 
-谢伊科教授 是美国北卡罗来纳大学教堂山分校化学系 George A. Bush Jr. 杰出化学教授。因其在聚合物基础物理学和材料科学领域的杰出贡献而获此殊荣。他提出一个统一理论框架，阐明了分子结构如何决定材料的宏观性能，从而揭示了在分层结构的大分子中如何整合看似矛盾的性质（如柔软性和刚性），彻底革新了软材料的理性设计。
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+2026年7月17日 | 巴黎联合国教科文组织总部一号厅 | 13:00–14:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FM-Prize_color_3rd_Edition.png.webp%3Fitok%3DOG_Th1Ks&q=75"></div><p align="center"><em>Image 23: 3rd Mendeleev Prize Banner</em></p>
+
+UNESCO
+
+9 July 2026
+
+Last update:10 July 2026
+
+科学在联合国教科文组织备受瞩目。两位杰出科学家将因对基础科学发展的贡献而受到表彰。潘建伟教授（中国）和谢尔盖·谢伊科（Sergei S. Sheiko）教授（美国和俄罗斯）是第三届联合国教科文组织—俄罗斯门捷列夫国际基础科学奖的获奖者。
+
+“我要向两位获奖者潘教授和谢伊科教授表示最热烈的祝贺。基础科学是我们一切知识的基石，它是一种共同语言，能够促进跨学科、跨国家的国际科研合作与对话。在分裂或动荡的时期，基础科学带来团结感，并为人们创造更多新发现的机会，”联合国教科文组织总干事哈立德·阿纳尼（Khaled El-Enany）表示。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FLaureates%2520Picture%25203rd%2520Mendeleev%2520Prize.png.webp%3Fitok%3DXrrWsUBC&q=75"></div><p align="center"><em>Image 24: Laureates Picture 3rd Mendeleev Prize</em></p>
+
+潘建伟教授 是中国科学技术大学的量子光学、量子通信和量子计算领域的世界顶尖专家。他因在大型安全量子通信和可扩展量子计算方面做出的开创性贡献而受认可。他的团队研制了“墨子号”卫星，实现了数千公里范围内的量子密钥分发和量子隐形传态，并验证了量子计算优势，将全球量子网络的愿景从理论变为现实。
+
+谢伊科教授 是美国北卡罗来纳大学教堂山分校化学系 George A. Bush Jr.杰出化学教授。因其在聚合物基础物理学和材料科学领域的杰出贡献而获此殊荣。他提出一个统一理论框架，阐明了分子结构如何决定材料的宏观性能，从而揭示了在分层结构的大分子中如何整合看似矛盾的性质（如柔软性和刚性），彻底革新了软材料的理性设计。
 
 颁奖典礼将于 2026 年 7 月 17 日 在巴黎联合国教科文组织总部一号厅举行。
 
-“ 联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖 ” 于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续 “ 化学元素周期表国际年 ” 的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念 “ 元素周期表之父 ” 德米特里 · 伊万诺维奇 · 门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
+“联合国教科文组织—俄罗斯门捷列夫国际基础科学奖”于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续“化学元素周期表国际年”的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念“元素周期表之父”德米特里·伊万诺维奇·门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
+
+Copied to clipboard
+
+新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 27: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+Decline 接受
 
 
 ---
@@ -1536,19 +1668,85 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 *2026-07-01 10:34*
 
-6 月 26 日至 27 日，“学习型城市建设背景下社区善治研讨暨城市社区学习中心（ CLC ）能力建设第三期项目推进会”在四川省巴中市顺利举行，由中国成人教育协会和联合国教科文组织东亚区域办公室共同主办，巴中开放大学承办。中国成人教育协会会长高文兵，教育部职成司城乡社会教育处副处长、一级调研员王立，中国联合国教科文组织全委会秘书处教育处副处长郭志军，中国成人教育协会副会长、城市 CLC 总项目组组长林金安，中国成人教育协会原副会长、城市 CLC 总项目组名誉组长包华影，中国成人教育协会副秘书长、城市 CLC 总项目组执行副组长周延军，江苏省成人教育协会常务副会长林伟，四川开放大学党委委员、副校长欧雪松，巴中市委常委、宣传部部长赵建仁出席会议。来自城市 CLC 总项目组、专家组成员， 50 余个实验点代表及四川省各市（州）开放大学、巴中市委办局有关负责人，共 140 余人参加了会议。林金安主持开幕式。
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FPicture1.jpg.webp%3Fitok%3D_6MkjZK4&q=75"></div><p align="center"><em>Image 22: Group photo</em></p>
+
+Group photo
+
+1 July 2026
+
+Last update:3 July 2026
+
+6 月 26 日至 27 日，“学习型城市建设背景下社区善治研讨暨城市社区学习中心（CLC）能力建设第三期项目推进会”在四川省巴中市顺利举行，由中国成人教育协会和联合国教科文组织东亚区域办公室共同主办，巴中开放大学承办。中国成人教育协会会长高文兵，教育部职成司城乡社会教育处副处长、一级调研员王立，中国联合国教科文组织全委会秘书处教育处副处长郭志军，中国成人教育协会副会长、城市 CLC 总项目组组长林金安，中国成人教育协会原副会长、城市 CLC 总项目组名誉组长包华影，中国成人教育协会副秘书长、城市 CLC 总项目组执行副组长周延军，江苏省成人教育协会常务副会长林伟，四川开放大学党委委员、副校长欧雪松，巴中市委常委、宣传部部长赵建仁出席会议。来自城市 CLC 总项目组、专家组成员，50 余个实验点代表及四川省各市（州）开放大学、巴中市委办局有关负责人，共 140 余人参加了会议。林金安主持开幕式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FPicture2.jpg.webp%3Fitok%3DYqbNrs-w&q=75"></div><p align="center"><em>Image 23: Mr. Gao Wenbing, President of the China Adult Education Association ©CAEA</em></p>
+
+Mr. Gao Wenbing, President of the China Adult Education Association ©CAEA
 
 中国成人教育协会会长高文兵指出，城市 CLC 项目自 2018 年启动以来取得了丰硕成果，不仅有效满足了居民多元化学习需求，提升了社区综合服务能力，还形成了一大批可复制、可推广的实践模式与研究成果。学习型城市倡导全民、全程、终身学习，而社区是学习型城市建设的最小单元与关键阵地，社区学习中心则是串联城市、社区、居民的核心支点。城市 CLC 项目覆盖老年教育、家庭教育、非遗传承、教育数字化、社区治理、乡村振兴等多个领域，以社区学习阵地夯实学习型城市根基，以终身学习赋能基层治理，实现三者同频共振、协同发展。高文兵要求，各实验点要把项目全面融入学习型城市建设大局，积极探索学习型城市善治新路径，不断推动项目实现内涵式提质，持续放大品牌示范效应，为加快建设教育强国、学习型大国，推进中国式现代化贡献更大力量。
 
-联合国教科文东亚区域办公室主任夏泽翰（ Shahbaz Khan ）教授发表视频致辞。他指出，本次会议的主题与联合国教科文组织关于建设学习型社会的愿景高度一致，也与中国致力于建设学习型社区和学习型城市、推动高质量发展、提升社区治理水平的努力高度契合。他强调，联合国教科文组织将继续全力支持我们的合作伙伴，在中国加强社区学习生态系统建设、推动创新、分享成功实践。通过携手努力，我们一定能够培育出更加博学、更具参与感的社区，为所有人创造更加光明的未来。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FPicture3.jpg.webp%3Fitok%3DofBsWTw9&q=75"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan, Director of UNESCO Regional Office for East Asia ©CAEA</em></p>
+
+Prof. Shahbaz Khan, Director of UNESCO Regional Office for East Asia ©CAEA
+
+联合国教科文东亚区域办公室主任夏泽翰（Shahbaz Khan）教授发表视频致辞。他指出，本次会议的主题与联合国教科文组织关于建设学习型社会的愿景高度一致，也与中国致力于建设学习型社区和学习型城市、推动高质量发展、提升社区治理水平的努力高度契合。他强调，联合国教科文组织将继续全力支持我们的合作伙伴，在中国加强社区学习生态系统建设、推动创新、分享成功实践。通过携手努力，我们一定能够培育出更加博学、更具参与感的社区，为所有人创造更加光明的未来。
 
 教育部职成司城乡社会教育处副处长、一级调研员王立在致辞中充分肯定了城市 CLC 项目所取得的显著成效，并对今后城市 CLC 项目的开展提出了建议。中国联合国教科文全委会秘书处教育处副处长郭志军介绍了我国当前加入全球学习型城市网络、城市获奖情况和实施 CLC 项目的重要意义。他指出本次会议是城市社区学习中心能力建设第三期项目的重要事件，具有反思现有经验、更好谋划下一步工作的重要意义，为第三期项目高质量落地提供更加坚实的保障。四川开放大学党委委员、副校长欧雪松介绍了四川推进学习型城市建设、数字赋能终身教育发展情况以及四川开放大学系统在品牌建设、资源供给、数字赋能、川渝协同作等方面积极探索和工作实践，不断开创全省终身教育发展新局面。巴中市委常委、宣传部长赵建仁在致辞中对出席会议的各位领导和代表表示欢迎和感谢，向与会人员介绍了巴中历史渊源、文旅资源以及近年来在学习型城市建设、社区教育和全民终身学习方面取得的工作成效。
 
-中国社区发展协会会长、民政部基层政权建设与社区治理司原司长陈越良，华东师范大学教授、上海终身教育研究院执行副院长李家成分别以“把终身教育作为筑牢社区治理共同体的一篇大文章”“ SDG4 对于终身教育发展的知道价值及上海探索”为题作主旨报告。
+中国社区发展协会会长、民政部基层政权建设与社区治理司原司长陈越良，华东师范大学教授、上海终身教育研究院执行副院长李家成分别以“把终身教育作为筑牢社区治理共同体的一篇大文章”“SDG4 对于终身教育发展的知道价值及上海探索”为题作主旨报告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FPicture4.jpg.webp%3Fitok%3DebJC25Ru&q=75"></div><p align="center"><em>Image 25: Publication launch ©CAEA</em></p>
+
+Publication launch ©CAEA
 
 中国成人教育协会副秘书长、城市 CLC 项目执行副组长周延军介绍了第三期项目实施方案要点，并提出工作要求。巴中开放大学、广州开放大学、宁波开放大学、天津城市职业学院、上海崇明社区学院、常州开放大学、湖北大学文化科技融合创新研究中心、重庆九龙坡区教师进修学院、苏州吴中区木渎镇成人教育中心校等 9 个实验点代表作交流发言。巴中开放大学推介了“巴中云上大学城”。中国成人教育协会发布了新书《中国城市社区学习中心能力建设的探索与实践》。
 
 会议期间，全体与会人员前往川陕苏区将帅碑林、恩阳科普大视界开展项目点研学，实地考察巴中红色教育资源与社区科普阵地建设，探索红色文化赋能社区终身教育新路径。
+
+Copied to clipboard
+
+SDG 4 - Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all
+
+新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 27: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+Decline 接受
 
 
 ---
@@ -1556,15 +1754,77 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 *2026-07-01 05:43*
 
-第二十一届济州和平与繁荣论坛 期间，联合国教科文组织通过两场平行会议，重申了将文化置于可持续发展工作核心的承诺，会议聚焦促进非遗教育和艺术合作的潜力。本届论坛于 6 月 24 日至 26 日在韩国济州特别自治道举行，主题为 “ 在分裂的世界中重塑合作 ” ，汇聚了多国政界领导人以及来自国际组织、学术界和工商界的代表。本届论坛议题涵盖政治、经济、文化、教育等多个领域。
+UNESCO
 
-6 月 25 日，联合国教科文组织东亚地区办事处（教科文组织北京办）参与了一场由亚太地区非物质文化遗产国际信息与网络中心（ ICHCAP ）主办的平行论坛，主题为 “ 活态遗产，可持续未来：基于非遗的教育与全球合作 ” 。教科文组织北京办文化主管杨碧幸就 “ 通过活态遗产开展学习 ” 作了专题发言。她强调，将非遗融入教育有助于培育全球公民意识与文化理解，从而帮助青年人群掌握应对快速变化的环境所需的技能和价值观。嘉宾们分享了将非遗融入教学实践中的案例与经验，认为遗产教育对推动优质教育目标实现以及促进跨文化交流与理解具有重要意义。
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
 
-6 月 26 日，教科文组织北京办与济州特别自治道共同主办了一场平行论坛，主题为 “ 全球共创：艺术应对气候危机 ” 。本场会议是 “Je Create ：文化与创新赋能可持续未来 ” 项目下的首场国际活动，该项目由济州特别自治道与教科文组织共同发起，旨在推动文化在可持续发展议程中发挥更大作用。会议由教科文组织北京办曾蕴衡主持，包括来自澳大利亚“ Creative Climate ”、印度“ Dhara ”、泰国“ Bangkok 1899 ”、韩国“ JusPeace Foundation ”等致力于推动艺术参与气候行动的组织代表，以及来自韩国的视觉艺术家参加会议。通过分享各自的实践案例，嘉宾们展示了艺术创作与实践如何超越表达层面，成为推动社区参与气候行动的重要力量。
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FWeChat%2520Cover_Seoguipo%2520Community%2520Music%2520Festival_credit%2520UNESCO.jpg.webp%3Fitok%3DnHpAoEBs&q=75"></div><p align="center"><em>Image 22: Seoguipo Community Music Festival © UNESCO</em></p>
+
+Seoguipo Community Music Festival © UNESCO
+
+1 July 2026
+
+第二十一届济州和平与繁荣论坛 期间，联合国教科文组织通过两场平行会议，重申了将文化置于可持续发展工作核心的承诺，会议聚焦促进非遗教育和艺术合作的潜力。本届论坛于 6 月 24 日至 26 日在韩国济州特别自治道举行，主题为“在分裂的世界中重塑合作”，汇聚了多国政界领导人以及来自国际组织、学术界和工商界的代表。本届论坛议题涵盖政治、经济、文化、教育等多个领域。
+
+6 月 25 日，联合国教科文组织东亚地区办事处（教科文组织北京办）参与了一场由亚太地区非物质文化遗产国际信息与网络中心（ICHCAP）主办的平行论坛，主题为“活态遗产，可持续未来：基于非遗的教育与全球合作”。教科文组织北京办文化主管杨碧幸就“通过活态遗产开展学习”作了专题发言。她强调，将非遗融入教育有助于培育全球公民意识与文化理解，从而帮助青年人群掌握应对快速变化的环境所需的技能和价值观。嘉宾们分享了将非遗融入教学实践中的案例与经验，认为遗产教育对推动优质教育目标实现以及促进跨文化交流与理解具有重要意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FEast%2520Asia%2520ICH-Education%2520initiative%2520featured%2520as%2520the%2520focus%2520during%2520the%2520session.jpg.webp%3Fitok%3DRQ39Rc5y&q=75"></div><p align="center"><em>Image 23: East Asia ICH-Education initiative featured as the focus during the session © Jeju Forum</em></p>
+
+East Asia ICH-Education initiative featured as the focus during the session © Jeju Forum
+
+6 月 26 日，教科文组织北京办与济州特别自治道共同主办了一场平行论坛，主题为“全球共创：艺术应对气候危机”。本场会议是“Je Create：文化与创新赋能可持续未来”项目下的首场国际活动，该项目由济州特别自治道与教科文组织共同发起，旨在推动文化在可持续发展议程中发挥更大作用。会议由教科文组织北京办曾蕴衡主持，包括来自澳大利亚“Creative Climate”、印度“Dhara”、泰国“Bangkok 1899”、韩国“JusPeace Foundation”等致力于推动艺术参与气候行动的组织代表，以及来自韩国的视觉艺术家参加会议。通过分享各自的实践案例，嘉宾们展示了艺术创作与实践如何超越表达层面，成为推动社区参与气候行动的重要力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-07%2FPanel%2520disucssion%2520on%2520artistic%2520response%2520to%2520climate%2520emergency.jpg.webp%3Fitok%3D_DSSEGkn&q=75"></div><p align="center"><em>Image 24: Panel discussion on artistic response to climate emergency © Jeju Forum</em></p>
+
+Panel discussion on artistic response to climate emergency © Jeju Forum
 
 在专题讨论环节，围绕艺术创作与实践的情感力量，创意空间与项目可持续性面临的挑战，以及促进公平的国际合作与艺术家交流的迫切需求等话题，嘉宾们展开讨论并发表了各自的见解。
 
-通过开展上述活动，教科文组织继续将文化置于推动可持续发展议程的核心 ，通过促进非遗教育和艺术实践应对气候变化，赋能青年人群共创可持续未来。
+通过开展上述活动，教科文组织继续将文化置于推动可持续发展议程的核心，通过促进非遗教育和艺术实践应对气候变化，赋能青年人群共创可持续未来。
+
+Copied to clipboard
+
+SDG 11 - Make cities and human settlements inclusive, safe, resilient and sustainable
+
+SDG 4 - Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all
+
+新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 27: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+Decline 接受
 
 
 ---
@@ -1640,15 +1900,43 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 *2026-06-17 10:54*
 
-2026 年 6 月 11 日，北京 —— 联合国教科文组织东亚地区办事处在北京 798CUBE 正式启动“时间的笔触——孩子们眼中的美丽中国”儿童艺术倡议及主题绘画展。本次活动作为联合国教科文组织 “ 文化与艺术教育周 ” （主题为 “ 文化与艺术教育促进持久和平 ” ）的组成部分，其开幕式汇聚了 100 多位嘉宾，包括来自政府机构、文化机构、基金会、艺术家、教育工作者、学生及家庭的代表。活动旨在强调文化与艺术教育在支持创造力、文化理解、环境意识和可持续发展方面日益提升的重要作用。
+2026 年 6 月 11 日，北京 ——联合国教科文组织东亚地区办事处在北京 798CUBE 正式启动“时间的笔触——孩子们眼中的美丽中国”儿童艺术倡议及主题绘画展。本次活动作为联合国教科文组织“文化与艺术教育周”（主题为“文化与艺术教育促进持久和平”）的组成部分，其开幕式汇聚了 100 多位嘉宾，包括来自政府机构、文化机构、基金会、艺术家、教育工作者、学生及家庭的代表。活动旨在强调文化与艺术教育在支持创造力、文化理解、环境意识和可持续发展方面日益提升的重要作用。
 
 该倡议体现了各方的协同努力，由联合国教科文组织东亚地区办事处主办，中国绿色碳汇基金会与中金公益基金会联合主办，北京七九八文化科技有限公司承办。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FYZS_0140-opq4695250618_0.jpg.webp%3Fitok%3Da5rq5AUn&q=75"></div><p align="center"><em>Image 1: Visitors viewing artworks at “The Brushstrokes of Time: Beautiful China through Children’s Eyes” Exhibition. © UNESCO</em></p>
+
+Visitors viewing artworks at “The Brushstrokes of Time: Beautiful China through Children’s Eyes” Exhibition. © UNESCO
+
 在开幕式致辞中，联合国教科文组织及合作伙伴机构代表强调了文化和艺术教育在培养青少年创造力、环境意识、文化理解和积极社会参与方面的重要作用。他们指出，艺术表达为儿童提供了探索自身与自然、文化和社会关系的机会，使他们能够分享对可持续发展与和平未来的思考与愿景。与会嘉宾还肯定了儿童通过创造力和积极参与，在提升生态意识、传承文化以及推动积极社会变革方面发挥的重要作用。
 
-本次展览共展出来自全国各地 6 至 15 岁儿童创作的 120 幅艺术作品，所有作品均通过全国公开征集选拔而出。展览分为三个主题板块： “ 自然印记 ”“ 家园记忆 ” 和 “ 未来家园 ” 。这些作品共同探索了自然景观、文化传统以及对可持续发展的愿景，呈现了青少年对于人、文化与环境之间关系的独特视角。
+* Prof. Shahbaz Khan, Director and Representative of UNESCO Regional Office for East Asia, delivering remarks. © UNESCO * Liu Jiashun, Vice Chairman and Secretary-General of China Green Carbon Foundation, delivering remarks. © UNESCO * Han Weiqiang, Vice Chairman of CICC Charity Foundation, delivering remarks. © UNESCO * Yan Mingdan, General Manager of Beijing 798 Culture & Technology Co., Ltd., delivering remarks. © UNESCO * Xia Jifeng, Member of the 798 Art Committee and Founder and Director of Hive Center for Contemporary Art, delivering remarks. © UNESCO * Group photo of guests attending the opening ceremony of The Brushstrokes of Time: Beautiful China through Children’s Eyes Children’s Art Initiative and Exhibition. © UNESCO
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E8%2581%2594%25E5%2590%2588%25E5%259B%25BD%25E6%2595%2599%25E7%25A7%2591%25E6%2596%2587%25E7%25BB%2584%25E7%25BB%2587%25E4%25B8%259C%25E4%25BA%259A%25E5%259C%25B0%25E5%258C%25BA%25E5%258A%259E%25E4%25BA%258B%25E5%25A4%2584%25E4%25B8%25BB%25E4%25BB%25BB%25E5%2585%25BC%25E4%25BB%25A3%25E8%25A1%25A8%25E5%25A4%258F%25E6%25B3%25BD%25E7%25BF%25B0%25E6%2595%2599%25E6%258E%2588%25E8%2587%25B4%25E8%25BE%259E.JPG%3Fitok%3DEs38704-&q=75"></div><p align="center"><em>Image 2: Prof. Shahbaz Khan, Director and Representative of UNESCO Regional Office for East Asia, delivering remarks. © UNESCO</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E4%25B8%25AD%25E5%259B%25BD%25E7%25BB%25BF%25E8%2589%25B2%25E7%25A2%25B3%25E6%25B1%2587%25E5%259F%25BA%25E9%2587%2591%25E4%25BC%259A%25E5%2589%25AF%25E7%2590%2586%25E4%25BA%258B%25E9%2595%25BF%25E5%2585%25BC%25E7%25A7%2598%25E4%25B9%25A6%25E9%2595%25BF%25E5%2588%2598%25E5%25AE%25B6%25E9%25A1%25BA%25E8%2587%25B4%25E8%25BE%259E.jpg.webp%3Fitok%3D-0hvbDt9&q=75"></div><p align="center"><em>Image 3: Liu Jiashun, Vice Chairman and Secretary-General of China Green Carbon Foundation, delivering remarks. © UNESCO</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E4%25B8%25AD%25E9%2587%2591%25E5%2585%25AC%25E7%259B%258A%25E5%259F%25BA%25E9%2587%2591%25E4%25BC%259A%25E5%2589%25AF%25E7%2590%2586%25E4%25BA%258B%25E9%2595%25BF%25E9%259F%25A9%25E5%25B7%258D%25E5%25BC%25BA%25E8%2587%25B4%25E8%25BE%259E.JPG%3Fitok%3D8zQBYM3I&q=75"></div><p align="center"><em>Image 4: Han Weiqiang, Vice Chairman of CICC Charity Foundation, delivering remarks. © UNESCO</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E5%258C%2597%25E4%25BA%25AC%25E4%25B8%2583%25E4%25B9%259D%25E5%2585%25AB%25E6%2596%2587%25E5%258C%2596%25E7%25A7%2591%25E6%258A%2580%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%2580%25BB%25E7%25BB%258F%25E7%2590%2586%25E4%25B8%25A5%25E6%2598%258E%25E4%25B8%25B9%25E8%2587%25B4%25E8%25BE%259E.jpg.webp%3Fitok%3D6atR9d5Y&q=75"></div><p align="center"><em>Image 5: Yan Mingdan, General Manager of Beijing 798 Culture & Technology Co., Ltd., delivering remarks. © UNESCO</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F798%2520%25E8%2589%25BA%25E5%25A7%2594%25E4%25BC%259A%25E5%25A7%2594%25E5%2591%2598%25E3%2580%2581%25E8%259C%2582%25E5%25B7%25A2%25E8%2589%25BA%25E6%259C%25AF%25E4%25B8%25AD%25E5%25BF%2583%25E5%2588%259B%25E5%25A7%258B%25E4%25BA%25BA%25E5%2585%25BC%25E9%25A6%2586%25E9%2595%25BF%25E5%25A4%258F%25E5%25AD%25A3%25E9%25A3%258E%25E5%258F%2591%25E8%25A8%2580.jpg.webp%3Fitok%3DpQRBPnEL&q=75"></div><p align="center"><em>Image 6: Xia Jifeng, Member of the 798 Art Committee and Founder and Director of Hive Center for Contemporary Art, delivering remarks. © UNESCO</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2F%25E2%2580%259C%25E6%2597%25B6%25E9%2597%25B4%25E7%259A%2584%25E7%25AC%2594%25E8%25A7%25A6%25E2%2580%2594%25E2%2580%2594%25E5%25AD%25A9%25E5%25AD%2590%25E4%25BB%25AC%25E7%259C%25BC%25E4%25B8%25AD%25E7%259A%2584%25E7%25BE%258E%25E4%25B8%25BD%25E4%25B8%25AD%25E5%259B%25BD%25E2%2580%259D%25E5%2584%25BF%25E7%25AB%25A5%25E8%2589%25BA%25E6%259C%25AF%25E5%2580%25A1%25E8%25AE%25AE%25E5%258F%258A%25E4%25B8%25BB%25E9%25A2%2598%25E7%25BB%2598%25E7%2594%25BB%25E5%25B1%2595%25E5%25BC%2580%25E5%25B9%2595%25E5%25BC%258F%25E5%2598%2589%25E5%25AE%25BE%25E5%2590%2588%25E5%25BD%25B1.JPG%3Fitok%3DZQGnW6mu&q=75"></div><p align="center"><em>Image 7: Group photo of guests attending the opening ceremony of The Brushstrokes of Time: Beautiful China through Children’s Eyes Children’s Art Initiative and Exhibition. © UNESCO</em></p>
+
+1/
+
+本次展览共展出来自全国各地 6 至 15 岁儿童创作的 120 幅艺术作品，所有作品均通过全国公开征集选拔而出。展览分为三个主题板块：“自然印记”“家园记忆”和“未来家园”。这些作品共同探索了自然景观、文化传统以及对可持续发展的愿景，呈现了青少年对于人、文化与环境之间关系的独特视角。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2F%25E5%25B1%2595%25E8%25A7%2588%25E7%258E%25B0%25E5%259C%25BA1.jpg.webp%3Fitok%3D5kuIsG3_&q=75"></div><p align="center"><em>Image 8: Exhibition view featuring selected artworks created by children from across China. © UNESCO</em></p>
+
+Exhibition view featuring selected artworks created by children from across China. © UNESCO
 
 开幕式上，来自联合国教科文组织及合作机构的代表向参展儿童颁发了证书，以表彰其创造力与对该倡议的积极参与。通过艺术创作，青年参与者分享了关于环境保护、文化传承和和平未来的思考，展现了艺术和文化参与在赋能下一代成为文化生活积极贡献者方面的作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2F%25E9%25A2%2581%25E5%258F%2591%25E8%25AF%2581%25E4%25B9%25A6.jpg.webp%3Fitok%3DvIAAJJFl&q=75"></div><p align="center"><em>Image 9: Representatives from UNESCO and partner organizations presenting certificates to participating children. © UNESCO</em></p>
+
+Representatives from UNESCO and partner organizations presenting certificates to participating children. © UNESCO
 
 作为 2026 北京艺术季活动之一，同时也是联合国教科文组织文化与艺术教育周的重要组成部分，本次展览为儿童与青年提供了展示创造力与艺术表达的平台，也体现了联合国教科文组织通过文化与艺术教育促进可持续发展与持久和平的承诺。通过支持儿童参与艺术创作与文化表达，活动进一步加强教育、文化与可持续发展之间的联系。
 
@@ -1694,29 +1982,53 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 食物不止于果腹，更是承载着记忆、身份与情感的非物质文化遗产。通过味道、技艺与围桌共食，饮食传统连接代际，讲述着关于地域、社群与创造力的故事。
 
-由联合国教科文组织与李锦记共同发起的 “ 忘不了的味道 · 档案计划 ” ，于 2026 年 1 月 21 日至 3 月 15 日期间发起故事征集活动，邀请公众分享塑造社群饮食记忆的味道、技艺与情感，以期收集跨地域与世代 “ 饮食传统即非遗 ” 的记忆档案。
+由联合国教科文组织与李锦记共同发起的“ 忘不了的味道·档案计划 ”，于 2026 年 1 月 21 日至 3 月 15 日期间发起故事征集活动，邀请公众分享塑造社群饮食记忆的味道、技艺与情感，以期收集跨地域与世代“饮食传统即非遗”的记忆档案。
 
-截至征集结束，共收到 1076 份通过项目网站、小红书、 Instagram 及电子邮件提交的投稿，提交者覆盖自中国、法国、日本、荷兰、新加坡、马来西亚、美国、加拿大、巴基斯坦、印度等多个国家和地区。其中， 88 篇故事被纳入项目档案， 67 篇精选故事已发布于项目网站及社交媒体平台，线上互动量超过 250 万次。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-06%2FCover_0.png.webp%3Fitok%3DBN94LaHy&q=75"></div><p align="center"><em>Image 1: Poster</em></p>
 
-这些故事的共同之处在于食物不仅存在于菜谱，更存在于日复一日的烹饪、分享与记忆之中。有的投稿以近乎 “ 技术档案 ” 的方式细致记录了烹饪方法；有的则像个人回忆录，承载着迁移、离别、团聚与坚韧的人生经验。
+Forever Flavors Project
 
-“ 食物作为爱的语言 ” 是诸多投稿中反复出现的一个主题。它们提到，家庭成员或许很少直接表达情感，却会通过细心准备彼此喜爱的菜肴传递关怀。一位长期远离在家乡甘肃生活的提交者写道，母亲跨越 1500 多公里寄来冻排骨。提交者写道： “ 她从不问我过得好不好。只会问： ‘ 排骨吃了吗？ ’”
+截至征集结束，共收到 1076 份通过项目网站、小红书、Instagram 及电子邮件提交的投稿，提交者覆盖自中国、法国、日本、荷兰、新加坡、马来西亚、美国、加拿大、巴基斯坦、印度等多个国家和地区。其中，88 篇故事被纳入项目档案，67 篇精选故事已发布于项目网站及社交媒体平台，线上互动量超过 250 万次。
 
-饮食传统也成为远离故土之人的情感锚点。许多故事来自海外留学生、异乡工作的年轻人，或分散于不同国家的家庭。在不断流动的人生中，食物成为维系连续性与归属感的方式。来自福州、后旅居荷兰和美国的 Ivy 写道，红糟让她重新理解了 “ 家 ” 的意义： “ 世界上只要有福州人的地方，就会有红糟。 ”
+这些故事的共同之处在于食物不仅存在于菜谱，更存在于日复一日的烹饪、分享与记忆之中。有的投稿以近乎“技术档案”的方式细致记录了烹饪方法；有的则像个人回忆录，承载着迁移、离别、团聚与坚韧的人生经验。
 
-还有不少故事聚焦于饮食知识与技艺如何在代际之间传承。旅居法国布列塔尼的南京人沙春燕表示： “ 所谓传承，从来不是复制味道，而是延续那份认真。 ” 而对于分享祖父煲仔饭故事的 Jess 而言，这种传承同样意味着对身份认同的重新连接： “ 我感觉自己终于拥有了这些知识，它让我重新与自己的文化根源建立联系。 ”
+“食物作为爱的语言” 是诸多投稿中反复出现的一个主题。它们提到，家庭成员或许很少直接表达情感，却会通过细心准备彼此喜爱的菜肴传递关怀。一位长期远离在家乡甘肃生活的提交者写道，母亲跨越 1500 多公里寄来冻排骨。提交者写道：“她从不问我过得好不好。只会问：‘排骨吃了吗？’”
 
-但这些故事并不仅仅关于 “ 保存过去 ” ；它们同样展现出饮食遗产的流动性、创造性与持续演变。菜谱随着迁移与时代变化不断调整，在保留情感与文化意义的同时，也吸收新的食材、烹饪技艺与生活语境。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FRib%2520soup%2520%25C2%25A9%2520Forever%2520Flavors%2520Project.jpg.webp%3Fitok%3DcjHS4eNy&q=75"></div><p align="center"><em>Image 2: Rib soup © Forever Flavors Project</em></p>
 
-在荷兰，留学生 Oliver 为当地环境，将麻婆豆腐改良为素食版本，用炸红葱头和花生替代牛肉末。在香港，沈然则将奶奶的蟹粉蒸蛋重新演绎，使其融入本地海鲜市场与都市生活经验。他写道： “ 食谱在迁移过程中会不断变化，它成为一种载体，反映着我们这代人的变化。 ”
+Rib soup © Forever Flavors Project
 
-许多故事都将日常食物赋予了深厚情感。相比盛宴与节庆食品，人们更频繁地写到那些普通却熟悉的味道：路边和父亲一起吃的热干面、苏州河边的小馄饨、蒸蛋、剁椒，或是出国前匆匆吃下的一盘豌豆尖。一位回到重庆的提交者说： “ 这些让我脑海里瞬间 ‘ 燃起烟火气 ’ 的味道。在别人看来也许再普通不过，但对我而言，它们是家乡通过味觉写给我的确认信。 ”
+饮食传统也成为远离故土之人的情感锚点。许多故事来自海外留学生、异乡工作的年轻人，或分散于不同国家的家庭。在不断流动的人生中，食物成为维系连续性与归属感的方式。来自福州、后旅居荷兰和美国的 Ivy 写道，红糟让她重新理解了“家”的意义：“世界上只要有福州人的地方，就会有红糟。”
+
+还有不少故事聚焦于饮食知识与技艺如何在代际之间传承。旅居法国布列塔尼的南京人沙春燕表示：“所谓传承，从来不是复制味道，而是延续那份认真。”而对于分享祖父煲仔饭故事的 Jess 而言，这种传承同样意味着对身份认同的重新连接：“我感觉自己终于拥有了这些知识，它让我重新与自己的文化根源建立联系。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FSha%2520Chunyan%2520preparing%2520for%2520her%2520family%25E2%2580%2599s%2520traditional%2520Spring%2520Festival%2520dish%2520%25C2%25A9%2520Sha%2520Chunyan.jpg.webp%3Fitok%3DdYNkAvtF&q=75"></div><p align="center"><em>Image 3: Sha Chunyan preparing for her family’s traditional Spring Festival dish © Sha Chunyan</em></p>
+
+Sha Chunyan preparing for her family’s traditional Spring Festival dish © Sha Chunyan
+
+但这些故事并不仅仅关于“保存过去”；它们同样展现出饮食遗产的流动性、创造性与持续演变。菜谱随着迁移与时代变化不断调整，在保留情感与文化意义的同时，也吸收新的食材、烹饪技艺与生活语境。
+
+在荷兰，留学生 Oliver 为当地环境，将麻婆豆腐改良为素食版本，用炸红葱头和花生替代牛肉末。在香港，沈然则将奶奶的蟹粉蒸蛋重新演绎，使其融入本地海鲜市场与都市生活经验。他写道：“食谱在迁移过程中会不断变化，它成为一种载体，反映着我们这代人的变化。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FOliver%25E2%2580%2599s%2520vegetarian%2520Mapo%2520Toufu%2520%25C2%25A9%2520Oliver.jpg.webp%3Fitok%3DeVaj888X&q=75"></div><p align="center"><em>Image 4: Oliver’s vegetarian Mapo Toufu © Oliver</em></p>
+
+Oliver’s vegetarian Mapo Toufu © Oliver
+
+许多故事都将日常食物赋予了深厚情感。相比盛宴与节庆食品，人们更频繁地写到那些普通却熟悉的味道：路边和父亲一起吃的热干面、苏州河边的小馄饨、蒸蛋、剁椒，或是出国前匆匆吃下的一盘豌豆尖。一位回到重庆的提交者说：“这些让我脑海里瞬间‘燃起烟火气’的味道。在别人看来也许再普通不过，但对我而言，它们是家乡通过味觉写给我的确认信。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FShen%2520Ran%25E2%2580%2599s%2520crab%2520paste%2520steamed%2520egg%2520%25C2%25A9%2520Shen%2520Ran.png.webp%3Fitok%3DprZS4cp2&q=75"></div><p align="center"><em>Image 5: Shen Ran’s crab paste steamed egg © Shen Ran</em></p>
+
+Shen Ran’s crab paste steamed egg © Shen Ran
 
 不少故事还映射了食物与自然环境和季节之间的深刻关联：秋天山林里采摘的栗子、陶罐中发酵的辣椒、从家中菜园现摘的蔬菜，或依循地方传统保存的海产。这些叙述体现了食物不仅是一种文化表达，更是长久以来由地理环境、气候、时令与地方生活方式共同塑造的知识体系。
 
-这些也呼应了联合国教科文组织《 2003 年保护非物质文化遗产公约》的核心理念。饮食传统不仅仅是菜谱，更是通过家庭、厨房、市场与社群不断维系和传承的活态实践。它们持续演变，却始终保有文化意义。
+这些也呼应了联合国教科文组织《2003 年保护非物质文化遗产公约》的核心理念。饮食传统不仅仅是菜谱，更是通过家庭、厨房、市场与社群不断维系和传承的活态实践。它们持续演变，却始终保有文化意义。
 
 征集活动得到的广泛参与也显示出，饮食遗产对于年轻一代依然具有强烈的吸引力。许多提交者提到，这是他们第一次主动记录家庭传统。他们逐渐意识到，如果这些记忆与技艺不再被讲述或重拾，将面临消失。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-06%2FJess%2520talking%2520about%2520food%2520and%2520her%2520heritage%2520%25C2%25A9%2520Jess.jpg.webp%3Fitok%3Dh4qJnKxR&q=75"></div><p align="center"><em>Image 6: Jess talking about food and her heritage © Jess</em></p>
+
+Jess talking about food and her heritage © Jess
 
 所有征集而来的故事将为项目进入下一阶段的青年厨师能力建设与交流活动提供灵感来源。遗产保护不仅关乎保存，更关乎传承、创造与延续，让过去的味道为未来持续塑造想象力。
 

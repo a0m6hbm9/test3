@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T15:29:13+00:00</updated>
+  <updated>2026-12-20T15:59:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
     <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-    <updated>2026-12-20T14:38:23+00:00</updated>
+    <updated>2026-12-20T15:59:49+00:00</updated>
     <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
     <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
-    <published>2026-12-20T14:38:23+00:00</published>
+    <published>2026-12-20T15:59:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
     <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-    <updated>2026-12-20T14:42:11+00:00</updated>
+    <updated>2026-12-20T15:50:30+00:00</updated>
     <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
     <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-20T14:42:11+00:00</published>
+    <published>2026-12-20T15:50:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
@@ -269,15 +269,5 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo</id>
-    <title>Has Tribe created selection decision? SA-England player ratings</title>
-    <updated>2026-12-20T15:04:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo"/>
-    <summary>Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.</summary>
-    <published>2026-12-20T15:04:09+00:00</published>
   </entry>
 </feed>

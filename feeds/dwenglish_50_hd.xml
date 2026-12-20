@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-20T15:15:00+00:00</updated>
+  <updated>2026-12-20T15:40:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</id>
+    <title>Lebanon: Hezbollah stages large anti-government protest in Beirut</title>
+    <updated>2026-12-20T15:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.
+</p>]]></content>
+    <link href="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.</summary>
+    <category term="News"/>
+    <published>2026-12-20T15:40:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</id>
     <title>Israel: Eisenkot 'won't surrender' after violent far-right protests</title>
@@ -218,17 +229,6 @@
     <summary>Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.</summary>
     <category term="News"/>
     <published>2026-12-19T15:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf</id>
-    <title>Niger: Expulsion of Mahamid Arabs leaves future uncertain for all</title>
-    <updated>2026-12-19T12:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
-</p>]]></content>
-    <link href="https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.</summary>
-    <category term="World"/>
-    <published>2026-12-19T12:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf</id>

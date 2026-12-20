@@ -1,6 +1,6 @@
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
-*2026-12-20 14:38*
+*2026-12-20 15:59*
 
 The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 
@@ -32,7 +32,7 @@ The photo, one of six taken of the family, shows them preparing to celebrate the
 ---
 ### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 
-*2026-12-20 14:42*
+*2026-12-20 15:50*
 
 Services across the bridge have been suspended as officials inspect the structure for damage.
 
@@ -203,11 +203,3 @@ The story of the unlikely friendship of four characters who go on a journey toge
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
-
-
----
-### Has Tribe created selection decision? SA-England player ratings
-
-*2026-12-20 15:04*
-
-Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.

@@ -1,3 +1,261 @@
+### 廢棄車輛清理新法實施　23輛難以處理車完成移置
+
+*2026-12-21｜馮紹夫*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232417_11.jpg&q=75"></div>
+
+【記者馮紹夫報導】連江縣《廢棄車輛清理自治條例》今年7月1日正式實施，擴大廢棄車輛認定及清理範圍，讓過去受限於法規、難以處理的廢棄車輛有了明確法源依據。根據環境資源局統計，自治條例上路至11月底，已有23輛廢棄車輛透過新法新增的處理機制完成移置，顯示新法已逐步發揮成效。 過去地區廢棄車輛清理主要依循既有法規，處理範圍較受限制，對於停放在公園、空地、港區、產業道路及其他公共空間的廢棄車輛，經常因缺乏明確法源而難以處理。此次透過制定自治條例，將公共區域認定範圍擴大，並納入具有公共使用性質的私設道路及其他公私有土地，讓廢棄車輛清理作業更具彈性，也能處理過去難以介入的案件。 根據環資局統計，今年1月至11月全縣共查報267輛廢棄汽、機車輛，完成移置142輛。其中，自治條例7月實施後至11月底，共查報161輛，完成移置77輛，另有84輛尚未完成移置；其中23輛為新法實施後新增可處理的案件，並已完成移置，約占7月至11月移置總數3成。 環資局指出，新法除擴大廢棄車輛適用範圍，也明定車輛經通知限期清理後，即使車主僅將車輛移離原停放位置，但仍占用道路或公共區域，仍視為未完成清理，避免車主藉由短距離移車規避查處。此外，公寓大廈共有部分及私有土地如有廢棄車輛，管理組織或土地所有人自行清理有困難，也可向縣府申請協助。 環資局表示，後續將持續加強廢棄車輛巡查、查報及移置作業，並與警察機關、各鄉公所及相關土地管理單位合作，加速處理長期占用公共空間的廢棄車輛。也呼籲民眾勿任意棄置車輛，應依規定辦理報廢及回收，共同維護馬祖環境整潔與公共空間品質。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 馬祖查獲運毒案　4人均遭判刑
+
+*2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232630_50.jpg&q=75"></div>
+
+【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 判決指出，潘姓男子於114年10月1日攜帶海洛因2錢及安非他命1兩，搭機從台北松山機場抵達南竿，並在地區將毒品販售給姜姓男子，另多次透過郵寄及面交方式，在桃園、台中等地進行毒品交易。童姓男子則涉嫌共同販毒，4次透過郵寄方式，將毒品從台灣寄送給姜姓男子，完成毒品交易。鄭姓男子從台灣攜帶總毛重約48.84公克的第二級毒品甲基安非他命入境馬祖，藏放於南竿介壽村住處，伺機販售。葉姓男子則透過新臺馬輪，將8公克甲基安非他命從台灣運送至南竿福澳港區，再交付給陳姓及鄭姓男子。 警方因姜姓男子於另案偵查時供出毒品來源，進一步循線追查，於115年3月30日持法院核發的搜索票，分別前往潘、童、鄭、葉姓男子住處及相關處所執行搜索，查扣相關毒品及證物，進而查獲整起案件。全案由海巡署偵防分署連江查緝隊、桃園市政府警察局平鎮分局及連江縣警察局移送連江地檢署偵辦，經檢察官偵查後提起公訴。 法院審理後，潘姓男子因販賣第一級毒品，判處有期徒刑8年；另2次販賣第二級毒品，各判處有期徒刑5年2月，合併應執行有期徒刑10年，並沒收扣案物及犯罪所得9萬6000元。童姓男子因共同販賣第二級毒品共4罪，各判處有期徒刑3年。 鄭姓男子因意圖販賣而持有第二級毒品，判處有期徒刑2年8月；另涉及2起轉讓禁藥案件，各判處有期徒刑6月，這2罪合併應執行8個月，相關扣案物依法沒收或沒收銷燬。葉姓男子則因運輸第二級毒品，判處有期徒刑2年10月，並沒收扣案物及犯罪所得3000元。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 環資局機車定檢抽獎　23日抽出幸運得主
+
+*2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232757_93.jpg&q=75"></div>
+
+環資局機車定檢抽獎12月23日登場，多項好禮等民眾帶回家（圖：環資局）
+
+【本報訊】為鼓勵民眾養成每年定期辦理機車排氣檢驗的習慣，提升機車定檢率，共同維護馬祖空氣品質，連江縣環境資源局舉辦2026機車定檢，健康不減抽獎活動，將於12月23日舉行公開抽獎，符合資格車輛共計2210輛，準備多項實用好禮，邀請民眾關注抽獎結果。 環資局表示，預定於12月23日下午2時舉辦公開抽獎，將透過「連江縣環境宣導專頁」Facebook粉絲專頁進行直播，以公開、公平、透明方式抽出得獎者，讓符合資格的民眾都有機會獲得好禮。 活動獎項相當豐富，包含飛利浦空氣清淨機、飛利浦氣炸鍋、蔬果調理果汁機、廚餘機、電熱毯、循環扇、萬用鍋、氣炸電烤箱、多功能蒸氣清洗機等家電用品，另有智能除毛球機、捕蚊燈、登山杖、摺疊足浴機、陶瓷料理鍋及手持式蒸氣掛燙機等實用好禮，並準備50名7-ELEVEN商品卡，提供民眾多元抽獎機會。 環境資源局提醒，機車定期排氣檢驗不僅是法定義務，也是降低空氣污染、維護環境品質的重要措施。透過年度定檢抽獎活動，希望提高民眾參與意願，將定期檢驗落實為日常習慣，共同為馬祖空氣品質把關。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 運動部「適應運動成果發表會」　特教中心分享經驗
+
+*2026-12-21｜鄭綿綿*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232955_82.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232956_41.jpg&q=75"></div>
+
+實踐全齡共融、落實運動平權，連江縣特教資源中心日前受邀赴臺發表「適應運動」成果，展現馬祖特色。（圖：連江縣政府特教資源中心）
+
+【記者鄭綿綿報導】為落實適應運動平權，並擴大不同能力與需求者的運動參與機會。運動部委託國立彰化師範大學於日前在臺鐵新烏日站大廳廣場及集思新烏日會議中心舉辦「115年適應運動推動模式縣市成果發表會」。本次活動邀集全國16個縣市齊聚交流，連江縣特教資源中心代表蘇惠玲受邀於「跨域增能計畫經驗分享」單元中進行發表，向全國各縣市分享馬祖打造全齡共融運動環境的特色作法，獲得與會單位肯定。 本次成果發表會以「終身參與、專業支持、制度創新」為核心主軸，涵蓋臺北市、高雄市、金門縣、澎湖縣及連江縣等16個縣市共同展現地方推動模式。連江縣在發表中分享如何因地制宜、整合在地資源，發展出以「全縣融合運動會」為特色的推動模式，以「特教運動員加融合伙伴」的攜手參與方式，成功串聯四鄉五島的運動參與機會。 更難能可貴的是，連江縣將參與對象從幼兒園一路延伸至成人，打破年齡與身分的界線，讓不同需求與世代的鄉親都能透過運動互動、合作與交流，具體展現推動運動平權及全齡共融的豐碩成果。 連江縣政府教育處推動的「平權共榮：馬祖融合運動會」專案，今年亦榮獲「2026天下城市治理卓越獎」社會進步組優選。 縣府教育處呼籲，適應運動的核心精神不在於競技勝負，而在於「尊重差異、適度調整、平等參與」；透過調整運動內容、場地或輔具方式，讓每一位孩子與鄉親都能找到最適合自己的運動節奏，享受揮灑汗水的樂趣與健康益處。 教育處強調，未來將持續整合校園、特教與體育團隊、專業人員及在地社區資源，強化適應運動的行政與教學支持系統，讓友善、多元且共融的運動精神在馬祖各島持續扎根，打造人人都能安心動、快樂動的幸福島嶼。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 地方環境景觀治理：島嶼的顧問講座　22日登場
+
+*2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220233600_68.jpg&q=75"></div>
+
+連江縣12月22日辦理環境景觀治理講座。（圖：圖亞圖創意整合公司）
+
+【本報訊】縣府將於12月22日下午舉辦「地方環境景觀治理：島嶼的顧問」講座，邀請多個縣市環境景觀總顧問許晉誌主講，從實際工程案例出發，分享景觀品質審查、設計檢核及制度建立等經驗，探討提升馬祖公共工程景觀品質的具體作法，歡迎一般民眾、縣府及鄉公所工程承辦與驗收人員、社區規劃師，以及關心馬祖環境景觀發展的鄉親踴躍參加。 主講人許晉誌為禾拓規劃設計顧問有限公司負責人，並擔任新北市、基隆市、嘉義市、嘉義縣及臺南市環境景觀總顧問，具有跨縣市景觀治理及公共工程輔導經驗。 主辦單位表示，公共工程景觀品質不應只在完工驗收階段把關，更重要的是從規劃、設計及施工前期就納入考量。講座以「從現場到制度，連江縣工程景觀品質的下一步」為主題，許晉誌老師將結合當日上午南竿實際工程案場勘查經驗，於下午講座中分享如何從圖說審查辨識景觀問題、提出具體修正依據，以及如何將地方氣候、環境與材料條件納入設計考量。 講座內容包括景觀面向圖說檢視重點、工程要求廠商修正時可引用的專業依據、馬祖風勢與鹽害對材料及設計的影響，以及其他縣市如何透過環境景觀總顧問制度，在設計階段提前發現並解決問題，避免工程進入驗收階段才進行補救，也將介紹景觀總顧問在地方公共工程品質提升上的協助角色。 活動訂於115年12月22日（二）下午1時30分至4時30分，在連江縣政府大樓B1舉行。為鼓勵民眾參與，非公務員到場參加可獲贈商品卡，現場另準備南竿在地甜點提供參與者品嚐。活動採線上報名，即日起受理至額滿為止，報名網址： https://forms.gle/auqHLge11EmXFeYg8 。相關問題可洽謝小姐，電話0928-042-496，電子郵件pei.hsieh@toraton.com.tw。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 即將告別25年從政歲月　張永江捐百萬回饋東引家鄉
 
 *2026-12-20*
@@ -108,13 +366,13 @@
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚
 
@@ -224,13 +482,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 不到一年 東莒猛澳港漁船浮動平台再遭撞擊
 
@@ -342,13 +600,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -406,13 +664,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶
 
@@ -626,13 +884,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18｜馮紹夫*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -1104,245 +1362,11 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 高馬航線每週3班　縣府：朝全年固定航班努力
+### 社論／我國發展本土低軌衛星    不能遺忘馬祖
 
-*2026-12-16*
+*2026-12-21*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 20 日 農曆冬月十二
-
-li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-高馬航線每週3班 縣府：朝全年固定航班努力
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216000317_50.jpg&q=75"></div>
-
-【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 高馬航線明年4至9月每週增至3班
-
-*2026-12-15｜馮紹夫*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232008_68.jpg&q=75"></div>
-
-高馬航線載客表現亮眼，華信航空明年4月到9月增為每週一、三、五開航。（圖：本報資料室）
-
-【記者馮紹夫報導】高雄-馬祖航線載客表現持續穩定成長，華信航空確定自明（116）年4月至9月增開每週三航班，屆時高馬航線將由目前每週一、五各飛航一班，增加為每週一、三、五共3班，進一步提升南臺灣往返馬祖的交通便利性，提供旅客更多搭機選擇。 高馬航線自今年5月4日起增加週一航班，目前每週固定飛航2班。根據統計，115年1月至11月雙向累計載客7984人次，平均載客率達88.12%；其中11月平均載客率更達94.53%，即使進入冬季旅遊淡季，仍維持高檔，顯示航線已逐漸建立穩定客源。 為爭取增加航班，縣長王忠銘於12月初率領交通團隊拜會華信航空董事長陳大鈞，爭取將現行每週2班提升至3班。王忠銘表示，高馬航線營運成果優於預期，旺季載客率突破九成，顯示市場需求穩定，期盼透過增加週三航班，進一步擴充運能，便利兩地民眾往返。 華信航空表示，已敲定明年4月起增開週三高馬航班，飛航時刻維持現行安排，高雄11:30 起飛、13:10 抵達南竿，回程南竿13:55 起飛、15:35 抵達高雄。預計明年1月起開放4月至6月航班訂位，3月起開放7月至9月訂位，方便民眾提前規劃行程。 連江縣交通旅遊局指出，增班後將有助於促進兩地觀光交流，以及民眾公務、探親等往返需求。南臺灣生活圈涵蓋臺南、高雄及屏東，人口超過550萬人，具備相當大的觀光市場潛力。未來將持續加強航線宣傳及觀光行銷，吸引更多南臺灣旅客造訪馬祖，帶動地方觀光與產業發展。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 縣選委會頒發南竿、北竿、莒光鄉長當選證書
-
-*2026-12-15｜馮紹夫*
-
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 20 日 農曆冬月十二
-
-li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-縣選委會頒發南竿、北竿、莒光鄉長當選證書
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232305_99.jpg&q=75"></div>
-
-南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）
-
-【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 介壽村林木花歡慶90歲生日　縣長獻祝福
-
-*2026-12-15｜鄭綿綿*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232452_89.jpg&q=75"></div>
-
-南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘昨日偕同代理秘書長陳明傑、民政社會處副處長劉剛前往祝壽。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，獻上誠摯的生日祝福。（圖／文：鄭綿綿）
-
-【記者鄭綿綿報導】南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘昨（14）日偕同代理秘書長陳明傑、民政社會處副處長劉剛前往祝壽，獻上誠摯的生日祝福。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，祝福林木花健康快樂、福壽綿長。林木花早年從事務農、賣菜，辛勤養育5名子女，如今子女都在南竿，可就近探望照顧，生日當天親人也相聚陪伴，共享團圓時光。 在縣府行政處服務的女兒陳碧芬表示，自己排行第四，上有兩位哥哥、一位姐姐，下有一位弟弟。母親目前與弟弟同住，母親共有7名孫子女，其中一位孫子在警察局服務，一家人各自忙碌之餘，也關心母親的生活。 談起母親早年的辛勞，陳碧芬回憶，母親長年務農，將種植的蔬菜拿到市場販售，早期主要賣給駐軍官兵，清晨5時左右便開始早起忙碌。兄弟姐妹求學時也會幫忙賣菜，跟著母親一起張羅生計，這段一家人共同打拚的日子，至今仍留在孩子們的記憶裡。 陳碧芬表示，母親大約做到快65歲，後來因腿腳狀況不佳，才逐漸放下繁重農務。如今雖已90歲，仍能扶著拐杖自行慢慢行走，日常則由家人與看護協助，子女住得近，也能經常前來關心，陪伴母親。 飲食方面，林木花喜歡甜食，湯圓等也是過去常吃的點心，不過因患有糖尿病，目前已盡量減少攝取。考量牙口不好，較難咀嚼肉類，家人準備餐食時多以清蒸魚搭配，青菜、水果也會細切，方便入口，讓母親維持正常三餐。對子女而言，母親早年辛苦持家，如今最盼望的就是她平安健康、天天快樂，在親人的陪伴與照顧下，度過安心而溫暖的每一天。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 詐騙手法不斷翻新　警政署防詐微電影上架
-
-*2026-12-15*
-
-【本報訊】詐騙手法不斷翻新，連江縣警察局邀請鄉親透過防詐微電影提高識詐能力。內政部警政署特別邀請演員鄭人碩、于子育（琇琴）主演3部防詐微電影，以貼近生活的劇情，揭露「假交友投資」、「假檢警」及「二次詐騙」等常見手法，提醒民眾提高警覺，避免受騙。 連江縣警察局表示，3部微電影透過戲劇情節呈現詐騙集團常見話術與行騙模式，讓民眾更容易辨識詐騙陷阱。其中，假交友投資利用感情建立信任，再誘騙被害人投入資金；假檢警則冒充公務機關人員，以案件調查為由要求交付款項；二次詐騙則鎖定已遭詐騙的民眾，假借協助追回款項再次行騙。 縣警察局提醒，面對陌生人的投資邀約、自稱檢警人員要求交付金錢，或聲稱可以協助追回遭詐款項等情形，務必保持冷靜，不輕信、不匯款，並透過正式管道查證。如有疑慮，可撥打165反詐騙諮詢專線，或110報案專線尋求協助，避免受騙。 警察局也呼籲，防詐需要全民共同參與，民眾可將正確資訊分享給家人、朋友及長輩，透過彼此提醒降低受騙風險。3部防詐微電影已上架YouTube，邀請鄉親踴躍觀賞及轉傳： 一、假交友投資《網戀鐵詐你》： https://youtu.be/7m-8teo3wqc 。 二、假檢警《不可能的辦案》： https://youtu.be/XgZCksKLctk 。 三、二次詐騙《騙客任務》： https://youtu.be/Rn_FVjt7NvI 。 警方期盼透過影像宣導，讓防詐觀念融入日常生活，發揮馬祖鄉親守望相助精神，共同守護財產安全，營造安心生活環境。
+我國正積極布局太空發展，將規劃打造台灣首批本土6顆低軌衛星，首顆預計於明年發射。馬祖的海纜斷網風險高，對於低軌衛星的需求最迫切，我們期望政府在擘劃國家低軌衛星藍圖之際，能優先考量馬祖，不要遺忘馬祖。 檢視國科會的太空新布局，我國預計於2027年發射第一顆高效能通訊衛星（B5G-1A），並規劃國內自製酬載的B5G-1B於2030年進行飛試驗證，同時推動4顆衛星製造產業化平台，打造臺灣衛星通訊產業生態系。近年來，馬祖海纜屢遭外部船隻勾斷損壞，不僅造成網路龜速或中斷，更嚴重衝擊居民生活與觀光產業，顯示馬祖基礎通訊的脆弱性與迫切性。政府投入資源建置我國6顆低軌衛星，除了著眼於產業發展與國際競爭，更應將離島的問題與需求納入整體規劃。 首先，在衛星發射層面，低軌衛星軌道不宜過南。馬祖位於臺灣本島西北方，地處北緯25、26度左右，如果未來衛星軌道設計過於偏南，將導致有效訊號覆蓋範圍無法納入馬祖，那麼無論這批本土低軌衛星的規格多麼先進、傳輸多麼快速，對處於通訊風險最前線的馬祖而言，終究是一場空，一點幫助都沒有。 其次，在衛星驗測層面，應優先在馬祖布建低軌衛星地面接收設備。相較於本島都會區擁有密集的光纖網路與備援路由，馬祖處於極端且真實的孤立離島通訊環境之中，如果中央優先於馬祖布建衛星地面接收站，一方面可讓國內產學研界驗證在孤立環境中的低軌衛星下傳速度、連線穩定度與通訊品質；另一方面，也能在馬祖發生海纜斷纜意外時，讓馬祖多一個即時的備援網路選項。 最後，在衛星應用層面，本土低軌衛星應能與馬祖既有通訊系統進行整合。低軌衛星的價值不應僅止於提供單一的衛星網路服務，更應與現有通訊系統進行充分整合，建立多層次、相互備援的通訊架構。例如本土低軌衛星未來能成為手機基地台的後傳鏈路（Backhaul），使基地台在海纜中斷時仍能維持對外連線。同時，政府機關、重要關鍵基礎設施、醫療院所及救災單位的網路系統，也能在低軌衛星的備援支撐下持續運作，確保關鍵服務不中斷。 我們期望政府發展本土低軌衛星時，能讓衛星軌道涵蓋馬祖、讓馬祖成為先期驗測場域、並對接整合馬祖既有通訊系統，讓國家發展低軌衛星的成果落實到最需要的地方，在馬祖實踐數位平權理念。
 
 ---
 
@@ -2538,65 +2562,17 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 社論／離島醫療專科門診支援應制度化
-
-*2026-11-26*
-
-衛生福利部常務次長莊人祥抵馬了解離島醫療服務現況，並就牙醫人力、專科醫師支援及醫療資源配置等議題與地方交換意見。中央主管機關到偏鄉離島了解基層醫療需求值得肯定，但更重要的是，這次訪視不能僅止於聽取地方意見、交換看法，應設法從制度面來改善偏鄉面臨人力不足的困境。專科門診人力長期不足，已經是馬祖醫療服務無法迴避的問題，中央與地方必須正視，結合各方意見與資源，進而提出具體且可持續的解決方案。 馬祖地處離島，人口規模有限，醫療市場與臺灣本島截然不同，由於醫師人力、醫療設備及專科資源受到地理條件與人口數量限制，部分專科門診難以維持固定且完整的服務。民眾遇到需要專科診療的疾病，往往必須等待臺灣醫療團隊前來支援，或自行安排赴臺就醫，這不僅增加交通、住宿及時間成本，也讓年長者、慢性病患者及行動不便者承受更多負擔。 地方政府提出持續協調臺灣醫療團隊支援，補足部分科別排診需求，確實是現階段務實可行的方式。然而，外地醫療團隊定期支援，終究存在時間、人力與排班上的限制。若完全仰賴醫療團隊輪流登島，遇到醫師本身業務繁忙、醫院人力調度困難，或天候不佳、交通中斷時，便可能影響原定門診。這種以短期支援維持醫療服務的模式，可以解決部分燃眉之急，卻無法取代長期穩定的專科醫療制度。 因此，中央政府應重新檢視離島醫療人力配置制度，不能單純以人口數或門診量作為醫療資源分配依據。離島人口雖然不多，但居民同樣享有平等的醫療權利，醫療需求也不會因為人口規模較小而消失。尤其牙科、眼科、耳鼻喉科、骨科、婦產科及其他民眾有實際需求的專科，更應依照當地疾病型態、就醫紀錄及交通條件，建立合理的醫療支援機制。 此外，醫療人才培育與留任也必須同步推動，對願意到離島服務的醫師及醫事人員，政府應提供更具吸引力的薪資待遇、職涯發展、進修機會及家庭生活配套。對於長期駐點的醫療人員，更應建立完善的生活支持與專業交流制度，降低離島工作所帶來的孤立感及職涯限制。唯有讓醫療人員願意來、留得住，才能逐步建立穩定的醫療服務體系。 醫療是民生最基本的保障，也是離島能否永續發展的重要條件，馬祖要留住居民、吸引青年返鄉、促進觀光及地方產業發展，完善的醫療環境不可或缺。正視專科門診人力不足，關鍵在於中央拿出政策決心、地方提出完整需求，透過中央資源、地方執行及民間醫療機構合作，建立長期且制度化的支援模式。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 馬祖查獲運毒案4人均遭判刑
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -2650,13 +2626,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果
 
@@ -2716,13 +2692,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 冬最強冷氣團發威 馬祖今晨低溫下探8.1度
 
@@ -2780,13 +2756,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 連江縣交通旅遊局-12/20臨時加班機即時資訊
 
@@ -2846,13 +2822,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉
 
@@ -2914,13 +2890,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅
 
@@ -3108,13 +3084,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南北竿新設測速照相進行測試 預計明年4月1日啟動
 
@@ -3360,13 +3336,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-15*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣府爭取116年高雄-馬祖航線第三航班說明
 
@@ -3424,27 +3400,29 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
+### 3位鄉長連任成功　縣選委會頒發鄉長當選證書
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
+3位鄉長連任成功 縣選委會頒發鄉長當選證書
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214121056_63.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214165054_82.jpg&q=75"></div>
 
-【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
+【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。
 
-兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
+典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。
+
+縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。
 
 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
 
@@ -3490,29 +3468,27 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 3位鄉長連任成功　縣選委會頒發鄉長當選證書
+### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-3位鄉長連任成功 縣選委會頒發鄉長當選證書
+第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214165054_82.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214121056_63.jpg&q=75"></div>
 
-【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。
+【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
 
-典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。
-
-縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。
+兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
 
 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
 
@@ -3624,13 +3600,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 20 日 農曆冬月十二
+中華民國 115 年 12 月 21 日 農曆冬月十三
 
-li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制恐無法領取一案，請縣府提出具體替代方案，保障各類基層人員權益。 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 

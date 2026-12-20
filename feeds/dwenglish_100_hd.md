@@ -1,3 +1,13 @@
+### Lebanon: Hezbollah stages large anti-government protest in Beirut
+
+*2026-12-20 15:40*
+
+The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.
+
+標籤：News
+
+
+---
 ### Israel: Eisenkot 'won't surrender' after violent far-right protests
 
 *2026-12-20 15:15*
@@ -185,16 +195,6 @@ The US has approved the first blood test that screens for dozens of cancers at o
 Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.
 
 標籤：News
-
-
----
-### Niger: Expulsion of Mahamid Arabs leaves future uncertain for all
-
-*2026-12-19 12:34*
-
-The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
-
-標籤：World
 
 
 ---
