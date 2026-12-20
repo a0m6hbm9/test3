@@ -134,15 +134,15 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -366,9 +366,9 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -912,7 +912,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -920,7 +920,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -964,7 +964,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -972,7 +972,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1016,7 +1016,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1024,7 +1024,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1068,7 +1068,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1076,7 +1076,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1132,7 +1132,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1140,7 +1140,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1184,7 +1184,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1192,7 +1192,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1250,7 +1250,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1258,7 +1258,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1302,7 +1302,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1310,7 +1310,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1350,7 +1350,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1358,7 +1358,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1398,7 +1398,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1406,7 +1406,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1446,7 +1446,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1454,7 +1454,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1494,7 +1494,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1502,7 +1502,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1542,7 +1542,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1550,7 +1550,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1590,7 +1590,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1598,7 +1598,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1638,7 +1638,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1646,7 +1646,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1686,7 +1686,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1694,7 +1694,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1734,7 +1734,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1742,7 +1742,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1782,7 +1782,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1790,7 +1790,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1830,7 +1830,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1838,7 +1838,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1878,7 +1878,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1886,7 +1886,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1926,7 +1926,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1934,7 +1934,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1974,7 +1974,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -1982,7 +1982,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2022,7 +2022,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2030,7 +2030,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2070,7 +2070,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2078,7 +2078,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2118,7 +2118,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2126,7 +2126,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2166,7 +2166,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2174,7 +2174,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2214,7 +2214,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2222,7 +2222,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2262,7 +2262,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2270,7 +2270,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2310,7 +2310,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2318,7 +2318,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2358,7 +2358,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2366,7 +2366,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2406,7 +2406,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2414,7 +2414,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2454,7 +2454,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2462,7 +2462,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2502,7 +2502,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2510,7 +2510,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2550,7 +2550,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2558,7 +2558,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2614,7 +2614,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2622,7 +2622,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2680,7 +2680,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2688,7 +2688,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2748,7 +2748,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2756,7 +2756,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2814,7 +2814,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2822,7 +2822,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2880,7 +2880,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2888,7 +2888,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2942,7 +2942,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -2950,7 +2950,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3004,7 +3004,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3012,7 +3012,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3072,7 +3072,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3080,7 +3080,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3132,7 +3132,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3140,7 +3140,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3194,7 +3194,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3202,7 +3202,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3262,7 +3262,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3270,73 +3270,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
-
-*2026-12-14*
-
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 建請檢討連續假日周六開診規定 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 20 日 農曆冬月十二
-
-li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 建請檢討連續假日周六開診規定 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214121056_63.jpg&q=75"></div>
-
-【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
-
-兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3380,7 +3314,7 @@ li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN 
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214165054_82.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214165054_82.jpg?w=800&ssl=1&quality=75"></div>
 
 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。
 
@@ -3396,7 +3330,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3404,7 +3338,73 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
+
+*2026-12-14*
+
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 20 日 農曆冬月十二 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 建請檢討連續假日周六開診規定 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+南竿雲高: 能見度: 北竿雲高: 能見度:
+
+中華民國 115 年 12 月 20 日 農曆冬月十二
+
+li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 縣長東引頒發議員、鄉代、村長當選證書 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 新臺馬輪連續停航 馬祖郵包延誤引發關切 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 連江縣「強韌臺灣計畫」榮獲特優 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 總值近80萬 馬祖跨年摸彩禮全台最狂 介壽村謝鶯金95歲壽辰 縣府暖心祝壽贈金戒 2026資訊創新競賽 馬祖高中勇奪全國銀獎 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 建請檢討連續假日周六開診規定 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
+
+ShareThis BEGIN ShareThis END
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214121056_63.jpg?w=800&ssl=1&quality=75"></div>
+
+【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
+
+兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
+
+地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3458,7 +3458,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3466,7 +3466,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3520,7 +3520,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3528,7 +3528,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3582,7 +3582,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3590,7 +3590,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3646,7 +3646,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3654,7 +3654,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3706,7 +3706,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3714,7 +3714,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3768,7 +3768,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3776,7 +3776,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3832,7 +3832,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3840,7 +3840,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3910,7 +3910,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3918,7 +3918,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3974,7 +3974,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -3982,7 +3982,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -4030,7 +4030,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -4038,7 +4038,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -4098,7 +4098,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -4106,7 +4106,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -4162,7 +4162,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠</em></p>
 
@@ -4170,7 +4170,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 

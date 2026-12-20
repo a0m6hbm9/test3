@@ -160,7 +160,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：一邦、蘇紹聰、調解之都
 
@@ -420,19 +420,19 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 城市熟悉的角落逐一消失，鄉郊地區亦無法倖免。政府力推的北部都會區，涵蓋新界東北、元朗、洪水橋等多個新發展區，陸續上馬，隨之而來是一連串收地、拆遷與安置問題。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/%E5%8F%A4%E6%B4%9E%E5%8C%97%E9%86%AC%E5%9C%92%E5%85%A8%E6%99%AF%E7%9B%B8.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/%E5%8F%A4%E6%B4%9E%E5%8C%97%E9%86%AC%E5%9C%92%E5%85%A8%E6%99%AF%E7%9B%B8.jpeg?w=800&quality=70"></div>
 
 推土機在新界開動。今年一月，政府公布推展多年的新界東北發展計劃，將展開「餘下階段發展」，在古洞北及粉嶺北收回 109 公頃土地，逾千戶最快今年第三季遷出。《集誌社》訪問 馬屎埔村的最後村民 、 扎根逾 70 年的醬園產業 ，開業近 80 年的悅和醬園正覓地搬廠，其他老牌醬園則將結業，有居民 安置 問題 未解決 。
 
 在元朗牛潭尾，政府擬發展大學城，逾百年歷史的攸潭美村面臨收地，多名村民反對， 轟與滅村無異 ；受洪水橋／廈村發展影響的亦園村民，也於 11 月 發起遊行要求妥善安置 。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/DSC03410.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260424184043im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDSC03410.jpeg&q=75"></div>
 
 至於總發展面積 627 公頃、涉約 247 公頃濕地保育區及緩衝區的新田科技城，其環評被綠色和平、長春社等十個環保團體聯署批「史上最差」，今年 5 月被環保署有條件批准；城規會 7 月亦在九成申述反對下通過其圖則。守護大嶼聯盟召集人謝世傑入稟司法覆核，要求推翻環保署署長決定，獲批出許可，明年 6 月處理。
 
 當環保團體和居民發聲反對，政府則動員工商界支持發展，今年 11 月，85 間企業包括多間國企和內地企業、本港四大發展商與政府 簽署意向書 ，表明「支持及參與北部都會區發展」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/11/DSC01778.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/11/DSC01778.jpeg?w=800&quality=70"></div>
 
 ---
 
@@ -560,7 +560,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="http://web.archive.org/web/20261215192617im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237-1-500x237.png?v=1793237070"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192617im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75"></div>
 
 標籤：康文署
 
@@ -601,8 +601,6 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 他又指，屋苑 2024 至 2025 年，在水務署要求下，曾斥資 1200 萬元，更換 B 段 4 至 7 街所有食水及廁水管作試點工程，惟本應半年的工程拖至一年半，嚴重影響居民生活，路面凹凸不平，漏水情況亦無改善，令居民失去信心。
 
 黃楚銘強調，居民並非不願付費維修水管，但地契 42 條列明，應由水務署負責水管鋪設及維修保養，認為應由水務署負責水管維修工程，並由業主攤分費用。他又指，若由水務署帶頭處理，「我哋信心真係高好多」，指早前管理公司提出五億工程報價，令業主有很大疑問。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0533-1024x683.jpeg"></div>
 
 報告指，屋苑 2025 年每日平均供水量 7,800 立方米，扣除每日平均用水量 3,900 立方米後，每日平均失水量約為 3,900 立方米，相當於 1.5 個標準游泳池；又指漏水遍佈整個錦綉花園及最少 202 個疑似漏水點，失水主因為水管老化及滲漏，並排除外圍設施非法取水的可能性。
 
@@ -716,8 +714,6 @@ my little airport 2026 年香港演唱會《你一定覺得我是飲醉酒》，
 
 每十年一屆的衙前圍七約太平清醮，昨天及今日（12、13日）一連兩日舉行，每十年一屆，今年已是第 31 屆。昨先有盆齋宴、恭請天后娘娘到位，再有揚旙、淨壇、啟壇迎佛及進行法事；今日再有醒獅、放生文雀，黃昏及晚上，有大士出遊，祭大幽，及進行化大士法事。衙前圍村的天后宮，在 1726年建成，衙前圍的民居已人去樓空，多被清拆，現已是地盤，天后宮也在地盤附近位置，儀式在天后宮及附近的德公立學校進行。昔日的衙前圍七約太平清醮，由七約村落，包括衙前圍村、沙埔村、大磡村、隔坑村、打鼓嶺村、石鼓壟村及衙前塱村合辦，其後隨城市發展，對上一次的衙前圍七約太平清醮，由衙前圍村吳氏族人負責籌辦。
 
-<div align="center"><img src="http://web.archive.org/web/20261213152037im_/https://thecollectivehk.com/wp-content/uploads/2026/12/CW_6026-1024x731.jpeg"></div>
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -784,33 +780,33 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 這一個月，香港人失去了最多的是私隱。只要你有用八達通、用過城市電腦售票網購票、有做 gym、去過主題公園、訂過機票，你的資料，都有可能已外洩，要小心隨時遇到為你度身訂造的「精準詐騙」。翻查資料，由 10 月 26 日至昨日（12 月 6日），最少 28 個機構出現個人資料外洩事故，涉及政府部門、大學、醫院、保險公司、珠寶、百貨公司等，累計逾 400 萬人次受影響。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/0N5A5780.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F0N5A5780.jpeg&q=75"></div>
 
 先是 10 月 26 日，香港航空約 815 名在九至十月出發的乘客，接獲懷疑詐騙來電，他們的姓名、電話號碼、航班日期、航班編號及航線外洩。友和香港也有 790 名在九至十月落單的客戶，接獲懷疑詐騙來電，他們的姓名、電話號碼、送貨地址、訂單編號及購買產品外洩。此外，百老滙攝影器材的客戶，也接獲懷疑詐騙來電。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/0N5A6756.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0N5A6756.jpeg&q=1"></div>
 
 其後較多人受影響的，是崇光百貨客戶，在 11 月 12 日，私隱專員公署接獲通報，顯示該公司的會員系統，有不正常的資料讀取紀錄，可能影響 82 萬名會員，其姓名、電郵地址、電話號碼及會員積分結餘等資料，或受影響。十月底，國泰航空「失守」涉及 5.3 萬宗預訂紀錄，包括姓名、旅遊證件資料等。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2025/03/20250330-YIK_8846.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F03%2F20250330-YIK_8846.jpeg&q=75"></div>
 
 其後周生生、迪士尼樂園、香港都會大學、東瀛遊、蘇黎世保險、AEON信貸財務、OneDegree、港怡醫院、康文署 (URBTIX & SmartPLAY) 、香港藝術節、24/7 FITNESS等，相繼「失守」。本月初，八達通也有約 60 萬項收款人姓名電話等資料或外洩。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/IMG_2980.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIMG_2980.jpeg&q=75"></div>
 
 本月初，水務署的電子申請系統遭入侵，約 1400名用戶資料包括公司名、聯絡人、電話號碼、地址等資料受影響。最近近的一宗私隱外洩事件，是昨日公布，宏利發現一個主要供醫生提交表格的應用程式，遭未經授權存取，或影響約 6578名經紀及約 68,667 名客戶。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0720-1-e1770112507242.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0720-1-e1770112507242.jpeg&q=75"></div>
 
 個人資料私隱專員公署早前提醒公司加強數據安全，包括使用足夠保安裝置或軟件偵測病毒及威脅；定期對資訊及通訊系統，進行保安漏洞評估及滲透測試等。公署也提醒市民要核實來電者身分，即能說出個人資料，如有存疑，也應「停一停、諗一諗」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88.png?w=800&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88.png&q=75"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：個人資料
 
@@ -856,7 +852,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192522im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192522im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=65"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -868,19 +864,19 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 臺日電梯於十月被揭「假裝」升降機防火門框組件，機電工程署發現，涉及 338 幢大廈，署方先以「尊重私人業權」為由，不公開名單。《集誌社》 引用《公開資料守則》向署方索取涉事樓宇名單，等了 48 日後，機電署以「案件進入刑事調查及搜證階段」拒提資料。 一直有研究《公開資料守則》的香港大學未來媒體學院教授傅景華指出，受影響大廈不只住客使用，公開名單理應符合公共利益，「諗唔明公布會有咩（司法）影響？」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-16-at-12.49.14.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-16-at-12.49.14.jpeg&q=75"></div>
 
 臺日電梯「假裝」事件，在 10 月 15 日「引爆」，先是機電署在晚上 10 時 36 分，出稿「開名」公布，兩租置屋邨–沙田博康邨、觀塘翠屏（北）邨，共 48 部升降機，未有安裝防火門框組件。房委會其後在 11 時 32 分再出稿指，會嚴肅跟進，追究臺日電梯責任。警方在 10 月 16 日拘捕臺日電梯三人。
 
 機電署其後檢驗由臺日及其他公司負責的樓宇升降機組件，陸續發現有由臺日負責的大廈升降機有「假裝」組件。《集誌社》曾向機電署索取涉事樓字名單，署方在 10 月 17 日，以「所有樓宇均為私人樓宇，尊重私人業權及業主意願」為由，拒公開涉及屋苑及樓宇名單。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/%E6%A9%9F%E9%9B%BB%E7%BD%B2%E6%96%BC%E6%9C%AC%E5%91%A8%E4%B8%80%E5%AE%8C%E6%88%90%E5%85%86%E5%BA%B7%E8%8B%91%E7%AC%AC%E4%B8%89%E3%80%81%E7%AC%AC%E5%9B%9B%E6%9C%9F%E5%B7%A1%E6%9F%A5%EF%BC%8C%E7%99%BC%E7%8F%BE-11-%E5%B9%A2%E6%A8%93%E5%AE%87%E3%80%81%E5%85%B133%E9%83%A8%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E6%95%B8%E6%9C%AA%E6%9C%89%E5%AE%89%E8%A3%9D%E9%98%B2%E7%81%AB%E9%96%80%E6%A1%86%E7%B5%84%E4%BB%B6%E3%80%82.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F%E6%A9%9F%E9%9B%BB%E7%BD%B2%E6%96%BC%E6%9C%AC%E5%91%A8%E4%B8%80%E5%AE%8C%E6%88%90%E5%85%86%E5%BA%B7%E8%8B%91%E7%AC%AC%E4%B8%89%E3%80%81%E7%AC%AC%E5%9B%9B%E6%9C%9F%E5%B7%A1%E6%9F%A5%EF%BC%8C%E7%99%BC%E7%8F%BE-11-%E5%B9%A2%E6%A8%93%E5%AE%87%E3%80%81%E5%85%B133%E9%83%A8%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E6%95%B8%E6%9C%AA%E6%9C%89%E5%AE%89%E8%A3%9D%E9%98%B2%E7%81%AB%E9%96%80%E6%A1%86%E7%B5%84%E4%BB%B6%E3%80%82.jpeg&q=75"></div>
 
 《集誌社》記者在 10 月 23 日，引用《公開資料守則》，向機電署索取漏裝升降機組件的大廈名單、各區分布。機電署在 17 日後，即 11 月 9 日回覆指，涉及兩租置屋邨及 338 幢私人樓宇共 720 部升降機。
 
 但署方不肯提供涉事大廈名單，表示「其他資料的公開事宜，本署正徵詢律政司的法律意見」。署長潘國英同日見記者，也只公布涉 338 幢大廈、720部升降機的數據。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0804.jpeg&q=75"></div>
 
 對於機電署早前以「尊重私人業權及業主意願」為由拒公布名單，《集誌社》曾向個人資料私隱專員公署查詢，私隱專員公署在 11 月 13 日回覆指，不評論個別事件，但純粹大廈名稱「並不構成個人資料」，但若大廈名稱附加樓層、單位號碼及座號，則視乎情況可構成「個人資料」。
 
@@ -936,7 +932,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211181904im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211181904im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=1"></div>
 
 標籤：47人案、宏福苑業主大會、張賢登、新聞自由指數、記協
 
@@ -1092,8 +1088,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 黃偉傑指，調查顯示，總承建商部分員工涉嫌造假，以貪腐手段，串謀使用載有虛假資料文件，企圖詐騙港鐵公司。工程人員涉嫌隱瞞工程瑕疵及施工缺陷，擅自進行不合規格修補，意圖矇混過關。黃偉傑表示，至今發現是工序問題，未有資料顯示相關石屎有問題，反而是未灌到頂，令載荷力減低，暫未發現有任何港鐵職員涉及事件。
 
-<div align="center"><img src="http://web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E6%9D%B1%E6%B6%8C-1024x683.jpg"></div>
-
 廉署執行處助理處長黃嘉敏表示，廉署在周三、四（9 日、 10 日），拘捕 13 男 1 女，年齡 29 至 57 歲，包括七名項目總監人員，職級由工程總管至項目總監不等，及七名前線地盤人員，由括管工、工人，涉及罪名包括串謀向代理人提供利益，串謀使用文件欺騙主事人、串謀詐騙。
 
 廉署曾搜查工程總承建商辦公室及東涌西站地盤，檢取相關工程紀錄、工程檢驗表格作調查。廉署調查發現，東涌西站 32 條石屎鋼筋支柱當中，有 24 條有缺陷，包括柱頂未連接月台層天花板，罅隙介乎 0.5 厘米至逾 20 厘米。
@@ -1248,7 +1242,7 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 接手豬場後，黃碩鋒積極引入外國豬配種，因應港人愛煲湯、炒菜，他就養出可生產更好脊骨、筒骨、較瘦的豬種，迎合本地人口味。由培養到供應，需時超過大半年，怎樣才得出符合港人的豬？黃碩鋒帶記者走進豬欄，說豬場引入了世界各地的品種，如丹麥豬一胎可生上十隻，但換肉率不高（即每斤飼料換算肉量），只有七成多；也有美國豬可提供九成以上的換肉率；至於沒選內地、韓國品種，他解釋，是兩地品種較多肥肉、脂肪，不符港人飲食習慣。 養豬能發達嗎？「反而我哋係睇點樣去做管理，維持好我每個月都有咁多豬賣。」黃碩鋒說，一隻豬由養到賣，成本需要約 2500 元，視乎每擔價錢，賣到肉檔介乎 2600 至 2800 元，利潤只有百多元。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https://thecollectivehk.com/wp-content/uploads/2026/02/DSC02333-1024x683.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https://thecollectivehk.com/wp-content/uploads/2026/02/DSC02333-1024x683.jpeg?w=800&quality=75"></div>
 
 80 年代之前，元朗居民會在鳳悠街一帶買賣家禽，因此有「雞地」之稱。回顧豬場一步一腳印，同樣源於養雞。黃碩鋒說，70 年代，黃爸爸來港後到荃灣打工，賺到錢就回來投資雞舍，「搵錢返嚟自己起屋、自己起個農場養啲雞，當係補貼（屋企）咁樣。」到成家立室後，黃爸爸向當地原居民買下土地，全心全意發展雞舍。
 
@@ -1264,7 +1258,7 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 不同於其他棕地、車房可以隨意物色地點重置，在港從事畜牧業，申領牌照時，用地不可太近民居，也需自備污水處理設施。觀乎現時北都發展、行業式微，找到符合條件重置的地點難度極大，黃碩鋒說，有嘗試向部門提出不同選址搬遷，但一一被拒，甚至過去有地政職員張貼收地公告、上門通知，對方予他感覺，都是毫不關心去向。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02375.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02375.jpeg?w=800&quality=75"></div>
 
 「口講就話有個協助你去搬，其實就係要你自己去覓地。如果我哋自己去覓地有咁多條件，受保育地方你唔用得、太近鄰居你又唔用得，嚟緊要收地嘅，你又唔用得…手頭上有畀發展商攞住嘅地，佢又唔會租畀你。」
 
@@ -1276,7 +1270,7 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 集誌社檔案｜廿年前推自願退還養豬牌照計劃 本地豬場驟跌兩百間 2006 年 4 月，政府推出自願退還飼養活豬牌照計劃，向自願交還牌照的農戶發放一筆過的特惠金。那時，香港還有 265 間豬場，大部分豬場位處新界北部，合共飼養約 33 萬隻豬，佔全港新鮮豬肉供應約兩成。當年新聞公報也提到，政府收到 190 份可代表全港近半數豬場東主的意見書，催請當局早日推行計劃。當時的衞生福利及食物局指，「香港迅速都市化，社會日益關注公共衞生和環保事宜，我們認為逐步減少豬場數目的做法適當。」計劃之下，政府又凍結不參與退還計劃的豬場飼養量，因此，順利農場的飼養數，定格在 1500 隻。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02146.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02146.jpeg?w=800&quality=75"></div>
 
 廿年後的今日，全港現時剩下 43 間豬場，據漁農署截至 2023 年年報數字，「港豬」飼養量跌至約 11.2 萬隻；供市市佔只有一成。
 
@@ -1284,19 +1278,19 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 多層式現代化環保農豬場，是政府於 2023 年在《漁農業可持續發展藍圖》提出的項目，今年 5 月 30 日正式接受申請。項目簡介文件提到，冀重新安置現有飼養禽畜牌照持有人，特別是受發展計劃影響的持牌人。然而申請的先決條件，至少要有兩個受發展影響的現有豬農合併，而飼養數目不得少於 5000 頭豬；此外，申請機構需要在用地上興建一座不少於三層、離地面高度不超過 22.5 米的多層式現代化豬場，機構也要證明合資公司在十年內，至少有連續 24 個月養豬經驗。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02202.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02202.jpeg?w=800&quality=75"></div>
 
 5000 頭豬是甚麼概念？同一份文件上，漁農署羅列出 17 間需要在最早於 2030 年搬走的豬場，如按照時序，合併最先受影響的三間豬農，也只有 3600 隻，距離達標仍差 1400 隻豬。在文件當中，僅有一間豬場可養 6000 隻豬、一間可養 4000 隻；另有三間分別可養 2000、2500、2600 隻。餘下 12 間飼養數，介乎 500 至1900 隻。文件列明，除非機構有合理原因，否則必需要允許任何受影響戶加入。
 
 漁農署回覆查詢指，現時該項目首階段收到兩份申請，料在今年五月前完成審批工作，署方形容申請數量「屬合理及預期之內，當中合共獲得超過一半養豬戶的支持」因應北都發展，現時估算有 22 間豬場需陸續遷出，其中五個在 2027 年之前需要遷出；視乎各新發展區的時間表，餘下豬場在 2028 年或之後分批遷出。至於項目預料在 2032 年前落成投產 ，換言之，本地豬場在未來 五年或迎來減半 。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02397.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/DSC02397.jpeg?w=800&quality=75"></div>
 
 漁農署指，現時本港活豬供應約九成從內地輸入，餘下一成來自本地養豬場，「因此，受發展需要須分階段遷出而停產的養豬場並不會對本地整體活豬供應造成巨大影響。」
 
 黃碩鋒說，業內曾討論過項目規模，研判出個體戶至少要集合 15000 隻配額，才足以用盡場地，問題是錢和時間。他舉例說，當年豬場興建污水處理設施，如今索價達七、八位數，只靠集合的豬農籌集可行嗎？至於等待收地到上樓，數以年計，即使有心想留下，但要養家糊口，小朋友是否可陪爸爸等十年？
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/IMG_2723.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/IMG_2723.jpeg?w=800&quality=75"></div>
 
 為了重開豬場以及家庭開支，現時他身兼兩職，卻沒重返白領工作，他自言儼如走一次父親的人生。「見返文職，我無以前嘅 reference（金融），農業經驗無以前（社會）咁響往，得以前學到嘅技能（地盤）…7點零鐘去麵包廠焗麵包，做到夜晚 10 點、 11 點。」
 
@@ -1306,7 +1300,7 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908085102im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
 
 標籤：北部都會區、豬農
 
@@ -1390,13 +1384,13 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 「我都仲掙扎緊，究竟日後嘅古洞，雖然係一個全新嘅古洞。我要唔要入返嚟住？⋯⋯我又接唔接受到嗰個環境？（未來）嗰個古洞，同我出世到而家 40 歲又唔同。我會唔會其實每一日都生活得更加難堪？我唔知啊。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261013114001im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/DSC04127.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261013114001im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/DSC04127.jpeg?w=800&quality=70"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261013114001im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261013114001im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=55"></div>
 
 標籤：北都收地
 
@@ -1460,8 +1454,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 沈又指，上訴庭推論民主黨就否決有共識、並推論兩人有罪，是純屬猜測、錯誤，指沒有證據或文件顯示民主黨就否決達成共識，而時任黨主席胡志偉在九東論壇提及每個人都承諾運用否決權，只是針對九東參選人。李義關注，林卓廷被搜出提及胡志偉稱會積極運用否決權的論壇筆記，沈強調，該筆記沒任何價值、因林在論壇沒使用相關內容，而是表明如政府派錢會贊成。
 
-<div align="center"><img src="http://web.archive.org/web/20261210192520im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6753-1024x828.jpeg"></div>
-
 資深大律師潘熙代表鄭達鴻，指原審沒考慮鄭就本案作供，真誠相信觸發《基本法》相關機制是合法，亦沒考慮鄭回覆選舉主任信件提及效忠特區等證據。
 
 何桂藍一方指 2020 年無人知行為屬違法
@@ -1514,8 +1506,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 劉先生原本沒有與威旺簽合約，只是約定日薪 1000 元，威旺提供截至去年 3 月底的英文稅務申報表將其收入列為承判金（subcontracting fee）。事發後數星期，威旺著他簽署包括臺日電梯僱傭合約等多份文件。其中臺日僱傭合約的生效日期，是在出事前 16 日的 2025 年 9 月 1 日。但實際上，他在 2024 年 11 月底，已開始為威旺工作。
 
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00769-1024x683.jpeg"></div>
-
 合約列明的薪金為 2.4 萬元，較他出事前的一個月，即去年八月收到、工作 25 天的 2.5 萬元少了 1000 元。劉先生鑑於這兩個原因，加上對於原為威旺工作但事後補簽臺日僱傭合約的做法有疑問，拒絕簽署合約，「冇理由蝕俾佢㗎嘛，工傷計算方面，如果差 1000 蚊，我後期嘅計算就會差好遠。」
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192445im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/TA2.jpg?w=800&quality=75"></div>
@@ -1527,8 +1517,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 劉先生亦曾在社交媒體群組上公開事件，上月收到臺日律師信，指控他聲稱「臺日電梯嘅職員不斷打電話俾我」和「仲話我唔簽文件就取消我嘅保險」屬誹謗，以及未經同意擅自發布臺日擬備的僱傭合約，要求七日內刪除貼文。
 
 劉先生雖最後刪除了貼文，但強調自己並非有意攻擊人，而是覆述自己經歷，手頭上亦有證據證明貼文內容，「當時我面對著好大嘅經濟壓力，同一時間醫療壓力都好大，亦都唔知道自己會有什麼工商賠償嘅權益或者方法，我將呢件事件講出來，只是想記低我當時嘅情況，都希望地盤電梯嘅工友，如果有咁嘅情況發生嘅話，可以多個參考，知道自己有咩權益。」
-
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00940-1024x683.jpeg"></div><p align="center"><em>劉先生希望相關政府部門會跟進其個案。</em></p>
 
 《集誌社》向臺日查詢事件，接聽的職員指「好似」因進入司法程序而不會回覆查詢電郵。《集誌社》亦嘗試致電威旺董事謝莊舜饒求證，惟接通後記者問對方是否威旺董事謝莊舜饒，尚未表明身份，對方已掛線，再致電便未能接通，記者透過通訊軟件向他查詢亦未有回覆。
 
@@ -1566,8 +1554,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 
 政府擬就狗隻管束及打擊殘酷對待動物修例，今午（9日）動物福利關注聯盟聯同立法會議員譚鎮國召開記者會。聯盟於會上就修例提出多項建議，包括提供「白名單」讓政府識別前線義工身份，保障為狗隻絕育義工日後免受檢控。
 
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04129-1024x683.jpeg"></div>
-
 昨日環境局局長謝展寰於立法會稱，部分動物機構有「正正當當」成立收容所，另指責把狗隻放回原居地非愛護動物做法，又指應送到動物收容中心或漁護署。成員之一、浪浪之家創辦人 April 開首即反駁其言論，指聯盟已多次與環境局在內的多個部門開會，除了為動物絕育，亦持續舉行領養活動，認為政府不會不清楚義工工作，質疑謝展寰「會唔會係唔夠細心或者選擇性失憶？」
 
 浪浪之家創辦人April斥謝展寰抹黑義工
@@ -1575,8 +1561,6 @@ Desy 運回家的物品，一家人未敢拆開使用，放在她多年前為 Pu
 謝展寰「提議」義工把流浪狗隻交到漁護署，April 斥謝展寰說法暴露他對轄下職能不了解，指現時漁護署只有四間動物管理中心，如面對因收地湧現的流浪動物，現有設施不足照顧流浪動物之餘，亦增加社區安全風險，如今義工努力填補當中缺口，謝展寰的說法是抹黑義工付出。
 
 April 續指，打從上周政府修例消息傳出，已收到大量前線義工關注加強狗隻管束罰則，如狗隻在公眾地方未有牽引或控制下，咬人或咬傷其他動物，畜養人可被罰款十萬元、監禁一年。聯盟就此收集了前線義工數字，暫得出過百位義工，名下狗隻多達上千隻。她建議由聯盟提供「白名單」，讓政府識別前線義工身份，保障為狗隻絕育義工日後免受檢控，以控制流浪動物繁殖問題。
-
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04148-1024x683.jpeg"></div>
 
 聯盟成員之一的北區區議員劉鎮海補充，法例設追溯期下，會令前線義工卻步，拒再為流浪動物絕育，考慮狗隻每年可生兩胎的繁殖能力，擔憂會令流浪狗數字複式增長。他又指，聯盟並非只埋頭作前線救援，亦希望在政策上推動、說服政府改變。其餘倡議亦包括嚴格限制棕地養狗，或採實名制、正式納入寵物謹慎責任制等。
 
@@ -1816,7 +1800,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 膳心今次並非首次到立法會申訴，對上一次他們曾就派飯多年的膳心小館不獲續租申訴，當時由管浩鳴、江玉歡、陳凱欣、吳傑莊跟進，並約見房署跟進，但最終房署只向議員提交書面回覆。陳榮泰回應指，今次都有獲議員承諾跟進，但過去經驗看到房署也可以僅作書面回覆，「咁你就可以睇到個事件（態度）。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.32.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.32.jpeg?w=800&quality=70"></div>
 
 張小姐指，膳心一直希望服務弱勢，如長者、單親媽媽及流浪貓，「其實呢四個字（膳心小館）係咪真係令到佢哋唔開心、唔想見到喺房屋署旗下見到？」她說，如房署能開心見誠表明，膳心樂意改名，而非以各種理由拒絕品牌的任何申請，「我唔係想做任何嘅反抗，我只係想做返我哋公司軸心嘅嘢。」
 
@@ -1999,8 +1983,6 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-18.24.25-1-1024x684.jpeg?w=800&quality=75"></div>
 
 他續說：「𠵱家係政府本末倒置，先賣咗業權，跟住唔畀我哋開會」，「理論上係咪應開完晒業主大會，解決業主權益，你先逼我哋賣業權呀」，「係你政府開條路畀我哋行，行完之後，你係後面做呢啲小動作」。
-
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-18.24.25-1024x724.jpeg"></div>
 
 ---
 
@@ -2372,6 +2354,6 @@ _從事裝修的李生，與太太抽足八年才獲得白居二資格，買入�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=35"></div>
 
 標籤：圖輯、宏福苑、宏福苑大火一年

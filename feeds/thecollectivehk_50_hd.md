@@ -560,7 +560,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="http://web.archive.org/web/20261215192617im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237-1-500x237.png?v=1793237070"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192617im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75"></div>
 
 標籤：康文署
 
@@ -780,33 +780,33 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 這一個月，香港人失去了最多的是私隱。只要你有用八達通、用過城市電腦售票網購票、有做 gym、去過主題公園、訂過機票，你的資料，都有可能已外洩，要小心隨時遇到為你度身訂造的「精準詐騙」。翻查資料，由 10 月 26 日至昨日（12 月 6日），最少 28 個機構出現個人資料外洩事故，涉及政府部門、大學、醫院、保險公司、珠寶、百貨公司等，累計逾 400 萬人次受影響。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/0N5A5780.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F0N5A5780.jpeg&q=75"></div>
 
 先是 10 月 26 日，香港航空約 815 名在九至十月出發的乘客，接獲懷疑詐騙來電，他們的姓名、電話號碼、航班日期、航班編號及航線外洩。友和香港也有 790 名在九至十月落單的客戶，接獲懷疑詐騙來電，他們的姓名、電話號碼、送貨地址、訂單編號及購買產品外洩。此外，百老滙攝影器材的客戶，也接獲懷疑詐騙來電。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/0N5A6756.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0N5A6756.jpeg&q=75"></div>
 
 其後較多人受影響的，是崇光百貨客戶，在 11 月 12 日，私隱專員公署接獲通報，顯示該公司的會員系統，有不正常的資料讀取紀錄，可能影響 82 萬名會員，其姓名、電郵地址、電話號碼及會員積分結餘等資料，或受影響。十月底，國泰航空「失守」涉及 5.3 萬宗預訂紀錄，包括姓名、旅遊證件資料等。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2025/03/20250330-YIK_8846.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F03%2F20250330-YIK_8846.jpeg&q=75"></div>
 
 其後周生生、迪士尼樂園、香港都會大學、東瀛遊、蘇黎世保險、AEON信貸財務、OneDegree、港怡醫院、康文署 (URBTIX & SmartPLAY) 、香港藝術節、24/7 FITNESS等，相繼「失守」。本月初，八達通也有約 60 萬項收款人姓名電話等資料或外洩。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/IMG_2980.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F04%2FIMG_2980.jpeg&q=75"></div>
 
 本月初，水務署的電子申請系統遭入侵，約 1400名用戶資料包括公司名、聯絡人、電話號碼、地址等資料受影響。最近近的一宗私隱外洩事件，是昨日公布，宏利發現一個主要供醫生提交表格的應用程式，遭未經授權存取，或影響約 6578名經紀及約 68,667 名客戶。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0720-1-e1770112507242.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0720-1-e1770112507242.jpeg&q=75"></div>
 
 個人資料私隱專員公署早前提醒公司加強數據安全，包括使用足夠保安裝置或軟件偵測病毒及威脅；定期對資訊及通訊系統，進行保安漏洞評估及滲透測試等。公署也提醒市民要核實來電者身分，即能說出個人資料，如有存疑，也應「停一停、諗一諗」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88.png&q=75"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033932im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033932im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：個人資料
 
@@ -932,7 +932,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211181904im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211181904im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：47人案、宏福苑業主大會、張賢登、新聞自由指數、記協
 

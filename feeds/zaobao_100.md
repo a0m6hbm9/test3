@@ -1682,7 +1682,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 值得一提的是，自 英超 成立以来，只有四支在圣诞节时垫底的球队最终成功保级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F948038064feb85d73616f78257f19c07e98e2f79f1e04ebcff6e15c98b8c7dc5&q=75"></div><p align="center"><em>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/948038064feb85d73616f78257f19c07e98e2f79f1e04ebcff6e15c98b8c7dc5?w=800&ssl=1&quality=75"></div><p align="center"><em>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/803fca1b9e1b829828892e95018217f2250db54a08caff47aa8133f7f534e5b0?w=800&ssl=1&quality=75"></div><p align="center"><em>炮轰曼联球员像巨婴 鲁尼点名四球星该离队</em></p>
 
@@ -2578,7 +2578,7 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 库马尔并不介意，也认为没什么好抱怨的。“我觉得没关系，至少他也是做了件好事。人们在人行道上走动，万一芒果掉下来砸到头怎么办？”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/08d30e10cdb805effb63af07147b186a8d2fe2120d4f23d547d0d492cc99f1d9?w=800&ssl=1&quality=70"></div><p align="center"><em>兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/08d30e10cdb805effb63af07147b186a8d2fe2120d4f23d547d0d492cc99f1d9?w=800&ssl=1&quality=65"></div><p align="center"><em>兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）</em></p>
 
 不过，也有居民认为，这种行为不可取。83岁居民侯女士说，若撞见有人摘芒果，她会提醒对方这不合法；但她也坦言，对方既然敢明目张胆地摘，想必不怕犯法，“谁敢讲他”。
 
@@ -3198,7 +3198,7 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 他表示，撞击瑞安航空客机的气球来自白俄罗斯，当晚立陶宛雷达还探测到另外数个气球。此外，飞往考纳斯的飞行员已接获警告，机场可能因气球威胁而关闭。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/81e4220eb09e9a4f3200ff50eda47b28b7f150a93c9dd9d1890fff33a7615dc5?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：俄罗斯就乌克兰战场用核问题展开民调</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81e4220eb09e9a4f3200ff50eda47b28b7f150a93c9dd9d1890fff33a7615dc5&q=75"></div><p align="center"><em>消息：俄罗斯就乌克兰战场用核问题展开民调</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611&q=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
 

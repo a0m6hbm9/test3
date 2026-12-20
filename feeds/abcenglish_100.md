@@ -1,3 +1,33 @@
+### Aussie Paro outclassed by home favourite in world title bout
+
+*2026-12-20 06:36*
+
+Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.
+
+標籤：Boxing、Sport
+
+
+---
+### Pacific Highway closed as crews clear toxic hazard after truck rollover
+
+*2026-12-20 06:18｜Marina Trajkovich*
+
+A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
+
+標籤：Road Accidents and Incidents、Disasters and Hazards、Disaster and Emergency Response
+
+
+---
+### Miscommunication led to grandmother's hospital morphine overdose, inquest finds
+
+*2026-12-20 06:04｜Joshua McIntosh and Emma Johnson*
+
+Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.
+
+標籤：Courts、Healthcare Facilities
+
+
+---
 ### 'A lot of healing to go' as hundreds paddle out for shark attack victim
 
 *2026-12-20 05:41｜Isla Evans*
@@ -215,33 +245,3 @@ Aged care providers in the New South Wales Southern Highlands say losing on-call
 A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.
 
 標籤：Sport、Cricket
-
-
----
-### NSW rolls out vape recycling plan as battery fires plague rubbish trucks
-
-*2026-12-19 23:12｜Jessica Kidd*
-
-The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.
-
-標籤：Vaping、State and Territory Government、Fires、Batteries
-
-
----
-### Restaurant removes images after backlash over AI-altering of woman's ethnicity
-
-*2026-12-19 23:05｜Madeleine Rojahn*
-
-A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.
-
-標籤：AI、Social Media、Hospitality Industry
-
-
----
-### When Christmas means spreading love and joy to those who need it most
-
-*2026-12-19 23:00*
-
-In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
-
-標籤：Family and Relationships、Human Interest

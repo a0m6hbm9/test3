@@ -1978,7 +1978,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2025-02-26 22:46*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -1986,7 +1986,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 無獨有偶，原來“說好香港故事”這招客的伎倆，遠在16,356公里遠的南美洲委內瑞拉首都卡拉卡斯，同期間也出現了一個“說好委內瑞拉故事”的宣傳活動。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -1994,11 +1994,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
@@ -2030,7 +2030,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
@@ -2098,7 +2098,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2025-01-05 22:50*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2106,11 +2106,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 移英港人子女湧入英國學校這股洪流中，學生或有失落與迷惘的時候，但一位早已落地生根的香港人，守護在這些被連根拔起的幼苗中，適時提供協助，希望他們能在被移植的英倫新土壤中茁壯成長。鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2122,11 +2122,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：移英港人推動粵語文化創新 (第二集)
 
@@ -2138,7 +2138,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2025-01-05 01:08*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
@@ -2146,15 +2146,15 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
@@ -2258,7 +2258,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2024-11-28 23:28*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：移英港人推動粵語文化創新 (第一集)
 
@@ -2266,11 +2266,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 隨著新學年開始不久，如何確保年幼子女能說得一口流利粵語，繼續成為移居英國香港人父母的關注焦點。一家近年特別針對這社群而創立的港人中文學校負責人承認，他們在推廣粵語教育時面對的困難，不僅在於香港流行文化的式微，也受制於不同華人組織的背景，難以有效合作，致使粵語的承傳工作挑戰重重，其背負的使命也任重道遠。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2278,15 +2278,15 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2326,7 +2326,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2418,7 +2418,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2024-09-27 01:20*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第一集)
 
@@ -2426,11 +2426,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 因參與網上惡搞習近平於兩年多前遭香港國安警員調查而最終逃亡美國的15嵗香港少年-易碎君，近日在美國展開人生新的一頁，正式開始就讀大學，攻讀電腦課程。在這顛沛流離的孤獨人生旅程中，他無怨無悔，不欲帶著仇恨過活，從關心身邊流亡美國的港人做起，希望在學有所成後，回饋美國，貢獻社會。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2442,11 +2442,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 

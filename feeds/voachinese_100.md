@@ -1948,7 +1948,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/dcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div>
 
 曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
 

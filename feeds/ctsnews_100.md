@@ -1,48 +1,124 @@
-### 接公園水澆花！　男稱好心幫忙　市府：未經同意不可私接 - 社會
+### 范斯出席青年活動遭噓　怒嗆反對者「上台說個夠」 - 國際
 
-*2026-12-20 13:30｜華視新聞網*
+*2026-12-20 14:25｜華視新聞網*
 
-接公園水澆花！ 男稱好心幫忙 市府：未經同意不可私接
+范斯出席青年活動遭噓 怒嗆反對者「上台說個夠」
 
-台中有民眾直擊北屯區1處公園外，1名男住戶拿水管接上公園內的水，幫外面的植栽澆花，疑似有公水私用的行為。實際找到被指控的住戶，坦承公園外的樹木上綁了幾株蘭花苗確實是自己的，但他澄清當初買水管的目的是好心想幫公園內的植栽澆灌，不過市府表示不論何種用途，民眾都不能私接水管，區公所也會派人到現場宣導，評估是否將水龍頭上鎖。
+美國副總統范斯，昨(19)日出席一場保守派青年組織活動，卻罕見遭台下的反對者報以噓聲，這些人高喊「絕不挺范斯」等口號，最後范斯也當場動怒，直接質問其中一名反對者，怎麼不自己上台說個夠。
 
-民眾用手機錄下，一名男子拿著水管，正在幫公園外的樹木植栽澆灌，不過觀察這條水管，卻是從公園內的水龍頭，往外延伸出去，附近民眾說：「如果說用公用的東西，幫忙是可以，那你用到私人的東西，當然是不行。」
+=綜合美國媒體報導，雖然抗議人數並不多，但聲音很大，導致范斯的演說好幾次被打斷。不過范斯也表示，這些人是對11月期中選舉結果感到失望的人們，他也了解他們的挫敗感。有分析認為，這個場面也凸顯，共和黨內在選後嚴重分裂，范斯意圖角逐2028大選的前景，也因此充滿變數。
 
-事發在台中北屯區的水景公園，民眾質疑，難道公園內的公共水源，被當成了私人水龍頭嗎，實際找到被指控的這位住戶，被指控當事人說：「我自己買的管子，你看看他把它割成這樣。」堆在樹旁的水管，出現好幾個用紅色膠帶修補過的痕跡，男子說水管是被附近鄰居惡意割斷，面對其他人指控疑似公水私用，男子也有話要說，被指控當事人說：「市政府只有跟人家交出去掃地，我買了水管，花一千多塊來澆水，我做好事還被他說我公水私用。」
+美國副總統范斯說：「我聽到那邊有少數人在干擾，你們知道...，我知道有人希望...，(絕不挺范斯，絕不挺范斯...)，我看到那邊那位男生，這是我給你的挑戰，與其...與其打斷這場上千人來聽的演說，你怎麼不快上台為自己發聲，來啊，朋友。」
 
-除了幫公園內的植栽澆花，男子也坦承，在公園外樹木上綁著的蘭花苗，是他自己的東西，當時覺得丟了可惜就它們綁在樹上，會順便幫它們澆花，但針對這樣行為，台中市府表示，不論何種用途都不能私自接水管，而負責管理的北屯區公所，也會派人到現場，釐清水源權屬以及使用情形，除了張貼告示加強宣導及勸導，後續也會評估是否將龍頭上鎖。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7b/7d/98/50/7b7d9850418da9e45451197059515f22.webp"></div>
+伊朗最高領袖警告美國、以色列勿再發動新攻擊
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087961.jpg"></div>
+美人口成長率創歷史新低 移民淨移入72年來首度轉負
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113100134.jpg"></div>
+2028美國總統大選 共和黨多名眾議員力拱盧比歐參選
 
-標籤：台中、公園、澆花、水源
+美以領導人通話討論伊朗戰事 以方促期中選舉後立即攻擊
+
+紐時：川普不滿范斯未力挺對伊朗開戰 私下盛讚盧比歐
+
+美向菲律賓提供防務協助 川普：菲同意向美採購農產品、能源
+
+挺范斯.盧比歐選總統 川普卻未講明「范盧」或「盧范」配
+
+民主黨下一個歐巴馬 奧索夫連任參議員問鼎白宮機率增
+
+川普揚言重拳出擊伊朗 德黑蘭警告戰事恐擴大
+
+范斯：未見黃仁勳犯罪證據 輝達晶片對AI領先至關重要
+
+川普稱伊朗戰爭基本結束 稱目前無須升高軍事行動
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113405.jpg"></div>
+
+標籤：美國、怒嗆、范斯、青年活動
 
 
 ---
-### 傳傅崐萁轟藍白協調小組「談哪都死」　藍：認知落差 - 政治
+### 台鐵APP增「花東優惠常客設定」　明年可實名制訂票 - 綜合
 
-*2026-12-20 13:20｜華視新聞網*
+*2026-12-20 14:20｜華視新聞網*
 
-傳傅崐萁轟藍白協調小組「談哪都死」 藍：認知落差
+台鐵APP增「花東優惠常客設定」 明年可實名制訂票
 
-立法院國民黨團16日召開地方選舉後第一次的黨團大會，會中談到不少2028大選的布局，其中就包含了藍白合作，希望避免重演2024年的分裂局面！不過時隔幾天，有平面媒體報導，黨團總召傅崐萁在會議過程中，大罵國民黨中央的藍白協調小組，怒轟小組「談到哪裡，哪個地方都死」，還點名這次大選中，包含新竹縣、台中市等4個縣市，要求得開內部檢討會議，但黨中央置之不理。對此有黨務人士表示，藍白協調小組負責的縣市，可能和傅崐萁的認知上有落差。
+台鐵E訂通APP再升級，新增花東優惠「選擇常用乘客」功能，旅客預先設定證號，未來免重複輸入，明年3月更將推出花東實名制加班車可在APP訂票。
 
-國民黨立委接續現身，這是立法院國民黨團16日召開的黨團大會，也是九合一大選後的首次會議！國民黨立院黨團總召傅崐萁(12/16)說：「我們沒有憂傷的時間，我們必須要即刻地振作，要盡快地推出2028藍白合，我們的總統候選人。」談起黨內敗選檢討，黨團總召傅崑萁給建言，強調備戰後年總統大選刻不容緩。
+台鐵公司說明，這次APP改版主要優化2項功能，首先新增花東優惠常用乘客設定，讓旅客可預先輸入乘客證號，以後申請優惠時直接選取，不必反覆填寫資料。台鐵預告，預計於116年3月底前，在APP新增花東常態及連假加班車實名制訂票功能，並整合花東會員點數倍數回饋優惠，讓旅客未來透過手機就能更便利地完成訂票及優惠申請。
 
-而據悉，裡頭的的閉門會議，同樣砲聲隆隆，有平面媒體報導，傅崐萁在黨團大會，抨擊黨中央藍白協調小組，根本形同虛設還騙他，更怒轟「談到哪裡哪個地方都死」，像是新竹縣竹北市斗六市和台中市，自己要求重談繼續談，要開內部檢討會議，但黨中央都不開也不洽談，等於請自己掛名卻被架空，而該小組成員包含副主席李乾龍、組發會主委李哲華。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-台北市議員當選人(眾)許甫說：「藍白小組在後期，其實比較重要的溝通的部分是斷連，那我覺得各自大家雙方都有一些部分，可以帶回去做檢討的會議。」民眾黨，對於傅崑萁的意見有同感，不過當天與會的立委，忙緩頰！立委(國)李彥秀說：「國民黨是一個民主的政黨，大家都是有話直說，委員們也都非常關心2028總統跟立委的選舉，中間並沒有爭執或者是口氣急促的狀況。」
+中國機器人將採實名制 明年2月實施「一機一碼」
 
-至於國民黨中央則有黨務人士私下透露，藍白協調小組，僅針對新北市新竹市，宜蘭縣及嘉義市，4個縣市長選舉進行整合，和傅崐萁可能存在認知上的落差，2028國民黨想重整旗鼓，但黨內聲音，此刻依舊分歧！
+台鐵APP訂票新制！ 11/10起「開車前5分鐘」仍可購票
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113510.jpg"></div>
+SpaceX星艦第16次試飛 再拚上下節完整回收
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611133100917.jpg"></div>
+東北季風影響桃園以北偏涼 北涼南暖注意溫差
 
-標籤：立法院、國民黨、國民黨團、傅崐萁、民眾黨
+當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
+
+熱帶性低氣壓最快23日成颱 28、29日桃園以北及宜蘭有雨
+
+蔣萬安拋松山機場遷移 侯友宜：配套要做好
+
+國泰爆資安漏洞「智能阿發」急暫停 官方：調查中
+
+強風引發揚塵 雲林麥寮罕見空氣品質褐紅警報
+
+中秋各地有望賞月 颱風舒力基最快24日生成、25日增強中颱
+
+颱風薔琵遠離花東防較大雨勢 10/27迎東北季風轉涼
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5c/2e/13/27/5c2e132757f0cef9ee1c337aaa4cd30e.webp"></div>
+
+標籤：花東、台鐵、訂票、明年、實名制
+
+
+---
+### 國泰爆資安漏洞「智能阿發」急暫停　官方：調查中 - 綜合
+
+*2026-12-20 14:15｜華視新聞網*
+
+國泰爆資安漏洞「智能阿發」急暫停 官方：調查中
+
+國泰世華銀行爆出數位驗證碼異常事件，不少用戶沒操作網銀，卻收到國泰世華智能助理發送的身分驗證動態密碼，部分存戶更發現來自海外IP的登入失敗紀錄，加上客服電話難以接通，已有存戶急忙鎖卡、轉出存款自保。
+
+目前智能助理「阿發」網頁及APP兩大服務管道均顯示系統維護中，據了解、異常登入IP所在地包括日本、韓國、印度、印尼、越南、中國及美國等7地，國泰世華回應，已即時啟動安全應變機制，正積極查明原因中，如收到非本人發起的驗證簡訊請勿輸入、回覆或提供驗證碼給他人。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+SpaceX星艦第16次試飛 再拚上下節完整回收
+
+北市攜5銀行辦塗銷抵押權 民眾免跑地所、2分鐘就完成
+
+南韓國安爆漏洞！ 近2百輛中製電車自由進出軍事重地
+
+鴻佰傳遭竊晶片 專家揭「螞蟻搬象」內控漏洞
+
+歐洲頻傳超市遭駭客 冷凍食品全報廢損失慘重
+
+運鈔車駕駛監守自盜 運鈔SOP漏洞引關注
+
+抗網攻！法資安公司實驗室 「白帽駭客」找漏洞
+
+當資金湧向AI 台灣青年靠食品、美妝登富比世榜單
+
+含李在明「專機乘客名單」洩個資 青瓦台急開會
+
+撈中獎資訊冒領千萬發票 嫌稱「AI輔助自學」警：漏洞已修補
+
+AI揪程式2漏洞！ 駭伺服器百萬次 多國網站一度癱
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611033096792.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093073.jpg"></div>
+
+標籤：漏洞、國泰世華、資安
 
 
 ---
@@ -152,7 +228,7 @@
 
 不少參賽者，堅持到終點在最後一刻，跌坐在終點前，一年一度的馬拉松盛事，無論是否完賽，都已經是挑戰自我的最佳證明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113908.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113908.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113902.jpg&q=1"></div>
 
@@ -342,7 +418,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611213103661.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113908.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113908.jpg&q=1"></div>
 
 標籤：合歡山、低溫、降雪
 
@@ -382,7 +458,7 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -428,15 +504,15 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=60"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=65"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -456,9 +532,9 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110661.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100197.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100197.jpg"></div>
 
 標籤：綠鬣蜥、人行道、農業局、水溝蓋
 
@@ -488,43 +564,59 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 總預算朝野攻防持續，但民眾只盼行政作業再快一點，讓一萬元紅包，安穩入袋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109813.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109813.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
 
 標籤：賴清德、紅包、現金、日期、普發
 
 
 ---
-### 武陵櫻花季鑽漏洞　「假登山真賞櫻」者禁入園3年 - 綜合
+### 接公園水澆花！　男稱好心幫忙　市府：未經同意不可私接 - 社會
 
-*2026-12-19 19:45｜華視新聞網*
+*2026-12-20 13:30｜華視新聞網*
 
-武陵櫻花季鑽漏洞 「假登山真賞櫻」者禁入園3年
+接公園水澆花！ 男稱好心幫忙 市府：未經同意不可私接
 
-武陵農場櫻花季，將在明年2月13日到3月1日實施交通管制，由於賞櫻客和登山客會經過同一個車輛管制口，警方查驗車證後放行，無法確認遊客的目的地，部分民眾趁機鑽漏洞，假借登山名義取得車證後，不去登山而是進園賞櫻，等於占用山屋名額，雪管處明年將加派人力查核，違規者處以3年不予許可入園的處分。
+台中有民眾直擊北屯區1處公園外，1名男住戶拿水管接上公園內的水，幫外面的植栽澆花，疑似有公水私用的行為。實際找到被指控的住戶，坦承公園外的樹木上綁了幾株蘭花苗確實是自己的，但他澄清當初買水管的目的是好心想幫公園內的植栽澆灌，不過市府表示不論何種用途，民眾都不能私接水管，區公所也會派人到現場宣導，評估是否將水龍頭上鎖。
 
-粉嫩櫻花盛開，山林被染上浪漫的粉紅色彩，每年武陵農場櫻花季，總吸引大批遊客上山朝聖，園方也宣布明年櫻花季，將在2/13到3/1，實施交通管制。
+民眾用手機錄下，一名男子拿著水管，正在幫公園外的樹木植栽澆灌，不過觀察這條水管，卻是從公園內的水龍頭，往外延伸出去，附近民眾說：「如果說用公用的東西，幫忙是可以，那你用到私人的東西，當然是不行。」
 
-雪管處遊憩科長潘振彰說：「都必須要取得車輛通行證，也就是說我們每天，會有6千個人可以進去。」
+事發在台中北屯區的水景公園，民眾質疑，難道公園內的公共水源，被當成了私人水龍頭嗎，實際找到被指控的這位住戶，被指控當事人說：「我自己買的管子，你看看他把它割成這樣。」堆在樹旁的水管，出現好幾個用紅色膠帶修補過的痕跡，男子說水管是被附近鄰居惡意割斷，面對其他人指控疑似公水私用，男子也有話要說，被指控當事人說：「市政府只有跟人家交出去掃地，我買了水管，花一千多塊來澆水，我做好事還被他說我公水私用。」
 
-不過就算祭出嚴格交管，還是有人找到漏洞，從地圖來看，武陵農場和雪山登山口，都會經過台7甲線，所以賞櫻客和登山客，共用車輛管制口，警方查驗合格車證就會放行，卻無法確認遊客實際目的地，讓部分民眾有機可乘，假登山真賞櫻。
+除了幫公園內的植栽澆花，男子也坦承，在公園外樹木上綁著的蘭花苗，是他自己的東西，當時覺得丟了可惜就它們綁在樹上，會順便幫它們澆花，但針對這樣行為，台中市府表示，不論何種用途都不能私自接水管，而負責管理的北屯區公所，也會派人到現場，釐清水源權屬以及使用情形，除了張貼告示加強宣導及勸導，後續也會評估是否將龍頭上鎖。
 
-之所以有人打起登山名額的主意，就是因為櫻花季管制期間，車輛通行證得來不易。
+<div align="center"><img src="https://www.cts.com.tw/data/images/7b/7d/98/50/7b7d9850418da9e45451197059515f22.webp"></div>
 
-一般遊客得先搶到農場內的房間或營位，登山客則得取得多日登山入園許可，才有資格申請車證，單日登山客和一般賞櫻散客，若沒有住宿資格，就必須搭乘大眾運輸工具。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087961.jpg"></div>
 
-雪管處遊憩科長潘振彰說：「過去因為申請登山之後，沒上山而取得(車證)，被我們發現之後，我們會處以3年的停止入園的處分。」
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113100134.jpg"></div>
 
-雪管處統計，2023年有24人違規，隔年增加到28人，2025年則有2人，今年沒有違規裁處案件，違規者皆遭處以3年不予許可入園。
+標籤：台中、公園、澆花、水源
 
-為了防堵亂象，明年雪管處也將加派人力，在登山口山屋及營地加強查核，畢竟山屋名額有限，別為了賞櫻，占著床位卻不登山，犧牲其他山友的登山權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
+---
+### 傳傅崐萁轟藍白協調小組「談哪都死」　藍：認知落差 - 政治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
+*2026-12-20 13:20｜華視新聞網*
 
-標籤：違規、處分、武陵、櫻花季
+傳傅崐萁轟藍白協調小組「談哪都死」 藍：認知落差
+
+立法院國民黨團16日召開地方選舉後第一次的黨團大會，會中談到不少2028大選的布局，其中就包含了藍白合作，希望避免重演2024年的分裂局面！不過時隔幾天，有平面媒體報導，黨團總召傅崐萁在會議過程中，大罵國民黨中央的藍白協調小組，怒轟小組「談到哪裡，哪個地方都死」，還點名這次大選中，包含新竹縣、台中市等4個縣市，要求得開內部檢討會議，但黨中央置之不理。對此有黨務人士表示，藍白協調小組負責的縣市，可能和傅崐萁的認知上有落差。
+
+國民黨立委接續現身，這是立法院國民黨團16日召開的黨團大會，也是九合一大選後的首次會議！國民黨立院黨團總召傅崐萁(12/16)說：「我們沒有憂傷的時間，我們必須要即刻地振作，要盡快地推出2028藍白合，我們的總統候選人。」談起黨內敗選檢討，黨團總召傅崑萁給建言，強調備戰後年總統大選刻不容緩。
+
+而據悉，裡頭的的閉門會議，同樣砲聲隆隆，有平面媒體報導，傅崐萁在黨團大會，抨擊黨中央藍白協調小組，根本形同虛設還騙他，更怒轟「談到哪裡哪個地方都死」，像是新竹縣竹北市斗六市和台中市，自己要求重談繼續談，要開內部檢討會議，但黨中央都不開也不洽談，等於請自己掛名卻被架空，而該小組成員包含副主席李乾龍、組發會主委李哲華。
+
+台北市議員當選人(眾)許甫說：「藍白小組在後期，其實比較重要的溝通的部分是斷連，那我覺得各自大家雙方都有一些部分，可以帶回去做檢討的會議。」民眾黨，對於傅崑萁的意見有同感，不過當天與會的立委，忙緩頰！立委(國)李彥秀說：「國民黨是一個民主的政黨，大家都是有話直說，委員們也都非常關心2028總統跟立委的選舉，中間並沒有爭執或者是口氣急促的狀況。」
+
+至於國民黨中央則有黨務人士私下透露，藍白協調小組，僅針對新北市新竹市，宜蘭縣及嘉義市，4個縣市長選舉進行整合，和傅崐萁可能存在認知上的落差，2028國民黨想重整旗鼓，但黨內聲音，此刻依舊分歧！
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113510.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611133100917.jpg"></div>
+
+標籤：立法院、國民黨、國民黨團、傅崐萁、民眾黨
 
 
 ---
@@ -534,7 +626,7 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 國票證券啟動全台愛心列車 從北到南接力送暖實踐在地共好
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F12%2Fa6%2F15%2Ff8%2F12a615f8524ca2cc466f3d8f664ae88f.webp&q=75"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/12/a6/15/f8/12a615f8524ca2cc466f3d8f664ae88f.webp"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
 
 歲末年終之際，國票證券【年末送暖・在地共好】公益行動，以「全台愛心列車」為概念，由總公司發起，帶領各地分公司接力參與，串聯各地社福機構與公益團體，將關懷延伸至兒少照顧、身心障礙者支持、高齡服務與家庭扶助等領域。此次活動結合國票證券遍布全台的服務據點，鼓勵分公司深入了解地方需求，透過物資捐贈與實際關懷，將企業資源送往有需要的地區與族群，讓歲末送暖不再侷限於單一善舉，而是由北到南共同響應的公益行動。
 
@@ -542,23 +634,23 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe7%2F22%2F6f%2F60%2Fe7226f60409c0918452a06d7adf7dc8e.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e7/22/6f/60/e7226f60409c0918452a06d7adf7dc8e.webp"></div>
 
 隨著總公司從台灣頭啟動的「愛心列車」，國票證券從北到南超過25家分公司也一一投入善舉，依據不同地區的需求，與合適的公益機構合作。各地分公司接洽機構涵蓋多元社福領域，包括台北衡山基金會、台北伯大尼之家、南崁的衛生福利部北區兒童之家、桃園的景仁殘障教養院、台南麻豆普門仁愛之家，以及台東柏林老人養護中心...等，依照機構實際需要捐贈生活用品及相關物資。從台灣北部、中部、南部的兒少關懷，遠到東台灣的長者照護，以各地分公司作為愛心節點，用深耕地方的形式投入公益，讓愛心列車沿著企業服務網絡，串聯在地資源，將關懷送至台灣各個地方，真正送到有需求的族群手中。
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f4/97/1d/0f/f4971d0fce249c8950ea71359bf92f1d.webp"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113794.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113794.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113791.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113792.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113792.jpg"></div>
 
 標籤：公益、國票證券
 
@@ -584,11 +676,11 @@ UBA賽事主播說：「今天12月19日星期六，我們在健行科技大學�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -630,11 +722,11 @@ MLB持續支持驕傲之夜 惟場上禁穿特殊主題球衣
 
 大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -646,25 +738,25 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -746,13 +838,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -772,11 +864,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -808,11 +900,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 輝達晶片走私風波愈擴愈大，台廠如果以身試法想圖謀暴利，恐怕只會踩上紅線得不償失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113814.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113813.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113812.jpg"></div>
 
 標籤：美國、名單、封殺、輝達
 
@@ -854,15 +946,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 中國宣布10項對台措施 柯志恩：盼走得長遠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -884,7 +976,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113930.jpg"></div>
 

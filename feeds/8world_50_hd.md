@@ -1,3 +1,167 @@
+### 日本关东甲信地区及静冈县料迎降雪
+
+*2026-12-20 14:06｜8world*
+
+摘要：受低气压系统影响，关东甲信地区和静冈县预计20日下午至21日早上降雪，山区将有大雪。
+
+甲信地区降雪量可能达30厘米，东京都23区可能达5厘米；若气温低于预期，可能出现警报级大雪。
+
+气象厅提醒防范积雪和路面结冰造成交通受阻；日本政府已设情报联络室，国土交通省呼吁避免非必要外出。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-c4fa8461.jpg?w=1200&ssl=1&quality=75"></div>
+
+关东甲信地区预计迎来降雪。（图：彭博社）
+
+受日本本州以南的低气压系统影响，包括东京都在内的关东甲信地区，以及静冈县，预计从今天（20日）午后到明天（21日）早上迎来降雪。
+
+《日本放送协会NHK》报道，气象厅的预报显示，关东地区和静冈县的山区将出现大雪。包括东京都23区在内的关东南部平原地区也可能出现积雪。
+
+当局预计，甲信地区的降雪量可能高达30厘米。关东北部山区可能达到25厘米；北部及南部低洼地区的降雪量则可能多达10厘米；东京都23区可能达到5厘米。
+
+气象厅警告，如果气温低于预期，可能会触发警报级别的大雪天气。
+
+气象厅呼吁民众警惕积雪或路面结冰造成的交通受阻情况，同时留意电线和树木积雪的情况。
+
+《共同网》报道，日本政府为防备降雪，已在首相官邸的危机管理中心设置了情报联络室。
+
+国土交通省呼吁可能积雪地区的民众避免非必要不紧急的外出，不得不开车出行时采取安装雪地胎或防滑链等措施。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
+
+標籤：日本、降雪
+
+
+---
+### 马国东运会新增三项运动 奖牌项目增至494项
+
+*2026-12-20 13:58｜8world*
+
+摘要：明年马来西亚东运会新增健美、运动攀岩和铁人三项，正式运动增至46个。
+
+奖牌项目从473项增至494项，涵盖75个分项。
+
+匹克球和啦啦队获准列为表演项目，不计入正式奖牌榜。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-72f457ca.jpg?w=1200&ssl=1&quality=75"></div>
+
+明年在马来西亚举行的东南亚运动会的项目增加到46个。（图：马新社）
+
+明年在马来西亚举行的东南亚运动会的赛事规模进一步扩大，健美、运动攀岩及铁人三项正式获准纳入，使所涵盖的运动项目增加到46个。
+
+《星洲网》报道，东运会联合会执行委员会前天（18日）举行会议，并正式批准修订后的比赛计划。新增的三项运动共设14个奖牌项目，另外7个奖牌项目则加入现有运动项目。
+
+这使明年的东运会奖牌项目从原定的473项，增加到494项，涵盖46个运动项目及75个分项，也为各国运动员提供更多争夺奖牌的机会。
+
+另一方面，匹克球及啦啦队也获批准成为东运会的表演项目，但这两项运动不会计入正式奖牌榜。
+
+根据最新比赛计划，494个奖牌项目当中，男子项目占239项；女子项目203项；混合项目则有52项。
+
+马国东运会定明年9月18日到29日举行，赛事分布在吉隆坡、砂拉越、槟城及柔佛四个主办区域。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
+
+標籤：马来西亚、东运会、seagames
+
+
+---
+### 武吉知马四起破门行窃案全侦破 两嫌犯一落网一已离境
+
+*2026-12-20 13:49｜8world*
+
+摘要：警方侦破12月武吉知马4起破门行窃案；其中一名中国籍嫌犯Lin Fuping明天（21日）将被加控一项罪名。
+
+警方相信Lin涉及12日青美道和华登园路两起案件，均为单独干案；他已于14日被控。
+
+另两起发生在4日的案件相信由同一人所为，嫌犯已离境，警方正同外国当局合作追查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/a82f801e-e56f-4180-ae6c-d48a3950e63a.jpg?w=1200&ssl=1&quality=75"></div>
+
+警方在其中一起破门行窃案起获总值超过2800新元的现金和外币以及多件首饰。
+
+警方侦破这个月发生在武吉知马的四起破门行窃案，其中一名中国籍嫌犯Lin Fuping早前已被提控。警方在后续调查中发现，他相信也涉及附近华登园路的另一起破门行窃案，明天（21日）将被加控一项破门行窃罪。
+
+涉嫌干下另外两起案件的嫌犯已离境，警方正同外国当局合作追查他的下落。
+
+《8视界新闻网》 早前报道 ，34岁的Lin Fuping涉嫌入境当天在青美道（Greenmead Avenue）一处私宅破门行窃，并在星期二（15日）被警方押回事发现场，协助重组案情。他已在星期一（14日）被控上法庭。
+
+警方今天（20日）发文告表示，青美道和华登园路（Watten Estate Road）的两起破门行窃案都发生在这个月12日。
+
+华登园路的住宅遭窃时，住户并不在家。警方是在调查过程中揭发这起案件，并已联系住户。警方相信，男子两次都是单独干案。
+
+警方将申请继续还押男子助查。破门行窃罪一旦罪成，可被判最长十年监禁，并可另处罚款。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/hero_image_34suibeigaolin_fuping.tuliuweicong.jpeg?w=1200&ssl=1&quality=75"></div>
+
+中国籍男子被押回现场重组案情。（图：刘伟聪）
+
+警方指出，武吉知马一带自12月4日以来共发生四起破门行窃案。除了上述两起案件，另外两起都发生在本月4日，相信是同一人所为，警方已确认嫌犯身份。
+
+这名嫌犯干案后不久就离开新加坡，当时警方还未查明他的身份。警方目前正同外国当局合作，追查他的下落。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
+
+標籤：破门行窃、housebreaking、Theft、武吉知马、Bukit Timah
+
+
+---
+### 西班牙国营铁路及包裹递送公司遭网络攻击 客户个人资料外泄
+
+*2026-12-20 13:51｜8world*
+
+西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。公司建议客户更改账户密码，并密切留意是否出现任何异常活动。公司没有透露有多少人受网络攻击影响。在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
+
+摘要：西班牙国营铁路运营商Renfe遭网络攻击，客户个人资料外泄。
+
+Renfe本月14日发现攻击；外泄资料包括电邮、电话和会员奖励计划密码，不含信用卡及身份证件号码。
+
+GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓名、地址、电邮及电话外泄；两家公司均未透露受影响人数。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/afp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg?w=1200&ssl=1&quality=75"></div>
+
+西班牙国营铁路运营商Renfe。（图：法新社）
+
+西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。
+
+公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。
+
+外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。
+
+公司建议客户更改账户密码，并密切留意是否出现任何异常活动。
+
+在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。
+
+外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
+
+標籤：西班牙、西班牙国营铁路、Renfe
+
+
+---
 ### 黄伟中：全球金融机构未来数月或面对更多网络攻击
 
 *2026-12-20 13:19｜8world*
@@ -434,96 +598,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 
 ---
-### 日本明年樱花料提早绽放 东京3月19日或率先开花
-
-*2026-12-20 10:54｜8world*
-
-摘要：日本2027年樱花预计多地提早绽放，东京料3月19日率先开花，比历年平均早5天。
-
-日本北部和东部花期预计提前，西部大致接近往年或稍早；九州部分地区可能较迟。
-
-气象机构指冬季至初春气温偏高将加速花芽生长，抵消东、西部较迟解除休眠的影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F29%2F000_a4zw2ke.jpg%3Fitok%3DFjk1lAHo&q=75"></div><p align="center"><em>000 a4zw2ke</em></p>
-
-民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
-
-民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
-
-计划明年前往日本赏樱的国人可以留意了！受气温偏高影响，日本多地的樱花预计将比往年提早绽放，其中东京预计于明年3月19日率先迎来樱花季，比历年平均开花日期提早五天。
-
-日本气象株式会社（Japan Meteorological Corporation）公布2027年首轮樱花开花及盛开日期预测，涵盖日本全国约1000个赏樱地点。
-
-根据预测，日本北部地区的樱花将比往年明显提早绽放，东部地区的花期也将提前，西部地区则预计与往年相近或有所提前。不过，九州部分地区的樱花可能比往年迟开。
-
-日本气象株式会社指出，樱花的花芽在开花前一年的夏季形成，并于秋季进入休眠状态。花芽须经历一段时间的冬季低温才能解除休眠，随后随着气温回升逐渐生长，直至开花。
-
-受今年秋季至冬季气温偏高影响，日本东部和西部地区的樱花花芽预计将分别比往年迟约七至十天解除休眠。
-
-不过，从今年冬季至明年初春，日本各地的气温预计将明显高于往年，加速花芽生长，弥补较迟解除休眠所造成的生长延误，使多地樱花得以提早绽放。
-
-至于日本北部地区，樱花花芽解除休眠的时间预计与往年相近，加上随后气温偏高，花芽生长速度将明显加快，促使樱花比往年显著提早绽放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fdownload.png%3Fitok%3DB_fG2h6t&q=75"></div>
-
-根据预测，东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。（图：日本气象株式会社）
-
-东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。
-
-岐阜和名古屋预计紧随其后，于3月20日开花，分别比往年提早五天和四天，其中名古屋的樱花预计于3月30日盛开。
-
-广岛的樱花预计于3月21日开花，并于3月31日盛开。
-
-深受游客欢迎的大阪和京都，樱花预计同样于3月24日绽放，并分别于3月31日和4月1日迎来盛开期。
-
-金泽和仙台的樱花预计分别于3月28日和31日开花，并于4月2日和5日盛开。
-
-长野和青森的樱花则预计分别于4月4日和10日绽放，并于4月8日和14日迎来盛开期。
-
-北海道札幌的樱花预计于4月20日绽放，比往年提早11天，并于4月23日迎来盛开期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_105308.png%3Fitok%3DxSusHzRB&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
-
-
----
-### 古巴总统强硬回应特朗普威胁 称仍愿同美国展开对话
-
-*2026-12-20 10:50｜8world*
-
-摘要：古巴总统迪亚斯-卡内尔19日强硬回应特朗普威胁，称任何攻击古巴者将面对“人间地狱”。
-
-他同时表示，古巴不希望同美国发生军事冲突，仍愿通过严肃、负责任对话处理分歧。
-
-特朗普此前称古巴未来两年或出现重大积极变化；据报道，美国军方正拟定可能对古巴采取军事行动的方案。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2Ftrump-cuba.jpg%3Fitok%3D_hK9ThBN&q=75"></div><p align="center"><em>美国持续对古巴施压。（图：法新社）</em></p>
-
-古巴总统迪亚斯-卡内尔（Miguel Diaz-Canel）强硬回应美国总统特朗普发出的威胁，誓言任何攻击古巴的人都将面对“人间地狱”。
-
-卡内尔昨天（19日）在立法会最后一天会议上发表讲话时，发出这项警告。
-
-不过，他同时表示，并不希望同美国发生军事冲突。古巴仍真诚愿意通过严肃和负责任的对话，寻求解决双方部分分歧的办法。
-
-较早前，特朗普预测，未来两年内，古巴将发生一些非常重大且积极的变化。当被问及美国是否可能推翻古巴政权时，特朗普表示，相关变化可能来得更快。
-
-另外，据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
-
-標籤：古巴、美国、特朗普
-
-
----
 ### 一家四口经济支柱遭车撞伤 妻子发文寻目击者
 
 *2026-12-20 10:02｜8world*
@@ -538,7 +612,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/934795958_30756920110564581_8622603558115002960_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F934795958_30756920110564581_8622603558115002960_n.jpg%3Fitok%3D3TkIK4gD&q=75"></div>
 
 男子被撞后一度失去意识，醒来时发现自己躺在草地上，但他记得自己当时才走到行人过道的一半。（图：Facebook/Carmen Pang）
 
@@ -546,7 +620,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有两岁半和六个月大，丈夫是家中唯一的经济支柱，这场车祸彻底扰乱了一家四口的日常生活。她表示，孩子们很想念爸爸抱着他们、陪他们玩耍的时光，而身为妻子和母亲，看着丈夫受伤，自己又必须设法维持家庭生活，让她感到十分心痛。 她指出，虽然他们已掌握涉事车辆的车牌资料，但据她所知，事发地点没有交通监控摄像头，因此希望通过寻找目击者，还原事发经过。 她呼吁在12月17日晚上11点45分到隔天凌晨12点半之间，经过有关路段的驾车人士，以及附近居民和商家，如果有行车记录仪或闭路电视画面，能主动联系她。 Carmen Pang特别感谢一名车牌号码为FBJ 8XXD的摩托车骑士下车协助她的丈夫。不过，她当时未能及时取得对方的联络资料，因此希望对方看到帖文后能同她取得联系。 她强调，家人无意妄下定论或指责任何人，只希望通过目击者提供的资料进一步了解事故的来龙去脉。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_100223.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_100223.png%3Fitok%3DYmRCKYJs&q=75"></div>
 
 一家四口经济支柱遭车撞伤，妻子发文寻目击者。（图：Facebook/Carmen Pang）
 
@@ -574,7 +648,7 @@ Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_095429.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_095429.png%3Fitok%3D3z_mIyOG&q=75"></div>
 
 本地近日发生一起涉及手机号码被循环使用的错误转账事件，引发网民热议。（图：CNA/Gaya Chandramohan）
 
@@ -670,13 +744,13 @@ OC Queen Street董事总经理许嘉麟律师表示，误收他人的款项本�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.40.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烟霾及雨季影响马国榴梿收成。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.40.jpeg%3Fitok%3DhEsJ0WC1&q=75"></div><p align="center"><em>烟霾及雨季影响马国榴梿收成。</em></p>
 
 马来西亚这一季的榴梿收成受到烟霾和雨季影响。受访业者透露，部分果园产量锐减多达九成，本地榴梿售价上涨约15%到40%，部分热门品种每公斤比去年同期贵10多元。
 
 受访业者表示，年底的榴梿产季比往年延迟近一个月，供应期可能持续到明年农历新年。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.43_1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>业者表示今年榴梿产量明显减少。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.43_1.jpeg%3Fitok%3Dc1H5NVNt&q=75"></div><p align="center"><em>业者表示今年榴梿产量明显减少。</em></p>
 
 Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今年榴梿产量明显减少，主要是因为部分果园在榴梿树开花期间遇上烟霾，影响结果。即使结出果实，也可能因为生长受到影响而提早掉落。
 
@@ -686,7 +760,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 何启贤的店只售卖来自马国彭亨州劳勿的榴梿，包括猫山王、黑金和黑刺等。他表示，这一季的榴梿从本月11日开始到货，但由于产量偏少，售价上涨约30%到40%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.37.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.37.jpeg%3Fitok%3DXM5manGD&q=75"></div>
 
 榴梿店业者指出，进货成本上涨约30%到40%。
 
@@ -700,7 +774,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 他预计，随着柔佛榴梿在未来一两周陆续上市，价格有望回落，降幅预计不超过15%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/gfx_durian2222222.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgfx_durian2222222.jpeg%3Fitok%3DUG-jq_L6&q=75"></div>
 
 随着柔佛榴梿在未来一两周陆续上市，价格有望回落。
 
@@ -740,7 +814,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/04/spacious_seating_areas_at_punggol_coast_hawker_centre.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F04%2Fspacious_seating_areas_at_punggol_coast_hawker_centre.jpg%3Fitok%3DhkbMIlMo&q=75"></div>
 
 榜鹅海岸小贩中心。（图：永续发展与环境部）
 
@@ -772,7 +846,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/chicken_pot.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fchicken_pot.png%3Fitok%3DbZecgiUN&q=75"></div>
 
 本地一名小贩发布视频分享，小贩工作辛苦，希望顾客多体谅，勿随意上网给差评。（截图：TikTok/8889 Chicken Pot）
 
@@ -830,7 +904,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Funtitled_design.jpg%3Fitok%3DH6GcjpkG&q=75"></div>
 
 亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长。（图：亚洲新闻台）
 
@@ -854,7 +928,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 为了达到理想的演奏效果，他甚至可以花上一整天反复练习两、三个音符，父母反而经常劝他早点休息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/inside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_01_58_21.still128.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_01_58_21.still128.jpg%3Fitok%3DhX0r6MYW&q=75"></div>
 
 本地14岁钢琴少年李研恺（Mikkel Lee）。（图：亚洲新闻台）
 
@@ -866,7 +940,7 @@ Mikail的母亲回忆道，儿子曾问她:“我是不是一个很奇怪的人�
 
 如今14岁的他接受居家教育，得以按照自己的学习能力，探索课程大纲以外的知识。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/inside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_14_46_18.still067.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_14_46_18.still067.jpg%3Fitok%3DiuJKxsKz&q=75"></div>
 
 本地少年Mohamed Mikail Mohamed Shahrom（图：亚洲新闻台）
 
@@ -886,7 +960,7 @@ Ashwath并非家中唯一具有过人天赋的孩子。他七岁的弟弟Atharv�
 
 虽然母亲陪Ashwath出国参赛期间，Atharv也能享受和父亲相处的时光，但母亲回国后，Atharv有时会变得更加黏人，渴望得到母亲更多的关注。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/inside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_05_34_09.still085_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Finside-the-minds-of-child-prodigies_-born-gifted-or-made_-_-call-us-wunderkind-part-1_6.00_05_34_09.still085_0.jpg%3Fitok%3Dk3M_Y7oe&q=75"></div>
 
 本地国际象棋少年Ashwath Kaushik（右）和七岁的弟弟Atharv（左）。（图：亚洲新闻台）
 
@@ -940,7 +1014,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/hainan_airlines_plane_boeing_737.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fhainan_airlines_plane_boeing_737.jpg%3Fitok%3DVZrWWGHa&q=75"></div>
 
 海南航空的波音737 MAX 8客机将服务新航线。（图：Facebook/樟宜机场）
 
@@ -951,46 +1025,6 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
 
 標籤：樟宜机场、新航线、中国、海南航空、Changi Airport、Hainan Airlines、山西、太原、山西太原武宿机场、转机
-
-
----
-### 锂电池相关火患倍增 专家提醒留意电池异常征兆
-
-*2026-12-19 22:10｜8world*
-
-摘要：我国今年上半年发生27起涉及行动电源的火患，是2024年全年总数的两倍多。
-
-科技研究局的实验显示，电池过度充电可导致内部材料分解、气体累积，最终膨胀破裂并起火。
-
-专家提醒消费者使用原配充电配件，一旦发现电池鼓胀、异常发热、发出异响或散发异味，应立即停止使用和充电。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-从随身携带的行动电源到家中的电子产品，锂电池已成为日常生活的一部分。不过，电池一旦发生故障，就可能引发火患。专家提醒消费者，除了要留意产品的安全性，也应注意电池出现异常的征兆。
-
-我国涉及行动电源的火患有所增加。单是今年上半年，新加坡民防部队就处理了27起这类火患，是2024年全年总数的两倍多。
-
-科技研究局的研究人员通过受控实验，模拟电池过度充电的情况。电压一旦过高，就会导致电池内部材料分解，并产生气体。
-
-科技研究局电池测试设施经理安德烈亚斯解释，随着气体不断累积，电池会逐渐膨胀，直到无法再容纳这些气体而破裂。
-
-“由于电池内部的材料都是易燃的，释放出来的气体温度也很高，因此电池破裂时通常会立即起火。”
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/burning_batt.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>起火燃烧的电池。</em></p>
-
-专家提醒消费者，在选购电子产品时，应留意产品的安全性。
-
-新加坡竞争与消费者委员会助理总裁（消费者事务）瓦拉指出：“如果购买的产品附有电源适配器和充电线，就应该使用原厂配件，不要随意更换或改装。”
-
-专家也提醒，如果发现电池鼓胀、异常发热、发出异响或散发异味，应立即停止使用设备及充电。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
-
-標籤：锂电池、lithium battery、火患、fire、A*star、新加坡科技研究局、新加坡竞争与消费者委员会、CCCS
 
 
 ---
@@ -1008,7 +1042,7 @@ Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3D_mjIcLA_&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_101921.png?w=1200&ssl=1&quality=75"></div>
 
 新山市区接驳巴士服务已于12月12日投入运作。（图：星洲网）
 
@@ -1342,81 +1376,93 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 
 ---
-### 阿末扎希驳斥推翻马国政府揣测 促勿轻信未经证实消息
+### 日本明年樱花料提早绽放 东京3月19日或率先开花
 
-*2026-12-19 16:38｜8world*
+*2026-12-20 10:54｜8world*
 
-摘要：马来西亚副首相阿末扎希驳斥巫统通过政治手段推翻政府的说法，指外界不应轻信未经证实的揣测。
+摘要：日本2027年樱花预计多地提早绽放，东京料3月19日率先开花，比历年平均早5天。
 
-阿末扎希说，巫统代表大会从未讨论退出政府，并已决议留在团结政府至本届国会任期结束。
+日本北部和东部花期预计提前，西部大致接近往年或稍早；九州部分地区可能较迟。
 
-首相安华早前称有人试图“走后门”推翻政府但未获多数支持，呼吁停止政变企图。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_131402.png?w=1200&ssl=1&quality=75"></div>
-
-马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
-
-马来西亚巫统兼国民阵线主席阿末扎希驳斥外界揣测巫统正通过政治手段推翻现任政府的说法，并指人们不应轻易听信未经证实的事情。
-
-《星洲网》报道，也是马国副首相的阿末扎希今天（19日）出席活动后接受媒体访问时重申，巫统从未在代表大会讨论过退出政府一事，这样的指控不合理。
-
-他说，代表大会已经决议，巫统将继续留在团结政府，直到本届国会任期结束。
-
-针对巫统有意提前解散霹雳和彭亨州议会的报道，阿末扎希表示，媒体不应该基于揣测来制造新闻。
-
-较早前，马国首相安华表示，近期有人试图以“走后门”的方式推翻政府，因未获得多数支持，最终未能得逞。
-
-安华说，任何企图策动政变的行动都应到此为止，让政府能在余下约一年的任期内，继续履行人民赋予的使命。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
-
-標籤：阿末扎希、Ahmad Zahid、推翻政府、巫统、UMNO
-
-
----
-### 西班牙国营铁路及包裹递送公司遭网络攻击 客户个人资料外泄
-
-*2026-12-20 13:51｜8world*
-
-西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。公司建议客户更改账户密码，并密切留意是否出现任何异常活动。公司没有透露有多少人受网络攻击影响。在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
-
-摘要：西班牙国营铁路运营商Renfe遭网络攻击，客户个人资料外泄。
-
-Renfe本月14日发现攻击；外泄资料包括电邮、电话和会员奖励计划密码，不含信用卡及身份证件号码。
-
-GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓名、地址、电邮及电话外泄；两家公司均未透露受影响人数。
+气象机构指冬季至初春气温偏高将加速花芽生长，抵消东、西部较迟解除休眠的影响。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/afp-20261217-e2t99vc-v1-highres-spaintransporttrainaccident.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/29/000_a4zw2ke.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>000 a4zw2ke</em></p>
 
-西班牙国营铁路运营商Renfe。（图：法新社）
+民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
 
-西班牙国营铁路运营商Renfe遭到网络攻击，导致客户个人资料外泄。
+民众聚集在东京的一座公园，欣赏盛开的樱花。（图：法新社）
 
-公司是在这个月14日发现遭到网络攻击，但攻击行动可能在三天前就已开始。
+计划明年前往日本赏樱的国人可以留意了！受气温偏高影响，日本多地的樱花预计将比往年提早绽放，其中东京预计于明年3月19日率先迎来樱花季，比历年平均开花日期提早五天。
 
-外泄的客户个人资料包括电邮地址、电话号码，以及会员奖励计划的密码，但不包括信用卡资料及身份证件号码。
+日本气象株式会社（Japan Meteorological Corporation）公布2027年首轮樱花开花及盛开日期预测，涵盖日本全国约1000个赏樱地点。
 
-公司建议客户更改账户密码，并密切留意是否出现任何异常活动。
+根据预测，日本北部地区的樱花将比往年明显提早绽放，东部地区的花期也将提前，西部地区则预计与往年相近或有所提前。不过，九州部分地区的樱花可能比往年迟开。
 
-在这同时，总部设在荷兰的包裹递送公司GLS位于西班牙的子公司也通报遭到网络攻击，导致部分寄件人及收件人的个人资料外泄。
+日本气象株式会社指出，樱花的花芽在开花前一年的夏季形成，并于秋季进入休眠状态。花芽须经历一段时间的冬季低温才能解除休眠，随后随着气温回升逐渐生长，直至开花。
 
-外泄资料包括姓名、地址、电邮地址及电话号码，但公司没有透露受影响客户的人数。
+受今年秋季至冬季气温偏高影响，日本东部和西部地区的樱花花芽预计将分别比往年迟约七至十天解除休眠。
+
+不过，从今年冬季至明年初春，日本各地的气温预计将明显高于往年，加速花芽生长，弥补较迟解除休眠所造成的生长延误，使多地樱花得以提早绽放。
+
+至于日本北部地区，樱花花芽解除休眠的时间预计与往年相近，加上随后气温偏高，花芽生长速度将明显加快，促使樱花比往年显著提早绽放。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/download.png?w=1200&ssl=1&quality=75"></div>
+
+根据预测，东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。（图：日本气象株式会社）
+
+东京的染井吉野樱预计于明年3月19日率先绽放，并于3月27日迎来盛开期。
+
+岐阜和名古屋预计紧随其后，于3月20日开花，分别比往年提早五天和四天，其中名古屋的樱花预计于3月30日盛开。
+
+广岛的樱花预计于3月21日开花，并于3月31日盛开。
+
+深受游客欢迎的大阪和京都，樱花预计同样于3月24日绽放，并分别于3月31日和4月1日迎来盛开期。
+
+金泽和仙台的樱花预计分别于3月28日和31日开花，并于4月2日和5日盛开。
+
+长野和青森的樱花则预计分别于4月4日和10日绽放，并于4月8日和14日迎来盛开期。
+
+北海道札幌的樱花预计于4月20日绽放，比往年提早11天，并于4月23日迎来盛开期。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_105308.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
 
-標籤：西班牙、西班牙国营铁路、Renfe
+
+---
+### 古巴总统强硬回应特朗普威胁 称仍愿同美国展开对话
+
+*2026-12-20 10:50｜8world*
+
+摘要：古巴总统迪亚斯-卡内尔19日强硬回应特朗普威胁，称任何攻击古巴者将面对“人间地狱”。
+
+他同时表示，古巴不希望同美国发生军事冲突，仍愿通过严肃、负责任对话处理分歧。
+
+特朗普此前称古巴未来两年或出现重大积极变化；据报道，美国军方正拟定可能对古巴采取军事行动的方案。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/22/trump-cuba.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国持续对古巴施压。（图：法新社）</em></p>
+
+古巴总统迪亚斯-卡内尔（Miguel Diaz-Canel）强硬回应美国总统特朗普发出的威胁，誓言任何攻击古巴的人都将面对“人间地狱”。
+
+卡内尔昨天（19日）在立法会最后一天会议上发表讲话时，发出这项警告。
+
+不过，他同时表示，并不希望同美国发生军事冲突。古巴仍真诚愿意通过严肃和负责任的对话，寻求解决双方部分分歧的办法。
+
+较早前，特朗普预测，未来两年内，古巴将发生一些非常重大且积极的变化。当被问及美国是否可能推翻古巴政权时，特朗普表示，相关变化可能来得更快。
+
+另外，据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
+
+標籤：古巴、美国、特朗普
 
 
 ---
@@ -1757,58 +1803,6 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
 
 標籤：黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄敏珊、Madison Huang
-
-
----
-### 澳洲又有两家连锁零售商遭网络攻击 客户资料外泄
-
-*2026-12-19 21:01｜8world*
-
-澳大利亚又有两家连锁零售商遭遇网络攻击。《路透社》报道，两家受影响的超市是凯马特（Kmart）和奥乐齐（Aldi）。凯马特发表声明说，有未经授权的第三方获取了储存在电子商务营销平台Yotpo网站上的客户资料，包括姓名、电邮地址、订单编号和订购的商品。公司就事件向客户道歉，并表示客户的电话号码、住址、密码、付款资料和账户资料并未外泄，事件也已受到控制。奥乐齐澳洲业务部门则表示，部分内部应用程序和供应商系统也受到网络安全事件影响，但没有客户资料外泄，供应链也未受影响。公司正设法尽快恢复受影响的系统。澳洲近期接连发生网络攻击事件，导致多家企业在圣诞购物旺季期间的业务运作受到干扰。澳洲总理阿尔巴尼斯（Anthony Albanese）早前表示，当局正在调查近期针对大型企业的一连串网络攻击，是否由犯罪集团在背后策动。
-
-摘要：澳大利亚连锁零售商Kmart和Aldi遭网络攻击。
-
-Kmart称客户姓名、电邮、订单编号和订购商品外泄；电话号码、地址、密码、付款和账户资料未外泄。
-
-Aldi称部分内部和供应商系统受影响，但客户资料与供应链未受影响；澳洲当局正调查近期攻击是否涉犯罪集团。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-澳大利亚又有两家连锁零售商遭遇网络攻击。
-
-《路透社》报道，两家受影响的超市是凯马特（Kmart）和奥乐齐（Aldi）。
-
-凯马特发表声明说，有未经授权的第三方获取了储存在电子商务营销平台Yotpo网站上的客户资料，包括姓名、电邮地址、订单编号和订购的商品。
-
-公司就事件向客户道歉，并表示客户的电话号码、住址、密码、付款资料和账户资料并未外泄，事件也已受到控制。
-
-奥乐齐澳洲业务部门则表示，部分内部应用程序和供应商系统也受到网络安全事件影响，但没有客户资料外泄，供应链也未受影响。公司正设法尽快恢复受影响的系统。
-
-澳洲近期接连发生网络攻击事件，导致多家企业在圣诞购物旺季期间的业务运作受到干扰。
-
-澳洲总理阿尔巴尼斯（Anthony Albanese）早前表示，当局正在调查近期针对大型企业的一连串网络攻击，是否由犯罪集团在背后策动。
-
-澳洲内政部遭网络攻击 部分线上服务受影响
-
-澳洲又有两家连锁零售商遭网络攻击 客户资料外泄
-
-西班牙接连发生网络攻击 支付平台税务局等多个机构受影响
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=1200&ssl=1&quality=75"></div>
-
-安华：马国每月遭数万次网络攻击 部分来自乌克兰
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_5.55.01_pm.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797743410-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/5500mixueshandapikeqiu_with_title.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5500米雪山打匹克球_subititle</em></p>
-
-標籤：网络攻击、cyberattacks、连锁零售商
 
 
 ---

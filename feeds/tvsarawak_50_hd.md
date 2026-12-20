@@ -232,11 +232,33 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 
 
 ---
+### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
+
+*2026-12-19 09:34｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01.jpg&q=75"></div>
+
+LAWAS, 19 Dis: Pemegang Lesen Pendudukan Sementara (TOL) diingatkan supaya tidak menjual lot tanah untuk mengaut keuntungan jangka pendek kerana urus niaga tanpa kelulusan pihak berkuasa tidak akan diiktiraf.
+
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, kerajaan tidak membenarkan amalan itu, malah pembeli berisiko kehilangan wang kerana urus niaga berkenaan tidak memberikan hak pemilikan sah ke atas tanah terbabit.
+
+“Saya cakap terus terang. Kalau ada yang mahu menjual TOL untuk mengambil keuntungan jangka pendek, kita tidak akan benarkan,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Penyampaian Bantuan Pendidikan DUN Bukit Sari, Penyampaian TOL Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
+
+Awang Tengah berkata, individu yang didapati menjual lot TOL juga tidak akan diberi peluang mendapatkan lot baharu pada masa hadapan.
+
+Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam keadaan tertentu, khususnya membabitkan penyerahan kepada anak atau ahli keluarga atas faktor kemampuan dan keperluan keluarga.
+
+“Kalau ada keperluan menyerahkan kepada anak atau ahli keluarga, buat permohonan kepada Jabatan Tanah dan Survei. Hanya apabila diluluskan barulah pertukaran itu boleh dibuat,” katanya.
+
+
+---
 ### 中华文化大乐园首进砂 逾300名学子体验传统文化
 
 *2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
 
@@ -261,28 +283,6 @@ Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas aka
 “我们希望这是第一次，但绝对不会是最后一次。大乐园虽有闭营之日，文化的传承却永无止境。”
 
 此次活动由中国江西九江学院主办，大马华校教师会总会承办，并由晋汉连省津贴华小董联会及晋汉连省华小教师会携手协办，旨在促进教育与文化交流，推动中华文化薪火相传。
-
-
----
-### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
-
-*2026-12-19 09:34｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-LAWAS, 19 Dis: Pemegang Lesen Pendudukan Sementara (TOL) diingatkan supaya tidak menjual lot tanah untuk mengaut keuntungan jangka pendek kerana urus niaga tanpa kelulusan pihak berkuasa tidak akan diiktiraf.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, kerajaan tidak membenarkan amalan itu, malah pembeli berisiko kehilangan wang kerana urus niaga berkenaan tidak memberikan hak pemilikan sah ke atas tanah terbabit.
-
-“Saya cakap terus terang. Kalau ada yang mahu menjual TOL untuk mengambil keuntungan jangka pendek, kita tidak akan benarkan,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Penyampaian Bantuan Pendidikan DUN Bukit Sari, Penyampaian TOL Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
-
-Awang Tengah berkata, individu yang didapati menjual lot TOL juga tidak akan diberi peluang mendapatkan lot baharu pada masa hadapan.
-
-Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam keadaan tertentu, khususnya membabitkan penyerahan kepada anak atau ahli keluarga atas faktor kemampuan dan keperluan keluarga.
-
-“Kalau ada keperluan menyerahkan kepada anak atau ahli keluarga, buat permohonan kepada Jabatan Tanah dan Survei. Hanya apabila diluluskan barulah pertukaran itu boleh dibuat,” katanya.
 
 
 ---

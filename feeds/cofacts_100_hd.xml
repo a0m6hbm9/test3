@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T05:39:46.932000+00:00</updated>
+  <updated>2026-12-20T06:27:29.285000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/mrio5t9m16mk</id>
+    <title>https://www.facebook.com/share/r/1G5rdyuEC6/</title>
+    <updated>2026-12-20T06:27:29.285000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1G5rdyuEC6/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/mrio5t9m16mk"/>
+    <summary>https://www.facebook.com/share/r/1G5rdyuEC6/</summary>
+    <published>2026-12-20T06:27:29.285000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1mgllxpp2vthp</id>
     <title>https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v</title>
@@ -1867,18 +1880,5 @@
     <link href="https://cofacts.tw/article/39shnq5cpsb21"/>
     <summary>好的 能接受的話   你把身分證件正反面發給我   我幫你整理送件申請  看下你能貸款多少金額 大概10-20分鐘就能出結果 (可以在證件上標註 僅供貸款評估使用)</summary>
     <published>2026-12-19T08:07:54.308000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3k1er1m84e25w</id>
-    <title>避免誤會  為什麼要拍攝證件要跟你講清楚哦  證件只是要核對確認清楚  案件是你本人提交申請的  只要你沒有把卡片跟簿子寄給別人  是不會有任何問題的哦</title>
-    <updated>2026-12-19T08:07:54.307000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>避免誤會  為什麼要拍攝證件要跟你講清楚哦  證件只是要核對確認清楚  案件是你本人提交申請的  只要你沒有把卡片跟簿子寄給別人  是不會有任何問題的哦
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3k1er1m84e25w"/>
-    <summary>避免誤會  為什麼要拍攝證件要跟你講清楚哦  證件只是要核對確認清楚  案件是你本人提交申請的  只要你沒有把卡片跟簿子寄給別人  是不會有任何問題的哦</summary>
-    <published>2026-12-19T08:07:54.307000+00:00</published>
   </entry>
 </feed>

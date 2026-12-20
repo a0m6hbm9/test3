@@ -1,8 +1,50 @@
+### 拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
+
+*2026-12-20 14:37｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4d5672b9edfea250111630535d81e1286b277783a6109?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡20日马新社讯）通讯部长拿督斯里法米指出，该部与通讯及多媒体委员会（MCMC）正研究为我国执法机构设立统一官方电话号码或号码前缀，以打击电话诈骗集团。
+
+他说，这项措施参考包括新加坡在内的数个国家所采用的制度，以提高民众对官方来电真实性的信心。
+
+“如果我们接到来自这个号码的电话，就能确认这是警方号码，而不是有人冒充反洗黑钱罪案调查组（AMLA）、刑事调查局或其他官员。”
+
+法米也是班底谷国会议员，他今日在斯里圣淘沙花园社区礼堂出席班底谷国会议席返校活动后，向记者这么说。
+
+他说，这项措施至关重要，可避免民众轻易陷入恐慌，以及成为不法分子冒充政府及司法机构人员进行诈骗的受害者。
+
+“法庭不会在公共假期致电我们。通讯部不会致电要求我们停用电话服务，MCMC也没有权终止我们的电话服务。
+
+“因此，如果接到自称来自法庭、MCMC或通讯部的来电，很可能就是诈骗电话。”
+
+他也提醒民众，切勿向任何不认识的人透露一次性密码（OTP）、账户密码或个人识别码（PIN）。
+
+另一方面，法米指出，我国银行系统安全且处于可控状态，迄今没有发生因网络攻击导致民众银行存款被窃的事件。
+
+他说，根据国家网络安全机构（NACSA）提供的简报及报告，社交媒体流传有关银行账户资金因网络入侵被盗的指控并不属实。
+
+“我们的银行系统安全且受到监管，目前没有发生银行账户存款遭窃的事件。”
+
+针对大马银行公会（ABM）及大马伊斯兰银行与金融机构协会（AIBIM）昨日宣布，DuitNow系统实施1万令吉转账限额的声明，法米说，这是国家银行经过研究后采取的预防措施。
+
+他解释，此举旨在防止诈骗集团一旦获取受害者账户访问权限后，一次性转移巨额资金。
+
+因此，他已要求NACSA与MCMC尽快磋商，并发布一系列有关网络安全及数码安全习惯的公众教育资讯。
+
+他也呼吁互联网用户提高个人安全意识，启用双重验证机制，每3至6个月更换重要应用程序的密码，并使用字母与数字组合的密码。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
+
+標籤：拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃、news malaysia
+
+
+---
 ### 加强准备防网安威胁·政府首秘指局势受控
 
 *2026-12-20 12:39｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c3c186211d8749928fcd4c89d558a4256b274ae6c4dd2?w=800&ssl=1&quality=75"></div>
 
 （古晋20日马新社讯）鉴于国外接连发生数宗网络安全事件，包括涉及新加坡樟宜机场的事件，我国已进一步提高应对网络安全威胁的准备水平。
 
@@ -20,8 +62,6 @@
 
 不过，山苏阿兹里保证，随着国家网络安全机构联同相关机构采取各项防范和应对措施，目前我国的网络安全局势仍受控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
-
 標籤：加强准备防网安威胁·政府首秘指局势受控、news malaysia
 
 
@@ -30,7 +70,7 @@
 
 *2026-12-19 16:26｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/3d05ba58ca886e596e520d0403994db06785da5cc8d1c?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡19日马新社讯）昌明政府发言人兼通讯部长拿督斯里法米指出，国人将在来临斋戒月中旬，获得每人100令吉的慈悯基本援助金（SARA）。
 
@@ -48,8 +88,6 @@
 
 他也呼吁家长监督孩子使用互联网，限制上网时间，鼓励孩子与朋友去公园玩耍、踢球等，并提醒16岁以下儿童从2027年1月1日起不得开设社交媒体账号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
 標籤：明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集、news malaysia
 
 
@@ -58,7 +96,7 @@
 
 *2026-12-19 15:48｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5159c0dcab80cc4c476520db5a47a3c36b2636afc9ffe&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5159c0dcab80cc4c476520db5a47a3c36b2636afc9ffe?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡19日马新社讯）首相兼人民公正党主席拿督斯里安华感谢团结政府盟党，尤其是来自沙巴及砂拉越的伙伴，持续支持并捍卫他所领导的政府。
 
@@ -82,41 +120,7 @@
 
 另外，安华指出，前第二财长拿督斯里阿米尔韩沙继续担任LADA联合主席，以打造浮罗交怡成为马来西亚乃至区域主要旅游胜地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
 標籤：安华感谢沙砂盟友力挺团结政府·推翻政府企图未动摇其领导决心、news malaysia
-
-
----
-### 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
-
-*2026-12-19 13:10｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb81f2b0662422e08bd88a0027277ee526b26119c4d55e&q=75"></div>
-
-（吉隆坡19日马新社讯）副首相兼巫统主席拿督斯里阿末扎希强调，巫统将继续留在团结政府，直至本届国会任期届满，并形容通过“戳破屋顶”（tebuk atap）手段组建新政府的说法毫无根据。
-
-他说，此立场符合巫统代表大会所通过的议决，即该党将继续留在政府内，直至国会解散。
-
-“此事从未讨论。没有这回事，也不合理。巫统代表大会已通过议决，我们将留在政府内，直至本届任期结束，也就是国会解散。”
-
-他今日出席国家橡胶工业赋能工作坊开幕仪式后，向媒体这么说。在场者包括巫统妇女组主席兼种植及原产业部长拿督斯里诺莱妮。
-
-阿末扎希解释，巫统总秘书拿督阿斯拉夫早前针对有关指控所作出的解释已经非常明确，并强调党内会议从未讨论此事。
-
-我认为，任何组织的主要领导人，尤其是政府高层领导，都不应听信或传播未经证实的消息，否则最终只会让自己蒙羞。”
-
-针对国阵有意提前举行霹雳及彭亨州选举的传闻，阿末扎希说，媒体不应根据猜测作出报道。
-
-他也质疑某些人士要求查阅巫统最高理事会会议记录的做法，并指该党每个月都会定期开会。
-
-“有什么权利要求查看会议记录？我是主席，这是妇女组主席（诺莱妮），我们每个月都召开会议。那我能不能查看他们政党的会议记录？可以吗？”
-
-昨日，阿斯拉夫在记者会上指出，巫统最高理事会会议从未讨论任何发动“戳破屋顶”行动或更换国家最高领导人的计划。
-
-他说，最高理事会于12月15日举行的常月会议，主要讨论迎接来届全国大选的备战工作。
-
-標籤：巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散、news malaysia
 
 
 ---
@@ -141,8 +145,6 @@
 根据社会福利局InfoBencana网站的统计资料，位于高渊双溪吉舌乡村社区管理委员会（MPKK）礼堂的临时疏散中心，所安置的灾民人数已从昨晚的12人增至今早的108人。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
 
 標籤：高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因、news malaysia
 
@@ -169,8 +171,6 @@
 “我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
 
 他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动、news malaysia
 
@@ -207,8 +207,6 @@
 较早前，也是古来国会议员的张念群指出，当地社区举办多项活动，包括由马来西亚印裔社会转型单位（MITRA）资助的免费健康检查和眼睛检查服务。
 
 她也通过古来国会议员选区拨款，移交1万令吉捐款予斯里玛哈沙拉斯瓦蒂兴都庙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：Ai制作极端冒犯色情内容·张念群：已触犯通讯法令、news malaysia
 
@@ -292,8 +290,6 @@
 
 他说，这3项措施，体现政府在圣诞节来临之际，为减轻人民的生活成本负担所作出的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
 標籤：14食材列圣诞节统制品·627场昌明促销减轻负担、news malaysia
 
 
@@ -324,11 +320,11 @@
 
 RelatedNews Recommended
 
+拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
+
 强化中小微企业生态系统·企合部扩大融资市场准入
 
 高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：工程部病态工程降至2.97%· 81%归咎承包商管理弱点、news malaysia
 
@@ -354,11 +350,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
+
 强化中小微企业生态系统·企合部扩大融资市场准入
 
 高渊昨豪雨成灾比以往严重·法丽娜与相关机构查明导因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具、news malaysia
 
@@ -434,8 +430,6 @@ RelatedNews Recommended
 
 “这些措施配合国家整体发展方针，符合昌明经济的愿景，平衡三大核心重点，即AI治理、AI安全及AI经济。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
 標籤：大马AI准备度排名跃升12位· 数码部：须发展本土AI能力、news malaysia
 
 
@@ -475,8 +469,6 @@ RelatedNews Recommended
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -526,8 +518,6 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -551,6 +541,8 @@ RelatedNews Recommended
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
 RelatedNews Recommended
+
+拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
 
 强化中小微企业生态系统·企合部扩大融资市场准入
 
@@ -608,7 +600,7 @@ RelatedNews Recommended
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3c186211d8749928fcd4c89d558a4256b274ae6c4dd2-medium&q=75"></div>
 
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
@@ -645,6 +637,38 @@ RelatedNews Recommended
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
+
+
+---
+### 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
+
+*2026-12-19 13:10｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/b81f2b0662422e08bd88a0027277ee526b26119c4d55e?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡19日马新社讯）副首相兼巫统主席拿督斯里阿末扎希强调，巫统将继续留在团结政府，直至本届国会任期届满，并形容通过“戳破屋顶”（tebuk atap）手段组建新政府的说法毫无根据。
+
+他说，此立场符合巫统代表大会所通过的议决，即该党将继续留在政府内，直至国会解散。
+
+“此事从未讨论。没有这回事，也不合理。巫统代表大会已通过议决，我们将留在政府内，直至本届任期结束，也就是国会解散。”
+
+他今日出席国家橡胶工业赋能工作坊开幕仪式后，向媒体这么说。在场者包括巫统妇女组主席兼种植及原产业部长拿督斯里诺莱妮。
+
+阿末扎希解释，巫统总秘书拿督阿斯拉夫早前针对有关指控所作出的解释已经非常明确，并强调党内会议从未讨论此事。
+
+我认为，任何组织的主要领导人，尤其是政府高层领导，都不应听信或传播未经证实的消息，否则最终只会让自己蒙羞。”
+
+针对国阵有意提前举行霹雳及彭亨州选举的传闻，阿末扎希说，媒体不应根据猜测作出报道。
+
+他也质疑某些人士要求查阅巫统最高理事会会议记录的做法，并指该党每个月都会定期开会。
+
+“有什么权利要求查看会议记录？我是主席，这是妇女组主席（诺莱妮），我们每个月都召开会议。那我能不能查看他们政党的会议记录？可以吗？”
+
+昨日，阿斯拉夫在记者会上指出，巫统最高理事会会议从未讨论任何发动“戳破屋顶”行动或更换国家最高领导人的计划。
+
+他说，最高理事会于12月15日举行的常月会议，主要讨论迎接来届全国大选的备战工作。
+
+標籤：巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散、news malaysia
 
 
 ---
@@ -902,7 +926,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -911,6 +935,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
 RelatedNews Recommended
+
+拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
 
 强化中小微企业生态系统·企合部扩大融资市场准入
 
@@ -924,7 +950,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -954,7 +980,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -994,7 +1020,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1020,7 +1046,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1056,7 +1082,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=800&ssl=1&quality=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1173,6 +1199,8 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 RelatedNews Recommended
+
+拟统一执法机构官方电话防诈骗·法米：银行系统安全无存款失窃
 
 强化中小微企业生态系统·企合部扩大融资市场准入
 

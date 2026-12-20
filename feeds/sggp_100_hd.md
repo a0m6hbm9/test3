@@ -78,6 +78,34 @@
 
 
 ---
+### 1000辆鲜花自行车环绕春香湖争艳
+
+*2026-12-20 13:32｜段坚*
+
+12月20日上午，1000名大勒学生骑着装饰鲜花的自行车，环绕春香湖游行，在山城中形成一道绚丽的“流动花园”风景。活动结束后，所有自行车赠送给家境困难的学生。
+
+12月20日上午，林同省人委会举行1000辆鲜花自行车巡游活动，庆祝2026年第十一届大勒花卉节。
+
+来自大勒地区5所学校的1000名学生参加活动，装饰着鲜花的自行车连成长龙，环绕春香湖巡游。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5675-5525-5403.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林同省委常务副书记邓鸿仕和林同省人委会副主席丁文俊一同骑车环绕春香湖。图：段坚</em></p>
+
+活动结束后，所有自行车将赠送给林同省家境困难的学生，鼓励他们努力学习、不断进步。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5719-5556-2693.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>自行车队伍环绕春香湖行进。图：段坚</em></p>
+
+林同省人委会副主席丁文俊表示：“自行车巡游活动是一大亮点，意义深远。每一名学生都是传播林同人民文明、好客之美的使者，传递保护环境、绿色交通的理念；同时也体现了社会各界的关爱与分享，为年轻一代的学习和成长之路增添动力。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5704-8697-1027.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>身穿长衫的大勒女学生骑车参加巡游。图：段坚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5659-945-8600.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客与鲜花自行车合影。图：段坚</em></p>
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5668-9935-7799.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南纪录组织向林同省人委会颁发“越南参加巡游的鲜花自行车队伍数量最多”纪录认证。图：段坚</em></p>
+
+標籤：鲜花自行车、春香湖、大勒、2026年第十一届大勒花卉节、越南纪录组织、西贡解放日报
+
+
+---
 ### 胡伯伯部队品质永放光芒
 
 *2026-12-20 09:41｜孟胜—文胜—竹江*
@@ -88,31 +116,69 @@
 
 通过一件件平凡而务实的行动，如帮助民众建房建校、发展生产、改善生活、防灾减灾、搜救、保护环境等，军人们每天都在续写越南人民军的光荣传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-quan-khu-7-5585-8428.jpg.webp&q=75"></div><p align="center"><em>第七军区政委陈荣玉中将看望慰问同奈市斯丁族同胞。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-quan-khu-7-5585-8428.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>第七军区政委陈荣玉中将看望慰问同奈市斯丁族同胞。</em></p>
 
 ﻿第七军区政委陈荣玉中将看望慰问同奈市斯丁族同胞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-vinh-long-103-5936.jpg.webp&q=75"></div><p align="center"><em>在永隆省向“海军资助渔民子女”中受资助的渔民子女赠送慰问品并予以鼓励。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-vinh-long-103-5936.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在永隆省向“海军资助渔民子女”中受资助的渔民子女赠送慰问品并予以鼓励。</em></p>
 
 ﻿在永隆省向“海军资助渔民子女”中受资助的渔民子女赠送慰问品并予以鼓励。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-chuong-trinh-rau-sach-1985-6968.jpg.webp&q=75"></div><p align="center"><em>胡志明市昆岛第39混合团干部、战士在“零元新鲜蔬菜——海岛情深”活动中向民众赠送蔬菜水果。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-chuong-trinh-rau-sach-1985-6968.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市昆岛第39混合团干部、战士在“零元新鲜蔬菜——海岛情深”活动中向民众赠送蔬菜水果。</em></p>
 
 ﻿胡志明市昆岛第39混合团干部、战士在“零元新鲜蔬菜——海岛情深”活动中向民众赠送蔬菜水果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-cat-toc-truc-giang-771-5068.jpg.webp&q=75"></div><p align="center"><em>顺化市边防部队的“理发师”为阿雷四乡小学—初中一贯制寄宿学校的学生免费理发。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-cat-toc-truc-giang-771-5068.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化市边防部队的“理发师”为阿雷四乡小学—初中一贯制寄宿学校的学生免费理发。</em></p>
 
 ﻿顺化市边防部队的“理发师”为阿雷四乡小学—初中一贯制寄宿学校的学生免费理发。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-tay-ninh-gat-lua-6410-3826.jpg.webp&q=75"></div><p align="center"><em>干部、战士帮助西宁省永盛乡民众抢收稻谷，防范洪水侵袭。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-tay-ninh-gat-lua-6410-3826.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>干部、战士帮助西宁省永盛乡民众抢收稻谷，防范洪水侵袭。</em></p>
 
 ﻿干部、战士帮助西宁省永盛乡民众抢收稻谷，防范洪水侵袭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-lam-dong-9066-5176.jpg.webp&q=75"></div><p align="center"><em>第五师、309师和第25旅部队协助建设林同省广直乡小学—初中一贯制寄宿学校。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_20/psa-lam-dong-9066-5176.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>第五师、309师和第25旅部队协助建设林同省广直乡小学—初中一贯制寄宿学校。</em></p>
 
 ﻿ 第五师、309师和第25旅部队协助建设林同省广直乡小学—初中一贯制寄宿学校。
 
 標籤：胡伯伯、部队、越南人民军、陈荣玉、第七军区、同奈市、斯丁族、永隆省、昆岛、顺化市边防部队
+
+
+---
+### 电力部门指导企业年底“降温”电费账单
+
+*2026-12-20 12:30｜廷裕*
+
+面对年末生产旺季运营成本上升的压力，南方电力总公司提出5项建议，帮助企业安全、节约用电。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/67eff63e6286e2d8bb97-6037-9813-1390-6604.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>企业正在赶制年末订单。资料图：廷裕</em></p>
+
+企业应每天检查用电指标，并对照各生产班次的用电情况，以便及早发现耗电量大的生产线、设备，或用电量异常增加的时段。
+
+根据不同时段灵活调整生产计划，优先将可调整的生产工序安排在用电低谷时段，尽量避免在用电高峰时段同时运行多台大功率设备。
+
+重视定期维护机器设备，按照制造商的建议检查电动机、水泵和空气压缩机，及时处理压缩空气泄漏问题，避免设备空转造成能源浪费。
+
+企业应检查机器设备的运行状况，优先投资能效较高的设备，并根据实际生产需求选择适当的设备功率。
+
+此外，企业可以逐步将普通照明灯具更换为LED灯，将空调设定在适宜的温度，充分利用自然光，并在不使用设备时及时关闭电源。
+
+此外，南方电力总公司还建议各单位主动制定符合自身生产特点的节约用电计划，持续开展检查、监督并改进运行流程，以可持续地提高能源使用效率。
+
+標籤：南方电力总公司、企业用电、节约用电、电费成本、能源效率、错峰生产、设备维护、LED照明
+
+
+---
+### 胡志明市东和坊一公寓地下室发生火灾
+
+*2026-12-20 13:14｜草原*
+
+12月20日上午7时44分左右，胡志明市东和坊Samsora Riverside公寓地下室技术间发生火灾，浓烟滚滚，数百名居民被迫疏散。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_18/1797553773631-257261487127308964-6554211000358836160-3f0a3f2dd2920de8c0c8366e8e2b658f-2498-1563.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>自12月19日起，北部转为严寒、寒冷天气。图：越通社</em></p>
+
+12月18日天气：强冷空气南下，北部大范围出现严寒、寒冷天气
+
+標籤：胡志明市、东和坊、公寓、火灾、Samsora Riverside
 
 
 ---
@@ -122,7 +188,7 @@
 
 截至目前，已有10家国内商业银行正推进在越南国际金融中心（VIFC）设立子银行的计划，采取由母银行全资持有注册资本的一成员有限责任公司商业银行模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fvpbank-6879-3119-1927-4924.jpeg&q=75"></div><p align="center"><em>银行客户办理业务。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/vpbank-6879-3119-1927-4924.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>银行客户办理业务。</em></p>
 
 VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设立一家由VPBank全资持有的商业银行。该子银行预计采用一成员有限责任公司模式运营，自获批之日起营业期限为99年。
 
@@ -139,6 +205,30 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 此外，母银行还必须根据有关信贷机构评级的规定，获得越南国家银行评定的A级（良好）或B级（较好）。
 
 標籤：商业银行、VIFC、越南国际金融中心、子银行、VPBank、Vietcombank、MB、Techcombank、HDBank、MSB
+
+
+---
+### 培德精舍12月份为77名白内障患者免费治疗
+
+*2026-12-20 09:44｜更新：2026-12-20 09:45｜亦友*
+
+本月中旬，培德精舍为77名白内障患者提供免费治疗手术，总值 6545万元，其中包括手术费6160万元，补养品385万 元。是次手术在徴王眼科中心举行，其中有不少患者是接受第2只眼治疗，他们来自南部各省偏远区，之前已经顺利完成了第1只眼的白内障手术，迎来光明视力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fmo-mat-tu-thien-7069-5247.jpg&q=75"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
+
+市贫病者辅助会两位副会长张氏映、武文春和仁和分会会长段友瑞出席见证。张氏映指出，辅助会今年发动的“1000个免费白内障手术”活动得到各善心赞助单位和个人的支持，持续进行并取得成效，其中培德精舍自始至终紧密配合，每个月定期提供资助，孜孜不倦地为活动作出贡献。
+
+培德精舍会长庄瑞雄发言表示，日行一善是精舍的活动宗旨，很开心能够帮助视力障碍的患者重拾生活自理能力和信心，减轻家庭、社会的负担，并承诺会持续支持辅助会这项饶有意义的慈善活动。
+
+（又讯）不久前，由胡志明市培德精舍资助建造的培德24号农村新桥在金瓯省（行政单位改革前是薄寮省）永美乡南兴村宣告落成通车。当天，乡人民委员会在永美乡南兴村举行了热闹的落成仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fkhanh-thanh-cau-4698-5403.jpg&q=75"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
+
+培德24号农村新桥在金瓯省永美乡南兴村落成。
+
+永美乡党委副书记张氏美珠、人委会副主席陈遵，以及各部门、机构、培德精舍代表和众多当地居民出席仪式。培德24号桥全长30米，宽3.6米，承重5吨，总造价4.5亿元，由培德寺出资兴建。经过近两个月的建设，如今正式投入使用。新桥将积极参与当地的农村交通改革，使村民的出行、贸易和农产品运输更加便捷，保障了学生上学的安全，达成了南兴村及周边地区村民的心愿，为当地的社会经济发展做出一份贡献。
+
+標籤：培德精舍、白内障患者、免费治疗、免费治疗手术、徴王眼科中心、金瓯省、永美乡南兴村、培德、陪德桥
 
 
 ---
@@ -192,74 +282,6 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 
 ---
-### 全国抗战日80周年：党中央书记处常务书记陈锦秀看望慰问海防市历史见证人
-
-*2026-12-20 08:32*
-
-据越通社报道，值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，党中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/tctu-1268-8553.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央书记处常务书记陈锦秀向苏红峰老战士赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》。图自越通社</em></p>
-
-中央书记处常务书记陈锦秀对看到尽管已近百岁高龄，但苏红峰老战士（1927年出生，居住在海安坊）和潘福老战士（1930年出生）依然头脑清晰、精神愉快表示欣慰。陈锦秀书记祝愿两位老人生活愉快、健康长寿，同时聆听两位亲历者讲述朴实而深情的故事，重温80年前全国抗战时期的历史。
-
-在向两位老人赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》时，中央书记处常务书记陈锦秀与历史见证人共同回顾了民族英勇的斗争历史，肯定了党的英明领导、胡志明主席在全民、全面、长期抗战中的作用，以及全民大团结的力量；表达了对为祖国献身的英雄烈士、同胞和同志的感恩与缅怀。
-
-苏红峰老人是八月革命前参加革命的干部、伤残军人。他在1945年八月革命前便投身革命活动。在抗法战争期间，他于1954年4月1日在奠边府战场作战时负伤。
-
-潘福老人在1945年八月革命前便参加革命活动，曾是白藤支队的一名战士。
-
-標籤：全国抗战日、党中央书记处常务书记、陈锦秀、海防市、历史见证人、苏红峰、潘福、西贡解放日报
-
-
----
-### 培德精舍12月份为77名白内障患者免费治疗
-
-*2026-12-20 09:44｜更新：2026-12-20 09:45｜亦友*
-
-本月中旬，培德精舍为77名白内障患者提供免费治疗手术，总值 6545万元，其中包括手术费6160万元，补养品385万 元。是次手术在徴王眼科中心举行，其中有不少患者是接受第2只眼治疗，他们来自南部各省偏远区，之前已经顺利完成了第1只眼的白内障手术，迎来光明视力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fmo-mat-tu-thien-7069-5247.jpg&q=75"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
-
-市贫病者辅助会两位副会长张氏映、武文春和仁和分会会长段友瑞出席见证。张氏映指出，辅助会今年发动的“1000个免费白内障手术”活动得到各善心赞助单位和个人的支持，持续进行并取得成效，其中培德精舍自始至终紧密配合，每个月定期提供资助，孜孜不倦地为活动作出贡献。
-
-培德精舍会长庄瑞雄发言表示，日行一善是精舍的活动宗旨，很开心能够帮助视力障碍的患者重拾生活自理能力和信心，减轻家庭、社会的负担，并承诺会持续支持辅助会这项饶有意义的慈善活动。
-
-（又讯）不久前，由胡志明市培德精舍资助建造的培德24号农村新桥在金瓯省（行政单位改革前是薄寮省）永美乡南兴村宣告落成通车。当天，乡人民委员会在永美乡南兴村举行了热闹的落成仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fkhanh-thanh-cau-4698-5403.jpg&q=75"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
-
-培德24号农村新桥在金瓯省永美乡南兴村落成。
-
-永美乡党委副书记张氏美珠、人委会副主席陈遵，以及各部门、机构、培德精舍代表和众多当地居民出席仪式。培德24号桥全长30米，宽3.6米，承重5吨，总造价4.5亿元，由培德寺出资兴建。经过近两个月的建设，如今正式投入使用。新桥将积极参与当地的农村交通改革，使村民的出行、贸易和农产品运输更加便捷，保障了学生上学的安全，达成了南兴村及周边地区村民的心愿，为当地的社会经济发展做出一份贡献。
-
-標籤：培德精舍、白内障患者、免费治疗、免费治疗手术、徴王眼科中心、金瓯省、永美乡南兴村、培德、陪德桥
-
-
----
-### 电力部门指导企业年底“降温”电费账单
-
-*2026-12-20 12:30｜廷裕*
-
-面对年末生产旺季运营成本上升的压力，南方电力总公司提出5项建议，帮助企业安全、节约用电。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/67eff63e6286e2d8bb97-6037-9813-1390-6604.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>企业正在赶制年末订单。资料图：廷裕</em></p>
-
-企业应每天检查用电指标，并对照各生产班次的用电情况，以便及早发现耗电量大的生产线、设备，或用电量异常增加的时段。
-
-根据不同时段灵活调整生产计划，优先将可调整的生产工序安排在用电低谷时段，尽量避免在用电高峰时段同时运行多台大功率设备。
-
-重视定期维护机器设备，按照制造商的建议检查电动机、水泵和空气压缩机，及时处理压缩空气泄漏问题，避免设备空转造成能源浪费。
-
-企业应检查机器设备的运行状况，优先投资能效较高的设备，并根据实际生产需求选择适当的设备功率。
-
-此外，企业可以逐步将普通照明灯具更换为LED灯，将空调设定在适宜的温度，充分利用自然光，并在不使用设备时及时关闭电源。
-
-此外，南方电力总公司还建议各单位主动制定符合自身生产特点的节约用电计划，持续开展检查、监督并改进运行流程，以可持续地提高能源使用效率。
-
-標籤：南方电力总公司、企业用电、节约用电、电费成本、能源效率、错峰生产、设备维护、LED照明
-
-
----
 ### 12月20日天气预报：胡志明市傍晚和夜间有阵雨
 
 *2026-12-20 09:11｜更新：2026-12-20 10:36*
@@ -270,7 +292,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 北部地区受冷空气影响，持续出现严寒和剧烈寒冷天气。东北部地区高山与低海拔地区之间温差明显，部分山区最低气温可能降至5摄氏度以下。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/1797470732729-900319178705265027-900319178705265027-a860dded76b47d9ad8a6d1c83169612d-9805-4337jpg-7916-416.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南部天气炎热。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2F1797470732729-900319178705265027-900319178705265027-a860dded76b47d9ad8a6d1c83169612d-9805-4337jpg-7916-416.jpg&q=75"></div><p align="center"><em>南部天气炎热。图：黄雄</em></p>
 
 南部地区天气明显较为温暖，最高气温普遍为31至34摄氏度。南部地区和中部高原地区白天均有阳光，傍晚和夜间部分地方可能出现阵雨和雷暴。
 
@@ -296,11 +318,31 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 
 ---
+### 全国抗战日80周年：党中央书记处常务书记陈锦秀看望慰问海防市历史见证人
+
+*2026-12-20 08:32*
+
+据越通社报道，值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日下午，党中央政治局委员、中央书记处常务书记陈锦秀看望慰问海防市海安坊和嘉园坊的历史见证人。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/tctu-1268-8553.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央书记处常务书记陈锦秀向苏红峰老战士赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》。图自越通社</em></p>
+
+中央书记处常务书记陈锦秀对看到尽管已近百岁高龄，但苏红峰老战士（1927年出生，居住在海安坊）和潘福老战士（1930年出生）依然头脑清晰、精神愉快表示欣慰。陈锦秀书记祝愿两位老人生活愉快、健康长寿，同时聆听两位亲历者讲述朴实而深情的故事，重温80年前全国抗战时期的历史。
+
+在向两位老人赠送由越通社出版社出版的越英双语图片集《从全民抗战号召书到山河完整》时，中央书记处常务书记陈锦秀与历史见证人共同回顾了民族英勇的斗争历史，肯定了党的英明领导、胡志明主席在全民、全面、长期抗战中的作用，以及全民大团结的力量；表达了对为祖国献身的英雄烈士、同胞和同志的感恩与缅怀。
+
+苏红峰老人是八月革命前参加革命的干部、伤残军人。他在1945年八月革命前便投身革命活动。在抗法战争期间，他于1954年4月1日在奠边府战场作战时负伤。
+
+潘福老人在1945年八月革命前便参加革命活动，曾是白藤支队的一名战士。
+
+標籤：全国抗战日、党中央书记处常务书记、陈锦秀、海防市、历史见证人、苏红峰、潘福、西贡解放日报
+
+
+---
 ### 越中智慧城市合作的潜力
 
 *2026-12-20 07:30*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/potal-tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-viet-9225815-758-1053.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fpotal-tiem-nang-hop-tac-xay-dung-thanh-pho-thong-minh-trung-viet-9225815-758-1053.jpeg&q=75"></div><p align="center"><em>中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。</em></p>
 
 据越通社报道，中国与越南在智慧城市领域的合作已具备坚实基础，涵盖政策、产业能力和具体项目。这是中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成在接受越通社驻北京记者采访时提出的看法。
 
@@ -330,13 +372,13 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月19日晚，越南电视台（VTV）与河内市、胡志明市、海防市、岘港市、奠边省和德乐省等6个省市的党组织、政府和人民联合举办特别艺术晚会“胜利信念。越南党中央总书记、国家主席苏林在河内主会场出席活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_20/2aoborkczedxdx1fjfnqj43iprsdcrh8zyoxg8ik-7023-5930jpg-8217-8720.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在河内主会场出席活动。图：曰忠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_20%2F2aoborkczedxdx1fjfnqj43iprsdcrh8zyoxg8ik-7023-5930jpg-8217-8720.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在河内主会场出席活动。图：曰忠</em></p>
 
 据越通社报道，活动分为三章：正义信念、人力信念和民心信念。历史故事通过讲述与互动、情景再现、历史见证人交流以及专题报道相结合的形式呈现。
 
 主会场设在河内市巴亭坊万春花园的“决死为祖国决生”纪念碑前。在这里，艺术节目内容唤起人们对首都军民在战火纷飞的60个昼夜中英勇战斗精神的记忆，生动展现“决死为祖国决生”的意志。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_20/1797686379329-1825816542419297419-1825816542419297419-3c19efe1f1b7d98d222afb6e8f5cb5e6-5710-6478jpg-9151-6351.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797686379329-1825816542419297419-1825816542419297419-3c19efe1f1b7d98d222afb6e8f5cb5e6-5710-6478.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_20%2F1797686379329-1825816542419297419-1825816542419297419-3c19efe1f1b7d98d222afb6e8f5cb5e6-5710-6478jpg-9151-6351.jpg&q=75"></div><p align="center"><em>1797686379329-1825816542419297419-1825816542419297419-3c19efe1f1b7d98d222afb6e8f5cb5e6-5710-6478.jpg.jpg</em></p>
 
 政府总理黎明兴出席活动。 图：黄朝
 
@@ -344,7 +386,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 在海防市大剧院，节目再现了1946年11月发生在这座港口城市大剧院的英勇而悲壮的战斗，进一步彰显了人们对军民力量和组织作战能力的信念。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_20/1797686379317-1825816542419297419-1825816542419297419-4cf59650778b36158613063704db8451-5860-1334jpg-7677-7427.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797686379317-1825816542419297419-1825816542419297419-4cf59650778b36158613063704db8451-5860-1334.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_20%2F1797686379317-1825816542419297419-1825816542419297419-4cf59650778b36158613063704db8451-5860-1334jpg-7677-7427.jpg&q=75"></div><p align="center"><em>1797686379317-1825816542419297419-1825816542419297419-4cf59650778b36158613063704db8451-5860-1334.jpg.jpg</em></p>
 
 胡志明市领导出席活动。
 
@@ -352,9 +394,9 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 德乐省分会场展现了西原地区的历史印记和文化特色，突出南北中部团结一心、军民鱼水情深，以及对全民大团结力量的信念。节目再现了南进部队与西原各族同胞并肩作战的故事。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_20/1797688805514-1825816542419297419-1825816542419297419-3257d9c161b140ce44d89a55a74b5780-4511-2607jpg-352-3187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797688805514-1825816542419297419-1825816542419297419-3257d9c161b140ce44d89a55a74b5780-4511-2607.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_20%2F1797688805514-1825816542419297419-1825816542419297419-3257d9c161b140ce44d89a55a74b5780-4511-2607jpg-352-3187.jpg&q=75"></div><p align="center"><em>1797688805514-1825816542419297419-1825816542419297419-3257d9c161b140ce44d89a55a74b5780-4511-2607.jpg.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_20/1797686379347-1825816542419297419-1825816542419297419-027eda5a47bee2ed4d60cf9ee9456fd5-5176-2251jpg-2894-1694.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797686379347-1825816542419297419-1825816542419297419-027eda5a47bee2ed4d60cf9ee9456fd5-5176-2251.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_20%2F1797686379347-1825816542419297419-1825816542419297419-027eda5a47bee2ed4d60cf9ee9456fd5-5176-2251jpg-2894-1694.jpg&q=75"></div><p align="center"><em>1797686379347-1825816542419297419-1825816542419297419-027eda5a47bee2ed4d60cf9ee9456fd5-5176-2251.jpg.jpg</em></p>
 
 精彩的文艺节目。
 
@@ -365,72 +407,6 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 “胜利信念”电视直播晚会不仅弘扬了1946年12月19日《全民抗战号召书》的思想价值，以及全民、全面、长期抗战和主要依靠自身力量的抗战路线，还着眼于激发爱国情怀和民族自豪感，进一步坚定人民对党的领导的信心，发挥全民大团结和“民心阵势”的力量，为全民胜利落实越共第十四次全国代表大会决议注入动力。
 
 標籤：越南、党中央总书记、国家主席、苏林、全国抗战日80周年、河内市、胡志明市、海防市、岘港市、奠边省
-
-
----
-### 推动越中关系机制化、务实化、民意化
-
-*2026-12-20 06:08*
-
-据越通社报道，应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/weiwei-3386-3448.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国中央广播电视总台越南语部主任、越南问题研究员魏为。</em></p>
-
-在接受越通社驻京记者的采访时，中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
-
-第一，推动落实两党两国最高领导人的战略共识。越中双方已就构建更高水平、具有战略意义的越中未来分享共同体作出部署。此次正式友好访问，就是按照“六个更”总体目标，把高层共识进一步转化为具体行动，体现越中“同志加兄弟”的特殊关系。
-
-第二，继续深化治党治国经验交流。越中两国同为共产党领导的社会主义国家，两党两国在治国理政经验交流上有很多相互借鉴之处，此次访问有助于双方加强理论和实践层面的交流互鉴。特别是中国全国政协可同越南祖国阵线等对口力量加强联系，在凝聚社会共识、汇聚民智、社会治理和民生服务等方面相互学习，为两国关系提供更多支撑。
-
-第三，有利于进一步夯实民意基础。通过与越方各界沟通，中方可以更直接地介绍中国发展情况，听取越方对合作的想法，增进相互理解，扩大支持越中友好的社会力量。访问适逢越中建交 75 周年和“越中人文交流年”，具有承前启后的重要意义。
-
-谈到此访为进一步推动两国的友好合作关系做出贡献时，魏为指出，此次访华对越继续推动越中关系向好发展具有三个“转化”作用。
-
-一是把政治互信转化为战略沟通的稳定性。当前地区形势复杂，越中需要就重大问题保持经常沟通。通过高层友好交往，双方可以进一步明确相互支持彼此稳定发展、坚持通过对话协商管控分歧的立场，为两国关系提供“压舱石”。
-
-二是把合作意愿转化为务实成果。越中产业链供应链联系紧密，口岸通关、互联互通、农产品贸易、新能源和数字经济等领域仍有较大空间。双方围绕营商环境、物流畅通和企业权益保障加强沟通，有助于推动互利合作提质升级。
-
-三是把传统友好转化为人文纽带。越中友好的根基在人民、未来在青年。双方推动青年、媒体、文旅和地方交往，让两国人民特别是年轻一代多走动、多了解，为传统友谊不断注入新活力。
-
-魏为还认为，此次访问将对下一阶段越中关系具有十分积极的影响。
-
-一是推动多层次交往更加顺畅，越中持续加强沟通，将有助于双方在经贸合作、边境治理、人员往来等具体问题上及时对接，更好维护两国关系大局。
-
-二是推动合作向更高质量发展，特别是基础设施互联互通、智慧口岸、跨境产业协作、绿色能源、数字经济和农业等领域，有望形成更多可落地项目，双方进一步完善政策和制度安排，也能让企业投资更有预期，让合作红利更多惠及两国企业和边境民众。
-
-三是为人文交流积蓄后劲，双方可以2026年—2027年“越中旅游合作年”的契机，促进媒体、教育、旅游和青年往来，讲好越中友好故事。
-
-总体来看，这次访问不是一次孤立的礼节性活动，而是推动越中关系机制化、务实化、民意化的重要一环，将为下一阶段两国关系稳步发展提供支撑。
-
-標籤：越中关系、全国委员会、治党治国、政治互信、人文交流、越中人文交流年、越中未来分享共同体
-
-
----
-### 越南唯一大象保护区：深林中的野生象群
-
-*2026-12-20 02:06*
-
-在岘港市西面连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/dan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
-
-据越通社报道，在岘港市西部连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
-
-2004年初，多户居民从纳楼（Nà Lau）林区迁往距原居地约5公里的新住处，迁至距原住地约5公里的新居。此举不仅有助于稳定民众生活，也旨在减少野象群频繁在居民区附近出没引发的人象冲突。迁离纳楼林区为将象群栖息的林区划定为保护区域创造了条件。
-
-岘港市大象物种及栖息地保护区成立后，当地进一步加强了森林管护及区内人类活动管控。大象栖息林区被划为严格保护区域，普通民众不得擅自进入；仅执行公务或持证人员方可按规定进出。
-
-在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
-
-在一次巡护中，护林力量发现了疑似幼象留下的小脚印。意识到这可能是反映象群繁衍状况的重要迹象，该单位建议在合适点位增设红外相机进行监测。幼象的出现表明该象群在自然环境中仍具备繁殖能力，这对岘港市维持野生象种群的努力而言是一个积极信号。
-
-黎文严介绍，红外相机布设在可能记录到象群迁徙路线的点位，从而在不频繁直接接触的情况下，为职能部门评估象群活动提供依据。据巡护力量观察，大象的活动和移动习性会随季节发生变化。掌握这些变化有助于护林人员确定合适的相机布设位置，同时更主动地监测并预警野象靠近人类聚居区的风险。
-
-黎文严还表示，就目前象群数量而言，保护区内的天然食物来源基本能够满足其生存需求。然而，广袤的林区、复杂的地形、艰难的巡护条件以及严格管控人类活动的要求，都使护林工作始终需要持久的坚守，以守护野象群安全稳定的栖息家园。
-
-標籤：亚洲野象、岘港市大象物种及栖息地保护区、野生大象、人象冲突防范、纳楼（Nà Lau）、岘港、原始森林、纳楼林区、红外相机监测
 
 
 ---
@@ -652,6 +628,72 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 
 ---
+### 推动越中关系机制化、务实化、民意化
+
+*2026-12-20 06:08*
+
+据越通社报道，应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/weiwei-3386-3448.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国中央广播电视总台越南语部主任、越南问题研究员魏为。</em></p>
+
+在接受越通社驻京记者的采访时，中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
+
+第一，推动落实两党两国最高领导人的战略共识。越中双方已就构建更高水平、具有战略意义的越中未来分享共同体作出部署。此次正式友好访问，就是按照“六个更”总体目标，把高层共识进一步转化为具体行动，体现越中“同志加兄弟”的特殊关系。
+
+第二，继续深化治党治国经验交流。越中两国同为共产党领导的社会主义国家，两党两国在治国理政经验交流上有很多相互借鉴之处，此次访问有助于双方加强理论和实践层面的交流互鉴。特别是中国全国政协可同越南祖国阵线等对口力量加强联系，在凝聚社会共识、汇聚民智、社会治理和民生服务等方面相互学习，为两国关系提供更多支撑。
+
+第三，有利于进一步夯实民意基础。通过与越方各界沟通，中方可以更直接地介绍中国发展情况，听取越方对合作的想法，增进相互理解，扩大支持越中友好的社会力量。访问适逢越中建交 75 周年和“越中人文交流年”，具有承前启后的重要意义。
+
+谈到此访为进一步推动两国的友好合作关系做出贡献时，魏为指出，此次访华对越继续推动越中关系向好发展具有三个“转化”作用。
+
+一是把政治互信转化为战略沟通的稳定性。当前地区形势复杂，越中需要就重大问题保持经常沟通。通过高层友好交往，双方可以进一步明确相互支持彼此稳定发展、坚持通过对话协商管控分歧的立场，为两国关系提供“压舱石”。
+
+二是把合作意愿转化为务实成果。越中产业链供应链联系紧密，口岸通关、互联互通、农产品贸易、新能源和数字经济等领域仍有较大空间。双方围绕营商环境、物流畅通和企业权益保障加强沟通，有助于推动互利合作提质升级。
+
+三是把传统友好转化为人文纽带。越中友好的根基在人民、未来在青年。双方推动青年、媒体、文旅和地方交往，让两国人民特别是年轻一代多走动、多了解，为传统友谊不断注入新活力。
+
+魏为还认为，此次访问将对下一阶段越中关系具有十分积极的影响。
+
+一是推动多层次交往更加顺畅，越中持续加强沟通，将有助于双方在经贸合作、边境治理、人员往来等具体问题上及时对接，更好维护两国关系大局。
+
+二是推动合作向更高质量发展，特别是基础设施互联互通、智慧口岸、跨境产业协作、绿色能源、数字经济和农业等领域，有望形成更多可落地项目，双方进一步完善政策和制度安排，也能让企业投资更有预期，让合作红利更多惠及两国企业和边境民众。
+
+三是为人文交流积蓄后劲，双方可以2026年—2027年“越中旅游合作年”的契机，促进媒体、教育、旅游和青年往来，讲好越中友好故事。
+
+总体来看，这次访问不是一次孤立的礼节性活动，而是推动越中关系机制化、务实化、民意化的重要一环，将为下一阶段两国关系稳步发展提供支撑。
+
+標籤：越中关系、全国委员会、治党治国、政治互信、人文交流、越中人文交流年、越中未来分享共同体
+
+
+---
+### 越南唯一大象保护区：深林中的野生象群
+
+*2026-12-20 02:06*
+
+在岘港市西面连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/dan-voi-rung-duoc-phat-hien-thong-qua-bay-anh-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn-9800-7027.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>通过红外相机发现的象群。</em></p>
+
+据越通社报道，在岘港市西部连绵近1.9万公顷的原始森林深处，一群亚洲野象仍在林间默默生存。
+
+2004年初，多户居民从纳楼（Nà Lau）林区迁往距原居地约5公里的新住处，迁至距原住地约5公里的新居。此举不仅有助于稳定民众生活，也旨在减少野象群频繁在居民区附近出没引发的人象冲突。迁离纳楼林区为将象群栖息的林区划定为保护区域创造了条件。
+
+岘港市大象物种及栖息地保护区成立后，当地进一步加强了森林管护及区内人类活动管控。大象栖息林区被划为严格保护区域，普通民众不得擅自进入；仅执行公务或持证人员方可按规定进出。
+
+在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>通过红外相机发现的大象。</em></p>
+
+在一次巡护中，护林力量发现了疑似幼象留下的小脚印。意识到这可能是反映象群繁衍状况的重要迹象，该单位建议在合适点位增设红外相机进行监测。幼象的出现表明该象群在自然环境中仍具备繁殖能力，这对岘港市维持野生象种群的努力而言是一个积极信号。
+
+黎文严介绍，红外相机布设在可能记录到象群迁徙路线的点位，从而在不频繁直接接触的情况下，为职能部门评估象群活动提供依据。据巡护力量观察，大象的活动和移动习性会随季节发生变化。掌握这些变化有助于护林人员确定合适的相机布设位置，同时更主动地监测并预警野象靠近人类聚居区的风险。
+
+黎文严还表示，就目前象群数量而言，保护区内的天然食物来源基本能够满足其生存需求。然而，广袤的林区、复杂的地形、艰难的巡护条件以及严格管控人类活动的要求，都使护林工作始终需要持久的坚守，以守护野象群安全稳定的栖息家园。
+
+標籤：亚洲野象、岘港市大象物种及栖息地保护区、野生大象、人象冲突防范、纳楼（Nà Lau）、岘港、原始森林、纳楼林区、红外相机监测
+
+
+---
 ### 充分挖掘越南—EFTA自由贸易协定带来的机遇
 
 *2026-12-19 22:00*
@@ -710,7 +752,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 据越通社报道，值此全国抗战日80周年（1946.12.19—2026.12.19）之际，12月19日下午，党中央政治局委员、国会主席陈青敏率工作代表团在岘港市走访慰问优抚家庭和革命有功者。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/war-invalids-2624-6777.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在岘港市探望慰问革命有功者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fwar-invalids-2624-6777.jpeg&q=75"></div><p align="center"><em>越南国会主席陈青敏在岘港市探望慰问革命有功者。</em></p>
 
 国会主席陈青敏对革命前辈作出的巨大贡献和牺牲表示深切敬意和感谢，强调党、国家和人民始终珍视并铭记英雄烈士、越南英雄母亲、伤病军人、优抚家庭和革命有功者的功勋。他亲切询问其健康与生活状况，希望他们继续发扬革命传统，积极参与爱国主义传统教育，激发年轻一代的民族自豪感。
 
@@ -718,7 +760,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 国会主席陈青敏在此留下纪念题词时强调，奠海城是特殊的历史见证，记录了岘港军民抗击法西联军（1858—1860年）的英勇斗争，是越南民族爱国精神、不屈意志和保卫祖国斗争传统的象征。国会主席陈青敏要求岘港市党委、政府和人民保护、传承并弘扬遗址的价值，将其建设成为爱国主义传统和民族自豪感教育的红色基地。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/da-nang-4150-9248.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>da-nang.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fda-nang-4150-9248.jpeg&q=75"></div><p align="center"><em>da-nang.jpeg</em></p>
 
 国会主席陈青敏率团前往位于国家级特别遗迹区奠海城内的阮知方名将、义士及岘港市英雄烈士祠堂。
 
@@ -736,7 +778,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 据越通社报道，12月18日，越南外交部在河内同国际移民组织（IOM）、德国国际合作机构（GIZ）、欧盟（EU）及Wok in Finland组织联合举行2026年《安全、有序和正常移民全球契约》（GCM契约）落实情况审查会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/dieuduong4-452-4760.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图：越南劳工赴外就业。图自Vietnam+</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fdieuduong4-452-4760.jpeg&q=75"></div><p align="center"><em>附图：越南劳工赴外就业。图自Vietnam+</em></p>
 
 外交部副部长黎氏秋姮在开幕式上致辞时表示，人口结构转型、经济体结构调整以及科技特别是人工智能的快速发展，在为国际移民开辟新机遇的同时也带来诸多挑战。
 
@@ -762,7 +804,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 12月19日下午，政府常务副总理范家足签署政府总理关于芹苴市忠一坊盛利地区发生的民宅火灾《电文》。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/anh-man-hinh-2026-12-19-luc-173201-8589-1248-9774-9064.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月19日，芹苴市火灾现场。图：嘉慧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fanh-man-hinh-2026-12-19-luc-173201-8589-1248-9774-9064.png&q=75"></div><p align="center"><em>12月19日，芹苴市火灾现场。图：嘉慧</em></p>
 
 政府总理在《电文》中向遇难者家属表示深切慰问和哀悼；要求芹苴市人委会指导开展慰问和援助工作，为遇难者家属早日稳定生活创造一切有利条件；指导抓紧调动力量和设备搜寻遇难者，调查火灾原因，查明相关组织和个人的责任，并依法严肃处理违规行为（如有）。
 
@@ -782,7 +824,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 据越通社报道， 12月19日下午，中央组织部与胡志明国家政治学院配合在河内举行党第十四届中央委员会候补委员知识更新培训班开班仪式。党中央总书记、国家主席苏林出席并发表指导讲话。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/tbt1-9131-8417.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式并发表指导讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Ftbt1-9131-8417.jpeg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式并发表指导讲话。</em></p>
 
 在为期6天（2026年12月19日至24日）的课程中，学员们将学习由党中央政治局委员、党中央书记直接讲授的13个专题。这些专题集中围绕五大领域展开：经济社会发展思维与国家治理；理论与革新路线；党的建设、整顿和政治体系建设，以及体制、法律完善；科学技术、革新创新和数字化转型；国防、安全、对外工作、群众工作和阵线工作。
 
@@ -799,74 +841,6 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 开班仪式结束后，党中央总书记、国家主席苏林立即为党第十四届中央委员会候补委员讲授“新时代的战略领导：百年愿景、突破性思维、推动发展与执行治理”专题。
 
 標籤：党第十四届中央委员会、候补委员、知识更新培训班、中央组织部、胡志明国家政治学院、开班仪式、政治体系、经济社会发展、科学技术、数字化转型
-
-
----
-### 在新的发展时期推动越老防务合作发展
-
-*2026-12-19 19:20*
-
-据越通社报道， 12月18日晚上，越南驻老挝大使馆与越南驻老挝国防武官处在首都万象联合举行招待会，庆祝老挝人民民主共和国国庆51周年（1975.12.2—2026.12.2）、越南人民军建军82周年（1944.12.22—2026.12.22）暨越南全民国防日37周年（1989.12.22—2026.12.22）。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi-9232284-5649-2013.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南驻老挝大使阮明心发表讲话。</em></p>
-
-出席活动的老方有老挝人民革命党中央政治局委员、政府副总理、国防部长、中央国防与治安委员会常务副主席坎良·奥萨宋（Khamliang Outhakaysone）大将，老挝人民革命党中央书记处书记、公安部长万通·贡马尼上将（Vanthong Kongmany）以及老挝人民武装力量领导代表。越方有越南驻老挝大使阮明心、越南驻老挝国防武官潘有胜大校。各国驻老挝国防武官也出席招待会。
-
-阮明心大使在招待会上致辞时强调，贯彻落实党“十四大”决议，越南人民军继续朝着革命化、正规化、精锐化、现代化的方向推进“精、简、强”军队建设，同时积极参与国际防务合作和联合国维和行动。
-
-阮明心大使指出，2026年具有特殊意义，越老两党、两国迈入新任期，深入推进“战略对接”内涵。其中，防务合作继续发挥重要支柱作用，取得诸多务实成果，如成功举办第六次越老国防政策对话、第三届越老边境国防友好交流活动、第十届第十届越老柬三国国防部长会议和第五次联合民防演习。值得一提的是，双方正密切配合开展“500个昼夜行动”，努力搜寻、归集和鉴定在老挝牺牲的越南志愿军和专家烈士遗骸。
-
-老挝国防部长坎良大将在致辞中祝贺越南党、国家和越南人民军82年来取得的成就，高度评价越南成功举办2026年第三届国际防务展并吸引老挝人民军企业携产品参展，认为这彰显了越南在维护地区与世界和平稳定方面的积极作用和负责任担当。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/potal-tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi-9232287-6799-4567.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>tang-cuong-hop-tac-quoc-phong-viet-nam-lao-trong-giai-doan-phat-trien-moi-9232287.jpeg</em></p>
-
-出席招待会的老方代表。
-
-坎良大将强调，2026年老挝迎来多项重要事件，包括成功召开老挝人民革命党第十二次全国代表大会、举行第十届国会和第五届地方人民议会选举，以及老挝正式脱离最不发达国家行列。他指出，老挝取得的一切胜利都离不开国际友人的帮助与支持，尤其是越南的大力协助。
-
-坎良大将强调，老越伟大友谊、特殊团结、全面合作与战略对接关系是两党、两国、两军和两国人民的宝贵遗产，双方将继续切实维护并深化这一关系，推动其实现可持续发展。
-
-標籤：越老防务合作、越南人民军、老挝人民军、国防合作、国防政策对话、边境国防友好交流、国防部长会议、联合民防演习、国际防务合作、联合国维和行动
-
-
----
-### 胡志明市着力建设强大、现代的武装力量
-
-*2026-12-19 19:00｜秋怀*
-
-胡志明市党委、司令部12月19日举行2026年军政会议。胡志明市市委常务委员、市司令部司令武文田少将主持会议。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6282-5378-9531-5897-6224.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市司令部政委阮成忠少将贯彻关于领导执行地方军事、国防任务的决议。图：友新</em></p>
-
-胡志明市人委会副主席陈文柒在会议上发表指导意见时记取，并高度评价武装力量在胡志明市2026年各项共同成就中取得的成果和作出的重要贡献。
-
-关于2027年的任务，胡志明市人委会副主席建议胡志明市司令部继续主持，并与各厅、部门、地方配合，为本市市委、市人委会作参谋，有效组织开展有关新形势下祖国保卫战略的主张与决议。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6304-4471-3479-2485-1026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ale6304-4471-3479.jpg</em></p>
-
-出席会议的代表。图：友新
-
-他要求集中建设政治上坚强的市武装力量，提高综合素质、战斗力和战备能力。胡志明市司令部需要做好2027年公民入伍选拔、征召工作，确保数量和质量。同时，调动整个政治体系的综合力量，坚决且有效地实施“500个昼夜战役”。
-
-他建议胡志明市司令部主动与各厅、部门协调，加快由该单位担任投资商的工程和项目开展进度；重视为军官、专业军人建设社会住房和公务住房，为干部、战士安心履职创造条件。胡志明市领导将与相关单位同行，辅助排除项目开展过程中遇到的困难与障碍。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6297-5768-935-5250-3967.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ale6297-5768-935.jpg</em></p>
-
-武文田少将作会议总结。图：友新
-
-武文田少将在发表指导意见并作会议结论时肯定，2026年，市司令部已完成并超额完成各项军事、国防指标与任务。
-
-武文田少将要求各机关、单位和地方继续主动掌握辖区情况，以高于2026年的质量完成征兵指标。同时，建设高素质的常值民兵力量，提高自卫力量和动员预备力量的质量。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/ale6329-7243-4283-7553-1583.jpg%20%281%29?w=1200&ssl=1&quality=75"></div><p align="center"><em>ale6329-7243-4283.jpg (1)</em></p>
-
-武文田少将向在“500个昼夜战役”中取得出色成绩的集体和个人颁发国防部奖状。图：友新
-
-胡志明市司令部司令要求加快“500个昼夜战役”进度，大力开展烈士遗骸搜寻、归集和身份确认工作；做好组织第二阶段归集烈士遗骸追悼及安葬仪式的准备工作。各机关、单位关心做好对干部、战士的制度、政策。
-
-会议上，胡志明市司令部所属多个在2026年军事、国防任务执行中取得出色成绩的集体和个人荣获国防部、胡志明市人委会及市司令部颁发的奖状。
-
-標籤：武装力量、军政会议、党委、军事、国防、祖国保卫战略、公民入伍、征兵指标、民兵力量、自卫力量
 
 
 ---
@@ -1834,42 +1808,6 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 
 ---
-### 携程预测2027年旅游需求强劲增长的越南两个海滨城市
-
-*2026-12-18 08:15｜更新：2026-12-18 09:33*
-
-据越通社报道，2027年第一季度飞往芽庄和岘港的机票预订量同比分别增长108%和96%，使越南这两座海滨城市进入全球旅游需求强劲增长的目的地。
-
-据在线旅游平台携程集团（Trip.com Group）16日公布的2027年旅游预测报告，亚洲继续是明年吸引国际游客的焦点。除著名目的地外，一些尚未得到应有关注的城市旅游需求也出现突破。
-
-芽庄（庆和省）表现突出，2027年第一季度机票预订量同比增长108%，在快速增长目的地组中排名最高。岘港也录得96%的增长。越南这两个目的地的增速超过中国许多著名目的地，如哈尔滨（75%）、北京（71%）和成都（69%）。与此同时，广州录得99%的增长。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8976-3037-9480.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芽庄北芽庄坊的崇屿（Hòn Chồng）珊瑚。图自越通社</em></p>
-
-携程集团认为，得益于便利的可达性和与游客花费相称的体验，越南旅游需求2027年将持续增长。寻找不那么大众化目的地的趋势也正为越南吸引更多国际游客开辟机会。
-
-上述数据汇总自携程集团系统2027年1月1日至3月31日行程的预订数据，与去年同期比较，并非实际到访游客量。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8977-2293-8747.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dlicj</em></p>
-
-岘港海滩。图自越通社
-
-就国际机票预订总量而言，东京（日本）、首尔（韩国）和曼谷（泰国）是2027年第一季度游客选择最多的3个目的地。日本继续彰显吸引力，有3座城市进入前10，包括东京、大阪和札幌。
-
-除目的地选择转移外，携程集团注意到全球旅游行为的显著变化。游客不再只集中于著名景点，而日益希望按自己的节奏探索，寻找真实且带有本土印记的体验。
-
-在携程旅行社区Trip Moments上，2026年记录了近1万篇与慢旅游和探索少为人知目的地两大主题有关的帖子。
-
-尽管短途和中途航班仍占计划行程大部分，2027年第一季度长途机票预订量同比增长35%，表明探索更远目的地的需求正在增加。
-
-Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50岁以上游客组录得最高增速，特别是在东南亚，增幅超过世界平均水平。
-
-家庭旅游也被预测为2027年突出趋势之一，第一季度机票预订量增长38%。印度尼西亚是家庭组团订票趋势突出的市场，而意大利、西班牙、中国香港、韩国和马来西亚也录得积极增长信号。
-
-標籤：携程集团、芽庄、岘港、庆和省、越南旅游、2027年旅游趋势、国际游客、机票预订量、海滨旅游、亚洲旅游市场
-
-
----
 ### 華文西貢解放日報—31/07/2025
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
@@ -1884,17 +1822,17 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1926,17 +1864,17 @@ quangcaohoavan09@gmail.com;
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1968,17 +1906,17 @@ quangcaohoavan09@gmail.com;
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2016,7 +1954,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社12月18日报道，欧盟12月18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 据欧盟委员会当日发布的公告，欧盟将通过世卫组织直接支持刚果(金)埃博拉疫情防控工作，还将通过设立“区域认证中心”等方式加强国际协作，确保能够诊断检测引发埃博拉疫情的病原体。
 
@@ -2036,7 +1974,7 @@ quangcaohoavan09@gmail.com;
 
 据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fmy-han-5507-410.jpg&q=75"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/my-han-5507-410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
 
 美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
 
@@ -2060,7 +1998,7 @@ quangcaohoavan09@gmail.com;
 
 12月17日（美国时间），在出席美国参议院银行委员会长达3个多小时的听证会时，美国商务部长霍华德·卢特尼克（Howard Lutnick）承认，先进人工智能（AI）芯片被走私运往中国的情况仍在持续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Flutnick-8420-1819-9876-9497.png&q=75"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/lutnick-8420-1819-9876-9497.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
 
 据美国媒体报道，参议员们在质询中重点追究美国商务部在将总部位于新加坡的Megaspeed公司列入贸易限制“实体清单”（Entity List）一事上反应迟缓的责任。该公司被指控非法向中国转运英伟达（Nvidia）芯片。尽管美国商务部早在2024年便已启动对Megaspeed的调查，但直到2026年11月，在涉及英伟达的案件被曝光后，美国商务部才将该公司正式列入上述清单。
 
@@ -2082,7 +2020,7 @@ quangcaohoavan09@gmail.com;
 
 12月17日，欧盟委员会（EC）宣布对短视频平台TikTok处以19亿1000万欧元（折合逾20亿美元）的巨额罚款，原因是该平台未能充分评估并有效降低其应用程式“成瘾性设计”对用户（尤其是未成年人）身心健康造成的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Ftiktok-9383-320-825-755.jpg&q=75"></div><p align="center"><em>TikTok因成瘾性设计遭到处罚。图：PEXELS</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/tiktok-9383-320-825-755.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>TikTok因成瘾性设计遭到处罚。图：PEXELS</em></p>
 
 欧盟委员会负责技术事务的执行副主席汉娜·维尔库宁（Henna Virkkunen）将TikTok比作一台“老虎机”，称就连未成年人也能全天候24小时无障碍接触。
 
@@ -2102,7 +2040,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，印度媒体12月16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至18人，仍有约40名矿工被困井下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_16%2Fbengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg&q=75"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_16/bengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
 
 印度报业托拉斯援引当地官员的话报道说，救援人员又在井下发现10具遗体，遇难人数升至18人；另有约40名矿工在井下被困已超过60小时。
 
@@ -2132,7 +2070,7 @@ quangcaohoavan09@gmail.com;
 
 12月15日，暴雪、结冰和气温骤降导致中国中部和东部地区大范围交通受阻。超过830架次航班取消，多条铁路和公路线路被迫暂时停运。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fbao-tuyet-2466-1183-2162-4554.jpeg&q=75"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/bao-tuyet-2466-1183-2162-4554.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
 
 据《南华早报》报道，截至当日上午11时（当地时间），湖北省武汉市天河国际机场有320架次航班取消、10架次航班延误。河南省郑州市新郑国际机场则有141架次航班取消、2架次航班延误。
 
@@ -2170,7 +2108,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越南党中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_15%2F1000044246-4565-8213.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_15/1000044246-4565-8213.jpg?w=1200&ssl=1&quality=75"></div>
 
 在与印度尼西亚总统普拉博沃·苏比安托交谈时，苏林总书记、国家主席表示希望加强与普拉博沃总统的密切合作，推动双边关系持续走深走实。普拉博沃总统表示将应苏林总书记、国家主席邀请早日访问越南，重视并希望不断在多个领域发展与越南的全面战略伙伴关系。双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
@@ -2192,7 +2130,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，即将卸任的联合国秘书长古特雷斯12月14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fthu-ky-lien-hiep-quoc-4590-9386.jpg&q=75"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/thu-ky-lien-hiep-quoc-4590-9386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
 
 联合国大会12月14日下午举行全会，通过一项向古特雷斯秘书长致敬的《决议》。《决议》指出，古特雷斯秘书长在政治、外交和组织工作方面取得的成就值得铭记。第81届联大主席拉赫曼和地区组织代表分别发言，向古特雷斯秘书长表达敬意。古特雷斯秘书长随后发表告别演说。
 
@@ -2212,7 +2150,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fve-xe-paris-2032-2095.jpg&q=75"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_15/ve-xe-paris-2032-2095.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
 
 根据巴黎大区交通管理局公布的规定，纸质车票的最后使用日期为2026年12月14日。15日起，纸质车票验证失效，届时将无法刷开地铁验票闸机。
 
@@ -2236,7 +2174,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越南党中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
 
@@ -2260,7 +2198,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月14日下午，值二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436-4155-8636.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436-4155-8636.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社</em></p>
 
 在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。
 
@@ -2288,7 +2226,7 @@ quangcaohoavan09@gmail.com;
 
 在本交易时段内，截至越南时间下午1时46分，布伦特原油期货价格上涨1.1%，报每桶85.72美元；美国西得克萨斯中间基原油（WTI）期货价格上涨1%，报每桶77.99美元。此前，在12月11日的上周末交易日中，这两大国际基准油价曾双双暴跌近6%，双双跌至2026年8月初以来的最低点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fpotal-eu-ban-giai-phap-ha-nhiet-gia-nang-luong-truoc-them-mua-dong-stand-2420-5468.jpg&q=75"></div><p align="center"><em>在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/potal-eu-ban-giai-phap-ha-nhiet-gia-nang-luong-truoc-them-mua-dong-stand-2420-5468.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发</em></p>
 
 在地缘政治风险方面，继上周末传出油轮遇袭事件的报道后，霍尔木兹海峡的海上航运交通量急剧下降。伊朗海军方面宣称，12月13日有5艘船只在该海峡触雷，但美国中央司令部已出面予以否认。上述复杂事态正值美伊双方旨在化解冲突的外交努力依然陷入僵局之际。
 
@@ -2306,7 +2244,7 @@ quangcaohoavan09@gmail.com;
 
 12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fanh-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-lam-nhiem-vu-tai-khu-vuc-xay-ra-dong-dat-8243-8583.jpeg&q=75"></div><p align="center"><em>甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/anh-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-lam-nhiem-vu-tai-khu-vuc-xay-ra-dong-dat-8243-8583.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）</em></p>
 
 （又訊）12月14日凌晨，中国西北部甘肃省白银市会宁县发生5.8级地震。据中国官方媒体报道，此次地震已造成至少39人死亡、88人受伤。
 
@@ -2314,7 +2252,7 @@ quangcaohoavan09@gmail.com;
 
 正在美国迈阿密出席二十国集团（G20）峰会的中国国家主席习近平作出重要指示，要求有关职能力量全力开展搜救工作，最大限度减少人命伤亡，密切监测震情动态，切实防范次生灾害发生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2F1-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-trien-khai-cong-tac-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-9638-7030.jpeg&q=75"></div><p align="center"><em>1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/1-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-trien-khai-cong-tac-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-9638-7030.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
 
 甘肃省消防救援队伍在地震发生区域开展抢险救灾工作。图：中国日报（China Daily）
 
@@ -2322,7 +2260,7 @@ quangcaohoavan09@gmail.com;
 
 据中国中央电视台（CCTV）播出的画面显示，在救援人员正在开展搜救作业的区域，倒塌建筑物的废墟上覆盖着一层积雪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2F2-luc-luong-chuc-nang-tim-kiem-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-6631-5776.jpeg&q=75"></div><p align="center"><em>2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/2-luc-luong-chuc-nang-tim-kiem-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-6631-5776.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
 
 职能部门救援力量在地震灾区进行搜救作业。图：中国日报（China Daily）
 
@@ -2364,7 +2302,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Ff3476a52-3a4c-40b4-ba94-74c213bffa20-zsite-4615-1809.jpg&q=75"></div><p align="center"><em>当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/f3476a52-3a4c-40b4-ba94-74c213bffa20-zsite-4615-1809.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图</em></p>
 
 菲火山地震研究所监测信息显示，第一次喷发发生于当天清晨4时35分至清晨4时36分，持续约1分钟；第二次发生于清晨4时42分至清晨4时52分，持续约10分钟。两次喷发产生的火山灰柱均升至火山口上方约3000米，随后向西偏南方向飘散。
 
@@ -2402,7 +2340,7 @@ quangcaohoavan09@gmail.com;
 
 军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fhien-truong-vu-no-3736-6634.jpg&q=75"></div><p align="center"><em>12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_13/hien-truong-vu-no-3736-6634.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发</em></p>
 
 据中新社报导，当地时间12日凌晨，塞尔维亚首都贝尔格莱德郊区巴里奇地区一军工厂发生重大爆炸事故。目前，救援工作仍在继续。
 
@@ -2436,7 +2374,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2Fphoto-2026-12-11-23-09-53-20261212-051036-20261212-051425-2424-1247jpeg-1-6831-5552.jpg&q=75"></div><p align="center"><em>从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_12/photo-2026-12-11-23-09-53-20261212-051036-20261212-051425-2424-1247jpeg-1-6831-5552.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM</em></p>
 
 塞内务部应急管理部门负责人卢卡·恰乌希奇在现场对媒体说，遇难者中包括一名消防救援人员。军工厂在爆炸中几乎被夷为平地，周边大量民房严重受损，部分房屋坍塌。消防救援人员已阻止火势向其他区域蔓延，正在逐户搜寻被困人员。
 
@@ -2456,7 +2394,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_11_26%2Fscreenshot-2026-08-27-142833-9605-876-1775-8998.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_11_26/screenshot-2026-08-27-142833-9605-876-1775-8998.png?w=1200&ssl=1&quality=75"></div>
 
 泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。
 
@@ -2654,7 +2592,7 @@ quangcaohoavan09@gmail.com;
 
 乂安省边防部队指挥处12月19日表示，该单位军医力量及时急救，成功救回一名因绳圈缠颈导致窒息的男童G.Ng.M.（9岁，寓居乂安省知礼乡怀赛村）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/1797668825361-3234326977340521281-3234326977340521281-a8ed6aec326de9701138e3f191f44a65-26-2799-4646-7325.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乂安省边防部队军医力量抢救男童。图：英柏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825361-3234326977340521281-3234326977340521281-a8ed6aec326de9701138e3f191f44a65-26-2799-4646-7325.jpg&q=75"></div><p align="center"><em>乂安省边防部队军医力量抢救男童。图：英柏</em></p>
 
 此前，男童M.在家门口玩耍挂钥匙的绳子时，不慎被绳圈缠住颈部。家人发现后，迅速解开绳子，并联系在附近值守的边防军医力量求助。
 
@@ -2662,7 +2600,7 @@ quangcaohoavan09@gmail.com;
 
 此时，男童M.已全身青紫，失去反射，没有明显的呼吸迹象。黎文龙中校迅速采取复苏急救措施，同时劝说家属停止祭拜仪式，不要点火、喷洒燃油，并保持空间通风，以便集中施救。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756-1044-2756.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756-1044-2756.jpg&q=75"></div><p align="center"><em>1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg</em></p>
 
 门锁绳索导致男童M.的脖子被缠住，引发窒息。图：英柏
 
@@ -2680,13 +2618,13 @@ quangcaohoavan09@gmail.com;
 
 12月19日，值全国抗战日80周年纪念之际，由胡志明市市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸率领的工作代表团前往顺化市杨努坊杨努村胡志明主席纪念遗迹区敬献鲜花、上香。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1-5286-6703.jpg&q=75"></div><p align="center"><em>胡志明市越南祖国阵线委员会工作代表团在杨诺村胡志明主席纪念遗迹区敬香。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/1-5286-6703.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市越南祖国阵线委员会工作代表团在杨诺村胡志明主席纪念遗迹区敬香。</em></p>
 
 在庄严肃穆的气氛中，代表团成员对胡志明主席为民族革命事业作出的伟大贡献表达无限感激之情，同时重温全国抗战日的光辉历史传统。
 
 代表团还前往杨努坊慰问越南英雄母亲范氏虚，并向其赠送礼物。张氏碧幸副主席亲切询问她的健康和生活情况，对她和家人为祖国独立、自由作出的巨大牺牲表达深刻铭记。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F2-6989-8898.jpg&q=75"></div><p align="center"><em>dong-chi-truong-thi-bich-hanh-tang-qua-me-viet-nam-anh-hung-pham-thi-hu.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/2-6989-8898.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>dong-chi-truong-thi-bich-hanh-tang-qua-me-viet-nam-anh-hung-pham-thi-hu.jpg</em></p>
 
 张氏碧幸副主席向越南英雄母亲范氏虚赠送礼物。
 
@@ -2704,7 +2642,7 @@ quangcaohoavan09@gmail.com;
 
 党中央委员、胡志明市市委副书记、胡志明市人民议会主席武文明出席仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdu-an-cap-nuoc-con-dao-2623-3576.jpeg&q=75"></div><p align="center"><em>du-an-cap-nuoc-con-dao.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/du-an-cap-nuoc-con-dao-2623-3576.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>du-an-cap-nuoc-con-dao.jpeg</em></p>
 
 胡志明市人民议会主席武文明出席竣工仪式。图：兰芳
 
@@ -2716,7 +2654,7 @@ quangcaohoavan09@gmail.com;
 
 项目重点改造处理系统，将处理功率提升至每天4000立方米；建设废泥处理区，投资铺设近19.6公里高密度聚乙烯（HDPE）输水及供水管道，为居民供水；同时新建取水工程、原水泵站，设计功率为每天3000立方米，并建设输水及供水管线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdu-an-cap-nuoc-con-dao-1-4308-8677.jpeg&q=75"></div><p align="center"><em>du-an-cap-nuoc-con-dao-1.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/du-an-cap-nuoc-con-dao-1-4308-8677.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>du-an-cap-nuoc-con-dao-1.jpeg</em></p>
 
 胡志明市人民议会主席武文明与昆岛特区领导参观昆岛供水厂。图：兰芳
 
@@ -2730,7 +2668,7 @@ quangcaohoavan09@gmail.com;
 
 2026年前10个月，电动摩托车销量超过107万辆，同比增长182%。然而，越南电动车市场仍面临充电基础设施、车辆安全以及核心技术自主能力等多方面挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-443-3701.jpg&q=75"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-443-3701.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
 
 12月18日上午，《一个世界》杂志在胡志明市举行“电动车市场：迈向绿色交通生态体系”座谈会，约300名代表出席，包括各部委、行业、协会代表、专家及企业代表。
 
@@ -2740,7 +2678,7 @@ quangcaohoavan09@gmail.com;
 
 然而，市场仍潜藏诸多安全风险。阮清平硕士警告，部分电动自行车存在违规改装现象，原本按照规定功率低于250瓦、最高时速低于25公里的车辆，被改装至功率超过600瓦、时速达到60至65公里。加装蓄电池、使用来源不明的电池，也进一步增加了起火、爆炸风险，并给车辆检验工作带来困难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-1-5105-6560.jpg&q=75"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-1-5105-6560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
 
 “电动车市场：迈向绿色交通生态体系”座谈会。图：国雄
 
@@ -2762,7 +2700,7 @@ quangcaohoavan09@gmail.com;
 
 据越南建设部表示，按照越南机场总公司（ACV）的建议，将隆城国际机场的投入运营时间调整至2027年10月，有助于同步完善基础设施和法律手续，确保运营安全及服务质量，并满足交通连接和各航空公司的准备工作要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9070-993-6081.jpeg&q=75"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9070-993-6081.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
 
 按照新计划，国内航班预计从2027年10月起投入运营，与2027—2028年冬季航班时刻表衔接。国际航班方面，ACV将完成所有剩余项目，确保符合第一阶段验收条件，随后公布项目竣工。
 
@@ -2786,7 +2724,7 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 12月18日，越南政府办公厅发布政府副总理阮文胜在有关暂缓出境问题及处理积压税号会议上的总结通知，提出相关工作成果及排除羁绊的措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9068-2181-9740.jpeg&q=75"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9068-2181-9740.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
 
 根据通知，副总理责成财政部牵头，与司法部及有关部委、机构协调，研究在落实国会第63号《决议》期间暂停采取暂缓出境措施的方案。该《决议》关于处理营业牌照税欠款及滞纳金的特别政策，旨在为纳税人排除困难，有效期至2028年6月底。财政部须将有关方案纳入政府关于实施税收管理法律特别政策、为纳税人排除困难的《决议》草案，并于12月内提交政府，征求政府成员意见。
 
@@ -2801,3 +2739,39 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 外交部指导越南驻外代表机构加强信息宣传，提供查询指引，并建立联络渠道，在海外越南人回国前为其提供协助。
 
 標籤：VNeID、暂缓出境、财政部、公安部、外交部、政府办公厅、阮文胜、税务管理、积压税号、营业牌照税
+
+
+---
+### 胡志明市代表团赴春禄教区主教座堂拜访并祝贺圣诞节
+
+*2026-12-18 17:56｜蔡芳*
+
+胡志明市越南祖国阵线委员会常务副主席张氏碧幸向春禄教区各位主教、神职人员及天主教教友致以诚挚祝福，祝大家欢度平安、幸福的圣诞节。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9054-7143-6130.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>张氏碧幸同志向若望·杜文银主教赠送胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会的礼物。图：蔡芳</em></p>
+
+12月18日，值2026年圣诞节及2027年元旦之际，由市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸率领的胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会代表团，前往拜访模范团体和个人并致以节日问候。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9055-9813-5609.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+张氏碧幸同志拜访春禄教区各位主教，并致以圣诞祝贺。 图：蔡芳
+
+代表团前往同奈市春禄教区主教座堂拜访并致以圣诞祝贺，同时看望春禄教区主教若望·杜文银及助理主教阮俊英。
+
+拜访期间，张氏碧幸常务副主席向各位主教、神父、修士及春禄教区全体天主教教友致以健康祝福和诚挚问候，祝大家度过一个平安、欢乐、幸福的圣诞节。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9056-6663-3318.jpeg?w=1200&ssl=1&quality=75"></div>
+
+张氏碧幸同志与工作代表团成员拜访春禄教区主教座堂。 图：蔡芳
+
+张氏碧幸常务副主席表示，本市始终珍视春禄教区与胡志明市之间长期以来的密切关系，并高度评价各位主教、神职人员、教会职务人员及天主教教友在弘扬慈爱、分享精神和巩固全民大团结方面所作出的贡献。
+
+市越南祖国阵线委员会常务副主席希望各位主教继续带领春禄教区不断发展，引导天主教教友践行“益世美道”精神，为社区和社会作出更多切实贡献。
+
+代表春禄教区，若望·杜文银主教对张氏碧幸及代表团在2026年圣诞节前来拜访并致以祝贺表示衷心感谢。
+
+若望·杜文银主教祝愿代表团成员及市民身体健康，欢度平安圣诞。
+
+值此，市领导向历任主教赠送圣诞礼物，致以节日祝贺。
+
+標籤：胡志明市、春禄教区、同奈市、主教府、张氏碧幸、若望主教、多明我、圣诞节、元旦、天主教

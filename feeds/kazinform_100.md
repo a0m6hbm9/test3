@@ -486,7 +486,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -762,6 +762,70 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 
 ---
+### 哈萨克斯坦能源部副部长率团访问中国
+
+*2026-12-18 21:55*
+
+中文
+
+* 分析
+
+21:55, 18 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦能源部副部长叶尔兰·阿克巴若夫近日率团访问中国。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/33f29e1f-0c4d-408f-97ec-794e9b99ec3a.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 哈萨克斯坦能源部副部长率团访问中国</em></p>
+
+Фото: Энергетика министрлігі
+
+访问期间，哈萨克斯坦能源部代表团与中国石油天然气集团领导层举行了会谈。
+
+会谈中，讨论了双边石油天然气领域合作的热点问题、进一步开展地下资源利用方向合作、投资项目实施以及工业和社会基础设施发展问题。
+
+双方重点关注了地下资源合理利用、提高矿床开发效率以及应用现代技术解决方案等相关问题。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/33dd2da4-174f-4803-ab37-8c0cad98c179.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Энергетика министрлігі</em></p>
+
+此外，双方就未来互动相关事宜交换了意见，并综合考量了哈萨克斯坦的法律法规、共同利益以及长期合作前景。
+
+会谈在建设性对话与相互理解的氛围中进行。双方重点讨论了在共同关心的领域进一步开展合作的事宜。
+
+木合塔尔 哈力木拉 编译
+
+
+---
+### 哈萨克斯坦大使向格鲁吉亚总统递交国书
+
+*2026-12-18 21:18*
+
+中文
+
+* 分析
+
+21:18, 18 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦驻格鲁吉亚特命全权大使塔勒哈特·阿杜奥夫近日向格鲁吉亚总统米哈伊尔·卡韦拉什维利递交国书。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/838758b9-02e9-4b6e-ae03-f5bbe13d275f.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Kazakh ambassador presents credentials to Georgian president</em></p>
+
+Photo source: gov.kz
+
+会谈中，阿杜奥夫向格鲁吉亚国家元首转达了哈萨克斯坦共和国总统哈斯穆-卓玛尔特·托卡耶夫的亲切问候与良好祝愿。
+
+大使指出，哈萨克斯坦高度重视进一步巩固其与格鲁吉亚之间的传统友好关系及战略伙伴关系，并表示愿竭尽全力拓展两国间多领域的合作。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/fd79941c-2904-4635-a5f7-c0b41ea59bf8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Kazakh ambassador presents credentials to Georgian president</em></p>
+
+米哈伊尔·卡韦拉什维利祝贺塔勒哈特·阿杜奥夫履新，祝愿他在这一重要使命中取得成功，并表示相信双边关系将继续保持蓬勃发展，造福两国人民。
+
+据悉，哈萨克斯坦共和国与格鲁吉亚于1992年7月23日建立外交关系。2027年，两国将迎来这一事件35周年纪念。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
+
+---
 ### 日本力争2031年启动南鸟岛近海稀土商用生产
 
 *2026-12-17 19:54*
@@ -960,7 +1024,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1368,6 +1432,38 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 
 ---
+### 欧盟委员会主席：2027年将成为哈萨克斯坦与欧盟伙伴关系年
+
+*2026-12-16 10:21*
+
+中文
+
+* 分析
+
+10:21, 16 12月 2026
+
+（哈萨克国际通讯社讯）欧盟委员会主席乌尔苏拉·冯德莱恩在二十国集团（G20）峰会期间同哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫举行会谈后指出，2027年将成为哈萨克斯坦与欧盟的伙伴关系年。她表示，此次会谈富有成效。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e059a35a-9066-4064-8d2d-f6e858a0094d.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+
+Фото: Ақорда
+
+据冯德莱恩介绍，明年将围绕深化哈萨克斯坦与欧盟合作举办一系列重要活动。具体而言，双方计划于2027年春季举行欧盟—中亚峰会，并将在保加利亚瓦尔纳市召开互联互通主题峰会。
+
+此外，欧盟委员会主席还透露，她将于2027年4月访问阿斯塔纳。
+
+冯德莱恩在社交平台X上发文表示：
+
+> “我们完全有条件推动交通物流互联互通迈上新台阶，并将双方在关键原材料和清洁能源领域的伙伴关系提升至全新水平！”
+
+此前，托卡耶夫总统在 会见欧盟委员会主席 时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
+
+> Good talks with President @TokayevKZ. 2027 will be the year of the 🇪🇺🇰🇿 partnership! From the EU-Central Asia Summit next spring. Our connectivity summit in Varna. To my visit to Astana in April. We can bring our cooperation on connectivity, critical raw materials and clean energy to new levels! > > — Ursula von der Leyen (@vonderleyen) December 15, 2026
+
+达娜 努尔巴克提 编译
+
+
+---
 ### 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
 
 *2026-12-16 09:32*
@@ -1527,6 +1623,36 @@ Photo credit: Yuz.uz
 * 卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5842 坚戈（较前一交易日上涨 0.0159 坚戈）。外汇交易总额为 1,439,427.49 千卢布（增加 396,473.54 千卢布）。交易过程中，最高报价为 1 : 5.6010 坚戈，最低报价为 1 : 5.5500 坚戈。
 
 * 人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.1374 坚戈（较前一交易日上涨 0.0664 坚戈）。外汇交易总额为 38,086.83 千人民币（减少 1,913.17 千人民币）。交易过程中，最高报价为 1 : 69.2300 坚戈，最低报价为 1 : 68.8510 坚戈。
+
+
+---
+### 阿拉木图跻身联合国城市数字化服务全球15强
+
+*2026-12-18 07:29*
+
+中文
+
+* 分析
+
+07:29, 18 12月 2026
+
+（哈萨克国际通讯社讯）在联合国城市数字化服务最新排名中，阿拉木图在全球194座城市中位列第12位，两年内排名提升15位。哈萨克斯坦科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）在其Telegram账号上发布了这一消息。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/c4348495-9fe8-4e19-9db1-fe6e7211bbd1.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Алматы</em></p>
+
+Фото: акимат Алматы
+
+据努尔别克介绍，2024年，阿拉木图在该榜单中位列第27位，2026年则升至第12位。该市的地方在线服务指数（LOSI）由0.8021升至0.9604（满分为1）。
+
+凭借这一成绩，阿拉木图与伦敦、东京、哥本哈根和上海并列第12位。
+
+联合国地方在线服务指数旨在评估各城市数字化政务服务的发展水平。评估内容涵盖在线服务的可及性、信息透明度、居民参与城市治理的渠道、数字基础设施以及居民使用电子服务的能力等。2026年评估涉及六大领域的101项指标。
+
+努尔别克指出，数字化转型的首要目标是提高居民生活质量。他还向人工智能与数字发展部、阿拉木图市政府以及为推动城市数字化服务发展作出贡献的专业人员表示祝贺。
+
+努尔别克表示，这一成绩表明，哈萨克斯坦在数字化领域开展的系统性工作得到了国际社会的认可。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -1904,11 +2030,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 美国对部分巴西商品加征25%关税 巴美贸易争端升级
 
-*2026-07-23 12:55｜木合塔尔 木拉提*
+*2026-07-23 12:55*
+
+中文
+
+* 分析
+
+12:55, 23 7月 2026
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -1923,6 +2055,8 @@ Legacy multi-author rendering via news.Authors removed
 与此同时，美国正在就巴西商品涉及强迫劳动问题展开单独调查。若调查结果认定相关问题存在，美国未来还可能对部分巴西商品额外加征12.5%的关税，使相关产品的综合关税税率最高升至37.5%。
 
 分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -1990,11 +2124,19 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 委内瑞拉地震死亡人数升至5208人
 
-*2026-07-20 15:21｜达娜 努尔巴克提*
+*2026-07-20 15:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260810141912im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-17%2F2a374dbc-db4f-412f-8fc8-20db9089dde8.webp&q=75"></div>
+中文
+
+* 分析
+
+15:21, 20 7月 2026
 
 （哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-17/74a55e62-7ca3-41a9-8b2a-de92def4aaad.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Venezuela earthquake death toll climbs to 5,069</em></p>
+
+Photo credit: Anadolu Agency
 
 罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
 
@@ -2002,7 +2144,9 @@ Legacy multi-author rendering via news.Authors removed
 
 目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2131,6 +2275,46 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 哈萨克斯坦在国际排名中的地位提升，对增强国家投资吸引力也具有重要意义。拥有高素质劳动力资源、具备可预见的劳动立法以及劳动力市场能够灵活适应经济不断变化的需求，都是投资者作出决策时的核心考量因素。
 
 哈萨克斯坦劳动和社会保障部表示，未来将继续把推进高质量就业、提升工作岗位质量、完善劳动立法、推动劳动关系数字化以及开发公民专业潜力作为工作重点。核心目标是构建一个顺应经济发展需求、切实保障劳动权益、并助力每位公民实现职业抱负与增收的现代化、高竞争力劳动力市场。
+
+达娜 努尔巴克提 编译
+
+
+---
+### 阿斯塔纳和阿拉木图最新外币汇率公布
+
+*2026-12-18 10:38*
+
+中文
+
+* 分析
+
+10:38, 18 12月 2026
+
+（哈萨克国际通讯社讯）阿斯塔纳和阿拉木图两市货币兑换点公布了最新外币兑换汇率。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-16/30d52f66-c393-4d93-9817-944202768332.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Валюта бағамына апталық шолу: доллар 81 тиынға қымбаттады</em></p>
+
+Фото: Kazinform/ЖИ
+
+据Kurs.kz网站数据，目前，阿斯塔纳市各货币兑换点的外币兑换汇率如下：
+
+* 美元：买入价461.00坚戈，卖出价468.00坚戈；
+
+* 欧元：买入价493.09坚戈，卖出价503.09坚戈；
+
+* 俄罗斯卢布：买入价5.25坚戈，卖出价5.45坚戈；
+
+* 人民币：买入价68.41坚戈，卖出价72.23坚戈。
+
+阿拉木图市各货币兑换点的外币兑换汇率如下：
+
+* 美元：买入价463.19坚戈，卖出价465.36坚戈；
+
+* 欧元：买入价494.42坚戈，卖出价499.34坚戈；
+
+* 俄罗斯卢布：买入价5.29坚戈，卖出价5.41坚戈；
+
+* 人民币：买入价69.06坚戈，卖出价71.68坚戈。
 
 达娜 努尔巴克提 编译
 
@@ -2510,21 +2694,25 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 哈乌两国正推进80个总值18亿美元合作项目
 
-*2026-07-24 13:50｜更新：2026-07-25 10:21｜达娜 努尔巴克提*
+*2026-07-24 13:50*
+
+13:50, 24 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总理沃勒扎斯·别克帖诺夫与乌兹别克斯坦总理阿卜杜拉·阿里波夫日前在阿克套共同主持召开哈乌双边合作联合政府间委员会第二十三次会议，就深化经贸、投资、工业、交通运输等领域合作进行深入磋商。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007165705im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-24/c45f5885-7f07-45fe-ba17-1fd269dbf899.webp?w=800&quality=75"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
-
-Фото: пресс-служба Правительства РК
 
 会议首先以小范围形式举行，双方回顾了两国元首达成共识的落实情况，并确定了下一阶段合作重点。
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
+Фото: пресс-служба Правительства РК
+
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -2532,17 +2720,23 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
 会议还指出，哈萨克斯坦港口基础设施利用率持续提升，双方在公路运输领域合作不断深化。通过在E-Permit系统中实施外国运输许可证电子交换机制，四年来许可证发放数量增长逾10倍，边境通关时间由9小时缩短至30分钟。
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
 会议期间，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫、交通部长努尔兰·绍兰巴耶夫、水资源和灌溉部副部长塔尔加特·莫梅舍夫，以及乌兹别克斯坦投资、工业和贸易部长拉济兹·库德拉托夫、交通部长伊尔霍姆·马赫卡莫夫、水利部第一副部长佐基尔·伊什普拉托夫分别作专题汇报。
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 
 ---

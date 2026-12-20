@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/r/1G5rdyuEC6/
+
+*2026-12-20 06:27｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1G5rdyuEC6/
+
+
+---
 ### https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v
 
 *2026-12-20 05:39｜Cofacts 真的假的（社群查核資料）*
@@ -969,11 +977,3 @@ Apple 偵測到您的帳戶於 2026/12/19 有一筆 Apple 禮物卡訂單（規�
 *2026-12-19 13:19｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/py3ilPGqVtc?si=EjKUkpxn69at2kJc
-
-
----
-### https://vivatok.com/x22/%E8%81%96
-
-*2026-12-19 13:15｜Cofacts 真的假的（社群查核資料）*
-
-https://vivatok.com/x22/%E8%81%96

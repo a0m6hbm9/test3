@@ -10,6 +10,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -42,6 +44,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -59,6 +63,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -78,6 +84,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -94,6 +102,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -109,6 +119,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -128,6 +140,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -143,6 +157,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -160,6 +176,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -175,6 +193,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -192,6 +212,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -207,6 +229,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -224,6 +248,8 @@
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -239,6 +265,8 @@
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -258,6 +286,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -273,6 +303,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -290,6 +322,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -305,6 +339,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -324,6 +360,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -339,6 +377,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -356,6 +396,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -372,6 +414,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -386,6 +430,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -399,6 +445,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -416,6 +464,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -431,6 +481,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -448,6 +500,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -463,6 +517,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -480,6 +536,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -495,6 +553,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -512,6 +572,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -527,6 +589,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -544,6 +608,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -559,6 +625,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -578,6 +646,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -593,6 +663,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -610,6 +682,8 @@ G20拄結束，12/16換歐盟佇比利時舉行峰會。為著展現支持，歐
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
+
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
 
@@ -625,5 +699,7 @@ G20峰會討論的其中1个議題是露烏戰爭。露西亞總統蒲亭否認�
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=1200&ssl=1&quality=75"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年

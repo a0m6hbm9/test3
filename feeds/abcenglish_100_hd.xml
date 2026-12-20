@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T05:41:25+00:00</updated>
+  <updated>2026-12-20T06:36:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566</id>
+    <title>Aussie Paro outclassed by home favourite in world title bout</title>
+    <updated>2026-12-20T06:36:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566"/>
+    <summary>Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.</summary>
+    <category term="Boxing"/>
+    <category term="Sport"/>
+    <published>2026-12-20T06:36:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550</id>
+    <title>Pacific Highway closed as crews clear toxic hazard after truck rollover</title>
+    <updated>2026-12-20T06:18:11+00:00</updated>
+    <author>
+      <name>Marina Trajkovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550"/>
+    <summary>A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Disasters and Hazards"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-20T06:18:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440</id>
+    <title>Miscommunication led to grandmother's hospital morphine overdose, inquest finds</title>
+    <updated>2026-12-20T06:04:32+00:00</updated>
+    <author>
+      <name>Joshua McIntosh and Emma Johnson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/qld-inquest-findings-into-sheila-thurlow-morphine-death/107521440"/>
+    <summary>Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.</summary>
+    <category term="Courts"/>
+    <category term="Healthcare Facilities"/>
+    <published>2026-12-20T06:04:32+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286</id>
     <title>'A lot of healing to go' as hundreds paddle out for shark attack victim</title>
@@ -325,50 +368,5 @@
     <category term="Sport"/>
     <category term="Cricket"/>
     <published>2026-12-19T23:28:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200</id>
-    <title>NSW rolls out vape recycling plan as battery fires plague rubbish trucks</title>
-    <updated>2026-12-19T23:12:39+00:00</updated>
-    <author>
-      <name>Jessica Kidd</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"/>
-    <summary>The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.</summary>
-    <category term="Vaping"/>
-    <category term="State and Territory Government"/>
-    <category term="Fires"/>
-    <category term="Batteries"/>
-    <published>2026-12-19T23:12:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864</id>
-    <title>Restaurant removes images after backlash over AI-altering of woman's ethnicity</title>
-    <updated>2026-12-19T23:05:35+00:00</updated>
-    <author>
-      <name>Madeleine Rojahn</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"/>
-    <summary>A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.</summary>
-    <category term="AI"/>
-    <category term="Social Media"/>
-    <category term="Hospitality Industry"/>
-    <published>2026-12-19T23:05:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092</id>
-    <title>When Christmas means spreading love and joy to those who need it most</title>
-    <updated>2026-12-19T23:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092"/>
-    <summary>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.</summary>
-    <category term="Family and Relationships"/>
-    <category term="Human Interest"/>
-    <published>2026-12-19T23:00:00+00:00</published>
   </entry>
 </feed>
