@@ -16,7 +16,7 @@ The Conservatives had called for an investigation after an unnamed government so
 ---
 ### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
-*2026-12-20 04:15*
+*2026-12-20 15:29*
 
 The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 
@@ -43,6 +43,14 @@ Services across the bridge have been suspended as officials inspect the structur
 *2026-12-20 13:11*
 
 Its government releases documents dating back to the 16th Century it says support the historic claim.
+
+
+---
+### Root leads England to statement win in South Africa
+
+*2026-12-20 14:42*
+
+England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
 
 
 ---
@@ -198,24 +206,8 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### England begin Fleming era with statement win in South Africa
-
-*2026-12-20 14:42*
-
-England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
-
-
----
 ### Has Tribe created selection decision? SA-England player ratings
 
 *2026-12-20 15:04*
 
 Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.
-
-
----
-### Man Utd's January signings need 'mentality for a relegation battle'
-
-*2026-12-20 06:37*
-
-Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.

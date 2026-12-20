@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T15:04:09+00:00</updated>
+  <updated>2026-12-20T15:29:13+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
     <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
-    <updated>2026-12-20T04:15:07+00:00</updated>
+    <updated>2026-12-20T15:29:13+00:00</updated>
     <content type="html"><![CDATA[<p>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
     <summary>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.</summary>
-    <published>2026-12-20T04:15:07+00:00</published>
+    <published>2026-12-20T15:29:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
     <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
     <published>2026-12-20T13:11:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
+    <title>Root leads England to statement win in South Africa</title>
+    <updated>2026-12-20T14:42:37+00:00</updated>
+    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
+    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
+    <published>2026-12-20T14:42:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
@@ -261,16 +271,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o</id>
-    <title>England begin Fleming era with statement win in South Africa</title>
-    <updated>2026-12-20T14:42:37+00:00</updated>
-    <content type="html"><![CDATA[<p>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o"/>
-    <summary>England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.</summary>
-    <published>2026-12-20T14:42:37+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo</id>
     <title>Has Tribe created selection decision? SA-England player ratings</title>
     <updated>2026-12-20T15:04:09+00:00</updated>
@@ -279,15 +279,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo"/>
     <summary>Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.</summary>
     <published>2026-12-20T15:04:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do</id>
-    <title>Man Utd's January signings need 'mentality for a relegation battle'</title>
-    <updated>2026-12-20T06:37:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do"/>
-    <summary>Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.</summary>
-    <published>2026-12-20T06:37:35+00:00</published>
   </entry>
 </feed>

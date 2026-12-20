@@ -1,3 +1,23 @@
+### https://www.facebook.com/share/r/1E2xVtAkfC/
+
+*2026-12-20 15:34｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1E2xVtAkfC/
+
+
+---
+### 在6.3 Astra面前，碎纸机已经守不住秘密了。
+
+*2026-12-20 15:24｜Cofacts 真的假的（社群查核資料）*
+
+在6.3 Astra面前，碎纸机已经守不住秘密了。
+
+有用用户一台碎纸机粉碎了四份文件，并将碎纸屑平铺整理好。Astra在不触碰、之前未获取文件信息的情况下，仅凭扫描照片，用时20分钟，完美还原了这四份文件。
+
+随着AI能力越强，此前的保密手段可能将失效。
+
+
+---
 ### 今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。
 
 *2026-12-20 14:22｜Cofacts 真的假的（社群查核資料）*
@@ -997,19 +1017,3 @@ https://vivatok.com/x22/%E7%89%9B%E7%89%9B
 *2026-12-20 03:38｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/WBftavRn19g?si=UEXiJZQ6PR-9UfwG
-
-
----
-### https://youtube.com/shorts/ZedrDdC0kT4?si=xqGldli2AEUil5aZ
-
-*2026-12-20 03:28｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/ZedrDdC0kT4?si=xqGldli2AEUil5aZ
-
-
----
-### https://www.facebook.com/share/v/1A3E8rQR8Y/
-
-*2026-12-20 02:56｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1A3E8rQR8Y/

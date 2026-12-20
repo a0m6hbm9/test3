@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-20T12:52:00+00:00</updated>
+  <updated>2026-12-20T15:15:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</id>
+    <title>Israel: Eisenkot 'won't surrender' after violent far-right protests</title>
+    <updated>2026-12-20T15:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.</summary>
+    <category term="News"/>
+    <published>2026-12-20T15:15:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</id>
     <title>Companies exploit lack of labor rights for remote workers in Pakistan</title>
@@ -75,17 +86,6 @@
     <summary>Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.</summary>
     <category term="News"/>
     <published>2026-12-20T06:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-eisenkot-won-t-surrender-to-netanyahu-s-attempts-to-oust-him/a-80267265?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel: Eisenkot 'won't surrender' to Netanyahu's attempts to oust him</title>
-    <updated>2026-12-20T03:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-eisenkot-won-t-surrender-to-netanyahu-s-attempts-to-oust-him/a-80267265?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.</summary>
-    <category term="News"/>
-    <published>2026-12-20T03:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf</id>

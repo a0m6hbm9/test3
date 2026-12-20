@@ -1,3 +1,13 @@
+### Israel: Eisenkot 'won't surrender' after violent far-right protests
+
+*2026-12-20 15:15*
+
+Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
+
+標籤：News
+
+
+---
 ### Companies exploit lack of labor rights for remote workers in Pakistan
 
 *2026-12-20 12:52*
@@ -53,16 +63,6 @@ Australia's Home Affairs department has reported a "cyber incident" affecting "n
 *2026-12-20 06:45*
 
 Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.
-
-標籤：News
-
-
----
-### Israel: Eisenkot 'won't surrender' to Netanyahu's attempts to oust him
-
-*2026-12-20 03:30*
-
-Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
 
 標籤：News
 

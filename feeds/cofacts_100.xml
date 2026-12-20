@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-20T14:22:23.299000+00:00</updated>
+  <updated>2026-12-20T15:34:36.632000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/15evs33hcfms3</id>
+    <title>https://www.facebook.com/share/r/1E2xVtAkfC/</title>
+    <updated>2026-12-20T15:34:36.632000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1E2xVtAkfC/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/15evs33hcfms3"/>
+    <summary>https://www.facebook.com/share/r/1E2xVtAkfC/</summary>
+    <published>2026-12-20T15:34:36.632000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/NzkNlKIBEY7yIwhpiuWB</id>
+    <title>在6.3 Astra面前，碎纸机已经守不住秘密了。</title>
+    <updated>2026-12-20T15:24:05.109000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>在6.3 Astra面前，碎纸机已经守不住秘密了。
+</p>
+<p>有用用户一台碎纸机粉碎了四份文件，并将碎纸屑平铺整理好。Astra在不触碰、之前未获取文件信息的情况下，仅凭扫描照片，用时20分钟，完美还原了这四份文件。
+</p>
+<p>随着AI能力越强，此前的保密手段可能将失效。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/NzkNlKIBEY7yIwhpiuWB"/>
+    <summary>在6.3 Astra面前，碎纸机已经守不住秘密了。</summary>
+    <published>2026-12-20T15:24:05.109000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/wTnVk6IBEY7yIwhpDuRi</id>
     <title>今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。</title>
@@ -2242,31 +2272,5 @@
     <link href="https://cofacts.tw/article/3glyeuypkslzc"/>
     <summary>請立即聯繫客服確認你的帳號安全！</summary>
     <published>2026-12-19T13:13:30.610000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/34p0ezqr321pi</id>
-    <title>https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr</title>
-    <updated>2026-12-19T12:39:23.009000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/34p0ezqr321pi"/>
-    <summary>https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr</summary>
-    <published>2026-12-19T12:39:23.009000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/lsjxd6d1a7jg</id>
-    <title>傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？</title>
-    <updated>2026-12-19T12:15:06.790000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
-</p>]]></content>
-    <link href="https://cofacts.tw/article/lsjxd6d1a7jg"/>
-    <summary>傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？</summary>
-    <published>2026-12-19T12:15:06.790000+00:00</published>
   </entry>
 </feed>

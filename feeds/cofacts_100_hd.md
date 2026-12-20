@@ -1,3 +1,23 @@
+### https://www.facebook.com/share/r/1E2xVtAkfC/
+
+*2026-12-20 15:34｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1E2xVtAkfC/
+
+
+---
+### 在6.3 Astra面前，碎纸机已经守不住秘密了。
+
+*2026-12-20 15:24｜Cofacts 真的假的（社群查核資料）*
+
+在6.3 Astra面前，碎纸机已经守不住秘密了。
+
+有用用户一台碎纸机粉碎了四份文件，并将碎纸屑平铺整理好。Astra在不触碰、之前未获取文件信息的情况下，仅凭扫描照片，用时20分钟，完美还原了这四份文件。
+
+随着AI能力越强，此前的保密手段可能将失效。
+
+
+---
 ### 今天早上，很多人沒登入網銀，卻收到國泰世華的驗證碼。真正危險的不是簡訊，是接下來那通電話。
 
 *2026-12-20 14:22｜Cofacts 真的假的（社群查核資料）*
@@ -1779,19 +1799,3 @@ ID:@278vabbs
 蝦皮支援官方客服 LINE
 
 ID：@278vabbs
-
-
----
-### https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
-
-*2026-12-19 12:39｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
-
-
----
-### 傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
-
-*2026-12-19 12:15｜Cofacts 真的假的（社群查核資料）*
-
-傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
