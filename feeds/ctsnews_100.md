@@ -272,7 +272,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113875.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113873.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113873.jpg&q=75"></div>
 
 標籤：陽傘、新埔
 

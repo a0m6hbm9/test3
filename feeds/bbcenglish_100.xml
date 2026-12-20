@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T19:43:57+00:00</updated>
+  <updated>2026-12-20T20:18:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -111,14 +111,14 @@
     <published>2026-12-20T14:42:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckddd77d0769o</id>
-    <title>Iran bans sale of GTA 6 over violence and nudity</title>
-    <updated>2026-12-20T09:37:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+    <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>
+    <title>'Dunesday' helps smash US box office record with $465m weekend</title>
+    <updated>2026-12-20T20:05:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckddd77d0769o"/>
-    <summary>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.</summary>
-    <published>2026-12-20T09:37:08+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"/>
+    <summary>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.</summary>
+    <published>2026-12-20T20:05:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
@@ -201,6 +201,16 @@
     <published>2026-12-20T11:14:22+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckddd77d0769o</id>
+    <title>Iran bans sale of GTA 6 over violence and nudity</title>
+    <updated>2026-12-20T09:37:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckddd77d0769o"/>
+    <summary>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.</summary>
+    <published>2026-12-20T09:37:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lym3mzexzgo</id>
     <title>Doctors could have saved my husband's life - but they let him die</title>
     <updated>2026-12-20T07:27:37+00:00</updated>
@@ -209,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6lym3mzexzgo"/>
     <summary>Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.</summary>
     <published>2026-12-20T07:27:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crgj3p62pw05o</id>
-    <title>Hiking boom draws more Kenyans to the mountains despite safety concerns</title>
-    <updated>2026-12-20T01:15:27+00:00</updated>
-    <content type="html"><![CDATA[<p>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgj3p62pw05o"/>
-    <summary>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.</summary>
-    <published>2026-12-20T01:15:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -251,16 +251,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
-    <title>Ipswich sack manager O'Neil after just six months</title>
-    <updated>2026-12-20T19:43:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"/>
-    <summary>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.</summary>
-    <published>2026-12-20T19:43:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
     <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
     <updated>2026-12-20T18:53:52+00:00</updated>
@@ -271,6 +261,26 @@
     <published>2026-12-20T18:53:52+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
+    <title>Ipswich sack manager O'Neil after just six months</title>
+    <updated>2026-12-20T20:18:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"/>
+    <summary>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.</summary>
+    <published>2026-12-20T20:18:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
+    <title>Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas</title>
+    <updated>2026-12-20T20:03:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do"/>
+    <summary>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.</summary>
+    <published>2026-12-20T20:03:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
     <title>England still 'miles off' despite SA win - Root</title>
     <updated>2026-12-20T17:47:56+00:00</updated>
@@ -279,25 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
     <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
     <published>2026-12-20T17:47:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o</id>
-    <title>Moyes questions desire as Everton's season continues to drift</title>
-    <updated>2026-12-20T17:50:14+00:00</updated>
-    <content type="html"><![CDATA[<p>David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o"/>
-    <summary>David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.</summary>
-    <published>2026-12-20T17:50:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o</id>
-    <title>Spurs make WSL strides as Man Utd seek forward power</title>
-    <updated>2026-12-20T18:12:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o"/>
-    <summary>Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.</summary>
-    <published>2026-12-20T18:12:52+00:00</published>
   </entry>
 </feed>

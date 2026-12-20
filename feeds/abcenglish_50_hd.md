@@ -1,3 +1,63 @@
+### Australian athletics great Pam Kilborn-Ryan dies aged 87
+
+*2026-12-20 20:15*
+
+Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.
+
+標籤：Athletics、Sport
+
+
+---
+### Live: ASX set to gain as Wall Street rally rolls on
+
+*2026-12-20 20:06｜Stephen Letts*
+
+Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
+
+
+---
+### Insurance quote of $25,000 for fire-resilient home shocks couple
+
+*2026-12-20 20:03｜Rochelle Hotchkin*
+
+Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.
+
+標籤：Insurance、Housing Policy
+
+
+---
+### New Israeli prime minister condemns violent pro-Netanyahu protests
+
+*2026-12-20 20:01*
+
+Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
+### People voice concern over the use of AI-equipped cameras at swimming spots
+
+*2026-12-20 19:56｜Sarah Richards and Liz Gwynn*
+
+The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.
+
+標籤：AI、AI Ethics、Data Privacy、Local Government、Safety
+
+
+---
+### Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed
+
+*2026-12-20 19:53｜Meg Whitfield*
+
+Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.
+
+標籤：Local Food Systems、Food Delivery Services、Food and Drink
+
+
+---
 ### Research centre linked to Kathleen Folbigg exoneration in evidence bungle
 
 *2026-12-20 19:32｜Alex Turner-Cohen and Baz Ruddick*
@@ -185,63 +245,3 @@ Ellyse Perry has batted her way into the record books twice in Australia's ODI w
 The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.
 
 標籤：Unrest, Conflict and War
-
-
----
-### Defence bill fails to pass US Senate, despite last-minute Republican push
-
-*2026-12-20 12:24*
-
-An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.
-
-標籤：World Politics、Unrest, Conflict and War、Defence Forces、US Elections
-
-
----
-### Hundreds arrested as France cracks down on cost-of-living protests
-
-*2026-12-20 10:43｜Rex Siu*
-
-French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
-
-標籤：Protests and Demonstrations
-
-
----
-### Black Caps deservedly in the box seat against injury-ravaged Australia
-
-*2026-12-20 08:52｜Russell Jackson*
-
-As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.
-
-標籤：Cricket、Sport
-
-
----
-### Quick hits: Unknown faces in the field as Aussies drop like flies
-
-*2026-12-20 08:32｜Henry Hanson*
-
-Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.
-
-標籤：Cricket、Sport
-
-
----
-### Boy, 4, critical after consuming hazardous substance in Sydney's south
-
-*2026-12-20 08:20*
-
-Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.
-
-標籤：Poisoning
-
-
----
-### Two young girls mauled by dog on NSW Central Coast
-
-*2026-12-20 06:47*
-
-Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.
-
-標籤：Dog Attacks

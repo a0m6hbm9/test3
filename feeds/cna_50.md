@@ -356,6 +356,44 @@
 
 
 ---
+### 國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係
+
+*2026-12-21 03:59｜陳昱婷*
+
+（中央社華盛頓20日綜合外電報導）美國國會爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。
+
+路透社報導，這項規則修正案經過通宵議事，於今天上午獲得全體一致通過。本屆國會會期期間，眾議院因多起性不當行為指控，已引發多起辭職事件與調查。
+
+共和黨籍阿拉巴馬州聯邦參議員布里特（Katie Britt）在議案通過前，於參議院議場表示：「參議員不應與任何參議院雇員發生性關係，沒有例外。」
+
+布里特與民主黨籍加州聯邦參議員謝安達（Adam Schiff）共同提出這項決議案。
+
+謝安達在社群平台X發文表示：「參議員絕不應利用自身權力，模糊專業與私人關係的界線。」他並稱這項改變是「國會處理性不當行為問題上遲來已久的一步」。
+
+民主黨籍加州聯邦眾議員史沃威爾（Eric Swalwell）及共和黨籍德州聯邦眾議員龔薩雷斯（Tony Gonzales）今年4月因不當行為指控相繼辭職。
+
+在相關指控下放棄角逐加州州長選舉的史沃威爾，雖然坦承犯錯，但否認性侵指控。龔薩雷斯則被控與一名後來輕生身亡的幕僚發生婚外情，他坦承自己犯下「錯誤」且「判斷失當」。（編譯： 陳昱婷 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：史沃威爾、謝安達、聯邦參議院、國會
+
+
+---
 ### 緩解天然氣短缺　伊朗宣布22日政府機關停擺一天
 
 *2026-12-21 02:38｜陳昱婷*
@@ -579,40 +617,6 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：泰鼎-KY、PCB
-
-
----
-### 廢塑回收廠火災　聚隆彰化芳苑廠遭波及、無人員傷亡
-
-*2026-12-20 22:48｜更新：2026-12-20 22:59｜江明晏*
-
-（中央社記者 江明晏 台北20日電）聚隆今天公告，芳苑廠因鄰近廠房發生火災，初步研判火勢延燒波及芳苑廠，確認無人員傷亡，實際起火原因及延燒情形，尚待消防主管機關調查鑑定。
-
-彰化芳苑鄉工區路一家廢塑膠回收、事業廢棄物處理工廠今天下午發生火警。聚隆公告，因鄰近廠房發生火災，芳苑廠初步研判遭火勢延燒波及。
-
-聚隆表示，目前啟動緊急應變機制，並配合消防單位進行搶救作業，廠區內人員均已全數撤離，確認無人員傷亡；截至晚間6時左右，現場火勢仍在持續搶救中，基於現場安全考量，須待火勢完全撲滅及現場安全無虞後，始能進場進行詳細勘查，以確認廠房、機器設備及存貨等受損情形。
-
-聚隆表示，已成立緊急應變小組，持續掌握現場搶救及災害處理情形，並全力配合消防主管機關相關調查及後續作業。待火勢完全撲滅、現場安全無虞後，將儘速安排專業人員進場勘查，全面確認廠房、設備及存貨損害情形，並評估後續修復、復工及營運調度等相關事宜，以降低對公司營運影響。
-
-聚隆表示，已投保火災保險，相關損失金額尚在清查中，實際理賠金額須待保險公司勘查及依保險契約核定。（編輯：林克倫）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聚隆、芳苑鄉
 
 
 ---
@@ -1214,38 +1218,6 @@ OpenAI上月完成一輪融資，籌措約110億美元（約新台幣3639億元�
 
 
 ---
-### 教宗歡迎俄烏耶誕停火　籲實現持久和平
-
-*2026-12-20 21:03｜陳正健*
-
-（中央社梵蒂岡20日綜合外電報導）天主教教宗良十四世（Pope Leo XIV）今天表示，希望俄羅斯與烏克蘭同意在耶誕節和新年假期停火一事，能進一步促使近5年的俄烏戰爭永久落幕。
-
-路透社報導，良十四世在聖伯多祿廣場（St. Peter's Square）向朝聖者發表週日三鐘經祈禱文時指出：「我祈求這次停戰能為永久停火鋪路，並促成對話，進而實現公正持久的和平。」
-
-他還說：「我希望各方遵守已作出的承諾，讓戰火真正平息。願因戰爭而疲憊不堪的人民重新獲得心靈平靜，也願信徒能安心參與禮拜儀式。」
-
-在美國總統川普居中斡旋下，俄烏將實施3次停火，各為期48小時，預定於12月24日至1月8日期間進行，分別配合西方耶誕節、新年及東正教耶誕節。（編譯： 陳正健 ）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：良十四世、停火、耶誕節、教宗、烏克蘭、俄羅斯、俄烏戰爭、川普
-
-
----
 ### 監控無所不在　中國員工識別證全天錄音惹議
 
 *2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
@@ -1583,6 +1555,40 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：阿發、網路銀行、國泰世華銀行
+
+
+---
+### 廢塑回收廠火災　聚隆彰化芳苑廠遭波及、無人員傷亡
+
+*2026-12-20 22:48｜更新：2026-12-20 22:59｜江明晏*
+
+（中央社記者 江明晏 台北20日電）聚隆今天公告，芳苑廠因鄰近廠房發生火災，初步研判火勢延燒波及芳苑廠，確認無人員傷亡，實際起火原因及延燒情形，尚待消防主管機關調查鑑定。
+
+彰化芳苑鄉工區路一家廢塑膠回收、事業廢棄物處理工廠今天下午發生火警。聚隆公告，因鄰近廠房發生火災，芳苑廠初步研判遭火勢延燒波及。
+
+聚隆表示，目前啟動緊急應變機制，並配合消防單位進行搶救作業，廠區內人員均已全數撤離，確認無人員傷亡；截至晚間6時左右，現場火勢仍在持續搶救中，基於現場安全考量，須待火勢完全撲滅及現場安全無虞後，始能進場進行詳細勘查，以確認廠房、機器設備及存貨等受損情形。
+
+聚隆表示，已成立緊急應變小組，持續掌握現場搶救及災害處理情形，並全力配合消防主管機關相關調查及後續作業。待火勢完全撲滅、現場安全無虞後，將儘速安排專業人員進場勘查，全面確認廠房、設備及存貨損害情形，並評估後續修復、復工及營運調度等相關事宜，以降低對公司營運影響。
+
+聚隆表示，已投保火災保險，相關損失金額尚在清查中，實際理賠金額須待保險公司勘查及依保險契約核定。（編輯：林克倫）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聚隆、芳苑鄉
 
 
 ---

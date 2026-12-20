@@ -186,8 +186,6 @@ Photo credit: Soltan Zheksenbekov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -486,8 +484,6 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 托卡耶夫总统祝贺谢尔佐德·达夫拉托夫在国际柔道大师赛上夺冠
@@ -520,8 +516,6 @@ Photo credit: Akorda
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 致敬电影大师！哈萨克斯坦央行发行阿卜杜拉·卡尔萨克巴耶夫诞辰100周年纪念币
@@ -549,8 +543,6 @@ Photo credit: National Bank
 该纪念币在哈萨克斯坦全境均为法定货币，可按面值强制流通使用。纪念币由哈萨克斯坦造币厂铸造。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -691,8 +683,6 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 此外，直飞航线的开通也将为深化双方交流注入新动力。自2027年1月9日起，国泰航空将正式开通阿拉木图至香港的定期直飞航线，每周执飞三班。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -896,8 +886,6 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 四名联合国维和人员在叙利亚南部遭以军炮击身亡
@@ -1037,6 +1025,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 > - 总统祝愿塔米姆·本·哈马德·阿勒萨尼埃米尔在其肩负重任的岗位上取得卓越成就，并祝愿卡塔尔兄弟人民繁荣昌盛、幸福安康。-托卡耶夫在贺电中说。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T19:32:45+00:00</updated>
+  <updated>2026-12-20T20:15:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,98 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594</id>
+    <title>Australian athletics great Pam Kilborn-Ryan dies aged 87</title>
+    <updated>2026-12-20T20:15:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594"/>
+    <summary>Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.</summary>
+    <category term="Athletics"/>
+    <category term="Sport"/>
+    <published>2026-12-20T20:15:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310</id>
+    <title>Live: ASX set to gain as Wall Street rally rolls on</title>
+    <updated>2026-12-20T20:06:25+00:00</updated>
+    <author>
+      <name>Stephen Letts</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"/>
+    <summary>Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <category term="Stock Market"/>
+    <category term="Financial Markets"/>
+    <category term="Currency"/>
+    <category term="Cryptocurrency"/>
+    <category term="Economy"/>
+    <category term="Company News"/>
+    <published>2026-12-20T20:06:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060</id>
+    <title>Insurance quote of $25,000 for fire-resilient home shocks couple</title>
+    <updated>2026-12-20T20:03:37+00:00</updated>
+    <author>
+      <name>Rochelle Hotchkin</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060"/>
+    <summary>Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.</summary>
+    <category term="Insurance"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-20T20:03:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498</id>
+    <title>New Israeli prime minister condemns violent pro-Netanyahu protests</title>
+    <updated>2026-12-20T20:01:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498"/>
+    <summary>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2026-12-20T20:01:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964</id>
+    <title>People voice concern over the use of AI-equipped cameras at swimming spots</title>
+    <updated>2026-12-20T19:56:00+00:00</updated>
+    <author>
+      <name>Sarah Richards and Liz Gwynn</name>
+    </author>
+    <content type="html"><![CDATA[<p>The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964"/>
+    <summary>The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.</summary>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <category term="Data Privacy"/>
+    <category term="Local Government"/>
+    <category term="Safety"/>
+    <published>2026-12-20T19:56:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272</id>
+    <title>Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed</title>
+    <updated>2026-12-20T19:53:19+00:00</updated>
+    <author>
+      <name>Meg Whitfield</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272"/>
+    <summary>Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.</summary>
+    <category term="Local Food Systems"/>
+    <category term="Food Delivery Services"/>
+    <category term="Food and Drink"/>
+    <published>2026-12-20T19:53:19+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150</id>
     <title>Research centre linked to Kathleen Folbigg exoneration in evidence bungle</title>
@@ -288,85 +380,5 @@
     <summary>The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-20T12:52:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076</id>
-    <title>Defence bill fails to pass US Senate, despite last-minute Republican push</title>
-    <updated>2026-12-20T12:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076"/>
-    <summary>An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Defence Forces"/>
-    <category term="US Elections"/>
-    <published>2026-12-20T12:24:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040</id>
-    <title>Hundreds arrested as France cracks down on cost-of-living protests</title>
-    <updated>2026-12-20T10:43:35+00:00</updated>
-    <author>
-      <name>Rex Siu</name>
-    </author>
-    <content type="html"><![CDATA[<p>French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040"/>
-    <summary>French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.</summary>
-    <category term="Protests and Demonstrations"/>
-    <published>2026-12-20T10:43:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882</id>
-    <title>Black Caps deservedly in the box seat against injury-ravaged Australia</title>
-    <updated>2026-12-20T08:52:30+00:00</updated>
-    <author>
-      <name>Russell Jackson</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882"/>
-    <summary>As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-20T08:52:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162</id>
-    <title>Quick hits: Unknown faces in the field as Aussies drop like flies</title>
-    <updated>2026-12-20T08:32:00+00:00</updated>
-    <author>
-      <name>Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162"/>
-    <summary>Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-20T08:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990</id>
-    <title>Boy, 4, critical after consuming hazardous substance in Sydney's south</title>
-    <updated>2026-12-20T08:20:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990"/>
-    <summary>Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.</summary>
-    <category term="Poisoning"/>
-    <published>2026-12-20T08:20:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862</id>
-    <title>Two young girls mauled by dog on NSW Central Coast</title>
-    <updated>2026-12-20T06:47:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862"/>
-    <summary>Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.</summary>
-    <category term="Dog Attacks"/>
-    <published>2026-12-20T06:47:25+00:00</published>
   </entry>
 </feed>

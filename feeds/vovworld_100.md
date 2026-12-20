@@ -106,26 +106,6 @@
 
 
 ---
-### 在中国澳门广泛宣传与弘扬越南文化的桥梁
-
-*2026-12-20 11:07*
-
-星期日, 20/12/2026, 18:07
-
-[VOVWORLD] - 在中国澳门广泛宣传与弘扬越南文化的桥梁
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/20.12_am_4_0.jpg"></div><p align="center"><em>Image 31: Các đại biểu tại buổi làm việc. Ảnh: Xuân Vịnh/TTXVN</em></p>
-
-12月19日，越南驻中国香港和澳门总领事馆与旅居澳门越南人协会执行委员会及 代表举行工作会议，总结2026年工作并部署2027年活动方向。 越南驻香港和澳门总领事黎德幸在会上发表讲话，高度评价旅居澳门越南人协会执行委员会所作出的努力，特别是在组织多项富有意义、务实高效的活动方面，从而加强社区内部的团结与凝聚力，同时在当地社会生活中广泛宣传和弘扬越南文化。 值此机会，黎德幸进一步宣介越共中央政治局于2026年8月2日颁布的关于 海外越南人工作的决议的主要内容，强调海外越南人社区是重要的战略资源，也是将越南推向世界的一线桥梁。他希望协会充分宣传并深入贯彻落实上述精神，将其转化为2027年的具体项目、计划和活动，从而帮助旅居海外同胞进一步加强与祖国的联系，弘扬民族特色，传播越南文化，并为国家共同发展事业作出更加务实的贡献。
-
-标签:VOV / VOVWORLD / 中国 / 澳门 / 广泛 / 宣传 / 弘扬 / 越南 / 文化 / 桥梁
-
-在线收听 VOV5
-
-1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
-
-
----
 ### 《胜利的信念》电视连线晚会：全国抗战日80周年的壮丽史诗
 
 *2026-12-20 10:52*
@@ -496,7 +476,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -592,6 +572,34 @@
 
 
 ---
+### 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
+
+*2026-12-15 09:39*
+
+星期二, 15/12/2026, 16:39
+
+[VOVWORLD] - 当地时间12月14日，2026年二十国集团（G20）峰会在美国迈阿密开幕。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_8.jpg"></div><p align="center"><em>Image 31: 美国总统特朗普致开幕辞</em></p>
+
+美国总统特朗普致开幕辞
+
+美国总统特朗普在开幕致辞中表示，在12月14日至15日的两天里，各国领导人将讨论从贸易和经济到战争与和平等诸多议题，并表示希望峰会能够更加注重促进和平。
+
+关于经济和能源合作，特朗普总统表示希望扩大美国石油对其他国家的出口；并希望与中国国家主席习近平就将美国石油运往中国炼油厂进行加工达成协议。
+
+特朗普还宣布，俄罗斯和乌克兰已同意在12月24日至26日圣诞节期间再次停火三天。他表示，短时间内连续达成停火协议对解决冲突的前景来说是一个积极的信号；并重申了他推动解决与伊朗冲突的愿望。
+
+关于人工智能，特朗普表示，二十国集团领导人将讨论建立超级智能控制机制的必要性，以及各国协调制定共同法规的可能性。
+
+标签:VOV / VOVWORLD / 美国 / 总统 / 特朗普 / G20 / 峰会 / 开幕 / 致辞 / 强调 / 贸易 / 和平
+
+在线收听 VOV5
+
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
+
+
+---
 ### 越美共同推动可持续互利贸易
 
 *2026-12-15 07:58*
@@ -637,34 +645,6 @@
 对越南来说，《越南—美国对等、公平与平衡贸易协定》（ART）谈判成果不仅为合作开辟了机遇，也要求越南在国际经济一体化中发挥更加积极主动的作用。越南不会被动地适应全球贸易的变化，而是积极参与对话、谈判，提出解决方案，并在利益协调的基础上寻求共同立场。同时，越南将继续完善自身体制，提升企业竞争力，拓展市场和合作伙伴，从而有效利用与美国的合作机遇，增强经济的自主性和韧性。
 
 《越南—美国对等、公平与平衡贸易协定》（ART）谈判的结束为深化越美全面战略伙伴关系提供了更多机遇，同时也彰显了越南积极融入国际的方针：将对话转化为共识，将承诺转化为机遇，将国际合作转化为推动国家和人民发展的动力。（完）
-
-
----
-### 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
-
-*2026-12-15 09:39*
-
-星期二, 15/12/2026, 16:39
-
-[VOVWORLD] - 当地时间12月14日，2026年二十国集团（G20）峰会在美国迈阿密开幕。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_8.jpg"></div><p align="center"><em>Image 31: 美国总统特朗普致开幕辞</em></p>
-
-美国总统特朗普致开幕辞
-
-美国总统特朗普在开幕致辞中表示，在12月14日至15日的两天里，各国领导人将讨论从贸易和经济到战争与和平等诸多议题，并表示希望峰会能够更加注重促进和平。
-
-关于经济和能源合作，特朗普总统表示希望扩大美国石油对其他国家的出口；并希望与中国国家主席习近平就将美国石油运往中国炼油厂进行加工达成协议。
-
-特朗普还宣布，俄罗斯和乌克兰已同意在12月24日至26日圣诞节期间再次停火三天。他表示，短时间内连续达成停火协议对解决冲突的前景来说是一个积极的信号；并重申了他推动解决与伊朗冲突的愿望。
-
-关于人工智能，特朗普表示，二十国集团领导人将讨论建立超级智能控制机制的必要性，以及各国协调制定共同法规的可能性。
-
-标签:VOV / VOVWORLD / 美国 / 总统 / 特朗普 / G20 / 峰会 / 开幕 / 致辞 / 强调 / 贸易 / 和平
-
-在线收听 VOV5
-
-1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
 
 
 ---
@@ -1818,7 +1798,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/08.10-tsct-anh1.jpg"></div><p align="center"><em>Image 32</em></p>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -1860,7 +1840,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_01_0.jpg"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2028,7 +2008,7 @@ Thứ năm, 10/09/2026, 14:57
 
 和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/16-22.11-kinh_te-anh_2.jpg"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
 
 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目
 
@@ -2266,7 +2246,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 越中国际贸易旅游博览会开幕
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/29.11-am-5-khai_mac_hoi_cho.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
 
 越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
 
@@ -2290,7 +2270,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -2350,7 +2330,7 @@ Thứ năm, 26/11/2026, 10:24
 
 最近，我们收到了江苏省听众李坤荣对11月14日和21日北京时间二十点到二十点半的节目收听报告。李坤荣，谢谢你告知收听效果，我们也将给你寄收听证明卡。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/ttg_1.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fttg_1.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
 
 我们寄给韩春宇的明信片。上面四种咖啡分别是：（从上往下，从左往右）冰奶咖啡、椰奶咖啡、酸奶咖啡和鸡蛋咖啡。
 
@@ -2470,7 +2450,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_3_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 11月19日举行的韩越经济合作论坛。
 
@@ -2584,7 +2564,7 @@ Thứ năm, 26/11/2026, 10:24
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/15-doi_k93.jpg"></div><p align="center"><em>Image 32: K93小组在安江省收集11具烈士遗骸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 33: 黎氏莲公园发现1238具烈士遗骸</em></p>
 
 在线收听 VOV5
 
@@ -2624,7 +2604,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 胡志明市司令部烈士遗骸归集队11日表示，当天各力量继续在黎氏莲公园开展搜寻、归集工作，又发现6具烈士遗骸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12_fms_7.jpg&q=75"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_fms_7.jpg"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
 
 在黎氏莲公园共找到1238具烈士遗骸
 
@@ -2652,7 +2632,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 截至目前，老街省共归集114具烈士遗骸
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/01.12-fms_7.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_7.jpg&q=75"></div><p align="center"><em>Image 31</em></p>
 
 老街省烈士遗骸搜寻、归集与鉴定工作指导委员会表示，自今年3月中旬开展搜寻行动以来，已累计发现并归集114具烈士遗骸。由于老街省山高、林密、坡陡，加之降雨频繁，常引发山洪和山体滑坡，搜寻工作面临着巨大挑战。省军事指挥部副政委、省指导委员会副主任黄文全大校表示：“参与此次搜寻任务的每一位成员都深知，这不仅是一项职责，更是一份沉甸甸的责任，是发自内心的命令”。 在开展搜寻与归集工作的同时，该省已完成了对16处烈士陵园内遗骸的样本采集工作，共计820份。此外，老街省警方还采集了3655份烈士亲属的DNA样本，为逐步还原英烈的身份奠定了基础。
 
@@ -2836,7 +2816,7 @@ Thứ năm, 26/11/2026, 11:24
 
 [VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_1_anh_1.jpg"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
 
 胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
 
@@ -2862,7 +2842,7 @@ Thứ năm, 26/11/2026, 11:24
 
 *2026-03-12 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_qb_tphcm_6_anh_1.jpg"></div><p align="center"><em>Image 1</em></p>
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 
@@ -3016,7 +2996,7 @@ Thứ năm, 26/11/2026, 11:24
 
 [VOVWORLD] - 一系列与日常生活紧密相关的创新模式，例如：数字咖啡馆、数字公民站、市场4.0、移动社区数字技术团队以及儿童数字大使和数字女性陪伴项目正在胡志明市大力推广。数字化转型正在蓬勃推进，帮助每位市民成为积极主动的数字公民。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_7-13.12_vncds_anh_1_0.jpg"></div><p align="center"><em>Image 33: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_7-13.12_vncds_anh_1_0.jpg&q=75"></div><p align="center"><em>Image 33: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序</em></p>
 
 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序
 
@@ -3306,52 +3286,6 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 
 ---
-### 广宁文化产业开辟发展新机遇
-
-*2026-12-07 04:31*
-
-星期一, 07/12/2026, 11:31
-
-[VOVWORLD] - 发展文化产业正成为文化遗产和旅游资源丰富地区的重要方向。在广宁，发展文化产业不仅意味着保护和弘扬传统文化价值，更意味着发展思维的转变，即从开发利用现有资源转向创造能够为经济带来附加值的创新产品。
-
-广宁拥有丰富而独特的文化遗产体系，包括世界自然遗产下龙湾、世界文化遗产安子遗址群体以及600多处历史遗迹。广宁也是42个民族文化的交融之地，拥有许多独特的节日、习俗和民间艺术，例如瑶族的成人礼、平寮岱依族的滩伦丁琴演奏、“颂姑”（Soóng cọ）节以及山泽族的丰收祈祷节。这为发展文化产品、社区旅游和体验式旅游提供了重要的资源。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_van_hoa_anh_3.jpg"></div><p align="center"><em>Image 34</em></p>
-
-一系列大型音乐会正在广宁推出一个全新的表演艺术品牌
-
-河内游客阮清心在分享她参观安子遗址的感受时表示：“我很高兴能在这里体验这么多活动，比如骑马、穿古装，还有在农村参加晚间艺术活动，包括竹竿舞、放花灯和重现村里的传统节日。”
-
-这些文化遗产不仅是旅游资源，也成为了表演艺术的素材。一位游客分享说：“在下龙湾举行的这场音乐会非常令人感动和愉快，因为我不仅欣赏到了高质量的音乐，还感受到了浪漫而美好的氛围。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_van_hoa_anh_1.jpg"></div><p align="center"><em>Image 35</em></p>
-
-当“云海”笼罩着安子山神圣山峰时刻
-
-另一位游客分享说：“在演出中，观众与艺术家们的距离更近了。我觉得下龙湾现在真的更美了。”
-
-音乐活动正在为下龙湾旅游塑造新的形象，将表演艺术从纯粹的文化活动转变为旅游经济的重要组成部分。曾多次在广宁参加音乐演出的歌手松阳表示：“广宁为筹备这些大型音乐会投入了大量资源。音乐不仅讲述历史故事，连接传统与现代价值，也让艺术家们有机会与广宁人民互动。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_van_hoa_anh_4.jpg"></div><p align="center"><em>Image 36</em></p>
-
-广宁省优先发展文化旅游、音乐和电影产业
-
-每一场音乐会不仅是一场娱乐盛宴，更是一次旅游推广，带动了地方旅游业的发展。歌手英秀表示：“对我而言，像这样的音乐节能够促进广宁的整体经济发展，尤其是拜斋和鸿基地区的经济发展。我希望通过音乐活动为广宁做出更大的贡献。”
-
-除了音乐会，拜斋步行街和其他旅游区还举办多种街头艺术活动。值得一提的是，名为“寻宝之旅”的现场实景表演将当地文化与声光多媒体技术相结合，为游客打造了一场多感官的视听盛宴。下龙大学旅游系主任武文援副教授、博士表示：“当晚上有夜市、烟花、广宁博物馆夜间开放时，更多的游客将留在广宁，初步形成高度串接的产品链。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_14-20.12_van_hoa_anh_2.jpg"></div><p align="center"><em>Image 37</em></p>
-
-安子山脚下的文化活动丰富了前来这处圣地的游客的体验
-
-广宁目前正重点制定到2030年发展遗产经济、夜间旅游产品和文化产业项目及2045年愿景。该项目旨在将遗产经济、文化产业和夜间旅游打造成新的增长引擎，为将广宁定位为区域文化艺术中心和亚洲领先的遗产旅游和夜间经济 目的地作出贡献。为了实现这一目标，有必要建设创意空间和适当的基础设施。河内文化大学文化艺术管理系副主任阮庆玉博士表示：“广宁在建设文化创意产业园区时，必须同时设立培训中心，以培养满足市场需求的人才。广宁拥有丰富的文化遗产资源，如何才能将其转化为与时俱进的现代文化产品，例如，利用景点打造虚拟电影场景，并充分发挥技术优势？”
-
-发展文化产业，创造新的增长动力，需要广宁成功地将自身独特的文化价值转化为具有竞争力的产品。只有以全新的视角保护文化遗产，运用科技手段传播文化，并将创意与市场接轨，文化产业的发展才能不仅丰富人们的精神生活，更成为新的增长动力，从而提升广宁的经济价值和品牌形象。（完）
-
-标签:VOV / VOVWORLD / 广宁 / 文化 / 产业 / 开辟 / 发展 / 新机遇
-
-
----
 ### 溪体村保护和弘扬塔克辛舞
 
 *2026-12-09 09:39*
@@ -3372,7 +3306,7 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 黄明书的愿望也是溪体村许多老人的心愿。2025年，村里成立了一个传统艺术俱乐部。这样，了解民族文化的人们将有更多机会相聚、练习，并将传统舞蹈和民歌传授给年轻一代。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_7-13.12_smdt_anh_2.jpg"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_7-13.12_smdt_anh_2.jpg&q=75"></div><p align="center"><em>Image 34</em></p>
 
 溪体村塔克辛舞蹈俱乐部成员在全民族大团结日表演
 

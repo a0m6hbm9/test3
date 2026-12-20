@@ -78,11 +78,11 @@ England dodge the Johannesburg weather and overcome the resistance of Temba Bavu
 
 
 ---
-### Iran bans sale of GTA 6 over violence and nudity
+### 'Dunesday' helps smash US box office record with $465m weekend
 
-*2026-12-20 09:37*
+*2026-12-20 20:05*
 
-The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
 
 
 ---
@@ -150,19 +150,19 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 
 ---
+### Iran bans sale of GTA 6 over violence and nudity
+
+*2026-12-20 09:37*
+
+The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+
+
+---
 ### Doctors could have saved my husband's life - but they let him die
 
 *2026-12-20 07:27*
 
 Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
-
-
----
-### Hiking boom draws more Kenyans to the mountains despite safety concerns
-
-*2026-12-20 01:15*
-
-As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
 
 
 ---
@@ -190,14 +190,6 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Ipswich sack manager O'Neil after just six months
-
-*2026-12-20 19:43*
-
-Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
-
-
----
 ### Man Utd bottom of the table at Christmas - what does history tell us?
 
 *2026-12-20 18:53*
@@ -206,24 +198,24 @@ Manchester United are bottom of the Premier League at Christmas - but what does 
 
 
 ---
+### Ipswich sack manager O'Neil after just six months
+
+*2026-12-20 20:18*
+
+Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
+
+
+---
+### Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas
+
+*2026-12-20 20:03*
+
+Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+
+
+---
 ### England still 'miles off' despite SA win - Root
 
 *2026-12-20 17:47*
 
 England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
-
-
----
-### Moyes questions desire as Everton's season continues to drift
-
-*2026-12-20 17:50*
-
-David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.
-
-
----
-### Spurs make WSL strides as Man Utd seek forward power
-
-*2026-12-20 18:12*
-
-Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.

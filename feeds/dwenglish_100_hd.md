@@ -22,7 +22,7 @@ Ukraine says its latest attacks have helped fully cut transport links between Ru
 
 *2026-12-20 15:40*
 
-The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.
+The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.
 
 標籤：News
 
