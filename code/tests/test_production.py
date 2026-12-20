@@ -131,48 +131,6 @@ class MdUrlEncodeTests(unittest.TestCase):
         self.assertEqual(md_url_encode("https://e.com/a%20b.png"), "https://e.com/a%20b.png")
 
 
-class PhotonFallbackTests(unittest.TestCase):
-    def setUp(self):
-        try:
-            import rss_imageopt
-            rss_imageopt._ERR_PROBED.clear()
-        except Exception:
-            pass
-    def test_photon_direct_when_wsrv_all_fail(self):
-        try:
-            import rss_imageopt
-        except Exception:
-            self.skipTest("rss_imageopt deps not installed")
-        import asyncio
-
-        class Resp:
-            def __init__(self, code, cl=0):
-                self.status_code = code
-                self.headers = {"content-length": str(cl)}
-
-        class FakeClient:
-            def __init__(self):
-                self.calls = []
-
-            async def head(self, url, **kw):
-                self.calls.append(url)
-                if "i3.wp.com" in url and "wsrv" not in url.split("?")[0]:
-                    return Resp(200, 50000)
-                return Resp(403, 0)
-
-        async def go():
-            client = FakeClient()
-            base = rss_imageopt.wsrv_base_url("https://imgcdn.cna.com.tw/x/photo.jpg")
-            chosen = await rss_imageopt.optimize_image_quality(client, base, width=800)
-            return client, chosen
-
-        client, chosen = asyncio.run(go())
-        self.assertIsNotNone(chosen)
-        self.assertIn("i3.wp.com", chosen)
-        self.assertIn("quality=75", chosen)
-        self.assertTrue(any("wsrv.nl" in u for u in client.calls))
-
-
 class DdgDirectTests(unittest.TestCase):
     def setUp(self):
         try:
@@ -304,7 +262,7 @@ class ImageLoggingTests(unittest.TestCase):
         self.assertIsNotNone(chosen)
         self.assertIn(long_original, out)
         self.assertIn("a" * 300, out)  # 探測／切換 log 唔截斷（舊版 220 字截斷會截走尾段）
-        self.assertIn("改試下一個候選", out)
+        self.assertIn("DDG 直連", out)  # wsrv 失敗後直接切換到 DDG 直連（i3.wp.com/Photon 已移除）
 
 
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")

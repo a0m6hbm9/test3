@@ -5,10 +5,10 @@
 函數直接重用自 rthk.py（RTHK 新聞 RSS 轉載器）入面已實測驗證嘅邏輯：
   - wsrv_base_url()      ：將原始圖片 URL 包成 wsrv.nl CDN base URL（無 q 參數）
   - modify_image_url()   ：喺 wsrv URL query 入面設定 q 值（照抄 rthk.py）
-  - candidate_wsrv_bases()：wsrv 候選鏈 — wsrv 直連 → wsrv + i3.wp.com 組合
-                             （wp.com 只收無參數圖片，query 自動剝走）；
-                             DDG 直連（≤100 KB 先揀）同 Photon 直連喺
-                             optimize_image_quality 尾段（weserv 政策封 DDG 域名，唔可以經 weserv）
+  - candidate_wsrv_bases()：wsrv 候選鏈 — wsrv 直連（i3.wp.com/Photon 已移除，
+                              因 wsrv.nl 政策不再接受 i3.wp.com 域名，HTTP 400）
+                             DDG 直連（≤100 KB 先揀）喺 optimize_image_quality 尾段
+                             （weserv 政策封 DDG 域名，唔可以經 weserv）
   - optimize_image_quality()：q=75 起步、每輪 -5 直至 q=1，
                              用 HEAD Content-Length / x-upstream-response-length
                              確保最終圖片 ≤ MAX_IMAGE_BYTES（100 KB），
@@ -310,25 +310,12 @@ def normalize_original_url(url):
     return repair_malformed_url(url)
 
 
-DDG_IMAGE_PREFIX = "https://external-content.duckduckgo.com/iu/?u="
-WP_PROXY_HOST = "i3.wp.com"
+DDG_IMAGE_PREFIX = "https://duckduckgo.com/iu/?u="
 
 
 def candidate_wsrv_bases(wsrv_base, width=800):
-    # weserv 候選鏈：直連 → i3.wp.com 組合（wp.com 只收無參數圖片）
-    # 注意：舊第二級「wsrv+DDG」經實測行唔通——weserv 對 duckduckgo.com 域名一律回
-    # 400 "Domain or TLD blocked by policy"（任何經 weserv 嘅 DDG URL 都被拒），
-    # DDG 改為喺 optimize_image_quality 尾段做直連候選（唔經 weserv），順序不變。
-    bases = [wsrv_base]
-    match = re.search(r"[?&]url=([^&]+)", wsrv_base)
-    if not match:
-        return bases
-    original = urllib.parse.unquote(match.group(1))
-    parsed = urllib.parse.urlsplit(original)
-    if parsed.netloc and parsed.path:
-        wp_url = "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path
-        bases.append(wsrv_base_url_raw(wp_url, width))
-    return bases
+    # wsrv 候選鏈：只保留 wsrv 直連（i3.wp.com/Photon 已移除，因 wsrv.nl 政策不再接受 i3.wp.com 域名，HTTP 400）
+    return [wsrv_base]
 
 
 def favicon_url(source_url):
@@ -342,32 +329,11 @@ def favicon_url(source_url):
     return "https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&" + qs
 
 
-def photon_direct_base(original_url, width=800):
-    """Photon（i3.wp.com）直連 base：繞過 weserv 前端。
-
-    CI 經 Cloudflare WARP 出口打 wsrv.nl 嗰陣，weserv 某些 PoP 拉唔到亞洲來源 CDN
-    （CNA／DW／BBC 等主機全軍覆沒，2026-12-10 CI log 實證），三級 wsrv 組合全滅；
-    Photon 喺 Automattic 伺服器拉圖，唔經 weserv，實測可拉到上述主機。
-    """
-    parsed = urllib.parse.urlsplit(original_url or "")
-    if not parsed.netloc or not parsed.path:
-        return None
-    ssl = "&ssl=1" if parsed.scheme == "https" else ""
-    return "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path + "?w=" + str(width) + ssl
-
-
 def base_label(wsrv_base):
-    try:
-        if urllib.parse.urlparse(wsrv_base).netloc == WP_PROXY_HOST:
-            return "i3.wp.com-direct"
-    except Exception:
-        pass
-    # DDG／wp.com 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
+    # DDG 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
     decoded = urllib.parse.unquote(wsrv_base)
     if "external-content.duckduckgo.com" in decoded:
         return "wsrv+DDG"
-    if WP_PROXY_HOST in decoded:
-        return "wsrv+" + WP_PROXY_HOST
     return "wsrv"
 
 
@@ -548,9 +514,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
 async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None, original_url=""):
     # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
-    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ DDG 直連（≤100 KB 先揀）→
-    # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）→
-    # i3.wp.com（Photon）直連（繞過 weserv 前端，quality 參數行同一階梯）
+    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ DDG 直連（≤100 KB 先揀）
     bases = candidate_wsrv_bases(wsrv_base, width)
     chosen_imgUrl = None
     chosen_q = 1
@@ -566,9 +530,6 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
         else:
             target.append(entry)
 
-    _photon_match = re.search(r"[?&]url=([^&]+)", wsrv_base)
-    photon_base = photon_direct_base(urllib.parse.unquote(_photon_match.group(1)), width) if _photon_match else None
-
     for idx, base in enumerate(bases):
         last = idx == len(bases) - 1
         result = await _optimize_with_base(
@@ -576,7 +537,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             base,
             article=article,
             category=category,
-            failures=failures if (last and not photon_base) else None,
+            failures=failures if last else None,
             attempts=attempts,
             lock=lock,
             fixed_q=fixed_q,
@@ -604,24 +565,6 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
                     _log("🔁", f"圖片候選 DDG 直連未採用（HTTP {_resp.status_code}，{_cl} bytes）：{original_url or _ddg_url} → {_ddg_url}")
             except Exception as _exc:
                 _log("🔁", f"圖片候選 DDG 直連失敗（{type(_exc).__name__}）：{original_url or _ddg_url} → {_ddg_url}")
-
-    if chosen_imgUrl is None and photon_base:
-        # 第四級：Photon 直連，繞過 weserv 前端（CI WARP 出口打 weserv 嘅 PoP 拉唔到某些來源主機時用）
-        _log("ℹ️", f"圖片候選 {len(bases)}/{len(bases)}（{base_label(bases[-1])}）失敗，改試下一個候選（{base_label(photon_base)}）：{original_url or photon_base} → {photon_base}")
-        result = await _optimize_with_base(
-            client,
-            photon_base,
-            article=article,
-            category=category,
-            failures=failures,
-            attempts=attempts,
-            lock=lock,
-            fixed_q=fixed_q,
-            q_param="quality",
-            original_url=original_url,
-        )
-        if result is not None:
-            chosen_imgUrl, chosen_q, original_size, final_size = result
 
     if chosen_imgUrl is None:
         return None
