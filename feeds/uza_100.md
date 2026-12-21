@@ -68,6 +68,42 @@
 
 
 ---
+### 乌兹别克斯坦—中国农业协议：20万头牛、40万只羊和3亿美元投资
+
+*2026-12-21 13:53｜Sherzod Isayev*
+
+由农业部长易卜拉欣·阿卜杜拉赫莫诺夫率领的代表团访华，为农业合作开启了新篇章。畜牧业、种子繁育和投资方面的重要协议将有助于提升乌兹别克斯坦的出口潜力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F18%2F16%2F56%2FlYopmVH7ydrVkEb4nubiWcjAudKFqYRS_low.jpg&q=75"></div>
+
+我国企业家正在了解中国先进农业产业综合体的运营情况
+
+
+---
+### 巴西一名小偷在偷走记者手机后，将自己的逃跑过程在电视上直播
+
+*2026-12-21 13:25｜Sherzod Isayev*
+
+一名骑摩托车的小偷在巴西“SBT”电视台记者布鲁娜·卡瓦良于里约热内卢直播期间抢走了她的手机，随后继续直播自己的逃跑过程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F14%2F16%2FD5MsW4gejQ1fNpkGrtmj1RJsE7Y4adtI_low.png&q=75"></div>
+
+巴西总统选举：候选人正在为第二轮投票做准备
+
+
+---
+### 俄乌战争中失踪人数已达31.5万人
+
+*2026-12-21 12:15｜Sherzod Isayev*
+
+据红十字国际委员会主席米里亚娜·斯波利亚里奇-埃格称，截至11月底，乌克兰战争中登记失踪人数为31.5万人。据报道，这一数字已超过自第二次世界大战以来记录的数字。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F17%2F12%2F48%2Fz0yxq1MXCVLuHwAc3C2SbcSWwRpiZx79_low.jpg&q=75"></div>
+
+联合国：2025年乌克兰需要33.2亿美元人道主义援助
+
+
+---
 ### “Uzbekistan Aquatics 1”队成为国际锦标赛冠军
 
 *2026-12-21 09:20｜Sherzod Isayev*
@@ -77,6 +113,18 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F31%2F10%2F31%2Fce2SEyLoHcNQFu8Z4d0Z2DY4j55ZBIkT_low.jpg&q=75"></div>
 
 我们的年轻游泳运动员在世界锦标赛上获得了4枚奖牌
+
+
+---
+### 特朗普表示，已允许亚马逊和微软签署白宫协议
+
+*2026-12-20 22:45｜Sherzod Isayev*
+
+9月在白宫举行的峰会上，OpenAI、Anthropic、Nvidia、SpaceX、Meta和Google的负责人签署了该协议，讨论消除技术风险的途径。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F13%2F03%2FxgUZVMZimW10nsB5FgddqjwKBr0OA72O_low.jpg&q=75"></div>
+
+特朗普称他正在与习近平就向台湾出售武器进行谈判
 
 
 ---
@@ -207,52 +255,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F24%2F10%2F04%2Fh01aQzMDQbIf2Q5g5uqZrnpVPk3kOHcg_low.webp&q=75"></div>
 
 阿卜杜卡迪尔·胡萨诺夫在英超联赛的首场比赛中表现尚可
-
-
----
-### 塞维尔·尤尔多舍娃在泰国瞄准头奖
-
-*2026-12-18 13:55｜Sherzod Isayev*
-
-在泰国华欣市举行的由国际网球联合会主办的W15级别“CAL-COMP & CCAU”赛事中，塞维尔·尤尔多舍娃正在捍卫我国荣誉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F16%2F12%2F30%2Fp8uR60O3dnwdogzwXiilV47lx7qrXOsQ_low.jpg&q=75"></div><p align="center"><em>塞维尔·约尔多舍娃想成为巴基斯坦的冠军</em></p>
-
-
----
-### 柔道：“塔什干”队在莫斯科取得历史性胜利
-
-*2026-12-18 12:00｜Sherzod Isayev*
-
-在莫斯科市举行的柔道“城市之战”国际锦标赛中，捍卫我国荣誉的“塔什干”队取得了成功。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F03%2F893be6048ec2b6670e06f12e311adad1_low.jpg&q=75"></div>
-
-柔道：“塔什干”队正在参加“城市之战”超级决赛
-
-
----
-### 在克孜勒特帕，冠军们正在成长
-
-*2026-12-17 11:40｜Sherzod Isayev*
-
-在纳沃伊州克孜勒特帕区体育学校，正在系统性地开展工作，选拔有天赋的青年、提高其技艺并为参加权威赛事做准备。得益于创造的条件，该校学员在共和国和国际比赛中取得了应有成绩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F19%2F12%2F45%2FweZNOBKwbycDg7Hcyr4yvxwgwEV16ztv_low.JPG&q=75"></div>
-
-纳曼干体操运动员正在为国际比赛做充分准备
-
-
----
-### 辛达罗夫击败美国选手，阿卜杜萨托罗夫今天将与德国棋手交锋
-
-*2026-12-17 11:05｜Sherzod Isayev*
-
-今天，12月17日，在线上进行的“Speed Chess”电竞体系1/8决赛中，我国同胞诺迪尔别克·阿卜杜萨托罗夫将与德国选手文森特·凯默交手，挪威选手马格努斯·卡尔森将与伊朗选手西纳·莫瓦赫德较量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F03%2F8c97aa3e37149e26d953c3469656e18c_low.jpg&q=75"></div>
-
-与乌克兰棋手战平的阿卜杜萨托罗夫将与美国选手较量
 
 
 ---

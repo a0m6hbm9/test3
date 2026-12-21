@@ -1,11 +1,3 @@
-### Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
-
-*2026-12-21 06:16*
-
-Former councillor Philip Young and five other men will be sentenced over two days, starting later.
-
-
----
 ### Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
 
 *2026-12-21 05:35*
@@ -14,19 +6,27 @@ The American singer rose to fame in the 60s and 70s and was known for hits such 
 
 
 ---
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### Councils confident they can offer all rough sleepers route off street by Christmas, government says
 
-*2026-12-20 21:06*
+*2026-12-21 08:36*
 
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
 
 
 ---
-### Councils confident they can offer all rough sleepers route off street by Christmas
+### Briefings against King over Lords plan are unacceptable, Rayner says
 
-*2026-12-21 07:37*
+*2026-12-21 09:05*
 
-The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
+The housing secretary says an investigation is under way to find the person responsible.
+
+
+---
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+*2026-12-21 09:28*
+
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 
 
 ---
@@ -38,27 +38,19 @@ As drones ferry heroin across the border from Pakistan, families in India's Punj
 
 
 ---
+### Watch: Tomasz Schafernaker says farewell to BBC Weather
+
+*2026-12-20 23:52*
+
+Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+
+
+---
 ### Man Utd bottom of the table at Christmas - what does history tell us?
 
 *2026-12-20 18:53*
 
 Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-
-
----
-### Watch: Tomasz Schafernaker presents his last forecast for
-
-*2026-12-20 23:52*
-
-Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.
-
-
----
-### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-
-*2026-12-21 06:32*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
 
 
 ---
@@ -70,11 +62,11 @@ William Tyrrell, whose body has never been found, vanished while playing with hi
 
 
 ---
-### Briefings against King over Lords plan must stop, says No 10
+### Ukraine says strikes on Putin's Crimean Bridge halted traffic
 
-*2026-12-20 19:08*
+*2026-12-21 09:41*
 
-The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+Services across the bridge have been suspended as officials inspect the structure for damage.
 
 
 ---
@@ -94,7 +86,15 @@ A team from Eurojust will help local prosecutors compare suspected sabotage and 
 
 
 ---
-### Stanford student charged with rape is back in class - many on campus want to know why
+### Watch: A look back at Frankie Valli's life and biggest hits
+
+*2026-12-21 05:41*
+
+The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
+
+
+---
+### Many at Stanford want to know why a student charged with rape returned to class
 
 *2026-12-21 02:48*
 
@@ -107,22 +107,6 @@ It comes after a case at another elite US university, Cornell, went viral and re
 *2026-12-21 08:12*
 
 More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
-
-
----
-### Frankie Valli: The Four Seasons falsetto star who rose to the top
-
-*2026-12-21 04:50*
-
-Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.
-
-
----
-### Watch: A look back at Frankie Valli's life and biggest hits
-
-*2026-12-21 05:41*
-
-The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
 
 
 ---
@@ -139,14 +123,6 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 *2026-12-21 04:01*
 
 Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
-
-
----
-### We have a fire station - but there's usually nobody in it to tackle a blaze in our village
-
-*2026-12-21 06:27*
-
-Many communities rely on stations with on-call staff but often they cannot respond to emergencies.
 
 
 ---
@@ -190,14 +166,6 @@ The vice-president hits out at "ankle-biters" as protesters in the crowd chant a
 
 
 ---
-### William drags Christmas tree as family laugh in festive photos
-
-*2026-12-20 13:33*
-
-The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
-
-
----
 ### China detains 60 people in diseased pork scandal
 
 *2026-12-21 05:06*
@@ -206,11 +174,11 @@ Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a loca
 
 
 ---
-### 'Dunesday' helps smash US box office record with $465m weekend
+### Shoplifter with homemade 'flamethrower' jailed for eight years
 
-*2026-12-20 20:05*
+*2026-12-21 09:03*
 
-Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
 
 
 ---
@@ -219,14 +187,6 @@ Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend 
 *2026-12-21 04:30*
 
 The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
-
-
----
-### Safety warning issued two years before Glasgow carnival ride accident
-
-*2026-12-20 15:38*
-
-A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
 
 
 ---
@@ -262,11 +222,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Greaves makes history with comeback & Littler wins
+### New Zealand pull off last-gasp win over Australia
 
-*2026-12-20 21:33*
+*2026-12-21 09:41*
 
-Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
 
 
 ---
@@ -278,24 +238,24 @@ Stephen Fleming and Joe Root delivered the professional and disciplined performa
 
 
 ---
+### Greaves makes history with comeback & Littler wins
+
+*2026-12-20 21:33*
+
+Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+
+
+---
+### Pocognoli - from humble beginnings to Scotland job
+
+*2026-12-21 09:20*
+
+Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.
+
+
+---
 ### Ipswich sack manager O'Neil after just six months
 
 *2026-12-20 22:54*
 
 Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
-
-
----
-### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
-
-*2026-12-20 20:03*
-
-Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
-
-
----
-### Panthers and Jags clinch division titles - NFL week 15
-
-*2026-12-21 06:41*
-
-Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.

@@ -1,3 +1,21 @@
+### 亚美尼亚总理会见格鲁吉亚总检察长
+
+*2026-12-21 13:30*
+
+亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。据总理办公室发布的声明，帕什尼扬欢迎格鲁吉亚总检察长访问亚美尼亚，并强调了两国战略合作的重要性。总理指出，亚美尼亚和格鲁吉亚在各领域保持着强有力的合作，并表示相信司法领域的联系，包括打击跨境犯罪，将继续扩大和加强。在此背景下，总理强调了互访和密切对话的必要性。格鲁吉亚总检察长乔治.格瓦拉基泽指出，两国之间的友好关系也有助
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FAUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp&q=75"></div><p align="center"><em>亚美尼亚总理会见格鲁吉亚总检察长</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。
+
+据总理办公室发布的声明，帕什尼扬欢迎格鲁吉亚总检察长访问亚美尼亚，并强调了两国战略合作的重要性。总理指出，亚美尼亚和格鲁吉亚在各领域保持着强有力的合作，并表示相信司法领域的联系，包括打击跨境犯罪，将继续扩大和加强。在此背景下，总理强调了互访和密切对话的必要性。
+
+格鲁吉亚总检察长乔治.格瓦拉基泽指出，两国之间的友好关系也有助于两国检察机关之间的有效合作。
+
+乔治.格瓦拉基泽还谈及了与亚美尼亚同行已经举行的讨论的成果，合作和即将开展的计划。会晤还就其他共同关心的问题交换意见。
+
+
+---
 ### Mehr媒体集团首席执行官祝贺亚美尼亚国家通讯社成立108周年
 
 *2026-12-18 17:08*
@@ -585,26 +603,6 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 他还与哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫、阿塞拜疆总统伊利哈姆.阿利耶夫和土耳其总统雷杰普.塔伊普.埃尔多安进行了非正式交流。
 
 帕什尼扬总理正在美国进行工作访问，应特朗普邀请出席12月14日至15日在迈阿密举行的G20峰会。
-
-
----
-### 亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤
-
-*2026-12-15 09:46*
-
-亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F9h711Enb0p9YcWzGonAZdKbWH2ISLFfEtr1xaSkM.webp&q=75"></div>
-
-亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会框架内会见了哈萨克斯坦总统卡西姆-若马尔特,托卡耶夫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Fqaub63qHqsglicVwF6oZS6ItKPgslWB2qKl86Kyi.webp&q=75"></div>
-
-总理办公室在新闻稿中表示，帕什尼扬与托卡耶夫讨论了亚美尼亚与哈萨克斯坦之间的合作议程。两国领导人讨论了贸易和经济关系以及在国际组织内的合作。双方强调了持续发展两国关系的重要性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmGFNJscpQkgsMkrYd61PYgEdGmBOJuRvXflxtPiT.webp&q=75"></div>
-
-帕什尼扬总理与托卡耶夫总统还就地区事态发展交换了意见，包括TRIPP项目实施所带来的机遇。
 
 
 ---

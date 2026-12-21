@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T08:12:43+00:00</updated>
+  <updated>2026-12-21T09:41:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,16 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o</id>
-    <title>Husband of Joanne Young to be sentenced for drugging and raping her over 13 years</title>
-    <updated>2026-12-21T06:16:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Former councillor Philip Young and five other men will be sentenced over two days, starting later.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"/>
-    <summary>Former councillor Philip Young and five other men will be sentenced over two days, starting later.</summary>
-    <published>2026-12-21T06:16:59+00:00</published>
-  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo</id>
     <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
@@ -31,24 +21,34 @@
     <published>2026-12-21T05:35:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
+    <title>Councils confident they can offer all rough sleepers route off street by Christmas, government says</title>
+    <updated>2026-12-21T08:36:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
+    <summary>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.</summary>
+    <published>2026-12-21T08:36:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
+    <title>Briefings against King over Lords plan are unacceptable, Rayner says</title>
+    <updated>2026-12-21T09:05:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The housing secretary says an investigation is under way to find the person responsible.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq1jjlkn8254o"/>
+    <summary>The housing secretary says an investigation is under way to find the person responsible.</summary>
+    <published>2026-12-21T09:05:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
     <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-    <updated>2026-12-20T21:06:14+00:00</updated>
+    <updated>2026-12-21T09:28:34+00:00</updated>
     <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
     <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
-    <published>2026-12-20T21:06:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
-    <title>Councils confident they can offer all rough sleepers route off street by Christmas</title>
-    <updated>2026-12-21T07:37:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
-    <summary>The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.</summary>
-    <published>2026-12-21T07:37:50+00:00</published>
+    <published>2026-12-21T09:28:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo</id>
@@ -61,6 +61,16 @@
     <published>2026-12-21T00:12:22+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
+    <title>Watch: Tomasz Schafernaker says farewell to BBC Weather</title>
+    <updated>2026-12-20T23:52:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
+    <summary>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.</summary>
+    <published>2026-12-20T23:52:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
     <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
     <updated>2026-12-20T18:53:52+00:00</updated>
@@ -69,26 +79,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
     <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
     <published>2026-12-20T18:53:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
-    <title>Watch: Tomasz Schafernaker presents his last forecast for</title>
-    <updated>2026-12-20T23:52:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
-    <summary>Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.</summary>
-    <published>2026-12-20T23:52:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-    <updated>2026-12-21T06:32:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-21T06:32:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
@@ -101,14 +91,14 @@
     <published>2026-12-21T07:25:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
-    <title>Briefings against King over Lords plan must stop, says No 10</title>
-    <updated>2026-12-20T19:08:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Ukraine says strikes on Putin's Crimean Bridge halted traffic</title>
+    <updated>2026-12-21T09:41:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
-    <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
-    <published>2026-12-20T19:08:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-21T09:41:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
@@ -131,8 +121,18 @@
     <published>2026-12-21T05:14:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
+    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
+    <updated>2026-12-21T05:41:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
+    <summary>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.</summary>
+    <published>2026-12-21T05:41:56+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo</id>
-    <title>Stanford student charged with rape is back in class - many on campus want to know why</title>
+    <title>Many at Stanford want to know why a student charged with rape returned to class</title>
     <updated>2026-12-21T02:48:47+00:00</updated>
     <content type="html"><![CDATA[<p>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
 </p>]]></content>
@@ -149,26 +149,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
     <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
     <published>2026-12-21T08:12:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o</id>
-    <title>Frankie Valli: The Four Seasons falsetto star who rose to the top</title>
-    <updated>2026-12-21T04:50:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o"/>
-    <summary>Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.</summary>
-    <published>2026-12-21T04:50:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
-    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
-    <updated>2026-12-21T05:41:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
-    <summary>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.</summary>
-    <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
@@ -189,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c699904zmj8vo"/>
     <summary>Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.</summary>
     <published>2026-12-21T04:01:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o</id>
-    <title>We have a fire station - but there's usually nobody in it to tackle a blaze in our village</title>
-    <updated>2026-12-21T06:27:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Many communities rely on stations with on-call staff but often they cannot respond to emergencies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o"/>
-    <summary>Many communities rely on stations with on-call staff but often they cannot respond to emergencies.</summary>
-    <published>2026-12-21T06:27:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
@@ -251,16 +221,6 @@
     <published>2026-12-20T15:29:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
-    <title>William drags Christmas tree as family laugh in festive photos</title>
-    <updated>2026-12-20T13:33:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
-    <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
-    <published>2026-12-20T13:33:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy00ny6dre9o</id>
     <title>China detains 60 people in diseased pork scandal</title>
     <updated>2026-12-21T05:06:46+00:00</updated>
@@ -271,14 +231,14 @@
     <published>2026-12-21T05:06:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>
-    <title>'Dunesday' helps smash US box office record with $465m weekend</title>
-    <updated>2026-12-20T20:05:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+    <id>https://www.bbc.co.uk/news/articles/cm899wxqw828o</id>
+    <title>Shoplifter with homemade 'flamethrower' jailed for eight years</title>
+    <updated>2026-12-21T09:03:42+00:00</updated>
+    <content type="html"><![CDATA[<p>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"/>
-    <summary>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.</summary>
-    <published>2026-12-20T20:05:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm899wxqw828o"/>
+    <summary>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.</summary>
+    <published>2026-12-21T09:03:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckpqqj1857j3o</id>
@@ -289,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckpqqj1857j3o"/>
     <summary>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.</summary>
     <published>2026-12-21T04:30:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c83vvxr5k903o</id>
-    <title>Safety warning issued two years before Glasgow carnival ride accident</title>
-    <updated>2026-12-20T15:38:02+00:00</updated>
-    <content type="html"><![CDATA[<p>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c83vvxr5k903o"/>
-    <summary>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.</summary>
-    <published>2026-12-20T15:38:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
@@ -341,14 +291,14 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
-    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
-    <updated>2026-12-20T21:33:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o</id>
+    <title>New Zealand pull off last-gasp win over Australia</title>
+    <updated>2026-12-21T09:41:04+00:00</updated>
+    <content type="html"><![CDATA[<p>A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
-    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
-    <published>2026-12-20T21:33:46+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o"/>
+    <summary>A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.</summary>
+    <published>2026-12-21T09:41:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o</id>
@@ -361,6 +311,26 @@
     <published>2026-12-21T06:23:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
+    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
+    <updated>2026-12-20T21:33:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
+    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
+    <published>2026-12-20T21:33:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo</id>
+    <title>Pocognoli - from humble beginnings to Scotland job</title>
+    <updated>2026-12-21T09:20:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo"/>
+    <summary>Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.</summary>
+    <published>2026-12-21T09:20:06+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
     <title>Ipswich sack manager O'Neil after just six months</title>
     <updated>2026-12-20T22:54:58+00:00</updated>
@@ -369,25 +339,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"/>
     <summary>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.</summary>
     <published>2026-12-20T22:54:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
-    <title>Arsenal edge five-goal contest to leave Man Utd bottom at Christmas</title>
-    <updated>2026-12-20T20:03:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do"/>
-    <summary>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.</summary>
-    <published>2026-12-20T20:03:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo</id>
-    <title>Panthers and Jags clinch division titles - NFL week 15</title>
-    <updated>2026-12-21T06:41:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo"/>
-    <summary>Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.</summary>
-    <published>2026-12-21T06:41:26+00:00</published>
   </entry>
 </feed>

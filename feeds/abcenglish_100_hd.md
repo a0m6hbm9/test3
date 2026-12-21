@@ -1,4 +1,44 @@
-### Woman accused of repeatedly running over man with car granted bail
+### Swans players Heeney and Warner move towards defamation claim
+
+*2026-12-21 09:59｜Olivia Jenkins*
+
+Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.
+
+標籤：Australian Rules Football
+
+
+---
+### Man admits to setting woman on fire in daylight attack
+
+*2026-12-21 09:30｜Neve Brissenden*
+
+Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.
+
+標籤：Assault、Arson
+
+
+---
+### New Zealand's Adelaide Test triumph just reward for indomitable spirit
+
+*2026-12-21 09:19｜Russell Jackson*
+
+Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.
+
+標籤：Cricket、Sport
+
+
+---
+### Quick hits: Green runs into trouble once more and Clayton gives himself out
+
+*2026-12-21 09:07｜Henry Hanson*
+
+Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap on day five. Here are the quick hits from the Adelaide Test.
+
+標籤：Cricket、Sport
+
+
+---
+### ‘Persistent’ family violence claims as woman charged over hit-and-run
 
 *2026-12-21 07:51｜Mya Kordic*
 
@@ -18,7 +58,7 @@ The 15-year-old boy has been on life support since an alleged attack at schoolie
 
 
 ---
-### AI used to detect crime in real time amid fears of 'Big Brother' surveillance
+### AI to scan CCTV footage for weapons and violence at Perth beach
 
 *2026-12-21 07:36｜Blake Kagi and Lucy Murray*
 
@@ -88,7 +128,7 @@ The state's childcare regulator says serious safety breaches are the latest in a
 
 
 ---
-### Proposal to lift building heights in Adelaide CBD open for consultation
+### Plans to scrap building height limits in large parts of Adelaide CBD
 
 *2026-12-21 06:23｜Daniel Keane and Shannon Pearce*
 
@@ -205,43 +245,3 @@ Despite getting plans being approved earlier in the year, Greyhound Racing NSW w
 A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.
 
 標籤：Electric Vehicles
-
-
----
-### Couple banned after trying to hide their ownership of NDIS business
-
-*2026-12-21 03:08｜Lily Kristanto*
-
-The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.
-
-標籤：Business and Industry Regulation、People With Disability、Corporate Governance
-
-
----
-### Consumer groups 'blindsided' by government decision to delay scam obligations
-
-*2026-12-21 03:07｜Joshua Boscaini*
-
-Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.
-
-標籤：Scams and Fraud、Government and Politics
-
-
----
-### Government bows to pressure on apprenticeship subsidy for cooks, butchers
-
-*2026-12-21 02:57｜Holly Tregenza*
-
-The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.
-
-標籤：Apprenticeships、Federal Government、Government and Politics、Federal Parliament、Work
-
-
----
-### Man admits to killing woman who disappeared 24 years ago
-
-*2026-12-21 02:17｜Eva Blandis*
-
-John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.
-
-標籤：Courts、Homicide、Crime

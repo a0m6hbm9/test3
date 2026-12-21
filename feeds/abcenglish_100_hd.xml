@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T07:51:14+00:00</updated>
+  <updated>2026-12-21T09:59:32+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,67 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888</id>
+    <title>Swans players Heeney and Warner move towards defamation claim</title>
+    <updated>2026-12-21T09:59:32+00:00</updated>
+    <author>
+      <name>Olivia Jenkins</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888"/>
+    <summary>Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.</summary>
+    <category term="Australian Rules Football"/>
+    <published>2026-12-21T09:59:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694</id>
+    <title>Man admits to setting woman on fire in daylight attack</title>
+    <updated>2026-12-21T09:30:00+00:00</updated>
+    <author>
+      <name>Neve Brissenden</name>
+    </author>
+    <content type="html"><![CDATA[<p>Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694"/>
+    <summary>Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.</summary>
+    <category term="Assault"/>
+    <category term="Arson"/>
+    <published>2026-12-21T09:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532</id>
+    <title>New Zealand's Adelaide Test triumph just reward for indomitable spirit</title>
+    <updated>2026-12-21T09:19:00+00:00</updated>
+    <author>
+      <name>Russell Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532"/>
+    <summary>Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-21T09:19:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534</id>
+    <title>Quick hits: Green runs into trouble once more and Clayton gives himself out</title>
+    <updated>2026-12-21T09:07:44+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap on day five. Here are the quick hits from the Adelaide Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534"/>
+    <summary>Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap on day five. Here are the quick hits from the Adelaide Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-21T09:07:44+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166</id>
-    <title>Woman accused of repeatedly running over man with car granted bail</title>
+    <title>‘Persistent’ family violence claims as woman charged over hit-and-run</title>
     <updated>2026-12-21T07:51:14+00:00</updated>
     <author>
       <name>Mya Kordic</name>
@@ -41,7 +100,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208</id>
-    <title>AI used to detect crime in real time amid fears of 'Big Brother' surveillance</title>
+    <title>AI to scan CCTV footage for weapons and violence at Perth beach</title>
     <updated>2026-12-21T07:36:19+00:00</updated>
     <author>
       <name>Blake Kagi and Lucy Murray</name>
@@ -141,7 +200,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350</id>
-    <title>Proposal to lift building heights in Adelaide CBD open for consultation</title>
+    <title>Plans to scrap building height limits in large parts of Adelaide CBD</title>
     <updated>2026-12-21T06:23:53+00:00</updated>
     <author>
       <name>Daniel Keane and Shannon Pearce</name>
@@ -321,70 +380,5 @@
     <summary>A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.</summary>
     <category term="Electric Vehicles"/>
     <published>2026-12-21T03:27:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748</id>
-    <title>Couple banned after trying to hide their ownership of NDIS business</title>
-    <updated>2026-12-21T03:08:35+00:00</updated>
-    <author>
-      <name>Lily Kristanto</name>
-    </author>
-    <content type="html"><![CDATA[<p>The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748"/>
-    <summary>The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.</summary>
-    <category term="Business and Industry Regulation"/>
-    <category term="People With Disability"/>
-    <category term="Corporate Governance"/>
-    <published>2026-12-21T03:08:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528</id>
-    <title>Consumer groups 'blindsided' by government decision to delay scam obligations</title>
-    <updated>2026-12-21T03:07:13+00:00</updated>
-    <author>
-      <name>Joshua Boscaini</name>
-    </author>
-    <content type="html"><![CDATA[<p>Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528"/>
-    <summary>Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.</summary>
-    <category term="Scams and Fraud"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-21T03:07:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894</id>
-    <title>Government bows to pressure on apprenticeship subsidy for cooks, butchers</title>
-    <updated>2026-12-21T02:57:55+00:00</updated>
-    <author>
-      <name>Holly Tregenza</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894"/>
-    <summary>The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.</summary>
-    <category term="Apprenticeships"/>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <category term="Work"/>
-    <published>2026-12-21T02:57:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836</id>
-    <title>Man admits to killing woman who disappeared 24 years ago</title>
-    <updated>2026-12-21T02:17:45+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836"/>
-    <summary>John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.</summary>
-    <category term="Courts"/>
-    <category term="Homicide"/>
-    <category term="Crime"/>
-    <published>2026-12-21T02:17:45+00:00</published>
   </entry>
 </feed>

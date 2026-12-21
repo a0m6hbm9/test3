@@ -1,3 +1,75 @@
+### 沈桂贤尊重内阁安排 感谢总理委以重任
+
+*2026-12-21 08:48｜更新：2026-12-21 08:50｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
+
+（古晋21日讯）砂副总理拿督阿玛沈桂贤表示，新一届砂内阁的职务分配由砂总理拿督巴丁宜丹斯里阿邦佐哈里全权决定，他尊重有关安排，并感谢砂总理给予信任，让他继续留在砂内阁服务。
+
+沈桂贤指出，内阁职务分配属于砂总理的专属决定权，他对此表示尊重，并感谢阿邦佐哈里再次委以重任。
+
+他回顾，自己于2016年首次获已故砂首长阿德南委任入阁。随后，阿邦佐哈里接任砂首长，他也继续获得委任，并于2021年再次入阁，而此次已是第三次加入阿邦佐哈里领导的内阁团队。
+
+沈桂贤昨日出席2026年拿督阿玛沈桂贤挑战杯排球赛闭幕暨颁奖礼后，接受媒体访问时如是表示。
+
+谈及砂未来的发展方向，沈桂贤指出，未来五年是关键时期，必须确保砂拉越现有的发展势头得以延续，并进一步推动砂拉越发展。
+
+沈桂贤于本月18日，与拿督阿玛道格拉斯及拿督阿玛阿旺登雅再次受委为砂副总理，加入新一届砂内阁。
+
+
+---
+### 耗资24亿分洪道明年动工 降低古晋石角水灾风险
+
+*2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
+
+（古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
+
+他指出，有关工程将从石角兴建一条长达6公里的分洪道，将砂拉越河部分河水直接引入南中国海，从而减轻古晋市区的防洪压力。
+
+他说，工程原定于今年启动，但由于必须先完成技术顾问的遴选工作，以确保项目顺利落实，因此预计明年动工。
+
+沈桂贤昨日出席2026年拿督阿玛沈桂贤挑战杯排球赛闭幕暨颁奖礼后，接受媒体访问时如是表示。
+
+他指出，分洪道建成后，砂拉越河约60%的水流将不再流经古晋市区，而是通过分洪道直接流入南中国海。
+
+“这项工程不仅有助于降低石角地区的水灾风险，也能减轻整个古晋地区的水患问题。”
+
+与此同时，沈桂贤也感谢副首相兼能源及水务转型部长拿督阿玛法迪拉尤索夫积极争取拨款，推动这项防洪工程的落实。
+
+他强调，联邦政府与砂政府必须进一步加强合作，通过落实防洪基础设施建设，有效降低水灾风险，保障居民的生命及财产安全。
+
+
+---
+### 沈桂贤冀下放医疗权限 让砂自主聘用医护
+
+*2026-12-21 08:37｜更新：2026-12-21 08:51｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+
+（古晋21日讯）砂拉越希望联邦政府下放部分医疗服务管理权限，让砂政府能够自行聘请医生及护士，同时加快医疗基础设施建设项目的落实。
+
+砂副总理拿督阿玛沈桂贤指出，相较于涉及修改41项法律的全面医疗自主权，下放部分医疗管理权限是更为实际的做法。
+
+他说，联邦政府非常清楚砂的诉求，而砂总理也一直坚定支持有关措施，关键在于联邦政府是否愿意下放相关权限。
+
+他强调，砂并非要全面接管医疗服务，而是希望获得部分授权，以便自行聘请医生及护士。
+
+沈桂贤昨日出席2026年拿督阿玛沈桂贤挑战杯排球赛闭幕暨颁奖礼后，接受媒体访问时如是表示。
+
+沈桂贤指出，砂政府已推出多项措施，协助卫生部提升医疗服务水平，包括资助兴建砂拉越癌症中心，以及拨款1000万令吉推动诊所数码化。
+
+不过，他表示，尽管砂政府已预先出资，砂癌症中心的建设工程仍须遵循联邦政府的采购程序，导致项目在审批及行政流程方面面对阻碍。
+
+“资金由砂政府提供，但我们在进行招标前，仍须获得联邦政府的批准。”
+
+他指出，若砂政府拥有相关权限，癌症中心的打桩工程或早已展开。
+
+他解释，有关项目目前必须遵循联邦政府的采购程序，而非砂政府的采购程序，因此即使砂政府提供资金，仍无法自行推进相关工程。
+
+
+---
 ### 美里致命车祸增37.5% 首11个月夺走56条人命
 
 *2026-12-21 04:44｜Siaw Yan*
@@ -55,6 +127,142 @@
 不过，截至12月20日，部分日期的航班仍有经济舱座位可供预订：
 
 婆航呼吁民众通过官方网站或手机应用程式，查询最新机票价格及座位供应情况。
+
+
+---
+### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
+
+*2026-12-20 13:39｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
+
+Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
+
+“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
+
+“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
+
+Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
+
+Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
+
+
+---
+### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
+
+*2026-12-20 13:32｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
+
+“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
+
+Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
+
+Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
+
+“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
+
+
+---
+### Jadual padat bukan alasan, kami terima kekalahan - Aidil
+
+*2026-12-20 13:06｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193154.176.png&q=75"></div>
+
+KUCHING, 20 Dis: Jadual perlawanan yang padat membabitkan aksi domestik dan antarabangsa bukan alasan untuk Kuching City FC menerima kekalahan 2-0 kepada Selangor FC dalam saingan Liga Super di Stadium Taha Ariffin.
+
+Ketua jurulatihnya, Aidil Sharin Sahak tetap menerima keputusan kekalahan itu sambil menegaskan pasukannya perlu segera memperbaiki kelemahan serta bangkit menjelang perlawanan seterusnya.
+
+Menurutnya, beliau tidak mahu menjadikan kepadatan jadual sebagai alasan, sebaliknya mahu anak buahnya terus bekerja keras bagi meningkatkan prestasi pasukan.
+
+“Kita kalah, dan kita terima kekalahan ini. Kita memberikan tekanan kepada Selangor, tetapi dalam bola sepak ada masanya kita menang dan ada masanya kita kalah.
+
+“Apa pun akan cuba memperbaiki kelemahan dan bangkit untuk perlawanan seterusnya. Saya tidak akan memberikan alasan kekalahan ini disebabkan jadual padat, sama ada dalam saingan domestik mahupun antarabangsa,” katanya.
+
+Beliau berkata demikian pada sidang media selepas perlawanan itu di Stadium Taha Ariffin.
+
+Pengendali dari Singapura itu turut menegaskan The Cats akan terus bekerja keras untuk memperbaiki prestasi pasukan dan kembali mendapatkan keputusan positif.
+
+“Kita akan terus berusaha dengan lebih keras. Pada akhirnya, kita tewas dan kita menerima keputusan itu. Kita akan bangkit dan menjadi lebih baik selepas ini,” katanya.
+
+Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir memberikan sokongan kepada skuad The Cats, selain memohon maaf kerana gagal menghadiahkan kemenangan kepada mereka.
+
+“Terima kasih kepada semua penyokong yang hadir. Kami ingin memohon maaf kerana tidak berjaya menghadiahkan kemenangan kepada mereka hari ini.
+
+“Kami akan bangkit dan menjadi lebih baik selepas ini,” katanya. — TVS
+
+
+---
+### Pan Gon bangga aksi anak buah jinakkan The Cats
+
+*2026-12-20 11:36｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
+
+KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
+
+Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
+
+“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
+
+“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
+
+Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
+
+“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
+
+“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
+
+Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
+
+
+---
+### Liga Super: The Cats tewas 2-0 di laman sendiri
+
+*2026-12-20 10:46｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T182113.227.png&q=75"></div>
+
+KUCHING, 20 Dis: Selangor FC meneruskan momentum kemenangan apabila menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin, di sini, petang ini.
+
+Beraksi di laman sendiri, The Cats bermula dengan misi memburu kemenangan, namun berdepan tentangan sengit pelawat dalam perlawanan yang berlangsung seimbang.
+
+Kedua-dua pasukan saling melancarkan serangan bagi memburu jaringan pembukaan, namun tiada gol berjaya dihasilkan sehingga tamat separuh masa pertama.
+
+Bersambung babak kedua, Kuching City meningkatkan intensiti serangan dalam usaha memecah kebuntuan.
+
+Tandukan penyerang, Jerome Etame pada minit ke-47 bagaimanapun sedikit tersasar, sebelum percubaan Joao Pedro seminit kemudian berjaya dinafikan penjaga gol Selangor, Sikh Izhan Nazrel.
+
+Joao Pedro terlebih dahulu melepasi benteng pertahanan pelawat sebelum melepaskan percubaan, namun Sikh Izhan bertindak cemerlang untuk menyelamatkan gawangnya daripada dibolosi.
+
+Selangor bagaimanapun tidak hanya bergantung kepada benteng pertahanan, sebaliknya turut mengancam menerusi serangan balas pantas.
+
+Pada minit ke-65, hantaran lintang Pedro gagal disudahkan dengan baik oleh Dylan Wenzel-Halls apabila rembatan penyerang itu sekadar melambung melepasi palang gol.
+
+Dua minit kemudian, Selangor akhirnya memecah kebuntuan menerusi gerakan serangan balas yang dimulakan Eduardo Sosa sebelum umpanannya disudahkan Hugo Boumous untuk meletakkan pelawat di hadapan 1-0.
+
+Tersentak dengan jaringan itu, The Cats menggandakan asakan dan mengatur serangan bertali arus bagi mencari gol penyamaan.
+
+Ketika Kuching City cuba merapatkan defisit, giliran Kay Tejan menambah derita tuan rumah dengan jaringan kedua sekali gus memusnahkan impian The Cats untuk mengutip sekurang-kurangnya satu mata.
+
+Bagaimanapun, benteng pertahanan Selangor kekal ampuh mengekang setiap percubaan tuan rumah sehingga wisel penamat dibunyikan, sekali gus memastikan tiga mata penuh menjadi milik Gergasi Merah. — TVS
 
 
 ---
@@ -153,110 +361,6 @@
 他指出，砂总理拿督巴丁宜阿邦佐哈里在制定砂政府施政方向方面自有考量，其中包括各部门职责的重组及内阁成员的部署。
 
 他也补充，砂总理的领导在推动砂多项发展方面扮演关键角色，包括增加砂拉越收入、推进能源领域发展，以及持续维护多元种族与宗教社会的和谐。
-
-
----
-### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
-
-*2026-12-20 13:39｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
-
-Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
-
-“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
-
-“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
-
-Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
-
-Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
-
-
----
-### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
-
-*2026-12-20 13:32｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
-
-“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
-
-Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
-
-Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
-
-“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
-
-
----
-### Pan Gon bangga aksi anak buah jinakkan The Cats
-
-*2026-12-20 11:36｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
-
-KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
-
-Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
-
-“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
-
-“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
-
-Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
-
-“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
-
-“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
-
-Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
-
-
----
-### Jadual padat bukan alasan, kami terima kekalahan - Aidil
-
-*2026-12-20 13:06｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193154.176.png&q=75"></div>
-
-KUCHING, 20 Dis: Jadual perlawanan yang padat membabitkan aksi domestik dan antarabangsa bukan alasan untuk Kuching City FC menerima kekalahan 2-0 kepada Selangor FC dalam saingan Liga Super di Stadium Taha Ariffin.
-
-Ketua jurulatihnya, Aidil Sharin Sahak tetap menerima keputusan kekalahan itu sambil menegaskan pasukannya perlu segera memperbaiki kelemahan serta bangkit menjelang perlawanan seterusnya.
-
-Menurutnya, beliau tidak mahu menjadikan kepadatan jadual sebagai alasan, sebaliknya mahu anak buahnya terus bekerja keras bagi meningkatkan prestasi pasukan.
-
-“Kita kalah, dan kita terima kekalahan ini. Kita memberikan tekanan kepada Selangor, tetapi dalam bola sepak ada masanya kita menang dan ada masanya kita kalah.
-
-“Apa pun akan cuba memperbaiki kelemahan dan bangkit untuk perlawanan seterusnya. Saya tidak akan memberikan alasan kekalahan ini disebabkan jadual padat, sama ada dalam saingan domestik mahupun antarabangsa,” katanya.
-
-Beliau berkata demikian pada sidang media selepas perlawanan itu di Stadium Taha Ariffin.
-
-Pengendali dari Singapura itu turut menegaskan The Cats akan terus bekerja keras untuk memperbaiki prestasi pasukan dan kembali mendapatkan keputusan positif.
-
-“Kita akan terus berusaha dengan lebih keras. Pada akhirnya, kita tewas dan kita menerima keputusan itu. Kita akan bangkit dan menjadi lebih baik selepas ini,” katanya.
-
-Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir memberikan sokongan kepada skuad The Cats, selain memohon maaf kerana gagal menghadiahkan kemenangan kepada mereka.
-
-“Terima kasih kepada semua penyokong yang hadir. Kami ingin memohon maaf kerana tidak berjaya menghadiahkan kemenangan kepada mereka hari ini.
-
-“Kami akan bangkit dan menjadi lebih baik selepas ini,” katanya. — TVS
 
 
 ---
@@ -407,105 +511,3 @@ Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir 
 砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
 
 民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
-
-
----
-### 沈桂贤拨款近50万 石角逾20条沟渠获清理
-
-*2026-12-20 07:38｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-14.10.21.jpeg&q=75"></div>
-
-（古晋20日讯）为应对年终雨季，降低强降雨期间发生水患的风险，砂副总理拿督阿玛沈桂贤今年拨出近50万令吉，清理石角地区超过20条土渠及河道，累计清理长度约50公里，以确保排水系统保持畅通。
-
-沈桂贤日前展开巡视行动，实地了解石角地区沟渠、天然水道及河流的清理进度，确保相关工程落实，为即将到来的雨季做好准备。
-
-他说，此次清理工作由砂水利灌溉局配合进行，范围涵盖石角多个地区，主要针对土沟、天然水道及河流进行清理，清除杂草、淤泥及其他阻塞物，改善整体排水情况。
-
-他感谢砂水利灌溉局积极配合，落实相关清理工程，并强调，定期维护排水系统是地方防洪工作的重要一环，尤其在雨季来临前，更必须提前做好准备。
-
-沈桂贤指出，地方基础设施发展不仅在于兴建新设施，现有设施的日常维护与持续改善同样重要。
-
-他说，通过地方议员与政府部门紧密合作，并定期展开实地巡视，有助于及早发现及解决排水问题，提升社区应对强降雨的能力，保障居民的生活环境与安全。
-
-此次获得清理的地区包括新山肚路、原创花园、新山肚中公、金珠盛路、金珠盛中公、金僧巷、民中路、思故邦路、石角老巴刹、石角至马当路、西里益路、顺和路、莫源砂卡路、三晋花园、味源港路、石山路、味源巷、义顺路、德莎威拉及新纳布迪等地。
-
-
----
-### 廖玉樱：幼小衔接重独立 培养自理促成长
-
-*2026-12-20 04:59｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.47-AM-1.jpeg&q=75"></div>
-
-（古晋20日讯）七哩商联幼儿园园长廖玉樱指出，幼小衔接不应着重于提前学习学术知识，更重要的是培养孩子的独立能力、自信心及学习兴趣，帮助他们适应小学生活。
-
-她在七哩商联幼儿园第41届毕业典礼上致词时表示，距离毕业生升上小学一年级仅剩半个月，家长与教师都积极为孩子做好入学衔接准备。
-
-她说，幼小衔接涵盖校园生活所需的各项独立能力，包括照顾自己、整理个人物品、遵守日常作息，以及学习与同伴相处和合作。
-
-与此同时，孩子也应逐步掌握基本的语文、数学及其他认知能力，为进入小学做好准备。
-
-“我们始终相信，孩子首先要喜欢上学，才能真正享受学习。”
-
-她认为，在孩子的学习过程中，除了给予适当的引导及提供学习管道，也需要耐心等待孩子成长。
-
-“孩子的成长不应该只以学会了多少知识来衡量，更重要的是他们是否变得更独立、更有自信，是否拥有学习兴趣，以及面对未知的勇气。这也是我们一直以来努力的教育方向。”
-
-另一方面，廖玉樱表示，特殊教育与融合教育也是七哩商联幼儿园持续关注的发展方向。
-
-她指出，每个孩子都有不同的成长步伐及学习需求，园方希望能够更好地理解与接纳孩子之间的差异。
-
-“目前，我们正积极加强特殊教育与融合教育方面的师资培训，提升教师的教学能力，让每个孩子都能获得适当的关注与学习机会。”
-
-她也感谢家长一直以来的支持与配合，与园方携手培育孩子，为他们迈入小学阶段做好准备。
-
-
----
-### 家校社会携手育幼 共创良好成长环境
-
-*2026-12-20 04:57｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.46-AM-1.jpeg&q=75"></div>
-
-（古晋20日讯）七哩商联幼儿园校董会主席本固鲁赖文麒表示，幼儿教育有赖于校方、家长及社会各界共同努力，为孩子营造安全、快乐且充满关爱的学习与成长环境。
-
-他昨晚在七哩商联幼儿园第41届毕业典礼上致词时指出，孩子的成长除了自身的努力，也离不开教师的耐心教导与陪伴，以及家长的支持与配合。
-
-他说，部分孩子初入幼儿园时，因不习惯离开父母而哭闹，有些则较为腼腆，不敢开口说话。然而，在教师悉心教导下，孩子逐渐学会独立、分享及与同伴相处，同时掌握各项知识与生活技能。
-
-“幼儿教育是一份需要爱心、耐心与责任感的工作。老师们每天不仅传授知识，更用爱心陪伴孩子成长，为他们建立良好的品格与学习基础。”
-
-赖文麒也特别感谢园长廖玉樱过去40多年来全心投入幼教事业，指该园能够发展至今日的规模，园长功不可没。
-
-他同时感谢哥打圣淘沙区候任议员叶耀星通过选区拨款，为该园提供实际协助，支持幼儿园的日常运作、设施提升及教育发展。
-
-“教育孩子从来不是一个人的责任，而是需要整个团队、家长及社会共同努力。”
-
-他表示，校董会将继续致力于改善幼儿园的学习环境与设施，同时希望家长与园方保持良好沟通与合作，共同为孩子创造更好的成长条件。
-
-另一方面，赖文麒也勉励毕业生带着在幼儿园所学的知识、勇气与快乐，勇敢迎接小学生活。
-
-他希望孩子们无论未来面对任何挑战，都能保持好奇心，勇于学习，懂得尊重他人，成为有礼貌、有爱心的孩子。
-
-
----
-### 叶耀星：团结从小培养 奠定和谐社会基础
-
-*2026-12-20 04:55｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-2.01.45-AM-2.jpeg&q=75"></div>
-
-（古晋20日讯）哥打圣淘沙区候任议员叶耀星强调，团结应从小培养，让不同族群及背景的孩子在共同学习、玩耍和成长的过程中，学会互相尊重、理解与包容，为建设更加和谐的社会奠定基础。
-
-他昨晚在七哩商联幼儿园第41届毕业典礼上致词时表示，该园汇聚来自不同种族及社区的孩子，让他们从小接触多元文化，也将社会包容与族群团结的理念落实在日常生活中。
-
-“团结始于友谊、尊重与理解。当我们从小学会互相接纳与欣赏，我们就能建立一个更加团结与和谐的社会。”
-
-他指出，教师及教职员在培育下一代方面扮演着重要角色，应持续向孩子灌输良好的道德观、伦理价值及包容精神，让不同族群的孩子如同一个大家庭般共同成长。
-
-叶耀星也呼吁年长一代以身作则，维护砂各族人民之间的团结，并以实际行动践行团结就是力量的精神。
-
-另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
-
-至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。

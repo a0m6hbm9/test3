@@ -1,3 +1,129 @@
+### https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=2463432…
+
+*2026-12-21 09:43｜Cofacts 真的假的（社群查核資料）*
+
+https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=24634324515&adset_id=201617244943&ad_id=834969323518&opt_id=635407&aatid=1270998515&gad_source=2&gad_campaignid=24634324515&gcl
+
+
+---
+### https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
+
+*2026-12-21 09:38｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
+
+
+---
+### https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z
+
+*2026-12-21 09:31｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z
+
+
+---
+### 恍如隔世還能回來!
+
+*2026-12-21 09:26｜Cofacts 真的假的（社群查核資料）*
+
+恍如隔世還能回來!
+
+人間煉獄不堪回首!
+
+這二張照片兩兩對照,戰爭
+
+摧殘人生,生離死別在眼前,
+
+很震撼...
+
+台灣絕對不能戰爭呀!
+
+烏克蘭戰爭的悲歌
+
+被俘虜3年回來的男友
+
+
+---
+### 中共在台灣代表
+
+*2026-12-21 09:26｜Cofacts 真的假的（社群查核資料）*
+
+中共在台灣代表
+
+訪問美國
+
+宣傳中共理念
+
+深化中美交流 傳遞真實中國聲音
+
+中共在台灣代表
+
+★ 促進理解
+
+★ 增進合作
+
+★ 和平發展
+
+★ 共同繁榮
+
+
+---
+### 厭
+
+*2026-12-21 09:25｜Cofacts 真的假的（社群查核資料）*
+
+厭
+
+HATE MAGAZINE
+
+厭中厭週刊
+
+全部要中央負責處理
+
+市政無能推卸責任
+
+史上最爛廰
+
+台中市長
+
+垃圾山
+
+廚餘海
+
+豬瘟雞瘟
+
+台中市政府-
+
+捷運延宕
+
+公車減班
+
+交通煉獄
+
+大笑話 卸任前8天繼續騙
+
+捷運8年0公分 捷運動工7條齊發
+
+
+---
+### 保護您的 Apple ID 帳號安全，防止帳號被鎖定。
+
+*2026-12-21 08:30｜Cofacts 真的假的（社群查核資料）*
+
+保護您的 Apple ID 帳號安全，防止帳號被鎖定。
+
+Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，有一筆訂單目前處於等待付款狀態。紀錄顯示您在 2026/12/21 提交了 30 張 Apple Store 禮品卡（每張 3000 元），總計金額 NT$ 90,000，但因付款失敗導致交易未成功。
+
+若此交易非您授權，您的 ID 帳號密碼可能已經外洩，請在 2026/12/21 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
+
+如果您本人確實購買，請不要手動嘗試付款，系統會自動從綁定的「信用卡 / 簽帳金融卡」扣款並寄出。
+
+支援中心客服 Line：https://line.me/ti/p/~@040wxhax
+
+支援中心 Line ID：@040wxhax
+
+
+---
 ### 只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
 
 *2026-12-21 07:58｜Cofacts 真的假的（社群查核資料）*
@@ -2003,61 +2129,3 @@ https://www.facebook.com/share/v/1A3E8rQR8Y/
 *2026-12-20 02:23｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/2EdNgnWXPvc?si=JUS7RnNXtlEq_oKD
-
-
----
-### https://www.youtube.com/shorts/WpfJau5s4BY?si=Z9OpgDd9PCgcs7G6
-
-*2026-12-20 02:20｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/WpfJau5s4BY?si=Z9OpgDd9PCgcs7G6
-
-
----
-### 嗨！想跟您確認一下 Apple ID 的帳號安全狀況。因為系統發現有一筆交易的品項、數量和購物模式跟您平時很不一樣，所以被標記為可疑帳款。
-
-*2026-12-20 02:20｜Cofacts 真的假的（社群查核資料）*
-
-嗨！想跟您確認一下 Apple ID 的帳號安全狀況。因為系統發現有一筆交易的品項、數量和購物模式跟您平時很不一樣，所以被標記為可疑帳款。
-
-關於這筆 2026/12/19 的 Apple 禮品卡訂單，目前狀態是「等待付款」，交易還沒完成：
-
-商品：Apple Gift Card NT$3,000（35 張），總計金額 NT$105,000
-
-狀態：扣款失敗，款項尚未支付
-
-由於消費模式落差明顯且登入裝置有異常紀錄，系統已加強監控該來源。為了避免帳號被系統暫時凍結，請在 2026/12/19 23:59 前聯繫 Apple 支援中心客服。
-
-請根據您的情況處理：
-
-如果您本人購買，請「勿」重複付款，系統會透過綁定的信用卡或簽帳金融卡自動扣款並出貨。
-
-如果非您授權，代表密碼可能外洩，請立即聯絡 Apple 支援中心處理並盡快更新密碼。
-
-Apple 支援官方客服 LINE
-
-ID：@349qwblh
-
-
----
-### 下次涮肉片至少一分鐘才能下肚，吃火鍋會感染旋毛蟲，真是學到了！
-
-*2026-12-20 02:19｜Cofacts 真的假的（社群查核資料）*
-
-下次涮肉片至少一分鐘才能下肚，吃火鍋會感染旋毛蟲，真是學到了！
-
-
----
-### https://youtube.com/shorts/4uZRqrjfItA?si=pw3619N-TM6A3Nqv
-
-*2026-12-20 01:58｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/4uZRqrjfItA?si=pw3619N-TM6A3Nqv
-
-
----
-### https://youtube.com/shorts/EuGU6Px0Jzg?si=1zhqAu6aioRnxJ8g
-
-*2026-12-20 01:57｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/EuGU6Px0Jzg?si=1zhqAu6aioRnxJ8g

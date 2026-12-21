@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T07:38:00+00:00</updated>
+  <updated>2026-12-21T09:34:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: One in 10 people have to work over Christmas</title>
+    <updated>2026-12-21T09:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-21T09:34:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf</id>
+    <title>Over 120 migrants found on Thai island in human trafficking probe</title>
+    <updated>2026-12-21T09:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
+</p>]]></content>
+    <link href="https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.</summary>
+    <category term="News"/>
+    <published>2026-12-21T09:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: Opposition demands debate on SIR in Parliament</title>
@@ -209,28 +231,6 @@
     <published>2026-12-19T20:47:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf</id>
-    <title>Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina</title>
-    <updated>2026-12-19T18:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.
-</p>]]></content>
-    <link href="https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</summary>
-    <category term="News"/>
-    <published>2026-12-19T18:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</id>
-    <title>France: Hundreds arrested in cost-of-living protests before Christmas</title>
-    <updated>2026-12-19T18:44:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.</summary>
-    <category term="News"/>
-    <published>2026-12-19T18:44:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf</id>
     <title>Doctors, police urge ban on New Year's Eve fireworks in Germany</title>
     <updated>2026-12-19T16:54:00+00:00</updated>
@@ -355,10 +355,10 @@
     <id>https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf</id>
     <title>MLS Final: Müller's Whitecaps fight for more than a title</title>
     <updated>2026-12-17T09:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.
+    <content type="html"><![CDATA[<p>A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.
 </p>]]></content>
     <link href="https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.</summary>
+    <summary>A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.</summary>
     <category term="Sports"/>
     <published>2026-12-17T09:55:00+00:00</published>
   </entry>

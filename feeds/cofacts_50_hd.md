@@ -1,3 +1,129 @@
+### https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=2463432…
+
+*2026-12-21 09:43｜Cofacts 真的假的（社群查核資料）*
+
+https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=24634324515&adset_id=201617244943&ad_id=834969323518&opt_id=635407&aatid=1270998515&gad_source=2&gad_campaignid=24634324515&gcl
+
+
+---
+### https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
+
+*2026-12-21 09:38｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
+
+
+---
+### https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z
+
+*2026-12-21 09:31｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z
+
+
+---
+### 恍如隔世還能回來!
+
+*2026-12-21 09:26｜Cofacts 真的假的（社群查核資料）*
+
+恍如隔世還能回來!
+
+人間煉獄不堪回首!
+
+這二張照片兩兩對照,戰爭
+
+摧殘人生,生離死別在眼前,
+
+很震撼...
+
+台灣絕對不能戰爭呀!
+
+烏克蘭戰爭的悲歌
+
+被俘虜3年回來的男友
+
+
+---
+### 中共在台灣代表
+
+*2026-12-21 09:26｜Cofacts 真的假的（社群查核資料）*
+
+中共在台灣代表
+
+訪問美國
+
+宣傳中共理念
+
+深化中美交流 傳遞真實中國聲音
+
+中共在台灣代表
+
+★ 促進理解
+
+★ 增進合作
+
+★ 和平發展
+
+★ 共同繁榮
+
+
+---
+### 厭
+
+*2026-12-21 09:25｜Cofacts 真的假的（社群查核資料）*
+
+厭
+
+HATE MAGAZINE
+
+厭中厭週刊
+
+全部要中央負責處理
+
+市政無能推卸責任
+
+史上最爛廰
+
+台中市長
+
+垃圾山
+
+廚餘海
+
+豬瘟雞瘟
+
+台中市政府-
+
+捷運延宕
+
+公車減班
+
+交通煉獄
+
+大笑話 卸任前8天繼續騙
+
+捷運8年0公分 捷運動工7條齊發
+
+
+---
+### 保護您的 Apple ID 帳號安全，防止帳號被鎖定。
+
+*2026-12-21 08:30｜Cofacts 真的假的（社群查核資料）*
+
+保護您的 Apple ID 帳號安全，防止帳號被鎖定。
+
+Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，有一筆訂單目前處於等待付款狀態。紀錄顯示您在 2026/12/21 提交了 30 張 Apple Store 禮品卡（每張 3000 元），總計金額 NT$ 90,000，但因付款失敗導致交易未成功。
+
+若此交易非您授權，您的 ID 帳號密碼可能已經外洩，請在 2026/12/21 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
+
+如果您本人確實購買，請不要手動嘗試付款，系統會自動從綁定的「信用卡 / 簽帳金融卡」扣款並寄出。
+
+支援中心客服 Line：https://line.me/ti/p/~@040wxhax
+
+支援中心 Line ID：@040wxhax
+
+
+---
 ### 只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
 
 *2026-12-21 07:58｜Cofacts 真的假的（社群查核資料）*
@@ -1345,71 +1471,3 @@ iMessage保護帳
 *2026-12-20 13:23｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm
-
-
----
-### https://www.facebook.com/share/v/1EB3ztSLMz/
-
-*2026-12-20 13:23｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1EB3ztSLMz/
-
-
----
-### 弟兄姊妹們平安！請大家留意低溫，彼此關心、彼此照顧！近日冷氣團南下，氣溫將明顯下降，尤其夜間及清晨會更加寒冷。請弟兄姊妹們務必做好保暖工作，特別是年長的弟兄姊妹…
-
-*2026-12-20 13:21｜Cofacts 真的假的（社群查核資料）*
-
-弟兄姊妹們平安！請大家留意低溫，彼此關心、彼此照顧！近日冷氣團南下，氣溫將明顯下降，尤其夜間及清晨會更加寒冷。請弟兄姊妹們務必做好保暖工作，特別是年長的弟兄姊妹及身體較弱的聖徒，更要多加留意。
-
-提醒大家：
-
-衣著保暖： 在家也要穿上保暖衣物，必要時加穿衛生衣、衛生褲、厚襪，外出記得戴帽子、圍巾。
-
-居家保暖： 注意門窗防風，室內保持適當溫度，但也要注意空氣流通。
-
-飲食方面： 多喝溫開水，適量吃熱食，避免身體受寒。洗澡注意： 年長者洗澡前先讓浴室保持溫暖，避免忽冷忽熱，洗澡時間不宜過長。
-
-❤️ 特別關懷： 有高血壓、心血管疾病或年長的弟兄姊妹，請特別注意身體變化，若有不適應儘速就醫。適度活動： 在家可以適度走動，避免長時間不活動，但清晨不要太早外出運動。也請弟兄姊妹彼此問候，特別關心獨居及年長的聖徒，讓我們在寒冷的天氣中，仍然活出基督身體彼此相顧、彼此扶持的愛。
-
-願主保守每一位弟兄姊妹，出入平安，身體健康！請弟兄姐妹們互相提醒，也請多多保重！
-
-
----
-### https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6
-
-*2026-12-20 13:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6
-
-
----
-### 不好意思，剛會錯意，麻煩請查這訊息，感謝
-
-*2026-12-20 13:13｜Cofacts 真的假的（社群查核資料）*
-
-不好意思，剛會錯意，麻煩請查這訊息，感謝
-
-
----
-### https://www.youtube.com/watch?v=e27WmoFnubo
-
-*2026-12-20 13:06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/watch?v=e27WmoFnubo
-
-
----
-### https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
-
-*2026-12-20 13:00｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
-
-
----
-### https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
-
-*2026-12-20 12:54｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc

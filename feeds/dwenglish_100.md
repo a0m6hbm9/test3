@@ -1,3 +1,23 @@
+### Germany news: One in 10 people have to work over Christmas
+
+*2026-12-21 09:34*
+
+Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.
+
+標籤：News
+
+
+---
+### Over 120 migrants found on Thai island in human trafficking probe
+
+*2026-12-21 09:00*
+
+Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
+
+標籤：News
+
+
+---
 ### India news: Opposition demands debate on SIR in Parliament
 
 *2026-12-21 07:38*
@@ -178,26 +198,6 @@ In spite of power outages and the biting winter winds, Ukrainians are doing thei
 
 
 ---
-### Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina
-
-*2026-12-19 18:57*
-
-The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.
-
-標籤：News
-
-
----
-### France: Hundreds arrested in cost-of-living protests before Christmas
-
-*2026-12-19 18:44*
-
-Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.
-
-標籤：News
-
-
----
 ### Doctors, police urge ban on New Year's Eve fireworks in Germany
 
 *2026-12-19 16:54*
@@ -312,7 +312,7 @@ China is pouring billions into an AI build-out that isn't paying off while braci
 
 *2026-12-17 09:55*
 
-A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.
+A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.
 
 標籤：Sports
 
