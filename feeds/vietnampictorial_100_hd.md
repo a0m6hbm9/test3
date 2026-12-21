@@ -64,11 +64,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：中国全国政协主席王沪宁抵达河内、开始对越南进行访问
 
@@ -188,11 +188,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
@@ -238,11 +238,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
 
@@ -422,11 +422,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
 
@@ -628,9 +628,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F04%2F29%2F116a253929-11-8-5.jpg&q=75"></div><p align="center"><em>将遗产化为资产 引领经济发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F28%2Fle-minh-128-19-35-5328-20-38-12.jpg&q=75"></div><p align="center"><em>黎明兴总理在2026年秋季经济论坛上呼吁合作共创价值</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/28/le-minh-128-19-35-5328-20-38-12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理在2026年秋季经济论坛上呼吁合作共创价值</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-hoi-nghi-cap-cao-hop-tac-campuchia-lao-myanmar-viet-nam-clmv-lan-thu-12-918466628-22-59-7.jpg&q=75"></div><p align="center"><em>越通社为CLMV和ACMECS峰会成功举办作出贡献</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/28/vna-potal-hoi-nghi-cap-cao-hop-tac-campuchia-lao-myanmar-viet-nam-clmv-lan-thu-12-918466628-22-59-7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越通社为CLMV和ACMECS峰会成功举办作出贡献</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fpotal-dai-hoi-dai-bieu-hoi-huu-nghi-viet-nam-lb-nga-tpho-chi-minh-nhiem-ky-2026-2031-918242928-22-41-12.png&q=75"></div><p align="center"><em>推动民间对外交往朝着务实、高效方向发展</em></p>
 
@@ -706,13 +706,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
@@ -798,13 +798,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F321-19-12-48.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见中国全国政协主席王沪宁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/21/121-19-12-8.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F121-19-12-8.png&q=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -880,11 +880,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南祖国阵线中央委员会领导致天主教、福音教界的圣诞贺信
 
@@ -940,7 +940,7 @@
 
 越南国会主席陈青敏会见中国全国政协主席王沪宁
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/21/121-19-12-8.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F121-19-12-8.png&q=75"></div>
 
 越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
 
@@ -958,11 +958,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南政府总理黎明兴会见中国全国政协主席王沪宁
 
@@ -1012,7 +1012,7 @@
 
 越南国会主席陈青敏会见中国全国政协主席王沪宁
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/21/121-19-12-8.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F121-19-12-8.png&q=75"></div>
 
 越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
 
@@ -1030,11 +1030,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2027年起、每年11月23日和24日下龙湾将免门票
 
@@ -1094,7 +1094,7 @@
 
 2027年起，每年11月23日和24日下龙湾将免门票
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/21/121-19-12-8.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F121-19-12-8.png&q=75"></div>
 
 越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
 
@@ -1112,11 +1112,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南国会主席陈青敏会见中国全国政协主席王沪宁
 
@@ -1192,11 +1192,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
 
@@ -1240,11 +1240,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -1312,11 +1312,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共中央总书记、国家主席苏林走访慰问顺成伤残军人疗养中心
 
@@ -1362,11 +1362,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南国会主席陈青敏：林同省确定11%增长目标是行动命令
 
@@ -1406,11 +1406,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南祖国阵线中央委员会主席裴氏明怀与中国全国政协主席王沪宁举行会谈
 
@@ -1492,11 +1492,11 @@
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南入境人员防疫规定
 
@@ -2586,7 +2586,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-54-13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
@@ -2640,7 +2640,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 中国与越南在智慧城市领域的合作已具备坚实基础，涵盖政策、产业能力和具体项目。这是中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成在接受越通社驻北京记者采访时提出的看法。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-54-13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
@@ -2694,7 +2694,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 中国与越南在智慧城市领域的合作已具备坚实基础，涵盖政策、产业能力和具体项目。这是中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成在接受越通社驻北京记者采访时提出的看法。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-54-13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
@@ -2764,11 +2764,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越共十四届四中全会新闻公报（第二号）
 
@@ -2826,11 +2826,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2027年越南APEC年标志与识别系统
 
@@ -2906,11 +2906,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -2978,11 +2978,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：科技创新和数字化转型助推工贸业增长
 
@@ -3132,11 +3132,11 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：迎接在柬埔寨牺牲的越南志愿军和专家烈士遗骸归国
 
@@ -3288,11 +3288,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：促进创新教育 建设人力资源服务可持续发展
 
@@ -3360,11 +3360,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：带有越南文化特色的交通工具
 
@@ -3436,11 +3436,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -3498,11 +3498,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：河内市张灯结彩庆祝八月革命和九·二国庆
 
@@ -3860,11 +3860,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F07%2F24%2Fvna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg&q=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/07/24/vna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F06%2F12%2F1212-23-23-14.png&q=75"></div><p align="center"><em>2026年东盟未来论坛：越南一项具前瞻性的倡议</em></p>
 
@@ -3990,11 +3990,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F07%2F24%2Fvna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg&q=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/07/24/vna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
 
 標籤：推动东盟与欧盟战略伙伴关系
 
@@ -4050,11 +4050,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F07%2F24%2Fvna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg&q=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/07/24/vna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
 
 標籤：东南亚泼水节
 
@@ -4104,11 +4104,11 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F07%2F24%2Fvna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg&q=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/07/24/vna-potal-amm-59-bo-truong-ngoai-giao-le-hoai-trung-gap-song-phuong-bo-truong-ngoai-giao-panama-va-luxembourg-890926224-17-49-38.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间合作关系</em></p>
 
 標籤：东盟发挥多样化的文化价值
 
@@ -4164,7 +4164,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F1817-14-46-11.jpg&q=75"></div><p align="center"><em>东盟3：提高预测与合作成效，主动预防和应对挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-cong-dong-chau-a-phat-thai-bang-0-lan-thu-tu-915927917-15-32-30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第49届东盟峰会：越南积极推动亚洲零排放共同体框架下的高效务实合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-phien-doi-thoai-cua-lanh-dao-cap-cao-asean-voi-hoi-dong-lien-nghi-vien-asean-915575616-8-49-51.jpg&q=75"></div><p align="center"><em>第49届东盟峰会：越南为东盟与东盟议会联盟大会合作提出三项重点方向</em></p>
 
@@ -4952,7 +4952,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/119-8-18-47.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉的故事：从一道美食到文化象征的漫长历程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/26/126-15-4-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉</em></p>
 
@@ -4984,9 +4984,9 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 据组委会消息，本届河粉节仍以传播和推广传统行业价值为宗旨。那些关于河粉的“新故事”将被重新讲述——既展现越南河粉精髓的核心价值与鲜明特色，又以崭新、现代的形式呈现，契合当代人的审美，体现“数字时代的遗产”这一表达方向。届时，数百家老字号河粉品牌及手工艺人展位将齐聚一堂，呈献地道风味。游客将有机会品尝到还剑湖畔辰河粉（Phở Thìn）、铸炉街辰河粉、矮四河粉（Phở Tư Lùn）、云衢河粉（Phở Vân Cù）、皇家河粉（Phở Hoàng Gia）以及故事河粉（Phở Story）等知名品牌。 越南旅游经济研究院院长阮英俊评价道，每个米粉品牌都带来别具一格的体验，让食客在品尝中感受并清晰辨认出各品牌自身的多样与个性。难能可贵的是，艺人和从业者用本职工作讲述遗产的故事——关于传统手工艺村，关于昔日乡间集市和街头巷尾的米粉挑子，也关于如今现代化的餐馆饭店。 阮英俊认为，每个品牌都能带来独特的味觉体验。在他看来，艺人们正将遗产故事从传统手工艺村带到越南各地以及全球众多大城市的现代餐馆和餐厅中。 从一道质朴的民间美食，越南河粉正逐步确立其文化象征的地位，在融入国际进程中不断丰富民族文化底蕴。2027年河粉节不仅是一场美食盛会，更彰显了越南保护与弘扬遗产价值的坚定努力，致力于推动越南河粉融入人类文化遗产的历史长河。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-13-8-19.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-13-8-19.png&q=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/26/126-15-4-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉</em></p>
 
@@ -5116,17 +5116,17 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 顺化的素食不仅津津有味、摆盘精美，而且有益健康。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-13-8-19.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-13-8-19.png&q=75"></div>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/119-8-18-47.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2F119-8-18-47.png&q=75"></div>
 
 越南河粉的故事：从一道美食到文化象征的漫长历程
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/26/126-15-4-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉</em></p>
 
@@ -5264,11 +5264,11 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 2025年河粉节不仅是一场纯碎的美食盛宴，更是一次意义非凡的文化活动，有效保护与弘扬传统价值，还为越南河粉在数字时代的推广开辟了新途径。凭借其精心策划与丰富多彩的活动内容，本届河粉节必将给广大民众和游客留下深刻印象，进一步巩固越南河粉在千年文化名城——首都河内作为“国之精粹”的地位。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-13-8-19.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-13-8-19.png&q=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/119-8-18-47.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉的故事：从一道美食到文化象征的漫长历程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/26/126-15-4-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉</em></p>
 
@@ -5320,11 +5320,11 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 餐馆推荐： 河内市还剑坊塘城街2号本馆店
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/213-13-8-19.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F213-13-8-19.png&q=75"></div><p align="center"><em>越南河粉荟萃 南北风味开启香飘世界新征程</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/119-8-18-47.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉的故事：从一道美食到文化象征的漫长历程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/26/126-15-4-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F26%2F126-15-4-9.jpg&q=75"></div><p align="center"><em>北方美食精华节：弘扬各地饮食文化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/30/3030-14-34-45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南河粉</em></p>
 

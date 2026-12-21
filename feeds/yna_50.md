@@ -60,7 +60,7 @@
 
 江原道计划以此次通航为契机，积极吸引上海及华东地区的团体游客和自由行游客，并依托雪岳山、东海岸等特色旅游资源，开发更多冬季及四季过夜游产品，带动机场运营和当地经济复苏。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/30/PYH2025093004640006200_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F30%2FPYH2025093004640006200_P4.jpg&q=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -108,7 +108,7 @@ lizhengyun@yna.co.kr
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -130,7 +130,7 @@ lizhengyun@yna.co.kr
 
 宪院公报官千才玹当天下午召开记者会介绍法官会议及评议结果，并作上述表述。她说，待国会在明天（22日）之前提交举证计划书之后，宪院将对其和被申请人答辩意见进行综合检查，并将在28日举行的法官会议上进行讨论。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103350001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122103350001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 据千才玹介绍，当天会议还对法官回避、中止大法院长停职效力等问题进行了讨论。她说，一旦被申请人申请法官回避，援用《民事诉讼法》相关规定，相关诉讼程序被叫停，当事人不能不接受相关决定。截至目前，韩国弹劾审判案件中未曾有法官回避申请获批的案例，但有过法官自行回避的案例。
 
@@ -150,7 +150,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -158,7 +158,7 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -184,7 +184,7 @@ lizhengyun@yna.co.kr
 
 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率下降3.9个百分点至29.3%，首次跌破30%。Realmeter分析称，在执政党推进弹劾大法院院长招致各大高校学生反弹的此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221002400881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221002400881_02_i_P4.jpg&q=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
@@ -200,7 +200,7 @@ lizhengyun@yna.co.kr
 
 全国法官代表大会是全国各级别法官参与的协商机制。当天有103名法官参会，就曹喜大弹劾案的联合立场文件文案进行投票，70票赞成修正案，31票赞成原案，2票弃权，修正案最终获得通过。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122116180006000_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122116180006000_P4.jpg&q=75"></div>
 
 12月21日，在京畿道高阳市司法研修院，全国法官代表大会举行临时会议。图为大会主席姜东远（中）宣读联合立场文件。 韩联社
 
@@ -210,7 +210,7 @@ lizhengyun@yna.co.kr
 
 在执政党共同民主党和四大进步派政党的主导下， 国会本月10日召开全体会议 ，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时不走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024240001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -228,7 +228,7 @@ lizhengyun@yna.co.kr
 
 代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力。鉴于被申请人将在审判期间内到退休年龄，有必要立刻中止对被申请人的停职效力。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -254,7 +254,7 @@ lizhengyun@yna.co.kr
 
 按产业看，采矿业和制造业从业人员占44.3%，为52.3万人，其后依次为批发零售业·住宿业·餐饮业（24.1万人），事业·个人·公共服务业（15.9万人）等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112015720001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112015720001300_P4.jpg&q=75"></div>
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
@@ -308,7 +308,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。她们发表感言称，本轮世巡是我们得以进一步成长的宝贵篇章，这些经验会成为组合未来发展的基础。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221001800881_03_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001800881_03_i_P4.jpg&q=75"></div>
 
 资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
 
@@ -340,7 +340,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -362,7 +362,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -372,7 +372,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -388,7 +388,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此次股东变更有望进一步深化双边合作体系。双方今年以港澳台等地为主围绕YG娱乐旗下艺人的演唱会及IP周边产品流通开展了合作。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221001500881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001500881_01_i_P4.jpg&q=75"></div>
 
 资料图片：YG娱乐标志 YG娱乐供图（图片严禁转载复制）
 
@@ -414,7 +414,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 若议案获得通过，法官代表会议议长将亲自宣读决议文。此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。法官代表们此次是否会进一步‌提高表态力度‌，备受关注。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221000800881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221000800881_01_i_P4.jpg&q=75"></div>
 
 12月21日，在京畿道高阳市的司法研修院，各级法院法官代表召开临时会议。图为法官走入会场。 韩联社
 
@@ -442,7 +442,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
 
@@ -464,7 +464,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
@@ -850,7 +850,7 @@ lizhengyun@yna.co.kr
 
 朝鲜自2019年起通常于12月底召开为期三至五天的党中央委员会全体会议，确定下一年度政策方向，并由金正恩在会议最后一天作总结。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100450004200_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100450004200_P4.jpg&q=75"></div>
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -946,7 +946,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 

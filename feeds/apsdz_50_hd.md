@@ -14,7 +14,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2f3da783cab52d78ccff032df9367563.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f3da783cab52d78ccff032df9367563.webp&q=75"></div>
 
 2026年十二月20日 周日 15:17
 
@@ -26,7 +26,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/54c2f528e82c9181e4fbe1c6118d535e.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F54c2f528e82c9181e4fbe1c6118d535e.webp&q=75"></div>
 
 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
 
@@ -40,7 +40,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -55,6 +55,8 @@
 ### 阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
 
 *2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4409c1f3e32ec23f239fd3dfe4793e0c.webp&q=75"></div>
 
 阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
 
@@ -106,6 +108,20 @@
 
 
 ---
+### 阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
+
+阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+
+2026年十二月20日 周日 20:03
+
+阿尔及尔——据阿尔及利亚内政与地方政府部发布的一份新闻稿称，为加强阿中两国在人才培养与能力建设领域的合作，阿尔及利亚国家行政学院（ENA）与中国广东行政学院在阿尔及尔签署了一份谅解备忘录。
+
+
+---
 ### 国家人权委员会强调阿尔及利亚完善移民法律与制度机制的意愿
 
 *2026-12-20*
@@ -117,18 +133,6 @@
 2026年十二月20日 周日 18:51
 
 阿尔及尔——国家人权委员会（CNDH）周日在一份公报中强调，阿尔及利亚致力于完善与移民相关的法律和制度机制，并指出区域与国际合作对于应对这一现象带来的挑战及解决其根源具有重要意义。
-
-
----
-### 阿尔及利亚—突尼斯议会友好小组成立
-
-*2026-12-20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fab465ca5ff28dfe1817ffd504822f802.webp&q=75"></div>
-
-2026年十二月20日 周日 17:22
-
-阿尔及尔——周日，阿尔及利亚—突尼斯议会友好小组在人民国民议会总部正式成立，旨在加强双边议会合作，进一步推动两国兄弟般的特殊关系向前发展。
 
 
 ---
@@ -178,7 +182,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
 
 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
@@ -192,7 +196,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
 
 2026年十二月20日 周日 16:26
 
@@ -204,7 +208,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/1f014d3547719dec96523b01c8d80150.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1f014d3547719dec96523b01c8d80150.webp&q=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -228,17 +232,15 @@
 
 
 ---
-### 阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+### 阿尔及利亚—突尼斯议会友好小组成立
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fab465ca5ff28dfe1817ffd504822f802.webp&q=75"></div>
 
-阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+2026年十二月20日 周日 17:22
 
-2026年十二月20日 周日 20:03
-
-阿尔及尔——据阿尔及利亚内政与地方政府部发布的一份新闻稿称，为加强阿中两国在人才培养与能力建设领域的合作，阿尔及利亚国家行政学院（ENA）与中国广东行政学院在阿尔及尔签署了一份谅解备忘录。
+阿尔及尔——周日，阿尔及利亚—突尼斯议会友好小组在人民国民议会总部正式成立，旨在加强双边议会合作，进一步推动两国兄弟般的特殊关系向前发展。
 
 
 ---

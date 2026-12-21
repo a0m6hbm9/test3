@@ -1,8 +1,8 @@
-### Watch: Moment Philip Young is sentenced for 'campaign of rape'
+### 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
 
-*2026-12-21 15:38*
+*2026-12-21 17:07*
 
-Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.
+Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
 
 
 ---
@@ -78,11 +78,11 @@ It comes after Nvidia's Jensen Huang was grilled by Congress about whether he kn
 
 
 ---
-### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+### Greenland's PM says plan made in case he was seized by US
 
-*2026-12-21 09:41*
+*2026-12-21 16:47*
 
-Services across the bridge have been suspended as officials inspect the structure for damage.
+Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
 
 
 ---
@@ -174,6 +174,14 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 
 ---
+### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+
+*2026-12-21 09:41*
+
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
 ### 'A whole city is in mourning': Tributes paid to three killed after house fire
 
 *2026-12-21 16:42*
@@ -198,7 +206,7 @@ Two 16-year-old boys have been arrested on suspicion of causing death by dangero
 
 
 ---
-### Lawsuit challenges Trump renaming of Lake Ontario to Lake America
+### 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge
 
 *2026-12-21 15:23*
 
@@ -211,14 +219,6 @@ The city of Rochester and Monroe County say it was done without authority and ha
 *2026-12-21 09:03*
 
 James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
-
-
----
-### Our boy was our whole world, say parents whose son died on their wedding day
-
-*2026-12-21 11:49*
-
-Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
 
 
 ---
@@ -278,16 +278,16 @@ Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal wort
 
 
 ---
+### Pizza delivery driver Gawlas makes slice of darts history
+
+*2026-12-21 17:18*
+
+Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.
+
+
+---
 ### Stokes named Kolkata Knight Riders captain
 
 *2026-12-21 15:34*
 
 Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
-
-
----
-### Wimbledon expansion plans survive legal challenge
-
-*2026-12-21 13:16*
-
-The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.

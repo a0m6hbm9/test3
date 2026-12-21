@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T16:42:49+00:00</updated>
+  <updated>2026-12-21T17:18:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqkgg13ydzleo</id>
-    <title>Watch: Moment Philip Young is sentenced for 'campaign of rape'</title>
-    <updated>2026-12-21T15:38:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.
+    <id>https://www.bbc.co.uk/news/videos/cmwyy3znn471o</id>
+    <title>'There is hope and there is a life after this' - Joanne Young speaks after sentencing</title>
+    <updated>2026-12-21T17:07:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqkgg13ydzleo"/>
-    <summary>Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.</summary>
-    <published>2026-12-21T15:38:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmwyy3znn471o"/>
+    <summary>Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.</summary>
+    <published>2026-12-21T17:07:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
@@ -111,14 +111,14 @@
     <published>2026-12-21T15:54:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
-    <updated>2026-12-21T09:41:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+    <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
+    <title>Greenland's PM says plan made in case he was seized by US</title>
+    <updated>2026-12-21T16:47:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-21T09:41:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6reed4zxn88o"/>
+    <summary>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.</summary>
+    <published>2026-12-21T16:47:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -231,6 +231,16 @@
     <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
+    <updated>2026-12-21T09:41:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-21T09:41:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9335jden2xo</id>
     <title>'A whole city is in mourning': Tributes paid to three killed after house fire</title>
     <updated>2026-12-21T16:42:49+00:00</updated>
@@ -262,7 +272,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99dp90v28o</id>
-    <title>Lawsuit challenges Trump renaming of Lake Ontario to Lake America</title>
+    <title>'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge</title>
     <updated>2026-12-21T15:23:05+00:00</updated>
     <content type="html"><![CDATA[<p>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
 </p>]]></content>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm899wxqw828o"/>
     <summary>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.</summary>
     <published>2026-12-21T09:03:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
-    <title>Our boy was our whole world, say parents whose son died on their wedding day</title>
-    <updated>2026-12-21T11:49:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o"/>
-    <summary>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.</summary>
-    <published>2026-12-21T11:49:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq1kk3291jlvo</id>
@@ -361,6 +361,16 @@
     <published>2026-12-21T10:44:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
+    <title>Pizza delivery driver Gawlas makes slice of darts history</title>
+    <updated>2026-12-21T17:18:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
+    <summary>Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.</summary>
+    <published>2026-12-21T17:18:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo</id>
     <title>Stokes named Kolkata Knight Riders captain</title>
     <updated>2026-12-21T15:34:29+00:00</updated>
@@ -369,15 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo"/>
     <summary>Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.</summary>
     <published>2026-12-21T15:34:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5744lry7g0po</id>
-    <title>Wimbledon expansion plans survive legal challenge</title>
-    <updated>2026-12-21T13:16:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5744lry7g0po"/>
-    <summary>The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.</summary>
-    <published>2026-12-21T13:16:04+00:00</published>
   </entry>
 </feed>

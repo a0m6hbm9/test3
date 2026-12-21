@@ -824,7 +824,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 不論從普師、特師、普通生、特教生，每個身處融合教育現場的人，都希望自己的立場和觀點，能被聽見和看見。如同黃亮齊說的，「每一個特教生，他都有需要協助的地方。」不同需求的孩子要共同生活，找到彼此支持方式，真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -908,7 +908,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 當「特教生入班」已成常態，「融合教育」更需系統性的配套，建立教師支持與合理調整機制，讓教育工作者有能力、有資源回應學生的特殊需求。這不只是特教老師的責任，更是政府、學校與家長、特教孩子都要共同面對的問題。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 

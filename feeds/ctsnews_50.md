@@ -18,9 +18,9 @@
 
 中國旅客說：「特別期待，想透過這次第一次首發，感受一下沿途的這些風光，貝加爾湖的風光。」中國官媒報導，這列車去程為V3，回程則為V4，如今睽違6年後復駛，除了加強中蒙俄3個國家經貿往來，也積極搶攻國際觀光市場。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114412.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=1"></div>
 
 標籤：蒙古、中國、俄羅斯、列車、復駛
 
@@ -62,11 +62,11 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 烏克蘭指揮官：再收復烏東前線100平方公里土地
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114412.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=1"></div>
 
 打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114395.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=1"></div>
 
 柬埔寨跨境博弈集團洗錢近180億 刑事局逮在台15嫌
 
@@ -90,9 +90,9 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 海洋委員會海巡署署長張忠龍說：「有了多功能巡際艇加入，岸巡隊在近岸海域，海岸的反應速度會更加快，反應的範圍，也會更加地廣，執法的效能，也會更加地扎實。」過去岸際跟海上勤務分屬不同單位調度，現在移撥成軍指揮跟調度更加靈活，明年元旦開始只要發現海上出現可疑目標，就能立刻通知多功能艇直接出動攔查，大幅縮短反應時間，全力防堵走私或偷渡的非法行為，建構更嚴密的岸海聯防網絡。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114395.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114385.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114379.jpg"></div>
 
@@ -140,7 +140,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 消費者說：「基本上我都喜歡，港點我都喜歡，(最喜歡)，腐皮捲，蝦仁粉腸啊，還有大巨蛋沙包那個，那個都不錯。」說到港片裡的代表，怎麼能少了這一味，淋上甜豉油的，鮮蝦蒸腸粉，口味帶有微甜鹹香，鄰近台北大巨蛋的，港式茶樓點心品牌，高人氣的還有這一顆，包滿金黃色鹹蛋黃內餡，做成棒球外型的流沙包，多達20幾種道道招牌，從熱粥麵食到甜點，要還原最道地的港式風味。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114380.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114379.jpg"></div>
 
@@ -166,11 +166,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 民眾說：「已售完了，已售完，下午兩點(再來)。」不過開賣短短兩個小時，已經賣光光，讓不少晚一步的民眾只能撲空，民眾說：「可能就不會買別家了，聽人家說好像很好吃。」民眾說：「它好吃又便宜啊。」民眾說：「拿最後一個啊，他(沒買到民眾)在瞪我哈哈哈。」老店人氣旺到供不應求，民眾寒風中排隊也甘願，冬至前夕，麻糬買氣強強滾。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ce/8b/9b/5d/ce8b9b5da5c26c56c007a1b9b49970d1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114379.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114372.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
 標籤：排隊、麻糬、祭祖、冬至
 
@@ -192,11 +192,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114372.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
 標籤：全國運動會、裝置藝術、雞腿、地標、起跑
 
@@ -218,11 +218,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 民眾說：「就是在裡面沒有威利嗎，喔。」民眾說：「搞笑，好像給捉弄了。」民眾說：「欸，還好，因為反正好玩就好。」對此北市觀傳局也回應，香堤大道上的裝置物，主要呈現威利繪本意象，相關裝置及圖像均經IP授權方審查核可，這回北市府找來威力陪市民來跨年，要腦力激盪，一起找找威利在哪裡，但因為裁切作業，也讓威利本人，意外神隱！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611143101111.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611143101111.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c3/84/f8/84/c384f884ae4ba4ae608820233b746a50.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2F84%2Ff8%2F84%2Fc384f884ae4ba4ae608820233b746a50.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114372.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
 標籤：繪本、裝置藝術、合作、威利、裁切
 
@@ -248,9 +248,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 台北市議員(國)楊植斗說：「所以我這邊也都沒有預設立場，就是尊重市長的用人職權，而且我會好好的來履行監督的責任，也希望這些首長可以好好為市民來服務。」藍營議員幫忙出面緩頰，北市府新官25日就要走馬上任，新的府會關係會如何，有待後續關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b9/af/72/64/b9af7264b0716935a08db7bf32a3f7e8.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb9%2Faf%2F72%2F64%2Fb9af7264b0716935a08db7bf32a3f7e8.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114352.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
 
@@ -278,7 +278,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110111.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=1"></div>
 
 標籤：台鐵、台北車站、大廳、北車、移工、黑白格
 
@@ -298,9 +298,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 高雄爆發這起槍擊命案，而細漢達達，生前其實曾捲入多起糾紛，今年7月他經營的餐酒館，遭多名惡煞上門砸店，傳出風波背後，疑似牽扯地方勢力的恩怨糾葛，砸店，砸店前一晚，一名綽號「大漢達達」的李姓角頭，在社群上發文嗆「細漢達達」，控訴他忘恩負義過河拆橋，聲稱如果再不自我檢討，就要替天行道。兩人疑似早有糾葛恩怨，而幾個月後，就爆發喋血事件，這起槍擊命案背後，究竟是否跟過去地方勢力糾紛有關，目前警方全力追查嫌犯身分，抽絲剝繭要來釐清調查。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114063.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114063.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114064.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114064.jpg&q=75"></div>
 
 標籤：槍手、角頭、槍擊
 
@@ -328,9 +328,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 律師表示長期將鋼琴放在大廳彈奏是否屬於非經常性活動，未來將成為法律重要爭點，若演奏人無法主張合理使用，除了刑事責任，還可能面臨侵權行為的高額賠償金，提醒前來體驗的旅客自行注意，以免觸法。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610303095767.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095767.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/32/54/b7/d1/3254b7d1a5af722e241b35efc8c94130.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F54%2Fb7%2Fd1%2F3254b7d1a5af722e241b35efc8c94130.webp&q=75"></div>
 
 標籤：鋼琴、台南、台鐵、著作權、爭議
 
@@ -342,7 +342,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -388,15 +388,15 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=60"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=65"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -408,7 +408,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 麗寶樂園耶誕假期18歲以下免費入園 跨年來麗寶抽iPhone 18 Pro
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1b/7a/b7/80/1b7ab7803074355ea6b26b88f82addc4.webp"></div><p align="center"><em>「2027包你發麗寶跨年演唱會」於12月31日晚間九點開唱，卡司陣容堅強</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F7a%2Fb7%2F80%2F1b7ab7803074355ea6b26b88f82addc4.webp&q=60"></div><p align="center"><em>「2027包你發麗寶跨年演唱會」於12月31日晚間九點開唱，卡司陣容堅強</em></p>
 
 麗寶樂園年末歡樂大放送，12月25日至27日耶誕假期限定，18歲以下免費入園！跨年夜到麗寶看演唱會，不只聽歌倒數迎新年，還有機會把最新 iPhone 18 Pro 帶回家！。無論是親子出遊、好友揪團，還是安排一場充滿節日氣氛的歡樂約會，都能趁著年末假期來麗寶樂園渡假區留下專屬回憶！讓大家一站玩翻樂園、逛街、吃美食、聽歌、抽大獎一次滿足。
 
@@ -430,31 +430,31 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 趁著耶誕假期，來麗寶樂園探索世界，在歡笑中迎接年末最歡樂的時光！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/de/74/28/93/de742893ef79d40cf77956a66cd26fc8.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F74%2F28%2F93%2Fde742893ef79d40cf77956a66cd26fc8.webp&q=75"></div>
 
 倒數時刻空之夢摩天輪動畫伴隨300秒高密度環狀璀璨煙火齊發。陪伴歌迷在煙火與倒數聲中迎接嶄新一年。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a4/38/44/94/a4384494bdebd86604e8f488f98f7722.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa4%2F38%2F44%2F94%2Fa4384494bdebd86604e8f488f98f7722.webp&q=75"></div>
 
 麗寶樂園年末歡樂大放送，12月25日至27日耶誕假期限定，18歲以下免費入園！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f7/c7/89/f1/f7c789f134cfe2cc8acc3125831813e8.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff7%2Fc7%2F89%2Ff1%2Ff7c789f134cfe2cc8acc3125831813e8.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8a/6f/38/b4/8a6f38b4d22e9f0403b06bc261dc99ca.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8a%2F6f%2F38%2Fb4%2F8a6f38b4d22e9f0403b06bc261dc99ca.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7e/82/45/ec/7e8245ec0241a1b7fdcc9c193bff1637.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F82%2F45%2Fec%2F7e8245ec0241a1b7fdcc9c193bff1637.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a8/6d/9f/e1/a86d9fe11539988a677d98e779392e0c.webp"></div><p align="center"><em>金曲歌后孫淑媚擔任倒數前演出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa8%2F6d%2F9f%2Fe1%2Fa86d9fe11539988a677d98e779392e0c.webp&q=75"></div><p align="center"><em>金曲歌后孫淑媚擔任倒數前演出</em></p>
 
 在地舞團Breaking Bad Crew以爆發力十足的舞步炒熱全場，替跨年夜掀起第一波高潮！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/6c/81/44/8d/6c81448d62545624e2bb237e83b13251.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6c%2F81%2F44%2F8d%2F6c81448d62545624e2bb237e83b13251.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114189.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114189.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114183.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114183.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114197.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114197.jpg&q=75"></div>
 
 標籤：麗寳樂園
 
@@ -488,7 +488,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 今北部.宜蘭整日冷 中部以北.宜花低溫12度
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114385.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
 
 共和黨明星誰「角逐白宮」？ 范斯被噓.盧比歐民調漲
 
@@ -496,7 +496,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 屏東裝置藝術現「兩支雞腿」 28年老地標解密
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114380.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
 
 冬至前夕！ 彰化麻糬老店買氣旺 客等半小時才排到
 
@@ -526,9 +526,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -604,7 +604,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114336.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114336.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -714,9 +714,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
