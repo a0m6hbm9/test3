@@ -1,3 +1,13 @@
+### India news: Opposition demands debate on SIR in Parliament
+
+*2026-12-21 07:38*
+
+The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.
+
+標籤：News
+
+
+---
 ### Frankie Valli, lead singer of the Four Seasons, dies at 92
 
 *2026-12-21 06:02*
@@ -485,13 +495,3 @@ Just days after assuming control, the far-right Alternative for Germany governme
 Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
 
 標籤：Culture
-
-
----
-### Saxony-Anhalt: AfD premier to establish 'remigration office'
-
-*2026-12-15 09:11*
-
-Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
-
-標籤：News

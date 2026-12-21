@@ -1,3 +1,119 @@
+### 安华回顾2026年外交成果 大马在国际舞台发挥作用
+
+*2026-12-21 07:53｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc12e544feea04d4434c260c6c3638ff.jpg&q=75"></div><p align="center"><em>安华回顾2026年外交成果 大马在国际舞台发挥作用</em></p>
+
+（吉隆坡21日讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
+
+首相兼财长拿督斯里安华在面子书发布视频说，马来西亚也扮演积极角色，致力构建更公平及包容的世界秩序，尤其是在全球面对各种动荡与不确定性之际。
+
+他指出，我国善用一系列出访的机会，加上各大洲的国家领导访马，以促进跨越国界与文化的相互理解，并始终立足于国家利益和普世人道原则。
+
+“有鉴于此，在世界日益动荡和充满不确定性之际，马来西亚坚持的立场是权力之争不应以牺牲人道精神为代价，分歧不应引发敌意，各方应共享繁荣。
+
+“我们所建立的每一段友谊及合作，最终必定转化为让全民受惠的实际利益，无论是在经济机会、投资、教育，或掌握最先进的知识与技术方面。”
+
+安华在这段长达2分17秒的视频，分享他在菲律宾举行的东盟与美国特别峰会、在印度举行的第18届金砖国家领导人峰会、中国举行的第33届亚太经合组织峰会，以及菲律宾举行的第49届东盟峰会期间，为加强外交关系所作出的努力。
+
+视频展示的片段，包括安华与俄罗斯总统普汀进行双边会谈，以及为建立战略合作关系而到中国、日本、土库曼斯坦、土耳其及泰国展开官访，以及迎接官访我国的法国总统马克龙、印度总理莫迪和埃及总统塞西。
+
+同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
+
+安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F823d7f22024b1e7e72540d2bf68a2037.png&q=75"></div><p align="center"><em>马尔代夫同意启动PTA谈判 安华：大马受邀投资战略领域</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff81fc3cb85472e6d41338f88edc654e7.jpg&q=75"></div><p align="center"><em>大马中立外交增强国际信心 安华：带动投资和经济合作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div><p align="center"><em>国阵30议员撤回支持 安华仍握126席简单多数</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
+
+標籤：安华、马来西医、友好国家、经济合作
+
+
+---
+### PIDM：诈骗及技术故障损失 不在存款保险保障范围
+
+*2026-12-21 07:41｜马新社*
+
+大马存款保险机构（PIDM）明确表示，诈骗、未经授权交易及技术故障造成的损失不在存款保险保障范围，存款保险仅在成员银行倒闭时启动，每名存款人每家银行最高保障25万令吉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F534e13939a6735a58746447f5e347b09.jpg&q=75"></div><p align="center"><em>PIDM：诈骗及技术故障损失 不在存款保险保障范围</em></p>
+
+（吉隆坡21日讯）大马存款保险机构（PIDM）明确指出，客户因诈骗、未经授权的交易，或银行及支付系统技术故障而蒙受的资金损失，均不在该机构的保障范围内。
+
+据《每日新闻》报道，PIDM强调，存款保险制度（DIS）仅在成员银行倒闭或无法继续营运时，才会启动理赔保障机制。
+
+作为政府授权的法定机构，PIDM主要通过存款保险制度（DIS），以及保险及伊斯兰保险利益保障制度（TIPS），为存户、保单持有人和伊斯兰保险证书持有人提供保障。
+
+在存款保险制度下，每名存款人在每家成员银行可获得最高25万令吉的保障。
+
+至于保险及伊斯兰保险利益保障制度，则在成员保险机构无法继续营运时，为符合资格的保单持有人提供保障。其中，医疗给付按保单应付金额获得全额保障，死亡、伤残等符合资格的给付，保障上限则为50万令吉。
+
+PIDM解释，这两项制度旨在确保成员机构一旦无法维持营运，金融消费者仍能取回受保银行存款，并享有相关保险利益。
+
+不过，若银行账户资金因诈骗、未经授权的交易，或银行及支付系统故障而损失，则不属于PIDM的保障范围。民众若发现账户资金出现异常，应尽快联系银行处理。
+
+若怀疑遭遇诈骗，应立即拨打国家诈骗应对中心（NSRC）热线997，并向警方报案。
+
+电子钱包余额属电子货币 不受PIDM保障
+
+与此同时，PIDM补充，无论是传统银行、伊斯兰银行还是数码银行，只要属于PIDM成员，其符合资格的存款均享有存款保险保障。
+
+电子钱包则有所不同。用户可通过电子钱包充值、转账和付款，但钱包内的余额属于电子货币，并非银行存款，因此不受PIDM保障。电子钱包发行商所持有的执照也与银行不同，且并非PIDM成员。
+
+不过，部分电子钱包发行商须将用户资金集中存放于银行信托账户，与公司的营运资金分开管理。
+
+PIDM指出，若有关信托账户设在成员银行，并符合受保条件，一旦该银行倒闭，账户内的用户资金可能获得间接保障，具体保障金额则须视规定的保障上限而定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>斯里曼丹非法黄金投资案 警方传召创办人和高层录供</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6cc1f7ada966c6ab83f1a3a737a0ea18.jpg&q=75"></div><p align="center"><em>诈骗集团借慈善名义行骗 游佳豪吁公众支持正规组织</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F0fa9f1887db4caafeae863dbd8052518.jpg&q=75"></div><p align="center"><em>Meta联手全球执法机构打诈 删除逾24.5万个脸书及IG账号</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>【黄金投资案】警方将传召公司最高管理层助查</em></p>
+
+標籤：PIDM、诈骗、保险
+
+
+---
+### 国家网安威胁升至“警戒” NACSA下令落实12项防范措施
+
+*2026-12-21 07:32｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>国家网安威胁升至“警戒” NACSA下令落实12项防范措施</em></p>
+
+（布城21日讯）随着 国家网络安全威胁级别 （NCTL）从“中等”调升至“警戒”，并将于本月24日起生效，国家网安机构（NACSA）已指示所有关键资讯基础设施（NCII）领域及实体负责人，落实12项网安威胁应对及防范措施。
+
+国家安全理事会指出，NACSA总执行长拿督拿督梅格祖海里与NCII领域及实体负责人举行特别汇报会，以加强国家应对当前网安威胁发展的准备工作，并在会议后发出上述指示。
+
+国安理事会今日发文告指出，优先落实的措施包括检查系统安全水平，以及针对已被鉴定的漏洞，采取适当的纠正行动和缓解措施。
+
+“所有NCII实体必须进行漏洞评估，并暂时关闭存在风险的系统，确保定期评估所有系统的安全漏洞，鉴定可能被不法分子利用的弱点。
+
+“所有NCII实体也受促通过电邮cert@nc4.gov.my，立即向国家网安机构通报任何网安事故。”
+
+约有500名NCII领域及实体负责人代表，以及各州国安理事会代表出席上述汇报会。
+
+文告指出，汇报会也聚焦国内外网安威胁的发展，尤其是人工智能（AI）技术遭滥用的情况，导致网络攻击的速度、规模及复杂程度不断提高。
+
+NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用的情况日益增加，并对2027年的网安威胁作出预测。
+
+此外，国安理事会指出，NCII实体的防范准备工作，必须以四大方面为基础，即科技、人力、流程及管理层支持。
+
+“各实体的最高管理层也必须确保资源充足，以及技术团队和应急响应团队做好准备，尤其是在年终假期期间。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F898949574a4316ddd6b867e272f72fe5.png&q=75"></div><p align="center"><em>黑客滥用AI加快攻击 NACSA调高我国网络威胁级别</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fdfc684fac9866ff00525b81a91660e37.jpg&q=75"></div><p align="center"><em>微软365故障涉技术问题 网安机构：非网络攻击</em></p>
+
+標籤：国家网络安全机构、网络安全
+
+
+---
 ### TNG明年起征交易费 民众酝酿转用其他平台
 
 *2026-12-21 07:25｜Nurdini Rosliza*
@@ -120,11 +236,11 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8badb2edbf72b25f92a8083652077b3e.jpg&q=75"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fbaf53a0a533680247e8b1f5b054fb2b0.jpg&q=75"></div><p align="center"><em>隆雪华堂中文题字早于独立 林家全吁尊重历史</em></p>
 
 標籤：TNG eWallet、交易手续费、华总、林家全
 
@@ -144,7 +260,7 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 他今日陪同莲花苑区州议员游佳豪在选区派汤圆召开记者会时，这么回应。
 
-游佳豪要求安邦再也市议会（MPAJ）暂缓落实工业区指定垃圾承包商制度，以便与业者进一步探讨更符合实际需求的垃圾处理及收费方案。
+游佳豪要求安邦再也市议会（MPAJ）暂缓落实工业区指定垃圾承包商制度，以便与业者进一步探讨更符合实际需求的 垃圾处理及收费方案 。
 
 他指出，由于部分业者无法与指定承包商就收费及服务安排达成共识，导致营业执照更新手续受阻，因此他已致函安邦再也市议会副主席哈斯鲁尼占，要求暂缓落实有关措施。
 
@@ -300,7 +416,7 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 游佳豪今日召开记者会时指出，安邦再也市议会于今年10月向管辖区内的工业区业者发出通知，要求业者委任市议会指定的垃圾承包商处理垃圾，方可更新明年的营业执照。
 
-他说，一般工厂业者都会自行委任垃圾承包商，并根据实际垃圾量，在有需要时才安排承包商前来清理，而非固定采用特定承包商的服务。
+他说，一般工厂业者都会自行委任 垃圾承包商 ，并根据实际垃圾量，在有需要时才安排承包商前来清理，而非固定采用特定承包商的服务。
 
 “我本身也接获工业区业者和雇主的反映，指他们原本委任的垃圾承包商并非市议会指定的承包商，同时也必须按照指定承包商的固定收费缴付垃圾处理费，导致许多业者无法更新营业执照。”
 
@@ -322,11 +438,11 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 他指出，据他了解，雪州其他地方政府也有落实类似措施，但仅限于特定工业区，并未扩大至整个管辖范围。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div><p align="center"><em>部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F91729ad690ecbd02924b874f1c7fa32f.jpg&q=75"></div><p align="center"><em>取缔违规商家 安邦再也市会查封6店面</em></p>
 
 標籤：MPAJ、工业区、垃圾、承包商
 
@@ -732,74 +848,6 @@ Siti Rohaizah Zainal
 
 
 ---
-### 雪州优先提升步行道安全与便利 解决公交衔接问题
-
-*2026-12-21 04:36｜Yasmin Ramlan*
-
-雪兰莪州政府将优先改善公共交通车站周边的步行设施，加强首末哩交通衔接，让民众能够更安全、方便地步行前往轻快铁及捷运站。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div><p align="center"><em>雪州优先提升步行道安全与便利 解决公交衔接问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9dac1783c741ccfb5092c578d65561ab.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9bc8f82205981b74f7ca7c507cc38056.jpg&q=75"></div>
-
-（莎阿南21日讯）雪兰莪州政府将优先改善公共交通车站周边的步行设施，加强第一及最后一哩路的交通衔接，让民众能够更安全、方便地步行前往轻快铁及捷运站。
-
-掌管投资、贸易及交通事务的雪州行政议员黄思汉指出，改善步行道是协助通勤者安全、便利抵达公共交通车站的实际措施之一，但部分旧住宅区受空间限制，成为提升设施的一大挑战。
-
-他说，谈及首末哩交通衔接，许多人往往只想到接驳巴士或需求响应式交通服务（DRT），实际上，相关措施还包括确保民众能够通过骑脚车、步行或使用微型交通工具，快速、方便及安全地抵达车站。
-
-黄思汉接受《雪兰莪媒体》访问时，如是指出。
-
-他说，州政府已指示全州地方政府，对公共交通枢纽及学校周边的步行道展开通行便利性与安全审查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F15c2b2049d050999ed4814aba6603006.jpg&q=75"></div>
-
-黄思汉透露，他自己也曾亲自前往巴生新镇、蒲种柏利玛（Puchong Prima）、八打灵再也及莎阿南进行 步行设施审查 。
-
-他说，检查发现部分步行道不平整等问题，可由地方政府及相关负责机构较快处理；然而，在一些发展较成熟的地区，由于空间有限，难以达到建议的1.5至2公尺步行道宽度。
-
-“在新发展区，我们可以通过规定确保预留足够的步行空间，但在旧住宅区落实相关要求则较具挑战。
-
-“我们必须与公共工程局（JKR）等多个机构合作，因为部分地区可能需要覆盖现有沟渠，才能腾出空间兴建步行道。这类改善工程的成本较高，所需时间也更长。”
-
-黄思汉指出，雪州改善步行设施的工作早已展开，但目前仍缺乏一套评估步行道安全程度及舒适度的机制。
-
-他说，民众通过社交媒体等管道提出的通行不便投诉，必须受到重视，因为实地检查显示，许多投诉确实反映实际问题。
-
-他也鼓励雪州州议员、市议员及村长亲自展开步行审查，找出设施问题，并与相关机构合作解决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F2739d0cb8cc0b31ba4bb826bc437c362.jpg&q=75"></div>
-
-黄思汉指出，相较于铁路等需要庞大投资的工程，提升步行道是加强首末哩交通衔接成本较低、也较快落实的措施之一。
-
-他说，各项交通改善工作应按照不同范围及优先次序分阶段推进。
-
-“增加巴士及轻快铁服务，以及改善铁路衔接，当然是理想的方向，但这些措施需要时间，也涉及高昂成本。
-
-“若要立即改善第一及最后一哩路的交通衔接，我认为步行道是成本最低、落实速度较快的解决方案之一。与其他选择相比，例如可能涉及较高成本的脚车道，步行道所需费用相对较低。”
-
-他也承认，马来西亚天气炎热潮湿，可能降低民众步行的意愿，但若能提供安全、舒适的步行路线，仍有助改善情况。
-
-针对 LRT3开通后 ，州政府在步行道等公共交通基础设施方面的总开销，黄思汉指出，由于相关拨款分散在多个机构，因此难以提供整体金额。
-
-他说，国家基建公司（Prasarana Malaysia Bhd）在计划初期已兴建有盖步行道，之后地方政府再进一步改善设施，让车站与附近商业及住宅区连接起来。
-
-他补充，部分路段则属于公共工程局的管辖范围。
-
-“我们花了多少钱是其次，最重要的是这些设施是否真正让使用者受惠。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff32b0cadbed4a14c34ac0697ccd725c1.jpg&q=75"></div><p align="center"><em>【2027雪州财案】拨2400万改善公交 黄思汉：4大措施提升便利</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fac37f6a298bad08d3bfb658e4b510d89.jpg&q=75"></div><p align="center"><em>雪州电召客货车服务有待提升 车队数量不足限制班次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div><p align="center"><em>雪州须打造以人为本交通体系 须解决步行转乘及票价问题</em></p>
-
-標籤：行人、人行道、黄思汉、公交
-
-
----
 ### 国阵30议员撤回支持 安华仍握126席简单多数
 
 *2026-12-21 04:25｜雪兰莪媒体团队*
@@ -860,11 +908,11 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc12e544feea04d4434c260c6c3638ff.jpg&q=75"></div><p align="center"><em>安华回顾2026年外交成果 大马在国际舞台发挥作用</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc6e04514937c7a0e62ec708e393109eb.jpg&q=75"></div><p align="center"><em>大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>安华感谢沙砂盟友力挺团结政府 推翻政府企图未动摇其领导决心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
 
 標籤：安华、国阵、简单多数
 
@@ -1084,117 +1132,71 @@ Siti Rohaizah Zainal
 
 
 ---
-### 吉辇华中喜获10万元捐款 倪可敏：再穷不能穷教育
+### 雪州优先提升步行道安全与便利 解决公交衔接问题
 
-*2026-12-21 03:12｜雪兰莪媒体团队*
+*2026-12-21 04:36｜Yasmin Ramlan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F36584aedba2089199562f065d0cb05de.jpg&q=75"></div><p align="center"><em>吉辇华中喜获10万元捐款 倪可敏：再穷不能穷教育</em></p>
+雪兰莪州政府将优先改善公共交通车站周边的步行设施，加强首末哩交通衔接，让民众能够更安全、方便地步行前往轻快铁及捷运站。
 
-（太平21日讯）房屋及地方政府部长倪可敏日前移交10万令吉捐款给吉辇华中，身体力行支持母语教育。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div><p align="center"><em>雪州优先提升步行道安全与便利 解决公交衔接问题</em></p>
 
-也是行动党全国署理主席的他受邀出席拨款移交仪式时表示，这笔款项早在11月16日，也就是学校11月29日举办华教义演之前，就已经汇入学校户口。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9dac1783c741ccfb5092c578d65561ab.jpg&q=75"></div>
 
-据火箭报，倪可敏曾多次协助吉辇华中，累计拨款估计30万令吉，确保吉辇华中办学经费永续发展，造福广大师生。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9bc8f82205981b74f7ca7c507cc38056.jpg&q=75"></div>
 
-他说，办教育是长远的事，学校最需要的是及时的支持，所以款项宁可先到位，也不要等到义演之后。
+（莎阿南21日讯）雪兰莪州政府将优先改善公共交通车站周边的步行设施，加强第一及最后一哩路的交通衔接，让民众能够更安全、方便地步行前往轻快铁及捷运站。
 
-“再穷不能穷教育、再苦不能苦孩子”是华人的中心思想。
+掌管投资、贸易及交通事务的雪州行政议员黄思汉指出，改善步行道是协助通勤者安全、便利抵达公共交通车站的实际措施之一，但部分旧住宅区受空间限制，成为提升设施的一大挑战。
 
-“所谓‘教育乃立国之本’，华文教育数十年来靠华社自力更生，走到今天真的不容易。所幸由首相拿督斯里安华领导的昌明政府执政以后，不但华小拨款增加到一亿令吉、华中也获特别拨款2千万元。”
+他说，谈及首末哩交通衔接，许多人往往只想到接驳巴士或需求响应式交通服务（DRT），实际上，相关措施还包括确保民众能够通过骑脚车、步行或使用微型交通工具，快速、方便及安全地抵达车站。
 
-他说，全国64间独中更成功落实制度化拨款，每间独中皆获得中央政府资助32万令吉，甚至拉曼年度拨款也增加到4000万元，相信华社有目共睹。
+黄思汉接受《雪兰莪媒体》访问时，如是指出。
 
-他表示，只要华校有需要，他一定会尽力支持，让每一位孩子都有好的学习环境。
+他说，州政府已指示全州地方政府，对公共交通枢纽及学校周边的步行道展开通行便利性与安全审查。
 
-吉辇中学筹款目标为100万令吉，用来安装太阳能光伏板、设立人工智能教学室，以及提升和维修设备，通过各界人士大力支持筹款成功超越百万元目标。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F15c2b2049d050999ed4814aba6603006.jpg&q=75"></div>
 
-出席移交仪式者包括吉辇中学董事长拿督杨才成、署理董事长拿督马瑞泽、行动党太平保阁亚三州议员王星元、家教协会主席黄绍华以及该校师生等，场面温馨热闹。
+黄思汉透露，他自己也曾亲自前往巴生新镇、蒲种柏利玛（Puchong Prima）、八打灵再也及莎阿南进行 步行设施审查 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F10%2Fcc306467feed051610dfd2af3175b4ba.jpg&q=75"></div><p align="center"><em>全国98项房屋计划沦烂尾 雪州占41项</em></p>
+他说，检查发现部分步行道不平整等问题，可由地方政府及相关负责机构较快处理；然而，在一些发展较成熟的地区，由于空间有限，难以达到建议的1.5至2公尺步行道宽度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F006bf55b875cd99bcce1b8ef8ea21d20.jpg&q=75"></div><p align="center"><em>倪可敏访中联部交流廉政建设 探讨深化马中合作</em></p>
+“在新发展区，我们可以通过规定确保预留足够的步行空间，但在旧住宅区落实相关要求则较具挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc351a9c76c4d9495e955ab6b8a371631.jpg&q=75"></div><p align="center"><em>倪可敏今考察北京雄安新区 推动马中城市规划交流合作</em></p>
+“我们必须与公共工程局（JKR）等多个机构合作，因为部分地区可能需要覆盖现有沟渠，才能腾出空间兴建步行道。这类改善工程的成本较高，所需时间也更长。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F826a2f161d0b468bd479f7e64c430465.jpg&q=75"></div><p align="center"><em>房地部获部门成果评估第一 倪可敏：达标率增至93.1%</em></p>
+黄思汉指出，雪州改善步行设施的工作早已展开，但目前仍缺乏一套评估步行道安全程度及舒适度的机制。
 
-標籤：倪可敏、母语教育、拨款
+他说，民众通过社交媒体等管道提出的通行不便投诉，必须受到重视，因为实地检查显示，许多投诉确实反映实际问题。
 
+他也鼓励雪州州议员、市议员及村长亲自展开步行审查，找出设施问题，并与相关机构合作解决。
 
----
-### 泗里街泛婆罗洲大道夺命车祸 2男子当场丧命1人受伤
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F2739d0cb8cc0b31ba4bb826bc437c362.jpg&q=75"></div>
 
-*2026-12-21 02:57｜马新社*
+黄思汉指出，相较于铁路等需要庞大投资的工程，提升步行道是加强首末哩交通衔接成本较低、也较快落实的措施之一。
 
-砂拉越泗里街泛婆罗洲大道靠近武吉实邦戈花园路段发生夺命车祸，皮卡车意外导致2名男子当场丧命，另有1名19岁男子受伤送院治疗。
+他说，各项交通改善工作应按照不同范围及优先次序分阶段推进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>泗里街泛婆罗洲大道夺命车祸 2男子当场丧命1人受伤</em></p>
+“增加巴士及轻快铁服务，以及改善铁路衔接，当然是理想的方向，但这些措施需要时间，也涉及高昂成本。
 
-（泗里街21日讯）砂拉越泗里街今日凌晨发生夺命车祸，一辆皮卡车在泛婆罗洲大道（Lebuhraya Pan Borneo）行驶时发生意外，导致2名男子当场丧命，另有1人受伤。
+“若要立即改善第一及最后一哩路的交通衔接，我认为步行道是成本最低、落实速度较快的解决方案之一。与其他选择相比，例如可能涉及较高成本的脚车道，步行道所需费用相对较低。”
 
-这起事故发生在靠近武吉实邦戈花园（Taman Bukit Sebangkoi）的路段。
+他也承认，马来西亚天气炎热潮湿，可能降低民众步行的意愿，但若能提供安全、舒适的步行路线，仍有助改善情况。
 
-泗里街消拯局（BBP）局长文森巴林今日发文告证实，2名死者分别是24岁的艾德森马约罗梅尔（Edeson Mayaw Romel）及27岁的拉内克伊加特（Laneker Igat）。
+针对 LRT3开通后 ，州政府在步行道等公共交通基础设施方面的总开销，黄思汉指出，由于相关拨款分散在多个机构，因此难以提供整体金额。
 
-文森巴林指出，当局于清晨6时接获投报后，立即派员赶往现场展开救援。
+他说，国家基建公司（Prasarana Malaysia Bhd）在计划初期已兴建有盖步行道，之后地方政府再进一步改善设施，让车站与附近商业及住宅区连接起来。
 
-“2名死者较后由消拯员成功从车内移出，并经卫生部人员证实当场身亡。”
+他补充，部分路段则属于公共工程局的管辖范围。
 
-至于受伤的19岁男子，则在公众协助下被救出，随后送往泗里街医院接受进一步治疗。
+“我们花了多少钱是其次，最重要的是这些设施是否真正让使用者受惠。”
 
-南北大道休旅车撞罗里尾部 51岁男子当场身亡
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff32b0cadbed4a14c34ac0697ccd725c1.jpg&q=75"></div><p align="center"><em>【2027雪州财案】拨2400万改善公交 黄思汉：4大措施提升便利</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb6527b551342d71ee2375438a237fddf.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fac37f6a298bad08d3bfb658e4b510d89.jpg&q=75"></div><p align="center"><em>雪州电召客货车服务有待提升 车队数量不足限制班次</em></p>
 
-19岁少年过马路遭货车撞死 司机疑打瞌睡失控
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8b0f797ac5e24641dbe4c137753902bd.jpg&q=75"></div><p align="center"><em>雪州须打造以人为本交通体系 须解决步行转乘及票价问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F746bc510832e8e2546aa8fd14ee9ca65.webp&q=75"></div>
-
-车祸后突呼吸困难倒地 75岁老翁死于心脏病
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75"></div>
-
-標籤：泗里街、车祸
-
-
----
-### 【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
-
-*2026-12-21 02:52｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F519e20b2c746103a1d211be8e9a78a8c.webp&q=75"></div><p align="center"><em>【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职</em></p>
-
-（吉隆坡21日讯）随着副首相拿督斯里阿末扎希宣布国阵总辞后，巫统总秘书拿督阿斯拉夫也宣布共进退，辞去人民信托局（MARA）主席一职。
-
-他在脸书发文说，他在担任MARA主席接近4年，为民族服务及肩负委托之后，作出这项决定。
-
-“到了我该卸任的时候。真主啊！祈求您接纳我的一切善行，让我在后世持续获得善报。”
-
-阿斯拉夫曾担任首相署（宗教事务）副部长，他在2023年受委为MARA主席。
-
-另外，里扎马力甘则在一篇文告，宣布辞去大马对外贸易发展局（MATRADE）主席职，即时生效。
-
-“我受委为MATRADE主席，是基于巫统与国阵参与团结政府的身份。
-
-“因此，当巫统与国阵不再参与国家行政阵营时，我若继续担任这项政治委任职务，将是不恰当的，也有违政治尊严原则。”
-
-他坚持认为，官职并非一切，但对政党的忠诚、领导层的尊严，以及巫统与国阵的集体决定，都凌驾于任何个人利益之上。
-
-“接下来，我将继续为人民提供最好的服务，尤其是甲抛峇底选区的人民，同时以一个具建设性、有原则及负责任的反对党阵营身份，继续捍卫巫统与国阵的议程。”
-
-阿末扎希今早毫无预警的宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并 同意与党主席兼国阵主席一同辞官 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div><p align="center"><em>佐哈里：尚未阅读文告 婉拒评论国阵撤回支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F575c718c6208d71fe34146c32b7a206c.jpg&q=75"></div><p align="center"><em>MARA明年拟增一倍赴土耳其留学生 扎希：扩大优秀学生国际深造机会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fb713cbe26ec0b19f970943259a83bbba.png&q=75"></div><p align="center"><em>玛拉政策不随领导层更迭改变 年杪呈修正案确保土著权益延续</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F21143a685d1c5dec91abf3b4a4e68520.jpg&q=75"></div><p align="center"><em>扎希：修正MARA法令作法律堡垒 确保土著议程不受政权更迭影响</em></p>
-
-標籤：MARA、阿末扎希、团结政府、辞官、国阵总辞
+標籤：行人、人行道、黄思汉、公交
 
 
 ---

@@ -1,3 +1,13 @@
+### India news: Opposition demands debate on SIR in Parliament
+
+*2026-12-21 07:38*
+
+The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.
+
+標籤：News
+
+
+---
 ### Frankie Valli, lead singer of the Four Seasons, dies at 92
 
 *2026-12-21 06:02*
@@ -765,16 +775,6 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 標籤：News
-
-
----
-### AfD in Saxony-Anhalt: How far-right is the new government?
-
-*2026-12-09 16:42*
-
-The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
-
-標籤：Germany
 
 
 ---

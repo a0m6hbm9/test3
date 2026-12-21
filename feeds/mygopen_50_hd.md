@@ -96,6 +96,48 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳新冠PJ.2.1變異株喉嚨痛兩倍、是新冠2.0？勿過度解讀！世衛與疾管署澄清
+
+*2026-12-21*
+
+原始謠傳版本：並在社群平台流傳： 查證解釋： 資料來源： 疾管署 - 世界衛生組織 - 中央社 - TODAY - 延伸閱讀：
+
+（1）國內確實曾於 11 月中旬在機場採檢、11 月底檢出第一名境外移入的 PJ.2.1 病例，目前並無本土病例。 （2）疾管署引用世衛的評估報告， PJ.2.1「對全球公共衛生造成的額外風險為低」。
+
+網傳「口罩請戴好、酒精準備好」、「台灣首例！新冠 PJ.2.1 變異株」貼文，宣稱其為「新冠 2.0，比他還可怕兩倍，喉嚨痛兩倍，皮膚碰到水就會痛」。但根據疾管署與世衛資料，目前「還沒有足夠證據確定 PJ.2.1 與疾病嚴重度增加有關」。儘管提醒戴口罩、備酒精等個人衛生習慣立意良善，但藉此暗示囤積物資仍屬誇大疫情，傳言為錯誤資訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj91KlzhoWYovf62MdOsg9zCzk5BdmuitRdr_yErc9uDcRy_znUaTjGUTIO0BrN0kVIWSfwVmtQob2_IR34dlZfU2QYZuURG1kg_Lo6Vp7tzyiglEpQ6RCylJsIK57jJHuorbRPFatSp5AmlG2m-HDEqc0b7R40WKGjvKJ5OmBgp_I_2LhVoU-iWrFq8TQ%2Fs1600%2Fsocial-cover-1797838246677.png&q=75"></div>
+
+新冠 PJ.2.1 變異株更嚴重、喉嚨會痛兩倍？
+
+📣 現在進行式 口罩請戴好 ￼ 酒精準備好 ￼ 台灣首例！新冠PJ.2.1變異株 出門開始戴口罩了😷 台灣首例！新冠PJ.2.1變異株 是30多歲男印尼入境確診 有人稱他是新冠2.0 比他還可怕兩倍 喉嚨痛兩倍 皮膚碰到水就會痛…….. 祝大家與孩子們都平安健康康🙏🏻￼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgR3QBbXsTg3PSBBVZRmuFLO9ZC2QQgBTW1vM_lupGySM0G_un9RkioU48Upp4B6FY8AMcF-JRlCJl-bELRrvGhrVCGxcEa0P0U06jb6zlibJkYclM3ofo64t477oNrP32ZvAmGWwM7SDL6q2HPjr9QkvgP0HDqU9RWGofSJgN8dnDL7zm_qPrSfBDUY0o%2Fs1600%2Fimage%2520%25284%2529-stamped.png&q=75"></div>
+
+傳言提到「口罩戴好、酒精準備好」、「PJ.2.1變異株是新冠 2.0」。MyGoPen 查詢具代表性的公開資料，衛福部疾管署於 12 月 10 日發布，提到： （1）依國內 SARS-CoV-2 變異株監測資料顯示，迄今維持檢出 1 例感染 PJ.2.1 境外移入病例。（2）疾管署並已於今年 12 月 4 日發布新聞稿說明世界衛生組織（WHO）對全球公共衛生造成的額外風險為低，目前國內尚未監測到本土病例。（3）國內供應的 2 種廠牌公費新冠疫苗，對於包含 PJ.2.1在內的目前國內外主流變異株都安全有效。 此外，疾管署也曾於 12 月 4 日發布，提到： （1）新冠病毒 PJ.2.1 變異株於全球病毒定序占比快速上升，由第 33 周的 1.0%上升至第 41周的 11.6%，尤其以美洲及歐洲地區較為明顯。（2）依據 WHO 資料，全球占比以變異株 XFG 為多，其次為 JN.1 及 PJ.2.1；鄰近國家中，香港疫情處低點，汙水監測顯示變異株占比以 PJ.2.1 的 71.4%為主。（3）現有研究顯示，該變異株的免疫逃脫能力並未顯著增加，預期現行新冠疫苗仍具保護力。目前尚無證據顯示該變異株會增加疾病嚴重度、或影響現有抗病毒藥物的療效及快篩檢測效能，但相關研究資料仍有限，須持續監測及評估。（4）我國於 11 月 27 日檢出 1 例自印尼移入的 PJ.2.1 變異株個案，將持續密切監測國內外疫情及病毒變異株流行趨勢。 而媒體也在當天記者會後該名病例： （1）30 多歲本國籍男性，11 月 16 日在印尼當地發病、17 日入境，因發燒、鼻塞等輕微呼吸道症狀，於機場自願接受採檢確診。（2）新變異株 PJ.2.1 是「跳躍式演化」（saltation）的產物，也就是病毒並非在人傳人的過程中一點一點變異，而是在一次演化躍進中出現大量突變，已在全球至少 18 個國家檢出。 由上述官方資料可知，PJ.2.1 的風險仍低，但傳言以口罩、酒精、新冠 2.0 等內容暗示疫情嚴重，傳言錯誤。 傳言提到「比他還可怕兩倍，喉嚨痛兩倍，皮膚碰到水就會痛…」。MyGoPen 查詢發現，世衛於 2026 年 11 月 19 日進行，認為： （1）綜觀現有證據，在低度信心水準下，PJ.2.1在全球造成的額外公共衛生風險被評估為低。Considering the available evidence, the additional public health risk posed by PJ.2.1 is evaluated as low at the global level, with low confidence.（2）目前尚無足夠的臨床數據來確定 PJ.2.1 是否與疾病嚴重程度增加有關。Comparative clinical data are insufficient to determine whether PJ.2.1 is associated with increased disease severity. 此外，美國國家廣播公司 「PJ.2.1 沒有任何特殊的症狀」（no distinctive symptoms），該報導也引述當地醫學中心感染科專家的說法：「感染 PJ.2.1 後的表現與其他 Omicron 變異株非常相似，常見症狀仍以咳嗽、發燒、喉嚨痛、流鼻水為主」。 由上述資料可知，傳言說「比他還可怕兩倍，喉嚨痛兩倍」，傳言為錯誤資訊。 總結而言，網傳「口罩戴好、酒精準備好」，並宣稱 PJ.2.1 變異株是「新冠 2.0」、更可怕兩倍、會導致喉嚨痛與皮膚痛等說法。但根據衛福部疾管署與世界衛生組織的公開資料，PJ.2.1 的「額外公共衛生風險」為「低」，目前無證據顯示會增加疾病嚴重度，現行公費疫苗亦具保護力，傳言為錯誤資訊。
+
+（一）疾管署：WHO 評估為全球額外風險低
+
+「網傳『感染新病毒』 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌」
+
+11月底境外移入、機場篩檢 尚無本土病例
+
+「世界衛生組織發布新冠病毒 PJ.2.1 變異株風險評估 呼籲民眾尤其是重症高風險族群 儘早接種新冠疫苗」
+
+（二）世衛：還沒有足夠證據確定 PJ.2.1 與疾病嚴重度增加有關
+
+12 月 10 日：網傳「感染新病毒」澄清
+
+12 月 4 日：世界衛生組織發布新冠病毒 PJ.2.1 變異株風險評估
+
+12 月 4 日：國內首例境外移入病例報導
+
+【錯誤】新型COVID-Omicron XBB毒性是Delta的5倍？替換病毒名稱的謠言改編
+
+【易誤解】新冠變異大角星重點症狀竟是結膜炎？醫師詳解相關症狀
+
+
+---
 ### 【錯誤】網傳移工失聯不算曠職、雇主不能解約的圖卡？不實說法！符合要件可終止契約
 
 *2026-12-19*
@@ -2055,35 +2097,3 @@ DVT (deep vein thrombosis)
 【易誤解】網傳影片：從手和腳的狀況來判斷體內有癌？勿過度解讀！務必由醫師診斷
 
 【誤導】身體的各種求救訊號？分別代表不同器官的狀況？過於簡化說法！醫師詳解
-
-
----
-### 【錯誤】社群流傳黃仁勳私下演說錄音？因此被迫下台？AI生成音檔！舊謠言變形版本
-
-*2026-11-21*
-
-原始謠傳版本： 主要流傳這段影片 並在社群平台流傳： 查證解釋： 資料來源：Financial Times - X - 延伸閱讀：
-
-網傳訊息是 2025 年 11 月即在社群流傳的虛構內容，近期以 AI 音檔的形式再度流傳。
-
-網傳「黃仁勳內部講話絕密錄音洩露」的影片，內容是一段黃仁勳討論美國與中國 AI 的競爭，表示中國最後會獲勝，聲稱這是民主黨要摧毀輝達的原因。經查證，這段發言至少於 2025 年 11 月即在網路上出現，這是源自社群平台的虛構內容，並非黃仁勳的發言，近期流傳的版本，則是將當時的文字訊息，利用 AI 生成黃仁勳的聲音，加上錄音效果，營造成私下錄製的感覺，實際上都是虛構內容，與黃仁勳無關，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgX2TpWkz5pjANXaQFuygnkRtEpJzmFHAl_a2ge8cQJBXA_lWJaIJ2mfg6mIgLjFXZ-eL0Spry12Mp730s7qPjUzrVMXpD-bmrbLRzFrpevjukf_-XD6-sg2TvNplcMVFPVeltTCRlEqk_9JqQZ3MaDaO6oOAjqN1eKB0DmUPg4OmbC-08k2sqzuwQan-k%2Fs1600%2Fsocial-cover-1795224594891.png&q=75"></div>
-
-有一股神秘的力量，藉由民主黨摧毀NVIDIA
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjsZBtcCsKMI5dTBZCwtzOLMbxXnrgiK8PcW6POb_9A2fch-nk5JJcB4yLAGeOFCId66Ee9ZrYqvk6r6yCVmMfMdq3aHdFEMxNt_srBA7wCYXSdgtl83p-CqlhszDyWa5RNkexMGenPONbFogyVOE039ldJfZrbO0aMoGKaExE85JgG7SET_RL6x7SWEGk%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-檢視網傳訊息所附錄音檔，疑似是輝達前執行長黃仁勳的聲音，利用他的發言內容進行搜索，發現 2025 年 11 月 10 日即有用戶在「」查核平台回報，聲稱黃仁勳於 11 月 5 日在台北君悅酒店頂級私人包廂內，與臺灣 12 名科技業大老會面，發言內容經檢視後，確認與網傳訊息相同，可以得知。MyGoPen 於 2025 年 11 月 21 日發布的，查證過黃仁勳 11 月 5 日還在英國出席「2025 年伊麗莎白女王工程獎」（Queen Elizabeth Prize for Engineering）頒獎典禮，直到 11 月 7 日下午才搭專機飛抵台南，傳言時序點錯誤。當時英國（Financial Times）曾刊出黃仁勳的獨家專訪，報導中他提到「中國將在 AI 競賽中獲勝」（China ‘will win’ AI race with US.），但隨後發布一則更正聲明，表示黃仁勳的意思是「中國在 AI 領域只落後美國幾奈秒，美國必須持續領先，並獲得全球開發者的支持，才能確保最終勝出。」網傳訊息即是使用金融時報的報導標題，再加油添醋成黃仁勳的發言。至於此次流傳疑似的錄音檔，，利用 AI 音檔偵測工具「Deepfake Total」、「TruthScan」等進行檢測，也發現由 AI 生成的機率達 99%。 總結來說，網傳錄音檔是將 2025 年 11 月流傳虛構的黃仁勳演講內容，利用 AI 生成黃仁勳的聲音重新配音，並非黃仁勳本人的發言，網傳訊息不正確。
-
-這些內容至少於 2025 年即在網路上出現
-
-實際上是經 AI 生成音檔，並非黃仁勳本人的發言
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiddzzsD7hVxgRf1ZF8UD84TrfBJizNcnNVcOwljFHUtSKZsoGVPYW9GdU39py2OUUfET-wJE0Yhk72KAWnIXDnw-TfB8-gf4yljQul21muJ2uBqfD2nlzkhSTAc21nxauoMVsbiV15ZX5v4kkuBeBsbQqPRVq1eA-rSciLKXtniSMRiQYHESlagmVr5KA%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-Nvidia’s Jensen Huang says China ‘will win’ AI race with US
-
-【錯誤】網傳黃仁勳在台北君悅酒店私人包廂的密談發言？杜撰內容！以公開資料改編的虛構文章
-
-【錯誤】網傳黃仁勳與台積電林偉誠對話文章？虛構內容！台積電：查無此人

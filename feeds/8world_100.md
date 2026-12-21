@@ -1,3 +1,55 @@
+### 帐篷倒塌约2万元古董鸟笼损毁 男子悬赏3000元寻找爱鸟
+
+*2026-12-21 15:03｜8world*
+
+摘要：昨天（20日）早上在勿洛水池路第606座组屋附近空地举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，压毁多个名贵鸟笼，造成至少20只鸟儿飞走。一名鸟主通过社媒发文，表示愿悬赏3000元找回飞走的爱鸟。
+
+该只失踪的红耳鹎（Red-whiskered Bulbul）左脚扣着蓝色的环，右脚扣着红色的环。
+
+他也声称自己在事件中损失了两个古董鸟笼，估计价值1万8000到2万元。加上失踪的红耳鹎（Red-whiskered Bulbul），总损失接近3万元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fman_looking_for_lost_bird_in_bedok_incident.png%3Fitok%3DdOURr12l&q=75"></div>
+
+一名男鸟主饲养的红耳鹎（右图）在帐篷倒塌后飞走，希望公众能帮忙寻回。（图：社媒，受访者提供）
+
+勿洛鸟儿歌唱比赛帐篷倒塌导致上百个鸟笼坠地损毁，不少鸟儿四散飞走，令许多鸟主感到心痛。一名鸟主通过社媒发文，表示愿悬赏3000元寻回飞走的得奖爱鸟。 鸟主李先生接受《8视界新闻网》访问时，声称自己有两个由“名家”制作、估计价值1万8000到2万元的古董鸟笼在事件中损毁，加上失踪的一只红耳鹎（Red-whiskered Bulbul），总损失接近3万元。 李先生说，自己饲养这只红耳鹎多年，爱鸟很会唱歌，过去曾多次在歌唱比赛中获奖。 “鸟儿的左脚扣着蓝色的环，右脚扣着红色的环。如果鸟儿找回时双脚的状况良好，我愿意给出赏钱3000元。” 他表示，昨天早上共带了两只鸟去参赛，帐篷倒塌后，他只来得及找回其中一只鸟。 至于他所拥有的两个古董鸟笼，则已完全损毁。他说两个鸟笼是由上世纪本地知名的鸟笼工匠制作，至今已有至少50年历史，笼身上有很多精细的木刻雕纹，还缀上了象牙和玉制的配件，价格不菲。 “这两个鸟笼可以说是鸟笼界中的爱马仕。我平时没想到要拍照，现在找不到第二个了。” 《8视界新闻网》早前报道，昨天（20日）早上在勿洛水池路第606座组屋附近的空地Eunos Petal Garden举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，令鸟主们措手不及。 事故波及红耳鹎A型鸟笼组别的参赛者，估计约50名参赛者受到影响，至少有20只鸟儿飞走。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FScreenshot%25202026-12-21%2520152053.png%3Fitok%3DyT68gWwD&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191848.440.jpg%3Fitok%3DlhudpbZL&q=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
+
+標籤：勿洛水池路、鸟儿唱歌比赛、鸟笼、帐篷、倒塌、悬赏
+
+
+---
+### 印尼圣诞元旦假期加强监管全国257座机场确保安全
+
+*2026-12-21 14:57｜8world*
+
+摘要：印尼交通部圣诞和元旦假期期间加强监管全国257座机场，确保航空安全和服务质量。
+
+民航局18日至明年1月5日检查飞机适航、机场设施、空中导航和乘客服务等准备情况。
+
+期间航空客运量预计达515万1528人次，年比增约2%；当局呼吁旅客提前规划并关注航班动态。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-2272132304.jpg%3Fitok%3Db_xidK15&q=75"></div>
+
+印度尼西亚雅加达苏加诺-哈达国际机场。（图：iStock）
+
+印度尼西亚交通部在圣诞节和元旦假期期间，加强对全国257座机场的监管，以确保航空和机场运作的安全和服务质量。印尼时代网（tempo.com）报道，印尼民航局从上星期五（18日）到明年1月5日期间，加强监管工作，包括检查飞机的适航状况、机场设施和空中导航服务的准备情况，以及乘客服务是否达标。预计，监管期间的航空客运量将达到515万1528人次，比去年同期增加约2%。其中，国际航线乘客达122万2526人次。当局呼吁旅客提前规划行程和预订机票，通过官方渠道留意天气情况和航班动态，并提早抵达机场。
+
+標籤：印度尼西亚、Indonesia、机场、监管、airport、圣诞节、元旦
+
+
+---
 ### 方迪柔西班牙遇害案 检方要求判处嫌犯最长23年监禁
 
 *2026-12-21 15:01｜8world*
@@ -414,40 +466,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 菲律宾副总统莎拉遭罢免 小马可斯提名索托接任
-
-*2026-12-21 12:28｜8world*
-
-摘要：菲律宾总统小马可斯提名资深参议员维森特·索托出任副总统，接替遭弹劾罢免的莎拉。
-
-提名仍须国会参众两院批准；若获通过，索托任期至2028年。
-
-78岁的索托从政近40年，2022年曾竞选副总统但败给莎拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fg47wl65onbou3drhqtxdrxx3wy.jpg%3Fitok%3DpmlATK1x&q=75"></div>
-
-菲律宾资深参议员维森特·索托。（图：路透社）
-
-菲律宾总统小马可斯提名资深参议员维森特·索托（Vicente Sotto）出任副总统，接替早前被弹劾及罢免的莎拉（Sara Duterte）。
-
-小马可斯通过菲律宾新闻频道发表声明，宣布这个消息。有关提名有待国会参众两院批准。
-
-一旦获得国会批准，索托将担任副总统到2028年。他曾在2022年竞选副总统，但败给获得超过半数选票的莎拉。
-
-78岁的索托从政近40年，凭借担任喜剧演员和热门午间电视节目主持人所积累的人气，先后赢得地方和全国选举。
-
-他从1988年起担任首都地区奎松市的副市长，1992年成为参议员。
-
-在菲律宾，副总统主要只是象征性的职位，但如果副总统人选是总统的政治盟友，按惯例，他也会获委任内阁职务。
-
-標籤：菲律宾、政治、Philippines、小马可斯
-
-
----
 ### 新中展开联合研究 利用AI及早发现心脏疾病
 
 *2026-12-21 12:31｜8world*
@@ -640,27 +658,37 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 典当与珠宝零售商Aspial Lifestyle系统疑遭入侵 客户资料或外泄
+### 菲律宾副总统莎拉遭罢免 小马可斯提名索托接任
 
-*2026-12-21 09:47｜8world*
+*2026-12-21 12:28｜8world*
 
-摘要：本地典当与珠宝零售商Aspial Lifestyle系统疑遭入侵，导致包括应用程序用户信息在内的数据可能外泄。
+摘要：菲律宾总统小马可斯提名资深参议员维森特·索托出任副总统，接替遭弹劾罢免的莎拉。
 
-公司说，这起网络安全事件可能在这个月12日或前后发生，公司部分资讯科技系统出现异常迹象，显示系统可能遭到未经授权的访问。
+提名仍须国会参众两院批准；若获通过，索托任期至2028年。
 
-公司已雇请外部网络安全专家开展后续的遏止、调查及补救工作。
+78岁的索托从政近40年，2022年曾竞选副总统但败给莎拉。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_095541.png%3Fitok%3Dff1rOggu&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fg47wl65onbou3drhqtxdrxx3wy.jpg%3Fitok%3DpmlATK1x&q=75"></div>
 
-Aspial Lifestyle 的本地办事处。（图：Facebook/Aspial Lifestyle）
+菲律宾资深参议员维森特·索托。（图：路透社）
 
-本地典当与珠宝零售商Aspial Lifestyle的系统疑遭入侵，导致包括应用程序用户信息在内的数据可能外泄。 Aspial Lifestyle是本地上市公司，以开设当店和售卖珠宝为主要业务，旗下品牌有利华珠宝（Lee Hwa）、GOLDHEART、大兴当（Maxi-Cash）等。 根据路透社报道，公司今天（21日）表示，发现部分资讯科技系统出现异常迹象，显示系统可能遭到未经授权的访问。 公司说，这起网络安全事件可能在这个月12日或前后发生。初步调查结果证实，包括应用程序相关的资料及应用程序用户的信息被窃取。 公司目前正在调查受影响数据的性质和范围，包括它们是否包含客户的个人数据。 公司表示，已聘请外部网络安全专家，协助处理这起事故，包括持续进行的遏制、调查及补救工作。 《8视界新闻网》已经向Aspial Lifestyle发出询问，以了解更多。 《8视界新闻网》近来曾报道多起企业和政府机构系统遭入侵的事件，包括宜家、银丰金融（MoneyMax）、理财平台Seedly等。
+菲律宾总统小马可斯提名资深参议员维森特·索托（Vicente Sotto）出任副总统，接替早前被弹劾及罢免的莎拉（Sara Duterte）。
 
-標籤：黑客入侵、资料外泄、窃取数据、cyberattack、hacker attack
+小马可斯通过菲律宾新闻频道发表声明，宣布这个消息。有关提名有待国会参众两院批准。
+
+一旦获得国会批准，索托将担任副总统到2028年。他曾在2022年竞选副总统，但败给获得超过半数选票的莎拉。
+
+78岁的索托从政近40年，凭借担任喜剧演员和热门午间电视节目主持人所积累的人气，先后赢得地方和全国选举。
+
+他从1988年起担任首都地区奎松市的副市长，1992年成为参议员。
+
+在菲律宾，副总统主要只是象征性的职位，但如果副总统人选是总统的政治盟友，按惯例，他也会获委任内阁职务。
+
+標籤：菲律宾、政治、Philippines、小马可斯
 
 
 ---
@@ -869,32 +897,6 @@ BN Withdraws Support For Unity Government
 根据泰国相关法律，以非法牟利为目的招募、介绍未成年人从事卖淫或其他形式的性剥削活动，无论未成年人是否自愿，均可构成人口贩运犯罪。
 
 標籤：性剥削、人口贩运、未成年少女、卖淫、human trafficking
-
-
----
-### 马国部长：银行系统安全处可控状态 至今无网络攻击导致存款被盗事件
-
-*2026-12-20 20:31｜8world*
-
-摘要：马来西亚通讯部长法米说，马国银行系统安全可控，未发生网络攻击导致民众存款被盗事件。
-
-国家网络安全机构简报显示，社媒流传银行账户资金因网络入侵被盗的指控不属实。
-
-当局将参考新加坡等国做法，研究为执法机构设统一官方号码或前缀，协助民众辨别来电、打击电信诈骗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F26%2Fbank_negara_malaysia.jpg%3Fitok%3D9chOqVia&q=75"></div><p align="center"><em>马来西亚国家银行。（图：马新社）</em></p>
-
-马来西亚通讯部长法米表示，马国银行系统安全且处于可控状态，至今没有发生因网络攻击导致民众银行存款被盗窃的事件。
-
-法米说，根据国家网络安全机构提供的简报，社交媒体流传有关有民众的银行账户资金因网络入侵被盗的指控并不属实。
-
-也是吉隆坡班底谷区国会议员的法米在出席选区活动后也向媒体记者表示，当局将参考包括新加坡在内的多个国家的做法，研究为马国执法机构设立统一官方电话号码或号码前缀，以帮助民众辨别来电真伪，打击电信诈骗集团。
-
-標籤：网络攻击、银行账户、法米、Fahmi Fadzil
 
 
 ---
@@ -1219,26 +1221,6 @@ IATA分析指出，旅客倾向选择较近的目的地，可能与担心航班�
 日本东京迎来入冬初雪。日本媒体报道，东京都中心区在当地时间昨天（20日）傍晚5点多，降下今年入冬以来的第一场雪，比去年早了13天，也比往年平均时间提早了14天。较早前，气象厅预测，受本州以南的低气压系统影响，包括东京都在内的关东甲信地区和静冈县，从昨天午后到今天（21日）早上将降雪。包括东京都23区在内的关东南部平原地区可能出现积雪，交通可能受影响。
 
 標籤：日本、Japan、初雪、下雪、snow
-
-
----
-### 黎巴嫩真主党反政府示威爆枪击事件 致一死多人伤
-
-*2026-12-21 06:47｜8world*
-
-摘要：黎巴嫩真主党20日在贝鲁特举行迄今最大规模反政府示威，期间发生枪击，造成1人死亡、多人受伤。
-
-总理萨拉姆下令司法部门迅速调查并严惩涉案者；军方称已逮捕枪手并派兵维持秩序。
-
-枪击加剧教派冲突担忧；示威源于政府禁止真主党从事军事活动，真主党要求撤销决定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-黎巴嫩真主党在首都贝鲁特举行大规模反政府示威，期间发生枪击事件，造成一人死亡，多人受伤。 《路透社》报道，真主党大批支持者昨天（20日）手持组织的黄色旗帜，以及在同以色列交战中丧生的武装人员肖像，聚集在政府总部附近的广场。这是真主党至今举行的最大规模反政府示威。 黎巴嫩卫生部说，随着示威者陆续散去，一群示威者经过贝鲁特一个以逊尼派回教徒为主的地区附近时，发生枪击事件，造成一名男子死亡。目前还不清楚事件起因，以及死伤者当中是否有示威者。 黎巴嫩总理萨拉姆下令司法部门迅速展开调查，并表示将严惩涉案者。军方随后宣布已逮捕枪手，并派兵到事发地区维持秩序。 枪击事件加剧了外界对黎巴嫩可能爆发教派冲突的担忧。 较早前，黎巴嫩政府宣布，禁止什叶派武装组织真主党从事军事活动，导致双方围绕真主党武装问题的长期对峙进一步升级。真主党近来几乎每天都在贝鲁特举行示威，试图迫使政府撤销有关决定。 真主党领导人卡西姆通过视频向示威者发表讲话时表示，抗议行动将不受任何限制，直到实现目标。 卡西姆也指责黎巴嫩政府在美国和沙特阿拉伯的压力下，作出带有政治目的的决定，并呼吁政府驱逐美国驻黎巴嫩大使。
-
-標籤：黎巴嫩、真主党、Lebanon、Hezbollah、反政府示威、枪击事件
 
 
 ---
@@ -2884,6 +2866,192 @@ WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐�
 
 
 ---
+### 认爱Nana后曾陷粉丝争议！T.O.P出席活动消瘦模样引关注
+
+*2026-12-21 15:26｜vibes by 8world*
+
+摘要：T.O.P近日到台湾高雄出席活动，以红色西装亮相，活动后也为粉丝签名，不过他明显消瘦、略显疲惫的状态引发网友关注。
+
+不少网友认为T.O.P比以往更瘦，脸部线条更突出，相关现场视频在网上流传后，外界讨论持续升温。
+
+T.O.P今年10月公开认爱Nana后，因与粉丝沟通问题引发争议，运营约20年的粉丝网站“崔胜铉닷컴”也宣布停止运营。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_top_01.jpg%3Fitok%3D9SRJobnA&q=75"></div>
+
+（综合讯）韩国天团BIGBANG前成员T.O.P近日到台湾高雄举行粉丝活动。一身红色西装搭配浅蓝色衬衫的他，造型相当亮眼，不过比起穿搭，他明显消瘦的模样更引起网友关注，不少人纷纷留言：“看起来好憔悴”、“好像又瘦了”。
+
+从网上流传的视频可见，T.O.P身穿红色西装，搭配天蓝色衬衫及格纹领带，造型利落时尚。活动结束后，他还亲切地为粉丝递上的物品一一签名。
+
+不过，有网友发现，T.O.P的脸颊颧骨及下颚线条更加突出，似乎比以往消瘦不少，略显疲惫的模样也在网上掀起讨论。
+
+网友纷纷留言：“还是很帅”、“看起来很累”、“好像又瘦了”。
+
+事实上，T.O.P今年10月公开认爱韩国女团After School出身的演员Nana后，曾因与长期支持他的粉丝之间的沟通问题引发争议，运营约20年的粉丝网站“崔胜铉닷컴”（choidot）更宣布停止运营。
+
+随着争议扩大，所属经纪公司出面道歉，T.O.P也于11月1日发表长篇道歉声明，隔天却与Nana一同到访粉丝为他准备的生日咖啡厅，再度引发话题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_top_han_seo-hee_01.jpeg%3Fitok%3DRNLLKf_N&q=75"></div><p align="center"><em>T.O.P前女友首谈涉毒往事，坦言最后悔这件事！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2F20261106_ent_nana_top.jpg%3Fitok%3D_iFhFCf6&q=75"></div><p align="center"><em>NANA回应与T.O.P恋情：我究竟犯了什么严重的错误？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_top_korea.jpg%3Fitok%3DOSsL8mYe&q=75"></div><p align="center"><em>T.O.P致歉：希望我们共同度过的珍贵岁月，不会最终成为误解，也不会成为彼此的伤害</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F11%2F20261011_ent_t.o.p-and-nana-1.jpg%3Fitok%3DyytndLlu&q=75"></div><p align="center"><em>T.O.P认爱Nana后，20年粉丝站关闭！轰逃避现实、推卸责任 经纪公司认沟通不足</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_top-nana.jpg%3Fitok%3Dm0I-5quF&q=75"></div><p align="center"><em>T.O.P认爱Nana影响人气？粉丝自主办展遇大量退订，主办方宣布取消</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_nana-top-cover3.jpg%3Fitok%3D5xFRQOhB&q=75"></div><p align="center"><em>认爱T.O.P后亲向粉丝报喜！Nana甜喊：会好好地、健康地交往</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：T.O.P
+
+
+---
+### 手机再普及，一个号码背后也有隐私和分寸
+
+*2026-12-21 15:15｜高明*
+
+摘要：电话号码如今关联WhatsApp、银行账户和身份验证，早已不只是联络方式，未经同意转交，等于把他人的私人资料交给第三方。
+
+随便分享号码，可能暴露对方社交账号与生活空间，也会增加诈骗、推销和骚扰风险，甚至触及他人不愿再联系的关系。
+
+更得体的做法是先问当事人是否方便，或代为转达联络请求；尊重对方的联络方式与节奏，才是真正有分寸的热心。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_01.jpg%3Fitok%3D4VtG-USC&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+每当有人向你索取朋友的电话号码时，你会先问当事人：“某某想找你，方便把号码给他吗？”得到同意后，才会转交吗？
+
+有人觉得这未免太谨慎，朋友间留个号码不过是举手之劳。但正因为手机普及，电话号码才越不能随便给。
+
+以前，号码只是用来通话和发短信；如今，它关联着WhatsApp、银行账户、身份验证等整个数字生活。把一个号码随手交出去，本质上是把别人的私人资料转交给第三方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_02.jpg%3Fitok%3DMITzrlac&q=75"></div>
+
+只要知道一个号码，就能直接拨打、加好友，甚至通过平台推荐摸到对方的社交账号。这意味着，你交出去的不只是一个联络方式，还可能暴露对方原本不想对陌生人开放的生活空间。
+
+加上如今诈骗、推销电话泛滥，大家对陌生来电本就高度警惕。你没打招呼就把号码给出去，对方突然来电，朋友不仅莫名其妙，还可能直接当成骚扰电话处理。好心做坏事，就是这种情况。
+
+作为中间人，我们未必真正了解来要号码的人与朋友的过往。
+
+你以为只是普通叙旧或谈事，却不知道他们之间是否曾有矛盾、纠纷，甚至一方早就刻意删除了对方的联系方式。你未经同意交出号码，等于替别人打开了一扇好不容易才关上的门。等朋友责怪起来，再解释“我是好意”也于事无补。
+
+真正的热心，不是替别人做决定，而是把决定权留给当事人。
+
+有人说，如果是工作需要或急事呢？其实，工作身份不代表私人号码可以任意流通。
+
+有人区分了工作号和私人号，有人习惯只用电邮处理公事，哪怕没有区分，也有权决定什么时候处理工作。你眼中的一通“普通工作电话”，打过去的瞬间，对方可能正在休息或陪伴家人。尊重对方选择联络方式的权利，也是职场基本礼仪。
+
+做到这一点并不难，也不会让场面尴尬。当有人索要号码时，只需温和地说：“我先问问他，看方不方便。”或者：“你把号码给我，我转给他，让他方便时联系你。”
+
+这样既没有拒绝求援者，也没越界替朋友作主，给双方都留出了余地。除非朋友早已明确交代过“有人找可以直接给”，或是公开的业务号码，否则涉及私人联系方式，先征求同意永远是最稳妥的做法。
+
+信任不代表没有界限，热心也不代表可以越界。真正有分寸感的人，不是通讯录里存了多少人，而是懂得哪些资料可以分享，哪些必须先过问本人。
+
+一个号码看似不起眼，背后是一个人的私人空间，也是他对你的信任。多一句询问，少一分冒犯——这不是多余的客套，而是人与人之间最基本的尊重。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_how-would-you-respond-to-unwanted-criticism_01.png%3Fitok%3DlpNQM_5i&q=75"></div><p align="center"><em>满心欢喜出门，却遇上一场形象批斗会 最聪明的应对，你会吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3DWVJWjk-C&q=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg%3Fitok%3Dkjoeyjif&q=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg%3Fitok%3DBJU5OKSR&q=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：个人隐私、社交边界、人际关系、个人信息安全、电话、手机
+
+
+---
+### 87版《红楼梦》女星因乳腺癌离世 享年58岁
+
+*2026-12-21 15:08｜vibes by 8world*
+
+摘要：中国女星安雯因乳癌扩散离世，享年58岁。经纪团队12月20日证实消息，目前正协助家属处理后事。
+
+安雯原名张静林，出身京剧界，师从张君秋，因在1987年版《红楼梦》饰演“晴雯”广为人知。
+
+安雯人生多波折，曾为替入狱丈夫苏越偿还千万人民币债务复出近9年；苏越2018年病逝后，她定居北京，2025年出版《坦荡地活》。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_an-wen_01.jpg%3Fitok%3DCAghPRvD&q=75"></div>
+
+（综合讯）曾在1987年版《红楼梦》中饰演“贾宝玉”丫鬟“晴雯”的中国女星安雯，因乳癌扩散不幸离世，享年58岁。
+
+安雯一生历经不少坎坷，昔日曾为入狱的丈夫、知名音乐人苏越复出赚钱，耗费近9年偿还千万人民币（1000万人民币约等于194万新元）债务。如今传出病逝消息，令不少戏迷深感惋惜。
+
+综合中国媒体报道，安雯的经纪团队昨天（20日）晚上证实她已经离世，表示目前正协助家属处理后事，更多细节暂不便对外透露。
+
+据悉，安雯因乳癌扩散不幸离世，消息传回她出身的京剧界后，不少圈内人士纷纷在社交平台发文悼念。
+
+安雯原名张静林，1968年5月出生于天津，自幼学习京剧，为青衣演员出身，师从京剧大师张君秋。
+
+1985年，她参演电视剧《四世同堂》，饰演“小文太太”，隔年经恩师举荐进入《红楼梦》剧组。
+
+她将“晴雯”灵巧、刚烈又“心比天高”的性格诠释得淋漓尽致，“晴雯撕扇”、“病补雀金裘”等经典桥段，至今仍让不少观众印象深刻。
+
+她的丈夫、知名音乐人苏越昔日因合同诈骗罪入狱，安雯于2011年毅然复出，透过拍戏、出书，甚至拍卖别墅及书稿等方式，耗费近9年时间替丈夫偿还千万人民币债务。
+
+2018年苏越在狱中病逝后，安雯定居北京，过着相当低调的生活。
+
+走过人生风雨，安雯于2025年出版新书《坦荡地活》，曾在书中写下豁达的人生感悟：“所有生命的终点都一样，为何不活成自己喜欢的模样？”
+
+谈及自己的代表作，她也曾表示：“晴雯成就了我，但我不会一直沉浸其中。”
+
+随着安雯离世，87版《红楼梦》的演员近况再度引起关注。据报道，该剧至今已有16名主要演员相继离世，包括饰演“林黛玉”的陈晓旭及饰演“贾母”的李婷等。
+
+如今“晴雯”也告别人世，令不少戏迷感叹，一个经典影视年代的熟悉面孔正逐渐远去。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：安雯、红楼梦
+
+
+---
 ### 满心欢喜出门，却遇上一场形象批斗会 最聪明的应对，你会吗？
 
 *2026-12-21 14:02｜高明*
@@ -3265,174 +3433,6 @@ David Beckham得知文章已67岁后直呼难以置信，还称赞他看起来�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：钟嘉欣、Linda Chung、伍允龙、Philip Ng
-
-
----
-### 林允上台领奖踩裙摆重摔！事后幽默报平安，自嘲“软脚虾”
-
-*2026-12-21 11:19｜vibes by 8world*
-
-（综合讯）中国演艺圈年度盛事“腾讯视频星光大赏”昨天（20日）举行，现场众星云集。没想到，女星林允上台领奖时，疑似不慎踩到自己的裙摆，整个人正面朝地摔倒，吓坏现场众人！她事后发文报平安，表示身体并无大碍，还幽默自嘲是“软脚虾”。林允昨天与男星何与一同获颁“年度飞跃艺人”奖，没想到她拿着奖座走向致辞台时，疑似被自己的长裙裙摆绊倒，整个人重摔在地，吓得一旁的何与赶紧蹲下搀扶，台下艺人也纷纷露出担忧的神情。林允随即摆手示意自己没事，并迅速起身，继续完成得奖致辞。不过，有网友发现，她致辞时眼眶似乎泛着泪光，让人不禁担心她是否摔得不轻。
-
-摘要：林允在“腾讯视频星光大赏”跟男星何与同获“年度飞跃艺人”奖，领奖走向致辞台时疑似踩到裙摆，当场摔倒。
-
-何与随即上前搀扶，林允起身后继续完成致辞，现场艺人与观众一度为她捏把冷汗。
-
-林允事后发文报平安，表示长裙内有穿长裤、身体并无大碍，并以“软脚虾”自嘲化解尴尬。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……
-
-成军41年168天不变阵！草蜢感念恩师梅艳芳：没丢她的脸
-
-ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_lin-yun_01.jpg%3Fitok%3DtOh4sXrx&q=75"></div><p align="center"><em>（图：林允微博）</em></p>
-
-昨天（20日）举行，现场众星云集。没想到，女星林允上台领奖时，疑似不慎踩到自己的裙摆，整个人正面朝地摔倒，吓坏现场众人！她事后发文报平安，表示身体并无大碍，还幽默自嘲是“软脚虾”。
-
-林允昨天与男星何与一同获颁“年度飞跃艺人”奖，没想到她拿着奖座走向致辞台时，疑似被自己的长裙裙摆绊倒，整个人重摔在地，吓得一旁的何与赶紧蹲下搀扶，台下艺人也纷纷露出担忧的神情。
-
-林允随即摆手示意自己没事，并迅速起身，继续完成得奖致辞。不过，有网友发现，她致辞时眼眶似乎泛着泪光，让人不禁担心她是否摔得不轻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_lin-yun_02.jpg%3Fitok%3DQiiV7NNs&q=75"></div><p align="center"><em>（图：林允微博、互联网）</em></p>
-
-面对这场突发意外，林允事后以幽默的方式发文报平安：“今天‘飞跃’到摔倒了，没关系摔倒了就再爬起来！”
-
-她透露，自己当天其实在长裙底下穿了长裤，所幸并无大碍，更不忘自嘲：“我不是扁平足，就是有点软脚虾。”
-
-林允以轻松幽默的态度化解尴尬，也让关心她的粉丝放下心中大石。
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：林允、Lin Yun
-
-
----
-### 卷入闪兵案停工1年！修杰楷挑战半程马拉松成功达标，发文感谢自己
-
-*2026-12-21 10:52｜vibes by 8world*
-
-摘要：修杰楷12月20日现身台北马拉松，挑战21km半程马拉松，并顺利在90分钟内完赛，完成自己设下的目标。
-
-修杰楷透露，自己时隔6年再跑这项赛事，初期恢复训练时状态吃力，之后逐步把月跑量提升到200km以上。
-
-修杰楷赛后发文总结训练心路历程，感谢工作人员与民众支持，也鼓励跑友坚持下去。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_shiou-chieh-kai_01.jpg%3Fitok%3DjlX7zN4q&q=75"></div><p align="center"><em>（图：修杰楷FB）</em></p>
-
-（综合讯）台湾艺人修杰楷卷入闪兵案，至今已停工一年。昨天（20日），他现身台北马拉松，挑战21km半程马拉松赛事，并成功达成90分钟内完赛的目标。赛后，他在社交平台发长文分享过去几个月的训练历程，坦言过程中也曾怀疑自己，如今终于完成挑战，算是给自己交出了一张成绩单。
-
-修杰楷透露，距离上一次参加台北半程马拉松赛事已有6年，这次重新站上赛道，他为自己设下90分钟内完赛的目标。
-
-不过，过去几年几乎荒废跑步的他，刚恢复训练时，即使以每公里6分多钟的配速，也只能跑3至5km，让他不禁怀疑自己：“这个目标会不会有点辛苦？”
-
-为了达成目标，修杰楷逐步增加训练量，从每月跑不到100km，到近几个月尽可能维持200km以上的跑量。
-
-他坦言，训练期间既担心身体负荷不了而受伤，也害怕一旦停下训练，跑步能力就会退步。如今终于顺利达标，让他深感欣慰。
-
-修杰楷有感而发：“跑步一直都不是一件容易的事情，但却是最诚实的运动，它会反馈在你的每一次训练上和每一次的比赛上。”
-
-他感谢这段时间愿意认真面对训练的自己，也期待未来迎接更多挑战。
-
-由于这次台北马拉松碰上下雨天，修杰楷也特别感谢沿途的工作人员、补给人员及热情加油的民众，以及负责交通管制的工作人员，让跑者能够安心完成赛事。
-
-他最后不忘鼓励所有跑友：“只要开始就要相信自己一直跑下去。”
-
-另一方面，修杰楷去年因卷入兵役案暂停演艺工作，目前案件尚未正式宣判，其律师希望法院能够从轻量刑。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：修杰楷、Shiou Chieh Kai
-
-
----
-### 本地歌手李俊纬宣布离婚，坦言遗憾却也感恩这段经历让自己成长
-
-*2026-12-21 10:24｜洪亿隽*
-
-摘要：本地创作歌手李俊纬12月20日发视频，坦承已于2026年离婚；基于对自己和前妻的尊重，不多谈细节，并向亲友和粉丝报平安。
-
-李俊纬说，这段经历让他学会接受现实，不让离婚定义自己，也开始正视自身问题，在遗憾中慢慢成长。
-
-李俊纬也表示，疗愈需要时间；虽然有家人朋友陪伴，有些路仍得自己走，并相信一切会慢慢好起来。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_marcus-lee_01.jpg%3Fitok%3DdafAb4Nh&q=75"></div><p align="center"><em>（图：李俊纬IG）</em></p>
-
-本地创作歌手李俊纬昨天（20日）发布视频，坦承自己已经在今年（2026年）离婚。出于对自己及前妻的尊重，他不愿多谈离婚细节，但希望透过视频分享自己从这段经历中学到的3件事，也向关心他的亲友及粉丝报平安，表示自己目前过得不错，相信一切会慢慢好起来。
-
-李俊纬在IG发视频宣布了这个消息，他坦言离婚是一件相当沉重的事，而这段经历也让他对人生有了不同的体悟。
-
-李俊纬分享，自己学到的第一件事就是“接受”。
-
-他表示，没有人在步入婚姻时会想到最终以离婚收场，大家都是带着许多期待、希望和喜悦展开婚姻生活。
-
-尽管结果不如预期，他也逐渐学会接受现实，明白这段经历是自己人生的一部分，却不会让它定义自己。
-
-第2件事则是“成长”。李俊纬坦言，离婚让他不得不正视自身的一些问题，而这些问题无论自己有没有结婚，都是需要面对及改善的。
-
-他当然希望自己能够更早意识到这些问题，虽然对于事情最终的结果感到遗憾，但也感恩这段经历让自己慢慢成长。
-
-李俊纬学到的第3件事，就是疗愈需要时间。
-
-他感谢这段期间一直陪伴在身边的家人及朋友，但也明白，有些路终究还是得自己走，旁人无法代劳。
-
-虽然离婚是一件沉重的事，但李俊纬也希望透过这次分享，让大家知道自己目前过得不错，也会慢慢好起来。
-
-李俊纬15岁时参加第2届《校园SuperStar》，曾2次参加中国音乐选秀节目《中国好声音》。此后，他陆续推出多首个人单曲，并发行个人创作专辑《为了你，我可以》。除了发展个人音乐事业，他也是歌神张学友“60+巡回演唱会”的和音歌手。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：李俊纬、Marcus Lee
 
 
 ---
@@ -4321,3 +4321,83 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：quiz、心理测验、心理、心理学、性格分析、喝水
+
+
+---
+### 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+*2026-12-20 21:07｜李宛纹*
+
+摘要：新山Sutera Mall即日起至12月31日推出年末系列活动，从圣诞嘉年华一路延续到跨年倒数，主打亲子玩乐、购物市集与舞台演出。
+
+“Jingle & Joy 圣诞嘉年华”设有约40尺高圣诞树、Icy Pixies玩雪乐园和室内圣诞市集，周末安排圣诞老人见面会、歌舞与魔术表演。
+
+12月31日“Sutera Together - MUSICHELLA 2027”邀来DIOR大颖、EMI萧洳晶、KOPI林国伟等登台，由暴牙菇 Jaspers和Say Say陈晰晰主持。
+
+商场跨年夜首次加入100架无人机灯光秀与大型烟火倒数；“哈CHILL市集”则从即日至12月31日开放，集结超过80个餐饮摊位和多项表演。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera04.jpg%3Fitok%3DYLDG3v91&q=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera03.jpg%3Fitok%3DTs1BSFwD&q=75"></div><p align="center"><em>室内滑雪橇（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera05.jpg%3Fitok%3Dm5aGgYhD&q=75"></div><p align="center"><em>飘雪体验（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera06.jpg%3Fitok%3D3ZOipCG8&q=75"></div><p align="center"><em>极光打卡区（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera08.jpg%3Fitok%3DwX11Gmw7&q=75"></div><p align="center"><em>儿童漂移赛车（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera07.jpg%3Fitok%3D-U3swNo-&q=75"></div><p align="center"><em>气球屋（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera09.jpg%3Fitok%3D-H41oaC-&q=75"></div><p align="center"><em>玩游戏集章可以拿小礼物（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera10.jpg%3Fitok%3DamSuP9RV&q=75"></div><p align="center"><em>室内圣诞市集有超过40个摊位（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera12.jpg%3Fitok%3DUXKEr2un&q=75"></div><p align="center"><em>这里可以找到很多圣诞装饰和礼品（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera11.jpg%3Fitok%3DGSA99Leu&q=75"></div><p align="center"><em>来这里逛逛买礼物、寻找特色美食（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera13.jpg%3Fitok%3DDy_mls5v&q=75"></div><p align="center"><em>最近常在市集看到火山石烤肠（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera14.jpg%3Fitok%3DO8vJdWGf&q=75"></div><p align="center"><em>消费满RM188可以参加抽奖，一楼询问柜台也提供礼物免费包装服务（图：李宛纹）</em></p>
+
+新山Sutera Mall从圣诞一路热闹到跨年，先有玩雪乐园、圣诞市集和各种表演，到了12月31日还有大型跨年派对、无人机灯光秀和烟火倒数！如果还没安排好年尾倒数要去哪里，不妨把这里列入行程！
+
+今年商场打造了浓浓的圣诞氛围，还有约40尺高的圣诞树，圣诞打卡点也不少！最吸引小朋友的是Icy Pixies玩雪乐园，在新山也能体验雪地活动！现场有滑雪橇、堆雪人、飘雪体验、冰雪游乐区，还有极光打卡区、气球屋和漂移赛车等。门票从RM29.90（约S$9.30）起，想体验“雪地”乐趣的朋友可以安排起来！
+
+另外还有室内圣诞市集，超过40个摊位，可以逛圣诞小物、买礼物、寻找特色美食。周末有圣诞颂歌、舞蹈、魔术表演、圣诞老人见面会等节目。购物也有福利，消费满RM188可以参加抽奖，有机会赢取按摩椅和电子产品等礼品，还提供免费礼物包装。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera18.jpg%3Fitok%3DvBncVUqu&q=75"></div><p align="center"><em>除了大型跨年烟火秀，今年首次加入100架无人机灯光秀（图：Sutera Mall提供）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera16.jpg%3Fitok%3DxThqn_m2&q=75"></div><p align="center"><em>到时现场还有Live Band、DJ、舞蹈及各类表演（图：Sutera Mall提供）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera17.jpg%3Fitok%3DOLp9wHQd&q=75"></div><p align="center"><em>近几年Sutera Mall举办的倒数活动人潮不少（图：Sutera Mall提供）</em></p>
+
+圣诞过后还有更精彩的！今年Sutera Mall 将举办大型音乐节主题跨年派对，陪大家一起倒数迎接2027年！压轴嘉宾请来马来西亚人气歌手DIOR大颖，还有EMI萧洳晶、KOPI林国伟等歌手轮番登台。主持阵容也很有看头，由新加坡搞笑达人暴牙菇 Jaspers和新山美食博主 Say Say陈晰晰联手主持。现场还有Live Band、DJ、舞蹈团队、街舞及各类精彩表演，节目相当丰富。
+
+今年最特别的是首次加入100架无人机灯光秀，用灯光和创意图案点亮夜空，最后还有大型跨年烟火秀！想象一下跟大家一起倒数，在烟火中迎接2027年，气氛肯定很热闹！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera20.jpg%3Fitok%3DIm4ktCMi&q=75"></div>
+
+这里是新山最大型的倒数市集（图：Sutera Mall提供）
+
+跨年期间还有长达14天的户外市集（5pm-12am），超过80个餐饮摊位，各种美食和饮料可以慢慢逛、慢慢吃。这里也是新山最大型的倒数市集，期间有Live Band、街头小丑、街舞比赛、火焰表演，以及 DJ Otak-otak 演出。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：新山、Sutera Mall、圣诞2026

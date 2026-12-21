@@ -474,6 +474,8 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### 韩美元首商定推动安全磋商提速
@@ -541,6 +543,8 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---
@@ -730,6 +734,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### 韩秘领导人举行会谈 商定深化经贸与军工合作
@@ -907,6 +913,8 @@ lizhengyun@yna.co.kr
 *2026-12-18 15:33｜中文新闻组*
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---
@@ -1238,6 +1246,8 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### 2026年12月17日韩联社要闻简报
@@ -1317,6 +1327,8 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 韩宪院召开法官会议讨论最高法院长弹劾案审理
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---
@@ -1546,6 +1558,8 @@ BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### BIGBANG世巡东京站演出圆满落幕
@@ -1589,6 +1603,8 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 韩片《可能的爱》获波士顿影评人协会外语片奖
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
@@ -1636,6 +1652,8 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 NewJeans《Super Shy》Spotify播放量破9亿
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 NewJeans《Ditto》Spotify播放量破10亿
 
 
@@ -1674,6 +1692,8 @@ IU发行新单曲辑《Unknown Planet》
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
@@ -1709,6 +1729,8 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001600881_01_i_P4.jpg&q=75"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---
@@ -1785,3 +1807,5 @@ ADOR表示，谐潾和惠仁明年将通过新辑回归，玟池将挑战演技�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000400881_05_i_P4.jpg&q=75"></div>
 
 资料图片：宋康昊（左）和李敏镐 Galaxy Corporation和MYM娱乐供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>

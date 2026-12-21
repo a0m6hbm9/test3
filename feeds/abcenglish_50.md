@@ -1,3 +1,33 @@
+### AI used to detect crime in real time amid fears of 'Big Brother' surveillance
+
+*2026-12-21 07:36｜Lucy Murray and Blake Kagi*
+
+Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
+
+標籤：AI、Police、AI Ethics、Crime
+
+
+---
+### Remote SA residents travel hours to buy food after Woolworths cyber attack
+
+*2026-12-21 07:30｜Isabella Kelly and Tom Mann*
+
+Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.
+
+標籤：Rural and Remote Communities、Cyber Crime
+
+
+---
+### Grant confirms Storm exit after signing with Titans
+
+*2026-12-21 07:18*
+
+After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.
+
+標籤：NRL、Rugby League、Sport
+
+
+---
 ### Protesters rally against K'gari name change
 
 *2026-12-21 07:13｜Peta Johansen*
@@ -18,7 +48,7 @@ Coming off the bench for his first NBA game since February, Johnny Furphy helps 
 
 
 ---
-### Officer concedes to 'major oversight' at alleged antisemitic incident
+### Witness '99 per cent sure' she heard antisemitic remark, court told
 
 *2026-12-21 06:41｜Victoria Pengilley*
 
@@ -32,7 +62,7 @@ Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a c
 
 *2026-12-21 06:25*
 
-The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road,
+The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.
 
 標籤：Child Care、Children、Children's Health
 
@@ -215,33 +245,3 @@ Desserts don't need to be difficult to be impressive. These easy make-ahead opti
 Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.
 
 標籤：Personal Finance
-
-
----
-### Ryan Bayldon-Lumsden acquitted of stepfather's murder
-
-*2026-12-21 01:59｜Nicholas McElroy*
-
-Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.
-
-標籤：Courts
-
-
----
-### Spinner joins growing Australian Test injury list
-
-*2026-12-21 01:55*
-
-Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.
-
-標籤：Sport、Cricket
-
-
----
-### Alleged mistreatment of Tasmanian racing animals referred for investigation
-
-*2026-12-21 01:27*
-
-Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.
-
-標籤：Horse Racing、Harness Racing、Greyhound Racing

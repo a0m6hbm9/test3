@@ -1,6 +1,6 @@
 ### 朝鮮領導人金正恩新裝修住宅意味了什麼？
 
-*2026-12-21 06:58｜理查德・金（Richard Kim）*
+*2026-12-21 06:58｜更新：2026-12-21 07:14｜理查德・金（Richard Kim）*
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
 
@@ -13,8 +13,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c85%2Flive%2F3d7caea0-fa13-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
-
-圖像加註文字， To request: Fill-in the commissioning form https://bit.ly/ws_design_form with this title in english: Kim Jong Un mansions - 2026121701
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -35,10 +33,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 位於首都平壤的龍城官邸建築群是金正恩的主要住所，距離安放其祖父和父親遺體的錦繡山太陽宮（Kumsusan Palace of the Sun）僅6公里。
 
 註：高解像度衛星照片只在特定日期可供取得。BBC的分析採用了Planet Labs及Vantor提供的多組衛星影像。建築群的布局則根據姜進和鄭聖鶴提供的資料整理。
-
-Fill-in the commissioning form https://bit.ly/ws_design_form with this title in english:
-
-Kim Jong Un mansions - 2026121701
 
 6月8日至11日期間，金正恩主要住所的屋頂似乎重新髹漆，包括住宅別墅和康樂設施在內的多座建築物，屋頂顏色由紅棕色變成藍色。
 
@@ -75,8 +69,6 @@ Kim Jong Un mansions - 2026121701
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98a5%2Flive%2F9d782730-f9ff-11f1-b462-6bbda1ac84cb.jpg.webp&q=20"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
-
-圖像加註文字， The layout of the Changsong complex has remained roughly the same, says Kang To request: Fill-in the commissioning form https://bit.ly/ws_design_form with this title in english: Kim Jong Un mansions - 2026121701
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 

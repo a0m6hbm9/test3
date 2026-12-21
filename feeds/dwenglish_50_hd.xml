@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T06:02:00+00:00</updated>
+  <updated>2026-12-21T07:38:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Opposition demands debate on SIR in Parliament</title>
+    <updated>2026-12-21T07:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.</summary>
+    <category term="News"/>
+    <published>2026-12-21T07:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf</id>
     <title>Frankie Valli, lead singer of the Four Seasons, dies at 92</title>
@@ -548,16 +559,5 @@
     <summary>Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.</summary>
     <category term="Culture"/>
     <published>2026-12-15T09:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf</id>
-    <title>Saxony-Anhalt: AfD premier to establish 'remigration office'</title>
-    <updated>2026-12-15T09:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
-</p>]]></content>
-    <link href="https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.</summary>
-    <category term="News"/>
-    <published>2026-12-15T09:11:00+00:00</published>
   </entry>
 </feed>

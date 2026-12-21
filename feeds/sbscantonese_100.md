@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 21 日)
+
+*2026-12-21 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【聖誕前熱浪】全澳多州極端高溫 阿德雷德墨爾本料破40度
 
 *2026-12-21 14:40*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 09:30*
 
 2026 年 12 月 10 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 9 日)
-
-*2026-12-09 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

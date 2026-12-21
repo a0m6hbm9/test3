@@ -114,6 +114,40 @@
 
 
 ---
+### 博茨瓦纳总统向普京发出呼吁
+
+*2026-12-20 19:55｜Sherzod Isayev*
+
+博茨瓦纳总统杜马·吉迪恩·博科向俄罗斯同行弗拉基米尔·普京发出呼吁，表示必须停止招募本国公民站在俄军一边参加乌克兰战争。这一通过俄罗斯大使转达的请求，出现在莫斯科日益招募更多外国公民所引发的担忧不断加剧之际。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F06%2F16%2F11%2F12%2FynZsE997SJDJNC68FbICpaIfgYKSkp1r_low.jpg&q=75"></div><p align="center"><em>非洲领导人提出一项针对乌克兰的新计划</em></p>
+
+
+---
+### 美国参议院禁止进口中国汽车至2042年
+
+*2026-12-20 19:40｜Sherzod Isayev*
+
+美国参议院一致通过了对中国汽车的严厉禁令。现在，美国人至少到2042年都无法进入世界第二大汽车市场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F07%2FRkj4mlKaYZLWNGIbtdkiDdFBrriooB5n_low.webp&q=75"></div>
+
+美国一项新法案可能禁止销售梅赛德斯-奔驰汽车
+
+
+---
+### 法国正在讨论催泪瓦斯对女性的影响
+
+*2026-12-20 17:40｜Sherzod Isayev*
+
+法国国内对于警方在示威期间使用的催泪瓦斯可能对女性造成的影响，担忧日益加剧。特别是，此类物质对生殖健康的影响，尤其是对胎儿可能造成的严重危害，已成为激烈讨论的焦点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F07%2F13%2F35%2FYxSQXD1f1T5EywGpvslYi2kKmp7T5fD3_low.jpg&q=75"></div>
+
+世界卫生组织：宫颈癌在全球每两分钟夺走一名女性的生命
+
+
+---
 ### 特朗普的度假地从未G20峰会中赚了多少收入？
 
 *2026-12-20 17:00｜Sherzod Isayev*
@@ -123,6 +157,34 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F28%2F10%2F21%2Fzjww80jLs49wHtovLQ8NUKo1RtZX5fP4_low.webp&q=75"></div>
 
 西方媒体：尽管峰会办得非常奢华，但特朗普与习近平的峰会最终以失败告终
+
+
+---
+### 日本和歌山县发生5.7级地震
+
+*2026-12-20 11:40｜Sherzod Isayev*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F09%2F10%2F49%2FwW91SstvTFDRut1PgLgIU3rKqpcd3bUd_low.jpg&q=75"></div><p align="center"><em>日本发生7.5级地震</em></p>
+
+
+---
+### 日本将在2027年借款2467亿美元
+
+*2026-12-20 10:00｜Sherzod Isayev*
+
+日本政府计划从2027年4月开始的时期发行约2467亿美元的新国债。据知情人士透露。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F12%2F59%2FEweoybZzZVOEjhWwA01ZmDM8pjfBO2sl_low.jpg&q=75"></div><p align="center"><em>日本打算通过创纪录的庞大军事预算</em></p>
+
+
+---
+### 彭博社：特朗普正在加强对南高加索和中亚的关注
+
+*2026-12-20 09:45｜Sherzod Isayev*
+
+彭博社写道，尽管乌兹别克斯坦、阿塞拜疆和哈萨克斯坦不是G20成员，但白宫对这些国家的全方位关注有所加强，在多张官方集体合影中，这三个国家的总统占据了荣誉位置。该出版物指出，此次峰会因给予南高加索和中亚地区前所未有的外交和经济优先地位而令人难忘。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F20%2F09%2F20%2F4H5xxlnnAg52DVrTw7gPhiShk6p9XsG6_low.png&q=75"></div><p align="center"><em>五角大楼希望减少美国在波斯湾的军事存在</em></p>
 
 
 ---
@@ -206,60 +268,6 @@
 
 
 ---
-### 日本要求承认爱子公主为皇位继承人
-
-*2026-12-16 23:25｜Sherzod Isayev*
-
-在东京，支持承认爱子公主为日本皇位继承人的抗议游行已经开始。活动中呼吁废除确保只有男性享有继承权的首相高市早苗改革。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2020%2F10%2F05%2F07%2F35%2F8Of20bBccHec9lSUbWc1c2u0zosGwPo0_low.jpg&q=75"></div><p align="center"><em>日本呼吁美国合作监测中国在该地区的努力</em></p>
-
-
----
-### 国际足联不会对被暂停的大型投资项目进行独立审查
-
-*2026-12-16 23:11｜Sherzod Isayev*
-
-据“路透社”看到的一份文件，国际足球联合会（FIFA）拒绝了就与世界锦标赛相关的、被暂停的数十亿美元投资项目进行独立调查的呼吁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F08%2F20%2F21%2FRM34bV9looQqxviidGJZ1mcxS1XfVVaR_low.jpg&q=75"></div>
-
-乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性
-
-
----
-### 哈萨克斯坦和美国研究美国小型模块化反应堆
-
-*2026-12-16 23:00｜Sherzod Isayev*
-
-哈萨克斯坦原子能机构主席阿尔马萨达姆·萨特卡利耶夫与美国副国务卿克里斯托弗·兰道签署了关于小型模块化反应堆（SMR）技术的谅解备忘录。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F43%2FRop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp&q=75"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
-
-
----
-### 中国因强风暴宣布进入紧急状态
-
-*2026-12-16 22:58｜Sherzod Isayev*
-
-中国中部和东部地区遭遇强冬季风暴。强降雪、冻雨和严寒使居民出行困难。国家气象中心发布了风暴、结冰状况、冰冻气温和大风预警。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F25%2F20%2F14%2FU2UrAsMJJprfMsxSSzJRecjUBBzU6pVa_low.jpg&q=75"></div><p align="center"><em>台风“拉格萨”逼近，中国数百万人撤离</em></p>
-
-
----
-### 奥迪在美国建造其首座汽车工厂
-
-*2026-12-16 22:55｜Sherzod Isayev*
-
-大众汽车于12月16日批准了其奥迪部门在美国建造价值40亿美元工厂的计划。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F09%2F26%2F13%2F00%2Fb9xCRuycTKSEfCd40kyuSipqDtxdGeqM_low.jpg&q=75"></div>
-
-乌兹别克斯坦总统支持“比亚迪”公司在我国全面启动汽车生产的计划
-
-
----
 ### 齐罗阿特·米尔济约耶娃出席了以美国第一夫人名义举办的正式午宴
 
 *2026-12-15 10:04｜Sherzod Isayev*
@@ -339,6 +347,18 @@
 据BBC报道，政府宣布自2027年5月26日起，禁止16岁以下儿童使用社交网络。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F04%2F7fb4e8b8a407169d6c6d8265d807dafb_low.jpg&q=75"></div><p align="center"><em>英国呼吁企业转向新的网络防护系统</em></p>
+
+
+---
+### 国际足联不会对被暂停的大型投资项目进行独立审查
+
+*2026-12-16 23:11｜Sherzod Isayev*
+
+据“路透社”看到的一份文件，国际足球联合会（FIFA）拒绝了就与世界锦标赛相关的、被暂停的数十亿美元投资项目进行独立调查的呼吁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F08%2F20%2F21%2FRM34bV9looQqxviidGJZ1mcxS1XfVVaR_low.jpg&q=75"></div>
+
+乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性
 
 
 ---
@@ -545,25 +565,3 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性
-
-
----
-### 乌兹别克斯坦与巴基斯坦将发展朝觐旅游
-
-*2026-12-15 14:35｜Sherzod Isayev*
-
-在乌兹别克斯坦共和国旅游委员会与我国驻巴基斯坦大使馆合作下，为在国外广泛宣传乌兹别克斯坦旅游潜力，正在组织巴基斯坦纳格什班迪教团领袖和大型学者对我国进行考察访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F23%2F15%2F32%2FVBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png&q=75"></div>
-
-2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长
-
-
----
-### 171个破坏生态的建设项目的施工被暂时叫停
-
-*2026-12-15 13:24｜Sherzod Isayev*
-
-在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>

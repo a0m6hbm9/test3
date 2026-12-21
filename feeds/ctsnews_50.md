@@ -1,78 +1,74 @@
-### 卸任後拚選2028總統？　美眾院議長：不排除 - 國際
+### 議長連任夢碎！謝典霖「戒護就職」抗告　台中高分院駁回確定 - 政治
 
-*2026-12-21 15:00｜華視新聞網*
+*2026-12-21 15:20｜華視新聞網*
 
-卸任後拚選2028總統？ 美眾院議長：不排除
+議長連任夢碎！謝典霖「戒護就職」抗告 台中高分院駁回確定
 
-美國眾院議長強生，明年1月就要卸任議長大位，而他未來動向也備受矚目，現在傳出他不排除角逐2028年總統大位。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F6a%2F6f%2F14%2F146a6f1430e000a52acd47413dbaf2c5.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-強生雖在11月期中選舉，成功6度當選眾議員，但因共和黨席次落敗，導致他明年1月就將卸下議長寶座，而他最新接受CBS專訪時被問到是否角逐2028年總統提名？他說不排除任何可能性。除強生外，包含美國國務卿盧比歐、還有副總統范斯，都是共和黨內呼聲很高總統人選。
+國民黨彰化縣議長謝典霖涉貪污、賄選等案遭羈押禁見，在押期間仍連任縣議員，並有意爭取議長連任。不過他向法院聲請「戒護就職」遭彰化地院裁定駁回，謝典霖不放棄提起抗告，台中高分院今(21)日裁定駁回，全案不得再抗告，謝典霖確定無法在12月25日宣誓就職。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+台中高分院審理後認為，議長及副議長選舉，並非憲法明定的選舉事項。縣議員選舉正副議長，是以民意代表身分行使投票的法定職權，而非行使憲法的選舉權。是縣議會議員互選議長、副議長的投票權或被選舉權，與憲法保障人民的選舉權，尚屬有別。抗告意旨稱議長、副議長選舉事項是憲法參政權的行使，戒護就職是憲法參政權的保障，即難憑採。
 
-川普連結赤字與軍援成本 首爾稱美韓尚未就撤裁軍會談
+另，根據羈押法第23條第1、2項規定，被告僅在有「返家探視」必要性之情形下，得經看守所長官核准戒護返家探視。抗告意旨謂為保障憲法之參政權，戒護被告就職為刑事訴訟法第103條之1第1項規定，得聲請法院變更在押被告羈押處所之其他正當事由，即難憑採。
 
-烏軍猛炸克里米亞大橋 俄軍戰略要道暫時中斷
+台中高分院指出，謝典霖聲請戒護外出至彰化縣議會辦理宣誓就職，欲前往場所及接觸對象，與本案犯罪事實及相關共犯、證人具有密切關聯，無法排除原禁止接見、通信處分所欲防免被告勾串共犯、證人之風險。
 
-索托獲提名接任菲國副總統 資歷跨演藝、體壇與政壇
+台中高分院表示，謝典霖將來仍可透過補宣誓就職擔任縣議員，並無外出宣誓之必要性，亦無違維持羈押之目的所必要。因此原裁定駁回被告戒護就職之聲請，並無違誤，被告提起的抗告為無理由，應於駁回。本件裁定不得再抗告。
 
-烏前線城市札波羅熱開戰以來首豎耶誕樹 架網防無人機
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
 
-印度東部煤礦爆炸事故第9天 積水阻礙搜救進度
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
 
-期中選最後公開談話 川普坦言「現任總統政黨難勝」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=1"></div>
 
-馬來西亞執政聯盟分裂 國陣退出安華政府、內閣面臨重組
-
-法國兩少年涉策畫攻擊極左派政黨 遭控恐怖主義罪名
-
-1950年來最強聖嬰持續發威 厄瓜多洪災釀19死
-
-韓銀反對遷出首爾 青瓦台強調有義務遵循國家政策
-
-香港金融公司系統遭入侵 股票出現非本人授權交易
-
-挺范斯.盧比歐選總統 川普卻未講明「范盧」或「盧范」配
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113405.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611033096656.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F02%2Feb%2F7d%2F08%2F02eb7d08f71e501e3ed716d25dd34df0.webp&q=1"></div>
-
-防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
-
-標籤：美國、選舉、總統、議長、強生
+標籤：議員、就職、駁回、議長、謝典霖
 
 
 ---
-### 為廢死議題槓上！王世堅嗆「不要嘰嘰喳喳」　鍾明軒反擊：不要做超人的回答 - 政治
+### 華視陪你過除夕！YOYO家族18人首度合體 王識賢、温嵐超強卡司登《2027 WE ARE 我們的除夕夜》 - 娛樂
 
-*2026-12-21 14:48｜華視新聞網*
+*2026-12-21 15:10｜華視新聞網*
 
-為廢死議題槓上！王世堅嗆「不要嘰嘰喳喳」 鍾明軒反擊：不要做超人的回答
+華視陪你過除夕！YOYO家族18人首度合體 王識賢、温嵐超強卡司登《2027 WE ARE 我們的除夕夜》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3d%2F11%2Fe4%2F9f%2F3d11e49f3f522c1389c5088cc3b96ba6.webp&q=1"></div><p align="center"><em>圖／資料照、鍾明軒臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F9e%2Fba%2F60%2Fe49eba60805cac9440ca8e8cafc16dbf.webp&q=75"></div><p align="center"><em>「東森YOYO家族」18位哥哥姐姐首度大集合！</em></p>
 
-台南殺警案兇嫌林信吾二審逆轉逃死，引發社會譁然。網紅鍾明軒今（21）日就點名民進黨立委王世堅，痛批其擅長經營政治形象，看似主張反廢死立場，但實際上卻曾在2024年對一位曾任廢死聯盟執行委員的大法官被提名人廖福特，投下同意票。王世堅則反批鍾不要唧唧喳喳，坦言可能不熟廖福特才有疏忽等。對此，鍾明軒稍早也再發聲反嗆。
+文化總會製作、華視與三立電視首播的春節特別節目《2027 WE ARE 我們的除夕夜》（下稱《WE ARE》）今年已邁入第五年。今（21）日公布首波卡司，再度由吳姍儒 Sandy接下主持棒，與《WE ARE》一起陪伴大家過除夕，表演卡司則包含參與多部影視作品演出的影視歌三棲天王王識賢、亞洲唱跳女王温嵐，以及許哲珮、洪佩瑜 Pei-Yu Hung等，而今年更是東森YOYO家族首次18位哥哥姐姐同台共演，為大家帶來從9歲到99歲老少咸宜的除夕節目。
 
-針對林信吾二審判決，王世堅日前受訪表達不滿，痛批法官「沽名釣譽、下台」，隨後有網友轉發網上，指出以前看王世堅真心覺得清流，但開始覺得是認真在演戲。每次都看到他大聲疾呼、悲痛呼籲，但這幾年發現根本沒改變任何事，所有不公不義的事完全沒改善。
+文總表示，《WE ARE》不斷找尋大型除夕節目新的可能性，在娛樂性之外，納入台灣文化及時代共鳴，讓不同世代、不同背景的觀眾，都能在這一晚找到自己的故事。電影是台灣人重要娛樂，也是許多人的共同回憶，《WE ARE》將不同年代的經典影視作品搬上舞台，並由創作才女魏如昀、金曲歌后曹雅雯、全能音樂人小宇 宋念宇接續登場演出，帶來多首電影熱門主題曲，最後則是出演多部電影的影視歌三棲天王王兼「角頭仁哥」王識賢登台共演，搭配台灣絃樂團、絲竹空爵士樂團、尼布恩合唱團 Nibun Chorus的演奏，以及文總《匠人魂》影像專案主角之一的看板繪師謝森山，他以手繪的時代感結合多部經典電影畫作，點綴《WE ARE》舞台，跟觀眾一起重溫多部台灣經典影視作品。
 
-沒想到，竟釣出鍾明軒也來留言嗆王世堅「這條賽道，也是背後有一群人支持，他才可以這麼做」。指出2024年有一位大法官被提名人劉靜怡，當時是台大教授，王世堅投下不同意票，原因是不喜歡其個性以及主張廢死；但在同一份大法官提名名單裡，還有一位叫廖福特，當時是中研院研究員，曾擔任廢死聯盟的執行委員一職，王世堅卻投下同意票，因此質疑王是否演戲。
+吳姍儒 Sandy再度擔任《WE ARE》主持
 
-鍾明軒更狠批「後來看久了就知道，王委員非常擅長經營一種政治形象，王委員的幕僚再不給老闆更換新賽道，或是安排幾堂新的表演課，他的這套表演終究有一天會被看破」。對此，王世堅受訪表示，對於廖福特可能不熟，是不是疏忽還是怎樣，但當時因為劉靜怡主張廢死，所以投下反對票，強調自己是說到做到，「我做事也沒有什麼黑臉、白臉，該做的事就要做，所以他（鍾明軒）不要在那邊嘰嘰喳喳，我不吃這一套！」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5d%2Fa8%2F8d%2Ffc%2F5da88dfc6f7f9751defebea44846936f.webp&q=1"></div>
 
-王世堅也喊話，面對目前的法令制度，不該細分誰做得不夠，大家努力改善情況都來不及，感嘆「怎麼會打擊跟自己一起往正確方向走的人？我們不是超人，該做的都有在做，不用這樣互相質疑，小人才會這樣做」。
+明（2027）年《WE ARE》也持續將台灣生生不息的島嶼樣貌在舞台上呈現給觀眾，邀請華語音樂中最具代表性的創作歌手之一許哲珮，與上個月剛拿下第63屆金馬獎「最佳原創電影歌曲獎」的洪佩瑜 Pei-Yu Hung，及《聲林之王2》出道，入圍第36屆金曲獎最佳華語女歌手獎，有著流量女王之稱的陳忻玥，演唱多首富含島嶼意象的歌曲，並搭配新竹直笛合奏團、躍動打擊樂團輪番演奏，此橋段更與紙雕塑藝術家鍾凱翔Kai-Xiang Zhong合作，以台灣特有種發想，將藝術作品作為舞台設計一環，為演出橋段增添層次及美感。
 
-對此，鍾明軒則再回應，「承認你不是超人，這沒有問題，但既然承認不是超人，那就不要做超人的回答」，指出王一方面用話語提供中間選民「可能改變的力量」，實際上在自己的職位上又做另一套。
+《WE ARE》主題WE ARE MEMORIES，由王識賢、魏如昀、曹雅雯、小宇 宋念宇帶來多首電影經典歌曲
 
-鍾明軒質疑，2024年廖福特就在接受質詢的時候公開在立法院說過，曾經擔任過廢死聯盟的執行委員，12天後王世堅就為其投下同意票，結果今天訪問竟然回答「廖福特可能我不熟 是不是疏忽還怎樣？」痛批王當年行駛的是大法官人士同意權，不是今天立法院便當要吃什麼欸。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F76%2F56%2F3b%2Ff3%2F76563bf37bd42b2821fc445fb16939ff.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113305.jpg"></div>
+過往大受好評的男女團偶像主題也將再度登上《WE ARE》舞台，邀請到二度參與《WE ARE》的「全能男團」FEniX，聯手台灣女團選秀綜藝節目《菱格世代DD52》脫穎而出的G.O.F，及有著最強新人女團之稱的W!nky，演唱多首熱門舞曲，此段節目更將串聯相隔10年正式回歸並推出全新華語專輯《特有．種》的温嵐，與征戰多國達人秀等世界舞台的台灣之光「即將成真火舞團」，以及SUGAR Dance Studio 共演，華麗卡司陣容帶來跨世代共鳴的精彩演出。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114168.jpg"></div>
+《WE ARE》主題WE ARE COLORFUL，邀請許哲珮、洪佩瑜 Pei-Yu Hung及陳忻玥，演唱多首富含島嶼意象的歌曲
 
-標籤：王世堅、大法官、二審、鍾明軒、林信吾
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7b%2F92%2F05%2F40%2F7b92054014b676c36e598c7aaad493aa.webp&q=1"></div>
+
+《WE ARE》致力於打造9到99歲都能同歡的春節特別節目，明年節目首次邀請東森YOYO家族登台演出，也將是18位哥哥姐姐第一次全員同台共演，搭配奪得國內許多獎項的HRC KiDS兒童舞蹈學院，及建中樂旗隊一同表演，不僅是三組團體首次同台，更在演出曲目下足心思，除了帶來東森YOYO家族熱門歌曲，也將演出多首卡通歌曲，期待為大朋友、小朋友們帶來別具意義的歡樂除夕夜。
+
+《WE ARE》主題WE ARE THE GENERATION，由FEniX、G.O.F、W!nky及温嵐，透過不同年代的音樂風格與舞台能量交會，串起經典與新世代流行律動
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F13%2Fb5%2F96%2F12%2F13b596128e78c02dfc90e7e0b8a00acf.webp&q=75"></div>
+
+文總春節特別節目《2027 WE ARE 我們的除夕夜》將於2027年2月5日晚間8時播出至翌日0時，播出電視頻道包含華視、三立都會台、三立台灣台、中華電信MOD；網路平台包含文總官方YouTube、Hami Video、LINE TODAY；海外則有三立國際台及TaiwanPlus同步向全世界觀眾播送。更多演出陣容與節目資訊，請持續鎖定文總粉絲專頁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612083109801.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611173102036.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611093099021.jpg&q=1"></div>
+
+標籤：王識賢、魏如昀、温嵐、宋念宇、曹雅雯、吳姍儒、許哲珮、陳忻玥、WE ARE、洪佩瑜
 
 
 ---
@@ -220,7 +216,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611263105519.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114150.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114150.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114152.jpg&q=75"></div>
 
@@ -246,7 +242,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 陳亭妃這話沒點名誰，但聽起來也是意有所指，這回針對各地正副議長選舉，各縣市都有督導小組，台南除了市長黃偉哲及準市長陳亭妃，還有親賴系的立委林俊憲。立委(民)林俊憲說：「賴清德主席他很嚴厲的來執行黨紀的要求，那我相信這一次不會(跑票)啦。」畢竟這場選舉，牽動未來四年台南市府會關係，更是賴總統的本命區，民進黨內步步為營。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113676.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113676.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113355.jpg&q=75"></div>
 
@@ -272,11 +268,11 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 新北市議員(國)黃心華說：「如果張麗善可以北上擔任新北市副市長，除了可以利用其行政長才促進北北基的跨縣市治理之外，也可以服務雲林80萬的旅外鄉親。」究竟小內閣會不會再添大咖，李四川辦公室表示靜待後續公布。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114076.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114076.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611163101566.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611163101566.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110852.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110852.jpg&q=75"></div>
 
 標籤：內閣、張麗善、李四川、副市長、新北市
 
@@ -302,7 +298,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2Ffe%2F6e%2Faa%2Fdefe6eaa738a6125e75a67fbad13ac69.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=1"></div>
 
 標籤：國民黨、議員、鄭麗文、退黨、蔡旺璉、藍敏煌
 
@@ -324,7 +320,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 謝國樑強調，市政府在正副議長選舉上沒有角色，唯一立場就是做好施政，另外，電動公車在本周上路，這是近日最忙碌的一件事，同時也喊話國民黨的支持者，現在碰上困難時刻，大家更不該灰心氣餒，反而要團結起來。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114150.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114150.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2Ffe%2F6e%2Faa%2Fdefe6eaa738a6125e75a67fbad13ac69.webp&q=75"></div>
 
@@ -356,7 +352,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088252.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610053086186.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610053086186.jpg&q=75"></div>
 
 標籤：火警、住戶、電動車、起火
 
@@ -382,39 +378,9 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2Fb1%2Fd7%2F9a%2Fe2b1d79af34d2df3b75849738f0c7987.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114143.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114143.jpg&q=75"></div>
 
 標籤：漲價、湯圓、冬至
-
-
----
-### 300棵落羽松翠綠轉金黃　生態公園美景映眼簾 - 綜合
-
-*2026-12-19 18:45｜華視新聞網*
-
-300棵落羽松翠綠轉金黃 生態公園美景映眼簾
-
-位在桃園大溪的月眉人工濕地生態公園，種植300多棵落羽松，樹影倒映在溼地生態池形成壯麗美景，讓遊客想一來再來。不過今年因為暖冬影響，樹葉轉黃的速度較慢，想欣賞整片橘紅美景的遊客可能要再等。
-
-整片落羽松林，逐漸從翠綠轉為金黃色、紅褐色，層層疊疊相間，樹影倒映在水面上，放眼望去有如名畫般的美景，讓人覺得彷彿置身仙境。
-
-遊客忍不住拿起手機合照，將這美如畫的風景拍下，珍藏寶貴回憶，民眾把握好天氣出遊，來到桃園大溪的，月眉人工濕地生態公園，距離大溪老街只要10分鐘的車程，不只能將落羽松美景盡收眼底，還有10座生態池景觀，讓遊客一來還想再來。
-
-遊客說：「去年就有來過了，因為這邊太美了。」、「這個地方我們常常來嘛，現在就是落羽松的旺季，它這個時候的顏色最漂亮，今天又有好天氣又有太陽，所以我們喜歡拍這個照，錄這個倒影啦，倒影很漂亮。」
-
-三百多棵水生落羽松，隨著天氣變化，呈現既精緻又壯麗的景色，只不過以往年狀況來看，落羽松應該在11月中下旬到12月初，局部先轉金黃，到了12月中旬到隔年1月期間，通常因寒流催化會轉為橘紅與紅褐色，也是賞松的最佳時機，到了2月前後樹葉才會逐漸掉落。
-
-遊客說：「還不夠美啦說真的，以後還會更美。」
-
-今年因為暖冬影響，落羽松轉黃的速度也慢了下來，儘管即將進入12月下旬，氣溫還是相當溫暖，如果想要欣賞，更具有秋冬氛圍的橘紅落羽松，可能還要再等等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113979.jpg&q=75"></div>
-
-標籤：生態、溼地、大溪、落羽松、仙境
 
 
 ---
@@ -540,6 +506,76 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 
 ---
+### 原美軍諾克斯級巡防艦　宜陽艦服役逾半世紀 - 政治
+
+*2026-12-19 09:00｜華視新聞網*
+
+原美軍諾克斯級巡防艦 宜陽艦服役逾半世紀
+
+發生火警的「宜陽號巡防艦」，在美、台兩國海軍服役合計已經超過50年，不僅是台灣東部海域的反潛主力，去年元宵節更曾在海上第一線，與共軍淮北艦無線電喊話應處，戰備表現亮眼，後續修復與戰力銜接，也成為外界關注焦點。
+
+去年元宵節共軍淮北艦，在台灣周邊海域巡航時，透過無線電隔空喊話，當時站在第一線近距離監控應處的，正是海軍宜陽艦。海軍宜陽艦VS.解放軍淮北艦(114.2.12)說：「中國海軍淮北艦叫，我是宜陽艦，請回答。」這艘舷號939的宜陽艦，前身是美國海軍諾克斯級巡防艦，1974年在美軍服役，1998年移交台灣，1999年正式成軍，在美、台兩國服役時間加起來，已經超過50年，肩負深水海域的水下監控重任。
+
+戰略學專家林穎佑說：「它的最主要任務在做偵蒐反潛，那因為有拖曳聲納所以它其實在這一個，潛艦攻擊或偵蒐上面有它比較重要的一個位置。」不僅水下反潛戰力強大，2006年完成「武三化」改裝後，強化了區域防空能力，近年面對共軍頻頻擾台，宜陽艦屢屢站在最前線，2023年解放軍環台軍演，它曾在東部外海緊盯共軍徐州號，雙方一度逼近到只剩5海里。戰備表現亮眼，如今卻在維修期間傳出火警，後續修復與戰力銜接，也成為外界關注焦點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
+
+標籤：火警、巡防艦、宜陽號
+
+
+---
+### 卸任後拚選2028總統？　美眾院議長：不排除 - 國際
+
+*2026-12-21 15:00｜華視新聞網*
+
+卸任後拚選2028總統？ 美眾院議長：不排除
+
+美國眾院議長強生，明年1月就要卸任議長大位，而他未來動向也備受矚目，現在傳出他不排除角逐2028年總統大位。
+
+強生雖在11月期中選舉，成功6度當選眾議員，但因共和黨席次落敗，導致他明年1月就將卸下議長寶座，而他最新接受CBS專訪時被問到是否角逐2028年總統提名？他說不排除任何可能性。除強生外，包含美國國務卿盧比歐、還有副總統范斯，都是共和黨內呼聲很高總統人選。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+川普連結赤字與軍援成本 首爾稱美韓尚未就撤裁軍會談
+
+烏軍猛炸克里米亞大橋 俄軍戰略要道暫時中斷
+
+索托獲提名接任菲國副總統 資歷跨演藝、體壇與政壇
+
+烏前線城市札波羅熱開戰以來首豎耶誕樹 架網防無人機
+
+印度東部煤礦爆炸事故第9天 積水阻礙搜救進度
+
+期中選最後公開談話 川普坦言「現任總統政黨難勝」
+
+馬來西亞執政聯盟分裂 國陣退出安華政府、內閣面臨重組
+
+法國兩少年涉策畫攻擊極左派政黨 遭控恐怖主義罪名
+
+1950年來最強聖嬰持續發威 厄瓜多洪災釀19死
+
+韓銀反對遷出首爾 青瓦台強調有義務遵循國家政策
+
+香港金融公司系統遭入侵 股票出現非本人授權交易
+
+挺范斯.盧比歐選總統 川普卻未講明「范盧」或「盧范」配
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113405.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611033096656.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F02%2Feb%2F7d%2F08%2F02eb7d08f71e501e3ed716d25dd34df0.webp&q=1"></div>
+
+防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
+
+標籤：美國、選舉、總統、議長、強生
+
+
+---
 ### 寵物玩具「一咬就碎.掉色」飼主憂　速食店：符安全標準 - 綜合
 
 *2026-12-20 19:20｜華視新聞網*
@@ -600,7 +636,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 倒數時刻空之夢摩天輪動畫伴隨300秒高密度環狀璀璨煙火齊發。陪伴歌迷在煙火與倒數聲中迎接嶄新一年。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a4/38/44/94/a4384494bdebd86604e8f488f98f7722.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa4%2F38%2F44%2F94%2Fa4384494bdebd86604e8f488f98f7722.webp&q=75"></div>
 
 麗寶樂園年末歡樂大放送，12月25日至27日耶誕假期限定，18歲以下免費入園！
 
@@ -608,7 +644,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8a%2F6f%2F38%2Fb4%2F8a6f38b4d22e9f0403b06bc261dc99ca.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7e/82/45/ec/7e8245ec0241a1b7fdcc9c193bff1637.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7e%2F82%2F45%2Fec%2F7e8245ec0241a1b7fdcc9c193bff1637.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa8%2F6d%2F9f%2Fe1%2Fa86d9fe11539988a677d98e779392e0c.webp&q=75"></div><p align="center"><em>金曲歌后孫淑媚擔任倒數前演出</em></p>
 
@@ -672,7 +708,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F02%2Feb%2F7d%2F08%2F02eb7d08f71e501e3ed716d25dd34df0.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114211.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114211.jpg&q=75"></div>
 
 標籤：詐騙、apple、打詐中心
 
@@ -712,7 +748,7 @@ Anthropic共同創辦人麥坎德利許(2024)說：「我們必須盡快想出�
 
 殺警案改判無期家屬泣 台南高分檢今正式上訴
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114142.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114142.jpg&q=1"></div>
 
 北車大廳「黑白格」移工席地坐 台鐵未勸阻稱：開放空間
 
@@ -1038,6 +1074,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114156.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114156.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

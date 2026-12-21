@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 21 日)
+
+*2026-12-21 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【聖誕前熱浪】全澳多州極端高溫 阿德雷德墨爾本料破40度
 
 *2026-12-21 14:40*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【醫家等你Call】選用軟毛牙刷較理想？手動電動刷法各有不同
-
-*2026-12-15 17:32*
-
-牙刷種類繁多，刷毛有軟硬之分，刷頭亦有大小選擇。近年電動牙刷成為不少人的日常用品，應該如何選擇？雪梨牙醫尹元晧醫生 (Dr Y.H. Wan) 在【醫家等你Call】表示，選擇牙刷最重要使用軟毛刷頭，避免長期使用中毛或硬毛牙刷，以免日積月累磨損牙肉及牙根位置。至於刷毛長短及平頭或波浪形設計分別不大，正確刷牙方法反而更重要。 #sbsaudiopodcast #sbscantonese #cantonese

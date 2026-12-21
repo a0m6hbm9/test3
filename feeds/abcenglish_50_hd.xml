@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T07:13:40+00:00</updated>
+  <updated>2026-12-21T07:36:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208</id>
+    <title>AI used to detect crime in real time amid fears of 'Big Brother' surveillance</title>
+    <updated>2026-12-21T07:36:19+00:00</updated>
+    <author>
+      <name>Lucy Murray and Blake Kagi</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208"/>
+    <summary>Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.</summary>
+    <category term="AI"/>
+    <category term="Police"/>
+    <category term="AI Ethics"/>
+    <category term="Crime"/>
+    <published>2026-12-21T07:36:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492</id>
+    <title>Remote SA residents travel hours to buy food after Woolworths cyber attack</title>
+    <updated>2026-12-21T07:30:25+00:00</updated>
+    <author>
+      <name>Isabella Kelly and Tom Mann</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"/>
+    <summary>Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-21T07:30:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608</id>
+    <title>Grant confirms Storm exit after signing with Titans</title>
+    <updated>2026-12-21T07:18:46+00:00</updated>
+    <content type="html"><![CDATA[<p>After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608"/>
+    <summary>After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.</summary>
+    <category term="NRL"/>
+    <category term="Rugby League"/>
+    <category term="Sport"/>
+    <published>2026-12-21T07:18:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/protest-over-kgari-fraser-island-name-change-proposal/107523912</id>
     <title>Protesters rally against K'gari name change</title>
@@ -40,7 +85,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/nsw-court-told-witness-misheard-in-alleged-antisemitism-trial/107525122</id>
-    <title>Officer concedes to 'major oversight' at alleged antisemitic incident</title>
+    <title>Witness '99 per cent sure' she heard antisemitic remark, court told</title>
     <updated>2026-12-21T06:41:04+00:00</updated>
     <author>
       <name>Victoria Pengilley</name>
@@ -56,10 +101,10 @@
     <id>https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072</id>
     <title>Melbourne childcare centre shut down after child burnt, another fed allergens</title>
     <updated>2026-12-21T06:25:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road,
+    <content type="html"><![CDATA[<p>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072"/>
-    <summary>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road,</summary>
+    <summary>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.</summary>
     <category term="Child Care"/>
     <category term="Children"/>
     <category term="Children's Health"/>
@@ -340,44 +385,5 @@
     <summary>Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.</summary>
     <category term="Personal Finance"/>
     <published>2026-12-21T02:00:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506</id>
-    <title>Ryan Bayldon-Lumsden acquitted of stepfather's murder</title>
-    <updated>2026-12-21T01:59:01+00:00</updated>
-    <author>
-      <name>Nicholas McElroy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506"/>
-    <summary>Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.</summary>
-    <category term="Courts"/>
-    <published>2026-12-21T01:59:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838</id>
-    <title>Spinner joins growing Australian Test injury list</title>
-    <updated>2026-12-21T01:55:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838"/>
-    <summary>Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.</summary>
-    <category term="Sport"/>
-    <category term="Cricket"/>
-    <published>2026-12-21T01:55:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436</id>
-    <title>Alleged mistreatment of Tasmanian racing animals referred for investigation</title>
-    <updated>2026-12-21T01:27:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436"/>
-    <summary>Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.</summary>
-    <category term="Horse Racing"/>
-    <category term="Harness Racing"/>
-    <category term="Greyhound Racing"/>
-    <published>2026-12-21T01:27:32+00:00</published>
   </entry>
 </feed>

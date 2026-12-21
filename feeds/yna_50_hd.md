@@ -474,6 +474,8 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### 韩美元首商定推动安全磋商提速
@@ -541,6 +543,8 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---
@@ -730,6 +734,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
+
 
 ---
 ### 韩秘领导人举行会谈 商定深化经贸与军工合作
@@ -907,6 +913,8 @@ lizhengyun@yna.co.kr
 *2026-12-18 15:33｜中文新闻组*
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122118350088100_P2.jpg&q=75"></div><p align="center"><em>敦促查明空难真相</em></p>
 
 
 ---

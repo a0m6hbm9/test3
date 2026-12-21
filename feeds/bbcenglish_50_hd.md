@@ -1,3 +1,11 @@
+### Joanne Young says she will look ex-husband in the eye at sentencing over abuse
+
+*2026-12-21 06:16*
+
+Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
+
+
+---
 ### Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
 
 *2026-12-21 05:35*
@@ -14,27 +22,11 @@ The Sun on Sunday reports the two diplomats fled the UK after allegations of rap
 
 
 ---
-### Joanne Young says she will look ex-husband in the eye at sentencing over abuse
+### Councils confident they can offer all rough sleepers route off street by Christmas
 
-*2026-12-21 06:16*
+*2026-12-21 07:37*
 
-Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
-
-
----
-### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-
-*2026-12-21 03:20*
-
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-
----
-### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-
-*2026-12-21 06:32*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
+The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
 
 
 ---
@@ -62,11 +54,19 @@ Tomasz Schafernaker presented his last BBC weather forecast during the News at T
 
 
 ---
-### William drags Christmas tree as family laugh in festive photos
+### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 
-*2026-12-20 13:33*
+*2026-12-21 06:32*
 
-The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
+### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
+
+*2026-12-21 07:25*
+
+William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
 
 
 ---
@@ -78,19 +78,19 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
+### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+*2026-12-21 03:20*
+
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+
+---
 ### European investigators to arrive in Serbia to help establish cause of deadly explosion
 
 *2026-12-21 05:14*
 
 A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
-
-
----
-### Safety warning issued two years before Glasgow carnival ride accident
-
-*2026-12-20 15:38*
-
-A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
 
 
 ---
@@ -150,19 +150,19 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
-
-*2026-12-21 02:10*
-
-William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
-
-
----
 ### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
 *2026-12-20 15:29*
 
 The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
+
+
+---
+### William drags Christmas tree as family laugh in festive photos
+
+*2026-12-20 13:33*
+
+The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 
 
 ---
@@ -174,11 +174,27 @@ Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a loca
 
 
 ---
+### 'Dunesday' helps smash US box office record with $465m weekend
+
+*2026-12-20 20:05*
+
+Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+
+
+---
 ### Former Australian councillor acquitted of stepfather's murder
 
 *2026-12-21 04:30*
 
 The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
+
+
+---
+### Safety warning issued two years before Glasgow carnival ride accident
+
+*2026-12-20 15:38*
+
+A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
 
 
 ---

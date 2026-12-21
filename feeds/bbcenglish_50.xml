@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T06:32:34+00:00</updated>
+  <updated>2026-12-21T07:37:50+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o</id>
+    <title>Joanne Young says she will look ex-husband in the eye at sentencing over abuse</title>
+    <updated>2026-12-21T06:16:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"/>
+    <summary>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.</summary>
+    <published>2026-12-21T06:16:59+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo</id>
     <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
@@ -31,34 +41,14 @@
     <published>2026-12-20T21:06:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o</id>
-    <title>Joanne Young says she will look ex-husband in the eye at sentencing over abuse</title>
-    <updated>2026-12-21T06:16:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
+    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
+    <title>Councils confident they can offer all rough sleepers route off street by Christmas</title>
+    <updated>2026-12-21T07:37:50+00:00</updated>
+    <content type="html"><![CDATA[<p>The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"/>
-    <summary>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.</summary>
-    <published>2026-12-21T06:16:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
-    <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-    <updated>2026-12-21T03:20:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
-    <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
-    <published>2026-12-21T03:20:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-    <updated>2026-12-21T06:32:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-21T06:32:34+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
+    <summary>The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.</summary>
+    <published>2026-12-21T07:37:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo</id>
@@ -91,14 +81,24 @@
     <published>2026-12-20T23:52:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
-    <title>William drags Christmas tree as family laugh in festive photos</title>
-    <updated>2026-12-20T13:33:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
+    <updated>2026-12-21T06:32:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
-    <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
-    <published>2026-12-20T13:33:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-21T06:32:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
+    <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
+    <updated>2026-12-21T07:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o"/>
+    <summary>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.</summary>
+    <published>2026-12-21T07:25:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
@@ -111,6 +111,16 @@
     <published>2026-12-20T19:08:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
+    <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
+    <updated>2026-12-21T03:20:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
+    <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
+    <published>2026-12-21T03:20:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
     <title>European investigators to arrive in Serbia to help establish cause of deadly explosion</title>
     <updated>2026-12-21T05:14:59+00:00</updated>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"/>
     <summary>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</summary>
     <published>2026-12-21T05:14:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c83vvxr5k903o</id>
-    <title>Safety warning issued two years before Glasgow carnival ride accident</title>
-    <updated>2026-12-20T15:38:02+00:00</updated>
-    <content type="html"><![CDATA[<p>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c83vvxr5k903o"/>
-    <summary>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.</summary>
-    <published>2026-12-20T15:38:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo</id>
@@ -201,16 +201,6 @@
     <published>2026-12-21T00:43:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
-    <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
-    <updated>2026-12-21T02:10:32+00:00</updated>
-    <content type="html"><![CDATA[<p>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o"/>
-    <summary>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.</summary>
-    <published>2026-12-21T02:10:32+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
     <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
     <updated>2026-12-20T15:29:13+00:00</updated>
@@ -219,6 +209,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
     <summary>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.</summary>
     <published>2026-12-20T15:29:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
+    <title>William drags Christmas tree as family laugh in festive photos</title>
+    <updated>2026-12-20T13:33:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
+    <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
+    <published>2026-12-20T13:33:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy00ny6dre9o</id>
@@ -231,6 +231,16 @@
     <published>2026-12-21T05:06:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>
+    <title>'Dunesday' helps smash US box office record with $465m weekend</title>
+    <updated>2026-12-20T20:05:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"/>
+    <summary>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.</summary>
+    <published>2026-12-20T20:05:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckpqqj1857j3o</id>
     <title>Former Australian councillor acquitted of stepfather's murder</title>
     <updated>2026-12-21T04:30:47+00:00</updated>
@@ -239,6 +249,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckpqqj1857j3o"/>
     <summary>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.</summary>
     <published>2026-12-21T04:30:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c83vvxr5k903o</id>
+    <title>Safety warning issued two years before Glasgow carnival ride accident</title>
+    <updated>2026-12-20T15:38:02+00:00</updated>
+    <content type="html"><![CDATA[<p>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c83vvxr5k903o"/>
+    <summary>A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.</summary>
+    <published>2026-12-20T15:38:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
