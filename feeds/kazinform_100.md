@@ -10,7 +10,7 @@
 
 （哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫21日晚乘专机，飞抵圣彼得堡。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/7eb91f1a-bd54-40e2-ac78-7b2516eda5d5.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Президент Касым-Жомарт Токаев прибыл в Санкт-Петербург</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F7eb91f1a-bd54-40e2-ac78-7b2516eda5d5.avif&q=75"></div><p align="center"><em>Image 8: Президент Касым-Жомарт Токаев прибыл в Санкт-Петербург</em></p>
 
 Фото: Акорда
 
@@ -18,11 +18,11 @@
 
 据此前报道 ，托卡耶夫总统将于12月21日至22日期间对圣彼得堡进行工作访问。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/a6086419-fdae-4720-8b23-1db3ad86bdab.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Тоқаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fa6086419-fdae-4720-8b23-1db3ad86bdab.webp&q=75"></div><p align="center"><em>Image 9: Тоқаев</em></p>
 
 Фото: Ақорда
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/7d69c4be-30fc-4355-adc6-80e16963d95c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: Тоқаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F7d69c4be-30fc-4355-adc6-80e16963d95c.webp&q=75"></div><p align="center"><em>Image 10: Тоқаев</em></p>
 
 木合塔尔 哈力木拉 编译
 
@@ -74,7 +74,7 @@
 
 > “配送时间将缩短，订单配送将更加稳定且具有可预见性，商品退货也将更加便捷。同时，对跨境货运中介的依赖程度将有所降低。这对国家而言同样有利，因为财政预算将获得额外税收收入，并创造新的就业岗位。”卡希科夫说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-30/f3efb256-d6ed-4663-9e19-3d2828b0976b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Pinduoduo, сауда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-11-30%2Ff3efb256-d6ed-4663-9e19-3d2828b0976b.webp&q=75"></div><p align="center"><em>Image 1: Pinduoduo, сауда</em></p>
 
 Коллаж: Kazinform/ Nano Bananа
 
@@ -108,7 +108,7 @@
 
 目前，根据欧亚经济联盟相关规定，个人自用商品单个包裹价值不超过200欧元、重量不超过31公斤的，可免缴关税。超过规定限额的，需按超出金额的15%缴纳关税。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-19/026eaa94-45c1-4ab7-a980-02f8871bab84.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Pinduoduo и Claude после налоговой проверки уплатили в бюджет Казахстана 8 млрд теңге</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-19%2F026eaa94-45c1-4ab7-a980-02f8871bab84.webp&q=75"></div><p align="center"><em>Image 2: Pinduoduo и Claude после налоговой проверки уплатили в бюджет Казахстана 8 млрд теңге</em></p>
 
 Фото: Kazinform/ИИ
 
@@ -148,7 +148,7 @@
 
 此次获批的重点科研方向涵盖原子能与核技术、农业产业综合体、工业、医疗卫生与制药、道路建设、航天技术及劳动安全等领域。相关科研项目和计划的资金支持将覆盖2027—2029年，以保障完整科研周期的实施。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1c583b71-bf2b-4bf7-9557-6d937752fcc8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 66 приоритетных научных исследований утвердили в Казахстане на ближайшие три года</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F1c583b71-bf2b-4bf7-9557-6d937752fcc8.webp&q=75"></div><p align="center"><em>Image 1: 66 приоритетных научных исследований утвердили в Казахстане на ближайшие три года</em></p>
 
 Фото: Правительство РК
 
@@ -156,7 +156,7 @@
 
 科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）介绍了进一步推动国内科学事业发展的相关建议，重点包括加强科研与实体经济的联系、提高科研资金使用效率，以及明确现有科研管理机构之间的职责分工。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f2a95f4e-528f-48cb-a46c-aec47d5ba7fe.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Ff2a95f4e-528f-48cb-a46c-aec47d5ba7fe.webp&q=75"></div><p align="center"><em>Image 2: а</em></p>
 
 Фото: Үкімет
 
@@ -164,37 +164,37 @@
 
 道路建设领域，会议批准了高模量沥青混凝土研发及水泥混凝土道路施工技术改进项目。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1fc91f0f-a469-43d4-8b8c-edfd3397745f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F1fc91f0f-a469-43d4-8b8c-edfd3397745f.webp&q=75"></div><p align="center"><em>Image 3: а</em></p>
 
 政府副总理兼交通部部长阿赛勒·扎纳索娃（Әсел Жанасова）介绍称，计划针对不同气候区域研发至少三种沥青混凝土配方，以提高路面质量和耐久性，将道路维修间隔延长至少15%，并降低道路养护成本。
 
 航天技术领域，政府副总理兼人工智能和数字发展部部长扎苏兰·马迪耶夫（Жаслан Мәдиев）介绍了哈萨克斯坦首个近月空间望远镜项目。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/8ed1add2-31c1-4764-bfa1-12b54a766094.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F8ed1add2-31c1-4764-bfa1-12b54a766094.webp&q=75"></div><p align="center"><em>Image 4: а</em></p>
 
 2027—2029年，计划开展该望远镜工程模型的研发和测试工作，用于空间探测及潜在危险小行星的识别。项目实施将进一步提升哈萨克斯坦在空间科学研究及太空威胁监测方面的能力。
 
 工业领域，政府副总理兼工业和建设部部长叶尔玛甘别特·布列克帕耶夫（Ермағанбет Бөлекпаев）介绍了研制6种农业机械试验样机、完善国内认证检测体系，以及开发复杂矿物原料和工业固体废弃物加工技术、提取关键金属等方面的科研计划。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4cd2ac57-2809-4997-aa7f-b53c7b3f349d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Ермағанбет Бөлекпаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F4cd2ac57-2809-4997-aa7f-b53c7b3f349d.webp&q=75"></div><p align="center"><em>Image 5: Ермағанбет Бөлекпаев</em></p>
 
 原子能与核技术领域，哈萨克斯坦原子能署署长阿勒玛斯阿达姆·萨特卡利耶夫（Алмасадам Сәтқалиев）提出了10项科学技术任务，旨在扩大辐射技术和核物理技术在工业、医疗、农业及生态环保领域的实际应用范围。
 
 相关任务包括研发水净化、医疗产品灭菌、废弃物无害化处理及农产品加工技术，其中包括减少粮食储存过程中的损耗。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e2b577de-3634-4e38-ac17-963da3c09308.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fe2b577de-3634-4e38-ac17-963da3c09308.webp&q=75"></div><p align="center"><em>Image 6: а</em></p>
 
 农业领域，农业部部长阿依达尔别克·萨帕若夫（Айдарбек Сапаров）提出了涵盖作物育种、农产品深加工、植物检疫安全及农业数字化等方面的科研任务。
 
 其中，计划利用生物技术和人工智能培育26个新的粮食作物品种及杂交种，并探索建立集科研、教育和生产于一体的农业科技创新中心。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/0f146e62-7763-4376-b685-a0686b068987.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F0f146e62-7763-4376-b685-a0686b068987.webp&q=75"></div><p align="center"><em>Image 7: а</em></p>
 
 医疗卫生领域，卫生部部长阿赫马拉尔·阿勒纳扎尔沃娃（Ақмарал Әлназарова）介绍了人工智能技术在疾病诊断和治疗方面的应用前景。
 
 相关科研计划包括建立心血管疾病临床决策智能辅助平台，开展人工智能技术在四种癌症检测中的应用测试，以及为建立国家肿瘤组织生物样本库奠定科学技术基础。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/8bfc061a-cb9c-4690-ae2c-ee524c6c74db.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Ақмарал Әлназарова</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F8bfc061a-cb9c-4690-ae2c-ee524c6c74db.webp&q=75"></div><p align="center"><em>Image 8: Ақмарал Әлназарова</em></p>
 
 劳动安全领域，劳动和社会保障部部长阿斯哈尔别克·叶尔塔耶夫（Асқарбек Ертаев）介绍了残疾人工作岗位评估及适应性改造方法、劳动条件数字化监测工具，以及不利气候条件下安全作业与休息制度的研发计划。
 
@@ -202,7 +202,7 @@
 
 与会人员重点讨论了跨学科研究发展、人工智能在科研活动中的应用，以及扩大企业参与科研项目融资等问题。会议还指出，有必要调整科研项目竞争性遴选程序的时间安排，确保科研资金自年初起及时到位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f0276a55-e12a-47fc-8a42-c11e8fd28e5b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: а</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Ff0276a55-e12a-47fc-8a42-c11e8fd28e5b.webp&q=75"></div><p align="center"><em>Image 9: а</em></p>
 
 别克帖诺夫强调，完善科研管理体系首先应着眼于为科研人员创造良好的工作条件，提高科研工作成效。为此，有必要明确现有机构的职责权限，避免职能重叠和不必要的行政障碍，提高科研资金使用透明度，并强化对最终成果的责任落实。
 
@@ -234,7 +234,7 @@
 
 两国外长高度评价两国间高水平的政治互信，以及在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与中国国家主席习近平建设性对话引领下保持的强劲合作势头，并重点讨论了落实两国元首达成的重要共识。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-20/243f09df-ac33-47c9-a8f4-41623bb37061.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Kazakhstan seeks to attract China’s leading battery and metals producers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-20%2F243f09df-ac33-47c9-a8f4-41623bb37061.webp&q=75"></div><p align="center"><em>Image 1: Kazakhstan seeks to attract China’s leading battery and metals producers</em></p>
 
 Photo credit: The Kazakh Ministry of Foreign Affairs
 
@@ -252,7 +252,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 * 庆祝2027年哈中建交35周年系列活动计划。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-20/2d710335-2039-4013-ab10-07e5629f7ddf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Kazakhstan to open Consulate General in China’s Chengdu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-20%2F2d710335-2039-4013-ab10-07e5629f7ddf.webp&q=75"></div><p align="center"><em>Image 2: Kazakhstan to open Consulate General in China’s Chengdu</em></p>
 
 值得一提的是，哈萨克斯坦正不断拓展与中国经济大省江苏省的经贸联系。作为中国第二大经济省份，江苏2025年地区生产总值达1.93万亿美元。去年6月，“中亚—江苏”中心在阿斯塔纳正式揭牌。数据显示，2025年哈萨克斯坦与江苏的双边贸易额达29.5亿美元，今年前9个月已达29.1亿美元，哈萨克斯坦占江苏与中亚国家贸易总额的近60%。
 
@@ -298,7 +298,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 （哈萨克国际通讯社讯）据哈萨克斯坦外交部消息，正在中国进行工作访问的哈萨克斯坦外交部长穆合塔尔·特列吾别尔德日前与中国龙头企业宁德时代（CATL）和紫金矿业集团（Zijin Mining Group）高层举行会谈，探讨在哈萨克斯坦落实联合投资项目的前景。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/15a2c678-7b8f-45e5-ac6e-03dd0b6cc1e5.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қозоғистон хитойлик инвесторлар билан аккумлятор ишлаб чиқаришда ҳамкорликни кўриб чиқди</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F15a2c678-7b8f-45e5-ac6e-03dd0b6cc1e5.avif&q=75"></div><p align="center"><em>Image 6: Қозоғистон хитойлик инвесторлар билан аккумлятор ишлаб чиқаришда ҳамкорликни кўриб чиқди</em></p>
 
 Фото: ҚР ТИВ
 
@@ -312,7 +312,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -330,7 +330,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 卡拉干达州两家生产企业相继投产，分别为一家可创造500个就业岗位的管材制造厂，以及一家年产能达1万辆货运及特种车辆的汽车制造厂。后者将创造多达1000个就业岗位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4593e1ea-1aa9-4f72-a2e5-49e2d98fff9f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: бөтелке-сусын зауыты</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F4593e1ea-1aa9-4f72-a2e5-49e2d98fff9f.webp&q=75"></div><p align="center"><em>Image 1: бөтелке-сусын зауыты</em></p>
 
 Фото: Үкімет
 
@@ -340,7 +340,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 交通和水利基础设施领域，阿克套市一座占地5.6公顷的新汽车客运站正式启用。该客运站配备26辆运营客车，将曼格斯套州首府与州内各区及扎瑙津市相连接。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e8b55af0-b72b-4858-9cf2-c87083a2350f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: жұмысшы</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fe8b55af0-b72b-4858-9cf2-c87083a2350f.webp&q=75"></div><p align="center"><em>Image 2: жұмысшы</em></p>
 
 克孜勒奥尔达州“卡扎勒—霍扎巴克—博兹科勒—考凯”公路32公里处的一座新桥正式通车。该项目投资额为3.827亿坚戈，设计日通行能力超过500辆汽车，将为7000多名居民提供更加安全、便捷的出行条件。
 
@@ -348,7 +348,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 医疗卫生领域，突厥斯坦市一家拥有80张床位的妇产医院正式启用。该项目投资额为83亿坚戈，创造了100个就业岗位。医院设有重症监护科室，并配备应对复杂分娩情况的现代化医疗设备，每年可为多达3000名母婴提供医疗服务。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4f251fe5-19c6-4f70-9391-30ff8179a269.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: құбыр</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F4f251fe5-19c6-4f70-9391-30ff8179a269.webp&q=75"></div><p align="center"><em>Image 3: құбыр</em></p>
 
 曼格斯套州在阿克套市、扎瑙津市和贝纽村分别启用了面向有特殊教育需求儿童的康复中心，三家中心共可接纳275名儿童。
 
@@ -356,7 +356,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 教育和体育领域，阿克托别州一所可容纳100名儿童的新建幼儿园正式启用，园内配备体育馆、医务室及盐疗室等设施。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e6d45961-60a2-42c8-b466-1c99166dee7a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: вокзал</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fe6d45961-60a2-42c8-b466-1c99166dee7a.webp&q=75"></div><p align="center"><em>Image 4: вокзал</em></p>
 
 卡拉干达州努拉村儿童艺术学校新建的两层教学楼正式投入使用，设有可容纳24人的舞蹈教室及多个艺术创作教室。阿克托别州也启用了一所可容纳150名学生的艺术学校，为儿童提供音乐、声乐、舞蹈及美术等专业课程。
 
@@ -452,7 +452,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）哈萨克斯坦卫生部21日表示，自2012年中东呼吸综合征冠状病毒（MERS-CoV）在全球首次被发现以来，哈萨克斯坦尚未出现任何实验室确诊的感染病例。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-07-18/3406d9d7-27a0-4e28-8227-9119fd3785e7.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Елордада эпидемиологиялық жағдай</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-07-18%2F3406d9d7-27a0-4e28-8227-9119fd3785e7.webp&q=75"></div><p align="center"><em>Image 6: Елордада эпидемиологиялық жағдай</em></p>
 
 фото:Kazinform
 
@@ -474,7 +474,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -494,7 +494,7 @@ Photo credit: Unsplash.com
 
 > - 布拉拜是一个靠近多座大城市的旅游区。这里吸引了大量度假者，其中尤以来自阿斯塔纳的游客居多。今年该地区又有一处滑雪度假村投入运营，这将有助于推动当地冬季旅游业的发展。-卡帕索娃说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/395c9f2a-1ad2-4dc5-8950-228a1b93c437.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Жайнагүл Қаппасова</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F395c9f2a-1ad2-4dc5-8950-228a1b93c437.webp&q=75"></div><p align="center"><em>Image 1: Жайнагүл Қаппасова</em></p>
 
 Фото: Видеодан скрин
 
@@ -508,7 +508,7 @@ Photo credit: Unsplash.com
 
 > - 琼布拉克是一个独特的旅游目的地，吸引着众多国内外游客。阿拉木图市及其周边地区的旅游景点也游客众多。此外，阿拉木图州还拥有沃伊卡拉盖度假村，该度假村为哈萨克斯坦公民提供特别优惠。具体而言，为了支持国内旅游业，滑雪通行证价格可享受20%的折扣。-卡帕索娃说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2025-01-07/6a8a0816-6ef0-4138-ba06-40ef830d83f0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Шымбұлақта шаңғы тебу 20 мың теңгеге дейін қымбаттаған</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2025-01-07%2F6a8a0816-6ef0-4138-ba06-40ef830d83f0.webp&q=75"></div><p align="center"><em>Image 2: Шымбұлақта шаңғы тебу 20 мың теңгеге дейін қымбаттаған</em></p>
 
 Фото: Алматы әкімдігі
 
@@ -520,7 +520,7 @@ Photo credit: Unsplash.com
 
 > - 游客选择前往哪个地区，取决于其个人的兴趣与偏好。我国全部20个地区均拥有独特的自然景观和人文特色，可供游客探索体验。-她说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-09/56383bfd-9188-44f3-acd0-94afca2a0229.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Бурабай откроет зимний сезон фестивалем 26 декабря</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-09%2F56383bfd-9188-44f3-acd0-94afca2a0229.webp&q=75"></div><p align="center"><em>Image 3: Бурабай откроет зимний сезон фестивалем 26 декабря</em></p>
 
 Фото: ТОО «Бурабай Даму» и санаторий «Окжетпес»
 
@@ -532,7 +532,7 @@ Photo credit: Unsplash.com
 
 > - 政府部门无法直接干预价格，因为这些休闲度假区属于私营企业。费用会根据季节、需求以及所提供服务的水平而有所不同。例如，在滑雪度假村，涵盖从上午到中午时段的滑雪票，价格从8000坚戈起。总的来说，我认为冬季度假并不一定昂贵；这完全取决于所选的地点以及所提供的服务内容。-她说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2025-03-29/0edc39f6-85ea-4803-b795-40a18648bb36.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Президент пен Шавкат Мирзиёев Алматы тау шаңғысы кластерімен танысты</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2025-03-29%2F0edc39f6-85ea-4803-b795-40a18648bb36.webp&q=75"></div><p align="center"><em>Image 4: Президент пен Шавкат Мирзиёев Алматы тау шаңғысы кластерімен танысты</em></p>
 
 Фото: Ақорда
 
@@ -556,7 +556,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）据哈通社驻比什凯克记者报道，由于吉尔吉斯斯坦境内的流感及急性呼吸道病毒感染（ARVI）病例增加，政府决定让在校中小学生和大学生提前放假。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/aba065c3-d333-4847-aa29-4e03f149f17f.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қырғызстанда тұмау мен ЖРВИ өршіп барады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Faba065c3-d333-4847-aa29-4e03f149f17f.avif&q=75"></div><p align="center"><em>Image 6: Қырғызстанда тұмау мен ЖРВИ өршіп барады</em></p>
 
 Фото: facebook.com / Адылбек Касымалиев
 
@@ -570,7 +570,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -586,7 +586,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）据交通部消息，斋桑县新机场正式获得国际航空运输协会（IATA）机场代码。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/0144356d-7b17-44dd-bf5a-2ddcf5f5c110.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Новому аэропорту Зайсана присвоили международный код IATA — ZAA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F0144356d-7b17-44dd-bf5a-2ddcf5f5c110.avif&q=75"></div><p align="center"><em>Image 6: Новому аэропорту Зайсана присвоили международный код IATA — ZAA</em></p>
 
 Фото: КГА
 
@@ -618,7 +618,7 @@ Photo credit: Unsplash.com
 
 哈方确认，有意进一步深化经贸合作，发展投资和产业协作、数字化以及人工智能技术应用。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4af64d2c-54f5-44c6-bc53-9a021c84f40d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Сыртқы істер министрлігі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F4af64d2c-54f5-44c6-bc53-9a021c84f40d.webp&q=75"></div><p align="center"><em>Image 1: Сыртқы істер министрлігі</em></p>
 
 Фото: Сыртқы істер министрлігі
 
@@ -628,13 +628,13 @@ Photo credit: Unsplash.com
 
 各方重点关注 2025 年6 月在阿斯塔纳举行的第二届 “中亚—中国” 峰会所达成共识的务实落实，以及筹备将于 2027 年在中国举办的第三届该机制峰会。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/17d9b0e3-5c50-4c27-825c-e08fb6d001c8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Сыртқы істер министрлігі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F17d9b0e3-5c50-4c27-825c-e08fb6d001c8.webp&q=75"></div><p align="center"><em>Image 2: Сыртқы істер министрлігі</em></p>
 
 在此背景下，各方指出，应尽快通过由哈方倡议提出的《“中亚—中国”机制长期发展战略》和《议事规则》，夯实地区合作的制度基础。此外，哈方提出多项建议，旨在提升该机制各领域工作机制和执行机构的运行效能。
 
 中国外交部长王毅介绍了中国 2026 年担任“中亚—中国” 机制轮值主席国的工作进展，阐述了中方对第三届峰会优先方向和预期成果的设想。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/b81cef26-5497-43ff-81a7-88b1b231afd0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Сыртқы істер министрлігі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fb81cef26-5497-43ff-81a7-88b1b231afd0.webp&q=75"></div><p align="center"><em>Image 3: Сыртқы істер министрлігі</em></p>
 
 会晤各方确认，将致力于增进互信、开展建设性对话，推进符合地区各国长远利益的联合倡议。
 
@@ -654,7 +654,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）哈萨克斯坦证券交易所（KASE）公布了12月18日外币兑坚戈的最新平均汇率与现货市场交易统计结果。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/b4dd1010-faf5-48e2-9de1-a2f803854772.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: теңге, доллар</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Fb4dd1010-faf5-48e2-9de1-a2f803854772.avif&q=75"></div><p align="center"><em>Image 7: теңге, доллар</em></p>
 
 Фото: Kazinform/ЖИ
 
@@ -688,7 +688,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）据总统府新闻局消息，国家元首哈斯穆-卓玛尔特·托卡耶夫签署了有关欧亚经济联盟内的证券交易的法案。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-01/7f431d03-20eb-4958-8a73-cd254585f795.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Мемлекет басшысы бірқатар заңға қол қойды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-01%2F7f431d03-20eb-4958-8a73-cd254585f795.webp&q=75"></div><p align="center"><em>Image 6: Мемлекет басшысы бірқатар заңға қол қойды</em></p>
 
 Фото: Ақорда
 
@@ -714,7 +714,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）由国际电子竞技联合会主办的2026年电子竞技世锦赛（IESF World Esports Championship）12月20日 在印度尼西亚落幕。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d66b540e-702b-4b6b-b1dd-1d878e1b5ab8.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 哈萨克斯坦队夺得电子竞技世锦赛银牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fd66b540e-702b-4b6b-b1dd-1d878e1b5ab8.avif&q=75"></div><p align="center"><em>Image 6: 哈萨克斯坦队夺得电子竞技世锦赛银牌</em></p>
 
 Фото: olympic.kz
 
@@ -726,7 +726,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -742,7 +742,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）据俄罗斯卫星通讯社报道，美国总统特朗普表示，美中期选举结果被伪造。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f1ec5955-7ed3-4aef-ad77-04fd0b539d79.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Трамп заявил о фальсификации результатов промежуточных выборов в США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Ff1ec5955-7ed3-4aef-ad77-04fd0b539d79.avif&q=75"></div><p align="center"><em>Image 7: Трамп заявил о фальсификации результатов промежуточных выборов в США</em></p>
 
 Фото: nbcnews.
 
@@ -766,7 +766,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）杰特苏州正在持续推进交通基础设施建设和道路质量提升。值得一提的是，该州所有国家级公路均已达到相关标准。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/43b6931e-3a8f-469d-883b-304c3536a5d0.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F43b6931e-3a8f-469d-883b-304c3536a5d0.avif&q=75"></div><p align="center"><em>Image 1: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 Фото: Жетісу облысының әкімдігі
 
@@ -774,13 +774,13 @@ Photo credit: Unsplash.com
 
 据他介绍，今年已修复了阿拉木图至塔勒德库尔干公路109公里路段。剩余50公里路段的修复工作计划于2027年完成。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/277da264-3812-4800-aeff-75e79795a151.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F277da264-3812-4800-aeff-75e79795a151.webp&q=75"></div><p align="center"><em>Image 2: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 此外，塔勒德库尔干市绕城公路一段28公里长的路段以及塔勒德库尔干至乌什托别之间一段40公里长的路段也已完成维修。
 
 > - 今年，共修缮了377公里地方级公路。因此，区域级公路良好或合格率已达96%。-州长说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/6d2510cc-0700-47c4-b844-8b9f949caf52.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F6d2510cc-0700-47c4-b844-8b9f949caf52.webp&q=75"></div><p align="center"><em>Image 3: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 
 ---
@@ -796,7 +796,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）过去四年，杰特苏州地区生产总值（GRP）翻了一番，达到2.8万亿坚戈。自该地区成立以来，平均经济增长率一直保持在10%。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/08b6fc40-5c51-4535-aabf-763fc4350600.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: жұмысшы</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F08b6fc40-5c51-4535-aabf-763fc4350600.avif&q=75"></div><p align="center"><em>Image 8: жұмысшы</em></p>
 
 Фото: Жетісу облысы әкімінің баспасөз қызметі
 
@@ -806,13 +806,13 @@ Photo credit: Unsplash.com
 
 > - 在衡量民众福祉的关键指标方面，也出现了积极变化。与2023年相比，平均月薪升至35.4万坚戈（增幅为36%），人均收入增至18万坚戈（增幅为38%）。失业率降至4.6%，青年失业率则降至2.7%。-他说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d5171a05-5296-4849-bb6b-f9cc830e2a5b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Бейбіт Исабаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fd5171a05-5296-4849-bb6b-f9cc830e2a5b.webp&q=75"></div><p align="center"><em>Image 9: Бейбіт Исабаев</em></p>
 
 Фото: Жетісу облысының әкімдігі
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -828,7 +828,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）哈萨克斯坦延长了禁止从本国境内出口部分木材及木制品的期限。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/93d9479d-4ad9-4672-971b-b55ad774dbab.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 哈萨克斯坦延长部分木材及木制品出口禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F93d9479d-4ad9-4672-971b-b55ad774dbab.avif&q=75"></div><p align="center"><em>Image 7: 哈萨克斯坦延长部分木材及木制品出口禁令</em></p>
 
 Фото: Kazinform
 
@@ -838,7 +838,7 @@ Photo credit: Unsplash.com
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -872,6 +872,34 @@ Photo credit: Unsplash.com
 
 
 ---
+### 国家元首将于12月21日至22日访问圣彼得堡
+
+*2026-12-21 14:01*
+
+中文
+
+* 分析
+
+14:01, 21 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于12月21日至22日访问俄罗斯圣彼得堡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-12%2Fc5028652-a734-4380-ba79-d7698b7c28e2.webp&q=75"></div><p align="center"><em>Image 7: Акорда</em></p>
+
+Фото: Агибай Аяпбергенов/ Kazinform
+
+哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫在其官方Telegram频道发文称：
+
+> “国家元首将出席独立国家联合体（独联体）成员国元首非正式会晤以及欧亚经济联盟最高理事会会议。”
+
+据悉，俄罗斯总统弗拉基米尔·普京将于12月21日在圣彼得堡主持召开独联体成员国元首年末惯例性非正式会晤。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 吉尔吉斯斯坦女孩从雪中拾取哈萨克斯坦国旗 获托卡耶夫总统致谢
 
 *2026-12-21 07:34*
@@ -884,7 +912,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）近日，吉尔吉斯斯坦首都比什凯克一名小学生从雪中拾起哈萨克斯坦国旗的视频在社交媒体上广泛传播，引发两国民众的关注和赞扬。哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫向这名女孩表示感谢，并邀请她与父母一同在新年假期期间访问阿斯塔纳。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/fdde9616-8817-46b4-b828-4843046bbc5b.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Тоқаев Қазақстан туын қастерлеген қырғыз қызына алғыс білдірді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Ffdde9616-8817-46b4-b828-4843046bbc5b.avif&q=75"></div><p align="center"><em>Image 6: Тоқаев Қазақстан туын қастерлеген қырғыз қызына алғыс білдірді</em></p>
 
 Фото: Qaz365.kz
 
@@ -922,7 +950,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫表示，国家元首哈斯穆-卓玛尔特·托卡耶夫向在杜尚别举行的2026年世界柔道大师赛（World Judo Masters 2026）上夺冠的运动员谢尔佐德·达夫拉托夫表示祝贺。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-20/50593bbe-5685-4089-9eef-cc2e3f785c29.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Tokayev congratulates Sherzod Davlatov on World Judo Masters triumph</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-20%2F50593bbe-5685-4089-9eef-cc2e3f785c29.avif&q=75"></div><p align="center"><em>Image 6: Tokayev congratulates Sherzod Davlatov on World Judo Masters triumph</em></p>
 
 Photo credit: Akorda
 
@@ -940,7 +968,7 @@ Photo credit: Akorda
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -956,7 +984,7 @@ Photo credit: Akorda
 
 （ 哈萨克国际通讯社讯 ）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫出席在迈阿密举行的二十国集团（G20）峰会，不仅应被视为哈萨克斯坦与美国双边关系发展的一部分，还应被看作国际社会对哈萨克斯坦在欧亚地区所发挥作用的认可。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-08/7102c41d-75ce-48ae-9a3e-78163ffb55cc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Александра Перминова.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-08%2F7102c41d-75ce-48ae-9a3e-78163ffb55cc.webp&q=75"></div><p align="center"><em>Image 6: Александра Перминова.</em></p>
 
 Фото: Kazinform
 
@@ -976,7 +1004,7 @@ Photo credit: Akorda
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1007,6 +1035,40 @@ Photo credit: Akorda
 此外，专家还表示，外国投资者可能会对“全民建设”规划框架内的项目感兴趣。建设和升级学校、医院、道路、供水和能源系统将吸引国际投资。同时，引进节能建筑、节水系统和现代建筑技术。
 
 阿里舍娃强调，减少行政壁垒对于商业发展也至关重要。具体而言，有必要简化许可程序，精简过多的文件和报告要求，并推动公共服务的数字化。此外，对于投资者而言，法律法规的稳定性以及明确、易懂的要求也必不可少。同时，还必须确保遵守环境和职业安全标准，并维护国家经济利益。
+
+
+---
+### 俄罗斯专家评托卡耶夫出席G20峰会：哈萨克斯坦正加速向高科技经济转型
+
+*2026-12-15 22:34*
+
+22:34, 15 12月 2026
+
+（哈萨克国际通讯社讯）俄罗斯政治学者、“政治专家小组”负责人康斯坦丁·卡拉切夫日前在接受哈萨克国际通讯社驻莫斯科记者采访时表示，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫赴美出席二十国集团（G20）峰会，是哈萨克斯坦外交取得的显著成就，也是其国际影响力持续增强的有力印证。
+
+卡拉切夫认为，哈萨克斯坦总统应美国总统唐纳德·特朗普的亲自邀请出席此次峰会，具有特殊的重要意义。访问期间，托卡耶夫与多位世界领导人举行了双边会晤，并推介了一系列经济合作倡议。
+
+> “在我看来，哈萨克斯坦国家元首应美国总统的亲自邀请出席这一峰会，本身就是一项重大成就，反映出哈萨克斯坦在全球舞台上的影响力正在不断提升。”康斯坦丁·卡拉切夫说道。
+
+这位政治学者指出，哈萨克斯坦确认愿积极参与“特朗普路线”这一新型国际运输走廊的建设与发展，体现了该国进一步巩固自身在全球交通互联互通体系中地位的努力。
+
+他表示，哈萨克斯坦独特的地理与地缘政治区位，为发展过境运输以及打造深度融入全球经济的现代化综合物流枢纽创造了有利条件。
+
+卡拉切夫还指出，托卡耶夫在迈阿密开展的一系列会谈表明，哈萨克斯坦正着力突破传统资源型经济模式的局限，积极向高科技领域拓展。
+
+> “哈萨克斯坦并没有局限于传统的矿产资源开采，而是将重点投向高科技产业、数据中心以及人工智能的发展。这是一个面向未来的国家。”他表示。
+
+在卡拉切夫看来，发展高科技产业将为哈萨克斯坦带来新的竞争优势，进一步巩固其在国际经济格局中的地位。
+
+此外，卡拉切夫也关注到托卡耶夫在国际贸易议题上的立场——哈萨克斯坦国家元首主张加强贸易政策协调、消除冗余壁垒并扩大贸易自由度。他认为，这些主张不仅契合G20峰会的议程方向，也顺应了全球经济的长期发展趋势。
+
+> “围绕人工智能、数字化、能源、制药及物流等领域项目的探讨，以及邀请外国企业参与新的‘全民建设’项目，都将有助于推动哈萨克斯坦更深入地融入全球经济体系。”他分析道。
+
+卡拉切夫评估认为，上述倡议的落地将有助于哈萨克斯坦吸引新的经济合作伙伴、拓展其在国际分工中的参与维度，并为实现可持续发展营造更加有利的外部环境。
+
+他表示，拓展同世界主要国家及国际机构的联系，将为哈萨克斯坦吸引投资、推进创新以及深化国际伙伴关系开辟更广阔的空间。
+
+> “哈萨克斯坦致力于实现可持续发展。总统哈斯穆-卓玛尔特·托卡耶夫正全力为此创造必要条件，因为他深知投资与创新是支撑可持续发展的核心要素。他是一位能够有效维护国家利益、并为国家经济发展注入强劲动力的出色推动者。”康斯坦丁·卡拉切夫总结道。
 
 
 ---
@@ -1486,7 +1548,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1502,7 +1564,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 （哈萨克国际通讯社讯）在最新公布的欧足联（UEFA）国家协会俱乐部积分系数排名中，哈萨克斯坦继续位列第38位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-19/178a478d-f98e-4e03-91bd-fe4783d4b1b8.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қазақстан UEFA коэффициенттерінің жаңартылған рейтингінде 38 орынды сақтап қалды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-19%2F178a478d-f98e-4e03-91bd-fe4783d4b1b8.avif&q=75"></div><p align="center"><em>Image 6: Қазақстан UEFA коэффициенттерінің жаңартылған рейтингінде 38 орынды сақтап қалды</em></p>
 
 Фото: «Қайрат» футбол клубы
 
@@ -1518,7 +1580,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1548,7 +1610,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1750,7 +1812,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1814,7 +1876,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1830,7 +1892,7 @@ Photo credit: Yuz.uz
 
 （哈萨克国际通讯社讯）据哈通社报道，哈萨克斯坦水资源和灌溉部下属国有企业“Kazvodkhoz”（哈萨克斯坦水资源管理公司）各分支机构正在全国各地持续开展灌溉渠道清淤疏浚工作。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1f3b2544-db87-499f-b744-1d44762eb835.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Above 2,600 km of irrigation canals cleaned in Kazakhstan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F1f3b2544-db87-499f-b744-1d44762eb835.avif&q=75"></div><p align="center"><em>Image 6: Above 2,600 km of irrigation canals cleaned in Kazakhstan</em></p>
 
 Photo credit: Water Resources Ministry
 
@@ -1844,7 +1906,7 @@ Photo credit: Water Resources Ministry
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1898,7 +1960,7 @@ Photo credit: Water Resources Ministry
 
 （哈萨克国际通讯社讯）在联合国城市数字化服务最新排名中，阿拉木图在全球194座城市中位列第12位，两年内排名提升15位。哈萨克斯坦科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）在其Telegram账号上发布了这一消息。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/c4348495-9fe8-4e19-9db1-fe6e7211bbd1.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Алматы</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Fc4348495-9fe8-4e19-9db1-fe6e7211bbd1.avif&q=75"></div><p align="center"><em>Image 6: Алматы</em></p>
 
 Фото: акимат Алматы
 
@@ -1914,7 +1976,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1930,7 +1992,7 @@ Photo credit: Water Resources Ministry
 
 当天13时20分，由哈萨克斯坦飞狮航空（FlyArystan）执飞的首班航班从阿克套飞抵埃里温兹瓦尔特诺茨国际机场。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/4c0552b3-e278-4697-ac73-cc739bc8759f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F4c0552b3-e278-4697-ac73-cc739bc8759f.webp&q=75"></div><p align="center"><em>Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
 
 Фото: Әлихан Асқар/Kazinform
 
@@ -1938,13 +2000,13 @@ Photo credit: Water Resources Ministry
 
 仪式上，与会人士指出，新航线的开通将为进一步加强两国合作、深化旅游领域交流注入新的动力。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e3dc154c-fd96-4c6e-a82f-ae1e95028624.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2Fe3dc154c-fd96-4c6e-a82f-ae1e95028624.webp&q=75"></div><p align="center"><em>Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
 
 乘客们也对新航线的开通表示欢迎，认为这一航线为两国民众出行提供了更加便捷、经济的选择。
 
 > ——我们希望阿克套至埃里温的定期航班能够为两国公民出行提供更多便利，增进两国人民之间的相互了解，推动双边关系进一步发展。目前，阿拉木图至埃里温、阿斯塔纳至埃里温航线均已开通，阿克套至埃里温航线将进一步完善两国间的航空交通网络。——哈萨克斯坦驻亚美尼亚临时代办阿里汗·艾哈迈托夫（Әлихан Ахметов）表示。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/90f6af62-d95a-490a-874c-08161e5293ae.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F90f6af62-d95a-490a-874c-08161e5293ae.webp&q=75"></div><p align="center"><em>Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
 
 值得一提的是，该航线由哈萨克斯坦驻亚美尼亚大使馆倡议开通，并获得了使馆的积极支持。
 
@@ -2126,7 +2188,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2184,17 +2246,23 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
 ### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
 
-*2026-07-26 13:23｜木合塔尔 木拉提*
+*2026-07-26 13:23*
+
+中文
+
+* 分析
+
+13:23, 26 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125345im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-26%2Fce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp&q=75"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-26%2Fce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp&q=75"></div><p align="center"><em>Image 6: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
 
 Фото: служба новостей ООН
 
@@ -2204,25 +2272,27 @@ Photo credit: Water Resources Ministry
 
 他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
 
-古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
+> 古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
 
 他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
 
 古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
 
-他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
+> 他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
 
 古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
 
 古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
 
-他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
+> 他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
 
 谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
 
 根据访问安排，古特雷斯还将分别会见叙利亚总统艾哈迈德·沙拉、叙利亚政府高级官员、联合国驻戈兰高地观察员部队代表，以及妇女组织和民间社会代表。
 
 此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -2256,7 +2326,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2286,7 +2356,7 @@ Photo credit: Water Resources Ministry
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2340,7 +2410,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2366,7 +2436,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2402,7 +2472,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2436,7 +2506,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2474,7 +2544,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2516,7 +2586,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2570,7 +2640,7 @@ _单位：坚戈/升。_
 
 （哈萨克国际通讯社讯）据哈萨克斯坦工业和建设部消息，哈萨克斯坦正在研究扩大本土无人机及反无人机系统生产规模的可能性，并计划引入本地企业参与、提高本地化生产水平。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-19/6a55e719-ff4f-4970-bece-e6540d533cc9.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Kazakhstan sets sights on domestic drone production</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-19%2F6a55e719-ff4f-4970-bece-e6540d533cc9.avif&q=75"></div><p align="center"><em>Image 6: Kazakhstan sets sights on domestic drone production</em></p>
 
 Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
@@ -2598,7 +2668,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 （哈萨克国际通讯社讯）哈萨克斯坦今年成功跻身穆斯林人口为主国家经济规模前十强。据国际货币基金组织（IMF）预测数据，哈萨克斯坦名义国内生产总值（GDP）达到3979.2亿美元，在该榜单中位列第9位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-19/529253fd-e656-4347-9209-0354044c6119.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Қазақстан мұсылман елдерінің экономикалық рейтингінде ТОП-10-ға кірді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-19%2F529253fd-e656-4347-9209-0354044c6119.avif&q=75"></div><p align="center"><em>Image 7: Қазақстан мұсылман елдерінің экономикалық рейтингінде ТОП-10-ға кірді</em></p>
 
 Фото: Kazinform \ ЖИ
 
@@ -2606,7 +2676,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 位列第四、五位的分别是阿联酋（6610.2亿美元）和马来西亚（5471亿美元）。其后依次为孟加拉国（第6位，5063.6亿美元）、巴基斯坦（第7位，4501.3亿美元）以及埃及（第8位，4428.9亿美元）。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-19/9040c0b0-2d72-4eea-820a-aee23e24c5ea.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Қазақстан мұсылман елдерінің экономикалық рейтингінде ТОП-10-ға кірді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-19%2F9040c0b0-2d72-4eea-820a-aee23e24c5ea.webp&q=75"></div><p align="center"><em>Image 8: Қазақстан мұсылман елдерінің экономикалық рейтингінде ТОП-10-ға кірді</em></p>
 
 Фото: Скрин
 
@@ -2616,7 +2686,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2628,7 +2698,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 （ 哈萨克国际通讯社讯 ）哈萨克斯坦证券交易所（KASE）公布了12月18日外币兑坚戈的最新平均汇率与现货市场交易统计结果。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-07/28d68082-6a29-4db9-a7f7-4f6cc7d5da3a.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Астана мен Алматы ақша айырбастау орындарында шетелдік валюта бағамы ұсынылды.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-11-07%2F28d68082-6a29-4db9-a7f7-4f6cc7d5da3a.avif&q=75"></div><p align="center"><em>Image 1: Астана мен Алматы ақша айырбастау орындарында шетелдік валюта бағамы ұсынылды.</em></p>
 
 Фото: Kazinform\ЖИ
 
@@ -2658,7 +2728,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F089f5019-4621-4af5-917f-805be6ef7fa0.webp&q=75"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
 
 Фото: Ақорда
 
@@ -2666,7 +2736,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2Faa1cc1ba-5466-47b6-bdac-fda48d813338.webp&q=75"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
 
 Фото: Акорда
 
@@ -2676,7 +2746,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp&q=75"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
 
 阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
 
@@ -2696,7 +2766,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-27/542a732a-1a11-4887-9693-7b0fd99f517b.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-27%2F542a732a-1a11-4887-9693-7b0fd99f517b.avif&q=75"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
 
 Фото: Kazinform
 
@@ -2708,7 +2778,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2724,7 +2794,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 Фото: Акорда
 
@@ -2732,13 +2802,13 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 > “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
 
 > “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
 
@@ -2758,7 +2828,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-29%2Fe627e974-fef3-4790-8692-2b9799d386d3.webp&q=75"></div><p align="center"><em>Image 6: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
 
 Фото: Акорда
 
@@ -2774,7 +2844,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2868,7 +2938,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
 
 Фото: Kazinform
 
@@ -2876,7 +2946,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2894,7 +2964,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 此外，哈萨克斯坦外长特别强调了进一步完善上合组织，并使其机构适应现代挑战和威胁的必要性。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/fa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Ffa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp&q=75"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
 
 Фото: ҚР СІМ
 
@@ -2908,7 +2978,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 根据会议结果，旨在提高上合组织效力的关键文件草案获得批准，其中包括为纪念上合组织成立25周年而制定的《比什凯克宣言》。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp&q=75"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
 
 会议框架下，上合组织成员国外交部长集体会见吉尔吉斯斯坦总统萨德尔·扎帕罗夫。
 
@@ -2930,7 +3000,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp&q=75"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 Фото: пресс-служба Правительства РК
 
@@ -2938,7 +3008,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Fc089346b-e45a-44f0-845b-1355cbac437d.webp&q=75"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -2946,7 +3016,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp&q=75"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
@@ -2954,7 +3024,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp&q=75"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
@@ -2962,7 +3032,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F7c1b9b38-4a61-4c49-bf67-087ec4354512.webp&q=75"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 
 ---
@@ -2978,7 +3048,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯） 哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫24日同乌兹别克斯坦总统沙夫卡特·米尔济约耶夫通电话，并向其致以生日祝福，祝愿他在造福兄弟般的乌兹别克斯坦人民的国家治理事业中不断取得新成就。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-11%2Ffa715c4a-d314-4ac9-aeab-134b32037fcc.webp&q=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -2992,7 +3062,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3014,7 +3084,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/45862105-3cde-410b-925c-9563abf8a7ed.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F45862105-3cde-410b-925c-9563abf8a7ed.webp&q=75"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
 
 Фото: Kazinform
 
@@ -3042,7 +3112,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/e442603c-3ed5-45ba-b08d-eef4a2d2b452.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2Fe442603c-3ed5-45ba-b08d-eef4a2d2b452.webp&q=75"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
@@ -3108,7 +3178,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp&q=75"></div><p align="center"><em>Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3118,7 +3188,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3134,7 +3204,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F02ba2be5-c135-4cec-bb3c-243f6d51108f.webp&q=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3146,4 +3216,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

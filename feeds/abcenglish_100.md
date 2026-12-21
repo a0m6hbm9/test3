@@ -1,3 +1,83 @@
+### Fire crews ready as Tasmanian temperatures set to soar
+
+*2026-12-21 18:13｜Hayden Smith*
+
+Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.
+
+標籤：Weather Warnings、Heatwaves、Bushfires、Fires、Emergency Services
+
+
+---
+### Total fire ban as Victoria swelters through summer solstice scorcher
+
+*2026-12-21 18:09｜Alex Sinnott*
+
+Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.
+
+標籤：Heatwaves
+
+
+---
+### China vows 'resolute measures' if US tightens AI chip export laws
+
+*2026-12-21 18:01*
+
+The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.
+
+標籤：World Politics、Trade、Security Intelligence、Computer Science
+
+
+---
+### China is a trading powerhouse, but its domestic economy is on the ropes
+
+*2026-12-21 18:00｜Ian Verrender*
+
+China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.
+
+標籤：Economy、Trade、Manufacturing、World Politics
+
+
+---
+### Collapsed sunscreen maker Wild Child facing $20m in creditor claims
+
+*2026-12-21 18:00｜Rachel Carbonell and Pat McGrath*
+
+The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
+
+標籤：Health、Business, Economics and Finance、Skin Cancer
+
+
+---
+### 'Utterly ridiculous': Family's pain at wait for coronial inquest
+
+*2026-12-21 18:00｜Myles Houlbrook-Walk*
+
+Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
+
+標籤：Substance Abuse、Drugs
+
+
+---
+### Rising Aussie teen tennis star eyeing off big things
+
+*2026-12-21 18:00｜Jessica Stewart*
+
+Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.
+
+標籤：Tennis、Sport
+
+
+---
+### No easy fixes as national cabinet confronts cyber attacks
+
+*2026-12-21 18:00｜Clare Armstrong*
+
+State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.
+
+標籤：Cyber Crime、Security Intelligence、Federal - State Issues
+
+
+---
 ### Our critics reveal their favourite movies from 2026
 
 *2026-12-21 17:30*
@@ -165,83 +245,3 @@ Coming off the bench for his first NBA game since February, Johnny Furphy helps 
 Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.
 
 標籤：Courts
-
-
----
-### Melbourne childcare centre shut down after child burnt, another fed allergens
-
-*2026-12-21 06:25*
-
-The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.
-
-標籤：Child Care、Children、Children's Health
-
-
----
-### Plans to scrap building height limits in large parts of Adelaide CBD
-
-*2026-12-21 06:23｜Daniel Keane and Shannon Pearce*
-
-Building height restrictions in parts of the Adelaide's CBD would be scrapped under planning changes proposed by the state government.
-
-標籤：Urban Development and Planning、State and Territory Government
-
-
----
-### Liberal minister defends vow to revoke Treaty as thousands rally in Victoria
-
-*2026-12-21 05:34｜Kate Ashton*
-
-Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.
-
-標籤：Protests and Demonstrations、Indigenous Policy
-
-
----
-### Shire loses faith in DFES equipment after repeated failures
-
-*2026-12-21 05:32｜Brianna Melville and Kirsty Lichtenstein*
-
-Some volunteer fire brigades in regional Western Australia are struggling from being underfunded and in some cases, sent dud equipment.
-
-標籤：Emergency Services、State and Territory Government
-
-
----
-### Man dies after getting into difficulty in water at Wilsons Promontory
-
-*2026-12-21 05:19｜Madeleine Stuchbery*
-
-A man has died at a popular beach at Wilsons Promontory in South Gippsland.
-
-標籤：Drownings
-
-
----
-### Review finds chicken meat industry uncompetitive and shrouded in secrecy
-
-*2026-12-21 05:16｜Fiona Broom*
-
-A review of Australia's chicken meat industry finds a small number of large integrated producers wield "significant" power over growers.
-
-標籤：Poultry Farming、Agricultural Prices、Local Food Systems
-
-
----
-### Giving the gift of 'dignity' to families in need over Christmas
-
-*2026-12-21 05:15｜Charles Rushforth*
-
-A charity on the NSW South Coast opens a pop-up toy store to help struggling families find something for their loved ones for Christmas.
-
-標籤：Christmas、Charities、Community Organisations
-
-
----
-### Treasurer slams interstate 'negativity' as WA bucks gloomy national outlook
-
-*2026-12-21 05:00｜Keane Bourke*
-
-WA treasurer Rita Saffioti paints an optimistic picture of the state's economy next year, in stark contrast to gloomy national outlooks for 2027.
-
-標籤：Budget、State and Territory Government、State and Territory Parliament、Government and Politics

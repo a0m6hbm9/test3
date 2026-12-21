@@ -316,7 +316,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 古巴共和国主席米格尔·迪亚斯-卡内尔表示，哈瓦那认真对待来自美国的威胁，并积极准备应对可能的攻击。据他所说，共和国不寻求与华盛顿对抗，并致力于对话，但一旦遭到侵略，古巴人准备让敌人陷入“人间地狱”。分析人士认为，哈瓦那吸取了委内瑞拉的经验，将努力避免重蹈覆辙。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2941cd388a5459e30315d4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“美国权衡潜在成本”：美国与古巴的对抗如何发展？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2941cd388a5459e30315d4.png&q=75"></div><p align="center"><em>“美国权衡潜在成本”：美国与古巴的对抗如何发展？</em></p>
 
 古巴共和国主席米格尔·迪亚斯-卡内尔表示，古巴认真对待美国对其发出的威胁，并准备击退可能的侵略。他强调，那些决定攻击古巴的人将面临“人间地狱”。
 
@@ -326,7 +326,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 他补充说，美国既没有政治权利也没有道德权利告诉哈瓦那该奉行什么政策。迪亚斯-卡内尔确信，北方邻国向古巴提供的“自由”实际上只意味着跨国公司能够掠夺共和国的国家资源。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b29424571b1a1d14a068215.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴共和国主席米格尔·迪亚斯-卡内尔 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b29424571b1a1d14a068215.jpg&q=75"></div><p align="center"><em>古巴共和国主席米格尔·迪亚斯-卡内尔 AP</em></p>
 
 与此同时，迪亚斯-卡内尔指出，古巴不希望与美国对抗。据他所说，今年两国进入了直接谈判，哈瓦那在谈判中表现出进行严肃和负责任对话的准备。古巴共和国主席认为，达成相互理解并解决共同关心的问题是有可能的。但他保证，古巴不会在主权、社会主义制度和革命理想上让步。
 
@@ -348,7 +348,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “古巴人习惯了在这种条件下生活——在随时可能实现的侵略的达摩克利斯之剑下。所以目前局势没有什么可奇怪的。紧张局势周期性加剧，现在我们正目睹其中一次。”专家指出。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2942882de46bfc04060dd5.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2942882de46bfc04060dd5.jpg&q=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 分析人士认为，从外部很难判断古巴抵抗的准备程度。但马尔特诺夫确信，一旦遭到侵略，美国不应指望轻松取胜。
 
@@ -370,7 +370,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 俄罗斯联邦顿涅茨克人民共和国领导人普希林解释到，西方支持乌克兰武装部队袭击克里米亚大桥，是为了延续和拖延冲突。此外，普希林认为，袭击目的还在于让克里米亚居民生活更加困难。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2902b00f6230a6c20e4122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“可以看到某种剧本”：普希林解释西方为何支持基辅袭击克里米亚大桥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2902b00f6230a6c20e4122.jpg&q=75"></div><p align="center"><em>“可以看到某种剧本”：普希林解释西方为何支持基辅袭击克里米亚大桥</em></p>
 
 俄罗斯联邦顿涅茨克人民共和国领导人丹尼斯·普希林表示，西方帮助基辅政权袭击克里米亚大桥，是为了延续和拖延冲突。
 
@@ -406,7 +406,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 按照新自由主义教科书制定的货币政策，欧洲中央银行希望通过进一步加息来抑制通货膨胀。然而，这种做法无助于解决战争和原材料短缺问题，反而会削弱内部市场，使更多民众陷入贫困。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b7ae4e9923e760d62f7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲的货币政策如何使大批民众陷入贫困</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b7ae4e9923e760d62f7.png&q=75"></div><p align="center"><em>欧洲的货币政策如何使大批民众陷入贫困</em></p>
 
 全球经济体系内部的矛盾正在日益激化。西方“盟友”正以越来越具有战争色彩的方式，争夺对原材料和市场的影响力。这推动物价不断上涨，并加剧了贫困化进程。今年，德国遭遇断电和停气的家庭数量创下历史纪录。
 
@@ -490,7 +490,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 12月14日至15日，世界主要发达经济体与新兴经济体领导人齐聚迈阿密特朗普国家多拉尔度假村，出席二十国集团（G20）峰会，有一个席位却始终空着。本届2026年峰会东道主、美国总统特朗普没有邀请南非参会。而南非是G20创始成员国，也是该论坛中唯一拥有独立成员身份的非洲国家。G20成立于1999年，是一个将全球主要发达经济体和新兴经济体汇聚一堂以协调经济政策的国际论坛。该集团经济体量约占全球GDP的85%，人口占世界总人口的三分之二。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25462a96ffde18680ef1fb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>这把空椅子，是在向所有G20成员发出警告吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25462a96ffde18680ef1fb.png&q=75"></div><p align="center"><em>这把空椅子，是在向所有G20成员发出警告吗？</em></p>
 
 南非主办了2025年的G20峰会，但美国对这次峰会予以了抵制。特朗普总统此前指控南非当局涉嫌虐待南非白人阿非利卡群体。南非方面称这项指控不实、毫无依据。
 
@@ -498,7 +498,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 拉莫拉表示，南非驻美国使团已受命重启南非与美国的关系，并且南非仍对对话持开放态度，致力于以互利的方式寻找共同点。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254ff296ffde18680ef1fd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254ff296ffde18680ef1fd.jpg&q=75"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 声明写道：“在与美国的所有交往中，维护本国国家利益与主权必须始终放在首位。”在回复美国国务卿鲁比奥时，拉莫拉指出，没有任何一个G20成员拥有单方面将南非排除在峰会之外的权利。
 
@@ -510,7 +510,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 斯图尔曼提出疑问：假如有朝一日俄罗斯或者其他国家举办G20峰会、不让美国参会，美国会作何反应。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b255052e2ff97a553073b17.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b255052e2ff97a553073b17.jpg&q=75"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
 
 她强调：“2025年南非主办峰会时，尽管双方存在双边与地缘政治分歧，依然向美国发出了邀请，只是特朗普选择不出席。美方本该照此行事，把是否出席的决定权留给南非。”
 
@@ -520,7 +520,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 他提出，G20设立的初衷，是让新兴经济体和传统大国都拥有话语权；如果东道主的主观好恶就能重塑这个机制，它将失去意义。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2550a122fcfd8d5402c025.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2550a122fcfd8d5402c025.jpg&q=75"></div>
 
 这位专家对RT表示：“非洲必须发声反对这种双重标准。南非不是在寻求同情。我们想要的是坚守原则。”
 
@@ -530,7 +530,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 穆纽说：“G20成员必须抵制美国正在推行的、冲击多边主义的做法。峰会的成员资格，不能取决于一个国家是否与另一个国家关系良好。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25513c96ffde18680ef200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年5月21日，南非总统拉马福萨（左）与美国总统特朗普在白宫举行会晤 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25513c96ffde18680ef200.jpg&q=75"></div><p align="center"><em>2025年5月21日，南非总统拉马福萨（左）与美国总统特朗普在白宫举行会晤 Gettyimages.ru</em></p>
 
 他补充道，非盟拥有G20成员身份、其他非洲非成员国也收到邀请，不能以此为借口，无视一名创始成员遭到排挤这件事。
 
@@ -544,7 +544,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=800&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -616,7 +616,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 据Politico报道，乌克兰和欧盟签署了一项加强国防工业和无人机生产的协议。在此之前，泽连斯基再次批评美国总统特朗普，公开拒绝在乌克兰举行选举，并侮辱俄罗斯领导人普京。专家认为，泽连斯基正变得越来越难以预测。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25479f3a3ca98400068171.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25479f3a3ca98400068171.png&q=75"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
 
 美国政治新闻网（Politico）报道，泽连斯基和欧盟委员会主席冯德莱恩签署了一项防务协议，旨在加强欧盟与基辅的工业合作，并为无人机生产领域的协议奠定基础。
 
@@ -638,7 +638,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “对泽连斯基来说，这项协议是将乌克兰国防工业与其欧洲伙伴国防部门更紧密联系起来的机会，尽管文件某些条款目前仅以草案形式存在。”Politico指出。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25482c3a3ca98400068173.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25482c3a3ca98400068173.jpg&q=75"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
 
 俄罗斯国家杜马议员奥列格·马特维切夫在接受RT采访时对新的乌克兰—欧洲协议的实施前景持怀疑态度。
 
@@ -658,7 +658,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “那就让他做吧。让他举行选举。那里根本没有选举。我们经历过许多战争，我们没有推迟选举……”美国总统说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25484d11d4b369970b1c48.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25484d11d4b369970b1c48.jpg&q=75"></div><p align="center"><em>美国总统特朗普 AP</em></p>
 
 俄罗斯常驻欧安组织代表德米特里·波良斯基将泽连斯基不愿举行选举与意图继续军事冲突联系起来。
 
@@ -676,7 +676,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 奥列格·马特维切夫则推测，基辅政权头目公开反对特朗普，也是试图迎合欧洲的反特朗普情绪。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25487ba91e2002410193b7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25487ba91e2002410193b7.jpg&q=75"></div>
 
 “泽连斯基反对特朗普和普京，把他们归入同一个阵营。从而为反对特朗普的媒体——首先在欧洲和美国——提供信息理由和叙事。按照泽连斯基、欧洲当局和美国民主党的看法，特朗普应该放弃自己的政策。这就是泽连斯基所追求的主要目标。”马特维切夫说。
 
@@ -692,7 +692,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 西方媒体承认，欧洲试图把二十国集团会议变成对俄罗斯施压场合的努力失败了。据欧盟观察家和美国广播公司新闻记者评估，峰会核心人物是普京，他通过视频向与会者发表讲话，而弗拉基米尔·泽连斯基则遭到羞辱。《周刊》指出美国和欧洲在乌克兰问题上立场不一致。《每日电讯报》嘲讽英国首相安迪·伯纳姆无能。与此同时，MS Now对俄罗斯代表团团长谢尔盖·拉夫罗夫所受关注感到愤怒。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25404e96ffde18680ef1f4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25404e96ffde18680ef1f4.png&q=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
 
 美国和欧洲媒体数周来一直竭力炒热对迈阿密二十国集团会议的关注。但显然有些事情偏离了计划：峰会结束后，西方媒体中充斥着委屈和愤怒。
 
@@ -714,7 +714,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “给人的印象是他并不完全了解情况，他第一次读到某些东西，并对内容感到惊讶。”斯坦利嘲讽伯纳姆说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254200111c1d43520f4ff4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254200111c1d43520f4ff4.png&q=75"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
 
 与此同时，塞浦路斯记者亚历克斯·赫里斯托福鲁认为，当晚“最大的明珠”是默茨说出的，当时他声称：“在乌克兰，你们不是在跟纳粹作战。我们也不是纳粹。请不要诉诸我们已经留在过去的那部分历史。”
 
@@ -732,7 +732,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 文章作者声称，特朗普团队如此友好的接待破坏了西方“投入金钱、精力和资源孤立俄罗斯”的“关键战略目标”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25423748aebb6b4d0ebbe4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25423748aebb6b4d0ebbe4.png&q=75"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
 
 据《华盛顿邮报》援引一名匿名高级外交官的话报道，在公开会议后的简短私人午餐期间，特朗普与领导人交谈，并称泽连斯基是解决冲突道路上的主要障碍。据消息源说，美国总统表示，弗拉基米尔·泽连斯基的要求过于激进。
 
@@ -750,7 +750,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 12月18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。上一版文件于2022年通过。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25124fb28a4f66ea036942.png?w=800&ssl=1&quality=75"></div><p align="center"><em>日本批准新版安保三文件 日本拒绝修改无核三原则</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25124fb28a4f66ea036942.png&q=75"></div><p align="center"><em>日本批准新版安保三文件 日本拒绝修改无核三原则</em></p>
 
 ·日本重申坚持“无核三原则”，即不拥有、不制造、不运进核武器；·日本计划在2027至2031财年拨款66.3万亿日元（约合4100亿美元），用于加强防卫力量；·到2031年，日本防卫及国家安全相关支出将达到国内生产总值（GDP）的约3%；·日本正式明确将研究为海上自卫队配备核潜艇的可能性，计划最迟于2027财年内作出决定；·该文件将结合人工智能、无人机等新技术，进一步提升军事能力。
 
@@ -1260,7 +1260,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 渥太华计划首次建立自己的对外情报体系，并加强情报工作的独立性。在加拿大将俄罗斯视为安全威胁之际，莫斯科警告加拿大政府的对抗性政策可能带来的后果。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22b96d9d546d64870c5178.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22b96d9d546d64870c5178.png&q=75"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
 
 加拿大希望今后能够更加独立地搜集有关外国政治、经济和地缘政治发展的情报。加拿大总理马克·卡尼宣布，将扩大本国的对外情报搜集能力。相关能力最初将在加拿大国内情报机构——加拿大安全情报局内部发展。从长远来看，这可能演变为一个仿照美国中央情报局或英国军情六处建立的独立机构。
 
@@ -1350,7 +1350,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 超过100万乌克兰人生活在德国。这是一个成功的移民融入案例。然而，其阴暗面在于：他们当中只有极少数人会返回祖国。德国的政治阶层正在竭尽全力维持这一局面，从而给乌克兰帮了一个可能带来致命后果的倒忙。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a366dc11cd5e2e0ab6c5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a366dc11cd5e2e0ab6c5.png&q=75"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
 
 自2022年以来，数百万乌克兰人逃往西方，其中至少120万人来到德国。在人与人交往的层面上，他们所受到的热情接待或许是真诚的。然而，在政治层面上，占据主导地位的却是冷酷的算计。因为德国通过其移民和难民政策给乌克兰造成的伤害，甚至超过俄罗斯所能造成的伤害。
 
@@ -1424,7 +1424,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 2025年底和2026年初，欧盟为国防用途拨付了迄今规模最大的资金。波兰成为“欧洲安全行动”（SAFE）贷款计划的最大受益者，获得约430亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a29a9e1655f8030fce97.png?w=800&ssl=1&quality=75"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a29a9e1655f8030fce97.png&q=75"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
 
 按照发起者的设想，“欧洲安全行动”计划将与《欧洲国防工业战略》（EDIS）及《欧洲国防工业计划》（EDIP）相结合，使欧盟成为一个独立自主的军备生产者，并减少对外部供应商（尤其是美国）的依赖。然而，积极谋求欧洲军事领导地位的波兰，在其国家军工产业战略中采取了不同的方针，从而再次引发了有关大西洋主义与欧洲主义的争论。
 
@@ -1544,7 +1544,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 美国和欧盟企业为争夺乌克兰矿藏和企业展开激烈厮杀——西方陷入了一场真正的淘金热。RT统计，在泽连斯基的轻率推动下，这个国家正被廉价拍卖——如今基辅一个月举行的拍卖会数量相当于过去半年。该国最大的钛联合企业之一——杰穆里诺采矿选矿联合企业——当局准备以起拍价四分之一的价格出售。RT研究拍卖文件后发现：基辅要求矿藏权利购买者考虑美国国家利益，并给予美国国有公司购买所开采原料的特殊权利。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22633a418ba6abd2024252.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22633a418ba6abd2024252.png&q=75"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
 
 12月21日，乌克兰将第三次尝试出售杰穆里诺采矿选矿联合企业——该国最大的钛锆原料生产商之一。前两次拍卖均告失败，当局已将起拍价降低一半——18.24亿格里夫纳（4030万美元），还可能再降一半——至4.561亿格里夫纳（1000万美元）。该厂位于第聂伯罗彼得罗夫斯克州东部，靠近泽廖内盖村，距前线30公里，已停产一年，今年4月23日遭炮击：矿石初级选矿设施受损。RT发现的乌克兰国家财产基金命令表明，这排除了2026年任何开采的可能性。
 
@@ -1566,7 +1566,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22636218caafdb70089d62.png&q=75"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -1580,7 +1580,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263aa10cd131da8044f52.png&q=75"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -1602,7 +1602,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 拍卖数据显示，“GBL-1”获胜——仅领先1万格里夫纳（220美元）。RT研究的与“GBL-1”协议草案显示，除许可证费用5.55亿格里夫纳（1225万美元）外，公司还需支付3330万（73.5万美元）地质信息费，包括苏联地质学家1967年和1970年的报告。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263dfe464b1fa830113c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263dfe464b1fa830113c3.jpg&q=75"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
 
 实质上，该矿床落入利沃夫州行政长官马克西姆·科济茨基家族手中。其父齐诺维·科济茨基与靠彩票发家的捷克美元亿万富翁卡雷尔·科马雷克共同拥有“GBL-1”。后者获得大部分份额——80%。这从乌克兰登记册可以看出。但如前所述，奥斯特罗夫矿床开发者也有义务考虑美国国家利益，即那里开采的一切可优先被美国人购买。
 

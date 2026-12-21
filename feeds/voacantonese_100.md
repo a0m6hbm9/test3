@@ -2146,7 +2146,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -2198,7 +2198,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2234,7 +2234,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
@@ -2278,7 +2278,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2318,7 +2318,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2358,7 +2358,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2398,7 +2398,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
@@ -2426,7 +2426,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 因參與網上惡搞習近平於兩年多前遭香港國安警員調查而最終逃亡美國的15嵗香港少年-易碎君，近日在美國展開人生新的一頁，正式開始就讀大學，攻讀電腦課程。在這顛沛流離的孤獨人生旅程中，他無怨無悔，不欲帶著仇恨過活，從關心身邊流亡美國的港人做起，希望在學有所成後，回饋美國，貢獻社會。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 

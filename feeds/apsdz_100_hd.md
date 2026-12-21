@@ -1,12 +1,12 @@
-### 部长会议公报
+### 共和国总统主持召开专门打击跨境走私的工作会议
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd2ff66c9af3394b58926f5c4bb54c886.webp&q=75"></div>
+共和国总统主持召开专门打击跨境走私的工作会议
 
-2026年十二月21日 周一 09:28
+2026年十二月21日 周一 19:07
 
-阿尔及尔——共和国总统、武装部队最高统帅、国防部长阿卜杜勒马吉德·特本先生于周日主持召开了部长会议，会议主要审议并讨论了涉及多个领域的报告。以下为阿尔及利亚新闻社根据部长会议公报所作的译文：
+阿尔及尔——据共和国总统府发表的一份声明称，共和国总统、武装力量最高统帅兼国防部长阿卜杜勒马吉德·特本先生今天周一主持召开了一场专门打击跨境走私的工作会议，会上作出了严厉决定，以遏制已对国民经济造成损害的“失血”现象。
 
 
 ---
@@ -94,31 +94,29 @@
 
 
 ---
+### 阿塔夫会见中华人民共和国驻阿尔及利亚大使
+
+*2026-12-21*
+
+阿塔夫会见中华人民共和国驻阿尔及利亚大使
+
+2026年十二月21日 周一 19:20
+
+阿尔及尔——据外交部发布的一份声明称，外交与海外侨民及非洲事务国务部长艾哈迈德·阿塔夫先生今天周一在外交部总部，会见了友好的中华人民共和国驻阿尔及利亚大使董广利先生。
+
+
+---
 ### 美国负责近东事务的助理国务卿对阿尔及利亚与美国之间合作取得的重大进展表示赞赏
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faa322df719e755f439d0c928e8dc204a.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/aa322df719e755f439d0c928e8dc204a.webp?w=1200&ssl=1&quality=75"></div>
 
 美国负责近东事务的助理国务卿对阿尔及利亚与美国之间合作取得的重大进展表示赞赏
 
 2026年十二月21日 周一 11:21
 
 阿尔及尔——美国负责近东事务的助理国务卿唐纳德·布洛姆 (Donald Blome) 先生于周日对阿尔及利亚与美利坚合众国在经济、文化和安全合作方面取得的重大进展表示赞赏。
-
-
----
-### 阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
-
-*2026-12-20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
-
-阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
-
-2026年十二月20日 周日 20:03
-
-阿尔及尔——据阿尔及利亚内政与地方政府部发布的一份新闻稿称，为加强阿中两国在人才培养与能力建设领域的合作，阿尔及利亚国家行政学院（ENA）与中国广东行政学院在阿尔及尔签署了一份谅解备忘录。
 
 
 ---
@@ -178,11 +176,23 @@
 
 
 ---
+### 部长会议公报
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d2ff66c9af3394b58926f5c4bb54c886.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年十二月21日 周一 09:28
+
+阿尔及尔——共和国总统、武装部队最高统帅、国防部长阿卜杜勒马吉德·特本先生于周日主持召开了部长会议，会议主要审议并讨论了涉及多个领域的报告。以下为阿尔及利亚新闻社根据部长会议公报所作的译文：
+
+
+---
 ### 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
@@ -196,25 +206,11 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 16:26
 
 阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。
-
-
----
-### 共和国总统会见美国负责近东事务的助理国务卿
-
-*2026-12-20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1f014d3547719dec96523b01c8d80150.webp&q=75"></div>
-
-共和国总统会见美国负责近东事务的助理国务卿
-
-2026年十二月20日 周日 14:45
-
-阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生会见了美国负责近东事务的助理国务卿唐纳德·布洛姆先生及随行代表团。
 
 
 ---
@@ -232,11 +228,25 @@
 
 
 ---
+### 阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
+
+阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
+
+2026年十二月20日 周日 20:03
+
+阿尔及尔——据阿尔及利亚内政与地方政府部发布的一份新闻稿称，为加强阿中两国在人才培养与能力建设领域的合作，阿尔及利亚国家行政学院（ENA）与中国广东行政学院在阿尔及尔签署了一份谅解备忘录。
+
+
+---
 ### 阿尔及利亚—突尼斯议会友好小组成立
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fab465ca5ff28dfe1817ffd504822f802.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ab465ca5ff28dfe1817ffd504822f802.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:22
 
@@ -248,7 +258,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd13509fd15d6274d6f735597df4354d0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d13509fd15d6274d6f735597df4354d0.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚AL24 News电视台记者苏海拉·阿基拉尔逝世：总统府新闻传播总局致以诚挚哀悼
 
@@ -262,7 +272,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3baa49529e8d7084e0db8fa68f5a3559.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3baa49529e8d7084e0db8fa68f5a3559.webp?w=1200&ssl=1&quality=75"></div>
 
 获奖者高度赞赏共和国总统对科研与创作的一贯支持
 
@@ -276,7 +286,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe5108957e28cd20af8ab6d1fd33c7a56.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/e5108957e28cd20af8ab6d1fd33c7a56.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
 
@@ -290,7 +300,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F7144ac9ecfc887ae9de99d9f39e9c088.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/7144ac9ecfc887ae9de99d9f39e9c088.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月19日 周六 17:48
 
@@ -302,7 +312,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0ac83326226e3a23039de1b1592d9dfb.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/0ac83326226e3a23039de1b1592d9dfb.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月19日 周六 17:18
 
@@ -310,17 +320,105 @@
 
 
 ---
-### 阿拉伯语最高委员会主席高度赞赏共和国总统对阿拉伯语的关怀
+### 贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
 
-*2026-12-19*
+*2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffac9a5497d63f0563f34ee407a32c36e.webp&q=75"></div>
+贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
 
-阿拉伯语最高委员会主席高度赞赏共和国总统对阿拉伯语的关怀
+2026年十二月21日 周一 18:56
 
-2026年十二月19日 周六 15:50
+卜利达——据该机构周一透露，在保护文化遗产和保存历史与考古古迹的框架内，卜利达省文化与艺术局已获批一项位于贝尼塔穆市的历史宫殿“阿齐扎宫（Ksar Aziza）”的修复工程。
 
-阿尔及尔——阿拉伯语最高委员会（HCLA）主席萨拉赫·贝莱德（Salah Belaïd）周六在阿尔及尔高度赞赏共和国总统阿卜杜勒马吉德·特本对阿拉伯语给予的深切关怀及其为推动阿拉伯语发展所作的不懈努力。
+
+---
+### 专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
+
+*2026-12-21*
+
+专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
+
+2026年十二月21日 周一 18:43
+
+阿尔及尔——经济学家强调，该国在控制通胀方面取得的成效体现了国家采取的购买力保护措施的有效性，并欢迎共和国总统阿卜杜勒马吉德·特本周日在部长会议上就此发出的指示，以及他对财政领域现有工作的赞赏——这些工作使阿尔及利亚得以控制并降低通胀率。
+
+
+---
+### 克里库强调将青年和微型企业纳入循环经济的重要性
+
+*2026-12-21*
+
+克里库强调将青年和微型企业纳入循环经济的重要性
+
+2026年十二月21日 周一 18:27
+
+莫斯塔加奈姆——环境与生活质量部长考特尔·克里库（Kaouter Krikou）周一在莫斯塔加奈姆省强调，将青年和微型企业纳入循环经济进程，并将绿色废弃物和有机废弃物资源化、转化为高附加值农业投入品具有重要意义。
+
+
+---
+### 共和国总统关于上调工资和养老金的决定获广泛欢迎
+
+*2026-12-21*
+
+共和国总统关于上调工资和养老金的决定获广泛欢迎
+
+2026年十二月21日 周一 18:13
+
+奥兰——共和国总统阿卜杜勒马吉德·特本在周日主持召开的部长会议上作出的关于完成工资、退休金及失业津贴上调的决定，获得了公民、工会人士和职业界人士的广泛欢迎。
+
+
+---
+### 证实摩洛哥卷入毒害阿尔及利亚水体的科学证据
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de74ad21cd74caecd5bd987f485cf130.webp?w=1200&ssl=1&quality=75"></div>
+
+证实摩洛哥卷入毒害阿尔及利亚水体的科学证据
+
+2026年十二月21日 周一 18:02
+
+阿尔及尔——摩洛哥政权（Makhzen）执意通过向跨境水道系统性排放工业、采矿和生活废弃物，毒害阿尔及利亚西部边境的穆伊拉河水体。
+
+
+---
+### 科学与实地证据揭露摩洛哥政权犯下危害环境与人类的罪行
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/8e88ed39e63e00d050985e67e053d476.webp?w=1200&ssl=1&quality=75"></div>
+
+科学与实地证据揭露摩洛哥政权犯下危害环境与人类的罪行
+
+2026年十二月21日 周一 17:42
+
+阿尔及尔——特莱姆森阿布·贝克尔·贝勒卡伊德大学水利系主任洛特菲·贝纳达（Lotfi Benadda）提交了科学与实地证据，揭示了经由特莱姆森省穆伊拉河来自摩洛哥的污染程度，并揭露了摩洛哥政权执意通过向跨境水道排放工业、采矿和生活废弃物来毒害阿尔及利亚水体的行径——这构成了针对环境和人类的既成罪行。
+
+
+---
+### 启动阿尔及利亚泽利耶全国竞赛
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/392c3215239aa845910a594074fa181c.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年十二月21日 周一 17:23
+
+加尔代亚——当地手工艺与行业商会（CAM）周一宣布，将于本月22日至28日在加尔代亚省举办的全国手工艺展框架内，组织开展一场阿尔及利亚泽利耶（Zellidje，传统几何釉面马赛克瓷砖工艺）全国竞赛。
+
+
+---
+### 农业灌溉：2027年拟拨款逾510亿第纳尔资助新计划
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9e3243b9f7e160da9b559e5f0304ab03.webp?w=1200&ssl=1&quality=75"></div>
+
+农业灌溉：2027年拟拨款逾510亿第纳尔资助新计划
+
+2026年十二月21日 周一 17:12
+
+阿尔及尔——据水利部周一发布的一份新闻稿称，当局已拨出逾510亿第纳尔的资金，用于资助2027年度新的农业灌溉发展计划，旨在新建灌溉区、扩建现有灌溉区，并加强对地下水和非常规水资源的开发利用。
 
 
 ---
@@ -328,7 +426,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -348,11 +446,35 @@
 
 
 ---
+### 共和国总统会见美国负责近东事务的助理国务卿
+
+*2026-12-20*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=1200&ssl=1&quality=75"></div>
+
+共和国总统会见美国负责近东事务的助理国务卿
+
+2026年十二月20日 周日 16:30
+
+阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生会见了美国负责近东事务的助理国务卿唐纳德·布洛姆先生及随行代表团。
+
+2026年十二月20日 周日 17:56
+
+2026年十二月20日 周日 16:37
+
+共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
+
+2026年十二月18日 周五 16:15
+
+2026年十二月17日 周四 11:53
+
+
+---
 ### 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -376,7 +498,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -400,7 +522,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -420,7 +542,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=1200&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

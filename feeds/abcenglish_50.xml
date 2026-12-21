@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T17:30:00+00:00</updated>
+  <updated>2026-12-21T18:13:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,131 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328</id>
+    <title>Fire crews ready as Tasmanian temperatures set to soar</title>
+    <updated>2026-12-21T18:13:27+00:00</updated>
+    <author>
+      <name>Hayden Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328"/>
+    <summary>Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.</summary>
+    <category term="Weather Warnings"/>
+    <category term="Heatwaves"/>
+    <category term="Bushfires"/>
+    <category term="Fires"/>
+    <category term="Emergency Services"/>
+    <published>2026-12-21T18:13:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490</id>
+    <title>Total fire ban as Victoria swelters through summer solstice scorcher</title>
+    <updated>2026-12-21T18:09:03+00:00</updated>
+    <author>
+      <name>Alex Sinnott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490"/>
+    <summary>Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.</summary>
+    <category term="Heatwaves"/>
+    <published>2026-12-21T18:09:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340</id>
+    <title>China vows 'resolute measures' if US tightens AI chip export laws</title>
+    <updated>2026-12-21T18:01:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"/>
+    <summary>The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.</summary>
+    <category term="World Politics"/>
+    <category term="Trade"/>
+    <category term="Security Intelligence"/>
+    <category term="Computer Science"/>
+    <published>2026-12-21T18:01:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786</id>
+    <title>China is a trading powerhouse, but its domestic economy is on the ropes</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Ian Verrender</name>
+    </author>
+    <content type="html"><![CDATA[<p>China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786"/>
+    <summary>China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.</summary>
+    <category term="Economy"/>
+    <category term="Trade"/>
+    <category term="Manufacturing"/>
+    <category term="World Politics"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730</id>
+    <title>Collapsed sunscreen maker Wild Child facing $20m in creditor claims</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Rachel Carbonell and Pat McGrath</name>
+    </author>
+    <content type="html"><![CDATA[<p>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730"/>
+    <summary>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.</summary>
+    <category term="Health"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Skin Cancer"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524</id>
+    <title>'Utterly ridiculous': Family's pain at wait for coronial inquest</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Myles Houlbrook-Walk</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524"/>
+    <summary>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.</summary>
+    <category term="Substance Abuse"/>
+    <category term="Drugs"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508</id>
+    <title>Rising Aussie teen tennis star eyeing off big things</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Jessica Stewart</name>
+    </author>
+    <content type="html"><![CDATA[<p>Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508"/>
+    <summary>Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604</id>
+    <title>No easy fixes as national cabinet confronts cyber attacks</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Clare Armstrong</name>
+    </author>
+    <content type="html"><![CDATA[<p>State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"/>
+    <summary>State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Security Intelligence"/>
+    <category term="Federal - State Issues"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226</id>
     <title>Our critics reveal their favourite movies from 2026</title>
@@ -252,126 +377,5 @@
     <summary>Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.</summary>
     <category term="Courts"/>
     <published>2026-12-21T06:41:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072</id>
-    <title>Melbourne childcare centre shut down after child burnt, another fed allergens</title>
-    <updated>2026-12-21T06:25:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072"/>
-    <summary>The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.</summary>
-    <category term="Child Care"/>
-    <category term="Children"/>
-    <category term="Children's Health"/>
-    <published>2026-12-21T06:25:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350</id>
-    <title>Plans to scrap building height limits in large parts of Adelaide CBD</title>
-    <updated>2026-12-21T06:23:53+00:00</updated>
-    <author>
-      <name>Daniel Keane and Shannon Pearce</name>
-    </author>
-    <content type="html"><![CDATA[<p>Building height restrictions in parts of the Adelaide's CBD would be scrapped under planning changes proposed by the state government.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350"/>
-    <summary>Building height restrictions in parts of the Adelaide's CBD would be scrapped under planning changes proposed by the state government.</summary>
-    <category term="Urban Development and Planning"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-21T06:23:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656</id>
-    <title>Liberal minister defends vow to revoke Treaty as thousands rally in Victoria</title>
-    <updated>2026-12-21T05:34:43+00:00</updated>
-    <author>
-      <name>Kate Ashton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656"/>
-    <summary>Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.</summary>
-    <category term="Protests and Demonstrations"/>
-    <category term="Indigenous Policy"/>
-    <published>2026-12-21T05:34:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/outback-brigade-funding-shortfall/107521868</id>
-    <title>Shire loses faith in DFES equipment after repeated failures</title>
-    <updated>2026-12-21T05:32:32+00:00</updated>
-    <author>
-      <name>Brianna Melville and Kirsty Lichtenstein</name>
-    </author>
-    <content type="html"><![CDATA[<p>Some volunteer fire brigades in regional Western Australia are struggling from being underfunded and in some cases, sent dud equipment.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/outback-brigade-funding-shortfall/107521868"/>
-    <summary>Some volunteer fire brigades in regional Western Australia are struggling from being underfunded and in some cases, sent dud equipment.</summary>
-    <category term="Emergency Services"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-21T05:32:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/man-dies-wilsons-promontory-victoria/107317576</id>
-    <title>Man dies after getting into difficulty in water at Wilsons Promontory</title>
-    <updated>2026-12-21T05:19:39+00:00</updated>
-    <author>
-      <name>Madeleine Stuchbery</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man has died at a popular beach at Wilsons Promontory in South Gippsland.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/man-dies-wilsons-promontory-victoria/107317576"/>
-    <summary>A man has died at a popular beach at Wilsons Promontory in South Gippsland.</summary>
-    <category term="Drownings"/>
-    <published>2026-12-21T05:19:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/chicken-meat-industry-review-abares-code-of-conduct/107524424</id>
-    <title>Review finds chicken meat industry uncompetitive and shrouded in secrecy</title>
-    <updated>2026-12-21T05:16:18+00:00</updated>
-    <author>
-      <name>Fiona Broom</name>
-    </author>
-    <content type="html"><![CDATA[<p>A review of Australia's chicken meat industry finds a small number of large integrated producers wield "significant" power over growers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/chicken-meat-industry-review-abares-code-of-conduct/107524424"/>
-    <summary>A review of Australia's chicken meat industry finds a small number of large integrated producers wield "significant" power over growers.</summary>
-    <category term="Poultry Farming"/>
-    <category term="Agricultural Prices"/>
-    <category term="Local Food Systems"/>
-    <published>2026-12-21T05:16:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104</id>
-    <title>Giving the gift of 'dignity' to families in need over Christmas</title>
-    <updated>2026-12-21T05:15:48+00:00</updated>
-    <author>
-      <name>Charles Rushforth</name>
-    </author>
-    <content type="html"><![CDATA[<p>A charity on the NSW South Coast opens a pop-up toy store to help struggling families find something for their loved ones for Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/bomaderry-christmas-toy-drive/107518104"/>
-    <summary>A charity on the NSW South Coast opens a pop-up toy store to help struggling families find something for their loved ones for Christmas.</summary>
-    <category term="Christmas"/>
-    <category term="Charities"/>
-    <category term="Community Organisations"/>
-    <published>2026-12-21T05:15:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/wa-mid-year-budget-review-rita-saffioti-optimistic/107521940</id>
-    <title>Treasurer slams interstate 'negativity' as WA bucks gloomy national outlook</title>
-    <updated>2026-12-21T05:00:55+00:00</updated>
-    <author>
-      <name>Keane Bourke</name>
-    </author>
-    <content type="html"><![CDATA[<p>WA treasurer Rita Saffioti paints an optimistic picture of the state's economy next year, in stark contrast to gloomy national outlooks for 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/wa-mid-year-budget-review-rita-saffioti-optimistic/107521940"/>
-    <summary>WA treasurer Rita Saffioti paints an optimistic picture of the state's economy next year, in stark contrast to gloomy national outlooks for 2027.</summary>
-    <category term="Budget"/>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-21T05:00:55+00:00</published>
   </entry>
 </feed>

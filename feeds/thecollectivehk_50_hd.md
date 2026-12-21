@@ -202,7 +202,35 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+
+---
+### 友邦嘉年華｜周二如期開幕　機動遊戲牌照未能同日批出　主辦方：適時公布遊戲開放安排
+
+*2026-12-19 23:30*
+
+友邦嘉年華的機動遊戲組裝，臨陣「甩轆」，機電工程署昨（18日）表示，組件前日（17日）才運抵現場， 在開幕（22日）前全數完成審批，技術上不可行。友邦嘉年華今（19日）表示，會如期在 22 日（周二）開幕，至於機動遊戲能否如期「有得玩」？主辦方指，會適時公布各機動遊戲設施開放安排」，並表明原定於 22日、23日、24日使用的入場門票，將自動延長適用日期，至2月21日。
+
+政府發言人昨表示，機電署本月初接獲主辦方通知，因船期延誤，機動遊戲機組件延遲抵港。機動遊戲機組裝、測試後，機電署會按《機動遊戲機（安全）條例》檢查及發許可證，在開幕前完成全數審批，「技術上並不可行」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+友邦嘉年華今表示，按進度，預期嘉年華會如期在 22 日（周二）開幕。記者今日現場觀察，工作人員在細雨寒風下，進行組裝工作。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07553-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07558-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+友邦嘉年華說，部分機動遊戲設施組件，較原定時間遲了抵港，遲來的原因，是「受全球船期延誤影響」。翻查資料，十月已有「全球船期延誤」的消息，當時已有指全球約 12% 貨櫃船運力，受港口擠塞影響，創四年新高。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07609-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06989-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+友邦嘉年華又指，在世界各地，調派額外技術人員來港，場內組裝工作，目前進展良好，會全力完成餘下組裝及測試，及與機電工程署保持緊密合作。友邦嘉年華表示，「衷心感謝」機電工程署及相關政府部門「提供專業協助」，強調安全是首要考慮，尊重並配合既定檢查及審批程序。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07189-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 
 ---

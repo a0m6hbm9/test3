@@ -16,9 +16,17 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 ---
 ### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 17:36*
+*2026-12-21 18:17*
 
 Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+
+
+---
+### Listen: Andrew heard in background of 'hostile threat' 999 call
+
+*2026-12-21 17:55*
+
+A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
 
 
 ---
@@ -38,14 +46,6 @@ The BBC News and radio presenter is taking the reins after the departure of Naga
 
 
 ---
-### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
-
-*2026-12-21 10:11*
-
-There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
-
-
----
 ### OpenAI shuts down AI model after it created virtual world for 'wedding'
 
 *2026-12-21 14:53*
@@ -59,14 +59,6 @@ The AI was meant to optimise computer chips, but it veered off course and began 
 *2026-12-21 14:02*
 
 Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
-
-
----
-### Alzheimer's jab trial shows early signs of promise - but experts are cautious
-
-*2026-12-21 14:44*
-
-The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
 
 
 ---
@@ -86,27 +78,19 @@ Jens-Frederik Nielsen says a plan was put in place after the US capture of Venez
 
 
 ---
-### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+### Large mosaic unearthed at school where Aristotle taught Alexander the Great
 
-*2026-12-19 15:32*
+*2026-12-21 17:59*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### How to spot the peak of the Ursid meteor shower this week
-
-*2026-12-21 15:00*
-
-The peak of the last meteor shower of the year is set to light up the night sky this week.
+Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 
 
 ---
-### Watch: A look back at Frankie Valli's life and biggest hits
+### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
 
-*2026-12-21 05:41*
+*2026-12-21 10:11*
 
-The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
 
 
 ---
@@ -118,19 +102,19 @@ More condensation occurs in cold houses which can lead to problems with damp, mo
 
 
 ---
-### Watch: Tomasz Schafernaker says farewell to BBC Weather
+### Watch: A look back at Frankie Valli's life and biggest hits
 
-*2026-12-20 23:52*
+*2026-12-21 05:41*
 
-Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 
 
 ---
-### Many at Stanford want to know why a student charged with rape returned to class
+### Alzheimer's jab trial shows early signs of promise - but experts are cautious
 
-*2026-12-21 02:48*
+*2026-12-21 14:44*
 
-It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
 
 
 ---
@@ -139,6 +123,30 @@ It comes after a case at another elite US university, Cornell, went viral and re
 *2026-12-21 00:00*
 
 Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.
+
+
+---
+### How to spot the peak of the Ursid meteor shower this week
+
+*2026-12-21 15:00*
+
+The peak of the last meteor shower of the year is set to light up the night sky this week.
+
+
+---
+### Watch: Tomasz Schafernaker says farewell to BBC Weather
+
+*2026-12-20 23:52*
+
+Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+
+
+---
+### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+
+*2026-12-19 15:32*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
@@ -163,14 +171,6 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 *2026-12-21 00:36*
 
 Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
-
-
----
-### This year's whimsical Christmas trend is easy to create at home - here's how
-
-*2026-12-18 11:35*
-
-Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
 
 
 ---

@@ -6,7 +6,7 @@
 
 发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffadd4d2c-55fc-11f0-b9cc-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP24314066261813-1.jpg&q=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
 
 新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
 
@@ -24,6 +24,42 @@
 
 
 ---
+### 人工智能监管将列民主党新国会首要议程
+
+*2026-12-21 18:22｜华盛顿特约记者 陈米亚*
+
+美国民主党准参议院多数党领袖舒默（Chuck Schumer）表示，为人工智能（AI）设立监管框架及安全防护措施，将成为新一届国会的首要议程。
+
+发表时间： 21/12/2026 - 19:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
+
+2026年12月18日美国参议院民主党领袖舒默Chuck Schumer REUTERS - Evelyn Hockstein
+
+民主党计划在新一届国会展开后，推动制定更严格的人工智能监管法案，并希望在首六个月内取得进展。此举显示民主党对人工智能的政策方向，将与上一届共和党主导的国会明显不同。
+
+舒默在国会大厦举行记者会，公布新一届国会的立法优先事项及上任首100天计划。他表示，美国民众对人工智能快速发展带来的影响日益关注，政府必须采取行动。
+
+舒默指出，各委员会主席已开始研究相关法案，内容包括为人工智能建立有力的监管措施、处理数据中心扩张问题，以及降低电费。他表示，民主党将先推动较简单、容易在国会两院通过的法案，再处理需要深入研究的复杂议题，人工智能监管将是其中之一。
+
+舒默提出的首批立法计划，还包括撤销医疗补助计划（Medicaid）的工作要求、恢复《平价医疗法案》（ACA）加强版保费补贴、限制胰岛素价格、禁止国会议员买卖股票、提高最低工资，以及改革移民及海关执法局（ICE）等。
+
+人工智能监管成为民主党政策重点，与近年社会对科技发展的忧虑增加有关。随着人工智能企业大规模兴建数据中心，相关设施的用电需求、电费上涨及地方基础建设负担，引起民众关注。民主党希望透过立法，同时处理人工智能安全及数据中心扩张带来的问题。
+
+上一届共和党主导的国会则主要支持人工智能产业发展，较少推动限制措施。民主党目前正讨论制定《人工智能权利法案》（AI Bill of Rights），涵盖个人资料私隐及安全标准。 Morning Brew报道，众议院民主党人计划在重新取得多数席位后推动相关倡议。
+
+舒默被问及共和党是否愿意合作时表示，希望两党共同推动法案，但强调不会因共和党反对而停止工作。他说：“无论共和党是否支持，我们都会履行美国人民选举我们出来所赋予的责任。”
+
+不过，任何新的联邦监管法案，仍可能需要总统特朗普（Donald Trump）支持。特朗普过去多次反对新增人工智能监管，认为现行法律已足以监督相关技术。他也曾提及，政府已于9月与Anthropic、Google及OpenAI等企业达成自愿协议，要求企业接受外部审核，以加强安全监督。
+
+特朗普近期对人工智能安全措施的态度则似乎有所调整。 iHeartRadio于12月21日报道，特朗普在二十国集团（G20）峰会期间表示，可能考虑推动人工智能安全防护措施，但前提是中国也作出类似承诺。他仍强调，美国的行动将取决于中国是否配合。
+
+其他民主党参议员亦表达类似看法。参议员沃伦（Elizabeth Warren）提到自己提出的人工智能监督计划，认为政府应加强对相关技术的监管；参议员希肯卢珀（John Hickenlooper）则指出，人工智能安全问题迫切，需要国会及早处理。
+
+標籤：美国、人工智能、特朗普、政治
+
+
+---
 ### 英国前地方议员迷奸妻子并招人性侵 被判终身监禁
 
 *2026-12-21 15:42｜更新：2026-12-21 15:42｜娜塔莎*
@@ -32,7 +68,7 @@
 
 发表时间： 21/12/2026 - 16:42 更改时间： 21/12/2026 - 16:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/098795c0-fd46-11f1-beae-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F098795c0-fd46-11f1-beae-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg&q=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
 
 2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。 © Hannah McKay, Reuters
 
@@ -58,7 +94,7 @@
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -94,7 +130,7 @@
 
 发表时间： 21/12/2026 - 15:03
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4ccf597a-fd47-11f1-b59a-dda51d11c6f2/w:1024/p:16x9/AP26144602350693.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ccf597a-fd47-11f1-b59a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26144602350693.jpg&q=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
 
 2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。 © AP Photo/Mohnd Blal
 
@@ -157,60 +193,6 @@
 分析认为，双方互设大使，显示以色列新政府希望改善国际形象，也反映摩洛哥持续推动与以色列深化外交合作。
 
 標籤：以色列、摩洛哥、中东
-
-
----
-### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
-
-*2026-12-21 10:48｜艾米*
-
-法新社周一（12月21号）报道称 ，政权稳固的习近平将在2027年面临几大挑战：确保第四个任期、重振疲软的经济以及应对一个不如特朗普政府那样和解的美国国会等。
-
-发表时间： 21/12/2026 - 11:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
-
-2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
-
-报道称，2026年，73岁的中国国家主席与美国总统举行了四次会晤，通过主办亚太经合组织（APEC）峰会提升了其国际地位，并避免了与华盛顿爆发贸易战的威胁。2027年面临的首要任务是在秋季召开的中共中央代表大会上确保第四个五年任期。这样可让他至少执政到2032年，届时他将年满79岁，其任期之长堪比毛泽东（1949-1976）。现阶段看，他的连任几乎已成定局，而且他尚未指定继任者。
-
-报道引述詹姆斯敦基金会的克里斯托弗·奈伊（Christopher Nye）称，晋升之争将加剧“内部权力斗争和相互指责腐败”，这“有可能瘫痪”整个体制。习近平还必须更新中共的领导机构，包括政治局及其权力强大的常务委员会。他发起的全面反腐运动已大幅减少了他能够信任的官员数量。奈伊表示：“纪律越严格，官员就越不敢主动行事，他们接收到的信息就越容易被扭曲，这使得中央决策的执行更加复杂。”
-
-习近平可能会打破不成文的退休规则，让某些忠于他的人继续掌权，这将进一步加剧其继任问题的复杂性。以反腐之名进行的这轮罢免行动，仅有中央军委七名成员中的两人幸免于难：张升民将军和……习近平本人。
-
-奈伊指出，“如今，权力斗争正在习近平本人一手建立的各个关系网之间展开，他必须确保自己的亲信不会权力过大。”
-
-据荣鼎集团的洛根·赖特（Logan Wright）称，出于政治谨慎，习近平预计在中共党代会召开前不会进行任何重大经济改革。
-
-他认为，习近平可能更倾向于等待经济形势恶化后再推出新的刺激方案。
-
-尽管出口飙升，但内需和投资依然疲软。曾经蓬勃发展的房地产行业如今深陷危机，青年失业率居高不下。然而，预计习近平将加倍努力推进产业现代化，发展人工智能、机器人、半导体等技术，并巩固中国在电动汽车和关键矿产领域的领先地位。
-
-特里维姆中国（Trivium China）的经济学家乔·佩塞尔（Joe Peissel）表示：“问题在于，我们如此优先发展供给，却忽视了内需疲软的问题……这是经济脆弱性的一个重要根源”。
-
-他警告说，依靠出口来推动增长“将使中国在2027年面临诸多外部风险”，例如与欧盟和美国的贸易紧张局势升级。
-
-习近平和唐纳德·特朗普通过多次会晤，在2026年结成了一个意想不到的联盟。双方达成的贸易休战协议大幅降低了相互关税，预计将在1月10日到期前延长。
-
-但从1月开始，共和党将不再掌控美国国会两院，这可能迫使唐纳德·特朗普对北京采取更强硬的立场。
-
-荣鼎集团的洛根·赖特洛根·赖特表示，“与美国的紧张关系只会加剧”，他特别指出，在英伟达丑闻之后，中国面临着进一步限制半导体出口的政治压力。
-
-美国众议院周四正式通过一项法案，该法案将禁止进口、制造和销售与中国有关联的车辆，禁令期限至少为15年。
-
-议员们还可能向特朗普施压，要求其批准向台湾出售价值140亿美元的武器——这令北京方面极为不满。
-
-另一个紧张局势的根源是欧盟对华贸易逆差，目前已达到每天10亿欧元，布鲁塞尔方面认为这种情况“不可持续”。
-
-面对制造业数千个工作岗位的流失，27个欧盟成员国指责北京存在不公平竞争，并在去年12月公布了新的进口限制措施。
-
-北京和布鲁塞尔在去年10月达成协议，将中国混合动力汽车对欧盟的进口量限制在每年35万辆。但从化学到电池，2027年还将出现其他争议点。
-
-据中国官媒周一报道，中国最高立法机关中国全国人大常委会将于12月28日至31日在北京召开会议，审议一系列法律和立法提案，包括金融法草案、银行监管法修订草案以及人工智能法草案的审议提案。
-
-新华社还报道称，全国人大常委会会议还将审议人事任命和免职提案。
-
-標籤：习近平、中国、政治、中美关系、中欧关系
 
 
 ---
@@ -338,6 +320,60 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 
 ---
+### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
+
+*2026-12-21 10:48｜艾米*
+
+法新社周一（12月21号）报道称 ，政权稳固的习近平将在2027年面临几大挑战：确保第四个任期、重振疲软的经济以及应对一个不如特朗普政府那样和解的美国国会等。
+
+发表时间： 21/12/2026 - 11:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+
+2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
+
+报道称，2026年，73岁的中国国家主席与美国总统举行了四次会晤，通过主办亚太经合组织（APEC）峰会提升了其国际地位，并避免了与华盛顿爆发贸易战的威胁。2027年面临的首要任务是在秋季召开的中共中央代表大会上确保第四个五年任期。这样可让他至少执政到2032年，届时他将年满79岁，其任期之长堪比毛泽东（1949-1976）。现阶段看，他的连任几乎已成定局，而且他尚未指定继任者。
+
+报道引述詹姆斯敦基金会的克里斯托弗·奈伊（Christopher Nye）称，晋升之争将加剧“内部权力斗争和相互指责腐败”，这“有可能瘫痪”整个体制。习近平还必须更新中共的领导机构，包括政治局及其权力强大的常务委员会。他发起的全面反腐运动已大幅减少了他能够信任的官员数量。奈伊表示：“纪律越严格，官员就越不敢主动行事，他们接收到的信息就越容易被扭曲，这使得中央决策的执行更加复杂。”
+
+习近平可能会打破不成文的退休规则，让某些忠于他的人继续掌权，这将进一步加剧其继任问题的复杂性。以反腐之名进行的这轮罢免行动，仅有中央军委七名成员中的两人幸免于难：张升民将军和……习近平本人。
+
+奈伊指出，“如今，权力斗争正在习近平本人一手建立的各个关系网之间展开，他必须确保自己的亲信不会权力过大。”
+
+据荣鼎集团的洛根·赖特（Logan Wright）称，出于政治谨慎，习近平预计在中共党代会召开前不会进行任何重大经济改革。
+
+他认为，习近平可能更倾向于等待经济形势恶化后再推出新的刺激方案。
+
+尽管出口飙升，但内需和投资依然疲软。曾经蓬勃发展的房地产行业如今深陷危机，青年失业率居高不下。然而，预计习近平将加倍努力推进产业现代化，发展人工智能、机器人、半导体等技术，并巩固中国在电动汽车和关键矿产领域的领先地位。
+
+特里维姆中国（Trivium China）的经济学家乔·佩塞尔（Joe Peissel）表示：“问题在于，我们如此优先发展供给，却忽视了内需疲软的问题……这是经济脆弱性的一个重要根源”。
+
+他警告说，依靠出口来推动增长“将使中国在2027年面临诸多外部风险”，例如与欧盟和美国的贸易紧张局势升级。
+
+习近平和唐纳德·特朗普通过多次会晤，在2026年结成了一个意想不到的联盟。双方达成的贸易休战协议大幅降低了相互关税，预计将在1月10日到期前延长。
+
+但从1月开始，共和党将不再掌控美国国会两院，这可能迫使唐纳德·特朗普对北京采取更强硬的立场。
+
+荣鼎集团的洛根·赖特洛根·赖特表示，“与美国的紧张关系只会加剧”，他特别指出，在英伟达丑闻之后，中国面临着进一步限制半导体出口的政治压力。
+
+美国众议院周四正式通过一项法案，该法案将禁止进口、制造和销售与中国有关联的车辆，禁令期限至少为15年。
+
+议员们还可能向特朗普施压，要求其批准向台湾出售价值140亿美元的武器——这令北京方面极为不满。
+
+另一个紧张局势的根源是欧盟对华贸易逆差，目前已达到每天10亿欧元，布鲁塞尔方面认为这种情况“不可持续”。
+
+面对制造业数千个工作岗位的流失，27个欧盟成员国指责北京存在不公平竞争，并在去年12月公布了新的进口限制措施。
+
+北京和布鲁塞尔在去年10月达成协议，将中国混合动力汽车对欧盟的进口量限制在每年35万辆。但从化学到电池，2027年还将出现其他争议点。
+
+据中国官媒周一报道，中国最高立法机关中国全国人大常委会将于12月28日至31日在北京召开会议，审议一系列法律和立法提案，包括金融法草案、银行监管法修订草案以及人工智能法草案的审议提案。
+
+新华社还报道称，全国人大常委会会议还将审议人事任命和免职提案。
+
+標籤：习近平、中国、政治、中美关系、中欧关系
+
+
+---
 ### 缅甸打击网络诈骗 18名泰国籍人员被判27年监禁
 
 *2026-12-21 12:06｜更新：2026-12-21 12:07｜娜塔莎*
@@ -346,7 +382,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 13:06 更改时间： 21/12/2026 - 13:07
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f399a6ae-fd36-11f1-8c4c-c96e65c7c051/w:1024/p:16x9/AP25350613549311-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff399a6ae-fd36-11f1-8c4c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25350613549311-1.jpg&q=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
 
 资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。 © AP
 
@@ -370,7 +406,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 12:25 更改时间： 21/12/2026 - 14:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/41265af8-fd31-11f1-bc33-216aed18483f/w:1024/p:16x9/2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F41265af8-fd31-11f1-bc33-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg&q=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
 
 资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。 © Mohamed Azakir, Reuters
 
@@ -394,7 +430,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 10:16 更改时间： 21/12/2026 - 10:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2daf7b06-fd1f-11f1-ac24-93f4f5b28d02/w:1024/p:16x9/2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2daf7b06-fd1f-11f1-ac24-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
 
 资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。 © Dado Ruvic, Reuters
 
@@ -418,7 +454,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 11:29
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88eaacd0-b115-11f1-9933-edd4bc1846ea/w:1024/p:16x9/2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
 
 2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
 
@@ -650,30 +686,6 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 
 ---
-### 美参院推进AI芯片出口管制 中方称将采取坚决措施
-
-*2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
-
-据法新社报道，中国外交部星期一表示，针对美国参议院通过多项收紧人工智能芯片出口管制法案，中方将采取坚决措施，维护国家主权、安全和发展利益，以及中国企业的合法权益。
-
-发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
-
-2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
-
-外交部发言人郭嘉昆表示，中方坚决反对美方泛化国家安全概念、滥用出口管制和实施非法制裁，敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化。
-
-美国参议院星期日通过三项涉及芯片出口管制的法案，进一步加强对先进芯片出口的限制。法案预计星期一提交众议院审议，能否赶在国会本周休会前完成立法，目前仍存在变数。
-
-法新社指出，这些法案是在芯片巨头英伟达近期卷入一系列争议后推出，包括公司首席执行官黄仁勋涉及的丑闻，以及美国对先进芯片可能流向中国的担忧。在全球人工智能竞争持续升温的背景下，美国国会希望进一步收紧出口管制。
-
-报道称，这项立法获得民主、共和两党不少议员支持，但与总统特朗普的立场并不一致。特朗普一直公开支持英伟达和黄仁勋，并主张继续向中国开放部分芯片出口。
-
-標籤：中国、美国、芯片
-
-
----
 ### 法国报纸摘要 - 低价狂潮后，中国人工智能模型开始走向“封闭”
 
 *2026-12-21 15:33｜呢喃*
@@ -684,7 +696,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 本台订阅的12月21日星期一出刊的法国主流日刊有几则与中国相关的报道。首先一起来看经济类回声报关注的“经历了低价狂潮之后，中国的人工智能模型开始走向封闭”。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b6167ed0-8511-11f1-9c17-005056a97e36/w:1024/p:16x9/000-C28X2WE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>经历了低价狂潮之后，中国的人工智能模型开始走向"封闭"。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb6167ed0-8511-11f1-9c17-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F000-C28X2WE.jpg&q=75"></div><p align="center"><em>经历了低价狂潮之后，中国的人工智能模型开始走向"封闭"。</em></p>
 
 经历了低价狂潮之后，中国的人工智能模型开始走向"封闭"。 © AFP - MARTIN LELIEVRE摄影
 
@@ -720,13 +732,13 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 *2026-12-21 15:29｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 16:29
 
 在美国芯片制造商英伟达及其首席执行官黄仁勋卷入丑闻后，美国参议院周日（12月20号）通过了出口管制法案，限制向中国和其他相关国家出口先进的人工智能芯片。此举可能再次引发世界两大经济体之间的贸易冲突。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/efcb1a28-91e6-11f1-ae85-005056a97e36/w:1024/p:16x9/MEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美关系示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefcb1a28-91e6-11f1-ae85-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FMEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg&q=75"></div><p align="center"><em>中美关系示意图</em></p>
 
 中美关系示意图 © 01net
 
@@ -774,13 +786,13 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 *2026-12-21 14:59｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月21日第二次播音 北京时间19-20点
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c1971a54-0e0b-11f0-9012-005056bf30b7/w:1024/p:16x9/MICRO%20RFI_PRW__K3B3661.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>RFI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc1971a54-0e0b-11f0-9012-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FMICRO%2520RFI_PRW__K3B3661.JPG&q=75"></div><p align="center"><em>RFI</em></p>
 
 RFI Pierre RENE-WORMS/FMM
 
@@ -802,13 +814,13 @@ RFI Pierre RENE-WORMS/FMM
 
 *2026-12-20 23:11｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月21日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -830,13 +842,13 @@ Podcast © FMM
 
 *2026-12-20 23:09｜安德烈*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 00:09
 
 英伟达丑闻推动美国国会加速立法，参议院周日通过三项法案，旨在更严格地限制中国获取先进芯片及相关设备。法新社分析认为，此举一方面可能引发北京方面的反制，并重新点燃两国之间的贸易冲突；另一方面三项法案也引发华盛顿盟友的担忧，其中一些限制措施可能会限制到他们头上。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 
@@ -874,13 +886,13 @@ Podcast © FMM
 
 *2026-12-20 13:41｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 20/12/2026 - 14:41
 
 以色列前总理内塔尼亚胡的支持者举行的反政府示威现已演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）星期天12月20日表示，政府绝不会向暴力屈服。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Une photo prise par un drone montre des partisans de la droite israélienne manifestant contre le gouvernement du nouveau Premier ministre Eisenkot, alors qu'ils bloquent la principale route d'accès à Tel-Aviv et que la police utilise un canon à eau, à Tel-Aviv, en Israël, le 19 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c73e626-fbf9-11f1-9ec9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg&q=75"></div><p align="center"><em>Une photo prise par un drone montre des partisans de la droite israélienne manifestant contre le gouvernement du nouveau Premier ministre Eisenkot, alors qu'ils bloquent la principale route d'accès à Tel-Aviv et que la police utilise un canon à eau, à Tel-Aviv, en Israël, le 19 décembre 2026.</em></p>
 
 Une photo prise par un drone montre des partisans de la droite israélienne manifestant contre le gouvernement du nouveau Premier ministre Eisenkot, alors qu'ils bloquent la principale route d'accès à Tel-Aviv et que la police utilise un canon à eau, à Tel-Aviv, en Israël, le 19 décembre 2026. REUTERS - Ilan Rosenberg
 
@@ -936,6 +948,30 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 
 ---
+### 美参院推进AI芯片出口管制 中方称将采取坚决措施
+
+*2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
+
+据法新社报道，中国外交部星期一表示，针对美国参议院通过多项收紧人工智能芯片出口管制法案，中方将采取坚决措施，维护国家主权、安全和发展利益，以及中国企业的合法权益。
+
+发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+
+2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
+
+外交部发言人郭嘉昆表示，中方坚决反对美方泛化国家安全概念、滥用出口管制和实施非法制裁，敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化。
+
+美国参议院星期日通过三项涉及芯片出口管制的法案，进一步加强对先进芯片出口的限制。法案预计星期一提交众议院审议，能否赶在国会本周休会前完成立法，目前仍存在变数。
+
+法新社指出，这些法案是在芯片巨头英伟达近期卷入一系列争议后推出，包括公司首席执行官黄仁勋涉及的丑闻，以及美国对先进芯片可能流向中国的担忧。在全球人工智能竞争持续升温的背景下，美国国会希望进一步收紧出口管制。
+
+报道称，这项立法获得民主、共和两党不少议员支持，但与总统特朗普的立场并不一致。特朗普一直公开支持英伟达和黄仁勋，并主张继续向中国开放部分芯片出口。
+
+標籤：中国、美国、芯片
+
+
+---
 ### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
 
 *2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
@@ -944,7 +980,7 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ccf2a8e-fd18-11f1-875c-93f4f5b28d02/w:1024/p:16x9/2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ccf2a8e-fd18-11f1-875c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
 
 2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
 
@@ -972,7 +1008,7 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 发表时间： 21/12/2026 - 02:36 更改时间： 21/12/2026 - 18:01
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/36c8a8b2-fcdd-11f1-bd01-c96e65c7c051/w:1024/p:16x9/IMG-8659.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F36c8a8b2-fcdd-11f1-bd01-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-8659.jpg&q=75"></div>
 
 12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识 © Zuqiang Lin, Radio France Internationale 法国国际广播电台林祖强
 
@@ -1010,7 +1046,7 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 发表时间： 20/12/2026 - 23:27 更改时间： 20/12/2026 - 23:30
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 
@@ -1052,7 +1088,7 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 发表时间： 20/12/2026 - 22:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7596a428-fcb9-11f1-9cb8-93f4f5b28d02/w:1024/p:16x9/2026-12-18T182443Z-312421124-RC2IAPAK8QRQ-RTRMADP-3-USA-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7596a428-fcb9-11f1-9cb8-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T182443Z-312421124-RC2IAPAK8QRQ-RTRMADP-3-USA-CONGRESS.jpg&q=75"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
 
 Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
 
@@ -1112,53 +1148,17 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 
 ---
-### 中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科
-
-*2026-12-20 21:22｜安娜*
-
-中国高校正在推广“国际学术资源访问通道”，允许师生通过合规渠道实名访问谷歌学术、维基百科等在中国被封锁多年的网站，以解决学术界获取信息和开展国际交流面临的障碍。
-
-发表时间： 20/12/2026 - 22:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
-
-Chine © 网络
-
-中央社报道，谷歌、维基百科及众多境外网站在中国已被封锁多年。在中国访问这些网站，需要借助加密、代理或漫游等技术绕过网络封锁或地区限制，通常需要付费购买VPN服务，俗称“翻墙”。
-
-《联合早报》报道称，使用“国际学术资源访问通道”的前提是进行实名登记并下载指定软件，凸显中国官方试图在开放与管控之间寻求微妙平衡。
-
-位于江苏南京的中国重点高校东南大学18日在官网发布通知，正式面向全校师生开通“国际学术资源访问通道”服务，可访问谷歌学术、谷歌邮箱（Gmail）、维基百科以及其他90多个与科研和学术活动相关的网站。
-
-报道指出，从中国教育部直属重点高校到各地职业技术学院，纷纷发布类似通知，目前已有近千所中国高校接入上述通道。
-
-这项服务由中国教育部建设和管理的“中国教育和科研计算机网”（CERNET）推出。师生须连接校园网、完成实名认证、下载专用浏览器，并通过导航页面访问相关网站。
-
-山东农业大学表示，该通道专门用于师生查阅外文文献、检索国际学术资料和开展国际学术交流，以满足教学科研对跨境资源的需求。
-
-山东烟台科技学院11月宣布开通这一通道时表示，近年来，师生在检索国际期刊数据库、使用开源开发平台以及跟踪海外研究动态时，普遍面临“访问不稳定、体验不顺畅”的问题，日益成为制约科研效率的瓶颈。
-
-不过，多所高校在通知中明确表示，“不能也不应该”利用这一通道访问含有大量中国政治信息的视频网站YouTube和社交平台X，相关访问行为将纳入学校网络安全管理范围。
-
-据《联合早报》报道，美国智库亚洲协会政策研究所中国分析中心研究助理王晟宇表示，这类软件的出现，仍是高校和科研院所“政治安全高于一切”的产物。单从技术层面来看，这类设有白名单和内容监控机制的代理服务，其安全性远不及成熟的VPN。
-
-王晟宇认为，这种“官方翻墙”的特殊开放模式，未来可能“扩展到政府部门和需要与政府合作开展科技项目的企业”。
-
-標籤：中国、教育、网控
-
-
----
 ### 东京专栏 - 从20国集团峰会看日本面对日中关系的外交困境
 
 *2026-12-21 15:45｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 16:45
 
 12月13日至17日，日本首相高市早苗赴美国出席G20迈阿密峰会，日本认为这是高市首相在外交上大显身手的舞台，而她遇到的两个最大的问题是，在日中关系越来越冷却的情况下，能不能有与中国高层对话的机会，再一个就是面对构成前所未有的最大战略挑战的中国，能不能得到唯一的同盟国美国的支持，而在这最重要的两个方面，都没有得到她希望得到相应的回应。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
 
 2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。 © via REUTERS - OLI SCARFF摄影
 
@@ -1218,13 +1218,13 @@ Chine © 网络
 
 *2026-12-19 10:49｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 11:49
 
 2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。更有网友戏称，毕业即失业，渐渐成为常态。不是个人不够努力是大环境这样，能够有工作不容易。但真的是如此吗？看看微博上中国网友们如何议论现今求职市场？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec41e3bc-61f0-11f1-92ac-005056a90284/w:1024/p:16x9/000-49NL3FQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec41e3bc-61f0-11f1-92ac-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F000-49NL3FQ.jpg&q=75"></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
 
 Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025. AFP - -
 
@@ -1280,13 +1280,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -1324,13 +1324,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -1374,13 +1374,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
 美国总统特朗普（Donald Trump）与中国国家主席习近平在美国迈阿密举行的二十国集团（G20）峰会期间会面，两人虽然展现友好姿态，并就贸易、半导体、人工智能、台湾及区域安全等议题交换意见，但未能达成重大新协议。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận Bình tại Trump National Doral Miami, Florida, bên lề G20, ngày 15/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1452,6 +1452,42 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科
+
+*2026-12-20 21:22｜安娜*
+
+中国高校正在推广“国际学术资源访问通道”，允许师生通过合规渠道实名访问谷歌学术、维基百科等在中国被封锁多年的网站，以解决学术界获取信息和开展国际交流面临的障碍。
+
+发表时间： 20/12/2026 - 22:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+
+Chine © 网络
+
+中央社报道，谷歌、维基百科及众多境外网站在中国已被封锁多年。在中国访问这些网站，需要借助加密、代理或漫游等技术绕过网络封锁或地区限制，通常需要付费购买VPN服务，俗称“翻墙”。
+
+《联合早报》报道称，使用“国际学术资源访问通道”的前提是进行实名登记并下载指定软件，凸显中国官方试图在开放与管控之间寻求微妙平衡。
+
+位于江苏南京的中国重点高校东南大学18日在官网发布通知，正式面向全校师生开通“国际学术资源访问通道”服务，可访问谷歌学术、谷歌邮箱（Gmail）、维基百科以及其他90多个与科研和学术活动相关的网站。
+
+报道指出，从中国教育部直属重点高校到各地职业技术学院，纷纷发布类似通知，目前已有近千所中国高校接入上述通道。
+
+这项服务由中国教育部建设和管理的“中国教育和科研计算机网”（CERNET）推出。师生须连接校园网、完成实名认证、下载专用浏览器，并通过导航页面访问相关网站。
+
+山东农业大学表示，该通道专门用于师生查阅外文文献、检索国际学术资料和开展国际学术交流，以满足教学科研对跨境资源的需求。
+
+山东烟台科技学院11月宣布开通这一通道时表示，近年来，师生在检索国际期刊数据库、使用开源开发平台以及跟踪海外研究动态时，普遍面临“访问不稳定、体验不顺畅”的问题，日益成为制约科研效率的瓶颈。
+
+不过，多所高校在通知中明确表示，“不能也不应该”利用这一通道访问含有大量中国政治信息的视频网站YouTube和社交平台X，相关访问行为将纳入学校网络安全管理范围。
+
+据《联合早报》报道，美国智库亚洲协会政策研究所中国分析中心研究助理王晟宇表示，这类软件的出现，仍是高校和科研院所“政治安全高于一切”的产物。单从技术层面来看，这类设有白名单和内容监控机制的代理服务，其安全性远不及成熟的VPN。
+
+王晟宇认为，这种“官方翻墙”的特殊开放模式，未来可能“扩展到政府部门和需要与政府合作开展科技项目的企业”。
+
+標籤：中国、教育、网控
+
+
+---
 ### 世卫组织：中国发现3例中东呼吸综合征病例 1人死亡
 
 *2026-12-20 21:14｜安娜*
@@ -1460,7 +1496,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 20/12/2026 - 22:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F470f4154-fcba-11f1-b7ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1502,7 +1538,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -1544,7 +1580,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -1578,7 +1614,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -1718,30 +1754,6 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 
 ---
-### 金正恩提出2027年施政方针，暂未涉及核问题
-
-*2026-12-20 14:15｜左依*
-
-朝鲜官方媒体周日（12月20日）报道，朝鲜领导人金正恩在周五开幕的朝鲜劳动党中央委员会会议上，就2027年工作方向发表了“重要讲话”，但尚未涉及外界高度关注的核问题。
-
-发表时间： 20/12/2026 - 15:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1b93f6c-fba2-11f1-8bd4-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月18日，朝鲜领导人金正恩在朝鲜平壤出席朝鲜劳动党第九届中央委员会第三次全体会议扩大会议。此照片由朝鲜官方媒体朝中社（KCNA）于2026年12月19日发布。图片来源：朝中社/路透社。编辑注意：本图片由第三方提供，路透社无法对其进行独立核实。</em></p>
-
-2026年12月18日，朝鲜领导人金正恩在朝鲜平壤出席朝鲜劳动党第九届中央委员会第三次全体会议扩大会议。此照片由朝鲜官方媒体朝中社（KCNA）于2026年12月19日发布。图片来源：朝中社/路透社。编辑注意：本图片由第三方提供，路透社无法对其进行独立核实。 via REUTERS - KCNA
-
-朝鲜官方通讯社朝中社在报道此次重要党内会议时称：“金正恩同志就2027年工作方向发表了重要讲话，强调加强执行能力。”朝中社补充说，金正恩“明确了现阶段斗争的政策指导方针，有力引领我国党、革命和国家的发展不断迈向新的高潮”。朝中社还表示，与会人员决定成立一个工作组，负责研究2027年预算草案，但未透露更多细节。
-
-据朝中社报道，朝鲜核能力问题预计将被列入此次会议议程，届时一个专家小组将提出新措施，以“加强国家核态势”。金正恩周六发表的讲话虽然没有涉及核问题，但预计他将在未来几天，甚至可能最早于周日谈及这一议题。目前尚不清楚此次朝鲜劳动党领导层会议将持续多久。去年的同类会议举行了三天。
-
-此次会议召开之际，拥有核武器的朝鲜本周宣布，鉴于其所称来自美国、韩国和日本日益加剧的军事威胁，朝鲜打算“调整”核态势。上周，朝鲜领导人金正恩颇具影响力的妹妹金与正表示，朝鲜绝不会放弃核武器。国际原子能机构近日表示，朝鲜的核武库规模正接近100枚核武器，而且正在“非常迅速地”扩张。
-
-美国总统特朗普与朝鲜领导人金正恩曾在特朗普第一个总统任期内三次会面。然而，自2019年双方在越南河内举行的第二次峰会未能达成协议以来，平壤加快推进核武器计划。
-
-標籤：朝鲜、政治
-
-
----
 ### 中国航母“辽宁号”战斗群出现在钓鱼岛近海  日本战机紧急起飞对应
 
 *2025-05-26 07:53｜东京特约记者 楚良一*
@@ -1750,7 +1762,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 26/05/2025 - 09:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c13e4f34-1580-11ea-882b-005056a99247/w:1024/p:16x9/tag_reuters.com2017_binary_mtzgrqed1bm6xf1n-viewimage.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an area of South China Sea, in this undated photo taken December, 2016.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc13e4f34-1580-11ea-882b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Ftag_reuters.com2017_binary_mtzgrqed1bm6xf1n-viewimage.jpg&q=75"></div><p align="center"><em>China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an area of South China Sea, in this undated photo taken December, 2016.</em></p>
 
 China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an area of South China Sea, in this undated photo taken December, 2016. Reuters/路透社
 
@@ -1784,7 +1796,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 23/10/2024 - 14:03
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d71752c-9135-11ef-a68c-005056a97e36/w:1024/p:16x9/2024-10-23T015810Z_187763263_RC2DKAA73XR8_RTRMADP_3_TAIWAN-CHINA-DEFENCE.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾国防部2024年10月23日通报，中国人民解放军“辽宁号”航母编队22日至23日夜间自东沙附近海域，经过台湾海峡。图为“辽宁号”10月14日参加解放军“联合利剑-2024B"演习时情景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d71752c-9135-11ef-a68c-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F2024-10-23T015810Z_187763263_RC2DKAA73XR8_RTRMADP_3_TAIWAN-CHINA-DEFENCE.JPG&q=75"></div><p align="center"><em>台湾国防部2024年10月23日通报，中国人民解放军“辽宁号”航母编队22日至23日夜间自东沙附近海域，经过台湾海峡。图为“辽宁号”10月14日参加解放军“联合利剑-2024B"演习时情景。</em></p>
 
 台湾国防部2024年10月23日通报，中国人民解放军“辽宁号”航母编队22日至23日夜间自东沙附近海域，经过台湾海峡。图为“辽宁号”10月14日参加解放军“联合利剑-2024B"演习时情景。 via REUTERS - EASTERN THEATRE COMMAND
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T17:36:01+00:00</updated>
+  <updated>2026-12-21T18:17:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
     <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T17:36:01+00:00</updated>
+    <updated>2026-12-21T18:17:47+00:00</updated>
     <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
     <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T17:36:01+00:00</published>
+    <published>2026-12-21T18:17:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>
+    <title>Listen: Andrew heard in background of 'hostile threat' 999 call</title>
+    <updated>2026-12-21T17:55:02+00:00</updated>
+    <content type="html"><![CDATA[<p>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo"/>
+    <summary>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.</summary>
+    <published>2026-12-21T17:55:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
@@ -61,16 +71,6 @@
     <published>2026-12-21T11:00:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
-    <title>Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals</title>
-    <updated>2026-12-21T10:11:38+00:00</updated>
-    <content type="html"><![CDATA[<p>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c804wxv7nl65o"/>
-    <summary>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.</summary>
-    <published>2026-12-21T10:11:38+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
     <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
     <updated>2026-12-21T14:53:39+00:00</updated>
@@ -89,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"/>
     <summary>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.</summary>
     <published>2026-12-21T14:02:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crjww3pj4pzyo</id>
-    <title>Alzheimer's jab trial shows early signs of promise - but experts are cautious</title>
-    <updated>2026-12-21T14:44:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crjww3pj4pzyo"/>
-    <summary>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.</summary>
-    <published>2026-12-21T14:44:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
@@ -121,34 +111,24 @@
     <published>2026-12-21T16:47:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
-    <updated>2026-12-19T15:32:24+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+    <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
+    <title>Large mosaic unearthed at school where Aristotle taught Alexander the Great</title>
+    <updated>2026-12-21T17:59:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-19T15:32:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno"/>
+    <summary>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.</summary>
+    <published>2026-12-21T17:59:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6742x7npkywo</id>
-    <title>How to spot the peak of the Ursid meteor shower this week</title>
-    <updated>2026-12-21T15:00:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The peak of the last meteor shower of the year is set to light up the night sky this week.
+    <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
+    <title>Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals</title>
+    <updated>2026-12-21T10:11:38+00:00</updated>
+    <content type="html"><![CDATA[<p>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6742x7npkywo"/>
-    <summary>The peak of the last meteor shower of the year is set to light up the night sky this week.</summary>
-    <published>2026-12-21T15:00:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
-    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
-    <updated>2026-12-21T05:41:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
-    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
-    <published>2026-12-21T05:41:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c804wxv7nl65o"/>
+    <summary>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.</summary>
+    <published>2026-12-21T10:11:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
@@ -161,24 +141,24 @@
     <published>2026-12-21T11:45:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
-    <title>Watch: Tomasz Schafernaker says farewell to BBC Weather</title>
-    <updated>2026-12-20T23:52:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
+    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
+    <updated>2026-12-21T05:41:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
-    <summary>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.</summary>
-    <published>2026-12-20T23:52:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
+    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
+    <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo</id>
-    <title>Many at Stanford want to know why a student charged with rape returned to class</title>
-    <updated>2026-12-21T02:48:47+00:00</updated>
-    <content type="html"><![CDATA[<p>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+    <id>https://www.bbc.co.uk/news/articles/crjww3pj4pzyo</id>
+    <title>Alzheimer's jab trial shows early signs of promise - but experts are cautious</title>
+    <updated>2026-12-21T14:44:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo"/>
-    <summary>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.</summary>
-    <published>2026-12-21T02:48:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crjww3pj4pzyo"/>
+    <summary>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.</summary>
+    <published>2026-12-21T14:44:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9300d9gdjqo</id>
@@ -189,6 +169,36 @@
     <link href="https://www.bbc.co.uk/news/articles/cm9300d9gdjqo"/>
     <summary>Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.</summary>
     <published>2026-12-21T00:00:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/c6742x7npkywo</id>
+    <title>How to spot the peak of the Ursid meteor shower this week</title>
+    <updated>2026-12-21T15:00:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The peak of the last meteor shower of the year is set to light up the night sky this week.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/c6742x7npkywo"/>
+    <summary>The peak of the last meteor shower of the year is set to light up the night sky this week.</summary>
+    <published>2026-12-21T15:00:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
+    <title>Watch: Tomasz Schafernaker says farewell to BBC Weather</title>
+    <updated>2026-12-20T23:52:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
+    <summary>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.</summary>
+    <published>2026-12-20T23:52:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
+    <updated>2026-12-19T15:32:24+00:00</updated>
+    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
+    <published>2026-12-19T15:32:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
@@ -219,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
     <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
     <published>2026-12-21T00:36:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjdx1py4dx2go</id>
-    <title>This year's whimsical Christmas trend is easy to create at home - here's how</title>
-    <updated>2026-12-18T11:35:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjdx1py4dx2go"/>
-    <summary>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.</summary>
-    <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
