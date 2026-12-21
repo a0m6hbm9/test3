@@ -1208,6 +1208,44 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 中国成功发射微厘空间低轨卫星系统07组01星02星
+
+*2026-12-22 07:25｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+中国成功发射微厘空间低轨卫星系统07组01星02星
+
+据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。 2026年12月22日, 俄罗斯卫星通讯社
+
+2026-12-22T07:25+0800
+
+报道称，12月22日2时37分，中国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是快舟一号甲运载火箭的第31次飞行。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074760939_2:0:1278:718_1920x0_80_0_0_05c313c5fbe7fa26c0dbff728f899885.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国成功发射微厘空间低轨卫星系统07组01星02星 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。
+
+报道称，12月22日2时37分，在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。
+
+此次任务是快舟一号甲运载火箭的第31次飞行。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441150_0:122:2000:922_1920x0_80_0_0_52a9de0993de67d6ea0c06e1b0d93569.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+
+一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：中国、发射、卫星、航天
+
+
+---
 ### 专家：除俄罗斯外，中国也将成为北约的目标
 
 *2026-12-21 22:00｜俄罗斯卫星通讯社*
@@ -1222,7 +1260,7 @@ MIA „Rossiya Segodnya“
 
 专家说：“未来的战争在很大程度上将是网络部队、网络空间之间的冲突，”他认为，将网络战概念纳入其学说，表明在接下来的一段时期，北约的目标除了俄罗斯之外，还将包括中国：“通过这些网络战，北约将试图实现削弱或损害中国工业和生产技术的构想。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F01%2F1b%2F1038565433_0%3A409%3A3076%3A1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg&q=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038565433_0:409:3076:1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 媒体：尽管北约承认俄罗斯不构成威胁但仍不断扩充军备
 
@@ -1244,7 +1282,7 @@ MIA „Rossiya Segodnya“
 
 上海垣信卫星科技有限公司（SpaceSail） 计划在2030年前在轨道部署15000颗卫星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0a%2F1064435063_0%3A236%3A1787%3A950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg&q=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/0a/1064435063_0:236:1787:950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 加总理：加拿大计划减少对美国“星链”的依赖
 
@@ -1272,7 +1310,7 @@ MIA „Rossiya Segodnya“
 
 历史上，MERS-CoV感染病例主要集中在中东地区；另外在亚洲、欧洲、非洲和北美的一些国家也发现过零星病例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103127%2F23%2F1031272305_0%3A410%3A3072%3A1639_1920x0_80_0_0_af6dc225925f54bd0e1358f89c5e9fb0.jpg&q=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103127/23/1031272305_0:410:3072:1639_1920x0_80_0_0_af6dc225925f54bd0e1358f89c5e9fb0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
 
 中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒
 
@@ -1292,7 +1330,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 中国外交部：中方坚决反对没有国际法依据的非法单边制裁
 
@@ -1322,7 +1360,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A67%3A3072%3A1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg&q=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:67:3072:1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中俄都支持对方同中亚国家开展友好互利合作。
 
@@ -1330,7 +1368,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，是中国和俄罗斯的共同邻邦，中俄都支持对方同中亚国家开展友好互利合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101882%2F70%2F1018827079_0%3A38%3A1005%3A440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg&q=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101882/70/1018827079_0:38:1005:440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1360,7 +1398,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Andy Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A195%3A3072%3A1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:195:3072:1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法单边制裁。
 
@@ -1368,7 +1406,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法。将采取必要措施，坚定维护本国企业的正当合法权益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
 
 俄外交部：越来越多国家认识到单边制裁不可接受
 
@@ -1400,7 +1438,7 @@ MIA „Rossiya Segodnya“
 
 2023年上半年俄罗斯中文教材销量增长4%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F08%2F1054780998_0%3A160%3A3072%3A1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg&q=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/08/1054780998_0:160:3072:1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动，12月21日在京揭晓2026年度字词。
 
@@ -1408,7 +1446,7 @@ MIA „Rossiya Segodnya“
 
 “汉语盘点”以盘点年度字词的方式为过去一年作出总结，现已迈入第21个年头。主办方表示，在“十五五”新征程上，“盘点”将持续以字词触动时代脉搏，凝聚精神力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102728%2F08%2F1027280896_0%3A628%3A1000%3A1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg&q=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102728/08/1027280896_0:628:1000:1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 外国人眼中的2026年俄语年度词汇为“发展”
 
@@ -1432,7 +1470,7 @@ MIA „Rossiya Segodnya“
 
 多年来，俄罗斯一直是中国的主要石油供应国。根据官方统计，2025年中国从俄罗斯购买了1.0072亿吨石油，比2024年减少了7.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101500%2F87%2F1015008772_0%3A267%3A2000%3A1067_1920x0_80_0_0_2f66cd3e5ba1017738160380e312f8c0.jpg&q=75"></div><p align="center"><em>俄石油总裁：俄对华石油出口创新高 - 俄罗斯卫星通讯社, 1920, 04.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101500/87/1015008772_0:267:2000:1067_1920x0_80_0_0_2f66cd3e5ba1017738160380e312f8c0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄石油总裁：俄对华石油出口创新高 - 俄罗斯卫星通讯社, 1920, 04.09.2026</em></p>
 
 標籤：俄罗斯、石油、中国
 
@@ -1452,7 +1490,7 @@ MIA „Rossiya Segodnya“
 
 传奇东方表示，正积极与有关方面沟通，争取尽快敲定后续安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101697%2F16%2F1016971636_0%3A124%3A1025%3A534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg&q=75"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101697/16/1016971636_0:124:1025:534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
 
 中国动画电影《燃比娃》获莫斯科大型动画电影节最佳长篇动画电影奖
 
@@ -1480,7 +1518,7 @@ MIA „Rossiya Segodnya“
 
 在周四的国会证词中，卢特尼克说，实际上负责黑名单的是贝森特和格里尔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068818938_0%3A0%3A1329%3A532_1920x0_80_0_0_ab340ddc991b392a560036870751ce7b.png&q=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068818938_0:0:1329:532_1920x0_80_0_0_ab340ddc991b392a560036870751ce7b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告
 
@@ -1502,7 +1540,7 @@ MIA „Rossiya Segodnya“
 
 报告还指出，韩国对华重点出口品已从成品转向材料和零部件。以电池为例，成品出口额从10.62亿美元降至4.08亿美元，材料出口额则从4.26亿美元增至33.58亿美元，增幅约八倍。显示器成品出口额同样减少，但相关材料及零部件出口额从11.08亿美元增至25.98亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1d%2F1069527380_0%3A410%3A3071%3A1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg&q=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 14.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1d/1069527380_0:410:3071:1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 14.09.2026</em></p>
 
 韩国修法扩大间谍罪范围，应对中国芯片技术威胁
 
@@ -1526,7 +1564,7 @@ MIA „Rossiya Segodnya“
 
 对此，中国外交部发言人指出，中方强烈不满、坚决反对，已向日方提出严正交涉。发言人表示，日本作为加害方、战败国，理应切实遵守《开罗宣言》《波茨坦公告》等安排及“专守防卫”原则，但日方仍在否认和美化侵略历史，妄图为军国主义招魂，此次修订再次给国际社会敲响警钟。发言人强调，各方必须高度警惕、坚决遏止日本“再军事化”图谋，共同捍卫二战胜利成果和战后国际秩序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102967%2F16%2F1029671655_0%3A244%3A4160%3A1908_1920x0_80_0_0_7b1f47b00432466b359c8205226202c2.jpg&q=75"></div><p align="center"><em>日本新《安保战略》仍称中国是“最大战略挑战” - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102967/16/1029671655_0:244:4160:1908_1920x0_80_0_0_7b1f47b00432466b359c8205226202c2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本新《安保战略》仍称中国是“最大战略挑战” - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 日本新版《国家安全保障战略》仍称中国是“最大战略挑战”
 
@@ -1546,31 +1584,11 @@ MIA „Rossiya Segodnya“
 
 2026年7月16日，俄罗斯、中国及其他27个国家签署了关于成立世界人工智能合作组织的协定。该组织总部设在上海，旨在根据《联合国宪章》的原则扩大人工智能领域的国际合作，提高人工智能技术和服务的可及性，并推动安全、符合伦理规范且值得信赖的人工智能解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F0f%2F1069313694_0%3A383%3A3208%3A1666_1920x0_80_0_0_1e426e4c969f678de01b9d206091318c.jpg&q=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/0f/1069313694_0:383:3208:1666_1920x0_80_0_0_1e426e4c969f678de01b9d206091318c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 俄罗斯政府已批准关于成立世界人工智能合作组织的协定
 
 標籤：中国、人工智能、王毅
-
-
----
-### 俄驻华大使：俄中信任源于伙伴将愿通过谈判解决复杂问题的确信
-
-*2026-12-19 20:27｜更新：2026-12-19 20:28｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社北京12月19日电 俄罗斯驻华大使莫尔古洛夫在接受《环球时报》专访时表示，俄中两国信任源于伙伴将恪守双方达成的协议，愿意通过谈判解决复杂的问题这一种确信。
-
-强调，当代俄中关系的发展经验对世界其他大国具有借鉴意义。他指出，当任何一方都不认为自身利益受到损害时，开展建设性合作的条件便会自然形成。
-
-莫尔古洛夫说：“在这种情况下，信任并非凭空产生，而是源于这样一种确信：伙伴将恪守双方达成的协议，愿意通过谈判解决哪怕最为复杂的问题，而不是诉诸西方惯用的施压、讹诈和非法制裁等手段。”
-
-莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
-
-普京：2026年俄中贸易额将达约2900亿美元
-
-標籤：俄罗斯、俄中关系、中国
 
 
 ---

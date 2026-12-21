@@ -82,71 +82,7 @@
 ---
 ### 迪拜成立白俄罗斯商业理事会
 
-*2026-12-21 19:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797883728_50462_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克 12 月 21 日电 白通社从外交部新闻处报道。白俄罗斯商业理事会在迪拜商会主持下成立。
-
-理事会的主要任务是把在阿联酋的白俄罗斯工商界联合起来，推动本国商品和服务进入阿联酋市场，为白俄罗斯经济吸引投资，落实联合经贸和投资项目。
-
-理事会的优先工作包括：为白俄罗斯企业进入阿联酋市场提供实际帮助、寻找合作伙伴，以及组织商务考察和行业活动。
-
-在迪拜商会平台上开展工作，可以让理事会扩大同在该地区设点的行业组织和外国国家商业理事会的往来，包括借此把白俄罗斯产品推向第三国市场。
-
-订阅我们：
-
-
----
-### 普京谈独联体：选择保持紧密联系的历史抉择完全正确
-
-*2026-12-21 19:49*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797882777_50460_big.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-白通社圣彼得堡 12 月 21 日电 白通社报道。俄罗斯总统弗拉基米尔・普京在圣彼得堡独联体国家元首非正式会晤开始时表示，独联体各国选择保持紧密的政治、经济和人文联系，这个历史抉择完全经得起检验。
-
-这位俄罗斯领导人指出，在这个圈子里、在非正式气氛中总结一年工作、确定长远计划、讨论当紧的国际问题很重要。他提醒说，2026 年是在独联体成立 35 周年的标志下过去的。
-
-弗拉基米尔・普京强调：“30 多年来，独联体稳稳地立住了，成了一个有威望的地区一体化组织，成为平等对话和互利伙伴关系所需的机制。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6672_result.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F6305_result-1.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
-
-他指出，相互贸易的向好势头促进了独联体各国经济增长和居民福祉提高。俄罗斯总统说：“我相信，有可能做到更可观的指标。为此要紧的是消除贸易壁垒、简化过境和海关手续，还要靠建立联合生产链条、发展工业协作来加强我们各国的技术主权。首先是在知识密集型和数字行业，包括人工智能的应用。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6953_result.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
-
-弗拉基米尔・普京说：“我满意地指出，本币在相互结算中的比重已经超过 90%。这可靠地保护了我们的经济不受外部压力和全球行情影响。”
-
-他强调，近几年独联体国家为发展科技合作共同做了很多事，并提议在这方面落实一系列联合倡议。
-
-独联体国家自苏联时期起就在历史上共同出力的另一个方向是太空探索。俄罗斯总统提醒说，2027 年是 1957 年第一颗人造地球卫星上天 70 周年。人类历史的太空时代正是从那时开始的。他提议宣布 2027 年为独联体 “开放太空时代 70 周年年”。“这是我们的共同功劳。” 他强调。
-
-此前已决定宣布 2027 年为独联体 “法律普及年”，不久前批准了筹办和举办该年的活动计划。不过独联体历史上有过某一年搞两个主题的先例。即将到来的一年很可能也会这样。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_66401_result.jpg&q=75"></div><p align="center"><em>Image 16</em></p>
-
-弗拉基米尔・普京还指出，独联体空间在文化人文领域合作活跃，包括成立俄语国际组织，他称俄语是整个后苏联空间强大的凝聚力量。
-
-另一个合作成效扎实的领域是执法和安全。“我们各国继续协调行动，应对国际稳定与安全领域的共同挑战，强力部门和特工机关定期开展活动，打击极端主义、激进主义、有组织犯罪、非法贩毒、非法移民和网络威胁。” 弗拉基米尔・普京说。
-
-他提到，2026 年 10 月在白俄罗斯举行了独联体和上合组织 “欧亚 — 反恐 —2026” 联合反恐演习。明年这类大规模集体演练计划在哈萨克斯坦境内举行。
-
-“独联体国家力求在外交层面协调行动。我们主张进一步加强独联体同其他国家和多边组织，首先是同欧亚经济联盟和上海合作组织的联系。” 俄罗斯总统还说。
-
-他还指出，从俄罗斯同非洲伙伴的国际交往看，他们对同包括独联体在内的欧亚一体化组织建立直接联系表现出明显的兴趣。
-
-订阅我们：
-
-
----
-### 卢卡申科抵达独联体国家领导人非正式会晤
-
-*2026-12-21 19:37｜更新：2026-12-21 19:40*
-
-这次非正式会晤上，各国领导人将总结今年， 对独联体来说是逢五逢十的年份，合作发展的情况：12 月是独联体成立 35 周年。会谈还将讨论在广泛领域进一步深化协作的前景，从经济、投资、工业协作到人文领域的联合项目
+*2026-12-21 19:54｜更新：2026-12-21 23:09*
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
 
@@ -206,27 +142,33 @@ Tuesday, 22 December 2026
 
 卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797871222_50457_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797883728_50462_big.jpg&q=75"></div>
 
-白通社圣彼得堡 12 月 21 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科抵达独联体国家元首非正式会晤。活动在圣彼得堡以叶利钦命名的总统图书馆举行。
+白通社明斯克 12 月 21 日电 白通社从外交部新闻处报道。白俄罗斯商业理事会在迪拜商会主持下成立。
 
-这次非正式会晤上，各国领导人将总结今年 —— 对独联体来说是逢五逢十的年份 —— 合作发展的情况：12 月是独联体成立 35 周年。会谈还将讨论在广泛领域进一步深化协作的前景，从经济、投资、工业协作到人文领域的联合项目。
+理事会的主要任务是把在阿联酋的白俄罗斯工商界联合起来，推动本国商品和服务进入阿联酋市场，为白俄罗斯经济吸引投资，落实联合经贸和投资项目。
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_medium.jpg"></div>
+理事会的优先工作包括：为白俄罗斯企业进入阿联酋市场提供实际帮助、寻找合作伙伴，以及组织商务考察和行业活动。
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797851392_50447_medium.jpg"></div>
+在迪拜商会平台上开展工作，可以让理事会扩大同在该地区设点的行业组织和外国国家商业理事会的往来，包括借此把白俄罗斯产品推向第三国市场。
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797852918_50446_medium.jpg"></div>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797883485_50461_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_medium.jpg"></div>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797882777_50460_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797856557_50434_medium.jpg"></div>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797868871_50455_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797835896_50425_medium.jpg"></div>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797696468_50402_medium.jpg"></div>
 
-卢卡申科颁发2026年“白俄罗斯体育奥林匹斯克”特别奖
+白俄罗斯与格鲁吉亚讨论双边关系及多边平台互动
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797690145_50397_medium.jpg"></div>
+
+白俄罗斯与亚美尼亚副外长通电话讨论欧安组织框架内互动
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797675503_50386_medium.jpg"></div>
+
+伊帕托夫：白俄罗斯有意与拉美和加勒比议会更加系统化合作
 
 “精神复兴”奖和文化艺术工作者特别奖颁发
 
@@ -246,9 +188,63 @@ noindex /noindex /noindex
 
 白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
 
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
+---
+### 普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+*2026-12-21 19:49*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797882777_50460_big.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
+
+白通社圣彼得堡 12 月 21 日电 白通社报道。俄罗斯总统弗拉基米尔・普京在圣彼得堡独联体国家元首非正式会晤开始时表示，独联体各国选择保持紧密的政治、经济和人文联系，这个历史抉择完全经得起检验。
+
+这位俄罗斯领导人指出，在这个圈子里、在非正式气氛中总结一年工作、确定长远计划、讨论当紧的国际问题很重要。他提醒说，2026 年是在独联体成立 35 周年的标志下过去的。
+
+弗拉基米尔・普京强调：“30 多年来，独联体稳稳地立住了，成了一个有威望的地区一体化组织，成为平等对话和互利伙伴关系所需的机制。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6672_result.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F6305_result-1.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
+
+他指出，相互贸易的向好势头促进了独联体各国经济增长和居民福祉提高。俄罗斯总统说：“我相信，有可能做到更可观的指标。为此要紧的是消除贸易壁垒、简化过境和海关手续，还要靠建立联合生产链条、发展工业协作来加强我们各国的技术主权。首先是在知识密集型和数字行业，包括人工智能的应用。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6953_result.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
+
+弗拉基米尔・普京说：“我满意地指出，本币在相互结算中的比重已经超过 90%。这可靠地保护了我们的经济不受外部压力和全球行情影响。”
+
+他强调，近几年独联体国家为发展科技合作共同做了很多事，并提议在这方面落实一系列联合倡议。
+
+独联体国家自苏联时期起就在历史上共同出力的另一个方向是太空探索。俄罗斯总统提醒说，2027 年是 1957 年第一颗人造地球卫星上天 70 周年。人类历史的太空时代正是从那时开始的。他提议宣布 2027 年为独联体 “开放太空时代 70 周年年”。“这是我们的共同功劳。” 他强调。
+
+此前已决定宣布 2027 年为独联体 “法律普及年”，不久前批准了筹办和举办该年的活动计划。不过独联体历史上有过某一年搞两个主题的先例。即将到来的一年很可能也会这样。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_66401_result.jpg&q=75"></div><p align="center"><em>Image 16</em></p>
+
+弗拉基米尔・普京还指出，独联体空间在文化人文领域合作活跃，包括成立俄语国际组织，他称俄语是整个后苏联空间强大的凝聚力量。
+
+另一个合作成效扎实的领域是执法和安全。“我们各国继续协调行动，应对国际稳定与安全领域的共同挑战，强力部门和特工机关定期开展活动，打击极端主义、激进主义、有组织犯罪、非法贩毒、非法移民和网络威胁。” 弗拉基米尔・普京说。
+
+他提到，2026 年 10 月在白俄罗斯举行了独联体和上合组织 “欧亚 — 反恐 —2026” 联合反恐演习。明年这类大规模集体演练计划在哈萨克斯坦境内举行。
+
+“独联体国家力求在外交层面协调行动。我们主张进一步加强独联体同其他国家和多边组织，首先是同欧亚经济联盟和上海合作组织的联系。” 俄罗斯总统还说。
+
+他还指出，从俄罗斯同非洲伙伴的国际交往看，他们对同包括独联体在内的欧亚一体化组织建立直接联系表现出明显的兴趣。
+
+订阅我们：
+
+
+---
+### 卢卡申科抵达独联体国家领导人非正式会晤
+
+*2026-12-21 19:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797871222_50457_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+
+白通社圣彼得堡 12 月 21 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科抵达独联体国家元首非正式会晤。活动在圣彼得堡以叶利钦命名的总统图书馆举行。
+
+这次非正式会晤上，各国领导人将总结今年 —— 对独联体来说是逢五逢十的年份 —— 合作发展的情况：12 月是独联体成立 35 周年。会谈还将讨论在广泛领域进一步深化协作的前景，从经济、投资、工业协作到人文领域的联合项目。
+
+订阅我们：
 
 
 ---
@@ -358,8 +354,6 @@ Tuesday, 22 December 2026
 
 伊帕托夫：白俄罗斯有意与拉美和加勒比议会更加系统化合作
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
-
 “精神复兴”奖和文化艺术工作者特别奖颁发
 
 卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
@@ -377,10 +371,6 @@ noindex /noindex /noindex
 卢卡申科承诺研究明斯克及更多地区的住房价格问题
 
 白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
 
 
 ---
@@ -408,67 +398,9 @@ noindex /noindex /noindex
 ---
 ### 库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
 
-*2026-12-21 17:31｜更新：2026-12-21 17:31*
+*2026-12-21 17:31*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
-
-Tuesday, 22 December 2026
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
-
-卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
-
-太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
-
-白俄罗斯将为首批沙特旅游运营商安排考察线路
-
-普京谈独联体：选择保持紧密联系的历史抉择完全正确
-
-利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
-
-外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
-
-白俄罗斯与俄罗斯签署环境保护领域合作规划
-
-库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
-
-波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
-
-什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
-
-总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
-
-斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
-
-"我们的总统"一书英文版推介会在布达佩斯举行
-
-涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
-
-科特科韦茨：国家对农业的支持将更有针对性
-
-特朗普能一天结束乌克兰战争？潘琴科提出一种可能
-
-警察上校罗曼·罗曼丘克被任命为内务部学院院长
-
-已设立“白俄罗斯民警110周年”纪念奖章
-
-白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
-
-马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
-
-卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
-
-全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
-
-综合施策与旅游吸引力：布列斯特州如何选择修复对象
-
-全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
-
-全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
-
-卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797863516_50453_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797863516_50453_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社莫吉廖夫12月21日电 白通社记者报道，以库列绍夫命名的莫吉廖夫国立大学第一副校长德米特里·拉夫里诺维奇向白通社记者表示，维护和平和标明白俄罗斯在世界共同体中的位置，是国家元首在全白俄罗斯人民大会上讲话的最重要寄语。
 
@@ -482,39 +414,7 @@ Tuesday, 22 December 2026
 
 这位第一副校长总结说：“总理不仅指出了成绩，也指出了问题所在。同时明确指出了我们正自信前进的突破性方向，这些方向将有助于保持经济独立并加强我国社会性质。”
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797869351_50456_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859389_50452_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859261_50451_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
-
-“精神复兴”奖和文化艺术工作者特别奖颁发
-
-卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
-
-noindex /noindex /noindex
-
-总统冰球队赢得共和国冰球联盟新赛季第二场比赛
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
+订阅我们：
 
 
 ---
@@ -620,9 +520,7 @@ Tuesday, 22 December 2026
 
 <div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_medium.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
 “精神复兴”奖和文化艺术工作者特别奖颁发
 
@@ -641,10 +539,6 @@ noindex /noindex /noindex
 卢卡申科承诺研究明斯克及更多地区的住房价格问题
 
 白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
 
 
 ---
@@ -780,8 +674,6 @@ Tuesday, 22 December 2026
 
 <div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000021_1797696086_50401_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
-
 “精神复兴”奖和文化艺术工作者特别奖颁发
 
 卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
@@ -799,10 +691,6 @@ noindex /noindex /noindex
 卢卡申科承诺研究明斯克及更多地区的住房价格问题
 
 白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
 
 
 ---
@@ -906,8 +794,6 @@ Tuesday, 22 December 2026
 
 <div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
-
 “精神复兴”奖和文化艺术工作者特别奖颁发
 
 卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
@@ -925,10 +811,6 @@ noindex /noindex /noindex
 卢卡申科承诺研究明斯克及更多地区的住房价格问题
 
 白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg"></div>
-
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg"></div>
 
 
 ---
@@ -1038,9 +920,67 @@ Tuesday, 22 December 2026
 ---
 ### 已设立“白俄罗斯民警110周年”纪念奖章
 
-*2026-12-21 14:01*
+*2026-12-21 14:01｜更新：2026-12-21 15:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797852918_50446_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797852918_50446_big.jpg&q=75"></div>
 
 白通社明斯克12月21日电 白通社从白俄罗斯国家元首新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署第448号命令，设立“白俄罗斯民警110周年”纪念奖章。
 
@@ -1052,7 +992,37 @@ Tuesday, 22 December 2026
 
 奖章还将授予内务机关和内卫部队老兵、白俄罗斯和其他国家机关官员，以及在打击犯罪、维护法律秩序和保障公共安全领域发展完善工作中作出重大贡献的其他人员。
 
-订阅我们：
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797871222_50457_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797851392_50447_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797856557_50434_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797835896_50425_medium.jpg"></div>
+
+卢卡申科颁发2026年“白俄罗斯体育奥林匹斯克”特别奖
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
 
 
 ---
@@ -1096,7 +1066,65 @@ Tuesday, 22 December 2026
 
 *2026-12-21 13:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797844162_50439_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797844162_50439_big.jpg&q=75"></div>
 
 白通社格罗德诺12月21日电 白通社报道。第七届全白俄罗斯人民大会代表、“格罗德诺能源”共和国单一制企业总经理安德烈·舍尔申向白通社记者表示，他认为国家的潜力在于让能源超前运行，成为经济和人民生活质量可靠的支柱。
 
@@ -1106,7 +1134,33 @@ Tuesday, 22 December 2026
 
 安德烈·舍尔申强调，自第一次大会以来过去的30年令人信服地证明，这一机制有效运转。"格罗德诺能源"总经理表示："全白俄罗斯人民大会的关键原则在于，我们白俄罗斯人共同参与塑造国家未来形象和发展战略。我认为国家的潜力在于让能源超前运行，成为经济和人民生活质量可靠的支柱。"
 
-订阅我们：
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797869351_50456_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797863516_50453_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859389_50452_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859261_50451_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
 
 
 ---
@@ -1123,6 +1177,114 @@ Tuesday, 22 December 2026
 农村居民点投入使用135.27万平方米住房，占全国投入使用总量的39.5%。
 
 订阅我们：
+
+
+---
+### 全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+*2026-12-21 12:15*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797839822_50435_big.jpg&q=75"></div>
+
+白通社莫吉廖夫12月21日电 白通社报道。全白俄罗斯人民大会代表接下来将与各集体见面，交流和讨论第七届全白俄罗斯人民大会第三次会议的主要信息。第七届全白俄罗斯人民大会代表、白俄罗斯共和国青年联盟莫吉廖夫州委员会第一书记奥列格·博伊科向白通社记者表达了这一看法。
+
+这位代表指出，第七届全白俄罗斯人民大会第三次会议让青年有机会听到主要信息，理解为什么保持国家所选发展方针如此重要，认识到自身与国家现代生活和未来的关联。
+
+他表示："白俄罗斯过去是、现在仍然是社会导向型国家。无论世界上发生什么事件，无论世界如何震荡，在白俄罗斯，人始终是最高价值。对人民的关怀体现在国家通过并运作的各项规划中，体现在社会保障中。今天我们的青年知道，国家在各个阶段的受教育问题上，以及首个工作岗位的后续生活安置上，都为他们创造了各种条件。这是巨大的支持，让年轻专家能够迈出进入成年生活的第一步，依靠国家伸出的肩膀。"
+
+这位代表称，会议上有趣的时刻之一是来自会场向国家元首提问。奥列格·博伊科表示："我们已经和年轻人讨论过亚历山大·格里戈里耶维奇关于人工智能的表态。在现代世界，人工智能的应用正在加速，一些国家在工作岗位用它取代活生生的人。这是令人担忧的趋势。总统明确划定了框架：不必害怕人工智能，它是作为人类的助手而创造的，但无论人工智能多么聪明，有些领域它永远无法取代人类，比如医学。"
+
+白俄罗斯为组建家庭、生育子女、子女成长和教育创造了一切条件。他指出："白俄罗斯3至6岁儿童学前教育覆盖率达90%。白俄罗斯在这方面位居世界前列。这背后是对该领域发展的巨大投入，以及基层人员的奉献精神和专业素养。国家将继续支持年轻家庭，但支持将是有深思熟虑的。牢固的家庭是强大国家的基础。因为一切都从家庭开始。父母灌输给孩子的东西会影响他们的一生。"
+
+世界局势持续不稳定，信息战和压力不断加剧。通过假新闻、社交网络和即时通讯工具进行的这种动摇，最容易影响青年。因为他们正是被瞄准的对象。他认为："我们应当为青年创造机会，让他们在现实生活中度过更多时间，开展各种活动和竞赛，推广志愿服务运动，锻炼年轻人的创造力和领导力。白俄罗斯共和国青年联盟提供实现任何天赋和潜力的机会。当你看到并感受到国家需要你，你的贡献受到珍视和关注，任何假新闻都不可怕。"
+
+奥列格·博伊科强调："现在轮到代表们与人们见面，讲述和讨论全白俄罗斯人民大会的主要信息，分享意见和观点。这样的见面始终体现白俄罗斯人对国家和未来的关心。白俄罗斯人民希望生活在和平、富足和稳定的社会中，并愿意为这一结果而努力。"
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797869351_50456_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797863516_50453_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859389_50452_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859261_50451_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
 
 
 ---
@@ -1170,6 +1332,350 @@ Tuesday, 22 December 2026
 
 
 ---
+### 卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+*2026-12-21 09:00｜更新：2026-12-21 09:29*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797833640_50424_big.jpg&q=75"></div>
+
+白通社明斯克12月21日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科祝贺白俄罗斯武装力量总参谋部全体人员和老兵总参谋部成立25周年。
+
+贺词中说：“四分之一世纪以来，你们执行着保障军队高度战斗力和战备水平以保卫我们祖国的重要任务，包括在与俄罗斯联邦和集体安全条约组织其他成员国统一防御空间框架内。”
+
+总统指出，总参谋部有计划、有步骤地监测军事政治和战略形势，更新军事艺术理论和实践，制定保障国家军事安全和防御的新形式和新方法。他强调：“结合现代趋势和历史经验，完善战斗和动员战备维持体系。在你们积极参与下，武装力量有针对性地换装现代武器和技术装备。”
+
+亚历山大·卢卡申科补充说：“我相信，总参谋部作为国家中央军事管理机关，今后将继续是白俄罗斯土地和平、稳定与安全的可靠保障。”
+
+国家元首祝愿他们身体健康、幸福、安康，在艰巨的军旅劳动中取得新成就。
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797871222_50457_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797851392_50447_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797852918_50446_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797856557_50434_medium.jpg"></div>
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
+
+
+---
+### 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+*2026-12-17 15:56*
+
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时称国家安全有三面盾牌，并指出了该领域的风险和挑战。
+
+亚历山大・卢卡申科说：“我确信，我们白俄罗斯人都明白，国家对外对内政策中每一个运转良好的方向，都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任心加固，从总统到工人、农民。”
+
+白俄罗斯领导人强调：“这话听着有点火药味，可今天就是这个时代。请关注国家安全问题。今天这些问题是所有国家的首要议程。而每个国家都有自己的解决思路。” 他说，“比如西方国家在东部方向搞北约演习，比如‘军刀打击’‘巨斧’‘迅捷之鹰’，如今又来了‘利剑 - 2026’。一会儿‘砍’，一会儿‘劈’，一会儿‘迅捷突击’。可每次都声称是为了防御别人的侵略。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/262909-02_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9061_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9125_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3</em></p>
+
+亚历山大・卢卡申科表示，这是白俄罗斯无论如何都得面对的现实。他据此说明，国家将强化国家安全体系，发展与盟友和伙伴的关系，把经济提到新水平。国家元首强调：“这就是三个战略和战术目标，我们一年前通过的 2026—2030 年经济社会发展规划，说到底就是从属于这三个目标。这就是国家安全的三个盾牌。”
+
+关于白俄罗斯国家安全面临的风险和挑战
+
+亚历山大・卢卡申科说：“眼下发生的一切 ，包括集团对抗、势力范围重新划分、热战冲突、借制裁等手段搞不正当经济竞争，我们都认定为国家安全威胁的来源。这张图景我们特别掌握着。”
+
+总统注意到一些西方国家首都传出的说法：“关于战争从哪里开始的时间表，是明年 2027 年还是 2029 年，这还能补充什么？只能补一句：这场战争会变成第三次世界大战，肯定是最后一场。冲突里不会有赢家。”
+
+国家元首补充说：“我们明白，那种要给俄罗斯，包括白俄罗斯在内，造成战略失败的图谋会导致什么。至于在哪里并不重要：在北极、在加里宁格勒、在乌克兰的战斗接触线、在高加索，还是在其他地带。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_0397_rezultat-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+
+他还强调，地图上任何一个热点都会让全世界受冲击，因为各国之间的关联已经紧密到难以想象的程度。亚历山大・卢卡申科说：“比如，当前三大危机以不同方式影响白俄罗斯：来自南方的是边境局势，来自中东的是物流和价格，来自波罗的海的是军事事件的风险。”
+
+亚历山大・卢卡申科说：“看看有多少国家被卷进乌克兰冲突，方式五花八门：雇佣兵、军事教官、武器供应和情报。或许更容易说的是，这条战线上谁不在。肯定没有我们的军人。逃出国的不算。”
+
+他说：“我们在救治伤员、接收难民、协助组织战俘交换。今后也会这么做。如果有人认为这还不够，那就去对回家的战士的母亲、妻子和孩子说吧。我们就是这么个‘共同侵略者’（指西方针对白俄罗斯的那些说法）。”
+
+亚历山大・卢卡申科强调：“我们关心的是本国公民的安全。我们保护自己的民众，也包括不受那些不断的信息投毒之害。特种部门每天都在制止这类图谋和挑衅。这是栅栏外的战争，打的时间已经比伟大卫国战争还长。我们日夜守着边界。这可不是省钱的事。”
+
+他说：“我知道，我前不久那句冲突各方都累了的话引起了多少揣测。难道不是实话吗？白俄罗斯确实厌倦了这场对抗，愿意尽一切努力让它结束。” 他强调，“各方都想保住面子，谁都不愿意把和平协议看成自己的失败。政治家的本事就在这里，办成自己人民想要的结果。”
+
+总统相信，无论在欧洲、乌克兰还是俄罗斯，多数公民都不想再打了。他强调：“当然，有战争党，有军火游说集团，还有很多靠拖延这场杀戮赚几十亿美元的角色。难道就迈不过他们？特朗普、普京、泽连斯基是有意志的。”
+
+总统补充说：“需要决定性的一步，不能原地踏步。人人都在谈和平，人人都想要和平，结果是一步向前、两步向后。” 他说，“所以既然开了头、定了路，就得沿着它走。不能来回原地打转，把这场冲突变成某种‘奇怪的战争’。我就是这么看的。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_2917-kopija-1_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1505_rezultat-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9347_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7</em></p>
+
+国家元首确信，乌克兰冲突拖得越久，情况只会越糟。为此他注意到波罗的海和加里宁格勒地区的局势升级。据他说，白俄罗斯特种部门多年来一直在预警局势会这样发展，而相关准备早就在进行。亚历山大・卢卡申科强调：“西方想在加里宁格勒开辟第二战场，指责我们和俄罗斯人准备对他们发动进攻。”
+
+国家元首认为：“任何改变波茨坦会议结果的企图，都已经不只是升级了。在俄罗斯宣布加强加里宁格勒防务的背景下，哪怕是一起孤立事件、俄罗斯与某个北约国家之间的一点火星都可能在我们边境附近挑起军事活动。” 他说，“这里尤其重要的是保持沟通渠道，做预防性工作。无论形势如何演变，人们都得保持联系，尽可能开展对话。”
+
+亚历山大・卢卡申科说：“中东战争的经验非常直观地显示了谁的‘保护伞’、外国军事基地有多‘管用’。它们起了什么作用？我们不必以为伊朗、以色列或者阿联酋离得很远。其实很近，特别是在全球化条件下。”
+
+总统强调，白俄罗斯不必直接向伊朗买能源，也能感受到霍尔木兹海峡的危机，就像某些国家感受到的那样。白俄罗斯领导人问：“航运被打乱，世界油价、整条石化产品线价格和海运成本都往上蹿。有谁因此赚到了，这对我们没有影响吗？还有，所谓对伊朗的封锁，难道带来了发起者所指望的那个国家的变化和震荡吗？没有。日子是难，可民众反而更紧地团结在自己领导人周围。也就是说，效果适得其反。”
+
+他还注意到委内瑞拉和古巴的局势。亚历山大・卢卡申科说：“对古巴的封锁也是同一套‘教育’剧本，过去失败，现在还在失败。马杜罗总统被掳走，至今让委内瑞拉内部不得安宁，在国际上也没有任何说得通的解释。大体上就是一声不吭、一片沉默。可你能说什么？当初就没想过后面会怎样。”
+
+关于欧洲军事化和白俄罗斯边境附近的演习
+
+亚历山大・卢卡申科说：“白俄罗斯仍然呼吁停止升级、降低侵略性言论，坐到谈判桌前，为我们共同的欧亚家园商定一个安全的未来。” 他说，“可事态违背常理，沿着负面、我甚至要说是可悲的剧本发展，首先对欧盟民众而言是可悲的。”
+
+他补充说：“他们不想谈。你们会问：‘为什么？’因为世界要重新瓜分。那个曾经统治世界的帝国，已经担不起这个角色了，而且正在失去它。想抓住点什么、守住这个位置 —— 也办不到。我常对美国人说：‘你们来晚了，世界已经大变。’”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/1331_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0613_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 9</em></p>
+
+国家元首还注意到白俄罗斯西部邻国军费呈几何级数增长，随之而来的是民众的不满，他们不愿为自己政治家助推下在本地区挑起的那场战争掏钱。总统认为：“欧洲经济下滑加上近旁的社会爆炸，对白俄罗斯来说是极其不利的图景。”
+
+他还指出，欧盟邻国的外国军事存在持续扩大。亚历山大・卢卡申科说：“动辄上百万的军事装备供货合同已经引发军备竞赛。力量对比在变，战略平衡被打破。这意味着什么？意味着西方政治人物仍将从实力地位出发去解决经济竞争等问题。我们不得不在西方国家的严厉制裁压力和它们始终想取得军事优势的条件下干活。”
+
+同时，总统指出，时间证明，对白俄罗斯实施的制裁与指责明斯克 “侵略” 或 “共同侵略” 毫无关系。他强调：“正如普京总统当年所说，这是当代的一种竞争手段：掐死你，掐死你……” 他说，“经常有人向我提议：你做这个、做那个，我们就取消制裁。我坦白告诉你们：这个问题我根本不予讨论，因为它涉及到我们的兄弟国家俄罗斯。我们从来不是叛徒，将来也不会当叛徒。”
+
+总统谈到白俄罗斯边境附近的演习和机动，强调那里 “一点防御的味道都没有”。那是在为接收军队集群、展开打击兵器做准备，在试射标定阵地。白俄罗斯领导人质问道：“地面和空中的侦察活动前所未有。当然，这些都是进攻战略的要素。否则图什么？难道欧盟里的复仇主义者以为我们忘了 1941 年的教训，会无动于衷地看着外国军队、北约部队几天之内就打到了斯摩棱斯克城下？”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK2484-kopija-1_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+
+他确信，西方不会为这场预告中的 “进军明斯克” 派出自己的士兵。为此他们有一支由白俄罗斯逃犯和 “同情者” 编成的 “战斗力量”。总统强调：“就他们在集训中演练的那套剑术战术水平而言，这支力量相当单薄。他们需要更多白俄罗斯人。他们需要一场新的斯拉夫人屠杀。所以他们大肆招募我们的青年人。” 他说，“白俄罗斯特种部门把这个问题抓在手上。但教师和家长也要认真对待这些信息。”
+
+关于化解紧张局势
+
+亚历山大・卢卡申科说：“局势确实紧张，安全问题上必须加快步伐，各个方向都要推、都要成体系地推。我们几十万穿制服的年轻人在守卫着我们的和平生活。我们在这里开会的时候，他们也在守卫，在完成交给他们的任务。” 他说，“要把这种局势应付过去，我们得解决几个问题。”
+
+他说：“第一，我们必须准备好保卫国家。所有人都要，首先是安全部门。他们的专业素养必须无可挑剔，领土防御、民兵层面的训练要继续搞，军队、警察、边防军和民兵对部队的突击检查也要继续搞。” 他强调，“我希望我们的年轻人能根据乌克兰冲突的经验学会打仗。我经常打个比方说，得学会躲子弹。”
+
+国家元首指出，这类活动将在最大限度接近真实冲突的场景下进行。总统说：“就当做战争已经来了。真打起来，谁会提前通知我们？没人会。所以我们就得照着这个来。没错，我们不是交战国、不是交战军队，但风险我们心里清楚。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ST1_2020_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 11</em></p>
+
+亚历山大・卢卡申科强调，白俄罗斯只有 10 万军队，而北约能动员上百万人。据他说，能与之一较高下的只有全体人民，白俄罗斯已建起一套体系，包括军队、领土防御、民兵和其他强力机构。总统说：“这样，一旦发生武装冲突，只要我们有纪律，就能在短时间内动员 50 万人以上，大约 70 万。这就是力量了。”
+
+他补充说：“他们不会给我们缓过神来的时间。我们不是幅员辽阔的俄罗斯。你们知道，上次战争敌人从我们这儿过，只用了两个月。如果我们不做好准备，这次会更快。”
+
+亚历山大・卢卡申科说：“第二，我们不能卷进狂热的军备竞赛，但也不允许长期落后。新武器的装备是有分寸地推进，不搞过头。同时很多东西我们自己已经会造了。”
+
+他强调：“我们即将顺利完成白俄罗斯固体燃料发动机的试验（我们已经有这种发动机），用于一整系列火箭弹和导弹。”
+
+亚历山大・卢卡申科还指出，白俄罗斯能够生产改进型 “冰雹” 多管火箭炮和 “山毛榉” 防空导弹系统。本国还在研制自己的自动步枪和机枪、无人机及其弹药，以及侦察和打击器材。
+
+他说：“本国科学家研制的‘藏红花’激光系统不久前列装，能够摧毁无人机。这完成了我交给本国专家和军人的任务。我们正在提升它的功率和作用距离。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_1090_rezultat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
+
+总统强调：“关于其他前景看好的研制成果，信息暂时还保密。近期会向你们通报。”
+
+国家元首说：“第三，保护经济关键设施和居民生活保障系统，是一项极其重要的任务。这是乌克兰和伊朗冲突的教训，所以政府和所有相关方、军方必须研究并把任何风险降到最低。”
+
+亚历山大・卢卡申科说：“第四，信息斗争。热战的前史就在这个战场上铺就。例子足够多。这里的打法是冲击社会、摇动社会。议题和借口是编造的、有时荒谬得可笑，这都不重要。它们至少制造了一种令人不安的气氛。”
+
+他强调，屏蔽挑衅性内容、全面封禁西方平台并不是出路。总统说：“做不到。但我们应当发展自己的信息平台，因为遗憾的是世界网络上的言论自由实行起来相当有选择性。”
+
+白俄罗斯领导人举了这种选择性做法的例子：“讲自己的价值观、讲爱国，我们不行 ，这叫‘不民主’，尤其是粉丝上百万、浏览上亿的时候。可骂国家、骂政权、仇视自己的历史、传播极端主义口号、号召推翻政权之类，那就请便，这可以。”
+
+同时国家元首强调，白俄罗斯走的是推广本国研发成果的路子，不需要西方平台的 “顺从”。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 13</em></p>
+
+亚历山大・卢卡申科说：“第五，作为总统我说一句：让我们的公民放心，那些把国家送去被人吞并、被干涉、被傀儡政府夺权的图谋 ——30 年前搞过，不久前也在搞 —— 都将被最严厉地制止。” 他说，“凭的不只是核武器和‘榛树’机动陆基导弹系统。”
+
+总统还提到在联盟国家框架内建立的地区军队集群。亚历山大・卢卡申科说：“这个集群我和普京早就建起来了。应当承认，不管俄罗斯人多么困难，他们对自己在西部方向、编入这个集群的部队一直供着、武装着。”
+
+此外还组织了每日联合防空战斗值班，导弹兵、陆军的联合训练战斗中心等也在运转。白俄罗斯领导人补充说：“俄罗斯人对我们的工作、对我们小伙子操作俄罗斯首先研制的新装备时的专业水准，评价很高。”
+
+谈到白俄罗斯参加的集体安全条约组织，国家元首指出，集体快速反应力量和维和人员已经显示出效能。他保证：“哈萨克斯坦那次行动大家都记得。今后我们还会加强在欧亚地区巩固安全的工作。”
+
+
+---
+### 卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+*2026-12-18 12:22｜更新：2026-12-18 20:10*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797586042_50343_big.jpg"></div>
+
+白通社明斯克12月18日电 白通社报道。黄金外汇储备不应过剩，资金必须投入经济并产生回报。白俄罗斯总统、第七届全白俄罗斯人民大会主席亚历山大·卢卡申科在全白俄罗斯人民大会会议上作出上述表示。
+
+总统表示："资金要投入事业，投入房地产。我们当然有一定的黄金外汇储备。但我一直提醒国家银行和政府，不要把多余的钱死锁起来。它们应当为经济服务。这并不是说我们要盲目地把黄金外汇储备投到什么地方。投入了，明天就应当有回报。"
+
+亚历山大·卢卡申科提到俄罗斯部分黄金外汇储备被冻结在国外的先例。因此，重要的是把现有资金投入事业，而不仅仅是积累和储存。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ST1_0187_rezultat0187.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_5983_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_0396_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797871222_50457_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797851392_50447_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797852918_50446_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797856557_50434_medium.jpg"></div>
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
+
+
+---
 ### 卢卡申科承诺研究明斯克及更多地区的住房价格问题
 
 *2026-12-18 12:44*
@@ -1207,131 +1713,3 @@ Tuesday, 22 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36-37-38-39-40.jpg&q=75"></div><p align="center"><em>Image 20</em></p>
 
 订阅我们：
-
-
----
-### 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-*2026-12-17 15:56*
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时称国家安全有三面盾牌，并指出了该领域的风险和挑战。
-
-亚历山大・卢卡申科说：“我确信，我们白俄罗斯人都明白，国家对外对内政策中每一个运转良好的方向，都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任心加固，从总统到工人、农民。”
-
-白俄罗斯领导人强调：“这话听着有点火药味，可今天就是这个时代。请关注国家安全问题。今天这些问题是所有国家的首要议程。而每个国家都有自己的解决思路。” 他说，“比如西方国家在东部方向搞北约演习，比如‘军刀打击’‘巨斧’‘迅捷之鹰’，如今又来了‘利剑 - 2026’。一会儿‘砍’，一会儿‘劈’，一会儿‘迅捷突击’。可每次都声称是为了防御别人的侵略。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262909-02_rezultat.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9061_rezultat.jpg&q=75"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat.jpg&q=75"></div><p align="center"><em>Image 3</em></p>
-
-亚历山大・卢卡申科表示，这是白俄罗斯无论如何都得面对的现实。他据此说明，国家将强化国家安全体系，发展与盟友和伙伴的关系，把经济提到新水平。国家元首强调：“这就是三个战略和战术目标，我们一年前通过的 2026—2030 年经济社会发展规划，说到底就是从属于这三个目标。这就是国家安全的三个盾牌。”
-
-关于白俄罗斯国家安全面临的风险和挑战
-
-亚历山大・卢卡申科说：“眼下发生的一切 ，包括集团对抗、势力范围重新划分、热战冲突、借制裁等手段搞不正当经济竞争，我们都认定为国家安全威胁的来源。这张图景我们特别掌握着。”
-
-总统注意到一些西方国家首都传出的说法：“关于战争从哪里开始的时间表，是明年 2027 年还是 2029 年，这还能补充什么？只能补一句：这场战争会变成第三次世界大战，肯定是最后一场。冲突里不会有赢家。”
-
-国家元首补充说：“我们明白，那种要给俄罗斯，包括白俄罗斯在内，造成战略失败的图谋会导致什么。至于在哪里并不重要：在北极、在加里宁格勒、在乌克兰的战斗接触线、在高加索，还是在其他地带。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1.jpg&q=75"></div><p align="center"><em>Image 4</em></p>
-
-他还强调，地图上任何一个热点都会让全世界受冲击，因为各国之间的关联已经紧密到难以想象的程度。亚历山大・卢卡申科说：“比如，当前三大危机以不同方式影响白俄罗斯：来自南方的是边境局势，来自中东的是物流和价格，来自波罗的海的是军事事件的风险。”
-
-亚历山大・卢卡申科说：“看看有多少国家被卷进乌克兰冲突，方式五花八门：雇佣兵、军事教官、武器供应和情报。或许更容易说的是，这条战线上谁不在。肯定没有我们的军人。逃出国的不算。”
-
-他说：“我们在救治伤员、接收难民、协助组织战俘交换。今后也会这么做。如果有人认为这还不够，那就去对回家的战士的母亲、妻子和孩子说吧。我们就是这么个‘共同侵略者’（指西方针对白俄罗斯的那些说法）。”
-
-亚历山大・卢卡申科强调：“我们关心的是本国公民的安全。我们保护自己的民众，也包括不受那些不断的信息投毒之害。特种部门每天都在制止这类图谋和挑衅。这是栅栏外的战争，打的时间已经比伟大卫国战争还长。我们日夜守着边界。这可不是省钱的事。”
-
-他说：“我知道，我前不久那句冲突各方都累了的话引起了多少揣测。难道不是实话吗？白俄罗斯确实厌倦了这场对抗，愿意尽一切努力让它结束。” 他强调，“各方都想保住面子，谁都不愿意把和平协议看成自己的失败。政治家的本事就在这里，办成自己人民想要的结果。”
-
-总统相信，无论在欧洲、乌克兰还是俄罗斯，多数公民都不想再打了。他强调：“当然，有战争党，有军火游说集团，还有很多靠拖延这场杀戮赚几十亿美元的角色。难道就迈不过他们？特朗普、普京、泽连斯基是有意志的。”
-
-总统补充说：“需要决定性的一步，不能原地踏步。人人都在谈和平，人人都想要和平，结果是一步向前、两步向后。” 他说，“所以既然开了头、定了路，就得沿着它走。不能来回原地打转，把这场冲突变成某种‘奇怪的战争’。我就是这么看的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat.jpg&q=75"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1.jpg&q=75"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat.jpg&q=75"></div><p align="center"><em>Image 7</em></p>
-
-国家元首确信，乌克兰冲突拖得越久，情况只会越糟。为此他注意到波罗的海和加里宁格勒地区的局势升级。据他说，白俄罗斯特种部门多年来一直在预警局势会这样发展，而相关准备早就在进行。亚历山大・卢卡申科强调：“西方想在加里宁格勒开辟第二战场，指责我们和俄罗斯人准备对他们发动进攻。”
-
-国家元首认为：“任何改变波茨坦会议结果的企图，都已经不只是升级了。在俄罗斯宣布加强加里宁格勒防务的背景下，哪怕是一起孤立事件、俄罗斯与某个北约国家之间的一点火星都可能在我们边境附近挑起军事活动。” 他说，“这里尤其重要的是保持沟通渠道，做预防性工作。无论形势如何演变，人们都得保持联系，尽可能开展对话。”
-
-亚历山大・卢卡申科说：“中东战争的经验非常直观地显示了谁的‘保护伞’、外国军事基地有多‘管用’。它们起了什么作用？我们不必以为伊朗、以色列或者阿联酋离得很远。其实很近，特别是在全球化条件下。”
-
-总统强调，白俄罗斯不必直接向伊朗买能源，也能感受到霍尔木兹海峡的危机，就像某些国家感受到的那样。白俄罗斯领导人问：“航运被打乱，世界油价、整条石化产品线价格和海运成本都往上蹿。有谁因此赚到了，这对我们没有影响吗？还有，所谓对伊朗的封锁，难道带来了发起者所指望的那个国家的变化和震荡吗？没有。日子是难，可民众反而更紧地团结在自己领导人周围。也就是说，效果适得其反。”
-
-他还注意到委内瑞拉和古巴的局势。亚历山大・卢卡申科说：“对古巴的封锁也是同一套‘教育’剧本，过去失败，现在还在失败。马杜罗总统被掳走，至今让委内瑞拉内部不得安宁，在国际上也没有任何说得通的解释。大体上就是一声不吭、一片沉默。可你能说什么？当初就没想过后面会怎样。”
-
-关于欧洲军事化和白俄罗斯边境附近的演习
-
-亚历山大・卢卡申科说：“白俄罗斯仍然呼吁停止升级、降低侵略性言论，坐到谈判桌前，为我们共同的欧亚家园商定一个安全的未来。” 他说，“可事态违背常理，沿着负面、我甚至要说是可悲的剧本发展，首先对欧盟民众而言是可悲的。”
-
-他补充说：“他们不想谈。你们会问：‘为什么？’因为世界要重新瓜分。那个曾经统治世界的帝国，已经担不起这个角色了，而且正在失去它。想抓住点什么、守住这个位置 —— 也办不到。我常对美国人说：‘你们来晚了，世界已经大变。’”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1331_rezultat.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0613_rezultat.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
-
-国家元首还注意到白俄罗斯西部邻国军费呈几何级数增长，随之而来的是民众的不满，他们不愿为自己政治家助推下在本地区挑起的那场战争掏钱。总统认为：“欧洲经济下滑加上近旁的社会爆炸，对白俄罗斯来说是极其不利的图景。”
-
-他还指出，欧盟邻国的外国军事存在持续扩大。亚历山大・卢卡申科说：“动辄上百万的军事装备供货合同已经引发军备竞赛。力量对比在变，战略平衡被打破。这意味着什么？意味着西方政治人物仍将从实力地位出发去解决经济竞争等问题。我们不得不在西方国家的严厉制裁压力和它们始终想取得军事优势的条件下干活。”
-
-同时，总统指出，时间证明，对白俄罗斯实施的制裁与指责明斯克 “侵略” 或 “共同侵略” 毫无关系。他强调：“正如普京总统当年所说，这是当代的一种竞争手段：掐死你，掐死你……” 他说，“经常有人向我提议：你做这个、做那个，我们就取消制裁。我坦白告诉你们：这个问题我根本不予讨论，因为它涉及到我们的兄弟国家俄罗斯。我们从来不是叛徒，将来也不会当叛徒。”
-
-总统谈到白俄罗斯边境附近的演习和机动，强调那里 “一点防御的味道都没有”。那是在为接收军队集群、展开打击兵器做准备，在试射标定阵地。白俄罗斯领导人质问道：“地面和空中的侦察活动前所未有。当然，这些都是进攻战略的要素。否则图什么？难道欧盟里的复仇主义者以为我们忘了 1941 年的教训，会无动于衷地看着外国军队、北约部队几天之内就打到了斯摩棱斯克城下？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-他确信，西方不会为这场预告中的 “进军明斯克” 派出自己的士兵。为此他们有一支由白俄罗斯逃犯和 “同情者” 编成的 “战斗力量”。总统强调：“就他们在集训中演练的那套剑术战术水平而言，这支力量相当单薄。他们需要更多白俄罗斯人。他们需要一场新的斯拉夫人屠杀。所以他们大肆招募我们的青年人。” 他说，“白俄罗斯特种部门把这个问题抓在手上。但教师和家长也要认真对待这些信息。”
-
-关于化解紧张局势
-
-亚历山大・卢卡申科说：“局势确实紧张，安全问题上必须加快步伐，各个方向都要推、都要成体系地推。我们几十万穿制服的年轻人在守卫着我们的和平生活。我们在这里开会的时候，他们也在守卫，在完成交给他们的任务。” 他说，“要把这种局势应付过去，我们得解决几个问题。”
-
-他说：“第一，我们必须准备好保卫国家。所有人都要，首先是安全部门。他们的专业素养必须无可挑剔，领土防御、民兵层面的训练要继续搞，军队、警察、边防军和民兵对部队的突击检查也要继续搞。” 他强调，“我希望我们的年轻人能根据乌克兰冲突的经验学会打仗。我经常打个比方说，得学会躲子弹。”
-
-国家元首指出，这类活动将在最大限度接近真实冲突的场景下进行。总统说：“就当做战争已经来了。真打起来，谁会提前通知我们？没人会。所以我们就得照着这个来。没错，我们不是交战国、不是交战军队，但风险我们心里清楚。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
-
-亚历山大・卢卡申科强调，白俄罗斯只有 10 万军队，而北约能动员上百万人。据他说，能与之一较高下的只有全体人民，白俄罗斯已建起一套体系，包括军队、领土防御、民兵和其他强力机构。总统说：“这样，一旦发生武装冲突，只要我们有纪律，就能在短时间内动员 50 万人以上，大约 70 万。这就是力量了。”
-
-他补充说：“他们不会给我们缓过神来的时间。我们不是幅员辽阔的俄罗斯。你们知道，上次战争敌人从我们这儿过，只用了两个月。如果我们不做好准备，这次会更快。”
-
-亚历山大・卢卡申科说：“第二，我们不能卷进狂热的军备竞赛，但也不允许长期落后。新武器的装备是有分寸地推进，不搞过头。同时很多东西我们自己已经会造了。”
-
-他强调：“我们即将顺利完成白俄罗斯固体燃料发动机的试验（我们已经有这种发动机），用于一整系列火箭弹和导弹。”
-
-亚历山大・卢卡申科还指出，白俄罗斯能够生产改进型 “冰雹” 多管火箭炮和 “山毛榉” 防空导弹系统。本国还在研制自己的自动步枪和机枪、无人机及其弹药，以及侦察和打击器材。
-
-他说：“本国科学家研制的‘藏红花’激光系统不久前列装，能够摧毁无人机。这完成了我交给本国专家和军人的任务。我们正在提升它的功率和作用距离。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_1090_rezultat.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-总统强调：“关于其他前景看好的研制成果，信息暂时还保密。近期会向你们通报。”
-
-国家元首说：“第三，保护经济关键设施和居民生活保障系统，是一项极其重要的任务。这是乌克兰和伊朗冲突的教训，所以政府和所有相关方、军方必须研究并把任何风险降到最低。”
-
-亚历山大・卢卡申科说：“第四，信息斗争。热战的前史就在这个战场上铺就。例子足够多。这里的打法是冲击社会、摇动社会。议题和借口是编造的、有时荒谬得可笑，这都不重要。它们至少制造了一种令人不安的气氛。”
-
-他强调，屏蔽挑衅性内容、全面封禁西方平台并不是出路。总统说：“做不到。但我们应当发展自己的信息平台，因为遗憾的是世界网络上的言论自由实行起来相当有选择性。”
-
-白俄罗斯领导人举了这种选择性做法的例子：“讲自己的价值观、讲爱国，我们不行 ，这叫‘不民主’，尤其是粉丝上百万、浏览上亿的时候。可骂国家、骂政权、仇视自己的历史、传播极端主义口号、号召推翻政权之类，那就请便，这可以。”
-
-同时国家元首强调，白俄罗斯走的是推广本国研发成果的路子，不需要西方平台的 “顺从”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
-
-亚历山大・卢卡申科说：“第五，作为总统我说一句：让我们的公民放心，那些把国家送去被人吞并、被干涉、被傀儡政府夺权的图谋 ——30 年前搞过，不久前也在搞 —— 都将被最严厉地制止。” 他说，“凭的不只是核武器和‘榛树’机动陆基导弹系统。”
-
-总统还提到在联盟国家框架内建立的地区军队集群。亚历山大・卢卡申科说：“这个集群我和普京早就建起来了。应当承认，不管俄罗斯人多么困难，他们对自己在西部方向、编入这个集群的部队一直供着、武装着。”
-
-此外还组织了每日联合防空战斗值班，导弹兵、陆军的联合训练战斗中心等也在运转。白俄罗斯领导人补充说：“俄罗斯人对我们的工作、对我们小伙子操作俄罗斯首先研制的新装备时的专业水准，评价很高。”
-
-谈到白俄罗斯参加的集体安全条约组织，国家元首指出，集体快速反应力量和维和人员已经显示出效能。他保证：“哈萨克斯坦那次行动大家都记得。今后我们还会加强在欧亚地区巩固安全的工作。”

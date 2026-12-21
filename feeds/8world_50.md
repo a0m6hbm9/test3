@@ -1,3 +1,75 @@
+### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
+
+*2026-12-22 07:16｜8world*
+
+摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
+
+卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
+
+以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
+
+以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
+
+標籤：以色列、Israel、Gaza、卡萨地带
+
+
+---
+### 美国撤销九人签证 指他们在拉美地区代表中国共产党行事
+
+*2026-12-22 07:14｜8world*
+
+摘要：美国对加勒比海和拉丁美洲9人实施签证限制，指他们代表中国共产党行事。
+
+受影响者来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥，包括多名前官员。
+
+美国国务卿卢比奥称，此举旨在反对北京胁迫和腐蚀美国区域伙伴，并维护西半球稳定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：US Visa、签证、中国共产党、美国
+
+
+---
+### 黄仁勋年终信向员工致歉 英伟达加强合规管理
+
+*2026-12-22 07:09｜8world*
+
+摘要：黄仁勋称英伟达必须维持AI晶片领先优势，并加强合规管理和技术保护。
+
+英伟达正招聘首席合规官，董事会也新设合规委员会，以应对黄仁勋婚外情及相关安全疑虑。
+
+黄仁勋向员工道歉，并承诺加强AI模型安全、透明度及同政策制定者合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
+
+美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
+
+
+---
 ### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
 
 *2026-12-22 07:05｜8world*
@@ -12,7 +84,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
@@ -36,11 +108,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=800&ssl=1&quality=75"></div>
 
 美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：Seattle、西雅图、大雪、heavy snow
 
@@ -62,7 +136,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -71,6 +145,8 @@
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 
 ---
@@ -88,7 +164,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
@@ -106,7 +182,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
 
@@ -124,7 +200,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"></div>
 
 切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 
@@ -148,7 +224,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
 
 两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
 
@@ -194,7 +270,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=800&ssl=1&quality=75"></div>
 
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
@@ -218,7 +294,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/matthias-oberholzer-c5dc8rhxv8m-unsplash.png?w=800&ssl=1&quality=75"></div>
 
 手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
 
@@ -284,7 +360,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_231552.png%3Fitok%3DOTKlrVjv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=800&ssl=1&quality=75"></div>
 
 民众在雨中排队上巴士。（图：CNA/Lan Yu）
 
@@ -307,52 +383,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 当局将继续同公共交通业者合作，提醒乘客以礼相待，尊重公共交通从业人员。
 
 標籤：公共交通、public transport、公共交通从业员、Public Transport Workers、巴士车长、bus captain、肢体攻击、abuse
-
-
----
-### 巫统拒绝安华内阁改组 不接受副首相及其他官职
-
-*2026-12-21 23:45｜8world*
-
-摘要：巫统最高理事会一致拒绝马国首相安华的内阁改组安排。
-
-巫统表明不接受任何涉及巫统及国阵的政府官职任命。
-
-被拒任命包括卡立诺丁出任副首相，以及所有部长和副部长职位。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"></div>
-
-阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
-
-巫统最高理事会一致决定拒绝马国首相安华宣布的内阁改组，并明确表示不会接受包括副首相在内的任何政府官职。
-
-《新海峡时报》报道，巫统主席阿末扎希表示，巫统最高理事会一致同意拒绝所有涉及巫统及国阵的内阁任命。
-
-阿末扎希指出，这包括卡立诺丁被任命为副首相，以及所有部长和副部长职位。
-
-巫统此次决定显示其对安华内阁改组的明确立场，拒绝接受任何政府官职。
-
-BN Withdraws Support For Unity Government
-
-巫统拒绝安华内阁改组 不接受副首相及其他官职
-
-【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
-
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
-
-標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
 
 ---
@@ -476,19 +506,19 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fdesign_untitled_31.png%3Fitok%3DlXPix3GM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=800&ssl=1&quality=75"></div>
 
 淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
 
 有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsmart_bin_at_outdoor_area_of_century_square.jpg%3Fitok%3Du0DIiv09&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=800&ssl=1&quality=75"></div>
 
 在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
 
 管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsensor_at_ceiling_to_track_restroom_visitor_numbers.jpg%3Fitok%3DUjuipV_G&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=800&ssl=1&quality=75"></div>
 
 商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
 
@@ -788,6 +818,52 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 
 ---
+### 巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+*2026-12-21 23:45｜8world*
+
+摘要：巫统最高理事会一致拒绝马国首相安华的内阁改组安排。
+
+巫统表明不接受任何涉及巫统及国阵的政府官职任命。
+
+被拒任命包括卡立诺丁出任副首相，以及所有部长和副部长职位。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"></div>
+
+阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
+
+巫统最高理事会一致决定拒绝马国首相安华宣布的内阁改组，并明确表示不会接受包括副首相在内的任何政府官职。
+
+《新海峡时报》报道，巫统主席阿末扎希表示，巫统最高理事会一致同意拒绝所有涉及巫统及国阵的内阁任命。
+
+阿末扎希指出，这包括卡立诺丁被任命为副首相，以及所有部长和副部长职位。
+
+巫统此次决定显示其对安华内阁改组的明确立场，拒绝接受任何政府官职。
+
+BN Withdraws Support For Unity Government
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+
+安华换副首相为何换人不换党？ 分析：或意在分化巫统
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+
+標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
+
+
+---
 ### 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
 *2026-12-21 21:54｜8world*
@@ -802,7 +878,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -828,6 +904,14 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
 
@@ -846,7 +930,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 
@@ -878,7 +962,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
 马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
@@ -940,7 +1024,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
 涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
@@ -954,19 +1038,19 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 涉案教师面控后放声痛哭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=800&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 三教师不认罪不获保释
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75"></div>
 
 標籤：考卷、外泄、SPM、保释
 
@@ -986,7 +1070,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -1042,7 +1126,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"></div>
 
 马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
@@ -1078,7 +1162,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -1124,7 +1208,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -1136,7 +1220,7 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -1156,7 +1240,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -1184,7 +1268,7 @@ BN Withdraws Support For Unity Government
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -1234,7 +1318,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1383,112 +1467,6 @@ BN Withdraws Support For Unity Government
 此外，澳洲也可能同日本在导弹等制导武器（guided weapons）和弹药的生产方面展开合作，并成为区域导弹零部件生产中心，为美国空军使用的导弹生产零部件。
 
 標籤：导弹、导弹生产计划、远程导弹、missiles
-
-
----
-### 加拿大两所大学预警教职员 做好未来60天离线办公和授课准备
-
-*2026-12-21 18:00｜8world*
-
-摘要：加拿大多伦多大学和约克大学预警教职员，未来60天须准备离线办公和授课，以防网络攻击。
-
-多伦多大学要求备妥文件和联系号码；约克大学则要求资讯科技经理检讨系统并修补漏洞。
-
-专家指出，大专学府掌握大量个人信息、研究资料和复杂系统，可能成为黑客目标。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180056.png%3Fitok%3DSYdy_mis&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-加拿大两所大学发出预警，要求属下教职员做好准备在未来六十天内离线办公和授课，以防万一大学遭受网络攻击。
-
-加拿大广播公司报道，多伦多大学（University of Toronto）是在微软公司警告，接下来60天可能发生频繁的网络攻击之后，向教职员发出电邮预警。
-
-校方证实，向教职员发出内部通知，要求他们备妥文件和联系号码，为离线办公做准备。
-
-约克大学（York University）发言人则表示，校方要求资讯科技经理检讨现有系统并修补漏洞，以加强大学的网络韧性。
-
-多伦多的公立应用艺术与技术学院汉博学院（Humber College）的教授拉姆达斯（Kevin Ramdas）指出，每个人都必须了解做好离线办公的准备是很重要的。
-
-他指出，由于大专学府掌握了数千人的信息，而且能读取重要的研究资料，并且有复杂的系统和多个第三方合作伙伴，因此可能成为黑客的目标。
-
-较早前，多伦多大学的牙科系就因为所使用的考试软件Examsoft出现故障，被迫延迟考试。
-
-Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后，公司曾将系统下线和隔离六天，以进行重要的网安维护工作。Examsoft表示，目前正在外部网安专家的协助下，调查未经授权的活动，并会在必要时提供更多信息。
-
-標籤：网络攻击、教职员、离线办公、微软公司、cyberattacks
-
-
----
-### 印度航空指控员工盗窃飞机零件
-
-*2026-12-21 17:35｜8world*
-
-摘要：印度航空报案，指员工涉嫌从德里机场维修仓盗窃攸关飞行安全的飞机零部件，并转售至中东和亚太地区。
-
-公司称这起组织严密的犯罪活动持续约一年，涉及现任或前员工、承包商员工和经销商相关人士，损失约2500万卢比。
-
-内部调查发现75个零部件中66个失踪；涉案员工涉嫌伪造紧急情况和库存记录，部分人员已潜逃。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_173438.png%3Fitok%3DZV8SbxG8&q=75"></div>
-
-在跑道上滑行的一架印度航空客机（图：路透社）
-
-印度航空揭发一些员工涉嫌盗窃攸关飞行安全的飞机零部件，再转售给外部经销商，包括出售到中东和亚太地区。
-
-《曼谷邮报》引述路透社的消息说，印度航空星期五向德里警方报案，指公司内部调查揭发了一起组织严密，持续了大约一年的犯罪活动。嫌犯涉嫌从德里机场工程维修仓盗取零部件转手贩卖，行为严重危及航空安全。
-
-报案文件点名九名公司现任或前员工、一名仓库承包商员工，以及五名与经销商有关的人士。公司表示涉案员工将被解雇，同时表示损失金额约2500万卢比（相等于约35万2359新元）。
-
-根据报案文件，经销商先通过通讯应用，向涉案员工提出零部件需求，员工再利用同事的账号登录系统，捏造紧急情况，然后把零部件调出仓库，并通过调换识别标签和伪造记录来掩饰罪行。
-
-涉案员工会将零部件藏在包裹内以避过安检，然后在机场外移交给他人。交易款项则通过多个银行账户转账，以掩盖实际收款人的身份。
-
-印度航空是在去年9月17日发生的一起企图盗窃事件后展开内部调查。结果发现一份伪造库存文件所列出的75个零部件中，66个不翼而飞。涉嫌主谋从今年2月起就没再上班，另外两名涉案人员则已潜逃。
-
-標籤：印度、印度航空、盗窃案、零部件
-
-
----
-### AI凭照片复制和3D打印钥匙 工程师实测成功转动锁芯
-
-*2026-12-21 17:23｜8world*
-
-摘要：一名外国工程师仅凭两张钥匙照片，用AI生成3D模型并打印塑料钥匙，成功转动锁芯。
-
-实验显示，AI和3D打印让复制钥匙等原本需专业知识的操作更容易，引发住宅安全担忧。
-
-专家提醒，网上分享新家、新车等照片时应避免露出钥匙细节；一次成功不代表所有钥匙都能复制。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fwhatsapp_image_2026-12-21_at_5.20.47_pm.jpeg%3Fitok%3DMxR3kDVI&q=75"></div>
-
-斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作的绿色塑料钥匙，竟能转动锁芯。（图：X/Piotr Skalski)
-
-随手将钥匙照片放上网，可能给住宅安全带来隐患。一名外国工程师仅凭两张钥匙照片，利用人工智能（AI）和3D打印技术复制出一把塑料钥匙，竟成功转动锁芯，让他直言以后再也不会在网上分享钥匙照片。
-
-台湾《联合新闻网》报道，电脑视觉技术公司Roboflow开源部门主管斯卡尔斯基（Piotr Skalski）日前在社交媒体平台X分享一段实验视频，展示人工智能模型GPT-6.3 Astra复制钥匙的能力。
-
-斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作出一把绿色塑料钥匙。原本只是一次技术测试，没想到复制出来的钥匙竟能转动锁芯，让他大感意外。
-
-这项实验也显示，随着人工智能和3D打印技术的发展，过去需要具备一定专业知识才能完成的工作，如今变得更加容易。
-
-斯卡尔斯基透露，就在完成实验的当天，公司恰好有同事在工作群组分享钥匙照片。这让他进一步意识到，日常生活中看似无害的照片，也可能带来安全风险。
-
-他直言：“以后再也不会把我的钥匙照片放上网了。”
-
-虽然一次实验成功，并不意味着所有类型的钥匙都能通过人工智能复制，但公众在分享入住新家、领取新房钥匙或购买新车等生活点滴时，仍应留意照片和视频中是否出现钥匙，避免泄露钥匙的外观细节，以免被不法分子利用。
-
-標籤：人工智能、3D打印、科技、Artificial Intelligence、钥匙
 
 
 ---

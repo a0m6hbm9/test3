@@ -1,3 +1,23 @@
+### US lawmakers approves chips export-control legislation
+
+*2026-12-22 07:00*
+
+added by RTHK
+
+US lawmakers approves chips export-control legislation
+
+2026-12-22 HKT 07:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
+
+The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
+
+US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, as Beijing slammed Washington's abuse of export controls. On the floor of the House of Representatives, lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. "I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on," said Brian Mast, chair of the House foreign affairs committee. The legislation, which could lead to a fresh flare-up in trade tensions between the world's top two economies, has also raised concerns among Washington's allies who could be affected by the proposed restrictions. The vote sends the bill to President Donald Trump. The White House did not immediately answer if Trump plans to sign it. Beijing opposes the United States "overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions," foreign ministry spokesman Guo Jiakun said before the House voted on the legislation. "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises," Guo told a regular briefing in Beijing. He urged Washington to "cease politicising and weaponising economic and trade issues, and to create a favourable environment for economic and trade cooperation between China and the US." The legislation would impact Dutch tech giant ASML, Europe's most valuable company, and chip-equipment makers in Japan. The legislation would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment, including ASML's immersion deep ultraviolet lithography tools. One of the bills, the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion. A second bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports. The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China. If those allies fail to comply, they could themselves face difficulties importing US chips. The European Union, and the Netherlands in particular, strongly oppose the measure. Shortly after Monday's vote, EU chief Ursula von der Leyen criticised the legislation, saying the move "would introduce extraterritorial export control measures. Even on its (the United States') closest partners." "Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity." Prime Minister Rob Jetten of the Netherlands called the MATCH Act "unnecessary" in a statement on X late on Monday, warning it risks financial harm to consumers and the industry by "disrupting global value chains, leading to unnecessary price increases." (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### Wall Street bounces on renewed appetite for AI stocks
 
 *2026-12-22 06:44*
@@ -963,21 +983,3 @@ Search and rescue staff look for survivors off Lampedusa. Photo: AFP
 The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
 
 Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 19
-
-*2026-12-19 20:26*
-
-Top stories for Saturday, Dec 19, 2026 ...
-
-added by RTHK
-
-Evening News on TV32 - Dec 19
-
-2026-12-19 HKT 20:26
-
-- Chief Executive John Lee departs for Beijing tomorrow on a duty visit. - The Observatory issues the cold weather warning as monsoon winds approach from the north. - Family and officials pay tribute to Jacky Liang at a memorial in New York.
-
-Top stories for Saturday, Dec 19, 2026

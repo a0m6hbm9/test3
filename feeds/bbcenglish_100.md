@@ -246,11 +246,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Self, 17, wins thriller to reach round three
+### Self, 17, wins thriller but Aspinall out
 
-*2026-12-21 21:47*
+*2026-12-21 23:15*
 
-Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.
+Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.
 
 
 ---

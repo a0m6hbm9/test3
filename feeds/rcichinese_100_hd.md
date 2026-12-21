@@ -3228,9 +3228,7 @@ Le navire Concience (Photo d'archives)
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
-
-梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---

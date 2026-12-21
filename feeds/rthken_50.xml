@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-22T06:44:00+08:00</updated>
+  <updated>2026-12-22T07:00:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm</id>
+    <title>US lawmakers approves chips export-control legislation</title>
+    <updated>2026-12-22T07:00:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>US lawmakers approves chips export-control legislation
+</p>
+<p>2026-12-22 HKT 07:00
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"/>
+</p>
+<p>The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
+</p>
+<p>US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, as Beijing slammed Washington's abuse of export controls. On the floor of the House of Representatives, lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. "I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on," said Brian Mast, chair of the House foreign affairs committee. The legislation, which could lead to a fresh flare-up in trade tensions between the world's top two economies, has also raised concerns among Washington's allies who could be affected by the proposed restrictions. The vote sends the bill to President Donald Trump. The White House did not immediately answer if Trump plans to sign it. Beijing opposes the United States "overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions," foreign ministry spokesman Guo Jiakun said before the House voted on the legislation. "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises," Guo told a regular briefing in Beijing. He urged Washington to "cease politicising and weaponising economic and trade issues, and to create a favourable environment for economic and trade cooperation between China and the US." The legislation would impact Dutch tech giant ASML, Europe's most valuable company, and chip-equipment makers in Japan. The legislation would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment, including ASML's immersion deep ultraviolet lithography tools. One of the bills, the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion. A second bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports. The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China. If those allies fail to comply, they could themselves face difficulties importing US chips. The European Union, and the Netherlands in particular, strongly oppose the measure. Shortly after Monday's vote, EU chief Ursula von der Leyen criticised the legislation, saying the move "would introduce extraterritorial export control measures. Even on its (the United States') closest partners." "Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity." Prime Minister Rob Jetten of the Netherlands called the MATCH Act "unnecessary" in a statement on X late on Monday, warning it risks financial harm to consumers and the industry by "disrupting global value chains, leading to unnecessary price increases." (Agencies)
+</p>
+<p>Edited by Cecil Wong
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882405-20261222.htm"/>
+    <summary>US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucia...</summary>
+    <published>2026-12-22T07:00:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882396-20261222.htm</id>
     <title>Wall Street bounces on renewed appetite for AI stocks</title>
@@ -1089,27 +1111,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882166-20261219.htm"/>
     <summary>The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after r...</summary>
     <published>2026-12-19T21:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882162-20261219.htm</id>
-    <title>Evening News on TV32 - Dec 19</title>
-    <updated>2026-12-21T10:26:27.254639+00:00</updated>
-    <content type="html"><![CDATA[<p><font my="my"><b>Top stories for Saturday, Dec 19, 2026</b>...
-</p>
-<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>Evening News on TV32 - Dec 19
-</p>
-<p>2026-12-19 HKT 20:26
-</p>
-<p>- Chief Executive John Lee departs for Beijing tomorrow on a duty visit. - The Observatory issues the cold weather warning as monsoon winds approach from the north. - Family and officials pay tribute to Jacky Liang at a memorial in New York.
-</p>
-<p>Top stories for Saturday, Dec 19, 2026
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882162-20261219.htm"/>
-    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Saturday, Dec 19, 2026</b>...]]></summary>
-    <published>2026-12-19T20:26:00+08:00</published>
   </entry>
 </feed>
