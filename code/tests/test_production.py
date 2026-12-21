@@ -168,25 +168,102 @@ class DdgDirectTests(unittest.TestCase):
             rss_imageopt._ERR_PROBED.clear()
         except Exception:
             pass
-    def test_ddg_direct_when_wsrv_fails_and_origin_small(self):
+
+    class Resp:
+        def __init__(self, code, cl=0):
+            self.status_code = code
+            self.headers = {"content-length": str(cl)}
+            self.text = ""
+
+        def raise_for_status(self):
+            pass
+
+    def test_candidate_chain_order_and_labels(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import urllib.parse as up
+        base = rss_imageopt.wsrv_base_url("https://e.com/a.jpg", 800)
+        bases = rss_imageopt.candidate_wsrv_bases(base, 800)
+        self.assertEqual(len(bases), 3)
+        self.assertEqual([rss_imageopt.base_label(b) for b in bases],
+                         ["wsrv", "wsrv+DDG", "i0.wp.com-direct"])
+        inner = up.parse_qs(up.urlsplit(bases[1]).query)["url"][0]
+        self.assertTrue(inner.startswith("https://duckduckgo.com/iu/?u="))
+        self.assertIn("e.com", up.unquote(inner))
+        self.assertTrue(bases[2].startswith("https://i0.wp.com/e.com/a.jpg?w=800"))
+        self.assertIn("ssl=1", bases[2])
+        self.assertIn("w=1200", rss_imageopt.candidate_wsrv_bases(base, 1200)[2])
+
+    def test_wsrv_duckduckgo_second_when_wsrv_direct_fails(self):
         try:
             import rss_imageopt
         except Exception:
             self.skipTest("rss_imageopt deps not installed")
         import asyncio
-
-        class Resp:
-            def __init__(self, code, cl=0):
-                self.status_code = code
-                self.headers = {"content-length": str(cl)}
-                self.text = ""
-
-            def raise_for_status(self):
-                pass
+        import urllib.parse as up
+        Resp = self.Resp
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if "wsrv.nl" in url:
+                    inner = up.parse_qs(up.urlsplit(url).query).get("url", [""])[0]
+                    if inner.startswith("https://duckduckgo.com/iu/?u="):
+                        return Resp(200, 50000)
+                return Resp(403, 0)
+
+            async def get(self, url, **kw):
+                return Resp(403, 0)
+
+        async def go():
+            base = rss_imageopt.wsrv_base_url("https://e.com/a.jpg")
+            return await rss_imageopt.optimize_image_quality(FakeClient(), base, width=800)
+
+        chosen = asyncio.run(go())
+        self.assertIsNotNone(chosen)
+        self.assertTrue(chosen.startswith("https://wsrv.nl/"))
+        self.assertIn("duckduckgo.com", chosen)
+        self.assertIn("q=75", chosen)
+
+    def test_i0_wp_third_when_wsrv_candidates_fail(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+        Resp = self.Resp
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                if "i0.wp.com" in url:
+                    return Resp(200, 50000)
+                return Resp(403, 0)
+
+            async def get(self, url, **kw):
+                return Resp(403, 0)
+
+        async def go():
+            base = rss_imageopt.wsrv_base_url("https://e.com/a.jpg")
+            return await rss_imageopt.optimize_image_quality(FakeClient(), base, width=800)
+
+        chosen = asyncio.run(go())
+        self.assertIsNotNone(chosen)
+        self.assertTrue(chosen.startswith("https://i0.wp.com/"))
+        self.assertIn("quality=75", chosen)
+        self.assertIn("w=800", chosen)
+
+    def test_ddg_direct_when_all_three_fail_and_origin_small(self):
+        try:
+            import rss_imageopt
+        except Exception:
+            self.skipTest("rss_imageopt deps not installed")
+        import asyncio
+        Resp = self.Resp
+
+        class FakeClient:
+            async def head(self, url, **kw):
+                if url.startswith("https://duckduckgo.com/iu/"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -229,7 +306,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if url.startswith("https://duckduckgo.com/iu/"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -274,7 +351,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if url.startswith("https://duckduckgo.com/iu/"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -292,7 +369,8 @@ class ImageLoggingTests(unittest.TestCase):
         self.assertIsNotNone(chosen)
         self.assertIn(long_original, out)
         self.assertIn("a" * 300, out)  # 探測／切換 log 唔截斷（舊版 220 字截斷會截走尾段）
-        self.assertIn("DDG 直連", out)  # wsrv 失敗後直接切換到 DDG 直連（i3.wp.com/Photon 已移除）
+        self.assertIn("DDG 直連", out)
+        self.assertIn("改試下一個候選", out)
 
 
 @unittest.skipUnless(HAVE_GENERATED, "generated script deps not installed")
@@ -1434,7 +1512,7 @@ class EmptyUserAgentsGuardTests(unittest.TestCase):
 
         class FakeC:
             async def head(self, url, timeout=None, follow_redirects=None, headers=None):
-                if "wsrv.nl" in url or "duckduckgo" in url:
+                if "wsrv.nl" in url or "duckduckgo" in url or "i0.wp.com" in url:
                     return Resp(404)
                 raise RuntimeError("origin down")
 

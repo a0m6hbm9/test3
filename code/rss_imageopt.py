@@ -5,10 +5,10 @@
 函數直接重用自 rthk.py（RTHK 新聞 RSS 轉載器）入面已實測驗證嘅邏輯：
   - wsrv_base_url()      ：將原始圖片 URL 包成 wsrv.nl CDN base URL（無 q 參數）
   - modify_image_url()   ：喺 wsrv URL query 入面設定 q 值（照抄 rthk.py）
-  - candidate_wsrv_bases()：wsrv 候選鏈 — wsrv 直連（i3.wp.com/Photon 已移除，
-                              因 wsrv.nl 政策不再接受 i3.wp.com 域名，HTTP 400）
-                             DDG 直連（≤100 KB 先揀）喺 optimize_image_quality 尾段
-                             （weserv 政策封 DDG 域名，唔可以經 weserv）
+  - candidate_wsrv_bases()：圖片候選鏈 — wsrv 直連 → wsrv+duckduckgo
+                              （wsrv 包 https://duckduckgo.com/iu/?u=）→ i0.wp.com（Photon）直連；
+                              DDG 直連（https://duckduckgo.com/iu/?u=，≤100 KB 先揀）喺
+                              optimize_image_quality 尾段
   - optimize_image_quality()：q=75 起步、每輪 -5 直至 q=1，
                              用 HEAD Content-Length / x-upstream-response-length
                              確保最終圖片 ≤ MAX_IMAGE_BYTES（100 KB），
@@ -310,12 +310,46 @@ def normalize_original_url(url):
     return repair_malformed_url(url)
 
 
+WP_PROXY_HOST = "i0.wp.com"
 DDG_IMAGE_PREFIX = "https://duckduckgo.com/iu/?u="
 
 
+def photon_direct_base(original_url, width=800):
+    """i0.wp.com（WordPress Photon）直連 base：quality 參數行同一品質階梯。"""
+    parsed = urllib.parse.urlsplit(original_url or "")
+    if not parsed.netloc or not parsed.path:
+        return None
+    ssl = "&ssl=1" if parsed.scheme == "https" else ""
+    return "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path + "?w=" + str(width) + ssl
+
+
+def ddg_proxy_url(original_url):
+    """DuckDuckGo 圖片代理 URL（直接包原圖 URL）。"""
+    return DDG_IMAGE_PREFIX + urllib.parse.quote(original_url or "", safe="")
+
+
+def _extract_wsrv_original(wsrv_base):
+    try:
+        qs = urllib.parse.parse_qs(urllib.parse.urlsplit(wsrv_base or "").query)
+        return qs.get("url", [""])[0]
+    except Exception:
+        return ""
+
+
 def candidate_wsrv_bases(wsrv_base, width=800):
-    # wsrv 候選鏈：只保留 wsrv 直連（i3.wp.com/Photon 已移除，因 wsrv.nl 政策不再接受 i3.wp.com 域名，HTTP 400）
-    return [wsrv_base]
+    # 圖片候選鏈：wsrv 直連 → wsrv+duckduckgo（wsrv 包 duckduckgo.com/iu/?u=）→ i0.wp.com 直連
+    bases = [wsrv_base]
+    original = _extract_wsrv_original(wsrv_base)
+    if original:
+        ddg_wrapped = ddg_proxy_url(original)
+        bases.append(
+            "https://wsrv.nl/?n=-1&we&w=" + str(width) + "&output=webp&trim=1&url="
+            + urllib.parse.quote(ddg_wrapped, safe="")
+        )
+        photon = photon_direct_base(original, width)
+        if photon:
+            bases.append(photon)
+    return bases
 
 
 def favicon_url(source_url):
@@ -330,10 +364,18 @@ def favicon_url(source_url):
 
 
 def base_label(wsrv_base):
-    # DDG 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
-    decoded = urllib.parse.unquote(wsrv_base)
-    if "external-content.duckduckgo.com" in decoded:
-        return "wsrv+DDG"
+    try:
+        netloc = urllib.parse.urlparse(wsrv_base or "").netloc
+    except Exception:
+        netloc = ""
+    if netloc == WP_PROXY_HOST:
+        return "i0.wp.com-direct"
+    if netloc in (WSRV_HOST, "www.wsrv.nl"):
+        if _extract_wsrv_original(wsrv_base).startswith(DDG_IMAGE_PREFIX):
+            return "wsrv+DDG"
+        return "wsrv"
+    if (wsrv_base or "").startswith(DDG_IMAGE_PREFIX):
+        return "DDG"
     return "wsrv"
 
 
@@ -514,7 +556,7 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
 
 async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None, original_url=""):
     # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
-    # 候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ DDG 直連（≤100 KB 先揀）
+    # 候選鏈：wsrv → wsrv+duckduckgo → i0.wp.com → DuckDuckGo 直連（≤100 KB 先揀）
     bases = candidate_wsrv_bases(wsrv_base, width)
     chosen_imgUrl = None
     chosen_q = 1
@@ -532,6 +574,10 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
 
     for idx, base in enumerate(bases):
         last = idx == len(bases) - 1
+        try:
+            _q_param = "quality" if urllib.parse.urlparse(base).netloc == WP_PROXY_HOST else "q"
+        except Exception:
+            _q_param = "q"
         result = await _optimize_with_base(
             client,
             base,
@@ -541,6 +587,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             attempts=attempts,
             lock=lock,
             fixed_q=fixed_q,
+            q_param=_q_param,
             original_url=original_url,
         )
         if result is not None:
@@ -549,16 +596,19 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
         if not last:
             _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）：{original_url or base} → {bases[idx + 1]}")
 
-    if chosen_imgUrl is None and fixed_q is None:
-        # 第二級（weserv 政策封 DDG 域名，改直連）：DDG 圖片代理回原圖尺寸，淨係 ≤100 KB 先揀
-        _ddg_match = re.search(r"[?&]url=([^&]+)", wsrv_base)
-        if _ddg_match:
-            _ddg_url = DDG_IMAGE_PREFIX + _ddg_match.group(1) + "&f=1&nofb=1"
+    if chosen_imgUrl is None:
+        # 最後一級：DuckDuckGo 圖片代理直連（回原圖尺寸；省流版淨係 ≤100 KB 先揀）
+        _ddg_original = _extract_wsrv_original(wsrv_base)
+        if _ddg_original:
+            _ddg_url = ddg_proxy_url(_ddg_original) + "&f=1&nofb=1"
             try:
                 _resp = await client.head(_ddg_url, timeout=15, follow_redirects=True)
                 _cl = _safe_int(_resp.headers.get("content-length", 0))
-                if _resp.status_code < 400 and _cl and _cl <= MAX_IMAGE_BYTES:
-                    chosen_imgUrl, chosen_q, final_size = _ddg_url, 75, _cl
+                _size_ok = bool(_cl) and (fixed_q is not None or _cl <= MAX_IMAGE_BYTES)
+                if _resp.status_code < 400 and _size_ok:
+                    chosen_imgUrl = _ddg_url
+                    chosen_q = fixed_q if fixed_q is not None else 75
+                    final_size = _cl
                     original_size = _cl
                     _log("ℹ️", f"圖片候選 DDG 直連成功（{_cl / 1024:.0f} KB）：{original_url or _ddg_url} → {_ddg_url}")
                 else:

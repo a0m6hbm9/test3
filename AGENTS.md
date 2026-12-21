@@ -82,8 +82,10 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   （簽名覆蓋成段 transform 字串），所以嗰度 wsrv fallback 去原簽名 URL 係刻意嘅。
 - 圖片經 `rss_imageopt.py`：wsrv.nl `w=800,webp`、唔裁剪、等比例縮放，
   質素由 75 每次 −5 降到 1，確保 ≤100 KB；保留 `trim=1`（剔純黑／純白邊框）；
-  拎唔到時 fallback 去 DDG 圖片代理直連（`https://duckduckgo.com/iu/?u=` 直接包原圖 URL）；舊
-  `wsrv+i3.wp.com`／Photon（`i3.wp.com`）直連已移除（wsrv.nl 回 HTTP 400
+  拎唔到時依次 fallback：wsrv 直連 → wsrv+duckduckgo（wsrv 包
+  `https://duckduckgo.com/iu/?u=`）→ i0.wp.com 直連（Photon，`quality` 參數
+  行同一品質階梯）→ DuckDuckGo 圖片代理直連（`https://duckduckgo.com/iu/?u=`
+  直接包原圖 URL）；舊 `wsrv+i3.wp.com` 候選維持移除（wsrv.nl 回 HTTP 400
   `Domain or TLD blocked by policy`）。有啲 feed 係刻意純文字
   （`CONFIGS` 入面嘅 `no_images`：RFA、NHK）——「修正」篇數偏少或者冇圖之前，
   先睇 README 嘅注意事項一節。
@@ -540,3 +542,20 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   328 XML／18032 篇 ALL OK；本地跑 82 個腳本 77 成功、5 個源級 exit 2
   （belta／ctsnews／rnzchinese／rtinews／tvbrics，保留舊檔）；mygopen 煙霧跑
   exit 0、7 張圖全成功、log 0 次 i3.wp.com／wsrv 400。
+
+## 圖片候選鏈改四級：wsrv → wsrv+duckduckgo → i0.wp.com → DDG 直連（2026-12-21 追加）
+
+- 用戶定版圖片 CDN 嘗試鏈：`wsrv` → 失敗／拒絕／denied → `wsrv+duckduckgo`
+  （wsrv 包 `https://duckduckgo.com/iu/?u=`）→ `i0.wp.com`（Photon 直連，
+  `quality` 參數行同一品質階梯）→ `https://duckduckgo.com/iu/?u=` 直連。
+  `i3.wp.com` 維持禁用（wsrv.nl 政策 400）；`candidate_wsrv_bases` 而家回
+  `[wsrv, wsrv+DDG, i0.wp.com]` 三個 base，DDG 直連喺 `optimize_image_quality`
+  最後一級（省流 ≤100 KB 先揀；高清 fixed_q 唔卡 100 KB）。
+- `base_label`：`wsrv`／`wsrv+DDG`（睇 wsrv `url=` 參數解碼後係咪
+  `duckduckgo.com/iu/?u=` 開頭）／`i0.wp.com-direct`；DDG 直連階段獨立 log
+  「DDG 直連」。
+- `_engine.py` HD fallback CDN 標記同步認 `i0.wp.com`、`duckduckgo.com/iu`，
+  唔好淨係認 wsrv/weserv（否則 HD 走 i0／DDG 成功都會俾人換返省流版）。
+- `_gen.py` 文件字串同 README（雙語）／AGENTS 同步更新，82 個生成腳本已 regen
+  （只改 docstring）。測試 239 個 OK（新增候選鏈順序、wsrv+DDG 第二、
+  i0.wp.com 第三、DDG 直連第四測試）。
