@@ -940,7 +940,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 克列夫對此有著切身體會。他從小在保加利亞長大成人，而在過去幾十年當中，保加利亞經歷了種種風風雨雨，民眾也不得不斷適應新的現實。1999年，18歲的克列夫移民德國，現在他已經是茨維考大學的教授，並擔任柏林路德維希艾哈德經濟和社會論壇主任，此外，克列夫還為德國經濟部提供有關經濟政策方面的咨詢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80150049_605.jpg&q=75"></div><p align="center"><em>10月8日，經濟學家克列夫在柏林一次活動上發表演說。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80150049_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>10月8日，經濟學家克列夫在柏林一次活動上發表演說。</em></p>
 
 保加利亞裔德國經濟學家克列夫 圖片來源： Jens Krick/Flashpic/picture alliance
 
@@ -960,7 +960,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 克列夫表示，當前的發展勢頭對德國非常重要，「因為如果經濟不生病，德國恐怕就不會反思現在到底出現了哪些嚴重問題，以及如何解決這些問題。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F57419287_605.jpg&q=75"></div><p align="center"><em>參與收割的德國短期工多數來自東南歐國家。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/57419287_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>參與收割的德國短期工多數來自東南歐國家。</em></p>
 
 正在農田裡收割蘆筍的外籍工人。 圖片來源： Peter Endig/dpa/picture alliance
 
@@ -1186,7 +1186,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80238149_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -1198,7 +1198,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77752911_605.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -1398,7 +1398,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 

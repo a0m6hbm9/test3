@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T20:46:00+00:00</updated>
+  <updated>2026-12-21T21:39:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iraq: Kataib Hezbollah commander killed in drone strike — reports</title>
+    <updated>2026-12-21T21:39:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.</summary>
+    <category term="News"/>
+    <published>2026-12-21T21:39:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf</id>
     <title>UN food agency scales up efforts to prevent famine in South Sudan</title>
@@ -746,17 +757,6 @@
     <summary>Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.</summary>
     <category term="News"/>
     <published>2026-12-12T09:13:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf</id>
-    <title>Nationalist gains in Germany and Spain embolden France's Le Pen and RN</title>
-    <updated>2026-12-12T08:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?
-</p>]]></content>
-    <link href="https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?</summary>
-    <category term="World"/>
-    <published>2026-12-12T08:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T21:13:41+00:00</updated>
+  <updated>2026-12-21T21:47:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -101,14 +101,14 @@
     <published>2026-12-21T19:58:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
-    <title>China vows measures against US laws to restrict AI chip exports</title>
-    <updated>2026-12-21T15:54:41+00:00</updated>
-    <content type="html"><![CDATA[<p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
+    <title>US Congress passes AI chip export control legislation in wake of Nvidia scandal</title>
+    <updated>2026-12-21T21:43:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"/>
-    <summary>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</summary>
-    <published>2026-12-21T15:54:41+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
+    <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
+    <published>2026-12-21T21:43:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
@@ -331,6 +331,16 @@
     <published>2026-12-21T21:09:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
+    <title>Self, 17, wins thriller to reach round three</title>
+    <updated>2026-12-21T21:47:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
+    <summary>Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.</summary>
+    <published>2026-12-21T21:47:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo</id>
     <title>Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan</title>
     <updated>2026-12-21T14:14:15+00:00</updated>
@@ -339,16 +349,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo"/>
     <summary>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy</summary>
     <published>2026-12-21T14:14:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>'She's world-class' - Greaves' stock continues to rise</title>
-    <updated>2026-12-21T15:59:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
-    <published>2026-12-21T15:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
@@ -371,13 +371,13 @@
     <published>2026-12-21T12:35:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
-    <title>Pizza delivery driver Gawlas makes slice of darts history</title>
-    <updated>2026-12-21T17:18:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>'She's world-class' - Greaves' stock continues to rise</title>
+    <updated>2026-12-21T15:59:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
-    <summary>Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.</summary>
-    <published>2026-12-21T17:18:26+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
+    <published>2026-12-21T15:59:04+00:00</published>
   </entry>
 </feed>

@@ -70,11 +70,11 @@ Israel's military says it was targeting Hamas fighters in the strikes, one of wh
 
 
 ---
-### China vows measures against US laws to restrict AI chip exports
+### US Congress passes AI chip export control legislation in wake of Nvidia scandal
 
-*2026-12-21 15:54*
+*2026-12-21 21:43*
 
-It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 
 
 ---
@@ -254,19 +254,19 @@ Manchester City's appeal hearing against an independent commission's verdict tha
 
 
 ---
+### Self, 17, wins thriller to reach round three
+
+*2026-12-21 21:47*
+
+Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.
+
+
+---
 ### Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan
 
 *2026-12-21 14:14*
 
 Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
-
-
----
-### 'She's world-class' - Greaves' stock continues to rise
-
-*2026-12-21 15:59*
-
-Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 
 
 ---
@@ -286,8 +286,8 @@ England assistant manager Anthony Barry is among the names shortlisted by Ipswic
 
 
 ---
-### Pizza delivery driver Gawlas makes slice of darts history
+### 'She's world-class' - Greaves' stock continues to rise
 
-*2026-12-21 17:18*
+*2026-12-21 15:59*
 
-Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.
+Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.

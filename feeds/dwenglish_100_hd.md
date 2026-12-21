@@ -1,3 +1,13 @@
+### Iraq: Kataib Hezbollah commander killed in drone strike — reports
+
+*2026-12-21 21:39*
+
+Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
+
+標籤：News
+
+
+---
 ### UN food agency scales up efforts to prevent famine in South Sudan
 
 *2026-12-21 20:46*
@@ -665,16 +675,6 @@ The number of homeless people continues to rise in Germany’s two biggest citie
 Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
 
 標籤：News
-
-
----
-### Nationalist gains in Germany and Spain embolden France's Le Pen and RN
-
-*2026-12-12 08:17*
-
-Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?
-
-標籤：World
 
 
 ---

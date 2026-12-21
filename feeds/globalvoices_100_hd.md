@@ -60,7 +60,7 @@
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=75"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -3694,7 +3694,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01 06:00｜更新：2022-12-25 14:37｜Arzu Geybullayeva*
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75"></div>
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 

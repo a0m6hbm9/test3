@@ -1,3 +1,31 @@
+### Apple 官方在此向您發出通知。
+
+*2026-12-21 21:40｜Cofacts 真的假的（社群查核資料）*
+
+Apple 官方在此向您發出通知。
+
+在日常的帳號活動監測中，我們發現您的 Apple ID 有一筆不尋常的消費紀錄。這筆交易發生於 2026/12/19，內容為 30 張面額 3000 元的 Apple 禮物卡，合計金額 NT$ 90,000。由於目前的扣款未成功，訂單處於暫停狀態。鑑於登錄設備有異且購貨活動異常，為了確保您的帳號不會受到限制，請在 2026/12/19 23:59 前與 Apple 客服部門聯繫處理。
+
+訂單詳情：
+
+品項：Apple Store 禮物卡 3000元 (30張)
+
+合計款項：NT$ 90,000
+
+現狀：待支付
+
+若此操作確實由您本人發起，請無需重複提交，系統將透過連結的「信用卡 / 簽帳金融卡」自動完成扣費與寄送。
+
+但如果您發現這筆交易並非您的操作，這可能意味著您的帳密資料遭竊。請即刻諮詢 Apple 服務窗口以撤銷扣款申請：
+
+客服 Line：https://line.me/ti/p/~@742voaes
+
+服務窗口 Line ID：@742voaes
+
+這則簡訊是否為詐騙？
+
+
+---
 ### 外勞資遣費可領三十六萬
 
 *2026-12-21 18:40｜Cofacts 真的假的（社群查核資料）*
@@ -2479,11 +2507,3 @@ https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
 *2026-12-20 12:54｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
-
-
----
-### https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr
-
-*2026-12-20 12:45｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr

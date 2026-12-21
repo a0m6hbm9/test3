@@ -1,3 +1,13 @@
+### Iraq: Kataib Hezbollah commander killed in drone strike — reports
+
+*2026-12-21 21:39*
+
+Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
+
+標籤：News
+
+
+---
 ### UN food agency scales up efforts to prevent famine in South Sudan
 
 *2026-12-21 20:46*
@@ -485,13 +495,3 @@ Indian Prime Minister Narendra Modi is set to sign a historic trade deal with th
 The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
 
 標籤：News
-
-
----
-### EU sanctions bar Russia's flag and anthem at sports events
-
-*2026-12-15 10:52*
-
-EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
-
-標籤：Sports

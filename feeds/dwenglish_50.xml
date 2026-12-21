@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T20:46:00+00:00</updated>
+  <updated>2026-12-21T21:39:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iraq: Kataib Hezbollah commander killed in drone strike — reports</title>
+    <updated>2026-12-21T21:39:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.</summary>
+    <category term="News"/>
+    <published>2026-12-21T21:39:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf</id>
     <title>UN food agency scales up efforts to prevent famine in South Sudan</title>
@@ -548,16 +559,5 @@
     <summary>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.</summary>
     <category term="News"/>
     <published>2026-12-15T13:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU sanctions bar Russia's flag and anthem at sports events</title>
-    <updated>2026-12-15T10:52:00+00:00</updated>
-    <content type="html"><![CDATA[<p>EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"/>
-    <summary>EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.</summary>
-    <category term="Sports"/>
-    <published>2026-12-15T10:52:00+00:00</published>
   </entry>
 </feed>

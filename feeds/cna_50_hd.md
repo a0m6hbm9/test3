@@ -1,3 +1,65 @@
+### 市場關注中東航運持續遇襲　國際油價小升
+
+*2026-12-22 05:44｜陳彥鈞*
+
+（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。
+
+紐約商品交易所西德州中級原油2027年1月交割價小升69美分或0.85%，來到每桶81.94美元。
+
+倫敦北海布倫特原油2027年2月交割價小漲59美分或0.66%，來到每桶90.61美元。（編譯：）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、西德州中級原油、伊朗、國際油價、紐約商品交易所
+
+
+---
+### 安理會選出聯合國代理秘書長　待聯大會議批准
+
+*2026-12-22 05:34｜楊惟敬*
+
+安理會選出聯合國代理秘書長 待聯大會議批准
+
+（中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
+
+現任秘書長古特瑞斯（Antonio Guterres）任職將滿10年，一週後即將卸任。
+
+聯合國官網資訊指出，秘書長由聯合國大會（UN General Assembly）根據安全理事會（Security Council）的推薦任命，任期為5年並可連任。
+
+法新社報導，波拉德的任期從2027年1月1日到2月28日。不過她必須經過聯合國大會批准才能接替古特瑞斯。（編譯：）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯合國大會、安理會、古特瑞斯
+
+
+---
 ### Anthropic修訂Claude章程　以防範AI代理遭濫用
 
 *2026-12-22 04:49｜陳彥鈞*
@@ -189,40 +251,6 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：歐盟、英國、脫歐
-
-
----
-### 歐元區12月消費者信心改善　歐洲股市收高
-
-*2026-12-22 01:24｜陳彥鈞*
-
-歐元區12月消費者信心改善 歐洲股市收高
-
-（中央社倫敦21日綜合外電報導）投資人正消化稍早公布的歐元區消費者信心指數，該數據顯示12月消費者信心較前一個月有所改善，歐洲股市主要指數今天收盤揚升。
-
-倫敦FTSE 100指數上漲68.61點或0.64%，收10753.45點。
-
-法蘭克福DAX指數勁揚322.09點或1.26%，收25786.97點。
-
-巴黎CAC 40指數攀漲67.25點或0.82%，收8221.56點。（編譯：）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：巴黎CAC 40指數、法蘭克福DAX指數、倫敦FTSE 100指數、歐洲股市
 
 
 ---
@@ -763,54 +791,6 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Megaspeed、尚穆根、人工智慧、輝達、新加坡、黃仁勳
-
-
----
-### 英男邀網友迷姦妻子面臨重刑　檢方批假面好男人
-
-*2026-12-21 22:12｜陳正健*
-
-（中央社倫敦21日綜合外電報導）英國一名男子邀請在網路上找到的陌生人，性侵失去意識的妻子，將面臨長期徒刑。檢察官今天表示，這名男子表面是「完美」的顧家好男人，私底下卻過著不堪的雙面生活。
-
-法新社報導，英國50歲男子楊恩（Philip Young）已承認，在長達7年期間，對當時的妻子喬安（Joanne Young）下藥並加以性侵。喬安放棄匿名權後，因勇敢挺身而出獲得讚揚。
-
-楊恩透過免費分類廣告平台Craigslist、同志交友軟體Grindr等網站招募男子，安排他們趁妻子遭下藥、意識不清時性侵她。
-
-他在長達約13年期間，在妻子不知情或未經同意下，拍攝並上傳數百張妻子的私密影像，這也是他罪行最初曝光的原因。
-
-喬安現年49歲，與楊恩育有3名孩子，2017年因這些虐待行為而懷孕，並於之後流產。另外4名男子涉及性侵她，上個月經審判後均被判有罪。
-
-檢察官瓊斯（Sarah Jones）在量刑庭上表示：「在妻子、孩子、妻子的家人及他們的朋友面前，楊恩表現得像是完美的丈夫、父親、商人及主人。」
-
-瓊斯還說：「他身邊沒有任何人知道他過著雙重生活，也不知道他讓妻子承受虐待、性暴力及危險，喬安本人更是毫不知情。」
-
-喬安在家人陪同下出庭。她指出，前夫「背叛」她，對她和子女造成無法彌補的傷害。她在被害人陳述中表示，這些虐待行為「摧毀了我」，「他對我和孩子所做的一切，造成的影響難以言喻」。
-
-這起案件令人聯想起法國男子多明尼克．畢立可（Dominique Pelicot）對妻子吉賽爾．畢立可（Gisele Pelicot）的下藥性侵案。
-
-多明尼克多年來暗中對妻子下藥，趁她失去意識時邀請其他男子性侵她。2024年，包括多明尼克在內的51名男子於這起案件中，在法國全數被判有罪。
-
-這樁性侵案的細節震驚法國和世界，使得男性暴力問題再次受到關注，也讓吉賽爾成了女性主義的巾幗英雄。由於吉賽爾決定放棄匿名權，選擇公開審判，媒體才得以大規模報導此案。
-
-喬安本月在英國廣播公司（BBC）安排下，首度與吉賽爾會面。喬安告訴吉賽爾，是她給了自己勇氣，讓她能夠「挺身而出，堅強面對」。（編譯： 陳正健 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Craigslist、英國、性侵、英國廣播公司、法國、Grindr
 
 
 ---
@@ -1470,48 +1450,6 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 
 ---
-### 凱基銀行虛擬資產保管擴至企業法人　首波攜手威剛等4公司
-
-*2026-12-21 18:20｜更新：2026-12-21 20:01｜蘇思云*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1423x900_wmkn_0_C20261221000135.jpg&q=75"></div><p align="center"><em>凱基銀行21日宣布，攜手4家上市櫃企業導入虛擬資產保管。圖為凱基銀行總經理林素真（中）、威剛科技董事長陳立白（左3）、博士旺創新總經理兼執行長黃啟誠（左2）、東聯互動董事長兼總經理吳侑勳（右3）、Tether亞太區商務開發總監陳君岳（右1），以及凱基銀行個人金融暨私人銀行總處資深副總王開平（左1）、企劃處資深副總經理盛嘉珍（右2）。（凱基銀行提供）中央社記者蘇思云傳真 115年12月21日</em></p>
-
-（中央社記者 蘇思云 台北21日電）凱基銀行今天宣布，虛擬資產保管試辦業務客戶從合規虛擬資產服務提供商（VASP）擴展至一般企業法人，首波攜手威剛科技、博士旺創新、台鋼新零售及東聯互動等4家上市櫃企業導入虛擬資產保管。
-
-台灣虛擬資產服務法與相關子法預計明年第1季實施上路，金融業也持續加速布局腳步。根據金管會統計，目前有中信銀、國泰世華銀、凱基銀、聯邦銀、台新銀5家銀行試辦「虛擬資產保管業務」。
-
-凱基銀行今天發布新聞稿，凱基銀行總經理林素真表示，凱基銀行今年1月正式開辦虛擬資產保管試辦業務，持續累積實務經驗，此次把服務對象從VASP交易所進一步拓展到上市櫃企業，很榮幸率先與威剛、博士旺創新、東聯互動及台鋼新零售四家重要的企業夥伴攜手合作。
-
-林素真表示，未來在主管機關推動虛擬資產相關監理制度之下，企業對專業保管服務的需求可望逐步增加，凱基銀行也將視法規及業務發展，逐步延伸至海外客群，為台灣數位金融發展開啟新的契機。
-
-凱基銀行此次合作的客戶橫跨科技製造、區塊鏈技術、新零售與跨境金融服務等產業。威剛科技為記憶體與儲存解決方案品牌；博士旺創新提供區塊鏈技術服務；台鋼新零售布局新零售與資訊服務；東聯互動聚焦跨境金融服務與數位支付基礎設施。
-
-凱基銀行以全離線冷錢包技術，結合硬體安全模組（HSM）及多層權限控管機制，提供制度化的虛擬資產保管流程，協助企業降低自行保管的技術與營運負擔，並強化資產安全與風險管理。
-
-凱基銀行表示，威剛科技著眼於銀行在風險管理及資產保管方面的專業能力，希望透過完善保管機制強化企業數位資產管理；台鋼新零售則重視資產安全、法令遵循與風險管理，期待結合金融專業及數位科技優勢，探索新的虛擬資產應用機會。
-
-除了虛擬資產保管安全因素外，企業客戶也關注虛擬資產未來在營運場景中的長期潛力。博士旺創新認為，相關應用未來有機會從資產保管延伸至跨境結算及供應鏈金融，提升資金運用效率；東聯互動則著眼於穩定幣在跨境支付、國際資金調度及清算結算的應用潛力。（編輯：楊凱翔）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東聯互動、凱基銀行、威剛科技
-
-
----
 ### Anthropic納入那指100成分股　首日交易股價面臨考驗
 
 *2026-12-21 21:15｜更新：2026-12-21 21:31｜洪啓原*
@@ -1551,6 +1489,40 @@ Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、摩根大通、太空探索科技公司
+
+
+---
+### 歐元區12月消費者信心改善　歐洲股市收高
+
+*2026-12-22 01:24｜陳彥鈞*
+
+歐元區12月消費者信心改善 歐洲股市收高
+
+（中央社倫敦21日綜合外電報導）投資人正消化稍早公布的歐元區消費者信心指數，該數據顯示12月消費者信心較前一個月有所改善，歐洲股市主要指數今天收盤揚升。
+
+倫敦FTSE 100指數上漲68.61點或0.64%，收10753.45點。
+
+法蘭克福DAX指數勁揚322.09點或1.26%，收25786.97點。
+
+巴黎CAC 40指數攀漲67.25點或0.82%，收8221.56點。（編譯：）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：巴黎CAC 40指數、法蘭克福DAX指數、倫敦FTSE 100指數、歐洲股市
 
 
 ---

@@ -1,3 +1,23 @@
+### Breaking: UN recommends Catherine Pollard as interim secretary-general
+
+*2026-12-21 21:44*
+
+The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.
+
+標籤：World Politics
+
+
+---
+### Greenland's government prepared for US to capture its prime minister
+
+*2026-12-21 21:34*
+
+Greenland's prime minister says he feared the US would capture him this year in a way similar way it did Venezuelan leader Nicolás Maduro.
+
+標籤：World Politics
+
+
+---
 ### Green run-out 'changed the momentum' leading to famous NZ win
 
 *2026-12-21 21:10｜Michael Doyle*
@@ -160,7 +180,7 @@ Fifty years after fleeing her violent husband, Helen Cummings still feels lucky 
 ---
 ### Fire bans across most of SA today, as overnight records broken
 
-*2026-12-21 19:11｜Matthew Ward Agius*
+*2026-12-21 19:11｜Matthew Ward Agius and George Yankovich*
 
 Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
 
@@ -188,7 +208,7 @@ The forecast is for intense heat and severe fire danger followed by a cool chang
 
 
 ---
-### Families fear 'blanket' visitor visa refusals keeping them apart
+### Home Affairs appears to use incomplete template letter in visa rejection notice
 
 *2026-12-21 18:54｜Doug Dingwall*
 
@@ -225,23 +245,3 @@ A Russian exclave hundreds of kilometres from the rest of the state has become a
 Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?
 
 標籤：Christmas Food、Christmas、Holidays
-
-
----
-### The cowboys and girls taking on the Southern Hemisphere's largest rodeo
-
-*2026-12-21 18:30｜Abbey Halter*
-
-For riders, rodeos are the heart of the outback, a way of life. This is what makes them fall in love with the dusty, dangerous sport.
-
-標籤：Documentaries、Regional Communities
-
-
----
-### Record high temperatures forecast for Tasmania
-
-*2026-12-21 18:13｜Hayden Smith*
-
-Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.
-
-標籤：Weather Warnings、Heatwaves、Bushfires、Fires、Emergency Services
