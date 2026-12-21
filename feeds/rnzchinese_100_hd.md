@@ -1782,7 +1782,7 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
