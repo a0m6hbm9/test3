@@ -86,8 +86,6 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -124,7 +122,7 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -220,6 +218,8 @@
 
 电话：+33 1 45 68 17 29
 
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -259,8 +259,6 @@
 更多信息： www.unesco.org /zh
 
 电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -354,15 +352,13 @@
 
 全球各地项目和倡议顺利开展，得益于日本文部科学省（ MEXT ）通过日本信托基金提供的慷慨支持。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
 標籤：信息与传播
 
@@ -453,6 +449,8 @@
 展望未来，联合国教科文组织东亚地区办事处希望进一步拓展与文化遗产、时尚、教育及创意产业等领域潜在合作伙伴的联系，并继续深化与中国丝绸博物馆的合作。通过持续交流与联合行动，联合国教科文组织期待推动更多负责任且富有创新性的实践，让非遗在当代创意实践中延续生命力。
 
 展览将持续面向公众开放至 2027 年 2 月 21 日。诚邀公众走进展厅，欣赏创意作品，了解其背后的文化故事与传统技艺，在当代设计的多元表达中感受非物质文化遗产的丰富内涵与独特魅力。
+
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
@@ -838,8 +836,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 
 ---
 ### 艺术走向行动：教科文组织在2026年香港文化与可持续发展会议上推动气候创意与文化遗产交流
@@ -874,7 +870,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 展望未来，联合国教科文组织期待与香港及亚太地区的艺术家、博物馆与画廊、文化机构、学术与研究界、民间社会、政策制定者及其他潜在合作伙伴继续开展交流。通过经验分享、共同创作与跨领域合作，持续推动区域合作网络建设，探索文化与创意如何为气候行动及可持续发展目标的实现作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
 
 
 ---
@@ -897,8 +893,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 教科文组织不持有各项非遗提名材料中所含照片 / 视频的相关权利。如需使用素材，请向相应申遗文件中注明的联系人申请授权。
 
 电话：+33 1 45 68 14 22
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 
 ---
@@ -938,8 +932,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本次研讨会再次重申了一个核心信息： 人工智能应当协助社区按照自身的意愿让遗产保持生机，而不是取代作为遗产核心的人、知识与社会关系 。推动这一路径需要遗产实践者、传承社区、研究人员、技术开发人员以及公共机构之间的紧密合作，以确保科技创新能够为活态遗产的保护作出积极而有意义的贡献。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 
 ---
 ### 教科文组织携手编程猫开展“青少年AI中国行”，深化亚非人工智能教育合作
@@ -961,8 +953,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 7 月 23-25 日，在编程猫专业课程团队的全程教学支持与技术指导下，各国学生团队参与为期三天的编程与人工智能项目共创营。学生们通过小组协作、联合开发、项目路演与成果发布，完整经历学习、实践探索、团队合作与公开展示全流程。经评审委员会评定，优秀参与者获教科文组织与编程猫联合颁发的证书与奖杯。
 
 政策论坛、实地研学与学生共创培训共同构成一套完整、多层次的活动体系。论坛搭建高级别国际对话平台，系列活动深化亚非青年之间的人文交流。展望未来，教科文组织将继续携手编程猫，在教师培训、校际交流与青年创新项目方面开展合作，持续推动亚非地区数字教育长效普惠发展。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 標籤：信息与传播
 
@@ -991,8 +981,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 2026 年联合国教科文组织孔子教育奖在曲阜举行颁奖，也体现了国际社会在促进读写能力发展方面持续开展合作，以及加强不同国家和社区之间经验分享的重要性。 2026 年是联合国教科文组织国际扫盲日设立 60 周年，三项获奖项目为如何通过创新实践应对流离失所、语言多样性、社会不平等和社区韧性等挑战提供了具体案例。
 
 联合国教科文组织孔子教育奖将来自世界不同地区的创新实践带入国际视野，为促进知识分享和国际合作、推动全民读写能力发展以及为所有人创造终身学习机会作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 
 ---
@@ -1149,8 +1137,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 本次工作坊由二类中心亚太地区世界遗产培训与研究中心（北京）、中国古迹遗址保护协会、北京大学考古文博学院和泉州市文化广电和旅游局主办，安溪县人民政府、北京大学考古文博学院安溪教学研究基地、泉州遗产机构、联合国教科文组织东亚地区办事处和福建省文物局参与并提供支持。
 
 釜山和安溪的活动彰显了将区域研究、国际政策对话与在地学习衔接起来的价值。“联合守护与提升框架”（ FUSE ）在下一阶段实施中将继续把研究证据转化为实践指南。接下来，亚太地区世界遗产培训与研究中心上海分中心计划在中国周庄举办 2026 年亚太遗产实践者联盟（ HeritAP ）年会，并计划与中国金华的亚太地区非物质文化遗产国际培训中心（ CRIHAP ）合作举办专家工作坊。上述活动将延续这一对话，并协助制定用于综合识别、规划和守护的实践工具。这些经验将为更广泛的区域指南和未来试点活动提供参考，推动形成协同性更强的方法，以加强人、地与实践之间的关系。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 
 ---
@@ -1352,7 +1338,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>图书馆的延伸</em></p>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_ZOOM_WEB_01.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>图书馆的延伸</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
@@ -1394,7 +1380,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
@@ -1456,11 +1442,11 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 
 ---
@@ -1850,11 +1836,11 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
 

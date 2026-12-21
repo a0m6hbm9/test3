@@ -2,7 +2,7 @@
 
 *2026-12-21 15:10*
 
-Philip Young is being sentenced to life after pleading guilty to 56 charges that involved drugging and raping wife in a case that had similarities to the abuse endured by Gisele Pelicot.
+Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges that involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.
 
 標籤：News
 

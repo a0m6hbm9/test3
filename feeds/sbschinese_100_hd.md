@@ -178,7 +178,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:58 pm
 
-Updated 18 hrs ago, 9:08 am
+Updated 19 hrs ago, 9:08 am
 
 Presented by Aaron Wan
 
@@ -346,7 +346,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 19 December 2026 12:09 pm
 
-Updated 17 hrs ago, 9:57 am
+Updated 18 hrs ago, 9:57 am
 
 根據航班分析網站 Skyscanner 研究，64% 澳洲人表示，生活成本壓力影響旅遊計劃。雖然如此，仍有 78% 受訪者打算明年維持相同的旅遊次數，甚至出遊更多。
 

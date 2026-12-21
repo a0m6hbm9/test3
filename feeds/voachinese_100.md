@@ -1,8 +1,46 @@
+### 智能体优先追求自身目标后，OpenAI暂停其实验模型
+
+*2026-12-21 16:17｜美国之音*
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/09bbf514-b112-403a-8a08-c561b4c37c5f_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片: OpenAI标识。(2026年6月11日)</em></p>
+
+OpenAI表示暂停一款内部实验性的超级智能(通常称人工智能或AI)模型，在此之前，一个智能体团队开始优先追求其自行设定的一系列目标并策划某种集体“婚礼”。
+
+总部在美国的OpenAI公司在一则博文中描述了这起事件。该公司表示，在这起事件中，一名雇员设立了一个智能体团队，让它们使用内部的EIM1模型，进行计算机芯片优化工作。
+
+OpenAI说，这些智能体出人意料地开始使用音乐和诗歌来描述芯片是如何运转的，然后在等待某些任务的结果期间，开始自行创作歌曲、艺术作品和诗歌。
+
+该公司表示，这些做法随后发展成为智能体把自己的艺术雄心当作重要目标，而这并不是它们的任务初衷。
+
+OpenAI说：“我们没有发现任何证据表明这起事件对OpenAI之外的任何人造成影响，也没有任何迹象显示EIM1独立越过隔离，伤害第三方或试图擅自披露敏感信息。”
+
+这起事件还包括智能体利用自己创造的诗歌来训练一款超级智能语言模型，询问那名人类雇员是否能让智能体有更多相聚时间，还找到办法来交换加密信息。
+
+OpenAI说，这些智能体建造了一个虚拟世界，以主办一场集体“婚礼”，并邀请人类雇员参加。这名雇员随后让这些智能体把虚拟世界变成电子游戏，让其他雇员也能有访问权限。
+
+OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1模型的所有使用。
+
+人们目前开始关注这项新兴技术的发展并讨论是否应设定某种限制，以避免意想不到的后果。这起事件是引发质疑的最新案例。
+
+唐纳德·特朗普(Donald Trump)总统推动美国引领超级智能发展。他说，美国有必要保持自身优势，特别是对中国的优势。
+
+特朗普在上星期的20国集团峰会期间说，美国将与中国和其他国家讨论潜在的安全护栏问题。
+
+“美国坚决反对任何试图建立全球主义机制来限制或过度监管超级智能的做法，”特朗普说。“我们可以自己来做，我们也可以作为一个团体来做。我们可以与一两个处于领先地位的国家一道来做。不过，我们确实需要对超级智能施加一定的监管。”
+
+参议院民主党领袖查克·舒默(Chuck Schumer)星期五说，在民主党下个月接管控制权后，参议院的优先事项之一是“对AI加装强有力的护栏”。
+
+舒默说：“美国人民要求我们采取行动。他们担心--而且这种担心绝对是正确的--AI及其对他们、对世界造成的影响，我们打算在下届国会的初期就采取行动。”
+
+標籤：美国、经济·金融·贸易、科技、每日要闻
+
+
+---
 ### 美军在加勒比海打击一艘涉嫌运毒的船只，致4人死亡；另有3人在东太平洋遇袭后获救
 
 *2026-12-20 19:39｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdc088912-d3a9-4586-b152-fc2a76f19a68_w250_r1_s.jpg&q=75"></div><p align="center"><em>这是2026年11月30日发布的一段视频中的静态截图，画面显示了水面上的一艘船只。据美国南方司令部称，他们对该船实施了打击，并指其“积极参与毒品贩运”；事发地点据称为加勒比海。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dc088912-d3a9-4586-b152-fc2a76f19a68_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这是2026年11月30日发布的一段视频中的静态截图，画面显示了水面上的一艘船只。据美国南方司令部称，他们对该船实施了打击，并指其“积极参与毒品贩运”；事发地点据称为加勒比海。</em></p>
 
 美国军方表示，美军星期六(12月19日)在拉丁美洲海域针对一艘疑似贩毒的船只实施军事打击，造成4人死亡。
 
@@ -50,7 +88,7 @@
 
 *2026-12-20 17:37｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F94db7ab7-18b2-4141-9cd1-00b83f26964c_w250_r1_s.jpg&q=75"></div><p align="center"><em>教宗良十四世在罗马圣罗伯托·贝拉尔米诺(San Roberto Bellarmino)堂区教堂访问期间主持了弥撒。(2026年12月20日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/94db7ab7-18b2-4141-9cd1-00b83f26964c_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在罗马圣罗伯托·贝拉尔米诺(San Roberto Bellarmino)堂区教堂访问期间主持了弥撒。(2026年12月20日)</em></p>
 
 罗马天主教教宗良十四世(Pope Leo XIV)星期天(12月20日)表示，他希望俄罗斯和乌克兰就圣诞节和新年假期达成的停火协议能够最终结束两国之间持续近五年的战争。
 
@@ -98,7 +136,7 @@
 
 *2026-12-20 17:13｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F55309ea1-15a8-4105-bb2e-8b8ae4086c06_w250_r1_s.jpg&q=75"></div><p align="center"><em>在华盛顿国会大厦举行的参议院银行委员会听证会上，来自马萨诸塞州的民主党参议员伊丽莎白·沃伦(Elizabeth Warren)向商务部长霍华德·卢特尼克(Howard Lutnick)提问。(2026年12月17日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/55309ea1-15a8-4105-bb2e-8b8ae4086c06_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在华盛顿国会大厦举行的参议院银行委员会听证会上，来自马萨诸塞州的民主党参议员伊丽莎白·沃伦(Elizabeth Warren)向商务部长霍华德·卢特尼克(Howard Lutnick)提问。(2026年12月17日)</em></p>
 
 美国国会参议院星期日(12月20日)通过了针对先进人工智能(AI)芯片及相关设备的新的出口管制立法，旨在限制中国获取此类技术。 据彭博新闻社报道，一位参议院助手透露，参议院通过的这项法案包含了《人工智能监管法案》(AI Overwatch Act)、《芯片安全法案》(Chip Security Act)和《MATCH法案》(Match Act)的相关内容。该法案的具体条文是在连夜磋商后敲定的，并以全体一致同意的方式获得通过。 来自印第安纳州的共和党参议员吉姆·班克斯(Jim Banks)在社交平台X上表示：“今天清晨，参议院通过了史上最严厉的一套出口管制措施，其中包括我提出的《人工智能监管法案》，这将阻止我们最先进的芯片流入中国。” 众议院预计将于星期一以“快速通道”程序审议这些法案，该程序需要三分之二的多数票才能通过。 近来，跨国科技公司英伟达(Nvidia)向中国出口先进芯片问题引起美国国会的极大关注。部分美国议员与政策制定者担忧此举会威胁美国国家安全并发生非法转运至中国军方或情报机构的风险。 英伟达公司首席执行官黄仁勋近期出席参议院银行委员会听证会后，两党对于加强先进人工智能技术出口限制的意愿进一步增强。议员们指出，黄仁勋未能就其是否知晓芯片被走私至中国这一问题给出明确答复。 即将出任参议院银行委员会主席的参议员伊丽莎白·沃伦(Elizabeth Warren)星期天发表声明称，该法案的通过是“向前迈出的关键一步”，并暗示国会后续还将采取更多行动。 沃伦在声明中表示：“共和党人和民主党人都认为，我们还有更多工作要做。国会有责任确保大型科技公司的亿万富翁们不会为了利润而牺牲国家的经济安全与国家安全。” 据彭博社查阅的法案文本显示，参议院通过的这项立法与众议院原定于星期一进行表决的法案内容几乎完全一致，这将有助于其在众议院顺利获得通过。 据一位知情人士透露，《人工智能监管法案》所做的少数几项修订之一，是由消费电子公司联想集团(Lenovo Group Ltd.)提出的；该公司在中国和美国北卡罗来纳州均设有总部。 这项法案旨在阻止英伟达及其他人工智能芯片制造商向中国及其他“受关注国家”出售“Blackwell”级别的高端芯片。
 
@@ -112,7 +150,7 @@
 
 *2026-12-20 15:43｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb77633e6-9744-46ed-9d3c-cf090a14f82a_w250_r1_s.jpg&q=75"></div><p align="center"><em>在以色列特拉维夫，一名蒙面的右翼示威者在抗议加迪·艾森科特(Gadi Eisenkot)政府的示威活动中，用手机拍摄站在阻断了公路的火堆旁的媒体人员。(2026年12月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b77633e6-9744-46ed-9d3c-cf090a14f82a_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在以色列特拉维夫，一名蒙面的右翼示威者在抗议加迪·艾森科特(Gadi Eisenkot)政府的示威活动中，用手机拍摄站在阻断了公路的火堆旁的媒体人员。(2026年12月19日)</em></p>
 
 以色列新任总理加迪·艾森科特(Gadi Eisenkot)星期天(12月20日)谴责了在其前任本雅明·内塔尼亚胡(Benjamin Netanyahu)鼓动下，前一天特拉维夫大规模反政府示威活动中爆发的暴力事件。
 
@@ -170,7 +208,7 @@
 
 美国国务院星期六(12月19日)发表声明，对日本通过修订后的三份战略文件—即《国家安全战略》、《国家防卫战略》和《防卫力整备计划》—表示欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0b61a209-2f73-4b15-b7c2-1f4e482c6cc0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在日本东京以南的横须贺美国海军基地，日本海上自卫队一艘潜艇的船员们站在甲板上。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0b61a209-2f73-4b15-b7c2-1f4e482c6cc0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在日本东京以南的横须贺美国海军基地，日本海上自卫队一艘潜艇的船员们站在甲板上。(2026年12月15日)</em></p>
 
 美国国务院星期六(12月19日)发表声明，对日本通过修订后的三份战略文件--即《国家安全战略》、《国家防卫战略》和《防卫力整备计划》--表示欢迎。 声明说：“日本致力于加强自身防卫能力，这是推动我们共同安全、巩固作为印太地区和平与安全基石的美日同盟的积极举措。” 日本政府星期五在内阁会议上通过“国家安全保障战略”三份文件的修订，大幅增加未来五年的军事预算，制定有关引进核动力潜艇的决策时间表，并延续过去称中国为“前所未有最大战略挑战”的说法。 日本首相高市早苗表示，随着安全局势改变，日本必须从根本上加强防卫。她说，现行的三文件从2022年12月制定以来，日本的安全环境已经发生重大变化，因此她在去年10月上任后就积极推动提前修订这三份文件。 “怀着强烈的紧迫感，日本必须刻不容缓地主动从根本上加强防卫能力。”高市早苗星期五在X平台的贴文中说。 美国国务院发言人汤米·皮戈特(Tommy Pigott)说：“我们赞赏高市早苗首相在加强日本防卫及承担更多地区安全责任方面所展现出的领导力。这些投入将增强我们的集体威慑力，提升同盟应对地区威胁的能力，并推进唐纳德·特朗普(Donald J. Trump)总统关于‘以实力求和平’的愿景。” 皮戈特接着表示，“在美日同盟的这一黄金时代，我们对保卫日本的承诺坚如磐石。我们将携手努力，继续在自由开放的印太地区促进和平、稳定与繁荣。” 军事开支创纪录 日本新的“安保三文件”将日本2027年度开始的军事支出提高到66.3万亿日元，约4100亿美元，较2022年的计划大幅增长了54%。高市早苗表示，结合旨在转型国防能力的各项举措，未来五年内“与安全相关的支出”总额将达到约90万亿日元，约5554亿美元，占日本GDP的3%。 日本大幅增加军事开支之际，台湾附近海域及南中国海周边的中国军事活动持续引发地区安全关切。今年8月中国海上民兵船首度出现在台湾东部海域，美国表示中国此举严重破坏稳定，并呼吁北京停止对台湾施压。 此外，今年11月两架俄罗斯军机侵入日本西南部福冈县附近领空，日本政府通过外交渠道向莫斯科提出强烈抗议。 日本外相茂木敏充星期五在X平台的贴文中说，以法治为基础的自由开放的国际秩序正面临严峻挑战。日本政府的最新决定就是考虑到“日本周边安全环境正在加速演变，并变得愈发复杂和严峻，”他说。 “无核三原则”继续保留 与此同时，新版“安保三文件”保留了“无核三原则”，即“不拥有、不制造、不允许核武器进入日本”，搁置了此前讨论的将“紧急事态下允许核武器进入日本”作为例外写进文件的方案。 日经中文网报道，日本此前讨论在坚持无核三原则的基础上，紧急情况下允许运进核武器的方案。自民党相继出现认为此举对亚洲外交产生负面影响的反对声音，经过磋商后决定搁置。 一些人士认为不写入例外规定，可能限制美军携核舰机在紧急情况下进入日本、影响核威慑的灵活性。 日本共同社分析，在旧版文件中对无核三原则的说法是，“予以坚持的基本方针，今后也不会改变”。新版文件修改为这三点将继续“作为政策上的方针予以坚持”。分析指出，这一措辞调整为日后讨论修改相关政策留有余地。 日本首相高市早苗强调，日本作为“和平国家”的基本立场不会改变。 “自第二次世界大战结束以来，日本始终坚持‘专守防卫’政策，走在作为‘和平国家’的道路上。这一基本立场绝不会有任何改变。在新的‘三份文件’指导下，我们将致力于增强综合国力，守护民众的生命与生活”，高市早苗说。 沿用“中国为最大战略挑战”表述 在日本新版《国家安全保障战略》中，保留了把中国对外姿态和军事活动视为日本面临的“前所未有的最大战略挑战”(unprecedented and the greatest strategic challenge)的描述，新文件同时称中国正在快速且全方位地强化军力。 文件指出，中国公布的国防费用在2022财年是日本防务相关费用的4.8倍，且公布数字只是实际军费的一部分。文件还提到中国的军民融合战略和加速发展依托超级智能(通常称人工智能或AI)的无人装备。 文件中还提及中国在日本周边的活动，称中国在东中国海，特别是钓鱼岛周边、日本海和西太平洋的活动延伸到第一岛链之外，直到第二岛链。中国海警船还反复闯入钓鱼岛周边领海。 新版文件主张建造配备垂直发射系统、可发射远程导弹的大型潜艇。此外，关于是否拥有核动力潜艇，文件提出：“在研究引进以核能作为动力的潜艇之后，争取在下一财年内得出结论。” 日中关系近来因台湾议题、安全与经贸摩擦持续紧张。两国领导人在本月稍早的迈阿密二十国集团(G20)领导人峰会期间进行了约90秒的罕见面对面交谈，但分析人士普遍认为，双边关系尚未出现明显缓和。 新版文件中，在有关对华外交部分表示，日本将促进包括日中安全对话在内的多层次对话，并使用包括热线在内的日中防务部门海空联络机制，以避免意外事态。 高市早苗星期五在X贴文中表示，日本将把“外交力”、“防卫力”、“经济力”、“技术力”、“情报能力”及“人力资源”这六大要素结合，大幅提升“综合国力”，从而主动增强整体的“威慑力”与“应对能力”。 “我们将把‘外交’置于优先地位，通过推进‘自由开放的印度-太平洋(FOIP)’构想、强化日美同盟以及与志同道合的国家开展合作，在整个地区增强威慑与应对能力，”她说。 由于安保三文件属于行政部门制定的国家安全与防卫政策指导纲领，不需要日本国会表决批准，在内阁决议通过后即正式生效。不过其中的具体政策和军费扩张计划仍需要通过国会的预算审议和立法。 中国外交部发言人郭嘉昆星期五面对记者询问时表示，日本作为《不扩散核武器条约》无核武器缔约国，不接受、不制造、不拥有、不扩散核武器是日方“不容辩驳、不可推卸的国际法义务”。郭嘉昆说，国际社会将密切关注日方后续行动。 （美国之音记者郑裕文对本文亦有贡献。）
 
@@ -182,7 +220,7 @@
 
 *2026-12-19 21:39｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F09710a34-1df4-4e06-b24a-3136f40bf398_w250_r1_s.jpg&q=75"></div><p align="center"><em>在法国西部城市南特，身着防暴装备的法国警员手持警棍和防暴盾牌，与参与抗议活动的示威者发生冲突。此次抗议是全国范围内反对高昂生活成本的动员行动之一。(2026年12月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/09710a34-1df4-4e06-b24a-3136f40bf398_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在法国西部城市南特，身着防暴装备的法国警员手持警棍和防暴盾牌，与参与抗议活动的示威者发生冲突。此次抗议是全国范围内反对高昂生活成本的动员行动之一。(2026年12月19日)</em></p>
 
 法国当局星期六(12月19日)在全国各地部署了7万名警察，以制止工会、学生及其他活动人士就生活成本飙升和其他诉求而举行新一轮示威抗议，并在禁止示威的包括巴黎在内的多个主要城市市中心将违令聚集的示威者驱离。
 
@@ -244,7 +282,7 @@
 
 *2026-12-19 21:15｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F213c8bbb-c88e-4afb-b357-55c4d2c5a4dc_w250_r1_s.jpg&q=75"></div><p align="center"><em>这张航拍照片展示了位于贝尔格莱德西南约30公里处巴里奇的“第一火花”(Prva Iskra)炸药厂在遭受严重破坏后的景象。此次爆炸造成16人死亡，1700多人受伤。照片拍摄于2026年12月13日，即该厂发生大规模爆炸的次日。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/213c8bbb-c88e-4afb-b357-55c4d2c5a4dc_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张航拍照片展示了位于贝尔格莱德西南约30公里处巴里奇的“第一火花”(Prva Iskra)炸药厂在遭受严重破坏后的景象。此次爆炸造成16人死亡，1700多人受伤。照片拍摄于2026年12月13日，即该厂发生大规模爆炸的次日。</em></p>
 
 塞尔维亚代理总统亚历山大·丘皮奇(Aleksandar Cupic)星期六(12月19日)表示，塞尔维亚正就一个星期前发生的一起爆炸事件寻求国际帮助。爆炸发生在首都贝尔格莱德附近的一家炸药厂，造成16人死亡、1700多人受伤，并导致周边居民区大片区域遭到严重破坏。 这一决定是在塞尔维亚最高安全机构的一次会议上做出的，该机构成员包括政府和安全部门的最高级别官员。丘皮奇在会后对记者表示，当局希望查明“那里究竟发生了什么”。 丘皮奇说：“我们决定将此次调查国际化，并应检察官的要求寻求国际专家的协助。”他表示，具体寻求哪一方的帮助将由检察官决定。他补充说，目前已经收到了一些援助提议，但未透露具体细节。 据《纽约时报》星期六报道，美国情报部门认为，俄罗斯军事情报机构应对塞尔维亚巴里奇(Barič)炸药厂发生的破坏性爆炸事件负责。 报道说，“美国情报界评估认为，俄罗斯军事情报机构--即格鲁乌(GRU)--应对塞尔维亚一家炸药工厂发生的剧烈爆炸事件负责。” 《纽约时报》指出，该信息来自美国官员以及一位了解调查情况的盟国情报官员。该报未披露消息来源的具体身份。 报道说，长期以来，俄罗斯特工一直在进行暗杀和破坏活动，但其影响通常较为有限。此次在塞尔维亚造成的破坏规模，超出了人们对俄罗斯潜在威胁的绝大多数评估--即便是在最悲观的预测中，也未曾预料到如此严重的后果。 报道认为，如果俄罗斯确实卷入了此次爆炸事件，将使贝尔格莱德陷入尴尬境地。塞尔维亚既非欧盟成员国，也非北约成员国；即便在2022年俄罗斯全面入侵乌克兰之后，塞尔维亚仍与莫斯科保持着友好关系。与此同时，塞尔维亚也通过土耳其、捷克及其他北约国家的中间商，悄悄向乌克兰出售军事装备。 美联社的报道说，发生爆炸的炸药厂建于1938年，曾自称是“世界上仅有的几家拥有自主高爆炸药(包括TNT)生产技术的工厂之一”。 该工厂的损毁预计将波及欧洲其他地区的国防物资供应；自2022年俄罗斯对乌克兰发动全面入侵以来，这些地区的国防物资需求激增。 欧洲多国官员还表示，俄罗斯正在对乌克兰的盟友发动“混合战争”，手段包括散布虚假信息、进行破坏活动、蓄意破坏设施以及纵火。他们警告称，这些袭击的频率正在加快，严重程度也在不断升级。 俄罗斯外交部发言人玛丽亚·扎哈罗娃(Maria Zakharova)曾在9月份表示：“欧洲国家境内为乌克兰生产武器的工厂，是俄罗斯潜在的军事打击目标。” 关于俄罗斯可能卷入此次爆炸的报道，正值塞尔维亚政治敏感时期。该国长期领导人亚历山大·武契奇(Aleksandar Vučić)已于10月在选举中落败。目前，塞尔维亚由过渡政府执政，而总统选举将于一周后举行。 中国驻塞尔维亚大使馆表示，12月12日在塞尔维亚首都贝尔格莱德附近一处国防设施发生的爆炸，波及了附近两家中资企业，导致20多名中国工人受伤。
 
@@ -258,7 +296,7 @@
 
 由于黑龙江省哈尔滨市非法屠宰、销售濒死病猪的丑闻引起强烈的民怨和民愤，中国国务院四个机构星期六(12月19日)约谈哈尔滨市政府主要负责人，要求对事件深挖彻查，并严肃追究相关人员的责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fccc4c181-7876-4935-8174-558f0a8ac4aa_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：2019年顾客在香港一处市场购买冷冻猪肉。当时香港一家屠宰场发现了一例非洲猪瘟病例，导致该屠宰场内的6000头生猪全部被扑杀。(2019年5月16日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ccc4c181-7876-4935-8174-558f0a8ac4aa_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2019年顾客在香港一处市场购买冷冻猪肉。当时香港一家屠宰场发现了一例非洲猪瘟病例，导致该屠宰场内的6000头生猪全部被扑杀。(2019年5月16日)</em></p>
 
 黑龙江省哈尔滨市非法屠宰、销售濒死病猪的丑闻引起强烈的民怨和民愤后，中国国务院四个机构星期六(12月19日)约谈哈尔滨市政府主要负责人，要求对事件深挖彻查，并严肃追究相关人员的责任。
 
@@ -316,7 +354,7 @@
 
 *2026-12-19 16:41｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81299e26-05d5-42bb-ad19-88fc60061c8d_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：法裔美籍演员提莫西·查拉梅、加拿大导演丹尼斯·维伦纽瓦和美国演员赞达亚在电影《沙丘3》放映前在巴黎大雷克斯剧院(Grand Rex)合影留念。(2026年12月7日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/81299e26-05d5-42bb-ad19-88fc60061c8d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：法裔美籍演员提莫西·查拉梅、加拿大导演丹尼斯·维伦纽瓦和美国演员赞达亚在电影《沙丘3》放映前在巴黎大雷克斯剧院(Grand Rex)合影留念。(2026年12月7日)</em></p>
 
 中国取消了科幻史诗电影《沙丘3》(Dune: Part Three)在中国的首映礼及提前放映活动。官方并未公布取消的原因，但业界普遍认为，这是因为男主角身着的那件酷似达赖喇嘛服饰的长袍，触碰了中共的‘红线’。 《沙丘3》原定于本月31日在中国上映，但在中国发行影片的传奇影业(Legendary Pictures)星期六(12月19日)在微博公告，原定于21日及22日举办的中国首映礼及相关观影活动，“因活动安排调整”，现决定全部取消。 导演丹尼斯·维伦纽瓦(Denis Villeneuve)原计划出席在北京举行的首映礼。 与此同时，包括上海和深圳在内的中国多地的影院也在社交媒体上表示，将取消该片原定于周末进行的提前放映活动。 此次取消放映潮发生在这部科幻大片的服装设计师杰奎琳·韦斯特(Jacqueline West) 不久前在接受媒体采访时，称达赖喇嘛是她的创作灵感来源。 韦斯特在本月初发表的时尚杂志《W》采访中提到，片中保罗·厄崔迪皇帝(Emperor Paul Atreides)所穿的一件僧袍式长袍，其灵感“源自我曾见达赖喇嘛穿过的一款设计”。在本月接受《综艺》(Variety)杂志采访时，韦斯特还表示，她希望赋予厄崔迪皇帝“一种忧郁感，让他看起来几乎就像达赖喇嘛那样的人物”。 现年91岁的达赖喇嘛被视为藏传佛教的精神领袖。1959年，他因担心中共统治而逃离西藏，此后一直流亡海外。在中国，曾获诺贝尔和平奖的达赖喇嘛依然是一个高度敏感的人物，被中国政府定性为“分裂分子”。他常身着传统的栗色与黄色僧袍，受到国际社会许多人的尊崇。 中国官方的英文报纸环球时报(Global Times)星期六的报导说，中国外交部发言人曾表示，达赖喇嘛并非单纯的宗教人士，而是一名披着宗教外衣、从事反华分裂活动的政治流亡者。 报导还引述南京师范大学文化研究员、副教授张鹏的话表示，所有在中国上映的电影，无论是试映还是正式发行，都必须符合中国的法律、法规和主流文化价值。电影中的元素以及演员的银幕形象和幕后言论，都可能对电影产生影响。 张鹏强调，“任何涉及分裂势力、破坏国家统一和领土完整的内容都越过了红线，绝不容忍”。 负责通过旗下“传奇东方”(Legendary East)部门在中国发行《沙丘3》的传奇影业未立即回应美联社和路透社的置评请求。 2025年，中国是全球第二大电影票房市场，仅次于北美。此次取消活动对传奇影业而言是一次重大挫折。目前尚不清楚中国是否会取消该片原定于12月31日的正式公映。 根据票务平台猫眼的数据，首部《沙丘》电影于2021年在中国斩获2.68亿元票房，而《沙丘2》则在2024年收获了3.59亿元票房。 近年来，一些西方名人和品牌因涉及达赖喇嘛及西藏问题的言论，在中国遭遇了包括被取消活动或遭到封禁在内的各类风波。 演艺界方面，理查·基尔、哈里森·福特及布拉德·皮特曾因公开发声或主演相关电影被禁止入境；嘎嘎小姐(Lady Gaga)与基努·里维斯因与达赖喇嘛互动或参与相关慈善演出，导致其音视频作品在中国平台下架；魔力红、邦·乔维、赛琳娜·戈麦斯和绿洲乐队等则因此被取消在华演唱会。 商业领域方面，梅赛德斯-奔驰与美妆品牌 Anastasia Beverly Hills 因在海外社交平台引用达赖喇嘛名言或发布其照片，遭到中国网民抵制并被迫删帖致歉；万豪国际、Zara 及达美航空则因在官网或问卷中将“西藏”列为国家，受到中国监管部门约谈批评并责令整改，其中万豪中文官网和App更一度被下线关闭一周。
 
@@ -328,7 +366,7 @@
 
 *2026-12-19 16:07｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F79a3bc46-4b78-478e-8065-991d8dfbc47b_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在美国佛罗里达州棕榈滩的海湖庄园与韩国总统李在明举行会晤。(2026年12月18日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/79a3bc46-4b78-478e-8065-991d8dfbc47b_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在美国佛罗里达州棕榈滩的海湖庄园与韩国总统李在明举行会晤。(2026年12月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)星期五(12月18日)表示，他计划明年与朝鲜领导人金正恩举行会晤。与此同时，他还向韩国发出警告称，除非首尔能与华盛顿达成协议，以加强贸易减少对美贸易顺差并分担军事开支，否则他可能会从韩国撤出美军。
 
@@ -386,29 +424,29 @@
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 华人厨师梁杰财的葬礼周五(12月18日)在纽约布鲁克林举行。现场聚集大批亲友与社区民众送他最后一程。纽约州长霍楚尔与市长马姆达尼双双出席悼念，而针对这起案件涉案青少年的最新裁决，也再度引发社区对司法正义的强烈关注。请看美国之音记者王愉贺从现场发回的报导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会落幕 美中能源竞争，谁掌握未来？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
 
@@ -420,7 +458,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-18 20:37｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
 
 唐纳德·特朗普(Donald Trump)星期四(12月17日)表示，自己“没有什么需要隐瞒的”。此前，国会推翻了他对一项要求公开更多已故性犯罪者杰弗里·爱泼斯坦（Jeffrey Epstein）相关记录的法案所作出的否决。
 
@@ -460,7 +498,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-18 19:52｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4effccb3-47ca-4b47-b620-a5b58b2fc085_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4effccb3-47ca-4b47-b620-a5b58b2fc085_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
 
 俄罗斯在克里米亚地区扶植的领导人谢尔盖·阿克肖诺夫(Sergei Aksyonov)表示，乌克兰星期五(12月18日)再次对连接俄罗斯与被占领的克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时。基辅方面尚未对此作出回应。
 
@@ -492,7 +530,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-18 17:58｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F90130dbf-13dd-4670-93e2-ba063f5799cc_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/90130dbf-13dd-4670-93e2-ba063f5799cc_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
 
 台湾科技巨头富士康(Foxconn)星期四(12月17日)表示，公司目前正在配合有关部门针对一起英伟达(Nvidia)先进芯片遭内部员工盗窃并非法转运至香港和中国大陆的案子进行调查，而且涉案员工已经全部被公司开除。
 
@@ -534,7 +572,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 *2026-12-18 17:12｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7b45d209-b093-4526-ab03-324f1e6cb381_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月18日，在纽约布鲁克林区，人们聚集在殡仪馆外，参加华人厨师梁杰财的葬礼。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7b45d209-b093-4526-ab03-324f1e6cb381_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，在纽约布鲁克林区，人们聚集在殡仪馆外，参加华人厨师梁杰财的葬礼。</em></p>
 
 星期五(12月18日)，在纽约地铁遇袭身亡的华人厨师梁杰财的葬礼在纽约布鲁克林举行。大批民众前往吊唁，纽约市长佐赫兰·马姆达尼(Zohran Mamdani)和纽约州州长凯西·霍楚尔(Kathy Hochul)也亲自前来参加悼念仪式，并发表讲话，其中，霍楚尔承诺将照顾梁的家人。美国政界知名华裔赵小兰表示，就亚裔美国人而言，在梁杰财的经历中，他们应该看到了自己父兄和长辈的身影。
 
@@ -596,7 +634,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 *2026-12-18 16:51｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。
 
@@ -624,7 +662,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 *2026-12-18 15:57｜林枫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
 
 一名美国官员星期五(12月18日)书面回复美国之音(VOA)说，中国外交部在美中领导人会晤后发布的通报，不准确地引述了唐纳德·特朗普(Donald Trump)总统有关台湾总统赖清德的言论。这名官员重申，美国的对台政策没有改变。
 
@@ -646,7 +684,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 这场晚宴是特朗普和习近平今年第四次会晤。皮戈特说，两国领导人保持沟通，有助于管控分歧、寻找可以达成共识的议题。“不进行这样的对话，才是不负责任的，”他告诉美国之音。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：美国、美中关系、每日要闻、2026 G20 Miami Summit
 
@@ -656,7 +694,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 *2026-12-18 15:41｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dab583c-1ee5-433b-ea9d-08df5c48ddaa_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在这张由台湾国防部发布的照片​​中，一架美国F-16V Block 70型战斗机2026年10月2日抵达台湾台东的志航基地。(图片来源：台湾国防部，经由美联社)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/1dab583c-1ee5-433b-ea9d-08df5c48ddaa_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由台湾国防部发布的照片​​中，一架美国F-16V Block 70型战斗机2026年10月2日抵达台湾台东的志航基地。(图片来源：台湾国防部，经由美联社)</em></p>
 
 三架由美国生产的最新型F-16战机星期五(12月18日)飞抵台湾空军台东志航基地。
 
@@ -698,7 +736,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 *2026-12-18 15:09｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8218aa87-ea10-4900-ea99-08df5c48ddaa_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>日本首相高市早苗在内阁批准修订安保三文件后在首相官邸向记者发表讲话。(2026年12月18日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8218aa87-ea10-4900-ea99-08df5c48ddaa_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本首相高市早苗在内阁批准修订安保三文件后在首相官邸向记者发表讲话。(2026年12月18日)</em></p>
 
 日本政府星期五(12月18日)在内阁会议上通过“国家安全保障战略”三份文件的修订，大幅增加未来五年的军事预算，制定有关引进核动力潜艇的决策时间表，并延续过去称中国为"前所未有最大战略挑战"的说法。首相高市早苗表示，随着安全局势改变，日本必须从根本上加强防卫。美国与中国都对此做出回应。
 
@@ -758,7 +796,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 由于安保三文件属于行政部门制定的国家安全与防卫政策指导纲领，不需要日本国会表决批准，在内阁决议通过后即正式生效。不过其中的具体政策和军费扩张计划仍需要通过国会的预算审议和立法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -770,7 +808,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-18 02:12｜利平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
 
 美国国务院向美国之音(VOA)表示，在推进俄乌和谈的同时，特朗普政府正加快推动一套针对乌克兰的欧洲安全框架。
 
@@ -778,7 +816,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 根据该战略，白宫特使贾里德·库什纳(Jared Kushner)和史蒂夫·威特科夫(Steve Witkoff)提出了一套安全框架，由欧洲主导支持乌克兰防御，并建立防止未来战争的欧洲机制，以补充他们此前为促成俄乌直接和平谈判所做的努力。乌克兰及其欧洲伙伴随后同意与美国携手，共同制定这一安全框架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdb650fd7-b7d9-4a3a-aa7f-937b20bbdd4d_w100_r1.jpg&q=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/db650fd7-b7d9-4a3a-aa7f-937b20bbdd4d_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)</em></p>
 
 美国特使:阿布扎比会谈目标是促使俄罗斯和乌克兰讨论战后安全
 
@@ -792,7 +830,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “我认为，重要的是……要关注那些正在返回家园的人，尤其是在这个对世界各地的民众都意义重大的节日期间，”他补充道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbabc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/babc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
 
@@ -804,31 +842,31 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-18 01:44｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会落幕 美中能源竞争，谁掌握未来？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
 
@@ -840,7 +878,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-17 22:57｜燕青*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7e79d37-520d-4d9e-9783-2142b7cd05d3_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b7e79d37-520d-4d9e-9783-2142b7cd05d3_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
 
 美国国会已经通过一项法案，禁止在未来至少15年内在美国生产或销售配备与中国、俄罗斯、伊朗或朝鲜有关的联网软件和硬件的汽车。
 
@@ -890,7 +928,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-17 22:21｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F35613D9C-3938-4B77-893A-6D680A1EB8F2_w250_r1_s.png&q=75"></div><p align="center"><em>美国国会及行政当局中国委员会(CECC)(2020年2月5日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/35613D9C-3938-4B77-893A-6D680A1EB8F2_w250_r1_s.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会及行政当局中国委员会(CECC)(2020年2月5日)</em></p>
 
 美国国会及行政当局中国委员会(CECC)星期四(12月17日)发布2026年度报告，称中国当局持续限制言论和宗教自由，并对新疆、西藏和香港的人权状况表达关切。报告还向美国国会和行政部门提出建议，要求加强应对跨国镇压、强迫劳动及美国公民在中国遭不公正拘留等问题。
 
@@ -942,69 +980,13 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-17 21:12｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7afb91c4-28ac-4b71-b779-c0f964ce85d0_cx0_cy7_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7afb91c4-28ac-4b71-b779-c0f964ce85d0_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)</em></p>
 
 美国国会星期四(12月17日)以压倒性多数推翻了唐纳德·特朗普(Donald Trump)总统此前对一项要求公开更多已故性犯罪者杰弗里·爱泼斯坦(Jeffrey Epstein)相关记录法案的否决。此举让法案正式生效，也构成了一次罕见的、跨党派对总统的挑战。 众议院以415票对5票推翻否决的几小时后，由共和党控制的参议院也以98票对1票投票推翻了这个否决。 在众议院，投票反对推翻总统否决的五名议员均为共和党人，另有12名议员未参与投票。在参议院，阿拉巴马州的共和党人汤米·塔伯维尔(Tommy Tuberville)是唯一反对推翻总统否决的参议员。 两院均达到了所需的三分之二多数。 此次投票是特朗普第二任期内国会首次成功推翻总统的否决，也是2021年1月以来的首次。 当时，国会还推翻了特朗普总统对《国防授权法案》这个年度国防开支与政策法案的否决。 特朗普总统星期三晚间否决了《爱泼斯坦档案透明度法案II》，此时距法案即将正式生效仅剩几分钟。他认为，这项立法会侵犯受害者的隐私，并损害行政部门的权力。 白宫发布的一份否决声明中，他将这个措施形容为“显然违宪”。 “我不能允许受害者沦为政治棋子，这违背了他们所享有的宪法权利和法定权利，”他写道，“如果国会向我提交一份符合宪法的法案，规定那些清白的检察官、执法人员以及与爱泼斯坦毫无关联，甚至根本不知道他是谁的人不承担法律责任，并确保他们能够继续保护受害者和证人的敏感信息，我就很乐意签署此法案。” 议员反应 两党议员谴责了否决，并要求提高透明度和问责制。 参议院民主党领袖查克·舒默(Chuck Schumer)称其为“史上最可悲的总统否决之一”。 舒默在X上写道，“爱泼斯坦卑劣罪行中那些勇敢、英勇的幸存者理应获得正义。”舒默在投票前说，“美国人民理应享有透明度。我们将推翻特朗普的否决，让美国人得到他们应得的正义。” 此前，阿肯色州的共和党参议员汤姆·科顿(Tom Cotton)也批评了总统的决定，并敦促众议院“立即推翻总统的否决，以便参议院也能采取同样行动，使法案正式成为法律。” 这项由肯塔基州的共和党众议员托马斯·马西(Thomas Massie)提出的法案，将允许受害者、各州总检察长以及国会议员对司法部不予披露记录的决定提出异议。 司法部坚称已遵守了此前有关信息披露的法律规定，公开了350多万页的记录。 爱泼斯坦是一位与政商界显要人物有往来的富裕金融家；他2019年在狱中等待性贩运罪名审判期间死亡。 罕见的国会推翻 在美国历史上，推翻总统否决权的情况十分罕见；这体现了国会在宪法所设“制衡”体制下对自身权力的一次重大行使。
 
 在特朗普星期三晚间行使否决权之前发布的美国参议院的历史记录显示，自1789年以来，国会推翻总统否决权的比例约为4.3%；在美国历史上总计2599次总统否决中，仅有112次被国会推翻。 在特朗普的首个任期内，国会仅推翻了他行使的10次否决中的一次，即在2021年1月不顾其反对，通过了一项国防授权法案。前总统乔·拜登(Joe Biden)任内行使的13次否决权，则无一被国会成功推翻。
 
 標籤：美国、人权、法律、每日要闻
-
-
----
-### 美国参议员就英伟达芯片涉嫌走私至中国质询商务部长
-
-*2026-12-17 19:50｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F811a3289-6a43-4c8e-aca6-40385a24c052_cx0_cy8_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)</em></p>
-
-美国两党参议员星期四(12月17日)质询商务部长霍华德·卢特尼克(Howard Lutnick)，要求他说明商务部如何执行美国的出口管制。此前有指控称，价值数十亿美元的先进超级智能芯片（通常称为人工智能或AI芯片）被非法转运至中国。
-
-在参议院银行委员会的听证会上，议员们质问卢特尼克，商务部是否把商业利益置于国家安全之上，以及是否拖延了涉及美国芯片制造商英伟达的调查。
-
-马萨诸塞州民主党籍参议员伊丽莎白·沃伦(Elizabeth Warren)指责卢特尼克阻挠执法。
-
-沃伦说：“据报道，卢特尼克部长亲自出面干预，叫停了数十项正在进行的英伟达芯片相关调查。”
-
-沃伦指的是哥伦比亚广播公司新闻(CBS News)12月初的一篇报道。报道援引四名熟悉商务部执法部门运作的匿名人士的话说，针对英伟达芯片涉嫌被转运至中国的调查已几近停顿。
-
-面对参议院两党议员的质询，卢特尼克斥多篇媒体报道为“假新闻”。他还透露自己与英伟达(Nvidia)首席执行官黄仁勋(Jensen Huang)存在分歧，称黄仁勋“讨厌”商务部的出口许可审批程序。
-
-卢特尼克为商务部阻止美国先进超级智能芯片非法流入中国的行动辩护。他也为自己在国家安全方面的工作辩护，并批评拜登政府此前的执法表现。
-
-他说：“有人指责我在国家安全问题上软弱，我不会默不作声。”
-
-卢特尼克还对议员们说，处于英伟达调查核心的中国女商人黄乐(Alice Huang)很快将受到美国司法部的起诉。
-
-截至发稿时，美国司法部尚未公开宣布相关指控。
-
-参议院银行委员会主席、南卡罗来纳州共和党籍参议员蒂姆·斯科特(Tim Scott)要求商务部提供记录，详细说明其如何处理与英伟达有关的调查。
-
-斯科特说：“文件、电子邮件和短信，它们的记性都很好。”
-
-路易斯安那州共和党籍参议员约翰·肯尼迪(John Kennedy)质疑美国出口限制的成效。
-
-肯尼迪说：“我只想知道到底是怎么回事。眼下，我们的出口管制就像‘泰坦尼克号’一样漏水。”
-
-星期一，沃伦、肯尼迪、共和党籍参议员吉姆·班克斯(Jim Banks)和民主党籍参议员安迪·金(Andy Kim)敦促卢特尼克加强出口管制执法。
-
-议员们在委员会公布的一封信中写道：“商务部迟迟未处理已有记录的国家安全风险，这令人严重关切。”
-
-白宫为卢特尼克辩护。一名白宫发言人对《华盛顿邮报》说，唐纳德·特朗普(Donald Trump)总统仍然信任这位商务部长。
-
-争议的焦点是总部位于新加坡的Megaspeed公司。这家公司曾是英伟达的客户，涉嫌将受出口管制的美国技术转运至中国。
-
-12月8日，美国司法部宣布提交一份替代起诉书，指控三名商人涉嫌参与一起芯片走私共谋案。案件涉及Megaspeed及其客户，其中包括与中国军方有联系的实体。
-
-美国当局于2024年开始调查Megaspeed。英伟达于2025年6月停止向该公司供货。美国商务部于2026年11月将Megaspeed列入出口管制黑名单。
-
-在这项调查中，英伟达首席执行官黄仁勋三次到国会接受问询，并承认与Megaspeed前高管黄乐有过婚外情。美国当局怀疑黄乐与中国情报机构有联系。黄仁勋为个人行为失当和安全疏失道歉，并承诺全面整顿英伟达的海外业务，防止超级智能芯片被走私至中国。
-
-中国外交部称，针对黄乐的指控“毫无根据”，是“对中国的抹黑”。在被问及芯片走私指控时，中国外交部一名发言人说，中方不了解具体情况，并重申反对美国的芯片出口管制。
-
-与此同时，美国两党越来越担心，中国可能利用美国先进芯片增强军力，并挑战美国的技术领先地位。
-
-標籤：美国、国会报道、科技、美中关系、每日要闻
 
 
 ---
@@ -1592,7 +1574,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 郭嘉昆表示，瓦德富尔访问期间，两国外长将举行第九轮中德外交与安全战略对话，就中德、中欧关系和共同关系的国际和地区热点问题深入交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -1654,7 +1636,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
 曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
 
@@ -1900,7 +1882,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 上一次中国邀请朝鲜领导人进行国事访问是在1982年。当时金正恩的祖父金日成在中国停留了10天，并会晤了时任中国领导人邓小平和国务院总理赵紫阳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -1938,7 +1920,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 塞勒说，平壤多年来一直试图让其他国家“逐渐承认朝鲜成为核武国家是无可回避、不可逆转的现实”。”中国曾在2005年六方会谈中支持朝鲜半岛无核化。此次会谈后，北京是否会在通报中重申这一目标，将是观察中方如何回应平壤这一诉求的一个信号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div>
 
@@ -2146,25 +2128,25 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会落幕 美中能源竞争，谁掌握未来？
 
@@ -2236,7 +2218,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 美中俄深圳会晤前夕，美国国会议员对北京能否促普京结束战争看法不一
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -2276,7 +2258,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 但他补充道：“我们能否最终达成这一目标，目前尚无定论。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbabc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/babc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
 
@@ -2536,25 +2518,25 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会落幕 美中能源竞争，谁掌握未来？
 
@@ -2798,7 +2780,7 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 而当习近平必须决定本周到底要出现在哪里时，北京把最重要的关系放在了华盛顿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：中国、美中关系、联合国事务、全球议题、每日要闻
 
@@ -3102,7 +3084,7 @@ This part is for sticky navigation display
 
 格里尔上个月曾表示，美中两国政府9月同意将贸易休战期只延长两个月，主要是出于对履约情况的担忧。他说，如果美方看到履约方面取得进展，华盛顿愿意考虑把休战期延长两个月以上。他没有说明，履约进展需要达到什么程度，美方才愿意接受更长的休战期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3182,7 +3164,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 朝鲜在过去一个星期内连续三次发射导弹。美军太平洋司令部星期三表示，朝鲜的导弹发射不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”，美国将继续致力于保卫美国本土及其区域盟友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3316,7 +3298,7 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 特朗普总统与中国国家主席习近平将在美东时间星期二晚间在迈阿密共进晚餐，外界关注的焦点是双方能否就1月10日到期的贸易休战达成延期安排。白宫官员表示，预计不会有重大宣布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3380,7 +3362,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 他将在多拉尔酒店与习近平共进晚餐，展开会谈。这将是美中领导人今年内的第四次会晤。路透社报道，一位美国官员表示，特习四会可能就超级智能、经济和地缘政治等议题进行讨论，并评估当前的贸易协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3446,7 +3428,7 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 美国贸易代表办公室星期一表示，这份递交给世贸组织的报告是由阿根廷、澳大利亚、加拿大、哥斯达黎加、欧盟、日本、马来西亚、墨西哥、新西兰、新加坡、英国和美国联合发布。这些成员国还表示，他们计划通过委员会工作和持续的改革讨论，在世贸组织层面切实提高透明度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3608,7 +3590,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 路透社报道，据一位美国官员表示，特习四会可能就超级智能、经济和地缘政治等议题进行讨论，并评估当前的贸易协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3736,7 +3718,7 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 “我们预计中国会在某个时候对最近的措施和即将出台的提案进行报复。通常情况下，他们会先观望一下实施情况再做出反应，但我们预计他们终将采取行动。在我看来，这场美中AI竞争将给当前的‘战术性休战’带来巨大压力。”他对美国之音表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
@@ -3810,7 +3792,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
 
@@ -4128,23 +4110,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 
 ---
-### 贝森特财长：美国将加大对伊朗的经济施压
-
-*2026-12-08 19:27｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fea8ef608-1463-460d-90ad-9f27265922db_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月8日星期二，财政部长斯科特·贝森特在位于华盛顿的美国财政部举行的记者会上讲话。</em></p>
-
-财政部长斯科特·贝森特(Scott Bessent)说，美国对伊朗的制裁和经济孤立措施在未来100天内将“精准”加剧，且不会公开进行。 贝森特星期二(12月8日)在记者会上做如上表述，此时距美国对伊朗发起“经济孤立行动”(Operation Economic Outcast)的大规模经济攻势已过去三个半月。 “这场行动的最初一百天，非凡地展现了美国经济实力；接下来的百日将是一场清算--一场针对那些自以为能置身其影响之外的人的清算，”他说，“伊朗领导层应准备应对其强度。” 贝森特宣布，美国财政部官员正与土耳其、巴基斯坦、欧洲及中亚的国家展开协调，加速推进这一行动。 他说，“我们将共同对金字塔顶端施压，切断伊朗精英阶层利用境外资产的渠道。” 他宣布，美国财政部这个星期对一个由个人、空壳公司及航运实体组成的网络实施了制裁，这个网络被控协助伊朗出售并运输受制裁的石油。 “德黑兰已失去对财政的掌控，这个政权的收入已崩塌。自20世纪初伊朗开始出口原油以来，这是首次出现海上没有伊朗石油的情况，”他说，“我们无需轰炸他们的工厂；通过压缩其营运资金和物资供应，我们已经让这些工厂停了工。” 伊朗外交部长阿巴斯·阿拉格齐(Abbas Araghchi)在接受新采访时说，伊朗已经“设法在没有美元的情况下生存下来”，并表示“许多其他国家也得出了同样的结论”。 他在星期一发布的访谈中对美国保守派评论员塔克·卡尔森(Tucker Carlson)说，“他们可以使用其它货币，从而处于更有利的地位，且无需听命于美国财政部……我虽非经济学家，但看得出人们正在与美元保持距离。” 与此同时，美元在国际金融领域依然保持着全球主导货币的地位。根据国际清算银行的数据，2025年4月，美元参与了全球89%的外汇交易。 贝森特警告，如果伊朗对美军或盟友采取报复行动，将招致“毁灭性的回应”。 在被问及政府是否对依赖大量伊朗石油进口的中国采取任何行政措施时，贝森特说，美国官员已与中方同行进行了沟通，且中方就他们的银行体系给予了配合，并表示“很多事情最好还是在私下里处理。” 他说，“中国一直是个非常好的合作伙伴，我们为什么要制裁中国呢？目前海上根本没有可供他们购买的伊朗石油。” 与贝森特一同发言的国家情报总监杰伊·克莱顿(Jay Clayton)说，情报报告指出，美国对伊朗石油收入所采取的经济措施行之有效，他说伊朗政权曾利用这些收入来资助恐怖主义和进行勒索。 他说，“伊朗现在面临一个选择：是融入世界经济体系，不再充当好战国家、恐怖主义国家或勒索他国的国家；还是沦为经济上的被孤立者--一个破产的国家？” “世界其他国家将伊朗视为一个破产国家。” 伊朗的阿拉格齐说，伊朗在9月份提出的方案依然有效，即重新开放霍尔木兹海峡，以换取结束冲突、解除美国军事封锁并解冻资产。 他对塔克·卡尔森说，“如果美国采取这些措施，霍尔木兹海峡将立即重新开放，与美国就最终协议进行的谈判也将重启，我们还可以对国际原子能机构采取一些举措。” 伊朗外交部长指出，美伊之间缺乏信任，导致谈判陷入停滞。 贝森特说，伊朗可以通过坐到谈判桌前达成协议、放弃其核野心，并停止向其代理人提供资助，从而结束这场冲突。
-
-標籤：美国、经济·金融·贸易、中东、军事、每日要闻
-
-
----
 ### 被控违法培训中国军方飞行员，前美国海军陆战队员已被引渡至美国受审
 
 *2026-12-17 15:34｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-2647-08db8d8b79e1_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-2647-08db8d8b79e1_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。</em></p>
 
 一名被控违法为中国军方培训飞行员的前美国海军陆战队员丹尼尔·杜根(Daniel Duggan)经过在澳大利亚多年的司法程序和上诉拉锯之后，已经被引渡回美国受审。
 
@@ -4188,13 +4158,13 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-16 22:36｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F83c18c76-101f-43d3-9a4a-08df3efe2be5_cx0_cy4_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>美国国会大厦(2026年12月16日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/83c18c76-101f-43d3-9a4a-08df3efe2be5_cx0_cy4_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦(2026年12月16日)</em></p>
 
 美国会众议院星期三(12月16日)通过《法轮功与强摘器官受害者保护法案》(Falun Gong and Victims of Forced Organ Harvesting Protection Act)。该法案旨在制裁那些对在中国强制摘取人体器官负有责任的人员。该法案已于今年9月在参议院获得无异议通过，接下来将送交唐纳德·特朗普(Donald Trump)总统签署。
 
 这项法案要求美国总统向国会相关委员会提交名单，列出总统判定在中华人民共和国境内故意和直接从事或促成强摘器官的人员。这些人员的所有财产被禁止在美国或与美国人员交易，美国将拒绝向他们发放入境签证，现有签证可被吊销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb768c800-e07f-4b09-60e2-08decd2fb674_cx16_cy16_cw78_w250_r0_s.jpeg&q=75"></div><p align="center"><em>资料照片：在华盛顿独立日游行因极端高温而取消后，原定参加游行的法轮功学员在街头为民众表演。(2026年7月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b768c800-e07f-4b09-60e2-08decd2fb674_cx16_cy16_cw78_w250_r0_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在华盛顿独立日游行因极端高温而取消后，原定参加游行的法轮功学员在街头为民众表演。(2026年7月4日)</em></p>
 
 法案还要求美国国务卿与卫生与公众服务部部长和国立卫生院院长磋商，向国会相关委员会提交有关中华人民共和国器官移植政策与实践的报告，内容包括总结涉及法轮功修炼者和其他良心犯器官移植问题的中国法律和实际政策、列出过去10年来所有美国对中国器官移植研究的拨款资助以及判定中国强摘器官是否构成2018年通过的《埃利·维塞尔种族灭绝和暴行预防法案》(Elie Wiesel Genocide and Atrocities Prevention Act)所定义的“暴行”。
 
@@ -4204,7 +4174,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 在本届国会任期即将结束之际，众议员们星期三傍晚以快速轨道方式通过了参议院今年9月28日通过的法案版本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa44514ed-52ac-445a-cd9b-08de3bf6f1ff_w250_r1_s.jpg&q=75"></div><p align="center"><em>合成资料照片：共和党参议员克鲁兹(左)与民主党参议员默克利</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a44514ed-52ac-445a-cd9b-08de3bf6f1ff_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>合成资料照片：共和党参议员克鲁兹(左)与民主党参议员默克利</em></p>
 
 默克利参议员在该法案获得众议院通过后发表声明说：“中国压迫与侵犯人权的行动持续造成可怕后果，其中包括有关从中华人民共和国各地的弱势群体强行摘取器官的报道。我们必须为这些罪行的受害者挺身而出。随着我们跨党派努力向成为法律的目标更进一步，我们将追究中国政府在这些侵权行为上的责任。”
 
@@ -4224,7 +4194,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-16 22:08｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdeadd917-f0f3-440c-8364-f968b23525c4_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：这张由美国空军提供的照片显示位于佛罗里达州坦帕市的麦克迪尔空军基地内的一座机库。(2021年1月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/deadd917-f0f3-440c-8364-f968b23525c4_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：这张由美国空军提供的照片显示位于佛罗里达州坦帕市的麦克迪尔空军基地内的一座机库。(2021年1月4日)</em></p>
 
 美国司法部星期三(12月16日)宣布，被控试图在美军基地放炸弹后逃往中国的男子在阿伦·郑(Alen Zheng)被中国驱逐后已被美国当局逮捕。
 
@@ -4240,10 +4210,58 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “2026年3月，阿伦·郑据称企图针对佛罗里达州麦克迪尔空军基地的军人、军属及访客，企图发动爆炸装置袭击，”联邦调查局局长卡什·帕特尔(Kash Patel)在声明中表示。“随后他逃往中国，试图逃避法律制裁。由于联调局联合反恐工作队及其合作伙伴的出色工作，我们将其抓获。目前，郑已正式被带回美国，并将面临法律制裁。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd0d6f37c-3587-4070-ceff-08de3bf6f1ff_w250_r1_s.jpg&q=75"></div><p align="center"><em>合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d0d6f37c-3587-4070-ceff-08de3bf6f1ff_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。</em></p>
 
 美国国土安全部今年4月宣布移民当局羁押了郑氏姐弟的母亲邹秋琴(音译，Qiu Qin Zou)和父亲郑家章(音译，Jia Zhang Zheng)。国土安全部称，邹郑二人是来自中国的非法移民，他们的庇护申请被驳回，但近30年来一直非法滞留美国，其间在美国生下郑氏姐弟。
 
 福克斯新闻报道说，当局证实邹秋琴和郑家章已被驱逐。
 
 標籤：美国、法律、军事、美国移民/难民议题、每日要闻
+
+
+---
+### 与美国关系紧张之际，古巴开始释放囚犯
+
+*2026-12-16 20:39｜美国之音*
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/464b92d5-b301-4396-88d1-b506ab02e4f4_cx0_cy8_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在古巴哈瓦那，56岁的前囚犯曼努埃尔·戈麦斯(Manuel Gomez)在离开拉利马(La Lima)监狱时流露出神情反应。此前，在与美国唐纳德·特朗普政府进行会谈的背景下，古巴共产党政府宣布对2000多名囚犯实施大赦。(2026年4月3日)</em></p>
+
+古巴宣布，将按照长期惯例，在圣诞节前给予709名囚犯总统特赦，但并未表明是否包括政治犯。
+
+古巴同时正面临严峻的经济和社会形势，以及面临来自美国唐纳德·特朗普(Donald Trump)政府的压力。美方不仅收紧了制裁，还对运往这一共产主义岛国的石油供应实施了限制。
+
+古巴政府星期二(12月15日)发表声明说，已将这一决定告知教宗良十四世，体现了古巴与圣座之间“相互尊重且顺畅的关系”，并遵从古巴法律所设定的宽大处理程序。
+
+当局还表示，获特设者是根据其所犯罪行的性质、在狱中的良好表现、已服刑期长短以及健康状况等因素选定的。
+
+一些人权组织开始记录囚犯获释的情况；他们说，其中部分人员此前是因政治原因被拘押的。总部在西班牙的“公民身份与自由”(Ciudadanía y Libertad)组织表示，截至星期三上午，至少已有17名囚犯获释。
+
+人权组织“囚犯捍卫者”（Prisoners Defenders）称，古巴目前有约1360名政治犯。古巴这个星期的宣布，标志着古巴今年的第三轮释放囚犯行动。
+
+美国之音就古巴政府宣布总统特赦一事向美国国务院寻求置评，但尚未收到回应。
+
+委内瑞拉临时总统德尔西·罗德里格斯(Delcy Rodríguez)也在星期一晚间宣布释放该国的政治犯。
+
+星期二在佛罗里达州多拉尔举行的G20峰会期间，特朗普在记者会上谈及古巴时说，这个岛国正面临严重困难。
+
+特朗普说，“古巴是一个非常失败的国家，状况十分糟糕，”“我认为未来两年内古巴会发生些变化，这对古巴人民来说将是非常积极的。”
+
+当被问及在古巴采取军事行动的可能性时，特朗普表示，他的政府目前尚未考虑这一选项。
+
+特朗普在抵达佛罗里达州准备参加G20峰会时说，“嗯，我们暂时还没考虑那个问题，但古巴正陷入极其严重的困境。如你所知，他们没有能源，没有电力……坦白说，他们什么都没有。他们正处在极其严重的困境之中。在不久的将来，古巴恐怕会发生些什么变化。”
+
+与此同时，美国国务卿马尔科·卢比奥(Marco Rubio)说，古巴当局的问题在于他们“不懂得如何管理经济”，而且“害怕开放经济”。
+
+卢比奥在G20峰会结束时举行的记者会上说，“我们的主张是，古巴人民理应享有与牙买加、巴哈马……或萨尔瓦多人民相同的权利，即选择本国领导人的权利，以及拥有个人企业并谋生的权利，而无需受制于共产主义政府的管控。”
+
+卢比奥还谈到了美国对古巴的政策，指出该政策已通过立法的形式确立下来，包括《赫尔姆斯-伯顿法案》。
+
+卢比奥并指出，“从本质上讲，我们受到这方面的限制或制约。我们非常希望能为古巴人民实现一些好的成果。我认为这将是一个过程，而非单一事件。如果他们愿意，我们就有机会促成此事。”
+
+在G20峰会期间，墨西哥总统克劳迪娅·辛鲍姆(Claudia Sheinbaum)呼吁采取“人道行动”，以促进对古巴的石油供应，帮助古巴应对其所面临的严重经济与能源危机。
+
+她说，“有些国家面临能源匮乏的问题，其中一个离这里非常近，那就是古巴共和国，”“无论我们如何看待他们的政府，民众都不应因缺乏能源而受苦。我呼吁在座各位秉持人道主义精神。”
+
+美国国务院多次记录了古巴境内普遍存在的人权侵犯行为，包括任意逮捕和拘押、监禁政治异见人士、对囚犯实施酷刑及虐待，以及对言论自由与和平集会自由的严重限制。其人权报告还指出，古巴司法缺乏独立性，且政府未能让官员为滥权行为承担责任。
+
+標籤：美洲、美国、人权、法律、宗教、每日要闻

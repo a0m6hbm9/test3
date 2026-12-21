@@ -24,6 +24,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻法国大使馆周一为当地巴基斯坦侨民举办了一场线上互动研讨会，旨在提高他们对“Pasban汇款奖励计划”的认识。
 
 活动期间，巴基斯坦银行协会、巴基斯坦伊斯兰银行（BankIslami Pakistan Limited）以及巴基斯坦国家银行的代表向与会者介绍了该计划的具体内容、相关福利及参与方式。
@@ -35,6 +37,12 @@
 她同时表示，巴基斯坦驻法国大使馆将继续致力于为当地侨民提供服务和支持。
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
@@ -52,6 +60,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
 巴通社联合国12月20日电 巴基斯坦在联合国安理会第1540号决议委员会举行的公开简报会上呼吁，应坚持以《联合国宪章》为基础的平衡方针，在全球范围内防止核扩散，并强调切实执行和技术合作。此次简报会旨在防止大规模杀伤性武器落入非国家行为体之手。
 
 巴基斯坦常驻联合国代表团参赞赛义德·阿提夫·拉扎在委员会上表示：“非国家行为体获取和使用大规模杀伤性武器的可能性不仅威胁国家安全，而且破坏国际和区域和平与稳定。”
@@ -61,6 +71,12 @@
 巴基斯坦代表表示：“非国家行为体和恐怖主义活动的性质不断变化，凸显了加强国际合作和协作努力以实现有效执行第1540号决议这一共同目标的重要性。”
 
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
@@ -92,7 +108,7 @@
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
@@ -132,6 +148,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 巴通社伊斯兰堡12月17日电 气候和水资源专家阿里夫·戈希尔强调，必须将未来的气候预测纳入基础设施规划和设计，同时采取可持续的水资源管理解决方案，以增强巴基斯坦应对气候变化的能力。
 
 阿里夫·戈希尔是全球气候变化影响研究中心（GCISC）的执行主任，也是巴基斯坦国家自主贡献（NDC 3.0）的主要撰写人和国家适应计划（NAP）的共同撰写人。
@@ -144,6 +162,12 @@
 
 戈希尔强调，为应对巴基斯坦日益严峻的气候挑战，必须加强联邦与省级之间的协调，采用创新的气候融资方式，推进技术本土化和科学驱动的治理。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
 
@@ -151,6 +175,8 @@
 ### 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
 *2026-12-17*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴通社阿斯塔纳12月17日电据哈通社援引卡巴尔通讯社报道，六位来自吉尔吉斯斯坦大学和研究机构的科学家入选2026年全球顶尖2%科学家榜单。该榜单每年根据科学家的研究影响力及其论文在特定年度的引用频率进行排名。
 
@@ -161,6 +187,12 @@
 该榜单旨在表彰那些在其各自领域内发表的科学论文具有重大影响的研究人员。
 
 值得注意的是，哈萨克斯坦科学家已将21项科学创新推向市场。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
@@ -184,7 +216,7 @@
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -244,6 +276,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
@@ -267,6 +301,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
@@ -296,6 +332,18 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 总统扎尔达里祝贺坦桑尼亚独立日
@@ -312,11 +360,23 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 巴基斯坦与波兰同意加强能源和矿产领域的合作
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -364,13 +424,27 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -396,6 +470,20 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他指出，巴基斯坦凭借其战略地理位置，有潜力在加强南亚、中亚和西亚之间的贸易联系方面发挥重要作用。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
@@ -420,13 +508,27 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦特使指出，流离失所问题严重，资金严重短缺，他支持救援物资进入该地区的呼吁，并要求解除胡塞武装对塔伊兹的封锁。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月17日电真纳大学（QAU）校长扎法尔·纳瓦兹·贾斯帕尔教授博士将这所著名学府比作“迷你巴基斯坦”，反映了巴基斯坦丰富的文化、语言和地域多样性。强调，有效运用人工智能（AI）对于提升学术水平、科研和创新至关重要。
 
@@ -443,6 +545,20 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 贾斯帕尔教授博士强调了新兴技术日益增长的重要性，他表示，将人工智能有效且负责任地融入学术活动对于推进研究、创新、知识发展和高等教育质量至关重要。
 
 他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -472,13 +588,27 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -506,6 +636,20 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调：“巴基斯坦绝不容忍恐怖主义及其外部支持者的存在。”并誓言，巴基斯坦将继续开展反恐斗争，直至彻底铲除境内恐怖主义。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
@@ -524,13 +668,27 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -556,11 +714,23 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -584,13 +754,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -620,13 +804,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -652,6 +850,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 黄金价格每托拉下跌2500卢比
@@ -674,13 +886,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -712,6 +938,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 阿赫桑强调及时改革以适应不断变化的国家挑战
@@ -737,6 +977,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 他指出，缺乏支持性和可持续发展的生态系统是一个根本性的挑战，并认为政治不稳定和政策的不连续性削弱了巴基斯坦实现持续经济发展的能力。
 
 他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -768,6 +1022,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
@@ -785,6 +1053,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 英国-巴基斯坦工商会领导层以及苏格兰政府、英美烟草公司、科奇集团、BSQ资本、Fodere Critical Minerals和Tech & Over的代表也出席了会议。
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -812,6 +1094,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他回忆说，巴基斯坦曾经是中国寻求技术和制度指导的国家之一，尤其是在基础设施建设、工程技术和可行性研究方面。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
@@ -832,13 +1128,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -862,13 +1172,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -910,6 +1234,20 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 其中一项举措是奇瑞汽车与马来西亚投资局于2025年5月合作开展的，该举措汇集了奇瑞的12家中国供应商和23家马来西亚供应商，并就零部件、技术转让和合资投资签署了四份备忘录。今年11月，马来西亚零部件制造商沙布拉工业（Sapura Industrial）表示，其子公司赢得了其中两项合作备忘录。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 总理强调巴基斯坦经济复苏，敦促巴基斯坦学生推动国家进步
@@ -941,6 +1279,20 @@ Prime Minister Shehbaz 称学生是巴基斯坦的形象大使，并建议他们
 Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市在 President Vladimir Putin 的领导下发生了令人瞩目的变化。
 
 他告诉学生们，周二与 President Putin 举行的会谈取得了积极成果，双方将在农业、农业机械、能源、制药、畜牧业、人工智能、信息技术和航天等领域加强双边合作。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -978,6 +1330,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 开幕式的一大亮点是表彰了对传统艺术和工艺做出杰出贡献的人士。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 金价每托拉（tola）上涨1300卢比
@@ -994,13 +1360,27 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 中国成功发射“神舟二十四号”，巴基斯坦首位航天员进入太空
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
@@ -1021,6 +1401,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 巴基斯坦财政部长与埃塞俄比亚大使就两国各自的经济发展经验交换了意见，强调了双方在经济结构上的相似性，以及采取符合本国国情的发展路径的重要性。
 
 双方强调，通过分享经验并加强合作，将有助于促进经济增长。巴基斯坦财政部长还向大使介绍了巴基斯坦目前正在推进的各项经济改革，旨在实现持久的经济稳定，并为以投资驱动的可持续增长奠定基础。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1046,6 +1440,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 随后，这位副部长与大使共同为展览揭幕。来宾们观看了纪录片并参观了展出的文物，深入了解了巴基斯坦多元的历史遗产，及其对该地区共同文化积淀所作出的贡献。此次展览凸显了文化外交在加强巴基斯坦与伊朗关系，以及促进这两个邻国之间持续开展交流、对话和人员往来方面的重要性。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 巴基斯坦总理夏巴兹指示将Daanish IT园区打造为世界级科技中心
@@ -1067,6 +1475,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 与会者获悉，目前正积极接洽全球科技公司，以推动伊斯兰堡Daanish IT园区的运营。
 
 出席会议的人员包括联邦部长沙扎·法蒂玛·赫瓦贾（Shaza Fatima Khawaja）、穆萨迪克·马苏德·马利克（Musadik Masood Malik）、阿哈德·汗·奇马（Ahad Khan Cheema）和阿塔乌拉·塔拉尔（Attaullah Tarar），以及国务部长比拉尔·阿兹哈尔·基亚尼（Bilal Azhar Kiyani）和政府高级官员。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1098,6 +1520,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 值此中国国庆之际，纳克维向展现出辛勤努力、创新精神与奉献精神的中国人民致以敬意。他向中国领导人和人民祝贺中华人民共和国成立77周年，并对中国继续取得进步与繁荣致以美好祝愿。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 两个月内出口额增长5.58%，达1.5万亿卢比
@@ -1107,6 +1543,20 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 <div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/PBS-1-1280x720-2-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1128,12 +1578,26 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 巴基斯坦与吉尔吉斯斯坦签署双边协议加强多领域合作
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/05019_Jinko_Project-768x619-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/webinar.jpg?w=1200&ssl=1&quality=75"></div>
+
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04-1.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/Asif-Zardari-6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.35.45-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.05.16-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革

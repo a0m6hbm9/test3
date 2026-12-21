@@ -2058,7 +2058,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2025-01-05 22:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
@@ -2066,11 +2066,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。在近年來大量香港父母選擇永久離開香港的背景下，英國全國各地接收了不少這些香港學生。這些學生在課堂學習與生活上的適應能力，也為各學校帶來挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2146,7 +2146,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -2218,7 +2218,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2024-11-28 23:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：移英港人推動粵語文化創新 (第二集)
 
@@ -2230,7 +2230,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2266,7 +2266,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 隨著新學年開始不久，如何確保年幼子女能說得一口流利粵語，繼續成為移居英國香港人父母的關注焦點。一家近年特別針對這社群而創立的港人中文學校負責人承認，他們在推廣粵語教育時面對的困難，不僅在於香港流行文化的式微，也受制於不同華人組織的背景，難以有效合作，致使粵語的承傳工作挑戰重重，其背負的使命也任重道遠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -2346,7 +2346,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 自稱“JER 仔” 的William Ho，不是一位就讀傳媒出身的Youtuber，他沒有任職過記者，不是學術界教授，也不是甚麼經常在傳統主流傳媒亮相的評論人士；但他在Youtube上的瀏覽數量，超過一些頗有名氣的香港傳媒人，個人頻道訂閱數量已經接近20萬，平均每一條視頻也接近或超過10萬人觀看，最高瀏覽量超過30萬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -2426,7 +2426,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 因參與網上惡搞習近平於兩年多前遭香港國安警員調查而最終逃亡美國的15嵗香港少年-易碎君，近日在美國展開人生新的一頁，正式開始就讀大學，攻讀電腦課程。在這顛沛流離的孤獨人生旅程中，他無怨無悔，不欲帶著仇恨過活，從關心身邊流亡美國的港人做起，希望在學有所成後，回饋美國，貢獻社會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 

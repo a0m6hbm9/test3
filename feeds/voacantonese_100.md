@@ -2114,15 +2114,15 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2154,15 +2154,15 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2234,19 +2234,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2274,19 +2274,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2314,19 +2314,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2354,19 +2354,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2394,19 +2394,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2434,19 +2434,19 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w33_r1.png&q=75"></div>
 
 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w33_r1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w33_r1.png&q=75"></div>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 

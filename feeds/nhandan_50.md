@@ -1,3 +1,27 @@
+### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
+
+*2026-12-21 23:18｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug/cam.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
+
+苏林总书记、国家主席表示，越柬睦邻友好、传统友谊、全面合作、长期稳定关系拥有坚实的政治基础，历经多代培育，其中两党关系对两国各领域全面合作发挥战略导向作用。
+
+苏林总书记、国家主席高度评价近期双边关系积极发展步伐，强调需不断巩固两国政治互信，强化行动，将现有各项承诺和协议落到实处，其中确定连接两个经济体是重点，推动贸易、投资与双方潜力相称；相信健全、完善两国政府合作机制将为推动两国合作增添动力。
+
+苏林总书记、国家主席提议双方关心为越南企业在柬投资、扩大生产活动创造更多便利，为尽早实现双边贸易额达200亿美元目标作出贡献。他还建议双方推动教育培训和旅游领域合作，强调越南愿为柬埔寨民众赴越就医创造便利，同时希望柬方继续关心为在柬越裔创造便利。
+
+涅沙文副首相热烈祝贺越南近年来在以苏林总书记、国家主席为首的越南共产党领导下取得的重要、全面成就，高度评价越南行政机构改革努力和成果。涅沙文副首相表示，相信越南将实现既定战略目标，其中包括“两位数增长”和到2045年成为高收入发达国家。
+
+涅沙文副首相真诚感谢越南党、国家和人民多年来给予柬埔寨的巨大帮助，为柬埔寨国家今天拥有和平、稳定和发展创造条件，特别高度评价越南公安部在打击犯罪，特别是毒品犯罪领域的合作。
+
+双方领导人强调将配合办好“2027年越柬友好年”活动，纪念两国建交60周年（1967年6月24日—2027年6月24日），从而为教育今世后代、传播两国民族传统团结友谊作出贡献。（完）
+
+標籤：苏林总书记、国家主席、柬埔寨王国副首相、涅沙文、越柬、'苏林总书记、越柬'
+
+
+---
 ### 越柬协调维护边境安全
 
 *2026-12-21 22:20｜Nhan Dan Online*
@@ -50,7 +74,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXEzTx8ehqAnhTEpzMykjjx/tbt7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt7.jpg</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW/tbt8.jpg.avif"></div><p align="center"><em>tbt8.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW/tbt8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt8.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林在活动上发表讲话。
 
@@ -138,27 +162,45 @@
 
 
 ---
-### 越南政府副总理潘文江造访各宗教组织并致以圣诞节祝福
+### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
-*2026-12-21 22:18｜Nhan Dan Online*
+*2026-12-21 20:14｜更新：2026-12-21 20:30｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQRUepkxdGsuDukaVFSLON3NKB0gdM-PVSYsjYzY-EqIA/untitled.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhBVARqD1Kn2x51ouyUylwvJ_qCQ0WvAxDacU64z4HPug/3-2086.jpg.webp"></div>
 
-12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。
+据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
 
-造访河内总教区总主教时，潘文江大将代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。
+会见中，苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。
 
-潘文江大将强调，越南军队和公安力量将继续与各部门紧密协同和高效配合，履行维护祖国和平安全的任务，使全体人民不论信仰何种宗教都能在和平、温饱、自由与幸福中生活。
+王沪宁同志祝贺越南人民在以苏林总书记、国家主席为首的越共中央领导下取得的巨大、突出成就，强调中国党和国家相信越南党和国家、人民将胜利完成越共十四大提出的各项目标，成功实现民族新发展纪元愿景。
 
-武文天总主教对近年来越南在政治、经济、社会、文化、外交及国防安全等领域取得的全面成就感到高兴。他强调，越南天主教同胞始终遵循总主教和越南主教理事会的指引，在民族大家庭中践行福音精神，努力成为好公民、好教友，积极投身于服务社会和环境保护事业。
+双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。
 
-随后，在走访越南北部福音教会时，潘文江大将向越南北部福音教会会长阮友莫牧师及各位牧师致以健康、幸福和平安的圣诞祝福。
+苏林总书记、国家主席高度评价中国全国政协主席王沪宁此次访问的意义，这标志着中共二十大任期内中国所有主要领导人访问越南，充分体现中国对越关系的重视和优先。
 
-潘文江大将重申，党和国家领导人始终尊重人民的信仰和宗教生活；希望越南北部福音教会、会长牧师及各位牧师继续关怀信徒的信仰生活，引导信徒向善行善、与民族同行，进一步弘扬“敬主爱国”、“益于道法、利于人世”的优良传统。
+为进一步深化两党、两国关系，苏林总书记、国家主席提议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。
 
-谈及维护边境和海洋岛屿主权，保障人民生活稳定的任务时，潘文江大将表示，武装力量正在配合实施多项民生和基层医疗保障计划，其中包括在边境地区建设卫生院系统，服务于多个山区的联合医院。包括福音教信徒在内的各民族同胞对党和国家路线方针政策的高度共识与信任是国家不断发展的重要基础。（完）
+苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席提议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。
 
-標籤：越南政府副总理潘文江、造访、各宗教组织、圣诞节祝福、幸福越南、宗教、信仰、'越南政府副总理潘文江、信仰'
+王沪宁同志表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁同志重申，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。
+
+双方还就共同关心的地区和国际问题交换了意见，为维护地区和世界和平、稳定与发展作出贡献。（完）
+
+標籤：越南、中国、越中友谊、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
+
+
+---
+### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁【组图】
+
+*2026-12-21 19:56｜更新：2026-12-21 20:32｜Nhan Dan Online*
+
+12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
+
+標籤：越南、中国、越中关系、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
 
 ---
@@ -168,7 +210,7 @@
 
 12月21日下午，越共中央总书记、国家主席苏林在河内会见了来访的柬埔寨第一副首相是奈萨文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
 
@@ -252,6 +294,30 @@
 
 
 ---
+### 越南政府副总理潘文江造访各宗教组织并致以圣诞节祝福
+
+*2026-12-21 22:18｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQRUepkxdGsuDukaVFSLON3NKB0gdM-PVSYsjYzY-EqIA/untitled.png.webp?w=800&ssl=1&quality=75"></div>
+
+12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。
+
+造访河内总教区总主教时，潘文江大将代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。
+
+潘文江大将强调，越南军队和公安力量将继续与各部门紧密协同和高效配合，履行维护祖国和平安全的任务，使全体人民不论信仰何种宗教都能在和平、温饱、自由与幸福中生活。
+
+武文天总主教对近年来越南在政治、经济、社会、文化、外交及国防安全等领域取得的全面成就感到高兴。他强调，越南天主教同胞始终遵循总主教和越南主教理事会的指引，在民族大家庭中践行福音精神，努力成为好公民、好教友，积极投身于服务社会和环境保护事业。
+
+随后，在走访越南北部福音教会时，潘文江大将向越南北部福音教会会长阮友莫牧师及各位牧师致以健康、幸福和平安的圣诞祝福。
+
+潘文江大将重申，党和国家领导人始终尊重人民的信仰和宗教生活；希望越南北部福音教会、会长牧师及各位牧师继续关怀信徒的信仰生活，引导信徒向善行善、与民族同行，进一步弘扬“敬主爱国”、“益于道法、利于人世”的优良传统。
+
+谈及维护边境和海洋岛屿主权，保障人民生活稳定的任务时，潘文江大将表示，武装力量正在配合实施多项民生和基层医疗保障计划，其中包括在边境地区建设卫生院系统，服务于多个山区的联合医院。包括福音教信徒在内的各民族同胞对党和国家路线方针政策的高度共识与信任是国家不断发展的重要基础。（完）
+
+標籤：越南政府副总理潘文江、造访、各宗教组织、圣诞节祝福、幸福越南、宗教、信仰、'越南政府副总理潘文江、信仰'
+
+
+---
 ### 越南政府常务副总理范嘉足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
 *2026-12-21 22:15｜Nhan Dan Online*
@@ -293,94 +359,6 @@
 值2027年越南加入联合国50周年之际，黎怀忠部长建议联合国驻越协调员办公室及各驻越机构与越南外交部配合，筹备富有意义的纪念活动，同时明确提升下一阶段双方合作质量与实效的方向，切实助力越南落实优先事项。（完）
 
 標籤：越南外交部长黎怀忠、联合国驻越协调员、越南与联合国关系、融入国际社会、'越南外交部长黎怀忠、融入国际社会'
-
-
----
-### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁【组图】
-
-*2026-12-21 19:56｜更新：2026-12-21 20:32｜Nhan Dan Online*
-
-12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
-
-標籤：越南、中国、越中关系、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
-
-
----
-### 越共中央总书记、国家主席苏林会见越南佛教协会代表团
-
-*2026-12-21 20:32｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ_5mxT0vje8YXR_QEw-mW7mFLzBh14Wvk0x9fM_m6xxA%2Fphatgiao.jpg.webp&q=75"></div>
-
-据越通社报道，值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
-
-会见中，越南佛教协会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝协会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了协会的工作情况以及僧尼、佛教信众的心声。
-
-苏林总书记、国家主席在会见中发表讲话，祝贺越南佛教协会在成立45周年之际成功举办代表大会。他强调，回顾协会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。
-
-苏林总书记、国家主席高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
-
-苏林总书记、国家主席强调，要在当今生活中弘扬佛教的文化和道德价值。他指出，在掌握立身创业所需知识的同时，还应具备仁爱之心，懂得对社区负责。家庭、学校和协会可以通过创造机会，让人们在自己生活的地方开展善行，来培养这些品德。
-
-苏林总书记、国家主席对一些寺庙收养孤儿、照顾孤寡老人的善举深受感动，并高度评价在救援活动结束后仍留在民众身边的僧尼和佛教信众。他向医务人员、直接参与照护的人员以及为这些人道主义工作贡献力量的佛教信众表示感谢。
-
-苏林总书记、国家主席希望越南佛教协会继续培育亲情，促进各宗教团结。在每个村庄、每个街区，不同宗教的信众和不信教的人都是同胞，都可以为共同事务建言献策、贡献力量。
-
-苏林总书记、国家主席强调，党和国家始终坚持尊重并保障每个人的信仰和宗教自由。每个人都有信仰或不信仰任何宗教的权利。各宗教在法律面前一律平等。
-
-苏林总书记、国家主席要求，各级党委和政府应定期与佛教界高僧大德及信众会面，认真听取他们对孩子教育、民众生计以及地方发展方向等问题的意见，确保佛教信众充分享有作为国家主人应有的权利并履行相应责任。政府指示民族与宗教部与各地方协调，指导实施将于2027年1月1日起生效的2026年《信仰和宗教法》。
-
-苏林总书记、国家主席强调，国家机关必须彻底解决属于自身职权范围内的事务。各级祖国阵线组织应如实反映民众的愿望，监督各项建议的处理情况，并向民众反馈处理结果。（完）
-
-標籤：越南佛教教会、佛教代表大会、越共中央总书记、国家主席、苏林、'越南佛教教会、苏林'
-
-
----
-### 越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任【组图】
-
-*2026-12-21 20:31｜Nhan Dan Online*
-
-12月21日，越共中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSJ5v7UOsiU-oIB7f_iHw3EJ_qCQ0WvAxDacU64z4HPug/lao.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2026年12月18日星期五 18:29
-
-全国抗战日80周年：党和国家领导人入陵瞻仰胡志明主席遗容【组图】
-
-值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
-
-標籤：越共中央总书记、国家主席、苏林、会见、老挝人民革命党中央办公厅主任、佩·蓬皮帕、'越共中央总书记、佩·蓬皮帕'
-
-
----
-### 越南启动碳市场 为绿色资本流入开辟道路
-
-*2026-12-21 22:15｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybAyn2gLZsHvDVC2JYRHVdPq8J-EiPuD2kk4_qeYTS7rkw/11.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。
-
-越南气候变化局副局长裴德孝表示，2026年标志着碳市场建设正式迈向实质性落地阶段。越南已向火电、钢铁、水泥三大行业的110家重点排放单位分配了2025—2026年阶段排放配额，并正式启用国家登记系统。在《联合国气候变化框架公约》第三十一次缔约方大会（COP31）上，在联合国开发计划署（UNDP）的支持下，越南碳市场信息门户网站正式上线，提供配额、碳信用、相关项目及政策等数据信息。
-
-2026年1月19日颁布的第29/2026/NĐ-CP号议定，将碳配额和碳信用的买卖与转让活动纳入集中、受监管的交易框架。UNDP代表莱蒂西亚•吉马良斯（Leticia Guimaraes）认为，未来两到三年将是越南实现碳市场全面正式运行的关键阶段。
-
-2026年4月1日颁布的第112/2026/NĐ-CP号议定，明确了依据《巴黎协定》第六条及独立标准向境外转让减排成果的三种方式。越南已与新加坡签署《巴黎协定》第6.2条合作协议，与日本签署联合信用机制（JCM）谅解备忘录，同时正与韩国和瑞士展开谈判。2025年7月4日颁布的第21/2025/QĐ-TTg号决定确立了绿色分类目录，涵盖7大领域的45类项目。
-
-目前，碳市场在流动性、买方动力、法规制度、基础设施以及企业能力等方面仍存在局限。公共政策与农村发展学院副院长陈明海博士认为，必须建立透明的法律框架，确保碳信用经过严格核证，并实现利益公平分配。
-
-农业与环境战略政策研究院副院长阮廷寿副教授指出，企业需推动生产创新、节约资源、减少排放并践行环境、社会和治理（ESG）理念；同时切实解决排放盘查与核证、数据建设以及人才培养方面的困难。
-
-Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠的价格信号、提升市场流动性、尽快将符合条件的碳信用纳入交易，并重视按照国际财务报告可持续发展披露准则S2（IFRS S2）披露气候相关信息。越南需在保留减排成果以履行自身气候承诺，以及向国际转让碳信用以吸引资金和技术之间做好平衡。第119/2025/NĐ-CP号议定虽允许参照《巴黎协定》第6.4条方法学进行审议，但仍需就具体流程、标准和权限出台明确指南。
-
-越南还需加大基础设施投入，推动国内登记系统与国际接轨，并强化专业培训。越南碳市场信息门户网站提供的透明基础设施结合《巴黎协定》第六条机制是越南迈向2029年正式运行带拍卖机制的碳市场、引导绿色资本流向能源转型和低碳技术项目的重要前提。（完）
-
-標籤：碳市场、绿色资本、越南碳市场信息门户网站、'碳市场、越南碳市场信息门户网站'
 
 
 ---
@@ -440,7 +418,7 @@ CNCF社区筹款部负责人皮尔斯·伯特威斯尔（Piers Birtwistle）对�
 
 如果说APEC会展中心以如海浪般起伏的层叠屋顶给人留下深刻印象，那么多功能演艺中心则以圆形建筑体量和环绕四周的高耸柱体引人注目。该项目由太阳集团（Sun Group）投资建设，总投资额为21.86万亿越盾。截至12月初，两座建筑的施工量已完成近80%。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUBOSLayFalQCjGdji1GOF8/pq.png.avif"></div><p align="center"><em>经过一年多的施工，安江省富国特区APEC会览中心已逐渐呈现出标志性建筑线条。（图片来源：thanhnien.vn）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUBOSLayFalQCjGdji1GOF8/pq.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>经过一年多的施工，安江省富国特区APEC会览中心已逐渐呈现出标志性建筑线条。（图片来源：thanhnien.vn）</em></p>
 
 在APEC会展中心施工现场，随着一组组大型钢构件陆续吊装，整个钢结构和屋面金属板铺设工程现已完成。
 
@@ -464,7 +442,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 演艺中心内继续以柔和的曲线讲述海洋岛屿的故事，其设计灵感源自珍珠的形象和富国的日落色彩。一楼的迎宾大厅和贵宾接待区采用香槟金色金属元素作为设计亮点。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVjMkdr43bvBTvQ1eil7u1GAtqLJDC4FPmKPh0b-ehqeKQpNUTXwnc3_YHeYBVO3ek/9-nha-bieu-dien-da-nangjpg.jpg.avif"></div><p align="center"><em>多功能演艺中心内部可容纳4030名观众的艺术空间正逐渐呈现完整面貌。（图片来源：thanhnien.vn）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVjMkdr43bvBTvQ1eil7u1GAtqLJDC4FPmKPh0b-ehqeKQpNUTXwnc3_YHeYBVO3ek/9-nha-bieu-dien-da-nangjpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>多功能演艺中心内部可容纳4030名观众的艺术空间正逐渐呈现完整面貌。（图片来源：thanhnien.vn）</em></p>
 
 多功能演艺中心内部可容纳4030名观众的艺术空间正逐渐呈现完整面貌。观众厅结构、观众席和中央舞台区域已基本完工。根据设计，室内装饰采用波尔多红色调，搭配香槟金色线条，营造出优雅华贵的演出空间。
 
@@ -522,7 +500,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 *2026-12-20 11:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ/2012ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ%2F2012ninh.jpg.webp&q=75"></div>
 
 应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
@@ -574,9 +552,9 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc/07.jpg.avif"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>07.jpg</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK/08.jpg.avif"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08.jpg</em></p>
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
@@ -624,7 +602,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv/7-1731.jpg.avif"></div><p align="center"><em>7-1731.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv/7-1731.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7-1731.jpg</em></p>
 
 越南国会主席陈青敏在会见中发表讲话。
 
@@ -658,11 +636,11 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg/vuong-ho-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月21日星期一 20:30
+2026年12月21日星期一 23:18
 
-越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任
+苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
 
-12月21日，越共中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
+12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国第一副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 
@@ -685,6 +663,32 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
+
+
+---
+### 越南启动碳市场 为绿色资本流入开辟道路
+
+*2026-12-21 22:15｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybAyn2gLZsHvDVC2JYRHVdPq8J-EiPuD2kk4_qeYTS7rkw/11.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。
+
+越南气候变化局副局长裴德孝表示，2026年标志着碳市场建设正式迈向实质性落地阶段。越南已向火电、钢铁、水泥三大行业的110家重点排放单位分配了2025—2026年阶段排放配额，并正式启用国家登记系统。在《联合国气候变化框架公约》第三十一次缔约方大会（COP31）上，在联合国开发计划署（UNDP）的支持下，越南碳市场信息门户网站正式上线，提供配额、碳信用、相关项目及政策等数据信息。
+
+2026年1月19日颁布的第29/2026/NĐ-CP号议定，将碳配额和碳信用的买卖与转让活动纳入集中、受监管的交易框架。UNDP代表莱蒂西亚•吉马良斯（Leticia Guimaraes）认为，未来两到三年将是越南实现碳市场全面正式运行的关键阶段。
+
+2026年4月1日颁布的第112/2026/NĐ-CP号议定，明确了依据《巴黎协定》第六条及独立标准向境外转让减排成果的三种方式。越南已与新加坡签署《巴黎协定》第6.2条合作协议，与日本签署联合信用机制（JCM）谅解备忘录，同时正与韩国和瑞士展开谈判。2025年7月4日颁布的第21/2025/QĐ-TTg号决定确立了绿色分类目录，涵盖7大领域的45类项目。
+
+目前，碳市场在流动性、买方动力、法规制度、基础设施以及企业能力等方面仍存在局限。公共政策与农村发展学院副院长陈明海博士认为，必须建立透明的法律框架，确保碳信用经过严格核证，并实现利益公平分配。
+
+农业与环境战略政策研究院副院长阮廷寿副教授指出，企业需推动生产创新、节约资源、减少排放并践行环境、社会和治理（ESG）理念；同时切实解决排放盘查与核证、数据建设以及人才培养方面的困难。
+
+Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠的价格信号、提升市场流动性、尽快将符合条件的碳信用纳入交易，并重视按照国际财务报告可持续发展披露准则S2（IFRS S2）披露气候相关信息。越南需在保留减排成果以履行自身气候承诺，以及向国际转让碳信用以吸引资金和技术之间做好平衡。第119/2025/NĐ-CP号议定虽允许参照《巴黎协定》第6.4条方法学进行审议，但仍需就具体流程、标准和权限出台明确指南。
+
+越南还需加大基础设施投入，推动国内登记系统与国际接轨，并强化专业培训。越南碳市场信息门户网站提供的透明基础设施结合《巴黎协定》第六条机制是越南迈向2029年正式运行带拍卖机制的碳市场、引导绿色资本流向能源转型和低碳技术项目的重要前提。（完）
+
+標籤：碳市场、绿色资本、越南碳市场信息门户网站、'碳市场、越南碳市场信息门户网站'
 
 
 ---
@@ -900,7 +904,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 在越美关系方面，苏林总书记、国家主席此次开展双边活动取得多项突出成果，为越美关系树立了新的里程碑，为两国关系在新的发展阶段注入了新的动力。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo/1.jpg.avif"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo/1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
 
 当地时间2026年12月15日下午（河内时间16日上午），越共中央总书记、国家主席苏林和越南高级代表团圆满结束了应邀赴美出席2026年二十国集团峰会并开展双边活动之行。
 
@@ -958,7 +962,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 双方一致同意，今后继续加快细化和有效落实高层协议与共识，增进政治互信，提升各领域合作质量与实效，夯实民意基础，推动两党两国关系不断向纵深发展，取得更加务实、可持续的成果。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8/7.jpg.avif"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8/7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7.jpg</em></p>
 
 越共中央总书记、国家主席苏林与荷兰首相罗布·耶滕举行双边会见。（图片来源：越通社 ）
 
@@ -1022,7 +1026,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 在与俄罗斯外长谢尔盖·拉夫罗夫交谈时，苏林总书记、国家主席高度评价双方在不断推动越俄全面战略伙伴关系方面所取得的成果。谢尔盖·拉夫罗夫外长表示，越南始终是俄罗斯在亚太地区政策中的可靠伙伴和优先方向。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19/15.jpg.avif"></div><p align="center"><em>15.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19/15.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>15.jpg</em></p>
 
 苏林总书记、国家主席出席在2026年二十国集团领导人峰会第一阶段会议。（图片来源：越通社）
 
@@ -1324,11 +1328,29 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 
 ---
+### 越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任【组图】
+
+*2026-12-21 20:31｜Nhan Dan Online*
+
+12月21日，越共中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSJ5v7UOsiU-oIB7f_iHw3EJ_qCQ0WvAxDacU64z4HPug/lao.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月18日星期五 18:29
+
+全国抗战日80周年：党和国家领导人入陵瞻仰胡志明主席遗容【组图】
+
+值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+標籤：越共中央总书记、国家主席、苏林、会见、老挝人民革命党中央办公厅主任、佩·蓬皮帕、'越共中央总书记、佩·蓬皮帕'
+
+
+---
 ### 越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
 
 *2026-12-21 20:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg/giiaohoi.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg%2Fgiiaohoi.jpg.webp&q=75"></div>
 
 2026年12月21日星期一 20:31
 
@@ -1346,7 +1368,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1368,7 +1390,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1390,7 +1412,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1408,7 +1430,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1430,7 +1452,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 据联合国工业发展组织在11月4日至6日于奥地利维也纳举行的2026年全球质量论坛上公布的《2026年可持续发展质量基础设施指数》，越南得分为52.8分，在接受评估的170个国家和地区中排名第47位。与2024年相比，越南得分提高1.6分，从51.2分升至52.8分，但排名从第42位降至第47位，部分原因是接受评估的国家和地区数量从155个增加至170个。
 
@@ -1444,7 +1466,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 21:11｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiax_STmPRwAA9OBQnwWGgUbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiax_STmPRwAA9OBQnwWGgUbkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月21日星期一 21:11
 
@@ -1456,13 +1478,43 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 
 ---
+### 越共中央总书记、国家主席苏林会见越南佛教协会代表团
+
+*2026-12-21 20:32｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ_5mxT0vje8YXR_QEw-mW7mFLzBh14Wvk0x9fM_m6xxA%2Fphatgiao.jpg.webp&q=75"></div>
+
+据越通社报道，值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+
+会见中，越南佛教协会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝协会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了协会的工作情况以及僧尼、佛教信众的心声。
+
+苏林总书记、国家主席在会见中发表讲话，祝贺越南佛教协会在成立45周年之际成功举办代表大会。他强调，回顾协会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。
+
+苏林总书记、国家主席高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
+
+苏林总书记、国家主席强调，要在当今生活中弘扬佛教的文化和道德价值。他指出，在掌握立身创业所需知识的同时，还应具备仁爱之心，懂得对社区负责。家庭、学校和协会可以通过创造机会，让人们在自己生活的地方开展善行，来培养这些品德。
+
+苏林总书记、国家主席对一些寺庙收养孤儿、照顾孤寡老人的善举深受感动，并高度评价在救援活动结束后仍留在民众身边的僧尼和佛教信众。他向医务人员、直接参与照护的人员以及为这些人道主义工作贡献力量的佛教信众表示感谢。
+
+苏林总书记、国家主席希望越南佛教协会继续培育亲情，促进各宗教团结。在每个村庄、每个街区，不同宗教的信众和不信教的人都是同胞，都可以为共同事务建言献策、贡献力量。
+
+苏林总书记、国家主席强调，党和国家始终坚持尊重并保障每个人的信仰和宗教自由。每个人都有信仰或不信仰任何宗教的权利。各宗教在法律面前一律平等。
+
+苏林总书记、国家主席要求，各级党委和政府应定期与佛教界高僧大德及信众会面，认真听取他们对孩子教育、民众生计以及地方发展方向等问题的意见，确保佛教信众充分享有作为国家主人应有的权利并履行相应责任。政府指示民族与宗教部与各地方协调，指导实施将于2027年1月1日起生效的2026年《信仰和宗教法》。
+
+苏林总书记、国家主席强调，国家机关必须彻底解决属于自身职权范围内的事务。各级祖国阵线组织应如实反映民众的愿望，监督各项建议的处理情况，并向民众反馈处理结果。（完）
+
+標籤：越南佛教教会、佛教代表大会、越共中央总书记、国家主席、苏林、'越南佛教教会、苏林'
+
+
+---
 ### 从文化资源到越南IP：文学宝库蕴藏巨大潜力
 
 *2026-12-20 12:09｜Nhan Dan Online*
 
 作为一部诞生于80多年前的儿童文学作品中的主人公，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《福尔摩斯探案集》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p/vnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p%2Fvnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp&q=75"></div>
 
 文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
 
@@ -1477,51 +1529,3 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 导演云程同样指出了当前面临的三大瓶颈，即缺乏着眼长远且注重生态联动的IP开发思维；市场缺乏具有突破性的越南本土原创模式，仍偏爱引进国外成熟模式；缺乏具备战略眼光且愿意耐心陪伴成长的投资者。在他看来，打造文化IP是一场马拉松，需要真正笃信越南文化软实力的投资者，而非仅仅追逐眼前短期营收的资本。（完）
 
 標籤：文化资源、越南IP、文学宝库、'文化资源、文学宝库'
-
-
----
-### 越南将在新加坡和泰国举办系列文化交流活动
-
-*2026-12-18 23:59｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug/giaolluusua.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
-
-在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
-
-在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
-
-此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
-
-越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动越南与新加坡和泰国的全面战略伙伴关系不断深入发展。（完）
-
-標籤：新加坡、泰国、文化交流、战略伙伴关系、'新加坡、战略伙伴关系'
-
-
----
-### 大力推广大叻“千花之城”亲善好客、富有特色的形象
-
-*2026-12-18 18:25｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y/vnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-据越通社报道，为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。
-
-在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
-
-据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。
-
-国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。
-
-大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。
-
-大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。
-
-大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。
-
-主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。
-
-林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
-
-標籤：大叻、千花之城、大叻花卉节、亲善好客、'大叻、亲善好客'

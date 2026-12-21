@@ -28,7 +28,7 @@ OpenAI shuts down an experiment after a group of AI agents began pursuing their 
 
 
 ---
-### Snap election could be called in Malaysia after governing coalition quits
+### Snap election on cards in Malaysia as several ministers quit government
 
 *2026-12-21 11:50｜Claire Campbell and Girish Sawlani*
 

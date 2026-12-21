@@ -16,7 +16,7 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 ---
 ### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 13:03*
+*2026-12-21 16:25*
 
 Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
@@ -46,6 +46,14 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
+### Aliens and Terminator actor Lance Henriksen dies at 86
+
+*2026-12-21 13:01*
+
+The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+
+
+---
 ### Hormuz ship attacks reach new weekly record
 
 *2026-12-21 14:02*
@@ -59,14 +67,6 @@ Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and n
 *2026-12-21 14:44*
 
 The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
-
-
----
-### Aliens and Terminator actor Lance Henriksen dies at 86
-
-*2026-12-21 13:01*
-
-The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
 
 
 ---
@@ -176,41 +176,9 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 ---
 ### 'A whole city is in mourning': Tributes paid to three killed after house fire
 
-*2026-12-21 15:20*
+*2026-12-21 16:42*
 
 Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
-
-
----
-### Government says councils confident they can offer rough sleepers route off street by Christmas
-
-*2026-12-21 13:49*
-
-The data does not show how many people accepted offers or what they were offered.
-
-
----
-### Our boy was our whole world, say parents whose son died on their wedding day
-
-*2026-12-21 11:49*
-
-Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
-
-
----
-### Lawsuit challenges Trump renaming of Lake Ontario to Lake America
-
-*2026-12-21 15:23*
-
-The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
-
-
----
-### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
-
-*2026-12-21 06:31*
-
-The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
 
 
 ---
@@ -222,11 +190,43 @@ The gold proof £5 coin from the collection found in mid Wales sold for £2,700 
 
 
 ---
+### Boy, 16, dies and two teens arrested after e-motorbike crash
+
+*2026-12-21 16:30*
+
+Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
+
+
+---
+### Lawsuit challenges Trump renaming of Lake Ontario to Lake America
+
+*2026-12-21 15:23*
+
+The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
+
+
+---
 ### Shoplifter with homemade 'flamethrower' jailed for eight years
 
 *2026-12-21 09:03*
 
 James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
+
+
+---
+### Our boy was our whole world, say parents whose son died on their wedding day
+
+*2026-12-21 11:49*
+
+Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
+
+
+---
+### Moment woman calls 999 for 'giant spider' near child's bedroom
+
+*2026-12-21 14:36*
+
+The woman said she "cannot cope" with the spider but was told an officer would not attend.
 
 
 ---
@@ -251,6 +251,14 @@ Manchester United need to buy their way out of trouble at the bottom of the Prem
 *2026-12-21 12:35*
 
 England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
+
+
+---
+### 'She's world-class' - Greaves' stock continues to rise
+
+*2026-12-21 15:59*
+
+Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 
 
 ---
@@ -283,11 +291,3 @@ Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for th
 *2026-12-21 13:16*
 
 The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.
-
-
----
-### Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points
-
-*2026-12-21 14:22*
-
-An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.

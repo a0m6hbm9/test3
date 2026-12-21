@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/r/16WmYYwnaiH/
+
+*2026-12-21 16:09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/16WmYYwnaiH/
+
+
+---
 ### 11:30A
 
 *2026-12-21 15:35｜Cofacts 真的假的（社群查核資料）*
@@ -2485,11 +2493,3 @@ https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr
 *2026-12-20 12:32｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/ERlrjKAzo
-
-
----
-### 好市多線上購物黑鑽會員生日禮🖤十二月壽星滿$5,000折$500，當月底前，結帳輸入em2612-AKK9-TAKB-LTLL享優惠！
-
-*2026-12-20 12:11｜Cofacts 真的假的（社群查核資料）*
-
-好市多線上購物黑鑽會員生日禮🖤十二月壽星滿$5,000折$500，當月底前，結帳輸入em2612-AKK9-TAKB-LTLL享優惠！

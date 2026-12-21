@@ -1024,11 +1024,47 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
+### 消息：获GIC支持的印度班丹金融服务探讨2027年上市
+
+*2026-12-22 00:39｜联合早报*
+
+消息：获GIC支持的印度班丹金融服务探讨2027年上市 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
+
+三名知情银行家星期一（12月21日）透露，获得 新加坡政府投资公司 （GIC）支持的印度班丹金融服务（Bandhan Financial Services），已开始与投资银行进行初步洽谈，探讨在2027年首次公开售股（IPO）的可能性。此前，公司已搁置出售战略性股权的计划。
+
+路透社星期一发自孟买的报道引述其中一名银行家指出，这可能成为印度明年规模最大的金融服务业上市项目之一。
+
+根据伦敦证券交易所集团（LSEG）的数据，截至12月17日，印度今年的IPO集资额约为201亿4000万美元，共有约290家公司上市，在全球排名第三，仅次于美国和中国。
+
+三名银行家说，班丹金融服务正探讨上市计划，让部分长期股东有机会退出投资。由于相关讨论仍属非公开，他们不愿具名。
+
+新加坡政府投资公司和国际金融公司（IFC）分别持有班丹金融服务16.7%和13.6%的股权，两者投资这家公司已有超过10年。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
+
+班丹金融服务是印度储备银行注册的核心投资公司（Core Investment Company，简称CIC），也是班丹集团的发起人及投资控股实体，旗下包括班丹金融控股和班丹银行。
+
+上述其中一名银行家说：“这家核心投资公司正考虑在未来七至八个月内上市。”
+
+三名银行家透露，Axis Capital、杰富瑞（Jefferies）和高盛是公司接洽的投资银行之一，以协助筹备拟议中的上市计划。
+
+另一名知情银行家说：“外国股东认为，相比以较低估值出售战略性股权，通过IPO减持股权是更好的选择。”
+
+班丹金融控股持有班丹银行 35.77%的股权。班丹银行自2018年上市以来，股价已下跌72%。
+
+班丹金融控股、高盛、杰富瑞和Axis Capital均未回复电邮询问。
+
+標籤：印度、新加坡政府投资公司、首次公开售股
+
+
+---
 ### 美国收紧晶片管制 新加坡数据中心投资为何仍升温？
 
 *2026-12-21 22:31｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe92974cc266764ccb4677f6702c13dcb91b28a4f11b80db42347aa4cbee70ddf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据BMI今年7月的报告，新加坡拥有66座在运营的数据中心，总容量超1.46吉瓦（等于1460兆瓦），马来西亚和印度尼西亚两国合计也不及这个容量。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e92974cc266764ccb4677f6702c13dcb91b28a4f11b80db42347aa4cbee70ddf?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据BMI今年7月的报告，新加坡拥有66座在运营的数据中心，总容量超1.46吉瓦（等于1460兆瓦），马来西亚和印度尼西亚两国合计也不及这个容量。 （档案照片）</em></p>
 
 尽管 美国在11月中宣布 针对新加坡等五国更严格的先进半导体出口管制，亚马逊云科技（AWS）和冬海集团（Sea）仍在 12月分别宣布在新加坡推进100兆瓦 和40兆瓦的数据中心项目。新管制是否影响新加坡数据中心领域接下来的发展，备受关注。
 
@@ -1042,9 +1078,9 @@ BMI答复《联合早报》询问时指出，新管制对新加坡零售型托�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0?w=1200&ssl=1&quality=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa6eb3d908947de91fd84846eeec9c2646c49896d0f7a746f4623286affbc501&q=75"></div><p align="center"><em>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa6eb3d908947de91fd84846eeec9c2646c49896d0f7a746f4623286affbc501?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ef2abe246b328514881f4c7904f3832765db59838a12e30401588006e6049b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ef2abe246b328514881f4c7904f3832765db59838a12e30401588006e6049b4?w=1200&ssl=1&quality=75"></div>
 
 不过，BMI也指出，新管制针对向中国人工智能（AI）公司出租GPU算力的超大规模云服务商及新兴云服务商（neoclouds），因此下行风险主要会集中在拥有大型中国客户群的批发型托管（wholesale colocation）数据中心运营商身上。
 
@@ -1104,7 +1140,7 @@ BMI分析师认为，新加坡应能保持东南亚优质数据中心枢纽的�
 
 双方也同意在12月21日下午4时前撤回各自发起的诉讼。不过，卓越自动系统提醒，截至文告发布时，相关法律程序尚未正式撤销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F349d212a2821c9759b95cae0d7c63b4f2c30eac4ef4d47e3b17047013e769fbc&q=75"></div><p align="center"><em>遭前保荐机构申请清盘 卓越自动系统陷财务与除牌危机</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/349d212a2821c9759b95cae0d7c63b4f2c30eac4ef4d47e3b17047013e769fbc?w=1200&ssl=1&quality=75"></div><p align="center"><em>遭前保荐机构申请清盘 卓越自动系统陷财务与除牌危机</em></p>
 
 这起纠纷源于ZICO Capital向卓越自动系统追讨拖欠的服务费。今年7月，ZICO Capital向公司发出涉及约64万3500元款项（包括利息）的法定追债信。卓越自动系统对有关索偿提出异议，并入禀法庭，向ZICO Capital索偿约679万元及利息。
 
@@ -1134,7 +1170,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 每股1.5分的献议价，比公司股票上星期四（17日）的最后成交价1.4分高出7.14%，较过去一个月的成交量加权平均股价高出15.38%，与过去三个月和六个月的平均股价持平，但比过去12个月的平均股价低11.76%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
 
 这项收购献议的生效条件是，截至献议截止时，黄德华与一致行动方的合计持股须超过公司总投票权的50%。
 
@@ -1210,7 +1246,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 涉违反烟霾污染法被调查 益资源已向环境局提交文件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30?w=1200&ssl=1&quality=75"></div>
 
 三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%
 
@@ -1414,34 +1450,6 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 
 ---
-### 涉违反烟霾污染法被调查 益资源已向环境局提交文件
-
-*2026-12-21 18:22｜李蕙心*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbf37c0f981a322cf6c1bb015bd55011c3c45db4c0584768d33978cb51187230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>益资源因涉嫌违反《2014年跨境烟霾污染法令》而被当局调查。其他同时被调查的公司还包括丰益国际、金光农业资源和印多福农业资源。图为新加坡今年10月的烟霾情况。 （档案照片）</em></p>
-
-涉嫌违反跨境烟霾污染法令的益资源（First Resources）表明，已向 国家环境局 提交相关文件和信息。
-
-公司星期一（12月21日）发布文告说，已于12月18日向环境局提交回应，以及相关文件和信息，同时也回复了环境局12月8日发出的后续通知。
-
-公司指出，会继续依照适用法律法规与环境局充分合作，董事会将持续关注事态发展，并在出现重大进展时发布消息。
-
-益资源因涉嫌违反《2014年跨境烟霾污染法令》（Transboundary Haze Pollution Act 2014）而被当局调查。其他同时被调查的公司还包括 丰益国际 （Wilmar International）、金光农业资源（Golden Agri-Resources）和印多福农业资源（Indofood Agri Resources）。
-
-益资源也因涉嫌违反森林砍伐相关规定， 遭全球食品巨头雀巢（Nestlé）和大宗商品贸易商邦吉（Bunge）列入拒购名单 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d&q=75"></div><p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30&q=75"></div><p align="center"><em>三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%</em></p>
-
-益资源股价星期一上升2.64%，报2.33元。
-
-更多新加坡股市信息，请 点击这里 前往。
-
-標籤：烟霾、污染、丰益国际、国家环境局
-
-
----
 ### 安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难
 
 *2026-12-22 00:02｜萧郡瑜*
@@ -1484,7 +1492,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 *2026-12-21 23:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a5a1d775f256681fb7d9f8541ee9debb799da350fca0a3a8c2644d784cd082e?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国阵及巫统主席阿末扎希说，首相安华当天下午宣布新副首相，只是企图在制造巫统的分裂。 （马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91e14894714fe84a943009dbf903a2f89c8e1e01b5fd6e0d2f0e5d218f963167?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国阵及巫统主席阿末扎希（前排中）星期一（12月21日）晚上在总部召开紧急会议后宣布，巫统最高理事会一致议决，拒绝任何内阁职位的献议，并重申不再与首相安华领导的希望联盟合作。 （星洲日报）</em></p>
 
 马来西亚 国阵及巫统主席 阿末扎希 说，巫统全体最高理事一致通过，所有来自国阵与巫统的正副部长，将一同坚守退出团结政府的立场。
 

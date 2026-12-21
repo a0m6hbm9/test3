@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T15:54:41+00:00</updated>
+  <updated>2026-12-21T16:42:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
     <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T13:03:48+00:00</updated>
+    <updated>2026-12-21T16:25:12+00:00</updated>
     <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
     <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T13:03:48+00:00</published>
+    <published>2026-12-21T16:25:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
@@ -71,6 +71,16 @@
     <published>2026-12-21T10:11:38+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
+    <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
+    <updated>2026-12-21T13:01:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
+    <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
+    <published>2026-12-21T13:01:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
     <title>Hormuz ship attacks reach new weekly record</title>
     <updated>2026-12-21T14:02:10+00:00</updated>
@@ -89,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crjww3pj4pzyo"/>
     <summary>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.</summary>
     <published>2026-12-21T14:44:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
-    <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
-    <updated>2026-12-21T13:01:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
-    <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
-    <published>2026-12-21T13:01:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
@@ -233,52 +233,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9335jden2xo</id>
     <title>'A whole city is in mourning': Tributes paid to three killed after house fire</title>
-    <updated>2026-12-21T15:20:55+00:00</updated>
+    <updated>2026-12-21T16:42:49+00:00</updated>
     <content type="html"><![CDATA[<p>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm9335jden2xo"/>
     <summary>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.</summary>
-    <published>2026-12-21T15:20:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
-    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
-    <updated>2026-12-21T13:49:54+00:00</updated>
-    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
-    <summary>The data does not show how many people accepted offers or what they were offered.</summary>
-    <published>2026-12-21T13:49:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
-    <title>Our boy was our whole world, say parents whose son died on their wedding day</title>
-    <updated>2026-12-21T11:49:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o"/>
-    <summary>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.</summary>
-    <published>2026-12-21T11:49:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99dp90v28o</id>
-    <title>Lawsuit challenges Trump renaming of Lake Ontario to Lake America</title>
-    <updated>2026-12-21T15:23:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o"/>
-    <summary>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.</summary>
-    <published>2026-12-21T15:23:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
-    <title>Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet</title>
-    <updated>2026-12-21T06:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz6q5zy4v1go"/>
-    <summary>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.</summary>
-    <published>2026-12-21T06:31:12+00:00</published>
+    <published>2026-12-21T16:42:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9884k78rdyo</id>
@@ -291,6 +251,26 @@
     <published>2026-12-21T12:21:30+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo</id>
+    <title>Boy, 16, dies and two teens arrested after e-motorbike crash</title>
+    <updated>2026-12-21T16:30:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"/>
+    <summary>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.</summary>
+    <published>2026-12-21T16:30:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6d99dp90v28o</id>
+    <title>Lawsuit challenges Trump renaming of Lake Ontario to Lake America</title>
+    <updated>2026-12-21T15:23:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o"/>
+    <summary>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.</summary>
+    <published>2026-12-21T15:23:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm899wxqw828o</id>
     <title>Shoplifter with homemade 'flamethrower' jailed for eight years</title>
     <updated>2026-12-21T09:03:42+00:00</updated>
@@ -299,6 +279,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cm899wxqw828o"/>
     <summary>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.</summary>
     <published>2026-12-21T09:03:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
+    <title>Our boy was our whole world, say parents whose son died on their wedding day</title>
+    <updated>2026-12-21T11:49:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o"/>
+    <summary>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.</summary>
+    <published>2026-12-21T11:49:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cq1kk3291jlvo</id>
+    <title>Moment woman calls 999 for 'giant spider' near child's bedroom</title>
+    <updated>2026-12-21T14:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The woman said she "cannot cope" with the spider but was told an officer would not attend.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cq1kk3291jlvo"/>
+    <summary>The woman said she "cannot cope" with the spider but was told an officer would not attend.</summary>
+    <published>2026-12-21T14:36:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -329,6 +329,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
     <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
     <published>2026-12-21T12:35:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>'She's world-class' - Greaves' stock continues to rise</title>
+    <updated>2026-12-21T15:59:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
+    <published>2026-12-21T15:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
@@ -369,15 +379,5 @@
     <link href="https://www.bbc.co.uk/news/articles/c5744lry7g0po"/>
     <summary>The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.</summary>
     <published>2026-12-21T13:16:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o</id>
-    <title>Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points</title>
-    <updated>2026-12-21T14:22:07+00:00</updated>
-    <content type="html"><![CDATA[<p>An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o"/>
-    <summary>An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.</summary>
-    <published>2026-12-21T14:22:07+00:00</published>
   </entry>
 </feed>

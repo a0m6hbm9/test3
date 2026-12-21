@@ -18,7 +18,7 @@
 
 中國旅客說：「特別期待，想透過這次第一次首發，感受一下沿途的這些風光，貝加爾湖的風光。」中國官媒報導，這列車去程為V3，回程則為V4，如今睽違6年後復駛，除了加強中蒙俄3個國家經貿往來，也積極搶攻國際觀光市場。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
 
@@ -170,7 +170,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114372.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
 標籤：排隊、麻糬、祭祖、冬至
 
@@ -258,6 +258,54 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 
 ---
+### 北車大廳「黑白格」移工席地坐　台鐵未勸阻稱：開放空間 - 生活
+
+*2026-12-21 12:25｜華視新聞網*
+
+北車大廳「黑白格」移工席地坐 台鐵未勸阻稱：開放空間
+
+台北車站的「黑白格大廳」到底能不能席地而坐？有民眾因此與台鐵值班站長爆發爭執，20日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲，活動結束後，有不少移工在北車大廳內坐著聚會，引發民眾不滿，質疑台鐵疑為何不驅趕或開罰。不過台鐵公司也強調，大廳本就是開放性公共空間，如果有影響通行或違反站區管理，會進行勸導及必要措施。
+
+民眾VS.台北車站副站長說：「(罰)700塊，(尊重你們表達的意見)，我們這邊大廳有開放，(這裡不能坐)。」台北車站大廳內，一名婦人情緒激動與台鐵人員爭論，起因是她認為，大廳內不該有人席地而坐。
+
+民眾VS.台北車站副站長VS.鐵路警察說：「你要檢舉哪條，有這麼多警察這邊也是接受，如果你要檢舉，他違反什麼法也是要有理。」婦人質疑為何不依法開罰，或勸導大廳內坐著的外籍移工離開，鐵路警察則告知婦人，他們並未違反法規，台鐵人員也耐心解釋，民眾VS.台北車站副站長說：「這個地方就是開放給大家，(沒有開放)，就像您也是可以來這邊表達您的意見這樣。」
+
+衝突場面就發生在昨(20)日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲爭取自身權益，活動結束以後，有不少移工聚集在車站大廳內席地而坐，引發婦人不滿。民眾VS.台北車站副站長說：「不能坐在這裡，(我們有公告)。」
+
+事件迅速在網路上引發熱議，有網友認為部分台灣人也會坐在大廳，不該特別針對外籍移工，不過也有民眾認為這樣確實影響動線，擔心發生緊急事件時逃生路線受阻。
+
+台鐵強調，黑白格多功能展演區屬「開放性公共空間」，秉持維護旅客通行安全，公共秩序及環境整潔的原則，如有影響通行會進行勸導，也就是說大廳在未出租舉辦活動時，可以席地而坐不過禁止躺臥，車站通道等區域才是禁止坐躺臥，屢勸不聽可開罰7500元。
+
+不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110111.jpg"></div>
+
+標籤：台鐵、台北車站、大廳、北車、移工、黑白格
+
+
+---
+### 「細漢達達」與妻同行遭開槍奪命　爆槍手蹲點多時 - 社會
+
+*2026-12-21 12:10｜華視新聞網*
+
+「細漢達達」與妻同行遭開槍奪命 爆槍手蹲點多時
+
+高雄苓雅區昨(20)日發生槍擊命案！綽號「細漢達達」的林姓角頭，下午4點多和妻子、友人，從一處私人招待所出來，過馬路到對面準備上車時，遭一旁埋伏多時的黑衣槍手近距離連開五槍，送醫後不治，槍手開完槍後立刻逃到屏東滅證，目前警方全力緝凶中，而林姓死者家人上午抵達殯儀，撐黑傘相當低調。
+
+身穿黑衣，戴著口罩及帽子的槍手，20日下午在小巷徘徊，埋伏等著，綽號「細漢達達」的林姓角頭現身，他數度來回街頭，探頭觀察行徑鬼祟，直到細漢達達出現後，他迅速跑上前連開數槍，隨後再快步逃離現場，光天化日，突然傳出好幾聲槍響，嚇壞附近民眾。附近民眾說：「我有聽到槍聲，他差不多10秒鐘的時間，就跑去他的車上車開走了，開他自己開來的車子逃離。」
+
+而開槍的嫌犯，更像是經過縝密計畫，精準下手後，迅速開車逃到屏東萬丹燒毀作案車輛，而細漢達達最終傷重不治，載他送往醫院的白色車輛，留下血跡。記者VS.附近民眾說：「(這附近會有很複雜的人進出嗎)，不會，我們這邊很單純。」
+
+高雄爆發這起槍擊命案，而細漢達達，生前其實曾捲入多起糾紛，今年7月他經營的餐酒館，遭多名惡煞上門砸店，傳出風波背後，疑似牽扯地方勢力的恩怨糾葛，砸店，砸店前一晚，一名綽號「大漢達達」的李姓角頭，在社群上發文嗆「細漢達達」，控訴他忘恩負義過河拆橋，聲稱如果再不自我檢討，就要替天行道。兩人疑似早有糾葛恩怨，而幾個月後，就爆發喋血事件，這起槍擊命案背後，究竟是否跟過去地方勢力糾紛有關，目前警方全力追查嫌犯身分，抽絲剝繭要來釐清調查。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114063.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114064.jpg"></div>
+
+標籤：槍手、角頭、槍擊
+
+
+---
 ### 台鐵台南站鋼琴「面臨限演」著作權爭議引熱議 - 社會
 
 *2026-12-20 12:55｜華視新聞網*
@@ -280,9 +328,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 律師表示長期將鋼琴放在大廳彈奏是否屬於非經常性活動，未來將成為法律重要爭點，若演奏人無法主張合理使用，除了刑事責任，還可能面臨侵權行為的高額賠償金，提醒前來體驗的旅客自行注意，以免觸法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610303095767.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610303095767.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F54%2Fb7%2Fd1%2F3254b7d1a5af722e241b35efc8c94130.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/32/54/b7/d1/3254b7d1a5af722e241b35efc8c94130.webp"></div>
 
 標籤：鋼琴、台南、台鐵、著作權、爭議
 
@@ -294,7 +342,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -340,61 +388,17 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
 標籤：自來水、台南、停水、台水
-
-
----
-### 「細漢達達」與妻同行遭開槍奪命　爆槍手蹲點多時 - 社會
-
-*2026-12-21 12:10｜華視新聞網*
-
-「細漢達達」與妻同行遭開槍奪命 爆槍手蹲點多時
-
-高雄苓雅區昨(20)日發生槍擊命案！綽號「細漢達達」的林姓角頭，下午4點多和妻子、友人，從一處私人招待所出來，過馬路到對面準備上車時，遭一旁埋伏多時的黑衣槍手近距離連開五槍，送醫後不治，槍手開完槍後立刻逃到屏東滅證，目前警方全力緝凶中，而林姓死者家人上午抵達殯儀，撐黑傘相當低調。
-
-身穿黑衣，戴著口罩及帽子的槍手，20日下午在小巷徘徊，埋伏等著，綽號「細漢達達」的林姓角頭現身，他數度來回街頭，探頭觀察行徑鬼祟，直到細漢達達出現後，他迅速跑上前連開數槍，隨後再快步逃離現場，光天化日，突然傳出好幾聲槍響，嚇壞附近民眾。附近民眾說：「我有聽到槍聲，他差不多10秒鐘的時間，就跑去他的車上車開走了，開他自己開來的車子逃離。」
-
-而開槍的嫌犯，更像是經過縝密計畫，精準下手後，迅速開車逃到屏東萬丹燒毀作案車輛，而細漢達達最終傷重不治，載他送往醫院的白色車輛，留下血跡。記者VS.附近民眾說：「(這附近會有很複雜的人進出嗎)，不會，我們這邊很單純。」
-
-高雄爆發這起槍擊命案，而細漢達達，生前其實曾捲入多起糾紛，今年7月他經營的餐酒館，遭多名惡煞上門砸店，傳出風波背後，疑似牽扯地方勢力的恩怨糾葛，砸店，砸店前一晚，一名綽號「大漢達達」的李姓角頭，在社群上發文嗆「細漢達達」，控訴他忘恩負義過河拆橋，聲稱如果再不自我檢討，就要替天行道。兩人疑似早有糾葛恩怨，而幾個月後，就爆發喋血事件，這起槍擊命案背後，究竟是否跟過去地方勢力糾紛有關，目前警方全力追查嫌犯身分，抽絲剝繭要來釐清調查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114063.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114064.jpg&q=75"></div>
-
-標籤：槍手、角頭、槍擊
-
-
----
-### 原美軍諾克斯級巡防艦　宜陽艦服役逾半世紀 - 政治
-
-*2026-12-19 09:00｜華視新聞網*
-
-原美軍諾克斯級巡防艦 宜陽艦服役逾半世紀
-
-發生火警的「宜陽號巡防艦」，在美、台兩國海軍服役合計已經超過50年，不僅是台灣東部海域的反潛主力，去年元宵節更曾在海上第一線，與共軍淮北艦無線電喊話應處，戰備表現亮眼，後續修復與戰力銜接，也成為外界關注焦點。
-
-去年元宵節共軍淮北艦，在台灣周邊海域巡航時，透過無線電隔空喊話，當時站在第一線近距離監控應處的，正是海軍宜陽艦。海軍宜陽艦VS.解放軍淮北艦(114.2.12)說：「中國海軍淮北艦叫，我是宜陽艦，請回答。」這艘舷號939的宜陽艦，前身是美國海軍諾克斯級巡防艦，1974年在美軍服役，1998年移交台灣，1999年正式成軍，在美、台兩國服役時間加起來，已經超過50年，肩負深水海域的水下監控重任。
-
-戰略學專家林穎佑說：「它的最主要任務在做偵蒐反潛，那因為有拖曳聲納所以它其實在這一個，潛艦攻擊或偵蒐上面有它比較重要的一個位置。」不僅水下反潛戰力強大，2006年完成「武三化」改裝後，強化了區域防空能力，近年面對共軍頻頻擾台，宜陽艦屢屢站在最前線，2023年解放軍環台軍演，它曾在東部外海緊盯共軍徐州號，雙方一度逼近到只剩5海里。戰備表現亮眼，如今卻在維修期間傳出火警，後續修復與戰力銜接，也成為外界關注焦點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
-
-標籤：火警、巡防艦、宜陽號
 
 
 ---
@@ -520,11 +524,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114022.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
