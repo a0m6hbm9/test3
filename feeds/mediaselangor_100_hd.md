@@ -2,7 +2,7 @@
 
 *2026-12-21 11:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/04/f28e4027a713ed5ca65fb022f2254a44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2F6ccf9b1ac27d4512e695f6601fc88854.jpg&q=75"></div>
 
@@ -216,7 +216,7 @@
 
 对于部分受害者而言，如何获得适当援助，以及通过法律途径寻求公道，仍是一大挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/04/f28e4027a713ed5ca65fb022f2254a44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1076b5b9fd67b0cfbf3c34ad53a50190.jpg&q=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
 
@@ -892,7 +892,7 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F74e3d7d9fbd459bbf589b02fffada90a.png&q=75"></div><p align="center"><em>东铁雪州第9段隧道 建设完成65%！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F01%2F48ff1b81b4be7a3518c87930dc0ee15c.jpg&q=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/01/48ff1b81b4be7a3518c87930dc0ee15c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
 
 北海道外海发生7.4级地震 当局发布一周大型地震警示
 
@@ -2438,7 +2438,7 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 “废车拖走只是第一步，更大的问题在后面：很多车主根本不来认领，导致车库愈堆愈满，管理成本不断增加，这对地方政府是一大负担。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
@@ -2654,7 +2654,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 下一篇，《雪兰莪媒体》将带读者走进Car Medic——一间合法废车处理中心，追踪一辆废车的解体全过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
@@ -3542,7 +3542,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
@@ -3644,11 +3644,11 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 适耕庄热浪沙滩的游乐园充满梦幻少女感，是新晋的打卡景点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
@@ -3690,7 +3690,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 （摄影：FIKRI YUSOF/SELANGORKINI）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3814,7 +3814,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 📍 643-C,Tkt Bawah,Jalan Merdeka,Kg.Baru Ampang 68000,Selangor.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3944,13 +3944,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 双溪威新村历史文物馆是雪兰莪州首个设立历史文物馆的新村（摄影：Remy Ariffin/Media Selangor）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -4006,13 +4006,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 2025雪州旅游年的项目和活动多达60多个，并特别推广与注重生态旅游、农业、艺术和文化等几个领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -4360,7 +4360,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
@@ -4446,13 +4446,13 @@ klang_tourism_19&20：
 
 新春庆典与游行怎能少得了舞龙呢！（摄影：NUR ADIBAH AHMAD IZAM/MEDIASELANGOR）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、RENCANA PILIHAN、SELANGOR、TOURISM
 
@@ -4808,13 +4808,13 @@ klang_tourism_19&20：
 
 雪州旅游局将推出多达60项活动，重点推广州内的生态、农业、艺术和文化等多个领域的旅游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F806e4e3b04c94898eb664fa38332f69e.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/806e4e3b04c94898eb664fa38332f69e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
 標籤：HEADERAD、SELANGOR、TOURISM
 
@@ -4870,9 +4870,9 @@ klang_tourism_19&20：
 
 雪州有许多宝藏景点等待大家挖掘。（雪州旅游局照片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
@@ -4908,7 +4908,7 @@ klang_tourism_19&20：
 
 雪州旅游展惊喜连连 民众游客争相探索隐藏景点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=1200&ssl=1&quality=75"></div>
 
 鼓浪屿号停靠巴生港口 雪州旅游业迎新契机
 

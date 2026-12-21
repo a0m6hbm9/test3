@@ -3096,7 +3096,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在朗松小修院，各位代表听取了有关这座具有东西方文化交融特色的建筑工程形成与发展历程的介绍，同时了解了朗松印刷厂所发挥的作用。通过展出的图片、文献资料、早期印刷书籍及各类出版物，代表们有机会进一步了解一个多世纪前这片土地上的印刷、出版和知识传播活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH%2F1512gl2.jpg.avif&q=75"></div><p align="center"><em>1512gl2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH/1512gl2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1512gl2.jpg</em></p>
 
 各位代表在银塔合影。
 

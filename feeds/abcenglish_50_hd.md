@@ -1,3 +1,63 @@
+### Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path
+
+*2026-12-21 20:49｜Matt Garrick*
+
+A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.
+
+標籤：NT CLP、Liberals、Political Leadership
+
+
+---
+### Yemen's war is crippling its economy. Now its people are paying the price
+
+*2026-12-21 20:36｜Matthew Doran and Sami Sockol*
+
+In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.
+
+標籤：Unrest, Conflict and War、World Politics、Economy、Civil War
+
+
+---
+### Railway carriage becomes refuge after couple loses home to bushfires
+
+*2026-12-21 20:33｜Jack Colantuono*
+
+A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.
+
+標籤：Bushfires、Property Prices
+
+
+---
+### Woman's $7,000 energy debt slashed after move into energy-efficient rental
+
+*2026-12-21 20:30｜James Wakelin*
+
+An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.
+
+標籤：Utilities、Cost of Living、Energy Markets
+
+
+---
+### Endangered seahorses find new home beneath Sydney Harbour's boats
+
+*2026-12-21 20:30｜Gavin Coote*
+
+Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.
+
+標籤：Marine Biology、Science、Conservation
+
+
+---
+### Live: Santa rally hopes for ASX as Wall Street gains
+
+*2026-12-21 20:23｜Jessica Irvine*
+
+The ASX is poised for a fourth consecutive day of gains after Wall Street advanced, despite a slump in AI firm Anthropic shares. Follow the day's financial news and insights from our specialist business reporters on the live blog.
+
+標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
+
+
+---
 ### Police investigate fatal shooting in Geelong
 
 *2026-12-21 20:08*
@@ -38,11 +98,11 @@ Despite dozens of calls to aged care facilities across more than 120 kilometres,
 
 
 ---
-### Smith urges Australia to find 'old school' cricket after Adelaide loss
+### Smith urges Australia to find 'old-school' cricket after Adelaide loss
 
 *2026-12-21 19:37*
 
-Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.
+Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.
 
 標籤：Cricket、Sport
 
@@ -58,7 +118,7 @@ A 24-year-old woman was arrested after the one-year-old boy died from injuries s
 
 
 ---
-### Why coroner dismissed NSW Police theory on how William Tyrrell vanished
+### How account of William Tyrrell's 'best friend' helped dismiss foster mum theory
 
 *2026-12-21 19:30｜Lia Harris*
 
@@ -78,7 +138,7 @@ Fifty years after fleeing her violent husband, Helen Cummings still feels lucky 
 
 
 ---
-### Temperatures in 40s and winds to bring catastrophic fire danger to SA
+### Fire bans across most of SA today, as overnight records broken
 
 *2026-12-21 19:11｜Matthew Ward Agius*
 
@@ -168,7 +228,7 @@ Tasmania's temperature records could be broken today as a band of hot air brings
 
 
 ---
-### Total fire ban as Victoria swelters through summer solstice scorcher
+### Melbourne and Geelong forecast to hit top of 41 degrees
 
 *2026-12-21 18:09｜Alex Sinnott*
 
@@ -185,63 +245,3 @@ Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak
 The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.
 
 標籤：World Politics、Trade、Security Intelligence、Computer Science
-
-
----
-### China is a trading powerhouse, but its domestic economy is on the ropes
-
-*2026-12-21 18:00｜Ian Verrender*
-
-China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.
-
-標籤：Economy、Trade、Manufacturing、World Politics
-
-
----
-### Rising Aussie teen tennis star eyeing off big things
-
-*2026-12-21 18:00｜Jessica Stewart*
-
-Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.
-
-標籤：Tennis、Sport
-
-
----
-### No easy fixes as national cabinet confronts cyber attacks
-
-*2026-12-21 18:00｜Clare Armstrong*
-
-State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.
-
-標籤：Cyber Crime、Security Intelligence、Federal - State Issues
-
-
----
-### Liquidator's report finds sunscreen maker struggling financially before collapse
-
-*2026-12-21 18:00｜Rachel Carbonell and Pat McGrath*
-
-The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
-
-標籤：Health、Business, Economics and Finance、Skin Cancer
-
-
----
-### As Queensland mulls changes to laws on nitrous oxide, victims speak out
-
-*2026-12-21 18:00｜Myles Houlbrook-Walk*
-
-Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
-
-標籤：Substance Abuse、Drugs
-
-
----
-### 10 movies that had our critics rushing back to the cinema
-
-*2026-12-21 17:30*
-
-From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
-
-標籤：Movies、Arts, Culture and Entertainment

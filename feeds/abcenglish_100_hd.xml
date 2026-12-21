@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T20:08:22+00:00</updated>
+  <updated>2026-12-21T20:49:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,106 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846</id>
+    <title>Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path</title>
+    <updated>2026-12-21T20:49:55+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846"/>
+    <summary>A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.</summary>
+    <category term="NT CLP"/>
+    <category term="Liberals"/>
+    <category term="Political Leadership"/>
+    <published>2026-12-21T20:49:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412</id>
+    <title>Yemen's war is crippling its economy. Now its people are paying the price</title>
+    <updated>2026-12-21T20:36:51+00:00</updated>
+    <author>
+      <name>Matthew Doran and Sami Sockol</name>
+    </author>
+    <content type="html"><![CDATA[<p>In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412"/>
+    <summary>In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Economy"/>
+    <category term="Civil War"/>
+    <published>2026-12-21T20:36:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/train-carriage-home-after-black-summer-bushfires/107446868</id>
+    <title>Railway carriage becomes refuge after couple loses home to bushfires</title>
+    <updated>2026-12-21T20:33:13+00:00</updated>
+    <author>
+      <name>Jack Colantuono</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/train-carriage-home-after-black-summer-bushfires/107446868"/>
+    <summary>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.</summary>
+    <category term="Bushfires"/>
+    <category term="Property Prices"/>
+    <published>2026-12-21T20:33:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876</id>
+    <title>Woman's $7,000 energy debt slashed after move into energy-efficient rental</title>
+    <updated>2026-12-21T20:30:44+00:00</updated>
+    <author>
+      <name>James Wakelin</name>
+    </author>
+    <content type="html"><![CDATA[<p>An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876"/>
+    <summary>An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.</summary>
+    <category term="Utilities"/>
+    <category term="Cost of Living"/>
+    <category term="Energy Markets"/>
+    <published>2026-12-21T20:30:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430</id>
+    <title>Endangered seahorses find new home beneath Sydney Harbour's boats</title>
+    <updated>2026-12-21T20:30:34+00:00</updated>
+    <author>
+      <name>Gavin Coote</name>
+    </author>
+    <content type="html"><![CDATA[<p>Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"/>
+    <summary>Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.</summary>
+    <category term="Marine Biology"/>
+    <category term="Science"/>
+    <category term="Conservation"/>
+    <published>2026-12-21T20:30:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828</id>
+    <title>Live: Santa rally hopes for ASX as Wall Street gains</title>
+    <updated>2026-12-21T20:23:51+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>The ASX is poised for a fourth consecutive day of gains after Wall Street advanced, despite a slump in AI firm Anthropic shares.
+Follow the day's financial news and insights from our specialist business reporters on the live blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"/>
+    <summary>The ASX is poised for a fourth consecutive day of gains after Wall Street advanced, despite a slump in AI firm Anthropic shares.
+Follow the day's financial news and insights from our specialist business reporters on the live blog.</summary>
+    <category term="Stock Market"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Personal Finance"/>
+    <category term="Cost of Living"/>
+    <category term="Interest Rates"/>
+    <published>2026-12-21T20:23:51+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396</id>
     <title>Police investigate fatal shooting in Geelong</title>
@@ -66,12 +166,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394</id>
-    <title>Smith urges Australia to find 'old school' cricket after Adelaide loss</title>
+    <title>Smith urges Australia to find 'old-school' cricket after Adelaide loss</title>
     <updated>2026-12-21T19:37:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.
+    <content type="html"><![CDATA[<p>Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394"/>
-    <summary>Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.</summary>
+    <summary>Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-21T19:37:53+00:00</published>
@@ -89,7 +189,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842</id>
-    <title>Why coroner dismissed NSW Police theory on how William Tyrrell vanished</title>
+    <title>How account of William Tyrrell's 'best friend' helped dismiss foster mum theory</title>
     <updated>2026-12-21T19:30:10+00:00</updated>
     <author>
       <name>Lia Harris</name>
@@ -120,7 +220,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274</id>
-    <title>Temperatures in 40s and winds to bring catastrophic fire danger to SA</title>
+    <title>Fire bans across most of SA today, as overnight records broken</title>
     <updated>2026-12-21T19:11:01+00:00</updated>
     <author>
       <name>Matthew Ward Agius</name>
@@ -264,7 +364,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490</id>
-    <title>Total fire ban as Victoria swelters through summer solstice scorcher</title>
+    <title>Melbourne and Geelong forecast to hit top of 41 degrees</title>
     <updated>2026-12-21T18:09:03+00:00</updated>
     <author>
       <name>Alex Sinnott</name>
@@ -289,96 +389,5 @@
     <category term="Security Intelligence"/>
     <category term="Computer Science"/>
     <published>2026-12-21T18:01:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786</id>
-    <title>China is a trading powerhouse, but its domestic economy is on the ropes</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Ian Verrender</name>
-    </author>
-    <content type="html"><![CDATA[<p>China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786"/>
-    <summary>China's president Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.</summary>
-    <category term="Economy"/>
-    <category term="Trade"/>
-    <category term="Manufacturing"/>
-    <category term="World Politics"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508</id>
-    <title>Rising Aussie teen tennis star eyeing off big things</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Jessica Stewart</name>
-    </author>
-    <content type="html"><![CDATA[<p>Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508"/>
-    <summary>Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.</summary>
-    <category term="Tennis"/>
-    <category term="Sport"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604</id>
-    <title>No easy fixes as national cabinet confronts cyber attacks</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"/>
-    <summary>State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Security Intelligence"/>
-    <category term="Federal - State Issues"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730</id>
-    <title>Liquidator's report finds sunscreen maker struggling financially before collapse</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Rachel Carbonell and Pat McGrath</name>
-    </author>
-    <content type="html"><![CDATA[<p>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730"/>
-    <summary>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.</summary>
-    <category term="Health"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Skin Cancer"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524</id>
-    <title>As Queensland mulls changes to laws on nitrous oxide, victims speak out</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Myles Houlbrook-Walk</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524"/>
-    <summary>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.</summary>
-    <category term="Substance Abuse"/>
-    <category term="Drugs"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226</id>
-    <title>10 movies that had our critics rushing back to the cinema</title>
-    <updated>2026-12-21T17:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226"/>
-    <summary>From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-21T17:30:00+00:00</published>
   </entry>
 </feed>

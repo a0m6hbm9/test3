@@ -80,153 +80,59 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 
 ---
-### 寒冷天氣｜大帽山 -0.5度　運輸署一度「封山」　冷鋒下市民紅磡游早水
+### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
 
-*2026-12-21 08:28*
+*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
 
 寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
 
 寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07881-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07890-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08020-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
 天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07904-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+---
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07845-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1024x658.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221010321im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_0087-1024x754.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9777-1024x701.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9725-1024x672.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+標籤：天氣
 
 
 ---
 ### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
 
-*2026-12-20 17:47*
+*2026-12-20 17:47｜更新：2026-12-20 17:50｜集誌社記者*
 
 寒冷天氣警告下，今早（20日）天文台錄得 10.3 度，是今年入冬以來最低温。早上十時，得氣溫 12 度，天氣晴朗。今日日間陽光普照，有太陽的時候，頗為和暖，有時甚至感到有點熱，但當太陽被雲遮蓋，或日落後，就明顯感到寒冷，不少假日帶寵物外出的市民，也為寵物做好保暖措施。下午五時，天文台錄得氣溫 13 度天文台表示，今明兩日，市區最低氣溫九度左右，新界部分地區嚴寒，高地氣溫會接近冰點。天文台又指，因天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地，有機會出現結霜現象。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6648-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+---
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6670-1024x684.jpeg"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6665-1024x684.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6669-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6672-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6658-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+標籤：圖輯
 
 
 ---
 ### 圖輯｜又到聖誕
 
-*2026-12-19 17:13*
+*2026-12-19 17:13｜更新：2026-12-19 18:35｜集誌社記者*
 
 又到聖誕，又到聖誕⋯⋯普天同慶的聖誕節，聖誕老人偷偷爬入學校、鹿車「闖進」文化中心、外星人「佔領」了聖誕樹、街舖的聖誕裝飾熱賣，冬日的街頭，可有感受到聖誕氣氛？
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1024x654.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9502-20261218yik-YIK_9456_2-1024x684.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9504-20261215yik-YIK_8808_2-1024x666.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9505-20261214yik-YIK_8348_2-1024x695.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9503-20261215yik-YIK_8640_2-1024x684.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9506-20261214yik-YIK_8035_2-1024x695.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9507-20261214yik-YIK_8057_2-1024x714.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9508-20261214yik-YIK_8381_2-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9509-20261214yik-YIK_8410_2-1024x708.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9510-20261215yik-YIK_8672_2-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9511-20261215yik-YIK_8749_2-1024x681.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9512-20261215yik-YIK_8820_2-1024x701.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9513-20261218yik-YIK_9240_2-1024x687.jpeg"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9514-20261218yik-YIK_9331_2-1024x695.jpeg"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
-
-
 ---
-### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
 
-*2026-12-19 16:41*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220192348im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
-
-分享：
-
-天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 16</em></p>
-
-Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 17</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：圖輯、聖誕節
 
 
 ---

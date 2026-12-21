@@ -1698,67 +1698,147 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 
 ---
-### 中国航母“辽宁号”战斗群出现在钓鱼岛近海  日本战机紧急起飞对应
+### 新加坡新调查：针对Megaspeed和另外三家公司
 
-*2025-05-26 07:53｜东京特约记者 楚良一*
+*2026-12-21 21:06｜更新：2026-12-21 21:08｜肖曼*
 
-日本防卫省于25日宣布，中国海军航空母舰“辽宁号”战斗群在当日于东海、位于钓鱼岛的久场岛以北约200公里的海域航行，并进行了舰载战斗机和直升机的起降。海上自卫队派出护卫舰进行警戒监视，航空自卫队也派遣战斗机紧急升空应对。防卫省称：没发生领空侵犯。
+有新加坡公司被指控涉嫌将芯片非法转移到中国，引发美国的关注。新加坡内政部长尚穆根（K. Shanmugam）表示，该国已准备好“在必要时修改法律”，以加强对美国芯片的管控。
 
-发表时间： 26/05/2025 - 09:53
+发表时间： 21/12/2026 - 22:06 更改时间： 21/12/2026 - 22:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c13e4f34-1580-11ea-882b-005056a99247/w:1024/p:16x9/tag_reuters.com2017_binary_mtzgrqed1bm6xf1n-viewimage.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an area of South China Sea, in this undated photo taken December, 2016.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/17c5c3e4-0fe8-11ea-b56b-005056a99247/w:1024/p:16x9/Singapore-MAE.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
 
-China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an area of South China Sea, in this undated photo taken December, 2016. Reuters/路透社
+新加坡内政部长 K. Shanmugam Reuters
 
-防卫省统合幕僚监部5月25日发表公报称：
+在周日（12月20日）播出的CBS《60分钟》（60 Minutes）节目采访中，新加坡内政部长尚穆根表示，新加坡非常重视打击走私活动，并将研究“在新加坡还能采取哪些措施，以确保这里不会成为……不当行为的避风港。我们将采取必要措施——在必要时修改法律——以确保这种保障得到落实。”
 
-海上自卫队于5月25日（星期日）上午7时左右确认，位于钓鱼岛的久场岛以北约200公里的海域航行的中国舰艇共5艘，包括：
+新加坡正对 Megaspeed 公司展开新调查
 
-“辽宁号”航空母舰（舷号16，属库兹涅佐夫级）
+尚穆根还透露，新加坡正对Megaspeed公司展开一项新的调查。他说：“我们决定任命一名调查员，授予其充分权力，进入公司查阅记录、与所有相关人员交谈，全面了解该公司的营运情况。这是一项新举措。新加坡准备采取进一步行动，以满足美方要求。”
 
-2艘“052D型”导弹驱逐舰（舷号121和122，北约称“旅洋Ⅲ级”）
+新加坡当局于2025年2月首次对Megaspeed展开调查。此后，官员们禁止该公司前高管黄乐（Alice Huang）入境新加坡，理由是她向当局提供的有关其在公司任职情况的信息不属实。
 
-2艘“054A型”护卫舰（舷号515和599，北约称“江凯Ⅱ级”）
+近几周，外界对Megaspeed的审视进一步加强。科技新闻媒体The Information上个月报导说，黄乐的人脉网络曾协助将约24万枚受禁芯片转移至中国。
 
-这一航母战斗群在钓鱼群岛久场岛以北约200公里的海域航行。
+除 Megaspeed 外 再有三家公司被调查
 
-同日还确认“辽宁号”上舰载战斗机和舰载直升机的起降活动。防卫省和自卫队通过海上自卫队第6护卫队所属的“高波号”（停靠在横须贺）和第5航空群所属的P-3C巡逻机（部署于那霸）进行了警戒监视与情报收集。针对舰载战斗机的起降，航空自卫队还进行了战斗机紧急升空等应对措施。
+据路透社报导，新加坡周一（12月21日）表示，当局已找到对Megaspeed采取进一步行动的法律依据，将针对Megaspeed公司的调查范围扩大至另外三家企业，分别是Monster Investment、Aurica和Luxuriate Your Life。
 
-这是日本防卫省首次公开东海中国航母舰载机起降的情况。据自卫队相关人士透露：“虽然此前在东海也发生过中国航母舰载机的起降行为，但这次事发海域距离日本更近，因此决定公开。”
+此举旨在深入调查是否存在虚假申报行为，这些行为被指与经由新加坡非法转运先进芯片的活动有关。
 
-5月3日，中国海警局的一架直升机曾进入钓鱼岛附近日本认为是“领空”的空域。对此，防卫省相关人士表示：“目前无法确认与此次事态的关联。今后将继续密切关注中国军方的动向。”
+新加坡财政部则发表声明指出，“政府不容许企业在国际商业活动中利用其与新加坡的关联，规避或违反其它国家的法律，包括出口管制规定。”
 
-標籤：中国、日本、军事
+声明指出，云计算公司Megaspeed向新加坡会计监管部门申报的营收和资产大幅增加，“引发了对该公司及其关联实体业务活动范围和规模的疑问”。
+
+標籤：美国、人工智能、司法、中国
 
 
 ---
-### 辽宁号航母驶经台湾海峡引关注，北京称“再正常不过”
+### 英伟达芯片转运风波：美国将Megaspeed印尼子公司列入黑名单
 
-*2024-10-23 12:03｜瑞迪*
+*2026-12-18 21:24｜安娜*
 
-台湾国防部23日证实，中国辽宁号航母编队昨夜今晨，自东沙群岛附近海域经台湾海峡向北航行。事件发生在解放军在台海附近实弹演习的次日，也是在美国和加拿大两艘战舰借道台湾海峡两天之后。23日，台湾国防部长顾立雄赴立法院做专案报告时表示，倘若中共实行海上封锁， 台湾将视此为战争行为。
+美国政府周五（12月18日）将一批企业列入黑名单，其中包括新加坡Megaspeed International公司的印度尼西亚子公司。这家新加坡企业被指违反美国出口禁令，将英伟达芯片违规转运至中国。
 
-发表时间： 23/10/2024 - 14:03
+发表时间： 18/12/2026 - 22:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d71752c-9135-11ef-a68c-005056a97e36/w:1024/p:16x9/2024-10-23T015810Z_187763263_RC2DKAA73XR8_RTRMADP_3_TAIWAN-CHINA-DEFENCE.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾国防部2024年10月23日通报，中国人民解放军“辽宁号”航母编队22日至23日夜间自东沙附近海域，经过台湾海峡。图为“辽宁号”10月14日参加解放军“联合利剑-2024B"演习时情景。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/710ed0ce-fb29-11f1-83c6-93f4f5b28d02/w:1024/p:16x9/2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
 
-台湾国防部2024年10月23日通报，中国人民解放军“辽宁号”航母编队22日至23日夜间自东沙附近海域，经过台湾海峡。图为“辽宁号”10月14日参加解放军“联合利剑-2024B"演习时情景。 via REUTERS - EASTERN THEATRE COMMAND
+The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
 
-根据台湾国防部23日通报的消息，22日至23日夜间，解放军“辽宁号”航母编队自东沙群岛附近，经台湾海峡向北行驶。
+美国商务部在一份文件中表示，之所以将Megaspeed International印尼公司列入黑名单，是因为该公司涉嫌或极有可能参与先进计算产品的违规转运活动，尤其是向“引发关切的用户”转运此类产品。
 
-台湾方面对“辽宁号”航母动向似乎早已有所掌握。中央社引述国防部13日消息称，“辽宁号”航母编队当日（13日）曾在巴士海峡附近现身。同样据中央社报道，14日，解放军“联合利剑-2024B"大规模环台军演时，“辽宁号”曾出现在台湾东南方的应变区外，并起降舰载机，侵扰台湾东部空域。
+就在数周前，美国已将Megaspeed 位于新加坡、马来西亚和泰国的子公司列入黑名单。
 
-10月22日，解放军又在靠近台湾的福建平潭实弹演习。平潭是大陆与台湾距离最近的地点。
+美国政府作出上述决定的前一天，美国商务部长卢特尼克就英伟达事件出席国会听证会，并强烈反驳有关他在国家安全问题上监管不力的批评。
 
-北京当局近日再度提升对台军事压力。10月14日曾无预警举行海陆空三军联合演习。据法新社报道，参与演习的战机与战舰数字都超过以往。
+卢特尼克被指无视有关英伟达与Megaspeed 之间关系的警告。英伟达是美国芯片巨头，其生产的芯片对人工智能（AI）发展至关重要。
 
-此次辽宁号航母编队经过台湾海峡，应该是北京再度宣示主权的动作。中国外交部发言人23日在例行记者会上重申，“台湾是中国领土”，中国航母经过台湾海峡“是再正常不过的事”。
+美国以国家安全为由限制向中国出口高端芯片。这一措施同时也使美国人工智能企业得以保持其在全球的领先地位。
 
-北京对台湾的主权宣誓既不为台湾方面所接受，也缺少广泛的国际承认。20日，美国和加拿大海军战舰也曾借道台湾海峡。美国第七舰队就此发表的公报中表示，这是例行的经过行为，意在宣示美加两国坚守航行自由理念。
+自英伟达首席执行官黄仁勋与Megaspeed 前高管黄乐（Alice Huang）的婚外情曝光以来，英伟达一直处于舆论关注的焦点。部分美国官员指控黄乐为北京从事间谍活动。
 
-台湾方面当然密切关注来自对岸的战机战舰出没。国防部长顾立雄23日赴立法院外交即国防委员会专案报告时，也针对此前解放军的“联合利剑-2024B”军演活动表示，倘若中共采用国际法定义的封锁行为，阻止他国飞机或舰船进入台湾港口或机场，台湾将视此为战争行为，国军将进入应急作战阶段。
+卢特尼克表示，他预计这名女商人“很快”就会受到美国当局的刑事起诉。
 
-標籤：台湾、港台
+美国商务部周五共将47个实体列入黑名单，其中包括来自中国、法国、日本、马来西亚、新加坡、韩国、台湾、泰国的企业。
+
+標籤：美国、司法、中国、科技、人工智能、美洲
+
+
+---
+### 卢特尼克就对华芯片出口监管问题推责 引发国会两党不满
+
+*2026-12-17 21:26｜安娜*
+
+美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。
+
+发表时间： 17/12/2026 - 22:26
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/81e0d34e-fa60-11f1-a001-c96e65c7c051/w:1024/p:16x9/2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em></p>
+
+US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington REUTERS - Kylie Cooper
+
+美国参议院银行委员会主席、共和党参议员斯科特在听证会结束时宣布，委员会计划进一步传唤财政部长贝森特和美国贸易代表格里尔出席听证会。
+
+曾任菲茨杰拉德投资银行负责人的卢特尼克此次接受国会质询，对查明这起丑闻至关重要，因为美国商务部原则上负责落实美国政府制定的出口管制措施，其中包括对英伟达部分先进芯片的出口限制。
+
+包括美国政府内部人士在内的多名观察人士指责卢特尼克行动迟缓，未能及时将新加坡公司Megaspeed列入出口管制黑名单。该公司被指违反美国禁令，将英伟达芯片转运至中国。
+
+在这场持续三个多小时的听证会上，卢特尼克首先辩称，据英伟达首席法务官透露，该公司已于2025年10月暂停向Megaspeed出售芯片，此举实际上等同于美国政府将该公司列入黑名单，而后者直到13个月后才采取这一措施。
+
+这一说法遭到参议院银行委员会多名成员反驳。他们指出，私营企业自行采取的措施不能与政府实施的出口管制相提并论。
+
+卢特尼克随后表示，推迟将Megaspeed列入黑名单的决定，是财政部长贝森特和美国贸易代表格里尔出于与中国进行谈判的考虑而作出的。
+
+委员会多名成员还指责卢特尼克放弃实施拜登政府卸任前于2025年初制定的一套全面管控美国芯片海外销售的措施。民主党参议员范霍伦指出，这项规定“本可以阻止英伟达在未获得许可证的情况下向Megaspeed出售芯片”。卢特尼克则认为，这套规定“不够严肃”。
+
+听证会期间，双方多次发生激烈交锋。面对参议员的尖锐质询，卢特尼克频频以“不属实”或“这不公平”予以反驳，多名参议员则要求他辞职。
+
+共和党参议员约翰·肯尼迪直言：“你正在损害国家利益。”
+
+卢特尼克为商务部在英伟达案中开展的调查工作辩护，强调正是商务部调查部门查出了中国女商人黄乐的身份。卢特尼克表示，预计美国司法当局将很快对黄乐提起刑事诉讼。
+
+值得注意的是，一直以来坚定支持黄仁勋的卢特尼克此次也转变了态度，称黄仁勋与黄乐的关系“令人怀疑”，美国政府“有理由对此展开调查”。
+
+黄仁勋及英伟达目前正受到加利福尼亚州和纽约州检察机关的调查，黄仁勋本人还被多名投资者列为诉讼被告，其在英伟达的领导地位仍面临不确定性。
+
+不过，特朗普仍在为黄仁勋辩护。他周三表示，应该“让他重新专心制造芯片”。
+
+標籤：美国、科技、人工智能、司法、美洲
+
+
+---
+### 法国世界报 - 《沙丘3》触中国政治红线？北京容忍门槛越来越低
+
+*2026-12-21 21:00｜林兰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 21/12/2026 - 22:00
+
+今天《世界报》头版国内议题聚焦明年即将结束总统任期的马克龙，回顾其执政初曾承诺民主复兴，但任内却不断强化总统权力，不断绕过议会、借助宪法第49.3条强行推进立法，及至2024年6月未经与总理及两院议长商议，独自解散议会。头版标题就是“超级总统之弊”。国际议题重点集中于中东，关注黎巴嫩真主党周日在贝鲁特发动大规模示威，公开挑战政府解除其武装的决定，双方对峙加剧，同时，以色列下台前总理内塔尼亚胡及右翼盟友借街头抗议，质疑埃森科特的执政，周六连续第二个周末的千人集会引发激烈冲突。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a65b3b38-fd80-11f1-8957-c96e65c7c051/w:1024/p:16x9/AP26353386771413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。</em></p>
+
+2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。 AP Photo/Maria Teresa Hernandez - Maria Teresa Hernandez
+
+有关中国，好莱坞大片《沙丘3》因涉及中国敏感政治红线，在北京的首映被取消，电影能否按计划在月底上映也前景未卜。《世界报》发自北京的特约记者报道指，这是继姆巴佩风波不到两个月之后的又一类似事件，中国政治审查不断扩展至国外，其容忍门槛进一步降低。
+
+此次引发争议的并非影片情节或影人言论，而是影片服装设计师杰奎琳·韦斯特（Jacqueline West）在接受两家媒体采访时提及，自己在为主演保罗·厄崔迪设计服装时，曾以流亡西藏精神领袖达赖喇嘛形象汲取灵感，并因此选择了棕色调和厚重的织物。她在采访中说，希望赋予人物一种忧郁气质，让他成为一个近似达赖喇嘛式的人物：一个深思内省、而又肩负着世界重担的人“，
+
+但在中国，达赖喇嘛是北京长期视为危险分裂主义者的死敌，尽管他已放弃要求西藏独立，其形象在西藏受到严格禁止。
+
+12月19日，北京中国电影博物馆最先暂停原定的提前观影活动。随后，影片中国官方社交账号确认取消全部首映活动，理由是“放映安排调整”。而按计划，影片导演维伦纽瓦应出席这些放映活动，并接受媒体采访，随后参加红毯仪式，与影迷见面。中国官媒《环球时报》周日发文抨击，说“好莱坞是时候重新审视其对华基本原则了”，并警告：“不能一边从中国市场牟利，一边践踏中国的政治红线。”
+
+截至周日，影片是否能按计划于12月31日在中国上映仍不明确。报道指，在经济下滑背景下中国近几个月电影票房大幅下滑，而《沙丘3》和《复仇者联盟》等大片的引入被认为或有助于稳定市场，但这一风波使其上映前景变得复杂。尽管在各电影票务应用上，《沙丘3》仍然显示在售，但网友们已开始讨论其撤映的可能，同时也对此展开争论，有人赞同“抵制“，有人感到失望。一名云南网友抱怨道：“只是简单看一场电影都变得越来越难了。” 也有人疑惑说提问说：“一个幕后人员，谈论自己的设计理念，这真的有什么错吗？”
+
+尤其关注事件凸显的中国政治敏感性的外溢，写到，每每碰到政治话题，中国的敏感易怒已成为全球各大品牌、顶级运动员、国际明星以及好莱坞电影公司的恶梦。北京以政治敏感性为名，成功将其审查推向中国之外。报道回顾仅仅不到两个月前，法国足球明星姆巴佩遭遇的类似事件，因为在一段视频中姆巴佩将恶搞自己的毛泽东形象称为中国独裁者，一句话导致他失去中国东鹏、蒙牛与他的广告合作。耐克、昂跑、迪奥、宇舶等国际知名品牌也迅速删除了中国社交媒体上与他有关的宣传内容。姆巴佩本人、皇家马德里俱乐部以及西甲随后均作道歉，然而中国至今仍未恢复对西甲联赛的转播。
+
+报道说，这些制裁起到杀鸡儆猴的效果，制造了一种恐惧，在人们面对中国这个全球第二大济体是主动自我审查，即使是身处中国境外。
+
+而这种危机并非新鲜事，报道例举早在1997年迪斯尼因斯科塞斯执导一部讲述达赖喇嘛青年时代电影《昆顿》（Kundun），其在华项目长期受到影响。而西方品牌为保持在华市场也深谙其道，2016年，兰蔻就主动与支持香港抗议运动的歌手何韵诗切割，以平息北京不满。报道说，此前，激怒中国的往往是某些明确且批判性的言论，最典型是2019年，美国职业篮球联赛休斯敦火箭队高层达雷尔·莫雷发表支持香港示威言论后，NBA在中国的转播被暂停一年。而《沙丘3》事件显示，容忍底线更加降低，现在一个美学暗示或幕后笑话都可能迅速触发雷霆震怒和惩罚。
+
+標籤：中国、法国世界报
 
 
 ---
@@ -1770,7 +1850,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 20/12/2026 - 10:10 更改时间： 20/12/2026 - 12:54
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c5b4a106-c1ce-11f1-815e-ff8cff4603f0/w:1024/p:16x9/2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc5b4a106-c1ce-11f1-815e-ff8cff4603f0%2Fw%3A1024%2Fp%3A16x9%2F2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg&q=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
 
 一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。 via REUTERS - Vantor
 
@@ -1824,7 +1904,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 19/12/2026 - 23:52
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e3c47490-fbfe-11f1-abea-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3c47490-fbfe-11f1-abea-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg&q=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
 
 在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。 via REUTERS - ARSVOM Romanian Agency for Savin
 
@@ -1862,7 +1942,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -1900,7 +1980,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -1930,7 +2010,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 19/12/2026 - 22:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7860050e-0cd9-11f0-934e-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FFMM%2520RFI%2520archive%2520-%2520US%2520-Citizenship%2520and%2520Immigration%2520Services%2520-%2520%2520-%2520archive%2520RFI.JPG&q=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
 
 存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
 
@@ -1986,7 +2066,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -2028,7 +2108,7 @@ China's Liaoning aircraft carrier with accompanying fleet conducts a drill in an
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -2060,7 +2140,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -2094,7 +2174,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -2126,7 +2206,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 
@@ -2154,7 +2234,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -2182,7 +2262,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -2351,88 +2431,6 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 胡雪杨最后说：从2020年六月我登上回上海的班机，到2022年一月再登上回巴黎的航班，期间所有与我相处相交的人，所有的人……，最终都没有拿起就近的那块板砖落井下石，否则我离不开上海到不了巴黎，完不成《武汉2020–天边》，也不可能信守对严歌苓的承诺！感恩所有人！感谢所有在这部耗时近六小时的电影里出现的每一个人！除了那个制度。
 
 標籤：中国、新冠肺炎、电影、特别节目
-
-
----
-### 特朗普的否决被美国国会推翻了
-
-*2026-12-17 22:30｜安德烈*
-
-美国总统特朗普否决有关公开爱泼斯坦档案法案几小时后，美国参众两院不分党派，以绝对多数推翻总统的否决，由此，该法案正式成法，特朗普遭遇重挫。
-
-发表时间： 17/12/2026 - 23:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
-
-2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
-
-周三晚间，特朗普总统动用否决权，否决国会通过的公开爱泼斯坦档案法案，不但与国会对抗，同时与他所属的共和党作对。众议院的反应之快让总统始料不及，次日早晨，便以415票反对5票支持跨过推翻总统否决所需的三分之二门槛。当日下午，参院更是以98票反对1票支持的绝对优势推翻总统否决。特朗普曾在社交平台称，他将“一次又一次”否决这项法案，但是，根据美国宪法，国会一旦以三分之二以上多数推翻总统否决，法案就自动成为法律。
-
-民主党众议员党团领袖杰弗里斯形容这一投票结果是对特朗普的“一记当头棒喝”。民主党参议院领袖舒默则称“这是有史以来最可悲的总统否决之一”。
-
-12月初几乎在国会全票通过的这一法案，旨在迫使司法部提高透明度，披露更多关于2019年在庭审前死于狱中的性犯罪者爱泼斯坦案卷的文件，特朗普的这一否决招致了两党议员的强烈谴责。
-
-经常批评特朗普、并与民主党议员卡纳共同起草该法案的共和党议员马西在周四众议院会议开幕时甚至愤怒地表示：“这是一场善与恶的较量”，他称：“总统选择保护恋童癖，而不是受害者”。共和党参议员科顿也表示“坚决”反对特朗普，因为“美国民众期待在这起丑闻中看到完全的透明度。”
-
-特朗普曾以法律理由为自己否决该法案辩护，周四上午，他在其社交平台“真相”写道：“为了保护我们的政府体系和司法体系，我不得不对《爱泼斯坦法案》行使否决权，该法案显然是违宪的……特别是法律至上条款……以及三权分立原则”。
-
-爱泼斯坦于2019年7月因性剥削未成年人和共谋犯罪被捕并被起诉。同年8月10日，他被发现在牢房内上吊身亡，时年66岁。尸检结论认定其为自杀，但他的死引发了无数阴谋论。
-
-特朗普本人曾长期与爱泼斯坦关系密切，1990年代在纽约和佛罗里达的上流社会圈子中两人往来频繁，但他坚称对爱泼斯坦的性犯罪一无所知，并且早在爱泼斯坦受到司法调查之前就已与其断绝往来。特朗普在周四致众议院的信中写道：“尽管我已被完全洗清嫌疑，且从未成为联邦调查局的调查对象，但进一步瘫痪我们的司法部，并剥夺我的政府当选时所承诺的、至关重要的工作所需资源，这既对处理此案的工作人员不公，也对我国公民不公。”
-
-但在特朗普的批评者看来，他这种不同寻常地尊重三权分立的做法，不过是又一次试图阻止有关他本人与爱泼斯坦个人关系的进一步曝光。
-
-该法案是国会通过的第二部旨在迫使司法部公布所有与爱泼斯坦案相关文件的法案。第一部名为《爱泼斯坦文件透明度法案》已于去年获得通过，在特朗普与共和党之间首度引发紧张关系，但最终勉强签署了这一法案。该法案通过后，促使司法部公开了大约300万份文件，不仅重新引发了关于总统与这位恋童癖花花公子关系密切的争议，还揭露了众多美国及国外商界、政界和科技界名流与爱泼斯坦之间的暧昧联系。
-
-但司法部仍将近一半的文件——约250万份封存起来。特朗普的前私人律师、总检察长托德·布兰奇为这一决定辩解称，剩余的文件要么是副本，要么包含不应公开的受害者私人信息。
-
-整整一年来，一场名为“唐纳德·特朗普与杰弗里·爱泼斯坦纪念阅览室”的巡回展览在美国各地巡展，将已公开的300万页文件按卷归档，并展示了对总统最尴尬的文件，尤其是据称他为爱泼斯坦写的那条露骨的生日祝福。一条配有插图的时间轴再现了特朗普与爱泼斯坦之间的关系。据该展览统计，特朗普的名字在文件中被提及38000次。
-
-一个神秘的激进艺术家团体还在华盛顿市中心的国家广场上竖立了雕像，其中一尊描绘了特朗普与爱泼斯坦手拉手的情景。这起事件震惊了美国乃至全世界，尤其揭露了这名恋童癖者长期以来享有的有罪不罚特权，甚至在他首次被定罪后依然如此，加之特朗普与爱泼斯坦的友谊关系再次被曝光，严重损害了总统的形象，也动摇了其选民基础，其阵营中的多位知名人士已公开与其决裂。在中期选举竞选期间，许多选民对被称之为“爱泼斯坦阶层”的富人和权贵逍遥法外表示愤怒。
-
-《爱泼斯坦档案透明度法案二》正是在这一背景下产生的一项补充法案。该法案规定了对未披露档案的处罚措施。该法案颁布后，检察官、国会议员以及爱泼斯坦的受害者将能够以总检察长不当扣留或删减档案为由，对其提起诉讼。
-
-在美国国会，总统否决权被推翻的情况极为罕见，周四的投票对特朗普而言无疑是一次沉重打击。参议员霍伦就此表示，议员们向总统发出了一个信号：“你无法逃避，也无法躲藏”，“爱泼斯坦罪行的幸存者和美国人民理应知道真相，而我们将揭开真相。”
-
-这一投票结果不仅反映出特朗普处理爱泼斯坦案的方式引发众怒，同时标志着他在党内的影响力正在削弱，80岁的美国总统已不再对国会中的本党议员拥有绝对控制权。
-
-標籤：特朗普、美国、司法、中国
-
-
----
-### 好比老虎机诱人上瘾 欧盟对TikTok开出巨额罚单
-
-*2026-12-17 21:37｜安德烈*
-
-欧盟周四因TikTok损害用户福祉，对其处以近20亿欧元的创纪录罚款，隶属中国字节跳动集团的这家平台对此处罚提出强烈异议，并表示将提起上诉。
-
-发表时间： 17/12/2026 - 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
-
-图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
-
-这是布鲁塞尔依据欧盟《数字服务法案》开出的最高罚款。欧盟委员会负责数字事务的副主席维尔库宁认为这一决定具有“历史性”：“我们不能让平台将利润置于民众福祉之上，”
-
-她补充说，“该应用程序就像一台老虎机，全天24小时开放，甚至未成年人也能使用。为了保护欧洲用户的福祉，TikTok必须修改其界面，并建立有效的防护措施和保护机制”。
-
-欧委会认定，TikTok违反《数字服务法案》（DSA），其成瘾性设计和算法对所有用户、尤其是未成年人的身心健康构成严重风险，平台未采取充分措施予以缓解。
-
-欧盟特别指出了TikTok的三项主要功能，认为这些功能极具“成瘾性”：无限“滚动”（即在应用中不间断地浏览内容）；视频自动播放；以及反复发送的“推送”通知，这些功能都会诱使用户不停地登录。从而导致用户过度且强迫性地使用该应用”。部分数据显示，“用户每天很容易观看超过500个视频，而15%的未成年人每天在该平台上花费超过4小时。”
-
-研究人员指出，此类使用行为与用户身心健康方面的“严重负面影响”存在关联，这些影响可能包括失去自控力、注意力不集中和睡眠不足，还可能导致“自尊心下降”，甚至出现“焦虑和抑郁症状”。
-
-TikTok对此表示强烈反对，其发言人表示，“我们强烈反对欧盟委员会的决定，并将向欧盟法院提起上诉。我们诚意参与磋商，并提出了切实可行的方案以回应其关切。但是，欧盟委员会选择无视这些方案，作出了一项基于政治原因而非客观证据的决定。”
-
-该平台在欧盟境内拥有超过1.89亿用户，此前已对欧盟的初步指控提出强烈抗辩，并坚称已“本着诚意”提出措施，以解决布鲁塞尔方面提出的问题。但这些举措未能说服欧盟委员会。
-
-TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月，布鲁塞尔曾下令Meta修改Facebook和Instagram的用户界面，这些界面同样被认为极易令人上瘾，否则也将面临巨额罚款。
-
-欧盟委员会发言人表示： “这不仅仅是对TikTok的一笔罚款，而是向所有在线平台发出的强烈信号，表明我们将坚决执行数字领域的相关法律法规”。
-
-欧盟委员会还要求TikTok在2027年5月底前提交一份行动计划，以纠正这些不足之处。
-
-標籤：欧洲联盟、中国
 
 
 ---
@@ -2772,7 +2770,7 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 

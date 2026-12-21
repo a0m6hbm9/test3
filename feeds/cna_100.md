@@ -1,3 +1,41 @@
+### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
+
+*2026-12-22 04:43｜楊惟敬*
+
+（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。
+
+根據紐約時報（New York Times）取得信件內容，黃仁勳表示，輝達將加強內部管理，以進一步保護公司的技術。輝達總部位在矽谷，正在新聘一名法遵長，而且董事會最近已設立「法令遵循與國家安全委員會」（Compliance and National Security Committee）。
+
+這些變革是回應黃仁勳先前的外遇對象被美國官員指稱與中國情報單位有關。美國國會議員本月強烈抨擊黃仁勳這段婚外情關係，認為此事危及美國國家安全，同時指控他在是否知悉晶片流向中國一事說謊。
+
+黃仁勳在年終信寫道：「過去幾週使你們感到極為艱困，也令我深受警醒…我讓你們失望了，我對自己個人的失當深感懊悔，也對這些行為帶給你們的傷害深感抱歉。」
+
+他也在信中承諾，「成為一名更好的領導者」，並鼓勵員工以過去一年推出的產品為傲，包括AI個人電腦、新款AI晶片Vera Rubin，以及用於機器人與自動駕駛的AI模型。
+
+黃仁勳描述，「AI幫助民眾達成先前不可能做到的事。這就是為什麼我們必須讓AI維持開放。維持AI的開放性代表賦予個人、新創公司、小型企業及成熟企業創新與競爭的能力。」
+
+他也寫道：「我們在模型中內建安全防護措施與透明度。」並補充「我們將與政策制定者合作，讓AI兼具開放性與安全性。」（編譯： 楊惟敬 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、輝達
+
+
+---
 ### 以色列新總理將會晤川普　預告主要商討議題為伊朗
 
 *2026-12-22 03:19｜陳彥鈞*
@@ -733,48 +771,6 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Craigslist、英國、性侵、英國廣播公司、法國、Grindr
-
-
----
-### 冰島農場附近發現北極熊　當局以安全為由下令射殺
-
-*2026-12-21 21:55｜高照芬*
-
-（中央社雷克雅維克21日綜合外電報導）冰島媒體報導，當局出動直升機、無人機及熱成像攝影機搜捕2頭北極熊後，下令將牠們射殺。這2頭北極熊可能是一對母子。
-
-法新社報導，這2頭北極熊可能是隨浮冰抵達冰島，當局認為牠們對民眾構成危險，下令將牠們射殺。冰島當地並沒有北極熊族群。
-
-這2頭北極熊昨天上午在冰島北部的斯卡吉半島（Skagi peninsula）一處農場附近被發現，當局隨即展開搜捕行動，約100人參與，包括警方與海岸防衛隊人員。
-
-冰島西北部警察首長約納森（Birgir Jonasson）告訴冰島國家廣播公司（RUV）：「牠們是凶猛且難以預測的掠食動物，我們對牠們所知甚少。因此，決定射殺這2頭熊。」
-
-他說：「若嘗試採取射殺以外的方法，風險相當大。這些動物一旦進入冰島野外環境，要提供協助相當困難，而且我們也不知道牠們能否在這裡長期存活。」
-
-體型較小的北極熊昨天中午左右遭射殺，體型較大的那頭北極熊則於今天凌晨零時剛過後遭擊斃。
-
-根據冰島自然科學研究所（Natural Science Institute of Iceland），冰島沒有固定的北極熊族群，但偶爾有個別北極熊隨海冰漂流至冰島北部。當局通常會以公共安全為由射殺這些北極熊。
-
-目前無法確認這2頭北極熊何時或如何抵達斯卡吉半島。冰島媒體Visir報導，昨天的雷達影像未顯示附近有海冰。
-
-這2頭北極熊遺體將送往首都雷克雅維克的海洋與淡水研究所（Marine and Freshwater Research Institute）進行分析。（譯者： 高照芬 /核稿：劉淑琴）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：冰島、北極熊
 
 
 ---

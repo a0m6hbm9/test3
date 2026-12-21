@@ -56,7 +56,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 21 December 2026 4:02 pm
 
-Updated 14 hrs ago, 5:27 pm
+Updated 15 hrs ago, 5:27 pm
 
 聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
 
@@ -178,7 +178,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:58 pm
 
-Updated 22 hrs ago, 9:08 am
+Updated 23 hrs ago, 9:08 am
 
 Presented by Aaron Wan
 
@@ -220,7 +220,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:32 pm
 
-Updated 22 hrs ago, 9:27 am
+Updated 23 hrs ago, 9:27 am
 
 Presented by Aaron Wan
 
@@ -260,7 +260,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 22 hrs ago, 9:16 am
+Updated 23 hrs ago, 9:16 am
 
 Presented by Aaron Wan
 
@@ -346,7 +346,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 19 December 2026 12:09 pm
 
-Updated 21 hrs ago, 9:57 am
+Updated 22 hrs ago, 9:57 am
 
 根據航班分析網站 Skyscanner 研究，64% 澳洲人表示，生活成本壓力影響旅遊計劃。雖然如此，仍有 78% 受訪者打算明年維持相同的旅遊次數，甚至出遊更多。
 
@@ -564,42 +564,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 【SBS学英语】夏日特别系列之日常时刻
-
-*2026-12-18 18:00｜Kate Onomichi*
-
-《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
-
-Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
-
-Published 18 December 2026 6:00 pm
-
-Updated 19 December 2026 12:20 pm
-
-《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
-
-加入我们，一起回顾描述日常活动的实用表达，比如吃东西、呼吸和走路。
-
-在第一集，我们将学习如何用不同的动词描述吃喝的方式。无论是在海滩上“大口大口地喝着”（gulping）冰镇啤酒，还是在烧烤派对上“津津有味地啃着”（munching）多汁的牛排，这个夏天，我们总会有很多机会用上这些英语！
-
-现在，让我们暂时屏住呼吸，准备收听这集有趣的节目，主题就是关于呼吸。从“气喘吁吁”（panting）到“打鼾”（snoring），我们将一起探讨描述不同呼吸方式的实用表达。
-
-走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
-
-想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26 14:09*
@@ -617,40 +581,6 @@ Skip to article content
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
-### 皇家调查委员会否决增设媒体外部监察专员
-
-*2026-12-19 09:32*
-
-皇家调查委员会的报告否决了反犹太主义事务特使提出的对公共广播机构设立外部监察专员的建议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2Ff6%2Ff5a5367a4a3c82f56f84b431da0d%2F20260504157926827510-original.jpg&q=75"></div><p align="center"><em>ANTISEMITISM ROYAL COMMISSION</em></p>
-
-The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion, Sydney, Monday, May 4, 2026. (AAP Image/Dean Lewins) NO ARCHIVING Source: AAP / DEAN LEWINS/AAPIMAGE
-
-Published 19 December 2026 9:32 am
-
-Updated 19 December 2026 9:44 am
-
-在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
-
-最终报告对此予以否定，认为两家广播机构的内部监察专员制度已经足够，另设外部监察专员可能会影响新闻报道的公正性。
-
-报告指出，公共广播机构是澳大利亚社会资本的重要组成部分。
-
-在听证会期间，反犹太主义事务特使西格尔（Jillian Segal）曾建议，由一名外部监察专员监督 SBS 和 ABC 对以色列及中东地区的报道，以避免媒体报道助长反犹太主义。
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。
-
-您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram，微博和微信平台关注SBS中文，了解更多澳洲新闻。
 
 ---
 
@@ -2159,3 +2089,39 @@ Share this with family and friends
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 【SBS学英语】夏日特别系列之日常时刻
+
+*2026-12-18 18:00｜Kate Onomichi*
+
+《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
+
+Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
+
+Published 18 December 2026 6:00 pm
+
+Updated 19 December 2026 12:20 pm
+
+《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
+
+加入我们，一起回顾描述日常活动的实用表达，比如吃东西、呼吸和走路。
+
+在第一集，我们将学习如何用不同的动词描述吃喝的方式。无论是在海滩上“大口大口地喝着”（gulping）冰镇啤酒，还是在烧烤派对上“津津有味地啃着”（munching）多汁的牛排，这个夏天，我们总会有很多机会用上这些英语！
+
+现在，让我们暂时屏住呼吸，准备收听这集有趣的节目，主题就是关于呼吸。从“气喘吁吁”（panting）到“打鼾”（snoring），我们将一起探讨描述不同呼吸方式的实用表达。
+
+走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
+
+想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。
+
+欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends

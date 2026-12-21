@@ -370,6 +370,18 @@
 
 
 ---
+### 乌兹别克斯坦共和国人口统计指标（数据）
+
+*2026-01-28 11:15｜Sherzod Isayev*
+
+根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=800&ssl=1&quality=75"></div>
+
+乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
+
+
+---
 ### 乌兹别克斯坦与美国：将发展水电领域合作
 
 *2026-12-15 16:08｜Sherzod Isayev*
@@ -379,18 +391,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
-
-
----
-### 乌兹别克斯坦共和国人口统计指标（数据）
-
-*2026-01-28 11:15｜Sherzod Isayev*
-
-根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75"></div>
-
-乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
 
 ---

@@ -1,8 +1,40 @@
+### 四大機場工人抗議加拿大機場私有化
+
+*2026-12-21 20:41*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
+
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
+
+照片：Radio-Canada / Sarah Tomlinson
+
+加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
+
+總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
+
+工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
+
+工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
+
+加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
+
+不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
+
+加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
+
+根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
+
+The Canadian Press, adaptation en chinois par Donna Chan.
+
+
+---
 ### 美國限制先進芯片出口中國，中國誓言堅決回應
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -16,7 +48,7 @@
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -56,7 +88,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -100,7 +132,7 @@ Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et 
 
 *2026-12-19 15:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
 
 《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
 
@@ -110,7 +142,7 @@ Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et 
 
 據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dune-denis-villeneuve-20761.jpg?w=1200&ssl=1&quality=75"></div>
 
 《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
 
@@ -122,7 +154,7 @@ Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et 
 
 韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>達賴喇嘛。</em></p>
 
 現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
 
@@ -178,7 +210,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 *2026-12-18 17:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffuneral-jiecai-liang-new-york.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75"></div>
 
 扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。 照片：Reuters / Eduardo Munoz
 
@@ -188,7 +220,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 紐約 被毆致死的廚師梁杰財 （Jacky Liang)， 今天舉行喪禮。民眾大排長龍進入布魯克林區班森賀（Bensonhurst）的萬壽殯儀館向他告別。 在殯儀館外梁杰財西裝照下，有人留下各式花束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-funeral-jiecai.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-funeral-jiecai.JPG?w=1200&ssl=1&quality=75"></div>
 
 2026年12月18日，美國紐約布魯克林區萬壽殯儀館，一名哀悼者在42歲華裔移民廚師梁杰財的葬禮上舉著標語牌。 照片：Reuters / Eduardo Munoz
 
@@ -200,7 +232,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 喪禮由銅管樂隊伴奏送行，梁的遺體正移送至紐約史塔登島區（StatenIsland）安葬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffuneral-jiecai-liang-jacky-new-york.JPG&q=75"></div><p align="center"><em>殯儀館工作人員搬運梁杰財的遺像。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/funeral-jiecai-liang-jacky-new-york.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>殯儀館工作人員搬運梁杰財的遺像。</em></p>
 
 殯儀館工作人員搬運梁杰財的遺像。 照片：Reuters / Eduardo Munoz
 
@@ -210,7 +242,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 梁杰財的表弟吳繼明（Jimmy Wu）發言時嗚咽說： 今天站在這，并不是因為比任何人我勇敢，而是因為與我面對未來、跟我日夜相對幾年的人，他已不能再開口說話。我多么希望我還是原來那個，與我表哥一起擺攤，一起賣腸粉的小伙。我多么希望我從來未有出現在你們面前，如果可以交換，我可以放棄這一切關注，以換回這個和我一起跑步，跟我早上起來一起賣早餐的人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjimmy-jiming-wu-jacky-jiecai-liang-new-york-funeral.JPG&q=75"></div><p align="center"><em>梁杰財的表弟吳繼明。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jimmy-jiming-wu-jacky-jiecai-liang-new-york-funeral.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁杰財的表弟吳繼明。</em></p>
 
 梁杰財的表弟吳繼明。 照片：Reuters / Eduardo Munoz
 
@@ -224,7 +256,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 吳繼明表示計劃成立一個名為 We are Jacky（我們都是梁杰財）的非營利組織，為其他遭受暴力侵害的家庭提供經濟和法律援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjiecai-liang-jacky-funeral-new-york-governor-kathy-hochul-zohran-mamdani-mayor.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jiecai-liang-jacky-funeral-new-york-governor-kathy-hochul-zohran-mamdani-mayor.JPG?w=1200&ssl=1&quality=75"></div>
 
 紐約州長霍楚（Kathy Hochul）及市長曼達尼（Zohran Mamdani）。 照片：Reuters / Eduardo Munoz
 
@@ -248,7 +280,9 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -256,7 +290,9 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 *2026-12-18 03:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75"></div><p align="center"><em>a group</em></p>
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>a group</em></p>
 
 在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -292,7 +328,7 @@ Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，
 
 他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-6.jpg&q=75"></div><p align="center"><em>space</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>space</em></p>
 
 Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -322,7 +358,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-5.jpg&q=75"></div><p align="center"><em>two men</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>two men</em></p>
 
 現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -340,7 +376,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -358,13 +394,13 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 采訪結束之際，三位很有禮貌地感謝記者的采訪，并且告訴記者，每次采訪報道之后，都會有更多的機會和愿意幫助我們的人找到我們。這非常關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team.jpg&q=75"></div><p align="center"><em>Silent voice</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Silent voice</em></p>
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -374,7 +410,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -405,70 +441,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
 
 Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
-
-
----
-### 加強密碼，怎樣做？
-
-*2026-12-17 22:49*
-
-除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75"></div><p align="center"><em>密碼管理。</em></p>
-
-聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
-
-照片： (Dado Ruvic/Illustration/Reuters)
-
-在大型網絡攻擊危機日增下 ，聯邦政府正敦促加拿大人使用密碼管理器。
-
-聯邦政府在周二發布一份 應急清單 ，協助民眾應對銀行、通信、公用事業和其他基本服務一旦中斷時的應變。
-
-專家表示，密碼管理器雖非萬全，但絕對是個好主意。
-
-安大略省倫敦市的技術分析師利維（Carmi Levy）表示，大眾在設置密碼時往往養成不良習慣，如常在多個系統上使用相同密碼、久久不更改密碼，或使用易于被猜到的密碼，如伴侶或寵物名字。
-
-他說，密碼管理器可為每個賬戶生成復雜且唯一的密碼。
-
-自己手動完成會十分耗費精力、坦白說令人厭煩的過程，沒有人愿意去做 ，利維說。所以密碼管理器這集中且易于管理的方式，解決了典型的密碼弱點。
-
-當然，你仍需為管理密碼管理器這個應用本身建立一個密碼。
-
-多倫多技術分析師科塔克（Ritesh Kotak）建議，如果把這個密碼記下來，應使用陌生人無法破譯的密碼系統。
-
-科塔克說： 密碼管理器的密碼，必須是你知道的最強的密碼。
-
-密碼管理器并非堅不可摧。最知名的管理器之一LastPass在2022年遭受了大規模數據泄露。加拿大龍頭1Password上月亦遭到攻擊，不過攻擊并未觸及存放加密密碼的保險庫。
-
-利維說，加密絕對有需要，這樣若黑客真的入侵成功， 他們看到的也只是一堆亂碼 。
-
-有人或會認為，把所有密碼都放在一個地方可能更加危險，但利維說，這雖非萬全，但仍比其他選擇要好。
-
-科塔克將這比作銀行把你的錢存放在安全的保險庫里。
-
-他說： 銀行金庫有可能被攻破嗎？當然有可能。但這比把錢藏在床墊下面，或者好幾個床墊下面要安全得多。密碼管理器也是如此。
-
-科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fempreinte-doigts-digitales.jpg&q=75"></div><p align="center"><em>指紋。</em></p>
-
-近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
-
-近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
-
-這是指增加另一層如指紋或面部識別的保護，以授予賬戶的訪問權限。那樣，即使有人設法找到你的密碼，他們仍然無法登入取得任何信息。
-
-AI公司和政府官員一直在警告，目前技術快要破解現代加密系統，因此額外的安全層成為必須。
-
-里賈納的網絡安全顧問、咨詢公司 Aleus Consulting Group創始人施密特（Brennen Schmidt）表示，選擇密碼管理器時須細心研究，以確保服務來自信譽良好的機構。
-
-他表示，把最關鍵的密碼放在管理器之外并無不可，但堅記這些密碼必須夠復雜而且你能記住。
-
-他說： 有些人不想把銀行密碼放進去，他們把密碼設置得非常復雜并記到腦中。那是永遠不會進入密碼管理器的東西。
-
-這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
-
-Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -611,6 +583,10 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -923,6 +899,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -2292,6 +2272,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2702,6 +2684,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 以哈戰事
@@ -3088,6 +3072,10 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3188,6 +3176,8 @@ Le navire Concience (Photo d'archives)
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3273,6 +3263,10 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -3362,6 +3356,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3437,6 +3433,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -3559,6 +3557,8 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -4484,6 +4484,8 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
@@ -4568,61 +4570,67 @@ Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois pa
 
 
 ---
-### 大型網絡攻擊危機日增，聯邦政府推出應急清單
+### 加強密碼，怎樣做？
 
-*2026-12-16 19:43*
+*2026-12-17 22:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgouvernement-federal-drapeau-canada-fonctionnaires.jpg&q=75"></div><p align="center"><em>加拿大國旗。</em></p>
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75"></div><p align="center"><em>密碼管理。</em></p>
 
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
 
-照片：La Presse canadienne / Sean Kilpatrick
+照片： (Dado Ruvic/Illustration/Reuters)
 
-隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+在大型網絡攻擊危機日增下 ，聯邦政府正敦促加拿大人使用密碼管理器。
 
-應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
+聯邦政府在周二發布一份 應急清單 ，協助民眾應對銀行、通信、公用事業和其他基本服務一旦中斷時的應變。
 
-就 應急現金 的金額是多少，財務專家指數字各人不同。
+專家表示，密碼管理器雖非萬全，但絕對是個好主意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Ffinances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg&q=75"></div><p align="center"><em>手上拿著紙幣。</em></p>
+安大略省倫敦市的技術分析師利維（Carmi Levy）表示，大眾在設置密碼時往往養成不良習慣，如常在多個系統上使用相同密碼、久久不更改密碼，或使用易于被猜到的密碼，如伴侶或寵物名字。
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
+他說，密碼管理器可為每個賬戶生成復雜且唯一的密碼。
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
+自己手動完成會十分耗費精力、坦白說令人厭煩的過程，沒有人愿意去做 ，利維說。所以密碼管理器這集中且易于管理的方式，解決了典型的密碼弱點。
 
-照片：Radio-Canada / Jean-François Fortier
+當然，你仍需為管理密碼管理器這個應用本身建立一個密碼。
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
+多倫多技術分析師科塔克（Ritesh Kotak）建議，如果把這個密碼記下來，應使用陌生人無法破譯的密碼系統。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+科塔克說： 密碼管理器的密碼，必須是你知道的最強的密碼。
 
-滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
+密碼管理器并非堅不可摧。最知名的管理器之一LastPass在2022年遭受了大規模數據泄露。加拿大龍頭1Password上月亦遭到攻擊，不過攻擊并未觸及存放加密密碼的保險庫。
 
-亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
+利維說，加密絕對有需要，這樣若黑客真的入侵成功， 他們看到的也只是一堆亂碼 。
 
-更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
+有人或會認為，把所有密碼都放在一個地方可能更加危險，但利維說，這雖非萬全，但仍比其他選擇要好。
 
-利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
+科塔克將這比作銀行把你的錢存放在安全的保險庫里。
 
-除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
+他說： 銀行金庫有可能被攻破嗎？當然有可能。但這比把錢藏在床墊下面，或者好幾個床墊下面要安全得多。密碼管理器也是如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div>
+科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fempreinte-doigts-digitales.jpg&q=75"></div><p align="center"><em>指紋。</em></p>
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）。
+近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
 
-照片：La Presse canadienne / Adrian Wyld
+近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
+這是指增加另一層如指紋或面部識別的保護，以授予賬戶的訪問權限。那樣，即使有人設法找到你的密碼，他們仍然無法登入取得任何信息。
 
-他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
+AI公司和政府官員一直在警告，目前技術快要破解現代加密系統，因此額外的安全層成為必須。
 
-就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
+里賈納的網絡安全顧問、咨詢公司 Aleus Consulting Group創始人施密特（Brennen Schmidt）表示，選擇密碼管理器時須細心研究，以確保服務來自信譽良好的機構。
 
-The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
+他表示，把最關鍵的密碼放在管理器之外并無不可，但堅記這些密碼必須夠復雜而且你能記住。
+
+他說： 有些人不想把銀行密碼放進去，他們把密碼設置得非常復雜并記到腦中。那是永遠不會進入密碼管理器的東西。
+
+這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
+
+Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4822,11 +4830,69 @@ Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par
 
 
 ---
+### 大型網絡攻擊危機日增，聯邦政府推出應急清單
+
+*2026-12-16 19:43*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgouvernement-federal-drapeau-canada-fonctionnaires.jpg&q=75"></div><p align="center"><em>加拿大國旗。</em></p>
+
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
+
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+
+應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
+
+就 應急現金 的金額是多少，財務專家指數字各人不同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Ffinances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg&q=75"></div><p align="center"><em>手上拿著紙幣。</em></p>
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
+
+照片：Radio-Canada / Jean-François Fortier
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
+滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
+
+亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
+
+更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
+
+利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
+
+除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div>
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）。
+
+照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
+
+他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
+
+就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
+
+The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
+
+
+---
 ### 消息：黃仁勛向美國議員披露更多婚外情
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勛。</em></p>
 
 《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
@@ -4880,7 +4946,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/assets/16x9/lula-carney-sheinbaum-reunion-g20-florida.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
 
 在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
 
@@ -4898,7 +4964,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/assets/16x9/mark-carney.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
 
 總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
 
@@ -4936,7 +5002,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-trump-statue-or.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
 
 在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
 
@@ -4964,7 +5030,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 *2026-12-15 18:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75"></div>
 
 韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
 
@@ -4978,7 +5044,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
 
 今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
 
@@ -4988,7 +5054,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
 
 Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
 
@@ -5008,7 +5074,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75"></div>
 
 加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
 
@@ -5032,7 +5098,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -5050,7 +5116,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -5067,78 +5133,6 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
-
-
----
-### 多名元首G20峰會上向普京施壓
-
-*2026-12-14 22:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
-
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
-
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。
-
-照片：(Yves Herman/Reuters)
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
-普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
-
-俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
-
-作為東道主，美國總統特朗普簡要談及俄烏戰爭不斷攀升的死亡人數，并提及三項短期停火協議，涵蓋圣誕節、新年以及東正教圣誕節。
-
-特朗普表示看到雙方 試圖達成和平協議的跡象 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
-
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
-
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。
-
-照片：Getty Images / Joe Raedle
-
-盡管特朗普邀請了包括卡塔爾、哈薩克斯坦和尼日利亞等16個非G20成員國出席峰會，卻未有邀請烏克蘭總統澤連斯基。
-
-至于俄羅斯總統普京就婉拒親自出席，改派外交部長拉夫羅夫（Sergey Lavrov）代表出席。
-
-總理卡尼及多位歐洲領導人，則明確譴責普京的戰爭行徑。
-
-總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75"></div>
-
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
-
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。
-
-照片：Getty Images / Anna Moneymaker
-
-德國總理默茨（Friedrich Merz）則直接質問拉夫羅夫： 既然你在這里，拉夫羅夫先生，我只想問您一個問題：為了這場戰爭，為了這場毫無理智的戰爭，你們還準備犧牲多少俄羅斯士兵？
-
-意大利總理斥入侵行為嚴重打擊全球經濟及和平
-
-意大利總理梅洛尼（Giorgia Meloni）指責俄羅斯近年來對全球增長與和平造成了 最沉重的打擊 ，她多次強調俄羅斯的入侵行徑，并重申支持烏克蘭。
-
-她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div>
-
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
-
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。
-
-照片：Reuters / Jonathan Ernst
-
-普京在聲明中列出了實現和平的前提條件，包括他所謂的 確認烏克蘭領導層及其憲法法院的合法性 。
-
-美國智庫大西洋理事會（Atlantic Council）加拿大籍高級研究員博丘爾基夫（Michael Bociurkiw）表示，普京的言論表明，他正在加倍推進入侵行動： 普京已經非常明確地表明，除非烏克蘭舉行選舉，否則他不會結束這場戰爭、戰爭罪行以及大規模殺戮。
-
-不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
-
-Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5229,6 +5223,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -5342,6 +5340,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5421,6 +5421,8 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -5512,6 +5514,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5599,6 +5605,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -5712,6 +5720,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5805,6 +5815,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 
 ---
@@ -6042,6 +6054,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6124,6 +6138,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6205,6 +6221,10 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -6328,6 +6348,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6431,3 +6453,5 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>

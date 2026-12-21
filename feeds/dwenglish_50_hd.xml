@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T20:00:00+00:00</updated>
+  <updated>2026-12-21T20:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf</id>
+    <title>UN food agency scales up efforts to prevent famine in South Sudan</title>
+    <updated>2026-12-21T20:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.
+</p>]]></content>
+    <link href="https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"/>
+    <summary>UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.</summary>
+    <category term="News"/>
+    <published>2026-12-21T20:46:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
@@ -548,16 +559,5 @@
     <summary>EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.</summary>
     <category term="Sports"/>
     <published>2026-12-15T10:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/is-green-flying-a-myth-or-a-real-possibility/a-79876959?maca=en-rss-en-all-1573-rdf</id>
-    <title>Is green flying a myth or a real possibility</title>
-    <updated>2026-12-15T10:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
-</p>]]></content>
-    <link href="https://www.dw.com/en/is-green-flying-a-myth-or-a-real-possibility/a-79876959?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.</summary>
-    <category term="Environment"/>
-    <published>2026-12-15T10:51:00+00:00</published>
   </entry>
 </feed>

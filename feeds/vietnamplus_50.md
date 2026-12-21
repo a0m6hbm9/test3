@@ -106,6 +106,38 @@
 
 
 ---
+### 探秘林海间的拉赫湖—容溪风光
+
+*2026-12-22 04:00｜Vietnam+ (VietnamPlus)*
+
+越通社广义省——坐落于广义省山西下乡赫婆村（Bà He）的拉赫湖—容溪（Hồ Rà Hách-Suối Ruông）生态旅游景点，至今依然保留着原始纯粹的自然风貌，湖水与溪流常年清澈碧绿、沁凉宜人。依托长山山脉深处的独特生态禀赋，当地在发展社区旅游与生态旅游、同时保护和弘扬加东人（Ca Dong）传统文化特色方面展现出巨大潜力。
+
+山西下乡人民委员会主席阮氏情表示，经过两个月的建设实施，乡人民委员会已完成拉赫湖—容溪生态旅游景点首批基础设施项目的投资建设，并正式向当地民众和游客推介。绝大部分项目均依靠社会化筹资建成，凝聚了山西下乡党委、政府及各族群众团结一心、攻坚克难的精神。全乡各机关单位分工负责，每个党支部承建一项工程，广大干部、党员、战士、教师、民间艺人及普通群众齐心协力、共同参与，携手打造出拉赫湖如今秀美崭新的面貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif&q=75"></div><p align="center"><em>vnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg</em></p>
+
+保护和弘扬加东人传统文化特色。图自越通社
+
+为确保拉赫湖—容溪旅游景点实现高效规范运营，山西下乡人民委员会已颁布关于成立拉赫湖旅游区自治组的决定。该自治组将作为一线力量，与当地政府直接配合，开展景区管理与运营、景观维护、环境保护、治安与安全保障等工作，并在旅游区开放运营全过程中为游客提供引导与服务支持。
+
+据山西下乡党委书记高国进介绍，将拉赫湖—容溪生态旅游区投入运营，是贯彻落实乡党委关于2025—2030年阶段经济社会发展决议取得的初步成果。其中一项重要任务是充分挖掘自然景观优势与潜力以发展旅游业，推动加东族传统文化特色价值转化为促进经济社会发展的内生资源，同时也是当地具体落实广义省委关于发展可持续旅游的第08-NQ/TU号决议的实际举措。
+
+当前阶段，全乡已动员各方资源，建成了拉赫湖—容溪驿站及生态旅游区，组建了民间文艺队，并成功复原了加东族同胞独具特色的传统乐器——“水琴”。下一阶段，当地将继续深挖发展潜力，加大对历史遗迹和风景名胜的宣传推广力度，积极开展招商引资，为推动地方经济社会可持续发展作出积极贡献。
+
+拉赫湖的水源发源于海拔逾1000米的阿丁山峰顶，流经风景名胜丝绸瀑布（Thác Lụa），汇聚形成蜿蜒穿行于岩石缝隙与苍翠原始森林浓荫之下的容溪。据加东族长老介绍，“拉赫”意为“山体滑坡”，因为过去该湖泊区域曾发生过多次大规模山体滑坡，进而造就了如今这片天然湖泊，以及历经数百万年大自然鬼斧神工雕琢而成的五彩石滩。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ%2Fvnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif&q=75"></div><p align="center"><em>vnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg</em></p>
+
+一年四季，拉赫湖—容溪各具独特韵味。图自越通社
+
+一年四季，拉赫湖—容溪各具独特韵味。雨季时节，水流充沛、气势磅礴；旱季来临，湖面碧绿清澈、倒映着层峦叠翠，营造出宁静而富有诗意的自然空间，十分适合休闲度假、生态体验与亲近自然。来到这里，游客不仅可以在炎炎夏日尽情畅游于沁凉清澈的碧水之中，还能聆听林海的天籁之音，品尝山区少数民族同胞独具风味的特色美食，并共同参与守护自然生态、保护民族传统文化特色的行动中来。
+
+巴赫村的丁印表示，加东族同胞世代与阿丁山、丝绸瀑布为伴，在山脚下和谐共生。乡亲们在开垦旱地时从不毁坏水源林，正因如此，森林才得以维系生计、涵养水源。如今，乡亲们与当地政府齐心协力推进拉赫湖—容溪的旅游建设与发展，期盼家乡焕发新貌、繁荣发展。当地群众倍感自豪，并希望这些风景名胜与自然地标能够得到妥善保护，沿着生态旅游的方向稳步发展，在留住民族文化特色的同时，为本地社区创造更多就业岗位。（完）
+
+標籤：拉赫湖—容溪、广义省山西下乡、生态与社区旅游、加东族传统文化、传统水琴、社会化筹资、可持续旅游发展
+
+
+---
 ### 从文化资源到越南IP：文学宝库蕴藏巨大潜力
 
 *2026-12-22 03:00｜Vietnam+ (VietnamPlus)*
@@ -145,20 +177,6 @@
 王沪宁建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来切实利益。（完）
 
 標籤：越共中央书记处常务书记陈锦秀、中国全国政协主席王沪宁、越中关系、党建
-
-
----
-### 越南外交部长黎怀忠高度评价联合国驻越协调员为推动越南与联合国关系所作努力
-
-*2026-12-21 21:36｜更新：2026-12-21 22:27｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gE9OoQdcMgb5odxd19zXsooXBcGclguDNzam-04wfvJw%2Fpx0a1634-1.jpg.webp&q=75"></div>
-
-越通社河内——12月21日，越南外交部长黎怀忠在河内会见了前来辞行拜会的联合国驻越协调员宝琳·塔梅西斯（Pauline Tamesis）。 会见中，黎怀忠祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她在4年多来协调联合国各机构在越活动、推动联合国与越南各部委合作方面作出的积极贡献。 黎怀忠强调，越南珍视联合国在战后国家重建以及革新开放、经济社会发展和融入国际社会进程中给予的宝贵陪伴与支持。越南一贯重视联合国在维护世界和平与安全、促进全球合作与发展等目标中的作用。越南与联合国关系已迈入新的发展阶段，越南将继续作为联合国事务中积极且负责任的成员，愿为应对全球性挑战的共同努力作出贡献。 黎怀忠建议联合国继续通过政策咨询、知识与经验分享以及资源对接等方式，支持越南国家发展事业，特别是在优先领域。
-
-宝琳·塔梅西斯感谢越南政府及各机构，特别是外交部在她任内给予的支持与密切配合，欢迎越南在多边机制中发挥日益主动、积极的作用，并在打击网络犯罪、人工智能治理、数字化转型等新兴议题上率先垂范。她强调联合国与越南之间的特殊伙伴关系，并表示联合国驻越各机构将继续与越南同行，提供政策咨询、动员各种资源，并同其他伙伴一道支持与配合越南实现两个百年目标。 值2027年越南加入联合国50周年之际，黎怀忠建议联合国驻越协调员办公室及各驻越机构与越南外交部配合，筹备富有意义的纪念活动，同时明确提升下一阶段双方合作质量与实效的方向，切实助力越南落实优先事项。（完）
-
-標籤：越南外交部长黎怀忠、联合国驻越协调员、越南与联合国关系、融入国际社会、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -277,6 +295,20 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 標籤：一周要闻、美国、贸易协定谈判
+
+
+---
+### 越南外交部长黎怀忠高度评价联合国驻越协调员为推动越南与联合国关系所作努力
+
+*2026-12-21 21:36｜更新：2026-12-21 22:27｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gE9OoQdcMgb5odxd19zXsooXBcGclguDNzam-04wfvJw%2Fpx0a1634-1.jpg.webp&q=75"></div>
+
+越通社河内——12月21日，越南外交部长黎怀忠在河内会见了前来辞行拜会的联合国驻越协调员宝琳·塔梅西斯（Pauline Tamesis）。 会见中，黎怀忠祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她在4年多来协调联合国各机构在越活动、推动联合国与越南各部委合作方面作出的积极贡献。 黎怀忠强调，越南珍视联合国在战后国家重建以及革新开放、经济社会发展和融入国际社会进程中给予的宝贵陪伴与支持。越南一贯重视联合国在维护世界和平与安全、促进全球合作与发展等目标中的作用。越南与联合国关系已迈入新的发展阶段，越南将继续作为联合国事务中积极且负责任的成员，愿为应对全球性挑战的共同努力作出贡献。 黎怀忠建议联合国继续通过政策咨询、知识与经验分享以及资源对接等方式，支持越南国家发展事业，特别是在优先领域。
+
+宝琳·塔梅西斯感谢越南政府及各机构，特别是外交部在她任内给予的支持与密切配合，欢迎越南在多边机制中发挥日益主动、积极的作用，并在打击网络犯罪、人工智能治理、数字化转型等新兴议题上率先垂范。她强调联合国与越南之间的特殊伙伴关系，并表示联合国驻越各机构将继续与越南同行，提供政策咨询、动员各种资源，并同其他伙伴一道支持与配合越南实现两个百年目标。 值2027年越南加入联合国50周年之际，黎怀忠建议联合国驻越协调员办公室及各驻越机构与越南外交部配合，筹备富有意义的纪念活动，同时明确提升下一阶段双方合作质量与实效的方向，切实助力越南落实优先事项。（完）
+
+標籤：越南外交部长黎怀忠、联合国驻越协调员、越南与联合国关系、融入国际社会、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -411,92 +443,6 @@
 王沪宁赞同陈青敏提出的合作建议，强调中国高度重视中越关系，愿同越方一道，将两党两国最高领导人达成的重要共识转化为具体行动。他还建议双方密切协作，充分发挥两国政协与祖国阵线、人大与国会等机构的作用，共同为各自国家的发展作出贡献。（完）
 
 標籤：黎明兴、陈青敏、越南政府总理、王沪宁
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.21）
-
-*2026-12-21 16:42｜更新：2026-12-21 17:18｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVRjJVGjhxfhh__8P6G97zt4%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236190.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236190.jpg</em></p>
-
-越共中央总书记、国家主席苏林会见越南佛教教会代表团。图自越通社
-
-越通社河内——·值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5qGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzdHOYaJjY-yE0ahQtqpx5K0_B7PL8lITyS5pVJKKKsk_k_m3wmAhTIZFTCG-F6NU8GEeQmPrPLVVupncfdqNDmFnHprUYaSzaWiKf_GiCb9BoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-60-nam-truyen-thong-truong-thpt-chuyen-dai-hoc-su-pham-9235665-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-60-nam-truyen-thong-truong-thpt-chuyen-dai-hoc-su-pham-9235665-1.jpg</em></p>
-
-内师范大学附属重点高中建校60周年传统纪念活动暨“劳动英雄”称号授予仪式。图自越通社
-
-·12月21日上午，河内师范大学附属重点高中在河内举行建校60周年传统纪念活动（1966—2026年）暨“劳动英雄”称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4qGL6htotdVRhVPMl6ZrQRkESSuVXHNdWCjo5JvDluRB%2Fvnanet_honinh.jpg.avif&q=75"></div><p align="center"><em>vnanet_honinh.jpg</em></p>
-
-越南政府总理黎明兴会见中国全国政协主席王沪宁。图自越通社
-
-·12月21日上午，越南政府总理黎明兴在政府驻地会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。 阅读
-
-·越南政府总理黎明兴12月21日上午，在河内以线上线下相结合的方式出席内务部门2026年工作总结暨2027年任务部署会议，并与全国各省市连线。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy7iEK7czHC1p0KkQ0Vd91uX7SlX4nVs1usiwDP-orfe35kJHKP2PewV-EIa_OytYxl1eIOBCllw3ECW_1K8wbh62lqFg106Y9DJc-l_d4Cdz8Clhn_s7Hiq91v72c8_sK_KuZfTKBdm8wLU6gvG7QN2XU6auxd5-obtD60j8BOLQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236052.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236052.jpg</em></p>
-
-越南国会主席陈青敏会见中国全国政协主席王沪宁 图自越通社
-
-·12月21日上午，越南国会主席陈青敏在国会大厦会见了率中国共产党代表团访越的中共中央政治局常委、全国政协主席王沪宁。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp5U41D8fLM2pzvNa7HxeCh3LYnVbuRTxIWJLs-4gh2FPbPT0Em-PJmTVZlu0nW5bVHV1JbTtOUIdw1o1WmYbhdo%2Fvnanet_bfae6514-9958-43a4-842b-3d2432166f28.jpg.avif&q=75"></div><p align="center"><em>vnanet_bfae6514-9958-43a4-842b-3d2432166f28.jpg</em></p>
-
-欧盟驻越南大使朱利安·盖里耶（Julien Guerrier） 图自越通社
-
-·欧盟驻越南大使朱利安·盖里耶（Julien Guerrier）表示，2026年，越南与欧盟关系提升为全面战略伙伴关系，成为双边关系发展的重要里程碑，为双方拓展合作开辟了更加广阔的空间。展望2027年，他期待双方进一步深化贸易投资合作、扩大市场准入，并加强与志同道合伙伴的协调配合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5kMfMyi9y-m9xC-9wQfaoholhwUsWsKiUzBnlddUSYpYQeJ2AXtlXJmG29AFarFa8A%2Fkhong-khi-giang-sinh.jpg.avif&q=75"></div><p align="center"><em>khong-khi-giang-sinh.jpg</em></p>
-
-河内市圣诞节气氛十分浓厚。图自Vietnam+
-
-·值此2026年圣诞节之际，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会，向各位神职人员、教职人员、修道者以及全体天主教和福音教信教群众致以节日贺信。 阅读
-
-·12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。 阅读
-
-·12月21日上午，越南劳动总联合会与越南日本企业协会在河内举行对话和信息交流活动，就劳动、就业、工资状况以及推动企业建立和谐、稳定、进步的劳动关系的解决方案进行交流。 阅读
-
-·《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》（VEFTA）经过14年的谈判正式签署，标志着越南国际经济融入进程迈出新步伐，为越南与发达经济体开展贸易和投资合作开辟了新的空间。作为越南签署的第18项自由贸易协定，VEFTA为拓展市场、提升竞争力以及推动2027年进出口增长创造了更多机遇。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tDp0vG08hzS8PTmig0Gdt4b9PumYaD_4AEToQzrU84AJgcNyqSqpHx8e23jOi3WMLJVydlfDo6QovQ4n74K8zTAj690IZXK3RRMj5Ko3DzAur-3UtrW0NWDBDhkVKlH3KI4ThNrAzM3p7hwGU-T7Og%2Fvnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073557.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073557.jpg</em></p>
-
-推动鞋类供应链贸易朝着深度方向转型。图自越通社
-
-·越南与美国签署关于结束《越南—美国互惠、公平和平衡贸易协定》（ART）谈判的联合声明，为提供稳定关税环境、巩固企业及国际进口合作伙伴信心带来了期望。· 阅读
-
-· 阿塞拜疆、俄罗斯、白俄罗斯和捷克驻越南大使在接受越南通讯社采访时，高度评价越南的国际地位和影响力，对越南成功举办2027年亚太经合组织（APEC）领导人会议周充满信心。他们认为，这不仅是亚太地区的重要经济盛会，也是越南深化国际合作、发挥连接亚太与世界桥梁作用的重要契机。 阅读
-
-·2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp8UhuO6FPqXGKurqrgIK5O858AJdxo33NHpCbchU4Lbm6ytSd1-7vyKu7uxqnRrAOtZjDu1Ch1LTTvmtO0wYyoPOJ-a8NJOm7-uTfg6oKGCfQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet-9232909.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet-9232909.jpg</em></p>
-
-12月19日，广治省SCI向越风电厂项目在向逢乡正式开工建设。图自越通社
-
-· 12月19日，广治省SCI向越风电厂项目在向越乡正式开工建设。该项目由SCI广治股份公司投资建设，总投资逾1.3万亿越盾，装机容量26兆瓦，占地约16.9公顷。电厂将安装6台采用丹麦维斯塔斯（Vestas）技术的风力发电机组，预计年发电量达8242万千瓦时。项目还将配套建设变电站及约7.4公里长的110千伏输电线路。· 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_0xrCbMpC4t74r_4XnRu6sEMgXBKs0sNbhqQuDejqi5ILLFJDWDVJbJWGqJuTJpbPZu_a7zLxTBnYs6gvDML26PNNvtX88Y8-85iRjVWj9dplpfW8apqSB-KcS-Di1nrUHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.avif&q=75"></div><p align="center"><em>vnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg</em></p>
-
-芹椰红树林作为重要的“碳汇”生态系统，为越南碳市场运行提供碳信用来源。图自越通社
-
-·自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。 阅读
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbalWShyV4HhRY-Gp3c0Qhj5N7QrQkso0srvPk59-HvqXLNb1_QuSceFujt0FtehEqs-XdolvwNpvvzaXKRLs5_Es%2F2-phoi-canh-trung-tam-hoi-nghi-apec.jpg.avif&q=75"></div><p align="center"><em>2-phoi-canh-trung-tam-hoi-nghi-apec.jpg</em></p>
-
-APEC会展中心效果图 图自thanhnien.vn
-
-·经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。 阅读
-
-·2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。 阅读
-
-·世行（WB）执行董事会近日批准两笔新融资，旨在支持越南撬动私人资本、夯实经济基础并拓展可再生能源基础设施，从而推动可持续发展、创造更多高质量就业岗位。其中，第一笔贷款金额为5亿美元，用于支持越南“强化经济基础与可持续发展政策支持项目”。该项目通过全面深化税制改革、便利地方政府更顺畅获取优惠融资、加强公共投资管理以及提升财政与公共债务透明度，助力提高公共资源的动员与使用效能。 阅读 （ 完）
-
-標籤：越通社新闻下午茶
 
 
 ---
@@ -818,18 +764,6 @@ APEC会展中心效果图 图自thanhnien.vn
 
 
 ---
-### 越南会安入选年底婚礼季热门目的地榜单
-
-*2026-12-17 18:13｜更新：2026-12-17 18:47｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4IYmi96LSmLO2T2iLO2Y5Qa1jDEULNdw5cLtEgCnq-C5voXpxsJyqA3qJQ94vOCpTY7r1xgggpEfK_rdT4YPr9UA%2Fvnanet_potal-hoi-an-ancient-town-a-renowned-world-heritage-3763730.jpg.webp&q=75"></div>
-
-越通社河内——岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。 12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。 安可达表示，古镇的静谧韵味和浓厚的怀旧氛围，使会安对喜爱文化与历史的新婚夫妇具有独特魅力。游客可以欣赏再现昔日商港历史脉络的实景演出《会安记忆》，或在夜幕降临时泛舟淮河、放河灯。除了文化遗产资源外，会安还具备在单一行程中融合多种旅游业态的优势，涵盖海滨度假、探访传统手工艺村落及品尝当地美食等。 同日，万豪国际集团在大门（Cửa Đại）海滩畔正式开业会安万豪度假酒店（Hoi An Marriott Resort & Spa）。这是万豪酒店品牌在会安布局的首家度假村，也是该品牌在越南的第四家酒店。除服务度假游客外，该度假村还瞄准婚庆旅游细分市场，设有面积达762平方米的宴会厅，活动场地总面积超过1000平方米。 万豪国际集团负责越南市场的副总裁桑德·洛伊恩（Sander Looijen）表示，该品牌入驻会安恰逢越南旅游业蓬勃发展。入住该度假村的游客既可享受海滨休憩时光，又可便捷探访古镇及各处历史遗迹。 越南的另外两个入选目的地也各具优势。林同省大叻以凉爽的天气、松林环绕的山丘、追云体验以及亲近自然的度假方式吸引游客。安江省富国从11月至次年4月进入旱季，非常适合海滨度假、乘游艇观赏日落以及享用海边晚餐等活动。（完）
-
-標籤：越南会安、婚礼、季热门目的地、VNHP
-
-
----
 ### 越南政府副总理潘文江造访各宗教组织并致以圣诞节祝福
 
 *2026-12-21 16:50｜更新：2026-12-21 16:55｜Vietnam+ (VietnamPlus)*
@@ -879,3 +813,15 @@ APEC会展中心效果图 图自thanhnien.vn
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+*2026-12-11 15:40｜更新：2026-12-11 15:46｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
+
+越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
+
+標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10

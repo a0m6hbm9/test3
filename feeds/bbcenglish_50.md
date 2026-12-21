@@ -214,14 +214,6 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
-### Two polar bears killed in Iceland after rare sighting in country
-
-*2026-12-21 18:58*
-
-The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
-
-
----
 ### Aliens and Terminator actor Lance Henriksen dies at 86
 
 *2026-12-21 13:01*
@@ -230,11 +222,19 @@ The US actor also starred in Steven Spielberg's Close Encounters of the Third Ki
 
 
 ---
-### Gold coins tucked away at home sell for nearly £70,000 at auction
+### Two polar bears killed in Iceland after rare sighting in country
 
-*2026-12-21 12:21*
+*2026-12-21 18:58*
 
-The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.
+The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
+
+
+---
+### Banksy artwork covered by wooden box with portable toilet next to it
+
+*2026-12-21 19:33*
+
+The wooden box with a rectangular window has received mixed reaction from locals in Newport.
 
 
 ---

@@ -1,3 +1,13 @@
+### UN food agency scales up efforts to prevent famine in South Sudan
+
+*2026-12-21 20:46*
+
+UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.
+
+標籤：News
+
+
+---
 ### Germany: Resistance is mounting against the far-right AfD's measures
 
 *2026-12-21 20:00*
@@ -485,13 +495,3 @@ The European Parliament has presented the award to this year's winner of its Sak
 EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
 
 標籤：Sports
-
-
----
-### Is green flying a myth or a real possibility
-
-*2026-12-15 10:51*
-
-Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
-
-標籤：Environment
