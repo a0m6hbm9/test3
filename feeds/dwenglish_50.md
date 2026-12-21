@@ -1,3 +1,13 @@
+### Gunmen kill several in shooting as Colombia sees surge in violence
+
+*2026-12-21 00:21*
+
+Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.
+
+標籤：News
+
+
+---
 ### Serbia to seek international help over arms factory blast
 
 *2026-12-20 21:28*
@@ -183,16 +193,6 @@ The war in Sudan looks to be no closer to any sort of peace deal. The humanitari
 *2026-12-19 16:48*
 
 Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.
-
-標籤：News
-
-
----
-### US retailers pull sex-talking AI toys before Christmas
-
-*2026-12-19 16:43*
-
-Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.
 
 標籤：News
 

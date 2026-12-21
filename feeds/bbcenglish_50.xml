@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T00:12:22+00:00</updated>
+  <updated>2026-12-21T00:43:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,26 @@
     <published>2026-12-20T20:05:13+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
+    <title>How much damage can a Christmas break actually do to your diet and fitness?</title>
+    <updated>2026-12-21T00:36:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
+    <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
+    <published>2026-12-21T00:36:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
+    <title>Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them</title>
+    <updated>2026-12-21T00:41:33+00:00</updated>
+    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
+    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
+    <published>2026-12-21T00:41:33+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
     <title>This family share a home with young offenders - and say it's tougher than regular prison</title>
     <updated>2026-12-20T00:49:44+00:00</updated>
@@ -151,34 +171,14 @@
     <published>2026-12-20T00:17:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwgklldrp8lko</id>
-    <title>His stunning exam results sparked suspicions of cheating, then he was found dead</title>
-    <updated>2026-12-19T23:05:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
+    <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
+    <title>Keep the labels and sell it straight away - how to make money from unwanted Christmas presents</title>
+    <updated>2026-12-21T00:43:14+00:00</updated>
+    <content type="html"><![CDATA[<p>From keeping labels intact to avoiding online scammers, experts share their tips.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwgklldrp8lko"/>
-    <summary>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.</summary>
-    <published>2026-12-19T23:05:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0eve81dlxro</id>
-    <title>I asked an AI bot to make my phone calls. Here's what happened</title>
-    <updated>2026-12-20T00:40:33+00:00</updated>
-    <content type="html"><![CDATA[<p>AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0eve81dlxro"/>
-    <summary>AI bots are making phone calls on behalf of humans in their millions - but there's a warning.</summary>
-    <published>2026-12-20T00:40:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq702dgxz9wdo</id>
-    <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
-    <updated>2026-12-20T00:51:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq702dgxz9wdo"/>
-    <summary>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.</summary>
-    <published>2026-12-20T00:51:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c35y19vlx8vpo"/>
+    <summary>From keeping labels intact to avoiding online scammers, experts share their tips.</summary>
+    <published>2026-12-21T00:43:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>

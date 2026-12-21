@@ -8,6 +8,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -18,7 +26,7 @@ Share this story
 
 * Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div><p align="center"><em>Image 15: Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div><p align="center"><em>Image 16: Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters</em></p>
 
 Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second bottom of the Premier League.
 
@@ -1842,16 +1850,6 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
-2026.12.21 Monday
-
-10°C 68%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_16.png&q=75"></div><p align="center"><em>Image 9: FROST WARNING</em></p>
-
 Search
 
 Can search within past 12 months
@@ -1862,7 +1860,7 @@ Share this story
 
 * SpaceX said it decided to delay the launch of its 16th Starship flight test due to launchpad glitches and other issues such as questionable weather. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882263_1_20261221070626.jpg&q=75"></div><p align="center"><em>Image 17: SpaceX said it decided to delay the launch of its 16th Starship flight test due to launchpad glitches and other issues such as questionable weather. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882263_1_20261221070626.jpg&q=75"></div><p align="center"><em>Image 15: SpaceX said it decided to delay the launch of its 16th Starship flight test due to launchpad glitches and other issues such as questionable weather. Photo: Reuters</em></p>
 
 SpaceX on Sunday postponed the test flight of its next-generation Starship rocket, delaying the company's attempt to catch both stages of the spacecraft just minutes before the scheduled launch window.
 
@@ -1897,6 +1895,12 @@ SpaceX plans to deploy 24 Starlink satellites, three equipped with cameras to wa
 _Edited by Cecil Wong_
 
 * All * Local * Greater China * World News * Finance * Sport
+
+2026-12-21 HKT 07:52
+
+2026-12-21 HKT 07:50
+
+2026-12-21 HKT 07:41
 
 2026-12-21 HKT 07:35
 
@@ -2010,10 +2014,6 @@ _Edited by Cecil Wong_
 
 2026-12-18 HKT 13:57
 
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 13:01
-
 2026-12-18 HKT 12:31
 
 2026-12-17 HKT 21:45
@@ -2083,6 +2083,8 @@ _Edited by Cecil Wong_
 2026-12-15 HKT 15:24
 
 2026-12-15 HKT 13:47
+
+2026-12-18 HKT 13:01
 
 2026-12-18 HKT 08:21
 
@@ -2196,6 +2198,8 @@ _Edited by Cecil Wong_
 
 2026-12-02 HKT 17:39
 
+2026-12-18 HKT 13:47
+
 2026-12-18 HKT 12:16
 
 2026-12-18 HKT 11:42
@@ -2241,10 +2245,6 @@ _Edited by Cecil Wong_
 2026-12-16 HKT 07:29
 
 2026-12-16 HKT 07:21
-
-2026-12-16 HKT 07:09
-
-2026-12-16 HKT 07:03
 
 2026-12-18 HKT 11:19
 
@@ -2436,8 +2436,6 @@ _Edited by Cecil Wong_
 
 2026-11-29 HKT 23:02
 
-2026-11-29 HKT 21:44
-
 © rthk.hk
 
 E-mail: enews@rthk.gov.hk
@@ -2454,6 +2452,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -2464,7 +2470,7 @@ Share this story
 
 * A woman holds burning sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam during a rally by Hezbollah supporters in Beirut. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882262_1_20261221065701.jpg&q=75"></div><p align="center"><em>Image 15: A woman holds burning sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam during a rally by Hezbollah supporters in Beirut. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882262_1_20261221065701.jpg&q=75"></div><p align="center"><em>Image 16: A woman holds burning sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam during a rally by Hezbollah supporters in Beirut. Photo: Reuters</em></p>
 
 One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said.
 
@@ -3068,16 +3074,6 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
-2026.12.21 Monday
-
-10°C 68%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_16.png&q=75"></div><p align="center"><em>Image 9: FROST WARNING</em></p>
-
 Search
 
 Can search within past 12 months
@@ -3088,7 +3084,7 @@ Share this story
 
 * The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graphic courtesy of the Hong Kong Observatory
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882261_1_20261221064859.jpg&q=75"></div><p align="center"><em>Image 17: The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graphic courtesy of the Hong Kong Observatory</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882261_1_20261221064859.jpg&q=75"></div><p align="center"><em>Image 15: The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graphic courtesy of the Hong Kong Observatory</em></p>
 
 Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping.
 
@@ -3105,6 +3101,20 @@ The weather will remain cool in the morning for the Winter Solstice on Tuesday, 
 _Edited by Cecil Wong_
 
 * All * Local * Greater China * World News * Finance * Sport
+
+2026-12-21 HKT 07:52
+
+2026-12-21 HKT 07:50
+
+2026-12-21 HKT 07:41
+
+2026-12-21 HKT 07:35
+
+2026-12-21 HKT 07:30
+
+2026-12-21 HKT 07:28
+
+2026-12-21 HKT 07:23
 
 2026-12-21 HKT 07:13
 
@@ -3210,19 +3220,7 @@ _Edited by Cecil Wong_
 
 2026-12-18 HKT 13:57
 
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 13:01
-
 2026-12-18 HKT 12:31
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
 
 2026-12-17 HKT 21:45
 
@@ -3291,6 +3289,8 @@ _Edited by Cecil Wong_
 2026-12-15 HKT 15:24
 
 2026-12-15 HKT 13:47
+
+2026-12-18 HKT 13:01
 
 2026-12-18 HKT 08:21
 
@@ -3404,6 +3404,12 @@ _Edited by Cecil Wong_
 
 2026-12-02 HKT 17:39
 
+2026-12-18 HKT 13:47
+
+2026-12-18 HKT 12:16
+
+2026-12-18 HKT 11:42
+
 2026-12-18 HKT 10:23
 
 2026-12-18 HKT 08:13
@@ -3446,9 +3452,9 @@ _Edited by Cecil Wong_
 
 2026-12-16 HKT 07:21
 
-2026-12-16 HKT 07:09
+2026-12-18 HKT 11:19
 
-2026-12-16 HKT 07:03
+2026-12-18 HKT 10:51
 
 2026-12-18 HKT 06:31
 
@@ -3636,14 +3642,6 @@ _Edited by Cecil Wong_
 
 2026-11-29 HKT 23:02
 
-2026-11-29 HKT 21:44
-
-2026-11-29 HKT 09:26
-
-2026-11-29 HKT 08:31
-
-2026-11-29 HKT 07:58
-
 © rthk.hk
 
 E-mail: enews@rthk.gov.hk
@@ -3660,6 +3658,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -3670,7 +3676,7 @@ Share this story
 
 * A sea of Hezbollah flags fluttered in downtown Beirut. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882243_1_20261220224109.jpg&q=75"></div><p align="center"><em>Image 15: A sea of Hezbollah flags fluttered in downtown Beirut. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882243_1_20261220224109.jpg&q=75"></div><p align="center"><em>Image 16: A sea of Hezbollah flags fluttered in downtown Beirut. Photo: Reuters</em></p>
 
 Hezbollah's protest against the Lebanese authorities has "no limits", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut.
 
@@ -4250,6 +4256,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -4260,7 +4274,7 @@ Share this story
 
 * Nearly all of Iran's power plants and heating systems rely on gas. File photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882241_1_20261220215038.jpg&q=75"></div><p align="center"><em>Image 15: Nearly all of Iran's power plants and heating systems rely on gas. File photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882241_1_20261220215038.jpg&q=75"></div><p align="center"><em>Image 16: Nearly all of Iran's power plants and heating systems rely on gas. File photo: Reuters</em></p>
 
 Iran declared a one-day government shutdown set for Tuesday to conserve fuel, state media reported, as the country grapples with gas shortages.
 
@@ -4842,6 +4856,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 9: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 10: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -4850,7 +4872,7 @@ Can search within past 12 months
 
 Share this story
 
-* Video 1 Error loading media: File could not be played 00:00 00:00 00:00 00:00
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
 
 Top stories for Sunday, Dec 20, 2026
 
@@ -5418,6 +5440,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -5428,7 +5458,7 @@ Share this story
 
 * A person is hurried away in a stretcher as Israeli right-wing supporters protest against the new government led by Gadi Eisenkot. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882229_1_20261220183624.jpg&q=75"></div><p align="center"><em>Image 15: A person is hurried away in a stretcher as Israeli right-wing supporters protest against the new government led by Gadi Eisenkot. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882229_1_20261220183624.jpg&q=75"></div><p align="center"><em>Image 16: A person is hurried away in a stretcher as Israeli right-wing supporters protest against the new government led by Gadi Eisenkot. Photo: Reuters</em></p>
 
 Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence the previous night during mass right-wing protests against him and his government, vowing not to give in.
 
@@ -6012,6 +6042,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -6022,7 +6060,7 @@ Share this story
 
 * Sunday's orbital flight is set to last about 22.5 hours. File photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882226_1_20261220175624.jpg&q=75"></div><p align="center"><em>Image 15: Sunday's orbital flight is set to last about 22.5 hours. File photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882226_1_20261220175624.jpg&q=75"></div><p align="center"><em>Image 16: Sunday's orbital flight is set to last about 22.5 hours. File photo: Reuters</em></p>
 
 SpaceX is gearing up for its next test flight on Sunday, when it will try once more to catch both stages of its next-generation Starship rocket.
 
@@ -6622,6 +6660,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -6632,7 +6678,7 @@ Share this story
 
 * Hong Kong has recorded 24 fatal industrial accidents this year. File photo: RTHK
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882218_1_20261220140108.jpg&q=75"></div><p align="center"><em>Image 15: Hong Kong has recorded 24 fatal industrial accidents this year. File photo: RTHK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882218_1_20261220140108.jpg&q=75"></div><p align="center"><em>Image 16: Hong Kong has recorded 24 fatal industrial accidents this year. File photo: RTHK</em></p>
 
 Commissioner for Labour Sam Hui on Sunday reminded construction contractors to ensure their workers get sufficient protection when they handle materials containing toxic substances.
 
@@ -7218,6 +7264,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -7228,7 +7282,7 @@ Share this story
 
 * US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882217_1_20261220133244.jpg&q=75"></div><p align="center"><em>Image 15: US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882217_1_20261220133244.jpg&q=75"></div><p align="center"><em>Image 16: US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters</em></p>
 
 US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month's midterm elections.
 
@@ -7838,6 +7892,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -7846,7 +7908,7 @@ Can search within past 12 months
 
 Share this story
 
-*
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
 
 Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday.
 
@@ -8430,13 +8492,21 @@ E-mail: enews@rthk.gov.hk
 ---
 ### New harbour experience lined up for festivals: FS
 
-*2026-12-21 00:14*
+*2026-12-20*
 
 * Apps
 
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
 
 Search
 
@@ -8446,7 +8516,7 @@ Can search within past 12 months
 
 Share this story
 
-*
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
 
 Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy as many as 5,000 drones for the first time.
 
@@ -8910,6 +8980,108 @@ _Edited by Tony Sabine_
 
 2026-12-05 HKT 07:09
 
+2026-12-18 HKT 08:03
+
+2026-12-18 HKT 08:02
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:37
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
 © rthk.hk
 
 E-mail: enews@rthk.gov.hk
@@ -8926,6 +9098,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -8936,7 +9116,7 @@ Share this story
 
 * The Observatory said the public should keep warm and take care of the elderly. Photo: RTHK
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882202_1_20261220110603.jpg&q=75"></div><p align="center"><em>Image 15: The Observatory said the public should keep warm and take care of the elderly. Photo: RTHK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882202_1_20261220110603.jpg&q=75"></div><p align="center"><em>Image 16: The Observatory said the public should keep warm and take care of the elderly. Photo: RTHK</em></p>
 
 The Observatory said it recorded a minimum temperature of 10.3 degrees on Sunday morning, the lowest so far this winter, as an intense winter monsoon brought cold weather to the coast of Guangdong.
 
@@ -9514,7 +9694,7 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
-### Nepal wants UN probe into killing of its peacekeepers
+### 29 police hurt in protests against new Israeli govt
 
 *2026-12-20*
 
@@ -9528,13 +9708,655 @@ Search
 
 Can search within past 12 months
 
+2026-12-20 HKT 09:32
+
+Share this story
+
+* Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882197_1_20261220093231.jpg&q=75"></div><p align="center"><em>Image 15: Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters</em></p>
+
+Twenty-nine Israeli police officers were injured on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent.
+
+Earlier, Netanyahu had told his supporters he would fight against his rival's new government "in the streets and everywhere", taking aim at Eisenkot's reliance on lawmakers from Israel's Arab minority.
+
+The protests degenerated into clashes with the police, who arrested more than 20 protesters as a result, while the largely outnumbered officers were forced to retreat despite the use of water cannon, according to an AFP photographer.
+
+"So far, more than 20 rioters have been arrested and 29 police officers have been injured, sustaining injuries of varying severity," the police said in a statement, adding that they were working to restore public order.
+
+The force said earlier its officers were "working to disperse hundreds of rioters on the Ayalon Highway, who are throwing rocks at officers, firing pyrotechnic devices and setting fires along the highway".
+
+Netanyahu has called for nationwide demonstrations to bring down Eisenkot, who ousted him a week ago with a broad left-to-right coalition.
+
+Eisenkot in turn has called for calm following recent violence targeting the Arab minority, who make up 20 percent of the population.
+
+But Netanyahu amped up his rhetoric for larger protests against the new government, which he has sought to paint as illegitimate for not having a "Jewish majority" to govern.
+
+"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence," Netanyahu said to the crowd by video.
+
+"We will uphold the truth of our people."
+
+AFP journalists estimated a crowd of between 7,000 and 8,000 people as the gathering began.
+
+Later in the evening, protesters had burnt tyres and torn down crash barriers on the motorway.
+
+Some protesters were seen trampling a sign bearing the image of Mansour Abbas, leader of the Arab party known by its Hebrew acronym Raam, whose support proved decisive for the government's formation.
+
+"We are losing the very essence of this country. As long as these internal conflicts persist... this country will head toward ruin," said 58-year-old protester Avner Laspi.
+
+Netanyahu had told supporters the previous day to gather on Tel Aviv's Kaplan Street — a regular meeting point for protesters — and had pledged to attend the rally in person.
+
+The road became emblematic in 2023 during major protests against Netanyahu's reforms aimed at curtailing judicial independence.
+
+In his video message, Netanyahu repeated his call for a government that does not rule with the support of the country's Arab parties.
+
+"We need a solid Jewish majority. They formed a government without a Jewish majority and without a Zionist majority. This is a government that projects weakness abroad," he said.
+
+According to a video published by Netanyahu's Likud Party, far-right former minister Itamar Ben-Gvir was knocked to the ground by a water cannon during the demonstrations.
+
+Railway traffic was suspended in the centre of the country after protesters walked onto the train lines, while demonstrations also disrupted road traffic in Jerusalem.
+
+Pro-Netenyahu protesters have repeatedly assaulted Arab Israeli motorists and passers-by, including by trying to pull them out of vehicles while chanting "Death to Arabs!"
+
+Netanyahu, while ramping up his calls to oppose the country's new leader, has also remarked that he does not want violence, calling the attacks unacceptable.
+
+Yair Golan, the new minister for internal security, had told protesters to use their voices but to refrain from violence.
+
+"We will allow ample space for freedom of protest and freedom of expression. But there is a clear line between protest and lynching," he said.
+
+"What has been happening over the past week is a new and dangerous phenomenon. Lynchings of innocent Arab citizens are not protest."
+
+Eisenkot ally and parliament speaker Matan Kahana saw worshippers walk out of a southern Israeli synagogue in protest earlier Saturday when he entered.
+
+Protesters later blocked him from leaving a home where he was staying, according to Israeli media.
+
+Eisenkot called it a "serious incident" that would not be tolerated.
+
+The unrest comes as the new government tries to repair Israel's shattered image in the world amid wars in Gaza and Lebanon.
+
+"I call on everyone to ease tensions," Eisenkot said on Friday during a visit to southern Israel, after earlier promising to crack down on racist attacks against Arab Israelis.
+
+"Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it". (AFP)
+
+_Edited by Tony Sabine_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-21 HKT 07:52
+
+2026-12-21 HKT 07:50
+
+2026-12-21 HKT 07:41
+
+2026-12-21 HKT 07:35
+
+2026-12-21 HKT 07:30
+
+2026-12-21 HKT 07:28
+
+2026-12-21 HKT 07:23
+
+2026-12-21 HKT 07:13
+
+2026-12-21 HKT 07:06
+
+2026-12-21 HKT 06:57
+
+2026-12-21 HKT 06:48
+
+2026-12-20 HKT 22:41
+
+2026-12-20 HKT 21:50
+
+2026-12-20 HKT 20:28
+
+2026-12-20 HKT 18:36
+
+2026-12-20 HKT 17:56
+
+2026-12-20 HKT 15:20
+
+2026-12-20 HKT 13:32
+
+2026-12-20 HKT 13:22
+
+2026-12-20 HKT 12:45
+
+2026-12-20 HKT 11:57
+
+2026-12-20 HKT 09:23
+
+2026-12-20 HKT 09:07
+
+2026-12-20 HKT 07:54
+
+2026-12-20 HKT 06:13
+
+2026-12-20 HKT 06:06
+
+2026-12-19 HKT 22:21
+
+2026-12-19 HKT 21:31
+
+2026-12-19 HKT 20:26
+
+2026-12-19 HKT 19:35
+
+2026-12-19 HKT 17:27
+
+2026-12-19 HKT 16:33
+
+2026-12-19 HKT 16:27
+
+2026-12-19 HKT 16:22
+
+2026-12-19 HKT 15:23
+
+2026-12-19 HKT 13:13
+
+2026-12-19 HKT 12:25
+
+2026-12-19 HKT 12:11
+
+2026-12-19 HKT 10:10
+
+2026-12-19 HKT 09:07
+
+2026-12-19 HKT 08:20
+
+2026-12-19 HKT 08:15
+
+2026-12-19 HKT 05:36
+
+2026-12-18 HKT 22:53
+
+2026-12-18 HKT 22:20
+
+2026-12-18 HKT 21:55
+
+2026-12-18 HKT 20:50
+
+2026-12-18 HKT 19:35
+
+2026-12-18 HKT 18:47
+
+2026-12-18 HKT 17:52
+
+2026-12-18 HKT 17:38
+
+2026-12-18 HKT 17:24
+
+2026-12-18 HKT 16:52
+
+2026-12-18 HKT 16:06
+
+2026-12-18 HKT 16:02
+
+2026-12-18 HKT 15:50
+
+2026-12-18 HKT 15:29
+
+2026-12-18 HKT 15:20
+
+2026-12-18 HKT 13:57
+
+2026-12-18 HKT 12:31
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 10:57
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-18 HKT 13:01
+
+2026-12-18 HKT 08:21
+
+2026-12-18 HKT 07:04
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 16:18
+
+2026-12-13 HKT 12:26
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-18 HKT 13:47
+
+2026-12-18 HKT 12:16
+
+2026-12-18 HKT 11:42
+
+2026-12-18 HKT 10:23
+
+2026-12-18 HKT 08:13
+
+2026-12-18 HKT 07:57
+
+2026-12-18 HKT 07:39
+
+2026-12-18 HKT 07:19
+
+2026-12-18 HKT 07:15
+
+2026-12-18 HKT 06:56
+
+2026-12-18 HKT 04:26
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 06:39
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-18 HKT 11:19
+
+2026-12-18 HKT 10:51
+
+2026-12-18 HKT 06:31
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 06:46
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-13 HKT 11:22
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-18 HKT 08:03
+
+2026-12-18 HKT 08:02
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:37
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
+### Nepal wants UN probe into killing of its peacekeepers
+
+*2026-12-20*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
+Search
+
+Can search within past 12 months
+
 2026-12-20 HKT 09:23
 
 Share this story
 
 * Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882196_1_20261220092344.jpg&q=75"></div><p align="center"><em>Image 15: Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882196_1_20261220092344.jpg&q=75"></div><p align="center"><em>Image 16: Syria's Foreign Minister Asaad Al-Shaibani shakes hands with his Nepalese counterpart Shisir Khanal in Damascus. Photo: Reuters</em></p>
 
 Nepal's foreign minister called on Saturday for "full accountability" after an Israeli strike killed four Nepalese peacekeepers in Syria and repeated Kathmandu's demand for an independent investigation on a visit to Damascus where he met Syrian President Ahmad al-Sharaa.
 
@@ -10122,6 +10944,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -10132,7 +10962,7 @@ Share this story
 
 * Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882195_1_20261220090753.jpg&q=75"></div><p align="center"><em>Image 15: Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882195_1_20261220090753.jpg&q=75"></div><p align="center"><em>Image 16: Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters</em></p>
 
 A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for "a very long time".
 
@@ -11366,6 +12196,14 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.21 Monday
+
+10°C 68%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_51.png&q=75"></div><p align="center"><em>Image 7: Sunny Periods</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd28gfsrd1pujc.cloudfront.net%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fweather_19.png&q=75"></div><p align="center"><em>Image 8: COLD WEATHER WARNING</em></p>
+
 Search
 
 Can search within past 12 months
@@ -11376,7 +12214,7 @@ Share this story
 
 * A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75"></div><p align="center"><em>Image 15: A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75"></div><p align="center"><em>Image 16: A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters</em></p>
 
 US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report.
 
@@ -13714,6 +14552,586 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
+### John Lee to head to Beijing on Sunday for duty visit
+
+*2026-12-19*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-19 HKT 12:25
+
+Share this story
+
+* The chief executive will spend three days in the capital. File photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75"></div><p align="center"><em>Image 15: The chief executive will spend three days in the capital. File photo: RTHK</em></p>
+
+Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials.
+
+During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday.
+
+The director of the Chief Executive's Office Carol Yip will also join the visit.
+
+Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
+
+_Edited by Robert Kemp_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-21 HKT 07:52
+
+2026-12-21 HKT 07:50
+
+2026-12-21 HKT 07:41
+
+2026-12-21 HKT 07:35
+
+2026-12-21 HKT 07:30
+
+2026-12-21 HKT 07:28
+
+2026-12-21 HKT 07:23
+
+2026-12-21 HKT 07:13
+
+2026-12-21 HKT 07:06
+
+2026-12-21 HKT 06:57
+
+2026-12-21 HKT 06:48
+
+2026-12-20 HKT 22:41
+
+2026-12-20 HKT 21:50
+
+2026-12-20 HKT 20:28
+
+2026-12-20 HKT 18:36
+
+2026-12-20 HKT 17:56
+
+2026-12-20 HKT 15:20
+
+2026-12-20 HKT 13:32
+
+2026-12-20 HKT 13:22
+
+2026-12-20 HKT 12:45
+
+2026-12-20 HKT 11:57
+
+2026-12-20 HKT 09:32
+
+2026-12-20 HKT 09:23
+
+2026-12-20 HKT 09:07
+
+2026-12-20 HKT 07:54
+
+2026-12-20 HKT 06:13
+
+2026-12-20 HKT 06:06
+
+2026-12-19 HKT 22:21
+
+2026-12-19 HKT 21:31
+
+2026-12-19 HKT 20:26
+
+2026-12-19 HKT 19:35
+
+2026-12-19 HKT 17:27
+
+2026-12-19 HKT 16:33
+
+2026-12-19 HKT 16:27
+
+2026-12-19 HKT 16:22
+
+2026-12-19 HKT 15:23
+
+2026-12-19 HKT 13:13
+
+2026-12-19 HKT 12:11
+
+2026-12-19 HKT 10:10
+
+2026-12-19 HKT 09:07
+
+2026-12-19 HKT 08:20
+
+2026-12-19 HKT 08:15
+
+2026-12-19 HKT 05:36
+
+2026-12-18 HKT 22:53
+
+2026-12-18 HKT 22:20
+
+2026-12-18 HKT 21:55
+
+2026-12-18 HKT 20:50
+
+2026-12-18 HKT 19:35
+
+2026-12-18 HKT 18:47
+
+2026-12-18 HKT 17:52
+
+2026-12-18 HKT 17:38
+
+2026-12-18 HKT 17:24
+
+2026-12-18 HKT 16:52
+
+2026-12-18 HKT 16:06
+
+2026-12-18 HKT 16:02
+
+2026-12-18 HKT 15:50
+
+2026-12-18 HKT 15:29
+
+2026-12-18 HKT 15:20
+
+2026-12-18 HKT 13:57
+
+2026-12-18 HKT 12:31
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 10:57
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-18 HKT 13:01
+
+2026-12-18 HKT 08:21
+
+2026-12-18 HKT 07:04
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 16:18
+
+2026-12-13 HKT 12:26
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-18 HKT 13:47
+
+2026-12-18 HKT 12:16
+
+2026-12-18 HKT 11:42
+
+2026-12-18 HKT 10:23
+
+2026-12-18 HKT 08:13
+
+2026-12-18 HKT 07:57
+
+2026-12-18 HKT 07:39
+
+2026-12-18 HKT 07:19
+
+2026-12-18 HKT 07:15
+
+2026-12-18 HKT 06:56
+
+2026-12-18 HKT 04:26
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 06:39
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-18 HKT 11:19
+
+2026-12-18 HKT 10:51
+
+2026-12-18 HKT 06:31
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 06:46
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-13 HKT 11:22
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-18 HKT 08:03
+
+2026-12-18 HKT 08:02
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:37
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
 ### Cuban economy comes under pressure
 
 *2026-12-19*
@@ -14328,7 +15746,7 @@ China speaks out against new Japan military strategy
 
 2026-12-18 HKT 19:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261219162706im_%2Fhttps%3A%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_L_20261218193506.jpg&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261219162706im_/https://newsstatic.rthk.hk/images/mfile_1882075_1_L_20261218193506.jpg"></div>
 
 The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
 
@@ -15582,7 +17000,7 @@ Inquiry finds police outgunned in Bondi Beach attack
 
 2026-12-18 HKT 13:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261219021051im_%2Fhttps%3A%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882025_1_L_20261218125838.jpg&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261219021051im_/https://newsstatic.rthk.hk/images/mfile_1882025_1_L_20261218125838.jpg"></div>
 
 Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
 
@@ -15604,13 +17022,601 @@ AI fear as Tsinghua postdoc beats encryption puzzle
 
 2026-12-18 HKT 13:01
 
-<div align="center"><img src="http://web.archive.org/web/20261219105557im_/https://newsstatic.rthk.hk/images/mfile_1882022_1_L_20261218123956.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261219105557im_%2Fhttps%3A%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_L_20261218123956.jpg&q=75"></div>
 
 GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
 
 A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas," he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
 
 Edited by Tony Sabine
+
+
+---
+### Action stations as MTR on track for Hung Shui Kiu
+
+*2026-12-18*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-18 HKT 12:31
+
+Share this story
+
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
+
+The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct.
+
+The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year.
+
+Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases.
+
+He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track.
+
+It would then shift to the up track, which heads towards Tuen Mun.
+
+"The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said.
+
+"We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half."
+
+The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations.
+
+The MTR expects Hung Shui Kiu Station to open in 2030.
+
+_Edited by Tony Sabine_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-21 HKT 07:52
+
+2026-12-21 HKT 07:50
+
+2026-12-21 HKT 07:41
+
+2026-12-21 HKT 07:35
+
+2026-12-21 HKT 07:30
+
+2026-12-21 HKT 07:28
+
+2026-12-21 HKT 07:23
+
+2026-12-21 HKT 07:13
+
+2026-12-21 HKT 07:06
+
+2026-12-21 HKT 06:57
+
+2026-12-21 HKT 06:48
+
+2026-12-20 HKT 22:41
+
+2026-12-20 HKT 21:50
+
+2026-12-20 HKT 20:28
+
+2026-12-20 HKT 18:36
+
+2026-12-20 HKT 17:56
+
+2026-12-20 HKT 15:20
+
+2026-12-20 HKT 13:32
+
+2026-12-20 HKT 13:22
+
+2026-12-20 HKT 12:45
+
+2026-12-20 HKT 11:57
+
+2026-12-20 HKT 09:32
+
+2026-12-20 HKT 09:23
+
+2026-12-20 HKT 09:07
+
+2026-12-20 HKT 07:54
+
+2026-12-20 HKT 06:13
+
+2026-12-20 HKT 06:06
+
+2026-12-19 HKT 22:21
+
+2026-12-19 HKT 21:31
+
+2026-12-19 HKT 20:26
+
+2026-12-19 HKT 19:35
+
+2026-12-19 HKT 17:27
+
+2026-12-19 HKT 16:33
+
+2026-12-19 HKT 16:27
+
+2026-12-19 HKT 16:22
+
+2026-12-19 HKT 15:23
+
+2026-12-19 HKT 13:13
+
+2026-12-19 HKT 12:25
+
+2026-12-19 HKT 12:11
+
+2026-12-19 HKT 10:10
+
+2026-12-19 HKT 09:07
+
+2026-12-19 HKT 08:20
+
+2026-12-19 HKT 08:15
+
+2026-12-19 HKT 05:36
+
+2026-12-18 HKT 22:53
+
+2026-12-18 HKT 22:20
+
+2026-12-18 HKT 21:55
+
+2026-12-18 HKT 20:50
+
+2026-12-18 HKT 19:35
+
+2026-12-18 HKT 18:47
+
+2026-12-18 HKT 17:52
+
+2026-12-18 HKT 17:38
+
+2026-12-18 HKT 17:24
+
+2026-12-18 HKT 16:52
+
+2026-12-18 HKT 16:06
+
+2026-12-18 HKT 16:02
+
+2026-12-18 HKT 15:50
+
+2026-12-18 HKT 15:29
+
+2026-12-18 HKT 15:20
+
+2026-12-18 HKT 13:57
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 10:57
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-18 HKT 13:01
+
+2026-12-18 HKT 08:21
+
+2026-12-18 HKT 07:04
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 16:18
+
+2026-12-13 HKT 12:26
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-18 HKT 13:47
+
+2026-12-18 HKT 12:16
+
+2026-12-18 HKT 11:42
+
+2026-12-18 HKT 10:23
+
+2026-12-18 HKT 08:13
+
+2026-12-18 HKT 07:57
+
+2026-12-18 HKT 07:39
+
+2026-12-18 HKT 07:19
+
+2026-12-18 HKT 07:15
+
+2026-12-18 HKT 06:56
+
+2026-12-18 HKT 04:26
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 06:39
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-18 HKT 11:19
+
+2026-12-18 HKT 10:51
+
+2026-12-18 HKT 06:31
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 06:46
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-13 HKT 11:22
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-18 HKT 08:03
+
+2026-12-18 HKT 08:02
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:37
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
 
 
 ---
@@ -21030,6 +23036,24 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
+### Evening News on TV32 - Dec 17
+
+*2026-12-17 20:34*
+
+Top stories for Thursday, Dec 17, 2026 ...
+
+added by RTHK
+
+Evening News on TV32 - Dec 17
+
+2026-12-17 HKT 20:34
+
+- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans. - Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth. - Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.
+
+Top stories for Thursday, Dec 17, 2026
+
+
+---
 ### Revamped body to keep focus on grassroots retraining
 
 *2026-12-17*
@@ -21624,7 +23648,27 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
-### St Paul's reports eClass breach amid Shue Yan hack
+### Sara Duterte ousted as VP and barred from office
+
+*2026-12-17 18:27*
+
+added by RTHK
+
+Sara Duterte ousted as VP and barred from office
+
+2026-12-17 HKT 18:27
+
+<div align="center"><img src="http://web.archive.org/web/20261219124625im_/https://newsstatic.rthk.hk/images/mfile_1881913_2_L_20261217180730.jpg"></div>
+
+Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters
+
+The Philippine Senate voted on Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing a fatal blow to her 2028 presidential ambitions. The Senate impeachment court reached the threshold of 14 guilty votes against her on a charge of holding unexplained wealth, capping a stunning fall from power for Duterte. Duterte, who was not present at the Senate for the verdict, said she respected the decision, her lawyer, Michael Poa, said. The vote came months after the House of Representatives impeached the daughter of ex-president Rodrigo Duterte in May, accusing her of bribery, misuse of funds, unexplained wealth and plotting the assassination of one-time ally President Ferdinand Marcos. Prosecutors at her Senate trial later dropped all but the charge of unexplained wealth, a move they said was aimed at speeding up proceedings. Duterte was alleged to have had at least 817 million pesos from investments she and her spouse were not allowed to take part in, something she denied under oath. In casting his guilty vote, senator Francis Escudero, the trial's presiding officer, cited the "magnitude and recurrences" of discrepancies in Duterte's financial filings. "For four consecutive years... the respondent repeatedly made submissions under oath that left substantial financial assets undisclosed with reckless abandon," he said. "This constitutes inexcusable neglect of duty, a betrayal of public trust, and is an impeachable offence." Bong Go, a longtime Duterte ally, insisted the punishment did not fit the alleged crime and that "bad faith has not been established". "A penalty with such finality must be reserved for a [very grave] wrong," he said. "Not all shortcomings or mistakes are betrayal." Early in the proceedings, the likelihood of a guilty verdict came into focus when Pia Cayetano, widely viewed as a Duterte ally, cast a guilty vote despite taking issue with how the trial was conducted. "I find myself confronted with two realities – the climate of political persecution that is ever present, and the evidence that clearly shows a culpable violation of the VP's duty," she said before casting her vote. In her sole appearance at the impeachment court, Duterte denied the charge, while blasting a "politicised" process and saying her Senate allies had been systematically sidelined because they could not be counted on to vote against her. "They are trying to eliminate me as a candidate for the 2028 elections, because they need an ally" to cover up corruption in budgets passed under Marcos, she said. At least four senators loyal to the vice president were absent from Thursday's proceedings, with two in jail, another in hiding, and a fourth facing an arrest warrant on corruption charges while on an extended medical furlough abroad. In September, in a ruling widely seen as a blow to Duterte, the Senate adjusted the voting formula so that only senators who were present would count when establishing the required two-thirds majority. The move lowered the number of guilty votes needed from 16 to 14. Duterte's arch-foe Marcos is now constitutionally mandated to nominate a replacement from among the sitting senators and members of the House of Representatives. (AFP & Reuters)
+
+Edited by Edmond Fong
+
+
+---
+### New subsidised flats offered at 70pc of market value
 
 *2026-12-17*
 
@@ -21638,31 +23682,35 @@ Search
 
 Can search within past 12 months
 
-2026-12-17 HKT 16:48
+2026-12-17 HKT 17:24
 
 Share this story
 
-* St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK
+* The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75"></div><p align="center"><em>Image 15: St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881904_1_20261217170714.jpg&q=75"></div><p align="center"><em>Image 15: The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society</em></p>
 
-The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass.
+The Housing Society said on Thursday that its latest two subsidised sale flats projects would be sold at about 70 percent of market value.
 
-The city’s privacy watchdog said it was informed of the data breach on Wednesday by the school.
+The two projects – "Hemma Sky" in Kai Tak and "Hemma Sapphire" on Anderson Road in Kwun Tong – offer a total 3,200 units.
 
-It said preliminary investigations showed 2,800 people, including students, parents and staff, were affected in the incident.
+Applications for both projects will open to eligible people from 2pm on December 18 to 7pm on January 7.
 
-Compromised data might include the individuals’ names, phone numbers, email addresses and content, as well as photos of students, it added.
+The Housing Society said the Kai Tak project comprises two 43-storey blocks, offering 1,800 residential units with saleable areas ranging from 328 to 657 square feet.
 
-The office said the school had requested eClass provide a report of the incident and an impact assessment, while activating a backup communication mechanism to maintain school operations.
+Prices for these units range from over HK$3.7 million to nearly HK$11 million, it said.
 
-eClass has said it expects to resume services on Friday following the cyberattack, which affected around 50 schools in Hong Kong.
+The project in Kwun Tong, meanwhile, offers 1,402 residential units across five blocks.
 
-Meanwhile, Shue Yan University reported yet another cyberattack, this time breaching more than 7,700 accounts in its online form system.
+The units, with saleable areas ranging from 302 to 703 square feet, will cost around HK$2.6 million to almost HK$7.4 million.
 
-The university said the compromised data included the names, email addresses, contact addresses and phone numbers of staff, students, their parents, admission applicants and event participants.
+The society said public housing tenants can apply for the projects with Green Forms with no income and asset limit, while others applying with White Forms are subject to certain limits on their monthly income and assets.
 
-The latest breach comes after two cyberattacks on its systems earlier this month.
+It will also offer an extra ballot number to eligible young applicants and those who failed to purchase a flat in the last two consecutive sale exercises of subsidised flats.
+
+The society went on to say that each flat belonging to the two projects is equipped with a balcony and household appliances.
+
+The "Hemma Sky" project in Kai Tak also features a 45,000-square-foot shopping mall to cater to residents’ daily needs, it added.
 
 _Edited by Aaron Tam_
 
@@ -21800,612 +23848,6 @@ _Edited by Aaron Tam_
 
 2026-12-17 HKT 18:46
 
-2026-12-17 HKT 17:24
-
-2026-12-17 HKT 15:56
-
-2026-12-17 HKT 14:47
-
-2026-12-17 HKT 14:12
-
-2026-12-17 HKT 12:21
-
-2026-12-17 HKT 12:16
-
-2026-12-17 HKT 10:48
-
-2026-12-16 HKT 21:35
-
-2026-12-16 HKT 20:48
-
-2026-12-16 HKT 19:22
-
-2026-12-16 HKT 17:48
-
-2026-12-16 HKT 17:40
-
-2026-12-16 HKT 16:57
-
-2026-12-16 HKT 16:47
-
-2026-12-16 HKT 16:15
-
-2026-12-16 HKT 15:17
-
-2026-12-16 HKT 13:55
-
-2026-12-16 HKT 10:57
-
-2026-12-15 HKT 21:13
-
-2026-12-15 HKT 18:46
-
-2026-12-15 HKT 18:25
-
-2026-12-15 HKT 16:58
-
-2026-12-15 HKT 16:45
-
-2026-12-15 HKT 16:33
-
-2026-12-15 HKT 16:32
-
-2026-12-15 HKT 16:11
-
-2026-12-15 HKT 15:24
-
-2026-12-15 HKT 13:47
-
-2026-12-18 HKT 13:01
-
-2026-12-18 HKT 08:21
-
-2026-12-18 HKT 07:04
-
-2026-12-17 HKT 16:02
-
-2026-12-17 HKT 08:17
-
-2026-12-17 HKT 07:12
-
-2026-12-17 HKT 07:02
-
-2026-12-16 HKT 12:57
-
-2026-12-16 HKT 10:13
-
-2026-12-16 HKT 06:34
-
-2026-12-15 HKT 22:30
-
-2026-12-15 HKT 15:50
-
-2026-12-15 HKT 13:27
-
-2026-12-15 HKT 12:21
-
-2026-12-15 HKT 06:48
-
-2026-12-14 HKT 16:03
-
-2026-12-14 HKT 15:16
-
-2026-12-14 HKT 13:23
-
-2026-12-14 HKT 12:35
-
-2026-12-14 HKT 11:48
-
-2026-12-14 HKT 11:14
-
-2026-12-14 HKT 09:18
-
-2026-12-14 HKT 06:26
-
-2026-12-13 HKT 16:33
-
-2026-12-13 HKT 16:18
-
-2026-12-13 HKT 12:26
-
-2026-12-12 HKT 23:20
-
-2026-12-12 HKT 15:06
-
-2026-12-11 HKT 15:50
-
-2026-12-11 HKT 14:22
-
-2026-12-10 HKT 22:51
-
-2026-12-10 HKT 21:32
-
-2026-12-10 HKT 18:04
-
-2026-12-10 HKT 17:36
-
-2026-12-10 HKT 16:40
-
-2026-12-10 HKT 14:18
-
-2026-12-10 HKT 07:33
-
-2026-12-09 HKT 19:26
-
-2026-12-09 HKT 12:07
-
-2026-12-08 HKT 13:01
-
-2026-12-08 HKT 12:04
-
-2026-12-08 HKT 09:35
-
-2026-12-08 HKT 07:02
-
-2026-12-07 HKT 17:58
-
-2026-12-07 HKT 15:38
-
-2026-12-07 HKT 14:22
-
-2026-12-06 HKT 21:26
-
-2026-12-05 HKT 22:12
-
-2026-12-05 HKT 18:23
-
-2026-12-05 HKT 11:01
-
-2026-12-04 HKT 16:19
-
-2026-12-04 HKT 15:04
-
-2026-12-04 HKT 08:13
-
-2026-12-03 HKT 12:50
-
-2026-12-03 HKT 07:55
-
-2026-12-02 HKT 22:36
-
-2026-12-02 HKT 17:39
-
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 10:23
-
-2026-12-18 HKT 08:13
-
-2026-12-18 HKT 07:57
-
-2026-12-18 HKT 07:39
-
-2026-12-18 HKT 07:19
-
-2026-12-18 HKT 07:15
-
-2026-12-18 HKT 06:56
-
-2026-12-18 HKT 04:26
-
-2026-12-17 HKT 22:34
-
-2026-12-17 HKT 18:27
-
-2026-12-17 HKT 14:17
-
-2026-12-17 HKT 10:10
-
-2026-12-17 HKT 07:40
-
-2026-12-17 HKT 07:24
-
-2026-12-17 HKT 06:39
-
-2026-12-16 HKT 22:26
-
-2026-12-16 HKT 21:01
-
-2026-12-16 HKT 16:07
-
-2026-12-16 HKT 11:52
-
-2026-12-16 HKT 07:29
-
-2026-12-16 HKT 07:21
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
-
-2026-12-18 HKT 06:31
-
-2026-12-17 HKT 17:06
-
-2026-12-17 HKT 10:35
-
-2026-12-17 HKT 07:35
-
-2026-12-17 HKT 06:30
-
-2026-12-16 HKT 17:26
-
-2026-12-16 HKT 11:11
-
-2026-12-16 HKT 06:46
-
-2026-12-15 HKT 17:07
-
-2026-12-15 HKT 11:01
-
-2026-12-15 HKT 06:31
-
-2026-12-14 HKT 17:12
-
-2026-12-14 HKT 11:02
-
-2026-12-13 HKT 11:22
-
-2026-12-12 HKT 06:18
-
-2026-12-11 HKT 17:02
-
-2026-12-11 HKT 11:01
-
-2026-12-11 HKT 07:13
-
-2026-12-11 HKT 06:52
-
-2026-12-11 HKT 06:38
-
-2026-12-10 HKT 18:13
-
-2026-12-10 HKT 17:12
-
-2026-12-10 HKT 16:53
-
-2026-12-10 HKT 15:29
-
-2026-12-10 HKT 11:19
-
-2026-12-10 HKT 10:49
-
-2026-12-10 HKT 07:44
-
-2026-12-10 HKT 07:20
-
-2026-12-10 HKT 06:43
-
-2026-12-10 HKT 06:30
-
-2026-12-09 HKT 16:50
-
-2026-12-09 HKT 10:51
-
-2026-12-09 HKT 06:41
-
-2026-12-09 HKT 06:29
-
-2026-12-08 HKT 16:59
-
-2026-12-08 HKT 10:44
-
-2026-12-08 HKT 06:34
-
-2026-12-07 HKT 20:57
-
-2026-12-07 HKT 17:28
-
-2026-12-07 HKT 10:46
-
-2026-12-06 HKT 10:23
-
-2026-12-05 HKT 07:09
-
-2026-12-18 HKT 08:03
-
-2026-12-18 HKT 08:02
-
-2026-12-17 HKT 08:07
-
-2026-12-17 HKT 07:50
-
-2026-12-17 HKT 07:47
-
-2026-12-17 HKT 07:42
-
-2026-12-17 HKT 07:37
-
-2026-12-16 HKT 07:34
-
-2026-12-16 HKT 07:33
-
-2026-12-15 HKT 07:45
-
-2026-12-15 HKT 07:43
-
-2026-12-14 HKT 10:19
-
-2026-12-14 HKT 07:41
-
-2026-12-14 HKT 07:25
-
-2026-12-13 HKT 07:47
-
-2026-12-12 HKT 15:28
-
-2026-12-12 HKT 12:06
-
-2026-12-12 HKT 06:21
-
-2026-12-11 HKT 08:02
-
-2026-12-11 HKT 07:41
-
-2026-12-11 HKT 07:16
-
-2026-12-11 HKT 07:15
-
-2026-12-10 HKT 07:57
-
-2026-12-10 HKT 07:53
-
-2026-12-09 HKT 08:05
-
-2026-12-09 HKT 07:54
-
-2026-12-08 HKT 13:21
-
-2026-12-08 HKT 07:39
-
-2026-12-07 HKT 10:13
-
-2026-12-07 HKT 08:12
-
-2026-12-07 HKT 08:01
-
-2026-12-07 HKT 07:55
-
-2026-12-07 HKT 07:45
-
-2026-12-06 HKT 06:43
-
-2026-12-05 HKT 23:09
-
-2026-12-05 HKT 16:35
-
-2026-12-04 HKT 08:16
-
-2026-12-04 HKT 08:15
-
-2026-12-04 HKT 08:14
-
-2026-12-03 HKT 07:35
-
-2026-12-03 HKT 07:22
-
-2026-12-02 HKT 11:06
-
-2026-12-02 HKT 07:33
-
-2026-12-01 HKT 12:53
-
-2026-12-01 HKT 08:08
-
-2026-12-01 HKT 08:02
-
-2026-11-30 HKT 09:12
-
-2026-11-30 HKT 08:25
-
-2026-11-30 HKT 08:24
-
-2026-11-30 HKT 08:22
-
-2026-11-29 HKT 23:02
-
-© rthk.hk
-
-E-mail: enews@rthk.gov.hk
-
-
----
-### Trump vetoes bill ordering more Epstein file releases
-
-*2026-12-17*
-
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-2026-12-17 HKT 14:17
-
-Share this story
-
-* Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881879_1_20261217135116.jpg&q=75"></div><p align="center"><em>Image 15: Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters</em></p>
-
-US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law.
-
-The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate.
-
-The clerk for the US House of Representatives "read a veto message from the president regarding HR185 – Epstein Files Transparency Act II," the House Daily Press Gallery said in a post on X.
-
-Democratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials.
-
-"This guy's all over the Epstein files," she said.
-
-Ocasio-Cortez said Trump faced a choice between having to "veto it in front of the entire country" or allowing it to become law without his signature.
-
-Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges.
-
-The president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business.
-
-Despite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January.
-
-The legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates.
-
-Although millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges.
-
-The legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges.
-
-The Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities.
-
-Republican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it.
-
-Massie also said that Congress has time to override a veto before lawmakers adjourn.
-
-Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)
-
-_Edited by Aaron Tam_
-
-* All * Local * Greater China * World News * Finance * Sport
-
-2026-12-21 HKT 07:52
-
-2026-12-21 HKT 07:50
-
-2026-12-21 HKT 07:41
-
-2026-12-21 HKT 07:35
-
-2026-12-21 HKT 07:30
-
-2026-12-21 HKT 07:28
-
-2026-12-21 HKT 07:23
-
-2026-12-21 HKT 07:13
-
-2026-12-21 HKT 07:06
-
-2026-12-21 HKT 06:57
-
-2026-12-21 HKT 06:48
-
-2026-12-20 HKT 22:41
-
-2026-12-20 HKT 21:50
-
-2026-12-20 HKT 20:28
-
-2026-12-20 HKT 18:36
-
-2026-12-20 HKT 17:56
-
-2026-12-20 HKT 15:20
-
-2026-12-20 HKT 13:32
-
-2026-12-20 HKT 13:22
-
-2026-12-20 HKT 12:45
-
-2026-12-20 HKT 11:57
-
-2026-12-20 HKT 09:32
-
-2026-12-20 HKT 09:23
-
-2026-12-20 HKT 09:07
-
-2026-12-20 HKT 07:54
-
-2026-12-20 HKT 06:13
-
-2026-12-20 HKT 06:06
-
-2026-12-19 HKT 22:21
-
-2026-12-19 HKT 21:31
-
-2026-12-19 HKT 20:26
-
-2026-12-19 HKT 19:35
-
-2026-12-19 HKT 17:27
-
-2026-12-19 HKT 16:33
-
-2026-12-19 HKT 16:27
-
-2026-12-19 HKT 16:22
-
-2026-12-19 HKT 15:23
-
-2026-12-19 HKT 13:13
-
-2026-12-19 HKT 12:25
-
-2026-12-19 HKT 12:11
-
-2026-12-19 HKT 10:10
-
-2026-12-19 HKT 09:07
-
-2026-12-19 HKT 08:20
-
-2026-12-19 HKT 08:15
-
-2026-12-19 HKT 05:36
-
-2026-12-18 HKT 22:53
-
-2026-12-18 HKT 22:20
-
-2026-12-18 HKT 21:55
-
-2026-12-18 HKT 20:50
-
-2026-12-18 HKT 19:35
-
-2026-12-18 HKT 18:47
-
-2026-12-18 HKT 17:52
-
-2026-12-18 HKT 17:38
-
-2026-12-18 HKT 17:24
-
-2026-12-18 HKT 16:52
-
-2026-12-18 HKT 16:06
-
-2026-12-18 HKT 16:02
-
-2026-12-18 HKT 15:50
-
-2026-12-18 HKT 15:29
-
-2026-12-18 HKT 15:20
-
-2026-12-18 HKT 13:57
-
-2026-12-18 HKT 12:31
-
-2026-12-17 HKT 21:45
-
-2026-12-17 HKT 21:25
-
-2026-12-17 HKT 20:34
-
-2026-12-17 HKT 19:12
-
-2026-12-17 HKT 18:46
-
-2026-12-17 HKT 17:24
-
 2026-12-17 HKT 16:48
 
 2026-12-17 HKT 15:56
@@ -22471,2388 +23913,6 @@ _Edited by Aaron Tam_
 2026-12-17 HKT 16:02
 
 2026-12-17 HKT 08:17
-
-2026-12-17 HKT 07:12
-
-2026-12-17 HKT 07:02
-
-2026-12-16 HKT 12:57
-
-2026-12-16 HKT 10:13
-
-2026-12-16 HKT 06:34
-
-2026-12-15 HKT 22:30
-
-2026-12-15 HKT 15:50
-
-2026-12-15 HKT 13:27
-
-2026-12-15 HKT 12:21
-
-2026-12-15 HKT 06:48
-
-2026-12-14 HKT 16:03
-
-2026-12-14 HKT 15:16
-
-2026-12-14 HKT 13:23
-
-2026-12-14 HKT 12:35
-
-2026-12-14 HKT 11:48
-
-2026-12-14 HKT 11:14
-
-2026-12-14 HKT 09:18
-
-2026-12-14 HKT 06:26
-
-2026-12-13 HKT 16:33
-
-2026-12-13 HKT 16:18
-
-2026-12-13 HKT 12:26
-
-2026-12-12 HKT 23:20
-
-2026-12-12 HKT 15:06
-
-2026-12-11 HKT 15:50
-
-2026-12-11 HKT 14:22
-
-2026-12-10 HKT 22:51
-
-2026-12-10 HKT 21:32
-
-2026-12-10 HKT 18:04
-
-2026-12-10 HKT 17:36
-
-2026-12-10 HKT 16:40
-
-2026-12-10 HKT 14:18
-
-2026-12-10 HKT 07:33
-
-2026-12-09 HKT 19:26
-
-2026-12-09 HKT 12:07
-
-2026-12-08 HKT 13:01
-
-2026-12-08 HKT 12:04
-
-2026-12-08 HKT 09:35
-
-2026-12-08 HKT 07:02
-
-2026-12-07 HKT 17:58
-
-2026-12-07 HKT 15:38
-
-2026-12-07 HKT 14:22
-
-2026-12-06 HKT 21:26
-
-2026-12-05 HKT 22:12
-
-2026-12-05 HKT 18:23
-
-2026-12-05 HKT 11:01
-
-2026-12-04 HKT 16:19
-
-2026-12-04 HKT 15:04
-
-2026-12-04 HKT 08:13
-
-2026-12-03 HKT 12:50
-
-2026-12-03 HKT 07:55
-
-2026-12-02 HKT 22:36
-
-2026-12-02 HKT 17:39
-
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 10:23
-
-2026-12-18 HKT 08:13
-
-2026-12-18 HKT 07:57
-
-2026-12-18 HKT 07:39
-
-2026-12-18 HKT 07:19
-
-2026-12-18 HKT 07:15
-
-2026-12-18 HKT 06:56
-
-2026-12-18 HKT 04:26
-
-2026-12-17 HKT 22:34
-
-2026-12-17 HKT 18:27
-
-2026-12-17 HKT 10:10
-
-2026-12-17 HKT 07:40
-
-2026-12-17 HKT 07:24
-
-2026-12-17 HKT 06:39
-
-2026-12-16 HKT 22:26
-
-2026-12-16 HKT 21:01
-
-2026-12-16 HKT 16:07
-
-2026-12-16 HKT 11:52
-
-2026-12-16 HKT 07:29
-
-2026-12-16 HKT 07:21
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
-
-2026-12-18 HKT 06:31
-
-2026-12-17 HKT 17:06
-
-2026-12-17 HKT 10:35
-
-2026-12-17 HKT 07:35
-
-2026-12-17 HKT 06:30
-
-2026-12-16 HKT 17:26
-
-2026-12-16 HKT 11:11
-
-2026-12-16 HKT 06:46
-
-2026-12-15 HKT 17:07
-
-2026-12-15 HKT 11:01
-
-2026-12-15 HKT 06:31
-
-2026-12-14 HKT 17:12
-
-2026-12-14 HKT 11:02
-
-2026-12-13 HKT 11:22
-
-2026-12-12 HKT 06:18
-
-2026-12-11 HKT 17:02
-
-2026-12-11 HKT 11:01
-
-2026-12-11 HKT 07:13
-
-2026-12-11 HKT 06:52
-
-2026-12-11 HKT 06:38
-
-2026-12-10 HKT 18:13
-
-2026-12-10 HKT 17:12
-
-2026-12-10 HKT 16:53
-
-2026-12-10 HKT 15:29
-
-2026-12-10 HKT 11:19
-
-2026-12-10 HKT 10:49
-
-2026-12-10 HKT 07:44
-
-2026-12-10 HKT 07:20
-
-2026-12-10 HKT 06:43
-
-2026-12-10 HKT 06:30
-
-2026-12-09 HKT 16:50
-
-2026-12-09 HKT 10:51
-
-2026-12-09 HKT 06:41
-
-2026-12-09 HKT 06:29
-
-2026-12-08 HKT 16:59
-
-2026-12-08 HKT 10:44
-
-2026-12-08 HKT 06:34
-
-2026-12-07 HKT 20:57
-
-2026-12-07 HKT 17:28
-
-2026-12-07 HKT 10:46
-
-2026-12-06 HKT 10:23
-
-2026-12-05 HKT 07:09
-
-2026-12-18 HKT 08:03
-
-2026-12-18 HKT 08:02
-
-2026-12-17 HKT 08:07
-
-2026-12-17 HKT 07:50
-
-2026-12-17 HKT 07:47
-
-2026-12-17 HKT 07:42
-
-2026-12-17 HKT 07:37
-
-2026-12-16 HKT 07:34
-
-2026-12-16 HKT 07:33
-
-2026-12-15 HKT 07:45
-
-2026-12-15 HKT 07:43
-
-2026-12-14 HKT 10:19
-
-2026-12-14 HKT 07:41
-
-2026-12-14 HKT 07:25
-
-2026-12-13 HKT 07:47
-
-2026-12-12 HKT 15:28
-
-2026-12-12 HKT 12:06
-
-2026-12-12 HKT 06:21
-
-2026-12-11 HKT 08:02
-
-2026-12-11 HKT 07:41
-
-2026-12-11 HKT 07:16
-
-2026-12-11 HKT 07:15
-
-2026-12-10 HKT 07:57
-
-2026-12-10 HKT 07:53
-
-2026-12-09 HKT 08:05
-
-2026-12-09 HKT 07:54
-
-2026-12-08 HKT 13:21
-
-2026-12-08 HKT 07:39
-
-2026-12-07 HKT 10:13
-
-2026-12-07 HKT 08:12
-
-2026-12-07 HKT 08:01
-
-2026-12-07 HKT 07:55
-
-2026-12-07 HKT 07:45
-
-2026-12-06 HKT 06:43
-
-2026-12-05 HKT 23:09
-
-2026-12-05 HKT 16:35
-
-2026-12-04 HKT 08:16
-
-2026-12-04 HKT 08:15
-
-2026-12-04 HKT 08:14
-
-2026-12-03 HKT 07:35
-
-2026-12-03 HKT 07:22
-
-2026-12-02 HKT 11:06
-
-2026-12-02 HKT 07:33
-
-2026-12-01 HKT 12:53
-
-2026-12-01 HKT 08:08
-
-2026-12-01 HKT 08:02
-
-2026-11-30 HKT 09:12
-
-2026-11-30 HKT 08:25
-
-2026-11-30 HKT 08:24
-
-2026-11-30 HKT 08:22
-
-2026-11-29 HKT 23:02
-
-© rthk.hk
-
-E-mail: enews@rthk.gov.hk
-
-
----
-### Telcos reminded to make services more elderly-friendly
-
-*2026-12-17*
-
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-2026-12-17 HKT 12:16
-
-Share this story
-
-* The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_3_20261217142159.jpg&q=75"></div><p align="center"><em>Image 15: The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK</em></p>
-
-The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers.
-
-Complaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years.
-
-About 35 percent of the cases involved consumers who are 55 or older.
-
-One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan.
-
-Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract.
-
-Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356.
-
-The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls.
-
-"We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said.
-
-Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees.
-
-Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one.
-
-"In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said.
-
-"This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
-
-_Edited by Aaron Tam_
-
-* All * Local * Greater China * World News * Finance * Sport
-
-2026-12-21 HKT 07:52
-
-2026-12-21 HKT 07:50
-
-2026-12-21 HKT 07:41
-
-2026-12-21 HKT 07:35
-
-2026-12-21 HKT 07:30
-
-2026-12-21 HKT 07:28
-
-2026-12-21 HKT 07:23
-
-2026-12-21 HKT 07:13
-
-2026-12-21 HKT 07:06
-
-2026-12-21 HKT 06:57
-
-2026-12-21 HKT 06:48
-
-2026-12-20 HKT 22:41
-
-2026-12-20 HKT 21:50
-
-2026-12-20 HKT 20:28
-
-2026-12-20 HKT 18:36
-
-2026-12-20 HKT 17:56
-
-2026-12-20 HKT 15:20
-
-2026-12-20 HKT 13:32
-
-2026-12-20 HKT 13:22
-
-2026-12-20 HKT 12:45
-
-2026-12-20 HKT 11:57
-
-2026-12-20 HKT 09:32
-
-2026-12-20 HKT 09:23
-
-2026-12-20 HKT 09:07
-
-2026-12-20 HKT 07:54
-
-2026-12-20 HKT 06:13
-
-2026-12-20 HKT 06:06
-
-2026-12-19 HKT 22:21
-
-2026-12-19 HKT 21:31
-
-2026-12-19 HKT 20:26
-
-2026-12-19 HKT 19:35
-
-2026-12-19 HKT 17:27
-
-2026-12-19 HKT 16:33
-
-2026-12-19 HKT 16:27
-
-2026-12-19 HKT 16:22
-
-2026-12-19 HKT 15:23
-
-2026-12-19 HKT 13:13
-
-2026-12-19 HKT 12:25
-
-2026-12-19 HKT 12:11
-
-2026-12-19 HKT 10:10
-
-2026-12-19 HKT 09:07
-
-2026-12-19 HKT 08:20
-
-2026-12-19 HKT 08:15
-
-2026-12-19 HKT 05:36
-
-2026-12-18 HKT 22:53
-
-2026-12-18 HKT 22:20
-
-2026-12-18 HKT 21:55
-
-2026-12-18 HKT 20:50
-
-2026-12-18 HKT 19:35
-
-2026-12-18 HKT 18:47
-
-2026-12-18 HKT 17:52
-
-2026-12-18 HKT 17:38
-
-2026-12-18 HKT 17:24
-
-2026-12-18 HKT 16:52
-
-2026-12-18 HKT 16:06
-
-2026-12-18 HKT 16:02
-
-2026-12-18 HKT 15:50
-
-2026-12-18 HKT 15:29
-
-2026-12-18 HKT 15:20
-
-2026-12-18 HKT 13:57
-
-2026-12-18 HKT 12:31
-
-2026-12-17 HKT 21:45
-
-2026-12-17 HKT 21:25
-
-2026-12-17 HKT 20:34
-
-2026-12-17 HKT 19:12
-
-2026-12-17 HKT 18:46
-
-2026-12-17 HKT 17:24
-
-2026-12-17 HKT 16:48
-
-2026-12-17 HKT 15:56
-
-2026-12-17 HKT 14:47
-
-2026-12-17 HKT 14:12
-
-2026-12-17 HKT 12:21
-
-2026-12-17 HKT 10:48
-
-2026-12-16 HKT 21:35
-
-2026-12-16 HKT 20:48
-
-2026-12-16 HKT 19:22
-
-2026-12-16 HKT 17:48
-
-2026-12-16 HKT 17:40
-
-2026-12-16 HKT 16:57
-
-2026-12-16 HKT 16:47
-
-2026-12-16 HKT 16:15
-
-2026-12-16 HKT 15:17
-
-2026-12-16 HKT 13:55
-
-2026-12-16 HKT 10:57
-
-2026-12-15 HKT 21:13
-
-2026-12-15 HKT 18:46
-
-2026-12-15 HKT 18:25
-
-2026-12-15 HKT 16:58
-
-2026-12-15 HKT 16:45
-
-2026-12-15 HKT 16:33
-
-2026-12-15 HKT 16:32
-
-2026-12-15 HKT 16:11
-
-2026-12-15 HKT 15:24
-
-2026-12-15 HKT 13:47
-
-2026-12-18 HKT 13:01
-
-2026-12-18 HKT 08:21
-
-2026-12-18 HKT 07:04
-
-2026-12-17 HKT 16:02
-
-2026-12-17 HKT 08:17
-
-2026-12-17 HKT 07:12
-
-2026-12-17 HKT 07:02
-
-2026-12-16 HKT 12:57
-
-2026-12-16 HKT 10:13
-
-2026-12-16 HKT 06:34
-
-2026-12-15 HKT 22:30
-
-2026-12-15 HKT 15:50
-
-2026-12-15 HKT 13:27
-
-2026-12-15 HKT 12:21
-
-2026-12-15 HKT 06:48
-
-2026-12-14 HKT 16:03
-
-2026-12-14 HKT 15:16
-
-2026-12-14 HKT 13:23
-
-2026-12-14 HKT 12:35
-
-2026-12-14 HKT 11:48
-
-2026-12-14 HKT 11:14
-
-2026-12-14 HKT 09:18
-
-2026-12-14 HKT 06:26
-
-2026-12-13 HKT 16:33
-
-2026-12-13 HKT 16:18
-
-2026-12-13 HKT 12:26
-
-2026-12-12 HKT 23:20
-
-2026-12-12 HKT 15:06
-
-2026-12-11 HKT 15:50
-
-2026-12-11 HKT 14:22
-
-2026-12-10 HKT 22:51
-
-2026-12-10 HKT 21:32
-
-2026-12-10 HKT 18:04
-
-2026-12-10 HKT 17:36
-
-2026-12-10 HKT 16:40
-
-2026-12-10 HKT 14:18
-
-2026-12-10 HKT 07:33
-
-2026-12-09 HKT 19:26
-
-2026-12-09 HKT 12:07
-
-2026-12-08 HKT 13:01
-
-2026-12-08 HKT 12:04
-
-2026-12-08 HKT 09:35
-
-2026-12-08 HKT 07:02
-
-2026-12-07 HKT 17:58
-
-2026-12-07 HKT 15:38
-
-2026-12-07 HKT 14:22
-
-2026-12-06 HKT 21:26
-
-2026-12-05 HKT 22:12
-
-2026-12-05 HKT 18:23
-
-2026-12-05 HKT 11:01
-
-2026-12-04 HKT 16:19
-
-2026-12-04 HKT 15:04
-
-2026-12-04 HKT 08:13
-
-2026-12-03 HKT 12:50
-
-2026-12-03 HKT 07:55
-
-2026-12-02 HKT 22:36
-
-2026-12-02 HKT 17:39
-
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 10:23
-
-2026-12-18 HKT 08:13
-
-2026-12-18 HKT 07:57
-
-2026-12-18 HKT 07:39
-
-2026-12-18 HKT 07:19
-
-2026-12-18 HKT 07:15
-
-2026-12-18 HKT 06:56
-
-2026-12-18 HKT 04:26
-
-2026-12-17 HKT 22:34
-
-2026-12-17 HKT 18:27
-
-2026-12-17 HKT 14:17
-
-2026-12-17 HKT 10:10
-
-2026-12-17 HKT 07:40
-
-2026-12-17 HKT 07:24
-
-2026-12-17 HKT 06:39
-
-2026-12-16 HKT 22:26
-
-2026-12-16 HKT 21:01
-
-2026-12-16 HKT 16:07
-
-2026-12-16 HKT 11:52
-
-2026-12-16 HKT 07:29
-
-2026-12-16 HKT 07:21
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
-
-2026-12-18 HKT 06:31
-
-2026-12-17 HKT 17:06
-
-2026-12-17 HKT 10:35
-
-2026-12-17 HKT 07:35
-
-2026-12-17 HKT 06:30
-
-2026-12-16 HKT 17:26
-
-2026-12-16 HKT 11:11
-
-2026-12-16 HKT 06:46
-
-2026-12-15 HKT 17:07
-
-2026-12-15 HKT 11:01
-
-2026-12-15 HKT 06:31
-
-2026-12-14 HKT 17:12
-
-2026-12-14 HKT 11:02
-
-2026-12-13 HKT 11:22
-
-2026-12-12 HKT 06:18
-
-2026-12-11 HKT 17:02
-
-2026-12-11 HKT 11:01
-
-2026-12-11 HKT 07:13
-
-2026-12-11 HKT 06:52
-
-2026-12-11 HKT 06:38
-
-2026-12-10 HKT 18:13
-
-2026-12-10 HKT 17:12
-
-2026-12-10 HKT 16:53
-
-2026-12-10 HKT 15:29
-
-2026-12-10 HKT 11:19
-
-2026-12-10 HKT 10:49
-
-2026-12-10 HKT 07:44
-
-2026-12-10 HKT 07:20
-
-2026-12-10 HKT 06:43
-
-2026-12-10 HKT 06:30
-
-2026-12-09 HKT 16:50
-
-2026-12-09 HKT 10:51
-
-2026-12-09 HKT 06:41
-
-2026-12-09 HKT 06:29
-
-2026-12-08 HKT 16:59
-
-2026-12-08 HKT 10:44
-
-2026-12-08 HKT 06:34
-
-2026-12-07 HKT 20:57
-
-2026-12-07 HKT 17:28
-
-2026-12-07 HKT 10:46
-
-2026-12-06 HKT 10:23
-
-2026-12-05 HKT 07:09
-
-2026-12-18 HKT 08:03
-
-2026-12-18 HKT 08:02
-
-2026-12-17 HKT 08:07
-
-2026-12-17 HKT 07:50
-
-2026-12-17 HKT 07:47
-
-2026-12-17 HKT 07:42
-
-2026-12-17 HKT 07:37
-
-2026-12-16 HKT 07:34
-
-2026-12-16 HKT 07:33
-
-2026-12-15 HKT 07:45
-
-2026-12-15 HKT 07:43
-
-2026-12-14 HKT 10:19
-
-2026-12-14 HKT 07:41
-
-2026-12-14 HKT 07:25
-
-2026-12-13 HKT 07:47
-
-2026-12-12 HKT 15:28
-
-2026-12-12 HKT 12:06
-
-2026-12-12 HKT 06:21
-
-2026-12-11 HKT 08:02
-
-2026-12-11 HKT 07:41
-
-2026-12-11 HKT 07:16
-
-2026-12-11 HKT 07:15
-
-2026-12-10 HKT 07:57
-
-2026-12-10 HKT 07:53
-
-2026-12-09 HKT 08:05
-
-2026-12-09 HKT 07:54
-
-2026-12-08 HKT 13:21
-
-2026-12-08 HKT 07:39
-
-2026-12-07 HKT 10:13
-
-2026-12-07 HKT 08:12
-
-2026-12-07 HKT 08:01
-
-2026-12-07 HKT 07:55
-
-2026-12-07 HKT 07:45
-
-2026-12-06 HKT 06:43
-
-2026-12-05 HKT 23:09
-
-2026-12-05 HKT 16:35
-
-2026-12-04 HKT 08:16
-
-2026-12-04 HKT 08:15
-
-2026-12-04 HKT 08:14
-
-2026-12-03 HKT 07:35
-
-2026-12-03 HKT 07:22
-
-2026-12-02 HKT 11:06
-
-2026-12-02 HKT 07:33
-
-2026-12-01 HKT 12:53
-
-2026-12-01 HKT 08:08
-
-2026-12-01 HKT 08:02
-
-2026-11-30 HKT 09:12
-
-2026-11-30 HKT 08:25
-
-2026-11-30 HKT 08:24
-
-2026-11-30 HKT 08:22
-
-2026-11-29 HKT 23:02
-
-© rthk.hk
-
-E-mail: enews@rthk.gov.hk
-
-
----
-### Kai Tak transit meeting arranged to expedite project
-
-*2026-12-17*
-
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-2026-12-17 HKT 10:48
-
-Share this story
-
-* The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881857_1_20261217100036.jpg&q=75"></div><p align="center"><em>Image 15: The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department</em></p>
-
-A project manager at the government department overseeing the Kai Tak transit scheme said a working meeting with the contractor had already been arranged to speed up the process.
-
-The Civil Engineering and Development Department's Michael Leung’s comments came as authorities signed a provisional agreement with Smart and Green Transit Holdings Limited (SGT), a joint venture between Sun Hung Kai Properties and Transport International Holdings, after SGT was awarded the HK$3.3 billion Kai Tak Smart and Green Mass Transit System project.
-
-The transit system will feature six elevated stations linking the cruise terminal and Kai Tak MTR Station, with operations expected to begin in 2031.
-
-Speaking on an RTHK radio programme, Leung said several procedural steps remain before the formal project agreement could be signed.
-
-"The Land-based Mass Transit Systems Bill is being considered by the Legislative Council. In other words, the bill will of course regulate this and also future smart and green systems," he said.
-
-"Going forward, we already signed a provisional agreement on Wednesday. After the Legislative Council considers the legislation and the Executive Council grants the franchise, the project agreement will be formally signed."
-
-Once the working meeting takes place, Leung said the contractor will proceed to design work, which will then go through statutory and consultation processes involving the District Council and the Harbourfront Commission.
-
-"We hope our design will be optimised and strengthened to be people-oriented. The timeframe from 2027 to 2030 is actually quite tight. Besides building the system, we need to reserve time for trial operation," he said.
-
-"For all these trial runs, perhaps we need to leave half a year or nine months to ensure that all systems operate normally and safely before they are opened to the public."
-
-Leung said the line will adopt the Autonomous Rail Rapid Transit system supplied by the CRRC Group, which has considerable experience on the mainland.
-
-He added that the company’s technical proposal includes using prefabricated components and electromechanical parts made off-site and delivered to the site for assembly "like building blocks".
-
-The aim, he said, is to speed up progress, improve quality and safety, and reduce the impact on residents.
-
-Leung noted that earlier visits to stakeholders produced suggestions that the system be extended to other important facilities, such as Kai Tak Hospital.
-
-The contractor has therefore been required to reserve space in the design for future extension, though Leung stressed that completing the main line is the priority at the moment.
-
-_Edited by Aaron Tam_
-
-* All * Local * Greater China * World News * Finance * Sport
-
-2026-12-21 HKT 07:52
-
-2026-12-21 HKT 07:50
-
-2026-12-21 HKT 07:41
-
-2026-12-21 HKT 07:35
-
-2026-12-21 HKT 07:30
-
-2026-12-21 HKT 07:28
-
-2026-12-21 HKT 07:23
-
-2026-12-21 HKT 07:13
-
-2026-12-21 HKT 07:06
-
-2026-12-21 HKT 06:57
-
-2026-12-21 HKT 06:48
-
-2026-12-20 HKT 22:41
-
-2026-12-20 HKT 21:50
-
-2026-12-20 HKT 20:28
-
-2026-12-20 HKT 18:36
-
-2026-12-20 HKT 17:56
-
-2026-12-20 HKT 15:20
-
-2026-12-20 HKT 13:32
-
-2026-12-20 HKT 13:22
-
-2026-12-20 HKT 12:45
-
-2026-12-20 HKT 11:57
-
-2026-12-20 HKT 09:32
-
-2026-12-20 HKT 09:23
-
-2026-12-20 HKT 09:07
-
-2026-12-20 HKT 07:54
-
-2026-12-20 HKT 06:13
-
-2026-12-20 HKT 06:06
-
-2026-12-19 HKT 22:21
-
-2026-12-19 HKT 21:31
-
-2026-12-19 HKT 20:26
-
-2026-12-19 HKT 19:35
-
-2026-12-19 HKT 17:27
-
-2026-12-19 HKT 16:33
-
-2026-12-19 HKT 16:27
-
-2026-12-19 HKT 16:22
-
-2026-12-19 HKT 15:23
-
-2026-12-19 HKT 13:13
-
-2026-12-19 HKT 12:25
-
-2026-12-19 HKT 12:11
-
-2026-12-19 HKT 10:10
-
-2026-12-19 HKT 09:07
-
-2026-12-19 HKT 08:20
-
-2026-12-19 HKT 08:15
-
-2026-12-19 HKT 05:36
-
-2026-12-18 HKT 22:53
-
-2026-12-18 HKT 22:20
-
-2026-12-18 HKT 21:55
-
-2026-12-18 HKT 20:50
-
-2026-12-18 HKT 19:35
-
-2026-12-18 HKT 18:47
-
-2026-12-18 HKT 17:52
-
-2026-12-18 HKT 17:38
-
-2026-12-18 HKT 17:24
-
-2026-12-18 HKT 16:52
-
-2026-12-18 HKT 16:06
-
-2026-12-18 HKT 16:02
-
-2026-12-18 HKT 15:50
-
-2026-12-18 HKT 15:29
-
-2026-12-18 HKT 15:20
-
-2026-12-18 HKT 13:57
-
-2026-12-18 HKT 12:31
-
-2026-12-17 HKT 21:45
-
-2026-12-17 HKT 21:25
-
-2026-12-17 HKT 20:34
-
-2026-12-17 HKT 19:12
-
-2026-12-17 HKT 18:46
-
-2026-12-17 HKT 17:24
-
-2026-12-17 HKT 16:48
-
-2026-12-17 HKT 15:56
-
-2026-12-17 HKT 14:47
-
-2026-12-17 HKT 14:12
-
-2026-12-17 HKT 12:21
-
-2026-12-17 HKT 12:16
-
-2026-12-16 HKT 21:35
-
-2026-12-16 HKT 20:48
-
-2026-12-16 HKT 19:22
-
-2026-12-16 HKT 17:48
-
-2026-12-16 HKT 17:40
-
-2026-12-16 HKT 16:57
-
-2026-12-16 HKT 16:47
-
-2026-12-16 HKT 16:15
-
-2026-12-16 HKT 15:17
-
-2026-12-16 HKT 13:55
-
-2026-12-16 HKT 10:57
-
-2026-12-15 HKT 21:13
-
-2026-12-15 HKT 18:46
-
-2026-12-15 HKT 18:25
-
-2026-12-15 HKT 16:58
-
-2026-12-15 HKT 16:45
-
-2026-12-15 HKT 16:33
-
-2026-12-15 HKT 16:32
-
-2026-12-15 HKT 16:11
-
-2026-12-15 HKT 15:24
-
-2026-12-15 HKT 13:47
-
-2026-12-18 HKT 13:01
-
-2026-12-18 HKT 08:21
-
-2026-12-18 HKT 07:04
-
-2026-12-17 HKT 16:02
-
-2026-12-17 HKT 08:17
-
-2026-12-17 HKT 07:12
-
-2026-12-17 HKT 07:02
-
-2026-12-16 HKT 12:57
-
-2026-12-16 HKT 10:13
-
-2026-12-16 HKT 06:34
-
-2026-12-15 HKT 22:30
-
-2026-12-15 HKT 15:50
-
-2026-12-15 HKT 13:27
-
-2026-12-15 HKT 12:21
-
-2026-12-15 HKT 06:48
-
-2026-12-14 HKT 16:03
-
-2026-12-14 HKT 15:16
-
-2026-12-14 HKT 13:23
-
-2026-12-14 HKT 12:35
-
-2026-12-14 HKT 11:48
-
-2026-12-14 HKT 11:14
-
-2026-12-14 HKT 09:18
-
-2026-12-14 HKT 06:26
-
-2026-12-13 HKT 16:33
-
-2026-12-13 HKT 16:18
-
-2026-12-13 HKT 12:26
-
-2026-12-12 HKT 23:20
-
-2026-12-12 HKT 15:06
-
-2026-12-11 HKT 15:50
-
-2026-12-11 HKT 14:22
-
-2026-12-10 HKT 22:51
-
-2026-12-10 HKT 21:32
-
-2026-12-10 HKT 18:04
-
-2026-12-10 HKT 17:36
-
-2026-12-10 HKT 16:40
-
-2026-12-10 HKT 14:18
-
-2026-12-10 HKT 07:33
-
-2026-12-09 HKT 19:26
-
-2026-12-09 HKT 12:07
-
-2026-12-08 HKT 13:01
-
-2026-12-08 HKT 12:04
-
-2026-12-08 HKT 09:35
-
-2026-12-08 HKT 07:02
-
-2026-12-07 HKT 17:58
-
-2026-12-07 HKT 15:38
-
-2026-12-07 HKT 14:22
-
-2026-12-06 HKT 21:26
-
-2026-12-05 HKT 22:12
-
-2026-12-05 HKT 18:23
-
-2026-12-05 HKT 11:01
-
-2026-12-04 HKT 16:19
-
-2026-12-04 HKT 15:04
-
-2026-12-04 HKT 08:13
-
-2026-12-03 HKT 12:50
-
-2026-12-03 HKT 07:55
-
-2026-12-02 HKT 22:36
-
-2026-12-02 HKT 17:39
-
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 10:23
-
-2026-12-18 HKT 08:13
-
-2026-12-18 HKT 07:57
-
-2026-12-18 HKT 07:39
-
-2026-12-18 HKT 07:19
-
-2026-12-18 HKT 07:15
-
-2026-12-18 HKT 06:56
-
-2026-12-18 HKT 04:26
-
-2026-12-17 HKT 22:34
-
-2026-12-17 HKT 18:27
-
-2026-12-17 HKT 14:17
-
-2026-12-17 HKT 10:10
-
-2026-12-17 HKT 07:40
-
-2026-12-17 HKT 07:24
-
-2026-12-17 HKT 06:39
-
-2026-12-16 HKT 22:26
-
-2026-12-16 HKT 21:01
-
-2026-12-16 HKT 16:07
-
-2026-12-16 HKT 11:52
-
-2026-12-16 HKT 07:29
-
-2026-12-16 HKT 07:21
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
-
-2026-12-18 HKT 06:31
-
-2026-12-17 HKT 17:06
-
-2026-12-17 HKT 10:35
-
-2026-12-17 HKT 07:35
-
-2026-12-17 HKT 06:30
-
-2026-12-16 HKT 17:26
-
-2026-12-16 HKT 11:11
-
-2026-12-16 HKT 06:46
-
-2026-12-15 HKT 17:07
-
-2026-12-15 HKT 11:01
-
-2026-12-15 HKT 06:31
-
-2026-12-14 HKT 17:12
-
-2026-12-14 HKT 11:02
-
-2026-12-13 HKT 11:22
-
-2026-12-12 HKT 06:18
-
-2026-12-11 HKT 17:02
-
-2026-12-11 HKT 11:01
-
-2026-12-11 HKT 07:13
-
-2026-12-11 HKT 06:52
-
-2026-12-11 HKT 06:38
-
-2026-12-10 HKT 18:13
-
-2026-12-10 HKT 17:12
-
-2026-12-10 HKT 16:53
-
-2026-12-10 HKT 15:29
-
-2026-12-10 HKT 11:19
-
-2026-12-10 HKT 10:49
-
-2026-12-10 HKT 07:44
-
-2026-12-10 HKT 07:20
-
-2026-12-10 HKT 06:43
-
-2026-12-10 HKT 06:30
-
-2026-12-09 HKT 16:50
-
-2026-12-09 HKT 10:51
-
-2026-12-09 HKT 06:41
-
-2026-12-09 HKT 06:29
-
-2026-12-08 HKT 16:59
-
-2026-12-08 HKT 10:44
-
-2026-12-08 HKT 06:34
-
-2026-12-07 HKT 20:57
-
-2026-12-07 HKT 17:28
-
-2026-12-07 HKT 10:46
-
-2026-12-06 HKT 10:23
-
-2026-12-05 HKT 07:09
-
-2026-12-18 HKT 08:03
-
-2026-12-18 HKT 08:02
-
-2026-12-17 HKT 08:07
-
-2026-12-17 HKT 07:50
-
-2026-12-17 HKT 07:47
-
-2026-12-17 HKT 07:42
-
-2026-12-17 HKT 07:37
-
-2026-12-16 HKT 07:34
-
-2026-12-16 HKT 07:33
-
-2026-12-15 HKT 07:45
-
-2026-12-15 HKT 07:43
-
-2026-12-14 HKT 10:19
-
-2026-12-14 HKT 07:41
-
-2026-12-14 HKT 07:25
-
-2026-12-13 HKT 07:47
-
-2026-12-12 HKT 15:28
-
-2026-12-12 HKT 12:06
-
-2026-12-12 HKT 06:21
-
-2026-12-11 HKT 08:02
-
-2026-12-11 HKT 07:41
-
-2026-12-11 HKT 07:16
-
-2026-12-11 HKT 07:15
-
-2026-12-10 HKT 07:57
-
-2026-12-10 HKT 07:53
-
-2026-12-09 HKT 08:05
-
-2026-12-09 HKT 07:54
-
-2026-12-08 HKT 13:21
-
-2026-12-08 HKT 07:39
-
-2026-12-07 HKT 10:13
-
-2026-12-07 HKT 08:12
-
-2026-12-07 HKT 08:01
-
-2026-12-07 HKT 07:55
-
-2026-12-07 HKT 07:45
-
-2026-12-06 HKT 06:43
-
-2026-12-05 HKT 23:09
-
-2026-12-05 HKT 16:35
-
-2026-12-04 HKT 08:16
-
-2026-12-04 HKT 08:15
-
-2026-12-04 HKT 08:14
-
-2026-12-03 HKT 07:35
-
-2026-12-03 HKT 07:22
-
-2026-12-02 HKT 11:06
-
-2026-12-02 HKT 07:33
-
-2026-12-01 HKT 12:53
-
-2026-12-01 HKT 08:08
-
-2026-12-01 HKT 08:02
-
-2026-11-30 HKT 09:12
-
-2026-11-30 HKT 08:25
-
-2026-11-30 HKT 08:24
-
-2026-11-30 HKT 08:22
-
-2026-11-29 HKT 23:02
-
-© rthk.hk
-
-E-mail: enews@rthk.gov.hk
-
-
----
-### Stolen Nvidia chips seized after police freeway chase
-
-*2026-12-17*
-
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-2026-12-17 HKT 10:10
-
-Share this story
-
-* Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75"></div><p align="center"><em>Image 15: Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department</em></p>
-
-A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said.
-
-Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved.
-
-Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests.
-
-Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip.
-
-Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models.
-
-The Inland Empire Cargo Theft Task Force — a group of law enforcement agencies around the San Bernardino Valley and east of Los Angeles — said the driver of the truck stopped on December 9 was among the two people arrested.
-
-Investigators found there were two other vehicles suspected of following the stolen tractor-trailer, Fontana police said.
-
-The FBI had no immediate comment on the case. The San Bernardino County District Attorney’s Office also had no comment, saying the case is ongoing.
-
-Officers arrested Amrinder Singh, 25, after pulling over the tractor-trailer, police said. Police identified the second suspect as Partap Rana Bhanu, 36, but court records listed him as Bhanu Partap Rana. Court records said they were represented by public defenders at their arraignments.
-
-Singh was being held in San Bernardino County on a grand theft charge, and his next court date is scheduled for Monday, according to online jail records. A judge entered a denial plea for him at his arraignment.
-
-This is not the first time authorities have investigated the theft of Nvidia cargo in California. Oakland police said they've made no arrests in a separate theft earlier this year. “We are working closely with our law enforcement partners to determine whether the cases may be connected,” the department said in a statement to The Associated Press.
-
-A shipment of Nvidia computer hardware worth US$11.4 million disappeared after leaving Oakland in August, according to the Bay Area News Group. The cargo was on its way to Fort Worth, Texas. Authorities lost track of it in San Bernardino County — the same area where last week’s heist occurred, the news group reported. (AP)
-
-_Edited by Altis Wong_
-
-* All * Local * Greater China * World News * Finance * Sport
-
-2026-12-21 HKT 07:52
-
-2026-12-21 HKT 07:50
-
-2026-12-21 HKT 07:41
-
-2026-12-21 HKT 07:35
-
-2026-12-21 HKT 07:30
-
-2026-12-21 HKT 07:28
-
-2026-12-21 HKT 07:23
-
-2026-12-21 HKT 07:13
-
-2026-12-21 HKT 07:06
-
-2026-12-21 HKT 06:57
-
-2026-12-21 HKT 06:48
-
-2026-12-20 HKT 22:41
-
-2026-12-20 HKT 21:50
-
-2026-12-20 HKT 20:28
-
-2026-12-20 HKT 18:36
-
-2026-12-20 HKT 17:56
-
-2026-12-20 HKT 15:20
-
-2026-12-20 HKT 13:32
-
-2026-12-20 HKT 13:22
-
-2026-12-20 HKT 12:45
-
-2026-12-20 HKT 11:57
-
-2026-12-20 HKT 09:32
-
-2026-12-20 HKT 09:23
-
-2026-12-20 HKT 09:07
-
-2026-12-20 HKT 07:54
-
-2026-12-20 HKT 06:13
-
-2026-12-20 HKT 06:06
-
-2026-12-19 HKT 22:21
-
-2026-12-19 HKT 21:31
-
-2026-12-19 HKT 20:26
-
-2026-12-19 HKT 19:35
-
-2026-12-19 HKT 17:27
-
-2026-12-19 HKT 16:33
-
-2026-12-19 HKT 16:27
-
-2026-12-19 HKT 16:22
-
-2026-12-19 HKT 15:23
-
-2026-12-19 HKT 13:13
-
-2026-12-19 HKT 12:25
-
-2026-12-19 HKT 12:11
-
-2026-12-19 HKT 10:10
-
-2026-12-19 HKT 09:07
-
-2026-12-19 HKT 08:20
-
-2026-12-19 HKT 08:15
-
-2026-12-19 HKT 05:36
-
-2026-12-18 HKT 22:53
-
-2026-12-18 HKT 22:20
-
-2026-12-18 HKT 21:55
-
-2026-12-18 HKT 20:50
-
-2026-12-18 HKT 19:35
-
-2026-12-18 HKT 18:47
-
-2026-12-18 HKT 17:52
-
-2026-12-18 HKT 17:38
-
-2026-12-18 HKT 17:24
-
-2026-12-18 HKT 16:52
-
-2026-12-18 HKT 16:06
-
-2026-12-18 HKT 16:02
-
-2026-12-18 HKT 15:50
-
-2026-12-18 HKT 15:29
-
-2026-12-18 HKT 15:20
-
-2026-12-18 HKT 13:57
-
-2026-12-18 HKT 12:31
-
-2026-12-17 HKT 21:45
-
-2026-12-17 HKT 21:25
-
-2026-12-17 HKT 20:34
-
-2026-12-17 HKT 19:12
-
-2026-12-17 HKT 18:46
-
-2026-12-17 HKT 17:24
-
-2026-12-17 HKT 16:48
-
-2026-12-17 HKT 15:56
-
-2026-12-17 HKT 14:47
-
-2026-12-17 HKT 14:12
-
-2026-12-17 HKT 12:21
-
-2026-12-17 HKT 12:16
-
-2026-12-17 HKT 10:48
-
-2026-12-16 HKT 21:35
-
-2026-12-16 HKT 20:48
-
-2026-12-16 HKT 19:22
-
-2026-12-16 HKT 17:48
-
-2026-12-16 HKT 17:40
-
-2026-12-16 HKT 16:57
-
-2026-12-16 HKT 16:47
-
-2026-12-16 HKT 16:15
-
-2026-12-16 HKT 15:17
-
-2026-12-16 HKT 13:55
-
-2026-12-16 HKT 10:57
-
-2026-12-15 HKT 21:13
-
-2026-12-15 HKT 18:46
-
-2026-12-15 HKT 18:25
-
-2026-12-15 HKT 16:58
-
-2026-12-15 HKT 16:45
-
-2026-12-15 HKT 16:33
-
-2026-12-15 HKT 16:32
-
-2026-12-15 HKT 16:11
-
-2026-12-15 HKT 15:24
-
-2026-12-15 HKT 13:47
-
-2026-12-18 HKT 13:01
-
-2026-12-18 HKT 08:21
-
-2026-12-18 HKT 07:04
-
-2026-12-17 HKT 16:02
-
-2026-12-17 HKT 08:17
-
-2026-12-17 HKT 07:12
-
-2026-12-17 HKT 07:02
-
-2026-12-16 HKT 12:57
-
-2026-12-16 HKT 10:13
-
-2026-12-16 HKT 06:34
-
-2026-12-15 HKT 22:30
-
-2026-12-15 HKT 15:50
-
-2026-12-15 HKT 13:27
-
-2026-12-15 HKT 12:21
-
-2026-12-15 HKT 06:48
-
-2026-12-14 HKT 16:03
-
-2026-12-14 HKT 15:16
-
-2026-12-14 HKT 13:23
-
-2026-12-14 HKT 12:35
-
-2026-12-14 HKT 11:48
-
-2026-12-14 HKT 11:14
-
-2026-12-14 HKT 09:18
-
-2026-12-14 HKT 06:26
-
-2026-12-13 HKT 16:33
-
-2026-12-13 HKT 16:18
-
-2026-12-13 HKT 12:26
-
-2026-12-12 HKT 23:20
-
-2026-12-12 HKT 15:06
-
-2026-12-11 HKT 15:50
-
-2026-12-11 HKT 14:22
-
-2026-12-10 HKT 22:51
-
-2026-12-10 HKT 21:32
-
-2026-12-10 HKT 18:04
-
-2026-12-10 HKT 17:36
-
-2026-12-10 HKT 16:40
-
-2026-12-10 HKT 14:18
-
-2026-12-10 HKT 07:33
-
-2026-12-09 HKT 19:26
-
-2026-12-09 HKT 12:07
-
-2026-12-08 HKT 13:01
-
-2026-12-08 HKT 12:04
-
-2026-12-08 HKT 09:35
-
-2026-12-08 HKT 07:02
-
-2026-12-07 HKT 17:58
-
-2026-12-07 HKT 15:38
-
-2026-12-07 HKT 14:22
-
-2026-12-06 HKT 21:26
-
-2026-12-05 HKT 22:12
-
-2026-12-05 HKT 18:23
-
-2026-12-05 HKT 11:01
-
-2026-12-04 HKT 16:19
-
-2026-12-04 HKT 15:04
-
-2026-12-04 HKT 08:13
-
-2026-12-03 HKT 12:50
-
-2026-12-03 HKT 07:55
-
-2026-12-02 HKT 22:36
-
-2026-12-02 HKT 17:39
-
-2026-12-18 HKT 13:47
-
-2026-12-18 HKT 12:16
-
-2026-12-18 HKT 11:42
-
-2026-12-18 HKT 10:23
-
-2026-12-18 HKT 08:13
-
-2026-12-18 HKT 07:57
-
-2026-12-18 HKT 07:39
-
-2026-12-18 HKT 07:19
-
-2026-12-18 HKT 07:15
-
-2026-12-18 HKT 06:56
-
-2026-12-18 HKT 04:26
-
-2026-12-17 HKT 22:34
-
-2026-12-17 HKT 18:27
-
-2026-12-17 HKT 14:17
-
-2026-12-17 HKT 07:40
-
-2026-12-17 HKT 07:24
-
-2026-12-17 HKT 06:39
-
-2026-12-16 HKT 22:26
-
-2026-12-16 HKT 21:01
-
-2026-12-16 HKT 16:07
-
-2026-12-16 HKT 11:52
-
-2026-12-16 HKT 07:29
-
-2026-12-16 HKT 07:21
-
-2026-12-18 HKT 11:19
-
-2026-12-18 HKT 10:51
-
-2026-12-18 HKT 06:31
-
-2026-12-17 HKT 17:06
-
-2026-12-17 HKT 10:35
-
-2026-12-17 HKT 07:35
-
-2026-12-17 HKT 06:30
-
-2026-12-16 HKT 17:26
-
-2026-12-16 HKT 11:11
-
-2026-12-16 HKT 06:46
-
-2026-12-15 HKT 17:07
-
-2026-12-15 HKT 11:01
-
-2026-12-15 HKT 06:31
-
-2026-12-14 HKT 17:12
-
-2026-12-14 HKT 11:02
-
-2026-12-13 HKT 11:22
-
-2026-12-12 HKT 06:18
-
-2026-12-11 HKT 17:02
-
-2026-12-11 HKT 11:01
-
-2026-12-11 HKT 07:13
-
-2026-12-11 HKT 06:52
-
-2026-12-11 HKT 06:38
-
-2026-12-10 HKT 18:13
-
-2026-12-10 HKT 17:12
-
-2026-12-10 HKT 16:53
-
-2026-12-10 HKT 15:29
-
-2026-12-10 HKT 11:19
-
-2026-12-10 HKT 10:49
-
-2026-12-10 HKT 07:44
-
-2026-12-10 HKT 07:20
-
-2026-12-10 HKT 06:43
-
-2026-12-10 HKT 06:30
-
-2026-12-09 HKT 16:50
-
-2026-12-09 HKT 10:51
-
-2026-12-09 HKT 06:41
-
-2026-12-09 HKT 06:29
-
-2026-12-08 HKT 16:59
-
-2026-12-08 HKT 10:44
-
-2026-12-08 HKT 06:34
-
-2026-12-07 HKT 20:57
-
-2026-12-07 HKT 17:28
-
-2026-12-07 HKT 10:46
-
-2026-12-06 HKT 10:23
-
-2026-12-05 HKT 07:09
-
-2026-12-18 HKT 08:03
-
-2026-12-18 HKT 08:02
-
-2026-12-17 HKT 08:07
-
-2026-12-17 HKT 07:50
-
-2026-12-17 HKT 07:47
-
-2026-12-17 HKT 07:42
-
-2026-12-17 HKT 07:37
-
-2026-12-16 HKT 07:34
-
-2026-12-16 HKT 07:33
-
-2026-12-15 HKT 07:45
-
-2026-12-15 HKT 07:43
-
-2026-12-14 HKT 10:19
-
-2026-12-14 HKT 07:41
-
-2026-12-14 HKT 07:25
-
-2026-12-13 HKT 07:47
-
-2026-12-12 HKT 15:28
-
-2026-12-12 HKT 12:06
-
-2026-12-12 HKT 06:21
-
-2026-12-11 HKT 08:02
-
-2026-12-11 HKT 07:41
-
-2026-12-11 HKT 07:16
-
-2026-12-11 HKT 07:15
-
-2026-12-10 HKT 07:57
-
-2026-12-10 HKT 07:53
-
-2026-12-09 HKT 08:05
-
-2026-12-09 HKT 07:54
-
-2026-12-08 HKT 13:21
-
-2026-12-08 HKT 07:39
-
-2026-12-07 HKT 10:13
-
-2026-12-07 HKT 08:12
-
-2026-12-07 HKT 08:01
-
-2026-12-07 HKT 07:55
-
-2026-12-07 HKT 07:45
-
-2026-12-06 HKT 06:43
-
-2026-12-05 HKT 23:09
-
-2026-12-05 HKT 16:35
-
-2026-12-04 HKT 08:16
-
-2026-12-04 HKT 08:15
-
-2026-12-04 HKT 08:14
-
-2026-12-03 HKT 07:35
-
-2026-12-03 HKT 07:22
-
-2026-12-02 HKT 11:06
-
-2026-12-02 HKT 07:33
-
-2026-12-01 HKT 12:53
-
-2026-12-01 HKT 08:08
-
-2026-12-01 HKT 08:02
-
-2026-11-30 HKT 09:12
-
-2026-11-30 HKT 08:25
-
-2026-11-30 HKT 08:24
-
-2026-11-30 HKT 08:22
-
-2026-11-29 HKT 23:02
-
-© rthk.hk
-
-E-mail: enews@rthk.gov.hk
-
-
----
-### US Senate passes Chinese car ban through 2042
-
-*2026-12-17*
-
-* Apps
-
-A A A
-
-Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
-
-Search
-
-Can search within past 12 months
-
-2026-12-17 HKT 08:17
-
-Share this story
-
-* China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881842_1_20261217081730.jpg&q=75"></div><p align="center"><em>Image 15: China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters</em></p>
-
-The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United States, the most significant auto legislation in decades.
-
-A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements clearing passage. The US House could vote as soon as later on Wednesday on the bill and send it to US President Donald Trump for his signature.
-
-The legislation would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation.
-
-"If Chinese vehicles come into the US artificially subsidised, it will be an extinction-level event for this industry," said US Senator Elissa Slotkin, a Michigan Democrat.
-
-Legislation approved by the Senate Commerce Committee in July would ban companies with more than 15 percent ownership by Chinese entities from selling vehicles in the US, even if the vehicles were made elsewhere. That measure could have barred sales from Mercedes-Benz, senators said.
-
-⁠The previous version would have applied until 2029 to automakers with 20 percent or more Chinese ownership and as of 2030 would have applied to automakers with 15 percent or more, but ⁠the Commerce Department could waive that provision for specific automakers.
-
-The revised version would apply until 2029 to automakers with 25 percent or more Chinese ownership and then drop to 20 percent, two sources told Reuters.
-
-Mercedes-Benz has just under 20 percent Chinese ownership. State-owned Chinese automaker BAIC Group owns nearly 10 percent of Mercedes-Benz, as does ⁠Chinese automaker Geely's Chair Li Shufu. The automaker has endorsed the bill.
-
-China said on Saturday it had summoned General Motors and other US automakers over proposed legislation. China said it strongly opposed the US bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains.
-
-Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. (Reuters)
-
-_Edited by Cecil Wong_
-
-* All * Local * Greater China * World News * Finance * Sport
-
-2026-12-21 HKT 07:52
-
-2026-12-21 HKT 07:50
-
-2026-12-21 HKT 07:41
-
-2026-12-21 HKT 07:35
-
-2026-12-21 HKT 07:30
-
-2026-12-21 HKT 07:28
-
-2026-12-21 HKT 07:23
-
-2026-12-21 HKT 07:13
-
-2026-12-21 HKT 07:06
-
-2026-12-21 HKT 06:57
-
-2026-12-21 HKT 06:48
-
-2026-12-20 HKT 22:41
-
-2026-12-20 HKT 21:50
-
-2026-12-20 HKT 20:28
-
-2026-12-20 HKT 18:36
-
-2026-12-20 HKT 17:56
-
-2026-12-20 HKT 15:20
-
-2026-12-20 HKT 13:32
-
-2026-12-20 HKT 13:22
-
-2026-12-20 HKT 12:45
-
-2026-12-20 HKT 11:57
-
-2026-12-20 HKT 09:32
-
-2026-12-20 HKT 09:23
-
-2026-12-20 HKT 09:07
-
-2026-12-20 HKT 07:54
-
-2026-12-20 HKT 06:13
-
-2026-12-20 HKT 06:06
-
-2026-12-19 HKT 22:21
-
-2026-12-19 HKT 21:31
-
-2026-12-19 HKT 20:26
-
-2026-12-19 HKT 19:35
-
-2026-12-19 HKT 17:27
-
-2026-12-19 HKT 16:33
-
-2026-12-19 HKT 16:27
-
-2026-12-19 HKT 16:22
-
-2026-12-19 HKT 15:23
-
-2026-12-19 HKT 13:13
-
-2026-12-19 HKT 12:25
-
-2026-12-19 HKT 12:11
-
-2026-12-19 HKT 10:10
-
-2026-12-19 HKT 09:07
-
-2026-12-19 HKT 08:20
-
-2026-12-19 HKT 08:15
-
-2026-12-19 HKT 05:36
-
-2026-12-18 HKT 22:53
-
-2026-12-18 HKT 22:20
-
-2026-12-18 HKT 21:55
-
-2026-12-18 HKT 20:50
-
-2026-12-18 HKT 19:35
-
-2026-12-18 HKT 18:47
-
-2026-12-18 HKT 17:52
-
-2026-12-18 HKT 17:38
-
-2026-12-18 HKT 17:24
-
-2026-12-18 HKT 16:52
-
-2026-12-18 HKT 16:06
-
-2026-12-18 HKT 16:02
-
-2026-12-18 HKT 15:50
-
-2026-12-18 HKT 15:29
-
-2026-12-18 HKT 15:20
-
-2026-12-18 HKT 13:57
-
-2026-12-18 HKT 12:31
-
-2026-12-17 HKT 21:45
-
-2026-12-17 HKT 21:25
-
-2026-12-17 HKT 20:34
-
-2026-12-17 HKT 19:12
-
-2026-12-17 HKT 18:46
-
-2026-12-17 HKT 17:24
-
-2026-12-17 HKT 16:48
-
-2026-12-17 HKT 15:56
-
-2026-12-17 HKT 14:47
-
-2026-12-17 HKT 14:12
-
-2026-12-17 HKT 12:21
-
-2026-12-17 HKT 12:16
-
-2026-12-17 HKT 10:48
-
-2026-12-16 HKT 21:35
-
-2026-12-16 HKT 20:48
-
-2026-12-16 HKT 19:22
-
-2026-12-16 HKT 17:48
-
-2026-12-16 HKT 17:40
-
-2026-12-16 HKT 16:57
-
-2026-12-16 HKT 16:47
-
-2026-12-16 HKT 16:15
-
-2026-12-16 HKT 15:17
-
-2026-12-16 HKT 13:55
-
-2026-12-16 HKT 10:57
-
-2026-12-15 HKT 21:13
-
-2026-12-15 HKT 18:46
-
-2026-12-15 HKT 18:25
-
-2026-12-15 HKT 16:58
-
-2026-12-15 HKT 16:45
-
-2026-12-15 HKT 16:33
-
-2026-12-15 HKT 16:32
-
-2026-12-15 HKT 16:11
-
-2026-12-15 HKT 15:24
-
-2026-12-15 HKT 13:47
-
-2026-12-18 HKT 13:01
-
-2026-12-18 HKT 08:21
-
-2026-12-18 HKT 07:04
-
-2026-12-17 HKT 16:02
 
 2026-12-17 HKT 07:12
 

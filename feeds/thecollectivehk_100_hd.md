@@ -1,3 +1,41 @@
+### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
+
+*2026-12-21 08:28*
+
+寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
+
+寒冷天氣警告由周六（19日）生效至今，強烈季候風信號、霜凍警告現正生效，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07881-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07890-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08020-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07904-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07845-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1024x658.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_0087-1024x754.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9777-1024x701.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9725-1024x672.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+
+
+---
 ### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
 
 *2026-12-20 17:47｜更新：2026-12-20 17:50｜集誌社記者*
@@ -144,15 +182,15 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchoikwong.jpeg&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/11/choikwong-766x1024.jpeg"></div>
 
 祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg"></div>
 
 雙方同意案情顯示鄺港傑在案發前購買該鎚仔、索帶、膠箱、手套等，其中膠箱最終被鄺球及鄺港傑用以搬運蔡天鳳的屍體。鄺港傑作供時解釋鎚仔、索帶、繩索等是打算用以協助父親在龍尾村新居架設圍欄，多次強調自己在案發當日跟從鄺球指示行事；又曾形容自己與蔡天鳳情同兄妹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-21-at-1.02.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM-1024x558.jpeg"></div>
 
 官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
 
@@ -211,49 +249,3 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217002258im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：一邦、互動圖解、拆解財務報表、調解之都
-
-
----
-### 奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡　遺屬要求海事處查真相　工權會批事件匪而所思
-
-*2026-12-16 23:00｜更新：2026-12-16 23:01｜集誌社記者*
-
-一艘拖船上月 10 日在屯門龍鼓灘對出海面發生致命工業意外，一名船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，家屬周三（16 日）要求海事處調查真相。協助家屬的工業傷亡權益會總幹事蕭倩文質疑，涉事工具並未取得合格證書，促請海事處檢視其他船隻並取締自製工具。
-
-53 歲的船工郭先生自少為漁民，其後轉為從事海上工作 30 多年，過往從未發生過意外。他數月前被加油船公司裁員，其後兼職受僱於涉事船公司四天，原定之後轉往另一拖船公司全職工作。
-
-大兒子後來見到涉事鐵勾，可見原本應該是筆直的部分，事後變得彎曲。
-
-事發當日是郭先生最後一天工作，他的大兒子引述僱主指，當時拖船正用涉事帶鐵勾的纜繩，勾起用於探土工程的躉船，其中一個船錨的鋼纜錨繩，以便躉船移動。豈料懷疑繫於拖船左前舷的纜繩，連鐵勾回彈，擊中站於拖船右舷中間位置的郭先生頭部。
-
-長子質疑：「要幾大嘅力先至可以令條繩彈到咁高？」
-
-大兒子憶述，當日上班時收到通知，爸爸出意外，須立刻進行開顱手術。到他抵達醫院，爸爸已沒知覺，見到爸爸的頭被包裹，上面有大量血跡。郭先生共經歷兩次開顱手術，術後大兒子獲醫生告知，爸爸左邊頭部凹陷六厘米，頭骨裂開和有⻣碎。郭先生最終留醫 17 日後，在上月 27 日不治。
-
-大兒子指出，僱主承認涉事工具屬自製，而船長及另一船員指爸爸有佩戴頭盔，惟家屬事後從未見過爸爸的頭盔。他希望海事處調查真相，查清是那一組件導致爸爸受傷，以及船長有否確保船員安全等。「我都好想快嘅知道成件事嘅真相，還我爸爸一個公道。」大兒子和二兒子都指，爸爸是一家之主和經濟之柱，亦要供養祖父母。
-
-蕭倩文指出，今年及去年亦有其他船上意外發生，例如涉及吊重，包括滑輪組件問題、鐵勾生銹等，以及和今次事件一樣欠缺保險裝置。她指保險裝置可在纜繩圈著滑輪、拉扯的時候，防止纜繩飛脫，「似乎我哋見到呢啲實際上操作嘅情況，都係缺少呢啲嘅保除制，正正就係反映究竟係監管不足，定係各樣嘅問題呢？呢啲我哋都係需要一個解答。」
-
-蕭倩文指根據相關法例，起重工具應使用合規格組件，並且須取得證書和通過檢驗。她批評事件匪而所思，反映業界存在陋習或隱患，認為海事處應立刻巡查、監管其他船隻有否使用不合規格的自製工具，不希望再有同類事件發生。
-
-她又指過往涉及海事的職安健判罰不高，曾有立法會議員及關注人士指海上職安健法例較陸上粗疏，認為必須檢討，「如果有啲嘢係唔夠嚴謹嘅時候，容易導致意外發生，我哋就應該要睇吓邊啲位要重新檢討、要重新修例。」
-
-蕭倩文指家屬關注有否人為操作失誤、拖船是否適合進行當日工程、使用該類纜繩和鐵勾拖動重物或船錨是否恰當、有否合資格人士批出用該類纜繩和鐵勾等，「懇請海事處盡快調查，如果發現有人違例，請海事處盡快檢控。」
-
-海事處回覆《集誌社》查詢指，處方就事故正循多個方向進行深入調查，包括船上工作裝備、船隻操作、海事工程監督及個人防護措施等。如發現有任何違反海事法例的情況，定會依法處理。處方又指，會對涉及嚴重海上安全事故的相關人士或機構提出安全建議，並跟進有關建議的落實情況。
-
-海事處強調，一向非常重視海事工業安全，透過持續巡查、執法及宣傳推廣，提升業界的安全意識，從而減少意外發生。
-
-《集誌社》另就事件向警方查詢，截稿前未有回覆。
-
-翻查資料， 勞聯立法會議員周小松 2023 年問運輸及物流局 ，海事工業安全相關罪行的罰則過輕，會否修例提高違反海事工業安全相關法例的罰則，從而加強阻嚇力。
-
-局方回應指由於海事工程在規模、人數、操作環境、覆蓋範圍和施工技術等均與工廠及地盤工地等工程項目大不相同，加上來自內地和澳門的內河貿易船隻在香港進行貨物作業時，同樣受到相關的海事法例的規管，因此規管海事工程的法例條文和罰則不可與《工廠及工業經營條例》和《職業安全及健康條例》作直接比較。局方當時又指，海事法例下的罰則對海上業界而言已具有相當阻嚇作用。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261216160627im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：奪命工傷

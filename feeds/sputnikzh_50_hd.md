@@ -144,7 +144,7 @@ MIA „Rossiya Segodnya“
 
 塞尔维亚副总理兼内务部长（技术授权）伊维察·达契奇12月20日通报称，在爆炸发生后这段时间内离世的另外四人，也有可能成为此次事故的遇难者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102213%2F79%2F1022137961_0%3A71%3A1000%3A471_1920x0_80_0_0_29a46c72166c385ee4f3f912267b07b7.jpg.webp&q=75"></div><p align="center"><em>美国联邦调查局 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102213%2F79%2F1022137961_0%3A71%3A1000%3A471_1920x0_80_0_0_4fb067cef35712017738ed7482bb138f.jpg&q=75"></div><p align="center"><em>美国联邦调查局 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 媒体：美国向塞尔维亚提议，FBI可以派探员协助调查巴里奇工厂爆炸事件
 
@@ -880,7 +880,7 @@ MIA „Rossiya Segodnya“
 
 作为对敌方袭击的回应，俄军对乌军和北约专家共同使用的决策中心、企业和仓库实施打击。俄军动用了攻击型无人机和远程高精度武器，能够摧毁乌克兰境内任何目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_5dbd1077eda3d975e4b983c9e396926d.jpg.webp&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：克里米亚大桥、袭击、交通
 

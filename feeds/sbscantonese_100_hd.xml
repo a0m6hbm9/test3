@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-21T10:58:00+11:00</updated>
+  <updated>2026-12-21T11:41:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -11,13 +11,33 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
   <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-first-known-ai-assisted-hack/vv0iplxvm</id>
+    <title>【澳洲網絡攻擊潮升級】AI助黑客攻勢 企業政府防線受考驗</title>
+    <updated>2026-12-21T11:41:00+11:00</updated>
+    <content type="html"><![CDATA[<p>近期全國接連發生網絡攻擊事件，大型超市零售商、金融機構以至政府部門，都成為黑客目標。最新受影響的政府部門，更是負責國家安全及網絡安全政策的內政部。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-first-known-ai-assisted-hack/vv0iplxvm"/>
+    <summary><![CDATA[近期全國接連發生網絡攻擊事件，大型超市零售商、金融機構以至政府部門，都成為黑客目標。最新受影響的政府部門，更是負責國家安全及網絡安全政策的內政部。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-21T11:41:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-australia-extreme-humid-heat-days-rise-to-16-days/onu3trtm3</id>
+    <title>【一年逾16日極端濕熱】澳洲升溫1.59度 為何濕熱比乾熱更危險？</title>
+    <updated>2026-12-21T11:38:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲極端濕熱日數由歷史平均每年 3.6 日，增至 2023 至 2024 年度的 16.6 日。為何濕熱對人體構成更大威脅？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-australia-extreme-humid-heat-days-rise-to-16-days/onu3trtm3"/>
+    <summary><![CDATA[澳洲極端濕熱日數由歷史平均每年 3.6 日，增至 2023 至 2024 年度的 16.6 日。為何濕熱對人體構成更大威脅？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-21T11:38:00+11:00</published>
+  </entry>
+  <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/these-home-sellers-were-forced-to-reveal-their-reserve-prices-heres-what-buyers-actually-paid/gmavwvozi</id>
     <title>維州公開物業底價新例實施兩個月 未見影響成交率</title>
     <updated>2026-12-21T10:58:00+11:00</updated>
-    <content type="html"><![CDATA[<p>維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實的底價，有關新法例實施至今已兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+    <content type="html"><![CDATA[<p>維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/these-home-sellers-were-forced-to-reveal-their-reserve-prices-heres-what-buyers-actually-paid/gmavwvozi"/>
-    <summary><![CDATA[維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實的底價，有關新法例實施至今已兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <summary><![CDATA[維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實底價，新法例實施至今兩個月。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-21T10:58:00+11:00</published>
   </entry>
   <entry>
@@ -989,25 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/passport-issues-09122026/essdah4yk"/>
     <summary><![CDATA[聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-09T15:07:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc</id>
-    <title>黑斑、雀斑點樣去？拆解美白護膚迷思</title>
-    <updated>2026-12-09T12:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc"/>
-    <summary><![CDATA[臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-09T12:00:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tedhui-09122026/ygg5384ei</id>
-    <title>許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預</title>
-    <updated>2026-12-09T11:43:00+11:00</updated>
-    <content type="html"><![CDATA[<p>前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tedhui-09122026/ygg5384ei"/>
-    <summary><![CDATA[前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-09T11:43:00+11:00</published>
   </entry>
 </feed>

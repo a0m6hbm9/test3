@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T00:08:16.342000+00:00</updated>
+  <updated>2026-12-21T00:40:01.268000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/eoel5vuynoxf</id>
+    <title>https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt</title>
+    <updated>2026-12-21T00:40:01.268000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
+</p>]]></content>
+    <link href="https://cofacts.tw/article/eoel5vuynoxf"/>
+    <summary>https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt</summary>
+    <published>2026-12-21T00:40:01.268000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/22qu2g6lcbm00</id>
     <title>緊急文件‼️</title>
@@ -1205,18 +1218,5 @@
     <link href="https://cofacts.tw/article/mrio5t9m16mk"/>
     <summary>https://www.facebook.com/share/r/1G5rdyuEC6/</summary>
     <published>2026-12-20T06:27:29.285000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1mgllxpp2vthp</id>
-    <title>https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v</title>
-    <updated>2026-12-20T05:39:46.932000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1mgllxpp2vthp"/>
-    <summary>https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v</summary>
-    <published>2026-12-20T05:39:46.932000+00:00</published>
   </entry>
 </feed>

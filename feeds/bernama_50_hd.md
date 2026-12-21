@@ -384,9 +384,19 @@ RelatedNews Recommended
 ---
 ### 网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
-*2026-12-19 11:55｜BERNAMA*
+*2026-12-19 11:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+普通新闻
+
+19/12/2026 11:55 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div><p align="center"><em>Image 4</em></p>
 
 （布城19日马新社讯）卫生部强调，一些声称在出席12月12及13日举行的演唱会后确诊甲型流感或新冠病毒的人士，未必是在活动期间受到感染。
 
@@ -410,7 +420,7 @@ RelatedNews Recommended
 
 卫生部将继续通过现有监测系统监督呼吸道感染情况，并根据当前风险评估，采取适当的公共卫生措施。
 
-標籤：网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播、news malaysia
+KEYWORDS
 
 
 ---
@@ -694,33 +704,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
-*2026-12-15 18:17｜BERNAMA*
+*2026-12-15 18:17*
 
-税收局：停用纸本CP55表格·明年7月起M
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
-
-内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
-
-税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
-
-“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
-
-它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
-
-“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
-
-另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
-
-该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
-
-“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
-
-它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
-
-標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -838,31 +828,13 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54｜BERNAMA*
+*2026-12-11 12:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+|
 
-（布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-首相拿督斯里安华说，他与正在我国展开3天官访的塔吉克总统拉赫蒙进行会谈时，讨论上述课题。
-
-安华今日与拉赫蒙召开联合记者会时说：“塔吉克是中亚的重要国家，他身为总统，一直亲自推动与大马的合作，以进一步加强两国在各领域的关系。
-
-“从我与他的私下会谈，到随后的双边会议，我都感受到他的诚意与坦率。他希望两国进一步加强贸易、投资和商业合作，也支持大马与塔吉克联合商业理事会。”
-
-他也建议两国的大学及研究中心加强合作，包括通过学生交换等方式。
-
-安华说，塔吉克希望加强中亚与东盟的互联互通，大马对此予以支持，并将提出建议，以在东盟现有框架内进行审议。
-
-他指出，他下周将与外交部长拿督斯里莫哈末哈山及投资、贸易及工业部长拿督斯里佐哈里阿都干尼，一同向内阁汇报会谈成果，以确保两国议定的各项事宜尽快落实，最好在明年初，最迟不超过年中。
-
-另一方面，大马与塔吉克今日互换3份谅解备忘录及6份照会，旨在进一步加强两国在投资、再生能源及数码转型等重点领域的合作。
-
-安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
-
-双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
-
-標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -964,9 +936,19 @@ RelatedNews Recommended
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14｜BERNAMA*
+*2026-12-12 09:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+12/12/2026 09:14 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -984,7 +966,7 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
+KEYWORDS
 
 
 ---
@@ -1110,9 +1092,7 @@ SOURCE: Parabilis Medicines, Inc.
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
+*2026-12-18 17:53*
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1120,13 +1100,47 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
+现场效率与商业可扩展性
+
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
+新加坡建筑业与太阳能领域的广阔市场机遇
+
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-標籤：news malaysia
+* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
+
+相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
+
+可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
+
+YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
+
+展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
+
+关于 FacadeVision AI Pte. Ltd.
+
+FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
+
+关于 YYForce Inc.
+
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系
+
+YYForce Inc.
+
+投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
+
+Source: YYForce Inc. --BERNAMA
 
 
 ---
@@ -1216,13 +1230,21 @@ AWING 的生态体系由四大商业解决方案构成：
 ---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
-*2026-12-17 11:26｜BERNAMA*
+*2026-12-17 11:26*
+
+商讯
+
+17/12/2026 11:26 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
 
 伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
 
 该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
 
 Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
+
+全球对企业家财富的竞逐
 
 更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
 
@@ -1234,15 +1256,27 @@ Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante �
 
 国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
 
+将国际关注转化为本地机遇
+
 Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
 
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
+媒体联络
+
+如需了解更多信息，请联系：
+
+Sarah Nicklin
+
+集团公共关系与传播主管
+
 sarah.nicklin@henleyglobal.com
+
++27 72 464 8965
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
-標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
+--BERNAMA
 
 
 ---
@@ -1480,15 +1514,15 @@ SOURCE: YYForce Inc.
 ---
 ### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-*2026-12-15 15:48｜BERNAMA*
-
-NetBox Labs 获得 8,500 万美元 C 轮融资，
+*2026-12-15 15:48*
 
 随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
 
 纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
 
 此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
+
+IT 支出与现代化升级成为全球优先事项
 
 此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
 
@@ -1501,6 +1535,8 @@ NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
 NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
 
 公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
+
+获得基础设施生态系统各方战略投资者支持
 
 本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
 
@@ -1518,10 +1554,14 @@ Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企�
 
 Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
 
+关于 NetBox Labs
+
 NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
 
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
+SOURCE: NetBox Labs
+
+--BERNAMA

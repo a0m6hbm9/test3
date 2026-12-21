@@ -320,6 +320,94 @@
 
 
 ---
+### 南投名間清晨9.3度　吳德榮：耶誕節再轉冷
+
+*2026-12-21 08:29｜更新：2026-12-21 08:42｜張雄風*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1710_wmky_683741777435_202601210169000000.jpg&q=75"></div><p align="center"><em>台北中正區外出民眾穿著保暖衣物禦寒。（中央社檔案照片）</em></p>
+
+（中央社記者 張雄風 台北21日電）氣象署提醒，今天上午新北、桃園等10縣市防低溫，清晨本島平地最低溫為南投名間攝氏9.3度。氣象專家吳德榮表示，明天白天起逐漸回溫，下波更強的冷空氣預估25日耶誕節南下再轉冷。
+
+中央氣象署今天發布低溫特報，大陸冷氣團影響，各地天氣偏冷，今天上午新北市、桃園市及新竹縣市局部地區列為橙色燈號，有機會持續出現攝氏10度左右低溫；苗栗縣、台中市、彰化縣、南投縣、嘉義地區及金門縣局部地區列為黃色燈號，氣溫下探10度左右。
+
+氣象署指出，今天清晨本島平地最低溫為南投縣名間鄉9.3度、嘉義市東區9.6度、台中市霧峰區9.7度。
+
+中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天白天起水氣減少，東半部偶有局部短暫雨；北台灣仍偏冷，其他地區早晚冷。
+
+吳德榮指出，明天清晨大陸冷氣團及輻射冷卻作用，中部以北部分縣市的平地最低氣溫仍在10度左右。明天白天起至24日冷空氣逐漸減弱，氣溫逐日漸升，各地晴朗穩定，東半部偶有局部零星降雨。
+
+吳德榮說，最新模式模擬顯示，25日鋒面通過挾另一波勢力更強的冷空氣南下，北部、東半部轉雨，各地氣溫下降；26日至28日清晨冷空氣盤據，氣溫偏低，模擬強度調得比前波略強，有機會再創今年入冬低溫。
+
+吳德榮提到，最新模式模擬顯示，28日白天至30日冷空氣減弱，氣溫回升。模式末期的模擬不確定性較大，需再觀察模式調整。（編輯：張銘坤）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中央氣象署、輻射冷卻、吳德榮、鋒面、低溫特報、大陸冷氣團
+
+
+---
+### 台灣巧固球隊重返瑞士國家盃奪亞軍　陳柏睿摘得分王
+
+*2026-12-21 08:15｜更新：2026-12-21 08:26｜郭芳君*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmkn_0_C20261221003001.jpg&q=75"></div><p align="center"><em>台灣巧固球隊睽違7年重返日內瓦賽事獲得亞軍，選手站上頒獎台，手持獎盃與獎牌。（國際巧固球總會台灣總會提供）中央社記者郭芳君傳真 115年12月21日</em></p>
+
+（中央社記者 郭芳君 蘇黎世21日專電）2026日內瓦巧固球國家盃男子賽事19日結束，由高雄市巧固球隊組成的台灣隊自疫情後睽違7年重返賽場，一路過關斬將挺進冠軍戰，最終以58：62惜敗衛冕軍義大利，獲得亞軍，在巧固球發源地瑞士展現台灣的堅強實力。
+
+台灣隊首日先後與德國、地主瑞士交手，次日攻守兩端調整到位，迎戰連續4屆奪冠的義大利就拿下勝利，氣勢如虹。進入4強賽後，台灣隊二度對決瑞士，雙方纏鬥至最後一刻，台灣隊在防線上展現十足韌性，以63：62險勝，挺進冠軍戰。決賽再度對上義大利，台灣隊全力拚戰、緊咬比分，終場以58：62惜與金盃擦身而過，義大利則完成5連霸。
+
+雖然不是主場作戰，台灣隊並不孤單。當地僑胞、留學生及駐日內瓦辦事處人員到場加油，各國華僑與不少外國觀眾也跟著齊聲高喊「台灣加油」，鼓勵台灣的聲音響徹球場。
+
+團體成績外，台灣在個人獎項表現也十分亮眼。男子組得分榜前6名中，台灣隊就占了3席，主攻手陳柏睿以總淨得分126分、場均21分榮登賽會得分王；鄭嘉宇以總淨得分118分、場均19.6分排名第2；傅聖翔以60分位居第6。
+
+防守方面，共有4名台灣選手進入防守榜前10名。王祥祐以33次防守成功名列第3，是全隊最佳；黃律維以29次排名第5，葉武盛與陳柏睿分別以24次、22次排名第8、第9。陳柏睿攻守兩端都榜上有名，表現全面。
+
+巧固球由瑞士日內瓦醫師赫曼布蘭特（Hermann Brandt）於1970年發明，這項運動禁止身體碰撞，靠球擊中彈網反彈得分，兼具速度與安全性。
+
+國際巧固球總會台灣總會會長黃進成表示，此次選手與教練都是自費，全憑對巧固球的熱愛，為台灣在國際舞台上爭光。全隊只有8名球員，選手們一場接一場硬撐，其中唐郁修在賽中受傷，當晚掛急診在醫院整整待了11小時，隔天仍帶傷咬牙上陣，全隊展現十足運動家精神。
+
+黃進成說，巧固球在台灣的運動人口雖然不多，但各地協會長年致力推廣，從校園扎根，培養出許多優秀選手。許多優秀的國內選手都期待站上國際賽場，盼未來能獲得更多支持，讓台灣巧固球發展走得更遠。（編輯：唐聲揚）1151221
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmkn_0_C20261221003002.jpg&q=75"></div><p align="center"><em>台灣巧固球隊選手在日內瓦巧固球國家盃男子賽事騰空出手攻擊，表現傑出，博得現場掌聲。（國際巧固球總會台灣總會提供）中央社記者郭芳君傳真 115年12月21日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1474x900_wmkn_0_C20261221003003.jpg&q=35"></div><p align="center"><em>高雄市巧固球隊組成的台灣隊自疫情後睽違7年重返日內瓦賽場，一路過關斬將挺進冠軍戰，最終以58：62惜敗衛冕軍義大利，獲得亞軍。（國際巧固球總會台灣總會提供）中央社記者郭芳君傳真 115年12月21日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmkn_0_C20261221003004.jpg&q=75"></div><p align="center"><em>台灣巧固球隊自費出國參賽，當地僑胞、留學生及駐日內瓦辦事處人員到場加油。（國際巧固球總會台灣總會提供）中央社記者郭芳君傳真 115年12月21日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃進成、義大利、瑞士、台灣隊
+
+
+---
 ### 美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡
 
 *2026-12-21 07:59｜更新：2026-12-21 08:07｜曾仁凱*
@@ -565,88 +653,6 @@ AI股跌深反彈，18日美股連續第3個交易日上漲。道瓊工業指數
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：伊朗
-
-
----
-### 美參院通過晶片出口管制法案　眾院料於21日表決
-
-*2026-12-21 01:30｜更新：2026-12-21 06:39｜陳昱婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_82412357503_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
-
-（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
-
-法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
-
-這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
-
-議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
-
-如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
-
-這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
-
-美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
-
-這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
-
-
----
-### 亞青暨亞青少射箭賽　陳芳翊奪複合弓U21女子組金牌
-
-*2026-12-20 23:22｜更新：2026-12-21 07:26｜陳容琛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_5892738557694_0.jpg&q=75"></div><p align="center"><em>陳芳翊20日在亞洲青年暨青少年射箭錦標賽摘下複合弓U21女子組金牌。（圖取自facebook.com/ctaa701）</em></p>
-
-（中央社記者 陳容琛 台北20日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手陳芳翊今天在複合弓U21女子組金牌戰，以125比118擊敗印度女將普拉迪普，摘下個人金牌。
-
-這次亞洲青年暨青少年射箭錦標賽，名古屋亞運國手風佑築昨天與搭檔劉泰宇攜手勇奪反曲弓U21混雙金牌後，台灣射箭代表隊今天再添2面金牌，其中名古屋亞運國手陳芳翊金牌戰上演驚奇逆轉秀，如願稱霸複合弓U21女子組。
-
-身為名古屋亞運複合弓女團年紀最輕的成員，陳芳翊歷經重大賽事洗禮後，今天在亞洲青年暨青少年射箭錦標賽展現沉穩表現，雖然一度處於落後局面，不過對手關鍵時刻出現致命「脫靶」失誤，讓陳芳翊最後以125比118力退印度女將普拉迪普（Prithika Pradeep），登上頒獎台最高位置。
-
-領軍征戰的中華民國射箭協會秘書長林振賢接受中央社採訪時表示，其實今天的風勢非常不適合複合弓，對選手瞄靶有一定難度，他在看台上觀戰也相當佩服選手的意志力，所幸陳芳翊具備極強求勝慾望，搭配些許的運氣成分，最後成功把握對手失誤機會。
-
-林振賢認為，在不利於射箭的環境下比賽，同時是選手提升經驗的方式，尤其陳芳翊是新生代選手成績較為穩定的，期許她在體能、技術持續成長，加上增進天氣應變能力，「未來絕對大有可為。」
-
-另外，由名古屋亞運銅牌得主顏子翔領軍，搭配林翰霆、高誠恩組成的複合弓U21男團，今天則在金牌戰與強敵印度隊正面交鋒，儘管一開始落後4分，但台灣男團表現漸入佳境，最後以203比194獲勝拿到金牌。（編輯：陳正健）1151220
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_4173531449768_0.jpg&q=75"></div><p align="center"><em>（圖取自facebook.com/ctaa701）</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：名古屋亞運、風佑築、阿拉伯聯合大公國
 
 
 ---
@@ -1048,6 +1054,48 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
+### 美參院通過晶片出口管制法案　眾院料於21日表決
+
+*2026-12-21 01:30｜更新：2026-12-21 06:39｜陳昱婷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_82412357503_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
+
+法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
+
+這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
+
+議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
+
+如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
+
+這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
+
+美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
+
+這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
+
+
+---
 ### 路透：美保守派青年多支持再加強打擊移民　川普有後盾
 
 *2026-12-20 22:45｜張正芊*
@@ -1200,55 +1248,11 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 
 
 ---
-### 監控無所不在　中國員工識別證全天錄音惹議
-
-*2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmkn_7166219670832_0.jpg&q=75"></div><p align="center"><em>搜狐新聞「極晝工作室」報導，中國出現收集員工和顧客資訊的電子識別證，甚至可以用來訓練AI，引發授權和隱私爭議。（示意圖／圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 張淑伶 北京20日電）中國各界將科技應用於監控的動作十分迅速。許多服務業銷售人員掛上帶有錄音功能的員工識別證，全天候被錄音。就在不久前，南京大學採購的智慧教室系統還有計算學生「抬頭率」的功能，這些都引發爭議。
-
-據搜狐新聞「極晝工作室」16日報導，多名汽車銷售人員說，門市要求一上班就開啟識別證（大陸稱工牌），全天錄音自動上傳雲端，上廁所、接打私人電話時才摘下。
-
-這些員工說，錄音時不會特別告知顧客；同事之間想聊八卦時，大家會很有默契地指著胸口，然後關掉電子識別證。也有公司要求每天打開識別證錄音要8小時，員工覺得自己毫無隱私。還有辦公室職員說，一旦離開指定區域，識別證就會發出「滴滴」聲。
-
-據報導，這些聲音不只是被錄下，它會進入以聆聽「關鍵字」為主的考核系統，透過人工智慧（AI）計算出「話術達標率」。
-
-有的銷售人員因此也發展出一種「作弊」方法，在顧客離開之後，如果發現忘了對顧客講的事情，他們就會對電子識別證不斷重複一些關鍵詞來「騙過AI」。
-
-報導說，電子識別證不僅收集員工的資訊，還收集顧客資訊，甚至可以用來訓練AI，這些引發有關授權和隱私的爭議。
-
-有關「電子工作牌」的報導並非首次出現。先前就有多地的城市清潔人員（環衛工）因為被要求佩戴有定位功能的電子識別證，引發「電子鐐銬」的爭議。民眾擔憂這讓清潔人員不敢休息；管理單位則說，這是方便確認工人是否遇到安全問題，可以即時到現場給予幫助，並非「靜止即處罰」。
-
-由智慧監管系統引發的擔憂出現在各種領域。
-
-南京大學學生先前收到通知，學校將啟用「智慧教室系統」。全套系統的採購金額是人民幣3152餘萬元（逾新台幣1.5億元）。截圖顯示，智慧教室系統除了監控畫面外，還有遲到、到勤率、抬頭率統計等，引發爭議。
-
-南京大學本科生院、信息化建設管理服務中心11月4日發布「關於智慧教室系統有關情況的說明」，表示未經授權，這套系統不會在教學中採集人臉等生物特徵資訊，並且「考慮到課堂學習方式更加多元」，已不再統計抬頭率數據。（編輯：馮昭）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、監控、南京大學、中國
-
-
----
 ### 中國大學推出「官方翻牆」　實名看Google學術、維基
 
-*2026-12-20 23:16｜馮昭*
+*2026-12-20 23:16｜更新：2026-12-21 08:31｜馮昭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1331_wmkn_413743919413_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。
 
@@ -1395,6 +1399,52 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中國國家監委、省委、中國國家文物局、中共中央紀委
+
+
+---
+### 監控無所不在　中國員工識別證全天錄音惹議
+
+*2026-12-20 18:20｜更新：2026-12-20 21:46｜張淑伶*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmkn_7166219670832_0.jpg&q=75"></div><p align="center"><em>搜狐新聞「極晝工作室」報導，中國出現收集員工和顧客資訊的電子識別證，甚至可以用來訓練AI，引發授權和隱私爭議。（示意圖／圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 張淑伶 北京20日電）中國各界將科技應用於監控的動作十分迅速。許多服務業銷售人員掛上帶有錄音功能的員工識別證，全天候被錄音。就在不久前，南京大學採購的智慧教室系統還有計算學生「抬頭率」的功能，這些都引發爭議。
+
+據搜狐新聞「極晝工作室」16日報導，多名汽車銷售人員說，門市要求一上班就開啟識別證（大陸稱工牌），全天錄音自動上傳雲端，上廁所、接打私人電話時才摘下。
+
+這些員工說，錄音時不會特別告知顧客；同事之間想聊八卦時，大家會很有默契地指著胸口，然後關掉電子識別證。也有公司要求每天打開識別證錄音要8小時，員工覺得自己毫無隱私。還有辦公室職員說，一旦離開指定區域，識別證就會發出「滴滴」聲。
+
+據報導，這些聲音不只是被錄下，它會進入以聆聽「關鍵字」為主的考核系統，透過人工智慧（AI）計算出「話術達標率」。
+
+有的銷售人員因此也發展出一種「作弊」方法，在顧客離開之後，如果發現忘了對顧客講的事情，他們就會對電子識別證不斷重複一些關鍵詞來「騙過AI」。
+
+報導說，電子識別證不僅收集員工的資訊，還收集顧客資訊，甚至可以用來訓練AI，這些引發有關授權和隱私的爭議。
+
+有關「電子工作牌」的報導並非首次出現。先前就有多地的城市清潔人員（環衛工）因為被要求佩戴有定位功能的電子識別證，引發「電子鐐銬」的爭議。民眾擔憂這讓清潔人員不敢休息；管理單位則說，這是方便確認工人是否遇到安全問題，可以即時到現場給予幫助，並非「靜止即處罰」。
+
+由智慧監管系統引發的擔憂出現在各種領域。
+
+南京大學學生先前收到通知，學校將啟用「智慧教室系統」。全套系統的採購金額是人民幣3152餘萬元（逾新台幣1.5億元）。截圖顯示，智慧教室系統除了監控畫面外，還有遲到、到勤率、抬頭率統計等，引發爭議。
+
+南京大學本科生院、信息化建設管理服務中心11月4日發布「關於智慧教室系統有關情況的說明」，表示未經授權，這套系統不會在教學中採集人臉等生物特徵資訊，並且「考慮到課堂學習方式更加多元」，已不再統計抬頭率數據。（編輯：馮昭）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、監控、南京大學、中國
 
 
 ---
@@ -1969,37 +2019,3 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：費城半導體指數、那斯達克指數、人工智慧、道瓊工業指數、美股
-
-
----
-### 科技大廠AI投資消息激勵　歐股隨全球股市回彈
-
-*2026-12-19 01:32｜徐睿承*
-
-科技大廠AI投資消息激勵 歐股隨全球股市回彈
-
-（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。
-
-倫敦FTSE 100指數上漲88.59點或0.84%，收在10684.84點。
-
-法蘭克福DAX指數上漲289.37點或1.15%，收在25464.88點。
-
-巴黎CAC 40指數上漲79.86點或0.99%，收在8154.31點。（編譯：）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、人工智慧、蘋果、輝達、三星電子

@@ -94,6 +94,22 @@ Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend 
 
 
 ---
+### How much damage can a Christmas break actually do to your diet and fitness?
+
+*2026-12-21 00:36*
+
+Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+
+
+---
+### Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them
+
+*2026-12-21 00:41*
+
+More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+
+
+---
 ### This family share a home with young offenders - and say it's tougher than regular prison
 
 *2026-12-20 00:49*
@@ -110,27 +126,11 @@ BBC's Victoria Gill reflects on the science behind how birdsong can provide huma
 
 
 ---
-### His stunning exam results sparked suspicions of cheating, then he was found dead
+### Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
-*2026-12-19 23:05*
+*2026-12-21 00:43*
 
-Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
-
-
----
-### I asked an AI bot to make my phone calls. Here's what happened
-
-*2026-12-20 00:40*
-
-AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
-
-
----
-### Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
-
-*2026-12-20 00:51*
-
-The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+From keeping labels intact to avoiding online scammers, experts share their tips.
 
 
 ---

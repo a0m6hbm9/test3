@@ -1,3 +1,11 @@
+### https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
+
+*2026-12-21 00:40｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
+
+
+---
 ### 緊急文件‼️
 
 *2026-12-21 00:08｜Cofacts 真的假的（社群查核資料）*
@@ -1781,11 +1789,3 @@ https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c
 *2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/EKcs-AiVo
-
-
----
-### https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
-
-*2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b

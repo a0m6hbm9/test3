@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T00:23:47+00:00</updated>
+  <updated>2026-12-21T00:58:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336</id>
+    <title>Russia behind Serbia's deadly factory blasts, US intelligence finds</title>
+    <updated>2026-12-21T00:58:53+00:00</updated>
+    <content type="html"><![CDATA[<p>A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336"/>
+    <summary>A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.</summary>
+    <category term="World Politics"/>
+    <category term="Explosions"/>
+    <published>2026-12-21T00:58:53+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470</id>
     <title>Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences</title>
@@ -34,7 +46,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410</id>
-    <title>Inside the dangerous evacuation missions to evacuate Ukraine's civilians</title>
+    <title>Inside the dangerous missions to evacuate Ukraine's civilians</title>
     <updated>2026-12-21T00:16:53+00:00</updated>
     <author>
       <name>Mazoe Ford</name>
@@ -48,7 +60,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320</id>
-    <title>Live: Australia with mountain to climb as Black Caps chase victory on day five</title>
+    <title>Live: Head put down as Aussies make positive start to record Adelaide chase</title>
     <updated>2026-12-21T00:00:31+00:00</updated>
     <author>
       <name>Dean Bilton and Chris De Silva</name>
@@ -146,6 +158,9 @@
     <id>https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762</id>
     <title>Flights cancelled as QantasLink pilots strike ahead of Christmas</title>
     <updated>2026-12-20T21:59:51+00:00</updated>
+    <author>
+      <name>Nelli Saarinen</name>
+    </author>
     <content type="html"><![CDATA[<p>More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"/>
@@ -365,23 +380,5 @@
     <category term="Protests and Demonstrations"/>
     <category term="World Politics"/>
     <published>2026-12-20T20:01:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964</id>
-    <title>People voice concern over the use of AI-equipped cameras at swimming spots</title>
-    <updated>2026-12-20T19:56:00+00:00</updated>
-    <author>
-      <name>Sarah Richards and Liz Gwynn</name>
-    </author>
-    <content type="html"><![CDATA[<p>The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964"/>
-    <summary>The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.</summary>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <category term="Data Privacy"/>
-    <category term="Local Government"/>
-    <category term="Safety"/>
-    <published>2026-12-20T19:56:00+00:00</published>
   </entry>
 </feed>

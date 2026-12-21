@@ -1,3 +1,11 @@
+### https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
+
+*2026-12-21 00:40｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
+
+
+---
 ### 緊急文件‼️
 
 *2026-12-21 00:08｜Cofacts 真的假的（社群查核資料）*
@@ -941,11 +949,3 @@ C
 *2026-12-20 06:27｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1G5rdyuEC6/
-
-
----
-### https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v
-
-*2026-12-20 05:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/FTX7keGtqqY?si=eUdDqnzX72TS6V2v

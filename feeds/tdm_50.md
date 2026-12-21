@@ -32,6 +32,22 @@
 
 
 ---
+### 黎真主黨反政府示威現槍擊1死多傷
+
+*2026-12-21 08:30｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee1f84eb8ff09f50a611ebc4282aab5.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F070e541c58e6aadb01fd5139b01824dc.jpg&q=75"></div>
+
+(澳門電台消息) 黎巴嫩真主黨約 20萬支持者響應號召，到首都貝魯特市中心參與反政府示威。散場後多地發生零星衝突並傳出槍聲，至今造成 1死 19人受傷，軍方介入維持秩序，槍手被捕，身份及動機未明。
+
+外電報道，今次是真主黨近期最大規模的反政府示威。領袖卡西姆週日 (20日) 發表講話，聲稱當局將真主黨爆炸品運輸案移交司法委員會審理是受到外國指示，若不撤回決定會持續抗議。他並指責政府領導層屈服於美國和沙特阿拉伯壓力，與以色列打交道時損害黎巴嫩權利，要求驅逐美國大使。
+
+黎巴嫩總理薩拉姆駁斥指控，強調政治分歧不應破壞國家團結。總統奧恩呼籲真主黨停止抗議和封路，並稱與以色列談判旨在促使以軍撤出黎南。 (何嘉敏 歐婉姍)
+
+
+---
 ### 伊朗政府機構週二停工節能
 
 *2026-12-21 08:17｜澳廣視 TDM（澳門廣播電視）*
@@ -741,19 +757,3 @@
 國安部在微信官方帳號發文指，這些網站的伺服器並未被攻破，但惡意腳本會隨著網站正常調用的第三方服務，進入使用者的瀏覽器，偷取資料和財產。區塊鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，但未知有多少銀行卡號和登錄憑據流向攻擊者的伺服器。
 
 國安部呼籲民眾要及時升級網絡系統，堵塞漏洞，並要定期查看銀行卡、支付帳戶的交易記錄，核對金額、時間、商戶等有無異常。 (鄭婉英 梁婉琦)
-
-
----
-### 兩港車涉運20隻瀕危龜赴內地
-
-*2026-12-20 15:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9744c71769171e8d55cbcc5c0f29a0a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6cbcf697a737f9558cc7acd98a39ce89.jpg&q=65"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef3ae6b72c24dd545929c5f664475146.jpg&q=75"></div>
-
-(澳門電台消息) 港珠澳大橋海關連續截獲 2宗香港單牌車司機違規攜帶活體龜入境內地，共查獲 20隻卡羅萊納箱龜，總重6.6公斤。
-
-涉事2輛香港單牌客車經港珠澳大橋珠海公路口岸客車進境通道時，被發現形跡可疑，經截查在 2輛車第二排座椅靠背和車尾箱之間的隱蔽空格，查獲用黑色網兜包裹的活龜。經廣東海正司法鑒定所鑒定，20隻活龜均為卡羅萊納箱龜，屬瀕危野生物種。(陳彩新 李芬艷)

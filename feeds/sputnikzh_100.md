@@ -144,7 +144,7 @@ MIA „Rossiya Segodnya“
 
 塞尔维亚副总理兼内务部长（技术授权）伊维察·达契奇12月20日通报称，在爆炸发生后这段时间内离世的另外四人，也有可能成为此次事故的遇难者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102213%2F79%2F1022137961_0%3A71%3A1000%3A471_1920x0_80_0_0_29a46c72166c385ee4f3f912267b07b7.jpg.webp&q=75"></div><p align="center"><em>美国联邦调查局 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102213%2F79%2F1022137961_0%3A71%3A1000%3A471_1920x0_80_0_0_4fb067cef35712017738ed7482bb138f.jpg&q=75"></div><p align="center"><em>美国联邦调查局 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 媒体：美国向塞尔维亚提议，FBI可以派探员协助调查巴里奇工厂爆炸事件
 
@@ -880,7 +880,7 @@ MIA „Rossiya Segodnya“
 
 作为对敌方袭击的回应，俄军对乌军和北约专家共同使用的决策中心、企业和仓库实施打击。俄军动用了攻击型无人机和远程高精度武器，能够摧毁乌克兰境内任何目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_5dbd1077eda3d975e4b983c9e396926d.jpg.webp&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054623266_0%3A249%3A3055%3A1471_1920x0_80_0_0_584b2989a2c3bb4fbe5e31a974ae7522.jpg&q=75"></div><p align="center"><em>俄罗斯军队 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：克里米亚大桥、袭击、交通
 
@@ -2130,6 +2130,56 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 欧洲铁路运营商Eurostar遭到网络攻击
+
+*2026-12-21 09:05｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月21日电 数据泄露监测与分析平台Frenchbreaches周日援引从事欧洲铁路客运的公司Eurostar发给受影响客户的电子邮件称， 该运营商12月17日发现其遭到网络攻击。
+
+该平台消息称：“Eurostar在2026年12月17日发现的网络安全事件后向旅客发出警告……预订了2026年12月Eurostar行程的旅客被呼吁特别保持警惕。”
+
+据Frenchbreaches信息，泄露的信息可能包括姓名、电话号码、出行日期和路线、座位号等。但Eurostar在电子邮件中表示，护照数据、密码以及银行或支付信息未被泄露。
+
+该消息指出，Eurostar未说明网络攻击发生的具体时间，也未说明受影响的旅客数量。据该平台报道，已就该事件展开调查。
+
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e5/01/1c/1032983727_0:410:3073:1639_1920x0_80_0_0_21428a43d52ceb94fa5ac7c32509b530.jpg"></div><p align="center"><em>美媒：网络攻击频发令全球企业高管陷入恐慌，企业启动离线存储数据 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+
+美媒：网络攻击频发令全球企业高管陷入恐慌，企业启动离线存储数据
+
+標籤：国际、欧洲、公司、网络攻击
+
+
+---
+### 媒体：土耳其议会通过2027年国家预算法案
+
+*2026-12-21 08:55｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社安卡拉12月21日电 土耳其国家电视台TRT Haber报道，土议会批准了该国2027年国家预算法案。
+
+报道称：“2027年中央政府预算法案已在土耳其大国民议会全体会议上通过。”
+
+根据副总统杰夫代特·耶尔马兹此前提交的预算参数，2027年国家支出将为27万亿3090亿里拉（5323亿美元），收入为23万亿4410亿里拉（4569亿美元）。预算赤字预计为3万亿8680亿里拉（754亿美元）。
+
+在主要行业支出中，教育获得最多拨款——3万亿7470亿里拉（730亿美元）。
+
+国防和安全领域计划拨款3万亿4540亿里拉（673亿美元），卫生领域2万亿1340亿里拉（416亿美元）。
+
+对居民的社会援助规定拨款1万亿3410亿里拉（261亿美元），农业支持拨款1万亿3050亿里拉（254亿美元）。
+
+对居民电力和天然气价格的补贴规定拨款6050亿里拉（118亿美元），社会住房建设融资2500亿里拉（49亿美元）。
+
+国债利息支出将为3万亿9750亿里拉（775亿美元）。
+
+土耳其政府预计，2027年全年年通胀率将降至21%，确保经济增长4.2%，出口额增至2920亿美元。
+
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:238:3069:1465_1920x0_80_0_0_84ec77bfda4ae6ad095bc6b8ecc66c2c.jpg.webp"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+美国总统宣布哈萨克斯坦、乌兹别克斯坦和土耳其加入“特朗普之路”项目
+
+標籤：国际、财经、土耳其、预算
+
+
+---
 ### 乌克兰空军一架飞机在从斯洛伐克飞往土耳其途中曾从雷达上消失
 
 *2026-12-21 08:40｜俄罗斯卫星通讯社*
@@ -2152,7 +2202,7 @@ Ministry of Defense of Ukraine
 
 Ilyushin Il-76MD - Ukraine - Air Force
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103112%2F82%2F1031128206_0%3A50%3A1000%3A613_1920x0_80_0_0_da2217db9ef7d71d98107a89858c3b9a.jpg.webp&q=75"></div><p align="center"><em>乌克兰空军伊尔-76MD飞机 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/103112/82/1031128206_0:50:1000:613_1920x0_80_0_0_4903f5dc07f4c3e50f44f1058554a6db.jpg"></div><p align="center"><em>乌克兰空军伊尔-76MD飞机 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月21日电 卫星通讯社查阅的飞行数据显示，一架从布拉迪斯拉发飞往伊斯坦布尔的乌克兰空军伊尔-76MD飞机在接近乌克兰时从雷达上消失，随后又在罗马尼亚与乌克兰边境附近重新出现在雷达上。
 
@@ -2212,7 +2262,7 @@ MIA „Rossiya Segodnya“
 
 Sabayil, Baku, Azerbaijan - panoramio
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F15%2F1074746808_162%3A179%3A1127%3A722_1920x0_80_0_0_60345da3834aa3467876ebcf42c95447.jpg&q=75"></div><p align="center"><em>阿塞拜疆总统办公厅 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/15/1074746808_162:179:1127:722_1920x0_80_0_0_60345da3834aa3467876ebcf42c95447.jpg"></div><p align="center"><em>阿塞拜疆总统办公厅 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社巴库电 据阿塞拜疆总统新闻局消息，阿塞拜疆总统阿利耶夫与伊朗总统佩泽希齐扬通电话，双方讨论了地区安全问题。
 
@@ -2222,7 +2272,7 @@ Sabayil, Baku, Azerbaijan - panoramio
 
 阿塞拜疆总统新闻局在消息中指出，两国总统还触及了“南北”国际运输走廊项目实施议题，双方指出，有必要尽快开通阿格本德—卡拉莱大桥。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F06%2F1a%2F1066146110_0%3A0%3A1350%3A541_1920x0_80_0_0_b6ed6db4853f1a5b8ac6df68a65d31d3.jpg&q=75"></div><p align="center"><em>伊朗总统马苏德·佩泽什基安 - 俄罗斯卫星通讯社, 1920, 04.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/06/1a/1066146110_0:0:1350:541_1920x0_80_0_0_b6ed6db4853f1a5b8ac6df68a65d31d3.jpg"></div><p align="center"><em>伊朗总统马苏德·佩泽什基安 - 俄罗斯卫星通讯社, 1920, 04.12.2026</em></p>
 
 伊朗总统：伊朗希望伊斯兰国家不要效仿美国向伊朗施压
 
@@ -2252,7 +2302,7 @@ MIA „Rossiya Segodnya“
 
 Marine Le Pen speaking at 1st Patriots' Grand Assembly - Budapest (cropped)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F15%2F1074746523_60%3A31%3A494%3A275_1920x0_80_0_0_2a51b3d6ffc55c13e5fc8b1fbbc829fb.jpg&q=75"></div><p align="center"><em>法国右翼政党“国民联盟”总统候选人勒庞 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0c/15/1074746523_60:31:494:275_1920x0_80_0_0_2a51b3d6ffc55c13e5fc8b1fbbc829fb.jpg"></div><p align="center"><em>法国右翼政党“国民联盟”总统候选人勒庞 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎电 法国右翼政党“国民联盟”总统候选人勒庞表示，若赢得总统选举，将继续向乌克兰提供武器并将继续培训乌军。
 
@@ -2260,7 +2310,7 @@ Marine Le Pen speaking at 1st Patriots' Grand Assembly - Budapest (cropped)
 
 勒庞同时重申，由于法国面临的预算问题，向基辅提供资金援助将极难实现。早些时候，勒庞表示巴黎方面已经没钱用于乌克兰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0c%2F09%2F1046207093_0%3A394%3A3073%3A1623_1920x0_80_0_0_753327ea8e5483c46903140cc74b0c8b.jpg&q=75"></div><p align="center"><em>勒庞：法国濒临债务违约，无力再向乌克兰提供资金 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e6/0c/09/1046207093_0:394:3073:1623_1920x0_80_0_0_753327ea8e5483c46903140cc74b0c8b.jpg"></div><p align="center"><em>勒庞：法国濒临债务违约，无力再向乌克兰提供资金 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 勒庞：法国濒临债务违约，无力再向乌克兰提供资金
 
@@ -2288,7 +2338,7 @@ CNN在官网援引知情消息人士的话在报道中说：“美国提议FBI�
 
 12月12日，贝尔格莱德附近巴里奇镇一家军工企业发生爆炸，造成16人死亡、1770余人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部：俄罗斯就巴里奇工厂爆炸事故存在所谓“俄罗斯痕迹”的说法感到愤怒 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg"></div><p align="center"><em>俄外交部：俄罗斯就巴里奇工厂爆炸事故存在所谓“俄罗斯痕迹”的说法感到愤怒 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄外交部：俄罗斯就巴里奇工厂爆炸事故存在所谓“俄罗斯痕迹”的说法感到愤怒
 
@@ -2308,7 +2358,7 @@ CNN在官网援引知情消息人士的话在报道中说：“美国提议FBI�
 
 特朗普此前表示，预计以色列新任总理艾森科特将于下周到访美国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A153%3A960%3A537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:153:960:537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 媒体：以色列新任总理艾森科特或将于下周访美会见特朗普
 
@@ -2332,7 +2382,7 @@ CNN在官网援引知情消息人士的话在报道中说：“美国提议FBI�
 
 此前，由于伊朗与美国之间的战争导致霍尔木兹海峡航运出现问题，沙特加大了“东西”输油管道的原油出口。胡塞武装频繁攻击这座输油管道及其基础设施，意在迫使利雅得停止轰炸也门境内胡塞武装控制区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F0f%2F1067911296_0%3A170%3A1684%3A844_1920x0_80_0_0_efbd32ab2dc0ade4111a6c7f7de63be9.jpg.webp&q=75"></div><p align="center"><em>欧佩克秘书长海赛姆·盖斯 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e9/0a/0f/1067911296_0:170:1684:844_1920x0_80_0_0_2fd6d3bbadb818d624969c740d5f90a3.jpg"></div><p align="center"><em>欧佩克秘书长海赛姆·盖斯 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 欧佩克秘书长：尽管胡塞武装发动袭击，沙特石油供应依然稳定
 
@@ -2352,7 +2402,7 @@ CNN在官网援引知情消息人士的话在报道中说：“美国提议FBI�
 
 法尔斯通讯社在报道中表示，团伙中还有有犯罪前科的，这些人曾参与了2026年1月伊朗的大规模抗议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F14%2F1033728852_0%3A559%3A3077%3A1789_1920x0_80_0_0_d3962314aed3590b02631fcbf5db1fc5.jpg&q=75"></div><p align="center"><em>伊朗安全部队 - 俄罗斯卫星通讯社, 1920, 23.11.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/07e5/05/14/1033728852_0:559:3077:1789_1920x0_80_0_0_d3962314aed3590b02631fcbf5db1fc5.jpg"></div><p align="center"><em>伊朗安全部队 - 俄罗斯卫星通讯社, 1920, 23.11.2026</em></p>
 
 伊朗安全部队已逮捕近30名加入分离主义组织的人
 
@@ -2372,7 +2422,7 @@ CNN在官网援引知情消息人士的话在报道中说：“美国提议FBI�
 
 伊拉克安全部队在声明中指出，无人机残骸坠落在当时锚泊在遇袭油轮附近的“OPHELIA1”号油轮上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102260%2F46%2F1022604641_0%3A134%3A1000%3A534_1920x0_80_0_0_12f3696c91829c9283d527f9b4255e20.jpg&q=75"></div><p align="center"><em>伊拉克库尔德斯坦 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://cdn.sputniknews.cn/img/102260/46/1022604641_0:134:1000:534_1920x0_80_0_0_12f3696c91829c9283d527f9b4255e20.jpg"></div><p align="center"><em>伊拉克库尔德斯坦 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 英国海上贸易行动办公室：一油轮在伊拉克附近海域遭袭
 
@@ -2531,41 +2581,3 @@ Jamaran通讯社援引布鲁杰迪的话报道：“特朗普应该知道，他�
 扎波罗热核电站：乌军对扎波罗热核电站内的培训中心发动袭击
 
 標籤：俄罗斯、乌克兰、国际、乌克兰冲突、扎波罗热核电站
-
-
----
-### 俄原子能集团：俄方与国际原子能机构部门间磋商将于12月21日举行
-
-*2026-12-19 01:20｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯国家原子能集团公司12月18日表示，俄国家原子能集团公司总经理利哈乔夫与国际原子能机构总干事格罗西将于12月21日在加里宁格勒主持召开俄罗斯-国际原子能机构部门间磋商。
-
-12月18日，利哈乔夫在莫斯科与拉夫罗夫外长举行了工作会议。
-
-俄国家原子能集团公司发布消息说：“会谈是在12月21日于加里宁格勒同总干事格罗西率领的代表团举行本年度收官轮跨部门磋商前夕进行的。”
-
-俄国家原子能集团公司指出，俄方会谈团队成员包括俄罗斯外交部、国家原子能集团、国防部、俄罗斯国民近卫军以及俄罗斯联邦环境、技术和原子能监督局的代表。自2022年以来，这将是这一形式下的第14轮磋商，核心议题是保障扎波罗热核电站的安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102863%2F99%2F1028639966_0%3A180%3A1024%3A590_1920x0_80_0_0_fadd2c0f8b199be6acaba67ad8c22600.jpg&q=75"></div><p align="center"><em>国际原子能机构总部 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
-
-俄罗斯、中国和伊朗称对话解决关于保障国际原子能机构监督问题的唯一途径
-
-標籤：俄罗斯、国际原子能机构、国际
-
-
----
-### 外媒：泽连斯基已不再奢求争取特朗普的青睐
-
-*2026-12-19 01:12｜更新：2026-12-19 01:56｜俄罗斯卫星通讯社*
-
-据外媒援引七名知情人士的消息报道，弗拉基米尔·泽连斯基因对改善与美国总统唐纳德·特朗普关系的努力感到失望，在二十国集团（G20）峰会后改变了与特朗普的沟通策略。
-
-报道称：“弗拉基米尔·泽连斯基数月来一直试图赢得唐纳德·特朗普的青睐。但如今……他得出结论，再花力气改善与白宫的关系、博取对方好感，纯属浪费时间。”
-
-据美国《政治报》（Politico）消息人士透露，泽连斯基是在12月14日至15日迈阿密G20峰会后得出“需调整对美沟通方式”这一结论的。该报指出，泽连斯基调整与美国领导人的沟通策略，反映出基辅方面对特朗普在和平谈判中要求乌克兰作出让步日益感到失望。
-
-在泽连斯基近日接连发表抨击言论后，美国总统特朗普12月16日表示，因获得欧洲资金而不愿达成和平协议，其提出的“收回”克里米亚主张以及乌克兰加入北约的要求也无法实现。特朗普还表示，泽连斯基目前处境十分不利，认为他应该举行选举。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F04%2F1070045394_0%3A9%3A3072%3A1237_1920x0_80_0_0_fc1a301ad7b3a7a2167ddf1e3d8a3c62.jpg&q=75"></div><p align="center"><em>媒体：鲁比奥不再接听泽连斯基的电话 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
-
-標籤：特朗普、乌克兰、乌克兰冲突、国际

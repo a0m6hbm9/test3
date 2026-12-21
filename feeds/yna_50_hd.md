@@ -1,3 +1,21 @@
+### 朝鲜九届三中全会进入第三天 各部门分组会议举行
+
+*2026-12-21 10:01｜朴慧润*
+
+韩联社首尔12月21日电 据朝中社21日报道，朝鲜劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。
+
+朝鲜国务委员会委员长金正恩于18日全会开幕首日主持会议，并于19日举行的第二天会议上发表“重要讲话”。但当天有关20日会议的报道未介绍金正恩讲话的具体内容，只介绍了各部门小组协议会的举行情况。据报道，劳动党中央政治局扩大会议将于21日在金正恩指导下举行，就决议草案进行最终审议。
+
+朝鲜自2019年起通常于12月底召开为期三至五天的党中央委员会全体会议，确定下一年度政策方向，并由金正恩在会议最后一天作总结。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100450004200_P4.jpg&q=75"></div>
+
+据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
+
+
+---
 ### 2026年12月21日韩国主要报纸头条新闻
 
 *2026-12-21 09:07｜尹洪京*
@@ -24,9 +42,7 @@
 
 2026年12月15日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 2026年12月21日韩国主要报纸头条新闻
 
@@ -38,9 +54,7 @@
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -50,9 +64,7 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -78,7 +90,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -100,7 +112,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -140,7 +152,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 2024年 韩国第三颗军事侦察卫星在美国加利福尼亚州范登堡太空军基地发射升空。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -160,7 +172,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 12月18日，高丽大学召开学生大会，谴责国会弹劾大法院长曹喜大。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -182,7 +194,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -200,9 +212,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -224,9 +234,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -248,9 +256,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -282,7 +288,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -304,7 +310,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -350,7 +356,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 2016年 韩国空军战术航控大队下属空军地面联合作战学校获得“国际公认的联合终端攻击控制员（JTAC）课程”认证。由此，韩国成为全球第17个获得航空火力支援国际认证的国家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -390,7 +396,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -414,9 +420,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -462,7 +466,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -504,7 +508,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 2023年 韩美日三国军方正式启动“朝鲜导弹预警信息实时共享体系”，以实现对朝鲜发射导弹情报的实时共享与协同应对。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 
 ---
@@ -532,9 +536,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div>
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221002900038_P1.jpg&q=75"></div><p align="center"><em>李在明结束出访回国 内政外交任重道远</em></p>
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
@@ -562,8 +564,6 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F20%2FMYH20261220006500038_P1.jpg&q=75"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
-
 
 ---
 ### 韩外交部：日本安全政策应遵守和平宪法
@@ -581,8 +581,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005320088100_P2.jpg&q=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -609,8 +607,6 @@ zhanglili456@yna.co.kr
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005320088100_P2.jpg&q=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -652,8 +648,6 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005320088100_P2.jpg&q=75"></div><p align="center"><em>积雪成景</em></p>
-
 
 ---
 ### 李在明访问秘鲁海军基地 承诺支持两国共建潜艇
@@ -683,8 +677,6 @@ lizhengyun@yna.co.kr
 当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005320088100_P2.jpg&q=75"></div><p align="center"><em>积雪成景</em></p>
 
 
 ---
@@ -1075,11 +1067,3 @@ lizhengyun@yna.co.kr
 *2026-12-17 09:01｜中文新闻组*
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
-
-
----
-### 股市开盘:KOSDAQ▲9.39
-
-*2026-12-17 09:01｜中文新闻组*
-
-KOSDAQ开盘报741.91点，较前一交易日上升9.39点。

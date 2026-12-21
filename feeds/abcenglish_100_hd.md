@@ -1,3 +1,13 @@
+### Russia behind Serbia's deadly factory blasts, US intelligence finds
+
+*2026-12-21 00:58*
+
+A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.
+
+標籤：World Politics、Explosions
+
+
+---
 ### Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences
 
 *2026-12-21 00:23*
@@ -18,7 +28,7 @@ Homicide detectives are investigating a fatal stabbing of a woman on a street in
 
 
 ---
-### Inside the dangerous evacuation missions to evacuate Ukraine's civilians
+### Inside the dangerous missions to evacuate Ukraine's civilians
 
 *2026-12-21 00:16｜Mazoe Ford*
 
@@ -28,7 +38,7 @@ In Ukraine's frontline cities and towns, humanitarian organisations are coming u
 
 
 ---
-### Live: Australia with mountain to climb as Black Caps chase victory on day five
+### Live: Head put down as Aussies make positive start to record Adelaide chase
 
 *2026-12-21 00:00｜Dean Bilton and Chris De Silva*
 
@@ -90,7 +100,7 @@ After seizing methylamphetamine and cocaine worth almost half a million dollars 
 ---
 ### Flights cancelled as QantasLink pilots strike ahead of Christmas
 
-*2026-12-20 21:59*
+*2026-12-20 21:59｜Nelli Saarinen*
 
 More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.
 
@@ -235,13 +245,3 @@ Residents are frustrated that insurance companies are not considering efforts to
 Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
 
 標籤：Protests and Demonstrations、World Politics
-
-
----
-### People voice concern over the use of AI-equipped cameras at swimming spots
-
-*2026-12-20 19:56｜Sarah Richards and Liz Gwynn*
-
-The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.
-
-標籤：AI、AI Ethics、Data Privacy、Local Government、Safety
