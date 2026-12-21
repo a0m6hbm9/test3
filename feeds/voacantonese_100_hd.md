@@ -2070,7 +2070,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2146,7 +2146,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
@@ -2178,7 +2178,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2025-01-05 01:06*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
 
@@ -2186,11 +2186,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 一位由南美洲委內瑞拉回流的港人藝術家近年卻以荒誕改圖的方式，用創作引起網民會心微笑。這位天馬行空的P圖專家以委國生活的自身經歷說，當地民眾縱使生活艱苦，政局社會不穩，但仍保存開朗說笑心情，正面地生活下去。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2218,7 +2218,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2024-11-28 23:39*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：移英港人推動粵語文化創新 (第二集)
 
@@ -2230,7 +2230,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 
@@ -2378,7 +2378,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 *2024-09-27 01:29*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
 海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第二集)
 
@@ -2386,11 +2386,11 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 易碎君近日接受美國之音中文部的視頻訪問時，回顧了當時這種僥倖心態未免有點過於樂觀，同時也詳細談及了他被國安警察調查半年後來到美國，在美國公立高中學習，再到兩年後今天正式就讀大學，展開人生新一頁過程中的種種辛酸。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w33_r1.jpg&q=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
 

@@ -1,4 +1,124 @@
-### Fire crews ready as Tasmanian temperatures set to soar
+### Smith urges Australia to find 'old school' cricket after Adelaide loss
+
+*2026-12-21 19:37*
+
+Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.
+
+標籤：Cricket、Sport
+
+
+---
+### Woman charged with murder after son dies from head injury
+
+*2026-12-21 19:31*
+
+A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.
+
+標籤：Crime
+
+
+---
+### Why coroner dismissed NSW Police theory on how William Tyrrell vanished
+
+*2026-12-21 19:30｜Lia Harris*
+
+It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.
+
+標籤：Missing Person、Courts
+
+
+---
+### Dark side of Christmas is a 78 per cent spike in domestic violence
+
+*2026-12-21 19:29｜Giselle Wakatama*
+
+Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.
+
+標籤：Domestic Violence、Community Organisations、Christmas
+
+
+---
+### Temperatures in 40s and winds to bring catastrophic fire danger to SA
+
+*2026-12-21 19:11｜Matthew Ward Agius*
+
+Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
+
+標籤：Weather Warnings、Emergency Services、Heatwaves、Weather、Public Emergencies
+
+
+---
+### Fifty-one dogs rescued from 'abhorrent' conditions
+
+*2026-12-21 19:02*
+
+The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.
+
+標籤：Animal Cruelty
+
+
+---
+### Catastrophic fire warnings as heatwave sweeps across south-east Australia
+
+*2026-12-21 18:57｜Rudi Maxwell*
+
+The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.
+
+標籤：Weather、Weather Forecasts、Extreme Weather Events、Heatwaves
+
+
+---
+### Families fear 'blanket' visitor visa refusals keeping them apart
+
+*2026-12-21 18:54｜Doug Dingwall*
+
+Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.
+
+標籤：Immigration、Government、Government and Politics、World Politics、Family and Relationships
+
+
+---
+### The hidden business of collecting and selling your personal data
+
+*2026-12-21 18:51｜Hanan Dervisevic*
+
+From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?
+
+標籤：Data Privacy、Cyber Security
+
+
+---
+### The tiny part of Russia becoming a rising military threat for Europe
+
+*2026-12-21 18:49｜Bridget Rollason*
+
+A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
+
+標籤：World Politics、Defence and National Security、Unrest, Conflict and War
+
+
+---
+### How well do you know Christmas food traditions around the world?
+
+*2026-12-21 18:30｜Christine Flatley*
+
+Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?
+
+標籤：Christmas Food、Christmas、Holidays
+
+
+---
+### The cowboys and girls taking on the Southern Hemisphere's largest rodeo
+
+*2026-12-21 18:30｜Abbey Halter*
+
+For riders, rodeos are the heart of the outback, a way of life. This is what makes them fall in love with the dusty, dangerous sport.
+
+標籤：Documentaries、Regional Communities
+
+
+---
+### Record high temperatures forecast for Tasmania
 
 *2026-12-21 18:13｜Hayden Smith*
 
@@ -38,26 +158,6 @@ China's president Xi Jinping spent G20 portraying his country as a beacon of sta
 
 
 ---
-### Collapsed sunscreen maker Wild Child facing $20m in creditor claims
-
-*2026-12-21 18:00｜Rachel Carbonell and Pat McGrath*
-
-The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
-
-標籤：Health、Business, Economics and Finance、Skin Cancer
-
-
----
-### 'Utterly ridiculous': Family's pain at wait for coronial inquest
-
-*2026-12-21 18:00｜Myles Houlbrook-Walk*
-
-Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
-
-標籤：Substance Abuse、Drugs
-
-
----
 ### Rising Aussie teen tennis star eyeing off big things
 
 *2026-12-21 18:00｜Jessica Stewart*
@@ -78,7 +178,27 @@ State leaders are warning there is no quick solution to the wave of hacks disrup
 
 
 ---
-### Our critics reveal their favourite movies from 2026
+### Liquidator's report finds sunscreen maker struggling financially before collapse
+
+*2026-12-21 18:00｜Rachel Carbonell and Pat McGrath*
+
+The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
+
+標籤：Health、Business, Economics and Finance、Skin Cancer
+
+
+---
+### As Queensland mulls changes to laws on nitrous oxide, victims speak out
+
+*2026-12-21 18:00｜Myles Houlbrook-Walk*
+
+Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
+
+標籤：Substance Abuse、Drugs
+
+
+---
+### 10 movies that had our critics rushing back to the cinema
 
 *2026-12-21 17:30*
 
@@ -118,130 +238,10 @@ OpenAI shuts down an experiment after a group of AI agents began pursuing their 
 
 
 ---
-### Snap election on cards in Malaysia as several ministers quit government
+### 'Political crisis' hits Malaysia as governing coalition quits
 
 *2026-12-21 11:50｜Claire Campbell and Girish Sawlani*
 
 The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
 
 標籤：World Politics
-
-
----
-### Swans players Heeney and Warner move towards defamation claim
-
-*2026-12-21 09:59｜Olivia Jenkins*
-
-Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.
-
-標籤：Australian Rules Football
-
-
----
-### Man admits setting woman on fire in horrifying daylight attack
-
-*2026-12-21 09:30｜Neve Brissenden*
-
-Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.
-
-標籤：Assault、Arson
-
-
----
-### New Zealand's Adelaide Test triumph just reward for indomitable spirit
-
-*2026-12-21 09:19｜Russell Jackson*
-
-Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.
-
-標籤：Cricket、Sport
-
-
----
-### Quick hits: Green runs into trouble once more and Clayton gives himself out
-
-*2026-12-21 09:07｜Henry Hanson*
-
-Cam Green is involved in another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.
-
-標籤：Cricket、Sport
-
-
----
-### ‘Persistent’ family violence claims as woman charged over hit-and-run
-
-*2026-12-21 07:51｜Mya Kordic*
-
-A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.
-
-標籤：Domestic Violence、Accidents and Emergency Incidents、Road Accidents and Incidents
-
-
----
-### Mum of schoolies bashing victim shares 'heartbreaking' update
-
-*2026-12-21 07:50｜Liana Walker*
-
-The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.
-
-標籤：Assault、Law, Crime and Justice、Crime
-
-
----
-### AI to scan CCTV footage for weapons and violence at Perth beach
-
-*2026-12-21 07:36｜Blake Kagi and Lucy Murray*
-
-Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
-
-標籤：AI、Police、AI Ethics、Crime
-
-
----
-### Remote SA residents travel hours to buy food after Woolworths cyber attack
-
-*2026-12-21 07:30｜Isabella Kelly and Tom Mann*
-
-Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.
-
-標籤：Rural and Remote Communities、Cyber Crime
-
-
----
-### Grant confirms Storm exit after signing with Titans
-
-*2026-12-21 07:18*
-
-After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.
-
-標籤：NRL、Rugby League、Sport
-
-
----
-### Protesters rally against K'gari name change
-
-*2026-12-21 07:13｜Peta Johansen*
-
-Traditional owners will launch a parliamentary petition to demand results of the state government's public consultation on reverting the name K'gari back to Fraser Island (K'gari) are made public.
-
-標籤：State and Territory Government、Indigenous Culture、Indigenous Australians
-
-
----
-### Aussie young gun makes NBA return after injury layoff
-
-*2026-12-21 06:52*
-
-Coming off the bench for his first NBA game since February, Johnny Furphy helps the Indiana Pacers defeat the Los Angeles Clippers.
-
-標籤：Basketball、Sport
-
-
----
-### Witness '99 per cent sure' she heard antisemitic remark, court told
-
-*2026-12-21 06:41｜Victoria Pengilley*
-
-Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.
-
-標籤：Courts

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T18:17:47+00:00</updated>
+  <updated>2026-12-21T19:25:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,8 +11,18 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck5yypl4ydgro</id>
+    <title>Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life</title>
+    <updated>2026-12-21T19:25:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck5yypl4ydgro"/>
+    <summary>Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.</summary>
+    <published>2026-12-21T19:25:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmwyy3znn471o</id>
-    <title>'There is hope and there is a life after this' - Joanne Young speaks after sentencing</title>
+    <title>'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing</title>
     <updated>2026-12-21T17:07:34+00:00</updated>
     <content type="html"><![CDATA[<p>Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
 </p>]]></content>
@@ -61,24 +71,24 @@
     <published>2026-12-21T17:15:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
-    <title>Tina Daheley named as new BBC Breakfast host</title>
-    <updated>2026-12-21T11:00:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+    <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
+    <title>Large mosaic unearthed at school where Aristotle taught Alexander the Great</title>
+    <updated>2026-12-21T17:59:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy88x125nz7o"/>
-    <summary>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.</summary>
-    <published>2026-12-21T11:00:09+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno"/>
+    <summary>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.</summary>
+    <published>2026-12-21T17:59:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
-    <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
-    <updated>2026-12-21T14:53:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+    <id>https://www.bbc.co.uk/news/articles/cm866lx6d0n4o</id>
+    <title>Cambridge chancellor asked to step back after misconduct allegations</title>
+    <updated>2026-12-21T18:53:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The University Council says furthers concerns have been raised regarding Lord Chris Smith.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
-    <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
-    <published>2026-12-21T14:53:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"/>
+    <summary>The University Council says furthers concerns have been raised regarding Lord Chris Smith.</summary>
+    <published>2026-12-21T18:53:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
@@ -101,6 +111,16 @@
     <published>2026-12-21T15:54:41+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
+    <title>Tina Daheley named as new BBC Breakfast host</title>
+    <updated>2026-12-21T11:00:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy88x125nz7o"/>
+    <summary>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.</summary>
+    <published>2026-12-21T11:00:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
     <title>Greenland's PM says plan made in case he was seized by US</title>
     <updated>2026-12-21T16:47:35+00:00</updated>
@@ -111,14 +131,14 @@
     <published>2026-12-21T16:47:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
-    <title>Large mosaic unearthed at school where Aristotle taught Alexander the Great</title>
-    <updated>2026-12-21T17:59:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+    <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
+    <title>Ukrainians in 'tormented city' see life upended by Russian strikes</title>
+    <updated>2026-12-21T18:35:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno"/>
-    <summary>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.</summary>
-    <published>2026-12-21T17:59:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"/>
+    <summary>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.</summary>
+    <published>2026-12-21T18:35:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
@@ -181,16 +201,6 @@
     <published>2026-12-21T15:00:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
-    <title>Watch: Tomasz Schafernaker says farewell to BBC Weather</title>
-    <updated>2026-12-20T23:52:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
-    <summary>Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.</summary>
-    <published>2026-12-20T23:52:22+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
     <updated>2026-12-19T15:32:24+00:00</updated>
@@ -241,6 +251,36 @@
     <published>2026-12-21T09:41:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo</id>
+    <title>Boy, 16, dies and two teens arrested after e-motorbike crash</title>
+    <updated>2026-12-21T16:30:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"/>
+    <summary>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.</summary>
+    <published>2026-12-21T16:30:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
+    <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
+    <updated>2026-12-21T14:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
+    <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
+    <published>2026-12-21T14:53:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cq1kk3291jlvo</id>
+    <title>Moment woman calls 999 for 'giant spider' near child's bedroom</title>
+    <updated>2026-12-21T14:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The woman said she "cannot cope" with the spider but was told an officer would not attend.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cq1kk3291jlvo"/>
+    <summary>The woman said she "cannot cope" with the spider but was told an officer would not attend.</summary>
+    <published>2026-12-21T14:36:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
     <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
     <updated>2026-12-21T13:01:36+00:00</updated>
@@ -249,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
     <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
     <published>2026-12-21T13:01:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9335jden2xo</id>
-    <title>'A whole city is in mourning': Tributes paid to three killed after house fire</title>
-    <updated>2026-12-21T16:42:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9335jden2xo"/>
-    <summary>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.</summary>
-    <published>2026-12-21T16:42:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9884k78rdyo</id>
@@ -271,34 +301,14 @@
     <published>2026-12-21T12:21:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo</id>
-    <title>Boy, 16, dies and two teens arrested after e-motorbike crash</title>
-    <updated>2026-12-21T16:30:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
+    <id>https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po</id>
+    <title>Beirut port blast judge issues new arrest warrants for former senior officials</title>
+    <updated>2026-12-21T17:38:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Thirty people, including a former prime minister, have already been summoned to appear before a judge.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"/>
-    <summary>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.</summary>
-    <published>2026-12-21T16:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6d99dp90v28o</id>
-    <title>'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge</title>
-    <updated>2026-12-21T15:23:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o"/>
-    <summary>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.</summary>
-    <published>2026-12-21T15:23:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cq1kk3291jlvo</id>
-    <title>Moment woman calls 999 for 'giant spider' near child's bedroom</title>
-    <updated>2026-12-21T14:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The woman said she "cannot cope" with the spider but was told an officer would not attend.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cq1kk3291jlvo"/>
-    <summary>The woman said she "cannot cope" with the spider but was told an officer would not attend.</summary>
-    <published>2026-12-21T14:36:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po"/>
+    <summary>Thirty people, including a former prime minister, have already been summoned to appear before a judge.</summary>
+    <published>2026-12-21T17:38:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -351,14 +361,14 @@
     <published>2026-12-21T12:00:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o</id>
-    <title>Tottenham agree to sell Richarlison to Trabzonspor</title>
-    <updated>2026-12-21T10:44:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.
+    <id>https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do</id>
+    <title>Burnley under transfer embargo for late accounts</title>
+    <updated>2026-12-21T19:03:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Burnley are placed under a transfer embargo for filing their annual accounts late.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"/>
-    <summary>Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.</summary>
-    <published>2026-12-21T10:44:59+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do"/>
+    <summary>Burnley are placed under a transfer embargo for filing their annual accounts late.</summary>
+    <published>2026-12-21T19:03:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
@@ -369,15 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
     <summary>Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.</summary>
     <published>2026-12-21T17:18:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo</id>
-    <title>Stokes named Kolkata Knight Riders captain</title>
-    <updated>2026-12-21T15:34:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo"/>
-    <summary>Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.</summary>
-    <published>2026-12-21T15:34:29+00:00</published>
   </entry>
 </feed>

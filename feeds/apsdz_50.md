@@ -66,31 +66,29 @@
 
 
 ---
-### 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
+### 便利进出国家领土的措施延长至2027年底
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F98dceb0548c05106cd38c39d75ce8776.webp&q=75"></div>
+便利进出国家领土的措施延长至2027年底
 
-共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
+2026年十二月21日 周一 19:40
 
-2026年十二月21日 周一 10:35
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令成立一个由总理担任主席的国家委员会，以审议对国民教育课程及教学大纲进行修改的事宜。
+阿尔及尔——外交部周一发布新闻稿宣布，遵照共和国总统阿卜杜勒马吉德·特本先生的最高指示，现行便利措施将延长至2027年12月31日，允许定居海外且持有有效外国护照的海外侨民免签进出国家领土。
 
 
 ---
-### 共和国总统下令自周一开始开通抗癌药物进口绿色通道
+### 卫生界人士与民间社会代表欢迎共和国总统作出为进口抗癌药物开辟绿色通道的决定
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9ac6aab8553620382ef18f4ba0706438.webp?w=800&ssl=1&quality=75"></div>
 
-共和国总统下令自周一开始开通抗癌药物进口绿色通道
+卫生界人士与民间社会代表欢迎共和国总统作出为进口抗癌药物开辟绿色通道的决定
 
-2026年十二月21日 周一 10:11
+2026年十二月21日 周一 15:30
 
-阿尔及尔 ——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令自明天（周一）起开通抗癌药物进口绿色通道，以保障癌症患者所需药物的进口。
+西迪贝勒阿巴斯——据阿尔及利亚新闻社（APS）报道，西迪贝勒阿巴斯省的卫生界人士和民间社会代表周一欢迎共和国总统阿卜杜勒马吉德·特本作出的决定，即开辟一条“绿色通道”，用于进口国内市场上尚无供应的抗癌药物。他们称这一举措有望改善患者的照料条件，并确保他们按时获得所需治疗。
 
 
 ---
@@ -134,11 +132,25 @@
 
 
 ---
+### 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/98dceb0548c05106cd38c39d75ce8776.webp?w=800&ssl=1&quality=75"></div>
+
+共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
+
+2026年十二月21日 周一 10:35
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令成立一个由总理担任主席的国家委员会，以审议对国民教育课程及教学大纲进行修改的事宜。
+
+
+---
 ### 共和国总统下令消除所有可能阻碍联合项目实施的困难
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F69001336389044420e098b1fdba24f44.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/69001336389044420e098b1fdba24f44.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统下令消除所有可能阻碍联合项目实施的困难
 
@@ -148,11 +160,25 @@
 
 
 ---
+### 共和国总统下令自周一开始开通抗癌药物进口绿色通道
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/52dd245a26b54ebd1d09483aeff18ece.webp?w=800&ssl=1&quality=75"></div>
+
+共和国总统下令自周一开始开通抗癌药物进口绿色通道
+
+2026年十二月21日 周一 10:11
+
+阿尔及尔 ——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令自明天（周一）起开通抗癌药物进口绿色通道，以保障癌症患者所需药物的进口。
+
+
+---
 ### 共和国总统对预算执行结算法的通过时间安排表示满意
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8fe747c100cb71423c759fef954d47cc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/8fe747c100cb71423c759fef954d47cc.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统对预算执行结算法的通过时间安排表示满意
 
@@ -166,7 +192,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbfe4a26a524d332967c620d27a56a2f3.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bfe4a26a524d332967c620d27a56a2f3.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统赞扬财政部门所作出的努力，并对该国通货膨胀率得到有效控制表示满意
 
@@ -192,7 +218,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
 
 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
@@ -206,7 +232,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
 
 2026年十二月20日 周日 16:26
 
@@ -218,7 +244,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0dfad09b87ce41ad8ed2dbe7ad9f7015.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/0dfad09b87ce41ad8ed2dbe7ad9f7015.webp?w=800&ssl=1&quality=75"></div>
 
 迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
 
@@ -232,7 +258,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6e8fd2a93dfd4fb374b1506001182092.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚国家行政学院与中国广东行政学院签署谅解备忘录
 
@@ -258,7 +284,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d13509fd15d6274d6f735597df4354d0.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd13509fd15d6274d6f735597df4354d0.webp&q=75"></div>
 
 阿尔及利亚AL24 News电视台记者苏海拉·阿基拉尔逝世：总统府新闻传播总局致以诚挚哀悼
 
@@ -272,7 +298,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3baa49529e8d7084e0db8fa68f5a3559.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3baa49529e8d7084e0db8fa68f5a3559.webp&q=75"></div>
 
 获奖者高度赞赏共和国总统对科研与创作的一贯支持
 
@@ -286,7 +312,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/e5108957e28cd20af8ab6d1fd33c7a56.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe5108957e28cd20af8ab6d1fd33c7a56.webp&q=75"></div>
 
 阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
 
@@ -300,7 +326,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/7144ac9ecfc887ae9de99d9f39e9c088.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F7144ac9ecfc887ae9de99d9f39e9c088.webp&q=75"></div>
 
 2026年十二月19日 周六 17:48
 
@@ -308,15 +334,15 @@
 
 
 ---
-### 阿塔夫会见美国负责近东事务的助理国务卿
+### 数字化最高专员公署会见中华人民共和国广东行政学院代表团
 
-*2026-12-19*
+*2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/0ac83326226e3a23039de1b1592d9dfb.webp?w=800&ssl=1&quality=75"></div>
+数字化最高专员公署会见中华人民共和国广东行政学院代表团
 
-2026年十二月19日 周六 17:18
+2026年十二月21日 周一 20:06
 
-阿尔及尔——外交部发布公报称，国务部长兼外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）周六会见了正在阿尔及利亚进行工作访问的美国负责近东事务的助理国务卿唐纳德·布洛姆（Donald Blome）。
+阿尔及尔——据数字化最高专员公署发布的一份声明称，数字化最高专员梅里亚姆·本·穆卢德今天周一会见了中华人民共和国广东行政学院代表团，会上介绍了阿尔及利亚在数字化转型与数字治理方面所作的努力。
 
 
 ---
@@ -393,32 +419,6 @@
 2026年十二月21日 周一 17:42
 
 阿尔及尔——特莱姆森阿布·贝克尔·贝勒卡伊德大学水利系主任洛特菲·贝纳达（Lotfi Benadda）提交了科学与实地证据，揭示了经由特莱姆森省穆伊拉河来自摩洛哥的污染程度，并揭露了摩洛哥政权执意通过向跨境水道排放工业、采矿和生活废弃物来毒害阿尔及利亚水体的行径——这构成了针对环境和人类的既成罪行。
-
-
----
-### 启动阿尔及利亚泽利耶全国竞赛
-
-*2026-12-21*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/392c3215239aa845910a594074fa181c.webp?w=800&ssl=1&quality=50"></div>
-
-2026年十二月21日 周一 17:23
-
-加尔代亚——当地手工艺与行业商会（CAM）周一宣布，将于本月22日至28日在加尔代亚省举办的全国手工艺展框架内，组织开展一场阿尔及利亚泽利耶（Zellidje，传统几何釉面马赛克瓷砖工艺）全国竞赛。
-
-
----
-### 农业灌溉：2027年拟拨款逾510亿第纳尔资助新计划
-
-*2026-12-21*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9e3243b9f7e160da9b559e5f0304ab03.webp?w=800&ssl=1&quality=75"></div>
-
-农业灌溉：2027年拟拨款逾510亿第纳尔资助新计划
-
-2026年十二月21日 周一 17:12
-
-阿尔及尔——据水利部周一发布的一份新闻稿称，当局已拨出逾510亿第纳尔的资金，用于资助2027年度新的农业灌溉发展计划，旨在新建灌溉区、扩建现有灌溉区，并加强对地下水和非常规水资源的开发利用。
 
 
 ---

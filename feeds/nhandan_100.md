@@ -1370,13 +1370,15 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:31｜Nhan Dan Online*
 
+值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg%2Fgiiaohoi.jpg.webp&q=75"></div>
 
-2026年12月21日星期一 20:31
+2026年11月14日星期六 11:04
 
-越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
+越共中央总书记、国家主席苏林出席国子监建校950周年纪念仪式【组图】
 
-值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+越南国子监建校950周年纪念仪式11月13日晚在河内市文庙-国子监历史遗迹区太学殿隆重举行。越共中央总书记、国家主席苏林以及党、国家领导同志和从领导职务上退下来的同志出席纪念仪式。
 
 標籤：越共中央总书记、国家主席苏林、越南佛教教会代表团、'越共中央总书记、越南佛教教会代表团'
 
@@ -1488,11 +1490,11 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiax_STmPRwAA9OBQnwWGgUbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
 
-2026年12月03日星期四 22:12
+2026年12月21日星期一 21:11
 
-12月3日越南证券市场数据一览 【图表新闻】
+12月21日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1649.74点和224.84点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1618.66点和238.68点。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 
@@ -2130,11 +2132,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg8TwP21Yt4nBH9uL0Gd6s7YDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
 
-2026年12月03日星期四 22:12
+2026年12月21日星期一 21:11
 
-12月3日越南证券市场数据一览 【图表新闻】
+12月21日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1649.74点和224.84点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1618.66点和238.68点。
 
 標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
 
@@ -3176,7 +3178,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 画家阮氏金德分享说：“我希望Butta不仅是一个社交平台，更能为建设更加人文、更有温度的数字环境贡献一份力量，让慈悲、善意和相互理解超越单纯的互动层面。因为归根结底，人类需要的不仅是一个更加智能的世界，更是一个充满关爱、更加和平的世界。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh/hson0283.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh/hson0283.jpg.avif"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
 
 作为一位积极参与社会公益活动的画家，阮氏金德表示，未来将重点发展Butta社交平台，努力使其成为用户日常生活的一部分。
 

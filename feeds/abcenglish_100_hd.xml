@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T18:13:27+00:00</updated>
+  <updated>2026-12-21T19:37:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,188 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394</id>
+    <title>Smith urges Australia to find 'old school' cricket after Adelaide loss</title>
+    <updated>2026-12-21T19:37:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394"/>
+    <summary>Steve Smith has urged Australia to rediscover playing "old school Test cricket" so the team can snap out of a concerning run of form.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-21T19:37:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/infant-dies-seven-hills-woman-charged/107526380</id>
+    <title>Woman charged with murder after son dies from head injury</title>
+    <updated>2026-12-21T19:31:43+00:00</updated>
+    <content type="html"><![CDATA[<p>A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/infant-dies-seven-hills-woman-charged/107526380"/>
+    <summary>A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.</summary>
+    <category term="Crime"/>
+    <published>2026-12-21T19:31:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842</id>
+    <title>Why coroner dismissed NSW Police theory on how William Tyrrell vanished</title>
+    <updated>2026-12-21T19:30:10+00:00</updated>
+    <author>
+      <name>Lia Harris</name>
+    </author>
+    <content type="html"><![CDATA[<p>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842"/>
+    <summary>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.</summary>
+    <category term="Missing Person"/>
+    <category term="Courts"/>
+    <published>2026-12-21T19:30:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/christmas-domestic-violence-spike/107522868</id>
+    <title>Dark side of Christmas is a 78 per cent spike in domestic violence</title>
+    <updated>2026-12-21T19:29:45+00:00</updated>
+    <author>
+      <name>Giselle Wakatama</name>
+    </author>
+    <content type="html"><![CDATA[<p>Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/christmas-domestic-violence-spike/107522868"/>
+    <summary>Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.</summary>
+    <category term="Domestic Violence"/>
+    <category term="Community Organisations"/>
+    <category term="Christmas"/>
+    <published>2026-12-21T19:29:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274</id>
+    <title>Temperatures in 40s and winds to bring catastrophic fire danger to SA</title>
+    <updated>2026-12-21T19:11:01+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274"/>
+    <summary>Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.</summary>
+    <category term="Weather Warnings"/>
+    <category term="Emergency Services"/>
+    <category term="Heatwaves"/>
+    <category term="Weather"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-21T19:11:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/rspca-dog-rescue/107525730</id>
+    <title>Fifty-one dogs rescued from 'abhorrent' conditions</title>
+    <updated>2026-12-21T19:02:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/rspca-dog-rescue/107525730"/>
+    <summary>The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.</summary>
+    <category term="Animal Cruelty"/>
+    <published>2026-12-21T19:02:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070</id>
+    <title>Catastrophic fire warnings as heatwave sweeps across south-east Australia</title>
+    <updated>2026-12-21T18:57:15+00:00</updated>
+    <author>
+      <name>Rudi Maxwell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"/>
+    <summary>The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.</summary>
+    <category term="Weather"/>
+    <category term="Weather Forecasts"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Heatwaves"/>
+    <published>2026-12-21T18:57:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564</id>
+    <title>Families fear 'blanket' visitor visa refusals keeping them apart</title>
+    <updated>2026-12-21T18:54:03+00:00</updated>
+    <author>
+      <name>Doug Dingwall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564"/>
+    <summary>Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.</summary>
+    <category term="Immigration"/>
+    <category term="Government"/>
+    <category term="Government and Politics"/>
+    <category term="World Politics"/>
+    <category term="Family and Relationships"/>
+    <published>2026-12-21T18:54:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290</id>
+    <title>The hidden business of collecting and selling your personal data</title>
+    <updated>2026-12-21T18:51:02+00:00</updated>
+    <author>
+      <name>Hanan Dervisevic</name>
+    </author>
+    <content type="html"><![CDATA[<p>From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290"/>
+    <summary>From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?</summary>
+    <category term="Data Privacy"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-21T18:51:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650</id>
+    <title>The tiny part of Russia becoming a rising military threat for Europe</title>
+    <updated>2026-12-21T18:49:50+00:00</updated>
+    <author>
+      <name>Bridget Rollason</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650"/>
+    <summary>A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.</summary>
+    <category term="World Politics"/>
+    <category term="Defence and National Security"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-21T18:49:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878</id>
+    <title>How well do you know Christmas food traditions around the world?</title>
+    <updated>2026-12-21T18:30:00+00:00</updated>
+    <author>
+      <name>Christine Flatley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878"/>
+    <summary>Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?</summary>
+    <category term="Christmas Food"/>
+    <category term="Christmas"/>
+    <category term="Holidays"/>
+    <published>2026-12-21T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/mount-isa-rodeo-dreams-qld-cowboys-bull-riders-belt-buckle/107510450</id>
+    <title>The cowboys and girls taking on the Southern Hemisphere's largest rodeo</title>
+    <updated>2026-12-21T18:30:00+00:00</updated>
+    <author>
+      <name>Abbey Halter</name>
+    </author>
+    <content type="html"><![CDATA[<p>For riders, rodeos are the heart of the outback, a way of life. This is what makes them fall in love with the dusty, dangerous sport.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/mount-isa-rodeo-dreams-qld-cowboys-bull-riders-belt-buckle/107510450"/>
+    <summary>For riders, rodeos are the heart of the outback, a way of life. This is what makes them fall in love with the dusty, dangerous sport.</summary>
+    <category term="Documentaries"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-21T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328</id>
-    <title>Fire crews ready as Tasmanian temperatures set to soar</title>
+    <title>Record high temperatures forecast for Tasmania</title>
     <updated>2026-12-21T18:13:27+00:00</updated>
     <author>
       <name>Hayden Smith</name>
@@ -74,37 +254,6 @@
     <published>2026-12-21T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730</id>
-    <title>Collapsed sunscreen maker Wild Child facing $20m in creditor claims</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Rachel Carbonell and Pat McGrath</name>
-    </author>
-    <content type="html"><![CDATA[<p>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730"/>
-    <summary>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.</summary>
-    <category term="Health"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Skin Cancer"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524</id>
-    <title>'Utterly ridiculous': Family's pain at wait for coronial inquest</title>
-    <updated>2026-12-21T18:00:00+00:00</updated>
-    <author>
-      <name>Myles Houlbrook-Walk</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524"/>
-    <summary>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.</summary>
-    <category term="Substance Abuse"/>
-    <category term="Drugs"/>
-    <published>2026-12-21T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508</id>
     <title>Rising Aussie teen tennis star eyeing off big things</title>
     <updated>2026-12-21T18:00:00+00:00</updated>
@@ -136,8 +285,39 @@
     <published>2026-12-21T18:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730</id>
+    <title>Liquidator's report finds sunscreen maker struggling financially before collapse</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Rachel Carbonell and Pat McGrath</name>
+    </author>
+    <content type="html"><![CDATA[<p>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730"/>
+    <summary>The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.</summary>
+    <category term="Health"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Skin Cancer"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524</id>
+    <title>As Queensland mulls changes to laws on nitrous oxide, victims speak out</title>
+    <updated>2026-12-21T18:00:00+00:00</updated>
+    <author>
+      <name>Myles Houlbrook-Walk</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524"/>
+    <summary>Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.</summary>
+    <category term="Substance Abuse"/>
+    <category term="Drugs"/>
+    <published>2026-12-21T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226</id>
-    <title>Our critics reveal their favourite movies from 2026</title>
+    <title>10 movies that had our critics rushing back to the cinema</title>
     <updated>2026-12-21T17:30:00+00:00</updated>
     <content type="html"><![CDATA[<p>From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
 </p>]]></content>
@@ -188,7 +368,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054</id>
-    <title>Snap election on cards in Malaysia as several ministers quit government</title>
+    <title>'Political crisis' hits Malaysia as governing coalition quits</title>
     <updated>2026-12-21T11:50:48+00:00</updated>
     <author>
       <name>Claire Campbell and Girish Sawlani</name>
@@ -199,183 +379,5 @@
     <summary>The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.</summary>
     <category term="World Politics"/>
     <published>2026-12-21T11:50:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888</id>
-    <title>Swans players Heeney and Warner move towards defamation claim</title>
-    <updated>2026-12-21T09:59:32+00:00</updated>
-    <author>
-      <name>Olivia Jenkins</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888"/>
-    <summary>Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.</summary>
-    <category term="Australian Rules Football"/>
-    <published>2026-12-21T09:59:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694</id>
-    <title>Man admits setting woman on fire in horrifying daylight attack</title>
-    <updated>2026-12-21T09:30:00+00:00</updated>
-    <author>
-      <name>Neve Brissenden</name>
-    </author>
-    <content type="html"><![CDATA[<p>Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694"/>
-    <summary>Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.</summary>
-    <category term="Assault"/>
-    <category term="Arson"/>
-    <published>2026-12-21T09:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532</id>
-    <title>New Zealand's Adelaide Test triumph just reward for indomitable spirit</title>
-    <updated>2026-12-21T09:19:00+00:00</updated>
-    <author>
-      <name>Russell Jackson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532"/>
-    <summary>Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-21T09:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534</id>
-    <title>Quick hits: Green runs into trouble once more and Clayton gives himself out</title>
-    <updated>2026-12-21T09:07:44+00:00</updated>
-    <author>
-      <name>Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cam Green is involved in another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534"/>
-    <summary>Cam Green is involved in another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-21T09:07:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166</id>
-    <title>‘Persistent’ family violence claims as woman charged over hit-and-run</title>
-    <updated>2026-12-21T07:51:14+00:00</updated>
-    <author>
-      <name>Mya Kordic</name>
-    </author>
-    <content type="html"><![CDATA[<p>A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166"/>
-    <summary>A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.</summary>
-    <category term="Domestic Violence"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-21T07:51:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/schoolies-bashing-victim-traumatic-brain-injury/107525692</id>
-    <title>Mum of schoolies bashing victim shares 'heartbreaking' update</title>
-    <updated>2026-12-21T07:50:19+00:00</updated>
-    <author>
-      <name>Liana Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/schoolies-bashing-victim-traumatic-brain-injury/107525692"/>
-    <summary>The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.</summary>
-    <category term="Assault"/>
-    <category term="Law, Crime and Justice"/>
-    <category term="Crime"/>
-    <published>2026-12-21T07:50:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208</id>
-    <title>AI to scan CCTV footage for weapons and violence at Perth beach</title>
-    <updated>2026-12-21T07:36:19+00:00</updated>
-    <author>
-      <name>Blake Kagi and Lucy Murray</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208"/>
-    <summary>Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.</summary>
-    <category term="AI"/>
-    <category term="Police"/>
-    <category term="AI Ethics"/>
-    <category term="Crime"/>
-    <published>2026-12-21T07:36:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492</id>
-    <title>Remote SA residents travel hours to buy food after Woolworths cyber attack</title>
-    <updated>2026-12-21T07:30:25+00:00</updated>
-    <author>
-      <name>Isabella Kelly and Tom Mann</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"/>
-    <summary>Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.</summary>
-    <category term="Rural and Remote Communities"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-21T07:30:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608</id>
-    <title>Grant confirms Storm exit after signing with Titans</title>
-    <updated>2026-12-21T07:18:46+00:00</updated>
-    <content type="html"><![CDATA[<p>After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608"/>
-    <summary>After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.</summary>
-    <category term="NRL"/>
-    <category term="Rugby League"/>
-    <category term="Sport"/>
-    <published>2026-12-21T07:18:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/protest-over-kgari-fraser-island-name-change-proposal/107523912</id>
-    <title>Protesters rally against K'gari name change</title>
-    <updated>2026-12-21T07:13:40+00:00</updated>
-    <author>
-      <name>Peta Johansen</name>
-    </author>
-    <content type="html"><![CDATA[<p>Traditional owners will launch a parliamentary petition to demand results of the state government's public consultation on reverting the name K'gari back to Fraser Island (K'gari) are made public.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/protest-over-kgari-fraser-island-name-change-proposal/107523912"/>
-    <summary>Traditional owners will launch a parliamentary petition to demand results of the state government's public consultation on reverting the name K'gari back to Fraser Island (K'gari) are made public.</summary>
-    <category term="State and Territory Government"/>
-    <category term="Indigenous Culture"/>
-    <category term="Indigenous Australians"/>
-    <published>2026-12-21T07:13:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/nba-johnny-furphy-indiana-pacers-los-angeles-clippers/107525394</id>
-    <title>Aussie young gun makes NBA return after injury layoff</title>
-    <updated>2026-12-21T06:52:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Coming off the bench for his first NBA game since February, Johnny Furphy helps the Indiana Pacers defeat the Los Angeles Clippers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/nba-johnny-furphy-indiana-pacers-los-angeles-clippers/107525394"/>
-    <summary>Coming off the bench for his first NBA game since February, Johnny Furphy helps the Indiana Pacers defeat the Los Angeles Clippers.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-21T06:52:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/nsw-court-told-witness-misheard-in-alleged-antisemitism-trial/107525122</id>
-    <title>Witness '99 per cent sure' she heard antisemitic remark, court told</title>
-    <updated>2026-12-21T06:41:04+00:00</updated>
-    <author>
-      <name>Victoria Pengilley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/nsw-court-told-witness-misheard-in-alleged-antisemitism-trial/107525122"/>
-    <summary>Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.</summary>
-    <category term="Courts"/>
-    <published>2026-12-21T06:41:04+00:00</published>
   </entry>
 </feed>

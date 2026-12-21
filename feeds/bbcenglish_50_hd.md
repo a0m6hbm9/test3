@@ -1,4 +1,12 @@
-### 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
+### Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+
+*2026-12-21 19:25*
+
+Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
+
+
+---
+### 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
 
 *2026-12-21 17:07*
 
@@ -38,19 +46,19 @@ The Health and Safety Executive took enforcement action after "concerns were ide
 
 
 ---
-### Tina Daheley named as new BBC Breakfast host
+### Large mosaic unearthed at school where Aristotle taught Alexander the Great
 
-*2026-12-21 11:00*
+*2026-12-21 17:59*
 
-The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 
 
 ---
-### OpenAI shuts down AI model after it created virtual world for 'wedding'
+### Cambridge chancellor asked to step back after misconduct allegations
 
-*2026-12-21 14:53*
+*2026-12-21 18:53*
 
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+The University Council says furthers concerns have been raised regarding Lord Chris Smith.
 
 
 ---
@@ -70,6 +78,14 @@ It comes after Nvidia's Jensen Huang was grilled by Congress about whether he kn
 
 
 ---
+### Tina Daheley named as new BBC Breakfast host
+
+*2026-12-21 11:00*
+
+The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+
+
+---
 ### Greenland's PM says plan made in case he was seized by US
 
 *2026-12-21 16:47*
@@ -78,11 +94,11 @@ Jens-Frederik Nielsen says a plan was put in place after the US capture of Venez
 
 
 ---
-### Large mosaic unearthed at school where Aristotle taught Alexander the Great
+### Ukrainians in 'tormented city' see life upended by Russian strikes
 
-*2026-12-21 17:59*
+*2026-12-21 18:35*
 
-Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
 
 
 ---
@@ -134,14 +150,6 @@ The peak of the last meteor shower of the year is set to light up the night sky 
 
 
 ---
-### Watch: Tomasz Schafernaker says farewell to BBC Weather
-
-*2026-12-20 23:52*
-
-Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
-
-
----
 ### When are roads busiest and have I missed the last post? Your essential guide to Christmas
 
 *2026-12-19 15:32*
@@ -182,19 +190,35 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
+### Boy, 16, dies and two teens arrested after e-motorbike crash
+
+*2026-12-21 16:30*
+
+Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
+
+
+---
+### OpenAI shuts down AI model after it created virtual world for 'wedding'
+
+*2026-12-21 14:53*
+
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+
+
+---
+### Moment woman calls 999 for 'giant spider' near child's bedroom
+
+*2026-12-21 14:36*
+
+The woman said she "cannot cope" with the spider but was told an officer would not attend.
+
+
+---
 ### Aliens and Terminator actor Lance Henriksen dies at 86
 
 *2026-12-21 13:01*
 
 The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
-
-
----
-### 'A whole city is in mourning': Tributes paid to three killed after house fire
-
-*2026-12-21 16:42*
-
-Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
 
 
 ---
@@ -206,27 +230,11 @@ The gold proof £5 coin from the collection found in mid Wales sold for £2,700 
 
 
 ---
-### Boy, 16, dies and two teens arrested after e-motorbike crash
+### Beirut port blast judge issues new arrest warrants for former senior officials
 
-*2026-12-21 16:30*
+*2026-12-21 17:38*
 
-Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
-
-
----
-### 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge
-
-*2026-12-21 15:23*
-
-The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
-
-
----
-### Moment woman calls 999 for 'giant spider' near child's bedroom
-
-*2026-12-21 14:36*
-
-The woman said she "cannot cope" with the spider but was told an officer would not attend.
+Thirty people, including a former prime minister, have already been summoned to appear before a judge.
 
 
 ---
@@ -270,11 +278,11 @@ Gus Atkinson says England's win in the first Test against South Africa is "huge"
 
 
 ---
-### Tottenham agree to sell Richarlison to Trabzonspor
+### Burnley under transfer embargo for late accounts
 
-*2026-12-21 10:44*
+*2026-12-21 19:03*
 
-Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.
+Burnley are placed under a transfer embargo for filing their annual accounts late.
 
 
 ---
@@ -283,11 +291,3 @@ Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal wort
 *2026-12-21 17:18*
 
 Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.
-
-
----
-### Stokes named Kolkata Knight Riders captain
-
-*2026-12-21 15:34*
-
-Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.

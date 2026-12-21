@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T17:53:52.764000+00:00</updated>
+  <updated>2026-12-21T18:40:36.544000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1knsxal5r5ujp</id>
+    <title>外勞資遣費可領三十六萬</title>
+    <updated>2026-12-21T18:40:36.544000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>外勞資遣費可領三十六萬
+</p>
+<p>本勞卻只能領十八彎
+</p>
+<p>真悲哀
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1knsxal5r5ujp"/>
+    <summary>外勞資遣費可領三十六萬</summary>
+    <published>2026-12-21T18:40:36.544000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/35o98xgz0og3i</id>
     <title>https://www.facebook.com/share/r/1A4ARMkrDA/</title>
@@ -1482,62 +1499,5 @@
     <link href="https://cofacts.tw/article/1538i4nnbbhke"/>
     <summary>https://www.facebook.com/share/1FMCRdhh8r/?mibextid=wwXIfr</summary>
     <published>2026-12-21T05:41:28.267000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/jDnulqIBEY7yIwhpmukE</id>
-    <title>三十年前</title>
-    <updated>2026-12-21T04:49:09.113000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>三十年前
-</p>
-<p>我們高喊教改
-</p>
-<p>三十年後
-</p>
-<p>☑ 教育民主
-</p>
-<p>√ 多元開放
-</p>
-<p>☑ 學生自主
-</p>
-<p>卻成了這樣的結果...
-</p>
-<p>老師,
-</p>
-<p>我錄影了喔!
-</p>
-<p>不滿就檢舉,
-</p>
-<p>有問題嗎?
-</p>
-<p>你管太多了!
-</p>
-<p>我們會投訴!
-</p>
-<p>教改萬歲!
-</p>
-<p>打破威權·解放教育
-</p>
-<p>當年反對「威權教育』的你們,
-</p>
-<p>如今是否正品嚐
-</p>
-<p>自己種下的苦果?
-</p>
-<p>師生衝突
-</p>
-<p>檢舉申訴
-</p>
-<p>調查報告
-</p>
-<p>教改,工
-</p>
-<p>到底出了什麼?
-</p>]]></content>
-    <link href="https://cofacts.tw/article/jDnulqIBEY7yIwhpmukE"/>
-    <summary>三十年前</summary>
-    <published>2026-12-21T04:49:09.113000+00:00</published>
   </entry>
 </feed>

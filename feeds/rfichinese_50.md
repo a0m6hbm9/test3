@@ -60,6 +60,30 @@
 
 
 ---
+### 美对4个加勒比海及中美洲国家实施赴美签证吊销/限制
+
+*2026-12-21 19:22*
+
+美国 – 2026年12月21日，美国政府宣布吊销伯利兹、牙买加、巴拿马、特立尼达和多巴哥这四个加勒比及中美洲国家共 9 名人士的赴美签证，美方给出的理由是这些人员“代表中方行事、损害美国国家安全利益”，并涉及腐败或有组织犯罪指控。
+
+发表时间： 21/12/2026 - 20:22
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c76c5d8c-fd73-11f1-94ca-b345180e84f4/w:1024/p:16x9/images-337.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
+
+amérique centrale et caraïbes © wku
+
+美国国务卿马可·卢比奥（Marco Rubio）在一份声明中表示：“我们对伯利兹（Belize）、牙买加（Jamaïque）、巴拿马（Panama）和特立尼达和多巴哥共和国（Trinité-et-Tobago）——美国的坚定伙伴——国民采取的行动，重申了我们对北京企图胁迫和腐蚀我们地区伙伴的立场”。
+
+制裁措施包括对来自这四个国家的政界人士和商界人士实施签证限制和吊销签证，例如巴拿马前能源部长胡安·曼努埃尔·乌里奥拉·塔姆（Juan Manuel Urriola Tam）和特立尼达和多巴哥前国家安全部长菲茨杰拉德·埃塞尔伯特·欣兹（Fitzgerald Ethelbert Hinds）。
+
+另外，2026年12月21日，美国国务院宣布吊销牙买加商界高管陈子平（Ziping Chen）的美国签证，作为针对加勒比及中美洲多国人员实施签证限制行动的一部分。
+
+声明还指出，就牙买加而言，华盛顿已“吊销了陈子平的签证，陈子平是一名商人，他通过促成牙买加官员与中国实体之间的非法联系，损害了美国的利益”。马可·卢比奥继续说道，特朗普政府“将继续利用一切可用的手段——包括签证限制和撤销——来保护美国的国家安全，加强我们的伙伴关系，并捍卫我们美洲半球的稳定”。
+
+標籤：美国、美洲
+
+
+---
 ### 英国前地方议员迷奸妻子并招人性侵 被判终身监禁
 
 *2026-12-21 15:42｜更新：2026-12-21 15:42｜娜塔莎*
@@ -68,7 +92,7 @@
 
 发表时间： 21/12/2026 - 16:42 更改时间： 21/12/2026 - 16:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F098795c0-fd46-11f1-beae-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg&q=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/098795c0-fd46-11f1-beae-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
 
 2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。 © Hannah McKay, Reuters
 
@@ -94,7 +118,7 @@
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -130,7 +154,7 @@
 
 发表时间： 21/12/2026 - 15:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ccf597a-fd47-11f1-b59a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26144602350693.jpg&q=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4ccf597a-fd47-11f1-b59a-dda51d11c6f2/w:1024/p:16x9/AP26144602350693.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
 
 2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。 © AP Photo/Mohnd Blal
 
@@ -154,7 +178,7 @@
 
 发表时间： 21/12/2026 - 14:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d897c34-fd44-11f1-8b2c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6d897c34-fd44-11f1-8b2c-c96e65c7c051/w:1024/p:16x9/2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
 
 2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。 © via REUTERS - YOAN VALAT
 
@@ -167,32 +191,6 @@
 与此同时，亲伊朗的真主党仍拒绝根据停火协议解除武装，令黎以边境局势持续紧张。分析认为，联黎部队未来角色，以及谁来填补撤离后的安全空缺，将成为地区局势发展的关键。
 
 標籤：黎巴嫩、马克龙、法国、以色列、中东
-
-
----
-### 以色列首次任命驻摩洛哥大使 双方关系进一步升级
-
-*2026-12-21 13:33｜更新：2026-12-21 14:04｜娜塔莎*
-
-据法新社报道，以色列星期一首次任命驻摩洛哥大使，进一步推动两国关系正常化。就在一周前，摩洛哥也首次任命驻以色列大使，双方外交关系迈入新阶段。
-
-发表时间： 21/12/2026 - 14:33 更改时间： 21/12/2026 - 15:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
-
-资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
-
-以色列外交部长拉皮德宣布，现年71岁的梅厄·科恩将于2027年中赴拉巴特履新。科恩出生于摩洛哥，童年随家人移居以色列，曾担任地方首长及社会事务部长。
-
-摩洛哥国王穆罕默德六世本月14日任命外交官宰娜布·本塔希拉出任首位驻以色列大使。此前，两国一直仅设有联络处。
-
-摩洛哥于2020年加入美国推动的《亚伯拉罕协议》，与以色列实现关系正常化，换取美国承认摩洛哥对西撒哈拉地区的主权主张。此后，两国在外交、经贸及安全领域合作不断加强。
-
-不过，法新社指出，受加沙战争影响，摩洛哥国内支持巴勒斯坦的声音依然强烈，两国关系正常化仍面临部分民众反对。
-
-分析认为，双方互设大使，显示以色列新政府希望改善国际形象，也反映摩洛哥持续推动与以色列深化外交合作。
-
-標籤：以色列、摩洛哥、中东
 
 
 ---
@@ -320,6 +318,32 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 
 ---
+### 以色列首次任命驻摩洛哥大使 双方关系进一步升级
+
+*2026-12-21 13:33｜更新：2026-12-21 14:04｜娜塔莎*
+
+据法新社报道，以色列星期一首次任命驻摩洛哥大使，进一步推动两国关系正常化。就在一周前，摩洛哥也首次任命驻以色列大使，双方外交关系迈入新阶段。
+
+发表时间： 21/12/2026 - 14:33 更改时间： 21/12/2026 - 15:04
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+
+资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
+
+以色列外交部长拉皮德宣布，现年71岁的梅厄·科恩将于2027年中赴拉巴特履新。科恩出生于摩洛哥，童年随家人移居以色列，曾担任地方首长及社会事务部长。
+
+摩洛哥国王穆罕默德六世本月14日任命外交官宰娜布·本塔希拉出任首位驻以色列大使。此前，两国一直仅设有联络处。
+
+摩洛哥于2020年加入美国推动的《亚伯拉罕协议》，与以色列实现关系正常化，换取美国承认摩洛哥对西撒哈拉地区的主权主张。此后，两国在外交、经贸及安全领域合作不断加强。
+
+不过，法新社指出，受加沙战争影响，摩洛哥国内支持巴勒斯坦的声音依然强烈，两国关系正常化仍面临部分民众反对。
+
+分析认为，双方互设大使，显示以色列新政府希望改善国际形象，也反映摩洛哥持续推动与以色列深化外交合作。
+
+標籤：以色列、摩洛哥、中东
+
+
+---
 ### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
 
 *2026-12-21 10:48｜艾米*
@@ -328,7 +352,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -382,7 +406,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 13:06 更改时间： 21/12/2026 - 13:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff399a6ae-fd36-11f1-8c4c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25350613549311-1.jpg&q=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f399a6ae-fd36-11f1-8c4c-c96e65c7c051/w:1024/p:16x9/AP25350613549311-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
 
 资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。 © AP
 
@@ -406,7 +430,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 12:25 更改时间： 21/12/2026 - 14:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F41265af8-fd31-11f1-bc33-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg&q=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/41265af8-fd31-11f1-bc33-216aed18483f/w:1024/p:16x9/2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
 
 资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。 © Mohamed Azakir, Reuters
 
@@ -430,7 +454,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 10:16 更改时间： 21/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2daf7b06-fd1f-11f1-ac24-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2daf7b06-fd1f-11f1-ac24-93f4f5b28d02/w:1024/p:16x9/2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
 
 资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。 © Dado Ruvic, Reuters
 
@@ -454,7 +478,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 11:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88eaacd0-b115-11f1-9933-edd4bc1846ea/w:1024/p:16x9/2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
 
 2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
 
@@ -478,7 +502,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fedbde560-fd22-11f1-af1e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg&q=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/edbde560-fd22-11f1-af1e-b345180e84f4/w:1024/p:16x9/2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
 
 2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。 © via REUTERS - KRABI PROVINCIAL ADMINISTRATIVE
 
@@ -502,7 +526,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:36 更改时间： 21/12/2026 - 10:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88c51df0-fc86-11f1-9d99-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg&q=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
 
 这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。 © AFP
 
@@ -524,13 +548,13 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 *2026-12-21 10:20｜更新：2026-12-21 11:36｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 11:20
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 上集，我们谈到她如何踏入新闻媒体，以及那三年多失去自由的日子。这一集，我们将继续与成蕾探讨中国媒体环境的变化、新闻自由空间的收窄，以及北京如何透过跨境镇压，持续影响她在海外的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F77a6d930-fd32-11f1-884f-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26134094954003.jpg&q=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/77a6d930-fd32-11f1-884f-b345180e84f4/w:1024/p:16x9/AP26134094954003.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
 
 2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。 AP Photo/Rod McGuirk - Rod McGuirk
 
@@ -616,7 +640,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -642,7 +666,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -655,34 +679,6 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 报道说，去年12月上任的以色列总理加迪·艾森科特承诺，将结束哈马斯对加沙的控制，并改善以色列的国际形象。以色列外长拉皮德近日也罕见形容，加沙民众遭受的苦难是一场“人道悲剧”。
 
 標籤：加沙地带、法国、以色列
-
-
----
-### 《沙丘3》中国首映取消 北京批达赖喇嘛从事“反华分裂活动”
-
-*2026-12-21 08:35｜娜塔莎*
-
-据法新社报道，中国外交部星期一表示，达赖喇嘛长期以宗教为掩护，从事“反华分裂活动”。
-
-发表时间： 21/12/2026 - 09:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70c3e63a-fd19-11f1-8b24-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
-
-2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。 © Tingshu Wang, Reuters
-
-外交部发言人郭嘉昆是在回应美国电影《沙丘：第三部》中国官方首映活动取消一事时，作出上述表态。
-
-北京、上海和深圳等多个城市的影院已宣布，取消原定举行的影片提前放映，但大多仅表示是因为“部分原因”，并未进一步说明。
-
-随后，电影官方微博也宣布，原定星期一和星期二举行的官方首映礼，因“活动安排调整”而取消。原计划出席活动的加拿大导演丹尼斯·维伦纽瓦，也因此未能按计划亮相北京。
-
-据《好莱坞报道者》引述消息人士称，中国有关部门早在上星期五晚间，已要求取消多场超前点映，原因是一条“红线”被触碰。
-
-报道指出，事件起因是服装设计师杰奎琳·韦斯日前接受《W》杂志采访时表示，男主角提摩西·夏勒梅在片中穿着的一套服装，灵感来自达赖喇嘛曾穿过的服饰，不过由意大利工匠手工编织而成。
-
-不过，截至目前，《沙丘：第三部》正式上映计划并未宣布取消，电影预售仍在继续。
-
-標籤：中国
 
 
 ---
@@ -948,6 +944,34 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 
 ---
+### 《沙丘3》中国首映取消 北京批达赖喇嘛从事“反华分裂活动”
+
+*2026-12-21 08:35｜娜塔莎*
+
+据法新社报道，中国外交部星期一表示，达赖喇嘛长期以宗教为掩护，从事“反华分裂活动”。
+
+发表时间： 21/12/2026 - 09:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70c3e63a-fd19-11f1-8b24-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
+
+2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。 © Tingshu Wang, Reuters
+
+外交部发言人郭嘉昆是在回应美国电影《沙丘：第三部》中国官方首映活动取消一事时，作出上述表态。
+
+北京、上海和深圳等多个城市的影院已宣布，取消原定举行的影片提前放映，但大多仅表示是因为“部分原因”，并未进一步说明。
+
+随后，电影官方微博也宣布，原定星期一和星期二举行的官方首映礼，因“活动安排调整”而取消。原计划出席活动的加拿大导演丹尼斯·维伦纽瓦，也因此未能按计划亮相北京。
+
+据《好莱坞报道者》引述消息人士称，中国有关部门早在上星期五晚间，已要求取消多场超前点映，原因是一条“红线”被触碰。
+
+报道指出，事件起因是服装设计师杰奎琳·韦斯日前接受《W》杂志采访时表示，男主角提摩西·夏勒梅在片中穿着的一套服装，灵感来自达赖喇嘛曾穿过的服饰，不过由意大利工匠手工编织而成。
+
+不过，截至目前，《沙丘：第三部》正式上映计划并未宣布取消，电影预售仍在继续。
+
+標籤：中国
+
+
+---
 ### 美参院推进AI芯片出口管制 中方称将采取坚决措施
 
 *2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
@@ -1121,30 +1145,6 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 荷兰科技巨头阿斯麦是全球芯片生产领域的关键企业，将受到这项法案的重大影响。
 
 標籤：美国、人工智能、科技、美洲
-
-
----
-### 日本关西经济团体时隔两年20日赴北京访问
-
-*2026-12-20 21:27｜东京特约记者 楚良一*
-
-由日本关西经济团体高层等组成的访华团20日已从关西机场出发前往中国北京。访华团由关西经济联合会及3个商工会议所等6个团体的约80人组成。受高市首相有关“台湾有事”言论的影响，两地经济界交流陷入停滞。此次访华团原计划于10月成行，但此前被延期。这是时隔两年后，关西再次向中国北京派遣“关西财界访华代表团”。自1971年日中邦交正常化前首次派出代表团以来，关西经济界一直独自持续开展对华交流。在当前日中关系遇冷的背景下，中方将作出何种回应备受关注。
-
-发表时间： 20/12/2026 - 22:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F116c9e52-a39f-11ed-bffe-005056a90321%2Fw%3A1024%2Fp%3A16x9%2F2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG&q=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
-
-资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。 REUTERS - DADO RUVIC
-
-本次代表团由关西经济联合会会长松本正义与大阪商工会议所会长鸟井信吾担任共同团长。
-
-鸟井信吾在18日的记者会上透露，计划向中方提议建立一个由关西与中国企业经营者组成的定期交换意见的框架。鸟井表示：“缺乏沟通就会产生误解。希望能以‘关西·日中圆桌会议’之类的名称推进交流。”
-
-这是关西经济界第9次派遣访华团。除大阪商工会议所外，京都和神户两地商工会议所、关西经济联合会、关西经济同友会、日中经济贸易中心的高层等约80人将参与其中，计划于20日至22日访问北京，与中国政府高层举行会谈。
-
-关西经济界在日中邦交正常化前一年（1971年）首次派遣代表团，会见了当时的周恩来总理，率先开启了两国的经济交流。此后也定期派团访华，2012年实现了与时任国家副主席习近平的会谈，上次（2024年）则与何立峰副总理举行了会谈。中方也一直展现出尊重关西经济界的姿态。
-
-標籤：日本、中国
 
 
 ---
@@ -1452,6 +1452,30 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 日本关西经济团体时隔两年20日赴北京访问
+
+*2026-12-20 21:27｜东京特约记者 楚良一*
+
+由日本关西经济团体高层等组成的访华团20日已从关西机场出发前往中国北京。访华团由关西经济联合会及3个商工会议所等6个团体的约80人组成。受高市首相有关“台湾有事”言论的影响，两地经济界交流陷入停滞。此次访华团原计划于10月成行，但此前被延期。这是时隔两年后，关西再次向中国北京派遣“关西财界访华代表团”。自1971年日中邦交正常化前首次派出代表团以来，关西经济界一直独自持续开展对华交流。在当前日中关系遇冷的背景下，中方将作出何种回应备受关注。
+
+发表时间： 20/12/2026 - 22:27
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/116c9e52-a39f-11ed-bffe-005056a90321/w:1024/p:16x9/2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
+
+资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。 REUTERS - DADO RUVIC
+
+本次代表团由关西经济联合会会长松本正义与大阪商工会议所会长鸟井信吾担任共同团长。
+
+鸟井信吾在18日的记者会上透露，计划向中方提议建立一个由关西与中国企业经营者组成的定期交换意见的框架。鸟井表示：“缺乏沟通就会产生误解。希望能以‘关西·日中圆桌会议’之类的名称推进交流。”
+
+这是关西经济界第9次派遣访华团。除大阪商工会议所外，京都和神户两地商工会议所、关西经济联合会、关西经济同友会、日中经济贸易中心的高层等约80人将参与其中，计划于20日至22日访问北京，与中国政府高层举行会谈。
+
+关西经济界在日中邦交正常化前一年（1971年）首次派遣代表团，会见了当时的周恩来总理，率先开启了两国的经济交流。此后也定期派团访华，2012年实现了与时任国家副主席习近平的会谈，上次（2024年）则与何立峰副总理举行了会谈。中方也一直展现出尊重关西经济界的姿态。
+
+標籤：日本、中国
+
+
+---
 ### 中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科
 
 *2026-12-20 21:22｜安娜*
@@ -1460,7 +1484,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 20/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1496,7 +1520,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F470f4154-fcba-11f1-b7ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1538,7 +1562,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -1580,7 +1604,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -1614,7 +1638,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -1664,7 +1688,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 16:53 更改时间： 20/12/2026 - 16:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b41ab4c-fc8d-11f1-ac14-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26341351270614.jpg&q=75"></div><p align="center"><em>People walk through an outdoor shopping mall in Beijing, Monday, Dec. 7, 2026. (AP Photo/Andy Wong)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b41ab4c-fc8d-11f1-ac14-c96e65c7c051/w:1024/p:16x9/AP26341351270614.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People walk through an outdoor shopping mall in Beijing, Monday, Dec. 7, 2026. (AP Photo/Andy Wong)</em></p>
 
 2026年12月7日星期一，人们在北京的一家露天购物中心内行走。（美联社照片/Andy Wong） AP Photo/Andy Wong - Andy Wong
 
@@ -1696,7 +1720,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 15:56 更改时间： 20/12/2026 - 16:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F888eaf4e-fc82-11f1-871a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261220-E33B6JM-v1-HighRes-IsraelPalestinianFranceDiplomacy.jpg&q=75"></div><p align="center"><em>2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/888eaf4e-fc82-11f1-871a-dda51d11c6f2/w:1024/p:16x9/AFP-20261220-E33B6JM-v1-HighRes-IsraelPalestinianFranceDiplomacy.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。</em></p>
 
 2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。 © AFP - ILIA YEFIMOVICH
 
@@ -1713,44 +1737,6 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 不过，即便马克龙有决心重启双边关系，也并不意味着会非常顺利。尽管巴黎方面明确表达了修复对以关系的意愿，但以色列继续在约旦河西岸扩建定居点，仍是两国关系中的主要分歧之一。18日，法国外交部将以色列批准在约旦河西岸新建3000多套住房的计划称为“令人担忧的信号”。近期，法国多次谴责以色列定居者在被占领的约旦河西岸实施的暴力行为，并在国家和欧盟层面采取制裁措施。法国也是今年9月宣布计划限制或禁止与巴勒斯坦领土上以色列定居点进行商品贸易的12个国家之一。
 
 標籤：法国、政治
-
-
----
-### 一件长袍能气死中国？——『沙丘3』首映被取消引爆热议
-
-*2026-12-19 22:38｜更新：2026-12-19 22:41｜安德烈*
-
-好莱坞大片『沙丘3』本应月底登陆中国，正式公映，这个周末先在北京、上海等地点映，周一周二举行首映礼，一切都安排停当，只因影片服装设计师提了一句：男主角保罗长袍的设计灵感来自达赖喇嘛，点映被撤了，首映礼被一锅端了，12月31日是否公映，许多中国影迷担心他们的希望恐怕要落空了。影片中国发行商传奇东方周六出面道歉，称设计师言论不代表片方立场，也无济于事了。
-
-发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
-
-2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
-
-许多影迷等了这么长时间等来一个取消的消息，一下子在网上炸开了锅。他们觉得似曾相识，就像上次姆巴佩那个“独裁者”的梗一样，无非就是一个无心的笑话。硬弄成一个辱华事件。“又来了，又‘辱华’了”！ 说什么的都有，比如这是“标准的姆巴佩事件”，甚至“姆巴佩2.0”了；比如“身子大，气量小，难道我堂堂大国就被一件长袍活活气死了？”；“难怪我们这么强大！ 连一件意大利手工织的袍子都放不过，还有什么敌人能逃过我们的眼睛？就是不知道，这么强大的国家，到底在怕什么呢。” 也有人质疑，这几年忙着塑造开放包容的大国形象，怎么一下子就露出破绽了？
-
-可能与这部电影引发的全球性轰动效应有关系，也可能与北京的做法与设计师的言论本身严重不成比例形成的吃惊效应有关，国际媒体普遍报道了这一事件。
-
-法新社报道说，微博用户的反应普遍感到很遗憾，一位女性用户写道：“这次影院上映肯定完蛋了”，她抨击该片制作团队中有一位“天才”，竟能“把一切都搞砸”。另一位网友提议：“要不解雇那位服装设计师，再发个声明与她划清界限？”不过，法新社没引用的网友的话更尖锐：“片方只要改口承认灵感来自释永信，不就得了。”还有网友担心，从日本歌手演唱会被拉闸，到姆巴佩的相关活动被封杀，再到『沙丘3』取消首映礼，朝令夕改，中国正在透支自己的国际信誉。
-
-法新社也例举了法国足球名将姆巴佩的例子，报道称除了电影和达赖喇嘛问题之外，中国对国外就某些政治和历史议题发表的言论也极为敏感。今年10月，中国央视曾下令暂停转播西班牙足球联赛，起因是姆巴佩将中国前领导人毛泽东称为“独裁者”。尽管这位法国前锋已公开致歉，但多家中国品牌仍与其解除了赞助合同。
-
-这家媒体的报道很温和，网民的反应则毫不留情，直指“言论不自由的软实力正在向海外大举扩展！”有些在微博上发出的言论或者被屏蔽了，或者根本发不出，转移到海外诸如X等平台上。
-
-有网友写道：“电影下架的门槛变得越来越低了，以前起码是导演、主角的不当言论才会下架，后来配角也下架，现在随便一个服装设计团队成员的言论也能下架了。一部电影往往数千名工作人员共同完成，那以后片场打扫卫生的不当言论也要导致电影下架吗？”
-
-当局严酷还是“舆论倒逼”？有人认为也有大批人热衷于“自我审查”“主动效忠”。有网友Theo写道：“西甲不让看了怪姆巴佩，日本电影演唱会看不了怪高市早苗，不发入台证不能去旅游怪台湾，沙丘不让看了怪设计师，万圣节不让过怪去年过万圣节的人，GTA不让播怪R星。你怪别人踩红线，却不知道有人把红线画你脚下。以前觉得那些人可怜，现在和他们对线多了我看是活该”。
-
-电影导演娄烨2012年说过的一句话又被网友拿出来频频转发：“不要害怕电影！ 电影没那么可怕，也没那么重要。如果一个国家一个政体因为电影而感到恐惧，那绝对不是因为电影太强，而是因为他们自己太脆弱了。”
-
-还有一位网友感叹，“中国如果不能上映沙丘3，就像在中国发生的很多事一样，在你还没意识到的时候，你就已经体验了最后一次了……一切你爱的事物都可以戛然而止，没有葬礼，没有哀悼，也不允许眼泪和痛苦。”
-
-中国电影票房形势不妙，官方媒体形容今年更是“断崖式下跌”，『环球时报』12月4日还将『沙丘3』列为贺岁档的重头影片，称其将“助力中国电影总票房发起最后一轮冲刺”。现在因为这件长袍子，批其“触碰了红线”，没有“尊重中国核心利益”。
-
-有网友总结：“票房算什么，玻璃心是核心”。
-
-標籤：中国、电影、言论自由
 
 
 ---
