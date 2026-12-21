@@ -2562,6 +2562,70 @@ ShareThis BEGIN ShareThis END
 
 
 ---
+### 冷氣團發威　馬祖今晨再現6.8度低溫
+
+*2026-12-21*
+
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 21 日 農曆冬月十三 li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+南竿雲高: 能見度: 北竿雲高: 能見度:
+
+中華民國 115 年 12 月 21 日 農曆冬月十三
+
+li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 環資局機車定檢抽獎 23日抽出幸運得主 運動部「適應運動成果發表會」 特教中心分享經驗 地方環境景觀治理：島嶼的顧問講座 22日登場 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 松果變身繽紛花束 橋仔社區手作立體相框 打造高齡宜居環境 東引日照體驗營促進長者健康 科技教育創意實作競賽 東引國中拿下第一 教室裡沒有局外人！教育處開辦特殊教育知能研習 有關連江縣政府及所屬體系單位人員待遇定額調增每月2,000元，部分計畫進用人員因經費來源及核定程序限制請縣府提出具體替代方案 福澳港噪音 12/21黃岐小三通停航 Re: 福沃逆向行駛違規 Re: 請問12/22(二)下午16:30往東引的南北之星會取消嗎? Re: 我等的蘋果還不來 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+ShareThis BEGIN ShareThis END
+
+【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。
+
+受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。
+
+氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。
+
+地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 馬祖查獲運毒案4人均遭判刑
 
 *2026-12-20*
@@ -4069,62 +4133,6 @@ ShareThis BEGIN ShareThis END
 曹家七名子女中，目前有四位住在南竿，能夠就近照顧父親，關心他的飲食與起居。這次生日，三名孫子女也特別從台灣回來祝壽，讓祖孫有機會相聚，以陪伴送上最真摯的心意。
 
 對於父親的生日，曹祐誠代表家人許下樸實的心願：「祝父親身體健康，快快樂樂。」從昔日辛勤築屋、撐起一家生活，到如今子孫陪伴、共享天倫，家人盼望以細心照料與日常關懷，陪父親安穩度過每一天。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261204182514_65.jpeg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 北竿議員、鄉代選舉爆現金買票　地檢署約談9人
-
-*2026-12-09*
-
-北竿議員、鄉代選舉爆現金買票 地檢署約談9人
-
-【本報訊】北竿鄉議員及鄉民代表選舉爆出現金賄選案，分別涉嫌以每票新台幣5000元及2000元向選民買票。連江地檢署近日指揮調查及警方單位展開搜索，約談候選人家屬及設籍北竿鄉選民等9人到案說明，其中2名犯嫌分別以15萬元及10萬元交保，其餘人員則分別限制住居或請回。
-
-連江地檢署檢察長劉俊杰、主任檢察官賴穎穎於12月8日、9日指揮法務部調查局桃園市調查處、馬祖調查站及桃園市政府警察局桃園分局，分別前往北竿鄉及台灣地區展開搜索行動，偵辦北竿鄉議員及鄉民代表選舉疑涉現金賄選案件，並約談9名相關人員到案說明。
-
-經主任檢察官賴穎穎複訊後，查悉有選民涉嫌於北竿鄉議員選舉及鄉民代表選舉期間，分別收受每票5000元及2000元賄款。檢方認為，相關行賄及收賄犯嫌分別涉嫌違反《公職人員選舉罷免法》第99條第1項投票行賄罪及《刑法》第143條投票受賄罪。
-
-其中2名犯嫌分別諭知以15萬元及10萬元交保，其餘犯嫌則分別限制住居或請回。連江地檢署表示，將持續追查選舉不法情事，依法究辦，維護選舉公平及民主政治秩序。
 
 ---
 

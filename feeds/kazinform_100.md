@@ -544,6 +544,8 @@ Photo credit: National Bank
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦拟发展本土无人机生产技术
@@ -3373,8 +3375,6 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 2027年，库雷克港计划实施多项基础设施项目，包括升级改造码头泊位并更换护舷设施，以及购置现代化破冰拖轮，以保障海上航行安全和港口全年常态化运营。交通部表示，上述举措将进一步增强港口生产潜力，提升货物处理效率，为国际运输物流通道的发展创造有利条件。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---

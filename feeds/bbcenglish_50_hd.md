@@ -1,24 +1,16 @@
+### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+
+*2026-12-20 22:19*
+
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
 *2026-12-20 17:57*
 
 The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-
----
-### Watch: BBC reports from Hezbollah protest in Beirut
-
-*2026-12-20 16:23*
-
-More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
-
-
----
-### Briefings against King over Lords plan must stop, says No 10
-
-*2026-12-20 19:08*
-
-The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
 
 ---
@@ -30,11 +22,27 @@ The photo, one of six taken of the family, shows them preparing to celebrate the
 
 
 ---
-### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
 
-*2026-12-20 22:19*
+*2026-12-20 21:06*
 
-Services across the bridge have been suspended as officials inspect the structure for damage.
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+
+---
+### Drug-carrying drones leave India's Punjab gripped by fear and addiction
+
+*2026-12-21 00:12*
+
+As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+
+
+---
+### Watch: Tomasz Schafernaker presents his last forecast for
+
+*2026-12-20 23:52*
+
+Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.
 
 
 ---
@@ -46,11 +54,19 @@ Wintry conditions to start the new week in the festive run-up but milder air is 
 
 
 ---
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### Briefings against King over Lords plan must stop, says No 10
 
-*2026-12-20 21:06*
+*2026-12-20 19:08*
 
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+
+
+---
+### Man Utd bottom of the table at Christmas - what does history tell us?
+
+*2026-12-20 18:53*
+
+Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 
 
 ---
@@ -59,14 +75,6 @@ The Sun on Sunday reports the two diplomats fled the UK after allegations of rap
 *2026-12-20 15:29*
 
 The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
-
-
----
-### Maldives says it has documents showing historic claim to Chagos Islands
-
-*2026-12-20 13:11*
-
-Its government releases documents dating back to the 16th Century it says support the historic claim.
 
 
 ---
@@ -126,6 +134,22 @@ The Australian star on recording with a children's choir and her plans to celebr
 
 
 ---
+### Maldives says it has documents showing historic claim to Chagos Islands
+
+*2026-12-20 13:11*
+
+Its government releases documents dating back to the 16th Century it says support the historic claim.
+
+
+---
+### Watch: BBC reports from Hezbollah protest in Beirut
+
+*2026-12-20 16:23*
+
+More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+
+
+---
 ### Jordan executes three men over deadly church shooting
 
 *2026-12-20 11:32*
@@ -150,22 +174,6 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 
 ---
-### Iran bans sale of GTA 6 over violence and nudity
-
-*2026-12-20 09:37*
-
-The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
-
-
----
-### Doctors could have saved my husband's life - but they let him die
-
-*2026-12-20 07:27*
-
-Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
@@ -187,14 +195,6 @@ The story of the unlikely friendship of four characters who go on a journey toge
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
-
-
----
-### Man Utd bottom of the table at Christmas - what does history tell us?
-
-*2026-12-20 18:53*
-
-Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 
 
 ---
@@ -235,11 +235,3 @@ England captain Joe Root says his team are still “miles off”, despite an imp
 *2026-12-20 21:33*
 
 Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
-
-
----
-### Arsenal eye winger Nusa as Arteta bids to boost attack
-
-*2026-12-20 21:30*
-
-Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.

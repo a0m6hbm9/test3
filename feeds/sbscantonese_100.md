@@ -1,3 +1,19 @@
+### 維州公開物業底價新例實施兩個月 未見影響成交率
+
+*2026-12-21 10:58*
+
+維州政府立法要求房地產經紀在物業拍賣或按指定日期出售前，必須公開真實的底價，有關新法例實施至今已兩個月。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞（2026 年 12 月 21 日）
+
+*2026-12-21 10:45*
+
+2026 年 12 月 21 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【職‧夢‧人】當照顧成為餘生職業 Harry伴阿茲海默症太太活好每一天
 
 *2026-12-21 10:00*
@@ -59,6 +75,14 @@
 *2026-12-20 07:00*
 
 海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【聖誕歌聲送祝福】華人歌手揭澳洲街頭表演規矩多
+
+*2026-12-19 13:17*
+
+聖誕將近，兩位活躍於雪梨的街頭表演者馬富平 (Jacky)、何可 (Kaye)，分享為何堅持透過歌聲，於佳節將歡樂與祝蝠傳遞大眾的 Busking 經驗，並揭露街頭表演時不守規矩，隨時可以被驅趕。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -771,27 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 11:43*
 
 前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【派對小食之選】越式炸春卷
-
-*2026-12-09 11:12*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 9 日)
-
-*2026-12-09 11:02*
-
-2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Woolworths及澳洲郵政先後遭黑客入侵 近2,000萬人資料外洩
-
-*2026-12-09 10:16*
-
-超市巨頭 Woolworths 繼上周五發生客戶資料外洩事件後，再次受網絡攻擊，導致 Woolworths 及 Big W 網上購物和獎勵計劃服務暫停。另外，澳洲郵政證實發生客戶資料外洩事件。接連出現網絡安全事故，市民應如何保障個人資料？ #sbsaudiopodcast #sbscantonese #cantonese

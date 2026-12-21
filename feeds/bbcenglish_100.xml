@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T22:54:58+00:00</updated>
+  <updated>2026-12-21T00:12:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
+    <updated>2026-12-20T22:19:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-20T22:19:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
     <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
@@ -19,26 +29,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
     <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
     <published>2026-12-20T17:57:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
-    <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
-    <updated>2026-12-20T16:23:27+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"/>
-    <summary>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</summary>
-    <published>2026-12-20T16:23:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
-    <title>Briefings against King over Lords plan must stop, says No 10</title>
-    <updated>2026-12-20T19:08:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
-    <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
-    <published>2026-12-20T19:08:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
@@ -51,14 +41,34 @@
     <published>2026-12-20T13:33:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-    <updated>2026-12-20T22:19:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
+    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
+    <updated>2026-12-20T21:06:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-20T22:19:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
+    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
+    <published>2026-12-20T21:06:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo</id>
+    <title>Drug-carrying drones leave India's Punjab gripped by fear and addiction</title>
+    <updated>2026-12-21T00:12:22+00:00</updated>
+    <content type="html"><![CDATA[<p>As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6pw4grlzepvo"/>
+    <summary>As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.</summary>
+    <published>2026-12-21T00:12:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
+    <title>Watch: Tomasz Schafernaker presents his last forecast for</title>
+    <updated>2026-12-20T23:52:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckgeedqwndrro"/>
+    <summary>Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.</summary>
+    <published>2026-12-20T23:52:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c60rrwgerpzno</id>
@@ -71,14 +81,24 @@
     <published>2026-12-20T13:34:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
-    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-    <updated>2026-12-20T21:06:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+    <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
+    <title>Briefings against King over Lords plan must stop, says No 10</title>
+    <updated>2026-12-20T19:08:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
-    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
-    <published>2026-12-20T21:06:14+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o"/>
+    <summary>The Conservatives had called for an investigation after an unnamed government source criticised the monarch.</summary>
+    <published>2026-12-20T19:08:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
+    <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
+    <updated>2026-12-20T18:53:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
+    <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
+    <published>2026-12-20T18:53:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
@@ -89,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
     <summary>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.</summary>
     <published>2026-12-20T15:29:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
-    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
-    <updated>2026-12-20T13:11:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
-    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
-    <published>2026-12-20T13:11:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c83vvxr5k903o</id>
@@ -171,6 +181,26 @@
     <published>2026-12-20T00:51:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
+    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
+    <updated>2026-12-20T13:11:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
+    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
+    <published>2026-12-20T13:11:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
+    <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
+    <updated>2026-12-20T16:23:27+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"/>
+    <summary>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</summary>
+    <published>2026-12-20T16:23:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
     <title>Jordan executes three men over deadly church shooting</title>
     <updated>2026-12-20T11:32:25+00:00</updated>
@@ -201,26 +231,6 @@
     <published>2026-12-20T11:14:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckddd77d0769o</id>
-    <title>Iran bans sale of GTA 6 over violence and nudity</title>
-    <updated>2026-12-20T09:37:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckddd77d0769o"/>
-    <summary>The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.</summary>
-    <published>2026-12-20T09:37:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lym3mzexzgo</id>
-    <title>Doctors could have saved my husband's life - but they let him die</title>
-    <updated>2026-12-20T07:27:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lym3mzexzgo"/>
-    <summary>Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.</summary>
-    <published>2026-12-20T07:27:37+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
-    <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
-    <updated>2026-12-20T18:53:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
-    <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
-    <published>2026-12-20T18:53:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
@@ -309,15 +309,5 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
     <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
     <published>2026-12-20T21:33:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o</id>
-    <title>Arsenal eye winger Nusa as Arteta bids to boost attack</title>
-    <updated>2026-12-20T21:30:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o"/>
-    <summary>Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.</summary>
-    <published>2026-12-20T21:30:14+00:00</published>
   </entry>
 </feed>

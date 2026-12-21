@@ -320,6 +320,44 @@
 
 
 ---
+### 美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡
+
+*2026-12-21 07:59｜更新：2026-12-21 08:07｜曾仁凱*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmky_68235024154_202602030025000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 曾仁凱 台北21日電）上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大關。法人看市場變數仍在，台股反彈接下來將面臨40000點等重要整數大關，震盪恐加劇。
+
+AI股跌深反彈，18日美股連續第3個交易日上漲。道瓊工業指數終場上漲600.84點或1.23%，收在49574.63點，標普500指數上漲104.73點或1.46%，收7301.33點。
+
+那斯達克指數上漲468.00點或1.92%，收在24888.18點，費城半導體指數上漲14.38點或0.14%，收10194.41點。
+
+個股方面，AI大廠Anthropic大漲17.57美元或12.78%，收155.07美元，續創掛牌後新高價。AI硬體方面，輝達（NVIDIA）延續反彈走勢，終場上漲3.45美元2.5%，收141.22美元；DRAM廠美光重跌53.44美元或6.22%，收806.37美元，台積電ADR跌2.01美元或0.56%，收355.06美元。
+
+永豐投顧分析，美國期中選舉後，市場重新評估新一屆國會對於AI資料中心、先進晶片出口，以及算力租賃的監管方向。由於政策仍存在不確定性，相關疑慮可能持續影響AI產業估值及投資信心，尤其新國會明年1月初即將開議，市場仍有變數。
+
+永豐投顧看台股上週破底反彈，接下來如果指數持續反彈，將面臨40000點等重要關卡，在資料中心建設管制疑慮與輝達經營階層變數未排除前，市場信心脆弱，容易震盪。（編輯：張均懋）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、費城半導體指數、台積電、台股、輝達、美光、台指期
+
+
+---
 ### 早安世界》台股今年飆近5萬點後急殺　史上最大漲跌點紀錄接連改寫
 
 *2026-12-21 07:18｜更新：2026-12-21 07:27*
@@ -448,9 +486,9 @@
 
 
 ---
-### 國會接連爆性不當行為醜聞　美參院修規禁議員與幕僚發生性關係
+### 美國會接連爆性醜聞　參院修規禁議員與幕僚發生性關係
 
-*2026-12-21 03:59｜更新：2026-12-21 07:33｜陳昱婷*
+*2026-12-21 03:59｜更新：2026-12-21 08:01｜陳昱婷*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1500_wmky_05485577474312_202509040001000000.jpg&q=75"></div><p align="center"><em>美國聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。圖為美國國會大廈。（中央社檔案照片）</em></p>
 
@@ -609,52 +647,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：名古屋亞運、風佑築、阿拉伯聯合大公國
-
-
----
-### 中國大學推出「官方翻牆」　實名看Google學術、維基
-
-*2026-12-20 23:16｜馮昭*
-
-（中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。
-
-Google、維基百科以及眾多海外網站被中國封鎖多年，在中國要看海外網站必須透過加密、代理或漫遊等技術，繞過網路封鎖或地區限制，通常是付費購買虛擬私人網路（VPN），俗稱「翻牆」。
-
-新加坡聯合早報19日報導，「國際學術資源訪問通道」使用前提是實名登記，並且下載特定軟體，凸顯官方試圖在開放與管制之間尋求微妙平衡。
-
-聯合早報報導，位於江蘇南京的中國重點大學東南大學18日在官網發布通知，正式對全校師生開放「國際學術資源訪問通道」服務，可訪問谷歌學術、谷歌郵箱（Gmail）、維基百科，以及其他和科研學術相關的90多個網站。
-
-報導指出，從中國教育部直屬的重點大學到各地的職業技術學院紛紛發布類似通知，已有近千所中國的大學院校接入上述通道。
-
-這項服務由中國教育部建設管理的「中國教育和科研計算機網」（CERNET）推出，需要師生連接校園網、完成實名認證、下載專用瀏覽器，並通過導航頁面，才能使用。
-
-山東農業大學11月曾表示，此通道專門用於師生查閱外文文獻、檢索國際學術資料、進行國際學術交流，以滿足教學科研的跨境資源需求。
-
-山東煙台科技學院11月宣布開通通道時表示，師生近年來在檢索國際期刊數據庫、使用開源開發平台、跟蹤海外研究動態時，普遍面臨「訪問不穩定、體驗不順暢」的問題，日益成為制約科研效率的瓶頸。
-
-不過，多所學校的通知直接表示，「不能也不應該」藉由通道，訪問含大量中國政治資訊的影音網站YouTube和社群平台X，訪問行為會納入學校網路安全管理。
-
-聯合早報報導，美國智庫亞洲社會政策研究所（Asia Society Policy Institute）中國分析中心研究助理王晟宇說，這種軟體的出現，還是大學和科研院所「政治安全高於一切」的產物。單從技術上講，這類帶白名單和內容監控的代理，遠不如成熟的VPN安全。
-
-王晟宇認為，這種「官辦翻牆」的特色開放模式，未來可能「擴展到政府部門和需要與政府做科技項目的企業」。（編輯： 馮昭 / 陳正健）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：維基百科、中國教育部、Google
 
 
 ---
@@ -1251,6 +1243,52 @@ M1A2T的獵殲系統為戰力關鍵，相較舊型戰車的車長、射手觀瞄
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、監控、南京大學、中國
+
+
+---
+### 中國大學推出「官方翻牆」　實名看Google學術、維基
+
+*2026-12-20 23:16｜馮昭*
+
+（中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。
+
+Google、維基百科以及眾多海外網站被中國封鎖多年，在中國要看海外網站必須透過加密、代理或漫遊等技術，繞過網路封鎖或地區限制，通常是付費購買虛擬私人網路（VPN），俗稱「翻牆」。
+
+新加坡聯合早報19日報導，「國際學術資源訪問通道」使用前提是實名登記，並且下載特定軟體，凸顯官方試圖在開放與管制之間尋求微妙平衡。
+
+聯合早報報導，位於江蘇南京的中國重點大學東南大學18日在官網發布通知，正式對全校師生開放「國際學術資源訪問通道」服務，可訪問谷歌學術、谷歌郵箱（Gmail）、維基百科，以及其他和科研學術相關的90多個網站。
+
+報導指出，從中國教育部直屬的重點大學到各地的職業技術學院紛紛發布類似通知，已有近千所中國的大學院校接入上述通道。
+
+這項服務由中國教育部建設管理的「中國教育和科研計算機網」（CERNET）推出，需要師生連接校園網、完成實名認證、下載專用瀏覽器，並通過導航頁面，才能使用。
+
+山東農業大學11月曾表示，此通道專門用於師生查閱外文文獻、檢索國際學術資料、進行國際學術交流，以滿足教學科研的跨境資源需求。
+
+山東煙台科技學院11月宣布開通通道時表示，師生近年來在檢索國際期刊數據庫、使用開源開發平台、跟蹤海外研究動態時，普遍面臨「訪問不穩定、體驗不順暢」的問題，日益成為制約科研效率的瓶頸。
+
+不過，多所學校的通知直接表示，「不能也不應該」藉由通道，訪問含大量中國政治資訊的影音網站YouTube和社群平台X，訪問行為會納入學校網路安全管理。
+
+聯合早報報導，美國智庫亞洲社會政策研究所（Asia Society Policy Institute）中國分析中心研究助理王晟宇說，這種軟體的出現，還是大學和科研院所「政治安全高於一切」的產物。單從技術上講，這類帶白名單和內容監控的代理，遠不如成熟的VPN安全。
+
+王晟宇認為，這種「官辦翻牆」的特色開放模式，未來可能「擴展到政府部門和需要與政府做科技項目的企業」。（編輯： 馮昭 / 陳正健）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：維基百科、中國教育部、Google
 
 
 ---
@@ -1965,41 +2003,3 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
-
-
----
-### 美光財測未滿足市場期待　早盤重挫逾10%
-
-*2026-12-19｜更新：2026-12-19 08:16｜陳正健*
-
-美光財測未滿足市場期待 早盤重挫逾10%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
-
-（中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
-
-美國財經媒體CNBC報導，道瓊工業指數上漲215點，漲幅0.4%；標準普爾500指數上揚0.2%，那斯達克指數也上揚0.2%。三大指數連續第3個交易日走高。
-
-美光科技（Micron Technology）股價今天早盤重挫逾10%。該公司預測本季營收雖高於華爾街預期，但超出幅度有限。
-
-其他半導體股也同步走跌，英特爾（Intel）下跌逾4%，輝達（Nvidia）則下跌2%。（編譯：）1151219
-
-美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤

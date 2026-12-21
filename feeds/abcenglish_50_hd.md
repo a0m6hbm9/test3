@@ -1,8 +1,48 @@
-### Retired octogenarian accountant enjoying second innings driving bobcats
+### Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences
+
+*2026-12-21 00:23*
+
+Police have laid fraud and weapons charges against the high profile Melbourne figure.
+
+標籤：Crime
+
+
+---
+### Woman fatally stabbed in Melbourne's west
+
+*2026-12-21 00:18*
+
+Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.
+
+標籤：Crime
+
+
+---
+### Inside the dangerous evacuation missions to evacuate Ukraine's civilians
+
+*2026-12-21 00:16｜Mazoe Ford*
+
+In Ukraine's frontline cities and towns, humanitarian organisations are coming under "constant attack" from Russia's military.
+
+標籤：War
+
+
+---
+### Live: Australia with mountain to climb as Black Caps chase victory on day five
+
+*2026-12-21 00:00｜Dean Bilton and Chris De Silva*
+
+All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
+### Retired octogenarian accountant enjoys second innings driving bobcats
 
 *2026-12-20 23:13｜Olivia Thorn*
 
-The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
+A Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
 
 標籤：Rural and Remote Communities、Agriculture
 
@@ -28,11 +68,11 @@ Rising darts star Beau Greaves has produced a stunning comeback to win her secon
 
 
 ---
-### SA braces for record temperatures, total fire bans
+### Record hot night ahead of strong winds that could ground fire aircraft
 
 *2026-12-20 22:18｜George Yankovich*
 
-South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.
+South Australians living in areas with extreme fire danger ratings are being urged to have their bushfire survival plans ready to go.
 
 標籤：Heatwaves、Weather、Weather Warnings、Weather Forecasts
 
@@ -62,7 +102,7 @@ More than 30 flights through major Australian cities are cancelled as hundreds o
 
 *2026-12-20 21:51*
 
-Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.
+Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
 
 標籤：Protests and Demonstrations、State and Territory Parliament、Indigenous Australians
 
@@ -205,43 +245,3 @@ Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging
 The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.
 
 標籤：AI、AI Ethics、Data Privacy、Local Government、Safety
-
-
----
-### Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed
-
-*2026-12-20 19:53｜Meg Whitfield*
-
-Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.
-
-標籤：Local Food Systems、Food Delivery Services、Food and Drink
-
-
----
-### Research centre linked to Kathleen Folbigg exoneration caught in evidence bungle
-
-*2026-12-20 19:32｜Alex Turner-Cohen and Baz Ruddick*
-
-The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.
-
-標籤：Law, Crime and Justice
-
-
----
-### Man United to spend Christmas at bottom of Premier League
-
-*2026-12-20 19:30*
-
-Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.
-
-標籤：Soccer、English Premier League、Sport
-
-
----
-### Algal bloom-destroyed reefs revived with traffic cones
-
-*2026-12-20 19:10｜Rachael Merritt*
-
-A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.
-
-標籤：Environmental Management、Oceans、Reefs、Fish、Algal Blooms、Environmental Impacts、Marine Biology、Fishing and Aquaculture Industry

@@ -368,7 +368,7 @@
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%201.JPG"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -496,7 +496,7 @@
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -591,6 +591,52 @@
 推动达成对等、公平与平衡贸易协定在两国贸易日益发展，同时不断广泛且深入互联互通的背景下具有重大意义。与贸易协议一道，扩大投资和技术合作将给两国企业带来更多机会，同时助力越南改善生产能力、更深入参与供应链和提高出口商品价值。
 
 从多边论坛到双边合作框架，越共中央总书记、国家主席苏林的美国之行为越南争取国际资源、扩大市场和推动具有战略意义领域的合作提供机会。有效争取资源，同时提高经济内生能力，将为实现新发展阶段快速可持续发展目标创造动力。
+
+
+---
+### 从G20出发，为越南拓展合作与发展空间
+
+*2026-12-12 05:44*
+
+星期六, 12/12/2026, 12:44
+
+[VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75"></div><p align="center"><em>Image 32</em></p>
+
+这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
+
+在G20贡献越南声音与发展经验
+
+在世界经济继续面临诸多变动的背景下，二十国集团在协调经贸、金融政策和全球治理中的作用日益重要。
+
+对于越南来说，出席这一论坛不仅是与主要经济体交流的机会，也是分享发展经验、就影响世界经济未来的问题贡献观点和倡议的机会。越南的重点方向是推动国际经济和金融体系改革朝着公平、透明、增强代表性并更好满足发展中国家需求的方向发展。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_tsct_am_anh_2.jpg"></div><p align="center"><em>Image 33: 外交部副部长阮明恒</em></p>
+
+外交部副部长阮明恒
+
+外交部副部长阮明恒表示： “越南希望与二十国集团成员共同贡献声音，推动国际经济和金融体系改革，使其更好适应和有效治理不断涌现的新问题，增强代表性和透明度，更符合发展中国家需求，特别是在获取资金、技术和创新成果方面。越南将以主动、积极和负责任的精神参会，分享发展经验，提出符合国家利益和条件的倡议，并推动与各伙伴的务实合作。”
+
+值得注意的是，出席本次峰会还与越南为2027年APEC东道国角色所做的准备相关联。阮明恒强调： “作为2027年APEC东道国，出席本次峰会也是越南加强交流、争取二十国集团成员和合作伙伴支持2027年APEC倡议和优先方向的重要机会，从而为2027越南APEC年的成功作出贡献。元首外交有助于继续拓展发展空间、提升战略自主能力、吸引国际资源服务国家增长和发展目标。”
+
+因此，出席本次峰会不仅拓展全球合作机会，还为越南准备和发挥2027年APEC东道主作用创造更多条件。
+
+越南—美国：巩固信任，挖掘合作新动力
+
+除多边活动外，在美国的双边接触和工作会谈也对推动两国关系具有重要意义。
+
+越南驻美国大使阮国勇表示： “美国担任二十国集团峰会主席国并邀请越南出席峰会，是两国加强高层接触、巩固信任并在全面战略伙伴关系基础上推动双边合作的机会。值得注意的是，美国在本次峰会主席年内的优先方向与越南的发展方向有许多相似之处，特别是在体制改革、保障能源安全、科学技术和创新创意方面。”
+
+与美国在半导体、人工智能、数字经济和人力资源培训方面的合作，不仅帮助越南接触先进技术成果，还为提升生产能力、人力资源质量和在全球价值链中的地位创造条件。
+
+从二十国集团峰会到APEC 2027，从多边合作到双边关系，苏林总书记、国家主席此访表明，提升国际地位的目标与为国家发展调动资源的要求正日益紧密结合。
+
+标签:VOV / VOVWORLD / G2 / 0出发 / 越南 / 拓展 / 合作 / 发展 / 空间
+
+在线收听 VOV5
+
+1. 周日看越南：2026年12月20日 2. 越南芹苴市第十一区人民法院通知书 3. 2026/12/20 4. 陈青敏与林同省省委常务委员会座谈 5. 苏林看望慰问顺成伤残军人疗养中心 6. 中国全国政协主席王沪宁抵达河内，开始对越南进行工作访问 7. 警察调查机关办公室力量必须奋发向上，在建设无犯罪社会中发挥核心作用 8. 陈青敏在林同省进香缅怀英烈 9. 在中国澳门广泛宣传与弘扬越南文化的桥梁 10. 越共中央书记处常务书记陈锦秀在海防走访慰问历史见证者并赠送礼品
 
 
 ---
@@ -1208,7 +1254,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq-thong_tin_doi_ngoai_7.png"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1294,7 +1340,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_1.jpg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1366,11 +1412,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-11/van_mieu_3.jpg"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1396,7 +1442,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_3.jpg"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1498,7 +1544,7 @@ VTCNEWS
 
 今年文化周的亮点是伊亚·格里村的公房落成典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 44: 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 44: 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。</em></p>
 
 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。
 
@@ -1536,7 +1582,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_3.jpg"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 
@@ -1662,7 +1708,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-10/15.10_psa_09.jpg"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
@@ -1718,7 +1764,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_1.jpg"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1778,7 +1824,7 @@ Thứ năm, 15/10/2026, 16:30
 
 然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/15.10-tsct-am-anh2.jpg"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
 
 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
 
@@ -1789,47 +1835,3 @@ Thứ năm, 15/10/2026, 16:30
 社会保障并非短期救助政策，而是可持续的社会基础，巩固减贫目标成果，为越南增强自身能力、实现繁荣发展的愿景注入动力。（完）
 
 标签:VOV / VOVWORLD / 构建 / 多层次 / 现代化 / 覆盖 / 全民 / 社会 / 保障 / 体系
-
-
----
-### 百年领导与引领未来的胆略
-
-*2026-09-17 12:15*
-
-Thứ năm, 17/09/2026, 19:15
-
-[VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
-
-越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
-
-回顾20世纪初的越南历史，可以看到争取独立的渴望始终强烈存在，然而救国路线的危机仍未得到解决。在此背景下，1930年2月3日越南共产党的诞生成为一个重要转折点。
-
-核心价值
-
-从一个刚刚诞生、在严酷镇压条件下活动的组织，党逐步建设组织、发展力量。这一历程与阮爱国—胡志明的名字紧密相连，他为越南一个革命政党的诞生进行了长期的政治、思想和组织准备。
-
-胡志明国家政治学院的阮文当博士认为："总结党领导越南革命运动以及革新时期国家发展的100年历程，胡志明主席以及党的作用是不可替代的。党对维护国家、民族利益的作用，就是实现民族独立、国家统一，以及作为一个拥有主权、在世界上有话语权的国家进行革新。这些是越南共产党在近一个世纪领导革命斗争、实现国家统一和国家发展进程中贯穿始终的问题。"
-
-纵观这一进程，可以看到突出的特点之一是民族独立目标与社会主义定向相结合，革命路线与集合人民群众力量相结合。
-
-中央理论委员会副秘书长裴文石评价说："党在领导革命100年中取得的成就是具有历史意义的奇迹。党领导一个半封建半殖民地国家成长为今天这样的现代化、富强、收入水平达到中等偏上的国家，可以说是一个奇迹，使越南人民从奴隶、被殖民者的身份成为发展中国家的公民，享有日益温饱、幸福的生活。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/17.9-tsct_am-anh_2_0.jpg"></div><p align="center"><em>Image 33: 中央理论委员会副秘书长裴文石</em></p>
-
-中央理论委员会副秘书长裴文石
-
-美国共产党员阿米亚德·霍罗威茨认为："经济增长有助于创造政治稳定，从而为国际融入开辟机会。这三个因素始终相伴而行，越南共产党作为领导国家的力量，引领确保满足这三个方面，使三者共同发展、相互支持，共同为国家发展作出贡献。"
-
-识别新问题，推动国家发展
-
-在党领导、掌舵革命航船近100年的历程中，许多规律性经验得到总结，成为新革命阶段的宝贵财富，其中之一就是坚定民族独立与社会主义相结合目标的经验。这是贯穿始终的红线，是确保发展的指南针。党的一切方针政策都旨在保障人民的合法、正当权益，发挥人民在发展进程和一切决策中的主体作用。
-
-进入新的发展阶段，100年发展愿景要求越南集中同步实施核心战略支柱：建设来自人民、属于人民和为了人民的现代、精简、有效运行的社会主义法治国家；继续破除障碍，疏通并最大限度发挥发展资源作用；大力推进数字化转型、绿色转型，应用人工智能和基础技术，同时最大限度地发挥人的因素的作用。这些支柱需要同步推进、紧密衔接。
-
-河内国家大学原副校长武明江教授期望："为实现如此高远的目标，必须巩固党的组织领导的一切方面。首先必须创造性地坚定政治路线，革新事业必须更加强劲。党组织的所有成员都必须深刻领会，将建设强大国家、带领民族走向繁荣的渴望作为实现人生价值的最大动力。"
-
-越南共产党领导国家的近一个世纪，是一段足够漫长的历程，可以看到转折、成就、挑战以及在实践中积累的经验教训。对这一历程的总结，将成为继续识别新问题、寻找适应国家新阶段发展动力的基础。
-
-标签:VOV / VOVWORLD / 百年 / 领导 / 引领 / 未来 / 胆略

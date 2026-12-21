@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-21T07:18:00+08:00</updated>
+  <updated>2026-12-21T07:59:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -449,9 +449,62 @@
     <published>2026-12-13T15:31:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202612210007.aspx</id>
+    <title>美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡</title>
+    <updated>2026-12-21T08:07:00+08:00</updated>
+    <author>
+      <name>曾仁凱</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmky_68235024154_202602030025000000.jpg&q=75"/>
+</p>
+<p align="center"><em>台股示意圖。（中央社檔案照片）</em>
+</p>
+<p>（中央社記者 曾仁凱 台北21日電）上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大關。法人看市場變數仍在，台股反彈接下來將面臨40000點等重要整數大關，震盪恐加劇。
+</p>
+<p>AI股跌深反彈，18日美股連續第3個交易日上漲。道瓊工業指數終場上漲600.84點或1.23%，收在49574.63點，標普500指數上漲104.73點或1.46%，收7301.33點。
+</p>
+<p>那斯達克指數上漲468.00點或1.92%，收在24888.18點，費城半導體指數上漲14.38點或0.14%，收10194.41點。
+</p>
+<p>個股方面，AI大廠Anthropic大漲17.57美元或12.78%，收155.07美元，續創掛牌後新高價。AI硬體方面，輝達（NVIDIA）延續反彈走勢，終場上漲3.45美元2.5%，收141.22美元；DRAM廠美光重跌53.44美元或6.22%，收806.37美元，台積電ADR跌2.01美元或0.56%，收355.06美元。
+</p>
+<p>永豐投顧分析，美國期中選舉後，市場重新評估新一屆國會對於AI資料中心、先進晶片出口，以及算力租賃的監管方向。由於政策仍存在不確定性，相關疑慮可能持續影響AI產業估值及投資信心，尤其新國會明年1月初即將開議，市場仍有變數。
+</p>
+<p>永豐投顧看台股上週破底反彈，接下來如果指數持續反彈，將面臨40000點等重要關卡，在資料中心建設管制疑慮與輝達經營階層變數未排除前，市場信心脆弱，容易震盪。（編輯：張均懋）1151221
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612210007.aspx"/>
+    <summary>上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大關。法人看市場變數仍在，台股反彈接下來將面臨40000點等重要整數大關，震盪恐加劇。</summary>
+    <category term="Anthropic"/>
+    <category term="費城半導體指數"/>
+    <category term="台積電"/>
+    <category term="台股"/>
+    <category term="輝達"/>
+    <category term="美光"/>
+    <category term="台指期"/>
+    <published>2026-12-21T07:59:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/ahel/202612215001.aspx</id>
     <title>早安世界》台股今年飆近5萬點後急殺　史上最大漲跌點紀錄接連改寫</title>
-    <updated>2026-12-21T07:27:00+08:00</updated>
+    <updated>2026-12-20T23:27:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmky_97053050209999_202612080048000000.jpg&q=75"/>
 </p>
 <p align="center"><em>2026年台股走過史詩級多空震盪，接連創下史上單日最大漲跌點紀錄。（中央社檔案照片）</em>
@@ -611,8 +664,8 @@
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612210004.aspx</id>
-    <title>國會接連爆性不當行為醜聞　美參院修規禁議員與幕僚發生性關係</title>
-    <updated>2026-12-20T23:36:13.443367+00:00</updated>
+    <title>美國會接連爆性醜聞　參院修規禁議員與幕僚發生性關係</title>
+    <updated>2026-12-21T00:20:34.439661+00:00</updated>
     <author>
       <name>陳昱婷</name>
     </author>
@@ -824,61 +877,6 @@
     <category term="風佑築"/>
     <category term="阿拉伯聯合大公國"/>
     <published>2026-12-20T23:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/acn/202612200165.aspx</id>
-    <title>中國大學推出「官方翻牆」　實名看Google學術、維基</title>
-    <updated>2026-12-20T15:16:00+00:00</updated>
-    <author>
-      <name>馮昭</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。
-</p>
-<p>Google、維基百科以及眾多海外網站被中國封鎖多年，在中國要看海外網站必須透過加密、代理或漫遊等技術，繞過網路封鎖或地區限制，通常是付費購買虛擬私人網路（VPN），俗稱「翻牆」。
-</p>
-<p>新加坡聯合早報19日報導，「國際學術資源訪問通道」使用前提是實名登記，並且下載特定軟體，凸顯官方試圖在開放與管制之間尋求微妙平衡。
-</p>
-<p>聯合早報報導，位於江蘇南京的中國重點大學東南大學18日在官網發布通知，正式對全校師生開放「國際學術資源訪問通道」服務，可訪問谷歌學術、谷歌郵箱（Gmail）、維基百科，以及其他和科研學術相關的90多個網站。
-</p>
-<p>報導指出，從中國教育部直屬的重點大學到各地的職業技術學院紛紛發布類似通知，已有近千所中國的大學院校接入上述通道。
-</p>
-<p>這項服務由中國教育部建設管理的「中國教育和科研計算機網」（CERNET）推出，需要師生連接校園網、完成實名認證、下載專用瀏覽器，並通過導航頁面，才能使用。
-</p>
-<p>山東農業大學11月曾表示，此通道專門用於師生查閱外文文獻、檢索國際學術資料、進行國際學術交流，以滿足教學科研的跨境資源需求。
-</p>
-<p>山東煙台科技學院11月宣布開通通道時表示，師生近年來在檢索國際期刊數據庫、使用開源開發平台、跟蹤海外研究動態時，普遍面臨「訪問不穩定、體驗不順暢」的問題，日益成為制約科研效率的瓶頸。
-</p>
-<p>不過，多所學校的通知直接表示，「不能也不應該」藉由通道，訪問含大量中國政治資訊的影音網站YouTube和社群平台X，訪問行為會納入學校網路安全管理。
-</p>
-<p>聯合早報報導，美國智庫亞洲社會政策研究所（Asia Society Policy Institute）中國分析中心研究助理王晟宇說，這種軟體的出現，還是大學和科研院所「政治安全高於一切」的產物。單從技術上講，這類帶白名單和內容監控的代理，遠不如成熟的VPN安全。
-</p>
-<p>王晟宇認為，這種「官辦翻牆」的特色開放模式，未來可能「擴展到政府部門和需要與政府做科技項目的企業」。（編輯： 馮昭 / 陳正健）1151220
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202612200165.aspx"/>
-    <summary>中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。</summary>
-    <category term="維基百科"/>
-    <category term="中國教育部"/>
-    <category term="Google"/>
-    <published>2026-12-20T23:16:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612200142.aspx</id>
@@ -1676,6 +1674,61 @@
     <category term="南京大學"/>
     <category term="中國"/>
     <published>2026-12-20T18:20:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/acn/202612200165.aspx</id>
+    <title>中國大學推出「官方翻牆」　實名看Google學術、維基</title>
+    <updated>2026-12-20T15:16:00+00:00</updated>
+    <author>
+      <name>馮昭</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。
+</p>
+<p>Google、維基百科以及眾多海外網站被中國封鎖多年，在中國要看海外網站必須透過加密、代理或漫遊等技術，繞過網路封鎖或地區限制，通常是付費購買虛擬私人網路（VPN），俗稱「翻牆」。
+</p>
+<p>新加坡聯合早報19日報導，「國際學術資源訪問通道」使用前提是實名登記，並且下載特定軟體，凸顯官方試圖在開放與管制之間尋求微妙平衡。
+</p>
+<p>聯合早報報導，位於江蘇南京的中國重點大學東南大學18日在官網發布通知，正式對全校師生開放「國際學術資源訪問通道」服務，可訪問谷歌學術、谷歌郵箱（Gmail）、維基百科，以及其他和科研學術相關的90多個網站。
+</p>
+<p>報導指出，從中國教育部直屬的重點大學到各地的職業技術學院紛紛發布類似通知，已有近千所中國的大學院校接入上述通道。
+</p>
+<p>這項服務由中國教育部建設管理的「中國教育和科研計算機網」（CERNET）推出，需要師生連接校園網、完成實名認證、下載專用瀏覽器，並通過導航頁面，才能使用。
+</p>
+<p>山東農業大學11月曾表示，此通道專門用於師生查閱外文文獻、檢索國際學術資料、進行國際學術交流，以滿足教學科研的跨境資源需求。
+</p>
+<p>山東煙台科技學院11月宣布開通通道時表示，師生近年來在檢索國際期刊數據庫、使用開源開發平台、跟蹤海外研究動態時，普遍面臨「訪問不穩定、體驗不順暢」的問題，日益成為制約科研效率的瓶頸。
+</p>
+<p>不過，多所學校的通知直接表示，「不能也不應該」藉由通道，訪問含大量中國政治資訊的影音網站YouTube和社群平台X，訪問行為會納入學校網路安全管理。
+</p>
+<p>聯合早報報導，美國智庫亞洲社會政策研究所（Asia Society Policy Institute）中國分析中心研究助理王晟宇說，這種軟體的出現，還是大學和科研院所「政治安全高於一切」的產物。單從技術上講，這類帶白名單和內容監控的代理，遠不如成熟的VPN安全。
+</p>
+<p>王晟宇認為，這種「官辦翻牆」的特色開放模式，未來可能「擴展到政府部門和需要與政府做科技項目的企業」。（編輯： 馮昭 / 陳正健）1151220
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202612200165.aspx"/>
+    <summary>中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。</summary>
+    <category term="維基百科"/>
+    <category term="中國教育部"/>
+    <category term="Google"/>
+    <published>2026-12-20T23:16:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612200158.aspx</id>
@@ -2839,63 +2892,6 @@
     <category term="元大台灣50"/>
     <category term="富邦投信"/>
     <published>2026-12-18T18:59:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612180287.aspx</id>
-    <title>外資買超台股逾207億　敲進金融股、調節台塑聯電</title>
-    <updated>2026-12-20T10:27:18.777084+00:00</updated>
-    <author>
-      <name>江明晏</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_575632024367_202612080048000000.jpg&q=75"/>
-</p>
-<p align="center"><em>圖為台北股市。 （中央社檔案照片）</em>
-</p>
-<p>（中央社記者 江明晏 台北18日電）台股今天早盤漲逾千點後拉回，終場上漲170點，39000點得而復失；外資由賣轉買，今天買超逾207億元，敲進多檔金融股，並買超台積電6480張，調節台塑、聯電、華邦電等個股。
-</p>
-<p>台股今天上漲170.15點，收在38437.38點，成交值新台幣1兆211.88億元；適逢富時台灣指數季度調整生效日，帶動尾盤交易量及個股波動放大。
-</p>
-<p>三大法人今天合計買超台股205.01億元。其中，自營商買超17.81億元，投信賣超20.51億元，外資及陸資買超207.71億元。
-</p>
-<p>值得注意的是，外資由賣轉買，投信則由買轉賣，自營商連5個交易日買超。
-</p>
-<p>根據公開資訊指出，外資買超前10名中，金融股占多數，買超中信金14.4萬張居冠，華南金、兆豐金分居田買超第2、3名，其餘依序為永豐金、京元電、台新新光金、長榮航、正新、凱基金、元大台灣正2。
-</p>
-<p>此外，外資買超台積電6480張，投信賣超2788張。
-</p>
-<p>外資賣超前10名清單中，賣超台塑13.2萬居冠，主動中信台灣收益（00406A）賣超逾10.2萬張居次，其餘依序為聯電、華邦電、台塑化、台玻、廣達、南亞科、主動統一升級50（00403A）、大聯大。
-</p>
-<p>富時台灣指數換股於今天收盤後生效，牽動台股相關ETF持股配置。其中，元大台灣50（0050）成分股納入台塑、剔除京元電子；元大中型100（0051）納入冠西電、玉晶光、京元電及統一證，另有4檔成分股遭剔除；元大高股息（0056）則納入緯穎、聯茂、神達、台塑化及祥碩，並剔除5檔成分股。
-</p>
-<p>投信今天買超台塑12.2萬張居冠，其他包括聯電、台塑化、廣達、大聯大等；賣超則以中信金居冠，其餘為華南金、兆豐金、永豐金、長榮航、京元電等。（編輯：張良知）1151218
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612180287.aspx"/>
-    <summary>台股今天早盤漲逾千點後拉回，終場上漲170點，39000點得而復失；外資由賣轉買，今天買超逾207億元，敲進多檔金融股，並買超台積電6480張，調節台塑、聯電、華邦電等個股。</summary>
-    <category term="台積電"/>
-    <category term="台股"/>
-    <category term="外資"/>
-    <category term="台塑"/>
-    <category term="中信金"/>
-    <published>2026-12-18T18:30:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612180153.aspx</id>

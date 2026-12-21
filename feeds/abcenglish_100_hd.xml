@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T23:13:50+00:00</updated>
+  <updated>2026-12-21T00:23:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,67 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470</id>
+    <title>Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences</title>
+    <updated>2026-12-21T00:23:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Police have laid fraud and weapons charges against the high profile Melbourne figure.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470"/>
+    <summary>Police have laid fraud and weapons charges against the high profile Melbourne figure.</summary>
+    <category term="Crime"/>
+    <published>2026-12-21T00:23:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230</id>
+    <title>Woman fatally stabbed in Melbourne's west</title>
+    <updated>2026-12-21T00:18:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230"/>
+    <summary>Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.</summary>
+    <category term="Crime"/>
+    <published>2026-12-21T00:18:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410</id>
+    <title>Inside the dangerous evacuation missions to evacuate Ukraine's civilians</title>
+    <updated>2026-12-21T00:16:53+00:00</updated>
+    <author>
+      <name>Mazoe Ford</name>
+    </author>
+    <content type="html"><![CDATA[<p>In Ukraine's frontline cities and towns, humanitarian organisations are coming under "constant attack" from Russia's military.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410"/>
+    <summary>In Ukraine's frontline cities and towns, humanitarian organisations are coming under "constant attack" from Russia's military.</summary>
+    <category term="War"/>
+    <published>2026-12-21T00:16:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320</id>
+    <title>Live: Australia with mountain to climb as Black Caps chase victory on day five</title>
+    <updated>2026-12-21T00:00:31+00:00</updated>
+    <author>
+      <name>Dean Bilton and Chris De Silva</name>
+    </author>
+    <content type="html"><![CDATA[<p>All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"/>
+    <summary>All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-21T00:00:31+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008</id>
-    <title>Retired octogenarian accountant enjoying second innings driving bobcats</title>
+    <title>Retired octogenarian accountant enjoys second innings driving bobcats</title>
     <updated>2026-12-20T23:13:50+00:00</updated>
     <author>
       <name>Olivia Thorn</name>
     </author>
-    <content type="html"><![CDATA[<p>The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
+    <content type="html"><![CDATA[<p>A Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008"/>
-    <summary>The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.</summary>
+    <summary>A Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.</summary>
     <category term="Rural and Remote Communities"/>
     <category term="Agriculture"/>
     <published>2026-12-20T23:13:50+00:00</published>
@@ -61,15 +112,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708</id>
-    <title>SA braces for record temperatures, total fire bans</title>
+    <title>Record hot night ahead of strong winds that could ground fire aircraft</title>
     <updated>2026-12-20T22:18:29+00:00</updated>
     <author>
       <name>George Yankovich</name>
     </author>
-    <content type="html"><![CDATA[<p>South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.
+    <content type="html"><![CDATA[<p>South Australians living in areas with extreme fire danger ratings are being urged to have their bushfire survival plans ready to go.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708"/>
-    <summary>South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.</summary>
+    <summary>South Australians living in areas with extreme fire danger ratings are being urged to have their bushfire survival plans ready to go.</summary>
     <category term="Heatwaves"/>
     <category term="Weather"/>
     <category term="Weather Warnings"/>
@@ -106,10 +157,10 @@
     <id>https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738</id>
     <title>Live: Rally against promised axing of Treaty as Victorian parliament returns</title>
     <updated>2026-12-20T21:51:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.
+    <content type="html"><![CDATA[<p>Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738"/>
-    <summary>Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.</summary>
+    <summary>Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.</summary>
     <category term="Protests and Demonstrations"/>
     <category term="State and Territory Parliament"/>
     <category term="Indigenous Australians"/>
@@ -332,69 +383,5 @@
     <category term="Local Government"/>
     <category term="Safety"/>
     <published>2026-12-20T19:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272</id>
-    <title>Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed</title>
-    <updated>2026-12-20T19:53:19+00:00</updated>
-    <author>
-      <name>Meg Whitfield</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272"/>
-    <summary>Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.</summary>
-    <category term="Local Food Systems"/>
-    <category term="Food Delivery Services"/>
-    <category term="Food and Drink"/>
-    <published>2026-12-20T19:53:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150</id>
-    <title>Research centre linked to Kathleen Folbigg exoneration caught in evidence bungle</title>
-    <updated>2026-12-20T19:32:45+00:00</updated>
-    <author>
-      <name>Alex Turner-Cohen and Baz Ruddick</name>
-    </author>
-    <content type="html"><![CDATA[<p>The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150"/>
-    <summary>The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.</summary>
-    <category term="Law, Crime and Justice"/>
-    <published>2026-12-20T19:32:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522</id>
-    <title>Man United to spend Christmas at bottom of Premier League</title>
-    <updated>2026-12-20T19:30:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522"/>
-    <summary>Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.</summary>
-    <category term="Soccer"/>
-    <category term="English Premier League"/>
-    <category term="Sport"/>
-    <published>2026-12-20T19:30:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322</id>
-    <title>Algal bloom-destroyed reefs revived with traffic cones</title>
-    <updated>2026-12-20T19:10:23+00:00</updated>
-    <author>
-      <name>Rachael Merritt</name>
-    </author>
-    <content type="html"><![CDATA[<p>A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322"/>
-    <summary>A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.</summary>
-    <category term="Environmental Management"/>
-    <category term="Oceans"/>
-    <category term="Reefs"/>
-    <category term="Fish"/>
-    <category term="Algal Blooms"/>
-    <category term="Environmental Impacts"/>
-    <category term="Marine Biology"/>
-    <category term="Fishing and Aquaculture Industry"/>
-    <published>2026-12-20T19:10:23+00:00</published>
   </entry>
 </feed>
