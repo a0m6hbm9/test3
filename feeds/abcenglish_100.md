@@ -1,3 +1,53 @@
+### Man admits to killing woman who disappeared 24 years ago
+
+*2026-12-21 02:17｜Eva Blandis*
+
+John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.
+
+標籤：Courts、Homicide、Crime
+
+
+---
+### Five no-bake desserts worthy of the Christmas table
+
+*2026-12-21 02:13｜Jo Joyce*
+
+Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.
+
+標籤：Recipes
+
+
+---
+### How to protect your money and maintain access to it during cyber attacks
+
+*2026-12-21 02:00｜Amy Sheehan*
+
+Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.
+
+標籤：Personal Finance
+
+
+---
+### Breaking: Ryan Bayldon-Lumsden acquitted of stepfather's murder
+
+*2026-12-21 01:59｜Nicholas McElroy*
+
+Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.
+
+標籤：Courts
+
+
+---
+### Spinner joins growing Australian Test injury list
+
+*2026-12-21 01:55*
+
+Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.
+
+標籤：Sport、Cricket
+
+
+---
 ### Alleged mistreatment of Tasmanian racing animals referred for investigation
 
 *2026-12-21 01:27*
@@ -40,7 +90,7 @@ A US intelligence assessment points to Russia’s military intelligence service 
 ---
 ### Underworld figure Mick Gatto charged with fraud, weapons offences
 
-*2026-12-21 00:23*
+*2026-12-21 00:23｜Melissa Brown*
 
 Victoria Police has charged self-described construction industry "mediator and arbitrator" Mick Gatto and his wife Cheryl with a series of offences.
 
@@ -68,11 +118,11 @@ In Ukraine's frontline cities and towns, humanitarian organisations are coming u
 
 
 ---
-### Live: Head put down as Aussies make positive start to record Adelaide chase
+### Live: Clayton dismissed in bizarre scenes as Black Caps hunt famous win
 
 *2026-12-21 00:00｜Dean Bilton and Chris De Silva*
 
-All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.
+Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.
 
 標籤：Cricket、Sport
 
@@ -134,7 +184,7 @@ After seizing methylamphetamine and cocaine worth almost half a million dollars 
 
 More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.
 
-標籤：Air Transport Industry
+標籤：Industrial Action、Air Transport Industry、Industrial Relations
 
 
 ---
@@ -158,11 +208,11 @@ Specialist disability accommodation built by private investors is sitting vacant
 
 
 ---
-### Man critically injured in axe attack north of Sunshine Coast
+### Man critically injured in alleged axe attack by partner's ex
 
 *2026-12-20 21:13*
 
-A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
+A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.
 
 標籤：Crime、Domestic Violence
 
@@ -195,53 +245,3 @@ French skier Antoine Azzolin has surrendered the first World Cup podium of his c
 The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
 
 標籤：Royalty、Celebrations、Religious Festivals
-
-
----
-### Upgraded Monaro Street reopens in Queanbeyan after delays
-
-*2026-12-20 21:00｜Caitlin Maloney*
-
-Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.
-
-標籤：Roads、Urban Development and Planning、Local Government
-
-
----
-### 9yo helps teenager open up about poking croc in the eye to survive attack
-
-*2026-12-20 20:41｜Jane Bardon*
-
-A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.
-
-標籤：Crocodile Attacks、Awards and Prizes、Volunteering、Rural and Remote Communities
-
-
----
-### Extra emissions approved for NT gas hub despite concerns over carcinogens
-
-*2026-12-20 20:34｜Roxanne Fitzgerald*
-
-FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.
-
-標籤：Oil and Gas、Greenhouse Gases、Business and Industry Regulation、Regulatory Authorities、Environmental Impacts、Air Pollution
-
-
----
-### New poison bait being explored to cull native birds ravaging crops
-
-*2026-12-20 20:33｜Selina Green*
-
-Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.
-
-標籤：Birds、Agricultural Pest Control、Grain Growing
-
-
----
-### Australian athletics great Pam Kilborn-Ryan dies aged 87
-
-*2026-12-20 20:15*
-
-Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.
-
-標籤：Athletics、Sport

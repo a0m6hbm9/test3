@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T01:27:32+00:00</updated>
+  <updated>2026-12-21T02:17:45+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,76 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836</id>
+    <title>Man admits to killing woman who disappeared 24 years ago</title>
+    <updated>2026-12-21T02:17:45+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836"/>
+    <summary>John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.</summary>
+    <category term="Courts"/>
+    <category term="Homicide"/>
+    <category term="Crime"/>
+    <published>2026-12-21T02:17:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654</id>
+    <title>Five no-bake desserts worthy of the Christmas table</title>
+    <updated>2026-12-21T02:13:25+00:00</updated>
+    <author>
+      <name>Jo Joyce</name>
+    </author>
+    <content type="html"><![CDATA[<p>Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654"/>
+    <summary>Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.</summary>
+    <category term="Recipes"/>
+    <published>2026-12-21T02:13:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980</id>
+    <title>How to protect your money and maintain access to it during cyber attacks</title>
+    <updated>2026-12-21T02:00:41+00:00</updated>
+    <author>
+      <name>Amy Sheehan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980"/>
+    <summary>Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.</summary>
+    <category term="Personal Finance"/>
+    <published>2026-12-21T02:00:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506</id>
+    <title>Breaking: Ryan Bayldon-Lumsden acquitted of stepfather's murder</title>
+    <updated>2026-12-21T01:59:01+00:00</updated>
+    <author>
+      <name>Nicholas McElroy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506"/>
+    <summary>Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.</summary>
+    <category term="Courts"/>
+    <published>2026-12-21T01:59:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838</id>
+    <title>Spinner joins growing Australian Test injury list</title>
+    <updated>2026-12-21T01:55:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838"/>
+    <summary>Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.</summary>
+    <category term="Sport"/>
+    <category term="Cricket"/>
+    <published>2026-12-21T01:55:21+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436</id>
     <title>Alleged mistreatment of Tasmanian racing animals referred for investigation</title>
@@ -67,6 +137,9 @@
     <id>https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470</id>
     <title>Underworld figure Mick Gatto charged with fraud, weapons offences</title>
     <updated>2026-12-21T00:23:47+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
     <content type="html"><![CDATA[<p>Victoria Police has charged self-described construction industry "mediator and arbitrator" Mick Gatto and his wife Cheryl with a series of offences.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470"/>
@@ -101,15 +174,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320</id>
-    <title>Live: Head put down as Aussies make positive start to record Adelaide chase</title>
+    <title>Live: Clayton dismissed in bizarre scenes as Black Caps hunt famous win</title>
     <updated>2026-12-21T00:00:31+00:00</updated>
     <author>
       <name>Dean Bilton and Chris De Silva</name>
     </author>
-    <content type="html"><![CDATA[<p>All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.
+    <content type="html"><![CDATA[<p>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"/>
-    <summary>All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.</summary>
+    <summary>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-21T00:00:31+00:00</published>
@@ -206,7 +279,9 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"/>
     <summary>More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.</summary>
+    <category term="Industrial Action"/>
     <category term="Air Transport Industry"/>
+    <category term="Industrial Relations"/>
     <published>2026-12-20T21:59:51+00:00</published>
   </entry>
   <entry>
@@ -239,12 +314,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</id>
-    <title>Man critically injured in axe attack north of Sunshine Coast</title>
+    <title>Man critically injured in alleged axe attack by partner's ex</title>
     <updated>2026-12-20T21:13:04+00:00</updated>
-    <content type="html"><![CDATA[<p>A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.
+    <content type="html"><![CDATA[<p>A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618"/>
-    <summary>A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.</summary>
+    <summary>A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.</summary>
     <category term="Crime"/>
     <category term="Domestic Violence"/>
     <published>2026-12-20T21:13:04+00:00</published>
@@ -295,85 +370,5 @@
     <category term="Celebrations"/>
     <category term="Religious Festivals"/>
     <published>2026-12-20T21:01:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212</id>
-    <title>Upgraded Monaro Street reopens in Queanbeyan after delays</title>
-    <updated>2026-12-20T21:00:46+00:00</updated>
-    <author>
-      <name>Caitlin Maloney</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212"/>
-    <summary>Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.</summary>
-    <category term="Roads"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Local Government"/>
-    <published>2026-12-20T21:00:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948</id>
-    <title>9yo helps teenager open up about poking croc in the eye to survive attack</title>
-    <updated>2026-12-20T20:41:20+00:00</updated>
-    <author>
-      <name>Jane Bardon</name>
-    </author>
-    <content type="html"><![CDATA[<p>A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948"/>
-    <summary>A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.</summary>
-    <category term="Crocodile Attacks"/>
-    <category term="Awards and Prizes"/>
-    <category term="Volunteering"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-20T20:41:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804</id>
-    <title>Extra emissions approved for NT gas hub despite concerns over carcinogens</title>
-    <updated>2026-12-20T20:34:05+00:00</updated>
-    <author>
-      <name>Roxanne Fitzgerald</name>
-    </author>
-    <content type="html"><![CDATA[<p>FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804"/>
-    <summary>FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.</summary>
-    <category term="Oil and Gas"/>
-    <category term="Greenhouse Gases"/>
-    <category term="Business and Industry Regulation"/>
-    <category term="Regulatory Authorities"/>
-    <category term="Environmental Impacts"/>
-    <category term="Air Pollution"/>
-    <published>2026-12-20T20:34:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618</id>
-    <title>New poison bait being explored to cull native birds ravaging crops</title>
-    <updated>2026-12-20T20:33:23+00:00</updated>
-    <author>
-      <name>Selina Green</name>
-    </author>
-    <content type="html"><![CDATA[<p>Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618"/>
-    <summary>Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.</summary>
-    <category term="Birds"/>
-    <category term="Agricultural Pest Control"/>
-    <category term="Grain Growing"/>
-    <published>2026-12-20T20:33:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594</id>
-    <title>Australian athletics great Pam Kilborn-Ryan dies aged 87</title>
-    <updated>2026-12-20T20:15:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594"/>
-    <summary>Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.</summary>
-    <category term="Athletics"/>
-    <category term="Sport"/>
-    <published>2026-12-20T20:15:35+00:00</published>
   </entry>
 </feed>

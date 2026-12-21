@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-21T08:30:00+00:00</updated>
+  <updated>2026-12-21T10:13:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -53,6 +53,44 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275222</id>
+    <title>譚德塞訪民主剛果東部籲停火抗疫</title>
+    <updated>2026-12-21T10:13:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9264fa3c2a51cd162506182776edfc5.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80cb4723d823f958a3ccc52cbcca344b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 世衛組織總幹事譚德塞到訪剛果民主共和國東部北基伍省，指出當地武裝衝突阻礙遏制伊波拉疫情，再次呼籲各方休戰，強調和平是良藥。
+</p>
+<p>北基伍省 2地上月 (11月) 遭武裝組織施襲，造成近百名平民死亡、約 3.4萬人流離失所。譚德塞週日 (20日) 與受襲地區馬巴拉科的居民會面，指出襲擊過後當地伊波拉病例倍增，死亡人數上升兩倍，逃難人士包括 5名確診者及約千名高危接觸者，令疫情追蹤工作嚴重受阻，醫療設施亦被洗劫焚毀。
+</p>
+<p>民主剛果 5月爆發伊波拉疫情，至今超過 1.3萬人受感染，約一半患者死亡，過去 3週全國近 6成新症在北基伍省錄得。中國駐民主剛果大使館日前指出，剛東地區爆發新一輪疫情，且北基伍省等地安全風險極高，提醒當地中國公民和企業盡快撤離。 (何嘉敏  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275222"/>
+    <published>2026-12-21T10:13:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275219</id>
+    <title>歐洲之星現網安事故 部分乘客資料外洩</title>
+    <updated>2026-12-21T10:09:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F096a5279d8b05d943889ee1006fd304a.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 連接英國與歐洲多地的高速鐵路“歐洲之星”表示，公司一個供應商的應用程式發生網絡安全事故，部分客戶資料外洩，但不涉及護照、密碼或付款資料。
+</p>
+<p>“歐洲之星”在聲明中稱，事發於上週四 (17日)，公司已即時採取應對行動，與網絡安全團隊展開調查，並通知所有受影響客戶。公司呼籲乘客對涉及行程的可疑來電、短訊或電郵保持警惕，不要點擊可疑連結或開啟附件，直接透過官網或應用程式查閱訂位資料。
+</p>
+<p>外電報道，“歐洲之星”被盜資料可能包括客戶電話號碼、出生日期及電郵。 (歐婉姍  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275219"/>
+    <published>2026-12-21T10:09:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275216</id>
@@ -977,55 +1015,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275033"/>
     <published>2026-12-20T16:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275030</id>
-    <title>團體辦文藝匯演慶特區成立27周年</title>
-    <updated>2026-12-20T16:00:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff189689cbd92a6ccb3d32ce65b652eba.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65f50da1b9647bef74904c143ec7e36a.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4475531c910001ab410c575f691d7ff8.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9ec984a61d4350e5e7abe2dfcd51fbfd.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc6632571c63ba79d913946d8e6dfcc78.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F648d77e6b46d5144ee0c5cf588ef5350.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7502b825a68ffaa198ecced2c5329ae9.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6a3a33b8b42747993c80999f94470b8f.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 澳門青年展藝協會舉行繪畫比賽和青少年音樂比賽頒獎禮，同場並設文藝匯演，慶祝澳門回歸祖國 27周年。
-</p>
-<p>兩項賽事共吸引約 1,700名青少年參與。演奏古箏獲獎的何同學稱，期望透過參賽展示愛國愛澳精神，家長梁女士就稱，小朋友演奏的曲目展示祖國的山川風景和人文等，傳遞愛國愛澳的精神；繪畫比賽公開組獲獎者李女士稱，作品涵蓋本澳多項文化遺產，包括建築、粵劇、舞龍等，展示澳門文化及慶祝回歸。
-</p>
-<p>澳門青年展藝協會會長黎翰澄致辭時期望，藉活動展示澳門回歸以來，藝術界所取得的輝煌成就，讓大眾感受澳門新一代在藝術、文化、思想領域方面的進步，弘揚愛國愛澳的精神，增強大眾對國家、澳門文化的認同感和自豪感。(譚偉浩 葉永貞)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275030"/>
-    <published>2026-12-20T16:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275027</id>
-    <title>國安部稱178間機構官網遭注入惡意代碼</title>
-    <updated>2026-12-20T15:40:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1564ef38f64cd88c757694372476831a.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 國家安全部表示，有網絡攻擊者近日利用網站優化平台 Optimizely的漏洞，向 178間機構的官網注入惡意代碼，涉及的機構包括 BBC、CNN、滙豐銀行、Zoom和宜家家居等，覆蓋金融、科技、零售及傳媒等行業。
-</p>
-<p>國安部在微信官方帳號發文指，這些網站的伺服器並未被攻破，但惡意腳本會隨著網站正常調用的第三方服務，進入使用者的瀏覽器，偷取資料和財產。區塊鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，但未知有多少銀行卡號和登錄憑據流向攻擊者的伺服器。
-</p>
-<p>國安部呼籲民眾要及時升級網絡系統，堵塞漏洞，並要定期查看銀行卡、支付帳戶的交易記錄，核對金額、時間、商戶等有無異常。 (鄭婉英   梁婉琦)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275027"/>
-    <published>2026-12-20T15:40:00+00:00</published>
   </entry>
 </feed>

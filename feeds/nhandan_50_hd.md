@@ -1,3 +1,35 @@
+### 推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
+
+*2026-12-21 08:46｜更新：2026-12-21 08:52｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhRqL2x1Vru1UY3IsbAas3u0ZqpISYmLExW11ANiCKdTg%2Fle-hoi-van-hoa.jpg.webp&q=75"></div>
+
+2026年12月21日星期一 08:46
+
+推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
+
+文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+標籤：越南、文化、旅游、数字平台、'越南、数字平台'
+
+
+---
+### 越南外汇和黄金市场的相关信息【图表新闻】
+
+*2026-12-21 08:35｜更新：2026-12-21 08:52｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg8TwP21Yt4nBH9uL0Gd6s7YDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
+
+2026年12月21日星期一 08:35
+
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月21日上午，越南国家银行所公布的越盾对美元的中心汇率为25720。
+
+標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
+
+
+---
 ### 提升多边外交水平 拓展新的发展空间
 
 *2026-12-21 06:27｜Nhan Dan Online*
@@ -326,42 +358,6 @@
 
 
 ---
-### 国会主席陈青敏在大叻市造访花卉种植基地【组图】
-
-*2026-12-21 06:22｜Nhan Dan Online*
-
-值此出席2026年第十一届大叻花卉节之际，国会主席陈青敏及工作代表团12月20日上午在林同省大叻市林园坊造访Dalat Hasfarm有限责任公司。这是专门种植、分销和出口鲜花、盆栽植物及种苗的企业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xA3wXnoxt-fWjdA2s7K0g48J-EiPuD2kk4_qeYTS7rkw%2F261220cthq02.png.avif&q=75"></div><p align="center"><em>261220cthq02.png</em></p>
-
-国会主席陈青敏一行造访Dalat Hasfarm有限责任公司。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1znD3VZxkBE_9fRZp1u5xOw8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq03.png.avif&q=75"></div><p align="center"><em>261220cthq03.png</em></p>
-
-玫瑰在Dalat Hasfarm有限责任公司里种植。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1waUAjsV0Q8gksAlFmF_RsG8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq04.png.avif&q=75"></div><p align="center"><em>261220cthq04.png</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xH8k4QsaVCNAZyePl_Fn1w8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq05.png.avif&q=75"></div><p align="center"><em>261220cthq05.png</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yIUhXysbPdJKSzNe3ICo8Y8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq06.png.avif&q=75"></div><p align="center"><em>261220cthq06.png</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1w4ff-qAtxe4Ii9zFgOpWNL8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq07.png.avif&q=75"></div><p align="center"><em>261220cthq07.png</em></p>
-
-Dalat Hasfarm有限责任公司的花卉包装环节。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wSPyttJTaJI0fEVI29bEx-8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq08.png.avif&q=75"></div><p align="center"><em>261220cthq08.png</em></p>
-
-国会主席陈青敏向工作人员赠送礼物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yasx037xdm36wdWgpvJPQT8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq09.png.avif&q=75"></div><p align="center"><em>261220cthq09.png</em></p>
-
-国会主席陈青敏向工作人员赠送礼物。
-
-標籤：花卉节、花卉种植基地、大叻市、'花卉节、大叻市'
-
-
----
 ### 越共中央总书记、国家主席苏林走访慰问顺成伤残军人疗养中心【组图】
 
 *2026-12-20 23:27｜更新：2026-12-21 06:27｜Nhan Dan Online*
@@ -425,6 +421,42 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 值此机会，越共中央总书记、国家主席苏林及工作代表团向该中心伤病残军人送上了慰问品，同时向部分伤病残军人赠送了由河内理工大学及下属单位负责设计与样机制造的BkeGO三轮电动轮椅。（完）
 
 標籤：伤残军人、北宁市、疗养中心、'伤残军人、疗养中心'
+
+
+---
+### 国会主席陈青敏在大叻市造访花卉种植基地【组图】
+
+*2026-12-21 06:22｜Nhan Dan Online*
+
+值此出席2026年第十一届大叻花卉节之际，国会主席陈青敏及工作代表团12月20日上午在林同省大叻市林园坊造访Dalat Hasfarm有限责任公司。这是专门种植、分销和出口鲜花、盆栽植物及种苗的企业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xA3wXnoxt-fWjdA2s7K0g48J-EiPuD2kk4_qeYTS7rkw%2F261220cthq02.png.avif&q=75"></div><p align="center"><em>261220cthq02.png</em></p>
+
+国会主席陈青敏一行造访Dalat Hasfarm有限责任公司。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1znD3VZxkBE_9fRZp1u5xOw8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq03.png.avif&q=75"></div><p align="center"><em>261220cthq03.png</em></p>
+
+玫瑰在Dalat Hasfarm有限责任公司里种植。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1waUAjsV0Q8gksAlFmF_RsG8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq04.png.avif&q=75"></div><p align="center"><em>261220cthq04.png</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xH8k4QsaVCNAZyePl_Fn1w8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq05.png.avif&q=75"></div><p align="center"><em>261220cthq05.png</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yIUhXysbPdJKSzNe3ICo8Y8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq06.png.avif&q=75"></div><p align="center"><em>261220cthq06.png</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1w4ff-qAtxe4Ii9zFgOpWNL8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq07.png.avif&q=75"></div><p align="center"><em>261220cthq07.png</em></p>
+
+Dalat Hasfarm有限责任公司的花卉包装环节。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wSPyttJTaJI0fEVI29bEx-8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq08.png.avif&q=75"></div><p align="center"><em>261220cthq08.png</em></p>
+
+国会主席陈青敏向工作人员赠送礼物。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yasx037xdm36wdWgpvJPQT8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq09.png.avif&q=75"></div><p align="center"><em>261220cthq09.png</em></p>
+
+国会主席陈青敏向工作人员赠送礼物。
+
+標籤：花卉节、花卉种植基地、大叻市、'花卉节、大叻市'
 
 
 ---
@@ -672,34 +704,6 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 
 
 ---
-### 主动应对极端气候
-
-*2026-12-20 22:24｜更新：2026-12-21 06:25｜Nhan Dan Online*
-
-面对有史以来最强的超级厄尔尼诺事件之一将持续至2027年上半年的预警，粮食安全已成为许多国家的战略优先事项。许多国家不再抱着被动应对、等到自然灾害来临时才采取措施的心态，而是纷纷提前启动防范计划，体现出气候风险治理理念的明显转变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-近期备受关注的是全球主要农产品生产和消费大国——中国采取的有力举措。在12月18日闭幕的年度中央农村工作会议上，中国政府将减少自然灾害造成的损失、保障粮食供应稳定和平抑农资价格确定为2027年的重点任务。此前一周召开的中央经济工作会议也预测，明年极端天气活动将“异常强烈”。
-
-为将承诺落到实处，中国农业农村部启动为期300天的厄尔尼诺应对专项行动，派出专家组直接帮助农民做好夏季作物的苗期管理工作。中国国务院总理李强在河南省考察时，敦促加快老旧水库改造升级，并做好应对“最坏情况”的准备。这些协同行动凸显了在自然环境变化难以预测的情况下保障粮食供应稳定的重要性。
-
-中国采取审慎态度具有充分的科学和现实依据。据世界气象组织（WMO）预测，2026年至2027年的“超级厄尔尼诺”事件强度将达到1950年以来的最高水平，可能导致一些地区出现创纪录的高温和严重干旱，而另一些地区则面临异常降雨和洪涝灾害。
-
-联合国粮食及农业组织（FAO）警告称，厄尔尼诺现象对农业最严重的影响可能出现在2027年的衰减阶段，导致雨季和播种安排受到干扰。有关方面已就可能产生的后果发出预警：澳大利亚预计冬小麦产量将因干旱下降26%；印度季风减弱，威胁到这个全球最大大米出口国的大米产量；印度尼西亚和马来西亚的油棕种植区面临单产下降的风险。世界气象组织估计，到2027年底，超级厄尔尼诺事件可能使全球陷入严重粮食不安全状况的人数增加约5000万，新增人口主要集中在非洲南部、中美洲和亚太地区。
-
-面对这一严峻考验，多个大洲正争分夺秒地采取措施保障农业生产。在东南亚，马来西亚总理指示采取措施，减轻干旱对农作物和基本食品供应的影响。作为全球第三大大米出口国，泰国充分发挥国家储备体系的作用，同时加强灌溉用水调配，以保障反季水稻生产。
-
-在多边层面，联合国粮食及农业组织（FAO）和世界粮食计划署（WFP）在22个高风险国家实施早期行动计划；联合国粮食及农业组织呼吁为2027年筹集近30亿美元资金，以向54个国家的8000万人提供援助。在津巴布韦、马拉维、莫桑比克等非洲南部“热点地区”以及中美洲干旱走廊，各方正集中资源，在旱情达到峰值之前发放耐旱种子、建设蓄水设施、保护牲畜，并向农民提供现金援助。
-
-从更广泛的角度来看，应对“超级厄尔尼诺”不仅是一个气象问题，也是对宏观经济稳定和全球贸易的一场考验。东盟与中日韩宏观经济研究办公室（AMRO）警告称，如果厄尔尼诺现象持续，同时主要大米供应国采取出口限制措施，地区食品通胀率将大幅攀升，甚至给未直接遭受自然灾害的经济体带来压力。以往厄尔尼诺事件的实际情况表明，囤积心理和设置贸易壁垒只会加剧市场动荡。相反，提前投入资金开展预防工作能够带来显著的经济效益。据世界粮食计划署和联合国粮食及农业组织估算，每投入1美元用于早期应对，最多可减少价值7美元的人道主义损失，并在当地创造相当于投入金额3倍以上的粮食价值。
-
-2027年的超级厄尔尼诺事件表明，气候变化已成为塑造全球经济安全格局的重要因素。将科技应用于作物育种、推进水利基础设施现代化与提高信息透明度、保持农产品贸易畅通相结合，正是帮助世界抵御日益极端的气候现象的一道坚实而持久的“防护屏障”。（完）
-
-標籤：极端气候、粮食安全、中国、'极端气候、中国'
-
-
----
 ### 河内计划将古街区、还剑湖及旧街区人口减少36%以上
 
 *2026-12-20 21:21｜更新：2026-12-21 06:22｜Nhan Dan Online*
@@ -884,6 +888,24 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 
 ---
+### 中国全国政协主席王沪宁即将访问越南
+
+*2026-12-18 18:27｜Nhan Dan Online*
+
+中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将于2026年12月20日至22日对越南进行工作访问。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
+
+2026年12月20日星期日 20:53
+
+中国全国政协主席王沪宁抵达河内 开始对越南进行访问
+
+中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
+
+標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
+
+
+---
 ### 全国抗战日80周年纪念典礼隆重举行【组图】
 
 *2026-12-19 15:05｜更新：2026-12-19 16:22｜Nhan Dan Online*
@@ -946,69 +968,31 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 
 ---
-### 越共中央总书记、国家主席苏林出席全国抗战日80周年纪念典礼【组图】
+### 主动应对极端气候
 
-*2026-12-19 14:06｜更新：2026-12-19 16:22｜Nhan Dan Online*
+*2026-12-20 22:24｜更新：2026-12-21 06:25｜Nhan Dan Online*
 
-12月19日上午，在河内，越共中央总书记、国家主席苏林同党和国家领导人、原领导人以及各位代表出席全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
+面对有史以来最强的超级厄尔尼诺事件之一将持续至2027年上半年的预警，粮食安全已成为许多国家的战略优先事项。许多国家不再抱着被动应对、等到自然灾害来临时才采取措施的心态，而是纷纷提前启动防范计划，体现出气候风险治理理念的明显转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJW2Mtsdxm7rIUz-iMLxERp%2F2-1466.jpg.avif&q=75"></div><p align="center"><em>2-1466.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
-仪仗队在纪念典礼上执行任务。
+近期备受关注的是全球主要农产品生产和消费大国——中国采取的有力举措。在12月18日闭幕的年度中央农村工作会议上，中国政府将减少自然灾害造成的损失、保障粮食供应稳定和平抑农资价格确定为2027年的重点任务。此前一周召开的中央经济工作会议也预测，明年极端天气活动将“异常强烈”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBK_DTfVEX10moHSGIWLunIV%2F3-8403.jpg.avif&q=75"></div><p align="center"><em>3-8403.jpg</em></p>
+为将承诺落到实处，中国农业农村部启动为期300天的厄尔尼诺应对专项行动，派出专家组直接帮助农民做好夏季作物的苗期管理工作。中国国务院总理李强在河南省考察时，敦促加快老旧水库改造升级，并做好应对“最坏情况”的准备。这些协同行动凸显了在自然环境变化难以预测的情况下保障粮食供应稳定的重要性。
 
-原越共中央总书记农德孟前来出席纪念典礼。
+中国采取审慎态度具有充分的科学和现实依据。据世界气象组织（WMO）预测，2026年至2027年的“超级厄尔尼诺”事件强度将达到1950年以来的最高水平，可能导致一些地区出现创纪录的高温和严重干旱，而另一些地区则面临异常降雨和洪涝灾害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1O-mcNZbysI9ZnkGOkeSq%2F4-2007.jpg.avif&q=75"></div><p align="center"><em>4-2007.jpg</em></p>
+联合国粮食及农业组织（FAO）警告称，厄尔尼诺现象对农业最严重的影响可能出现在2027年的衰减阶段，导致雨季和播种安排受到干扰。有关方面已就可能产生的后果发出预警：澳大利亚预计冬小麦产量将因干旱下降26%；印度季风减弱，威胁到这个全球最大大米出口国的大米产量；印度尼西亚和马来西亚的油棕种植区面临单产下降的风险。世界气象组织估计，到2027年底，超级厄尔尼诺事件可能使全球陷入严重粮食不安全状况的人数增加约5000万，新增人口主要集中在非洲南部、中美洲和亚太地区。
 
-原国家主席梁强前来出席纪念典礼。
+面对这一严峻考验，多个大洲正争分夺秒地采取措施保障农业生产。在东南亚，马来西亚总理指示采取措施，减轻干旱对农作物和基本食品供应的影响。作为全球第三大大米出口国，泰国充分发挥国家储备体系的作用，同时加强灌溉用水调配，以保障反季水稻生产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL8uqabw_A2ALFHHNXjiX6P%2F5-2577.jpg.avif&q=75"></div><p align="center"><em>5-2577.jpg</em></p>
+在多边层面，联合国粮食及农业组织（FAO）和世界粮食计划署（WFP）在22个高风险国家实施早期行动计划；联合国粮食及农业组织呼吁为2027年筹集近30亿美元资金，以向54个国家的8000万人提供援助。在津巴布韦、马拉维、莫桑比克等非洲南部“热点地区”以及中美洲干旱走廊，各方正集中资源，在旱情达到峰值之前发放耐旱种子、建设蓄水设施、保护牲畜，并向农民提供现金援助。
 
-原政府总理范明正出席纪念典礼。
+从更广泛的角度来看，应对“超级厄尔尼诺”不仅是一个气象问题，也是对宏观经济稳定和全球贸易的一场考验。东盟与中日韩宏观经济研究办公室（AMRO）警告称，如果厄尔尼诺现象持续，同时主要大米供应国采取出口限制措施，地区食品通胀率将大幅攀升，甚至给未直接遭受自然灾害的经济体带来压力。以往厄尔尼诺事件的实际情况表明，囤积心理和设置贸易壁垒只会加剧市场动荡。相反，提前投入资金开展预防工作能够带来显著的经济效益。据世界粮食计划署和联合国粮食及农业组织估算，每投入1美元用于早期应对，最多可减少价值7美元的人道主义损失，并在当地创造相当于投入金额3倍以上的粮食价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL7EH3IIGbLzZqaCvIcnX9_%2F6-9101.jpg.avif&q=75"></div><p align="center"><em>6-9101.jpg</em></p>
+2027年的超级厄尔尼诺事件表明，气候变化已成为塑造全球经济安全格局的重要因素。将科技应用于作物育种、推进水利基础设施现代化与提高信息透明度、保持农产品贸易畅通相结合，正是帮助世界抵御日益极端的气候现象的一道坚实而持久的“防护屏障”。（完）
 
-国会主席陈青敏前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLquPkXz1hEWbwzQCIQY1NJ%2F7-918.jpg.avif&q=75"></div><p align="center"><em>7-918.jpg</em></p>
-
-越共中央书记处常务书记陈锦秀前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLXsW7D7_MGyNYdYuJn5jAn%2F8-3236.jpg.avif&q=75"></div><p align="center"><em>8-3236.jpg</em></p>
-
-政府副总理兼国防部长潘文江大将前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLDGCEo1HU0MJGi99O6MC2N%2F9-8432.jpg.avif&q=75"></div><p align="center"><em>9-8432.jpg</em></p>
-
-越共中央宣教部部长郑文决前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIHgK-YP6tfwHtEyy7_qlUY%2F10-1092.jpg.avif&q=75"></div><p align="center"><em>10-1092.jpg</em></p>
-
-河内市委书记陈德胜前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKszToaWUMT5mE9Io4QYm9E%2F11-7998.jpg.avif&q=75"></div><p align="center"><em>11-7998.jpg</em></p>
-
-各国驻越南大使及外国机构、组织代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJbu77pOzsYv-3KuWImC3NJ%2F12-491.jpg.avif&q=75"></div><p align="center"><em>12-491.jpg</em></p>
-
-与会代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJ7NST1hpCUgOpSEJ0Hm5Kq%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
-
-出席纪念典礼的与会代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL1kEGVydVIxC5FYXWMwqaf%2F14-4597.jpg.avif&q=75"></div><p align="center"><em>14-4597.jpg</em></p>
-
-与会代表前来出席纪念典礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
-
-越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
-
-標籤：全国抗战日80周年、纪念典礼、苏林、原总书记农德孟、国会主席陈青敏、陈锦绣、'全国抗战日80周年、陈锦绣'
+標籤：极端气候、粮食安全、中国、'极端气候、中国'
 
 
 ---
@@ -1550,30 +1534,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### MB在新加坡开设代表处 加强国际投资对接
-
-*2026-12-19 00:00｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qla7WbLZ54pkAiqZQIYdmf8qeIuDmVI6ld6j7ijZz5UpdgDUVhr8buIO6I_uCkeFw-5V1CO0kc2RqCl-zQgiSPfFxvHwkplSoISjD_SzM7s0%2Fvnanet-potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore.jpg.webp&q=75"></div>
-
-据越通社驻新加坡记者报道，12月18日，越南军队股份商业银行（MB）正式在新加坡开设代表处，标志着该行在拓展国际市场布局、加强与全球金融机构和投资者对接并促进越新贸易投资合作战略上迈出新步伐。
-
-MB董事长刘忠泰在揭牌仪式上强调，MB驻新加坡代表处将聚焦三大重点任务，包括巩固与现有合作伙伴的关系并拓展新合作伙伴网络；与国际标准接轨，提升财务、技术与治理能力；主动寻找、对接并把握双边合作机遇。他表示，MB的目标不仅是扩大国际业务网络，更致力于成为连接越南、新加坡与全球投资者的桥梁，创造更多合作共赢机会。
-
-越南驻新加坡大使陈福英认为，2025年3月双边关系提升为全面战略伙伴关系以及2026年8月首次越新战略对话的举行，为两国在贸易、投资、金融、科技、创新和培训等领域开辟了广阔合作空间。在这一进程中，企业界在将两国领导人作出的承诺转化为具体成果、为双方带来实实在在利益方面发挥着重要作用。他透露，近年来越新经贸合作持续取得积极成果。预计2026年双边贸易额首次突破500亿新加坡元（逾380亿美元）大关。新加坡继续稳居对越最大外资来源国行列。
-
-陈福英大使评价称，MB在新加坡设立代表处还反映了越南企业的成熟度、竞争力以及走向国际市场的雄心。他相信MB驻新加坡代表处将成为两国企业界之间的桥梁，并重申，越南驻新加坡大使馆愿为在新加坡开展业务的越南企业提供支持、创造便利条件并同行协作。
-
-越南国家银行国家外汇储备管理局副局长吕氏秋贤评价说，MB在新加坡拓展布局是越南银行业融入国际社会进程中的重要一步。为构建现代、透明、安全且具有国际竞争力的银行体系，越南各家银行需要主动对接全球主要金融中心，加强与先进国际标准接轨。
-
-谈及合作前景时，MB驻新加坡代表处首席代表杰奎琳·亚历克西斯·汤（Jacqueline Alexis Thng）表示，越南经济的增长潜力与新加坡在金融和国际互联互通方面的优势相结合正创造诸多双向投资机遇。MB代表处的开设是进一步有效挖掘两国经济互补优势、促进两国企业与投资者合作的良好开端。
-
-MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10月29日，MB董事会已批准在该中心设立全资国际银行的计划。MB驻新加坡代表处有望助力MB进一步拓展合作伙伴网络、加强与投资者对接，并吸取国际金融市场发展经验。（完）
-
-標籤：新加坡、MB、国际市场、投资对接、'新加坡、投资对接'
-
-
----
 ### 越南将在新加坡和泰国举办系列文化交流活动
 
 *2026-12-18 23:59｜Nhan Dan Online*
@@ -1619,25 +1579,3 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
 
 標籤：大叻、千花之城、大叻花卉节、亲善好客、'大叻、亲善好客'
-
-
----
-### 宁平迎来数千名体育舞蹈选手参赛
-
-*2026-12-14 19:39｜更新：2026-12-14 20:55｜Nhan Dan Online*
-
-12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg%2F1-1572.jpg.webp&q=75"></div>
-
-系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
-
-组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。
-
-本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。
-
-WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁表演舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上夺得的首枚铜牌。
-
-本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
-
-標籤：宁平省、体育舞蹈、亚洲世界级赛事、'宁平省、亚洲世界级赛事'

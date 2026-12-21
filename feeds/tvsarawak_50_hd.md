@@ -358,30 +358,6 @@ Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaa
 
 
 ---
-### Pan Gon bangga aksi anak buah jinakkan The Cats
-
-*2026-12-20 11:36｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
-
-KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
-
-Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
-
-“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
-
-“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
-
-Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
-
-“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
-
-“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
-
-Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
-
-
----
 ### 美里老翁坠投资骗局 24次转账损失逾28万
 
 *2026-12-20 04:37｜Siaw Yan*

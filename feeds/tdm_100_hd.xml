@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-21T08:30:00+00:00</updated>
+  <updated>2026-12-21T10:13:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -53,6 +53,44 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275222</id>
+    <title>譚德塞訪民主剛果東部籲停火抗疫</title>
+    <updated>2026-12-21T10:13:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9264fa3c2a51cd162506182776edfc5.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80cb4723d823f958a3ccc52cbcca344b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 世衛組織總幹事譚德塞到訪剛果民主共和國東部北基伍省，指出當地武裝衝突阻礙遏制伊波拉疫情，再次呼籲各方休戰，強調和平是良藥。
+</p>
+<p>北基伍省 2地上月 (11月) 遭武裝組織施襲，造成近百名平民死亡、約 3.4萬人流離失所。譚德塞週日 (20日) 與受襲地區馬巴拉科的居民會面，指出襲擊過後當地伊波拉病例倍增，死亡人數上升兩倍，逃難人士包括 5名確診者及約千名高危接觸者，令疫情追蹤工作嚴重受阻，醫療設施亦被洗劫焚毀。
+</p>
+<p>民主剛果 5月爆發伊波拉疫情，至今超過 1.3萬人受感染，約一半患者死亡，過去 3週全國近 6成新症在北基伍省錄得。中國駐民主剛果大使館日前指出，剛東地區爆發新一輪疫情，且北基伍省等地安全風險極高，提醒當地中國公民和企業盡快撤離。 (何嘉敏  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275222"/>
+    <published>2026-12-21T10:13:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275219</id>
+    <title>歐洲之星現網安事故 部分乘客資料外洩</title>
+    <updated>2026-12-21T10:09:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F096a5279d8b05d943889ee1006fd304a.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 連接英國與歐洲多地的高速鐵路“歐洲之星”表示，公司一個供應商的應用程式發生網絡安全事故，部分客戶資料外洩，但不涉及護照、密碼或付款資料。
+</p>
+<p>“歐洲之星”在聲明中稱，事發於上週四 (17日)，公司已即時採取應對行動，與網絡安全團隊展開調查，並通知所有受影響客戶。公司呼籲乘客對涉及行程的可疑來電、短訊或電郵保持警惕，不要點擊可疑連結或開啟附件，直接透過官網或應用程式查閱訂位資料。
+</p>
+<p>外電報道，“歐洲之星”被盜資料可能包括客戶電話號碼、出生日期及電郵。 (歐婉姍  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275219"/>
+    <published>2026-12-21T10:09:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275216</id>
@@ -1975,45 +2013,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274838"/>
     <published>2026-12-20T00:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274835</id>
-    <title>王毅籲各國合作應對AI伴生風險</title>
-    <updated>2026-12-19T23:49:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>外長王毅在上海，出席世界人工智能合作組織理事會全體會議，他呼籲各國團結合作，應對人工智能伴生的各種風險。
-  </p>
-  <p>中央政治局委員、外長王毅周六在上海，出席世界人工智能合作組織理事會全體會議並致辭，他表示當前人工智能發展突飛猛進，技術迭代日新月異，但全球治理碎片化問題仍較突出，各國應當以團結合作姿態，擁抱人工智能帶來的重大機遇，應對人工智能伴生的各種風險。
-  </p>
-  <p>王毅指出，中方認為人工智能應當以人為本、向上向善、普惠包容、安全可靠，持續向國際社會，特別是全球南方國家提供公共產品，呼籲各成員國致力發展開放、公平、公正和非歧視的人工智能發展環境，支持最終形成聯合國主導，各方協商一致的規則體系，讓安全可控成為壓艙石、讓能力建設成為助推器。
-  </p>
-  <p>會議審議通過理事會議事規則、秘書處工作條例和財務條例等文件，並任命世界人工智能合作組織首任秘書長。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274835"/>
-    <published>2026-12-19T23:49:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274832</id>
-    <title>尼日利亞燃氣站疑氣體洩漏爆炸多人傷</title>
-    <updated>2026-12-19T23:48:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>西非國家尼日利亞一個燃氣站疑因氣體洩漏，發生爆炸，造成至少三人受傷。
-  </p>
-  <p>有民眾拍到爆炸瞬間，現場冒出巨大火球，濃煙四起。事發在當地周六早上，尼日利亞最大城市拉各斯一個燃氣站突然發生爆炸，站內辦公室被嚴重燒毀，多人被燒傷。
-  </p>
-  <p>大火更波及旁邊售賣二手車的停車場，超過四十輛汽車被燒毀。有受影響車商表示，剛接獲通知時以為只是普通火警，趕到現場才發現火勢極為猛烈，根本無法靠近移走車輛。
-  </p>
-  <p>目前火勢已受控，當局初步懷疑是燃氣站氣體洩漏導致事故，確切原因仍有待進一步調查。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274832"/>
-    <published>2026-12-19T23:48:00+00:00</published>
   </entry>
 </feed>

@@ -1,25 +1,3 @@
-### 哥伦比亚咖啡产区爆枪击案 8死7伤含2未成年人
-
-*2026-12-21 01:20｜更新：2026-12-21 01:35｜SWI swissinfo.ch*
-
-哥伦比亚咖啡产区爆枪击案 8死7伤含2未成年人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575557.jpg%3Fver%3De7e4cbf5&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社波哥大20日电） 哥伦比亚地方当局今天表示，西部地区发生一起枪击案，造成包括两名未成年人在内的8人死亡，另有7人受伤。
-
-哥伦比亚正面临10年来最严重的暴力浪潮，频繁发生的攻击事件多半归咎于游击队组织、已解散的哥伦比亚革命军（FARC）异议派系，以及贩毒集团。
-
-这起事件发生在今天清晨，枪手在哥伦比亚咖啡产区、里萨拉尔达省（Risaralda）的金基亚市（Quinchia），朝聚集的人群开火。
-
-金基亚市长克拉维霍（Jader Clavijo）告诉哥伦比亚卡拉科尔电视台（Caracol）：「不幸的是，我们发生了这起暴力事件，导致8人丧生」，另有7名伤者正在医院接受治疗。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 战火加剧天然气短缺 伊朗宣布22日政府停摆一天
 
 *2026-12-20 18:50｜更新：2026-12-20 19:21｜SWI swissinfo.ch*
