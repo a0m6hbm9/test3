@@ -144,6 +144,40 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】社群大量流傳普發現金1萬元登記與領取時程表？非官方資訊！應以財政部公告為主
+
+*2026-12-21*
+
+原始謠傳版本： 主要流傳這些圖卡： 並在 LINE 和社群平台流傳： 查證解釋： 資料來源： 中央通訊社 - 東森新聞 - Threads -
+
+財政部尚未公布「普發現金 1 萬元」的具體登記與領取時程，網傳圖卡皆非官方資訊。
+
+近期社群流傳多張「普發現金 1 萬」的圖卡，列出身分證尾數登記時間，並稱最快 1 月 26 日就能領取。經查證，截至 2026 年 12 月 21 日為止，行政院與財政部尚未公布普發現金 1 萬元的登記與領取具體時程，圖卡中的資訊為推測日期，並非正式的官方資訊，網傳訊息容易造成民眾誤解。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNi62NsS2QuybgfiXR2FRtoZGrxlT_OUHGCSpxaysRq7mgrn6K_XKcU4r-SaytSeoEY1hDef2_0qRIoEEy-9eSwHewEBGxESUDZxdD6Kj7sHxKCGRrebADaJfN4KUdgN9MG5VPbw63F4seBVkNo184vi71uNnQpjrGX2VeFElgDAI9kFQeInGWYuCdVfM%2Fs1600%2Fsocial-cover-1797849412585.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9ogEWv8s9Z6JDe1EVA61gRDDW6vouspkL3SmpdRAtOPWhRww-xWRosJPaU0XYJReMPIuaJD0lot8aM6o4Hh92nTUuFvXkie7jHSmMoUuzNJp6zd1OlNP6V8vt4YpQI_8XFmOMtsbrThMZ0lMt9n29JksqyrnUt8DtRB0QiNVRD5YK-3go-xajKkwJkoI%2Fs1600%2Fimage2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEilk33wse6CV0cqmFc0qcqr22N4HTdbzaO6wgOuqdXwgSkDRq1VgEDgfvqg5zJV5170UMrZUcSlzhf1KSKrd6p-pqZp6LI845nzZozhyphenhyphengat0wWVM7d3B6QzgkFXYGITiY6AvpzsIaWWRcpQJdUyMZ5LgqvkoMr3a8d6P-vhNTfZjlAheDEJmRV-GcKW8Vw%2Fs1600%2Fimage1.jpg&q=75"></div>
+
+根據、 2026 年 12 月 18 日的報導，立法院以 45 票贊成、8 票反對、40 票棄權通過「116年度中央政府總預算普發現金先予動支案」，由財政部國庫署辦理的普發現金，預算編列共 2,357 億 1,727 萬元，社群平台開始大量流傳普發 1 萬的領取時間表。 普發 1 萬案通過後，。截至本次查核報告上架前，政府尚未公布普發 1 萬確切時間點。 行政院官方 Threads 最新消息請見【行政院】或【財政部】官網／粉專，普發 1 萬尚未開始作業，小心詐騙！ 目前網路上流傳的圖卡，內容大多是根據過往報導的推斷，MyGoPen 也有三點提醒： （1）財政部尚未公布完整普發 1 萬登記時間表（2）開放時間與登記網址，須以財政部公布為主（3）待正式公布後，務必認明網址為「.gov.tw」，慎防詐騙 近期網傳普發 1 萬元的登記與領取時程圖卡皆非官方公告。目前政府尚未公布確切發放時間與正式登記網站，請民眾留意財政部最新消息，並認明「.gov.tw」結尾的官方網址，慎防詐騙。
+
+、、等相關單位皆不斷發聲提醒，表示目前尚未開始發放，也還沒有公布正式的登記官網，待確定具體時程後，會盡快對外公布
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhP86lpaypoQhSAlHVulJc2bEXgmtm-JAPvbjccX-2wcqgiypzXdwHAXGsDHUNhTX0T1X95IcRvwUog6RCpfdDMSyonKBbUQ3gFAGVxggknFi-iGoOmwKlETM-nB3M54d8k26LqRgsjEQvMtPhdbFlMmYXvePBK21xSyu1nH53skwpDQfH69rG5tv9MZ74%2Fs1600%2F958232319_17965098321267470_3087989293702915836_n.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJbVnSS87a8C8N4QwcNJ8EWYqW9Gi0X9eZ3-EMTb7Hal-CMYlsoNwsiMZlonS5Dacqyj4C7IjQeaSj2ZltdTYVWePooS6cS2R8QHxLt-cM_K7aTeAJGZBbWF4dzO1G4fYOkgYaaUnOh0ANg5T33Apr1Ds2MNd8mDpN1cSmQw4KSeeEnI900uH13BaKHo8%2Fs1600%2F970465943_1637182035116523_6716884788364365564_n.jpg&q=75"></div>
+
+立院通過總預算普發1萬先予動支案 白投反對綠全數棄權
+
+財部：普發現金1萬元尚未發放 留意詐騙假訊息
+
+普發現金尚未發放慎遭詐 刑事局籲3大防詐原則
+
+普發現金1萬怎麼領？5大領取方式一次看 最快1月26日入帳
+
+
+---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
 *2026-12-21*
@@ -4083,35 +4117,3 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Tik
 【誤導】移工來臺費用最高19萬元全由雇主買單？圖卡混淆適用對象與實施時程
 
 【錯誤】政府單位每年豪砸20億養外籍移工及其小孩？安置費每月3萬9？資深謠言
-
-
----
-### 【錯誤】蒙古官方正式通報俄羅斯爆發「肺鼠疫」疫情？誤導描述！曲解蒙古副總理發言
-
-*2026-10-15*
-
-原始謠傳版本： 主要在社群平台流傳這樣的影片： 查證解釋： 資料來源：dunyo - YouTube - 衛生福利部疾病管制署 - iSee.mn - ЗООНОЗЫН ӨВЧИН СУДЛАЛЫН ҮНДЭСНИЙ ТӨВ - WHO - 延伸閱讀：
-
-（1）傳言曲解蒙古國副總理諾姆泰巴亞爾的發言，他雖提到「俄羅斯」與「肺鼠疫」，但沒提到「俄羅斯爆發肺鼠疫」。 （2）蒙古衛生監管機構認定蒙古的鼠疫威脅為「低風險」，世衛組織也不建議任何國家針對此事件發布相關的旅行或貿易限制。
-
-網傳「蒙古正式官宣通報」的影片及訊息，內容聲稱蒙古近期正式宣布俄羅斯爆發「肺鼠疫」，戳破俄羅斯聲稱沒有疫情的謊言。經查證，網傳影片是蒙古國副總理兼國家緊急事務委員會主席諾姆泰巴亞爾（Nyamtaishiryn Nomtoibayar），於 2026 年 10 月 6 日針對俄國不明肺炎死亡案例召開的會議，他在會議上雖然提到了「俄羅斯」的情況，以及三種鼠疫類型之一的「肺鼠疫」，但他並沒有提到「俄羅斯爆發肺鼠疫」，蒙古衛生部、海關總署、蒙古國國家人獸共患病研究中心等監管機構，開會後也認定蒙古的鼠疫危害為「低風險」， 世界衛生組織（WHO）也於 10 日發布聲明，不建議任何國家因為此事件發布相關的旅行或貿易限制，網傳訊息容易造成民眾誤解。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiC0tTmkT4hJvkP1SZkbqKoIJTZ5ZOVJQvgecKA6PVyDCAkvNmLWXu9fL6HV-Km1Bvvm9iO5jzjRIzWlMC7KQL3faE6MzHsf4k8SI4KrADt0Q25dfpjUxDKn4vYliPYjtCo8T_8eaEF2trKHNkAUJIRnfSeoN81AX9fJ8j5Z2mvAPg5V9Pyd_Gtpbis-fI%2Fs1600%2Fsocial-cover-1792028581303.png&q=75"></div>
-
-🚨 蒙古國正式官宣通報：俄羅斯爆發「肺鼠疫」！啟動國家應急預案！官方定調徹底戳破莫斯科謊言！ 🔥 紙終究包不住火！ 蒙古國衛生部長剛剛召開新聞發佈會，向全球發出最高級別公衛警報： 俄羅斯伊爾庫茨克州確認爆發肺鼠疫（Pneumonic plague）疫情！ 這份通報的用詞極其嚴厲，危險信號直接拉滿： ⚠️ 最凶險的黑死病形態： 肺鼠疫是鼠疫中病程最急、致死率最高的一種，不需要跳蚤叮咬，直接通過空氣飛沫人傳人，具備極強的大規模暴發破壞力！ 🛑 全國進入臨戰狀態： 蒙古國已全線啟動國家應急預案，邊境所有口岸實施最嚴密檢疫排查，嚴防死守！ 🇲🇳 300萬人口經不起折騰： 全國僅 300 多萬人口，一旦輸入型肺鼠疫撕開防線，對整個國家的醫療系統將是滅頂之災！ 蒙古國衛生部這場發佈會，等於在國際社會給了莫斯科一記響亮的耳光 俄當局還在對內捂嘴、逼著家長簽保密協議，鄰國已經被逼得全面拉響防空警報！ 而更諷刺的是： 同樣與俄羅斯接壤、每天幾十架航班對飛的中共，至今連個新聞通報都不敢發！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEinGYQTkN5afbWGdpwXvyaeaJCByn6Li1R4mXczG_2wKaD1zu2-c7pas8-hycAWmWzeRHstXU9cRRyXtvjfh2PiOND2JbTou8GwVM98jnbD8DPhaq4Yprb2oa3LF7sbIVSpUsyHeRAwvCz97WOR-20ELHIg2LznIOrFRloVs7_VAS6KguOpqfZT2_dJzRc%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，確認影片中的人物，是蒙古國副總理兼國家緊急事務委員會主席（Nyamtaishiryn Nomtoibayar），網傳畫面即為諾姆泰巴亞爾於 2026 年 10 月 6 日召開會議的。根據影片內容，諾姆泰巴亞爾提到俄羅斯伊爾庫茨克州（Эрхүү , Irkutsk）發生不明肺炎死亡案例，目前仍在詳細調查，鼠疫有分：腺鼠疫（Булцуут тахал）、敗血性鼠疫（Цусны тахал）與肺鼠疫（Уушгины тахал），其中肺鼠疫為最嚴重的形式。諾姆泰巴亞爾在會議上進一步提到，在伊爾庫茨克州，目前有超過 200 人遭到隔離觀察，如果真的是肺鼠疫情，由於蒙古北部與俄羅斯接壤，屬於脆弱的高風險區域，須保持最高警戒；哈薩克、烏茲別克等國都已強化邊境控管，蒙古近期卻發生有人用行李箱走私山羊過境的離譜，擔心這樣的邊境海關是否已做好萬全準備。上述可知，。事實上，自 10 月 2 日俄羅斯發生不明肺炎死亡案例後，（ЗООНОЗЫН ӨВЧИН СУДЛАЛЫН ҮНДЭСНИЙ ТӨВ）皆有實時發布追蹤資訊，蒙古衛生部、海關總署、國家人畜共患病研究中心等機構於 10 月 7 日開會後，認為蒙古目前面臨鼠疫的風險為「低」。世界衛生組織（WHO）也於 10 月 10 日發布，俄羅斯衛生監管機構表示，截至10 月 9 日，所有的隔離者都已確認檢測陰性，並沒有遭到感染。世界衛生組織表示，根據目前掌握到的資訊，不建議針對此事件發布相關的旅行或貿易限制，不過它們仍會繼續監測事態發展，並根據最新資訊更新其建議。總結來說，網傳影片誤解蒙古副總理諾姆泰巴亞爾的發言，他雖然提到「俄羅斯」與「肺鼠疫」，但他沒有說「俄羅斯爆發肺鼠疫」，蒙古衛生監管機構評估後，也認為目前蒙古面臨鼠疫的風險為「低風險」，網傳訊息不正確。
-
-諾姆泰巴亞爾確實有在會議上提到「俄羅斯」與「肺鼠疫」等，但他並沒有將兩者連接，宣布「俄羅斯爆發肺鼠疫」，傳言錯誤描述諾姆泰巴亞爾的發言內容
-
-Nyamtayshiryn Nomtoibayar: Fraternal friendship between Mongolia and Uzbekistan will grow stronger from generation to generation
-
-Эрхүү мужид илэрсэн уушгины хатгалгаатай холбоотойгоор ОХУ-тай хиллэж байгаа улс орнууд хил гаалийн
-
-П.Дэлгэрнаран: Чемоданд хийсэн ямаа хилээр оруулахыг завдсан тохиолдол 2025 онд нэг бүртгэгдсэн
-
-Pneumonia of undetermined etiology - Russian Federation
-
-【誤導】俄羅斯離境班機開始量測體溫？鼠疫壓不住了？無直接關聯影片！非機上篩檢原因

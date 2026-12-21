@@ -56,7 +56,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 21 December 2026 4:02 pm
 
-Updated 4 hrs ago, 5:27 pm
+Updated 5 hrs ago, 5:27 pm
 
 聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
 
@@ -178,7 +178,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:58 pm
 
-Updated 12 hrs ago, 9:08 am
+Updated 13 hrs ago, 9:08 am
 
 Presented by Aaron Wan
 
@@ -220,7 +220,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:32 pm
 
-Updated 12 hrs ago, 9:27 am
+Updated 13 hrs ago, 9:27 am
 
 Presented by Aaron Wan
 
@@ -260,7 +260,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 12 hrs ago, 9:16 am
+Updated 13 hrs ago, 9:16 am
 
 Presented by Aaron Wan
 
@@ -346,7 +346,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 19 December 2026 12:09 pm
 
-Updated 11 hrs ago, 9:57 am
+Updated 12 hrs ago, 9:57 am
 
 根據航班分析網站 Skyscanner 研究，64% 澳洲人表示，生活成本壓力影響旅遊計劃。雖然如此，仍有 78% 受訪者打算明年維持相同的旅遊次數，甚至出遊更多。
 

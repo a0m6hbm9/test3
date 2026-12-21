@@ -758,11 +758,11 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月17日星期四 21:06
+2026年12月17日星期四 16:20
 
-越南国会主席陈青敏会见印尼驻越南大使亚当·穆拉瓦尔曼·图吉奥【组图】
+越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
 
-越南国会主席陈青敏12月17日下午在国会大厦会见印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
+12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 

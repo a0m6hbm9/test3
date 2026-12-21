@@ -32,7 +32,7 @@ Before this day, New Zealand had never won a Test in Adelaide. Never again will 
 
 *2026-12-21 09:07｜Henry Hanson*
 
-Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap on day five. Here are the quick hits from the Adelaide Test.
+Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.
 
 標籤：Cricket、Sport
 
@@ -50,7 +50,7 @@ A woman accused of repeatedly running over a man with her car, putting him in a 
 ---
 ### Mum of schoolies bashing victim shares 'heartbreaking' update
 
-*2026-12-21 07:50*
+*2026-12-21 07:50｜Liana Walker*
 
 The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.
 

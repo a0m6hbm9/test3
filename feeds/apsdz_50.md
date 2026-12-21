@@ -2,6 +2,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd2ff66c9af3394b58926f5c4bb54c886.webp&q=75"></div>
+
 2026年十二月21日 周一 09:28
 
 阿尔及尔——共和国总统、武装部队最高统帅、国防部长阿卜杜勒马吉德·特本先生于周日主持召开了部长会议，会议主要审议并讨论了涉及多个领域的报告。以下为阿尔及利亚新闻社根据部长会议公报所作的译文：
@@ -11,6 +13,8 @@
 ### 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
 
 *2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F54c2f528e82c9181e4fbe1c6118d535e.webp&q=75"></div>
 
 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
 
@@ -23,6 +27,8 @@
 ### 共和国总统下达指示，派遣医疗队将受伤球迷转运回阿尔及利亚
 
 *2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -64,6 +70,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F98dceb0548c05106cd38c39d75ce8776.webp&q=75"></div>
+
 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
 
 2026年十二月21日 周一 10:35
@@ -76,6 +84,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
+
 共和国总统下令自周一开始开通抗癌药物进口绿色通道
 
 2026年十二月21日 周一 10:11
@@ -87,6 +97,8 @@
 ### 美国负责近东事务的助理国务卿对阿尔及利亚与美国之间合作取得的重大进展表示赞赏
 
 *2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faa322df719e755f439d0c928e8dc204a.webp&q=75"></div>
 
 美国负责近东事务的助理国务卿对阿尔及利亚与美国之间合作取得的重大进展表示赞赏
 
@@ -126,6 +138,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F69001336389044420e098b1fdba24f44.webp&q=75"></div>
+
 共和国总统下令消除所有可能阻碍联合项目实施的困难
 
 2026年十二月21日 周一 10:28
@@ -138,6 +152,8 @@
 
 *2026-12-21*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8fe747c100cb71423c759fef954d47cc.webp&q=75"></div>
+
 共和国总统对预算执行结算法的通过时间安排表示满意
 
 2026年十二月21日 周一 09:56
@@ -149,6 +165,8 @@
 ### 共和国总统赞扬财政部门所作出的努力，并对该国通货膨胀率得到有效控制表示满意
 
 *2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbfe4a26a524d332967c620d27a56a2f3.webp&q=75"></div>
 
 共和国总统赞扬财政部门所作出的努力，并对该国通货膨胀率得到有效控制表示满意
 
@@ -181,6 +199,20 @@
 2026年十二月20日 周日 14:45
 
 阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生会见了美国负责近东事务的助理国务卿唐纳德·布洛姆先生及随行代表团。
+
+
+---
+### 迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
+
+*2026-12-21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0dfad09b87ce41ad8ed2dbe7ad9f7015.webp&q=75"></div>
+
+迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
+
+2026年十二月21日 周一 11:33
+
+埃尔塔尔夫——据该省政府部门消息，当地政府于周日夜间至周一凌晨，在埃尔阿尤恩(El Ayoun)边境口岸接待了第一批阿尔及尔穆卢迪亚足球俱乐部（MCA）球迷。这些球迷此前在突尼斯共和国境内遭遇交通事故。当地政府还了解了他们的健康状况。
 
 
 ---
@@ -289,20 +321,6 @@
 2026年十二月19日 周六 15:36
 
 阿尔及尔——受共和国总统阿卜杜勒马吉德·特本委托，总理赛菲·格里布周六在阿尔及尔贝尼梅苏斯的国家军队俱乐部主持了第二届“共和国总统阿拉伯语与文学奖”颁奖仪式，恰逢世界阿拉伯语日纪念活动。
-
-
----
-### 拉美议会第40届会议开幕，阿尔及利亚国民议会代表团出席
-
-*2026-12-19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1355b15fbc357e113a7f11be761e75a4.webp&q=75"></div>
-
-拉美议会第40届会议开幕，阿尔及利亚国民议会代表团出席
-
-2026年十二月19日 周六 15:27
-
-阿尔及尔——阿尔及利亚议会下院国民议会（APN）周六发布公报称，阿尔及利亚国民议会代表团在巴拿马城（巴拿马）出席了拉丁美洲和加勒比议会（Parlatino）第40届常规全体会议的开幕式。
 
 
 ---

@@ -318,7 +318,7 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 ---
 ### 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符
 
-*2026-11-30 19:03｜更新：2026-12-09 15:57｜kayue*
+*2026-11-30 19:03｜更新：2026-12-21 11:07｜kayue*
 
 2026年美國中期選舉後，網上流傳圖片及帖文，宣稱德州97個縣的選民數超過實際成年公民總數，惟說法與官方數據推算結果不符。
 
@@ -374,7 +374,7 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 ---
 ### 網傳「特斯拉機器人流暢打釘」影片為AI生成
 
-*2026-11-30 20:27｜更新：2026-12-09 15:57｜kayue*
+*2026-11-30 20:27｜更新：2026-12-21 11:07｜kayue*
 
 社交媒體流傳一段顯示特斯拉機械人流暢打釘的影片，實際上源自一個X帳戶的AI生成影片，並非真實畫面。
 
@@ -428,53 +428,9 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 
 ---
-### 網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符
-
-*2026-11-30 15:58｜更新：2026-12-09 15:57｜kayue*
-
-韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。
-
-11月17日，Threads用戶「bee」發佈帖文，宣稱2026年韓國註冊稅務師及會計師全國考試中有考生利用微型針孔攝錄機及AI作弊，附上一張詳細示意圖。圖片顯示攝錄機長寬僅約2至3毫米，與電池及無線傳輸模塊一起藏在美甲用的甲片夾層中。圖片還介紹了微型攝錄機分辨率、待機時長等資訊。帖文獲得超1.1萬個讚好、212則留言、8356次分享以及超190.5萬次瀏覽。 [1]
-
-同日，Threads用戶「Walton Tu」發佈類似帖文，指涉事的考生姓韓，於11月15日透過律師的YouTube頻道承認作弊，並附上相同的圖片。帖文獲得153個讚好、12則留言、351次分享以及超4.7萬次瀏覽。 [2]
-
-11月19日Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」發佈帖文宣稱考生為拿高分把微型攝錄機藏在假指甲裡，並附上一張圖片。圖片中顯示一名女考生假指甲上有微型攝錄機。帖文獲得83個讚好、1則留言以及6次分享。 [3]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-2.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75"></div>
-
-圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。
-
-上述帖文及圖片沒有提及資訊來源。在Google逆向搜尋假指甲藏微型針孔攝錄機的圖片，可找到Threads用戶「Rickyseo」11月16日發佈的帖文，該帖文附圖為上述流傳假指甲藏微型攝錄機圖片的韓文版，亦為目前可見的相關圖片之最早發佈者。 [4] 「Rickyseo」在帖文下亦有留言，使用Threads的翻譯功能理解，該用戶表明圖片使用AI生成，並非真實影像，其原意為展示潛在作弊方法，但提到有專家表示技術上不可能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---4-3.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75"></div>
-
-圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。
-
-上述帖文提及涉事的考生姓韓。在Google搜尋「Korea cheating on exam Han」，可找到《BBC》11月15日的報導。報導指韓國註冊稅務師及會計師考試中獲得第一名的考生韓元錫（Han Won-seok）承認自己作弊，使用微型攝錄機拍攝題目，再將相片傳給AI工具獲取答案。韓國政府回應表示，韓元錫將被撤銷資格，且五年內禁止重考。 [5]
-
-在韓國主流搜尋引擎網站Naver搜尋「한원석」（Han Won-seok之韓文寫法）並查看新聞結果，可找到《朝鮮日報》、《韓國經濟》（한국경제）及《韓國日報》（한국일보）的報導。 [6-9] 使用Google翻譯理解上述報導，可知11月18日警方通報正在分析作弊考生韓元錫提交的電子設備。韓元錫將微型攝錄機藏在塗改帶中，並隨身攜帶了經過改裝的計算機，用於作弊。 [10-13]
-
-而在Naver搜尋「한원석 네일」（韓元錫 指甲），並沒有發現相關的新聞報導。 [14]
-
-2026年11月，網絡流傳帖文及圖片，宣稱韓國一名考生使用隱藏微型攝錄機的假指甲作弊。
-
-經查核，網傳圖片源頭為一名Threads用戶於11月16日發佈的AI生成圖片，該用戶表明並非真實影像。
-
-韓國早前確實出現作弊案，惟涉事考生實際使用經改造的塗改帶及計算機作弊，並無涉及假指甲。
-
-標籤：事實查核報告
-
-
----
 ### 網傳「戰機護送特朗普前往中國」影片實為數碼製作片段
 
-*2026-11-30 15:19｜kayue*
+*2026-11-30 15:19｜更新：2026-12-21 11:07｜kayue*
 
 2026年11月，美國總統特朗普荊往菲律賓後再到深圳出席會議。其後網上流傳被指為「戰機護送特朗普」的影片，實際上是在同年9月已發佈的數碼製作影片，並非真實畫面。
 
@@ -522,55 +478,45 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 
 ---
-### 網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片
+### 網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符
 
-*2026-11-20 19:18｜kayue*
+*2026-11-30 15:58｜更新：2026-12-21 11:06｜kayue*
 
-2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。
+韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。
 
-2026年美國中期選舉於當地時間11月3日舉行，美國民主黨大勝，在眾議院及參議院分別增加了逾40席及9席，取得兩院控制權。 [1,2]
+11月17日，Threads用戶「bee」發佈帖文，宣稱2026年韓國註冊稅務師及會計師全國考試中有考生利用微型針孔攝錄機及AI作弊，附上一張詳細示意圖。圖片顯示攝錄機長寬僅約2至3毫米，與電池及無線傳輸模塊一起藏在美甲用的甲片夾層中。圖片還介紹了微型攝錄機分辨率、待機時長等資訊。帖文獲得超1.1萬個讚好、212則留言、8356次分享以及超190.5萬次瀏覽。 [1]
 
-2026年11月5日，Threads用戶「作者」發佈一張圖片，正中間為一名白人男子，身旁有多名穆斯林，前方有兩人頭戴印上索馬里國旗的帽。「作者」未有說明圖片內容，根據其文字描述為「慶功現場」。帖文獲得3,067個讚好、43個留言、331次分享及8.5萬次瀏覽。 [3] 翌日「作者」的Facebook專頁發佈相同圖片及帖文，獲得2,555個讚好、118個留言及180次分享。 [4]
+同日，Threads用戶「Walton Tu」發佈類似帖文，指涉事的考生姓韓，於11月15日透過律師的YouTube頻道承認作弊，並附上相同的圖片。帖文獲得153個讚好、12則留言、351次分享以及超4.7萬次瀏覽。 [2]
 
-同日，Facebook專頁「新唐人快報」發佈相同畫面的影片，表示這是「民主黨支持者在實體聚會中感到怪異的那一刻」，影片中亦有相同文字及加上問句「都是中東臉孔？」。帖文獲得284個讚好、38個留言及24次分享。 [5]
+11月19日Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」發佈帖文宣稱考生為拿高分把微型攝錄機藏在假指甲裡，並附上一張圖片。圖片中顯示一名女考生假指甲上有微型攝錄機。帖文獲得83個讚好、1則留言以及6次分享。 [3]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75"></div>
 
-圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
+圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。
 
-上述帖文均沒有提供圖片或影片出處，亦沒有說明拍攝時間及地點等資訊，僅指影片顯示「慶功」或「民主黨支持者實體聚會」。
+上述帖文及圖片沒有提及資訊來源。在Google逆向搜尋假指甲藏微型針孔攝錄機的圖片，可找到Threads用戶「Rickyseo」11月16日發佈的帖文，該帖文附圖為上述流傳假指甲藏微型攝錄機圖片的韓文版，亦為目前可見的相關圖片之最早發佈者。 [4] 「Rickyseo」在帖文下亦有留言，使用Threads的翻譯功能理解，該用戶表明圖片使用AI生成，並非真實影像，其原意為展示潛在作弊方法，但提到有專家表示技術上不可能。
 
-在Google逆向搜尋「作者」的圖片，可找到一則Reddit帖文顯示圖片於2026年7月1日已在網上流傳，發文者問其他用戶可否把該圖製成迷因，但未有提供圖片出處。 [6] 在逆向搜尋時加入「before:2026-07-01」，把結果限制於2026年7月1日之前，Google AI摘要顯示其中一個出處為X用戶「Visegrád 24」的帖文。 [7] 「Visegrád 24」過往曾被多家事實查核機構指出發佈錯誤訊息。 [8-10]
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---4-3.png&q=75"></div>
 
-「Visegrád 24」帖文附上的影片左下方顯示「Aaboom16🇸🇴」，點擊可前往同名X用戶於2026年6月30日發佈的帖文，提到當時為美國明尼蘇達州明尼亞波利斯市（Minneapolis）的國際索馬里周（International Somali Week）慶祝活動，並指片中男子自得其樂，沒有人打擾他，他亦以自己的方式享受。 [11]
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Aaboom16--------.png&q=75"></div><p align="center"><em>圖4：X用戶「Aaboom16🇸🇴」帖文截圖。</em></p>
+圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。
 
-在Google搜尋「Somali Week Minnesota」，可找到《CBS》2026年6月28日的新聞報導，提到紀念索馬里獨立的活動正在進行。 [12] 另外亦可找到YouTube頻道「Somali TV of Minnesota」於2026年6月29日發佈的影片，標題為「SOMALI WEEK MINNESOTA」，內容為音樂表演及演講。影片中可以見到同樣身穿藍衣及頭戴印有白色T字帽的男子在台下，與網傳影像中一致（見圖5及圖6紅框）。
+上述帖文提及涉事的考生姓韓。在Google搜尋「Korea cheating on exam Han」，可找到《BBC》11月15日的報導。報導指韓國註冊稅務師及會計師考試中獲得第一名的考生韓元錫（Han Won-seok）承認自己作弊，使用微型攝錄機拍攝題目，再將相片傳給AI工具獲取答案。韓國政府回應表示，韓元錫將被撤銷資格，且五年內禁止重考。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-2826-edited.png&q=75"></div><p align="center"><em>圖5：YouTube頻道「Somali TV of Minnesota」影片第28分26秒截圖，由Factcheck Lab加上紅框。</em></p>
+在韓國主流搜尋引擎網站Naver搜尋「한원석」（Han Won-seok之韓文寫法）並查看新聞結果，可找到《朝鮮日報》、《韓國經濟》（한국경제）及《韓國日報》（한국일보）的報導。 [6-9] 使用Google翻譯理解上述報導，可知11月18日警方通報正在分析作弊考生韓元錫提交的電子設備。韓元錫將微型攝錄機藏在塗改帶中，並隨身攜帶了經過改裝的計算機，用於作弊。 [10-13]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-3937-edited.png&q=75"></div><p align="center"><em>圖6：YouTube頻道「Somali TV of Minnesota」影片第39分37秒截圖，由Factcheck Lab加上紅框。</em></p>
+而在Naver搜尋「한원석 네일」（韓元錫 指甲），並沒有發現相關的新聞報導。 [14]
 
-在Google搜尋「Somali Week Minnesota」亦可找到活動網站，其中關於2026年活動的報告提到，索馬里獨立日慶祝活動在6月27日於湖街西段（West Lake Street）舉行。 [13] 在Google地圖搜尋可發現與圖5背景環境相符的地點（見圖7）。 [14]
+2026年11月，網絡流傳帖文及圖片，宣稱韓國一名考生使用隱藏微型攝錄機的假指甲作弊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FGoogle-Maps.png&q=75"></div><p align="center"><em>圖7：Google Maps網站截圖。</em></p>
+經查核，網傳圖片源頭為一名Threads用戶於11月16日發佈的AI生成圖片，該用戶表明並非真實影像。
 
-綜合以上資料判斷，網傳影片拍攝時間及地點為2026年6月底美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
-
-2026年11月，美國中期選舉民主黨大勝，取得兩院控制權。
-
-其後網上流傳影像，顯示一名白人男子身旁有多名穆斯林，前方兩人戴上印有索馬里國旗的帽，有關帖文宣稱為「民主黨支持者實體聚會」或「慶功現場」，指該男子「感到怪異」。
-
-經搜尋，影片在2026年6月底已經流傳，並非在美國中期選舉後拍攝。
-
-綜合資料判斷，拍攝地點為美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。
-
-影片與美國中期選舉無關，網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+韓國早前確實出現作弊案，惟涉事考生實際使用經改造的塗改帶及計算機作弊，並無涉及假指甲。
 
 標籤：事實查核報告
 
@@ -578,7 +524,7 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 ---
 ### 網傳美國中期選舉「民主黨平空兩年多兩千萬票」圖表數據有誤
 
-*2026-11-20 17:56｜kayue*
+*2026-11-20 17:56｜更新：2026-12-21 11:06｜kayue*
 
 網上流傳統計圖表，宣稱美國民主黨在2026年中期選舉比起2022年突然多出兩千萬票，然而數字並不準確，亦忽略了多個影響結果的因素。
 
@@ -668,9 +614,63 @@ Factcheck Lab亦收集了《衛報》（The Guardian）列出的眾議院選舉�
 
 
 ---
+### 網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片
+
+*2026-11-20 19:18｜更新：2026-12-21 11:04｜kayue*
+
+2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。
+
+2026年美國中期選舉於當地時間11月3日舉行，美國民主黨大勝，在眾議院及參議院分別增加了逾40席及9席，取得兩院控制權。 [1,2]
+
+2026年11月5日，Threads用戶「作者」發佈一張圖片，正中間為一名白人男子，身旁有多名穆斯林，前方有兩人頭戴印上索馬里國旗的帽。「作者」未有說明圖片內容，根據其文字描述為「慶功現場」。帖文獲得3,067個讚好、43個留言、331次分享及8.5萬次瀏覽。 [3] 翌日「作者」的Facebook專頁發佈相同圖片及帖文，獲得2,555個讚好、118個留言及180次分享。 [4]
+
+同日，Facebook專頁「新唐人快報」發佈相同畫面的影片，表示這是「民主黨支持者在實體聚會中感到怪異的那一刻」，影片中亦有相同文字及加上問句「都是中東臉孔？」。帖文獲得284個讚好、38個留言及24次分享。 [5]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75"></div>
+
+圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
+
+上述帖文均沒有提供圖片或影片出處，亦沒有說明拍攝時間及地點等資訊，僅指影片顯示「慶功」或「民主黨支持者實體聚會」。
+
+在Google逆向搜尋「作者」的圖片，可找到一則Reddit帖文顯示圖片於2026年7月1日已在網上流傳，發文者問其他用戶可否把該圖製成迷因，但未有提供圖片出處。 [6] 在逆向搜尋時加入「before:2026-07-01」，把結果限制於2026年7月1日之前，Google AI摘要顯示其中一個出處為X用戶「Visegrád 24」的帖文。 [7] 「Visegrád 24」過往曾被多家事實查核機構指出發佈錯誤訊息。 [8-10]
+
+「Visegrád 24」帖文附上的影片左下方顯示「Aaboom16🇸🇴」，點擊可前往同名X用戶於2026年6月30日發佈的帖文，提到當時為美國明尼蘇達州明尼亞波利斯市（Minneapolis）的國際索馬里周（International Somali Week）慶祝活動，並指片中男子自得其樂，沒有人打擾他，他亦以自己的方式享受。 [11]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Aaboom16--------.png&q=75"></div><p align="center"><em>圖4：X用戶「Aaboom16🇸🇴」帖文截圖。</em></p>
+
+在Google搜尋「Somali Week Minnesota」，可找到《CBS》2026年6月28日的新聞報導，提到紀念索馬里獨立的活動正在進行。 [12] 另外亦可找到YouTube頻道「Somali TV of Minnesota」於2026年6月29日發佈的影片，標題為「SOMALI WEEK MINNESOTA」，內容為音樂表演及演講。影片中可以見到同樣身穿藍衣及頭戴印有白色T字帽的男子在台下，與網傳影像中一致（見圖5及圖6紅框）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-2826-edited.png&q=75"></div><p align="center"><em>圖5：YouTube頻道「Somali TV of Minnesota」影片第28分26秒截圖，由Factcheck Lab加上紅框。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-3937-edited.png&q=75"></div><p align="center"><em>圖6：YouTube頻道「Somali TV of Minnesota」影片第39分37秒截圖，由Factcheck Lab加上紅框。</em></p>
+
+在Google搜尋「Somali Week Minnesota」亦可找到活動網站，其中關於2026年活動的報告提到，索馬里獨立日慶祝活動在6月27日於湖街西段（West Lake Street）舉行。 [13] 在Google地圖搜尋可發現與圖5背景環境相符的地點（見圖7）。 [14]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FGoogle-Maps.png&q=75"></div><p align="center"><em>圖7：Google Maps網站截圖。</em></p>
+
+綜合以上資料判斷，網傳影片拍攝時間及地點為2026年6月底美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+
+2026年11月，美國中期選舉民主黨大勝，取得兩院控制權。
+
+其後網上流傳影像，顯示一名白人男子身旁有多名穆斯林，前方兩人戴上印有索馬里國旗的帽，有關帖文宣稱為「民主黨支持者實體聚會」或「慶功現場」，指該男子「感到怪異」。
+
+經搜尋，影片在2026年6月底已經流傳，並非在美國中期選舉後拍攝。
+
+綜合資料判斷，拍攝地點為美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。
+
+影片與美國中期選舉無關，網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳帖文以阿舒拉節遊行影片錯誤宣稱「穆斯林要求實施伊斯蘭教法」
 
-*2026-11-20 14:18｜kayue*
+*2026-11-20 14:18｜更新：2026-12-21 11:05｜kayue*
 
 有社交媒體帖文宣稱有穆斯林遊行要求密芝根州實施伊斯蘭教法，惟該影片是阿舒拉節遊行，並無「實施伊斯蘭教法」的訴求。
 
@@ -712,7 +712,7 @@ Facebook用戶「志苑葉」於11月7日發佈相同截圖並作類似宣稱，
 ---
 ### 網傳「黃仁勳被揭婚外情後首度與妻子公開露面」影片實為較早前到訪哈薩克片段
 
-*2026-11-20 13:46｜kayue*
+*2026-11-20 13:46｜更新：2026-12-21 11:05｜kayue*
 
 社交媒體流傳帖文，宣稱黃仁勳被揭婚外情後首度與妻子一同公開露面，惟配上較早前的影片。
 
@@ -760,7 +760,7 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 ---
 ### 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片
 
-*2026-11-16 15:59｜更新：2026-11-16 16:03｜kayue*
+*2026-11-16 15:59｜更新：2026-12-21 11:06｜kayue*
 
 2026年10月底，網路流傳帖文及影片，宣稱波蘭爆發大規模抗議，惟有關社交媒體帖文挪用2017年的舊影片。
 
@@ -812,7 +812,7 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 ---
 ### 網傳「自由神像換上萬聖節服裝」影片為特效工作室製作
 
-*2026-11-12 15:38｜kayue*
+*2026-11-12 15:38｜更新：2026-12-21 11:04｜kayue*
 
 2026年10月，網絡流傳多個美國自由神像換上萬聖節服裝的影片和圖片。原始帖文已表明為創作影像，非真實畫面。
 
@@ -862,7 +862,7 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 ---
 ### 網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中
 
-*2026-10-31 15:29｜kayue*
+*2026-10-31 15:29｜更新：2026-12-21 10:57｜kayue*
 
 2026年10月19日，澳洲國會議員海恩斯遇襲後，有帖文宣稱疑犯為激進穆斯林移民，因認為海恩斯給予巴勒斯坦的支持不夠而施襲。然而據傳媒報導，疑犯動機尚在調查當中，亦無任何證據顯示他為穆斯林或移民。
 
@@ -920,7 +920,7 @@ Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇
 ---
 ### 網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙
 
-*2026-10-30 13:00｜更新：2026-10-30 13:15｜kayue*
+*2026-10-30 13:00｜更新：2026-12-21 10:55｜kayue*
 
 2026年10月，社交媒體流傳帖文，宣稱一段影片顯示巴黎街頭販賣騷亂期間名店失竊贓物。然而該影片實際上在同年9月於西班牙馬德里拍攝。
 
@@ -974,7 +974,7 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 ---
 ### 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成
 
-*2026-10-29 09:20｜kayue*
+*2026-10-29 09:20｜更新：2026-12-21 10:55｜kayue*
 
 社交媒體流傳帖文及影片，宣稱2026年10月法國示威期間，有人在巴黎鐵塔頂部掛上巴勒斯坦國旗，惟該影片為AI生成。
 
@@ -1048,7 +1048,7 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 ---
 ### 網傳帖文稱「法國學生抗議不見法國國旗」惟挪用無關集會舊片
 
-*2026-10-26 15:52｜kayue*
+*2026-10-26 15:52｜更新：2026-12-21 10:55｜kayue*
 
 2026年10月網絡流傳帖文，宣稱影片顯示法國抗議中一面法國國旗也沒有，惟影片中的集會是2025年5月聲援巴勒斯坦的場合。
 
@@ -1097,6 +1097,162 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 隨後網路流傳帖文及影片，宣稱在此次法國抗議中一面法國國旗也沒有。
 
 經查核，網傳影片源自2025年5月26日發佈的Instagram影片，顯示前一日巴黎聲援巴勒斯坦、譴責以色列攻擊加沙的集會。
+
+標籤：事實查核報告
+
+
+---
+### 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究
+
+*2026-10-20 12:29｜更新：2026-12-21 10:57｜kayue*
+
+2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
+
+同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75"></div>
+
+圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
+
+「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
+
+檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75"></div><p align="center"><em>圖4：相關論文圖片。</em></p>
+
+在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
+
+根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
+
+其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
+
+論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
+
+換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
+
+2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
+
+有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
+
+太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
+
+標籤：事實查核報告
+
+
+---
+### 網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片
+
+*2026-10-20 12:05｜更新：2026-12-21 10:57｜kayue*
+
+2026年10月，網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。然而該影片實際上源自一段在5月發佈的抖音影片，片中女子扮喪屍。
+
+2026年10月初有媒體報道，俄羅斯一名實驗室技術員莉亞·希皮洛娃（Darya Shipilova）因「原因未明」的肺炎死亡。希皮洛娃生前任職於西伯利亞伊爾庫茨克（Irkutsk）地區的鼠疫防疫研究所，所以被懷疑可能曾接觸鼠疫。 [1]
+
+10月10日，世界衞生組織（World Health Organization, WHO）作出相關情況通報，表示基於現有資訊，WHO尚未發現與此事件相關的持續傳播證據，但希皮洛娃死因尚未確定。WHO表示將繼續監測疫情，並將在獲得更多資訊後評估任何潛在的公共衞生風險。 [2]
+
+2026年10月7日，Facebook專頁「兩岸時事評論」發佈帖文，宣稱俄羅斯鼠疫已傳至中國，並指海南、武漢地區都出現疑似個案及附上一條影片。影片中一名女子雙臂反向扭轉、身體僵直抽搐。女子身後有一身穿制服、戴口罩的工作人員。影片頂部有紅底白字，宣稱海南、武漢出現鼠疫疑似個案。帖文獲得20個讚好、2則留言、3次分享以及超7,100次觀看。 [3]
+
+10月8日，Facebook用戶「Jerry Hu」發佈相同事件影片作出類似宣稱。該影片與「兩岸時事評論」影片相似，惟比例有別、畫面中沒有紅底白字及上下方的色塊。帖文獲得224個讚好、40則留言、163次分享以及超11萬次觀看。 [4]
+
+相同的影片在Threads亦有流傳。10月8日，Threads用戶「dandan22101」發佈影片並寫道「不会吧兄弟们发现第一例了」。帖文獲得2,546個讚好、122則留言、697次轉發及分享以及超48萬次瀏覽。 [5]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---1-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75"></div>
+
+圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。
+
+上述帖文及影片沒有提及資訊來源。在抖音逆向搜尋網傳影片截圖，可找到抖音用戶「高小兔」於2026年5月3日發佈的影片。 [6] 該抖音影片第3秒畫面與網傳影片第1秒畫面一致，包括女子的白色上衣、藍色長褲、畫面右側藍色的窗簾，以及女子身後的工作人員。（見圖4）。旁白稱影片中女子在火車上扮演喪屍，回頭看見乘警（列車警察）。影片簡介顯示「cr：@Angel-e 本人：@馒头（👀我简介 ）」，分別標記了「@Angel-e」及「@馒头」兩名用戶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---4.png&q=75"></div><p align="center"><em>圖4：「高小兔」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab編輯及合併。</em></p>
+
+點擊標記的「@Angel-e」可跳轉至抖音用戶「Angeldeer」主頁，並找到其2026年5月2日11點發佈的影片。 [7] 經對比，該抖音影片與網傳影片畫面一致，包括女子的衣著、動作及拍攝角度等，而且該抖音影片更清晰（圖5）。有抖音用戶留言表示沒看懂影片，「Angeldeer」回覆表示：「是我们搞笑呢 正好出现啦工作人员哈哈哈」（見圖6）。另一用戶留言「刚做乘警就遇到釜山行」，「Angeldeer」回覆：「佛山行」（見圖7）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---5-1.png&q=75"></div><p align="center"><em>圖5：「Angeldeer」」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab編輯及合併。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---7-1.png&q=75"></div>
+
+圖6-7：「Angeldeer」」回覆其他抖音用戶留言截圖。
+
+點擊「@馒头（👀我简介 ）」可跳轉至抖音用戶「馒头：」主頁，並找到其於2026年5月2日16點發佈的影片。[8]經對比，該抖音影片第2至6秒與「Angeldeer」影片畫面一致，「馒头：」影片上下顯示更多畫面，可見到片中女子的鞋（見圖8），而且片頭至2秒以及第6秒至結尾出現更多片段（見圖9及圖10）。影片簡介顯示，出鏡的是 「馒头：」，拍攝者是「Angeldeer」。 [9]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8-1.png&q=75"></div><p align="center"><em>圖8：抖音用戶「馒头：」（左）與「Angeldeer」（右）影片截圖對比，由Factcheck Lab編輯及合併。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---9-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10-1.png&q=75"></div>
+
+圖9-10：抖音用戶「馒头：」影片截圖。
+
+在網上搜尋並未發現影片發佈時間更早的出處。
+
+綜合以上資訊，抖音用戶「Angeldeer」為影片最早發佈者，發佈於2026年5月，早於俄羅斯鼠疫事件出現，由此可判斷兩者無關。
+
+2026年10月初媒體報道，俄羅斯伊爾庫茨克（Irkutsk）地區一鼠疫防疫研究所的技術員死於「原因未明」的肺炎。
+
+隨後網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。
+
+經查核，網傳影片源自一段2026年5月2日發佈的抖音影片，影片中女子當時在火車上扮演喪屍，與10月的鼠疫事件無關。
+
+標籤：事實查核報告
+
+
+---
+### 網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致
+
+*2026-10-20 13:06｜更新：2026-12-21 10:56｜kayue*
+
+2026年10月，有社交媒體帳戶貼出影片，聲稱莫斯科機場因為鼠疫陷入混亂。惟有關影片實際上是因為烏克蘭襲擊莫斯科，引起航班限制及機場有人群聚集。
+
+2026年10月，俄羅斯伊爾庫茨克州一間研究鼠疫病毒的實驗室中，有研究人員死於不明原因肺炎，當局隔離近200名密切接觸者。 [1,2] 2026年10月10日，Threads用戶「Soo Lee」發佈一段人潮擁擠的影片，聲稱「這是不是 跟黑死病 鼠疫有關？2026年10月10日：莫斯科機場陷入完全混亂！已有超過370班航班延誤，數十班航班被取消」。 [3] 帖文獲得逾2,125個讚好、72個留言、1,335次分享及逾22萬次瀏覽。「So Lee」亦於相連的Instagram主頁發佈相同影片，獲得283個讚好。 [4]
+
+相同影片亦於Facebook和Instagram傳播。Facebook用戶「Xian Xiu Cai」發佈的影片獲得272個讚好、38個回應及53次分享。 [5]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75"></div>
+
+圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。
+
+以上帖文均未提供出處。使用Google逆向搜尋片段截圖，可發現最早結果為Telegram頻道「Крыша ТурДома」發佈於2026年10月9日的影片。對比網傳片段，該段Telegram影片沒有中文標題且畫面更為清晰。 [6] 該頻道簡介顯示，「Крыша ТурДома」為俄羅斯旅遊資訊網站「Tourdom.ru」的認證帳號。 [7,8] 透過Google翻譯理解影片描述，一位頻道訂閱者分享了莫斯科伏努科沃國際機場的現狀，有約1000人正試圖進入，但只開了一扇門，現場有警方設置的警戒線，警員們都攜帶著武器。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-3.png&q=75"></div><p align="center"><em>圖4：Telegram頻道「Крыша ТурДома」影片截圖。</em></p>
+
+Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）發佈於2026年10月10日的YouTube影片，前10秒畫面與網傳片段一致。[9]影片簡介附上一段連結，為《莫斯科時報》發佈於10月9日的報導。 [10]
+
+影片簡介和報導指出，由於俄羅斯首都地區受到烏克蘭無人機和氣球襲擊，伏努科沃等四個莫斯科機場暫停運作，實施臨時飛行限制。報導引述即時航班追蹤網站「FlightRadar24」指，伏努科沃機場受影響最為嚴重，超過40%航班延誤，有航班被取消。《俄新社》10月9日援引莫斯科北部的雅羅斯拉夫爾州當局報告稱，從烏克蘭境內放飛的小型偵察氣球在該地區上空被擊落。 [11] 莫斯科市長於10月10日宣佈，有接近首都的無人機已被摧毀。 [12]
+
+俄羅斯媒體「Lenta.ru」和英國《每日電訊報》（The Telegraph）於10月9日的報導中，亦使用相同影片報導伏努科沃機場因航班限制措施而引發人群聚集。 [13,14]
+
+據俄羅斯聯邦航空署（Rosaviatsia）新聞發佈處的Telegram頻道，10月8日起伏努科沃機場因「確保飛行安全」的原因，多次對飛機起降實施及解除臨時限制。 [15,16]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-3.png&q=75"></div><p align="center"><em>圖5：《莫斯科時報》YouTube影片截圖。</em></p>
+
+網傳影片第2秒顯示俄語「Терминал A」（航站樓A），在Google搜尋「Vnukovo Airport Terminal A」（伏努科沃機場A航站樓）可以發現一間工作室為伏努科沃機場設計的視覺導覽項目頁面，其中一張實景圖片與網傳影片第2秒處機場的門口一致，可以確定網傳影片確實攝於伏努科沃機場。 [17]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvko-navigation-intro-01.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75"></div>
+
+圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。
+
+《香港電台》於2026年10月11日報導，世界衞生組織於表示仍未清楚該研究人員死於肺炎的具體原因，也沒有錄得任何鼠疫個案。根據俄羅斯監管機構報告，對這名已逝研究人員及其密切接觸者的鼠疫檢測結果均為陰性。 [18]
+
+2026年10月，俄羅斯有鼠疫病毒實驗室的研究人員死於不明原因肺炎，當局隔離近200人。
+
+其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
+
+經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
 
 標籤：事實查核報告
 
@@ -1158,165 +1314,9 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 
 ---
-### 網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片
-
-*2026-10-20 12:05｜更新：2026-10-21 05:09｜kayue*
-
-2026年10月，網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。然而該影片實際上源自一段在5月發佈的抖音影片，片中女子扮喪屍。
-
-2026年10月初有媒體報道，俄羅斯一名實驗室技術員莉亞·希皮洛娃（Darya Shipilova）因「原因未明」的肺炎死亡。希皮洛娃生前任職於西伯利亞伊爾庫茨克（Irkutsk）地區的鼠疫防疫研究所，所以被懷疑可能曾接觸鼠疫。 [1]
-
-10月10日，世界衞生組織（World Health Organization, WHO）作出相關情況通報，表示基於現有資訊，WHO尚未發現與此事件相關的持續傳播證據，但希皮洛娃死因尚未確定。WHO表示將繼續監測疫情，並將在獲得更多資訊後評估任何潛在的公共衞生風險。 [2]
-
-2026年10月7日，Facebook專頁「兩岸時事評論」發佈帖文，宣稱俄羅斯鼠疫已傳至中國，並指海南、武漢地區都出現疑似個案及附上一條影片。影片中一名女子雙臂反向扭轉、身體僵直抽搐。女子身後有一身穿制服、戴口罩的工作人員。影片頂部有紅底白字，宣稱海南、武漢出現鼠疫疑似個案。帖文獲得20個讚好、2則留言、3次分享以及超7,100次觀看。 [3]
-
-10月8日，Facebook用戶「Jerry Hu」發佈相同事件影片作出類似宣稱。該影片與「兩岸時事評論」影片相似，惟比例有別、畫面中沒有紅底白字及上下方的色塊。帖文獲得224個讚好、40則留言、163次分享以及超11萬次觀看。 [4]
-
-相同的影片在Threads亦有流傳。10月8日，Threads用戶「dandan22101」發佈影片並寫道「不会吧兄弟们发现第一例了」。帖文獲得2,546個讚好、122則留言、697次轉發及分享以及超48萬次瀏覽。 [5]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---1-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75"></div>
-
-圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。
-
-上述帖文及影片沒有提及資訊來源。在抖音逆向搜尋網傳影片截圖，可找到抖音用戶「高小兔」於2026年5月3日發佈的影片。 [6] 該抖音影片第3秒畫面與網傳影片第1秒畫面一致，包括女子的白色上衣、藍色長褲、畫面右側藍色的窗簾，以及女子身後的工作人員。（見圖4）。旁白稱影片中女子在火車上扮演喪屍，回頭看見乘警（列車警察）。影片簡介顯示「cr：@Angel-e 本人：@馒头（👀我简介 ）」，分別標記了「@Angel-e」及「@馒头」兩名用戶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---4.png&q=75"></div><p align="center"><em>圖4：「高小兔」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab編輯及合併。</em></p>
-
-點擊標記的「@Angel-e」可跳轉至抖音用戶「Angeldeer」主頁，並找到其2026年5月2日11點發佈的影片。 [7] 經對比，該抖音影片與網傳影片畫面一致，包括女子的衣著、動作及拍攝角度等，而且該抖音影片更清晰（圖5）。有抖音用戶留言表示沒看懂影片，「Angeldeer」回覆表示：「是我们搞笑呢 正好出现啦工作人员哈哈哈」（見圖6）。另一用戶留言「刚做乘警就遇到釜山行」，「Angeldeer」回覆：「佛山行」（見圖7）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---5-1.png&q=75"></div><p align="center"><em>圖5：「Angeldeer」」影片（左）與網傳影片（右）截圖對比，由Factcheck Lab編輯及合併。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---7-1.png&q=75"></div>
-
-圖6-7：「Angeldeer」」回覆其他抖音用戶留言截圖。
-
-點擊「@馒头（👀我简介 ）」可跳轉至抖音用戶「馒头：」主頁，並找到其於2026年5月2日16點發佈的影片。[8]經對比，該抖音影片第2至6秒與「Angeldeer」影片畫面一致，「馒头：」影片上下顯示更多畫面，可見到片中女子的鞋（見圖8），而且片頭至2秒以及第6秒至結尾出現更多片段（見圖9及圖10）。影片簡介顯示，出鏡的是 「馒头：」，拍攝者是「Angeldeer」。 [9]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8-1.png&q=75"></div><p align="center"><em>圖8：抖音用戶「馒头：」（左）與「Angeldeer」（右）影片截圖對比，由Factcheck Lab編輯及合併。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---9-1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10-1.png&q=75"></div>
-
-圖9-10：抖音用戶「馒头：」影片截圖。
-
-在網上搜尋並未發現影片發佈時間更早的出處。
-
-綜合以上資訊，抖音用戶「Angeldeer」為影片最早發佈者，發佈於2026年5月，早於俄羅斯鼠疫事件出現，由此可判斷兩者無關。
-
-2026年10月初媒體報道，俄羅斯伊爾庫茨克（Irkutsk）地區一鼠疫防疫研究所的技術員死於「原因未明」的肺炎。
-
-隨後網路流傳影片，顯示一名女子在列車上身體僵直抽搐的影片，片中文字宣稱俄羅斯鼠疫已傳至中國。
-
-經查核，網傳影片源自一段2026年5月2日發佈的抖音影片，影片中女子當時在火車上扮演喪屍，與10月的鼠疫事件無關。
-
-標籤：事實查核報告
-
-
----
-### 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究
-
-*2026-10-20 12:29｜更新：2026-10-21 05:08｜kayue*
-
-2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
-
-同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75"></div>
-
-圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
-
-「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
-
-檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75"></div><p align="center"><em>圖4：相關論文圖片。</em></p>
-
-在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
-
-根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
-
-其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
-
-論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
-
-換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
-
-2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
-
-有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
-
-太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
-
-標籤：事實查核報告
-
-
----
-### 網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致
-
-*2026-10-20 13:06｜更新：2026-10-21 05:08｜kayue*
-
-2026年10月，有社交媒體帳戶貼出影片，聲稱莫斯科機場因為鼠疫陷入混亂。惟有關影片實際上是因為烏克蘭襲擊莫斯科，引起航班限制及機場有人群聚集。
-
-2026年10月，俄羅斯伊爾庫茨克州一間研究鼠疫病毒的實驗室中，有研究人員死於不明原因肺炎，當局隔離近200名密切接觸者。 [1,2] 2026年10月10日，Threads用戶「Soo Lee」發佈一段人潮擁擠的影片，聲稱「這是不是 跟黑死病 鼠疫有關？2026年10月10日：莫斯科機場陷入完全混亂！已有超過370班航班延誤，數十班航班被取消」。 [3] 帖文獲得逾2,125個讚好、72個留言、1,335次分享及逾22萬次瀏覽。「So Lee」亦於相連的Instagram主頁發佈相同影片，獲得283個讚好。 [4]
-
-相同影片亦於Facebook和Instagram傳播。Facebook用戶「Xian Xiu Cai」發佈的影片獲得272個讚好、38個回應及53次分享。 [5]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75"></div>
-
-圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。
-
-以上帖文均未提供出處。使用Google逆向搜尋片段截圖，可發現最早結果為Telegram頻道「Крыша ТурДома」發佈於2026年10月9日的影片。對比網傳片段，該段Telegram影片沒有中文標題且畫面更為清晰。 [6] 該頻道簡介顯示，「Крыша ТурДома」為俄羅斯旅遊資訊網站「Tourdom.ru」的認證帳號。 [7,8] 透過Google翻譯理解影片描述，一位頻道訂閱者分享了莫斯科伏努科沃國際機場的現狀，有約1000人正試圖進入，但只開了一扇門，現場有警方設置的警戒線，警員們都攜帶著武器。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-3.png&q=75"></div><p align="center"><em>圖4：Telegram頻道「Крыша ТурДома」影片截圖。</em></p>
-
-Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）發佈於2026年10月10日的YouTube影片，前10秒畫面與網傳片段一致。[9]影片簡介附上一段連結，為《莫斯科時報》發佈於10月9日的報導。 [10]
-
-影片簡介和報導指出，由於俄羅斯首都地區受到烏克蘭無人機和氣球襲擊，伏努科沃等四個莫斯科機場暫停運作，實施臨時飛行限制。報導引述即時航班追蹤網站「FlightRadar24」指，伏努科沃機場受影響最為嚴重，超過40%航班延誤，有航班被取消。《俄新社》10月9日援引莫斯科北部的雅羅斯拉夫爾州當局報告稱，從烏克蘭境內放飛的小型偵察氣球在該地區上空被擊落。 [11] 莫斯科市長於10月10日宣佈，有接近首都的無人機已被摧毀。 [12]
-
-俄羅斯媒體「Lenta.ru」和英國《每日電訊報》（The Telegraph）於10月9日的報導中，亦使用相同影片報導伏努科沃機場因航班限制措施而引發人群聚集。 [13,14]
-
-據俄羅斯聯邦航空署（Rosaviatsia）新聞發佈處的Telegram頻道，10月8日起伏努科沃機場因「確保飛行安全」的原因，多次對飛機起降實施及解除臨時限制。 [15,16]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-3.png&q=75"></div><p align="center"><em>圖5：《莫斯科時報》YouTube影片截圖。</em></p>
-
-網傳影片第2秒顯示俄語「Терминал A」（航站樓A），在Google搜尋「Vnukovo Airport Terminal A」（伏努科沃機場A航站樓）可以發現一間工作室為伏努科沃機場設計的視覺導覽項目頁面，其中一張實景圖片與網傳影片第2秒處機場的門口一致，可以確定網傳影片確實攝於伏努科沃機場。 [17]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvko-navigation-intro-01.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75"></div>
-
-圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。
-
-《香港電台》於2026年10月11日報導，世界衞生組織於表示仍未清楚該研究人員死於肺炎的具體原因，也沒有錄得任何鼠疫個案。根據俄羅斯監管機構報告，對這名已逝研究人員及其密切接觸者的鼠疫檢測結果均為陰性。 [18]
-
-2026年10月，俄羅斯有鼠疫病毒實驗室的研究人員死於不明原因肺炎，當局隔離近200人。
-
-其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
-
-經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
-
-標籤：事實查核報告
-
-
----
 ### 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班
 
-*2026-10-19 15:52｜更新：2026-10-21 05:09｜kayue*
+*2026-10-19 15:52｜更新：2026-12-21 10:56｜kayue*
 
 網上流傳一段機上拍攝的影片，有帖文稱為俄羅斯對伊爾庫茨克的乘客進行強制體溫檢測，以篩查鼠疫，惟影片拍攝於從泰國曼谷出發的航班。
 
@@ -1386,7 +1386,7 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 ---
 ### 網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面
 
-*2026-10-18 14:07｜更新：2026-10-21 05:08｜kayue*
+*2026-10-18 14:07｜更新：2026-12-21 10:54｜kayue*
 
 2026年9月習近平訪美後，網上流傳「美國第一夫人梅拉尼婭拒與習近平握手」的影片，實際上略去了較早前兩人握手的片段。
 

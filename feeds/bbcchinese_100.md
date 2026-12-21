@@ -26,6 +26,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
 這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
@@ -74,9 +76,81 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 
 ---
+### 中東呼吸綜合徵（MERS）新疆報告三病例一人死亡 我們都知道甚麼
+
+*2026-12-21 10:45｜更新：2026-12-21 10:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+
+圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
+
+圖像來源， China News Service
+
+聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡，是2015年中國報告首例病例以來首次。
+
+世衛組織星期天（12月20日）表示，據中方通報，患者年齡在50至80餘歲之間，分別在11月中旬至下旬發病求醫，其中一名70多歲女性至12月初不治。
+
+官方並未說明新一批病例是否屬於本地感染，但世衛指出，三名患者在14天潛伏期內未曾離開烏魯木齊。中國當局目前並未發現三例病例有流行病學關聯。
+
+MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS；非典／沙士／薩斯）均為冠狀病毒引起的呼吸道疾病，病死率約37%；超過80%病例來自阿拉伯半島。
+
+12月18日，新疆烏魯木齊市疾病預防控制中心公佈三例 MERS 病例，分別為一名54歲男性、一名79歲女性和一名83歲女性。其中79歲女性經搶救無效死亡。
+
+烏魯木齊疾控中心公告稱 ，當地自11月30日起先後發現三名「原因不明肺炎」患者，「由國家、自治區、烏魯木齊市專家組診斷，12月17日，確診為中東呼吸綜合徵」。
+
+世衛組織20日的疫情通報稱 ，50多歲男患者早於11月21日入院，入院前九天開始出現寒顫和肌肉疼痛症狀，並在症狀出現六天後發燒和咳嗽。他目前已經康復。
+
+至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
+
+另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
+
+世衛通報指出，三名患者均有基礎慢性疾病，其中兩名女患者由同一家醫院收治，但處於不同樓層。世衛與烏魯木齊市的通報均未提及三名患者具體由哪家醫院收治，但說明了各病例密切接觸者的監測情況。
+
+世衛指出，三名患者在出現症狀前14天均無外遊紀錄，一直在烏魯木齊市，也尚未發現三人之間有任何直接流行病學關聯。
+
+直到是次病例出現之前，中國大陸只曾在2015年通報過一例輸入性 MERS 病例，而該病例與當時韓國的疫情有關。
+
+世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+
+從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
+
+其中， 四川省政府星期天晚間發佈「健康提示」 ，要求居民從疫情發生地區回國後兩星期內，如出現發熱、咳嗽、氣促等症狀，應及時佩戴口罩到正規醫療機構發熱門診就診，並主動告知旅行史、駱駝及駱駝產品接觸史。
+
+像北京市朝陽區疾控中心的 微信公眾號文章 則呼籲民眾不要進食未經煮熟的駱駝肉和生駝乳。
+
+香港與澳門未就最新疫情有任何表態。BBC中文已分別向香港特區衛生署與澳門特區新聞局尋求置評。
+
+台灣衛生福利部疾病管制署 則在星期六（19日）宣佈 對新疆 MERS 國際旅遊疫情建議等級提升至第一級「注意」。
+
+疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
+圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
+
+MERS 是在2012年於沙特阿拉伯和約旦首次被發現。世衛指出，MERS 與新冠病毒病和SARS 均屬於更大規模的冠狀病毒家族。
+
+駱駝是病毒的主要宿主，但病毒不會對駱駝致病。
+
+人類感染 MERS 病毒並且發病之後，會出現包括發燒、咳嗽、呼吸急促等呼吸系統症狀，也有可能出現胃腸方面的病症，例如腹瀉、絞痛等等。
+
+自2012年首次發現至今，世衛共錄得全球超過2600例 MERS 實驗室確診病例，84%來自阿拉伯半島。世衛稱：「自2020年以來一直有零星病例報告；它們集中在阿拉伯半島，尤其是沙特阿拉伯。」
+
+MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共186人受感染，其中38人死亡。
+
+目前仍未有專門藥物或疫苗應付 MERS，但世衛組織指出：「由於加強了監測、呼吸道患者分診以及感染預防和控制，人際間傳播已大大減少。」
+
+作為預防，世衛組織建議民眾在接觸動物及其產品之前和之後洗手，並避免接觸生病的動物。駝肉和駝奶在經煮熟後可以食用，但患重症風險較大的人應避免與駱駝接觸、處理或飲用生駝奶或接觸駝尿，或食用未正確熟製的駝肉。
+
+標籤：中國、世界衛生組織（WHO)、新疆、健康衛生、中東
+
+
+---
 ### 朝鮮領導人金正恩新裝修住宅意味了什麼？
 
-*2026-12-21 06:58｜更新：2026-12-21 07:14｜理查德・金（Richard Kim）*
+*2026-12-21 06:58｜更新：2026-12-21 10:19｜理查德・金（Richard Kim）*
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
 
@@ -86,7 +160,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c85%2Flive%2F3d7caea0-fa13-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -96,7 +170,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -144,7 +218,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98a5%2Flive%2F9d782730-f9ff-11f1-b462-6bbda1ac84cb.jpg.webp&q=20"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=25"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -156,7 +230,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2804%2Flive%2Fb7bcc380-fa13-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -178,77 +252,11 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 
 ---
-### 美國擴大出口管制清單 台灣實體罕見入列
-
-*2026-12-20 08:14｜李雨夢*
-
-美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。
-
-圖像來源， Cheng Chia Huang/Getty Images
-
-美國商務部週五（12月18日）宣佈，在「實體清單」上新增 47個企業及個人 ，分佈於12個國家及地區。當中包括三間在香港設址的中國企業、Megaspeed在印尼的子公司，以及12個來自台灣的實體。
-
-實體清單被認為是美國出口管制的「黑名單」，被列入的實體需要獲得商務部頒發的許可證，才能購買美國技術。
-
-上月，英偉達（Nvidia；輝達）行政總裁黃仁勳被揭與新加坡人工智能（AI；人工智慧）公司Megaspeed前高層黃樂（Alice Huang）發展婚外情關係。
-
-該段關係引發美國國家安全疑慮。商務部已於11月將Megaspeed及其分布在馬來西亞及泰國的子公司 列入實體清單 。
-
-在美國新增的實體清單中，有三間企業列在中國一欄，分別為阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他們都有在香港設址。
-
-這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
-
-另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
-
-美國商務部長霍華德·盧特尼克（Howard Lutnick）早前出席美國參議院聽證會，表示Megaspeed將英偉達先進晶片走私到中國，又預料前高層黃樂及其關聯人士康偉（Kang Wei）會很快被司法部起訴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4c4d%2Flive%2Fc073b890-fc3d-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>美國商務部長霍華德·盧特尼克發言。</em></p>
-
-圖像加註文字， 2026年12月17日，美國商務部長霍華德·盧特尼克在華盛頓特區國會山莊，出席參議院聽證會並作證。
-
-圖像來源， Andrew Harnik/Getty Images
-
-此外，罕有多個台灣實體被列入名單，包括10間企業和2名個人。
-
-其中，8間台灣企業和2名個人被指控將先進半導體和服務器轉移給未經授權的終端用戶。
-
-包括台灣天虎國際物流（Air Tiger Express Logistics）、飛虎科技（Flying Tiger Technology）、華運國際物流（Fortune Global Logistics ）、長頴國際貿易（Long Wins）、商富（Shang Fu）、德晉科技（Skardin Industrial）、塞席爾商速朋科技（Super Pendl Technology）、優必達台灣（Ubitus Taiwan）。
-
-優必達網站顯示 ，其為英偉達投資支持的雲端與AI公司，而在日本的總部同樣被列入今次的實體清單。
-
-據台灣媒體 《三立新聞》報導 ，2名被列入名單的個人為彭志龍（Peng Zhilong）和王凱平（Wang Kai-Ping），分別是速朋科技台灣分公司經理和長頴國際貿易業者。
-
-與上述實體的指控類別不同，阿普洛科技、瑞仕通科技（Redstone Auto Electrics）則被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧，構成不可接受的風險。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd8da%2Flive%2Fa589c470-fc3d-11f1-9e7d-d52866906717.jpg.webp&q=75"></div><p align="center"><em>觀眾參觀英偉達展位，前方是配備英偉達晶片的筆記型電腦。</em></p>
-
-圖像加註文字， 2025年7月17日，在北京舉行的第三屆中國國際供應鏈促進博覽會上，觀眾參觀了英偉達展位，並觀看了配備英偉達晶片的筆記型電腦。
-
-圖像來源， CFOTO/Future Publishing via Getty Images
-
-根據BBC美國合作夥伴哥倫比亞廣播公司新聞部（CBS News）早前報導，美國在台協會（American Institute in Taiwan）官員於今年6月 曾發出警示 ，表示台灣及周邊地區已成為走私先進晶片至中國的核心據點，估計涉及數十億美元。
-
-週六（12月19日）， CBS進一步報導 ，在該份官員的備忘錄中，點名其中一間名單中的長頴國際貿易，指控其為目前已發現的規模最大網絡的核心，估計涉及超過2億美元的產品轉移，其中包括英偉達的Blackwell Ultra。
-
-台灣媒體《鏡週刊》 今年7月報導 ，基隆地檢署查出，台灣有走私集團與中國方面配合，將英偉達高階晶片走私到中國境內，報導指出，海巡署基隆查緝隊最初是接獲毒品有關的情報才展開跟蹤監視及蒐證。
-
-《自由時報》 8月報導 ，基隆地檢署以涉犯背信、偽造文書等罪嫌，起訴包括長頴國際貿易負責人王凱平在內的9人，當中亦包括是次被列入名單的飛虎科技。
-
-台灣經濟部回應，部分列名對象已遭起訴，後續會持續和美方合作打擊違規轉運。
-
-標籤：美國、中國、台灣、中美關係、經濟、貿易
-
-
----
 ### 在人工智能時代，還能公平地評核學生嗎？
 
 *2026-12-21 04:49｜曾雁凌（Ellen Tsang）*
 
 隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 圖像來源， BBC/Getty Images
 
@@ -273,6 +281,8 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -396,7 +406,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 我測試的服務名為OsmO，透過ChatGPT的插件運作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 
@@ -470,6 +480,70 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 
 ---
+### 美國擴大出口管制清單 台灣實體罕見入列
+
+*2026-12-20 08:14｜李雨夢*
+
+美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。
+
+圖像來源， Cheng Chia Huang/Getty Images
+
+美國商務部週五（12月18日）宣佈，在「實體清單」上新增 47個企業及個人 ，分佈於12個國家及地區。當中包括三間在香港設址的中國企業、Megaspeed在印尼的子公司，以及12個來自台灣的實體。
+
+實體清單被認為是美國出口管制的「黑名單」，被列入的實體需要獲得商務部頒發的許可證，才能購買美國技術。
+
+上月，英偉達（Nvidia；輝達）行政總裁黃仁勳被揭與新加坡人工智能（AI；人工智慧）公司Megaspeed前高層黃樂（Alice Huang）發展婚外情關係。
+
+該段關係引發美國國家安全疑慮。商務部已於11月將Megaspeed及其分布在馬來西亞及泰國的子公司 列入實體清單 。
+
+在美國新增的實體清單中，有三間企業列在中國一欄，分別為阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他們都有在香港設址。
+
+這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
+另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
+
+美國商務部長霍華德·盧特尼克（Howard Lutnick）早前出席美國參議院聽證會，表示Megaspeed將英偉達先進晶片走私到中國，又預料前高層黃樂及其關聯人士康偉（Kang Wei）會很快被司法部起訴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4c4d%2Flive%2Fc073b890-fc3d-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>美國商務部長霍華德·盧特尼克發言。</em></p>
+
+圖像加註文字， 2026年12月17日，美國商務部長霍華德·盧特尼克在華盛頓特區國會山莊，出席參議院聽證會並作證。
+
+圖像來源， Andrew Harnik/Getty Images
+
+此外，罕有多個台灣實體被列入名單，包括10間企業和2名個人。
+
+其中，8間台灣企業和2名個人被指控將先進半導體和服務器轉移給未經授權的終端用戶。
+
+包括台灣天虎國際物流（Air Tiger Express Logistics）、飛虎科技（Flying Tiger Technology）、華運國際物流（Fortune Global Logistics ）、長頴國際貿易（Long Wins）、商富（Shang Fu）、德晉科技（Skardin Industrial）、塞席爾商速朋科技（Super Pendl Technology）、優必達台灣（Ubitus Taiwan）。
+
+優必達網站顯示 ，其為英偉達投資支持的雲端與AI公司，而在日本的總部同樣被列入今次的實體清單。
+
+據台灣媒體 《三立新聞》報導 ，2名被列入名單的個人為彭志龍（Peng Zhilong）和王凱平（Wang Kai-Ping），分別是速朋科技台灣分公司經理和長頴國際貿易業者。
+
+與上述實體的指控類別不同，阿普洛科技、瑞仕通科技（Redstone Auto Electrics）則被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧，構成不可接受的風險。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd8da%2Flive%2Fa589c470-fc3d-11f1-9e7d-d52866906717.jpg.webp&q=75"></div><p align="center"><em>觀眾參觀英偉達展位，前方是配備英偉達晶片的筆記型電腦。</em></p>
+
+圖像加註文字， 2025年7月17日，在北京舉行的第三屆中國國際供應鏈促進博覽會上，觀眾參觀了英偉達展位，並觀看了配備英偉達晶片的筆記型電腦。
+
+圖像來源， CFOTO/Future Publishing via Getty Images
+
+根據BBC美國合作夥伴哥倫比亞廣播公司新聞部（CBS News）早前報導，美國在台協會（American Institute in Taiwan）官員於今年6月 曾發出警示 ，表示台灣及周邊地區已成為走私先進晶片至中國的核心據點，估計涉及數十億美元。
+
+週六（12月19日）， CBS進一步報導 ，在該份官員的備忘錄中，點名其中一間名單中的長頴國際貿易，指控其為目前已發現的規模最大網絡的核心，估計涉及超過2億美元的產品轉移，其中包括英偉達的Blackwell Ultra。
+
+台灣媒體《鏡週刊》 今年7月報導 ，基隆地檢署查出，台灣有走私集團與中國方面配合，將英偉達高階晶片走私到中國境內，報導指出，海巡署基隆查緝隊最初是接獲毒品有關的情報才展開跟蹤監視及蒐證。
+
+《自由時報》 8月報導 ，基隆地檢署以涉犯背信、偽造文書等罪嫌，起訴包括長頴國際貿易負責人王凱平在內的9人，當中亦包括是次被列入名單的飛虎科技。
+
+台灣經濟部回應，部分列名對象已遭起訴，後續會持續和美方合作打擊違規轉運。
+
+標籤：美國、中國、台灣、中美關係、經濟、貿易
+
+
+---
 ### 日本批准大幅增加防衛開支　稱面臨「強烈危機感」
 
 *2026-12-20 08:30｜海倫·戴維森（Helen Davidson）*
@@ -532,6 +606,8 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+
 圖像來源， AFP via Getty Images
 
 電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
@@ -553,8 +629,6 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 圖像來源， Press Association
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
@@ -1085,36 +1159,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
 標籤：非洲、中國、電子遊戲、肯亞、尼日利亞、就業、互聯網、族群、人權、種族主義
-
-
----
-### 英國十年計劃：貝安德除了想要取締上議院還想做些什麼？
-
-*2026-12-18 07:45｜伊旺·薩默維爾（Ewan Somerville）*
-
-英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
-
-圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
-
-英國首相貝安德（Andy Burnham） 公布了他的十年計劃 。他表示，這份計劃將為一個「漂流太久」的國家確立清晰願景。
-
-首相星期四（12月17日）說，這份長達200頁的英國計劃將「收回控制權」——借用了英國脫歐（Brexit）時期的用語——把權力重新集中到地區與社區，並讓人民「重新燃起希望」。
-
-首相認為，英國上次擁有清晰方向感是在2012年倫敦奧運，他希望年輕一代能感受到「英國回來了」。
-
-這份全面計劃涵蓋多個領域，以下是部分重點新措施：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2ff%2Flive%2F3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp&q=75"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
-
-圖像加註文字， 這項為期十年的計畫包括投入600億英鎊用於建造公屋。
-
-圖像來源， Press Association
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：政治、貝安德、英國、工黨、英國國會、英國－歐盟關係、社會、經濟、社會福利學、英國教育
 
 
 ---
@@ -2329,6 +2373,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 但是，也有許多經濟學家擔心，人口成長停滯甚至下降，將導致繳稅的勞動人口減少，而社會卻須支撐日益老化的人口結構。
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 

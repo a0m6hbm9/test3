@@ -8,7 +8,7 @@ The American singer rose to fame in the 60s and 70s and was known for hits such 
 ---
 ### Government says councils confident they can offer rough sleepers route off street by Christmas
 
-*2026-12-21 08:36*
+*2026-12-21 11:16*
 
 The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
 
@@ -16,73 +16,25 @@ The data does not show how many people accepted offers or what they were offered
 ---
 ### Briefings against King over Lords plan are unacceptable, Rayner says
 
-*2026-12-21 10:05*
+*2026-12-21 10:33*
 
 The housing secretary says an investigation is under way to find the person responsible.
 
 
 ---
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### OpenAI shuts down AI model after it created virtual world for 'wedding'
 
-*2026-12-21 09:28*
+*2026-12-21 10:22*
 
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-
-
----
-### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
-
-*2026-12-21 09:41*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 
 
 ---
-### Watch: Tomasz Schafernaker says farewell to BBC Weather
+### Tina Daheley named as new BBC Breakfast host
 
-*2026-12-20 23:52*
+*2026-12-21 11:00*
 
-Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
-
-
----
-### Drug-carrying drones leave India's Punjab gripped by fear and addiction
-
-*2026-12-21 00:12*
-
-As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
-
-
----
-### Man Utd bottom of the table at Christmas - what does history tell us?
-
-*2026-12-20 18:53*
-
-Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-
-
----
-### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
-
-*2026-12-21 07:25*
-
-William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
-
-
----
-### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-
-*2026-12-21 03:20*
-
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-
----
-### European investigators to help Serbia establish cause of deadly explosion
-
-*2026-12-21 05:14*
-
-A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
+The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
 
 
 ---
@@ -94,11 +46,59 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
-### Watch: A look back at Frankie Valli's life and biggest hits
+### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
 
-*2026-12-21 05:41*
+*2026-12-21 09:41*
 
-The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
+### 'The young are dying': Drones carrying heroin plague skies of India's Punjab
+
+*2026-12-21 06:24*
+
+Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+
+
+---
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+*2026-12-21 09:28*
+
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+
+---
+### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
+
+*2026-12-21 07:25*
+
+William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+
+
+---
+### European investigators to help Serbia establish cause of deadly explosion
+
+*2026-12-21 10:36*
+
+A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
+
+
+---
+### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+
+*2026-12-19 15:32*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
+### Watch: Tomasz Schafernaker says farewell to BBC Weather
+
+*2026-12-20 23:52*
+
+Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
 
 
 ---
@@ -107,6 +107,14 @@ The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 9
 *2026-12-21 02:48*
 
 It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+
+
+---
+### Watch: A look back at Frankie Valli's life and biggest hits
+
+*2026-12-21 05:41*
+
+The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 
 
 ---
@@ -126,19 +134,11 @@ More condensation occurs in cold houses which can lead to problems with damp, mo
 
 
 ---
-### How much damage can a Christmas break actually do to your diet and fitness?
+### Cocaine addiction recovery like 'wakening from the dead'
 
-*2026-12-21 00:36*
+*2026-12-21 00:00*
 
-Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
-
-
----
-### The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'
-
-*2026-12-21 04:01*
-
-Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
+Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.
 
 
 ---
@@ -150,19 +150,19 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### When are roads busiest and have I missed the last post? Your essential guide to Christmas
-
-*2026-12-19 15:32*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
 ### Meet the supermarket bargain hunters doing Christmas dinner for under £20
 
 *2026-12-15 15:14*
 
 As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+
+
+---
+### How much damage can a Christmas break actually do to your diet and fitness?
+
+*2026-12-21 00:36*
+
+Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
 
 
 ---
@@ -206,11 +206,27 @@ James Bexon used an aerosol and lighter to attack staff in two shops when they c
 
 
 ---
+### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+*2026-12-21 03:20*
+
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+
+---
 ### Former Australian councillor acquitted of stepfather's murder
 
 *2026-12-21 04:30*
 
 The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
+
+
+---
+### 'Absolute devastation': Woman in critical condition after Londonderry fire that killed three
+
+*2026-12-20 22:30*
+
+Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
 
 
 ---
@@ -222,27 +238,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### A heartwarming tale of friendship, kindness and courage
-
-*2023-12-24 17:00*
-
-The story of the unlikely friendship of four characters who go on a journey together.
-
-
----
-### Paul Mescal fights for survival in Ridley Scott’s epic sequel
-
-*2026-12-11 23:18*
-
-A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
-
-
----
 ### New Zealand pull off last-gasp win over Australia
 
 *2026-12-21 09:41*
 
 A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
+
+
+---
+### Tottenham agree to sell Richarlison to Trabzonspor
+
+*2026-12-21 10:44*
+
+Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.
 
 
 ---
@@ -254,16 +262,16 @@ Stephen Fleming and Joe Root delivered the professional and disciplined performa
 
 
 ---
+### Man Utd bottom of the table at Christmas - what does history tell us?
+
+*2026-12-20 18:53*
+
+Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+
+
+---
 ### Pocognoli - from humble beginnings to Scotland job
 
 *2026-12-21 09:20*
 
 Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.
-
-
----
-### Ipswich sack manager O'Neil after just six months
-
-*2026-12-20 22:54*
-
-Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.

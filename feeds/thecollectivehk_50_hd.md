@@ -1,3 +1,31 @@
+### 李家超述職｜習近平：認真履責，充分肯定工作
+
+*2026-12-21 18:39*
+
+行政長官李家超今日（21日）下午，在中南海向國家主席習近平等中央領導人述職，是今屆政府任期內的最後一次述職。國家主席習近平一如過往四年，「充分肯定」李家超和特區政府的工作，指李家超認真履責、進一步鞏固香港由治及興的良好局面。
+
+_特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（直播截圖）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-6.31.22-PM-1024x487.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+國家主席習近平表示，李家超一年來認真履行職責，帶領特區政府全面準確貫徹一國兩制方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布香港首個《五年發展規劃》，著力破解經濟民生難題，不斷增強香港國際競爭力，「香港由治及興的良好局面進一步鞏固」。他又指前段時間，李家超帶團參加了亞太經合組織會議，香港亦承辦了亞太經合組織財長會，「中央對你和特別行政區政府的工作是充分肯定的」。
+
+習近平又提到，李家超和特區政府「還要堅持愛國者治港原則，更好統籌發展和安全，保持香港大局穩定，落實好《五年發展規劃》」，鞏固提升傳統優勢，增強發展新動能，為中國式現代化、全面推進中華民族偉大復興作出新貢獻。
+
+李家超帶同施政報告述職，他表示感謝習近平與中央政府對香港的關愛和支持，指過去一年帶領特區管治團隊，堅定不移貫徹一國兩制方針，堅定和完成行政主導，落實愛國者治港原則，堅定維護國家安全，全力拼經濟、謀發展、促改革、為民生，推動香港從由亂到治，走向由治及興，穩步向前邁進。他又說，特區政府已制定和公布首個五年規劃，主動對接國家十五五規劃，更好融入國家發展大局，把發展機遇轉化為具體部署，「確保一張藍圖繪到底」。
+
+翻查資料，李家超去年在宏福苑大火後往北京述職，習近平發言時指李家超帶領特區政府「勇於擔當、積極進取」，香港「由治及興」邁出新步伐，「充分肯定」他和政府的工作，又提到大埔重大火災令人痛心，對遇難者和殉職消防員表示哀悼，慰問遇難者家屬。而在 2022 年至 2024 年，習近平在發言中談及「全力支持」行政長官和特別行政區政府。
+
+相關報道： 李家超述職｜習近平「充分肯定」工作 是否獲支持連任？ 特首：將來工作將來想
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 2</em></p>
+
+
+---
 ### 資料外洩｜限 48 小時內通報　最高罰 800 萬　政府部門違規可照罰錢　邵家輝指罰款過高
 
 *2026-12-21 18:13*
@@ -74,95 +102,17 @@
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
-### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
+### Robot Challenge Screen
 
-*2026-12-20 17:47*
+*2026-12-20 09:47*
 
-寒冷天氣警告下，今早（20日）天文台錄得 10.3 度，是今年入冬以來最低温。早上十時，得氣溫 12 度，天氣晴朗。今日日間陽光普照，有太陽的時候，頗為和暖，有時甚至感到有點熱，但當太陽被雲遮蓋，或日落後，就明顯感到寒冷，不少假日帶寵物外出的市民，也為寵物做好保暖措施。下午五時，天文台錄得氣溫 13 度天文台表示，今明兩日，市區最低氣溫九度左右，新界部分地區嚴寒，高地氣溫會接近冰點。天文台又指，因天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地，有機會出現結霜現象。
+Checking the site connection security
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6648-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6670-1024x684.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6665-1024x684.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6669-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6672-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6658-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
-
-
----
-### 圖輯｜oh christmas tree
-
-*2026-12-19 23:48*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-19 * 11:48 pm * 集誌社記者
-
-分享：
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00199-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00432-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09617-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09666-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09731-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04965-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05032-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05587-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05741-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08419-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 16</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 17</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1-e1797694219865-500x263.jpeg?v=1797694226"></div><p align="center"><em>Image 18</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1-e1797671589360-500x263.jpeg?v=1797671609"></div><p align="center"><em>Image 19</em></p>
-
-Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
-
-Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 20</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
 
 ---
@@ -230,59 +180,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
-
-
----
-### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
-
-*2026-12-19 16:41*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 6</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
-
-分享：
-
-天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1-e1797695336859-500x263.jpeg?v=1797695349"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1-e1797694219865-500x263.jpeg?v=1797694226"></div><p align="center"><em>Image 16</em></p>
-
-Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
-
-深入瞭解
-
-香港旅遊指南
-
-香港新聞訂閱
-
-台灣選舉分析
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 17</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -340,7 +238,7 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -432,32 +330,4 @@ _豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
-
-
----
-### 蔡天鳳案｜鄺港傑上訴　謀殺罪成三父子皆上訴
-
-*2026-12-17 13:23*
-
-28 歲女模特兒、譚仔米線創辦人媳婦蔡天鳳 2023 年被殺害並碎屍案，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑早前被裁定謀殺罪成。繼鄺球、鄺港智日前提出上訴後，鄺港傑亦已就定罪及刑期提上訴，司法機構網頁暫未顯示相關排期聆訊。
-
-鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-6.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-官指鄺球為主要推手
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/choikwong-766x1024.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
-
-鄺港傑案發前買該鎚仔、索帶
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-雙方同意案情顯示鄺港傑在案發前購買該鎚仔、索帶、膠箱、手套等，其中膠箱最終被鄺球及鄺港傑用以搬運蔡天鳳的屍體。鄺港傑作供時解釋鎚仔、索帶、繩索等是打算用以協助父親在龍尾村新居架設圍欄，多次強調自己在案發當日跟從鄺球指示行事；又曾形容自己與蔡天鳳情同兄妹。
-
-官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM-1024x558.jpeg"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>

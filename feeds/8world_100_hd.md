@@ -1,3 +1,141 @@
+### 泰国查获300公斤冰毒 市值1500万令吉原定经马国走私海外
+
+*2026-12-21 18:54｜8world*
+
+摘要：泰国当局19日在陶公府查获300公斤冰毒，市值估计1500万令吉。
+
+这批毒品相信原定经马来西亚走私到其他国家。
+
+泰国警方正追查贩毒集团其他成员，并调查是否有人在邻国活动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_185407.png%3Fitok%3DTcN4oZxK&q=75"></div>
+
+警方是从一辆在佛统府注册的罗厘上起获这批毒品。（图：泰国警方）
+
+泰国当局在陶公府查获重达300公斤的冰毒，市值估计1500万令吉。这批毒品原本计划经马来西亚走私到其他国家。
+
+泰国陶公府警察总长告诉马国《新海峡时报》，警方是从一辆在佛统府（Nakhon Pathom）注册的罗厘上起获这批毒品。罗厘当时正从暖武里府（Nonthaburi），开往陶公府的怡娥县（Yi-ngo）。
+
+马国其他媒体报道，缉毒行动是在当地时间上星期六（19日）凌晨2点30分左右展开。
+
+初步调查显示，这批毒品相信原定经由马来西亚走私到其他国家。泰国警方正展开调查，以确认和追查贩毒集团的其他成员。
+
+泰国当局也正调查贩毒集团是否有成员在邻国活动。
+
+標籤：冰毒、毒品、drugs、走私
+
+
+---
+### 受委彻查超速国际及三家公司 陈运琼有何来头？
+
+*2026-12-21 17:02｜8world*
+
+摘要：受委调查超速国际（Megaspeed）及另外三家公司的陈运琼，是一名拥有丰富企业重组、审计和财务调查经验的特许会计师，曾在安达信和普华永道担任合伙人及领导职务。
+
+他去年出任新加坡知识产权局主席，也曾担任新电信、星狮集团等大型企业的独立董事。他目前也是胜科工业、新电信Innov8等机构的董事会成员。
+
+他也曾在我国多个医疗保健机构担任要职，并因对医疗保健领域作出的贡献，于2021年获颁公共服务奖章。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fnicky_tan.jpg%3Fitok%3DJEImpb8A&q=75"></div>
+
+67岁的陈运琼根据《1967年公司法令》受委为调查员，负责调查超速国际（Megaspeed）和另外三家公司。（图：律政部）
+
+受委调查超速国际（Megaspeed）及另外三家公司的陈运琼，是一名拥有丰富企业重组和财务调查经验的特许会计师，也是新加坡知识产权局主席。
+
+财政部今天（21日）发文告说，委任企业顾问公司nTan创办人陈运琼（Nicky Tan Ng Kuang）为调查员。
+
+陈运琼于2019年4月加入新加坡知识产权局董事会，隔年出任副主席，并于去年接任主席一职。
+
+根据律政部去年3月发布，有关陈运琼接任知识产权局主席时的文告，陈运琼在亚洲多个地区拥有丰富的审计、企业融资、企业咨询、企业重组及法证调查经验。
+
+他是新加坡特许会计师协会（Institute of Singapore Chartered Accountants，简称ISCA）会员，也曾是英格兰及威尔士特许会计师协会（Institute of Chartered Accountants in England and Wales，简称ICAEW）会员。
+
+他也曾在安达信会计师事务所和普华永道担任合伙人及领导职务。
+
+陈运琼也在企业界拥有丰富的董事会及风险管理经验。
+
+律政部文告就提及，陈运琼曾担任新电信独立董事，并曾领导新电信的审计委员会及财务与投资委员会。
+
+他也曾经是星狮集团董事会成员，目前仍在胜科工业、新电信旗下创投机构Innov8等企业担任独立董事。
+
+陈运琼也创办了企业顾问公司nTan。 根据官网，公司主要提供企业重组、企业咨询、财务调查，以及纠纷和诉讼咨询服务。公司拥有一支由约30名经验丰富的专业人士组成的团队。
+
+除了企业界，陈运琼也曾在我国医疗保健领域担任多个职务。
+
+他曾担任国立大学医学组织董事、执行董事会委员会成员，以及审计与风险委员会主席。
+
+他也曾担任国家癌症中心研究基金董事会成员，以及卫生部控股（MOH Holdings）审计与风险委员会成员。
+
+陈运琼因对医疗保健领域作出的贡献，而于2021年获总统颁发公共服务奖章。
+
+另外，根据胜科工业网站，陈运琼也是义顺市镇理事会投资与财务委员会主席，以及培群学校校董会成员。
+
+陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+
+標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
+
+
+---
+### 劳力士新加坡发生网络安全事故 顾客个人资料可能外泄
+
+*2026-12-21 17:42｜8world*
+
+摘要：劳力士新加坡系统遭入侵，客户姓名、电话号码、电邮地址和部分身份证明文件号码等个人资料可能外泄，密码和银行资料未受影响。
+
+公司已通报相关数据保护监管机构，并采取多项应对措施，目前没有迹象显示外泄资料遭滥用。
+
+公司仍在调查事故，并提醒受影响人士提高警惕，提防诈骗和身份盗用。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-1369779373.jpg%3Fitok%3Dxo3iMvK4&q=75"></div>
+
+瑞士名表制造商劳力士。（图：iStock）
+
+劳力士新加坡发生网络安全事故，客户的姓名、电话号码、电邮地址和部分身份证明文件号码等个人资料可能外泄。公司提醒受影响人士提高警惕，提防诈骗和身份盗用。
+
+根据读者提供给《8视界新闻网》的电邮，劳力士新加坡（Rolex Singapore）通知顾客，公司在本月初接获负责代为营运部分资讯科技系统的瑞士总部通知，指有不明第三方未经授权侵入系统，并导出数据，当中可能包括顾客的个人资料。
+
+可能外泄的个人资料包括姓名、电话号码、电邮地址和身份证明文件的部分号码。不过，每名顾客受影响的资料不同，密码和银行资料则未被读取。
+
+公司已按照法律规定，通报相关资料保护监管机构。
+
+劳力士新加坡表示，公司非常重视这起事故，并已采取多项应对措施，包括隔离系统、更换访问凭证，以及委托专门处理这类事故的第三方服务供应商提供协助。
+
+公司指出，视外泄资料的类别而定，受影响人士可能面对网络钓鱼诈骗、身份盗用或欺诈等风险。不法分子也可能冒充劳力士或劳力士新加坡行骗。
+
+目前，公司没有发现外泄资料遭滥用的迹象。
+
+公司提醒受影响人士在接下来几个月提高警惕，尤其是收到突然提及这起事故、劳力士或个人资料的电邮、电话或简讯时，即使看似来自熟悉的来源，也应谨慎处理。
+
+公司强调，绝不会以这起事故为由，要求受影响顾客提供密码、银行资料或付款。
+
+受影响顾客也应留意是否有人冒用自己的名义进行异常活动或提出要求，并保留可疑信息作为证据。
+
+劳力士新加坡仍在调查这起事故，并会在必要时通知受影响顾客。
+
+公司也对事故表示遗憾。公众如有疑问，可电邮至privacy-response-sg@rolex.com，联系公司的数据保护团队。
+
+《8视界新闻网》已向劳力士全球团队发出询问，了解事故详情。
+
+標籤：劳力士、rolex、网络安全事故、cybersecurity
+
+
+---
 ### 全球导弹供应吃紧 澳洲加快推进360亿澳元导弹生产计划
 
 *2026-12-21 18:08｜8world*
@@ -224,11 +362,9 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 
 ---
-### 安华宣布国家元首已御准委任原任国防部长为副首相
+### 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
 *2026-12-21 17:18｜8world*
-
-马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线主席阿末扎希辞去副首相职务，并御准卡立诺丁出任副首相。安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。此外，国家元首已御准雪兰莪州务大臣阿米鲁丁出任首相署部长，但这项委任须待雪州苏丹委任新任州务大臣后才能生效。安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
 
 摘要：马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
@@ -244,31 +380,23 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 原任国防部长卡立诺丁出任副首相。（图：马新社）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
+
+马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
+
 马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
-《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线主席阿末扎希辞去副首相职务，并御准卡立诺丁出任副首相。
+《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务，并御准也是巫统副主席的卡立诺丁接任副首相。
 
 安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。
 
-此外，国家元首已御准雪兰莪州务大臣阿米鲁丁出任首相署部长，但这项委任须待雪州苏丹委任新任州务大臣后才能生效。
+此外，雪兰莪州务大臣阿米鲁丁受委为首相署部长，但这项任命须等待雪州苏丹委任新任州务大臣后才能生效。
+
+国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
 
 安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。
 
 安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
-
-BN Withdraws Support For Unity Government
-
-安华宣布国家元首已御准委任原任国防部长为副首相
-
-即使国阵议员全数撤回 安华仍有望继续执政
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
-
-国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -353,80 +481,6 @@ BN Withdraws Support For Unity Government
 今年有近三成申请直接收生计划（Direct School Admission，简称DSA）的小六生，凭借体育、艺术等方面的专长，成功获选进入心仪中学。 《8视界新闻网》早前报道 ，教育部表示，今年共有1万6900名小六生申请通过直接收生计划报读中学，相较去年的1万5700人增加了7.6%。 教育部今天（21日）受询时表示，约4600名申请学生获得确定录取通知书，最终有约4500名学生通过DSA成功报读中学，占申请人数的约26.6%。 这部分人数也是小六毕业生人数的约11%，与去年持平。 教育部指出，开办直通车课程的学校，在通过直接收生计划录取直通车课程学生方面享有自主权，录取比例可能因学校情况和申请者群体而逐年有所不同。 这类学校一般有约30%到35%的直通车课程中一新生，是通过直接收生计划录取的；非直通车学校则可通过计划录取最多两成的中一新生。 教育部提醒，中学直接收生计划并不适合每名学生。 “我们鼓励家长与孩子进行讨论，在决定中学直接收生计划适不适合的时候，考量孩子自身的强项和兴趣，同时考虑心仪学校的课程，以及学校培养学生特定专长的能力。”
 
 標籤：中学直接收生计划、direct school admission、DSA、直通车学校
-
-
----
-### 即使国阵议员全数撤回 安华仍有望继续执政
-
-*2026-12-21 17:13｜8world*
-
-摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
-
-若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
-
-若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
-
-马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
-
-马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
-
-若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
-
-目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
-
-BN Withdraws Support For Unity Government
-
-安华宣布国家元首已御准委任原任国防部长为副首相
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
-
-即使国阵议员全数撤回 安华仍有望继续执政
-
-国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
-
-
----
-### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
-
-*2026-12-21 16:50｜8world*
-
-摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
-
-父亲感谢民众在寻人期间的关心、转发与协助。
-
-为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
-
-马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
-
-马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
-
-为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
-
-19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
-
-19岁马国少女赴台失联 据报涉诈骗被警方逮捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
-
-標籤：失踪少女、missing、寻人启事
 
 
 ---
@@ -660,61 +714,77 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 
 ---
-### 民防部队突击检查消防安全 两个商业场所违规
+### 即使国阵议员全数撤回 安华仍有望继续执政
 
-*2026-12-21 12:37｜8world*
+*2026-12-21 17:13｜8world*
 
-摘要：民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例，包括消防设施维护不当及逃生通道受阻。
+摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
 
-涉及的消防设施包括紧急出口指示灯、灭火器和消防水管。当局将根据《消防安全法令》对相关责任方采取执法行动，包括发出违例通知书。
+若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
 
-随着佳节来临，民防部队将加强对人流量较大场所的检查，并提醒业主和租户遵守消防安全条例。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscdf_1.jpeg%3Fitok%3DJ0eq1nU2&q=75"></div>
-
-民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例。（图：Facebook/民防部队）
-
-民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例，包括没有妥善维护消防安全设施，以及逃生通道受阻。当局将对有关业主采取行动。
-
-民防部队今天（21日）在社交媒体平台Facebook发文说，将持续展开执法行动，以确保建筑物和各类场所符合消防安全标准。
-
-民防部队透露，在上个星期的突击检查中，发现两个商业场所没有妥善维护紧急出口指示灯、灭火器和消防水管等消防安全设施，大楼的逃生通道也受阻。民防部队将根据《消防安全法令》，对相关责任方采取执法行动，包括发出违例通知书。
-
-随着佳节来临，预计一些场所的人流量将增加，民防部队将继续加强对这些地点的检查。当局强调，消防安全人人有责，场所业主和租户应遵守消防安全条例。
-
-標籤：新加坡民防部队、消防安全检查
-
-
----
-### 新中展开联合研究 利用AI及早发现心脏疾病
-
-*2026-12-21 12:31｜8world*
-
-摘要：新加坡和中国的医疗机构将联手对5000人展开研究，探讨利用人工智能及早发现心脏淀粉样变性。这是首个针对亚洲人群展开的相关大规模研究，涵盖两国九个医疗中心。
-
-数据显示，全球约一成心力衰竭患者患有心脏淀粉样变性，但由于常规心脏超声波影像中的病症特征不明显，不少患者直到病情发展至晚期才确诊，错过最佳治疗时机。
-
-研究团队将采用本地研发的人工智能工具辅助筛查，验证技术在亚洲人群中的可靠性，并收集临床数据，更准确地掌握患病情况，为制定临床指导方针提供依据。
+若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F19%2Fwhatsapp_image_2026-01-19_at_15.05.09.jpeg%3Fitok%3DwYsLay4U&q=75"></div><p align="center"><em>Words read: National Heart Centre Singapore, depicts drop-off porch entrance</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
-新加坡国家心脏中心档案照。（图：梁居磊）
+马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
-新加坡国家心脏中心档案照。（图：梁居磊）
+马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
 
-全球约一成心力衰竭患者患有心脏淀粉样变性（Cardiac amyloidosis），但不少患者直到病情发展到晚期才确诊，错过最佳治疗时机。新加坡和中国的心脏专科医疗机构将联手对5000人展开研究，探讨能否利用人工智能技术及早发现这种疾病。 新加坡国家心脏中心发表声明说，中心将同新加坡国立大学心脏中心、中国浙江大学医学院附属第二医院，以及全国心血管疾病协作研究计划（CADENCE）展开合作。这项名为SONATA-A（Screening with sOnographic Network AI for Transthyretin and AL Amyloidosis in Asians）的研究将在新加坡和中国的九个医疗中心展开，是首个针对亚洲人群展开的大规模研究。 心脏淀粉样变性指的是由于异常蛋白质在心肌内堆积，导致心肌逐渐变得僵硬，心脏泵血功能也随之减弱。数据显示，全球约10%的心力衰竭患者患有这种疾病。在60岁及以上的患者当中，患病比率估计达13%。尸检研究也发现，多达25%的85岁及以上年长者有患病迹象。本地目前还没有可靠的相关患病率数据。 这种疾病容易被漏诊主要是因为病症在常规心脏超声波影像中呈现的特征并不明显，需要专科医生才能识别，而并非所有医院都具备这方面的专业能力。
+若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
 
-研究团队将采用本地科技公司Us2.ai研发的人工智能工具，分析常规心脏超声波影像，识别可能和心脏淀粉样变性有关的特征，协助医生找出需要接受进一步检查的患者。这款人工智能工具已在全球超过28个国家获得监管批准，相关技术的验证结果也已在医学期刊发表。 除了验证这项技术在亚洲人群中的可靠性，研究团队也希望通过收集大规模临床数据，更准确地掌握这种疾病在亚洲人群中的患病情况。研究结果有望为制定临床指导方针提供依据，推动新加坡、中国以及亚太地区更广泛地利用人工智能来辅助筛查。
+目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
 
-標籤：国家心脏中心、人工智能、医疗科技
+BN Withdraws Support For Unity Government
+
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
+即使国阵议员全数撤回 安华仍有望继续执政
+
+国阵宣布退出团结政府后 安华今天在首相署召开会议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
+
+
+---
+### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
+
+*2026-12-21 16:50｜8world*
+
+摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
+
+父亲感谢民众在寻人期间的关心、转发与协助。
+
+为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+
+马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
+
+马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
+
+为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
+
+19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
+
+19岁马国少女赴台失联 据报涉诈骗被警方逮捕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+
+標籤：失踪少女、missing、寻人启事
 
 
 ---
@@ -746,9 +816,17 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+
+国阵宣布退出团结政府后 安华今天在首相署召开会议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -784,6 +862,10 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
@@ -791,8 +873,6 @@ BN Withdraws Support For Unity Government
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3DrrxyyfKe&q=75"></div><p align="center"><em>砂盟：安华须迅速稳住政权 填补内阁空缺</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -896,7 +976,7 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-安华宣布国家元首已御准委任原任国防部长为副首相
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
@@ -1030,6 +1110,10 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
@@ -1039,8 +1123,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3DrrxyyfKe&q=75"></div><p align="center"><em>砂盟：安华须迅速稳住政权 填补内阁空缺</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar、国民联盟
 
@@ -1065,40 +1147,6 @@ BN Withdraws Support For Unity Government
 马来西亚政府正研究为执法机构设立统一的官方电话号码或号码前缀，以打击电话诈骗。马国媒体引述通讯部长法米的话说，他领导的部门正联同通讯及多媒体委员会（MCMC）参考新加坡等国所实施的类似举措。法米表示，拟议中的措施旨在帮助公众辨别来电真伪，防止公众落入冒充政府官员或司法机构代表的诈骗分子圈套。法米也提醒公众，切勿向陌生人透露一次性密码、账户密码或个人识别码（PIN）。
 
 標籤：马来西亚、Malaysia、法米、Fahmi Fadzil、电话诈骗
-
-
----
-### 菲律宾副总统莎拉遭罢免 小马可斯提名索托接任
-
-*2026-12-21 12:28｜8world*
-
-摘要：菲律宾总统小马可斯提名资深参议员维森特·索托出任副总统，接替遭弹劾罢免的莎拉。
-
-提名仍须国会参众两院批准；若获通过，索托任期至2028年。
-
-78岁的索托从政近40年，2022年曾竞选副总统但败给莎拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fg47wl65onbou3drhqtxdrxx3wy.jpg%3Fitok%3DpmlATK1x&q=75"></div>
-
-菲律宾资深参议员维森特·索托。（图：路透社）
-
-菲律宾总统小马可斯提名资深参议员维森特·索托（Vicente Sotto）出任副总统，接替早前被弹劾及罢免的莎拉（Sara Duterte）。
-
-小马可斯通过菲律宾新闻频道发表声明，宣布这个消息。有关提名有待国会参众两院批准。
-
-一旦获得国会批准，索托将担任副总统到2028年。他曾在2022年竞选副总统，但败给获得超过半数选票的莎拉。
-
-78岁的索托从政近40年，凭借担任喜剧演员和热门午间电视节目主持人所积累的人气，先后赢得地方和全国选举。
-
-他从1988年起担任首都地区奎松市的副市长，1992年成为参议员。
-
-在菲律宾，副总统主要只是象征性的职位，但如果副总统人选是总统的政治盟友，按惯例，他也会获委任内阁职务。
-
-標籤：菲律宾、政治、Philippines、小马可斯
 
 
 ---
@@ -2294,6 +2342,136 @@ English Premier League
 
 
 ---
+### “Can't Take My Eyes Off You”原唱Frankie Valli辞世，享耆寿92岁
+
+*2026-12-21 18:33｜vibes by 8world*
+
+摘要：美国传奇歌手、The Four Seasons主唱Frankie Valli辞世，享年92岁。家属表示，他在人生最后时刻于家中离世，亲友陪伴在侧。
+
+Frankie Valli以标志性假音唱红“Sherry”等名曲，个人作品“Can't Take My Eyes Off You”、“Grease”也传唱全球，The Four Seasons唱片销量突破1亿张。
+
+Frankie Valli于12月中旬曾因病住院并一度在ICU治疗，具体死因未公布；他的传奇人生后来被改编成音乐剧“Jersey Boys”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）美国传奇乐团The Four Seasons主唱Frankie Valli辞世，享耆寿92岁。他凭借极具辨识度的假音唱红“Sherry”等多首金曲，个人代表作“Can't Take My Eyes Off You”更传唱数十年，陪伴几代歌迷成长。年过90岁仍坚持巡演的他，如今告别人生舞台，留下无数经典作品。
+
+Frankie Valli的家属与The Four Seasons透过官方网站公布噩耗，形容他的歌声“成了好几个世代的人生配乐”。
+
+声明中写道：“我们心碎不已，但也满怀感激，感谢曾与他共度的岁月，以及他留下的非凡礼物。”
+
+家属透露，Frankie Valli在人生最后一刻，待在自己最想待的地方，也就是家中，身边有家人及最亲近的朋友陪伴。
+
+家属也希望外界给予他们私人空间，让他们能够静静哀悼这场巨大的损失。
+
+Frankie Valli于12月中旬因病入住洛杉矶一家医院，一度在加护病房（ICU）接受治疗，家属目前尚未公布具体死因。
+
+Frankie Valli本名Francis Castelluccio，1934年5月3日出生于意大利裔家庭，在美国纽泽西州纽华克长大。
+
+他凭借独特嗓音及表演天分闯荡乐坛，带领The Four Seasons唱红“Sherry”、“Big Girls Don't Cry”、“December '63 (Oh What a Night)”及“Walk Like a Man”等经典歌曲，乐团历年唱片总销量突破1亿张。
+
+发展个人歌唱事业后，他也凭“Can't Take My Eyes Off You”及“Grease”等歌曲风靡全球。
+
+The Four Seasons的传奇故事后来被改编成音乐剧“Jersey Boys”，在纽约百老汇及伦敦西区大受欢迎。
+
+除了歌唱事业，Frankie Valli也曾参演“Miami Vice”、“Witness to the Mob”及“The Sopranos”等影视作品。
+
+Frankie Valli年过90岁仍继续巡演，一度引发网友猜测他是否被迫登台。
+
+对此，他于2024年接受“People”杂志访问时笑言：“看到有人留言问，是不是有人逼我上台，我就觉得好笑。从来没有人能逼我做我不想做的事。”
+
+他当时更坚定表示：“只要我还唱得动，就会继续演出，把四季合唱团那个美妙的声音带给大家。”
+
+如今传奇歌手告别人世，家属在声明中感性写道：“世上再也不会有另一个Frankie Valli。”
+
+他独一无二的假音、舞台魅力及对音乐的热情，将透过一首首经典歌曲继续留在歌迷心中。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：The Four Seasons、Frankie Valli
+
+
+---
+### Justin Timberlake首揭3岁遭性侵经历！
+
+*2026-12-21 12:38｜vibes by 8world*
+
+摘要：Justin Timberlake在Apple TV纪录片“Justin”第3集中，首度公开自己3岁时遭性侵的经历，坦言当年年纪太小，根本不明白发生了什么。
+
+Justin Timberlake表示，这段童年创伤长期影响自己，直到成为父亲后才真正意识到伤痛未散，并曾一度过度饮酒压抑情绪。
+
+母亲Lynn回忆查证后，才确认Justin Timberlake曾被带到牧师住处，也对当年未察觉异状深感自责。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）美国歌手兼演员Justin Timberlake在Apple TV纪录片“Justin”第3集中，首度公开自己年仅3岁时遭性侵的经历，坦言当时“根本不知道发生了什么事”。直到多年后升格人父，他才意识到这段童年创伤始终影响着自己，更曾一度借酒压抑多年来未曾处理的痛苦。
+
+纪录片回顾，1984年，Justin Timberlake当时就读的教会托儿所爆出儿童性虐待丑闻，一名教师遭逮捕，事件涉及多名儿童。
+
+他的母亲Lynn忆述，丑闻曝光后，某次带着儿子外出时，儿子突然指出一名牧师的住处。她追问儿子为何知道对方住在哪里，儿子竟回答自己曾去过几次。
+
+Lynn回家查证后，发现儿子所指的确实是牧师的住处，才意识到他曾被人从教会托儿所带到那里。
+
+Justin Timberlake坦言，当时年纪太小，根本不知道该如何理解及面对这段经历。事件也让全家陷入震惊，他认为这可能是导致父母婚姻破裂的原因之一。
+
+Justin Timberlake透露，直到自己成为父亲，养育孩子时产生的不安及无助感，才让他意识到童年创伤从未真正消失。
+
+为了压抑这些多年来“从未处理”的痛苦，他甚至一度过度饮酒。
+
+他也回忆，母亲在事件发生后变得格外保护自己，父亲却不愿相信相关说法，父子俩至今未曾认真谈过这件事。
+
+Lynn在纪录片中谈及这段往事，也流露出深深的自责。
+
+她回忆，当年每天送儿子到托儿所时，儿子都会哭着不愿与她分开，但由于自己必须上班，只能让他留下。
+
+如今同样身为家长的Justin Timberlake坦言，站在父亲的角度回看这段往事，才更能体会母亲当时的心碎。
+
+纪录片也提到，当年儿童心理学家曾建议家人尽可能为孩子创造正向的生活经历，帮助他走过创伤。
+
+纪录片“Justin”目前已在Apple TV上线前3集，最后一集预计于美国时间12月23日推出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_justin-timberlake-britney-spears-1.jpg%3Fitok%3DxT1yAj8G&q=75"></div><p align="center"><em>分手24年再掀旧账！Justin Timberlake控Britney Spears出轨 亲友反击：明明是他从头偷吃到尾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F01%2F20250801_ent_justintimberlake.jpg%3Fitok%3DUsKQdJAj&q=75"></div><p align="center"><em>巡演表现遭外界批评，Justin Timberlake曝罹患罕见疾病！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F15%2F20240915_ent_justin-timberlake-1.jpg%3Fitok%3DQszpppwN&q=75"></div><p align="center"><em>Justin Timberlake承认酒驾 遭罚款、判处社区服务、吊销驾照</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F04%2F20240804_ent_justin-timberlake_01.jpg%3Fitok%3DS0G3vLfD&q=75"></div><p align="center"><em>涉酒驾案开审 Justin Timberlake网上出庭不认罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F29%2F20240729_ent_justin-timberlake-1.jpg%3Fitok%3DKG2mym9E&q=75"></div><p align="center"><em>酒驾被捕喊冤 Justin Timberlake律师有信心能撤销指控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F06%2F20%2F20240620_ent_e-news_justin-timberlake.jpg%3Fitok%3DEupx-XXJ&q=75"></div><p align="center"><em>“只喝一杯酒！” Justin Timberlake不准备为酒驾被捕事件道歉？</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Justin Timberlake
+
+
+---
 ### 母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……
 
 *2026-12-21 09:07｜vibes by 8world*
@@ -2358,45 +2536,77 @@ English Premier League
 
 
 ---
-### 成军41年168天不变阵！草蜢感念恩师梅艳芳：没丢她的脸
+### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
 
-*2026-12-21 09:36｜vibes by 8world*
+*2026-12-21 15:44｜吴淑慧*
 
-摘要：草蜢前天与逾百名粉丝提前庆冬至，回顾出道历程；组合早前获认证为“华语最长寿不变阵组合”，现场显示纪录已刷新至41年168天。
+摘要：麦当劳新春限定福气汉堡回归，经典Prosperity Chicken Burger和Prosperity Beef Burger将于2026年12月28日开卖，主打黑胡椒酱、洋葱与芝麻面包组合。
 
-蔡一智感谢已故恩师梅艳芳当年提携，强调这项纪录离不开粉丝陪伴；苏志威也盼草蜢成为其他组合坚持前行的榜样。
+2027年1月14日起推出全新Bountiful Prosperity鸡肉和牛肉汉堡，加入鲜蘑菇提升层次，套餐从$10.55起，并可加价升级扭扭薯条和Passionfruit McFizz。
 
-蔡一杰谈及曾因患脑癌担心无缘见证这份荣誉，所幸经过两年已康复；3人重温旧片段时也感慨一路走来的努力与不易。
+2027年1月7日起，Sweet 'N Sour酱、Spicy Chicken McNuggets和伯爵薰衣草甜点回归；1月21日起另售Prosperity Huat Bundle，并推出McDonaldland盲盒和“福”字装饰。
+
+麦当劳连续第2年为每份福气汉堡套餐捐出1角钱给Ronald McDonald House Singapore，顾客也可通过自助点餐机或MyMcDonald's奖励积分参与捐款。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-（综合讯）香港殿堂级组合草蜢今年10月在澳门开唱时，凭 成军41年获健力士世界纪录 认证为“华语最长寿不变阵组合”。蔡一杰、蔡一智及苏志威前天（19日）与逾百名粉丝提前欢庆冬至，现场重温多年来的演艺点滴，3人感触良多。蔡一杰更忍不住落泪，坦言自己曾担心因患脑癌而无缘获得这项殊荣。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-据港媒报道，聚会现场展出的横额显示，草蜢的健力士世界纪录已刷新至41年168天。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
 
-3人与粉丝一起重温当年出道，以及与恩师、已故乐坛天后梅艳芳同台演出的珍贵片段，勾起不少回忆。
+（图：McDonald's Singapore）
 
-蔡一智哽咽感谢恩师当年的提携：“没梅艳芳，没草蜢，这个健力士纪录才是草蜢真正的成绩表，谢谢粉丝一路陪伴成长。”
+农历新年快到了，麦当劳的福气汉堡（Prosperity Burger）也准时回归啦！
 
-苏志威则希望草蜢能够成为其他组合的榜样，鼓励大家坚持走下去。
+这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
 
-蔡一杰也感触落泪，透露自己曾担心因患脑癌而无缘获得这项殊荣，所幸经过两年终于康复。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
 
-他感慨，重温昔日片段才发现，3人原来已经完成了这么多工作，也想起一路走来的艰辛。每个成长阶段都不断鞭策自己，才能获得今天的成绩，这不仅是对香港人的一个交代，也是属于草蜢的荣誉。
+（图：McDonald's Singapore）
 
-蔡一智也隔空向恩师梅艳芳喊话：“希望她在远方知道我们3个没偷懒，继续努力跟坚持，没令她跌眼镜，没丢她的脸。”
+先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
 
-有趣的是，韩国天团BIGBANG早前在日本大阪举行的“2026 MAMA Awards”担任压轴表演嘉宾，3人的造型被指与草蜢“撞样”，更被网友戏称为“韩国草蜢”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
 
-对此，草蜢笑言也有留意相关讨论。蔡一杰透露，自己还看到有网友称草蜢为“香港BIGBANG”，“我觉得颇好笑，造型确实很相似，差点认错是我哥，连我也要认真看看”。
+（图：McDonald's Singapore）
 
-至于蔡一智因与G-Dragon的长发造型相似，被网友封为“智-Dragon”，他则谦虚回应：“他有个人风格，我不敢当，千万不要污蔑别人，玩玩可以，但不要影响他人。”
+2027年1月14日起，全新的Bountiful Prosperity Beef Burger和Bountiful Prosperity Chicken Burger登场，在原本的黑胡椒酱和洋葱之上，再加一层鲜蘑菇，口感更丰富，套餐从$10.55起。
 
-草蜢早前也与美国知名网红“甲亢哥”（IShowSpeed）惊喜同框，一起唱跳经典歌曲《失恋阵线联盟》，还清唱了半首《半点心》。
+配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
 
-蔡一杰惊讶对方竟然会唱，蔡一智则笑曝，儿子非常喜欢IShowSpeed，就连自己与对方合照时也紧张得发抖。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
+
+（图：McDonald's Singapore）
+
+2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
+
+（图：McDonald's Singapore）
+
+想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
+
+（图：McDonald's Singapore）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
+
+（图：McDonald's Singapore）
+
+收藏控则别错过2027年1月7日起的McDonaldland Pals Blind Box，每个$8.80，随餐加购，Grimace、Birdie和Hamburglar穿上金色山羊装，盲盒随机出货。2027年1月21日起买任何Prosperity Special Meal，还送“福”字门贴装饰，可以选不同McDonaldland角色设计，贴在门或窗上迎福气。
+
+更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ls_mcdonalds-cover.jpg%3Fitok%3DXuHegRNn&q=75"></div><p align="center"><em>麦乐鸡蘸四川风味酱！枫糖烧烤汉堡、樱花汽水也来了，麦当劳带你展开舌尖上的环球旅行</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ls_germany-mcd_01.png%3Fitok%3DB7c0JLBk&q=75"></div><p align="center"><em>30秒回到青春！德国麦当劳迷你收音机真的会唱歌</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_lifetips_quiz-choice_between-macdonalds-and-kfc_01.jpeg%3Fitok%3DR7KDUhnc&q=75"></div><p align="center"><em>麦当劳还是KFC？一个选择，测出你的性格倾向！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_mcdonalds-gdragon_01.jpg%3Fitok%3DdBPeIHTZ&q=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
 
 ---
 
@@ -2410,67 +2620,43 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：草蜢、Grasshopper、梅艳芳、Anita Mui、IShowSpeed
+標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
 
 
 ---
-### ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+### 6年前曾逃过结业命运，Marks & Spencer莱佛士城分店这次真的要告别了！
 
-*2026-12-20 19:02｜潘雪忆*
+*2026-12-21 17:27｜vibes by 8world*
 
-当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！这名幸运的女工作人员究竟是谁？当时的她又是什么心情？The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
+（综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该商场，也是品牌目前在新加坡历史最悠久的分店。随着该分店结业，Marks & Spencer在本地将剩下6家实体门店，包括Plaza Singapura、Paragon、Landmark Orchard及VivoCity分店，以及位于Great World和One Holland Village的食品专卖店。消费者也可继续通过品牌的手机应用程序及官方网店购物。刚过去的周末，部分顾客已收到品牌发出的通知，感谢他们多年来对莱佛士城分店的支持。到访该分店的顾客也可获得一张$5优惠券，日后可在其他门店消费时使用。事实上，莱佛士城分店并非第一次传出结业消息。早在2020年12月，该分店就曾宣布将在当年12月31日结束营业，并推出清仓促销活动。不过，品牌随后于2021年1月宣布，基于与CapitaLand的长期合作关系，决定继续经营该分店，让不少忠实顾客松了一口气。如今，这家陪伴狮城消费者40年的老店，终究还是要和大家说再见。Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
 
-摘要：BTS昨晚（19日）在新加坡国家体育场举行第2场演出，V在演唱“Coffee”时走近女引导员Roanne，还模仿她的站姿，他俏皮的片段随后在网上疯传。
+摘要：Marks & Spencer位于莱佛士城购物中心的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
 
-The Kallang今天（20日）发布访问视频。Roanne形容近距离见到V“像阳光和彩虹”，虽紧张又惊喜，仍记得自己当时正在执勤。
+这家分店曾在2020年宣布结业，后因与CapitaLand的长期合作于2021年续营，如今最终确定谢幕。
 
-在The Kallang工作1年的Roanne平时负责检票、指路与现场安全。她也借这次意外走红，感谢各岗位幕后人员的付出与合作。
+结业后，Marks & Spencer在本地仍保留6家实体店，消费者也可继续通过手机应用程序和官方网店购物。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
-（图：BTS IG/ thevdiaries)
+（综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
 
-当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！
+Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该商场，也是品牌目前在新加坡历史最悠久的分店。
 
-韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！
+随着该分店结业，Marks & Spencer在本地将剩下6家实体门店，包括Plaza Singapura、Paragon、Landmark Orchard及VivoCity分店，以及位于Great World和One Holland Village的食品专卖店。消费者也可继续通过品牌的手机应用程序及官方网店购物。
 
-这名幸运的女工作人员究竟是谁？当时的她又是什么心情？
+刚过去的周末，部分顾客已收到品牌发出的通知，感谢他们多年来对莱佛士城分店的支持。到访该分店的顾客也可获得一张$5优惠券，日后可在其他门店消费时使用。
 
-The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
+事实上，莱佛士城分店并非第一次传出结业消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_02.jpg%3Fitok%3DJw3G13wI&q=75"></div>
+早在2020年12月，该分店就曾宣布将在当年12月31日结束营业，并推出清仓促销活动。不过，品牌随后于2021年1月宣布，基于与CapitaLand的长期合作关系，决定继续经营该分店，让不少忠实顾客松了一口气。
 
-（图：BTS IG/ thevdiaries)
+如今，这家陪伴狮城消费者40年的老店，终究还是要和大家说再见。
 
-在The Kallang工作已有1年的Roanne，平时主要负责检票、为观众指路，以及确保大家能安全、愉快地享受演唱会。
-
-回忆当时的情景，她透露，自己突然发现所有镜头都朝着她的方向，顿时一头雾水，心想：“发生什么事了？”没想到一转头，眼角余光竟瞥见一名帅哥！
-
-面对近在咫尺的V，Roanne坦言自己紧张不已，却也为能有如此难得的机会感到开心。“我提醒自己，我是来工作的，但看到他时，还是忍不住露出了一点笑容。”
-
-短暂成为众人瞩目的焦点，Roanne也不忘借此机会，让大家认识演唱会幕后工作人员的付出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_03.jpg%3Fitok%3DHVWIOQ82&q=75"></div><p align="center"><em>（图：The Kallang）</em></p>
-
-她分享，尽管已见惯演唱会现场的热闹场面，但每次看到来自不同背景、过着不同生活的人们，在短短几个小时内因为音乐而相聚，共享同一份喜悦与热情，依然会让她感到震撼与感动。
-
-“虽然我有了属于自己的一小段高光时刻，但还有许多人在幕后默默付出，才让每一场活动得以举行。”
-
-The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日……直到它变得不再平凡！”同时感谢从现场引导员到各个幕后团队的辛勤付出。
-
-下次到The Kallang看演唱会，除了为台上的偶像应援，也别忘了给这些默默付出的工作人员送上一点爱！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div><p align="center"><em>林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
 
 ---
 
@@ -2484,7 +2670,7 @@ The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：BTS热浪、BTS、BTS V
+標籤：Marks & Spencer
 
 
 ---
@@ -2772,203 +2958,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 
 ---
-### 当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
-
-*2026-12-20 16:00｜vibes by 8world*
-
-摘要：“三健客”陈澍城、朱厚仁和刘谦益到黄埔小贩中心拍吃播，重访曾获米其林必比登推荐的Singapore Fried Hokkien Mee，顺道重温拍戏后的深夜回忆。
-
-3人认为这盘炒福建虾面的灵魂在汤头，黄面、米粉、鲜虾和Sotong焖出鲜香；再配酸柑汁、叁巴辣椒，味道更开胃。
-
-朱厚仁和陈澍城也称赞猪油渣香脆新鲜；摊位生意旺，甚至备有两个炒锅，刘谦益则笑说自己是吃着吃着才爱上这一味。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D6A37TjCo&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
-
-由陈澍城、朱厚仁和刘谦益组成的“三健客”（OG Gang），日前在社媒分享一段吃播视频，3人来到黄埔小贩中心，重温记忆中的古早味美食。他们走访的是曾获米其林必比登推荐的新加坡炒福建虾面（Singapore Fried Hokkien Mee）。
-
-对3位资深艺人而言，眼前这盘炒福建虾面，吃的不只是美味，更是昔日拍戏的点滴回忆。“想当年我们一拍完戏，不管是晚上还是半夜，都会跑来这里吃他的炒虾面。”陈澍城忆述并大赞：“他的米粉和面均匀裹上汤汁，吃起来香甜可口！”
-
-刘谦益认为，这盘炒虾面的美味关键，在于摊主熬制汤头的功夫。黄面、米粉和鲜虾、Sotong一同焖煮，让面条充分吸收汤头的鲜香。
-
-鲜甜的炒福建虾面再挤上酸柑汁，拌入叁巴辣椒，鲜、酸、辣交织的滋味，让人越吃越开胃。陈澍城形容，这里的辣椒不会太辣，却特别香。
-
-猪油渣也是一大亮点！朱厚任直赞每一颗都“爆脆”，陈澍城则补充，由于摊位生意好，食材周转快，猪油渣吃起来格外新鲜，丝毫没有油耗味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_02.jpg%3Fitok%3DHGj-7t96&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
-
-视频中，3人也提到，从这摊老字号美食人气高、非常有名，摊位甚至设有两个炒锅，生意好的时候，两位摊主还会同时开炒。
-
-有趣的是，刘谦益坦言，自己最初吃这里的炒福建虾面时，并没有特别惊艳的感觉，反倒是吃着吃着，渐渐爱上了这一味。
-
-地址：90 Whampoa Dr, #01-32, Singapore 320090 营业时间：（星期一、二、三、五）3.30pm-11.30pm,（星期六和星期天）2-11.30pm，星期四休息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_ah_ong_hokkien_mee_01.jpg%3Fitok%3DrH3LMPl6&q=75"></div><p align="center"><em>3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75"></div><p align="center"><em>不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75"></div><p align="center"><em>外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75"></div><p align="center"><em>工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75"></div><p align="center"><em>CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：OG Gang、三健客、陈澍城、朱厚任、刘谦益、炒福建虾面、hokkien mee
-
-
----
-### 《逐玉》CP戏外再合体！张凌赫、田曦薇挽手走红毯，粉丝直呼“最强售后”
-
-*2026-12-20 16:57｜vibes by 8world*
-
-摘要：张凌赫近年凭多部剧集人气攀升，尤其与田曦薇合作《逐玉》后，荧幕CP形象吸引不少粉丝。
-
-张凌赫20日出席腾讯星光大赏，两度踏上红毯，先与刘宇宁、丁程鑫、周柯宇以《开始推理吧》团体身分亮相。
-
-随后张凌赫再与田曦薇一同走红毯，田曦薇挽着张凌赫手臂登场，互动成为全场焦点。
-
-两人戏外同框画面曝光后，引来粉丝热议，不少人形容这次合体是“最强售后”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……
-
-成军41年168天不变阵！草蜢感念恩师梅艳芳：没丢她的脸
-
-ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_zhang_linghe_tian_xiwei_01.jpeg%3Fitok%3Dov3JEgrk&q=75"></div>
-
-（综合讯）中国男星张凌赫外型帅气，近几年凭藉多部剧集声势大涨，尤其跟女星田曦薇主演的《逐玉》，组成的荧幕CP圈粉无数，今天（20日）两人一同参加腾讯星光大赏活动，手挽手一同走在红毯画面曝光，让许多粉丝瞬间暴动，直呼“最强售后”！
-
-张凌赫在腾讯星光大赏中，两度走上红毯，先是跟男星刘宇宁、丁程鑫与周柯宇以综艺节目《开始推理吧》团体身分亮相，后来又搭档田曦薇踏上红毯。
-
-从画面中看到，张凌赫身穿全黑西装搭配亮片点缀，整体看起来充满气势，一旁的田曦薇则是穿着淡绿色礼服亮相，挖空剪裁设计，让她辣露性感雪白肌肤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_zhang_linghe_tian_xiwei_02.jpeg%3Fitok%3DDEvKkUKz&q=75"></div>
-
-值得注意的是，田曦薇还挽着张凌赫的手臂，除了满足许多
-
-粉敲碗戏外合体的愿望，也让不少粉丝直呼是“最强售后服务”：“我要哭了”、“般配，太养眼了”、“郎才女貌”。
-
-WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_xiao-zhan-zhang-linghe-dylan-wang_01.jpg%3Fitok%3DgOJ3HaqN&q=75"></div>
-
-2026 Google年度话题人物出炉！人气王张凌赫仅排第5，是唯一上榜演员
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jensen-huang-zhang-linghe_01.jpg%3Fitok%3DjXGkgm2H&q=75"></div>
-
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_01.jpg%3Fitok%3DkyJYO6BB&q=75"></div>
-
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75"></div>
-
-张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75"></div>
-
-张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75"></div>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：张凌赫、Zhang Linghe、田曦薇、Tian Xiwei、逐玉
-
-
----
-### 6年前曾逃过结业命运，Marks & Spencer莱佛士城分店这次真的要告别了！
-
-*2026-12-21 17:27｜vibes by 8world*
-
-（综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该商场，也是品牌目前在新加坡历史最悠久的分店。随着该分店结业，Marks & Spencer在本地将剩下6家实体门店，包括Plaza Singapura、Paragon、Landmark Orchard及VivoCity分店，以及位于Great World和One Holland Village的食品专卖店。消费者也可继续通过品牌的手机应用程序及官方网店购物。刚过去的周末，部分顾客已收到品牌发出的通知，感谢他们多年来对莱佛士城分店的支持。到访该分店的顾客也可获得一张$5优惠券，日后可在其他门店消费时使用。事实上，莱佛士城分店并非第一次传出结业消息。早在2020年12月，该分店就曾宣布将在当年12月31日结束营业，并推出清仓促销活动。不过，品牌随后于2021年1月宣布，基于与CapitaLand的长期合作关系，决定继续经营该分店，让不少忠实顾客松了一口气。如今，这家陪伴狮城消费者40年的老店，终究还是要和大家说再见。Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
-
-摘要：Marks & Spencer位于莱佛士城购物中心的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
-
-这家分店曾在2020年宣布结业，后因与CapitaLand的长期合作于2021年续营，如今最终确定谢幕。
-
-结业后，Marks & Spencer在本地仍保留6家实体店，消费者也可继续通过手机应用程序和官方网店购物。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
-
-（综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
-
-Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该商场，也是品牌目前在新加坡历史最悠久的分店。
-
-随着该分店结业，Marks & Spencer在本地将剩下6家实体门店，包括Plaza Singapura、Paragon、Landmark Orchard及VivoCity分店，以及位于Great World和One Holland Village的食品专卖店。消费者也可继续通过品牌的手机应用程序及官方网店购物。
-
-刚过去的周末，部分顾客已收到品牌发出的通知，感谢他们多年来对莱佛士城分店的支持。到访该分店的顾客也可获得一张$5优惠券，日后可在其他门店消费时使用。
-
-事实上，莱佛士城分店并非第一次传出结业消息。
-
-早在2020年12月，该分店就曾宣布将在当年12月31日结束营业，并推出清仓促销活动。不过，品牌随后于2021年1月宣布，基于与CapitaLand的长期合作关系，决定继续经营该分店，让不少忠实顾客松了一口气。
-
-如今，这家陪伴狮城消费者40年的老店，终究还是要和大家说再见。
-
-Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Marks & Spencer
-
-
----
 ### 美国喜剧女星吃比萨噎住险窒息，靠1个手势求救超惊险！
 
 *2026-12-21 17:04｜vibes by 8world*
 
-（综合讯）64岁美国知名喜剧女星Rosie O'Donnell日前与家人聚餐时，竟被一大块比萨卡住喉咙，一度无法呼吸，险些窒息！危急关头，她赶紧比出噎食求救手势，所幸儿子及时反应过来，协助她化险为夷。她事后发文分享惊险经历，让不少网友直呼幸好没事。Rosie O'Donnell前天（19日）发文，透露当天与两个孩子、儿媳及孙子聚餐，一家人原本开心地吃着比萨、闲聊，没想到她突然被一大块饼皮卡住喉咙，“我心想，我一定吞得下去，但我没有，我的空气供应突然被切断”。情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。当时站在水槽旁的儿子Blake起初一脸困惑，她赶紧点头，并以眼神向儿子求救。Rosie O'Donnell回忆，自己当下立即弯腰俯在水槽上，儿子也迅速反应过来，使劲拍打她的背部，“然后‘砰’的一声，它出来了，那块惹祸的饼皮，像飞弹一样飞了出去”。眼见她终于脱离险境，在场家人这才松了一口气。经历这场突如其来的意外，Rosie O'Donnell也更加珍惜与家人相聚的时光，感恩表示：“感谢我的家人、这份爱，以及再次回到家里。”
+（综合讯）64岁美国知名喜剧女星Rosie O'Donnell日前与家人聚餐时，竟被一大块比萨卡住喉咙，一度无法呼吸，险些窒息！危急关头，她赶紧比出噎食求救手势，所幸儿子及时反应过来，协助她化险为夷。她事后发文分享惊险经历，让不少网友直呼幸好没事。Rosie O'Donnell前天（19日）发文，透露当天与两个孩子、儿媳及孙子聚餐，一家人原本开心地吃着比萨、闲聊，没想到她突然被一大块饼皮卡住喉咙，“我心想，我一定吞得下去，但我没有，我的空气供应突然被切断”。情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。
 
 摘要：64岁美国喜剧女星Rosie O'Donnell与家人聚餐时，被一大块比萨饼皮卡住喉咙，一度无法呼吸，险些发生窒息意外。
 
@@ -2988,7 +2982,11 @@ Rosie O'Donnell事后发文还原经过，并感谢家人陪伴，坦言这场�
 
 Rosie O'Donnell前天（19日）发文，透露当天与两个孩子、儿媳及孙子聚餐，一家人原本开心地吃着比萨、闲聊，没想到她突然被一大块饼皮卡住喉咙，“我心想，我一定吞得下去，但我没有，我的空气供应突然被切断”。
 
-情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。当时站在水槽旁的儿子Blake起初一脸困惑，她赶紧点头，并以眼神向儿子求救。
+情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_choking-sign_01.jpeg%3Fitok%3DoS_lTlFp&q=75"></div><p align="center"><em>国际通用的噎食求救手势（图：互联网）</em></p>
+
+当时站在水槽旁的儿子Blake起初一脸困惑，她赶紧点头，并以眼神向儿子求救。
 
 Rosie O'Donnell回忆，自己当下立即弯腰俯在水槽上，儿子也迅速反应过来，使劲拍打她的背部，“然后‘砰’的一声，它出来了，那块惹祸的饼皮，像飞弹一样飞了出去”。
 
@@ -3078,11 +3076,11 @@ Rosie O'Donnell回忆，自己当下立即弯腰俯在水槽上，儿子也迅�
 
 ---
 
+“Can't Take My Eyes Off You”原唱Frankie Valli辞世，享耆寿92岁
+
+Justin Timberlake首揭3岁遭性侵经历！
+
 母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……
-
-成军41年168天不变阵！草蜢感念恩师梅艳芳：没丢她的脸
-
-ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_michelle-chen-chen-xiao_02.jpg%3Fitok%3DsU_kVKCh&q=75"></div>
 
@@ -3210,94 +3208,6 @@ ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻
 
 
 ---
-### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
-
-*2026-12-21 15:44｜吴淑慧*
-
-摘要：麦当劳新春限定福气汉堡回归，经典Prosperity Chicken Burger和Prosperity Beef Burger将于2026年12月28日开卖，主打黑胡椒酱、洋葱与芝麻面包组合。
-
-2027年1月14日起推出全新Bountiful Prosperity鸡肉和牛肉汉堡，加入鲜蘑菇提升层次，套餐从$10.55起，并可加价升级扭扭薯条和Passionfruit McFizz。
-
-2027年1月7日起，Sweet 'N Sour酱、Spicy Chicken McNuggets和伯爵薰衣草甜点回归；1月21日起另售Prosperity Huat Bundle，并推出McDonaldland盲盒和“福”字装饰。
-
-麦当劳连续第2年为每份福气汉堡套餐捐出1角钱给Ronald McDonald House Singapore，顾客也可通过自助点餐机或MyMcDonald's奖励积分参与捐款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
-
-（图：McDonald's Singapore）
-
-农历新年快到了，麦当劳的福气汉堡（Prosperity Burger）也准时回归啦！
-
-这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
-
-（图：McDonald's Singapore）
-
-先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
-
-（图：McDonald's Singapore）
-
-2027年1月14日起，全新的Bountiful Prosperity Beef Burger和Bountiful Prosperity Chicken Burger登场，在原本的黑胡椒酱和洋葱之上，再加一层鲜蘑菇，口感更丰富，套餐从$10.55起。
-
-配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
-
-（图：McDonald's Singapore）
-
-2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
-
-（图：McDonald's Singapore）
-
-想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
-
-（图：McDonald's Singapore）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
-
-（图：McDonald's Singapore）
-
-收藏控则别错过2027年1月7日起的McDonaldland Pals Blind Box，每个$8.80，随餐加购，Grimace、Birdie和Hamburglar穿上金色山羊装，盲盒随机出货。2027年1月21日起买任何Prosperity Special Meal，还送“福”字门贴装饰，可以选不同McDonaldland角色设计，贴在门或窗上迎福气。
-
-更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ls_mcdonalds-cover.jpg%3Fitok%3DXuHegRNn&q=75"></div><p align="center"><em>麦乐鸡蘸四川风味酱！枫糖烧烤汉堡、樱花汽水也来了，麦当劳带你展开舌尖上的环球旅行</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ls_germany-mcd_01.png%3Fitok%3DB7c0JLBk&q=75"></div><p align="center"><em>30秒回到青春！德国麦当劳迷你收音机真的会唱歌</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_lifetips_quiz-choice_between-macdonalds-and-kfc_01.jpeg%3Fitok%3DR7KDUhnc&q=75"></div><p align="center"><em>麦当劳还是KFC？一个选择，测出你的性格倾向！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_mcdonalds-gdragon_01.jpg%3Fitok%3DdBPeIHTZ&q=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
-
-
----
 ### 好友才曝异国生活压力大，孟耿如被目击携女搭商务舱惹议！
 
 *2026-12-21 15:45｜vibes by 8world*
@@ -3396,45 +3306,65 @@ ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻
 
 
 ---
-### 认爱Nana后曾陷粉丝争议！T.O.P出席活动消瘦模样引关注
+### ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
 
-*2026-12-21 15:26｜vibes by 8world*
+*2026-12-20 19:02｜潘雪忆*
 
-摘要：T.O.P近日到台湾高雄出席活动，以红色西装亮相，活动后也为粉丝签名，不过他明显消瘦、略显疲惫的状态引发网友关注。
+当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！这名幸运的女工作人员究竟是谁？当时的她又是什么心情？The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
 
-不少网友认为T.O.P比以往更瘦，脸部线条更突出，相关现场视频在网上流传后，外界讨论持续升温。
+摘要：BTS昨晚（19日）在新加坡国家体育场举行第2场演出，V在演唱“Coffee”时走近女引导员Roanne，还模仿她的站姿，他俏皮的片段随后在网上疯传。
 
-T.O.P今年10月公开认爱Nana后，因与粉丝沟通问题引发争议，运营约20年的粉丝网站“崔胜铉닷컴”也宣布停止运营。
+The Kallang今天（20日）发布访问视频。Roanne形容近距离见到V“像阳光和彩虹”，虽紧张又惊喜，仍记得自己当时正在执勤。
+
+在The Kallang工作1年的Roanne平时负责检票、指路与现场安全。她也借这次意外走红，感谢各岗位幕后人员的付出与合作。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_top_01.jpg%3Fitok%3D9SRJobnA&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
-（综合讯）韩国天团BIGBANG前成员T.O.P近日到台湾高雄举行粉丝活动。一身红色西装搭配浅蓝色衬衫的他，造型相当亮眼，不过比起穿搭，他明显消瘦的模样更引起网友关注，不少人纷纷留言：“看起来好憔悴”、“好像又瘦了”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DgtkalEmX&q=75"></div>
 
-从网上流传的视频可见，T.O.P身穿红色西装，搭配天蓝色衬衫及格纹领带，造型利落时尚。活动结束后，他还亲切地为粉丝递上的物品一一签名。
+（图：BTS IG/ thevdiaries)
 
-不过，有网友发现，T.O.P的脸颊颧骨及下颚线条更加突出，似乎比以往消瘦不少，略显疲惫的模样也在网上掀起讨论。
+当你正认真上班中，结果一转头竟是BTS男神V走到你身旁，这简直是神仙上班福利！
 
-网友纷纷留言：“还是很帅”、“看起来很累”、“好像又瘦了”。
+韩国天团BTS昨晚（19日）在新加坡国家体育场迎来第2场演出。成员V在演唱“Coffee”时走上阶梯，来到一名女引导员身旁，还俏皮地模仿她双手交握的站姿，逗得原本认真执勤的她忍不住露出笑容，却依然保持镇定。这段可爱的互动被镜头捕捉后，在网上疯传，让不少ARMY直呼羡慕！
 
-事实上，T.O.P今年10月公开认爱韩国女团After School出身的演员Nana后，曾因与长期支持他的粉丝之间的沟通问题引发争议，运营约20年的粉丝网站“崔胜铉닷컴”（choidot）更宣布停止运营。
+这名幸运的女工作人员究竟是谁？当时的她又是什么心情？
 
-随着争议扩大，所属经纪公司出面道歉，T.O.P也于11月1日发表长篇道歉声明，隔天却与Nana一同到访粉丝为他准备的生日咖啡厅，再度引发话题。
+The Kallang官方IG今天（20日）分享一段访问视频，让大家认识这位意外成为镜头焦点的女工作人员Roanne。谈起近距离见到V的感受，她更以阳光和彩虹来形容，直呼：“他整个人简直都在发光！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_top_han_seo-hee_01.jpeg%3Fitok%3DRNLLKf_N&q=75"></div><p align="center"><em>T.O.P前女友首谈涉毒往事，坦言最后悔这件事！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_02.jpg%3Fitok%3DJw3G13wI&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2F20261106_ent_nana_top.jpg%3Fitok%3D_iFhFCf6&q=75"></div><p align="center"><em>NANA回应与T.O.P恋情：我究竟犯了什么严重的错误？</em></p>
+（图：BTS IG/ thevdiaries)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_top_korea.jpg%3Fitok%3DOSsL8mYe&q=75"></div><p align="center"><em>T.O.P致歉：希望我们共同度过的珍贵岁月，不会最终成为误解，也不会成为彼此的伤害</em></p>
+在The Kallang工作已有1年的Roanne，平时主要负责检票、为观众指路，以及确保大家能安全、愉快地享受演唱会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F11%2F20261011_ent_t.o.p-and-nana-1.jpg%3Fitok%3DyytndLlu&q=75"></div><p align="center"><em>T.O.P认爱Nana后，20年粉丝站关闭！轰逃避现实、推卸责任 经纪公司认沟通不足</em></p>
+回忆当时的情景，她透露，自己突然发现所有镜头都朝着她的方向，顿时一头雾水，心想：“发生什么事了？”没想到一转头，眼角余光竟瞥见一名帅哥！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_top-nana.jpg%3Fitok%3Dm0I-5quF&q=75"></div><p align="center"><em>T.O.P认爱Nana影响人气？粉丝自主办展遇大量退订，主办方宣布取消</em></p>
+面对近在咫尺的V，Roanne坦言自己紧张不已，却也为能有如此难得的机会感到开心。“我提醒自己，我是来工作的，但看到他时，还是忍不住露出了一点笑容。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_nana-top-cover3.jpg%3Fitok%3D5xFRQOhB&q=75"></div><p align="center"><em>认爱T.O.P后亲向粉丝报喜！Nana甜喊：会好好地、健康地交往</em></p>
+短暂成为众人瞩目的焦点，Roanne也不忘借此机会，让大家认识演唱会幕后工作人员的付出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_03.jpg%3Fitok%3DHVWIOQ82&q=75"></div><p align="center"><em>（图：The Kallang）</em></p>
+
+她分享，尽管已见惯演唱会现场的热闹场面，但每次看到来自不同背景、过着不同生活的人们，在短短几个小时内因为音乐而相聚，共享同一份喜悦与热情，依然会让她感到震撼与感动。
+
+“虽然我有了属于自己的一小段高光时刻，但还有许多人在幕后默默付出，才让每一场活动得以举行。”
+
+The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日……直到它变得不再平凡！”同时感谢从现场引导员到各个幕后团队的辛勤付出。
+
+下次到The Kallang看演唱会，除了为台上的偶像应援，也别忘了给这些默默付出的工作人员送上一点爱！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div><p align="center"><em>林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
 ---
 
@@ -3448,7 +3378,7 @@ T.O.P今年10月公开认爱Nana后，因与粉丝沟通问题引发争议，运
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：T.O.P
+標籤：BTS热浪、BTS、BTS V
 
 
 ---
@@ -4028,6 +3958,66 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 
 ---
+### 当年拍戏到半夜也要来吃！“三健客”重温这家炒福建虾面的老滋味
+
+*2026-12-20 16:00｜vibes by 8world*
+
+摘要：“三健客”陈澍城、朱厚仁和刘谦益到黄埔小贩中心拍吃播，重访曾获米其林必比登推荐的Singapore Fried Hokkien Mee，顺道重温拍戏后的深夜回忆。
+
+3人认为这盘炒福建虾面的灵魂在汤头，黄面、米粉、鲜虾和Sotong焖出鲜香；再配酸柑汁、叁巴辣椒，味道更开胃。
+
+朱厚仁和陈澍城也称赞猪油渣香脆新鲜；摊位生意旺，甚至备有两个炒锅，刘谦益则笑说自己是吃着吃着才爱上这一味。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_01.jpg%3Fitok%3D6A37TjCo&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+由陈澍城、朱厚仁和刘谦益组成的“三健客”（OG Gang），日前在社媒分享一段吃播视频，3人来到黄埔小贩中心，重温记忆中的古早味美食。他们走访的是曾获米其林必比登推荐的新加坡炒福建虾面（Singapore Fried Hokkien Mee）。
+
+对3位资深艺人而言，眼前这盘炒福建虾面，吃的不只是美味，更是昔日拍戏的点滴回忆。“想当年我们一拍完戏，不管是晚上还是半夜，都会跑来这里吃他的炒虾面。”陈澍城忆述并大赞：“他的米粉和面均匀裹上汤汁，吃起来香甜可口！”
+
+刘谦益认为，这盘炒虾面的美味关键，在于摊主熬制汤头的功夫。黄面、米粉和鲜虾、Sotong一同焖煮，让面条充分吸收汤头的鲜香。
+
+鲜甜的炒福建虾面再挤上酸柑汁，拌入叁巴辣椒，鲜、酸、辣交织的滋味，让人越吃越开胃。陈澍城形容，这里的辣椒不会太辣，却特别香。
+
+猪油渣也是一大亮点！朱厚任直赞每一颗都“爆脆”，陈澍城则补充，由于摊位生意好，食材周转快，猪油渣吃起来格外新鲜，丝毫没有油耗味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_the_og_gang_fried_hokkien_mee_02.jpg%3Fitok%3DHGj-7t96&q=75"></div><p align="center"><em>（图：视频画面）</em></p>
+
+视频中，3人也提到，从这摊老字号美食人气高、非常有名，摊位甚至设有两个炒锅，生意好的时候，两位摊主还会同时开炒。
+
+有趣的是，刘谦益坦言，自己最初吃这里的炒福建虾面时，并没有特别惊艳的感觉，反倒是吃着吃着，渐渐爱上了这一味。
+
+地址：90 Whampoa Dr, #01-32, Singapore 320090 营业时间：（星期一、二、三、五）3.30pm-11.30pm,（星期六和星期天）2-11.30pm，星期四休息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_ah_ong_hokkien_mee_01.jpg%3Fitok%3DrH3LMPl6&q=75"></div><p align="center"><em>3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75"></div><p align="center"><em>不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75"></div><p align="center"><em>外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75"></div><p align="center"><em>工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75"></div><p align="center"><em>CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：OG Gang、三健客、陈澍城、朱厚任、刘谦益、炒福建虾面、hokkien mee
+
+
+---
 ### 植物园百年黑白洋房Corner House迎新篇章！1910 Bistro端出南洋风情西餐
 
 *2026-12-19 17:40｜陈诗雨*
@@ -4271,6 +4261,92 @@ The 1910 Negroni（图：1910 Bistro）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：社交、社交礼仪、人际关系、情绪管理、高情商、社交边界
+
+
+---
+### 直接对瓶喝，还是倒进杯子？喝水的习惯出卖你的真性格！
+
+*2026-12-17 18:25｜高明*
+
+拿起一瓶水，你是：A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来这个小动作，暴露了你对效率、秩序与生活质感的偏好！
+
+摘要：“直接对嘴喝”或“先倒进杯子”这类日常选择，带出一个关于效率、秩序与生活习惯的性格小测试。
+
+选前者的人偏向随性直觉派，重结果、怕麻烦，做事和社交都较直接，但有时会忽略场合细节与他人感受。
+
+选后者的人属于秩序仪式派，讲究整洁、节奏和分寸，处事稳妥让人安心，但也可能因太追求标准而给自己压力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+“Can't Take My Eyes Off You”原唱Frankie Valli辞世，享耆寿92岁
+
+Justin Timberlake首揭3岁遭性侵经历！
+
+母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg%3Fitok%3DyJ0Tdz41&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
+
+这个小动作，暴露了你对效率、秩序与生活质感的偏好！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg%3Fitok%3DlPvDnosi&q=75"></div>
+
+你讨厌繁琐流程，遇到问题习惯先干起来再慢慢调整，结果比形式重要。
+
+你的个性不拘小节，对环境要求不高，怎么方便怎么来，随时能进入状态。
+
+在社交上你懒得客套，跟熟人尤其放松，有话直说，相处起来很痛快。
+
+不过，有时因为太求快，容易忽略场合细节或他人的小情绪，重要场合不妨慢半拍。
+
+你喜欢按自己的节奏办事，排斥杂乱无章，享受井然有序的掌控感。
+
+你在意整洁与细节，愿意在日常小事里花点小心思，让自己活得更体面舒服。
+
+你是一个注重分寸感与礼仪，做决定前习惯多想一步，稳妥又让人放心。
+
+不过，如果凡事都想做到最标准，容易把自己绷得太紧。偶尔随性一点，也是一种自在。
+
+一盘海南鸡饭，测出你的处事风格和生活节奏！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3Dwy3UpopA&q=75"></div>
+
+手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DI981ZIpj&q=75"></div>
+
+从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75"></div>
+
+买单时，你会看一眼总额就付钱，还是仔细核对明细？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75"></div>
+
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：quiz、心理测验、心理、心理学、性格分析、喝水
 
 
 ---

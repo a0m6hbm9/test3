@@ -1,3 +1,151 @@
+### 254孟加拉缅甸人疑遭禁锢 泰国甲米查是否涉人口贩运
+
+*2026-12-21 11:23｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F16ca83f3d1088ab6925b4c2007718de2.jpg&q=75"></div><p align="center"><em>254孟加拉缅甸人疑遭禁锢 泰国甲米查是否涉人口贩运</em></p>
+
+（泰国甲米21日讯）泰国当局正调查一起涉及约254名孟加拉及缅甸公民的疑似人口贩运案件。这批人士相信非法入境泰国后，被禁锢在南部甲米府多个岛屿上。
+
+甲米府副府尹苏威指出，案件于12月17日曝光，当时两名孟加拉男子成功逃离陶丹岛（Tao Than Island）的一处营地，并向当地居民求助，促使当局展开突击行动。
+
+他周日晚发表声明说，经过盘问发现，约254名孟加拉及缅甸公民被禁锢在甲米府多个岛屿上。
+
+他说，当局正进一步调查此案是否涉及人口贩运集团。
+
+苏威指出，当局于12月19日晚上约10时30分，在兰塔岛（Koh Lanta）扣留42人，包括24名孟加拉公民及18名缅甸公民。
+
+随后，当局于12月20日下午2时05分，在同一岛屿再扣留80人，包括64名孟加拉公民及16名缅甸公民。
+
+他说，目前共有122人被扣留，并已转移至甲米府3个筛查及庇护中心，至于其余约132人，当局仍在安排转移工作。
+
+苏威表示，当局将加快调查及筛查程序，以确认每个人的身份及状况，包括鉴定他们是否属于人口贩运受害者。
+
+“当局将依据相关法律采取进一步行动，同时兼顾所有涉案人士的人权保障及福利。”
+
+另一方面，苏威指出，甲米府社会发展与人类安全办公室负责向安置在3个中心的人士提供基本生活用品及所需设备，以确保他们获得妥善照顾。
+
+此外，警方及军方也将通力合作，确保有关人士的安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf7a7fddb0b5e038744fb32bf503966e.jpg&q=75"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf5f40e650314d30254f1cbcf30ccb92.webp&q=75"></div><p align="center"><em>泰国警方起获300公斤冰毒 挫败借道大马走私案</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2Fceb349e202e3630909d5d97e01af9da4.jpg&q=75"></div><p align="center"><em>泰国蚊症逾4.1万宗夺56命 政府吁加强防范</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fac2545f6eea6b562ffd553a7e0793048.png&q=75"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
+
+標籤：泰国、孟加拉、缅甸、人口贩运
+
+
+---
+### 安华：新任大臣受委后 才调阿米鲁丁上京
+
+*2026-12-21 11:06｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+
+（布城21日讯）首相拿督斯里安华指出，雪兰莪州务大臣拿督斯里阿米鲁丁将在新任大臣受委后，才调任首相署部长。
+
+他表示，此举旨在确保雪州的行政管理工作，顺畅运作与保持延续性。
+
+“我已觐见雪州苏丹沙拉夫丁，并获得殿下御准，委任阿米鲁丁出任首相署部长。
+
+“有关任命也获得国家元首苏丹依布拉欣陛下御准，并将在雪州苏丹委任新大臣后，正式生效，确保州行政管理的延续性及顺畅运作。”
+
+副首相兼国阵主席拿督斯里阿末扎希今早抛出震撼弹，宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
+
+他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
+
+赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
+
+阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
+
+Suhaila Shahrul Annuar
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75"></div>
+
+理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75"></div>
+
+“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75"></div>
+
+標籤：阿米鲁丁、雪州大臣、首相、安华
+
+
+---
+### 雪隆与6州属料迎雷雨至9pm
+
+*2026-12-21 10:55｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+
+（莎阿南21日讯）雷雨来袭！雪兰莪州3个县区、吉隆坡与数州属，预计将迎来雷雨天气，直至今日晚上9时。
+
+马来西亚气象局官方脸书于今日傍晚6时25分，更新天气预告时表示，雪州数个地区将迎来雷雨，包括乌鲁雪兰莪、鹅唛和乌鲁冷岳。
+
+整个吉隆坡和槟城也预计天气同上；至于吉打、霹雳、登嘉楼、森美兰和马六甲，则是局部地区预计将迎来雷雨天气，直至晚上9时。
+
+当雷暴迹象及降雨量超过每小时20毫米（mm/小时），或预计超过一小时，当局就会发出警告。
+
+气象局提醒民众，可浏览、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F695937a24a689911f26098e22910100f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
+
+雪州8县料雷雨至7pm 民众受促做好防范
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div>
+
+雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+
+雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div>
+
+標籤：雷雨、天气预报、气象局
+
+
+---
+### 大马半岛东部地区 料续迎豪雨至本周五
+
+*2026-12-21 10:49｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75"></div><p align="center"><em>大马半岛东部地区 料续迎豪雨至本周五</em></p>
+
+（莎阿南21日讯）马来西亚气象局指出，半岛东部地区预计将持续迎来豪雨天气，直至本周五（25日）。
+
+气象局今日发文告指出，根据最新天气预报的模型分析显示，我国半岛上空的东风辐合现象预计将持续至12月25日。
+
+“这种天气状况可能导致半岛东部地区，持续降豪雨。”
+
+气象局也预测，大马半岛西部地区在下午及傍晚时分，可能出现雷暴及豪雨天气。
+
+该局促请民众保持警惕，并通过气象局官方网站及社交媒体平台，掌握最新天气资讯，民众也可通过myCuaca应用程序获取最新天气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
+
+雪州8县料雷雨至7pm 民众受促做好防范
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div>
+
+雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+
+標籤：气象局、天气预报、豪雨
+
+
+---
 ### 截至傍晚6时 佐汉斯迪亚空气仍不健康
 
 *2026-12-21 10:39｜雪兰莪媒体团队*
@@ -182,9 +330,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div>
 
-不应以政局为由延后改革 MUDA重申支持安华政府
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F10a6d9b119bd2c92ab5721d68462e2d4.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 標籤：安华、国阵总辞、简单多数
 
@@ -330,13 +476,13 @@
 
 另一方面，土团党、沙盟及全民党（PBM）分别表明，支持安华领导的政府继续执政。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>安华感谢沙砂盟友力挺团结政府 推翻政府企图未动摇其领导决心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fdbf782747d4b9746669c62f7e675268e.jpg&q=75"></div><p align="center"><em>新政治改革派柔佛州选受重挫 同心党MUDA全军覆没失按柜金</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1b3f5437922d1acdf0b1036b3fa91ae5.jpg&q=75"></div><p align="center"><em>安华返首相署商政局 陆兆福赛夫丁也在场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc12e544feea04d4434c260c6c3638ff.jpg&q=75"></div><p align="center"><em>安华回顾2026年外交成果 大马在国际舞台发挥作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
 
 標籤：MUDA、安华、团结政府
 
@@ -364,21 +510,19 @@
 
 截至中午12时30分，未见任何内阁成员现身，仅见政府首席秘书丹斯里山苏阿兹里的车辆驶入该行政大楼
 
-巫统国阵撤回对安华支持 国阵部长副部长一致辞职
+国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div>
 
-安华回顾2026年外交成果 大马在国际舞台发挥作用
+【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc12e544feea04d4434c260c6c3638ff.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
 
-国阵30议员撤回支持 安华仍握126席简单多数
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div>
+不应以政局为由延后改革 MUDA重申支持安华政府
 
-大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc6e04514937c7a0e62ec708e393109eb.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F10a6d9b119bd2c92ab5721d68462e2d4.webp&q=75"></div>
 
 標籤：安华、国阵总辞、陆兆福
 
@@ -640,9 +784,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff81fc3cb85472e6d41338f88edc654e7.jpg&q=75"></div><p align="center"><em>大马中立外交增强国际信心 安华：带动投资和经济合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
 
 標籤：安华、马来西医、友好国家、经济合作
 
@@ -691,172 +835,6 @@ PIDM指出，若有关信托账户设在成员银行，并符合受保条件，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>【黄金投资案】警方将传召公司最高管理层助查</em></p>
 
 標籤：PIDM、诈骗、保险
-
-
----
-### 国家网安威胁升至“警戒” NACSA下令落实12项防范措施
-
-*2026-12-21 07:32｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>国家网安威胁升至“警戒” NACSA下令落实12项防范措施</em></p>
-
-（布城21日讯）随着 国家网络安全威胁级别 （NCTL）从“中等”调升至“警戒”，并将于本月24日起生效，国家网安机构（NACSA）已指示所有关键资讯基础设施（NCII）领域及实体负责人，落实12项网安威胁应对及防范措施。
-
-国家安全理事会指出，NACSA总执行长拿督拿督梅格祖海里与NCII领域及实体负责人举行特别汇报会，以加强国家应对当前网安威胁发展的准备工作，并在会议后发出上述指示。
-
-国安理事会今日发文告指出，优先落实的措施包括检查系统安全水平，以及针对已被鉴定的漏洞，采取适当的纠正行动和缓解措施。
-
-“所有NCII实体必须进行漏洞评估，并暂时关闭存在风险的系统，确保定期评估所有系统的安全漏洞，鉴定可能被不法分子利用的弱点。
-
-“所有NCII实体也受促通过电邮cert@nc4.gov.my，立即向国家网安机构通报任何网安事故。”
-
-约有500名NCII领域及实体负责人代表，以及各州国安理事会代表出席上述汇报会。
-
-文告指出，汇报会也聚焦国内外网安威胁的发展，尤其是人工智能（AI）技术遭滥用的情况，导致网络攻击的速度、规模及复杂程度不断提高。
-
-NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用的情况日益增加，并对2027年的网安威胁作出预测。
-
-此外，国安理事会指出，NCII实体的防范准备工作，必须以四大方面为基础，即科技、人力、流程及管理层支持。
-
-“各实体的最高管理层也必须确保资源充足，以及技术团队和应急响应团队做好准备，尤其是在年终假期期间。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F898949574a4316ddd6b867e272f72fe5.png&q=75"></div><p align="center"><em>黑客滥用AI加快攻击 NACSA调高我国网络威胁级别</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fdfc684fac9866ff00525b81a91660e37.jpg&q=75"></div><p align="center"><em>微软365故障涉技术问题 网安机构：非网络攻击</em></p>
-
-標籤：国家网络安全机构、网络安全
-
-
----
-### TNG明年起征交易费 民众酝酿转用其他平台
-
-*2026-12-21 07:25｜Nurdini Rosliza*
-
-TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑转用其他免手续费支付平台，忧商家转嫁成本推高物价，TNG Digital坚持如期落实不展延。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F21c6398492477d4f1dc616d70707acb3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b2e01c95db337c1be50189f46e4debc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4375e33fddc71472322c1e47034ca753.jpg&q=75"></div>
-
-（鹅唛20日讯） 一触即通电子钱包 （TNG eWallet） 将从2027年1月1日起向部分商家征收0.5%交易手续费，引起消费者关注，部分民众已开始考虑转用其他二维码支付平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fac40665539fe1394571d329e439caafd.jpg&q=75"></div>
-
-32岁的私人界职员阿米拉接受《雪兰莪媒体》访问时指出，市面上有不少提供免手续费交易的数码支付平台，加上担心新收费措施会对商家造成影响，因此让她开始考虑其他支付选择。
-
-“目前有很多数码支付平台都提供免手续费交易，因此，我们可能不再使用TNG eWallet，转而寻找能够提供更多优惠的其他二维码支付平台。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0fb802524801236c0c40cfae2a903cbb.jpg&q=75"></div>
-
-42岁的林嘉伦（译音，Lim Kar Loon）则表示，他没有特别依赖任何一个二维码支付平台，而是根据各个账户的余额，选择适合的支付方式。
-
-“消费者其实有很多选择，我比较喜欢使用马银行二维码（Maybank QR），只有在TNG eWallet账户有多余余额时，才会使用该平台。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1159e7adb3237c7994a39ee741615c80.jpg&q=75"></div>
-
-玛拉工艺大学（UiTM）打巴分校学生伊曼指出，二维码支付方式方便，无须随身携带现金，因此成为他购物时的首选。
-
-“商家和消费者都有其他选择，不一定非要使用TNG。如果商家不想承担手续费，也可以选择其他二维码支付平台。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc5f6e3668f8f9d09db2d042e6667799d.jpg&q=75"></div>
-
-42岁的用户陈美雯（译音，Tan Mei Mun）则担心，商家可能将额外手续费转嫁给消费者，进而推高商品价格。
-
-“我很同情小商家，因为这笔额外收费可能对他们的生意造成一些影响。同时，我也担心商品价格会因此上涨。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F695eee78a5f5487fd719d513f82a52c4.jpg&q=75"></div>
-
-另一方面，1st Cafe业者维多利亚（Victoria Yow，29岁）表示，该店目前仍会继续提供TNG eWallet支付服务，并计划在新收费措施落实一个月后，评估有关措施对交易的影响。
-
-“我比较倾向于使用二维码支付，因为这有助于我们更方便地追踪收款记录及查阅账单。”
-
-尽管面对商家及商业团体可能发起抵制行动，一触即通数字私人有限公司（TNG Digital）坚持从明年1月1日起，向符合条件的商家征收0.5%商家折扣率（MDR）手续费，不会展延落实日期，也无意调低收费。
-
-根据《每日新闻》报道，TNG Digital总执行长倪翔指出，公司过去7年来一直免费提供相关服务，即使再延迟一个月、两个月或半年，也不会带来太大改变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3f091b97bcc62c11398624c044f185c.jpg&q=75"></div><p align="center"><em>TNG征商家0.5%手续费 林家全促检讨收费机制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2F248f1a1a5a60330c19c0973a0c6ca5d9.jpg&q=75"></div><p align="center"><em>TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免</em></p>
-
-標籤：TNG eWallet、交易手续费
-
-
----
-### 3男教师涉性侵儿童及青少年 今面控否认有罪
-
-*2026-12-21 07:17｜马新社*
-
-淡马鲁3名男教师涉嫌性侵数名儿童及青少年在推事庭面控，各面对2至6项控状均否认有罪，法庭批准每项控状4000令吉保释，案件明年2月4日重新过堂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5854d6da6771eb56715422c24a64c9e5.webp&q=75"></div><p align="center"><em>3男教师涉性侵儿童及青少年 今面控否认有罪</em></p>
-
-（淡马鲁21日讯）彭亨淡马鲁3名男教师涉嫌在1月至7月期间性侵数名儿童及青少年，今日在推事庭面控，惟3人均否认有罪。
-
-3名被告分别为35岁的莫哈末费兹、38岁的陈家发（Tan Kah Fat，音译）及50岁的沙姆鲁尼占。他们各面对2至6项控状，在聆听控状后均否认所有指控。
-
-根据控状，莫哈末费兹被控于去年7月17日至21日期间，在吉道一所学校的课室及图书馆内，猥亵两名分别为9岁及10岁的女童。
-
-沙姆鲁尼占则被控于去年4月29日下午3时，在瓜拉吉劳一所学校性侵两名16岁女学生。
-
-两人的行为抵触2017年儿童性犯罪法令第14（a）条文，并可援引同一法令第16条文提控。
-
-陈家发面对6项控状，包括对一名13岁男少年进行口交，以及在手机内持有儿童性虐待材料。相关行为据称于去年1月至6月期间，发生在瓜拉吉劳一间住家，抵触同一法令第14（a）、14（b）及第10条文。
-
-上述性侵罪名一旦成立，每项可判处最高20年监禁及鞭笞。至于根据第10条文提控的罪名，一旦罪成，可判处最高5年监禁、最高1万令吉罚款，或两者兼施。
-
-法庭批准3名被告以每项控状4000令吉保释，附加条件包括审讯期间不得骚扰受害者及证人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fb71866377a53b95be01c190352d86c1c.png&q=75"></div><p align="center"><em>儿童遭性侵勿因顾及名声噤声 专家：举报才能阻止罪案重演</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>涉残疾女子性侵案 警再捕2缅甸男助查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F12%2F27031d78d28c4d062d8dab5353a5b391.jpg&q=75"></div><p align="center"><em>高庭推翻性侵13岁少女定罪 传教士无罪释放</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F0781a220c989c8d09c3dd74f017c0b0c.png&q=75"></div><p align="center"><em>警方透明专业调查学校刑案 内长：也将援引刑事法典</em></p>
-
-標籤：性侵案、教师、儿童性犯罪法令
-
-
----
-### TNG征商家0.5%手续费 林家全促检讨收费机制
-
-*2026-12-21 07:10｜雪兰莪媒体团队*
-
-华总总会长林家全针对TNG电子钱包明年1月1日起向商家征收0.5%交易手续费提出3项建议，包括检讨每月4000令吉豁免门槛、提高豁免额度及采取分层收费机制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3f091b97bcc62c11398624c044f185c.jpg&q=75"></div><p align="center"><em>TNG征商家0.5%手续费 林家全促检讨收费机制</em></p>
-
-（吉隆坡21日讯）针对 一触即通电子钱包 （TNG eWallet）明年1月1日起向商家征收0.5%交易手续费，马来西亚中华大会堂总会（华总）总会长拿督林家全提出3项建议，包括检讨每月4000令吉的手续费豁免门槛，以减轻商家营运负担。
-
-林家全于12月19日受邀出席马来西亚华团总商会联盟（华商联）6周年纪念暨第3届理事就职典礼晚宴，并在会上发表致词。
-
-他指出，针对交易手续费措施，建议检讨现有每月4000令吉的豁免门槛，并明确规定仅对超出门槛的交易额征收手续费。
-
-他认为，一触即通电子钱包也可进一步提高每月手续费豁免额度，以减轻小型及微型商家的营运压力。
-
-此外，他建议根据商家的营业规模、交易量及交易额，采取渐进式或分层收费机制，而非统一征收0.5%手续费。
-
-“我也呼吁政府通过财政部或国家银行，积极关注有关措施的发展，并广泛聆听商家，尤其是小型商家的意见，通过各方协商寻求合理且能够获得各方接受的方案。”
-
-他说，政府应避免商家因承担额外手续费而将增加的营运成本转嫁给消费者，进一步加重物价上涨的压力。
-
-另一方面，他也祝贺由拿督斯里林家仪领导的华商联理事团队成功蝉联，获得会员认同与支持，并肯定华商联凝聚超过70个属会的力量，在团结合作的精神下，共同为国家发展作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8badb2edbf72b25f92a8083652077b3e.jpg&q=75"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
-
-標籤：TNG eWallet、交易手续费、华总、林家全
 
 
 ---
@@ -1054,13 +1032,13 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 国阵在团结政府内，出掌1个副首相职、8个部长职，以及6个副部长职。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
 
 標籤：巫统、雪州大臣、阿米鲁丁、赛夫丁
 
@@ -1292,6 +1270,8 @@ Siti Rohaizah Zainal
 
 根据环境局（JAS）的空气质量分级标准，0至50点为良好，51至100点为中等，101至200点为不健康，201至300点为非常不健康，超过300点则属于危险水平。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F674ae18d90a97006c58dacc736ea4f5d.jpg&q=75"></div><p align="center"><em>截至傍晚6时 佐汉斯迪亚空气仍不健康</em></p>
+
 雪州多区空气污染恶化 佐汉斯迪亚及巴生居全国前列
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F85af2e75c353d03f1911a0684adbae09.jpg&q=75"></div>
@@ -1299,10 +1279,6 @@ Siti Rohaizah Zainal
 雪州5监测站空气亮红灯 佐汉斯迪亚指数172点全国最高
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F7c5f5cba2115a038eaadecdf566e6626.jpg&q=75"></div>
-
-雪州5地API破150点 佐汉斯迪亚172点全国最高
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F83295facedd7b5ca21e1f21d6d4d4f75.jpg&q=75"></div>
 
 公共交通融入年轻人生活 学生通勤省钱又方便
 

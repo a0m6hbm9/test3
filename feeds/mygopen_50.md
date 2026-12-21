@@ -144,6 +144,40 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】社群大量流傳普發現金1萬元登記與領取時程表？非官方資訊！應以財政部公告為主
+
+*2026-12-21*
+
+原始謠傳版本： 主要流傳這些圖卡： 並在 LINE 和社群平台流傳： 查證解釋： 資料來源： 中央通訊社 - 東森新聞 - Threads -
+
+財政部尚未公布「普發現金 1 萬元」的具體登記與領取時程，網傳圖卡皆非官方資訊。
+
+近期社群流傳多張「普發現金 1 萬」的圖卡，列出身分證尾數登記時間，並稱最快 1 月 26 日就能領取。經查證，截至 2026 年 12 月 21 日為止，行政院與財政部尚未公布普發現金 1 萬元的登記與領取具體時程，圖卡中的資訊為推測日期，並非正式的官方資訊，網傳訊息容易造成民眾誤解。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNi62NsS2QuybgfiXR2FRtoZGrxlT_OUHGCSpxaysRq7mgrn6K_XKcU4r-SaytSeoEY1hDef2_0qRIoEEy-9eSwHewEBGxESUDZxdD6Kj7sHxKCGRrebADaJfN4KUdgN9MG5VPbw63F4seBVkNo184vi71uNnQpjrGX2VeFElgDAI9kFQeInGWYuCdVfM%2Fs1600%2Fsocial-cover-1797849412585.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9ogEWv8s9Z6JDe1EVA61gRDDW6vouspkL3SmpdRAtOPWhRww-xWRosJPaU0XYJReMPIuaJD0lot8aM6o4Hh92nTUuFvXkie7jHSmMoUuzNJp6zd1OlNP6V8vt4YpQI_8XFmOMtsbrThMZ0lMt9n29JksqyrnUt8DtRB0QiNVRD5YK-3go-xajKkwJkoI%2Fs1600%2Fimage2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEilk33wse6CV0cqmFc0qcqr22N4HTdbzaO6wgOuqdXwgSkDRq1VgEDgfvqg5zJV5170UMrZUcSlzhf1KSKrd6p-pqZp6LI845nzZozhyphenhyphengat0wWVM7d3B6QzgkFXYGITiY6AvpzsIaWWRcpQJdUyMZ5LgqvkoMr3a8d6P-vhNTfZjlAheDEJmRV-GcKW8Vw%2Fs1600%2Fimage1.jpg&q=75"></div>
+
+根據、 2026 年 12 月 18 日的報導，立法院以 45 票贊成、8 票反對、40 票棄權通過「116年度中央政府總預算普發現金先予動支案」，由財政部國庫署辦理的普發現金，預算編列共 2,357 億 1,727 萬元，社群平台開始大量流傳普發 1 萬的領取時間表。 普發 1 萬案通過後，。截至本次查核報告上架前，政府尚未公布普發 1 萬確切時間點。 行政院官方 Threads 最新消息請見【行政院】或【財政部】官網／粉專，普發 1 萬尚未開始作業，小心詐騙！ 目前網路上流傳的圖卡，內容大多是根據過往報導的推斷，MyGoPen 也有三點提醒： （1）財政部尚未公布完整普發 1 萬登記時間表（2）開放時間與登記網址，須以財政部公布為主（3）待正式公布後，務必認明網址為「.gov.tw」，慎防詐騙 近期網傳普發 1 萬元的登記與領取時程圖卡皆非官方公告。目前政府尚未公布確切發放時間與正式登記網站，請民眾留意財政部最新消息，並認明「.gov.tw」結尾的官方網址，慎防詐騙。
+
+、、等相關單位皆不斷發聲提醒，表示目前尚未開始發放，也還沒有公布正式的登記官網，待確定具體時程後，會盡快對外公布
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhP86lpaypoQhSAlHVulJc2bEXgmtm-JAPvbjccX-2wcqgiypzXdwHAXGsDHUNhTX0T1X95IcRvwUog6RCpfdDMSyonKBbUQ3gFAGVxggknFi-iGoOmwKlETM-nB3M54d8k26LqRgsjEQvMtPhdbFlMmYXvePBK21xSyu1nH53skwpDQfH69rG5tv9MZ74%2Fs1600%2F958232319_17965098321267470_3087989293702915836_n.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJbVnSS87a8C8N4QwcNJ8EWYqW9Gi0X9eZ3-EMTb7Hal-CMYlsoNwsiMZlonS5Dacqyj4C7IjQeaSj2ZltdTYVWePooS6cS2R8QHxLt-cM_K7aTeAJGZBbWF4dzO1G4fYOkgYaaUnOh0ANg5T33Apr1Ds2MNd8mDpN1cSmQw4KSeeEnI900uH13BaKHo8%2Fs1600%2F970465943_1637182035116523_6716884788364365564_n.jpg&q=75"></div>
+
+立院通過總預算普發1萬先予動支案 白投反對綠全數棄權
+
+財部：普發現金1萬元尚未發放 留意詐騙假訊息
+
+普發現金尚未發放慎遭詐 刑事局籲3大防詐原則
+
+普發現金1萬怎麼領？5大領取方式一次看 最快1月26日入帳
+
+
+---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
 *2026-12-21*
@@ -2043,51 +2077,3 @@ Meeting with President of China Xi Jinping
 Xi expects stronger foundation, brighter future for China-Russia ties
 
 【錯誤】網傳普丁跪在習近平前面的照片？AI生成非真實畫面
-
-
----
-### 【錯誤】川普APEC行結束接受專訪稱賴總統無知？虛構內容！並無提及與台灣總統相關言論
-
-*2026-11-24*
-
-原始謠傳版本： 並在社群平台流傳相關圖卡： 查證解釋： 資料來源：YouTube - Roll Call - 聯合新聞網 - 中共外交部 - The White House - The White House - Rev - 延伸閱讀：
-
-（1）網傳擷圖出自川普在 2026 年 5 月接受福斯新聞專訪的片段，並非 APEC 峰會後的專訪。（2）APEC 峰會結束後，川普、白宮、國務院等都沒有提到與台灣總統相關的言論。
-
-網傳「川普批評賴總統」的圖片及訊息，內容聲稱美國總統川普在出席完 APEC 峰會後，除了盛讚中國強大，也批評賴清德總統無知。經查證，網傳擷圖出自福斯新聞（FOX News）於 2026 年 5 月 15 的專訪片段，並非 APEC 峰會後的專訪；川普此次 APEC 行，完全沒有提到與台灣總統賴清德有關的言論，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi1BhW4eVoXu5LXg2JzKOq9yd-2zivjdArqupCWwszLjbE_u4bzjymBJDbRhjUcaT8Aj5GA0c2XMwutmetefPy9E2ilnkjR-YzI3y6vsT2l7J4Q9lbzyQKPgJfOh-7Q5y2q8TMQlyGXS0GjUtuwEAOqZwZgh85ceiTArSRGlY6e1SB_AuVCeN38dK-8xAU%2Fs1600%2Fsocial-cover-1795522937483.png&q=75"></div>
-
-川普 APEC 結束後接受專訪稱賴清德無知？
-
-突破盲腸，厚顏萊爾真的是丟臉丟到國外去，希望他提早結業，不想再忍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRn2zTd6KDD9EwjBHrVWU3B1oNNu22R24kIL3FZe1GtK5IKBAfgj-X1AhQ7Ei-ELSaaXJPAMInYh9Kb4u4QtmKoDNfl1o23-C1NaC1v-oNdgY-4Gdc2idUBYTFyxQwTMP1-Lm3aWSXku-GQaQAz7VX6oBLr4wKLZ8qneFFiyxiuoIgO0Zfe1_uRxjMX4A%2Fs1600%2Fimage.jpeg&q=75"></div><p align="center"><em>網傳川普受訪片段擷圖</em></p>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖片主要在 X 平台流傳，內容聲稱美國總統川普在中國參加完 APEC 峰會後，回到美國接受媒體專訪，除了盛讚中國強大，也批評台灣總統賴清德無知。 檢視相似的圖片搜尋結果，發現網傳圖片出自美國福斯新聞（FOX News）於 2026 年 5 月 16 日在官方 YouTube 頻道，這是福斯新聞主播部萊特拜爾（Bret Baier）於 15 日對川普進行 30 分鐘專訪的片段，由此可知，。 根據 ，整場專訪雙方提到「Taiwan」的地方共有 13 處。網傳擷圖的字幕顯示，川普訪問時表示「他們有一個什麼都不懂的總統」，不過檢視整段訪問，，所有與台灣相關的訪問片段翻譯，可參考。中共外交部於 2026 年 11 月 19 日，提到習近平與川普會面，後半段出現「美国不支持“台独”」（The United States does not support “Taiwan Independence.”）的文字，被部分媒體解讀為「川普表示不支持台獨」。 不過，檢視川普在這次 APEC 峰會的成果，無論是 11 月 19 日發布的（U.S.-Russia-China Heads of State Declaration toward Peace）、11 月 20 日白宮發布的，還是 11 月 22 日由他本人主持的，都沒有提到與台灣統獨相關的議題。 上述可知，；「美國不支持台獨」變成「川普不支持台獨」，是部分社群平台上的解釋，川普近期並沒有發表這項言論。總結來說，網傳擷圖是川普在 2026 年 5 月的專訪片段，他在 APEC 峰會期間與會後，都沒有提到與台灣總統相關的內容，網傳訊息不正確。
-
-網傳擷圖是 2026 年 5 月的節目，並非 11 月 APEC 峰會後的訪問
-
-Roll Call 網站提供的完整逐字稿
-
-聯合新聞網於 5 月 16 日的中英逐字稿對照
-
-補充：川普在 APEC峰會後公開宣布「不支持台獨」？
-
-「美國不支持台獨」的說法，出自中共外交部的新聞稿，美國白宮或國務院並沒有發布過相關內容
-
-BREAKING: Trump addresses Xi's WARNING over Taiwan
-
-Interview: Bret Baier Interviews Donald Trump in Beijing for Fox News - May 15, 2026
-
-川普福斯專訪談台獨、對台軍售 中英文逐字稿一次看
-
-U.S.-Russia-China Heads of State Declaration toward Peace
-
-President Trump Brings Home Billions in Economic Growth and Strengthens America’s Security
-
-Trump Speaks on China Trip
-
-【誤導】川普稱台灣選出不適任的總統？暗指賴清德？翻譯誤導！代名詞指的是「美國人民」
-
-【錯誤】網傳賴清德被川普評論為蠢貨的新聞事件？誤導描述！再次流傳的虛構訊息

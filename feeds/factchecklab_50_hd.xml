@@ -381,7 +381,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261201/</id>
     <title>網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -443,7 +443,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261201-2/</id>
     <title>網傳「特斯拉機器人流暢打釘」影片為AI生成</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -501,57 +501,9 @@
     <published>2026-11-30T20:27:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.factchecklab.org/20261130-2/</id>
-    <title>網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。
-</p>
-<p>11月17日，Threads用戶「bee」發佈帖文，宣稱2026年韓國註冊稅務師及會計師全國考試中有考生利用微型針孔攝錄機及AI作弊，附上一張詳細示意圖。圖片顯示攝錄機長寬僅約2至3毫米，與電池及無線傳輸模塊一起藏在美甲用的甲片夾層中。圖片還介紹了微型攝錄機分辨率、待機時長等資訊。帖文獲得超1.1萬個讚好、212則留言、8356次分享以及超190.5萬次瀏覽。 [1]
-</p>
-<p>同日，Threads用戶「Walton Tu」發佈類似帖文，指涉事的考生姓韓，於11月15日透過律師的YouTube頻道承認作弊，並附上相同的圖片。帖文獲得153個讚好、12則留言、351次分享以及超4.7萬次瀏覽。 [2]
-</p>
-<p>11月19日Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」發佈帖文宣稱考生為拿高分把微型攝錄機藏在假指甲裡，並附上一張圖片。圖片中顯示一名女考生假指甲上有微型攝錄機。帖文獲得83個讚好、1則留言以及6次分享。 [3]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75"/>
-</p>
-<p>圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。
-</p>
-<p>上述帖文及圖片沒有提及資訊來源。在Google逆向搜尋假指甲藏微型針孔攝錄機的圖片，可找到Threads用戶「Rickyseo」11月16日發佈的帖文，該帖文附圖為上述流傳假指甲藏微型攝錄機圖片的韓文版，亦為目前可見的相關圖片之最早發佈者。 [4] 「Rickyseo」在帖文下亦有留言，使用Threads的翻譯功能理解，該用戶表明圖片使用AI生成，並非真實影像，其原意為展示潛在作弊方法，但提到有專家表示技術上不可能。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---4-3.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75"/>
-</p>
-<p>圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。
-</p>
-<p>上述帖文提及涉事的考生姓韓。在Google搜尋「Korea cheating on exam Han」，可找到《BBC》11月15日的報導。報導指韓國註冊稅務師及會計師考試中獲得第一名的考生韓元錫（Han Won-seok）承認自己作弊，使用微型攝錄機拍攝題目，再將相片傳給AI工具獲取答案。韓國政府回應表示，韓元錫將被撤銷資格，且五年內禁止重考。 [5]
-</p>
-<p>在韓國主流搜尋引擎網站Naver搜尋「한원석」（Han Won-seok之韓文寫法）並查看新聞結果，可找到《朝鮮日報》、《韓國經濟》（한국경제）及《韓國日報》（한국일보）的報導。 [6-9] 使用Google翻譯理解上述報導，可知11月18日警方通報正在分析作弊考生韓元錫提交的電子設備。韓元錫將微型攝錄機藏在塗改帶中，並隨身攜帶了經過改裝的計算機，用於作弊。 [10-13]
-</p>
-<p>而在Naver搜尋「한원석 네일」（韓元錫 指甲），並沒有發現相關的新聞報導。 [14]
-</p>
-<p>2026年11月，網絡流傳帖文及圖片，宣稱韓國一名考生使用隱藏微型攝錄機的假指甲作弊。
-</p>
-<p>經查核，網傳圖片源頭為一名Threads用戶於11月16日發佈的AI生成圖片，該用戶表明並非真實影像。
-</p>
-<p>韓國早前確實出現作弊案，惟涉事考生實際使用經改造的塗改帶及計算機作弊，並無涉及假指甲。
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20261130-2/"/>
-    <summary>韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。</summary>
-    <category term="事實查核報告"/>
-    <published>2026-11-30T15:58:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.factchecklab.org/20261130/</id>
     <title>網傳「戰機護送特朗普前往中國」影片實為數碼製作片段</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -605,75 +557,57 @@
     <published>2026-11-30T15:19:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.factchecklab.org/20261121-2/</id>
-    <title>網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <id>https://www.factchecklab.org/20261130-2/</id>
+    <title>網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符</title>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
-    <content type="html"><![CDATA[<p>2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。
+    <content type="html"><![CDATA[<p>韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。
 </p>
-<p>2026年美國中期選舉於當地時間11月3日舉行，美國民主黨大勝，在眾議院及參議院分別增加了逾40席及9席，取得兩院控制權。 [1,2]
+<p>11月17日，Threads用戶「bee」發佈帖文，宣稱2026年韓國註冊稅務師及會計師全國考試中有考生利用微型針孔攝錄機及AI作弊，附上一張詳細示意圖。圖片顯示攝錄機長寬僅約2至3毫米，與電池及無線傳輸模塊一起藏在美甲用的甲片夾層中。圖片還介紹了微型攝錄機分辨率、待機時長等資訊。帖文獲得超1.1萬個讚好、212則留言、8356次分享以及超190.5萬次瀏覽。 [1]
 </p>
-<p>2026年11月5日，Threads用戶「作者」發佈一張圖片，正中間為一名白人男子，身旁有多名穆斯林，前方有兩人頭戴印上索馬里國旗的帽。「作者」未有說明圖片內容，根據其文字描述為「慶功現場」。帖文獲得3,067個讚好、43個留言、331次分享及8.5萬次瀏覽。 [3] 翌日「作者」的Facebook專頁發佈相同圖片及帖文，獲得2,555個讚好、118個留言及180次分享。 [4]
+<p>同日，Threads用戶「Walton Tu」發佈類似帖文，指涉事的考生姓韓，於11月15日透過律師的YouTube頻道承認作弊，並附上相同的圖片。帖文獲得153個讚好、12則留言、351次分享以及超4.7萬次瀏覽。 [2]
 </p>
-<p>同日，Facebook專頁「新唐人快報」發佈相同畫面的影片，表示這是「民主黨支持者在實體聚會中感到怪異的那一刻」，影片中亦有相同文字及加上問句「都是中東臉孔？」。帖文獲得284個讚好、38個留言及24次分享。 [5]
+<p>11月19日Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」發佈帖文宣稱考生為拿高分把微型攝錄機藏在假指甲裡，並附上一張圖片。圖片中顯示一名女考生假指甲上有微型攝錄機。帖文獲得83個讚好、1則留言以及6次分享。 [3]
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-2.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75"/>
 </p>
-<p>圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
+<p>圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。
 </p>
-<p>上述帖文均沒有提供圖片或影片出處，亦沒有說明拍攝時間及地點等資訊，僅指影片顯示「慶功」或「民主黨支持者實體聚會」。
+<p>上述帖文及圖片沒有提及資訊來源。在Google逆向搜尋假指甲藏微型針孔攝錄機的圖片，可找到Threads用戶「Rickyseo」11月16日發佈的帖文，該帖文附圖為上述流傳假指甲藏微型攝錄機圖片的韓文版，亦為目前可見的相關圖片之最早發佈者。 [4] 「Rickyseo」在帖文下亦有留言，使用Threads的翻譯功能理解，該用戶表明圖片使用AI生成，並非真實影像，其原意為展示潛在作弊方法，但提到有專家表示技術上不可能。
 </p>
-<p>在Google逆向搜尋「作者」的圖片，可找到一則Reddit帖文顯示圖片於2026年7月1日已在網上流傳，發文者問其他用戶可否把該圖製成迷因，但未有提供圖片出處。 [6] 在逆向搜尋時加入「before:2026-07-01」，把結果限制於2026年7月1日之前，Google AI摘要顯示其中一個出處為X用戶「Visegrád 24」的帖文。 [7] 「Visegrád 24」過往曾被多家事實查核機構指出發佈錯誤訊息。 [8-10]
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---4-3.png&q=75"/>
 </p>
-<p>「Visegrád 24」帖文附上的影片左下方顯示「Aaboom16🇸🇴」，點擊可前往同名X用戶於2026年6月30日發佈的帖文，提到當時為美國明尼蘇達州明尼亞波利斯市（Minneapolis）的國際索馬里周（International Somali Week）慶祝活動，並指片中男子自得其樂，沒有人打擾他，他亦以自己的方式享受。 [11]
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Aaboom16--------.png&q=75"/>
+<p>圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。
 </p>
-<p align="center"><em>圖4：X用戶「Aaboom16🇸🇴」帖文截圖。</em>
+<p>上述帖文提及涉事的考生姓韓。在Google搜尋「Korea cheating on exam Han」，可找到《BBC》11月15日的報導。報導指韓國註冊稅務師及會計師考試中獲得第一名的考生韓元錫（Han Won-seok）承認自己作弊，使用微型攝錄機拍攝題目，再將相片傳給AI工具獲取答案。韓國政府回應表示，韓元錫將被撤銷資格，且五年內禁止重考。 [5]
 </p>
-<p>在Google搜尋「Somali Week Minnesota」，可找到《CBS》2026年6月28日的新聞報導，提到紀念索馬里獨立的活動正在進行。 [12] 另外亦可找到YouTube頻道「Somali TV of Minnesota」於2026年6月29日發佈的影片，標題為「SOMALI WEEK MINNESOTA」，內容為音樂表演及演講。影片中可以見到同樣身穿藍衣及頭戴印有白色T字帽的男子在台下，與網傳影像中一致（見圖5及圖6紅框）。
+<p>在韓國主流搜尋引擎網站Naver搜尋「한원석」（Han Won-seok之韓文寫法）並查看新聞結果，可找到《朝鮮日報》、《韓國經濟》（한국경제）及《韓國日報》（한국일보）的報導。 [6-9] 使用Google翻譯理解上述報導，可知11月18日警方通報正在分析作弊考生韓元錫提交的電子設備。韓元錫將微型攝錄機藏在塗改帶中，並隨身攜帶了經過改裝的計算機，用於作弊。 [10-13]
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-2826-edited.png&q=75"/>
+<p>而在Naver搜尋「한원석 네일」（韓元錫 指甲），並沒有發現相關的新聞報導。 [14]
 </p>
-<p align="center"><em>圖5：YouTube頻道「Somali TV of Minnesota」影片第28分26秒截圖，由Factcheck Lab加上紅框。</em>
+<p>2026年11月，網絡流傳帖文及圖片，宣稱韓國一名考生使用隱藏微型攝錄機的假指甲作弊。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-3937-edited.png&q=75"/>
+<p>經查核，網傳圖片源頭為一名Threads用戶於11月16日發佈的AI生成圖片，該用戶表明並非真實影像。
 </p>
-<p align="center"><em>圖6：YouTube頻道「Somali TV of Minnesota」影片第39分37秒截圖，由Factcheck Lab加上紅框。</em>
-</p>
-<p>在Google搜尋「Somali Week Minnesota」亦可找到活動網站，其中關於2026年活動的報告提到，索馬里獨立日慶祝活動在6月27日於湖街西段（West Lake Street）舉行。 [13] 在Google地圖搜尋可發現與圖5背景環境相符的地點（見圖7）。 [14]
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FGoogle-Maps.png&q=75"/>
-</p>
-<p align="center"><em>圖7：Google Maps網站截圖。</em>
-</p>
-<p>綜合以上資料判斷，網傳影片拍攝時間及地點為2026年6月底美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
-</p>
-<p>2026年11月，美國中期選舉民主黨大勝，取得兩院控制權。
-</p>
-<p>其後網上流傳影像，顯示一名白人男子身旁有多名穆斯林，前方兩人戴上印有索馬里國旗的帽，有關帖文宣稱為「民主黨支持者實體聚會」或「慶功現場」，指該男子「感到怪異」。
-</p>
-<p>經搜尋，影片在2026年6月底已經流傳，並非在美國中期選舉後拍攝。
-</p>
-<p>綜合資料判斷，拍攝地點為美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。
-</p>
-<p>影片與美國中期選舉無關，網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+<p>韓國早前確實出現作弊案，惟涉事考生實際使用經改造的塗改帶及計算機作弊，並無涉及假指甲。
 </p>]]></content>
-    <link href="https://www.factchecklab.org/20261121-2/"/>
-    <summary>2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。</summary>
+    <link href="https://www.factchecklab.org/20261130-2/"/>
+    <summary>韓國早前出現一宗作弊事件，惟網上流傳「考生使用隱藏微型攝錄機的假指甲作弊」的說法源自一則Threads帖文的AI生成圖片，與實際作弊案細節不符。</summary>
     <category term="事實查核報告"/>
-    <published>2026-11-20T19:18:37+00:00</published>
+    <published>2026-11-30T15:58:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.factchecklab.org/20261121/</id>
     <title>網傳美國中期選舉「民主黨平空兩年多兩千萬票」圖表數據有誤</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -775,9 +709,75 @@
     <published>2026-11-20T17:56:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.factchecklab.org/20261121-2/</id>
+    <title>網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片</title>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。
+</p>
+<p>2026年美國中期選舉於當地時間11月3日舉行，美國民主黨大勝，在眾議院及參議院分別增加了逾40席及9席，取得兩院控制權。 [1,2]
+</p>
+<p>2026年11月5日，Threads用戶「作者」發佈一張圖片，正中間為一名白人男子，身旁有多名穆斯林，前方有兩人頭戴印上索馬里國旗的帽。「作者」未有說明圖片內容，根據其文字描述為「慶功現場」。帖文獲得3,067個讚好、43個留言、331次分享及8.5萬次瀏覽。 [3] 翌日「作者」的Facebook專頁發佈相同圖片及帖文，獲得2,555個讚好、118個留言及180次分享。 [4]
+</p>
+<p>同日，Facebook專頁「新唐人快報」發佈相同畫面的影片，表示這是「民主黨支持者在實體聚會中感到怪異的那一刻」，影片中亦有相同文字及加上問句「都是中東臉孔？」。帖文獲得284個讚好、38個留言及24次分享。 [5]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75"/>
+</p>
+<p>圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
+</p>
+<p>上述帖文均沒有提供圖片或影片出處，亦沒有說明拍攝時間及地點等資訊，僅指影片顯示「慶功」或「民主黨支持者實體聚會」。
+</p>
+<p>在Google逆向搜尋「作者」的圖片，可找到一則Reddit帖文顯示圖片於2026年7月1日已在網上流傳，發文者問其他用戶可否把該圖製成迷因，但未有提供圖片出處。 [6] 在逆向搜尋時加入「before:2026-07-01」，把結果限制於2026年7月1日之前，Google AI摘要顯示其中一個出處為X用戶「Visegrád 24」的帖文。 [7] 「Visegrád 24」過往曾被多家事實查核機構指出發佈錯誤訊息。 [8-10]
+</p>
+<p>「Visegrád 24」帖文附上的影片左下方顯示「Aaboom16🇸🇴」，點擊可前往同名X用戶於2026年6月30日發佈的帖文，提到當時為美國明尼蘇達州明尼亞波利斯市（Minneapolis）的國際索馬里周（International Somali Week）慶祝活動，並指片中男子自得其樂，沒有人打擾他，他亦以自己的方式享受。 [11]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Aaboom16--------.png&q=75"/>
+</p>
+<p align="center"><em>圖4：X用戶「Aaboom16🇸🇴」帖文截圖。</em>
+</p>
+<p>在Google搜尋「Somali Week Minnesota」，可找到《CBS》2026年6月28日的新聞報導，提到紀念索馬里獨立的活動正在進行。 [12] 另外亦可找到YouTube頻道「Somali TV of Minnesota」於2026年6月29日發佈的影片，標題為「SOMALI WEEK MINNESOTA」，內容為音樂表演及演講。影片中可以見到同樣身穿藍衣及頭戴印有白色T字帽的男子在台下，與網傳影像中一致（見圖5及圖6紅框）。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-2826-edited.png&q=75"/>
+</p>
+<p align="center"><em>圖5：YouTube頻道「Somali TV of Minnesota」影片第28分26秒截圖，由Factcheck Lab加上紅框。</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-3937-edited.png&q=75"/>
+</p>
+<p align="center"><em>圖6：YouTube頻道「Somali TV of Minnesota」影片第39分37秒截圖，由Factcheck Lab加上紅框。</em>
+</p>
+<p>在Google搜尋「Somali Week Minnesota」亦可找到活動網站，其中關於2026年活動的報告提到，索馬里獨立日慶祝活動在6月27日於湖街西段（West Lake Street）舉行。 [13] 在Google地圖搜尋可發現與圖5背景環境相符的地點（見圖7）。 [14]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FGoogle-Maps.png&q=75"/>
+</p>
+<p align="center"><em>圖7：Google Maps網站截圖。</em>
+</p>
+<p>綜合以上資料判斷，網傳影片拍攝時間及地點為2026年6月底美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+</p>
+<p>2026年11月，美國中期選舉民主黨大勝，取得兩院控制權。
+</p>
+<p>其後網上流傳影像，顯示一名白人男子身旁有多名穆斯林，前方兩人戴上印有索馬里國旗的帽，有關帖文宣稱為「民主黨支持者實體聚會」或「慶功現場」，指該男子「感到怪異」。
+</p>
+<p>經搜尋，影片在2026年6月底已經流傳，並非在美國中期選舉後拍攝。
+</p>
+<p>綜合資料判斷，拍攝地點為美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。
+</p>
+<p>影片與美國中期選舉無關，網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261121-2/"/>
+    <summary>2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-11-20T19:18:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.factchecklab.org/20261120-2/</id>
     <title>網傳帖文以阿舒拉節遊行影片錯誤宣稱「穆斯林要求實施伊斯蘭教法」</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -825,7 +825,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261120/</id>
     <title>網傳「黃仁勳被揭婚外情後首度與妻子公開露面」影片實為較早前到訪哈薩克片段</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -883,7 +883,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261116/</id>
     <title>網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -947,7 +947,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261112/</id>
     <title>網傳「自由神像換上萬聖節服裝」影片為特效工作室製作</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1001,7 +1001,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261031/</id>
     <title>網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1063,7 +1063,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261030/</id>
     <title>網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙</title>
-    <updated>2026-12-20T04:17:52.454036+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1124,7 +1124,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261029/</id>
     <title>網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1208,7 +1208,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261026/</id>
     <title>網傳帖文稱「法國學生抗議不見法國國旗」惟挪用無關集會舊片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1270,71 +1270,57 @@
     <published>2026-10-26T15:52:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.factchecklab.org/20261020-4/</id>
-    <title>網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <id>https://www.factchecklab.org/20261020-2/</id>
+    <title>網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究</title>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
-    <content type="html"><![CDATA[<p>2026年9月，法國巴黎有高中生不滿教育資源與人手短缺而封鎖校門抗議，示威其後擴展至其他地區，議題亦由教育政策擴大至對警暴、不平等、公共開支及生活水平等的不滿。 [1-3] 至10月17及18日的週末，法國多地爆發騷亂，有人焚燒汽車和建築物、搶掠店鋪。 [4,5]
+    <content type="html"><![CDATA[<p>2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
 </p>
-<p>2026年10月18日，Facebook用戶「胡川安」發佈帖文，宣稱「巴黎暴動，很多精品店都被打砸搶，只有書店老闆一派輕鬆，在門口喝咖啡，因為這個時代大家都不讀書了！」並附上一張圖片，顯示有一名男子坐在書店前喝咖啡，前方豎立寫著「Welcome/Open」的牌子。圖片上亦有搜尋、讚好、留言等按鈕圖像，顯示為截圖。帖文獲得1,619個表情反應、11個留言及166次分享。 [6]
+<p>同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
 </p>
-<p>Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴動在零元購 書店老闆在門口悠閑喝咖啡 看來是沒人要搶書店😂」。 [7] 到10月20日，Threads用戶「莊定勳」及「路人NPC」均發佈該圖。「莊定勳」發佈的圖片經剪裁，裁走了畫面中的按鈕圖像，其帖文為一段對話，討論身處暴動中會否偷竊的問題，並在最後表示「書店 是法國暴動中少數倖存者之一」。 [8] 「路人NPC」則表示「法國暴動中唯一沒被洗劫的店鋪🤣老闆叫他們進去都不進」。 [9] 以上三則Threads帖文共獲得逾6萬個讚好、819個留言、9,385次分享及近145萬次瀏覽。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook----------.png&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-weiidondon.png&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-marco_zhuang.png&q=75"/>
+<p>圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=75"/>
+<p>「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
 </p>
-<p>圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。
+<p>檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
 </p>
-<p>在Google逆向搜尋「胡川安」的帖文附圖，可找到Facebook專頁「Hkaiguy」於2026年10月18日發佈的影片，該影片附上註解「原來保護店舖最好的方式，不是裝鐵閘，而是賣書……」，影片亦有中英字幕及「@HKAIGUY」的水印，惟在網傳圖片中均被裁走。影片標註「AI 內容」，點擊可見註明「Hkaiguy對此內容新增 AI 標籤」（見圖6）。 [10]
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy.png&q=75"/>
+<p align="center"><em>圖4：相關論文圖片。</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-AI-label.png&q=75"/>
+<p>在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
 </p>
-<p>圖5-6：Facebook專頁「Hkaiguy」帖文及AI內容標籤截圖。
+<p>根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
 </p>
-<p>該專頁介紹註明類別為「喜劇演員」，介紹僅指是「來自香港的AI迷因人」（AI Meme Guy from Hong Kong）。 [11]
+<p>其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-profile.png&q=75"/>
+<p>論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
 </p>
-<p align="center"><em>圖7：Facebook專頁「Hkaiguy」「關於」部分截圖。</em>
+<p>換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
 </p>
-<p>另外，檢視「Hkaiguy」發佈的其他內容，可見均為AI生成影片，例如港鐵站內充滿貓、多人在港鐵月台上打麻雀、飛行巴士等。而且影片都有註明屬AI內容。 [12-14]
+<p>2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-1.png&q=75"/>
+<p>有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-2.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-3.png&q=75"/>
-</p>
-<p>圖8-10：Facebook專頁「Hkaiguy」影片截圖。
-</p>
-<p>由此可判斷網傳圖片為AI生成影片截圖，並非真實影像。
-</p>
-<p>2026年9月，法國有學生不滿教育資源不足而抗議，其後示威範圍、議題擴展，至10月中法國多地爆發騷亂。
-</p>
-<p>2026年10月18日，社交媒體流傳圖片，顯示一名男子坐在書店前喝咖啡，有帖文宣稱男子為書店老闆，在暴動現場表現輕鬆。
-</p>
-<p>經搜尋可發現，圖片源自發佈AI生成影片的Facebook專頁「Hkaiguy」，該專頁發佈影片時註明為AI內容。該專頁在介紹註明製作AI迷因，其他影片亦有註明為AI內容。
-</p>
-<p>網傳圖片為AI生成影片截圖，並非真實影像。
+<p>太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
 </p>]]></content>
-    <link href="https://www.factchecklab.org/20261020-4/"/>
-    <summary>2026年10月18日，社交媒體流傳圖片，顯示一名男子坐在書店前喝咖啡，有帖文宣稱男子為書店老闆，在暴動現場表現輕鬆，惟圖片源自一段AI生成影片。</summary>
+    <link href="https://www.factchecklab.org/20261020-2/"/>
+    <summary>網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。根據有關研究，該圖像為研究人員的選擇，目的是示範技術應用。</summary>
     <category term="事實查核報告"/>
-    <published>2026-10-20T13:31:47+00:00</published>
+    <published>2026-10-20T12:29:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.factchecklab.org/20261020/</id>
     <title>網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1404,57 +1390,9 @@
     <published>2026-10-20T12:05:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.factchecklab.org/20261020-2/</id>
-    <title>網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
-    <author>
-      <name>kayue</name>
-    </author>
-    <content type="html"><![CDATA[<p>2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
-</p>
-<p>同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75"/>
-</p>
-<p>圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
-</p>
-<p>「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
-</p>
-<p>檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75"/>
-</p>
-<p align="center"><em>圖4：相關論文圖片。</em>
-</p>
-<p>在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
-</p>
-<p>根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
-</p>
-<p>其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
-</p>
-<p>論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
-</p>
-<p>換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
-</p>
-<p>2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
-</p>
-<p>有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
-</p>
-<p>太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
-</p>]]></content>
-    <link href="https://www.factchecklab.org/20261020-2/"/>
-    <summary>網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。根據有關研究，該圖像為研究人員的選擇，目的是示範技術應用。</summary>
-    <category term="事實查核報告"/>
-    <published>2026-10-20T12:29:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.factchecklab.org/20261020-3/</id>
     <title>網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1512,9 +1450,71 @@
     <published>2026-10-20T13:06:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.factchecklab.org/20261020-4/</id>
+    <title>網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片</title>
+    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <author>
+      <name>kayue</name>
+    </author>
+    <content type="html"><![CDATA[<p>2026年9月，法國巴黎有高中生不滿教育資源與人手短缺而封鎖校門抗議，示威其後擴展至其他地區，議題亦由教育政策擴大至對警暴、不平等、公共開支及生活水平等的不滿。 [1-3] 至10月17及18日的週末，法國多地爆發騷亂，有人焚燒汽車和建築物、搶掠店鋪。 [4,5]
+</p>
+<p>2026年10月18日，Facebook用戶「胡川安」發佈帖文，宣稱「巴黎暴動，很多精品店都被打砸搶，只有書店老闆一派輕鬆，在門口喝咖啡，因為這個時代大家都不讀書了！」並附上一張圖片，顯示有一名男子坐在書店前喝咖啡，前方豎立寫著「Welcome/Open」的牌子。圖片上亦有搜尋、讚好、留言等按鈕圖像，顯示為截圖。帖文獲得1,619個表情反應、11個留言及166次分享。 [6]
+</p>
+<p>Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴動在零元購 書店老闆在門口悠閑喝咖啡 看來是沒人要搶書店😂」。 [7] 到10月20日，Threads用戶「莊定勳」及「路人NPC」均發佈該圖。「莊定勳」發佈的圖片經剪裁，裁走了畫面中的按鈕圖像，其帖文為一段對話，討論身處暴動中會否偷竊的問題，並在最後表示「書店 是法國暴動中少數倖存者之一」。 [8] 「路人NPC」則表示「法國暴動中唯一沒被洗劫的店鋪🤣老闆叫他們進去都不進」。 [9] 以上三則Threads帖文共獲得逾6萬個讚好、819個留言、9,385次分享及近145萬次瀏覽。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook----------.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-weiidondon.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-marco_zhuang.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=75"/>
+</p>
+<p>圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。
+</p>
+<p>在Google逆向搜尋「胡川安」的帖文附圖，可找到Facebook專頁「Hkaiguy」於2026年10月18日發佈的影片，該影片附上註解「原來保護店舖最好的方式，不是裝鐵閘，而是賣書……」，影片亦有中英字幕及「@HKAIGUY」的水印，惟在網傳圖片中均被裁走。影片標註「AI 內容」，點擊可見註明「Hkaiguy對此內容新增 AI 標籤」（見圖6）。 [10]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-AI-label.png&q=75"/>
+</p>
+<p>圖5-6：Facebook專頁「Hkaiguy」帖文及AI內容標籤截圖。
+</p>
+<p>該專頁介紹註明類別為「喜劇演員」，介紹僅指是「來自香港的AI迷因人」（AI Meme Guy from Hong Kong）。 [11]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-profile.png&q=75"/>
+</p>
+<p align="center"><em>圖7：Facebook專頁「Hkaiguy」「關於」部分截圖。</em>
+</p>
+<p>另外，檢視「Hkaiguy」發佈的其他內容，可見均為AI生成影片，例如港鐵站內充滿貓、多人在港鐵月台上打麻雀、飛行巴士等。而且影片都有註明屬AI內容。 [12-14]
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-1.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-2.png&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-3.png&q=75"/>
+</p>
+<p>圖8-10：Facebook專頁「Hkaiguy」影片截圖。
+</p>
+<p>由此可判斷網傳圖片為AI生成影片截圖，並非真實影像。
+</p>
+<p>2026年9月，法國有學生不滿教育資源不足而抗議，其後示威範圍、議題擴展，至10月中法國多地爆發騷亂。
+</p>
+<p>2026年10月18日，社交媒體流傳圖片，顯示一名男子坐在書店前喝咖啡，有帖文宣稱男子為書店老闆，在暴動現場表現輕鬆。
+</p>
+<p>經搜尋可發現，圖片源自發佈AI生成影片的Facebook專頁「Hkaiguy」，該專頁發佈影片時註明為AI內容。該專頁在介紹註明製作AI迷因，其他影片亦有註明為AI內容。
+</p>
+<p>網傳圖片為AI生成影片截圖，並非真實影像。
+</p>]]></content>
+    <link href="https://www.factchecklab.org/20261020-4/"/>
+    <summary>2026年10月18日，社交媒體流傳圖片，顯示一名男子坐在書店前喝咖啡，有帖文宣稱男子為書店老闆，在暴動現場表現輕鬆，惟圖片源自一段AI生成影片。</summary>
+    <category term="事實查核報告"/>
+    <published>2026-10-20T13:31:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.factchecklab.org/20261019/</id>
     <title>網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班</title>
-    <updated>2026-12-20T01:02:22.669059+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>
@@ -1598,7 +1598,7 @@
   <entry>
     <id>https://www.factchecklab.org/20261018/</id>
     <title>網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面</title>
-    <updated>2026-12-21T02:53:33.571205+00:00</updated>
+    <updated>2026-12-21T11:18:18.940798+00:00</updated>
     <author>
       <name>kayue</name>
     </author>

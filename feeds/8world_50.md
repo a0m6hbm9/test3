@@ -1,3 +1,141 @@
+### 泰国查获300公斤冰毒 市值1500万令吉原定经马国走私海外
+
+*2026-12-21 18:54｜8world*
+
+摘要：泰国当局19日在陶公府查获300公斤冰毒，市值估计1500万令吉。
+
+这批毒品相信原定经马来西亚走私到其他国家。
+
+泰国警方正追查贩毒集团其他成员，并调查是否有人在邻国活动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_185407.png%3Fitok%3DTcN4oZxK&q=75"></div>
+
+警方是从一辆在佛统府注册的罗厘上起获这批毒品。（图：泰国警方）
+
+泰国当局在陶公府查获重达300公斤的冰毒，市值估计1500万令吉。这批毒品原本计划经马来西亚走私到其他国家。
+
+泰国陶公府警察总长告诉马国《新海峡时报》，警方是从一辆在佛统府（Nakhon Pathom）注册的罗厘上起获这批毒品。罗厘当时正从暖武里府（Nonthaburi），开往陶公府的怡娥县（Yi-ngo）。
+
+马国其他媒体报道，缉毒行动是在当地时间上星期六（19日）凌晨2点30分左右展开。
+
+初步调查显示，这批毒品相信原定经由马来西亚走私到其他国家。泰国警方正展开调查，以确认和追查贩毒集团的其他成员。
+
+泰国当局也正调查贩毒集团是否有成员在邻国活动。
+
+標籤：冰毒、毒品、drugs、走私
+
+
+---
+### 受委彻查超速国际及三家公司 陈运琼有何来头？
+
+*2026-12-21 17:02｜8world*
+
+摘要：受委调查超速国际（Megaspeed）及另外三家公司的陈运琼，是一名拥有丰富企业重组、审计和财务调查经验的特许会计师，曾在安达信和普华永道担任合伙人及领导职务。
+
+他去年出任新加坡知识产权局主席，也曾担任新电信、星狮集团等大型企业的独立董事。他目前也是胜科工业、新电信Innov8等机构的董事会成员。
+
+他也曾在我国多个医疗保健机构担任要职，并因对医疗保健领域作出的贡献，于2021年获颁公共服务奖章。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fnicky_tan.jpg%3Fitok%3DJEImpb8A&q=75"></div>
+
+67岁的陈运琼根据《1967年公司法令》受委为调查员，负责调查超速国际（Megaspeed）和另外三家公司。（图：律政部）
+
+受委调查超速国际（Megaspeed）及另外三家公司的陈运琼，是一名拥有丰富企业重组和财务调查经验的特许会计师，也是新加坡知识产权局主席。
+
+财政部今天（21日）发文告说，委任企业顾问公司nTan创办人陈运琼（Nicky Tan Ng Kuang）为调查员。
+
+陈运琼于2019年4月加入新加坡知识产权局董事会，隔年出任副主席，并于去年接任主席一职。
+
+根据律政部去年3月发布，有关陈运琼接任知识产权局主席时的文告，陈运琼在亚洲多个地区拥有丰富的审计、企业融资、企业咨询、企业重组及法证调查经验。
+
+他是新加坡特许会计师协会（Institute of Singapore Chartered Accountants，简称ISCA）会员，也曾是英格兰及威尔士特许会计师协会（Institute of Chartered Accountants in England and Wales，简称ICAEW）会员。
+
+他也曾在安达信会计师事务所和普华永道担任合伙人及领导职务。
+
+陈运琼也在企业界拥有丰富的董事会及风险管理经验。
+
+律政部文告就提及，陈运琼曾担任新电信独立董事，并曾领导新电信的审计委员会及财务与投资委员会。
+
+他也曾经是星狮集团董事会成员，目前仍在胜科工业、新电信旗下创投机构Innov8等企业担任独立董事。
+
+陈运琼也创办了企业顾问公司nTan。 根据官网，公司主要提供企业重组、企业咨询、财务调查，以及纠纷和诉讼咨询服务。公司拥有一支由约30名经验丰富的专业人士组成的团队。
+
+除了企业界，陈运琼也曾在我国医疗保健领域担任多个职务。
+
+他曾担任国立大学医学组织董事、执行董事会委员会成员，以及审计与风险委员会主席。
+
+他也曾担任国家癌症中心研究基金董事会成员，以及卫生部控股（MOH Holdings）审计与风险委员会成员。
+
+陈运琼因对医疗保健领域作出的贡献，而于2021年获总统颁发公共服务奖章。
+
+另外，根据胜科工业网站，陈运琼也是义顺市镇理事会投资与财务委员会主席，以及培群学校校董会成员。
+
+陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+
+標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
+
+
+---
+### 劳力士新加坡发生网络安全事故 顾客个人资料可能外泄
+
+*2026-12-21 17:42｜8world*
+
+摘要：劳力士新加坡系统遭入侵，客户姓名、电话号码、电邮地址和部分身份证明文件号码等个人资料可能外泄，密码和银行资料未受影响。
+
+公司已通报相关数据保护监管机构，并采取多项应对措施，目前没有迹象显示外泄资料遭滥用。
+
+公司仍在调查事故，并提醒受影响人士提高警惕，提防诈骗和身份盗用。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-1369779373.jpg%3Fitok%3Dxo3iMvK4&q=75"></div>
+
+瑞士名表制造商劳力士。（图：iStock）
+
+劳力士新加坡发生网络安全事故，客户的姓名、电话号码、电邮地址和部分身份证明文件号码等个人资料可能外泄。公司提醒受影响人士提高警惕，提防诈骗和身份盗用。
+
+根据读者提供给《8视界新闻网》的电邮，劳力士新加坡（Rolex Singapore）通知顾客，公司在本月初接获负责代为营运部分资讯科技系统的瑞士总部通知，指有不明第三方未经授权侵入系统，并导出数据，当中可能包括顾客的个人资料。
+
+可能外泄的个人资料包括姓名、电话号码、电邮地址和身份证明文件的部分号码。不过，每名顾客受影响的资料不同，密码和银行资料则未被读取。
+
+公司已按照法律规定，通报相关资料保护监管机构。
+
+劳力士新加坡表示，公司非常重视这起事故，并已采取多项应对措施，包括隔离系统、更换访问凭证，以及委托专门处理这类事故的第三方服务供应商提供协助。
+
+公司指出，视外泄资料的类别而定，受影响人士可能面对网络钓鱼诈骗、身份盗用或欺诈等风险。不法分子也可能冒充劳力士或劳力士新加坡行骗。
+
+目前，公司没有发现外泄资料遭滥用的迹象。
+
+公司提醒受影响人士在接下来几个月提高警惕，尤其是收到突然提及这起事故、劳力士或个人资料的电邮、电话或简讯时，即使看似来自熟悉的来源，也应谨慎处理。
+
+公司强调，绝不会以这起事故为由，要求受影响顾客提供密码、银行资料或付款。
+
+受影响顾客也应留意是否有人冒用自己的名义进行异常活动或提出要求，并保留可疑信息作为证据。
+
+劳力士新加坡仍在调查这起事故，并会在必要时通知受影响顾客。
+
+公司也对事故表示遗憾。公众如有疑问，可电邮至privacy-response-sg@rolex.com，联系公司的数据保护团队。
+
+《8视界新闻网》已向劳力士全球团队发出询问，了解事故详情。
+
+標籤：劳力士、rolex、网络安全事故、cybersecurity
+
+
+---
 ### 全球导弹供应吃紧 澳洲加快推进360亿澳元导弹生产计划
 
 *2026-12-21 18:08｜8world*
@@ -224,11 +362,9 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 
 ---
-### 安华宣布国家元首已御准委任原任国防部长为副首相
+### 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
 *2026-12-21 17:18｜8world*
-
-马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线主席阿末扎希辞去副首相职务，并御准卡立诺丁出任副首相。安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。此外，国家元首已御准雪兰莪州务大臣阿米鲁丁出任首相署部长，但这项委任须待雪州苏丹委任新任州务大臣后才能生效。安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
 
 摘要：马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
@@ -244,31 +380,23 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 原任国防部长卡立诺丁出任副首相。（图：马新社）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
+
+马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
+
 马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
-《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线主席阿末扎希辞去副首相职务，并御准卡立诺丁出任副首相。
+《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务，并御准也是巫统副主席的卡立诺丁接任副首相。
 
 安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。
 
-此外，国家元首已御准雪兰莪州务大臣阿米鲁丁出任首相署部长，但这项委任须待雪州苏丹委任新任州务大臣后才能生效。
+此外，雪兰莪州务大臣阿米鲁丁受委为首相署部长，但这项任命须等待雪州苏丹委任新任州务大臣后才能生效。
+
+国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
 
 安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。
 
 安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
-
-BN Withdraws Support For Unity Government
-
-安华宣布国家元首已御准委任原任国防部长为副首相
-
-即使国阵议员全数撤回 安华仍有望继续执政
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
-
-国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -353,80 +481,6 @@ BN Withdraws Support For Unity Government
 今年有近三成申请直接收生计划（Direct School Admission，简称DSA）的小六生，凭借体育、艺术等方面的专长，成功获选进入心仪中学。 《8视界新闻网》早前报道 ，教育部表示，今年共有1万6900名小六生申请通过直接收生计划报读中学，相较去年的1万5700人增加了7.6%。 教育部今天（21日）受询时表示，约4600名申请学生获得确定录取通知书，最终有约4500名学生通过DSA成功报读中学，占申请人数的约26.6%。 这部分人数也是小六毕业生人数的约11%，与去年持平。 教育部指出，开办直通车课程的学校，在通过直接收生计划录取直通车课程学生方面享有自主权，录取比例可能因学校情况和申请者群体而逐年有所不同。 这类学校一般有约30%到35%的直通车课程中一新生，是通过直接收生计划录取的；非直通车学校则可通过计划录取最多两成的中一新生。 教育部提醒，中学直接收生计划并不适合每名学生。 “我们鼓励家长与孩子进行讨论，在决定中学直接收生计划适不适合的时候，考量孩子自身的强项和兴趣，同时考虑心仪学校的课程，以及学校培养学生特定专长的能力。”
 
 標籤：中学直接收生计划、direct school admission、DSA、直通车学校
-
-
----
-### 即使国阵议员全数撤回 安华仍有望继续执政
-
-*2026-12-21 17:13｜8world*
-
-摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
-
-若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
-
-若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
-
-马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
-
-马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
-
-若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
-
-目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
-
-BN Withdraws Support For Unity Government
-
-安华宣布国家元首已御准委任原任国防部长为副首相
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
-
-即使国阵议员全数撤回 安华仍有望继续执政
-
-国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
-
-
----
-### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
-
-*2026-12-21 16:50｜8world*
-
-摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
-
-父亲感谢民众在寻人期间的关心、转发与协助。
-
-为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
-
-马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
-
-马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
-
-为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
-
-19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
-
-19岁马国少女赴台失联 据报涉诈骗被警方逮捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
-
-標籤：失踪少女、missing、寻人启事
 
 
 ---
@@ -660,61 +714,77 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 
 ---
-### 民防部队突击检查消防安全 两个商业场所违规
+### 即使国阵议员全数撤回 安华仍有望继续执政
 
-*2026-12-21 12:37｜8world*
+*2026-12-21 17:13｜8world*
 
-摘要：民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例，包括消防设施维护不当及逃生通道受阻。
+摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
 
-涉及的消防设施包括紧急出口指示灯、灭火器和消防水管。当局将根据《消防安全法令》对相关责任方采取执法行动，包括发出违例通知书。
+若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
 
-随着佳节来临，民防部队将加强对人流量较大场所的检查，并提醒业主和租户遵守消防安全条例。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscdf_1.jpeg%3Fitok%3DJ0eq1nU2&q=75"></div>
-
-民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例。（图：Facebook/民防部队）
-
-民防部队上星期展开消防安全突击检查，发现两个商业场所违反多项消防安全条例，包括没有妥善维护消防安全设施，以及逃生通道受阻。当局将对有关业主采取行动。
-
-民防部队今天（21日）在社交媒体平台Facebook发文说，将持续展开执法行动，以确保建筑物和各类场所符合消防安全标准。
-
-民防部队透露，在上个星期的突击检查中，发现两个商业场所没有妥善维护紧急出口指示灯、灭火器和消防水管等消防安全设施，大楼的逃生通道也受阻。民防部队将根据《消防安全法令》，对相关责任方采取执法行动，包括发出违例通知书。
-
-随着佳节来临，预计一些场所的人流量将增加，民防部队将继续加强对这些地点的检查。当局强调，消防安全人人有责，场所业主和租户应遵守消防安全条例。
-
-標籤：新加坡民防部队、消防安全检查
-
-
----
-### 新中展开联合研究 利用AI及早发现心脏疾病
-
-*2026-12-21 12:31｜8world*
-
-摘要：新加坡和中国的医疗机构将联手对5000人展开研究，探讨利用人工智能及早发现心脏淀粉样变性。这是首个针对亚洲人群展开的相关大规模研究，涵盖两国九个医疗中心。
-
-数据显示，全球约一成心力衰竭患者患有心脏淀粉样变性，但由于常规心脏超声波影像中的病症特征不明显，不少患者直到病情发展至晚期才确诊，错过最佳治疗时机。
-
-研究团队将采用本地研发的人工智能工具辅助筛查，验证技术在亚洲人群中的可靠性，并收集临床数据，更准确地掌握患病情况，为制定临床指导方针提供依据。
+若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F19%2Fwhatsapp_image_2026-01-19_at_15.05.09.jpeg%3Fitok%3DwYsLay4U&q=65"></div><p align="center"><em>Words read: National Heart Centre Singapore, depicts drop-off porch entrance</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
-新加坡国家心脏中心档案照。（图：梁居磊）
+马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
-新加坡国家心脏中心档案照。（图：梁居磊）
+马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
 
-全球约一成心力衰竭患者患有心脏淀粉样变性（Cardiac amyloidosis），但不少患者直到病情发展到晚期才确诊，错过最佳治疗时机。新加坡和中国的心脏专科医疗机构将联手对5000人展开研究，探讨能否利用人工智能技术及早发现这种疾病。 新加坡国家心脏中心发表声明说，中心将同新加坡国立大学心脏中心、中国浙江大学医学院附属第二医院，以及全国心血管疾病协作研究计划（CADENCE）展开合作。这项名为SONATA-A（Screening with sOnographic Network AI for Transthyretin and AL Amyloidosis in Asians）的研究将在新加坡和中国的九个医疗中心展开，是首个针对亚洲人群展开的大规模研究。 心脏淀粉样变性指的是由于异常蛋白质在心肌内堆积，导致心肌逐渐变得僵硬，心脏泵血功能也随之减弱。数据显示，全球约10%的心力衰竭患者患有这种疾病。在60岁及以上的患者当中，患病比率估计达13%。尸检研究也发现，多达25%的85岁及以上年长者有患病迹象。本地目前还没有可靠的相关患病率数据。 这种疾病容易被漏诊主要是因为病症在常规心脏超声波影像中呈现的特征并不明显，需要专科医生才能识别，而并非所有医院都具备这方面的专业能力。
+若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
 
-研究团队将采用本地科技公司Us2.ai研发的人工智能工具，分析常规心脏超声波影像，识别可能和心脏淀粉样变性有关的特征，协助医生找出需要接受进一步检查的患者。这款人工智能工具已在全球超过28个国家获得监管批准，相关技术的验证结果也已在医学期刊发表。 除了验证这项技术在亚洲人群中的可靠性，研究团队也希望通过收集大规模临床数据，更准确地掌握这种疾病在亚洲人群中的患病情况。研究结果有望为制定临床指导方针提供依据，推动新加坡、中国以及亚太地区更广泛地利用人工智能来辅助筛查。
+目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
 
-標籤：国家心脏中心、人工智能、医疗科技
+BN Withdraws Support For Unity Government
+
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
+即使国阵议员全数撤回 安华仍有望继续执政
+
+国阵宣布退出团结政府后 安华今天在首相署召开会议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
+
+
+---
+### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
+
+*2026-12-21 16:50｜8world*
+
+摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
+
+父亲感谢民众在寻人期间的关心、转发与协助。
+
+为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+
+马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
+
+马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
+
+为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
+
+19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
+
+19岁马国少女赴台失联 据报涉诈骗被警方逮捕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+
+標籤：失踪少女、missing、寻人启事
 
 
 ---
@@ -746,9 +816,17 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+
+国阵宣布退出团结政府后 安华今天在首相署召开会议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -784,6 +862,10 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
@@ -791,8 +873,6 @@ BN Withdraws Support For Unity Government
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3DrrxyyfKe&q=75"></div><p align="center"><em>砂盟：安华须迅速稳住政权 填补内阁空缺</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -896,7 +976,7 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-安华宣布国家元首已御准委任原任国防部长为副首相
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
@@ -1030,6 +1110,10 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+马国内阁改组 原任国防部长出任副首相 安华接掌内政部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 即使国阵议员全数撤回 安华仍有望继续执政
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
@@ -1039,8 +1123,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3DrrxyyfKe&q=75"></div><p align="center"><em>砂盟：安华须迅速稳住政权 填补内阁空缺</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar、国民联盟
 
@@ -1065,40 +1147,6 @@ BN Withdraws Support For Unity Government
 马来西亚政府正研究为执法机构设立统一的官方电话号码或号码前缀，以打击电话诈骗。马国媒体引述通讯部长法米的话说，他领导的部门正联同通讯及多媒体委员会（MCMC）参考新加坡等国所实施的类似举措。法米表示，拟议中的措施旨在帮助公众辨别来电真伪，防止公众落入冒充政府官员或司法机构代表的诈骗分子圈套。法米也提醒公众，切勿向陌生人透露一次性密码、账户密码或个人识别码（PIN）。
 
 標籤：马来西亚、Malaysia、法米、Fahmi Fadzil、电话诈骗
-
-
----
-### 菲律宾副总统莎拉遭罢免 小马可斯提名索托接任
-
-*2026-12-21 12:28｜8world*
-
-摘要：菲律宾总统小马可斯提名资深参议员维森特·索托出任副总统，接替遭弹劾罢免的莎拉。
-
-提名仍须国会参众两院批准；若获通过，索托任期至2028年。
-
-78岁的索托从政近40年，2022年曾竞选副总统但败给莎拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fg47wl65onbou3drhqtxdrxx3wy.jpg%3Fitok%3DpmlATK1x&q=75"></div>
-
-菲律宾资深参议员维森特·索托。（图：路透社）
-
-菲律宾总统小马可斯提名资深参议员维森特·索托（Vicente Sotto）出任副总统，接替早前被弹劾及罢免的莎拉（Sara Duterte）。
-
-小马可斯通过菲律宾新闻频道发表声明，宣布这个消息。有关提名有待国会参众两院批准。
-
-一旦获得国会批准，索托将担任副总统到2028年。他曾在2022年竞选副总统，但败给获得超过半数选票的莎拉。
-
-78岁的索托从政近40年，凭借担任喜剧演员和热门午间电视节目主持人所积累的人气，先后赢得地方和全国选举。
-
-他从1988年起担任首都地区奎松市的副市长，1992年成为参议员。
-
-在菲律宾，副总统主要只是象征性的职位，但如果副总统人选是总统的政治盟友，按惯例，他也会获委任内阁职务。
-
-標籤：菲律宾、政治、Philippines、小马可斯
 
 
 ---

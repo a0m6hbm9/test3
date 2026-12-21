@@ -230,6 +230,84 @@
 
 
 ---
+### 严寒天气笼罩中国和日本
+
+*2026-12-21 18:17｜映云*
+
+12月21日，中国和日本多个地区出现入冬以来最低气温。中国气象部门预报，另一股强冷空气即将来袭，部分地区气温可能下降多达16摄氏度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftuyet-8163-7251-1217-4636.jpeg&q=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
+
+在中国，11个直辖市和省会城市录得7月初以来的最低气温。西安气温降至零下5.8摄氏度，合肥零下5.5摄氏度，南京零下4.4摄氏度。上海气温仅为0.1摄氏度。杭州、南昌和成都今年下半年首次出现零下气温。
+
+中国气象部门预报，至12月23日，中国大部分地区气温将逐渐回升。然而，从12月23日晚至26日，一股强冷空气将使中国中部和东部大部分地区气温下降6至10摄氏度。东北地区和江南部分地区气温可能下降12至16摄氏度。
+
+中国政府近日拨款36亿6000万人民币（5亿4600万美元），用于在冬春季援助受灾地区的约2152万人，优先援助受灾严重、气候恶劣的地区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdivkcwvo%2F2026_12_21%2Ftuyet1-5670-7611.jpeg.webp&q=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
+
+﻿日本首都东京，民众冒雪出行。图：新华社
+
+与此同时，日本降雪导致首都东京及周边地区交通在本周首个工作日受到严重影响。
+
+截至当地时间12月21日5时的24小时内，长野县上田市降雪量达36厘米，栃木县日光市为29厘米，群马县草津町为28厘米。东京市中心气温在1至2摄氏度之间，并有小雪夹雨。
+
+东京消防厅表示，有3人因滑倒受伤。部分高速公路路段暂时封闭，东日本旅客铁道公司（JR East）则暂停五日市线和青梅线的部分列车运行。
+
+日本气象厅警告称，道路可能结冰，电线和树木上也可能积聚厚厚的积雪。
+
+標籤：严寒天气、中国、日本、强冷空气、低温、东京、降雪、长野县上田市、栃木县日光市、群马县草津町
+
+
+---
+### 税务局开通03、06状态企业欠税核销信息查询端口
+
+*2026-12-21 17:58｜刘水*
+
+12月21日，财政部税务局对税务部门网站进行新版升级，新增了根据国会关于处理营业执照税欠款及滞纳金以纾解纳税人困难的特殊政策第63号《决议》，公开处于03、06状态欠税企业的欠税核销信息查询功能。
+
+具体是，斯次公开的信息主要包括两项内容：核销营业执照税欠款以及核销滞纳金。其中，在核销营业执照税欠款方面，纳税人可查询2862、2863、2864项下的营业执照税欠款核销情况，以及4944项下相应产生的营业执照税滞纳金核销信息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-website-cua-cuc-thue-nang-cap-phien-ban-moi-bo-sung-mot-so-noi-dung-cong-khai-6497-8418.png&q=75"></div><p align="center"><em>1-Website của Cục Thuế nâng cấp phiên bản mới, bổ sung một số nội dung công khai.png</em></p>
+
+﻿税务局网站完成新版升级，增设多项信息公开查询内容。图：截图
+
+适用滞纳金核销的纳税人须满足国会第63号《决议》规定，即已足额缴纳欠税本金，并已按规定提交恢复纳税人识别号或注销纳税人识别号效力的相关申请卷宗。
+
+该政策的适用对象为处于03状态（已停止运营但尚未完成注销纳税人识别号效力手续）以及06状态（未在已登记地址开展经营活动）的纳税人。
+
+税务状态认定时间节点为2026年10月23日；政策实施期限自2026年11月21日起至2028年6月30日止。
+
+纳税人可通过以下两种方式进行查询：第一种方式是按纳税人识别号查询，即输入10位、12位或13位数字的纳税人识别号，其余信息为非必填项。
+
+第二种方式是按税务机关查询，即选择省/市级税务单位或基层税务机构，输入欠税核销决定书编号及发文年份。
+
+纳税人可登录财政部税务局官方网站查阅详细信息：https://congkhaithongtin.gdt.gov.vn/cong-khai-thong-tin-xoa-no。
+
+標籤：财政部、税务局、税务行业网站、欠税企业、欠税核销信息、国会第63号《决议》、纳税人、营业执照、官方网站
+
+
+---
+### 越南祖国阵线中央委员会领导致天主教、福音教界的圣诞贺信
+
+*2026-12-21 18:03*
+
+据越通社报道，值2026年圣诞节之际，党中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会，向各位神职人士、教职人士、修道者以及全体天主教和福音教信教群众致以节日贺信，祝家家户户、人人皆迎一个平安、温暖、蒙受天主厚恩的圣诞节，并在民族大团结中紧密相连。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fkhong-khi-giang-sinh-2379-8860.jpg&q=75"></div><p align="center"><em>河内市圣诞节气氛十分浓厚。图自Vietnam+</em></p>
+
+裴氏明怀主席在贺信中表示，2026年是国家发生众多重大政治事件的一年，党“十四大”、第十六届国会及2026—2031年任期各级人民议会代表选举，以及越南祖国阵线第十一次全国代表大会均取得圆满成功。
+
+在党的领导、国家的管理和各阶层人民的齐心协力之下，越南保持了政治社会稳定，推动了经济发展，加快了数字化转型，切实保障了民生，巩固了国防安全，提升了国家在国际舞台上的地位与声望。这些努力与成就是全民族大团结的共同结晶，其中凝聚着包括天主教、福音教同胞在内的各宗教同胞的积极贡献。
+
+裴氏明怀主席代表越南祖国阵线中央委员会对天主教和福音教信教群众秉持“敬主爱国”、“在民族怀抱中践行福音”的精神予以肯定、奖励和高度评价。越南祖国阵线始终珍视各宗教组织、神职人士、修道者及信教同胞在国家建设与发展事业中所作出的贡献。
+
+在国家迈入新发展纪元的背景下，越南祖国阵线中央委员会坚信并期望，凭借与民族同行的优良传统以及近年来取得的成果，各位神职人士以及天主教、福音教同胞将进一步弘扬人文价值，积极有效地投身于爱国竞赛运动，开展社会民生工作，关爱人民生活；齐心协力巩固民族大团结，同全党、全军、全国人民一道，建设富强、繁荣、文明、幸福的越南。
+
+標籤：越南、裴氏明怀、越南祖国阵线中央委员会、神职人士、教职人士、天主教、福音教、信教群众、党“十四大”、第十六届国会
+
+
+---
 ### 同奈市一牵引车司机及车主因多项违规被罚逾2亿元
 
 *2026-12-21 16:41｜富银*
@@ -383,90 +461,6 @@
 胡志明市市委副书记文氏白雪与市领导代表团走访并向伯多禄乔功松主教的母亲玛利亚杜氏草致以节日祝福。图：秋红
 
 標籤：胡志明市市委副书记、文氏白雪、圣诞祝贺、元旦祝贺、模范宗教人士、黎德盛、乔功松、胡志明市越南祖国阵线委员会、宗教组织
-
-
----
-### 政府总理黎明兴会见中国全国政协主席王沪宁
-
-*2026-12-21 14:08*
-
-2026年12月21日上午，在河内，党中央政治局委员、政府总理黎明兴会见了中共中央政治局常委、中国全国政协主席王沪宁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F1thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-2-7610-9859.jpeg&q=75"></div><p align="center"><em>政府总理黎明兴迎接中国全国政协主席王沪宁。（图：杨江/越通社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1-612-9859.jpeg&q=75"></div><p align="center"><em>2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1.jpeg</em></p>
-
-﻿ 政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3-6170-7050.jpeg&q=75"></div><p align="center"><em>3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3.jpeg</em></p>
-
-政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5-1703-9512.jpeg&q=75"></div><p align="center"><em>4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5.jpeg</em></p>
-
-﻿政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8-1196-5680.jpeg&q=75"></div><p align="center"><em>5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8.jpeg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4-712-5420.jpeg&q=75"></div><p align="center"><em>6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4.jpeg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7-1185-3515.jpeg&q=75"></div><p align="center"><em>7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7.jpeg</em></p>
-
-﻿政府总理黎明兴发表讲话。（图：杨江/越通社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9-4262-7295.jpeg&q=75"></div><p align="center"><em>8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9.jpeg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6-5109-1880.jpeg&q=75"></div><p align="center"><em>9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpeg</em></p>
-
-中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10-1409-6581.jpeg&q=75"></div><p align="center"><em>10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10.jpeg</em></p>
-
-中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
-
-標籤：政府总理黎明兴、中国全国政协主席王沪宁、中国共产党、中共中央政治局、中共中央政治局常委、中国人民政治协商会议
-
-
----
-### 以创新驱动旅游业实现跨越式发展
-
-*2026-12-21 13:54*
-
-据越通社报道，胡志明市旅游厅与相关单位正式推出“国际客源市场监测、分析与预测系统”（HCMC Global Traveler Barometer），同时举行2026年第四届胡志明市旅游创新创业大赛（HIST 2026）颁奖仪式。上述活动旨在推动创新发展，助力国内及国际旅游市场全面提升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fpotal-thanh-pho-ho-chi-minh-thuc-day-doi-moi-sang-tao-but-pha-du-lich-9231844-7568-43.jpeg&q=75"></div><p align="center"><em>第四届胡志明市旅游创新创业大赛获奖者合影。</em></p>
-
-随着“HCMC Global Traveler Barometer”的正式推出，胡志明市成为全国首个在目的地层面建立该类系统的地方，充分体现了从实际问题出发、创造可落地应用价值的创新精神。目前，该系统已拓展至对15个以上重点客源市场的监测，为管理部门和企业提供有关旅游需求、游客行为及目的地形象的数据支持。
-
-胡志明市旅游厅副厅长黎张贤和表示，尽管2026年仍面临诸多挑战，本市旅游业仍努力同步推进各项任务和举措，并取得积极成效。全市共接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿元，三大主要指标均超额完成既定计划。
-
-值得关注的是，旅游总收入较2025年增长31.3%，增加约87万亿元。总收入增速高于游客总人次增速，人均旅游消费（按总收入计算）预计达572万元/人次。
-
-黎张贤和副厅长认为，在旅游业面临持续创新要求的背景下，创新不仅在于应用新技术，更重要的是为游客、企业和目的地所面临的问题寻找更加有效的解决方案。以“旅游创新创业——可持续突破”为主题的2026年第四届胡志明市旅游创新创业大赛（HIST 2026）继续彰显了本市在发挥创新资源优势、推动创业群体参与旅游业发展进程中的坚定导向。该项赛事不仅着眼于发掘和表彰富有潜力的创意与项目，还逐步拓展桥梁纽带作用，有效连接国家管理机关、培训单位、企业、专家、投资者以及各创业团队。
-
-2026年第四届胡志明市旅游创新创业大赛（HIST 2026）共收到来自15个国家和地区的274份报名申请。其中，207份（占比75.5%）来自在越南开展业务的项目；67份（占比24.5%）来自在越南境外开展业务或业务范围覆盖多国的项目。
-
-作为国家旅游网络中的重要目的地，胡志明市的创新举措有助于为越南旅游业的整体发展注入动力，宣传推广国家形象，并进一步扩大与国内外游客的联系。通过本次赛事，HIST 2026继续鼓励与实际需求紧密结合的创业倡议，着力推动旅游业实现充满活力、富有创造力且可持续的发展。
-
-標籤：国际客源市场、监测系统、分析与预测系统、旅游市场、旅游需求、目的地形象、国际游客、国内游客、旅游总收入、人均旅游消费
-
-
----
-### 对敢想敢做敢为担当干部不予处分及免除、减轻党纪责任的审议程序
-
-*2026-12-21 13:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fuy-ban-kiemt-tra-trung-uong-7176-7800.jpg&q=75"></div><p align="center"><em>中央检查委员会一场会议。图自越通社</em></p>
-
-据越通社报道，党中央检查委员会近日发布2026年12月19日第05号指导文件，就按照越南党中央书记处2026年9月30日关于表彰、重用和保护敢想敢做敢为担当干部机制的第220号规定，对受保护干部不予处分及免除、减轻党纪责任的审议程序和手续作出具体规范。
-
-根据相关程序和手续，当发现属于第220号规定第10条第1款所列群体的干部在执行改革创新建议过程中遇到风险、出现失误、造成损失，或被投诉、举报、反映、建议追究责任及予以纪律处分时，有关组织、机关、单位或个人须向依据第220号规定第11条有权进行审议和保护的党委常委会或党委（未设常委会的单位）报告。
-
-党委常委会负责成立审查核实小组。其任务是厘清参谋、提议、出台方针、审核、批准、指导、检查、监督及组织实施全过程；查明风险、失误、损失及其原因；核实动机、目的、权限、实施条件、过错程度以及风险预测与控制能力；评估实施结果及报告、预防、减轻和补救后果的情况；并按既定原则明确各集体和个人在各个环节中的作用与责任。
-
-第05号指导文件指出，为展开落实，各级党委、党组织有责任在职能、任务和权限范围内领导、指导并组织实施干部保护工作。党委常委会按权限领导、指导并审议决定干部保护事宜；参谋和协助机构负责执行党委常委会交办的任务。超出权限的，须向上级报告并将相关材料移交上级审议决定。
-
-標籤：敢想敢做敢为、担当干部、第05号指导文件、第220号规定、党中央检查委员会、党中央书记处、干部表彰重用与保护机制、党纪责任
 
 
 ---
@@ -726,6 +720,90 @@
 
 
 ---
+### 政府总理黎明兴会见中国全国政协主席王沪宁
+
+*2026-12-21 14:08*
+
+2026年12月21日上午，在河内，党中央政治局委员、政府总理黎明兴会见了中共中央政治局常委、中国全国政协主席王沪宁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F1thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-2-7610-9859.jpeg&q=75"></div><p align="center"><em>政府总理黎明兴迎接中国全国政协主席王沪宁。（图：杨江/越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1-612-9859.jpeg&q=75"></div><p align="center"><em>2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1.jpeg</em></p>
+
+﻿ 政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3-6170-7050.jpeg&q=75"></div><p align="center"><em>3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3.jpeg</em></p>
+
+政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5-1703-9512.jpeg&q=75"></div><p align="center"><em>4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5.jpeg</em></p>
+
+﻿政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8-1196-5680.jpeg&q=75"></div><p align="center"><em>5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4-712-5420.jpeg&q=75"></div><p align="center"><em>6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7-1185-3515.jpeg&q=75"></div><p align="center"><em>7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7.jpeg</em></p>
+
+﻿政府总理黎明兴发表讲话。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9-4262-7295.jpeg&q=75"></div><p align="center"><em>8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6-5109-1880.jpeg&q=75"></div><p align="center"><em>9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpeg</em></p>
+
+中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10-1409-6581.jpeg&q=75"></div><p align="center"><em>10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10.jpeg</em></p>
+
+中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
+
+標籤：政府总理黎明兴、中国全国政协主席王沪宁、中国共产党、中共中央政治局、中共中央政治局常委、中国人民政治协商会议
+
+
+---
+### 以创新驱动旅游业实现跨越式发展
+
+*2026-12-21 13:54*
+
+据越通社报道，胡志明市旅游厅与相关单位正式推出“国际客源市场监测、分析与预测系统”（HCMC Global Traveler Barometer），同时举行2026年第四届胡志明市旅游创新创业大赛（HIST 2026）颁奖仪式。上述活动旨在推动创新发展，助力国内及国际旅游市场全面提升。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fpotal-thanh-pho-ho-chi-minh-thuc-day-doi-moi-sang-tao-but-pha-du-lich-9231844-7568-43.jpeg&q=75"></div><p align="center"><em>第四届胡志明市旅游创新创业大赛获奖者合影。</em></p>
+
+随着“HCMC Global Traveler Barometer”的正式推出，胡志明市成为全国首个在目的地层面建立该类系统的地方，充分体现了从实际问题出发、创造可落地应用价值的创新精神。目前，该系统已拓展至对15个以上重点客源市场的监测，为管理部门和企业提供有关旅游需求、游客行为及目的地形象的数据支持。
+
+胡志明市旅游厅副厅长黎张贤和表示，尽管2026年仍面临诸多挑战，本市旅游业仍努力同步推进各项任务和举措，并取得积极成效。全市共接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿元，三大主要指标均超额完成既定计划。
+
+值得关注的是，旅游总收入较2025年增长31.3%，增加约87万亿元。总收入增速高于游客总人次增速，人均旅游消费（按总收入计算）预计达572万元/人次。
+
+黎张贤和副厅长认为，在旅游业面临持续创新要求的背景下，创新不仅在于应用新技术，更重要的是为游客、企业和目的地所面临的问题寻找更加有效的解决方案。以“旅游创新创业——可持续突破”为主题的2026年第四届胡志明市旅游创新创业大赛（HIST 2026）继续彰显了本市在发挥创新资源优势、推动创业群体参与旅游业发展进程中的坚定导向。该项赛事不仅着眼于发掘和表彰富有潜力的创意与项目，还逐步拓展桥梁纽带作用，有效连接国家管理机关、培训单位、企业、专家、投资者以及各创业团队。
+
+2026年第四届胡志明市旅游创新创业大赛（HIST 2026）共收到来自15个国家和地区的274份报名申请。其中，207份（占比75.5%）来自在越南开展业务的项目；67份（占比24.5%）来自在越南境外开展业务或业务范围覆盖多国的项目。
+
+作为国家旅游网络中的重要目的地，胡志明市的创新举措有助于为越南旅游业的整体发展注入动力，宣传推广国家形象，并进一步扩大与国内外游客的联系。通过本次赛事，HIST 2026继续鼓励与实际需求紧密结合的创业倡议，着力推动旅游业实现充满活力、富有创造力且可持续的发展。
+
+標籤：国际客源市场、监测系统、分析与预测系统、旅游市场、旅游需求、目的地形象、国际游客、国内游客、旅游总收入、人均旅游消费
+
+
+---
+### 对敢想敢做敢为担当干部不予处分及免除、减轻党纪责任的审议程序
+
+*2026-12-21 13:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fuy-ban-kiemt-tra-trung-uong-7176-7800.jpg&q=75"></div><p align="center"><em>中央检查委员会一场会议。图自越通社</em></p>
+
+据越通社报道，党中央检查委员会近日发布2026年12月19日第05号指导文件，就按照越南党中央书记处2026年9月30日关于表彰、重用和保护敢想敢做敢为担当干部机制的第220号规定，对受保护干部不予处分及免除、减轻党纪责任的审议程序和手续作出具体规范。
+
+根据相关程序和手续，当发现属于第220号规定第10条第1款所列群体的干部在执行改革创新建议过程中遇到风险、出现失误、造成损失，或被投诉、举报、反映、建议追究责任及予以纪律处分时，有关组织、机关、单位或个人须向依据第220号规定第11条有权进行审议和保护的党委常委会或党委（未设常委会的单位）报告。
+
+党委常委会负责成立审查核实小组。其任务是厘清参谋、提议、出台方针、审核、批准、指导、检查、监督及组织实施全过程；查明风险、失误、损失及其原因；核实动机、目的、权限、实施条件、过错程度以及风险预测与控制能力；评估实施结果及报告、预防、减轻和补救后果的情况；并按既定原则明确各集体和个人在各个环节中的作用与责任。
+
+第05号指导文件指出，为展开落实，各级党委、党组织有责任在职能、任务和权限范围内领导、指导并组织实施干部保护工作。党委常委会按权限领导、指导并审议决定干部保护事宜；参谋和协助机构负责执行党委常委会交办的任务。超出权限的，须向上级报告并将相关材料移交上级审议决定。
+
+標籤：敢想敢做敢为、担当干部、第05号指导文件、第220号规定、党中央检查委员会、党中央书记处、干部表彰重用与保护机制、党纪责任
+
+
+---
 ### 主动发展态势中的外交工作
 
 *2026-12-21 12:22*
@@ -876,6 +954,34 @@
 
 
 ---
+### 胡志明市首3名公职律师备受期待
+
+*2026-12-19 10:20*
+
+12月15日，武潘黎阮成为胡志明市首批3名获司法厅颁发律师执业证书的人士之一。此次颁证依据国会关于试点实施公职律师制度的2026年第24号《决议》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2F3-luat-su-cong-6595-1003-8838-5661.jpg&q=75"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
+
+与武潘黎阮一同获颁证书的还有胡志明市西贡大学法学系主任武氏红燕副教授、博士，以及西贡大学法学系行政法与刑法科主任丁氏清娥博士。
+
+胡志明市是参与试点实施公职律师制度的10个地方之一，另有8个部参与试点，试点期限为两年，自2026年10月1日起。经审核，全市共有1048宗法律性质复杂的案件，以及158名符合公职律师任职标准的人士。
+
+胡志明市司法厅将与有关机关配合，加快办理相关手续，以便公职律师能够于2027年1月开始履行专业职责。
+
+胡志明市刚有3名公职律师。人数虽然不多，但社会对他们寄予厚望。公职律师既要具备扎实的理论功底，也要熟悉实际情况。因为只懂理论，容易做到法律依据正确，却脱离案件实际；只熟悉实践，又难以向法院有力说明相关做法为何符合法律规定。
+
+公职律师不应等到被提告才着手解决问题，而应从决定草案阶段便参与审核，包括权限、程序及法律依据等方面，并据此提出独立预警，供职能人士在作出决定前审慎考虑。
+
+民众也将从中受益。当双方都有熟悉法律的人士参与，并以证据进行平等辩论时，审判过程将更加客观，判决也更具说服力。政府依法办事，公职律师就应全力维护；政府做法有误，公职律师则应坦率建议纠正。然而，仅有专业能力还不够。
+
+公职律师需要具备专业独立性，敢于提出领导不愿听到的意见。第24号《决议》第三条第三款明确规定，公职律师应独立、诚实地开展工作，尊重客观事实。
+
+决议还在第8条第1款đ点赋予公职律师保留意见、拒绝执行违法指示的权利；第4条则明确禁止妨碍公职律师履行职责。公职律师的工作原则已经明确，关键在于保护异议声音的机制要得到切实落实。
+
+標籤：胡志明市、公职律师、国会第24号决议、胡志明市司法厅、公职律师制度试点、法律风险预警与纠错、政府决策法律审核、司法公正
+
+
+---
 ### 燃油价格下降，运输费依然高企
 
 *2026-12-21 10:40｜更新：2026-12-21 10:40｜建强－成辉*
@@ -905,58 +1011,6 @@
 为加强价格管理、稳定市场价格及控制通胀，越南航海与水路局局长黎杜梅近日签发第985号文本，致函沿海各省市人委会、直属单位、协会及企业，要求严格执行法律关于海上运输和航海服务活动中的价格法律规定。
 
 標籤：燃油价格、油价下降、运输费用调整、客运市场、客运车票、货物运输成本、物流总成本、运输企业
-
-
----
-### 500个昼夜战役：已搜寻归集5189具烈士遗骸
-
-*2026-12-21 10:19｜杜忠*
-
-12月21日上午，国防部副部长阮文熊上将在河内举行的内务部门2026年工作总结以及2027年任务开展会议上通报上述消息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fdsc-2200-8635-3597-3443-8036.jpg&q=75"></div><p align="center"><em>政府总理黎明兴出席会议。图：杜忠</em></p>
-
-阮文熊上将表示，2026年，参与加大烈士遗骸搜寻、归集和身份确认工作（500个昼夜战役）的各支力量，已在重点和核心区域完成2万2100公顷的地雷、炸弹和爆炸物排除工作，完成100%指标。
-
-为服务烈士遗骸身份确认工作，国防部已指导投资改造、升级并新建2座规模较大、现代化的烈士遗骸样本储存馆，确保能够接收、保存并长期储存战役中采集的全部样本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fdsc-2269-6331-1997-3180-8573.jpg&q=75"></div><p align="center"><em>thuong-tuong-nguyen-van-gau-thong-tin-ve-tien-do-chien-dich-500-ngay-dem.jpg</em></p>
-
-﻿阮文熊上将通报"500个昼夜战役"进展情况。图：杜忠
-
-未来期间，国防部将对各军区、单位和地方的烈士遗骸搜寻归集指标进行核查、补充及调整，使之与现有信息来源及档案相适应。其中，优先烈士墓信息较多的地区，尤其是烈士集体墓。国防部还将进一步开发国内外组织、个人提供的档案和资料，集中于美方的档案和资料。
-
-此外，国防部将最大限度地开发曾直接参加战斗的退伍军人和历史见证人的信息来源，组织视察和学术研讨会，以核实并得出结论信息，服务于烈士遗骸搜寻和归集工作。
-
-標籤：500个昼夜战役、烈士遗骸、内务部门、地雷、爆炸物、军区、烈士墓、集体墓、退伍军人、历史见证人
-
-
----
-### 胡志明市首3名公职律师备受期待
-
-*2026-12-19 10:20*
-
-12月15日，武潘黎阮成为胡志明市首批3名获司法厅颁发律师执业证书的人士之一。此次颁证依据国会关于试点实施公职律师制度的2026年第24号《决议》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2F3-luat-su-cong-6595-1003-8838-5661.jpg&q=75"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
-
-与武潘黎阮一同获颁证书的还有胡志明市西贡大学法学系主任武氏红燕副教授、博士，以及西贡大学法学系行政法与刑法科主任丁氏清娥博士。
-
-胡志明市是参与试点实施公职律师制度的10个地方之一，另有8个部参与试点，试点期限为两年，自2026年10月1日起。经审核，全市共有1048宗法律性质复杂的案件，以及158名符合公职律师任职标准的人士。
-
-胡志明市司法厅将与有关机关配合，加快办理相关手续，以便公职律师能够于2027年1月开始履行专业职责。
-
-胡志明市刚有3名公职律师。人数虽然不多，但社会对他们寄予厚望。公职律师既要具备扎实的理论功底，也要熟悉实际情况。因为只懂理论，容易做到法律依据正确，却脱离案件实际；只熟悉实践，又难以向法院有力说明相关做法为何符合法律规定。
-
-公职律师不应等到被提告才着手解决问题，而应从决定草案阶段便参与审核，包括权限、程序及法律依据等方面，并据此提出独立预警，供职能人士在作出决定前审慎考虑。
-
-民众也将从中受益。当双方都有熟悉法律的人士参与，并以证据进行平等辩论时，审判过程将更加客观，判决也更具说服力。政府依法办事，公职律师就应全力维护；政府做法有误，公职律师则应坦率建议纠正。然而，仅有专业能力还不够。
-
-公职律师需要具备专业独立性，敢于提出领导不愿听到的意见。第24号《决议》第三条第三款明确规定，公职律师应独立、诚实地开展工作，尊重客观事实。
-
-决议还在第8条第1款đ点赋予公职律师保留意见、拒绝执行违法指示的权利；第4条则明确禁止妨碍公职律师履行职责。公职律师的工作原则已经明确，关键在于保护异议声音的机制要得到切实落实。
-
-標籤：胡志明市、公职律师、国会第24号决议、胡志明市司法厅、公职律师制度试点、法律风险预警与纠错、政府决策法律审核、司法公正
 
 
 ---
@@ -1105,28 +1159,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 此次签署谅解备忘录是在老挝南部研究开发大型可再生能源项目的重要开端，有助于实现电源多元化，并推动越老双边能源合作朝着绿色、可持续和高效方向发展。
 
 標籤：越南、老挝、老挝中央投资促进与管理委员会、越老电力股份公司（VIETLAOPOWER）、阿速坡省、太阳能发电项目、储能电池系统（BESS）、输电线路、水电站、可再生能源项目
-
-
----
-### 澳大利亚内政部遭网络攻击，该国接连发生网络安全事件
-
-*2026-12-20 15:59｜辉国*
-
-12月20日，澳大利亚内政部表示，该单位正在应对一起针对若干在线服务的网络攻击事件。此次攻击发生之际，澳大利亚正接连记录到多起针对大型机构和企业的网络安全事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fnhung-sieu-thi-ban-le-cua-australia-tro-thanh-muc-tieu-cua-cac-vu-tan-cong-mang-915-2343.jpeg&q=75"></div><p align="center"><em>澳大利亚多家零售超市成为网络攻击的目标。图：澳大利亚广播公司</em></p>
-
-澳大利亚内政部已采取多项替代方案，确保民众在调查期间仍能继续使用受影响的服务，同时已将若干在线服务转入离线状态。
-
-同日，澳大利亚外交和贸易部助理部长马特·蒂斯特尔思韦特（Matt Thistlethwaite）在澳大利亚News24频道发表讲话时警告称，近期针对全国零售企业的网络攻击浪潮呈上升趋势，令人尤为担忧。他还对企业过度收集消费者个人数据的做法提出了质疑。
-
-蒂斯特尔思韦特助理部长表示，澳大利亚政府正着力收紧网络安全监管规定，包括为智能设备设定最低安全标准，以及强制要求企业在客户数据遭到泄露时必须履行通报义务。
-
-就在澳大利亚官员发出上述警告前，折扣连锁超市阿尔迪（Aldi）于12月19日证实发生一起网络安全事件，导致部分内部应用程式及供应商系统运行中断。阿尔迪代表强调，该事件并未波及供应链及客户数据。
-
-此前，连锁超市凯马特（Kmart）也曾证实，由于为全球数万家零售商提供服务的电子商务公司Yotpo遭遇网络攻击，导致该超市的客户数据被非法窃取。
-
-標籤：澳大利亚、澳大利亚外交和贸易部助理部长、马特·蒂斯特尔思韦特（Matt Thistlethwaite）、连锁超市凯马特（Kmart）、折扣连锁超市阿尔迪（Aldi）、网络安全、澳大利亚内政部、网络攻击
 
 
 ---
@@ -1523,25 +1555,3 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 脂肪肝人群减少糕点、甜饮、加工肉制品，多选燕麦、杂粮、蔬果、奶制品。
 
 標籤：健康饮食、早餐、脂肪肝、控血脂、胆固醇、蛋白质、膳食纤维、维生素、营养素、碳水化合物
-
-
----
-### 高龄人免费医保：减轻晚年医疗费用负担
-
-*2026-12-19 11:44｜明南*
-
-在有效落实为65岁至未满75岁人群提供100%医保缴费补助政策后，胡志明市将从2027年1月1日起，进一步扩大补助范围，惠及60岁至未满65岁人群。这项政策有助于减轻高龄人的诊病就医费用负担，体现本市对民众切实的关怀与照护。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fkhamsuckhoe-nguoi-cao-tuoi-8943-3141.jpg&q=75"></div><p align="center"><em>胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智</em></p>
-
-据胡志明市卫生厅统计，2026年前10个月，全市60岁至未满65岁人群产生约130万次医保诊疗，医保基金支付的总费用超过1万2210亿元。患者大多接受高血压、心血管疾病、糖尿病及血脂异常等慢性疾病治疗。
-
-黄明晋博士、医生告知：“目前，全市60岁至未满65岁人群超过57万3700人，其中超过40万7300人有常住登记。经审核，预计有19万5918人符合新政策的受惠条件。按照现行每人每年136万6200元的医保缴费标准，预计市财政预算每年要部署约2676亿元用于落实这项政策。”
-
-持有医保卡有助于减轻患者的经济压力，让他们能够更经常地接受健康护理。陈文卿二级专科医生分享说：“100%医保缴费补助政策也有助于减轻家中有年迈父母家庭的经济负担，尤其是低收入家庭。因获得医保缴费补助及医疗费用减少而节省下来的资金，可用于其他基本生活需求开销，从而改善生活质量。”
-
-截至2026年10月底，胡志明市已根据2025年第56号《决议》，为36万5476名65岁至未满75岁人群提供100%医保缴费补助，每年相应经费约为4993亿元。
-
-2026年前10个月，该群体共产生208万次医保诊疗，医保基金支付的总费用超过1万8680亿元。
-
-標籤：胡志明市、高龄人医保、60岁至未满65岁人群免费医保、全额医保缴费补助、本市财政预算、免费医保卡、全民医保覆盖、医保基金、高龄人健康照护
