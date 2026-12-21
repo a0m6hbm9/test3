@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T19:52:01+00:00</updated>
+  <updated>2026-12-21T20:08:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396</id>
+    <title>Police investigate fatal shooting in Geelong</title>
+    <updated>2026-12-21T20:08:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Victoria Police are searching for those involved in a fatal shooting in Geelong.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396"/>
+    <summary>Victoria Police are searching for those involved in a fatal shooting in Geelong.</summary>
+    <category term="Crime"/>
+    <published>2026-12-21T20:08:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716</id>
+    <title>Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation</title>
+    <updated>2026-12-21T20:01:29+00:00</updated>
+    <author>
+      <name>Emily Doak</name>
+    </author>
+    <content type="html"><![CDATA[<p>Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716"/>
+    <summary>Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.</summary>
+    <category term="Community and Cultural Events"/>
+    <category term="Churches"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-21T20:01:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434</id>
     <title>Lauren Jackson to be inducted into FIBA Hall of Fame</title>
@@ -353,33 +380,5 @@
     <category term="Movies"/>
     <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-21T17:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278</id>
-    <title>Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'</title>
-    <updated>2026-12-21T15:25:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278"/>
-    <summary>The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.</summary>
-    <category term="Royalty"/>
-    <category term="Courts"/>
-    <category term="Law, Crime and Justice"/>
-    <published>2026-12-21T15:25:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/joanne-young-husband-sentenced-for-rape/107526130</id>
-    <title>Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life</title>
-    <updated>2026-12-21T14:53:34+00:00</updated>
-    <author>
-      <name>Bridget Rollason</name>
-    </author>
-    <content type="html"><![CDATA[<p>British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/joanne-young-husband-sentenced-for-rape/107526130"/>
-    <summary>British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.</summary>
-    <category term="Courts"/>
-    <category term="Sexual Offences"/>
-    <published>2026-12-21T14:53:34+00:00</published>
   </entry>
 </feed>

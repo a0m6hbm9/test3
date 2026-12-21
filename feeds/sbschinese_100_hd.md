@@ -220,7 +220,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:32 pm
 
-Updated 21 hrs ago, 9:27 am
+Updated 22 hrs ago, 9:27 am
 
 Presented by Aaron Wan
 
@@ -296,7 +296,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理外訪行程或與新州州選於同一個月進行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/5d/c3/1e9e632140f99ae2e001aadcbcf9/anthony-albanese-eu-trade-deal.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F5d%2Fc3%2F1e9e632140f99ae2e001aadcbcf9%2Fanthony-albanese-eu-trade-deal.jpg&q=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
 
 Albanese revealed his plans at the G20 summit in Florida. Source: AAP / Lukas Coch
 
@@ -570,7 +570,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
 

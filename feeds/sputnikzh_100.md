@@ -1656,6 +1656,44 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 普京：独联体内部贸易的积极发展势头有助于独联体国家的经济增长
+
+*2026-12-22 04:27｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+普京：独联体内部贸易的积极发展势头有助于独联体国家的经济增长
+
+俄罗斯卫星通讯社莫斯科电 俄罗斯总统弗拉基米尔·普京表示，独联体内部贸易的积极发展势头有助于独联体国家的经济增长。 2026年12月22日, 俄罗斯卫星通讯社
+
+2026-12-22T04:27+0800
+
+独联体领导人非正式峰会于周一在圣彼得堡开幕。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+国际, 俄罗斯, 普京, 独联体, 发展
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科电 俄罗斯总统弗拉基米尔·普京表示，独联体内部贸易的积极发展势头有助于独联体国家的经济增长。
+
+在独联体国家元首非正式会议上表示：“贸易的积极发展势头无疑有助于独联体国家的经济增长，并提高人民的生活水平。”
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/05/12/1050386906_0:214:2000:1014_1920x0_80_0_0_93e6d7b54e1849194901e2677af7781e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京呼吁取消独联体国家的贸易壁垒，以实现贸易显著增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+普京呼吁取消独联体国家的贸易壁垒，以实现贸易显著增长
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、俄罗斯、普京、独联体、发展
+
+
+---
 ### 普京呼吁取消独联体国家的贸易壁垒，以实现贸易显著增长
 
 *2026-12-22 01:35｜俄罗斯卫星通讯社*
@@ -1666,7 +1704,7 @@ MIA „Rossiya Segodnya“
 
 普京总统表示，“我相信，这一数字还有可能更高。为了实现这一目标，必须取消贸易壁垒，简化过境和海关手续。我们还必须通过建立联合生产链和发展产业合作，尤其是在知识密集型和数字领域，包括人工智能的应用，来加强我们各国的技术自主权。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657504_0%3A1%3A2974%3A1191_1920x0_80_0_0_0c2efede8ba7e7f4ae822e1157162b9c.jpg&q=75"></div><p align="center"><em>普京称发展与独联体国家的合作是俄罗斯的首要任务。 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657504_0:1:2974:1191_1920x0_80_0_0_0c2efede8ba7e7f4ae822e1157162b9c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京称发展与独联体国家的合作是俄罗斯的首要任务。 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京称发展与独联体国家的合作是俄罗斯的首要任务
 
@@ -1694,7 +1732,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Grigoriy Sysoev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074583703_0%3A38%3A1024%3A614_1920x0_80_0_0_dc307a9daca4d6c78a5d0c068b5b7a8a.jpg&q=75"></div><p align="center"><em>普京提议在独联体非正式峰会上制定未来发展规划 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074583703_0:38:1024:614_1920x0_80_0_0_dc307a9daca4d6c78a5d0c068b5b7a8a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京提议在独联体非正式峰会上制定未来发展规划 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月21日电 俄罗斯总统弗拉基米尔·普京提议在独联体非正式峰会上制定未来发展规划并讨论当前国际问题。
 
@@ -1724,7 +1762,7 @@ MIA „Rossiya Segodnya“
 
 2026年前九个月，两国贸易额增长19%，达到97亿美元。迄今为止，俄乌两国重大合作项目总额已超过500亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101383%2F53%2F1013835394_0%3A376%3A3240%3A1672_1920x0_80_0_0_e09c6a9983d064fac5856371017bb817.jpg&q=75"></div><p align="center"><em>普京：俄罗斯与独联体国家开展和平利用原子能领域合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101383/53/1013835394_0:376:3240:1672_1920x0_80_0_0_e09c6a9983d064fac5856371017bb817.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：俄罗斯与独联体国家开展和平利用原子能领域合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：俄罗斯与独联体国家开展和平利用原子能领域合作
 
@@ -1744,7 +1782,7 @@ MIA „Rossiya Segodnya“
 
 目前，俄罗斯国家原子能公司正参与乌兹别克斯坦首座核电站的建设。乌兹别克斯坦计划与合作伙伴讨论在该国建设第二座核电站的事宜，同时还制定了建设第三座核电站的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F1a%2F1069081038_0%3A326%3A3328%3A1657_1920x0_80_0_0_e8ea4556d32bcd7a11bc823abfc5f350.jpg&q=75"></div><p align="center"><em>独联体秘书长谢尔盖·列别杰夫 - 俄罗斯卫星通讯社, 1920, 11.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/1a/1069081038_0:326:3328:1657_1920x0_80_0_0_e8ea4556d32bcd7a11bc823abfc5f350.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>独联体秘书长谢尔盖·列别杰夫 - 俄罗斯卫星通讯社, 1920, 11.11.2026</em></p>
 
 独联体秘书长：在世界局势变化背景下，集安组织、独联体和上合组织的协作作用不断上升
 
@@ -1762,7 +1800,7 @@ MIA „Rossiya Segodnya“
 
 杜多罗夫在接受Business FM电台采访时说：“今年，'Teledroid'项目中的一台机器人被送往国际空间站，该机器人将于明年年初开始工作。实际上，从1月3日开始，机器人在国际空间站内部的启用将开始。国际空间站外进入太空的工作将于2月开始。这是一个独特的项目，已经开发了四年多”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F0d%2F1033681047_0%3A160%3A1201%3A640_1920x0_80_0_0_97f9dd919542d853cb1fae99451e1d21.jpg&q=75"></div><p align="center"><em>俄“进步”号货运飞船将用于舱外作业的机器人送到国际空间站 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/05/0d/1033681047_0:160:1201:640_1920x0_80_0_0_97f9dd919542d853cb1fae99451e1d21.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄“进步”号货运飞船将用于舱外作业的机器人送到国际空间站 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
 
 俄“进步”号货运飞船将用于舱外作业的机器人送到国际空间站
 
@@ -1780,7 +1818,7 @@ MIA „Rossiya Segodnya“
 
 此前，网上出现了一份法国总统马克龙与英国首相伯纳姆谈话的文字记录。双方讨论了拖延谈判以及将乌克兰冲突延长至2029年的意图。此外，双方还讨论了夺取加里宁格勒和克里米亚，以及剥夺俄罗斯通往地中海的通道。鉴于此，驻俄罗斯大使12月4日被召至俄罗斯外交部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102242%2F04%2F1022420428_0%3A86%3A1024%3A496_1920x0_80_0_0_b5dcb85568381635f8edc75f82552db2.jpg&q=75"></div><p align="center"><em>俄对外情报局局长：法国和英国确实有意迈出走向战争的一步 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102242/04/1022420428_0:86:1024:496_1920x0_80_0_0_b5dcb85568381635f8edc75f82552db2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：法国和英国确实有意迈出走向战争的一步 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄对外情报局局长：法国和英国确实有意迈出走向战争的一步
 
@@ -1800,7 +1838,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金强调，俄罗斯对外情报局获取大量有关欧洲国家为全面冲突做准备的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1b%2F1072492089_0%3A184%3A3003%3A1385_1920x0_80_0_0_f8dab3c40cfd8c6b7a8aa2c6291f5aae.jpg.webp&q=75"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1b/1072492089_0:184:3003:1385_1920x0_80_0_0_fe9ddaf1fa8a20a78e054ccd15ff1f75.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
 
 佩斯科夫：英法两国领导人正在制定针对俄罗斯的侵略性计划 这已不仅仅是单纯讨论
 
@@ -1828,13 +1866,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A160%3A3072%3A1888_1920x0_80_0_0_79d6dff2433e466bec3468d4fd5c3a8a.jpg&q=75"></div><p align="center"><em>俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:160:3072:1888_1920x0_80_0_0_79d6dff2433e466bec3468d4fd5c3a8a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金回答卫星通讯社记者提问时表示，该机构获取大量有关欧洲国家为与俄罗斯发生全面冲突做准备的信息。
 
 此前，网上出现了一份法国总统马克龙与英国首相伯纳姆谈话的文字记录。双方讨论了拖延谈判以及将冲突延长至2029年的意图。此外，双方还讨论了夺取加里宁格勒和克里米亚，以及剥夺俄罗斯通往地中海的通道等问题。鉴于此，法国和英国驻俄罗斯大使于12月4日被召至俄罗斯外交部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F17%2F1057907565_0%3A440%3A3049%3A1660_1920x0_80_0_0_b59a6a08dbac3818b3f6973755a0839f.jpg&q=75"></div><p align="center"><em>俄对外情报局局长：欧洲将乌克兰当作与俄罗斯进行武装对抗的前沿试验场 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/17/1057907565_0:440:3049:1660_1920x0_80_0_0_b59a6a08dbac3818b3f6973755a0839f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：欧洲将乌克兰当作与俄罗斯进行武装对抗的前沿试验场 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄对外情报局局长：欧洲将乌克兰当作与俄罗斯进行武装对抗的前沿试验场
 
@@ -1858,7 +1896,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金强调：“西方企图在格鲁吉亚组织另一场‘颜色革命’的持续行径，遭到骄傲的格鲁吉亚人民和格鲁吉亚政府的顽强抵抗。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_a091ac524e42adf230c110168d3e6e9a.jpg&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -1878,7 +1916,7 @@ MIA „Rossiya Segodnya“
 
 据俄罗斯国防部信息，新年和圣诞节期间，在特别军事行动区将实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间，在整条前线上实施停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -1906,13 +1944,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A43%3A1025%3A619_1920x0_80_0_0_7a28964838d6803543e15fce8189eefe.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:43:1025:619_1920x0_80_0_0_7a28964838d6803543e15fce8189eefe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯总统新闻秘书佩斯科夫表示，俄方对乌克兰问题三方谈判保持开放，希望新年节日后继续进行谈判。
 
 佩斯科夫向俄罗斯电视台说：“俄罗斯对三方形式的立场仍然保持开放。我方认为这一形式非常重要。谈判代表正在继续付出努力，我方对此表示欢迎。因此我方希望，在新年节日结束后的一段时间内，这一形式（谈判——编注）能够得以继续。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259551_0%3A26%3A321%3A154_1920x0_80_0_0_fcaa9209666870cf2e27c9da9ad6b02e.jpg&q=75"></div><p align="center"><em>俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259551_0:26:321:154_1920x0_80_0_0_fcaa9209666870cf2e27c9da9ad6b02e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判
 
@@ -1934,7 +1972,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫还表示：“此前在莫斯科商定，埃里温方面在一年内做出决定，是否确定未来的方向。就让他们做决定吧。参与的优势很明显，其他的事宜我不清楚。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071633982_0%3A249%3A1840%3A985_1920x0_80_0_0_c7a0d3df2c5f90f6347096ea54952f99.jpg&q=75"></div><p align="center"><em>亚美尼亚总理：亚方计划于2027年举行宪法和涉欧亚经济联盟问题公投 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/06/02/1071633982_0:249:1840:985_1920x0_80_0_0_c7a0d3df2c5f90f6347096ea54952f99.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚总理：亚方计划于2027年举行宪法和涉欧亚经济联盟问题公投 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 亚美尼亚总理：亚方计划于2027年举行宪法和涉欧亚经济联盟问题公投
 
@@ -1952,7 +1990,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金在莫斯科举行的第59次独联体国家安全和情报机关领导人理事会会议上说：“最先走上了这条道路，西方向它承诺过‘可加入欧盟’。如今，欧洲将乌克兰当作前沿试验场，用来测试新的军事技术以及与俄罗斯进行武装对抗的方法。显然，下一个轮到的是摩尔多瓦。欧洲也向它承诺过欧洲一体化以及解决领土问题，而现在，我们几乎正在实时目睹摩尔多瓦交出主权，而且它甚至不是交给布鲁塞尔，而是交给布加勒斯特。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1c%2F1069508461_0%3A63%3A768%3A370_1920x0_80_0_0_8f8dd2574580210272e7a8103be0b8f1.png&q=75"></div><p align="center"><em>俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1c/1069508461_0:63:768:370_1920x0_80_0_0_8f8dd2574580210272e7a8103be0b8f1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备
 
@@ -1975,26 +2013,6 @@ MIA „Rossiya Segodnya“
 媒体：尽管北约承认俄罗斯不构成威胁但仍不断扩充军备
 
 標籤：俄罗斯、美国、北约、欧洲、国际
-
-
----
-### 俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备
-
-*2026-12-21 18:46｜更新：2026-12-21 18:47｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金表示，欧洲精英希望在2030年前为与俄罗斯发生大规模军事冲突做好充分准备。
-
-纳雷什金在莫斯科举行的第59次独联体国家安全和情报机关领导人理事会会议上说：“根据欧洲精英的计划，应在2030年前为与俄罗斯发生大规模军事冲突做好充分准备。”俄对外情报局新闻办公室发布了纳雷什金的发言文本。
-
-据纳雷什金表示，欧盟的主要构想文件《欧洲防务未来白皮书》和《欧洲重新武装计划/2030战备计划》为该计划奠定了基础。
-
-纳雷什金指出，英国还将其国防政策转为“长期备战”状态，将2030年定为北约与俄罗斯可能发生冲突的时间界限。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F10%2F1073652164_0%3A608%3A3071%3A1836_1920x0_80_0_0_9160c6ccda9f22367f3129f39e30dd64.jpg&q=75"></div><p align="center"><em>专家：欧洲不太可能有能力对俄罗斯开战 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
-
-美专家：欧洲不太可能具备对俄罗斯开战的能力
-
-標籤：欧洲、俄罗斯、乌克兰、冲突
 
 
 ---
@@ -2084,7 +2102,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2602,7 +2620,7 @@ MIA „Rossiya Segodnya“
 
 欧洲选举超级周期始于11月底从西班牙提前议会选举拉开帷幕，并将持续到2027年。这期间将举行法国总统选举、德国联邦州级议会选举，以及意大利、波兰、希腊、芬兰和斯洛伐克的议会选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:410:3072:1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息
 

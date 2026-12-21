@@ -62,11 +62,11 @@ The University Council says furthers concerns have been raised regarding Lord Ch
 
 
 ---
-### Hormuz ship attacks reach new weekly record
+### Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
 
-*2026-12-21 14:02*
+*2026-12-21 19:58*
 
-Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
+Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 
 
 ---
@@ -78,19 +78,19 @@ It comes after Nvidia's Jensen Huang was grilled by Congress about whether he kn
 
 
 ---
-### Tina Daheley named as new BBC Breakfast host
-
-*2026-12-21 11:00*
-
-The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
-
-
----
 ### Greenland's PM says plan made in case he was seized by US
 
 *2026-12-21 16:47*
 
 Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+
+
+---
+### Tina Daheley named as new BBC Breakfast host
+
+*2026-12-21 11:00*
+
+The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
 
 
 ---
@@ -110,6 +110,14 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
+### Alzheimer's jab trial shows early signs of promise - but experts are cautious
+
+*2026-12-21 14:44*
+
+The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
+
+
+---
 ### Are you using your dehumidifier wrong? Three expert tips to get the most out of them
 
 *2026-12-21 11:45*
@@ -123,14 +131,6 @@ More condensation occurs in cold houses which can lead to problems with damp, mo
 *2026-12-21 05:41*
 
 The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
-
-
----
-### Alzheimer's jab trial shows early signs of promise - but experts are cautious
-
-*2026-12-21 14:44*
-
-The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
 
 
 ---
@@ -182,11 +182,11 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 
 
 ---
-### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+### Hormuz ship attacks reach new weekly record
 
-*2026-12-21 09:41*
+*2026-12-21 14:02*
 
-Services across the bridge have been suspended as officials inspect the structure for damage.
+Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
 
 
 ---
@@ -206,11 +206,19 @@ The AI was meant to optimise computer chips, but it veered off course and began 
 
 
 ---
-### Moment woman calls 999 for 'giant spider' near child's bedroom
+### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
 
-*2026-12-21 14:36*
+*2026-12-21 09:41*
 
-The woman said she "cannot cope" with the spider but was told an officer would not attend.
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
+### Two polar bears killed in Iceland after rare sighting in country
+
+*2026-12-21 18:58*
+
+The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
 
 
 ---
@@ -227,14 +235,6 @@ The US actor also starred in Steven Spielberg's Close Encounters of the Third Ki
 *2026-12-21 12:21*
 
 The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.
-
-
----
-### Beirut port blast judge issues new arrest warrants for former senior officials
-
-*2026-12-21 17:38*
-
-Thirty people, including a former prime minister, have already been summoned to appear before a judge.
 
 
 ---

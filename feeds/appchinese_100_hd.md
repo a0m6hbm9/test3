@@ -946,7 +946,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
 
 巴通社北京12月12日电 9月21日，一辆比亚迪Atto 3在泰国东海岸的罗勇府下线。这是这家中国汽车制造商在两年多一点的时间里，在泰国生产的第10万辆汽车。
 
@@ -984,7 +984,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-02*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP51-291126PM-Islamabad-768x569-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP51-291126PM-Islamabad-768x569-1.jpg&q=75"></div>
 
 在对俄罗斯进行为期四天访问期间，总理在莫斯科会见了来自俄罗斯多所大学的巴基斯坦学生。他表示，2023年6月本届政府上任时，外界普遍担忧巴基斯坦即将面临经济违约。
 
@@ -1016,7 +1016,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-12-01*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-11-27-131933.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-11-27-131933.png&q=75"></div>
 
 巴通社伊斯兰堡11月27日电 一场精彩纷呈的巴基斯坦文化节——2026年巴基斯坦文化节（Lok Mela 2026）于周五在伊斯兰堡盛大开幕，汇聚了来自全国各地的数百名工匠和艺术家。此次文化节由巴基斯坦联邦国家遗产和文化部长奥朗则布·汗·基奇（Aurangzeb Khan Khichi）主持开幕。
 
@@ -1052,7 +1052,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-11-24*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/gold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fgold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif&q=75"></div>
 
 巴通社伊斯兰堡11月24日电据巴基斯坦全境金银珠宝商协会（All Pakistan Sarafa Gems and Jewellers Association）发布的最新价格，周二当地市场金价上涨。其中，24K金每托拉价格上涨1300卢比，达到385,436卢比。 与此同时，10克24K金的价格上涨1115卢比，至330,449卢比；10克22K金的价格则上涨1022卢比，至302,922卢比。
 
@@ -1078,7 +1078,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-26*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Screenshot-2026-10-26-160137-768x422-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-26-160137-768x422-1.png&q=75"></div>
 
 巴通社伊斯兰堡10月26日电 埃塞俄比亚联邦民主共和国驻巴基斯坦特命全权大使奥马尔·侯赛因·奥巴（Oumer Hussein Oba）拜会了巴基斯坦财政部长穆罕默德·奥朗泽布（Muhammad Aurangzeb）参议员。双方就加强两国间的双边贸易、投资以及金融和银行业互联互通等议题进行了探讨。
 
@@ -1096,7 +1096,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-21*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg&q=75"></div>
 
 巴通社德黑兰10月21日电 巴基斯坦驻德黑兰大使馆在经济合作组织文化研究所（ECI）举办了题为“跨越时代的巴基斯坦”的文化展览，旨在展示巴基斯坦丰富的历史文化遗产，及其与周边地区文明之间源远流长的联系。
 
@@ -1120,7 +1120,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-13*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/daanish.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaanish.jpg&q=75"></div>
 
 巴通社伊斯兰堡10月12日的 巴基斯坦总理夏巴兹·谢里夫（Shehbaz Sharif）周一指示有关部门，通过学术界与产业界的有效合作，将伊斯兰堡Daanish IT园区（Daanish IT Park Islamabad）建设成为世界级的科技中心，并将其打造为现代信息技术（IT）生态系统的核心枢纽。
 
@@ -1142,7 +1142,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-01*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/political-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fpolitical-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡10月1日电 巴基斯坦联邦内政部长莫辛·纳克维（Mohsin Naqvi）就中华人民共和国成立77周年向中国领导层及人民表示祝贺，并重申了巴中之间牢固的伙伴关系与友谊。
 
@@ -1172,7 +1172,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-09-29*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/PBS-1-1280x720-2-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FPBS-1-1280x720-2-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
 
@@ -1182,7 +1182,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-08-31*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg&q=75"></div>
 
 巴通社伊斯兰堡8月30日电 巴基斯坦和沙特阿拉伯已达成共识，双方将在未来两年内努力将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元，以深化两国在粮食安全和农业领域的合作。
 

@@ -1,3 +1,13 @@
+### Germany: Resistance is mounting against the far-right AfD's measures
+
+*2026-12-21 20:00*
+
+For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+
+標籤：Germany
+
+
+---
 ### Iceland kills two stray polar bears over public safety concerns
 
 *2026-12-21 19:48*
@@ -75,16 +85,6 @@ Acting President Aleksandar Cupic said he had asked for international assistance
 Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.
 
 標籤：News
-
-
----
-### Germany: Resistance is mounting against the far-right AfD's measures
-
-*2026-12-21 11:51*
-
-For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
-
-標籤：Germany
 
 
 ---

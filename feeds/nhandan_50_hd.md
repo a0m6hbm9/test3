@@ -196,7 +196,7 @@
 
 12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
 
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
 
@@ -616,49 +616,49 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 出席纪念典礼的还有越共中央政治局委员、原政治局委员；越共中央书记处书记、原书记处书记；国家副主席、原国家副主席；政府副总理、原政府副总理；国会副主席、原国会副主席；越共中央委员、原越共中央委员；各部委、行业、团体及中央直辖省市领导。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7/2-8841.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-8841.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLp--Cx6FPSPTHVFWAcycq7%2F2-8841.jpg.avif&q=75"></div><p align="center"><em>2-8841.jpg</em></p>
 
 越共中央总书记、国家主席苏林同党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd/3-4065.jpg.avif"></div><p align="center"><em>3-4065.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd%2F3-4065.jpg.avif&q=75"></div><p align="center"><em>3-4065.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM/4-5524.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>4-5524.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIfr9MNEar0Vk-X0eCJg4eM%2F4-5524.jpg.avif&q=75"></div><p align="center"><em>4-5524.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV/5-5099.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>5-5099.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBIcfH8LxGfy6GdBIbk9ReeV%2F5-5099.jpg.avif&q=75"></div><p align="center"><em>5-5099.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a/6-5051.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>6-5051.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI4f9OgbxCoLjbbhsAdVd2a%2F6-5051.jpg.avif&q=75"></div><p align="center"><em>6-5051.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表出席纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag/7-9354.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>7-9354.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKAl4e8TxHODm-sr2W038ag%2F7-9354.jpg.avif&q=75"></div><p align="center"><em>7-9354.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H/8-2916.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>8-2916.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI4GJheAtOZzSJ9OI0hL4H%2F8-2916.jpg.avif&q=75"></div><p align="center"><em>8-2916.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o/9-8527.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>9-8527.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLCepxmyQurzWxaFXhe0i9o%2F9-8527.jpg.avif&q=75"></div><p align="center"><em>9-8527.jpg</em></p>
 
 青年一代代表出席纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F/10-3592.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>10-3592.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI2falFt69f9dqDTQiGWT2F%2F10-3592.jpg.avif&q=75"></div><p align="center"><em>10-3592.jpg</em></p>
 
 庆祝纪念典礼文艺演出。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1/11-8362.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>11-8362.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1%2F11-8362.jpg.avif&q=75"></div><p align="center"><em>11-8362.jpg</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI/12-5847.jpg.avif"></div><p align="center"><em>12-5847.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI%2F12-5847.jpg.avif&q=75"></div><p align="center"><em>12-5847.jpg</em></p>
 
 越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u/13-8969.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>13-8969.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
 
 越南青年一代代表杨燕如在纪念典礼上发言。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN/14-2664.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>14-2664.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBL-tHbPCSqfHZRt2H8eNgAN%2F14-2664.jpg.avif&q=75"></div><p align="center"><em>14-2664.jpg</em></p>
 
 全国抗战日80周年纪念典礼全景。
 

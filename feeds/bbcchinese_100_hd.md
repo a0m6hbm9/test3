@@ -338,6 +338,8 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 我測試的服務名為OsmO，透過ChatGPT的插件運作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+
 我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 
 我指示它：「打電話給餐廳，問問他們有甚麼純素餐點選擇。」我希望這樣或許能引發一番來回對話。

@@ -66,7 +66,7 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
 
 柬埔寨跨境博弈集團洗錢近180億 刑事局逮在台15嫌
 
@@ -90,7 +90,7 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 海洋委員會海巡署署長張忠龍說：「有了多功能巡際艇加入，岸巡隊在近岸海域，海岸的反應速度會更加快，反應的範圍，也會更加地廣，執法的效能，也會更加地扎實。」過去岸際跟海上勤務分屬不同單位調度，現在移撥成軍指揮跟調度更加靈活，明年元旦開始只要發現海上出現可疑目標，就能立刻通知多功能艇直接出動攔查，大幅縮短反應時間，全力防堵走私或偷渡的非法行為，建構更嚴密的岸海聯防網絡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
 
@@ -278,7 +278,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
 
 標籤：台鐵、台北車站、大廳、北車、移工、黑白格
 
@@ -290,7 +290,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/99/45/55/609945553552749f3bc55b48dd433ac1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
 
@@ -300,7 +300,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/89/aa/8b/9a/89aa8b9aec3a416391fa18fbdc1501ee.webp"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2Faa%2F8b%2F9a%2F89aa8b9aec3a416391fa18fbdc1501ee.webp&q=75"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
@@ -326,11 +326,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 傳接任李四川副手？ 張麗善：明朗化再向大家報告
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114135.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113978.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
 
 標籤：投降、殺警案、投共、翁曉玲
 
@@ -352,11 +352,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114130.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114130.jpg&q=75"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -370,7 +370,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 冬至新吃法！「麥香紅茶煮湯圓」爆紅 網讚：超好吃
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ce/8b/9b/5d/ce8b9b5da5c26c56c007a1b9b49970d1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
 
 明(22)日是冬至，剛好這幾天天氣冷颼颼，不少民眾已經買好湯圓回家做準備。而有網友在Threads上分享新吃法，用「麥香紅茶」當湯底，搭配上湯圓「超好吃」。貼文曝光後引發熱議，不少網友實驗後一致好評，也有人建議可以改用無糖紅茶，才不會太甜。
 
@@ -402,11 +402,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/bf/32/3b/b9/bf323bb91c6244a8e6fc5a8cca457c4c.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F32%2F3b%2Fb9%2Fbf323bb91c6244a8e6fc5a8cca457c4c.webp&q=75"></div>
 
 台南市開放大型重型機車停放路邊機車格 盼提升停車效率
 
@@ -536,7 +536,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 

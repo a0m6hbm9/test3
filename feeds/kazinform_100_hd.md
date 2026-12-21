@@ -972,6 +972,36 @@ Photo credit: Unsplash.com
 
 
 ---
+### 哈萨克斯坦有望成为欧亚之间的重要物流枢纽——专家观点
+
+*2026-12-16 05:38*
+
+05:38, 16 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦旨在提升其在交通与物流领域的能力，并与美国在石油和天然气行业之外的领域开展经济合作。
+
+参与“TRIPP”交通走廊建设、完善过境基础设施以及落实联合生产项目，有望为哈萨克斯坦开辟新的经济机遇。经济研究所世界经济研究中心首席专家阿扎尔·阿里舍娃（Azhar Alisheva）在接受“Jibek Joly”频道采访时表达了上述观点。
+
+据专家介绍，国家元首表示愿意参与TRIPP路线的开发与运营。通过将该路线与“跨里海国际运输路线”（Trans-Caspian International Transport Route）相连，哈萨克斯坦有望获得一条向欧洲运输货物的新通道。
+
+从经济角度来看，该项目提供了进入新市场、降低运输成本以及增加过境收入的机遇。哈萨克斯坦可在货物运输、物流服务提供及基础设施建设等领域参与其中。不过，具体的参与条款将取决于未来的相关协议。
+
+阿里舍娃表示，哈萨克斯坦的过境运输潜力更为巨大。从中国经陆路运往欧洲的货物中，约有85%途经哈萨克斯坦。然而，为了提高货运收入，仅仅将货物从一个国家运送到另一个国家是不够的，还需要提供增值服务。例如，可以发展货物的仓储、分拣、包装和配送等服务。
+
+为实现这一目标，有必要对阿克套港和库鲁克港，以及铁路网、仓储设施和物流中心进行升级改造。通过这种方式，哈萨克斯坦将能够从单纯的过境国转型为连接欧洲与亚洲的重要物流枢纽。这将进而创造吸引投资的机遇，并带来新的就业岗位。
+
+经济研究所首席专家表示，哈萨克斯坦在新的领域与美国开展经济合作也十分重要。
+
+> - 目前，近600家美国公司在我国开展业务。下一步的目标是将合作范围从石油和天然气领域扩展到机械工程、医疗、关键矿物加工、能源和人工智能等领域。例如，未来五年内，我们计划与约翰迪尔公司合作生产至少3000台农业机械。此外，我们还与通用电气医疗集团就哈萨克斯坦医疗设备生产事宜进行了洽谈。-她说。
+
+专家指出，此类项目的意义不仅在于从国外采购成品，更在于哈萨克斯坦国内的生产、新技术的掌握以及专业人才的培养。例如，向中亚国家出口国产医疗设备也有助于经济多元化。
+
+此外，专家还表示，外国投资者可能会对“全民建设”规划框架内的项目感兴趣。建设和升级学校、医院、道路、供水和能源系统将吸引国际投资。同时，引进节能建筑、节水系统和现代建筑技术。
+
+阿里舍娃强调，减少行政壁垒对于商业发展也至关重要。具体而言，有必要简化许可程序，精简过多的文件和报告要求，并推动公共服务的数字化。此外，对于投资者而言，法律法规的稳定性以及明确、易懂的要求也必不可少。同时，还必须确保遵守环境和职业安全标准，并维护国家经济利益。
+
+
+---
 ### 俄罗斯专家评托卡耶夫出席G20峰会：哈萨克斯坦正加速向高科技经济转型
 
 *2026-12-15 22:34*
@@ -1678,7 +1708,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2070,7 +2100,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2297,6 +2327,154 @@ Photo credit: Water Resources Ministry
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/7ac9d920-ae51-426f-bd8f-4b2ab3449010.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4: р</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/75b7f33d-7b9a-4ae3-8bc8-fccfcb9d0774.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 5: а</em></p>
+
+
+---
+### 专访丨阿克尔克·阿斯勒别科娃：译员的专业境界是让交流双方感受不到自己的存在
+
+*2026-12-07 07:57*
+
+掌握汉语、英语、哈萨克语和俄语的青年语言学者、专业译员阿克尔克·阿斯勒别科娃（Ақерке Асылбекова），正是选择这一职业的年轻人之一。曾就读于中国知名高校的她，如今活跃于国际论坛和商务会晤，为推动哈中经贸关系发展贡献着自己的力量。
+
+在多种语言之间自如切换，将发言者的思想准确、自然地传递给听众，是她的专业特长之一。
+
+在接受哈通社记者专访时，阿克尔克·阿斯勒别科娃分享了影响其职业选择的家庭价值观、海外求学经历、同声传译的专业技巧，以及对人工智能时代译员角色和报效祖国等问题的思考。
+
+哈通社记者： 阿克尔克，您是如何进入翻译行业的？是什么促使您选择了这一职业？
+
+阿克尔克·阿斯勒别科娃： 本科阶段，我以优异成绩毕业于复旦大学，所学专业为汉语与商务。获得学士学位后，在父亲的引导下，我进入上海外国语大学学习汉语、俄语和英语专业翻译，并获得翻译硕士学位（MTI）。
+
+刚开始学习时，我发现自己此前掌握的汉语水平与专业译员的要求还有很大差距。此外，我们班除了我之外，还有三名学生。他们都是中国人，而且本科阶段学习的都是翻译和语言学相关专业。
+
+当然，骨子里那股不服输的劲儿不允许我轻言放弃。坚韧本就是我们血液中的一种品质！遇到困难时，我有时会独自躲在角落里哭一场，然后继续学习，直到深夜。
+
+通常，一个专门培养某一语种专业译员的班级只招收四至五名学生。无论是通过考试进入这样的班级，还是顺利完成每一学年的学业，都不是一件容易的事。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/8f9616a5-2c77-4331-be6f-1dcea7730d5e.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: Ақерке Асылбекова</em></p>
+
+Фото Ақерке Асылбекованың жеке архивінен
+
+哈通社记者： 您提到，父亲对您的职业选择产生了重要影响。他身上的哪些品质给予了您力量？一些在海外接受教育的年轻人会选择留在当地发展，您是否也曾有过这样的想法？
+
+阿克尔克·阿斯勒别科娃： 我想把这两个问题放在一起回答。可以说，选择这一职业，在很大程度上是因为我希望追随父亲的脚步。他是哈萨克斯坦获得独立、成为主权国家之初掌握汉语的专业人才之一，至今仍在涉华领域辛勤工作。
+
+从小，我们就看到父亲和他的同事们不计较个人时间，全身心投入工作，忠诚履行自己的职责。在这样的家庭环境中，我们从小便切身体会到了公民责任和爱国担当的真正内涵。
+
+或许正因如此，我和兄弟姐妹们都在完成学业后选择回国工作。
+
+童年的大部分时光在国外度过，与不同民族的孩子一起成长，在完成高等教育、成为一名专业人才后回到祖国，为国家发展尽一份绵薄之力。在我看来，这是忠于自己的初心，也是对父母的尊重。
+
+哈通社记者： 能否分享一些您在职业翻译生涯中印象深刻的有趣经历？
+
+阿克尔克·阿斯勒别科娃： 第一次以专业译员的身份走进同声传译间，恰逢我的生日。我把那次经历视为一份特别的生日礼物。
+
+在上海外国语大学高级翻译学院成立20周年之际，学校举办了一场以人工智能时代的翻译职业为主题的国际会议，并委托我代表学校承担同声传译工作。
+
+在此之前，我只在课堂上使用过同声传译设备。对当时的我而言，同传间就像一个与外界隔绝的小小空间。因此，这项任务既是一份意外的惊喜，也是一次巨大的考验。
+
+无论接受过多少专业训练、进行了多少次练习，真正走上工作岗位时，身边已不再有老师帮助你纠正错误。独自承担责任的感受是完全不同的。
+
+看着面前的麦克风，一边聆听同传间外发言者的讲话，一边紧跟其表达节奏，在不曲解原意的前提下，将每一句话清晰、坚定地传递出去，难免会让人感到紧张。
+
+这种紧张其实很正常，因为它体现了一个人对自身职责的责任感。
+
+另一次令我印象深刻的经历发生在2024年国际大学翻译学院联合会（CIUTI）年会上。
+
+当天，我和同事负责汉语至俄语的同声传译工作，会议同时还提供另外五种语言的翻译服务。突然，我们的耳机里同时传来了汉语和法语两个声道的声音。
+
+我们立即意识到设备出现了技术故障。但由于会议仍在进行，翻译工作不能中断。
+
+起初，我努力排除法语声道的干扰，继续根据汉语内容进行翻译。随后，我切换至英语声道，通过英语进行翻译，直至技术故障得到排除。
+
+在这样的情况下，最重要的是保持冷静，迅速找到解决办法。最好能够做到让正在收听翻译的听众完全察觉不到技术故障的存在。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/b98ad1fb-13e5-407a-a6b3-a2ea49e95163.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 2: Ақерке Асылбекова</em></p>
+
+哈通社记者： 熟练掌握多种语言，是否就足以成为一名专业译员？同声传译有哪些独特之处？
+
+阿克尔克·阿斯勒别科娃： 总体而言，要想达到较高的外语水平，在使用这一语言的人群中生活一段时间，对译员而言是最理想的学习方式。
+
+因为你始终生活在两种不同的文化环境中。久而久之，你所理解的将不仅仅是词语本身，还包括语调、停顿，甚至尴尬的沉默背后所蕴含的情绪。
+
+在翻译过程中，发言者当时的身体和情绪状态，以及会议场所的技术设备条件，也都十分重要。
+
+有时，当你听到发言者一句话的开头，而尚不清楚后半句内容时，大脑已经不由自主地开始预测这句话的结尾。能否在不偏离发言者核心思想的前提下，将内容流畅地传递给听众，并在必要时及时对译文作出调整，也取决于译员对相关议题的熟悉程度。
+
+译员的音色和沉稳传递信息的能力，会直接影响现场听众对所讨论议题的兴趣。有时，即便议题本身十分有趣，不恰当的表达方式也可能让听众感到乏味。
+
+因此，翻译行业流传着一句玩笑话：“任何人都不可能比自己的译员更聪明。”
+
+事实上，无论何种层级的谈判，译员的专业素养都会在相当程度上影响谈判成效。
+
+例如，2026年11月12日，俄罗斯总统弗拉基米尔·普京在克里姆林宫会见美国代表史蒂夫·威特科夫和贾里德·库什纳时，俄罗斯译员阿列克谢·萨德科夫的表现就值得关注。
+
+从社交媒体上流传的视频中，可以观察到这名译员在传递信息时如何运用语调和肢体语言。
+
+从专业角度来看，这类案例说明，译员不仅要准确传递语言本身的含义，还要准确传达发言者的语调和情感色彩。在这一过程中，既不能曲解发言者的原意，也不能掺杂个人观点。
+
+交替传译则有其自身的特点。在翻译过程中，你可以使用只有自己能够理解的特殊符号，将信息中的关键内容记录在纸上。
+
+由于译员就坐或站在发言者身旁，无论是自身表现出的自信，还是声音中流露出的紧张情绪，交流双方都能够清楚地感受到。
+
+在这种情况下，译员不仅需要传递语言信息，还需要帮助双方准确理解彼此的意思。因为翻译过程中出现的误解，可能影响谈判结果。
+
+从这一角度而言，曼彻斯特大学教授莫娜·贝克有关翻译伦理和叙事理论的著作，已经成为我经常翻阅的专业书籍。
+
+译员必须深入理解所翻译的议题，同时充分考虑交流双方的文化和语言特点。在参与哈萨克斯坦与中国各领域合作谈判的翻译工作时，我对此有着尤为深刻的体会。
+
+即使是拥有数十年从业经验的资深译员，也坦言有时仍无法对自己的工作完全满意。我非常理解这种感受。
+
+因为每次完成翻译工作后，你都会不由自主地回想会议中提到的重要观点，反复琢磨哪些词句还可以表达得更加准确。有时甚至会在心里责备自己。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-05/b64e3222-6add-472a-b52d-5139d30b77bf.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: Ақерке Асылбекова</em></p>
+
+哈通社记者： 当前，人工智能技术正在迅速发展。未来，人工智能能否取代专业译员？
+
+阿克尔克·阿斯勒别科娃： 在翻译过程中，尤其是同声传译过程中，人类大脑需要同时完成多项任务，包括接收信息、记忆信息、分析其含义，并在保留发言者情感色彩的同时，用另一种语言准确地表达出来。
+
+同声传译是一项在心理和生理层面都需要投入大量精力的工作。专业译员必须清晰地听取发言者的讲话，并在尽可能不落后于其表达节奏的情况下完成翻译。
+
+如今，人工智能系统逐年完善，并开始广泛应用于翻译领域。
+
+然而，在理解人的情绪、不同民族的语言特点、固定表达和言外之意，以及准确传达发言者真正想要表达的思想等方面，人工智能仍可能面临一定困难。
+
+曾指导我学习翻译技巧的上海外国语大学教授、我的老师李磊荣（俄文名维克托）经常教导我们：
+
+> 在翻译过程中，听众应当感觉自己正在与发言者直接交流。译员的专业水平，体现在能否让交流双方感受不到自己的存在，同时将发言者的思想准确、自然地传递给听众。翻译过程中出现过长的停顿，会让听众感到不知所措，打乱交流节奏，进而削弱其与发言者交流的体验。
+
+每个行业都有自己的佼佼者，而真正的专业水平是多年实践积累的结果。
+
+当然，要成为一名优秀的专业人才，必须具备持之以恒的精神。你需要阅读不同领域的学术文章，持续关注每日资讯，不断充实和更新自己的知识储备。
+
+哈通社记者： 作为一名曾在海外求学并积累专业经验的人才，您希望向哈萨克斯坦青年提出哪些建议？
+
+阿克尔克·阿斯勒别科娃： 今年，我们迎来哈萨克斯坦独立35周年。
+
+在国家元首哈斯穆-卓玛尔特·托卡耶夫的倡议下，哈萨克斯坦青年如今有机会学习符合新时代需求的专业，并在国内接受世界一流高校教育项目提供的优质教育。
+
+国家所创造的这些条件，并非每个国家都能够做到。正是得益于独立，我们才能自由地接受教育，并根据自身能力充分利用这些机会。
+
+一个国家能否实现发展、走向强大和富裕，不仅取决于人口数量，更取决于国民接受教育的质量。一个受过良好教育的社会，始终能够营造文明、世俗的社会环境。
+
+老一辈人带领国家走过了诸多艰难时期，在维护社会团结和国家认同的同时，将祖国建设至今天的模样。
+
+我希望，未来能够有越来越多心系国家、勇于承担责任、忠诚服务祖国的年轻人，接过老一辈人肩上的重担。
+
+哈通社记者： 阿克尔克，翻译是您的主要职业吗？目前您还从事哪些方面的工作？未来是否有进入国家机关工作的计划？
+
+阿克尔克·阿斯勒别科娃： 翻译工作与我目前从事的职业密切相关。
+
+目前，我在中国国际贸易促进委员会（CCPIT）驻阿斯塔纳机构工作，担任负责对外联络与业务发展的经理。
+
+在日常工作中，我主要负责协调哈萨克斯坦与中国工商界之间的联系。围绕推动两国经贸及投资合作，我们与相关政府机构保持着密切合作。
+
+当然，目前我也收到了一些进入国家机关工作的邀请，并会对这些机会予以考虑。
+
+不过，通过现阶段的工作，我能够为推动哈中双边关系发展作出切实贡献。我希望继续在这一领域积累和提升自己的专业经验。
+
+一个人的职业生涯不一定局限于某一个领域。未来，如果国家机关能够提供与我的专业知识和工作经验相匹配的岗位，我也愿意予以考虑。
+
+哈通社记者： 感谢您接受采访！
 
 
 ---
@@ -2586,17 +2764,23 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
 ### 阿塞拜疆和格鲁吉亚将货运列车跨境通行时间缩短近一半
 
-*2026-08-04 09:31｜木合塔尔 木拉提*
+*2026-08-04 09:31*
+
+中文
+
+* 分析
+
+09:31, 04 8月 2026
 
 （哈萨克国际通讯社讯） 阿塞拜疆和格鲁吉亚日前就优化铁路跨境运输流程达成一系列协议，预计可将货运列车通过两国边境的时间缩短近一半，并进一步提升中间走廊国际运输线路的物流效率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007142857im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-03%2F6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp&q=75"></div><p align="center"><em>Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-03/6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
 
 Фото: Азертадж
 
@@ -2613,6 +2797,8 @@ Photo credit: Water Resources Ministry
 此前有消息称，格鲁吉亚和土耳其已正式启用货运电子许可证系统。
 
 此外，哈通社此前还曾报道，格鲁吉亚计划建设一条通往阿塞拜疆和亚美尼亚边境的高速公路。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -2644,7 +2830,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2724,7 +2910,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2870,7 +3056,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2904,7 +3090,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2978,7 +3164,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3021,6 +3207,44 @@ Photo credit: Anadolu Agency
 达娜 努尔巴克提 编译
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+
+
+---
+### 国际油价周初上涨 哈萨克斯坦三大城市最新燃油价格一览
+
+*2026-12-21 09:54*
+
+中文
+
+* 分析
+
+09:54, 21 12月 2026
+
+（哈萨克国际通讯社讯）12月21日，国际原油价格在本周首个交易日走高。受中东地区局势及能源运输安全风险影响，布伦特、WTI和俄罗斯乌拉尔原油价格均出现不同程度上涨。与此同时，哈萨克斯坦国内燃油零售价格因地区及加油站不同而有所差异。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/c0f78d2e-b7e8-48f2-97cc-d34f5cb1b496.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: цены на бензин</em></p>
+
+Фото: Kazinform/ ИИ
+
+据Oilprice.com网站数据，布伦特（Brent）原油期货价格上涨0.66%，至每桶90.61美元；美国西得克萨斯中质原油（WTI）价格上涨0.74%，至每桶81.29美元；俄罗斯乌拉尔（Urals）原油价格上涨3.94%，至每桶67.82美元。
+
+油气基础设施及油轮遭袭事件推动国际油价上涨，霍尔木兹海峡航运安全风险仍然存在。
+
+此前，也门胡塞武装对沙特阿拉伯吉达市一处天然气设施发动袭击。沙特防御部队拦截并摧毁了胡塞武装发射的两枚弹道导弹。
+
+伊朗总统马苏德·佩泽希齐扬表示，即使海上石油运输通道完全受阻，伊朗仍计划通过替代路线继续出口石油。
+
+伊朗大部分石油传统上经波斯湾和霍尔木兹海峡通过海运出口。美国实施的海上封锁旨在限制船舶进入伊朗港口，进一步加大了能源运输难度。
+
+哈萨克斯坦国内方面，截至12月21日，阿斯塔纳、阿拉木图和奇姆肯特三大城市各类燃油零售价格如下：
+
+| 燃油种类 | 阿斯塔纳 | 阿拉木图 | 奇姆肯特 | | --- | --- | --- | --- | | 92号汽油 | 258–261 | 253–267 | 237–253 | | 95号汽油 | 316–321 | 322–332 | 305–307 | | 98号汽油 | 355–365 | 362–380 | 348–350 | | 柴油 | 355 | 358–363 | 354–361 | | 车用液化气 | 112 | 112 | 102 |
+
+_单位：坚戈/升。_
+
+从三大城市的燃油价格来看，奇姆肯特各标号汽油及车用液化气价格相对较低。其中，92号汽油最低售价为每升237坚戈，95号汽油最低售价为每升305坚戈，车用液化气售价为每升102坚戈。阿拉木图98号汽油最高售价则达到每升380坚戈。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -3114,6 +3338,44 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 
 ---
+### 托卡耶夫总统会见约旦国王阿卜杜拉二世
+
+*2026-12-06 22:12*
+
+22:12, 06 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
+
+托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
+
+国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
+
+Фото: Ақорда
+
+托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
+
+国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+Фото: Акорда
+
+托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
+
+阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
+
+约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
+
+此外，双方还就两国合作的一系列议题交换了意见。
+
+
+---
 ### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
 
 *2026-10-28 10:58*
@@ -3138,7 +3400,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3164,7 +3426,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261111112342im_/https:/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&quality=75"></div>
 
 Фото: Акорда
 
@@ -3396,11 +3658,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 国家元首向乌兹别克斯坦总统致以生日祝贺
 
-*2026-07-24 13:12｜更新：2026-07-24 13:46｜达娜 努尔巴克提*
+*2026-07-24 13:12*
+
+中文
+
+* 分析
+
+13:12, 24 7月 2026
 
 （哈萨克国际通讯社讯） 哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫24日同乌兹别克斯坦总统沙夫卡特·米尔济约耶夫通电话，并向其致以生日祝福，祝愿他在造福兄弟般的乌兹别克斯坦人民的国家治理事业中不断取得新成就。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010040516im_/https:/img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp?w=1200&quality=75"></div><p align="center"><em>Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -3412,7 +3680,9 @@ Legacy multi-author rendering via news.Authors removed
 
 两国元首还就地区和国际热点问题交换意见，并商定了下一阶段双边会晤安排。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3518,11 +3788,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 托卡耶夫总统致电祝贺埃及革命日
 
-*2026-07-23 12:35｜更新：2026-07-23 12:35｜达娜 努尔巴克提*
+*2026-07-23 12:35*
+
+中文
+
+* 分析
+
+12:35, 23 7月 2026
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007134326im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=1200&quality=75"></div><p align="center"><em>Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3530,7 +3806,9 @@ Legacy multi-author rendering via news.Authors removed
 
 托卡耶夫祝愿塞西总统在履职过程中取得更大成就，并祝愿埃及人民幸福安康、国家繁荣昌盛。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---

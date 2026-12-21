@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T19:48:00+00:00</updated>
+  <updated>2026-12-21T20:00:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
+    <updated>2026-12-21T20:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf"/>
+    <summary>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
+    <category term="Germany"/>
+    <published>2026-12-21T20:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf</id>
     <title>Iceland kills two stray polar bears over public safety concerns</title>
@@ -97,17 +108,6 @@
     <summary>Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.</summary>
     <category term="News"/>
     <published>2026-12-21T12:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
-    <updated>2026-12-21T11:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf"/>
-    <summary>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
-    <category term="Germany"/>
-    <published>2026-12-21T11:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf</id>

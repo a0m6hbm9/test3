@@ -1,3 +1,23 @@
+### Police investigate fatal shooting in Geelong
+
+*2026-12-21 20:08*
+
+Victoria Police are searching for those involved in a fatal shooting in Geelong.
+
+標籤：Crime
+
+
+---
+### Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation
+
+*2026-12-21 20:01｜Emily Doak*
+
+Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.
+
+標籤：Community and Cultural Events、Churches、Rural and Remote Communities
+
+
+---
 ### Lauren Jackson to be inducted into FIBA Hall of Fame
 
 *2026-12-21 19:52*
@@ -225,23 +245,3 @@ Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide
 From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
 
 標籤：Movies、Arts, Culture and Entertainment
-
-
----
-### Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'
-
-*2026-12-21 15:25*
-
-The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.
-
-標籤：Royalty、Courts、Law, Crime and Justice
-
-
----
-### Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life
-
-*2026-12-21 14:53｜Bridget Rollason*
-
-British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.
-
-標籤：Courts、Sexual Offences
