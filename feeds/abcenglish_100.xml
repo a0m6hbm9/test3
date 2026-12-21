@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T07:36:19+00:00</updated>
+  <updated>2026-12-21T07:51:14+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,11 +11,40 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166</id>
+    <title>Woman accused of repeatedly running over man with car granted bail</title>
+    <updated>2026-12-21T07:51:14+00:00</updated>
+    <author>
+      <name>Mya Kordic</name>
+    </author>
+    <content type="html"><![CDATA[<p>A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166"/>
+    <summary>A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.</summary>
+    <category term="Domestic Violence"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-21T07:51:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/schoolies-bashing-victim-traumatic-brain-injury/107525692</id>
+    <title>Mum of schoolies bashing victim shares 'heartbreaking' update</title>
+    <updated>2026-12-21T07:50:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/schoolies-bashing-victim-traumatic-brain-injury/107525692"/>
+    <summary>The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.</summary>
+    <category term="Assault"/>
+    <category term="Law, Crime and Justice"/>
+    <category term="Crime"/>
+    <published>2026-12-21T07:50:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208</id>
     <title>AI used to detect crime in real time amid fears of 'Big Brother' surveillance</title>
     <updated>2026-12-21T07:36:19+00:00</updated>
     <author>
-      <name>Lucy Murray and Blake Kagi</name>
+      <name>Blake Kagi and Lucy Murray</name>
     </author>
     <content type="html"><![CDATA[<p>Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
 </p>]]></content>
@@ -357,33 +386,5 @@
     <category term="Homicide"/>
     <category term="Crime"/>
     <published>2026-12-21T02:17:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654</id>
-    <title>Five no-bake desserts worthy of the Christmas table</title>
-    <updated>2026-12-21T02:13:25+00:00</updated>
-    <author>
-      <name>Jo Joyce</name>
-    </author>
-    <content type="html"><![CDATA[<p>Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654"/>
-    <summary>Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.</summary>
-    <category term="Recipes"/>
-    <published>2026-12-21T02:13:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980</id>
-    <title>How to lock down your money in preparation for a cyber attack</title>
-    <updated>2026-12-21T02:00:41+00:00</updated>
-    <author>
-      <name>Amy Sheehan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980"/>
-    <summary>Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.</summary>
-    <category term="Personal Finance"/>
-    <published>2026-12-21T02:00:41+00:00</published>
   </entry>
 </feed>

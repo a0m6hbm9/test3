@@ -96,6 +96,94 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】突發心肌梗塞不能平躺？速效救心丸能救命？醫揭保命關鍵：速打119啟動「7D」搶救
+
+*2026-12-21*
+
+網傳突發心肌梗塞不能平躺、可用速效救心丸代替硝酸甘油。專家指出，不能一概而論，也不能自行替代用藥；疑似心肌梗塞應立即撥打 119。
+
+原始謠傳版本：主要流傳這樣的影片： 並在社群平台流傳： 查證解釋： 資料來源： 國民健康署 - 美國心臟學會、美國紅十字會 - 諮詢專家： 新光醫院健康管理部醫療副主任、家醫科醫生 - 柳朋馳中醫師 - 張家蓓 延伸閱讀：
+
+（1）不要平躺只適用於左側阻塞病人，臨床上左側冠狀動脈阻塞的病人確實比右側多，但右側的病人反而有可能是適合平躺的，傳言以偏概全。 （2）「速效救心丸」是中國的中成藥，與西藥的強效血管擴張藥「硝酸甘油」完全不同，傳言卻說可以代替，傳言錯誤。
+
+網傳「半夜突發心梗」等影片宣稱發作時不能平躺，否則會誘發左心衰竭，並可用速效救心丸代替硝酸甘油。專家指出，這屬於抓小放大的錯誤資訊；決定心肌梗塞預後的關鍵，除了阻塞的位置與程度外，最重要的是與時間賽跑的「7D」（縮短送醫、完成心電圖、啟動急診綠色通道及接受心導管手術的時間）。MyGoPen 提醒，若因輕信謠言而延誤或錯誤處置，恐導致不可挽回的後果，切勿聽信來路不明的資訊，以免危及生命安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZn2Bgap1M7I0bUdsB2HaDua6ywV_5C5aG1_whdWnNXpZKzbS7sC3SXvWsiYdAmVic3r2sXBV-Ut-i5CR8jRD1QnDiTjt3M8Hxb2OGiY56dIhtrLGgbPwxgCmh-OrW7UgyDg0KUX4g5jKyFiTv1qKTI8E_CfI40ZJBJiXdJVwFkINAoNKddKSWb6YMrDQ%2Fs1600%2Fsocial-cover-1797839696247.png&q=75"></div>
+
+突發心肌梗塞不能平躺？速效救心丸可以取代硝酸甘油？
+
+半夜突發心梗，這樣做能救命！ #抖出健康知識寶藏#心梗#心血管#血管#心梗前兆
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNPkSrGSqFUT6wzzXBRVbQ7BMKMTRr6Yz9j3K9ckRKebR1YVV0cHpltSTnDkHwr6R0-NKpeAPtuxmrexGODiHJw6mmC6ro0kw67xQwJ6bOK9_usMzWfODHy3jWTV6tWzX-AUg-mgjyH7XAXn_VDWEpvi4dSDh3VYJWZCkn2NcU32HmEuV4sn8QjpypJeY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-21%2520%25E4%25B8%258B%25E5%258D%25883.43.54-stamped.png&q=75"></div>
+
+傳言提到「不要平躺，以免下肢回流、增加心臟負擔」、「用被子墊高後背，保持一個半臥位」。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫生柳朋馳，他表示心臟病發作的病人應該維持怎樣的姿勢，。 民眾對「冠狀動脈阻塞」這句話琅琅上口，冠狀動脈一共有 3 條，「左前降支」（Left Anterior Descending Artery，LAD）與「左迴旋支」（Left Circumflex Artery，LCx），左邊基本上就佔了 2 條，而且左側這 2 條也承受較大的血流壓力，所以左側冠狀動脈堵塞的機率還是比右側高，而走向右邊的只有 1 條「右冠狀動脈」（Right Coronary Artery，RCA）。 柳朋馳指出，急性心肌梗塞如果發生在左側的這 2 條冠狀動脈，就會造成左心衰竭，靜脈回血就會堆積到肺部、導致肺積水，這時候如果平躺，反而有可能會增加靜脈回流的量，讓病人更喘、更不舒服。所以如果是左側出問題，平躺確實可能讓病人變喘，這時反而建議要半坐臥。 但是，反之，RCA 是從主動脈根部的右側分支出來，負責供應右心的血液。當它完全阻塞導致右側心臟缺氧時，右心的收縮功能就會變差，這時血液堆積不會造成肺積水，病人不會喘、但卻明明是心肌梗塞，所以這種情況下，反而會希望病人心臟的回血量多一點，讓比較多的回血量來幫忙把血打出去，推動整體的血液循環，所以這時候病人最好能夠平躺，甚至盡量把腳稍微抬高一點，增加周邊血管的回血量。但是如果病人本身有嚴重心衰竭或不明原因呼吸困難，也不能抬高雙腳以免增加急救現場的風險。 柳朋馳強調，可見臨床上心肌梗塞的病人到底能不能平躺，要看當下的情況，因為發作的時候，病人自己也不知道是左邊還是右邊冠狀動脈出問題，當下最舒服的姿勢病人自己最清楚，如果覺得喘、不舒服，旁人也無法硬要壓制他平躺，病人自己會調整到最舒緩的姿勢。。 不同版本的傳言提到「平躺會讓下肢血液很快回到心臟、增加心臟負擔，可能直接誘發左心衰竭」。柳朋馳強調，傳言完全講錯因果，心肌梗塞如果發生在左側冠狀動脈，左側冠狀動脈的血管塞住導致左心衰竭，病人出現心臟痛、喘不過氣等症狀，而不是傳言說的心肌梗塞發作了不要平躺、以免左心衰竭，也就是說，是左邊冠狀動脈阻塞、心肌缺血，才害得左心衰竭，。傳言完全搞錯疾病的因果順序。 傳言提到「不要走動、不要喝水」等。柳朋馳指出，決定心肌梗塞病人預後最重要因素，臨床上衛教時都會用美國心臟學會（AHA）高級心臟救命術（ACLS）架構中所提出的關鍵「7D」： （1）Detection 辨識症狀：病人、家屬辨識出胸悶、胸痛、喘不過氣等症狀。（2）Dispatch 派遣求救：打 119、尋求救護車 EMS 救助。（3）Delivery 轉送就醫：救護車運送、並且在到院前通報醫院。（4）Door 到達急診：抵達醫院急診大門，進行檢傷、啟動綠色通道。（5）Data 取得資料：完成 12 導程心電圖（ECG）與基本理學評估的時間，臨床目標通常要求在到院 10 分鐘內完成，有些檢測在救護車上已進行、並通報醫院。（6）Decision 醫療決策：決定治療方式，做心導管手術、還是打血栓溶解劑，並啟動心導管團隊。（7）Drug / Device 藥物、器械介入：打血栓溶解劑的目標為到院 30 分鐘內。如果要進行心導管手術、做氣球擴張術或放血管支架的話，臨床上也稱為 Door-to-Balloon，醫療品質指標則是 90 分鐘內完成。 柳朋馳強調，上述都是醫學上能努力的 7D，但還有一個最關鍵的因素就是病人本身，發作時阻塞的位置與阻塞的程度，相當程度地決定了這次的嚴重程度與預後，以塞在左主幹為例，也就是「左迴旋支」與「左前降支」的上游、比較粗大的血管段，這一段差不多佔了 70% 的左心循環，一旦完全塞住，左心臟功能瞬間掉 70%，這種情況除非剛好人在醫院、馬上推進心導管室，不然基本上預後都很差。所以病人要認真治療、積極追蹤，不要讓血管狹窄太多段、太嚴重，醫生則是和時間賽跑、每一分每一秒每個環節都是搶救關鍵，這些醫病要努力的關鍵都和傳言說的發作時哪種姿勢、喝水走路等等無關，一旦懷疑是心肌梗塞發作就是趕緊打 119，並且最好是在求救電話中就告知可能是心臟病，讓 119 系統能提早準備救護車出動的相關人員和設備，並且提早連線醫院準備接病人，這些都遠比傳言說的哪種姿勢更加重要，傳言不講最重要的保命關鍵，在枝微末節上打轉、誇大，傳言為錯誤訊息。 另外傳言還提到「如果沒有硝酸甘油，也可以用速效救心丸代替」，MyGoPen 查詢發現，速效救心丸是中國的一種中成藥、也就是「中藥的成藥」。柳朋馳強調，在臺灣如果是有病史或家族史、有危險因子的病人，醫生都會交代病人要隨身攜帶硝酸甘油，而且不只自己要帶、自己知道在哪裡，還要跟身邊的親友同事都交代清楚自己身上有這個藥、都放在哪個口袋，以免發作時自己可能沒辦法拿。以臺灣的健保制度、醫療環境，該有硝酸甘油的病人應該都已經有了，沒有的病人既然都沒有硝酸甘油了，更不可能有速效救心丸。 柳朋馳提醒，。 臨床上確實左側發生的機率也比較高，所以大部分的衛教都是告訴病人，發生胸痛不舒服時先含著、趕快打 119 送醫院，到了醫院才能確定到底是左側還是右側塞住，即使是右側塞住、但病人已經含了硝酸甘油，醫院還是都有辦法處理，從上述的分別說明，就能知道硝酸甘油的處方、使用時機，是用在病人發作時致命與否的關鍵時刻，傳言簡單 2.5 分鐘講完，傳言為缺乏背景、脈絡的錯誤資訊。 MyGoPen 致電諮詢中醫生張家蓓，她表示「速效救心丸」是中國的中成藥，速效救心丸的主成分是「川芎」加上「冰片」，但天然冰片是從特定的天然樹脂中提取結晶，產量極為稀少，現代冰片都已經改用其他植物，再化學合成做出「人工冰片」來降低成本，人工冰片實際藥效與純度究竟還剩多少不無疑問，更何況速效救心丸並非臺灣核准上市、領有藥物許可證的合法藥物。張家蓓強調，速效救心丸是發作時的急救用藥，不是慢性病控制病情的用藥，不應該自行從中國買回來吃、當平常保養吃，而且還可能和其他中藥、西藥產生交互作用，提醒高風險病人不要拿自己的心臟開玩笑。 總結而言，傳言有多種版本，其中提到心肌梗塞的病人不能平躺，但其實只適用於左側冠狀動脈阻塞的病人。此外還有的傳言提到可以用中成藥「速效救心丸」代替西藥「硝酸甘油」舌下含片，但包括西醫、中醫都表示，這是錯誤的做法，西醫提醒民眾硝酸甘油是救命藥，不管是醫生開出處方，或是病人使用時機都極為謹慎、關鍵，不可能是中成藥可以替代。而中醫也強調，速效救心丸的主成分「冰片」已經改為人工合成，純度、藥效不無疑問，即使速效救心丸在中國是中成藥，也不應自行購買服用。
+
+（一）不要平躺只適用於左側阻塞病人！傳言以偏概全
+
+最重要的判斷是看病人會不會喘，如果會喘，就要特別擔心是不是心肌梗塞發作，不過即使不會喘，也不能排除其他血管阻塞或心臟問題
+
+臨床上發生左側冠狀動脈阻塞的病人確實比右側多，但是並非傳言講的所有病人都「不能平躺」，右側阻塞的病人反而有可能是適合平躺的，傳言為以偏概全的錯誤訊息
+
+（二）是左心梗導致左心衰竭 而不是平躺造成
+
+並不是後來的「平躺」這個姿勢造成左心衰竭，平躺頂多是讓已經左心衰竭的病人感覺更喘，而不是平躺害他衰竭
+
+（三）關鍵是 7D 與病發瞬間的位置、程度 傳言無關大局
+
+（四）硝酸甘油只適合左側阻塞的病人 右側阻塞吃了反而害回血不足
+
+硝酸甘油是用來搶命、急救用的，絕對不能亂吃，上述提到左心與右心的問題，硝酸甘油比較適合左側心肌梗塞的病人；但如果是右心的冠狀動脈塞住，基本上就不能吃硝酸甘油，因為硝酸甘油會擴張血管，吃了血液反而更回不到心臟、會更不舒服
+
+（五）主成分「冰片」已多用人工合成 速效救心丸藥效剩多少存疑
+
+辨認心血管警訊，立即撥打 119，切勿自行開車就醫
+
+【錯誤】心肌梗塞即時急救方法？重按人中穴？誤解說法！無法以此救治
+
+【錯誤】心臟病四大徵兆？後背撞牆壁通血管？醫師詳解影片錯誤之處
+
+
+---
+### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
+
+*2026-12-21*
+
+網傳 2027 年有 2,056 名移工可申請永久居留，甚至能投票。2,056 人是 2022 年底核准轉任中階技術人力的累計數，能否申請仍須逐人符合居留、薪資或技能等條件；取得永久居留也不等於有投票權。
+
+原始謠傳版本： 並在社群平台流傳這樣的影片說法： 查證解釋： 資料來源：行政院 - 移工留才久用服務中心 - 勞動部 - 法務部全國法規資料庫 - 崇尚人力資源顧問 - 勞動部勞動力發展署技能檢定中心 - 花魚工坊 - 外國人勞動權益網 - 延伸閱讀：
+
+（1）網傳訊息過於簡化脈絡，2027 年起可以申請永久居留的移工為「外國技術人力」，與一般外籍移工不同。（2）傳言提到的移工，需在台灣工作 6 年才能由雇主申請為「外國技術人力」，才能取得申請永久居留的「入場券」。（3）取得入場券後，須再符合工作滿 5 年以上、居留滿 5 年、每月薪資逾基本工資 2 倍以上或擁有乙級證照，才有申請永久居留的「資格」。（4）依照現行法規，必須是「中華民國國民」才有選舉權，即使取得永久居留權也不能投票。
+
+網傳「移工可以申請永久居留」的影片及訊息，內容聲稱台灣自 2022 年 4 月推動「移工留才久用方案」，首批核准人數為 2,056 人，到 2027 年 4 月即可申請永久居留權，質疑申請門檻過低，且擁有投票權也會影響台灣人權益。經查證，傳言提到 2027 年 4 月取得申請永久居留權的人數正確，不過這些人與一般外籍移工不同，他們必須在台工作 6 年以上，才能由雇主申請為「外國技術人力」留用，之後要符合工作 5 年以上、合法居留 5 年、每月薪資達基本工資 2 倍以上或擁有乙級證照等條件，得申請永久居留，且即使取得永久居留權，現行法規規定須為「中華民國國民」才有選舉權，因此取得永久居留權也不能投票，網傳訊息過於簡化脈絡，容易造成民眾誤解。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgKntbPmbgYg-iDJOvm3m6K6asut-HJIjrh32eNvVWrfysvf6Ie9BpXgIke2W8KWdDkXyuhb-xdNbkaqMiU7tROOx_YiRhJ0S6YQChb3rYDKiOOCNF3zzot4y8zOkx0w7_FfAhNvRuFSdnQYkyM0FpI9c2H9kXdsLerbqvA2E0J4LBlpg1otiYIKmVER_4%2Fs1600%2Fsocial-cover-1797840522633.png&q=75"></div>
+
+2027 年將有 2,056 名移工可以申請永久居留？
+
+「移工」問題又一遭！之前的懷孕移工問題未解決，明年又開放2千人可以申請永久居留...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhry7LWH6Dx06ezMNT7-VMhcA9YeNA5ZT6hhdHioWT8-2O3aw_OkY4Dy9X08S-HRjoIbKQKApYcaAsQY9j-sHILB2lzB7HN-tSOabg-56NB9dVNwqk2yFRsKywrIbX2-xy07nqRIE8jzyZpwyvV3FE1rXx2eIwC5qP10crHUzTzOe-XPtoP8r3-zrZSlkg%2Fs1600%2Fmerged-images-stamped.png&q=75"></div>
+
+MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日在官方 YouTube 頻道發布的影片，內容提到明年（2027）4 月將有 2,056 名外籍移工取得「申請台灣永久居留」資格，適用的是 2022 年 2 月 17 日通過的「移工留才久用方案」，質疑是否門檻過低，讓移工變移民。檢視於 2022 年 3 月 4 日發布的新聞稿，「移工留才久用方案」是在確保國人就業前提下，開放符合資格的移工、僑外生在台從事中階技術工作。這項方案有兩大重點：（1）開放在台從事中階技術工作、（2）申請永久居留，第 2 項即為傳言討論的內容。該方案申請永久居留的條件為「資深移工或僑外生從事中階技術工作滿 5 年，符合《入出國及移民法》相關規定，每月總薪資逾 2 倍基本工資（2027 年 1 月起為 61,800 元）或取得乙級專業技能證明，得申請永久居留。」根據，第 3 頁提到「…已核准轉為中階技術人力，由去（111）年底 2,056 人成長至今年 9 月底 16,457 人…」紀錄中提到的「2,056 人」，即為 2022 年 4 月推動「移工留才久用方案」的移工核准轉任數。根據勞動部勞動力發展署「」的統計，截至 2026 年 11 月底，留用外國技術人力核准總人數為 98,680 人，其中產業類 43,451 人，社福類 55,229 人。補充： 2025 年 12 月 31 日的新聞稿，提到 2026 年起推動「跨國勞動力精進方案」，為「移工留才久用方案」的加強版，並把「中階技術人力」調整名稱為「外國技術人力」，以下皆以 「外國技術人力」代稱。外籍移工來台大多屬於「從事第 46 條第 1 項第 8 款至第 10 款規定工作之外國人」，即「第二類外國人」。首先，外籍移工在台工作滿 6 年以上，可由雇主申請為「外國技術人力」留用，每月薪資則須符合下圖所示。成為「外國技術人力」以後，只是取得申請永久居留的「入場券」，必須符合以下條件：（1） 工作滿 5 年以上（2） 合法連續居留 5 年，每年居住 183 日以上（不包含從事藍領移工工作期間），並符合下列要件：18 歲以上。無不良素行，且無警察刑事紀錄證明之刑事案件紀錄。有相當之財產或技能，足以自立。但為居住臺灣地區設有戶籍國民之配偶，不在此限。符合我國國家利益。（3） 每月總薪資逾 2 倍基本工資（61,800 元以上）或取得乙級專業技能證明符合上述所有條件，才具備申請永久居留的「資格」。有關考取乙級證照部分，通常都是以全中文試卷為主，不過自 2019 年起推動「技能檢定學科試題加列外語輔助服務」，有印尼語、越南語、泰語及英語、他加祿語（Tagalog）等，共 44 個職類。檢視，可以找到這 44 個職類（共 67 種）的完整名單，其中女子美髮與美容現階段只有「丙級證照」才能加列外語輔助，代表外籍移工考取美容美髮時，沒有母語輔助，必須以全中文作答。MyGoPen 依據上述資料，僅能說明美容美髮乙級證照，必須使用全中文作答，沒有外語選項，外籍移工必須具備一定中文能力才有辦法應考；至於傳言提到「考乙級證照門檻超低」，由於考試難不難，屬於個人觀點見解，不在本次查核報告範圍內。這些「外國技術人力」，在台灣待上至少 11 年（工作 6 年＋5 年），每個月至少 6 萬以上薪資，最終順利取得「永久居留權」，但根據現行法規規定，他們仍然沒有投票權。根據第 130 條規定「中華民國國民年滿二十歲者，有依法選舉之權。除本憲法及法律別有規定者外，年滿二十三歲者，有依法被選舉之權。」第 14 條、第 15 條，第 11 條以及第 7 條等，也都限定必須是「中華民國國民」才能行使投票權。。簡單來說，類似台灣人取得美國永久居民卡（綠卡）後，大多數情況下也不能參與美國選舉。到了 2027 年 4 月，首批（2022 年 4 月）申請核准的「外國技術人力」，將擁有申請永久居留的資格，但事實查核無法預測未來，，因為除了工作年資，還須符合薪資與證照、居留年資等條件，且目前也沒有數據顯示這些人是否都還在台灣工作，也無從推斷時間到他們一定會提出申請。總結來說，按照表定時間，2027 年 4 月確實會有 2,056 名「外國技術人力」取得申請永久居留的資格，但「申請門檻低」、「洗人口」的說法過於簡化脈絡，容易造成民眾誤解。
+
+《行政院經濟建設委員會第 1231 次委員會議紀錄》
+
+《116 年度 全國技術士技能檢定簡章》
+
+「永久居留權」不等於「中華民國國民」，並不符合投票資格
+
+網傳說法直接假設這些人全部都會提出申請，屬於過度簡化脈絡的推斷
+
+跨國勞動力精進方案115年元旦上路 優化外國技術人力制度 製造業加薪本勞增給移工名額
+
+技能檢定學科試題加列外語輔助服務 115年新增旅館客房服務、烘焙食品等職類
+
+【誤導】長榮開通印度直航，桃園移民署擠滿辦簽證？偷開放印度移工？混淆航線開通與移工政策
+
+【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
+
+
+---
 ### 【錯誤】網傳新冠PJ.2.1變異株喉嚨痛兩倍、是新冠2.0？勿過度解讀！世衛與疾管署澄清
 
 *2026-12-21*
@@ -4027,79 +4115,3 @@ Nyamtayshiryn Nomtoibayar: Fraternal friendship between Mongolia and Uzbekistan 
 Pneumonia of undetermined etiology - Russian Federation
 
 【誤導】俄羅斯離境班機開始量測體溫？鼠疫壓不住了？無直接關聯影片！非機上篩檢原因
-
-
----
-### 【誤導】移工來臺費用最高19萬元全由雇主買單？圖卡混淆適用對象與實施時程
-
-*2026-10-15*
-
-原始謠傳版本： 主要流傳這張圖卡： 並在社群平台流傳： 查證解釋： 資料來源：行政院 - 中央廣播電臺 - 中時新聞網 - 勞動部 - 勞動部勞動力發展署外國人勞動權益網 - 立法院立法院議事暨公報資訊網 - 立法院立法院議事暨公報資訊網 -
-
-「19 萬元」這個數字實為移工遭仲介剝削的不合理費用，非政府規定雇主負擔金額；根據各移工來源國規定，海外仲介服務費多落在移工 1 個月薪資。
-
-網傳「明年度即將推行雇主必須買單所有外勞來台費用」的圖卡與訊息。經查證，政府單位推動全面禁止向移工收取招募費用與扣留證件，是因應國際間的防制強迫勞動及落實公平招募規範，以及台美對等貿易協定（ART），網傳的 19 萬元其實是移工遭海外不肖仲介剝削的不合理費用，並非政府訂定的雇主負擔標準，圖卡所列各項費用亦未提供估算依據。對於《就業服務法》修正草案目前仍在立法院審查中，不能以其立法進度判定招募費改革的實施時程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRb9Q__TYcSwgiW3RmPRPd_Yui6q_P-Uj-O0Rue9bEaZ9A6Nz8Cffi3_ea1QDdnmOGsHCp9EQ3V5oK5c1wIpj9c6X8iB3KPTkGiKRaTjPNqycUmxQSOJTPTpuxYAys7EyPtqf9C-IThEpdX15aNNTWkOt0-UGFkw0S0vlf7lHgNVweEs00diw3tm1babI%2Fs1600%2Fsocial-cover-1792027058762.png&q=75"></div>
-
-除了外勞懷孕等議題，政府誇張事蹟再➕1， 據悉，明年度即將推行雇主必須買單所有外勞來台費用！！？！！！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgQg-ORFqPIY0TG-qPtWqw4iW4kgnrAlFTcxVRRG6eQFuyCvkkbBb6jPTOzQzA7IWunMtbucBDLGZoCEimV84KyzKh9ubGqLVyP9Ra4zOitgQnp9FE4MFDGsxYfjTfrrgYyYe46mbudX01VeAKVhPG3XNlE05ps-fSV8iYYtMt9u5dOrG4iBTHbOW5X07c%2Fs1600%2F842915529_18121493494887693_2561319461074379971_n-stamped.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgkAj-QJFJ7rKinh5OgqJUS9qmRtOKaY1ZHkrqWDZTRu7Ej_QEVmttV0MxktEtL1bnaYF02JJzVmsdTw6Jpz7b6fG7jOj7wPKuTRCxTy8zv7YLpmnhyEsBuA-Q1PBpNq7Aiu5QENaP_LrZLXae4TNGqGDLSj6mX4xuwcZdWFobFBF6AdQ4ABRTF_nzBwgI%2Fs1600%2Fimage%2520%25281%2529.png&q=75"></div>
-
-（一）歐美市場近年已將防止強迫勞動視為必要條件，為接軌國際勞工組織（ILO）公平招募倡議及強迫勞動 11 項指標等國際規範，以及因應我國與美國簽署的「對等貿易協定」（ART），行政院於 2026 年 4 月提出修法。 中要求，我國應落實製造業及漁撈業不得向移工收取招募費及相關費用，也不得扣留移工的護照及證件，有確切執行台灣才能適用較低的 10% 關稅稅率，若未落實就會面臨較高的關稅稅率；協定生效後有 3 年的調適期，相關部門將逐步推動。至本篇查核報告截稿前，行政院已提出《就業服務法》部分條文修正草案，將全面禁止扣押勞工證件，不論勞工是否同意，雇主、仲介一律不得為之，適用對象包含本國與外國移工，並且亦不得侵占財物或收取保證金等。（二）ART 中提到，不得向移工收取招募費及相關費用，但可由雇主支付，因此引發外界擔憂雇主負擔過高，媒體報導也稱「移工仲介費上看 19 萬」、「『移工零付費』最高 19 萬元全由雇主買單」等等。對此，勞動部勞動力發展署外國人勞動權益網的中有解釋這個說法並不正確，海外仲介招募服務費用多落在移工 1 個月的工資，19 萬元是移工為了能來臺工作被海外仲介要求支付的不合理費用。 簡單來說，。勞動部指出，外界所傳的高額費用涉及海外仲介不合理超收，可能使移工在來臺前背負債務，增加遭受強迫勞動的風險。不過，圖卡另列機票、體檢及文件辦理等支出，不能將所有費用一概視為仲介剝削。為改善招募收費問題，政府正推動與移工來源國合作，提高收費透明度，並規劃修正《私立就業服務機構收費項目及金額標準》，釐清收費項目與規範。 （三）檢視行政院提出的可知，現行條文和修正條文差異不大，主要是用詞調整和增加了部分新條文，禁止雇主和仲介向受雇者收取保證金以及禁止扣押受雇者的證件本來就是現行規定，只是修正版將細節訂得更清楚。且根據，目前草案仍在審查中，尚未經過立法院三讀通過，不是明年度就即將推行的新制。目前相關草案還在立法院審查，不是明年即將推行的新制，另外 19 萬元並非政府訂定的雇主負擔標準，圖卡所列費用亦缺乏估算依據。至於禁止留置證件及擴大保證金禁令的修法，應與招募費改革分開說明，不能以草案尚未三讀，直接斷言零招募費政策明年不會推動。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmRrmbc7LuetTdf9QH9Z4rRGb3BZmQ0104cIG65Lu5xhJ5LsLVVUrXa-q5vLJl2DzbQKrq5Lhik-dpIeMBd01_gJK7Q9nNnwjNREYzEz6XFcb0FpAIdECwLnAUlUHk3A1s0ZjXt5rLUhWDtYA8oC07_temcBBe1U_kqNdBQrI0-bnJ2UQMeDrxuFwnxUw%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjeoI8SCHYB9HzXnMpPmPLex3BFgQDsRuEkEBFI6DQXQBhnQ_YG9Ee4o6P7j7VimTXxw9ai0CNUtahvd-HkJs4H4IHOSVUzEBZ3WA29fBMmQ-mKky1545ZaEOilBtLoJ2Lr-q-O6qodcGSuo40rjbo_9uUBSx2htqAUQaYKC2yJAcgbHNK4HWYEPv03sXI%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg__eBdBqHzRyjL4JXmRH1pss5WOk35B8IfhGe6UdlTe4lCx7qGNWt4g6Y3q2XoRzb0kVWzv2V_gF65d3DjV6M1nwC4xW08iI0LEyLrWgxfusLujbXN1WMU2lNGqJQ-RcEQX3EYXWdVUjr1A-7ZGeFG4wPy2eaoEZXcpFRhCVa5je4iUs_K0QRQ3Z1EAhs%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi2wAQCS4RtpKO3PcVZVGNvIP2I-PVfJQAyC0WyrnRt4ph849TbzCxVGY7PS003SkntdKOA4tLHuAcjuc7zfcXP0B-B3SK9Sgr8-4tzqehopfNpDe2ec5TSJqAZRdXhO-aQBEByqrL1pR3REkVg9z8c3Tq82zBXbQ1SOQC6sTmwM4F5JkK4rordH7AwBjg%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjwunqKA-q8Ob5dSvAVC6_Nx6RnbbiuQHuIeQBKG0kHEJK-VjBpHHZJk-MLn6UktfzIajY8p8j9qlLi0M2iGyHCVX4JYXHXu_AKj05GD7EI57aLGOjF8K-gRhvCha7b6mOu9-gsWMR1gSEW04EBjo-gqyaA2t7j9-V0OQEdylkbfw_HwUJTqiGFsgy560c%2Fs1600%2Fimage.png&q=75"></div>
-
-政院拍板就服法修法 嚴禁扣押勞工證件、禁收保證金
-
-勞動部修正就業服務法 防制強迫勞動接軌國際
-
-防制強迫勞動及落實公平招募專區－常見問答
-
-立法院議案關係文書 院總第 20 號 政府提案第 11020647 號
-
-
----
-### 【錯誤】網傳「洋流」造勢畫面登上《時代雜誌》封面？經AI後製的真實現場照片
-
-*2026-10-15*
-
-原始流傳版本： 主要在 LINE 流傳這張圖片： 查證解釋： 延伸閱讀：
-
-網傳圖片並非《時代雜誌》發行的真實封面，是網友將台北市長候選人沈伯洋的活動現場照片透過 AI 工具後製而成。
-
-網傳「洋流上時代雜誌」的訊息和《時代雜誌》封面圖片。經查證，《時代雜誌》最新一期（2026 年 10 月）封面共有 4 個版本，均無網傳畫面。該圖片原為參加台北市長候選人沈伯洋競選總部成立大會的民眾在現場拍攝之照片，支持者利用 AI 工具後製成雜誌封面，因被多次轉傳而失去原始脈絡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjjS5vB8hBmosF11tBL8XGL328iGVEzy9zarbNhn0nB6H9txagYq-afq00B0ohuwzvB260BU9PfKEOXO4sXYllyOjw3gXeriAbetYWdTmnEgwAmkzhf926zy88_iejBASR1QfZjmohrS3lZLQ_PGMjSSIbrY24ojmSNe9j5iqejXkq0trXlpfjwEiLY7ds%2Fs1600%2Fsocial-cover-1792024648480.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh5hzhkW1kwA6dYGPtK7x3PzbIyU-CqcQT2lqxQAIuyhq2nbN2X6zikZqqrU47ynWklodm3t7B1yYNlPjbwKn38W0Zr4FSI_0TaKlegjyqlcPOxxDkv8xc45G5mGu5wwBy29WfxuTZ0lRrodZlMc3h4TBb7SnPxS9VClIqScp_lO7oRwUYxHD-zGwBrvCM%2Fs1600%2F68718d88e6cc61864749798f639c6087e36e610b.jpeg&q=75"></div>
-
-實際檢視《時代雜誌》，其於 2026 年 10 月 12 日出版的最新一期封面共有 4 個版本，其中 3 個版本是「次世代百大影響力人物」（TIME100 Next）特刊，封面人物分別是美國演員 Ashley Padilla、美國演員 Druski 和英國歌手 Raye，正式版的封面人物則為美國太平洋司令部司令帕帕羅（Samuel Paparo），沒有網傳版本。2026 年 10 月 5 日，Threads 用戶貼出其於 10 月 4 日台北市長候選人沈伯洋競選總部成立大會現場拍攝的一張照片，照片中的人物是一位從彰化北上參加大會的長輩，可以看到原始畫面和網傳版本的人物角度略有不同，背景也沒有台北 101。底下有人留言稱讚照片拍得很好，「很有時代雜誌封面的感覺」，並把照片後製成《時代雜誌》封面；。透過 AI 偵測工具 Hive Moderation 檢測，結果顯示其使用的 AI 生成工具可能是 ChatGPT；再以 OpenAI 的 檢查，確實含有 OpenAI 的 SynthID 隱形浮水印。綜合以上可知，網傳圖片是網友稱讚原始照片拍得像《時代雜誌》封面的感覺，而支持者將真實照片以 AI 工具後製成雜誌封面樣式，後幾經轉傳造成流傳內容失真，並非真的時代雜誌封面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJc2L4dKwGVyOBP1xYGoWrk3BB_BI-MH4SJu5J8FqamuzxlDKKZAk_NBIj61nQ47O90QEcoBFxRQP1So2Eka6PhDdh2uqPtLRf_1CETT2Eoov94FFXJEuqTVvR1o-zXfdqVRhtcA1_eDJ-kD1iwJTW1rkmHjsRIy_f0ruwRJII4mLWU10AgjPkDpbCXmw%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75"></div>
-
-該則留言中也有 AI 生成內容的標籤，表示其有使用 AI 工具
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi_KT79tRXk5YgN1gFdaZJnUd78wUIV72dJcNgjsaA4DuEVdK_ooojxacRSmVJoIttstjvLdlI69d6JrR79XQ_pb2pu6ydyBibME6_u-xOOx7ZAZL7902t2jGSeyF9qyK6l8jqYJQc5INYznzml0MveS3oO1sIJ7jmuoj4Q6wADADRBUjN2jp3lk1FWTxg%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiXovVntha0Q1AVkBrcmeIkRWZZwMPpFFG9LcCoPWS__W7DNkrFUQXs3by7gJuSx4idQOMMxcUgrnMptYl-y5T_mfFxrfbgh78i0xRkdiiFk7FDlLaBxQoKd3yCEB3v9VqsftlSleeSV6nU4-sOHFqU-LJVBe3o6G4pC6w2RtlIdalKTsUw3V3nzp7BXVk%2Fs1600%2Fimage.png&q=75"></div>
-
-【錯誤】網傳沈伯洋名下三公司遭中國官方懲戒？與事實不符的虛構內容
-
-【錯誤】USAID花400萬美元買通時代雜誌？捧澤倫斯基當年度人物？無根據說法

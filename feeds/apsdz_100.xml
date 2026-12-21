@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.aps.dz/cn</id>
   <title>阿爾及利亞新聞社中文 APS（Algérie Presse Service）</title>
-  <updated>2026-12-20T00:00:00+00:00</updated>
+  <updated>2026-12-21T00:00:00+00:00</updated>
   <author>
     <name>阿爾及利亞新聞社中文 APS（Algérie Presse Service）</name>
   </author>
@@ -11,18 +11,16 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.aps.dz.ico</icon>
   <subtitle>阿爾及利亞新聞社中文 APS（Algérie Presse Service） 自動轉載 ─ 授權：版權屬阿爾及利亞新聞社（APS）所有</subtitle>
   <entry>
-    <id>https://www.aps.dz/cn/presidence-news/mxw00lcj-共和国总统主持召开部长会议</id>
-    <title>共和国总统主持召开部长会议</title>
-    <updated>2026-12-20T17:37:52.415000+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"/>
+    <id>https://www.aps.dz/cn/presidence-news/mxx0jcpk-部长会议公报</id>
+    <title>部长会议公报</title>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>2026年十二月21日 周一 09:28
 </p>
-<p>2026年十二月20日 周日 16:26
-</p>
-<p>阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。
+<p>阿尔及尔——共和国总统、武装部队最高统帅、国防部长阿卜杜勒马吉德·特本先生于周日主持召开了部长会议，会议主要审议并讨论了涉及多个领域的报告。以下为阿尔及利亚新闻社根据部长会议公报所作的译文：
 </p>]]></content>
-    <link href="https://www.aps.dz/cn/presidence-news/mxw00lcj-共和国总统主持召开部长会议"/>
-    <summary><![CDATA[<p>阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。</p>]]></summary>
-    <published>2026-12-20T00:00:00+00:00</published>
+    <link href="https://www.aps.dz/cn/presidence-news/mxx0jcpk-部长会议公报"/>
+    <summary><![CDATA[<p>阿尔及尔——共和国总统、武装部队最高统帅、国防部长阿卜杜勒马吉德·特本先生于周日主持召开了部长会议，会议主要审议并讨论了涉及多个领域的报告。以下为阿尔及利亚新闻社根据部长会议公报所作的译文：</p>]]></summary>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.aps.dz/cn/presidence-news/mxvx8zku-共和国总统签署2027年财政法</id>
@@ -163,6 +161,20 @@
     <published>2026-12-20T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.aps.dz/cn/presidence-news/mxw00lcj-共和国总统主持召开部长会议</id>
+    <title>共和国总统主持召开部长会议</title>
+    <updated>2026-12-20T17:37:52.415000+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"/>
+</p>
+<p>2026年十二月20日 周日 16:26
+</p>
+<p>阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。
+</p>]]></content>
+    <link href="https://www.aps.dz/cn/presidence-news/mxw00lcj-共和国总统主持召开部长会议"/>
+    <summary><![CDATA[<p>阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。</p>]]></summary>
+    <published>2026-12-20T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.aps.dz/cn/presidence-news/mxvwfc3l-共和国总统会见美国负责近东事务的助理国务卿</id>
     <title>共和国总统会见美国负责近东事务的助理国务卿</title>
     <updated>2026-12-20T17:37:52.415000+00:00</updated>
@@ -288,20 +300,6 @@
 </p>]]></content>
     <link href="https://www.aps.dz/cn/presidence-news/mxrg7kg8-共和国总统强调青年在国家革新与管理现代化进程中的作用"/>
     <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生着重强调了青年所肩负的核心作用，认为青年是国家的未来，也是国家革新与管理现代化进程中的重要支柱，并指出当前阶段的任务是逐步将接力棒传递给他们。</p>]]></summary>
-    <published>2026-12-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.aps.dz/cn/presidence-news/mxrfqpp6-记忆档案是-整个民族的斗争</id>
-    <title>记忆档案是“整个民族的斗争”</title>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fdb1e9be761add2eabf411f816315c4ce.webp&q=75"/>
-</p>
-<p>2026年十二月17日 周四 11:47
-</p>
-<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生表示，历史记忆档案是“整个民族的斗争”，阿尔及利亚将继续坚持其旨在揭开历史真相、推动殖民罪行获得承认的诉求。
-</p>]]></content>
-    <link href="https://www.aps.dz/cn/presidence-news/mxrfqpp6-记忆档案是-整个民族的斗争"/>
-    <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生表示，历史记忆档案是“整个民族的斗争”，阿尔及利亚将继续坚持其旨在揭开历史真相、推动殖民罪行获得承认的诉求。</p>]]></summary>
     <published>2026-12-17T00:00:00+00:00</published>
   </entry>
   <entry>

@@ -1,3 +1,113 @@
+### 日本山口县隧道货卡起火 34人送院治疗
+
+*2026-12-21 08:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4197080fa70222d6831a85078709fc01.png&q=75"></div><p align="center"><em>日本山口县隧道货卡起火 34人送院治疗</em></p>
+
+（日本山口21日讯）日本西部山口县防府市一条国道隧道内，今日发生货卡起火事故，导致34人被送往医院接受治疗。
+
+据共同社报道，山口县警方指出，当局于上午约9时35分接获涉事货卡司机的紧急求助电话，火势随后在约35分钟后被扑灭。
+
+消防部门表示，约60人通报身体不适，但目前尚不清楚他们的伤势或健康状况严重程度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F329278c1bdd37ad1ccb968fd5e5b9f28.jpg&q=75"></div><p align="center"><em>BK5隧道完成维修 今晚重新开放通行</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F74e3d7d9fbd459bbf589b02fffada90a.png&q=75"></div><p align="center"><em>东铁雪州第9段隧道 建设完成65%！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F01%2F48ff1b81b4be7a3518c87930dc0ee15c.jpg&q=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
+
+北海道外海发生7.4级地震 当局发布一周大型地震警示
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fcb2c63d8d8ff9267e119647cf5623d80.png&q=75"></div>
+
+標籤：隧道、日本、火灾
+
+
+---
+### 全国105个数据中心园区 柔佛6881兆瓦占近65%居首
+
+*2026-12-21 08:18｜马新社*
+
+全国共有105个数据中心园区，总容量达1万零607兆瓦，柔佛以6881兆瓦占近65%居首，但全国已投入营运容量仅占10.3%，逾80%仍处于建设或筹备阶段。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd71ead793ad406bc3a573b7ef63e8e20.jpg&q=75"></div><p align="center"><em>全国105个数据中心园区 柔佛6881兆瓦占近65%居首</em></p>
+
+（吉隆坡21日讯）我国数据中心版图进一步扩大，全国共有105个数据中心园区，总容量达1万零607兆瓦（MW）。其中，柔佛以6881兆瓦占全国总容量近65%，稳居国内最大数据中心枢纽。
+
+不过，目前全国已投入营运的数据中心容量仅占10.3%，超过80%的容量仍处于建设或筹备阶段，显示未来电力需求仍有庞大的增长空间。
+
+根据东南亚未来倡议中心（SEAFIC）截至今年10月更新的大马数据中心分布追踪资料，全国已有1089兆瓦容量投入营运，3058兆瓦正在建设，6110兆瓦处于筹备阶段，另有350兆瓦项目已被取消或搁置。
+
+在全国105个数据中心园区中，目前仅47个已确认地理位置，其余58个的具体地点尚未确定。
+
+柔佛不仅拥有全国最大的数据中心容量，已投入营运的容量也达896兆瓦，占全国已营运容量逾82%。此外，该州有2117兆瓦正在建设，3518兆瓦处于筹备阶段，另有350兆瓦项目已被取消或搁置。
+
+雪兰莪以1887兆瓦排名全国第二，其中168兆瓦已投入营运，517兆瓦正在建设，另有1202兆瓦处于筹备阶段。
+
+砂拉越则以675兆瓦位居全国第三，但所有项目仍处于筹备阶段。
+
+森美兰以400兆瓦排名第四，其中350兆瓦正在建设，其余50兆瓦处于筹备阶段。
+
+彭亨和马六甲的数据中心容量分别为253兆瓦和246兆瓦，所有项目均处于筹备阶段。
+
+至于吉隆坡、霹雳和槟城，数据中心容量分别为168兆瓦、67兆瓦和30兆瓦。
+
+有关追踪资料尚未录得吉打、布城和沙巴的数据中心容量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff3d0b13be0dff1aa78f6f3c012c4e4d6.jpg&q=75"></div><p align="center"><em>数据中心工地非法接驳水管 造成甘榜居民水压下降</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F3cfa0a0c5dea89c1ae93f142ab808521.jpg&q=75"></div><p align="center"><em>避免数据中心与民争水 政府研议替代水源收费</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fcf74aac8914b3001ae18f01ded64b301.png&q=75"></div><p align="center"><em>AI发展有赖数据中心及算力 哥宾星：政府须及早部署</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fe515a0b9094629d03ee9948aa506e55f.jpg&q=75"></div><p align="center"><em>兴业投行：三重利好驱动 大马建筑领域2027年迎发展机遇</em></p>
+
+標籤：数据中心、柔佛
+
+
+---
+### 副首相职务涉及政府协调与稳定 安华政秘：评估以国家利益为先
+
+*2026-12-21 08:08｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div><p align="center"><em>副首相职务涉及政府协调与稳定 安华政秘：评估以国家利益为先</em></p>
+
+（吉隆坡21日讯）国阵抛出震撼弹退出团结政府引发政局动荡，人民公正党主席办公室秘书处高级政治秘书拿督隆利依沙强调，内阁职务的评估应以国家利益和稳定为先，不应让政党或个人利益凌驾其上。
+
+他今日发文告说，政府必须继续专注于确保国家行政稳定、高效运作，并能够满足人民的期望。
+
+他说，首相拿督斯里安华有责任确保内阁作为一个稳固、守纪律、廉正的团队运作，并对国家发展方向抱持共同承诺。
+
+他指出，首相在议会民主制度不仅是政治联盟的领袖，更是对国家整体行政负有责任的政府首脑。
+
+“任何有关内阁改组的评估或建议，包括副首相职务在内，都有必要从领导责任、行政效率和国家利益的框架加以审视。”
+
+隆利指出，联邦宪法第43条款阐明首相的地位和内阁成员的委任程序，包括首相就部长委任事宜向国家元首提供劝告的职责。
+
+有鉴于此，评估内阁成员的效率和适任与否，是政府领导层职责之一。
+
+他也强调，副首相职务肩负维护政府行政稳定和协调政府运作的重大责任，任何有关该职务的评估，都须考量行政需求和国家利益。
+
+他说，团结政府需要各盟党的共识、政治成熟度和共同承诺，而任何意见分歧都应通过协商渠道，以及共同认可的机制加以解决。
+
+另外，公正党副总秘书黄毅敏在一篇文告说，国阵部长若选择辞职，未必是一种损失。
+
+他认为，相反的，这或许能让政府卸下包袱，并为昌明政府进一步强化改革议程、良好治理，以及毫不妥协地打击贪污的斗争创造空间。
+
+他说，巫统不应成为与个人政治命运捆绑的政党，而在重视斗争原则，而非保住官职的领导层带领下，巫统有潜力成为更完善、廉洁且具公信力的政党。
+
+他指出，若这次退出政府是源于官职问题，则反映出重权力、重地位的旧有政治文化，仍未从该党领导层中根除。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div><p align="center"><em>佐哈里：尚未阅读文告 婉拒评论国阵撤回支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div><p align="center"><em>国阵30议员撤回支持 安华仍握126席简单多数</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F21766e239ddd9aa66dca1c1cd29afcf2.jpg&q=75"></div><p align="center"><em>砂盟29席不战而胜展现团结 扎希邀印裔领袖成直属党员</em></p>
+
+標籤：国阵、团结政府
+
+
+---
 ### 安华回顾2026年外交成果 大马在国际舞台发挥作用
 
 *2026-12-21 07:53｜马新社*
@@ -236,11 +346,11 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8badb2edbf72b25f92a8083652077b3e.jpg&q=75"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fbaf53a0a533680247e8b1f5b054fb2b0.jpg&q=75"></div><p align="center"><em>隆雪华堂中文题字早于独立 林家全吁尊重历史</em></p>
 
 標籤：TNG eWallet、交易手续费、华总、林家全
 
@@ -908,11 +1018,11 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc12e544feea04d4434c260c6c3638ff.jpg&q=75"></div><p align="center"><em>安华回顾2026年外交成果 大马在国际舞台发挥作用</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc6e04514937c7a0e62ec708e393109eb.jpg&q=75"></div><p align="center"><em>大马勇夺东盟大学运动会总冠军 安华祝贺健儿创佳绩</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>安华感谢沙砂盟友力挺团结政府 推翻政府企图未动摇其领导决心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
 
 標籤：安华、国阵、简单多数
 
@@ -997,138 +1107,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F058b0d72fad73c433983a601540c10f4.png&q=75"></div><p align="center"><em>【国阵总辞】山苏安努亚：全面支持党主席决定</em></p>
 
 標籤：佐哈里、阿末扎希、团结政府、国阵、巫统、国阵总辞
-
-
----
-### 轿车疑从后撞摩托车 15岁及16岁兄弟当场毙命
-
-*2026-12-21 03:53｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>轿车疑从后撞摩托车 15岁及16岁兄弟当场毙命</em></p>
-
-（亚罗牙也21日讯）一对分别15岁及16岁的兄弟，昨晚共乘摩托车途经马六甲巴当士邦至牙力路（Jalan Padang Sebang-Gadek）时，疑遭一辆轿车从后方撞上，双双被抛飞路面，因头部受重创当场毙命。
-
-亚罗牙也警区主任阿末阿布峇卡警监指出，这起死亡车祸于昨晚9时25分发生。
-
-他说，初步调查显示，两名死者当时共乘一辆本田Dash 125型摩托车，从亚罗牙也朝淡边方向行驶，途中疑遭一辆本田City轿车从后方撞上。
-
-“肇祸轿车由一名36岁男教师驾驶。猛烈撞击导致两兄弟被抛飞至路面，摩托车则失控冲向路肩。”
-
-阿末阿布峇卡今日发文告指出，两名死者头部严重受伤，当场不治。
-
-他说，轿车司机在事故中没有受伤，警方将于今日将他带往法庭申请延扣，以协助调查。
-
-警方目前援引1987年陆路交通法令第41（1）条文展开调查，以厘清事​​故肇因。
-
-警方也呼吁目击者，或拥有相关行车记录仪画面的人士挺身而出，协助调查。
-
-知情者可拨打017-777 5454，联系查案官马末莫哈末警长，提供相关线索。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F4fca73feeba1f6f415efa916747202b8.webp&q=75"></div><p align="center"><em>汽车晚间失控打滑 三兄弟2死1伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75"></div><p align="center"><em>摩托车撞四驱车酿1死1伤 16岁少年当场丧命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F11%2F1c4abcea9e92ab5271fd069b3e40c58a.jpg&q=75"></div><p align="center"><em>助查千万令吉投资串谋滥权案 企业大亨兄弟延扣届满获释</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fceab3bca06e3f56b25e70d0ad91c1e78.jpg&q=75"></div><p align="center"><em>T411巴士与摩托车碰撞 骑士及乘客受伤</em></p>
-
-標籤：兄弟、摩托车、死亡、亚罗牙也警区
-
-
----
-### 《守护粮仓1》农业不能再靠天吃饭 专家促善用AI应对极端天气
-
-*2026-12-21 03:29｜Amirahwani Rahimi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F48cb5395c8251c1d8fde2978885893a9.jpg&q=75"></div><p align="center"><em>《守护粮仓1》农业不能再靠天吃饭 专家促善用AI应对极端天气</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F2b6ff2481ce634be2a84382e01b5c9e4.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F5ba841eddc36465713b41c6d3b2aabb0.jpg&q=75"></div>
-
-（莎阿南21日讯）随着暴雨、水灾及干旱等极端天气日益威胁农业生产，专家认为，我国农业领域必须加快转型，采用具备气候韧性的耕作模式，并善用人工智能（AI）及现代科技，确保粮食产量在气候变化下保持稳定。
-
-马来西亚博特拉大学（UPM）农业学院作物科学系高级讲师莫哈末哈迪博士指出，我国拥有相关专业知识及研究成果，足以进一步提升农业领域应对气候变化的能力。
-
-他接受《雪兰莪媒体》时事访谈节目访谈时表示，虽然人类无法控制天气，但可以通过科技、选择适当作物品种及改善种植方式，降低极端天气对农作物造成的影响。
-
-“我们无法控制天气，但可以通过科技应用、选择不同作物品种及调整种植方式，减少天气对农作物造成的冲击。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F333d4a3179838974f1fae061809ec19e.jpg&q=75"></div><p align="center"><em>Malaysia perlu beralih kepada pertanian tahan iklim hadapi cuaca ekstrem</em></p>
-
-莫哈末哈迪指出，目前我国已研发包括耐旱稻米在内的多种作物品种，以协助农民应对极端天气。
-
-不过，他强调，即使作物本身具备较强的气候适应能力，最终能否取得理想收成，仍取决于农民如何管理及照料作物。
-
-他说，农民可以通过滴灌技术、覆盖栽培，以及根​​据不同地区情况改善排水系统，减轻农作物面对的环境压力。
-
-他认为，当前另一项重要挑战，是确保国内研究机构所掌握的农业知识与科研成果，能够真正落实到农田，而非仅停留在学术研究阶段。
-
-莫哈末哈迪指出，随着科技发展，农业生产已不再只是依赖农民多年累积的经验，人工智能也能够协助农民更准确掌握农田情况。
-
-他说，土壤湿度感应器能够协助农民了解作物的水分及养分需求，而天气预测技术则有助于判断适合的播种时间。
-
-“过去，我们往往是在灾害发生后才采取行动，但如今有了科技，就可以提前预测应该采用什么种植方式，以及什么时候开始耕种。”
-
-他表示，这些技术有助于推动更系统化的农田管理，让农民根据作物实际需求分配水源、肥料及其他资源，从而提高生产效率。
-
-不过，他强调，农业科技能否真正发挥效益，仍取决于农民是否能够获得足够的资讯、教育及技术指导。
-
-“现在的农业已经不再只是播种后等待收成，而是必须结合数据、科技及科学研究来进行种植。”
-
-莫哈末哈迪认为，面对日益难以预测的气候变化，我国农业领域必须从过去灾害发生后才采取补救措施的模式，转向提前预测及防范风险。
-
-他说，农业发展的成功不仅取决于当前能够生产多少粮食，更重要的是能否在未来持续维持稳定产量，保障国家长期粮食供应。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F90660b9c537a7d917fe1e27cbb216482.jpg&q=75"></div><p align="center"><em>《守护粮仓2》稻田再不赚钱也要保留 专家：粮食安全不能妥协</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F5701243a8829f6919dca828a02b12d8a.jpg&q=70"></div><p align="center"><em>雪州拥广阔海岸线与低洼地带 专家：推SelFMiP乃正确举措</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2b0a33d36d5898c4ae830eaf6fc2859a.webp&q=75"></div><p align="center"><em>超级厄尔尼诺恐来袭 日本警惕极端高温冲击稻米</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F9c940dbbb762c98b57fa11f852362946.jpg&q=75"></div><p align="center"><em>政府加强能源结构 应对极端天气挑战</em></p>
-
-標籤：极端天气、农业、人工智能、粮食安全
-
-
----
-### 假保险员警员联手设局 退休妇被骗5.2万令吉
-
-*2026-12-21 03:22｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F17c882ae4cb86f69c50623f9fb1d0427.jpg&q=75"></div><p align="center"><em>假保险员警员联手设局 退休妇被骗5.2万令吉</em></p>
-
-（瓜拉登嘉楼21日讯）一名60岁退休妇女误坠电话诈骗集团圈套，被假冒保险公司职员及警员的骗子联手欺骗，最终损失5万2000令吉退休储蓄。
-
-瓜拉登嘉楼警区主任阿兹里莫哈末诺助理总监指出，受害者于11月25日接获一名陌生男子来电，对方自称保险公司职员，声称她的个人资料遭人盗用，涉及虚假医疗保险索赔，可能面对法律行动。
-
-他说，嫌犯随后将电话转接给另一名冒充瓜拉雪兰莪警区总部警员的同伙。
-
-“对方指控受害者涉及洗黑钱活动，要求她进行汇款交易，以洗脱嫌疑。”
-
-阿兹里今日发文告指出，受害者因惊慌失措及担心面对法律制裁，最终听从骗子指示，于12月6日前往一家银行，汇出总额5万2000令吉的款项。
-
-他说，受害者汇出的款项来自退休储蓄及土著信托基金（ASB）。
-
-直到受害者向孩子讲述整起事件后，才惊觉自己遭遇诈骗。
-
-阿兹里指出，受害者已于上周六晚上11时09分报警，警方目前援引刑事法典第420条文（欺骗）展开调查。
-
-商人误信假警假官员电话 痛失8.3万积蓄和经商资金
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F08%2Fc412cd51667a3a3cd3f9642d6a84a51f.webp&q=75"></div>
-
-骗子冒充警员污蔑卷入诈骗案 退休妇女被骗逾224万
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F01a643c0936c8435c8341b06113e5ff4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>坠电话诈骗陷阱 七旬老翁被骗逾32万</em></p>
-
-假冒警方宣称卷入洗钱案 单亲妈妈变卖首饰丢120万
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fabc22245d0c6877e9ee21df88735e21d.jpg&q=75"></div>
-
-標籤：电话诈骗、瓜拉登嘉楼警区主任、冒充警员、洗黑钱
 
 
 ---
@@ -1390,7 +1368,7 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2203ff5cbb58ff27dfcf1b9f0ae1ccd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=65"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8735225fe5770ce429ded6a83c0eebd7.jpg&q=75"></div>
 

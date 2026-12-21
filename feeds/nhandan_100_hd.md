@@ -1,3 +1,43 @@
+### 优秀党支部书记：在岩石高原播撒信任的种子
+
+*2026-12-21 15:30｜Nhan Dan Online*
+
+赫蒙族干部肖米萨（Thò Mí Xá）自2017年底担任宣光省乔外乡乾朱坪村党支部书记以来，始终坚持以身作则，带头发展生产、推进扶贫减贫和新农村建设，同时积极引导群众革除陈规陋习、重视子女教育、增进邻里团结。凭借一件件看得见、摸得着的实事，他逐渐赢得村民的信任，带动大家改善生产生活条件，让党的主张和国家的政策、法律在基层得到落实。
+
+岁末寒冬，岩石高原夜间气温降至3至5摄氏度，肖米萨先生仍奔走在村民家中，指导大家做好牲畜防寒保暖工作，并帮助困难家庭加固畜棚，确保牲畜安全过冬。
+
+1990年出生的肖米萨先生深知，要带领群众改变生活，光靠宣传动员还不够，关键是干部要带头干出成效。刚担任村党支部书记时，发展养牛业是当地群众脱贫增收面临的一道难题，不少村民对养牛缺乏信心。为此，他带头向越南社会政策银行贷款1亿越盾，购入5头肉牛进行育肥，同时种植牧草解决饲料问题。一年后，5头肉牛以1.5亿越盾的价格售出。看到养牛确实能带来收益，村民陆续加入养殖行列，如今村里几乎家家户户都养牛，部分家庭的养殖规模达到8至10头。
+
+在发展养殖业的同时，肖米萨先生还带头将玉米地改种牧草，向村民传授牧草种植、管护和储存技术，帮助大家通过养牛、出售牧草拓宽增收渠道。随着收入增加，村民的生活条件逐步改善，不少家庭建起或翻修了住房，也更加重视子女教育。
+
+要让群众听得进去、跟着干，首先自己就得带头。凡是有利于群众发展经济、摆脱贫困的事，自己就要大胆去做。群众看到实实在在的成效，自然就会信任你，也会主动跟着干。
+
+在他的带动下，村民积极投工投劳，修建了8公里混凝土道路，建成42座卫生厕所，并拆除、改造了25间临时住房和危旧房。目前，村里已有15户家庭建起两层楼房。
+
+村民肖米玛（Thò Mí Má）说，肖米萨先生经常和大家一起劳动。天气寒冷时，他还挨家挨户指导村民做好牛群防寒保暖工作，耐心解答大家遇到的问题。他为人随和、做事热心负责，因此深受村民信任。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-30R27vA7JVP7gGuN8Bm3NsBeD7fJWqIMNmNvIlxhffTARUnwfFlBX-ifByhvNXQ3uvstiwzxlCP9uNeSP4ptJilBuzV4EABLGDdhEgTFvCgyR5Dt4tNnmqA5wfvVcmOHW4%2Fpotal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg.avif&q=75"></div><p align="center"><em>potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg</em></p>
+
+肖米萨村党支部书记（左）与民众一起参与住房建设，帮助各家庭稳定生活。（图片来源：越通社）
+
+在带领群众发展经济的同时，肖米萨先生也十分重视改变陈旧观念，把革除陈规陋习、鼓励子女接受教育、提高群众文化水平作为村庄长远发展的重要工作。
+
+过去，部分村民对教育重视不够，一些孩子读完九年级便辍学。为改变这一状况，肖米萨先生挨家挨户走访，耐心向家长讲解读书的重要性，鼓励他们支持孩子继续升学。如今，村民的教育观念明显转变，学生入学率连续多年保持在100%。
+
+针对早婚等陈规陋习，他通过入户宣传、耐心劝导，成功劝阻3起早婚情况，动员4户家庭践行文明新风。同时，他积极配合有关组织调解6起家庭矛盾，促进邻里和睦、社区团结。
+
+在加强基层党组织建设方面，肖米萨先生注重发现和培养优秀群众，特别是青年人才，并积极动员青年参军入伍。在他的宣传动员下，5名青年主动报名参军。
+
+乔外乡党委书记吴孟强评价说，肖米萨先生是一名责任心强、深入基层、密切联系群众的年轻干部。他始终坚持以身作则、言行一致，善于结合当地实际贯彻落实党的主张和政策，为当地经济社会发展和基层党组织建设作出了积极贡献。
+
+如今，乾朱坪村的道路更加畅通，住房条件不断改善，孩子们按时入学，邻里之间互帮互助的氛围也日益浓厚。肖米萨先生因工作表现突出多次受到表彰：2019年以及2022年至2025年，多次被评为优秀党员；2021年，因所在基层党组织连续5年（2016—2020）达到“清洁、坚强”标准，荣获原河江省委执行委员会奖状；2024年，因在学习和践行胡志明思想、道德和作风方面表现突出，荣获政府总理奖状。
+
+从带头养牛、种植牧草，到修路建房、倡导文明新风，肖米萨先生始终以实际行动带动群众改变生产生活方式，在赢得村民信任的同时，也为石山高原村庄的发展增添了动力。(完）
+
+標籤：宣光省、乔外乡、乾朱坪村、苗族、党支部书记、'宣光省、党支部书记'
+
+
+---
 ### 越南经济2026年回顾与2027年展望：增长印记与新一轮发展的基础
 
 *2026-12-21 14:18｜Nhan Dan Online*
@@ -148,6 +188,48 @@
 
 
 ---
+### 越共中央总书记、国家主席苏林出席河内师范大学重点高中建校60周年纪念活动【组图】
+
+*2026-12-21 12:13｜更新：2026-12-21 14:28｜Nhan Dan Online*
+
+12月21日上午，河内师范大学举行师范大学重点高中建校60周年纪念活动暨劳动英雄称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMYBh4TURzuqMCtdpIIyfJ2-%2F2-9208.jpg.avif&q=75"></div><p align="center"><em>2-9208.jpg</em></p>
+
+越共中央总书记、国家主席苏林前来出席河内师范大学重点高中建校60周年纪念活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrx0XqN7Ugx958lXZ85ypdm0%2F3-9938.jpg.avif&q=75"></div><p align="center"><em>3-9938.jpg</em></p>
+
+纪念活动上的表演节目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal1aNdz6zfk2ogqnLHO28XHa%2F4-8398.jpg.avif&q=75"></div><p align="center"><em>4-8398.jpg</em></p>
+
+河内师范大学重点高中校长、优秀老师武文进博士在纪念活动上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eaDmZT8Y4LKeRCuyE_1qLk%2F5-994.jpg.avif&q=75"></div><p align="center"><em>5-994.jpg</em></p>
+
+越共中央总书记、国家主席苏林在活动上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah6Ysw1_eG5hKDHgx1T3VVi%2F6-4627.jpg.avif&q=75"></div><p align="center"><em>6-4627.jpg</em></p>
+
+越共中央总书记、国家主席苏林在活动上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcYiItJbeZYh3z8JKNFpRF5Q%2F7-925.jpg.avif&q=75"></div><p align="center"><em>7-925.jpg</em></p>
+
+越共中央总书记、国家主席苏林向河内师范大学重点高中赠送胡志明主席雕像。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVqSVpy6xCXe5qM6u7JSdRMd%2F8-9437.jpg.avif&q=75"></div><p align="center"><em>8-9437.jpg</em></p>
+
+越共中央总书记、国家主席苏林在河内师范大学重点高中传统荣誉簿上题词。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDkeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div><p align="center"><em>9.jpg</em></p>
+
+越共中央总书记、国家主席苏林和与会代表合影留念。
+
+標籤：越共中央总书记、越南国家主席、苏林、师范大学重点高中、'越共中央总书记、师范大学重点高中'
+
+
+---
 ### 越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
 
 *2026-12-21 12:26｜更新：2026-12-21 14:18｜Nhan Dan Online*
@@ -193,48 +275,6 @@
 胡志明国家政治学院副院长阮维北、黄福林向各集体颁发学院竞赛锦旗。
 
 標籤：越南、中央书记处常务书记、陈锦秀、胡志明国家政治学院、部署会议、'越南、部署会议'
-
-
----
-### 越共中央总书记、国家主席苏林出席河内师范大学重点高中建校60周年纪念活动【组图】
-
-*2026-12-21 12:13｜更新：2026-12-21 14:28｜Nhan Dan Online*
-
-12月21日上午，河内师范大学举行师范大学重点高中建校60周年纪念活动暨劳动英雄称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMYBh4TURzuqMCtdpIIyfJ2-%2F2-9208.jpg.avif&q=75"></div><p align="center"><em>2-9208.jpg</em></p>
-
-越共中央总书记、国家主席苏林前来出席河内师范大学重点高中建校60周年纪念活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrx0XqN7Ugx958lXZ85ypdm0%2F3-9938.jpg.avif&q=75"></div><p align="center"><em>3-9938.jpg</em></p>
-
-纪念活动上的表演节目。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal1aNdz6zfk2ogqnLHO28XHa%2F4-8398.jpg.avif&q=75"></div><p align="center"><em>4-8398.jpg</em></p>
-
-河内师范大学重点高中校长、优秀老师武文进博士在纪念活动上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eaDmZT8Y4LKeRCuyE_1qLk%2F5-994.jpg.avif&q=75"></div><p align="center"><em>5-994.jpg</em></p>
-
-越共中央总书记、国家主席苏林在活动上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah6Ysw1_eG5hKDHgx1T3VVi%2F6-4627.jpg.avif&q=75"></div><p align="center"><em>6-4627.jpg</em></p>
-
-越共中央总书记、国家主席苏林在活动上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcYiItJbeZYh3z8JKNFpRF5Q%2F7-925.jpg.avif&q=75"></div><p align="center"><em>7-925.jpg</em></p>
-
-越共中央总书记、国家主席苏林向河内师范大学重点高中赠送胡志明主席雕像。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVqSVpy6xCXe5qM6u7JSdRMd%2F8-9437.jpg.avif&q=75"></div><p align="center"><em>8-9437.jpg</em></p>
-
-越共中央总书记、国家主席苏林在河内师范大学重点高中传统荣誉簿上题词。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDkeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div><p align="center"><em>9.jpg</em></p>
-
-越共中央总书记、国家主席苏林和与会代表合影留念。
-
-標籤：越共中央总书记、越南国家主席、苏林、师范大学重点高中、'越共中央总书记、师范大学重点高中'
 
 
 ---
@@ -997,32 +1037,6 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 除上述两项会议外，庆和省还配合组织边会活动，以宣传形象、文化、旅游和发展潜力。这也是该地方肯定组织大规模对外活动能力的机会，为今后推动合作和吸引投资、旅游作出贡献。（完）
 
 標籤：2027 APEC“越南年”、庆和省、'2027 APEC“越南年”、庆和省'
-
-
----
-### 越老拓展太阳能可再生能源合作
-
-*2026-12-20 20:54｜Nhan Dan Online*
-
-老挝中央投资促进与管理委员会与越老电力股份公司近日在万象签署了关于研究、勘察在老挝南部阿速坡省开发配套50%储能电池系统（BESS）的太阳能发电项目可行性的谅解备忘录。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_yF-mbl9rjpvpGpUxyQwjPg%2F261220a08.png.webp&q=75"></div>
-
-据越通社报道，该项目的太阳能总装机容量预计为3280兆瓦，总投资额约30亿美元，投产首年交易电量约56.5亿千瓦时，勘察总面积3140公顷。项目拟布局在阿速坡省赛色塔县（3000兆瓦）和三赛县（280兆瓦）。
-
-项目技术亮点在于拟配套建设容量为1640兆瓦/6560兆瓦时的储能电池系统（BESS），相当于太阳能发电容量的50%。该系统具备调频功能，充满电后可按额定功率放电约4小时，能够将白天产生的部分电能储存起来，并在晚间用电高峰时段回送电网，有助于平衡供需并减少弃电。
-
-签署谅解备忘录后，各方预计将开展太阳能辐射资源、地形及基础设施勘察，评估技术与财务效益以及环境和社会影响，同时明确电力消纳、出口方案及相关法律手续。
-
-项目实施后，预计在建设期可创造2000至3000个就业岗位，在运营期可提供250至350个长期就业岗位。
-
-越老电力股份公司董事长阮德举在仪式上表示，塞卡曼3号和塞卡曼1号梯级水电站等项目取得成功，每年推动越老进出口额增长约1.7亿美元。在此基础上，公司希望拓展至配套储能电池的太阳能发电领域，为老挝贡献更多绿色电力。
-
-越老电力股份公司于2003年在两国政府能源发展合作基础上成立，注册资本近4.38万亿越盾，目前在老挝投资拥有4座水电站、1条输电线路及1座酒店与写字楼综合体。
-
-此次签署谅解备忘录是在老挝南部研究开发大型可再生能源项目的重要开端，有助于实现电源多元化，并推动越老双边能源合作朝着绿色、可持续和高效方向发展。（完）
-
-標籤：太阳能、可再生能源、老挝、'太阳能、老挝'
 
 
 ---
@@ -2090,15 +2104,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 08:46｜更新：2026-12-21 08:52｜Nhan Dan Online*
 
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhRqL2x1Vru1UY3IsbAas3u0ZqpISYmLExW11ANiCKdTg%2Fle-hoi-van-hoa.jpg.webp&q=75"></div>
 
-2026年12月12日星期六 08:08
+2026年12月21日星期一 08:46
 
-2026年前11个月，越南对外投资资金达34.6亿美元【图表新闻】
+推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
 
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
+文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
 
 標籤：越南、文化、旅游、数字平台、'越南、数字平台'
 
@@ -2128,11 +2140,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg%2Fhai-cot-liet-si.png.webp&q=75"></div>
 
-2026年12月21日星期一 08:46
+2026年12月10日星期四 10:56
 
-推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+2026年12月10日上午，越南国家银行所公布的越盾对美元的中心汇率为25692。
 
 標籤：500个昼夜、烈士遗骸、'500个昼夜、烈士遗骸'
 

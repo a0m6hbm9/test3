@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T07:37:50+00:00</updated>
+  <updated>2026-12-21T08:12:43+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,12 +12,12 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o</id>
-    <title>Joanne Young says she will look ex-husband in the eye at sentencing over abuse</title>
+    <title>Husband of Joanne Young to be sentenced for drugging and raping her over 13 years</title>
     <updated>2026-12-21T06:16:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
+    <content type="html"><![CDATA[<p>Former councillor Philip Young and five other men will be sentenced over two days, starting later.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"/>
-    <summary>Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.</summary>
+    <summary>Former councillor Philip Young and five other men will be sentenced over two days, starting later.</summary>
     <published>2026-12-21T06:16:59+00:00</published>
   </entry>
   <entry>
@@ -122,7 +122,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
-    <title>European investigators to arrive in Serbia to help establish cause of deadly explosion</title>
+    <title>European investigators to help Serbia establish cause of deadly explosion</title>
     <updated>2026-12-21T05:14:59+00:00</updated>
     <content type="html"><![CDATA[<p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 </p>]]></content>
@@ -141,14 +141,14 @@
     <published>2026-12-21T02:48:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
-    <title>How much damage can a Christmas break actually do to your diet and fitness?</title>
-    <updated>2026-12-21T00:36:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
+    <title>Drying clothes indoors? Three expert tips to get the most out of your dehumidifier</title>
+    <updated>2026-12-21T08:12:43+00:00</updated>
+    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
-    <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
-    <published>2026-12-21T00:36:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
+    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
+    <published>2026-12-21T08:12:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o</id>
@@ -171,14 +171,14 @@
     <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
-    <title>Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them</title>
-    <updated>2026-12-21T00:41:33+00:00</updated>
-    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+    <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
+    <title>How much damage can a Christmas break actually do to your diet and fitness?</title>
+    <updated>2026-12-21T00:36:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
-    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
-    <published>2026-12-21T00:41:33+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
+    <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
+    <published>2026-12-21T00:36:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c699904zmj8vo</id>
@@ -191,6 +191,16 @@
     <published>2026-12-21T04:01:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o</id>
+    <title>We have a fire station - but there's usually nobody in it to tackle a blaze in our village</title>
+    <updated>2026-12-21T06:27:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Many communities rely on stations with on-call staff but often they cannot respond to emergencies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o"/>
+    <summary>Many communities rely on stations with on-call staff but often they cannot respond to emergencies.</summary>
+    <published>2026-12-21T06:27:33+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
     <title>Keep the labels and sell it straight away - how to make money from unwanted Christmas presents</title>
     <updated>2026-12-21T00:43:14+00:00</updated>
@@ -199,6 +209,36 @@
     <link href="https://www.bbc.co.uk/news/articles/c35y19vlx8vpo"/>
     <summary>From keeping labels intact to avoiding online scammers, experts share their tips.</summary>
     <published>2026-12-21T00:43:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
+    <updated>2026-12-19T15:32:24+00:00</updated>
+    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
+    <published>2026-12-19T15:32:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
+    <title>Meet the supermarket bargain hunters doing Christmas dinner for under £20</title>
+    <updated>2026-12-15T15:14:24+00:00</updated>
+    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
+    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
+    <published>2026-12-15T15:14:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjdx1py4dx2go</id>
+    <title>This year's whimsical Christmas trend is easy to create at home - here's how</title>
+    <updated>2026-12-18T11:35:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjdx1py4dx2go"/>
+    <summary>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.</summary>
+    <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
@@ -331,16 +371,6 @@
     <published>2026-12-20T22:54:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po</id>
-    <title>Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary</title>
-    <updated>2026-12-20T21:04:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"/>
-    <summary>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.</summary>
-    <published>2026-12-20T21:04:39+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
     <title>Arsenal edge five-goal contest to leave Man Utd bottom at Christmas</title>
     <updated>2026-12-20T20:03:21+00:00</updated>
@@ -349,5 +379,15 @@
     <link href="https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do"/>
     <summary>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.</summary>
     <published>2026-12-20T20:03:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo</id>
+    <title>Panthers and Jags clinch division titles - NFL week 15</title>
+    <updated>2026-12-21T06:41:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo"/>
+    <summary>Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.</summary>
+    <published>2026-12-21T06:41:26+00:00</published>
   </entry>
 </feed>

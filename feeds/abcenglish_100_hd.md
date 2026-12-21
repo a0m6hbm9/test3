@@ -1,6 +1,26 @@
+### Woman accused of repeatedly running over man with car granted bail
+
+*2026-12-21 07:51｜Mya Kordic*
+
+A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of "persistent" family violence at his hands, a court has heard.
+
+標籤：Domestic Violence、Accidents and Emergency Incidents、Road Accidents and Incidents
+
+
+---
+### Mum of schoolies bashing victim shares 'heartbreaking' update
+
+*2026-12-21 07:50*
+
+The 15-year-old boy has been on life support since an alleged attack at schoolies on the Gold Coast on November 24.
+
+標籤：Assault、Law, Crime and Justice、Crime
+
+
+---
 ### AI used to detect crime in real time amid fears of 'Big Brother' surveillance
 
-*2026-12-21 07:36｜Lucy Murray and Blake Kagi*
+*2026-12-21 07:36｜Blake Kagi and Lucy Murray*
 
 Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.
 
@@ -225,23 +245,3 @@ The federal government is bowing to pressure over a planned overhaul of its appr
 John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.
 
 標籤：Courts、Homicide、Crime
-
-
----
-### Five no-bake desserts worthy of the Christmas table
-
-*2026-12-21 02:13｜Jo Joyce*
-
-Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.
-
-標籤：Recipes
-
-
----
-### How to lock down your money in preparation for a cyber attack
-
-*2026-12-21 02:00｜Amy Sheehan*
-
-Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.
-
-標籤：Personal Finance

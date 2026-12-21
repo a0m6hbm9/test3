@@ -132,52 +132,6 @@
 
 
 ---
-### 公寓泳池积水恐成蚊患 砂消协促当局介入
-
-*2026-12-20 08:09｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
-
-（古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
-
-砂消费者协会发文告指出，该会近期接获多名公寓业主投诉，反映住宅区公共设施的卫生、安全及健康问题，尤其是游泳池疑长期未获得妥善维护。
-
-该会接获投诉后，随即派员前往现场视察，发现泳池内存有大量积水，池底布满污垢及疑似藻类物质，水中也漂浮着塑料垃圾及其他废弃物。
-
-泳池周边同样出现污垢及积水，显示有关区域可能长期未获得妥善清理及维护。
-
-砂消费者协会主席王得宾指出，若大面积积水问题长期未获处理，恐成为蚊虫滋生的温床，尤其是传播骨痛热症的伊蚊。
-
-他说，这已不仅是公寓内部管理及卫生问题，更是一项不容忽视的潜在公共卫生威胁。一旦发生骨痛热症传播，受影响的除了公寓住户，也可能波及附近住宅区的居民。
-
-尽管目前尚无证据证实泳池内存在伊蚊幼虫，但他强调，任何潜在的公共卫生风险都不应被忽视。
-
-“公共设施可以暂停使用，但维护责任不能因此停止。公寓管理层有责任确保住户的居住环境安全及卫生。”
-
-此外，泳池周边的积水及污垢也可能导致地面湿滑，增加住户跌倒及受伤的风险，尤其是年长者、儿童及行动不便人士。
-
-为此，砂消费者协会促请相关执法单位、地方政府及卫生部门立即介入，并采取以下措施：
-
-检查是否存在伊蚊幼虫，并评估骨痛热症传播风险。
-
-指示管理层立即清除积水、污垢及垃圾，并落实蚊虫防治措施。
-
-全面检查公寓其他公共设施的卫生及安全状况。
-
-若发现违反相关法律或卫生条例，应采取适当执法行动，并勒令责任方限期整改。
-
-他强调，当局不应仅进行现场检查或口头警告，而应要求责任方在指定期限内完成整改，并展开后续检查，确保问题获得解决。
-
-他指出，预防骨痛热症并非卫生部门的单一责任，地方政府、公寓管理层及社会各界也应共同维护环境卫生及居民安全。
-
-“我们不应该等到有居民感染骨痛热症，甚至出现严重病例后，才开始关注长期存在的卫生问题。预防胜于治疗，居民的健康与生命安全不应因管理及维护疏忽而受到威胁。”
-
-砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
-
-民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
-
-
----
 ### 传闻升任部长 依布拉欣不作揣测
 
 *2026-12-20 09:28｜更新：2026-12-20 09:30｜Bong Yi Sien*
@@ -273,6 +227,36 @@ Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching Ci
 “Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
 
 Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
+
+
+---
+### Jadual padat bukan alasan, kami terima kekalahan - Aidil
+
+*2026-12-20 13:06｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193154.176.png&q=75"></div>
+
+KUCHING, 20 Dis: Jadual perlawanan yang padat membabitkan aksi domestik dan antarabangsa bukan alasan untuk Kuching City FC menerima kekalahan 2-0 kepada Selangor FC dalam saingan Liga Super di Stadium Taha Ariffin.
+
+Ketua jurulatihnya, Aidil Sharin Sahak tetap menerima keputusan kekalahan itu sambil menegaskan pasukannya perlu segera memperbaiki kelemahan serta bangkit menjelang perlawanan seterusnya.
+
+Menurutnya, beliau tidak mahu menjadikan kepadatan jadual sebagai alasan, sebaliknya mahu anak buahnya terus bekerja keras bagi meningkatkan prestasi pasukan.
+
+“Kita kalah, dan kita terima kekalahan ini. Kita memberikan tekanan kepada Selangor, tetapi dalam bola sepak ada masanya kita menang dan ada masanya kita kalah.
+
+“Apa pun akan cuba memperbaiki kelemahan dan bangkit untuk perlawanan seterusnya. Saya tidak akan memberikan alasan kekalahan ini disebabkan jadual padat, sama ada dalam saingan domestik mahupun antarabangsa,” katanya.
+
+Beliau berkata demikian pada sidang media selepas perlawanan itu di Stadium Taha Ariffin.
+
+Pengendali dari Singapura itu turut menegaskan The Cats akan terus bekerja keras untuk memperbaiki prestasi pasukan dan kembali mendapatkan keputusan positif.
+
+“Kita akan terus berusaha dengan lebih keras. Pada akhirnya, kita tewas dan kita menerima keputusan itu. Kita akan bangkit dan menjadi lebih baik selepas ini,” katanya.
+
+Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir memberikan sokongan kepada skuad The Cats, selain memohon maaf kerana gagal menghadiahkan kemenangan kepada mereka.
+
+“Terima kasih kepada semua penyokong yang hadir. Kami ingin memohon maaf kerana tidak berjaya menghadiahkan kemenangan kepada mereka hari ini.
+
+“Kami akan bangkit dan menjadi lebih baik selepas ini,” katanya. — TVS
 
 
 ---
@@ -377,6 +361,52 @@ Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Li
 他强调，各机构携手合作至关重要，以确保潜在网络安全风险能够得到有序且有效的管控。
 
 “我们正制定具体的行动计划，也已召开多场会议，拟定应对网络安全威胁的措施，希望有关情况能够得到有效控制。”
+
+
+---
+### 公寓泳池积水恐成蚊患 砂消协促当局介入
+
+*2026-12-20 08:09｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
+
+（古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
+
+砂消费者协会发文告指出，该会近期接获多名公寓业主投诉，反映住宅区公共设施的卫生、安全及健康问题，尤其是游泳池疑长期未获得妥善维护。
+
+该会接获投诉后，随即派员前往现场视察，发现泳池内存有大量积水，池底布满污垢及疑似藻类物质，水中也漂浮着塑料垃圾及其他废弃物。
+
+泳池周边同样出现污垢及积水，显示有关区域可能长期未获得妥善清理及维护。
+
+砂消费者协会主席王得宾指出，若大面积积水问题长期未获处理，恐成为蚊虫滋生的温床，尤其是传播骨痛热症的伊蚊。
+
+他说，这已不仅是公寓内部管理及卫生问题，更是一项不容忽视的潜在公共卫生威胁。一旦发生骨痛热症传播，受影响的除了公寓住户，也可能波及附近住宅区的居民。
+
+尽管目前尚无证据证实泳池内存在伊蚊幼虫，但他强调，任何潜在的公共卫生风险都不应被忽视。
+
+“公共设施可以暂停使用，但维护责任不能因此停止。公寓管理层有责任确保住户的居住环境安全及卫生。”
+
+此外，泳池周边的积水及污垢也可能导致地面湿滑，增加住户跌倒及受伤的风险，尤其是年长者、儿童及行动不便人士。
+
+为此，砂消费者协会促请相关执法单位、地方政府及卫生部门立即介入，并采取以下措施：
+
+检查是否存在伊蚊幼虫，并评估骨痛热症传播风险。
+
+指示管理层立即清除积水、污垢及垃圾，并落实蚊虫防治措施。
+
+全面检查公寓其他公共设施的卫生及安全状况。
+
+若发现违反相关法律或卫生条例，应采取适当执法行动，并勒令责任方限期整改。
+
+他强调，当局不应仅进行现场检查或口头警告，而应要求责任方在指定期限内完成整改，并展开后续检查，确保问题获得解决。
+
+他指出，预防骨痛热症并非卫生部门的单一责任，地方政府、公寓管理层及社会各界也应共同维护环境卫生及居民安全。
+
+“我们不应该等到有居民感染骨痛热症，甚至出现严重病例后，才开始关注长期存在的卫生问题。预防胜于治疗，居民的健康与生命安全不应因管理及维护疏忽而受到威胁。”
+
+砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
+
+民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
 
 
 ---

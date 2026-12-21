@@ -1,8 +1,8 @@
-### Joanne Young says she will look ex-husband in the eye at sentencing over abuse
+### Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
 
 *2026-12-21 06:16*
 
-Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
+Former councillor Philip Young and five other men will be sentenced over two days, starting later.
 
 
 ---
@@ -86,7 +86,7 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 
 
 ---
-### European investigators to arrive in Serbia to help establish cause of deadly explosion
+### European investigators to help Serbia establish cause of deadly explosion
 
 *2026-12-21 05:14*
 
@@ -102,11 +102,11 @@ It comes after a case at another elite US university, Cornell, went viral and re
 
 
 ---
-### How much damage can a Christmas break actually do to your diet and fitness?
+### Drying clothes indoors? Three expert tips to get the most out of your dehumidifier
 
-*2026-12-21 00:36*
+*2026-12-21 08:12*
 
-Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
 
 
 ---
@@ -126,11 +126,11 @@ The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
 
 
 ---
-### Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them
+### How much damage can a Christmas break actually do to your diet and fitness?
 
-*2026-12-21 00:41*
+*2026-12-21 00:36*
 
-More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
 
 
 ---
@@ -142,11 +142,43 @@ Anonymous criticism of the King by anonymous government figures features heavily
 
 
 ---
+### We have a fire station - but there's usually nobody in it to tackle a blaze in our village
+
+*2026-12-21 06:27*
+
+Many communities rely on stations with on-call staff but often they cannot respond to emergencies.
+
+
+---
 ### Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 *2026-12-21 00:43*
 
 From keeping labels intact to avoiding online scammers, experts share their tips.
+
+
+---
+### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+
+*2026-12-19 15:32*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
+### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+
+*2026-12-15 15:14*
+
+As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+
+
+---
+### This year's whimsical Christmas trend is easy to create at home - here's how
+
+*2026-12-18 11:35*
+
+Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
 
 
 ---
@@ -254,16 +286,16 @@ Ipswich Town sack head coach Gary O'Neil after just six months in charge with th
 
 
 ---
-### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
-
-*2026-12-20 21:04*
-
-Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
-
-
----
 ### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
 
 *2026-12-20 20:03*
 
 Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+
+
+---
+### Panthers and Jags clinch division titles - NFL week 15
+
+*2026-12-21 06:41*
+
+Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.
