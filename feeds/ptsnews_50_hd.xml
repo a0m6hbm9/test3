@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-21T17:27:12+08:00</updated>
+  <updated>2026-12-21T19:55:10+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -11,15 +11,58 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.pts.org.tw.ico</icon>
   <subtitle>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）及公眾</subtitle>
   <entry>
+    <id>https://news.pts.org.tw/article/840990</id>
+    <title>美參院通過新管制措施法案 限制高階晶片出售、建追蹤機制</title>
+    <updated>2026-12-21T19:55:10+08:00</updated>
+    <author>
+      <name>翁如玫</name>
+    </author>
+    <content type="html"><![CDATA[<p>美國對中國的AI晶片出口管制再升級，參議院最新通過了整合至少三項晶片管制措施的一系列法案，預計21日在眾院表決，要三分之二多數支持才能通過。這一套被稱為史上最嚴格的管制措施，不僅限制美國最高階AI晶片出售，也要求建立晶片流向的安全追蹤機制，此外，更針對向中國出售半導體製造設備及維修的盟友祭出更多限制。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305554/conversions/oto33tkZNc1DGB6x3F5NZCWoPdAf5WweO7QFOg5f-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>美國共和黨參議員甘迺迪17日曾表示，「既然你的部門在執行我國出口管制法規方面，表現得這麼出色，那中國共產黨究竟是怎麼，取得這麼多輝達先進晶片的？」
+</p>
+<p>輝達高階晶片流向中國的爭議持續延燒，除了黃仁勳與商務部長盧特尼克，近期分別在國會作證時遭議員嚴厲質疑，美國立法部門很快有了大動作。20日凌晨，參院經過徹夜協商終於出重手，全體一致通過了史上最嚴格的AI晶片出口管制。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/304567/cRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>擬改革輝達營運模式 黃仁勳第三度赴聽證會聲明重點一次看 ｜ 公視新聞 PNN</em>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"/>
+</p>
+<p>法案將賦予美國國會對美國最先進晶片的出口監督權，以遏止輝達等晶片大廠，向中國等受到關切的國家，出售Blackwell等級的高階晶片。
+</p>
+<p>此外，也強制要求出口的晶片具備位置追蹤或庫存監控機制，以防被轉賣或走私。
+</p>
+<p>美國盟友的企業，像是荷蘭艾司摩爾（ASML）、日本東京威力科創，對中國的銷售更必須進一步配合美國的出口限制，而業者也必須取得美國許可，才能維修及保養受管制設備。
+</p>
+<p>等於說，美國把高階晶片的管制從出口，擴大延伸到設備與製造、維修，甚至晶片出口後的追蹤管理。
+</p>
+<p>參議院民主黨領袖舒默表示，這項法案的目標就是告訴輝達，不要把利潤置於國家安全之上。
+</p>
+<p>參議員華倫也表示這是確保美國先進科技，不會落入中國或其他受關切國家手中的重要一步。
+</p>
+<p>而在政府監管的高壓下，原本聲稱「幾乎是不可能的」輝達公司，已經啟動清查客戶的客戶，要求運算服務供應商，必須審查客戶的下游對象，並在輝達要求時提供紀錄。至於緋聞纏身的黃仁勳本人在輝達的去留，川普日前這樣示警過。
+</p>
+<p>美國總統川普16日曾指出，「他們說黃仁勳永遠不會去為中國工作，如果你們對他太過分，他也有權利去為中國效力，不是嗎？」
+</p>
+<p>彭博資深編輯安斯蒂19日也在一篇評論中提醒，上世紀50年代美國頂尖航太工程師錢學森，在美國反共的紅色恐慌中被軟禁並驅逐出境。回到中國後，他反而成了中國飛彈之父。此外，他也提醒對中國加大限縮晶片科技與出口，美國恐將招致中國報復。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840990"/>
+    <summary>美國對中國的AI晶片出口管制再升級，參議院最新通過了整合至少三項晶片管制措施的一系列法案，預計21日在眾院表決，要三分之二多數支持才能通過。這一套被稱為史上最嚴格的管制措施，不僅限制美國最高階AI晶片出售，也要求建立晶片流向的安全追蹤機制，此外，更針對向中國出售半導體製造設備及維修的盟友祭出更多限制。</summary>
+    <published>2026-12-21T19:55:10+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/840938</id>
     <title>空軍揭共機擾台架次年減近半 但東部空域增加</title>
-    <updated>2026-12-21T17:33:32+08:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
     <content type="html"><![CDATA[<p>國防安全研究院刊登一篇文章指出，今（2026）年1至11月共機擾台共2558架次，較去年同期減少約48%，但活動樣態出現變化，進入台灣東部空域架次較去年增加，施壓也更集中於聯合戰備警巡日。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305539%2Fconversions%2FnbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305539/conversions/nbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em>
 </p>
@@ -33,7 +76,7 @@
 </p>
 <p>若以進入防空識別區的架次觀察，壓力集中於「聯合戰備警巡」的情形更為明顯。今年中共僅實施36天警巡，約占全部日數的11%，但這些日數的總架次，卻占同期進入識別區架次的37%，顯示今年施壓重心就落在警巡日上。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305537%2Fconversions%2F01MABZ2GKZ1V2N68STVH46D6E2-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305537/conversions/01MABZ2GKZ1V2N68STVH46D6E2-webp.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em>
 </p>]]></content>
@@ -42,15 +85,331 @@
     <published>2026-12-21T17:27:12+08:00</published>
   </entry>
   <entry>
+    <id>https://news.pts.org.tw/article/840937</id>
+    <title>Lao động di trú xuống đường đòi tăng lương và quyền nghỉ phép</title>
+    <updated>2026-12-21T18:39:27+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ga Đài Bắc hôm qua trở thành tâm điểm chú ý, khi cả đại diện lao động di trú, lẫn các tổ chức chủ sử dụng lao động đều lần lượt xuống đường nêu tiếng nói riêng. Trong khi nhóm lao động đề nghị lập cơ chế tăng lương định kỳ, áp dụng mức lương cơ bản và được bảo vệ bởi Luật Lao động cơ bản, thì phía chủ sử dụng lại lo ngại gánh nặng chi phí dồn lên các gia đình cần người chăm sóc, đồng thời yêu cầu chính phủ cần ưu tiên bổ sung đủ nguồn nhân lực thay thế.
+</p>
+<p>Bất chấp mưa gió, đông đảo lao động di trú tập trung bên ngoài Ga xe lửa Đài Bắc ngay từ sáng sớm, hô vang khẩu hiệu đòi tăng lương và đảm bảo quyền nghỉ phép.
+</p>
+<p>Ngày 20/12 Công đoàn Ngành Lao động Chăm sóc tại Đài Loan kêu gọi các đoàn thể và người lao động xuống đường tuần hành. Phía công đoàn chỉ ra rằng, lương tháng của lao động ngành chăm sóc vẫn giậm chân tại chỗ ở mức 20.000 Đài tệ kể từ năm 2022, khiến khoảng cách so với mức lương tối thiểu tăng dần hằng năm, ngày càng nới rộng. Vì vậy kêu gọi chính phủ sớm lập diễn đàn đàm phán, tạo điều kiện cho khán hộ công thảo luận cùng Bộ Lao động và phía chủ sử dụng để điều chỉnh lương định kỳ, bám sát chi phí sinh hoạt lẫn tình hình kinh tế, hướng tới mục tiêu bình đẳng theo chuẩn lương cơ bản.
+</p>
+<p>==Tổng thư ký Kevin // Công đoàn Ngành Lao động Chăm sóc tại Đài Loan== Thứ nhất đưa người giúp việc gia đình và khán hộ công vào Luật Lao động Cơ bản. Thứ hai, giờ làm việc phải được xác định rõ ràng mức giới hạn và thời gian nghỉ ngơi. Thứ ba, phải đảm bảo quyền nghỉ phép nếu chủ thuê cấm người lao động nghỉ phép phải bị xử phạt.
+</p>
+<p>Đoàn thể Lao động cũng yêu cầu sửa đổi luật để đảm bảo lao động chăm sóc được nghỉ cố định và đầy đủ hằng tháng, và mỗi ngày nghỉ phép phải đủ 24 giờ liên tục, đồng thời không được phép trả tiền làm thêm để thay thế ngày nghỉ theo luật định.
+</p>
+<p>Cũng ngay tại Ga Đài Bắc, đại diện phía chủ sử dụng lao động cũng đưa ra quan điểm, việc ưu tiên trước mắt là bảo đảm đủ nhân lực luân phiên nhằm tránh khoảng trống chăm sóc. Về vấn đề tăng lương, họ cho rằng không nên để chi phí phát sinh dồn hết lên vai những gia đình đang cần người chăm sóc.
+</p>
+<p>==Chủ tịch Trương Hằng Yến // Hiệp hội Chủ sử dụng khán hộ công Đài Loan== Hiện nay không phải các chủ sử dụng không chịu tăng lương mà là một số người thực sự không đủ khả năng chi trả. Do đó về khoảng cách chênh lệch của mức lương phải do chính phủ bù đắp.
+</p>
+<p>Các đoàn thể chủ sử dụng lao động cho rằng chính phủ cần mau chóng xây dựng hệ thống bố trí nhân lực thay thế đối với lao động di trú, và thúc đẩy đối thoại giữa hai phía, đồng thời đã đệ trình bản kiến nghị lên Viện Hành chính.
+</p>
+<p>Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuất sửa đổi liên quan vào giữa tháng 1 sang năm, nhằm giảm bớt áp lực khoảng trống chăm sóc cho các gia đình thuê lao động.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840937"/>
+    <summary>Ga Đài Bắc hôm qua trở thành tâm điểm chú ý, khi cả đại diện lao động di trú, lẫn các tổ chức chủ sử dụng lao động đều lần lượt xuống đường nêu tiếng nói riêng. Trong khi nhóm lao động đề nghị lập cơ chế tăng lương định kỳ, áp dụng mức lương cơ bản và được bảo vệ bởi Luật Lao động cơ bản, thì phía chủ sử dụng lại lo ngại gánh nặng chi phí dồn lên các gia đình cần người chăm sóc, đồng thời yêu cầu chính phủ cần ưu tiên bổ sung đủ nguồn nhân lực thay thế.</summary>
+    <published>2026-12-21T18:39:27+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840936</id>
+    <title>Khí lạnh tràn về, nhiều vùng núi cao đón tuyết đầu mùa</title>
+    <updated>2026-12-21T18:38:47+08:00</updated>
+    <content type="html"><![CDATA[<p>Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
+</p>
+<p>Tại trạm khí tượng Ngọc Sơn, hiện tượng mưa tuyết cũng đã được ghi nhận từ tối hôm 20/12. Đến sáng hôm sau, khu vực núi vẫn phủ trắng tuyết, khiến các nhân viên tất bật dọn lớp băng đóng trên những tấm pin năng lượng mặt trời.
+</p>
+<p>Tại nhà nghỉ Tùng Tuyết Lâu trên núi He-huan, chiều 20/12, ban đầu xuất hiện mưa phùn lẫn mưa đá nhỏ, sau đó tuyết bắt đầu rơi. Du khách thích thú cầm ô ra ngoài ngắm tuyết, kính chắn gió của các phương tiện xe cũng phủ một lớp trắng xóa. Đến chiếu tối tuyết tích tụ dày khoảng 3cm.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840936"/>
+    <summary>Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.</summary>
+    <published>2026-12-21T18:38:47+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840935</id>
+    <title>Kẻ sát hại 2 cảnh sát Đài Nam thoát án tử, dư luận dậy sóng</title>
+    <updated>2026-12-21T18:37:50+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305551/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>==Chị gái của cảnh sát hy sinh== Đừng để sinh mạng của những cảnh sát tuyến đầu trở thành cái giá phải trả cho sự trì trệ của toàn hệ thống.
+</p>
+<p>Phán quyết phúc thẩm hoàn toàn bị đảo ngược, gia quyến không thể chấp nhận việc kẻ sát hại hai cảnh sát thoát án tử hình. Năm 2022, hai cảnh sát Đồ Minh Thành và Tào Thụy Kiệt ở Đài Nam, trong lúc truy tìm xe bị mất cắp đã bị Lâm Tín Ngô, một phạm nhân bỏ trốn khỏi trại giam lao động phục kích và dùng dao bấm tấn công. Cả hai cảnh sát bị đâm tổng cộng 55 nhát dao dẫn đến tử vong. Sau đó, Lâm Tín Ngô còn cướp súng của cảnh sát rồi bỏ trốn. Ở phiên tòa sơ thẩm, bị cáo bị tuyên hai án tử hình, nhưng đến phiên tòa phúc thẩm ngày 18, do xét thấy bị cáo mắc chứng rối loạn sử dụng rượu bia mức độ nặng, đồng thời vẫn còn khả năng cải tạo, vì vậy tòa quyết định giảm án xuống án tù chung thân và tước quyền công dân suốt đời.
+</p>
+<p>Gia đình cảnh sát bị sát hại đã đến Viện Lập pháp phản đối, biểu đạt không chấp nhận phán quyết phúc thẩm. Ủy viên lập pháp các đảng phái cũng nghi ngờ việc thẩm phán dựa vào lý do chứng rối loạn nghiện rượu mức độ nặng làm căn cứ tuyên án liệu có phù hợp luật y tế và luật hình sự hay không.
+</p>
+<p>==Ông Lâm Tuấn Hiến // Ủy viên lập pháp Đảng Dân Tiến== Việc thẩm phán nhận định là trường hợp rối loạn vì nghiện rượu nặng thực tế khác với sự nhận định của y tế và quyết định của Luật Hình sự.
+</p>
+<p>Nhóm ủy viên lập pháp Quốc Dân Đảng kêu gọi người dân tham gia biểu tình phản đối bản án vào tối ngày 23, trong khi nhóm ủy viên lập pháp Đảng Dân Tiến cũng lên tiếng nên xem xét lại. Hôm nay Viện Kiểm sát cấp cao Đài Nam đưa ra tuyên bố, cho rằng bản án trước đó có sai sót trong việc xác định tình tiết vụ án và áp dụng luật, vì vậy đệ đơn kháng cáo lần thứ 3 vào sáng nay.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840935"/>
+    <summary>Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.</summary>
+    <published>2026-12-21T18:37:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840934</id>
+    <title>Giải ngân sớm gói 10.000 Đài tệ, cơ hội nhận tiền trước Tết</title>
+    <updated>2026-12-21T18:35:03+08:00</updated>
+    <content type="html"><![CDATA[<p>Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305550/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngày 18 thì Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản ngân sách 235,7 tỷ Đài tệ và chuyển thẳng sang vòng thứ 2. Động thái này khiến Viện Lập Pháp một lần nữa diễn ra màn bỏ phiếu căng thẳng. Trong khi Đảng Dân Chúng phản đối, thì các nghị sĩ Đảng Dân Tiến không tham gia bỏ phiếu, đề xuất cuối cùng vẫn được thông qua với 45 phiếu tán thành. Chính phủ cũng dự kiến đẩy nhanh các thủ tục tiếp theo. Nếu thuận lợi, đợt tiền đầu tiên sớm nhất sẽ được chuyển vào tài khoản người dân vào ngày 26/1/2027. Từ ngày 15/2, người dân có thể đến các cây ATM để rút tiền mặt, còn từ 22/2, có thể đến quầy giao dịch tại các bưu điện để nhận tiền.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840934"/>
+    <summary>Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.</summary>
+    <published>2026-12-21T18:35:03+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840933</id>
+    <title>Pháp lại bùng phát biểu tình ngay trước thềm Giáng sinh</title>
+    <updated>2026-12-21T18:34:53+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305549/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Cảnh sát dùng bình xịt hơi cay để giải tán người biểu tình, đường phố Paris ngập trong làn khói. Mặc dù trước đó đã có lệnh cấm tuần hành ở trung tâm thành phố, nhưng người biểu tình vẫn xuống đường, khiến các cuộc đụng độ và phá hoại lan tỏa ở một số khu vực. Bộ Nội vụ Pháp thông báo vào tối ngày 19/12, có khoảng 73.000 người đã tham gia các cuộc biểu tình trên toàn quốc, trong đó ở Paris có khoảng 5.500 người xuống đường biểu tình. Chính phủ đã huy động khoảng 70.000 cảnh sát và hiến binh dự phòng, hiện cả nước có hơn 600 người bị bắt.
+</p>
+<p>==Davian - Sinh viên y khoa== Mùa Giáng sinh đến rồi nhưng ở đây lại hoàn toàn không có không khí của ngày lễ
+</p>
+<p>Cuộc biểu tình ban đầu gây ra từ các học sinh trung học yêu cầu cải thiện hệ thống giáo dục, nhưng sau đó đã mở rộng sang các cuộc biểu tình chống lại chi phí sinh hoạt tăng cao. Mặc dù quy mô cuộc đụng độ lần này nhỏ hơn so với tháng 10, nhưng nhiều doanh nghiệp vẫn bị ảnh hưởng. Đoàn thể doanh nghiệp ước tính, vào thứ Bảy cuối cùng trước Giáng sinh, lượng người đi mua sắm ở trung tâm thành phố đã giảm khoảng 50% so với bình thường, các quán cà phê, khách sạn và nhà hàng ở khu trung tâm thành phố đều bị sụt giảm doanh thu từ 40% đến 80%.
+</p>
+<p>Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn lực để cải thiện dịch vụ công cộng, tạo việc làm và tăng lương. Đáp lại cuộc biểu tình của sinh viên phản đối chi phí sinh hoạt tăng cao và yêu cầu cải cách hệ thống tuyển sinh đại học, phong trào "Áo vàng" và các tổ chức biểu tình đã tuyên bố rằng làn sóng tiếp theo sắp được triển khai, trong đó các cuộc đình công ở một số bộ ngành về giao thông vận tải và dịch vụ công cộng, dự kiến ​​sẽ tiếp tục kéo dài đến đầu năm sau.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840933"/>
+    <summary>Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.</summary>
+    <published>2026-12-21T18:34:53+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840932</id>
+    <title>แรงงานต่างชาติประท้วงขอขึ้นค่าแรง วอนแก้กฎหมายสิทธิวันหยุด</title>
+    <updated>2026-12-21T18:23:02+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อวานนี้ (20 ธ.ค. 69) กลุ่มนายจ้างผู้อนุบาลและกลุ่มแรงงานต่างชาติรวมตัวกันที่สถานีรถไฟไทเป โดยฝั่งแรงงานต่างชาติเรียกร้องให้จัดตั้งกลไกปรับขึ้นค่าจ้างเป็นระยะ และบรรจุให้อยู่ภายใต้มาตรฐานกฎหมายแรงงานและค่าจ้างขั้นต่ำ ขณะที่ฝ่ายนายจ้างคัดค้านการผลักภาระต้นทุนการขึ้นค่าจ้างมายังครอบครัวผู้ป่วย พร้อมเรียกร้องให้ภาครัฐเร่งจัดสรรบุคลากรสับเปลี่ยนดูแลผู้ป่วยให้เพียงพอ
+</p>
+<p>แม้ฝนจะตก แรงงานต่างชาติก็ยังรวมตัวกันตั้งแต่ช่วงเช้าบริเวณหน้าสถานีรถไฟไทเป ตะโกนเรียกร้องให้ขึ้นค่าแรงและคุ้มครองสิทธิวันหยุดตามกฎหมาย
+</p>
+<p>ค่าแรงขั้นต่ำขึ้นทุกปี แต่ค่าแรงผู้อนุบาลในครัวเรือนไม่ขึ้น 4 ปี
+</p>
+<p>สหภาพแรงงานอาชีพดูแลผู้ป่วยแห่งไต้หวัน ระดมเครือข่ายแรงงานออกมาเดินขบวนเมื่อวันที่ 20 ธ.ค. เรียกร้องให้รัฐบาลแก้ปัญหาค่าจ้างผู้อนุบาลในครัวเรือนที่หยุดอยู่ที่ 20,000 เหรียญไต้หวันมาตั้งแต่ปี 2022 ขณะที่ค่าจ้างขั้นต่ำปรับเพิ่มขึ้นทุกปี ทำให้ช่องว่างกว้างขึ้น พร้อมเสนอให้จัดตั้งเวทีเจรจาระหว่างผู้อนุบาล นายจ้าง และกระทรวงแรงงาน เพื่อกำหนดแนวทางปรับค่าจ้างให้สอดคล้องกับค่าครองชีพและเศรษฐกิจ และผลักดันให้ผู้อนุบาลต่างชาติได้รับค่าจ้างตามอัตราค่าจ้างขั้นต่ำของไต้หวันในระยะต่อไป
+</p>
+<p>==Kevin // เลขาธิการสหภาพแรงงานอาชีพดูแลผู้ป่วยแห่งไต้หวัน== ข้อแรก ควรรวมผู้ใช้แรงงานในครัวเรือน ผู้อนุบาลในครัวเรือน ให้ได้รับการคุ้มครองกฎหมายมาตรฐานแรงงาน ข้อที่สอง กำหนดชั่วโมงทำงานให้ชัดเจน ระบุเวลาทำงานสูงสุด และมีเวลาพักผ่อน ข้อที่สาม รับประกันสิทธิในการลาหยุดงาน นายจ้างที่ห้ามลูกจ้างใช้สิทธิวันหยุด ต้องถูกลงโทษ
+</p>
+<p>เครือข่ายแรงงานยังเรียกร้องให้แก้กฎหมายรับรองสิทธิวันหยุดของผู้อนุบาลให้มีจำนวนแน่นอนและเพียงพอในแต่ละเดือน โดยวันหยุดแต่ละครั้งต้องต่อเนื่องอย่างน้อย 24 ชั่วโมง และห้ามใช้ค่าล่วงเวลาแทนวันหยุดตามกฎหมาย
+</p>
+<p>ด้านกลุ่มนายจ้างที่ร่วมชุมนุมบริเวณสถานีรถไฟไทเป ระบุว่า ควรจัดให้มีกำลังคนหมุนเวียนอย่างเพียงพอ เพื่อป้องกันปัญหาการดูแลขาดช่วง ในส่วนของการปรับขึ้นค่าจ้าง กลุ่มนายจ้างย้ำว่า ไม่ต้องการให้ค่าใช้จ่ายที่เพิ่มขึ้นกลายเป็นภาระของครอบครัวผู้ว่าจ้าง
+</p>
+<p>==จางเหิงเยี่ยน // นายกสมาคมครอบครัวผู้พิการและนายจ้างผู้อนุบาล== ไม่ใช่ว่านายจ้างไม่ขึ้นเงินเดือน แต่เป็นเพราะบางครอบครัวไม่มีความสามารถในการจ่ายเพิ่ม ดังนั้น ส่วนต่างของค่าจ้างที่เพิ่มขึ้นนี้ ควรเป็นฝ่ายรัฐบาลที่มาช่วยอุดหนุน
+</p>
+<p>กลุ่มนายจ้างเรียกร้องให้รัฐบาลจัดตั้งระบบจัดหาแรงงานต่างชาติทดแทนโดยเร็ว เพื่อเปิดทางให้แรงงานและนายจ้างได้พูดคุยเจรจากัน นอกจากนี้ยังได้เดินทางไปยื่นหนังสือร้องเรียนต่อสภาบริหารด้วย
+</p>
+<p>กระทรวงแรงงานระบุว่า คาดว่าจะเสนอร่างแก้ไขกฎหมายที่เกี่ยวข้องในช่วงกลางเดือนมกราคมปีหน้า ( ค.ศ. 2027) เพื่อบรรเทาปัญหาการดูแลขาดช่วงของครอบครัวนายจ้าง
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840932"/>
+    <summary>เมื่อวานนี้ (20 ธ.ค. 69) กลุ่มนายจ้างผู้อนุบาลและกลุ่มแรงงานต่างชาติรวมตัวกันที่สถานีรถไฟไทเป โดยฝั่งแรงงานต่างชาติเรียกร้องให้จัดตั้งกลไกปรับขึ้นค่าจ้างเป็นระยะ และบรรจุให้อยู่ภายใต้มาตรฐานกฎหมายแรงงานและค่าจ้างขั้นต่ำ ขณะที่ฝ่ายนายจ้างคัดค้านการผลักภาระต้นทุนการขึ้นค่าจ้างมายังครอบครัวผู้ป่วย พร้อมเรียกร้องให้ภาครัฐเร่งจัดสรรบุคลากรสับเปลี่ยนดูแลผู้ป่วยให้เพียงพอ</summary>
+    <published>2026-12-21T18:23:02+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840931</id>
+    <title>มวลอากาศเย็นถล่มไต้หวัน อวี้ซาน–เหอฮวนซาน–เจียหมิงหู มีหิมะตก</title>
+    <updated>2026-12-21T18:21:14+08:00</updated>
+    <author>
+      <name>จารุวรรณ สุทธิธนกูล</name>
+    </author>
+    <content type="html"><![CDATA[<p>อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
+</p>
+<p>สถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็งตั้งแต่ช่วงค่ำวานนี้ (20 ธ.ค. 69) จนถึงเช้าวันรุ่งขึ้นภูเขายังขาวโพลน เจ้าหน้าที่ต้องเร่งเคลียร์น้ำแข็งที่เกาะอยู่บนแผงโซลาร์เซลล์
+</p>
+<p>ช่วงบ่ายของวันเดียวกัน บริเวณหน้าอาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีฝนตกปนลูกเห็บ ก่อนจะมีหิมะตกลงมา นักท่องเที่ยวพากันกางร่มออกมาดู กระจกหน้ารถยนต์ปกคลุมไปด้วยหิมะขาวโพลน โดยช่วงเย็นมีหิมะสะสมหนาถึง 3 เซนติเมตร
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840931"/>
+    <summary>อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น</summary>
+    <published>2026-12-21T18:21:14+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840930</id>
+    <title>พลิกคำตัดสินคดีฆาตกรรมตำรวจ คนร้ายพ้นโทษประหารเหลือจำคุกตลอดชีวิต</title>
+    <updated>2026-12-21T18:24:21+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305546/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>==พี่สาวของเจ้าหน้าที่ตำรวจ ผู้เสียชีวิตขณะปฏิบัติหน้าที่ == อย่าปล่อยให้ชีวิตของตำรวจที่ปฏิบัติหน้าที่แนวหน้า ต้องแลกกับความหละหลวมของระบบอีกต่อไป
+</p>
+<p>ครอบครัวผู้เสียชีวิตรับไม่ได้ที่ศาลอุทธรณ์ลดโทษ “หลินซิ่นอู๋” จากประหารชีวิตเป็นจำคุกตลอดชีวิต ในคดีฆาตกรรมตำรวจไถหนาน “ถูหมิงเฉิง” และ “เฉารุ่ยเจี๋ย” เมื่อปี 2022 ซึ่งเกิดขณะที่ทั้งคู่ติดตามรถมอเตอร์ไซต์ที่ถูกขโมย แต่ถูกหลินซิ่นอู๋ซึ่งหลบหนีขณะใช้แรงงานนอกเรือนจำดักทำร้ายด้วยมีดสปริง จนเสียชีวิตจากบาดแผลรวม 55 แผล ก่อนชิงปืนหลบหนีไป โดยศาลชั้นต้นตัดสินประหารชีวิต แต่เมื่อวันที่ 18 ธ.ค. ศาลอุทธรณ์เห็นว่าจำเลยติดแอลกอฮอล์ขั้นรุนแรงและยังมีโอกาสกลับตัว จึงลดโทษเหลือจำคุกตลอดชีวิต พร้อมตัดสิทธิทางการเมืองตลอดชีวิต
+</p>
+<p>วันนี้ (21 ธ.ค.) ครอบครัวตำรวจผู้เสียชีวิตร้องเรียนต่อสภานิติบัญญัติ ประณามคำพิพากษาว่าไม่อาจยอมรับได้ ด้าน ส.ส. ทั้งฝ่ายรัฐบาลและฝ่ายค้าน ต่างตั้งคำถามว่าการนำภาวะติดสุราขั้นรุนแรงมาเป็นเหตุลดโทษนั้น สอดคล้องกับหลักการแพทย์และกฎหมายอาญาหรือไม่
+</p>
+<p>==หลินจวิ้นเซี่ยน // สมาชิกสภานิติบัญญัติ จากพรรค DPP== ภาวะติดแอลกอฮอล์ขั้นรุนแรงที่ผู้พิพากษาวินิจฉัย จากเกณฑ์การวินิจฉัยทางการแพทย์และ การพิจารณาตามกฎหมายอาญา อาจมีความแตกต่างกัน
+</p>
+<p>พรรคก๊กมินตั๋ง (KMT) เรียกร้องให้ประชาชนชุมนุมประท้วงในช่วงค่ำวันที่ 23 ธ.ค. ขณะที่พรรคประชาธิปไตยก้าวหน้า (DPP) เสนอให้มีการทบทวนระบบอีกครั้ง ด้านสำนักงานอัยการสูงสุดไถหนานออกแถลงการณ์ในวันนี้ โดยเห็นว่าคำพิพากษาขัดกับข้อเท็จจริงและการบังคับใช้กฎหมาย จึงได้ยื่นฎีกาแล้วเมื่อช่วงเช้าวันนี้
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840930"/>
+    <summary>เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม</summary>
+    <published>2026-12-21T18:20:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840929</id>
+    <title>งบแจกเงินหมื่นผ่านฉลุย! ลุ้นเงินเข้าบัญชีก่อนตรุษจีน</title>
+    <updated>2026-12-21T18:19:26+08:00</updated>
+    <author>
+      <name>จารุวรรณ สุทธิธนกูล</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305545/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>เมื่อวันที่ 18 ธันวาคม พรรคก๊กมินตั๋งยื่นญัตติขออนุมัติงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ทำให้ต้องเปิดศึกโหวตกันอีกรอบ สุดท้ายมติผ่านความเห็นชอบด้วยคะแนนเสียง 45 เสียง ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP ด้านรัฐบาลเร่งเดินหน้าดำเนินการเบิกจ่าย หากทุกอย่างราบรื่น คาดว่าเงินงวดแรกจะเข้าบัญชีเร็วสุดวันที่ 26 มกราคม 2570 พร้อมเปิดให้กดเงินสดผ่านตู้ ATM ในวันที่ 15 กุมภาพันธ์ และรับเงินสดหน้าเคาน์เตอร์ที่ทำการไปรษณีย์ในวันที่ 22 กุมภาพันธ์
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840929"/>
+    <summary>เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน</summary>
+    <published>2026-12-21T18:19:26+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840928</id>
+    <title>สุดสัปดาห์สุดท้ายก่อนคริสต์มาส ม็อบหวนชุมนุมกลางกรุงปารีส</title>
+    <updated>2026-12-21T18:24:49+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305544/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>ตำรวจฝรั่งเศสใช้แก๊สน้ำตาสลายการชุมนุมในกรุงปารีส ท่ามกลางกลุ่มควันที่ปกคลุมถนน แม้ทางการประกาศห้ามเดินขบวนในย่านใจกลางเมืองล่วงหน้า แต่ยังมีผู้ประท้วงออกมาชุมนุม โดยบางพื้นที่เกิดการปะทะและทำลายทรัพย์สิน กระทรวงมหาดไทยฝรั่งเศสเปิดเผยสถิติเมื่อช่วงเย็นวันที่ 19 ธ.ค. ว่า มีผู้ร่วมชุมนุมทั่วประเทศราว 73,000 คน ในจำนวนนี้อยู่ในกรุงปารีส 5,500 คน ขณะที่รัฐบาลระดมกำลังตำรวจและทหารสารวัตร 70,000 นายดูแลความเรียบร้อย และมีผู้ถูกจับกุมทั่วประเทศมากกว่า 600 คน
+</p>
+<p>==นักศึกษาแพทย์== ทั้ง ๆ ที่เป็นช่วงคริสต์มาส แต่ที่นี่กลับไม่มีบรรยากาศของเทศกาลเลยสักนิด
+</p>
+<p>การประท้วงเริ่มต้นจากกลุ่มนักเรียนมัธยมที่เรียกร้องให้ปรับปรุงสภาพแวดล้อมทางการศึกษา ก่อนขยายวงเป็นการประท้วงต่อต้านค่าครองชีพที่พุ่งสูงขึ้น แม้การปะทะครั้งนี้จะไม่รุนแรงเท่าช่วงกลางเดือนตุลาคม แต่ภาคธุรกิจยังได้รับผลกระทบ กลุ่มธุรกิจประเมินว่า สุดสัปดาห์สุดท้ายก่อนคริสต์มาส จำนวนผู้จับจ่ายในย่านใจกลางเมืองลดลงราว 50% ขณะที่รายได้ของร้านกาแฟ โรงแรม และร้านอาหารในใจกลางเมืองใหญ่ลดลง 40–80%
+</p>
+<p>สหภาพแรงงานฝรั่งเศสเรียกร้องให้รัฐบาลนำงบประมาณไปพัฒนาบริการสาธารณะ สร้างงาน และปรับขึ้นค่าจ้าง ส่วนกลุ่มนักเรียนที่ประท้วงค่าครองชีพที่สูงขึ้น ก็เรียกร้องให้ปฏิรูประบบคัดเลือกเข้ามหาวิทยาลัย ขณะที่กลุ่มเสื้อกั๊กเหลืองและแกนนำผู้ประท้วงเตรียมประกาศวันเคลื่อนไหวระลอกใหม่ในเร็วๆ นี้ ทั้งนี้ การนัดหยุดงานของภาคขนส่งและบริการสาธารณะบางส่วนจะยืดเยื้อไปจนถึงต้นปี 2027
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840928"/>
+    <summary>การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด</summary>
+    <published>2026-12-21T18:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840927</id>
+    <title>PMA gelar unjuk rasa guna menuntut kenaikan gaji dan hak cuti</title>
+    <updated>2026-12-21T18:15:50+08:00</updated>
+    <author>
+      <name>Jonathan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Serikat majikan dan ormas pekerja migran mengadakan aksi unjuk rasa terpisah di luar Stasiun Taipei kemarin pagi. Ormas PMA menyerukan pembentukan mekanisme penyesuaian upah secara berkala dan dimasukkannya perawat migran ke dalam cakupan UU Standar Ketenagakerjaan. Sementara itu, serikat majikan meminta agar biaya yang timbul akibat kenaikan upah PMA jangan dilimpahkan kepada keluarga yang membutuhkan layanan perawatan. Pemerintah juga diimbau untuk memastikan terlebih dahulu ketersediaan tenaga pengganti guna memfasilitasi rotasi pekerja.
+</p>
+<p>Para PMA berkumpul di luar Stasiun Taipei sejak pagi hari dan menyerukan slogan untuk menuntut kenaikan upah dan memastikan agar PMA memiliki hak cuti sesuai hukum. Tanggal 20, Serikat Buruh Industri Perawatan Taiwan (SBIPT) menyoroti bahwa gaji bulanan para perawat migran rumah tangga terakhir kali dinaikkan menjadi NT$20.000 pada 2022, setelah itu angka ini stagnan dan tidak mengalami perubahan. Hal ini menciptakan kesenjangan yang kian melebar dibandingkan dengan upah minimum di Taiwan yang terus mengalami kenaikan hampir setiap tahunnya. Pemerintah diimbau untuk membentuk wadah negosiasi penyesuaian upah agar para perawat migran dapat berunding dengan Kementerian Ketenagakerjaan dan majikan dengan mempertimbangkan biaya kehidupan seiring dengan pertumbuhan ekonomi guna memastikan adanya kenaikan upah secara berkala. Kelak, mereka berharap dapat tercakup dalam ketentuan standar upah minimum Taiwan.
+</p>
+<p>Serikat pekerja juga menyerukan perubahan legislatif guna menjamin agar PMA sektor perawatan mendapatkan jumlah hari libur yang memadai setiap bulannya. Selain itu, periode istirahat per hari harus mencakup durasi 24 jam penuh secara berkelanjutan, dan cuti yang diatur oleh undang-undang tidak dapat digantikan dengan upah lembur.
+</p>
+<p>Di sisi lain, ormas majikan juga berkumpul di luar Stasiun Taipei guna menyampaikan keluhan dan tuntutan mereka yang berfokus pada ketersediaan tenaga perawat pengganti harus dipastikan terlebih dahulu agar layanan perawatan tidak terputus. Selain itu, mereka juga mendesak agar beban biaya tambahan terkait kenaikan upah PMA tidak dibebankan kepada keluarga yang membutuhkan layanan perawatan.
+</p>
+<p>Ormas majikan mendesak pemerintah untuk segera membentuk mekanisme tenaga pengganti dan memfasilitasi dialog antara PMA dan majikan. Mereka juga menyerahkan surat keluhan kepada Yuan Eksekutif. Menanggapi tuntutan terpolarisasi antara kedua kubu, Kementerian Ketenagakerjaan (MOL) akan meninjau kembali kebijakan terkait pekerja migran dan berencana melakukan amandemen kebijakan terkait paling lambat pada pertengahan Januari tahun depan, salah satunya mencakup eliminsi ketentuan masa jeda selama 30 hari bagi majikan sektor perawatan rumah tangga untuk meringankan beban perawatan yang ditanggung keluarga selama periode tersebut.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840927"/>
+    <summary>Serikat majikan dan ormas pekerja migran mengadakan aksi unjuk rasa terpisah di luar Stasiun Taipei kemarin pagi. Ormas PMA menyerukan pembentukan mekanisme penyesuaian upah secara berkala dan dimasukkannya perawat migran ke dalam cakupan UU Standar Ketenagakerjaan. Sementara itu, serikat majikan meminta agar biaya yang timbul akibat kenaikan upah PMA jangan dilimpahkan kepada keluarga yang membutuhkan layanan perawatan. Pemerintah juga diimbau untuk memastikan terlebih dahulu ketersediaan tenaga pengganti guna memfasilitasi rotasi pekerja.</summary>
+    <published>2026-12-21T18:15:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840926</id>
+    <title>Massa udara dingin turunkan salju di Gunung Yushan+Hehuanshan+Danau Jiaming</title>
+    <updated>2026-12-21T18:15:13+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305542/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Tanggal 20 malam, Pondok Danau Jiaming, Taitung diguyur salju pertama yang mencapai ketebalan satu sentimeter dalam setengah jam. Meski matahari bersinar tanggal 21 pagi, salju tetap belum mencair.
+</p>
+<p>Stasiun Pengamat Cuaca Gunung Yushan turut mencatat presipitasi beku sejak tanggal 20 malam. Pegunungan masih tertutup salju pada keesokan paginya, dan petugas sibuk membersihkan salju dari panel surya.
+</p>
+<p>Hujan yang disertai graupel turun di Pondok Songxue Gunung Hehuanshan tanggal 20 sore, kemudian disusul dengan turunnya salju. Pengunjung pun berteduh dengan payung sambil menikmati panorama salju yang mulai menutupi kaca depan kendaraan. Akumulasi salju menjelang malam mencapai ketebalan tiga cm.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840926"/>
+    <summary>Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.</summary>
+    <published>2026-12-21T18:15:13+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840925</id>
+    <title>Sidang banding kasus pembunuhan satgas Tainan, Lin dipenjara seumur hidup</title>
+    <updated>2026-12-21T18:14:53+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305541/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>==Tu Yi-ting // Kakak kedua almarhum polisi== Jangan lagi biarkan nyawa polisi yang bertugas di garis depan Menjadi korban untuk menutupi kelemahan dan kelalaian hukum
+</p>
+<p>Keluarga korban menolak putusan banding yang membebaskan Lin Xin-wu, pembunuh dua polisi, dari hukuman mati. Pada 2022, Lin kabur dari penjara terbuka dan menyergap dua polisi Tainan, Tu Ming-cheng dan Cao Rui-jie yang saat itu sedang menyelidiki kasus motor curian, menyebabkan korban tewas akibat 55 luka tusukan, ia lalu merampas pistol mereka. Meski sempat divonis mati, pengadilan banding tanggal 18 mengubah vonis menjadi penjara seumur hidup serta pencabutan hak sipil permanen dengan pertimbangan gejala AUD (gangguan penggunaan alkohol) berat dan peluang pembinaan.
+</p>
+<p>Keluarga korban mendatangi Yuan Legislatif pada hari ini untuk mengecam putusan tersebut. Legislator kubu berkuasa dan oposisi turut mempertanyakan dasar diagnosis hakim terkait gejala AUD dari sisi medis maupun KUHP.
+</p>
+<p>==Lin Chun-hsien // Legislator Partai DPP== Keputusan hakim tentang gangguan penggunaan alkohol berat Terdapat perbedaan dengan kriteria yang digunakan kalangan medis Maupun ketentuan KUHP
+</p>
+<p>Fraksi Partai KMT mengajak warga untuk meluncurkan protes dan prosesi tirakatan tanggal 23 malam sebagai wujud penghormatan terhadap mendiang. Sedangkan DPP mendesak evaluasi sistem hukum. Di sisi lain, Kejaksaan Tinggi Distrik Tainan resmi mengajukan kasasi pagi ini karena menilai putusan ini tidak sesuai fakta maupun penerapan hukum.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840925"/>
+    <summary>Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.</summary>
+    <published>2026-12-21T18:14:53+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840924</id>
+    <title>Pekan terakhir jelang Natal, demonstran kembali padati jalanan Kota Paris</title>
+    <updated>2026-12-21T18:14:28+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305540/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Gas air mata ditembakkan untuk membubarkan massa yang mengikuti demonstrasi yang berakhir menjadi bentrokan dan perusakan di sejumlah kawasan Paris. Data Kementerian Dalam Negeri Prancis tanggal 19 sore menyebut sekitar 73.000 orang berunjuk rasa di seluruh negeri, termasuk 5.500 di Paris. Sekitar 7.000 personel polisi dan gendarmeri (pasukan bersenjata berstatus militer yang bertugas menjalankan fungsi kepolisian) dikerahkan, dan lebih dari 600 orang ditangkap.
+</p>
+<p>==Mahasiswa Kedokteran== Padahal sebentar lagi Natal Sama sekali tak terasa suasana perayaan
+</p>
+<p>Bermula dari tuntutan siswa SMA atas lingkungan pendidikan, protes ini merambah ke aspek biaya hidup. Meski skala bentrokan kali ini lebih ringan dibanding pertengahan Oktober, pelaku usaha tetap terdampak. Perkiraan awal menyebut pengunjung mal pada Sabtu terakhir jelang Natal turun sekitar 50%, sementara pendapatan kafe, hotel serta restoran di kota besar merosot 40%-80%.
+</p>
+<p>Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menciptakan lapangan kerja, serta menaikkan upah pekerja. Di sisi lain, demonstran mahasiswa menuntut reformasi penerimaan kampus terkait biaya hidup tinggi, sedangkan gerakan “Rompi Kuning” berencana mengumumkan jadwal aksi berikutnya. Mogok kerja di sektor transportasi dan layanan publik diprediksi berlanjut hingga awal 2027.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840924"/>
+    <summary>Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.</summary>
+    <published>2026-12-21T18:14:28+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/840923</id>
     <title>林信吾殺警案二審改判無期 事件始末與判決理由一次看</title>
-    <updated>2026-12-21T09:42:44+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
     <content type="html"><![CDATA[<p>2022年逃犯林信吾殺害警員凃明誠、曹瑞傑，致兩人殉職，2023年一審判處死刑，日前二審則改判無期徒刑，台南高分檢今（21）日提起第三審上訴。此案一、二審對被告是否「可教化」做出不同判斷，且「重度酒精使用障礙症」是否能作為免死的依據，引發爭論。全案始末與判決理由究竟為何？
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p>2022年8月，外役監逃犯林信吾持彈簧刀砍殺查緝贓車的員警凃明誠、曹瑞傑，兩人皆傷重不治殉職。該案於2023年 一審判決林信吾死刑 ，時隔逾2年， 二審於18日撤銷原判決 ，並改判無期徒刑，引發社會譁然；21日台南高分檢聲明，認為原判決事實認定與法律適用有違背法令之處，上訴三審。
 </p>
@@ -62,7 +421,7 @@
 </p>
 <p>林信吾隨即展開逃亡，經警方圍捕，隔日清晨4時多在新竹落網，逃亡17個小時。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305535%2Fconversions%2F01MABWH9MVMZFWJ8M92853ST1X-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305535/conversions/01MABWH9MVMZFWJ8M92853ST1X-webp.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>林信吾落網（圖／資料照）</em>
 </p>
@@ -87,7 +446,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/840884</id>
     <title>冷氣團來襲玉山降冰珠 週末再有新一波冷空氣</title>
-    <updated>2026-12-21T10:26:28.882982+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>張君豪</name>
     </author>
@@ -115,7 +474,7 @@
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840884"/>
     <summary>受冷氣團影響，雪霸國家公園內海拔3275公尺的桃山山屋，以及台東嘉明湖昨日都降下瑞雪，玉山也降下冰珠，而中部的合歡山，天氣轉晴後積雪未退，吸引遊客陸續上山。今（21）日中部以北局部地區，低溫只有10到12℃，雖然明天會明顯回暖，不過星期五又有冷空氣報到，強度可能來到強烈大陸冷氣團等級。</summary>
-    <published>2026-12-21T14:09:54+08:00</published>
+    <published>2026-12-21T14:09:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/840883</id>
@@ -147,7 +506,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/840882</id>
     <title>殺警案兇手林信吾改判無期 台南高分檢提三審上訴</title>
-    <updated>2026-12-21T10:26:28.882982+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>李晨宇</name>
     </author>
@@ -170,6 +529,12 @@
 <p>國民黨立委吳宗憲認為，「這個被告他都非常清楚知道，要躲警察、要持槍射擊，要持刀刺向兩位警察的要害。」
 </p>
 <p>國民黨立法院黨團號召民眾，23日晚間在法務部與司法院附近集結守夜，除了向警察致敬、也要捍衛司法正義；民進黨團表示尊重，認為制度要重新檢討，讓精神鑑定與法院量刑取得平衡，期盼朝野立委回到國會好好研議修法。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840882"/>
     <summary>台南雙警命案的嫌犯林信吾二審從死刑改判無期徒刑，讓各界嘩然，不只朝野立委同聲譴責，總統府秘書長潘孟安也表態，對判決無法接受；殉職員警家屬痛批二審判決是對犯罪變相縱容，警政署長張榮興也與家屬會面，承諾將全力協助爭取司法救濟和上訴。台南高分檢表示，判決事實認定與法律適用有違背之處，今（21）日已提起第三審上訴。台南高分院則回應，對檢方上訴樂觀其成，判決可受公評，就交由上級法院作定論。</summary>
@@ -532,23 +897,33 @@
   <entry>
     <id>https://news.pts.org.tw/article/840865</id>
     <title>3架F-16新機飛抵志航基地 雙座機首度交付台灣</title>
-    <updated>2026-12-21T06:59:56+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
-      <name>章明哲</name>
+      <name>邱福財</name>
     </author>
-    <content type="html"><![CDATA[<p>3架F-16新機飛抵志航基地 雙座機首度交付台灣
+    <content type="html"><![CDATA[<p>今（21）日又有3架空軍向美新購的F-16 Block 70戰機抵台，其中一架編號6832是首度交付我國的雙座機，飛官還在座艙前方放置國旗，目前累計交機11架。此外，台美持續深化合作，不過卻傳出美國國防授權法案NDAA闖關失敗，美國國會連續65年通過這項年度法案的紀錄恐告終。學者分析，涉台部分包含第一島鏈安全合作倡議等，不過美國會兩黨挺台態度明顯，評估即便法案有新版本，對台影響也不會太大。
 </p>
-<p>空軍向美國採購的F-16 Block70戰機，第3批第2波3架上午接近12時飛抵台東志航基地，其中一架編號6832是首度交付我國的雙座機，目前累計已有11架新機抵台。
+<p>再度有F-16 Block 70戰機飛抵台東志航基地，這次是第三批第二波3架抵台，編號分別是6730、6734、6832，其中6832，是首度交付我國的雙座機。
 </p>
-<p>這3架戰機從美國關島起飛，歷經多次空中加油，21日上午接近12時飛回空軍台東志航基地，我方則派出4架F16A前往接機。
+<p>仔細一看，飛官在座艙內放一面國旗。先前戰機還沒抵台，就有疑似美軍空中加油機組員在網路公開座艙放我國旗的影片，學者舒孝煌認為，代表美方釋放台美持續深化合作的訊號。
 </p>
-<p>這次向美採購的66架新機中規劃有10架雙座機，後座多一名飛行員，而這次是第1架雙座機交機返國，將戰機平穩落地。
+<p>空軍向美新購66架F-16 Block 70戰機，其中56架是單座、10架是雙座，目前累計交機10架單座，1架雙座。
 </p>
-<p>雙座的F-16 Block70戰機未來可分擔電子作戰、對地打擊與空中編隊指揮，也擔負換裝帶飛訓練。
+<p>國防院中共政軍所副研究員舒孝煌表示，「主要任務是以單座為主，這個其實大部分國家，在F-16大概都是這樣，所以可能雙座機會仍然是做為任務轉換訓練為主，這樣也可以減少目前現有的這批舊的F-16，它的這樣一個任務負擔。」
+</p>
+<p>台美持續深化合作，不過美國參議院20日進行表決，擋下1.15兆美元的2027國防授權法案（NDAA）。
+</p>
+<p>美參議院議場主席、共和黨參議員卡西迪指出，「本次表決結果為贊成56票、反對42票，該動議經重新審議後，未獲通過。」
+</p>
+<p>眾議院先前也已經否決，美國會連續65年通過這項年度法案的紀錄恐告終。2027年度國防授權法案涉及台灣部分，包含最高10億美元推進的台灣安全合作倡議調整為第一島鏈安全合作倡議，授權最高15億美元的安全援助，共同提供給台灣跟菲律賓。
+</p>
+<p>國防院中共政軍所副研究員舒孝煌表示，「 美國國會兩黨其實他們都是挺台的，基本上可能即使明（2027）年有新的版本出來，就是可能白宮對國會做妥協，對台的部分理論上影響可能也不會太大。」
+</p>
+<p>舒孝煌分析，美對台軍售都是獨立合約，跟NDAA較無直接關係。軍事專家陳國銘認為，受限於俄烏戰爭影響美國軍工產能，美對台軍售的實際交貨情況，是否受到衝擊，仍待進一步觀察。
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840865"/>
-    <summary>空軍向美國採購的F-16 Block70戰機，第3批第2波3架上午接近12時飛抵台東志航基地，其中一架編號6832是首度交付我國的雙座機，目前累計已有11架新機抵台。</summary>
-    <published>2026-12-21T14:46:08+08:00</published>
+    <summary>今（21）日又有3架空軍向美新購的F-16 Block 70戰機抵台，其中一架編號6832是首度交付我國的雙座機，飛官還在座艙前方放置國旗，目前累計交機11架。此外，台美持續深化合作，不過卻傳出美國國防授權法案NDAA闖關失敗，美國國會連續65年通過這項年度法案的紀錄恐告終。學者分析，涉台部分包含第一島鏈安全合作倡議等，不過美國會兩黨挺台態度明顯，評估即便法案有新版本，對台影響也不會太大。</summary>
+    <published>2026-12-21T14:46:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/840864</id>
@@ -729,13 +1104,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840797</id>
     <title>亞青射箭賽再傳捷報 複合弓U21男團逆轉印度奪金</title>
-    <updated>2026-12-20T11:22:13+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>謝其文</name>
     </author>
     <content type="html"><![CDATA[<p>2026年亞洲青年暨青少年射箭錦標賽，台灣小將接連2天傳出佳績，昨（19）日反曲弓U21混雙決賽，台灣組合劉泰宇、風佑築拿下金牌，20歲的風佑築更締造連續2屆亞青混雙摘金紀錄。今日複合弓U21男團決賽，台灣的林翰霆、顏子翔、高誠恩，聯手以總分203比194逆轉勝印度，勇奪金牌。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305466%2Fconversions%2FVhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305466/conversions/VhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p>台灣小將接連射出10分箭，雖然分數暫時落後，但反攻追分的氣勢已經揚起，不過印度隊也不是省油的燈，分數持續拉鋸。
 </p>
@@ -928,15 +1303,15 @@
   <entry>
     <id>https://news.pts.org.tw/article/840790</id>
     <title>一週大事／通過普發1萬先動支 央行升息半碼（2026.12.14-12.20）</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>洪詩宸</name>
     </author>
     <content type="html"><![CDATA[<p>《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發1萬先行動支案通過、央行升息半碼、緊急事後避孕藥擬採雙軌制、中信金併安泰銀、川習四會、美商務部長出席聽證會
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305457%2Fconversions%2FnPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305457/conversions/nPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305451%2Fconversions%2F01MA992JGJEFEG5E0PR6Q67BSS-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305451/conversions/01MA992JGJEFEG5E0PR6Q67BSS-webp.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em>
 </p>
@@ -944,7 +1319,7 @@
 </p>
 <p>總統賴清德表示，會請行政團隊做好各項準備，確保後續發放作業順利進行；行政院長卓榮泰則再度喊話立法院，應該也要讓總預算案如期通過。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305452%2F01MA992JMNABPF7ZB0M4Z9NDDR.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305452/01MA992JMNABPF7ZB0M4Z9NDDR.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>央行宣布升息半碼。（圖／資料照）</em>
 </p>
@@ -952,7 +1327,7 @@
 </p>
 <p>央行強調，這次升息 不代表台灣邁入升息循環 ，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305453%2F01MA992JRNYWYTAKBXGK6GHKE1.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305453/01MA992JRNYWYTAKBXGK6GHKE1.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em>
 </p>
@@ -960,7 +1335,7 @@
 </p>
 <p>衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305454%2F01MA992JX32M6V4SKDH3W3BY7J.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305454/01MA992JX32M6V4SKDH3W3BY7J.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em>
 </p>
@@ -968,7 +1343,7 @@
 </p>
 <p>若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也將達到210家，全台第2多，總資產規模也將達8.1兆元，成為本國銀行第一。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305455%2Fconversions%2F01MA992K12G2ZKMFTKZZ01VEH0-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305455/conversions/01MA992K12G2ZKMFTKZZ01VEH0-webp.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>川普與習近平會晤。（圖／美聯社）</em>
 </p>
@@ -978,7 +1353,7 @@
 </p>
 <p>中國官媒《新華社》在會後聲稱，川普表示美方不支持台灣地區領導人的想法和舉動；川普本人澄清「幾乎沒有討論到台灣問題」，美國國務院也表示中國外交部的引述不準確，並重申美國對台政策沒有改變。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305456%2Fconversions%2F01MA992K58JPPF220W7NFV1D33-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305456/conversions/01MA992K58JPPF220W7NFV1D33-webp.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em>
 </p>
@@ -1028,13 +1403,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840786</id>
     <title>對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>王龍韜</name>
     </author>
     <content type="html"><![CDATA[<p>天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305432%2Fconversions%2FldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp?w=1200&ssl=1&quality=75"/>
 </p>
 <p>鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
 </p>
@@ -1051,410 +1426,5 @@
     <link href="https://news.pts.org.tw/article/840786"/>
     <summary>天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。</summary>
     <published>2026-12-20T12:40:02+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840785</id>
-    <title>民眾為觀賞大鵬灣煙火折樹枝 大鵬灣風管處：最高可罰3萬元</title>
-    <updated>2026-12-20T05:06:20+00:00</updated>
-    <author>
-      <name>孟昭權</name>
-    </author>
-    <content type="html"><![CDATA[<p>屏東「大鵬灣暖冬派對」19日晚間登場，為鵬灣跨海大橋重新點燈帶來活動的高潮，除了有300架無人機表演，也有長達8分鐘的高空煙火秀，可是就在煙火施放的同時，有民眾為了要看煙火，把遮擋視線的樹枝折斷，讓目擊的民眾不以為然。
-</p>
-<p>從空拍看鵬灣跨海大橋在夜晚中顯得更加顯目豔麗，讓大鵬灣的印象煥然一新，這是歷經將近半年的燈飾改善工程後，重新點亮的夜晚。
-</p>
-<p>300架無人機編隊演出，排列出創意圖像。「大鵬灣暖冬派對」登場，主辦單位估計19日夜間人數最高超過4萬多人，煙火結束後，機車全部都卡在停車場動不了，人潮盛況空前。
-</p>
-<p>在煙火施放的同時，有民眾目擊拍攝到有男子為了看煙火，不只一次把眼前阻礙視線的樹枝折斷，讓人無法苟同，但也有網友認為男子折斷的是對環境有害的外來樹種銀合歡，所以應該沒有關係。
-</p>
-<p>民眾說：「就很沒有水準、很沒有道德啊，就沒有公民水準。」
-</p>
-<p>民眾說道，「樹枝這種應該算公共的東西吧，應該不要為了私人的這種，擋到視線你就去折損它。」
-</p>
-<p>大鵬灣國家風景區管理處副處長施宗泓說明，「隨意攀折花木這行為已經觸法，依法最高可罰3萬元罰鍰。」
-</p>
-<p>大鵬灣風管處呼籲遊客在遊玩盡興之餘，各項行為也須遵從相關規定，以免影響自身與他人旅遊權益。
-</p>
-<p>鵬灣跨海大橋呈現夜晚新貌，為暖冬活動增添亮點，但風景區仍得靠遊客的公德心，觀光環境才能得以永續。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840785"/>
-    <summary>屏東「大鵬灣暖冬派對」19日晚間登場，為鵬灣跨海大橋重新點燈帶來活動的高潮，除了有300架無人機表演，也有長達8分鐘的高空煙火秀，可是就在煙火施放的同時，有民眾為了要看煙火，把遮擋視線的樹枝折斷，讓目擊的民眾不以為然。</summary>
-    <published>2026-12-20T12:48:20+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840784</id>
-    <title>移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案</title>
-    <updated>2026-12-20T13:07:54.523163+00:00</updated>
-    <author>
-      <name>陳柏諭</name>
-    </author>
-    <content type="html"><![CDATA[<p>看護工雇主團體與移工團體，今（20）日分別到了台北車站的東西側門舉行集會，表達訴求。勞團喊話中央建立定期調薪機制，未來也希望將移工納入勞基法以及基本薪資的標準中。雇主團體則強調，不希望移工加薪的成本轉嫁到需要照顧的家庭，也要求政府先補足輪替人力。勞動部則回應，預計1月中提出政策修正案。
-</p>
-<p>「保障看護合理薪資、捍衛休假權利。」移工一早聚集在台北車站外高呼口號，要求調漲薪資，並依法保障休假權。
-</p>
-<p>台灣照顧勞動產業工會20日號召勞團與勞工上街遊行，指出家庭看護工的月薪從2022年調整至2萬元，就一直沒再動過，與台灣逐年調升的最低工資則差異越來越大。因此呼籲政府至少先建立薪資調整商議平台，讓看護工與勞動部及資方協商，依據生活成本和經濟發展定期調薪；後續朝適用台灣基本薪資標準的目標推進。
-</p>
-<p>台灣照顧勞動產業工會秘書Kevin說明，「第一，將家事勞工、家庭看護工納入《勞動基準法》。第二，工時必須明確，要有上限、要有休息時間。第三，休假必須確保，禁止勞工休假的雇主必須得到懲罰。」
-</p>
-<p>勞團也訴求，修法保障看護工每月固定且足夠的休假天數，每日休假也必須是完整、連續的24小時，並且不能以加班費取代法定休假。
-</p>
-<p>同樣在台北車站，雇主也出面訴說心聲，主張要先有足夠的輪替人力，避免照顧空窗期。另外針對調薪，雇主團體也喊話，不希望成本會轉嫁到需要照顧的家庭身上。
-</p>
-<p>失能者家庭暨看護雇主協會理事長張姮燕認為，「我們只是按照政府給的基本薪資，能加薪水的，很多有錢的雇主也已經加了。所以我們覺得應該面對現實，今天並不是雇主不加，而是真的有人沒有辦法加，所以這樣子的薪資差距應該由政府來補，如果可能的話，但是也不能全部一視同仁的亂加，而是比如移工今天願意照顧重症、罕見疾病、三管的，我們用專業技能來判斷。」
-</p>
-<p>雇主團體認為中央應盡速建立的移工遞補人力，促成移工與雇主間的對話，也到行政院遞交陳情書。面對雙方各有立場，勞動部則表示，會檢討移工政策，預計2027年1月中提出相關修正案，包含免除家庭雇主30日法定空窗期，也強調會與衛福部跨部會精進公共照顧資源與人力銜接機制，緩解家庭雇主的照顧空窗壓力。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840784"/>
-    <summary>看護工雇主團體與移工團體，今（20）日分別到了台北車站的東西側門舉行集會，表達訴求。勞團喊話中央建立定期調薪機制，未來也希望將移工納入勞基法以及基本薪資的標準中。雇主團體則強調，不希望移工加薪的成本轉嫁到需要照顧的家庭，也要求政府先補足輪替人力。勞動部則回應，預計1月中提出政策修正案。</summary>
-    <published>2026-12-20T12:42:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840783</id>
-    <title>美國會通過NASA授權法案 促擴大台美民用太空合作</title>
-    <updated>2026-12-20T05:05:25+00:00</updated>
-    <author>
-      <name>謝其文</name>
-    </author>
-    <content type="html"><![CDATA[<p>美國參眾議院接連通過「2026年美國國家航空暨太空總署授權法案」，要求NASA等相關單位協調，尋求跟台灣擴大民用太空領域的合作。我外交部回應，會密切關注法案後續進展，持續跟美國國會以及行政部門緊密溝通。專家分析，台灣太空產業屬於非紅供應鏈，是美國願意深化合作的因素之一，而太空合作將更有助於台灣國防。
-</p>
-<p>2019年發射升空的福衛7號、以及2006年發射升空的福衛3號，都是台美在太空領域合作的代表。
-</p>
-<p>強化雙邊交流，美國參眾議院接連通過「2026年美國國家航空暨太空總署授權法案」，法案納入「台美太空援助法案」相關內容，要求NASA跟台灣擴大民用太空合作。
-</p>
-<p>外交部發言人蕭光偉表示，「外交部將密切關注法案後續進展，持續和美國國會以及行政部門保持緊密溝通，進一步拓展台美在太空科技及其他領域的實質合作。」
-</p>
-<p>外交部說明，美國會要求的合作項目涵蓋大氣研究、衛星計畫、科學教育及互惠的太空研究與應用活動等，法案將送交白宮，待美國總統川普（Donald Trump）簽署後生效。
-</p>
-<p>台美持續深化太空領域發展，不過受限於俄烏戰爭影響美國軍工產能，美對台軍售仍有部分遲交情形。
-</p>
-<p>空軍對美新購66架F-16V戰機近期分批陸續抵台，不過仍跟原先規劃時程有落差，為了加速對台軍售，美眾議院「美中戰略競爭特別委員會」18日發布「給台灣的10項建議」報告，其中就包含對台軍售制度化、美台高層政治跟軍事交流常態化以及美台共同研發低成本防空跟拒止武器等。
-</p>
-<p>全球防衛雜誌採訪主任陳國銘分析，「不代表說我們的裝備就能迅速遞交，參眾議院通過相關的法案，這是一個好事情，透過我們的外交關係，真的要督促美國戰爭部再加把勁，因為其實貨到了才算數。」
-</p>
-<p>陳國銘分析，報告明確呼籲華府重新檢討並優先核准售台6架E-2D先進鷹眼預警機，讓國軍有機會進一步強化空中作戰管理，也提到台灣太空產業屬於非紅供應鏈，不容易牽涉國安疑慮，是美國願意深化合作的因素之一，也更有助於台灣國防。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840783"/>
-    <summary>美國參眾議院接連通過「2026年美國國家航空暨太空總署授權法案」，要求NASA等相關單位協調，尋求跟台灣擴大民用太空領域的合作。我外交部回應，會密切關注法案後續進展，持續跟美國國會以及行政部門緊密溝通。專家分析，台灣太空產業屬於非紅供應鏈，是美國願意深化合作的因素之一，而太空合作將更有助於台灣國防。</summary>
-    <published>2026-12-20T12:49:33+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840780</id>
-    <title>選前提花蓮縣民普發2萬 游淑貞：最快明年3月發放</title>
-    <updated>2026-12-20T05:04:51+00:00</updated>
-    <author>
-      <name>溫嘉楷</name>
-    </author>
-    <content type="html"><![CDATA[<p>花蓮縣長當選人游淑貞選前提出縣民每人普發2萬元政策，昨（19）日游淑貞宣布，最快明（2027）年3月就會開始發放，不過錢從哪裡來、是否會排擠其他預算，引起地方上關注。
-</p>
-<p>花蓮縣長在大選後，近期引發話題，就是何時可以領到游淑貞選前承諾的要普發的2萬。
-</p>
-<p>花蓮民眾說：「就對我來說，我會覺得是好的。有就有，沒有就，也不能怎麼樣。」
-</p>
-<p>花蓮民眾認為，「一個政治人物都已經跟大眾講了，應該是不會亂講話啦。」
-</p>
-<p>為了要實踐自己競選前的普發2萬政策，花蓮縣長當選人游淑貞19日參加新城鄉公所舉辦的感恩餐會上，首次提到了最快發放時間。
-</p>
-<p>花蓮縣長當選人游淑貞提及，「在1月15日，所有的經費預算，縣府所有的歲入歲出總結算之後，我們會提縣議會，希望能夠在3月，最慢5月以前能夠普發2萬，好不好？」
-</p>
-<p>但依照花蓮人口數，每人普發2萬就要60幾億，錢從哪來備受質疑，如果是舉債，是否會影響其他建設預算也引起關注。
-</p>
-<p>花蓮縣議員張美慧指出，「花蓮縣政府還有46億元的長期債務，你如果花蓮縣，每個人普發2萬要用到64億元，所以你的歲計賸餘跟你的長期債務這個部分，你根本不夠來讓你發64億元，所以你就勢必要舉債。」
-</p>
-<p>游淑貞強調，普發2萬政策會須提交縣議會審查，希望能夠在明年3月、最慢5月以前普發完成，希望大家未來領到的普發現金後，能擴大花蓮內需，帶動地方經濟。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840780"/>
-    <summary>花蓮縣長當選人游淑貞選前提出縣民每人普發2萬元政策，昨（19）日游淑貞宣布，最快明（2027）年3月就會開始發放，不過錢從哪裡來、是否會排擠其他預算，引起地方上關注。</summary>
-    <published>2026-12-20T12:44:48+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840779</id>
-    <title>AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次</title>
-    <updated>2026-12-20T05:04:26+00:00</updated>
-    <author>
-      <name>彭耀祖</name>
-    </author>
-    <content type="html"><![CDATA[<p>AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次
-</p>
-<p>隨著AI工具發展，網路攻擊的手法也變化多端，數發部資安署就發現，境外駭客從今（2026）年7月開始，運用AI代理工具發動攻擊，統計目前國內已經有十多家業者受害、超過百萬筆個資受到影響。
-</p>
-<p>資安署指出，AI工具讓網攻呈現成本更低、規模更大的特性，政府網路服務網今年截至9月，平均每天遭到侵擾超過258萬次，7月單月更超過1億次。
-</p>
-<p>駭客主要鎖定常見軟體的已知漏洞，透過AI大規模自動掃描並入侵，資安署表示，後續仍須透過數位鑑識，才能進一步研判案件是否涉及AI。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840779"/>
-    <summary>隨著AI工具發展，網路攻擊的手法也變化多端，數發部資安署就發現，境外駭客從今（2026）年7月開始，運用AI代理工具發動攻擊，統計目前國內已經有十多家業者受害、超過百萬筆個資受到影響。</summary>
-    <published>2026-12-20T12:52:12+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840778</id>
-    <title>陽明山設5條地下動物通道 鏡頭捕捉山羌低頭穿越畫面</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>張梓嘉</name>
-    </author>
-    <content type="html"><![CDATA[<p>動物通道是為了讓野生動物、安全穿過馬路等人工障礙的設施，能降低路殺風險，陽明山國家公園記錄到山羌微微低頭、穿越地下動物通道的珍貴畫面。學者分析，動物通道的設計大小、樣態、應該要根據目標物種的體型、移動方式和生活習性；也要評估路殺的熱點、進行科學調查。
-</p>
-<p>山羌微微低頭穿越地下動物通道，圓滾滾的大眼睛模樣相當可愛，這是陽明山國家公園記錄到的珍貴畫面。
-</p>
-<p>由於一直以來，通道記錄到使用頻率最高的都是鼬獾、白鼻心、刺鼠及鼩鼱等小型哺乳類動物，直到2024年4月，攝影機首度捕捉到山羌現身通道，接著2025年5月、7月及8月期間，又陸續記錄到多達8次山羌利用地下通道通行。
-</p>
-<p>內政部國家公園署陽明山國家公園管理處保育研究科科長高千雯說明，「我們總共有5條地下通道，這個地下通道設置的年代，大概是2007年到2011年之間，我們同事發現因為陽明山遊客很多在路上常常會看到動物屍體，確認了幾個路殺高峰的熱點，所以我們就選擇在那個高峰的熱點下面挖設地下涵洞。」
-</p>
-<p>台灣蠻野心足生態協會研究員郭佳雯指出，「如果說我們山羌，牠是可以低頭走得過去的話，就表示不用憑這個動作就判斷說，這個通道太小或者是太低，我們要看這個動物通道它原本的設計利用，是要給什麼樣的動物使用的。」
-</p>
-<p>郭佳雯分析，動物通道的設計大小、樣態應根據目標物種的體型、移動方式與生活習性，提供安全且自然的棲地連接；也要評估路殺的熱點、進行科學調查。
-</p>
-<p>郭佳雯說明，「因為這個會配合到我們整個淺山地區，或者是我們一般交通頻繁的地區，附近的一些野生動物的科學調查，再來做設計規劃，這樣子會比較有效率。」
-</p>
-<p>根據台灣動物路死觀察網統計，截至2025年9月，全台灣道路已登錄的專用「生態通道」至少有36處，而包含圍籬、警示牌在內的整體「道路生態友善設施」總數則超過330處。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840778"/>
-    <summary>動物通道是為了讓野生動物、安全穿過馬路等人工障礙的設施，能降低路殺風險，陽明山國家公園記錄到山羌微微低頭、穿越地下動物通道的珍貴畫面。學者分析，動物通道的設計大小、樣態、應該要根據目標物種的體型、移動方式和生活習性；也要評估路殺的熱點、進行科學調查。</summary>
-    <published>2026-12-20T12:46:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840777</id>
-    <title>板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管</title>
-    <updated>2026-12-20T05:03:38+00:00</updated>
-    <author>
-      <name>彭耀祖</name>
-    </author>
-    <content type="html"><![CDATA[<p>板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管
-</p>
-<p>新北市板橋區南雅南路，靠近湳雅夜市的路段，今（20）日上午8時許發生自來水管破裂的情況，造成了周邊積水，現場目前已經暫時封閉管制。
-</p>
-<p>從現場畫面可以看到混濁的黃泥水不斷夾雜泥沙流向路邊水溝，工程人員也出動小怪手進場。
-</p>
-<p>由於這個路段的老舊管線，過去就曾經多次發生破裂的意外，雖然水公司曾進行修復和更換管線，但這次破損是什麼原因，還得等測試後來進一步釐清。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840777"/>
-    <summary>新北市板橋區南雅南路，靠近湳雅夜市的路段，今（20）日上午8時許發生自來水管破裂的情況，造成了周邊積水，現場目前已經暫時封閉管制。</summary>
-    <published>2026-12-20T12:53:46+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840775</id>
-    <title>納坦雅胡號召支持者反對新政府 以色列外長批公然煽風點火</title>
-    <updated>2026-12-20T05:03:25+00:00</updated>
-    <author>
-      <name>翁如玫</name>
-    </author>
-    <content type="html"><![CDATA[<p>以色列政權才剛輪替，卸任不到2週的前總理納坦雅胡（Benjamin Netanyahu），就不斷號召支持者示威，反對仰賴阿拉伯政黨支持的新政府。昨（19）晚特拉維夫有數千名右翼支持者走上街頭，他們縱火、燃放煙火，並對前來維安的警察投擲石塊。以色列警方除了逮捕至少20名暴力示威者，也表示這波示威至少造成了6名員警受傷。
-</p>
-<p>這個月10日才剛上任，以色列新總理艾森科特（Gadi Eisenkot）的照片，19日晚間被激動的特拉維夫示威者踩在腳下。
-</p>
-<p>這場由右翼支持者發起的街頭示威，特地選在卡普蘭街，因為這裡是過去反納坦雅胡示威的主要舞台。而卸任後持續策動民眾反新政府的納坦雅胡，還高呼行動要擴散到各地、扳倒新政府。
-</p>
-<p>以色列前總理納坦雅胡說道，「我們將在國會戰鬥、在街頭戰鬥、在廣場戰鬥，在各地為我們的認同、為我們的生存而戰。」
-</p>
-<p>繼上週的示威後，19日示威人士再次封鎖高速公路、縱火並向警方投擲石塊。稍早，示威者還將以色列國會議長卡哈納（Matan Kahana）困在一棟建築物內長達約4小時，最後是由警方將他救出。
-</p>
-<p>BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民的事件。阿拉伯裔人口約占以色列總人口的五分之一。
-</p>
-<p>以色列抗議者說：「我們也被允許示威，我們站在右派這邊，這裡有罹難者家屬、後備軍人，不要壓制我們的抗議，這不是暴力抗議，別說謊。」
-</p>
-<p>民眾對前國家安全部長班吉維爾（Itamar Ben-Gvir）提出質疑，「你要如何為中東地區帶來和平？你的雙手沾滿鮮血高興嗎？」
-</p>
-<p>新總理艾森科特則在上週五表示，抗議是民眾的基本權利，但這類事件已經逾越了紅線，他並譴責任何針對猶太人或阿拉伯人的暴力。
-</p>
-<p>外交部長拉皮德（Yair Lapid）也指責前總理和他的盟友「公然煽風點火」。
-</p>
-<p>隨著示威衝突越演越烈，以色列警方19日也出動水砲車、騎警及震撼彈，驅離占據道路、燒街並企圖推倒警車的民眾。
-</p>
-<p>納坦雅胡雖然一度譴責暴力，但他也指控阿拉伯裔政治人物為「恐怖主義支持者」。以色列新執政聯盟，橫跨了中間、右翼、左翼與極端正統派，同時仰賴阿拉伯政黨支持。如今政治對立升高，演變為街頭衝突，這恐將是艾森科特新政府上任後，最嚴峻的政治考驗。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840775"/>
-    <summary>以色列政權才剛輪替，卸任不到2週的前總理納坦雅胡（Benjamin Netanyahu），就不斷號召支持者示威，反對仰賴阿拉伯政黨支持的新政府。昨（19）晚特拉維夫有數千名右翼支持者走上街頭，他們縱火、燃放煙火，並對前來維安的警察投擲石塊。以色列警方除了逮捕至少20名暴力示威者，也表示這波示威至少造成了6名員警受傷。</summary>
-    <published>2026-12-20T12:51:02+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840773</id>
-    <title>法國7.3萬人上街抗議 巴黎多店家憂暴動重演提早打烊</title>
-    <updated>2026-12-20T04:09:11+00:00</updated>
-    <author>
-      <name>彭耀祖</name>
-    </author>
-    <content type="html"><![CDATA[<p>法國迎來耶誕節前最後一個黃金購物週末，街頭氣氛卻緊繃到極點，因為不滿生活成本高漲，全國大約有7萬3000人走上街頭抗議，巴黎警方更朝群眾發射催淚瓦斯、強力驅離，擔心重演10月暴動搶劫的惡夢，不少市中心的店家也只能提早拉下鐵門，業績大受衝擊。
-</p>
-<p>煙霧瀰漫的巴黎街頭，防暴警察全副武裝，朝抗議群眾發射催淚瓦斯，隨即展開強力驅離，這是法國耶誕節前最後一個黃金購物週末，但街頭氣氛卻緊繃到極點，為了防止之前10月17日暴動搶劫的惡夢重演，法國當局如臨大敵，在全國部署了7萬名警力維安。
-</p>
-<p>精品店老闆皮耶塔拉蒙表示，「這並不讓人意外，在今天受到示威活動影響的區域裡，抗議民眾跟滋事分子有點混在一起了，受影響的商家的業績至少掉了7成。」
-</p>
-<p>受到示威影響，香榭麗舍大道上的奢華精品店全都架起防護圍籬，服飾店原本該擺滿商品的櫥窗與貨架，現在空蕩蕩一片，市中心不少商店被迫在窗外釘上木板，甚至貼出公告，提早拉下鐵門，讓店家欲哭無淚，但消費者也有不同看法。
-</p>
-<p>巴黎餐廳顧客認為，「因為這是耶誕節前的週末，正是他們衝高業績的時候，但同時這就是目的，要癱瘓整個失靈的體制。」
-</p>
-<p>根據法國內政部統計，全國大約有7萬3000人走上街頭，抗議生活成本高漲，由於當局禁止示威遊行進入市中心，市區多條公車路線被迫停駛，抗議群眾也只好轉移陣地，雖然警方這回逮捕了數百人，但所幸沒有傳出重大搶劫與暴力事件，只是法國民眾對高物價的不滿，依舊難平。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840773"/>
-    <summary>法國迎來耶誕節前最後一個黃金購物週末，街頭氣氛卻緊繃到極點，因為不滿生活成本高漲，全國大約有7萬3000人走上街頭抗議，巴黎警方更朝群眾發射催淚瓦斯、強力驅離，擔心重演10月暴動搶劫的惡夢，不少市中心的店家也只能提早拉下鐵門，業績大受衝擊。</summary>
-    <published>2026-12-20T11:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840762</id>
-    <title>第26屆兒少優質節目評選 公視水果冰淇淋等逾十節目入圍【涉己新聞】</title>
-    <updated>2026-12-21T02:17:50.382959+00:00</updated>
-    <author>
-      <name>謝政霖</name>
-    </author>
-    <content type="html"><![CDATA[<p>台灣媒體觀察教育基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。
-</p>
-<p>不想讓家中寶貝死背ㄅㄆㄇ，宋美瑤做起Podcast節目，化身瑤姊姊，說起「水蜜桃太郎大戰垃圾魔王」的故事，
-</p>
-<p>除了教育小小孩要愛護環境、不能浪費食物，同時教了注音的結合韻。
-</p>
-<p>已為人母的瑤姊姊，將注音學習、品德教育等融入有趣故事中，讓學齡前兒童潛移默化。
-</p>
-<p>瑤姊姊說故事主持人宋美瑤說：「我編一個故事然後讓他潛移默化的、無壓力的學到注音，他其實是在聽故事，所以他在聽故事的時候，就不小心學到了一些東西。」
-</p>
-<p>瑤姊姊說故事獲選第26屆兒少年優質節目推薦，此次公廣集團《新聞超小號》、《水果冰淇淋》也有共十多個節目入圍，主辦的台灣媒體觀察教育基金會再次邀請兒少擔任評審，延續兒少共評。
-</p>
-<p>兒少評審代表黃子儇說：「好的兒童節目就是讓兒少的聲音被聽見、想法被看見，要讓更多人了解我們兒少在幹嘛，就是要從兒少的角度去觀看每一件事情。」
-</p>
-<p>台灣媒體觀察教育基金會認為好節目不只帶來娛樂與知識，也可能成為孩子理解社會的起點，因此多年來持續鼓勵台灣原創的內容。
-</p>
-<p>台灣媒體觀察教育基金會洪貞玲指出，「回到文化或傳播這個事情，本來就應該是根植在我們所生長的土地，跟我們周遭的人。」
-</p>
-<p>「數位信任」是本屆主題，由於兒少現今更容易接觸到各種訊息與影音，基金會也認為，教育孩子辨識資訊來源、尊重隱私，在數位環境建立安全互動關係等，是重要課題。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840762"/>
-    <summary>台灣媒體觀察教育基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。</summary>
-    <published>2026-12-19T18:47:10+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840761</id>
-    <title>民團倡議建置校園空品防護網 監測空氣品質減低對兒少影響</title>
-    <updated>2026-12-19T11:51:30+00:00</updated>
-    <author>
-      <name>蔡明孝</name>
-    </author>
-    <content type="html"><![CDATA[<p>2025年6月，在地球公民基金會的倡議下，環境部針對校園週邊，建置了「兒少校園空品防護網」。工研院現在還運用光學監測，結合大數據與統計資料，要更精準掌握污染來源。
-</p>
-<p>校園周邊汽機車排放的廢氣，是校園附近的移動污染源，也可能影響學生的健康。地球公民基金會因此呼籲政府建立「有害空氣污染監測年報」及警示機制，並增設空污監測站，讓全台空污資訊更為完整。
-</p>
-<p>地球公民基金會執行長王敏玲指出，「高污染的產業其實是在我們高雄市的很多的社區跟校園附近，這10年來PM2.5的濃度，大概有降到3成到4成，但是事實上臭氧的問題還是滿嚴重。」
-</p>
-<p>環境部大氣環境司司長黃偉鳴則表示，「全國的PM2.5平均降到12.8微克，那當然高雄地圈區的確是高了一點，高雄大概在14跟15左右。」
-</p>
-<p>環境部統計，截至2025年，「校園空品防護網」推動後，揮發性有機物（VOC）的年減量已達396公噸。目前工研院運用光學監測設備，結合大數據分析與統計資料，能更精準掌握污染來源，並透過污染通報、民眾陳情追蹤等機制，協助地方政府及學校即時掌握空氣品質變化。
-</p>
-<p>工研院綠能與環境研究所經理張寶額表示，「哪個地方會有一些比較嚴重的異味，我們會把光學儀器放在那一邊，就可以知道大致上是那個工廠來的。」
-</p>
-<p>孩子一天約有三分之一的時間在校園度過，空氣品質攸關學習成效，是家長關心的議題。從監測到改善，才能打造更安全安心的學習環境。
-</p>
-<p>高雄市河濱國小家長劉先生說：「平常都會有空氣監測車在這邊執行公務，學校也會公告每天的空氣品質。」
-</p>
-<p>環境部在2025年已完成28處重點工業區空污體檢，2026年進一步擴大至66處加強控管工業區，涵蓋高密度產業聚落，透過常態性監測與任務型監測雙軌並行，希望將監測數據轉化為實際減污，持續改善校園及周邊空氣品質。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840761"/>
-    <summary>2025年6月，在地球公民基金會的倡議下，環境部針對校園週邊，建置了「兒少校園空品防護網」。工研院現在還運用光學監測，結合大數據與統計資料，要更精準掌握污染來源。</summary>
-    <published>2026-12-19T18:45:17+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840760</id>
-    <title>苗栗家長疑逼男童喝酒 縣府：提供兒少酒類可罰十萬</title>
-    <updated>2026-12-19T11:51:58+00:00</updated>
-    <author>
-      <name>王龍韜</name>
-    </author>
-    <content type="html"><![CDATA[<p>有民眾目擊，昨（18）日晚間在苗栗一家薑母鴨店，有大人疑似強逼小孩喝酒，警方獲報介入調查，家長卻供稱給孩子喝的是一般飲料，不過，警方持保留態度，並通報社會處；社會處將依法進行調查、家訪，釐清相關案情。醫師也提醒，發育期兒童接觸酒精，恐怕會造成腦部發育遲緩、肝臟受損，甚至因為呼吸抑制引發猝死，連料理用米酒也不建議。
-</p>
-<p>灰衣男子疑似是男童的父親，他催促看似才3、4歲的男童喝下杯子中飲料，男童拿起杯子一口喝下，喝完就連連搖頭，不過男童喝的疑似是高粱酒，整個過程都被一旁的民眾拍下。
-</p>
-<p>事情發生在18日晚上8時多，苗栗竹南這間薑母鴨店，目擊民眾看到男童不斷被逼喝酒，警方和社會局事後也都接到通報。
-</p>
-<p>苗栗縣政府社會處長張國棟說明，「會先釐清影片以及相關事證，了解小孩子的年齡、實際的喝酒狀況，以及有沒有造成身心的傷害，再依法認定及裁處。」
-</p>
-<p>警方獲報後趕到現場，相關當事人都已經離去，調閱監視器後通知男童的父親到案說明。他向警方供稱，當時要男童喝是一般飲料，不是酒類；醫師說，酒精對發育中的孩童損害很大，最好是連料理用的米酒，都不要讓孩童食用。
-</p>
-<p>大千醫院一般外科主任馮啟彥指出，「酒精對發育時期的兒童腦部及肝臟都會造成毒性，所以很多國家都禁止16、18歲，甚至美國是20歲以下小孩飲用酒精，因為長期食用酒精，對於小朋友一定會造成腦部發育的遲緩、肝臟受損，甚至有些小朋友會呼吸抑制之後，產生猝死症。」
-</p>
-<p>苗栗縣府強調，依《兒童及少年福利與權益保障法》，任何人提供酒類給兒少，可處1萬至10萬元罰鍰；父母、監護人或照顧者未禁止孩子飲酒，情節嚴重可處1萬至5萬元，若認定涉及身心虐待，最高可處60萬元罰鍰，並要求接受強制親職教育。縣府將家訪了解狀況，再依法處理。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840760"/>
-    <summary>有民眾目擊，昨（18）日晚間在苗栗一家薑母鴨店，有大人疑似強逼小孩喝酒，警方獲報介入調查，家長卻供稱給孩子喝的是一般飲料，不過，警方持保留態度，並通報社會處；社會處將依法進行調查、家訪，釐清相關案情。醫師也提醒，發育期兒童接觸酒精，恐怕會造成腦部發育遲緩、肝臟受損，甚至因為呼吸抑制引發猝死，連料理用米酒也不建議。</summary>
-    <published>2026-12-19T18:44:15+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840759</id>
-    <title>美保險CEO遭槍殺案 被告遭判35年5月徒刑</title>
-    <updated>2026-12-19T11:52:33+00:00</updated>
-    <author>
-      <name>張淑芬</name>
-    </author>
-    <content type="html"><![CDATA[<p>2年前美國一間保險公司執行長遭人跟蹤、槍殺，起因是嫌犯不滿醫療保險理賠問題憤而行兇。紐約聯邦法院18日宣判，被告男子被判處35年又5個月的徒刑。儘管被告在庭上表達悔意，受害者家屬仍堅持應判處終身監禁。這起案件凸顯美國民眾對醫療保健制度根深蒂固的不滿，社會也反應兩極。有人肯定被告反抗醫療保險產業的勇氣，也有人譴責他使用暴力手段的訴求。
-</p>
-<p>這場震驚美國社會的保險公司執行長當街遭槍殺的案件，18日的宣判庭訊歷時超過5個小時，被告曼吉昂父母與被害者湯普森家屬都到場旁聽。根據法庭素描記錄，曼吉昂在法庭發表陳述時一度情緒激動，也向被害家屬表達歉意。
-</p>
-<p>對於曼吉昂被判35年又5個月的徒刑，湯普森的家人表達失望，堅持應判處終身監禁。法律專家分析，由於被告已經認罪，法官量刑也將被告的認罪態度、年齡及犯罪紀錄納入考慮。
-</p>
-<p>紐約法學院法學教授康明斯基指出，「因為他已經承認責任並認罪，法官也必須考量檢方提出的刑期要求，以及什麼樣的刑期才適當，對一名符合其年齡、沒有犯罪紀錄，而且願意出庭承擔責任的被告而言。」
-</p>
-<p>曼吉昂2022年在夏威夷衝浪時背部受傷，之後因保險公司未核准醫師要求的檢查，導致曼吉昂對醫療保健制度產生不滿。儘管湯普森所屬的聯合健康保險公司並非他的投保業者，
-</p>
-<p>他仍在2024年12月跟蹤並槍殺湯普森，逃亡5天後落網。曼吉昂出身富裕家庭，犯案動機與成長背景也引發外界關注。
-</p>
-<p>紐約市民艾登認為，「我認為現實是很多人身體也有受傷，卻不需要因此從背後朝別人的頭部開槍。」；紐約市民莫拉尼則說：「究竟發生了什麼事，一個來自充滿愛的家庭，原本正常成長的孩子，怎麼會走到殺人的地步。」
-</p>
-<p>曼吉昂的犯行引發美國社會兩極反應，有人將他視為反抗醫療保險產業的象徵，也有人認為暴力不能淪為表達訴求的手段。曼吉昂在這起案件中仍有可能上訴，不過他也面對紐約州法院另一宗涉及謀殺、持有武器及偽造文件等指控的案件，預定2027年2月9日開庭。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840759"/>
-    <summary>2年前美國一間保險公司執行長遭人跟蹤、槍殺，起因是嫌犯不滿醫療保險理賠問題憤而行兇。紐約聯邦法院18日宣判，被告男子被判處35年又5個月的徒刑。儘管被告在庭上表達悔意，受害者家屬仍堅持應判處終身監禁。這起案件凸顯美國民眾對醫療保健制度根深蒂固的不滿，社會也反應兩極。有人肯定被告反抗醫療保險產業的勇氣，也有人譴責他使用暴力手段的訴求。</summary>
-    <published>2026-12-19T18:42:47+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840744</id>
-    <title>中國新疆3人確診MERS 其中1人死亡</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>方雋淮</name>
-    </author>
-    <content type="html"><![CDATA[<p>中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"/>
-</p>
-<p>睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
-</p>
-<p>疾管署副署長、發言人曾淑慧表示，「目前呢，我們並不清楚說這個個案的感染來源，那我們就從今天開始，那就把中國新疆的MERS的國際旅遊疫情的一個建議，把它提升到第一等級。」
-</p>
-<p>疾管署表示，MERS為人畜共通傳染病，主要是透過直接或間接接觸、受感染的單峰駱駝或其分泌物而感染，也可經由人際密切接觸傳播，潛伏期可長達14天，主要症狀包括發燒、咳嗽及呼吸困難，嚴重者可能發生呼吸衰竭而死亡，目前還沒有疫苗問世，也沒有特效藥，臨床治療以支持性療法為主，病例死亡率約36%。
-</p>
-<p>長庚醫院感染醫學科教授級主治醫師黃景泰指出，「單峰駱駝在新疆，在中東都是單峰駱駝，那這些駱駝你就要能夠的話，就要盡量避免跟牠接觸，高風險族群就是年紀跟共病，年紀越大、風險越高。」
-</p>
-<p>醫師提醒民眾，若前往中國新疆或中東等MERS疫情地區，應戴口罩、勤洗手，避免接觸駱駝及其分泌物，以降低感染風險。
-</p>
-<p>而疾管署也強調，因應中國新疆疫情，已依據「海峽兩岸醫藥衛生合作協議」，以電子郵件詢問相關資訊，也會加強我國邊境檢疫及醫療院所疑似病例監測，並視疫情發展，適時調整相關防疫措施。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840744"/>
-    <summary>中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。</summary>
-    <published>2026-12-19T18:42:11+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840743</id>
-    <title>入冬首波大陸冷氣團明報到 估中部以北低溫下探12℃</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>郭俊麟</name>
-    </author>
-    <content type="html"><![CDATA[<p>入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"/>
-</p>
-<p>週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
-</p>
-<p>中央氣象署預報員張承傳指出，「明天的話，在中部以北跟東北部地區，清晨凌晨的氣溫大概還有17℃到20℃，那到了中午左右的話就會降到大概15℃到17℃，尤其到了明天晚上，就會降到12℃到14℃左右。」
-</p>
-<p>中央氣象署表示，週日天氣如果溫度和水氣配合，在3500公尺以上的高山，像是玉山，有機會出現零星降雪。第一波大陸冷氣團，預計最冷時間落在下週一清晨，下週二白天開始，氣溫將一天天回升。
-</p>
-<p>不過，緊接著，第二波大陸冷氣團，將在下週五（25日）報到影響台灣，預計強度和第一波大陸冷氣團一樣，中部以北、低溫可能來到12℃到14℃。
-</p>
-<p>下週不只全台有感降溫，要出國前往日本的民眾也得多加留意。因日本北海道東部海域，18日晚間發生規模7以上強震，造成當地傳出災情，有餐廳和住宅牆面剝落，所幸沒有人員傷亡。前氣象局地震測報中心主任郭鎧紋表示，這起強震釋放約22.39顆的原子彈能量。
-</p>
-<p>前氣象局地震測報中心主任郭鎧紋指出，「主要是太平洋板塊隱沒到那個北美板塊底下，它是在那個太平洋板塊的板塊內，有一個正斷層的破裂所造成的，所以那個深度比較深一點。」
-</p>
-<p>日本官方提醒，未來一週可能出現更強的地震，包含北海道、青森縣、岩手縣等7個地區，有前往旅遊的台灣民眾，都得特別留意。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840743"/>
-    <summary>入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。</summary>
-    <published>2026-12-19T18:41:00+08:00</published>
   </entry>
 </feed>

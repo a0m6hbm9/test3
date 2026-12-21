@@ -572,7 +572,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -590,7 +590,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -658,7 +658,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -796,7 +796,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:50
 
 XXX 第31届联合国气候变化大会（COP31）以失败告终，最终协议草案因未提及化石燃料而被否决。此次大会共有 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FMihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg&q=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Mihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 23.11.2026, 18:18
 
@@ -902,7 +902,7 @@ Roxana Ribu (洛河) , 17.11.2026, 17:29
 
 罗马尼亚总统尼库肖尔·丹周日在柬埔寨金边出席第20届法语国家峰会时表示，法语国家国际组织应通过促进商业联系来以进一步加强成员国之间的经济合作，重点在于推动可持续农业、粮食安全和可再生能源的发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FNicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg&q=75"></div><p align="center"><em>2026年11月16日</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月16日</em></p>
 
 Nora Zainea（小玉） , 16.11.2026, 16:16
 

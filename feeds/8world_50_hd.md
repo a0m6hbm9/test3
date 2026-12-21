@@ -1,3 +1,273 @@
+### 砂盟尊重国阵决定 支持安华续掌政至届满
+
+*2026-12-21 19:21｜8world*
+
+摘要：砂盟尊重国阵退出团结政府及集体辞职，但强调安华若仍获国会多数支持，应继续任相。
+
+砂盟认为国阵撤回支持未使团结政府失去多数议席，安华应执政至本届国会结束。
+
+砂盟警告此举可能加剧政局不确定性，影响行政运作和投资者信心。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=1200&ssl=1&quality=75"></div>
+
+砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
+
+砂拉越政党联盟尊重国阵退出团结政府及集体辞职的决定，但强调，只要安华仍获得国会多数议员支持，就应继续担任首相。 马国媒体 Newswav 报道，砂盟（GPS）宣传主任阿都卡林表示，国阵有权决定是否继续留在团结政府，他尊重国阵撤回支持及集体辞职的决定。 不过，他提醒，国阵此举可能为马国政局带来不确定性，尤其影响国家行政运作，也可能令外国投资者对政府管理经济的能力失去信心，最终波及人民。 阿都卡林指出，既然国阵撤回支持并未导致团结政府失去国会多数议席，首相安华就应继续执政，直至本届国会任期结束。 他说，人民真正期待的是政治稳定与社会安宁，而不是政党和领袖之间无休止的争斗，以及一场接一场的选举。他认为，民众早已对持续不断的政治纷争感到疲倦。 副首相阿末扎希今早（21日）突然宣布，国阵决定退出团结政府，并撤回对安华的支持与信任。他以国阵主席身份发表声明说，国阵所有正副部长已同意跟随他辞去政府职务。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797851752-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国内阁改组 原任国防部长出任副首相 安华接掌内政部</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>即使国阵议员全数撤回 安华仍有望继续执政</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：马国国阵退出团结政府、马来西亚、安华、Malaysia、Anwar、GPS、砂拉越政党联盟
+
+
+---
+### 资深外交官柏罕加福获委任为我国驻美国大使
+
+*2026-12-21 20:03｜8world*
+
+摘要：资深外交官柏罕加福（Burhan Gafoor）获委任为我国下一任驻美国大使，接替前交通部长吕德耀。
+
+柏罕加福拥有近40年的外交经验，过去10年担任我国常驻联合国纽约总部代表。
+
+他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Burhan%20Gafoor%20with%20President%20Tharman%20Shanmugaratnam%20credit%20MDDI.png?w=1200&ssl=1&quality=75"></div>
+
+总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部）
+
+过去10年担任新加坡常驻联合国代表的柏罕加福（Burhan Gafoor）获委任为我国驻美国大使。
+
+新加坡外交部今天（21日）作出宣布这项人事任命。柏罕加福将接替自2003年6月起担任我国驻美国大师的前交通部长吕德耀。 柏罕加福于1988年加入外交部，拥有近40年的外交经验。他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
+
+柏罕加福过去十年担任我国常驻联合国纽约总部代表。在这之前，他于2014年至2016年出任我国驻澳洲最高专员，并于2010年至2014年出任气候变化谈判首席谈判代表。
+
+他也曾于2007年至2010年出任我国驻法国及葡萄牙大使，并于2004年至2007年担任我国常驻联合国日内瓦办事处代表，同时兼任我国驻土耳其大使。
+
+2004年至2006年期间，他也代表新加坡担任总部设在维也纳的国际原子能机构（IAEA）理事会理事。
+
+柏罕加福曾于2006年3月主持世界知识产权组织外交会议，促成《商标法新加坡条约》获得通过。
+
+他也曾于在2002年至2004年担任时任总理吴作栋的新闻秘书。
+
+柏罕加福毕业于新加坡国立大学，拥有社会科学荣誉学士学位，主修政治学。他随后取得美国哈佛大学肯尼迪政府学院公共行政硕士学位，以及法国国家行政学院的公共行政文凭。
+
+他曾于2001年获颁公共行政奖章（银），并于2013年获颁公共行政奖章（金）。
+
+柏罕加福与妻子Zarina Varukatty育有两名儿子。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：新加坡驻美国大使、ambassador、United States of America、柏罕加福、Burhan Gafoor
+
+
+---
+### 阿联酋发生巴士与卡车相撞事故 酿12死31伤
+
+*2026-12-21 19:28｜8world*
+
+阿拉伯联合酋长国发生巴士和卡车相撞事故，造成12人死亡、31人受伤。《法新社》报道，阿联酋沙迦酋长国警方今天（21日）发表声明说，伤者当中有11人伤势严重。警方是在凌晨接获通报，指一条通往迪拜的高速公路发生交通事故。警方说，初步调查显示，一辆卡车偏离原本的行驶路线，撞上一辆巴士，导致巴士翻覆。这是阿联酋一个多月来发生的第三起重大交通事故。
+
+摘要：阿联酋沙迦21日发生巴士与卡车相撞事故，造成12人死亡、31人受伤。
+
+伤者中11人伤势严重；事故发生在通往迪拜的高速公路。
+
+警方初步调查显示，卡车偏离车道撞上巴士，导致巴士翻覆。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_195921.png?w=1200&ssl=1&quality=75"></div>
+
+阿拉伯联合酋长国发生巴士和卡车相撞事故。（图：阿联酋沙迦酋长国警方）
+
+阿拉伯联合酋长国发生巴士和卡车相撞事故，造成12人死亡、31人受伤。
+
+《法新社》报道，阿联酋沙迦酋长国警方今天（21日）发表声明说，伤者当中有11人伤势严重。警方是在凌晨接获通报，指一条通往迪拜的高速公路发生交通事故。
+
+警方说，初步调查显示，一辆卡车偏离原本的行驶路线，撞上一辆巴士，导致巴士翻覆。
+
+这是阿联酋一个多月来发生的第三起重大交通事故。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：相撞、road accident、卡车、高速公路、交通事故
+
+
+---
+### 美出口管制名单13家新加坡公司 五家已除名一家更名
+
+*2026-12-21 18:10｜陈嘉羚*
+
+摘要：美国上星期将13家设在新加坡的公司列入出口管制实体名单。《8视界新闻网》查阅企业注册资料发现，其中五家公司已除名，其余八家仍处于注册存续状态，当中一家已更名。
+
+被列入名单的Aolani Cloud答复本台询问时强调，公司始终遵守美国出口管制条例，并经过第三方独立审计核实，将继续同美国监管机构沟通，争取从实体名单中移除。
+
+涉事企业的业务涵盖软件开发、云计算和人工智能基础设施服务，部分公司早前曾被媒体指与总部设在新加坡的超速国际有关联。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=1200&ssl=1&quality=75"></div>
+
+美国上个星期将13家设在新加坡的公司列入出口管制名单。
+
+美国上个星期将13家设在新加坡的公司 列入出口管制名单 。《8视界新闻网》查阅新加坡会计与企业管制局（ACRA）的企业注册资料发现，其中五家公司已从公司注册名册中除名，另外八家仍处于注册存续状态，不过当中一家已更名。
+
+这些企业从事的业务包括软件与应用开发、提供云计算和人工智能基础设施服务。
+
+其中一家被列入名单的公司Aolani Cloud Pte Ltd答复本台询问时说：“合规和风险管理是公司业务的核心，我们始终遵循美国出口管制条例，而这一点也经过第三方审计机构的独立核实。我们将继续定期且主动地同美国监管机构沟通，争取从实体清单中移除。”
+
+《8视界新闻网》也向其中几家受影响公司发出询问，但目前仍未收到回复。
+
+新加坡会计与企业管制局的企业注册资料显示，13家被列入名单的公司中，有五家的企业注册状态显示为已除名（Struck Off）。这五家公司是：
+
+据亚洲新闻台CNA报道，这五家公司是在2025年6月至2026年6月期间被除名的。
+
+根据会计与企业管制局的规定，公司除名（Striking Off）是指将公司从注册名册中移除，公司完成除名程序后，将不再作为法律实体存在。
+
+公司申请除名必须符合几项条件，包括已经停止营业或自注册以来从未开展业务、没有未偿还的债务、没有尚未解决的政府部门事务，没有登记在册的贷款抵押或担保权益。
+
+其余八家公司的企业注册状态仍显示为存续（Live），分别是：
+
+不过，ZData Cloud Technology Pte Ltd.目前已更名为Tera Global Technology Pte Ltd.。
+
+部分被列入名单的公司，早前曾被媒体指同总部设在新加坡的云端计算公司超速国际Megaspeed有关联。
+
+《华尔街日报》早前引述知情人士的话说，超速国际背后的团队也负责经营Novagate Cloud。
+
+彭博社则曾报道，一些安装在上海一座同超速国际有关联的数据中心、配备英伟达先进晶片的服务器，最初是出售给Aperia Cloud Services。
+
+根据美国公告，Aperia International也以Aperia Cloud Services的名称开展业务。
+
+美国的公告也显示，名单里多家新加坡公司共用注册地址。
+
+Aperia International、A-Speed Infotech和Aurica的注册地址，都是宏茂桥62街3号的同一个单位。
+
+另外四家公司DSPA-Asia、Greaterheat、ICool和IP Management Service，则同样注册在滨海湾金融中心的同一个单位。
+
+亚洲新闻台CNA查证发现，Aurica、A-Speed Infotech和Aperia International拥有同一名新加坡籍董事。
+
+ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚籍的Xiao Bei，他曾担任另外两家同中国籍商人邵树伟有关联的公司的秘书。
+
+《8视界新闻网》 早前报道 ，美国司法部早前指控邵树伟涉嫌协助超速国际将装有英伟达晶片的伺服器转运中国，
+
+不过超速国际声明，公司从未授权邵树伟（ SHUWEI "Sam" SHAO）代表公司行事。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/28/2026-09-28_16h44_50.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国扩大出口管制名单 13家新加坡公司被列入</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/11/t4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国将全球47个实体列入出口管制名单 包括超速国际印尼分公司</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/mega_speed.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商人涉英伟达晶片转运案 超速国际：邵树伟从未受雇于公司</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：出口管制名单、新加坡会计与企业管制局、Megaspeed、超速国际
+
+
+---
 ### 泰国查获300公斤冰毒 市值1500万令吉原定经马国走私海外
 
 *2026-12-21 18:54｜8world*
@@ -12,7 +282,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_185407.png%3Fitok%3DTcN4oZxK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_185407.png?w=1200&ssl=1&quality=75"></div>
 
 警方是从一辆在佛统府注册的罗厘上起获这批毒品。（图：泰国警方）
 
@@ -25,6 +295,30 @@
 初步调查显示，这批毒品相信原定经由马来西亚走私到其他国家。泰国警方正展开调查，以确认和追查贩毒集团的其他成员。
 
 泰国当局也正调查贩毒集团是否有成员在邻国活动。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：冰毒、毒品、drugs、走私
 
@@ -44,7 +338,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fnicky_tan.jpg%3Fitok%3DJEImpb8A&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/nicky_tan.jpg?w=1200&ssl=1&quality=75"></div>
 
 67岁的陈运琼根据《1967年公司法令》受委为调查员，负责调查超速国际（Megaspeed）和另外三家公司。（图：律政部）
 
@@ -80,9 +374,33 @@
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 
@@ -102,7 +420,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-1369779373.jpg%3Fitok%3Dxo3iMvK4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/istock-1369779373.jpg?w=1200&ssl=1&quality=75"></div>
 
 瑞士名表制造商劳力士。（图：iStock）
 
@@ -132,6 +450,36 @@
 
 《8视界新闻网》已向劳力士全球团队发出询问，了解事故详情。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_095541.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>典当与珠宝零售商Aspial Lifestyle系统疑遭入侵 客户资料或外泄</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/beyond_the_vines.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Beyond The Vines部分顾客资料外泄 与宜家及罗敏申属同一家第三方供应商</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/12/istock-458591757.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宜家第三方供应商遭入侵 部分本地顾客个人资料外泄</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：劳力士、rolex、网络安全事故、cybersecurity
 
 
@@ -150,7 +498,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180841.png%3Fitok%3DsmpaBpBa&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180841.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。
 
@@ -163,6 +511,30 @@
 澳洲也将拨款10亿澳元，兴建一座高超音速巡航导弹生产工厂。这款导弹由澳美两国联合研发，今年首次在澳洲沙漠地区进行测试。
 
 此外，澳洲也可能同日本在导弹等制导武器（guided weapons）和弹药的生产方面展开合作，并成为区域导弹零部件生产中心，为美国空军使用的导弹生产零部件。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：导弹、导弹生产计划、远程导弹、missiles
 
@@ -182,7 +554,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_grace_fu_finland_nuclear_site_visit.png%3Fitok%3DKy53kCVX&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_grace_fu_finland_nuclear_site_visit.png?w=1200&ssl=1&quality=75"></div>
 
 永续发展与环境部长傅海燕日前访问芬兰，参观当地的核电厂和地下深层乏核燃料永久处置库。（图：Facebook/Grace Fu）
 
@@ -197,6 +569,30 @@
 傅海燕还深入地下400多米，参观全球首个获发营运执照的地下深层乏核燃料永久处置库翁卡洛（ONKALO）。
 
 她说，这项进展显示，核废料可以通过安全和可持续的方式进行长期处置，保障后代的安全。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：傅海燕、Grace Fu、核能、核安全、nuclear energy、Finland
 
@@ -216,7 +612,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180056.png%3Fitok%3DSYdy_mis&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180056.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 加拿大两所大学发出预警，要求属下教职员做好准备在未来六十天内离线办公和授课，以防万一大学遭受网络攻击。
 
@@ -233,6 +629,30 @@
 较早前，多伦多大学的牙科系就因为所使用的考试软件Examsoft出现故障，被迫延迟考试。
 
 Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后，公司曾将系统下线和隔离六天，以进行重要的网安维护工作。Examsoft表示，目前正在外部网安专家的协助下，调查未经授权的活动，并会在必要时提供更多信息。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：网络攻击、教职员、离线办公、微软公司、cyberattacks
 
@@ -252,7 +672,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_173438.png%3Fitok%3DZV8SbxG8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_173438.png?w=1200&ssl=1&quality=75"></div>
 
 在跑道上滑行的一架印度航空客机（图：路透社）
 
@@ -267,6 +687,30 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 涉案员工会将零部件藏在包裹内以避过安检，然后在机场外移交给他人。交易款项则通过多个银行账户转账，以掩盖实际收款人的身份。
 
 印度航空是在去年9月17日发生的一起企图盗窃事件后展开内部调查。结果发现一份伪造库存文件所列出的75个零部件中，66个不翼而飞。涉嫌主谋从今年2月起就没再上班，另外两名涉案人员则已潜逃。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：印度、印度航空、盗窃案、零部件
 
@@ -288,13 +732,35 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F03%2Fistock-2150705207.jpg%3Fitok%3DTKdFX2Ij&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
 中国表示，坚决反对美国滥用出口管制，并将采取坚决措施，保护中国企业正当权益。
 
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -314,91 +780,35 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fbts_trash.jpeg%3Fitok%3DMIfTYyG9&q=75"></div>
-
-韩国人气男团BTS上周末在本地举行演唱会结束后，地上仍可见歌迷留下的海报、应援物品和塑料垃圾。
-
-韩国人气男团BTS上周末在本地举行演唱会，主办方为减少乱扔垃圾的情况，在国家体育场周边增设垃圾桶，并提高清理垃圾的频率。不过，演唱会结束后，地上仍可见歌迷留下的海报、应援物品和塑料垃圾。 亚洲新闻台CNA记者走访国家体育场发现，单是体育场外歌迷进出场馆的主要步道两侧就设有至少十个垃圾桶，方便歌迷在入场和散场时丢垃圾。主办方也安排清洁人员每隔约一小时就清理垃圾桶。 尽管如此，演唱会结束后，地上仍散落着一些演唱会海报、应援物品和塑料垃圾。 受访歌迷都不认同乱扔垃圾的行为，有人也会主动捡起其他歌迷留下的物品。 一名歌迷说：“大部分海报都印有BTS成员的照片，我不希望看到有人踩踏这些海报，所以只要看到地上有海报，我一定会把它捡起来。” 另一人表示：“我记得散场离开体育场时，坐在我周围的歌迷都把自己的垃圾捡起来，放进袋子里带走。”
+韩国人气男团BTS上周末在本地举行演唱会。为减少乱扔垃圾的情况，国家体育场增设了垃圾桶，清理垃圾的频率也提高。不过，演唱会结束后，地上仍可见歌迷留下的海报、应援物品和塑料垃圾。 亚洲新闻台CNA记者走访国家体育场发现，单是体育场外歌迷进出场馆的主要步道两侧就设有至少十个垃圾桶，方便歌迷在入场和散场时丢垃圾。主办方也安排清洁人员每隔约一小时就清理垃圾桶。 尽管如此，演唱会结束后，地上仍散落着一些演唱会海报、应援物品和塑料垃圾。 受访歌迷都不认同乱扔垃圾的行为，有人也会主动捡起其他歌迷留下的物品。 一名歌迷说：“大部分海报都印有BTS成员的照片，我不希望看到有人踩踏这些海报，所以只要看到地上有海报，我一定会把它捡起来。” 另一人表示：“我记得散场离开体育场时，坐在我周围的歌迷都把自己的垃圾捡起来，放进袋子里带走。”
 
 也有歌迷认为，大型演唱会难免会有不少物品掉在地上，大家都应该主动捡起来，共同维护环境卫生。 一个在Instagram拥有超过2万8000名追随者的本地BTS歌迷团体就表示，歌迷应该自行处理垃圾，而不是依赖义工帮忙清理。 为了避免乱扔垃圾的行为给外界留下负面印象，歌迷之间也会互相提醒。这个歌迷团体也在网上发布演唱会注意事项，提醒歌迷注意自身行为，共同维护场地的整洁。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：垃圾、演唱会
-
-
----
-### AI凭照片复制和3D打印钥匙 工程师实测成功转动锁芯
-
-*2026-12-21 17:23｜8world*
-
-摘要：一名外国工程师仅凭两张钥匙照片，用AI生成3D模型并打印塑料钥匙，成功转动锁芯。
-
-实验显示，AI和3D打印让复制钥匙等原本需专业知识的操作更容易，引发住宅安全担忧。
-
-专家提醒，网上分享新家、新车等照片时应避免露出钥匙细节；一次成功不代表所有钥匙都能复制。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fwhatsapp_image_2026-12-21_at_5.20.47_pm.jpeg%3Fitok%3DMxR3kDVI&q=75"></div>
-
-斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作的绿色塑料钥匙，竟能转动锁芯。（图：X/Piotr Skalski)
-
-随手将钥匙照片放上网，可能给住宅安全带来隐患。一名外国工程师仅凭两张钥匙照片，利用人工智能（AI）和3D打印技术复制出一把塑料钥匙，竟成功转动锁芯，让他直言以后再也不会在网上分享钥匙照片。
-
-台湾《联合新闻网》报道，电脑视觉技术公司Roboflow开源部门主管斯卡尔斯基（Piotr Skalski）日前在社交媒体平台X分享一段实验视频，展示人工智能模型GPT-6.3 Astra复制钥匙的能力。
-
-斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作出一把绿色塑料钥匙。原本只是一次技术测试，没想到复制出来的钥匙竟能转动锁芯，让他大感意外。
-
-这项实验也显示，随着人工智能和3D打印技术的发展，过去需要具备一定专业知识才能完成的工作，如今变得更加容易。
-
-斯卡尔斯基透露，就在完成实验的当天，公司恰好有同事在工作群组分享钥匙照片。这让他进一步意识到，日常生活中看似无害的照片，也可能带来安全风险。
-
-他直言：“以后再也不会把我的钥匙照片放上网了。”
-
-虽然一次实验成功，并不意味着所有类型的钥匙都能通过人工智能复制，但公众在分享入住新家、领取新房钥匙或购买新车等生活点滴时，仍应留意照片和视频中是否出现钥匙，避免泄露钥匙的外观细节，以免被不法分子利用。
-
-標籤：人工智能、3D打印、科技、Artificial Intelligence、钥匙
-
-
----
-### 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
-
-*2026-12-21 17:18｜8world*
-
-摘要：马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
-
-安华改组内阁：他将兼任内政部长，财政部秘书长佐汉马末升任财政部长。
-
-安华称，国阵撤回支持后，联邦政府仍掌握稳固国会多数，可继续执政至本届国会任期届满。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DjgUCT8TD&q=75"></div>
-
-原任国防部长卡立诺丁出任副首相。（图：马新社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
-
-马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
-
-马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
-
-《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务，并御准也是巫统副主席的卡立诺丁接任副首相。
-
-安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。
-
-此外，雪兰莪州务大臣阿米鲁丁受委为首相署部长，但这项任命须等待雪州苏丹委任新任州务大臣后才能生效。
-
-国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
-
-安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。
-
-安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
 ---
@@ -415,10 +825,6 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Funtitled_design.jpg%3Fitok%3DdIGAT23Q&q=75"></div>
-
-巴士沟通板。（图：易塔通和太和观慈善机构）
 
 易塔通与太和观慈善机构合作，让有不同沟通需求的乘客通过图像与巴士车长及转换站工作人员沟通。
 
@@ -456,6 +862,30 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 易塔通和太和观慈善机构将收集使用者及工作人员的反馈，以进一步完善图板设计。易塔通也有意在试点结束后，将沟通图板推广至旗下所有的营运服务。计划有望提高公众对无障碍沟通的意识，打造更具包容性的公共交通通勤环境。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：Tower Transit、易塔通、bus、disability、乘客
 
 
@@ -474,11 +904,43 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fschool_girls_students-file_cna.png%3Fitok%3DVWmIb-UA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/school_girls_students-file_cna.png?w=1200&ssl=1&quality=75"></div>
 
 资料画面：多名学生在校园建筑之间行走。（图：亚洲新闻台CNA）
 
 今年有近三成申请直接收生计划（Direct School Admission，简称DSA）的小六生，凭借体育、艺术等方面的专长，成功获选进入心仪中学。 《8视界新闻网》早前报道 ，教育部表示，今年共有1万6900名小六生申请通过直接收生计划报读中学，相较去年的1万5700人增加了7.6%。 教育部今天（21日）受询时表示，约4600名申请学生获得确定录取通知书，最终有约4500名学生通过DSA成功报读中学，占申请人数的约26.6%。 这部分人数也是小六毕业生人数的约11%，与去年持平。 教育部指出，开办直通车课程的学校，在通过直接收生计划录取直通车课程学生方面享有自主权，录取比例可能因学校情况和申请者群体而逐年有所不同。 这类学校一般有约30%到35%的直通车课程中一新生，是通过直接收生计划录取的；非直通车学校则可通过计划录取最多两成的中一新生。 教育部提醒，中学直接收生计划并不适合每名学生。 “我们鼓励家长与孩子进行讨论，在决定中学直接收生计划适不适合的时候，考量孩子自身的强项和兴趣，同时考虑心仪学校的课程，以及学校培养学生特定专长的能力。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/29/david_neo.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育部探讨减轻小学升中学压力 关注小六会考和直接收生计划</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/1777978822-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中学分配结果出炉 多所中学截分点降一分入学门槛提高</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/17/nanyang_girls.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>两所女中取消部分DSA专项引关注 教育部：学校在遴选上具自主权</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/05/03/1683092741-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>家长投诉直接收生计划遴选个案 每年平均七起</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：中学直接收生计划、direct school admission、DSA、直通车学校
 
@@ -498,7 +960,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fwhatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg%3Fitok%3DJ_M7ERxu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/whatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg?w=1200&ssl=1&quality=75"></div>
 
 配合平安夜街头派对，乌节路一带三个路段将从这个星期四（24日）傍晚6点起关闭，直到圣诞节当天（25日）凌晨2点。（图：吕思娴）
 
@@ -513,6 +975,36 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 公众如有疑问，可拨打6242-8032向活动主办方查询。
 
 《8视界新闻网》 早前报道 ，19条巴士路线将从平安夜傍晚6点起改道，受影响巴士服务将不会停靠乌节路和巴德申路的三个巴士站，直到当天巴士服务结束。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/24/whatsapp_image_2025-12-24_at_8.48.21_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路平安夜街头派对登场 人潮比往年高五成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/12/24/1735049725-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞街头派对登场 乌节路平安夜热闹非凡</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/24/whatsapp_image_2025-12-24_at_21.56.56.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路平安夜街头派对 多路段人潮指数达“非常拥挤”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：乌节路、平安夜、圣诞节、街头派对、封路、交通安排、巴士改道
 
@@ -532,15 +1024,39 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fman_looking_for_lost_bird_in_bedok_incident.png%3Fitok%3DdOURr12l&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/man_looking_for_lost_bird_in_bedok_incident.png?w=1200&ssl=1&quality=75"></div>
 
 一名男鸟主饲养的红耳鹎（右图）在帐篷倒塌后飞走，希望公众能帮忙寻回。（图：社媒，受访者提供）
 
 勿洛鸟儿歌唱比赛帐篷倒塌导致上百个鸟笼坠地损毁，不少鸟儿四散飞走，令许多鸟主感到心痛。一名鸟主通过社媒发文，表示愿悬赏3000元寻回飞走的得奖爱鸟。 鸟主李先生接受《8视界新闻网》访问时，声称自己有两个由“名家”制作、估计价值1万8000到2万元的古董鸟笼在事件中损毁，加上失踪的一只红耳鹎（Red-whiskered Bulbul），总损失接近3万元。 李先生说，自己饲养这只红耳鹎多年，爱鸟很会唱歌，过去曾多次在歌唱比赛中获奖。 “鸟儿的左脚扣着蓝色的环，右脚扣着红色的环。如果鸟儿找回时双脚的状况良好，我愿意给出赏钱3000元。” 他表示，昨天早上共带了两只鸟去参赛，帐篷倒塌后，他只来得及找回其中一只鸟。 至于他所拥有的两个古董鸟笼，则已完全损毁。他说两个鸟笼是由上世纪本地知名的鸟笼工匠制作，至今已有至少50年历史，笼身上有很多精细的木刻雕纹，还缀上了象牙和玉制的配件，价格不菲。 “这两个鸟笼可以说是鸟笼界中的爱马仕。我平时没想到要拍照，现在找不到第二个了。” 《8视界新闻网》早前报道，昨天（20日）早上在勿洛水池路第606座组屋附近的空地Eunos Petal Garden举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，令鸟主们措手不及。 事故波及红耳鹎A型鸟笼组别的参赛者，估计约50名参赛者受到影响，至少有20只鸟儿飞走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FScreenshot%25202026-12-21%2520152053.png%3Fitok%3DyT68gWwD&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Screenshot%202026-12-21%20152053.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191848.440.jpg%3Fitok%3DlhudpbZL&q=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/hero_image_-_2026-12-20t191848.440.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：勿洛水池路、鸟儿唱歌比赛、鸟笼、帐篷、倒塌、悬赏
 
@@ -559,8 +1075,6 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2Fistock-177721692.jpg%3Fitok%3D_GFvuO_-&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一项调查发现，超过半数受访求职者在进一步了解潜在雇主后，决定不申请相关职位。职场负评和薪资信息不明确，是让他们却步的主要原因。
 
@@ -586,7 +1100,31 @@ Indeed指出，这项调查也从另一个角度反映了本地员工倾向留�
 
 根据人力部上个月公布的报告显示，本地在职居民的跳槽比率持续下降，从2024年的7.6%，降至去年的6.2%，今年进一步降至5.7%，反映员工流动率降低，招聘活动也有所放缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2Fistock-177836560.jpg%3Fitok%3DWKS6c_iU&q=75"></div><p align="center"><em>本地居民实际收入增长放缓 非PMET失业率升至3.5%</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/28/istock-177836560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>本地居民实际收入增长放缓 非PMET失业率升至3.5%</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：Indeed、求职者、就业、劳动力市场、job survey
 
@@ -606,111 +1144,111 @@ Indeed指出，这项调查也从另一个角度反映了本地员工倾向留�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fthe_hamper_story.jpg%3Fitok%3DP4Lmp7Ia&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/the_hamper_story.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下单。（图：黄秋怡）
 
 圣诞节不少人会送礼篮给亲友、同事或客户表达心意。受访业者指出，今年收到的订单下降约两成，但顾客平均消费却增加近30%。 礼品公司The Hamper Story今年在包装设计上花心思，推出圣诞雪橇造型的礼篮。以圣诞小屋为造型、配上胡桃夹子士兵和灯饰等装饰的礼篮，是今年最畅销的款式之一。 公司至今已接到约4200份礼篮的订购，销量比去年同期减少约两成，但每份礼篮的平均消费额却从138元增加到178元。 业者观察到，今年顾客花更长时间考虑才下单，一些企业为节省经费而减少送礼预算，甚至取消送礼计划。 针对销量下滑、消费金额却上升的趋势，业者认为这是因为人们如今更看重产品的质量。 The Hamper Story总裁兼创办人Monica说：“如今人们更注重高档产品，认为少即是多。与其在礼篮里塞满各种东西，不如挑选一些有档次的产品。” 公司今年也扩大与本地品牌的合作，除了本地制作的巧克力和手工饼干等食品，也将本地品牌的香薰蜡烛加入圣诞礼篮系列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fnoel_gifts.jpg%3Fitok%3DIZ9J0E6b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/noel_gifts.jpg?w=1200&ssl=1&quality=75"></div>
 
 隆辉礼品国际表示，今年顾客对圣诞礼篮的消费趋势出现两极化趋势。（图：黄秋怡）
 
 另一家礼篮供应商隆辉礼品国际（Noel Gifts）则表示，今年的销量与去年同期大致持平，最受欢迎的礼篮价位介于150元到200元。 业者观察到，部分顾客对价格更为敏感，也更讲究物有所值，在选购礼篮时会仔细了解产品的产地；另一些顾客则更注重产品的品质和包装设计。 隆辉礼品总经理黄丽君博士说：“我们有不同价位的礼篮供顾客选择，顾客可以根据不同的送礼对象灵活搭配。我们注意到不少人出国旅游，因此今年许多人提前预定或延后预定。根据目前的销售趋势，整体销量与去年大致持平。我们每天配送几千份礼篮。” 为吸引顾客，业者今年也推出融入本地文化元素的峇迪图纹礼篮，以及散发淡淡巧克力香气的礼篮，为收礼者带来不同的体验。 尽管面对成本上涨的压力，业者表示目前仍尽量维持礼篮售价，以保持竞争力。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：圣诞节、礼篮、hamper
 
 
 ---
-### 涉武吉知马另一破门行窃案 34岁中国籍男子被加控
+### 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-*2026-12-21 14:14｜8world*
+*2026-12-21 17:18｜8world*
 
-摘要：早前被指闯入武吉知马青美道一处私宅偷窃的34岁中国籍男子，因也涉嫌附近华登园路另一起私宅破门行窃案，今天（21日）被加控一项罪名。
+摘要：马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
-被告先前已经在这个月14日因涉及青美道私宅的破门行窃案被控上法庭。
+安华改组内阁：他将兼任内政部长，财政部秘书长佐汉马末升任财政部长。
 
-警方在后续调查中发现，被告还涉及同一天较早时在华登园路附近发生的另一起破门行窃案。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fhero_image_34suibeigaolin_fuping.tuliuweicong.jpeg%3Fitok%3DDOyJj_d6&q=75"></div>
-
-早前被指闯入武吉知马青美道一处私宅偷窃的34岁中国籍男子，今天（21日）被加控一项罪名。（图：刘伟聪）
-
-早前被指闯入武吉知马青美道一处私宅偷窃的34岁中国籍男子，因也涉嫌附近华登园路另一起私宅破门行窃案，今天（21日）被加控一项罪名。
-
-新传媒亚洲新闻台（CNA）报道，最新的控状指被告Lin Fuping在这个月12日，闯入武吉知马华登园路（Watten Estate Road）的一处私宅，偷走一个名牌包及多件首饰。
-
-根据法庭文件，被告在约两个小时后，又闯入位于青美道（Greenmead Avenue）的另一处私宅干案。
-
-根据谷歌地图，两处私宅相距约十分钟步程。
-
-被告先前已经在这个月14日因涉及青美道私宅的破门行窃案被控上法庭。被告将继续被还押，以协助进一步调查。
-
-《8视界新闻网》 早前报道 ，警方在这个月12日晚上9点20分左右接获通报，指青美道一个住宅单位发生破门行窃案。
-
-东陵警署、警察行动指挥中心、警察情报局、特别行动指挥处、辜加警察团和内政团队无人机指挥部人员展开广泛的实地调查后，在接获报案后短短80分钟内，于同一天晚间10点40分左右逮捕涉案男子。
-
-警方从男子身上起获超过900新元的现金，以及价值约700新元的各国货币。
-
-警方也在另一处林地起获一把螺丝起子、多件首饰、超过600新元的现金，以及价值约600新元的各国货币。
-
-警方昨天（20日） 发文告表示 ，后续调查发现，被告还涉及同一天较早时在华登园路附近发生的另一起破门行窃案。
-
-华登园路的住宅遭窃时，住户并不在家。警方联系上相关住户，并表示，被告在两起案件中相信都是单独干案。
-
-武吉知马一带自这个月4日以来共发生四起破门行窃案。除了上述两起案件，另外两起都发生在本月4日，相信是同一人所为，警方已确认嫌犯身份。
-
-不过这名嫌犯干案后不久就离开新加坡。警方目前正同外国当局合作，追查他的下落。
-
-警方已经在案发区域加强巡逻，并部署更多流动闭路摄录系统（Mobicams）。
-
-警方也呼吁居民采取防范措施，保障住家及财物安全。
-
-警方建议居民确保住家周边有充足光线，并为所有门窗安装坚固的锁具。
-
-居民也应避免在家中存放大量现金，并可安装防盗警报器，以及视线不受遮挡的闭路电视摄像头。
-
-警方也提醒居民保持警惕，若发现可疑人士在住宅区徘徊，应立即报警。
-
-破门行窃罪一旦成立，违例者可被判坐牢最长十年及罚款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fa82f801e-e56f-4180-ae6c-d48a3950e63a.jpg%3Fitok%3DHz4bCQMt&q=75"></div><p align="center"><em>武吉知马四起破门行窃案全侦破 两嫌犯一落网一已离境</em></p>
-
-標籤：破门行窃、housebreaking、中国男子、bukit timah、加控
-
-
----
-### 公司屡获国内外设计奖 名建筑师郭子光辞世
-
-*2026-12-21 11:21｜8world*
-
-摘要：以英文名TK Quek在本地建筑界为人所熟知的郭子光于前天（19日）辞世，享年82岁。
-
-他和陈湛永（Rene Tan）共同创立的建筑公司RT+Q Architect，作品包括独栋住宅、高层住宅、商业与办公综合楼、度假村等。其中一些作品曾在海内外获奖。
-
-郭子光在本地文化艺术界也颇具影响力。他不仅拥大量艺术藏品，也曾担任担任新加坡美术馆（Singapore Art Museum）的董事会成员、新加坡国家美术馆（National Gallery Singapore）和总统府相关委员会的工作。
+安华称，国阵撤回支持后，联邦政府仍掌握稳固国会多数，可继续执政至本届国会任期届满。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Ftk_quek_passed_away.png%3Fitok%3D6CZSIHzW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=1200&ssl=1&quality=75"></div>
 
-本地名建筑师郭子光于19日辞世。右图为他与儿子郭绍胜共同设计的多代同堂住宅。（图： Facebook/Singapore Institute of Architects，RT+Q Architects网站）
+马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
-以现代热带风格住宅设计著称、曾带领公司多次获奖的本地名建筑师郭子光前天（19日）辞世，享年82岁。 郭子光(TK Quek)在本地建筑界为人所熟知。他和陈湛永（Rene Tan）在2003年共同创立了建筑公司RT+Q Architects。 根据公司网站的介绍，公司参与的项目类型包括独栋住宅、高层住宅、商业与办公楼以及度假村等。 自成立以来，公司的作品屡获殊荣，曾获得新加坡建筑师协会（SIA）设计奖、马来西亚建筑师协会（PAM）奖、新加坡市区重建局（URA）建筑遗产奖、总统设计奖（President’s Design Award），亚洲建筑师协会（ArcAsia）奖，以及世界建筑节（World Architecture Festival）的相关奖项等。
+马来西亚首相安华宣布，原任国防部长卡立诺丁出任副首相。
 
-公司至今已完成了超过110个住宅项目。其中，郭子光和儿子郭绍胜（Jonathan Quek）于2015年共同设计的多代同堂住宅Art Collector's House，巧妙地将建筑设计与美术展品融为一体，受到许多瞩目。
+《星洲网》报道，安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务，并御准也是巫统副主席的卡立诺丁接任副首相。
 
-除了建筑设计，郭志光在本地文化艺术界也颇具影响力。他不仅拥大量艺术藏品，也曾担任新加坡泰勒版画院（STPI）副主席、新加坡美术馆（Singapore Art Museum）董事会成员、新加坡国家美术馆（National Gallery Singapore）藏品收购委员会成员、总统府艺术藏品咨询委员会成员等。他也曾出版《30 Art Friends》等艺术书籍。
+安华也宣布调整内阁阵容，他将兼任内政部长；财政部秘书长佐汉马末正式获升任为财政部长。原任内政部长赛夫丁转任乡村及区域发展部长。
 
-我国前巡回大使许通美教授昨天（20日）在Facebook发文悼念郭子光，称他是一位才华横溢的建筑师，也是一位学识渊博的艺术收藏家。 “我在担任国家文物局主席期间，曾委任他为新加坡美术馆的董事会成员。他在任期间为美术馆做出了卓越贡献。他曾邀请我和妻子到他家中做客，他的居所宛如一座博物馆。” 新加坡建筑师协会也昨天也在Facebook发文，对郭子光多年来在建筑与艺术界的贡献表达肯定，并对他家人和公司致以最深切的慰问。
+此外，雪兰莪州务大臣阿米鲁丁受委为首相署部长，但这项任命须等待雪州苏丹委任新任州务大臣后才能生效。
 
-標籤：新加坡建筑师协会、建筑师、收藏家、Urban Redevelopment Authority
+国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
+
+安华回应国阵宣布撤回对团结政府支持一事，强调联邦政府仍掌握稳固的国会多数优势。这为政府继续执政和履行职责，直到本届国会任期届满，奠定稳固的基础。
+
+安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797851752-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国内阁改组 原任国防部长出任副首相 安华接掌内政部</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>即使国阵议员全数撤回 安华仍有望继续执政</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵宣布退出团结政府后 安华今天在首相署召开会议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
 ---
@@ -728,7 +1266,7 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -740,17 +1278,41 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -770,7 +1332,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=1200&ssl=1&quality=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -782,7 +1344,31 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -802,7 +1388,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -816,17 +1402,41 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -846,7 +1456,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3DbR-7AGj6&q=75"></div><p align="center"><em>行动党秘书长陆兆福。（图：星洲网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>行动党秘书长陆兆福。（图：星洲网）</em></p>
 
 行动党秘书长陆兆福下达封口令，禁止该党国会议员不要就国阵退出团结政府一事发表任何评论。
 
@@ -862,17 +1472,41 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -892,7 +1526,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fthai_police_launch_trafficking_probe_as_240_foreigners_found_on_islands_.png%3Fitok%3Divqiy6yV&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/thai_police_launch_trafficking_probe_as_240_foreigners_found_on_islands_.png?w=1200&ssl=1&quality=75"></div>
 
 泰国警方在岛屿上发现240名外国人，展开人口贩运调查。（图：甲米警方）
 
@@ -926,6 +1560,30 @@ BN Withdraws Support For Unity Government
 
 大部分人逃往孟加拉的难民营，但由于当地生活条件恶劣，不少人冒险前往马来西亚，希望寻求庇护和谋生机会。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：泰国、人口贩卖、Thailand
 
 
@@ -944,11 +1602,35 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-2272132304.jpg%3Fitok%3Db_xidK15&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/istock-2272132304.jpg?w=1200&ssl=1&quality=75"></div>
 
 印度尼西亚雅加达苏加诺-哈达国际机场。（图：iStock）
 
 印度尼西亚交通部在圣诞节和元旦假期期间，加强对全国257座机场的监管，以确保航空和机场运作的安全和服务质量。印尼时代网（tempo.com）报道，印尼民航局从上星期五（18日）到明年1月5日期间，加强监管工作，包括检查飞机的适航状况、机场设施和空中导航服务的准备情况，以及乘客服务是否达标。预计，监管期间的航空客运量将达到515万1528人次，比去年同期增加约2%。其中，国际航线乘客达122万2526人次。当局呼吁旅客提前规划行程和预订机票，通过官方渠道留意天气情况和航班动态，并提早抵达机场。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：印度尼西亚、Indonesia、机场、监管、airport、圣诞节、元旦
 
@@ -968,7 +1650,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3D5OYjTd-a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_145216.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚砂拉越政党联盟（GPS）领袖阿都卡林。（图：马新社）
 
@@ -976,19 +1658,43 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、砂拉越政党联盟、GPS、阿都卡林、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -1008,11 +1714,11 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F16%2Fscreenshot-2026-08-16-091107.png%3Fitok%3DMA9ognby&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/16/screenshot-2026-08-16-091107.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚首相安华（右）和副首相兼国民阵线主席阿末扎希（左）。（图：马来邮报）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Fc9e6380f-da4c-4b89-9db4-b527008d4410%2Fimage.jpg%3Ft%3D1797842113%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/c9e6380f-da4c-4b89-9db4-b527008d4410/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 马来西亚国民阵线宣布退出团结政府，首相安华虽然暂时仍掌握国会多数议席，却可能陷入更为复杂的执政困局。政治评论员指出，无论是重新分配政府职务、争取东马政党支持，还是向国阵作出让步，都可能让安华付出政治代价。
 
@@ -1084,6 +1790,38 @@ BN Withdraws Support For Unity Government
 
 许国伟指出，未来哪个政治阵营能够入主布城，最终仍取决于大选结果，以及选后与东马政党的谈判。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国内阁改组 原任国防部长出任副首相 安华接掌内政部</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>即使国阵议员全数撤回 安华仍有望继续执政</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵宣布退出团结政府后 安华今天在首相署召开会议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：阿末扎希、Ahmad Zahid、Anwar Ibrahim、Malaysia、马来西亚、马国国阵退出团结政府
 
 
@@ -1102,7 +1840,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2Fscreenshot_2026-02-26_212436.jpg%3Fitok%3DuD1DPGlK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/screenshot_2026-02-26_212436.jpg?w=1200&ssl=1&quality=75"></div>
 
 马来西亚国民联盟（Perikatan Nasional ）主席阿末山苏里。（图：马新社）
 
@@ -1110,43 +1848,105 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=1200&ssl=1&quality=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar、国民联盟
 
 
 ---
-### 马国拟统一执法机构电话号码或前缀 打击电话诈骗
+### AI凭照片复制和3D打印钥匙 工程师实测成功转动锁芯
 
-*2026-12-21 12:59｜8world*
+*2026-12-21 17:23｜8world*
 
-摘要：马来西亚政府研究为执法机构设统一官方电话号码或号码前缀，以打击电话诈骗。
+摘要：一名外国工程师仅凭两张钥匙照片，用AI生成3D模型并打印塑料钥匙，成功转动锁芯。
 
-通讯部与通讯及多媒体委员会正参考新加坡等国做法，协助公众辨别来电真伪。
+实验显示，AI和3D打印让复制钥匙等原本需专业知识的操作更容易，引发住宅安全担忧。
 
-通讯部长法米提醒公众，勿向陌生人透露一次性密码、账户密码或PIN码。
+专家提醒，网上分享新家、新车等照片时应避免露出钥匙细节；一次成功不代表所有钥匙都能复制。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F16%2Fscreenshot_2026-02-16_194114.jpg%3Fitok%3D8bIdA_oC&q=75"></div><p align="center"><em>法米。（图：星洲日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/whatsapp_image_2026-12-21_at_5.20.47_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
-马来西亚政府正研究为执法机构设立统一的官方电话号码或号码前缀，以打击电话诈骗。马国媒体引述通讯部长法米的话说，他领导的部门正联同通讯及多媒体委员会（MCMC）参考新加坡等国所实施的类似举措。法米表示，拟议中的措施旨在帮助公众辨别来电真伪，防止公众落入冒充政府官员或司法机构代表的诈骗分子圈套。法米也提醒公众，切勿向陌生人透露一次性密码、账户密码或个人识别码（PIN）。
+斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作的绿色塑料钥匙，竟能转动锁芯。（图：X/Piotr Skalski)
 
-標籤：马来西亚、Malaysia、法米、Fahmi Fadzil、电话诈骗
+随手将钥匙照片放上网，可能给住宅安全带来隐患。一名外国工程师仅凭两张钥匙照片，利用人工智能（AI）和3D打印技术复制出一把塑料钥匙，竟成功转动锁芯，让他直言以后再也不会在网上分享钥匙照片。
+
+台湾《联合新闻网》报道，电脑视觉技术公司Roboflow开源部门主管斯卡尔斯基（Piotr Skalski）日前在社交媒体平台X分享一段实验视频，展示人工智能模型GPT-6.3 Astra复制钥匙的能力。
+
+斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作出一把绿色塑料钥匙。原本只是一次技术测试，没想到复制出来的钥匙竟能转动锁芯，让他大感意外。
+
+这项实验也显示，随着人工智能和3D打印技术的发展，过去需要具备一定专业知识才能完成的工作，如今变得更加容易。
+
+斯卡尔斯基透露，就在完成实验的当天，公司恰好有同事在工作群组分享钥匙照片。这让他进一步意识到，日常生活中看似无害的照片，也可能带来安全风险。
+
+他直言：“以后再也不会把我的钥匙照片放上网了。”
+
+虽然一次实验成功，并不意味着所有类型的钥匙都能通过人工智能复制，但公众在分享入住新家、领取新房钥匙或购买新车等生活点滴时，仍应留意照片和视频中是否出现钥匙，避免泄露钥匙的外观细节，以免被不法分子利用。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：人工智能、3D打印、科技、Artificial Intelligence、钥匙
 
 
 ---
@@ -1164,7 +1964,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_231318.png%3Fitok%3DZLuGwMid&q=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/screenshot_2026-11-19_231318.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
 
 韩国将加强措施，把校园暴力记录更严格地纳入大学招生考量，防止施暴者利用制度漏洞逃避责任。
 
@@ -1179,6 +1979,30 @@ BN Withdraws Support For Unity Government
 新措施也将堵住法律申诉程序的漏洞。过去，施暴者可通过申请暂缓执行处分，暂时从在校记录中移除校园暴力记录，避开大学的审查。
 
 根据新规定，即使学生已入学，只要法院裁定学生涉及校园暴力，大学仍可重新审议录取决定，甚至撤销学生的入学资格
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：校园暴力、招生、大学、disciplinary
 
@@ -1200,7 +2024,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F10%2F05%2Fistock-1138800929.jpg%3Fitok%3DblsifYoa&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/10/05/istock-1138800929.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 韩国表示，韩美两国国防部门从未讨论撤走或削减驻韩美军的问题。
 
@@ -1209,6 +2033,30 @@ BN Withdraws Support For Unity Government
 发言人指出，长期以来，驻韩美军和韩军保持坚固的联合防卫态势，有效遏制朝鲜的侵略和挑衅，为朝鲜半岛及区域和平与稳定作出贡献。韩国国防部将同美方保持紧密合作，促使韩美同盟朝着这一方向发展。
 
 ，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：美军、削减、韩军
 
@@ -1228,7 +2076,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2Fmitchell.jpg%3Fitok%3D07fPkdPl&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/23/mitchell.jpg?w=1200&ssl=1&quality=75"></div>
 
 嫌犯Mitchell Ong；死者方迪柔。（图：Instagram/strongestasian, Facebook/Fang Dirou）
 
@@ -1239,6 +2087,30 @@ BN Withdraws Support For Unity Government
 代表方迪柔家属的律师则认为，王章毅可能是为了钱财而干案。 据报道，家属律师认为，王章毅涉嫌为了在方迪柔死后获得她的一大笔公积金款项而杀害她。方迪柔的家人对此并不知情。 检方指出，两人此前关系似乎颇为亲密，但王章毅并未回应方迪柔的感情。两人虽然关系密切，却并非情侣，方迪柔身边的亲友也不知道两人之间的关系。
 
 方迪柔于2024年4月10日被发现陈尸在西班牙阿巴尼利亚一处货车停车区附近，身上有超过30处刀伤。初步验尸报告显示，她的死因与刀伤及头部创伤有关。 王章毅在案发六天后被捕，是此案唯一嫌犯。他曾承认载方迪柔到案发地点，但否认杀害她。 西班牙法院今年3月批准方迪柔家属的申请，将王章毅的审前羁押期延长两年。 调查法官当时认为，案件性质严重，加上王章毅获准保释后可能潜逃，因此有必要继续羁押他。 根据西班牙法律，谋杀罪一旦罪成，可判处15年至25年监禁。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：狮城女西班牙遇害、王章毅、Mitchell Ong、Audrey Fang、方迪柔、西班牙
 
@@ -1258,11 +2130,35 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_112028.png%3Fitok%3D06v_g26X&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_112028.png?w=1200&ssl=1&quality=75"></div>
 
 圣诞节前夕，购物者在英国伦敦市中心的牛津街购物。（图：英国国家通讯社）
 
 英国今年的圣诞节可能成为有记录以来最暖的圣诞节之一。英国媒体《卫报》报道，当地气象局预测，圣诞节当天的气温可能达到摄氏15度，接近或有望打破1920年创下的全国圣诞节最高气温纪录。当年，位于英格兰德文郡（Devon）的基勒顿（Killerton）录得15.6度的高温。英国在圣诞节期间的气温通常介于6度到7度。气候变化已被视为是英国今年冬季至今异常温暖的原因之一。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：英国、圣诞节、UK、Christmas、气温、temperature
 
@@ -1282,9 +2178,33 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fhpedyv4kcrnkjdt4sapktazg7u_1.jpg%3Fitok%3DrtsZihDb&q=75"></div><p align="center"><em>跨国高速铁路欧洲之星。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/hpedyv4kcrnkjdt4sapktazg7u_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨国高速铁路欧洲之星。（图：路透社）</em></p>
 
 连接英国和欧洲大陆的跨国高速铁路欧洲之星（Eurostar）发生网络安全事件，部分顾客资料外泄。营运商证实，公司一个供应商使用的应用程序疑似遭到黑客入侵，导致部分顾客资料被窃取，外泄的可能包括电话号码、出生日期等，但不包括付款、护照、密码等信息。公司表示，已立即采取行动，控制情况，并同网安团队展开调查，同时通知所有受影响顾客。欧洲运输业近期接连发生网安事件，瑞安（Ryanair）、Jet2等航空公司都曾通报顾客资料外泄。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：欧洲之星、Eurostar、黑客入侵、网络安全事件、资料外泄
 
@@ -1304,11 +2224,35 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_66.png%3Fitok%3DluyW2wjm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_66.png?w=1200&ssl=1&quality=75"></div>
 
 英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
 
 英国剑桥大学校监史密斯因被指对男学生有不当行为，被校方调查，如今又有更多针对他的指控曝光。 《彭博社》经过数月调查发现，剑桥大学三名毕业生指控75岁的史密斯（Chris Smith）过去五年，未经他们同意，触碰、拥抱他们，或亲吻他们的脸颊。其中一人事发时还是本科生。 至少还有四人表示，过去五年曾在大学晚宴和其他社交活动上，目睹史密斯作出他们认为不恰当的举动，包括酒后同他人举止过于亲密。 接受《彭博社》访问的13人，考虑到史密斯的地位和影响力，都要求匿名。其中四人表示，史密斯的行为令他们感到不自在，或给他们留下长期的心理创伤。另外五人形容，史密斯的行为是公开的秘密。 另外，有八名受访者透露，史密斯曾邀请多名同剑桥大学有联系的年轻男子到他位于苏格兰的住所做客，当中包括在籍本科生。 剑桥大学上星期五（18日）证实，校方今年4月接到有关史密斯行为不当的投诉，并在5月委任律师展开调查。调查已在10月结束，但校方仍在处理事件。史密斯已暂停履行部分公务。 史密斯强烈否认曾有任何不当行为，尤其是性方面的不当行为。他早前接受英国媒体访问时，承认曾亲吻一名学生，但认为校方反应过度。他也指责校方试图罢免他，以转移外界对校方处理另一起事件失当的注意力。 史密斯曾担任英国内阁部长，目前是英国上议院议员。他曾担任剑桥大学彭布罗克学院(Pembroke)院长十年，并在去年7月当选剑桥大学校监。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：剑桥大学、史密斯、英国、Cambridge、UK、Chris Smith、校监、不当行为
 
@@ -1328,7 +2272,7 @@ AI代理还试图保留自身身份特征、自行训练“女儿”语言模型
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_085024.png%3Fitok%3DMvBuxj9V&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/screenshot_2026-11-11_085024.png?w=1200&ssl=1&quality=75"></div>
 
 聊天机器人ChatGPT开发商OpenAI。（图：路透社）
 
@@ -1336,29 +2280,31 @@ AI代理还试图保留自身身份特征、自行训练“女儿”语言模型
 
 artificial intelligence
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：OpenAI、人工智能模型、人工智能、artificial intelligence
-
-
----
-### 伊朗为节能宣布全国政府机构停工一天
-
-*2026-12-21 08:00｜8world*
-
-摘要：伊朗为节约能源，宣布全国政府机构22日暂停办公，学校停课一天。
-
-部分银行照常营业；大学改为线上授课。
-
-能源基础设施自2月底战争爆发后遇袭，加剧冬季天然气供应压力。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F02%2Fistock-1556529127.jpg%3Fitok%3DISGO_ehN&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-为了节约能源，伊朗宣布全国政府机构明天（22日）暂停办公，学校也停课一天。官方电视台报道，部分银行会照常营业，大学也会改在线上授课，其他学校一律停课。自今年2月底，战争爆发以来，伊朗的能源基础设施遇袭，使今年冬季的天然气供应更为严峻。过去几个星期，当地政府为了节省能源，已宣布两天为公定假日。
-
-標籤：伊朗、节约能源、Iran、停课、停工
 
 
 ---
@@ -1376,7 +2322,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?w=1200&ssl=1&quality=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -1385,6 +2331,30 @@ artificial intelligence
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1404,7 +2374,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?w=1200&ssl=1&quality=75"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -1434,7 +2404,7 @@ artificial intelligence
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_67.png?w=1200&ssl=1&quality=75"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -1451,6 +2421,30 @@ artificial intelligence
 法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
@@ -1480,6 +2474,30 @@ artificial intelligence
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：积雪、交通管制、强降雪、heavy snow
 
 
@@ -1498,7 +2516,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=1200&ssl=1&quality=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1558,6 +2576,30 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1578,7 +2620,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=1200&ssl=1&quality=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1589,6 +2631,30 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 中方提出几点建议，包括合作组织应致力于打造开放、公平、公正、非歧视的人工智能发展环境、共同构筑保障人工智能安全的政策框架和技术护栏，避免无节制的发展和竞争。
 
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：人工智能、中国、世界人工智能合作组织
 
@@ -1618,6 +2684,30 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 artificial intelligence
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
 
 
@@ -1626,7 +2716,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image.png?w=1200&ssl=1&quality=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1642,9 +2732,33 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_1.png?w=1200&ssl=1&quality=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：妈祖、mazu、曼谷、Bangkok
 
@@ -1664,7 +2778,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1673,6 +2787,30 @@ artificial intelligence
 院方指出，误用的配方奶脂肪含量较高，但不会对女童的身体造成即时或长远影响。女童接受详细检查和验血后，结果未见异常，也没有出现任何不良症状。
 
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：加护病房、女童、formula milk、配方奶粉
 
@@ -1692,7 +2830,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1708,6 +2846,30 @@ artificial intelligence
 
 事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：哈尔滨、非法屠宰、food safety、猪肉
 
 
@@ -1716,13 +2878,37 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -1756,6 +2942,30 @@ artificial intelligence
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：中国海南、免税、free trade、经济转型
 
 
@@ -1774,7 +2984,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/28/istock-1218420840.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
 
 马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
 
@@ -1783,6 +2993,30 @@ artificial intelligence
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
 
@@ -1802,7 +3036,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -1811,5 +3045,29 @@ artificial intelligence
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797849353-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797841250-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_ai_keys</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797844820-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_trafficking_thailand</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797668747-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_news_看见主播_40掉发男女大不同它能救发际线吗_vod_02</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/16/260316-banner-ai-got-me.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>遇见AI</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/261016-asia-up-close-banner-800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/13/251013-acwm-a_conversation_with_minister_800x275.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www16.mediacorp.sg/8world/static/fifa-images/240510-know-it-more-banner.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：华尔街股市

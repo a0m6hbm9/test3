@@ -1,3 +1,43 @@
+### Mohamed Mounir, star Egyptian singer, dies at 72
+
+*2026-12-21 12:19*
+
+Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.
+
+標籤：News
+
+
+---
+### Germany: Resistance is mounting against the far-right AfD's policies
+
+*2026-12-21 11:51*
+
+For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+
+標籤：Germany
+
+
+---
+### AfD's Alice Weidel maintains questionable China contacts — report
+
+*2026-12-21 11:27*
+
+Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.
+
+標籤：News
+
+
+---
+### Toxic toys: Why Christmas gifts can seriously harm your children
+
+*2026-12-21 11:20*
+
+For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.
+
+標籤：Science
+
+
+---
 ### Germany news: One in 10 people have to work over Christmas
 
 *2026-12-21 09:34*
@@ -153,36 +193,6 @@ Romania has largely ended its notorious system of institutional childcare, but p
 *2026-12-20 07:13*
 
 Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.
-
-標籤：News
-
-
----
-### India news: Army divers join rescue efforts at coal mine
-
-*2026-12-20 06:45*
-
-Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.
-
-標籤：News
-
-
----
-### Melania Trump accuses lawmaker of 'lies' about Epstein files
-
-*2026-12-20 00:26*
-
-The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.
-
-標籤：News
-
-
----
-### Chile suspends Anglo American copper mine after pollution spill
-
-*2026-12-19 21:30*
-
-Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.
 
 標籤：News
 
@@ -485,13 +495,3 @@ Flying comes with heavy climate costs. Yet airlines already have tools at their 
 Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.
 
 標籤：Germany
-
-
----
-### Frozen dreams: Walt Disney myths and the science of cryonics
-
-*2026-12-15 09:27*
-
-Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
-
-標籤：Culture

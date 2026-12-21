@@ -106,41 +106,91 @@ _特首李家超赴京述職，除國家主席習近平外，三名中共中央�
 
 
 ---
-### Robot Challenge Screen
+### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
 
-*2026-12-20 09:47*
+*2026-12-20 17:47*
 
-Checking the site connection security
+寒冷天氣警告下，今早（20日）天文台錄得 10.3 度，是今年入冬以來最低温。早上十時，得氣溫 12 度，天氣晴朗。今日日間陽光普照，有太陽的時候，頗為和暖，有時甚至感到有點熱，但當太陽被雲遮蓋，或日落後，就明顯感到寒冷，不少假日帶寵物外出的市民，也為寵物做好保暖措施。下午五時，天文台錄得氣溫 13 度天文台表示，今明兩日，市區最低氣溫九度左右，新界部分地區嚴寒，高地氣溫會接近冰點。天文台又指，因天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地，有機會出現結霜現象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6648-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6670-1024x684.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6665-1024x684.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6669-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6672-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6658-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
-### 友邦嘉年華｜周二如期開幕　機動遊戲牌照未能同日批出　主辦方：適時公布遊戲開放安排
+### 圖輯｜oh christmas tree
 
-*2026-12-19 23:30*
+*2026-12-19 23:48*
 
-友邦嘉年華的機動遊戲組裝，臨陣「甩轆」，機電工程署昨（18日）表示，組件前日（17日）才運抵現場， 在開幕（22日）前全數完成審批，技術上不可行。友邦嘉年華今（19日）表示，會如期在 22 日（周二）開幕，至於機動遊戲能否如期「有得玩」？主辦方指，會適時公布各機動遊戲設施開放安排」，並表明原定於 22日、23日、24日使用的入場門票，將自動延長適用日期，至2月21日。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
 
-政府發言人昨表示，機電署本月初接獲主辦方通知，因船期延誤，機動遊戲機組件延遲抵港。機動遊戲機組裝、測試後，機電署會按《機動遊戲機（安全）條例》檢查及發許可證，在開幕前完成全數審批，「技術上並不可行」。
+專業傳承 在地記錄
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+Search
 
-友邦嘉年華今表示，按進度，預期嘉年華會如期在 22 日（周二）開幕。記者今日現場觀察，工作人員在細雨寒風下，進行組裝工作。
+* 影像 * 2026-12-19 * 11:48 pm * 集誌社記者
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07553-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+分享：
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07558-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00199-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
-友邦嘉年華說，部分機動遊戲設施組件，較原定時間遲了抵港，遲來的原因，是「受全球船期延誤影響」。翻查資料，十月已有「全球船期延誤」的消息，當時已有指全球約 12% 貨櫃船運力，受港口擠塞影響，創四年新高。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00432-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07609-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09617-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06989-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09666-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
-友邦嘉年華又指，在世界各地，調派額外技術人員來港，場內組裝工作，目前進展良好，會全力完成餘下組裝及測試，及與機電工程署保持緊密合作。友邦嘉年華表示，「衷心感謝」機電工程署及相關政府部門「提供專業協助」，強調安全是首要考慮，尊重並配合既定檢查及審批程序。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09731-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07189-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04965-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05032-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05587-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05741-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08419-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-6.31.22-PM-500x238.jpeg"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 19</em></p>
+
+Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
+
+Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 20</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -181,6 +231,50 @@ Checking the site connection security
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
+
+
+---
+### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
+
+*2026-12-19 16:41*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 6</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
+
+分享：
+
+天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-6.31.22-PM-500x238.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 16</em></p>
+
+Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 17</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---

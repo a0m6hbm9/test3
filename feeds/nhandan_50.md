@@ -2,7 +2,7 @@
 
 *2026-12-21 16:52｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQykzSnzpgh0b0IHsN1hQnRytL5haMGtHKodMVdvDXxtQ%2Fthutuong1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQykzSnzpgh0b0IHsN1hQnRytL5haMGtHKodMVdvDXxtQ/thutuong1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，12月21日上午，越南政府总理黎明兴在政府总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
@@ -44,7 +44,7 @@
 
 村民肖米玛（Thò Mí Má）说，肖米萨先生经常和大家一起劳动。天气寒冷时，他还挨家挨户指导村民做好牛群防寒保暖工作，耐心解答大家遇到的问题。他为人随和、做事热心负责，因此深受村民信任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-30R27vA7JVP7gGuN8Bm3NsBeD7fJWqIMNmNvIlxhffTARUnwfFlBX-ifByhvNXQ3uvstiwzxlCP9uNeSP4ptJilBuzV4EABLGDdhEgTFvCgyR5Dt4tNnmqA5wfvVcmOHW4%2Fpotal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg.avif&q=75"></div><p align="center"><em>potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-30R27vA7JVP7gGuN8Bm3NsBeD7fJWqIMNmNvIlxhffTARUnwfFlBX-ifByhvNXQ3uvstiwzxlCP9uNeSP4ptJilBuzV4EABLGDdhEgTFvCgyR5Dt4tNnmqA5wfvVcmOHW4/potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-2167.jpg</em></p>
 
 肖米萨村党支部书记（左）与民众一起参与住房建设，帮助各家庭稳定生活。（图片来源：越通社）
 
@@ -70,7 +70,7 @@
 
 *2026-12-21 14:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybClM42HKQx-u_BbEpa7Wdhcvbqy8qRnJEn_aQrA64AfaBSjtm2nTbUJT5KCFyMThkMqy-Z2CiIBVTwdpWuOiUUX8J-EiPuD2kk4_qeYTS7rkw%2Fpotal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybClM42HKQx-u_BbEpa7Wdhcvbqy8qRnJEn_aQrA64AfaBSjtm2nTbUJT5KCFyMThkMqy-Z2CiIBVTwdpWuOiUUX8J-EiPuD2kk4_qeYTS7rkw/potal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年接近尾声，越南经济呈现出诸多亮点。在世界经济形势持续复杂多变的背景下，越南经济仍保持积极增长势头。工业生产提速增长，进出口创下新纪录，外资吸引工作呈现积极势头，公共投资力度加大，消费和旅游业持续复苏，国家财政收入超出预算。
 
@@ -116,47 +116,47 @@
 
 12月21日上午，越南国会主席陈青敏在国会大厦会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr%2F2-1172.jpg.avif&q=75"></div><p align="center"><em>2-1172.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr/2-1172.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2-1172.jpg</em></p>
 
 越南国会主席陈青敏会见中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km%2F3-3373.jpg.avif&q=75"></div><p align="center"><em>3-3373.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km/3-3373.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3-3373.jpg</em></p>
 
 越南国会主席陈青敏向中国全国政协主席王沪宁介绍越南代表团成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO%2F4-1001.jpg.avif&q=75"></div><p align="center"><em>4-1001.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO/4-1001.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4-1001.jpg</em></p>
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1%2F5-5766.jpg.avif&q=75"></div><p align="center"><em>5-5766.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1/5-5766.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>5-5766.jpg</em></p>
 
 越南国会主席陈青敏与中国全国政协主席王沪宁参观两国关系图片展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz%2F6-2639.jpg.avif&q=75"></div><p align="center"><em>6-2639.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz/6-2639.jpg.avif"></div><p align="center"><em>6-2639.jpg</em></p>
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv%2F7-1731.jpg.avif&q=75"></div><p align="center"><em>7-1731.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv/7-1731.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7-1731.jpg</em></p>
 
 越南国会主席陈青敏在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx%2F8-1350.jpg.avif&q=75"></div><p align="center"><em>8-1350.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx/8-1350.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>8-1350.jpg</em></p>
 
 中国全国政协主席王沪宁在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc%2F9-5475.jpg.avif&q=75"></div><p align="center"><em>9-5475.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc/9-5475.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>9-5475.jpg</em></p>
 
 出席会见的越南代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D%2F10-8237.jpg.avif&q=75"></div><p align="center"><em>10-8237.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D/10-8237.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10-8237.jpg</em></p>
 
 出席会见的越南代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr%2F11-2303.jpg.avif&q=75"></div><p align="center"><em>11-2303.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr/11-2303.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11-2303.jpg</em></p>
 
 出席会见的中国代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q%2F12-9792.jpg.avif&q=75"></div><p align="center"><em>12-9792.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q/12-9792.jpg.avif"></div><p align="center"><em>12-9792.jpg</em></p>
 
 標籤：越南、中国、越中友谊、越南国会主席、陈青敏、中国全国政协主席、王沪宁、'越南、王沪宁'
 
@@ -176,7 +176,7 @@
 
 此外，Puluong Eco Garden度假村荣获TripAdvisor平台颁发的“旅行者之选奖”（Travelers' Choice Awards），清化美利亚Vinpearl酒店则获评Booking.com平台“旅行者点评奖”（Traveller Review Awards）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByZYvU_p219Lwnxpp-choIMbfxtBYUU-0gJHWiQQB9ES0%2F2-quang-canh.jpg.avif&q=75"></div><p align="center"><em>2-quang-canh.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByZYvU_p219Lwnxpp-choIMbfxtBYUU-0gJHWiQQB9ES0/2-quang-canh.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2-quang-canh.jpg</em></p>
 
 2027年，清化省计划举办136场文化、体育和旅游活动，其中包括100场文化活动、18场体育活动和18场旅游活动。各项活动将在全年陆续于全省各旅游区和景点举行，并结合各地的优势、文化底蕴和特色开展。其中，纪念岑山旅游业形成与发展120周年（1907～2027）是一项重要活动，将成为清化省旅游宣传推广工作的一大亮点。
 
@@ -194,35 +194,35 @@
 
 12月21日上午，河内师范大学举行师范大学重点高中建校60周年纪念活动暨劳动英雄称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMYBh4TURzuqMCtdpIIyfJ2-%2F2-9208.jpg.avif&q=75"></div><p align="center"><em>2-9208.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMYBh4TURzuqMCtdpIIyfJ2-/2-9208.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2-9208.jpg</em></p>
 
 越共中央总书记、国家主席苏林前来出席河内师范大学重点高中建校60周年纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrx0XqN7Ugx958lXZ85ypdm0%2F3-9938.jpg.avif&q=75"></div><p align="center"><em>3-9938.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrx0XqN7Ugx958lXZ85ypdm0/3-9938.jpg.avif"></div><p align="center"><em>3-9938.jpg</em></p>
 
 纪念活动上的表演节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal1aNdz6zfk2ogqnLHO28XHa%2F4-8398.jpg.avif&q=75"></div><p align="center"><em>4-8398.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal1aNdz6zfk2ogqnLHO28XHa/4-8398.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4-8398.jpg</em></p>
 
 河内师范大学重点高中校长、优秀老师武文进博士在纪念活动上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eaDmZT8Y4LKeRCuyE_1qLk%2F5-994.jpg.avif&q=75"></div><p align="center"><em>5-994.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eaDmZT8Y4LKeRCuyE_1qLk/5-994.jpg.avif"></div><p align="center"><em>5-994.jpg</em></p>
 
 越共中央总书记、国家主席苏林在活动上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah6Ysw1_eG5hKDHgx1T3VVi%2F6-4627.jpg.avif&q=75"></div><p align="center"><em>6-4627.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah6Ysw1_eG5hKDHgx1T3VVi/6-4627.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>6-4627.jpg</em></p>
 
 越共中央总书记、国家主席苏林在活动上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcYiItJbeZYh3z8JKNFpRF5Q%2F7-925.jpg.avif&q=75"></div><p align="center"><em>7-925.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcYiItJbeZYh3z8JKNFpRF5Q/7-925.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7-925.jpg</em></p>
 
 越共中央总书记、国家主席苏林向河内师范大学重点高中赠送胡志明主席雕像。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVqSVpy6xCXe5qM6u7JSdRMd%2F8-9437.jpg.avif&q=75"></div><p align="center"><em>8-9437.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVqSVpy6xCXe5qM6u7JSdRMd/8-9437.jpg.avif"></div><p align="center"><em>8-9437.jpg</em></p>
 
 越共中央总书记、国家主席苏林在河内师范大学重点高中传统荣誉簿上题词。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDkeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div><p align="center"><em>9.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDkeQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif"></div><p align="center"><em>9.jpg</em></p>
 
 越共中央总书记、国家主席苏林和与会代表合影留念。
 
@@ -236,41 +236,41 @@
 
 12月21日上午，胡志明国家政治学院在河内举行2026年工作总结暨2027年任务部署会议。越共中央政治局委员、中央书记处常务书记、中央党政机关党委书记陈锦秀出席会议并发表指导讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMbp82KDmvNF56gW83Wr2PXs%2F2-9972.jpg.avif&q=75"></div><p align="center"><em>2-9972.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMbp82KDmvNF56gW83Wr2PXs/2-9972.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2-9972.jpg</em></p>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrziLLSWqDXX8wyaKeiFSR3H%2F3-2097.jpg.avif&q=75"></div><p align="center"><em>3-2097.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrziLLSWqDXX8wyaKeiFSR3H/3-2097.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3-2097.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal0jpBMjlb7pVOEEykA22UCN%2F4-5025.jpg.avif&q=75"></div><p align="center"><em>4-5025.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal0jpBMjlb7pVOEEykA22UCN/4-5025.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4-5025.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64fI7aRDaqaS3jIKv_A685TK%2F5-3721.jpg.avif&q=75"></div><p align="center"><em>5-3721.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64fI7aRDaqaS3jIKv_A685TK/5-3721.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>5-3721.jpg</em></p>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀和各位代表出席胡志明国家政治学院2027年工作任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah14hcUZ6QbwT4YnB1WW89L%2F6-8984.jpg.avif&q=75"></div><p align="center"><em>6-8984.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah14hcUZ6QbwT4YnB1WW89L/6-8984.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>6-8984.jpg</em></p>
 
 胡志明国家政治学院常务副院长黎海平在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcaNWYqbqgn5OVFr53Iro1of%2F7-3386.jpg.avif&q=75"></div><p align="center"><em>7-3386.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcaNWYqbqgn5OVFr53Iro1of/7-3386.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7-3386.jpg</em></p>
 
 胡志明国家政治学院干部、教师出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVp5y2bGL9hfS5DYZQryXaLy%2F8-5018.jpg.avif&q=75"></div><p align="center"><em>8-5018.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVp5y2bGL9hfS5DYZQryXaLy/8-5018.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>8-5018.jpg</em></p>
 
 中央书记处常务书记陈锦秀向胡志明国家政治学院院长段明训颁发三级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDnCfqZz5fcBmyCQkkXHGFZC%2F9-7254.jpg.avif&q=75"></div><p align="center"><em>9-7254.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDnCfqZz5fcBmyCQkkXHGFZC/9-7254.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>9-7254.jpg</em></p>
 
 胡志明国家政治学院院长段明训向获奖个人颁发“全国竞赛战士”称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8N1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8N1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀在会议上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8Ncq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8Ncq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8NkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8NkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12.jpg</em></p>
 
 胡志明国家政治学院副院长阮维北、黄福林向各集体颁发学院竞赛锦旗。
 
@@ -284,7 +284,7 @@
 
 12月21日上午，越南政府总理黎明兴在河内会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
 
@@ -296,7 +296,7 @@
 
 *2026-12-21 10:52｜更新：2026-12-21 11:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj20Sjzweda2QX3sY0HfzsW9amPoXLwqPTeB7lOfIlTa7662foUMWbQOXyJT62u_QhGUAgWPc5AdgTRs6yNIz9kObuyzuGCIZXHpsoqleCNxLRdbcNUWRL0k9DlQ7PqQHQ%2F102823-vna-potal-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-stand.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj20Sjzweda2QX3sY0HfzsW9amPoXLwqPTeB7lOfIlTa7662foUMWbQOXyJT62u_QhGUAgWPc5AdgTRs6yNIz9kObuyzuGCIZXHpsoqleCNxLRdbcNUWRL0k9DlQ7PqQHQ/102823-vna-potal-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-stand.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 将外交工作同国防、安全一道确定为“重要、常态化”任务是党的领导思维中的重要转变，适应新形势下国家发展与保卫工作的要求。外交工作不仅致力于维护和平、提升国家地位，还必须为引进资源、技术、拓展市场以及把握切实发展机遇开路。
 
@@ -336,7 +336,7 @@
 
 *2026-12-21 10:18｜更新：2026-12-21 11:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIif1aIR6u7Viy2Cpy2kua-i8XG8fCSmVKghKMP9LMzuzQ%2Fhanoi.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIif1aIR6u7Viy2Cpy2kua-i8XG8fCSmVKghKMP9LMzuzQ/hanoi.jpg.webp"></div>
 
 2026年前11个月，越南吸引外商直接投资（FDI）注册总额达581.1亿美元，同比激增72.5%。这一成果为越南按照越共中央政治局关于发展外商投资经济的第10-NQ/TW号决议推进吸引外资和发展外商投资经济的目标奠定了基础。越南下一阶段的要求不仅在于保持资金流入规模，更在于持续提升引资质量、提高本地化率以及加强与国内企业的联系。
 
@@ -372,7 +372,7 @@
 
 *2026-12-21 10:13｜更新：2026-12-21 11:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjpmQ9XpwbU9953CHU7zQMKpCk1RNfCdzf9gd5gFU7d6Q%2Fxnk.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjpmQ9XpwbU9953CHU7zQMKpCk1RNfCdzf9gd5gFU7d6Q/xnk.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
@@ -400,35 +400,35 @@
 
 越共中央总书记、国家主席苏林以及中央、北宁市工作代表团12月20日下午莅临北宁市顺成伤残军人疗养中心看望慰问伤病残军人并赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w6o4PPTWb_oKjvR8KBpf6GjNUqQyBcGmdmLPtSXfXS7A%2F261220-tbt1-8413.png.avif&q=75"></div><p align="center"><em>261220-tbt1-8413.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w6o4PPTWb_oKjvR8KBpf6GjNUqQyBcGmdmLPtSXfXS7A/261220-tbt1-8413.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-8413.png</em></p>
 
 苏林总书记、国家主席莅临北宁市顺成伤残军人疗养中心看望慰问伤病残军人并赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wv7TX_DQUIAKxnf5fViW7QQp24aufrx8U01fiTOyFneQ%2F261220-tbt1-6247.png.avif&q=75"></div><p align="center"><em>261220-tbt1-6247.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wv7TX_DQUIAKxnf5fViW7QQp24aufrx8U01fiTOyFneQ/261220-tbt1-6247.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-6247.png</em></p>
 
 苏林总书记、国家主席看望慰问北宁市顺成伤残军人疗养中心的伤病残军人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w0FTlsy3pRvJ2GW-TkT-ajFdaVLAKdl3t5UQFue-cXJQ%2F261220-tbt1-973.png.avif&q=75"></div><p align="center"><em>261220-tbt1-973.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w0FTlsy3pRvJ2GW-TkT-ajFdaVLAKdl3t5UQFue-cXJQ/261220-tbt1-973.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-973.png</em></p>
 
 苏林总书记、国家主席在北宁市顺成伤残军人疗养中心讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yBx-GtWLilHL_08BVfcmil2sySrKa2gli7Si3KP6_YiA%2F261220-tbt1-5612.png.avif&q=75"></div><p align="center"><em>261220-tbt1-5612.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yBx-GtWLilHL_08BVfcmil2sySrKa2gli7Si3KP6_YiA/261220-tbt1-5612.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-5612.png</em></p>
 
 伤病残军人在北宁市顺成伤残军人疗养中心接受治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yTh0kH0Jg2JaHR6ncI2-Y_OS6F1UhFiQNZ2GDe9Klc9A%2F261220-tbt1-9201.png.avif&q=75"></div><p align="center"><em>261220-tbt1-9201.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yTh0kH0Jg2JaHR6ncI2-Y_OS6F1UhFiQNZ2GDe9Klc9A/261220-tbt1-9201.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-9201.png</em></p>
 
 苏林总书记、国家主席向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wfWxfN4ZZCjtEcl2L7jE3eOS6F1UhFiQNZ2GDe9Klc9A%2F261220-tbt1-9811.png.avif&q=75"></div><p align="center"><em>261220-tbt1-9811.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wfWxfN4ZZCjtEcl2L7jE3eOS6F1UhFiQNZ2GDe9Klc9A/261220-tbt1-9811.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-9811.png</em></p>
 
 越共中央组织部部长阮维玉向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1y6Wrft7thDqe2Wzs419X3dQp24aufrx8U01fiTOyFneQ%2F261220-tbt1-6197.png.avif&q=75"></div><p align="center"><em>261220-tbt1-6197.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1y6Wrft7thDqe2Wzs419X3dQp24aufrx8U01fiTOyFneQ/261220-tbt1-6197.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220-tbt1-6197.png</em></p>
 
 阮新疆大将向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wf4Z_Gn8J2_XGCgvY2JenAjNUqQyBcGmdmLPtSXfXS7A%2F261220-tbt1-8823.png.avif&q=75"></div><p align="center"><em>261220-tbt1-8823.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wf4Z_Gn8J2_XGCgvY2JenAjNUqQyBcGmdmLPtSXfXS7A/261220-tbt1-8823.png.avif"></div><p align="center"><em>261220-tbt1-8823.png</em></p>
 
 苏林总书记、国家主席一行与北宁市顺成伤残军人疗养中心干部、工作人员合影。
 
@@ -446,7 +446,7 @@
 
 定化成为中央安全区（ATK）的中心。胡志明主席、越共中央、政府以及许多中央机关曾在此开展工作，领导抗战。屯市安全区在越北战区中占有重要地位，是胡志明主席和中央领导同志在抗战期间开展革命活动的重要场所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMhnqf6SuBCBLCRIlveGovn%2F1-6498.jpg.avif&q=75"></div><p align="center"><em>屯市中央安全区中心乡义佐乡的居民采用传统方式收获当地特色糯米。（图片来源：俊山）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMhnqf6SuBCBLCRIlveGovn/1-6498.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>屯市中央安全区中心乡义佐乡的居民采用传统方式收获当地特色糯米。（图片来源：俊山）</em></p>
 
 1948年6月，胡志明主席在定化中央安全区撰写了《爱国竞赛号召书》，由此发起了声势浩大的爱国竞赛运动，将爱国精神转化为战斗、生产和服务抗战的具体行动。
 
@@ -458,13 +458,13 @@
 
 2026年7月31日，在太原省的牵线协调下，TISCO与12家项目投资方及有钢材需求的企业签署合作备忘录，相关工程和项目的钢材需求量达16.8万吨。仅一周多后的8月8日，TISCO又与6家项目投资方签署合作协议，钢材总需求量达7.5万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMn7Nel2-ReABogZYfTLvZy%2F10-5010.jpg.avif&q=75"></div><p align="center"><em>太原省领导参观太原钢铁股份公司的轧钢厂。（图片来源：太原省人民委员会）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMn7Nel2-ReABogZYfTLvZy/10-5010.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>太原省领导参观太原钢铁股份公司的轧钢厂。（图片来源：太原省人民委员会）</em></p>
 
 逐步战胜困难后，2026年前10个月，TISCO工业生产总值达到12.21万亿多越南盾，完成全年计划的113%；总营业收入超过16.7万亿越南盾，完成全年计划的106%；轧制钢材销量超过81万吨，完成全年计划的103%。税前利润超过372亿越南盾，完成全年计划的583%。
 
 在定化中央安全区和屯市安全区，胡志明主席、越共中央、政府及中央各机关在抗法战争时期留下深刻印记的革命历史遗迹，正得到太原省及中央有关部门的高度重视和修缮保护，逐渐成为传承革命传统、开展爱国主义教育的“红色革命旧址”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOf7kl4I-vtogI6ZHvO6YpN%2F5-2962.jpg.avif&q=75"></div><p align="center"><em>太原省领导检查、督促并指导当地建设和交通项目。（图片来源：太原省人民委员会）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOf7kl4I-vtogI6ZHvO6YpN/5-2962.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>太原省领导检查、督促并指导当地建设和交通项目。（图片来源：太原省人民委员会）</em></p>
 
 屯市安全区中心乡——义佐乡党委书记马允抗表示，在省的大力支持下，该乡正在实施5个项目，投资总额超过750亿越南盾，以迎来胡志明主席和越共中央、政府迁驻越北根据地80周年纪念活动。这些工程包括：那军—板歌道路、义佐—安丰道路、那军和板歌遗迹停车场、连接3C号国道与那军—板歌道路的桥梁，以及义佐小学和初中。这些工程将为推动当地经济发展、历史旅游和教育事业注入新的动力。
 
@@ -480,7 +480,7 @@
 
 这些发展动力推动太原省2026年前三季度地区生产总值（GRDP）增长11.24%，在本地区9个地方中位居第一，在全国34个省市中排名第六。值得注意的是，第三季度增长率达13.96%，表明该省发展势头持续向好，并在今年最后几个月进一步提速。太原也是本地区唯一一个预计2026年实现两位数增长目标的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zPTnTv5355TM-iGc9LRlhhD%2F9-4420.jpg.avif&q=75"></div><p align="center"><em>太原海关干部检查货物并办理通关手续。（图片来源：俊山）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zPTnTv5355TM-iGc9LRlhhD/9-4420.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>太原海关干部检查货物并办理通关手续。（图片来源：俊山）</em></p>
 
 在太原省建省195周年（1831.11.4—2026.11.4）纪念典礼上，太原省委书记郑春长强调，经过40年实施国家革新事业，太原在经济社会发展方面取得了诸多成就，确立了其作为越南北部山区和中游地区乃至全国工业、教育培训、医疗卫生、科学技术中心的地位。
 
@@ -498,7 +498,7 @@
 
 值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）和越南人民军建军82周年（1944年12月22日—2026年12月22日）之际，越共中央总书记、国家主席苏林12月20日下午走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_TXYeh3CZ-YOYvvghK4-oug%2F261220a15.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_TXYeh3CZ-YOYvvghK4-oug/261220a15.png.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，顺成伤残军人疗养中心成立于1965年，现为内务部优抚局下属的公立事业单位。该中心的任务是接收、管理、供养、治疗、康复，并对一级伤残军人、劳动能力丧失率达81%以上的重伤病残军人执行相关制度和政策。目前，中心共照料81名伤病残军人。
 
@@ -522,29 +522,29 @@
 
 值此出席2026年第十一届大叻花卉节之际，国会主席陈青敏及工作代表团12月20日上午在林同省大叻市林园坊造访Dalat Hasfarm有限责任公司。这是专门种植、分销和出口鲜花、盆栽植物及种苗的企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xA3wXnoxt-fWjdA2s7K0g48J-EiPuD2kk4_qeYTS7rkw%2F261220cthq02.png.avif&q=75"></div><p align="center"><em>261220cthq02.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xA3wXnoxt-fWjdA2s7K0g48J-EiPuD2kk4_qeYTS7rkw/261220cthq02.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq02.png</em></p>
 
 国会主席陈青敏一行造访Dalat Hasfarm有限责任公司。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1znD3VZxkBE_9fRZp1u5xOw8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq03.png.avif&q=55"></div><p align="center"><em>261220cthq03.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1znD3VZxkBE_9fRZp1u5xOw8J-EiPuD2kk4_qeYTS7rkw/261220cthq03.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq03.png</em></p>
 
 玫瑰在Dalat Hasfarm有限责任公司里种植。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1waUAjsV0Q8gksAlFmF_RsG8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq04.png.avif&q=75"></div><p align="center"><em>261220cthq04.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1waUAjsV0Q8gksAlFmF_RsG8J-EiPuD2kk4_qeYTS7rkw/261220cthq04.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq04.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xH8k4QsaVCNAZyePl_Fn1w8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq05.png.avif&q=75"></div><p align="center"><em>261220cthq05.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1xH8k4QsaVCNAZyePl_Fn1w8J-EiPuD2kk4_qeYTS7rkw/261220cthq05.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq05.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yIUhXysbPdJKSzNe3ICo8Y8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq06.png.avif&q=75"></div><p align="center"><em>261220cthq06.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yIUhXysbPdJKSzNe3ICo8Y8J-EiPuD2kk4_qeYTS7rkw/261220cthq06.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq06.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1w4ff-qAtxe4Ii9zFgOpWNL8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq07.png.avif&q=75"></div><p align="center"><em>261220cthq07.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1w4ff-qAtxe4Ii9zFgOpWNL8J-EiPuD2kk4_qeYTS7rkw/261220cthq07.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq07.png</em></p>
 
 Dalat Hasfarm有限责任公司的花卉包装环节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wSPyttJTaJI0fEVI29bEx-8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq08.png.avif&q=75"></div><p align="center"><em>261220cthq08.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wSPyttJTaJI0fEVI29bEx-8J-EiPuD2kk4_qeYTS7rkw/261220cthq08.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq08.png</em></p>
 
 国会主席陈青敏向工作人员赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yasx037xdm36wdWgpvJPQT8J-EiPuD2kk4_qeYTS7rkw%2F261220cthq09.png.avif&q=75"></div><p align="center"><em>261220cthq09.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1yasx037xdm36wdWgpvJPQT8J-EiPuD2kk4_qeYTS7rkw/261220cthq09.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261220cthq09.png</em></p>
 
 国会主席陈青敏向工作人员赠送礼物。
 
@@ -556,7 +556,7 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 
 *2026-12-21 12:36｜更新：2026-12-21 14:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiaTZHyq5knvlo51OzZO3pLpCk1RNfCdzf9gd5gFU7d6Q%2Fimg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiaTZHyq5knvlo51OzZO3pLpCk1RNfCdzf9gd5gFU7d6Q/img.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 在漫长的发展征程中，联合国始终坚持不懈，努力克服各种困难，坚定发挥“灯塔”作用，引领世界迈向和平与合作的未来。如今，世界形势与80多年前联合国成立之初相比已发生巨大变化，全面改革已成为当务之急。因此，作为全球最大的多边组织，联合国亟需进行全面改革，以巩固其地位，并在应对全球问题方面发挥有效作用。
 
@@ -584,7 +584,7 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 
 *2026-12-21 11:11｜更新：2026-12-21 11:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhR68DITYga9YzRy7lQAnbkaXqGIJ54bCF61lq9SNDnqHKpNz9qXfbv4A-pWSc37UWJkU1jI4SZOPrMeH7al-8OoEZZ-4y88lR8RBsTG0PVByf6gkNFrwMQ2nFOuM-Bz7o%2F112113-nang-tam-chuoi-gia-tri-xuat-khau-cho-trai-cay-dac-san-vinh-long.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhR68DITYga9YzRy7lQAnbkaXqGIJ54bCF61lq9SNDnqHKpNz9qXfbv4A-pWSc37UWJkU1jI4SZOPrMeH7al-8OoEZZ-4y88lR8RBsTG0PVByf6gkNFrwMQ2nFOuM-Bz7o/112113-nang-tam-chuoi-gia-tri-xuat-khau-cho-trai-cay-dac-san-vinh-long.jpg.webp"></div>
 
 俄罗斯联邦科学院经济研究所高级专家、经济学博士阮国雄就越南完成与美国《互惠、公平和平衡贸易协定》（ART）谈判所产生的影响作出分析。
 
@@ -618,7 +618,7 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 
 阿根廷—越南文化研究院（ICAV）院长、研究员加斯东·菲奥尔达博士评价说，越共中央总书记、国家主席苏林出席二十国集团（G20）峰会，以及越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明都是积极的里程碑，彰显了越南日益提升的国际地位和声誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgfvPJa591pOCdR_XmCX6978XG8fCSmVKghKMP9LMzuzQ%2Fargen.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgfvPJa591pOCdR_XmCX6978XG8fCSmVKghKMP9LMzuzQ/argen.jpg.webp"></div>
 
 阿根廷—越南文化研究院（ICAV）院长、研究员加斯东·菲奥尔达（Gastón Fiorda）博士评价说，越共中央总书记、国家主席苏林出席二十国集团（G20）峰会，以及越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明都是积极的里程碑，彰显了越南日益提升的国际地位和声誉。
 
@@ -646,7 +646,7 @@ Dalat Hasfarm有限责任公司的花卉包装环节。
 
 河内市还剑坊人民委员会目前正就《A1-1城市分区规划（比例尺1:2000）》草案进行公示并征求公众意见。该规划涉及还剑坊和南门坊两个坊的辖区，提出将历史内城核心区人口从2025年的约14.87万人减少至2045年的9.48万人，降幅超过36%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_yq1zxBGAVhNN8mbBWQa16Q%2F261220a14.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_yq1zxBGAVhNN8mbBWQa16Q/261220a14.png.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，规划文件于2026年12月10日至12月29日在还剑坊人民委员会驻地公示，供居民查阅及提出意见和建议。
 
@@ -670,7 +670,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 *2026-12-20 11:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ%2F2012ninh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ/2012ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
@@ -688,45 +688,45 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 越共中央书记处书记、国家副主席武氏映春出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02.jpg</em></p>
 
 国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-/03.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03.jpg</em></p>
 
 越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>04.jpg</em></p>
 
 国家主席办公厅法律司司长阮越德在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>05.jpg</em></p>
 
 国家主席办公厅对外司司长阮武河黎在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06.jpg</em></p>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>07.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08.jpg</em></p>
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>09.jpg</em></p>
 
 国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
 
 国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
 
 国家主席办公厅副主任潘氏金莺在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12.jpg</em></p>
 
 標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
@@ -738,13 +738,13 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将于2026年12月20日至22日对越南进行工作访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg/vuong-ho-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月20日星期日 20:53
+2026年12月21日星期一 16:52
 
-中国全国政协主席王沪宁抵达河内 开始对越南进行访问
+越南政府总理黎明兴会见中国全国政协主席王沪宁
 
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
+12月21日上午，越南政府总理黎明兴在政府总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 
@@ -756,7 +756,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw/20261218-bnd.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月17日星期四 16:20
 
@@ -772,7 +772,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 *2026-12-21 11:54｜更新：2026-12-21 14:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIixWtTr475a2qaaoVHARcg7uWafxWO0-rtqzZLnhpDFUBXS7IKKOLx03z_kYWHubIxxH1uc3XIQNGA5DkBPBShy%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIixWtTr475a2qaaoVHARcg7uWafxWO0-rtqzZLnhpDFUBXS7IKKOLx03z_kYWHubIxxH1uc3XIQNGA5DkBPBShy/potal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
 
@@ -836,7 +836,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 *2026-12-21 12:04｜更新：2026-12-21 14:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi9lH9bHbdwDr0-GGOVWWOf5XaM2AodkD8qZw0J9B92WQGxnQDDIRSXyILUQK7vJsQ-eniYv_08ycDnP_oOpzKCHz1kRszymlh_JP3OTA0Y5SFWQLPPbo5E-VRk5bfhigkeQ7eLTZ5qgOcH71XJjh1u%2Fvna-potal-thanh-pho-ho-chi-minh-thuc-day-doi-moi-sang-tao-but-pha-du-lich-923184419-7-7.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi9lH9bHbdwDr0-GGOVWWOf5XaM2AodkD8qZw0J9B92WQGxnQDDIRSXyILUQK7vJsQ-eniYv_08ycDnP_oOpzKCHz1kRszymlh_JP3OTA0Y5SFWQLPPbo5E-VRk5bfhigkeQ7eLTZ5qgOcH71XJjh1u/vna-potal-thanh-pho-ho-chi-minh-thuc-day-doi-moi-sang-tao-but-pha-du-lich-923184419-7-7.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 胡志明市旅游局同有关单位正式推出“国际客源市场监测、分析与预测系统”（HCMC Global Traveler Barometer），同时举行2026年第四届胡志明市旅游创新创业大赛（HIST 2026）颁奖仪式。上述活动旨在推动创新发展，助力国内及国际旅游市场全面提升。
 
@@ -860,7 +860,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 *2026-12-21 11:03｜更新：2026-12-21 14:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEjaaK1YhKy6DqgD-X1Obt5WLDSGOwMcujGp4t5bKWsHkEws6ykL3yr-CpOmbUbvwu7qx43YGZw_wkjR4T9-m3jAfVSCjIzpIx4f1C_gwRGg%2Fpotal-khanh-hoa-chinh-thuc-van-hanh-chinh-quyen-dia-phuong-2-cap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEjaaK1YhKy6DqgD-X1Obt5WLDSGOwMcujGp4t5bKWsHkEws6ykL3yr-CpOmbUbvwu7qx43YGZw_wkjR4T9-m3jAfVSCjIzpIx4f1C_gwRGg/potal-khanh-hoa-chinh-thuc-van-hanh-chinh-quyen-dia-phuong-2-cap.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越共中央检查委员会近日发布2026年12月19日第05-HD/UBKTTW号指导文件，就按照越共中央书记处2026年9月30日关于表彰、重用和保护敢想敢做敢为担当干部机制的第220-QĐ/TW号规定，对受保护干部不予处分及免除、减轻党纪责任的审议程序和手续作出具体规范。
 
@@ -878,7 +878,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 *2026-12-21 11:42｜更新：2026-12-21 11:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg4NQjz5lJlLa73AkPV38t88J-EiPuD2kk4_qeYTS7rkw%2Fapec.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg4NQjz5lJlLa73AkPV38t88J-EiPuD2kk4_qeYTS7rkw/apec.png.webp?w=800&ssl=1&quality=75"></div>
 
 阿塞拜疆、俄罗斯、白俄罗斯和捷克驻越南大使在接受越南通讯社采访时高度评价越南的国际地位和影响力，对越南成功举办2027年亚太经合组织（APEC）领导人会议周充满信心。他们认为，这不仅是亚太地区的重要经济盛会，也是越南深化国际合作、发挥连接亚太与世界桥梁作用的重要契机。
 
@@ -918,7 +918,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg%2F261220a10.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg/261220a10.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
 
@@ -938,7 +938,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 面对有史以来最强的超级厄尔尼诺事件之一将持续至2027年上半年的预警，粮食安全已成为许多国家的战略优先事项。许多国家不再抱着被动应对、等到自然灾害来临时才采取措施的心态，而是纷纷提前启动防范计划，体现出气候风险治理理念的明显转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=800&ssl=1&quality=75"></div>
 
 近期备受关注的是全球主要农产品生产和消费大国——中国采取的有力举措。在12月18日闭幕的年度中央农村工作会议上，中国政府将减少自然灾害造成的损失、保障粮食供应稳定和平抑农资价格确定为2027年的重点任务。此前一周召开的中央经济工作会议也预测，明年极端天气活动将“异常强烈”。
 
@@ -966,7 +966,7 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 庆和省正同步开展各项任务，准备设施、人力和必要条件，服务2027 APEC “越南年”的各项活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_RYOs4b4csmr7SGlHzcFjlw%2F261220a09.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_RYOs4b4csmr7SGlHzcFjlw/261220a09.png.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，为筹备2027APEC“越南年”，庆和省成立了指导委员会和三个服务分委会，制定会议组织、城市和景观整治以及视觉宣传计划。迄今，与后勤、安全、医疗和会议服务条件有关的任务也正由各单位抓紧准备，力争于2027年1月1日前基本完成。
 
@@ -994,13 +994,13 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 在越美关系方面，苏林总书记、国家主席此次开展双边活动取得多项突出成果，为越美关系树立了新的里程碑，为两国关系在新的发展阶段注入了新的动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo%2F1.jpg.avif&q=75"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcYRuF92em0IBOCa-FEUHo/1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
 
 当地时间2026年12月15日下午（河内时间16日上午），越共中央总书记、国家主席苏林和越南高级代表团圆满结束了应邀赴美出席2026年二十国集团峰会并开展双边活动之行。
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席2026年二十国集团峰会首日各项活动。峰会由美国总统唐纳德·特朗普主持，G20成员国领导人及受邀国家高级领导人出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7/2.jpg.avif"></div><p align="center"><em>2.jpg</em></p>
 
 越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。（图片来源：越通社）
 
@@ -1012,7 +1012,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 第三，充分发挥二十国集团的潜力和战略地位，在国际层面破解资源、人力资源和技术基础设施方面的瓶颈；引导资本流向高生产率领域，确保知识开放流动，推动构建安全、多元且发展中国家深度参与的新技术供应链，让技术革命为所有国家带来繁荣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPAdJFZ5lgOarCy97ip89MB/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
 
 越共中央总书记、国家主席苏林出席2026年二十国集团峰会第一阶段会议。（图片来源：越通社）
 
@@ -1020,7 +1020,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 越共中央总书记、国家主席苏林出席2026年全球技术论坛并发表讲话。该论坛在二十国集团峰会前夕举行，汇聚了世界各国领导人、代表性企业以及学者和科学家，共同探讨人工智能、能源、数字资产以及塑造前沿技术的规则等议题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp/4.jpg.avif"></div><p align="center"><em>4.jpg</em></p>
 
 越共中央总书记、国家主席苏林在2026年全球技术论坛上发表讲话。（图片来源：越通社）
 
@@ -1030,7 +1030,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 苏林总书记、国家主席提出四大重点合作方向：一是共同研究、设计和开发技术；二是共同投资新的增长基础；三是共同发展以企业为主体的创新生态系统；四是共同培养数字时代的人力资源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW%2F5.jpg.avif&q=75"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOvCDg1TOIejfCJr9_wV7OW/5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>5.jpg</em></p>
 
 出席2026年全球技术论坛的各位代表。（图片来源：越通社）
 
@@ -1040,7 +1040,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 我们将继续落实越南与美国各地方、各企业之间现有的项目和协议，包括此次签署的协议，推动不仅在经济领域的合作，而且巩固政治互信、推进国际合作，为了两国人民的利益，也为了各地区的和平、合作与发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih%2F6.jpg.avif&q=75"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNoso68vWwSL5Rg8uYq_6ih/6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>6.jpg</em></p>
 
 越共中央总书记、国家主席苏林见证越美合作文件及商业合同交换仪式。（图片来源：越通社）
 
@@ -1052,7 +1052,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 双方一致同意，今后继续加快细化和有效落实高层协议与共识，增进政治互信，提升各领域合作质量与实效，夯实民意基础，推动两党两国关系不断向纵深发展，取得更加务实、可持续的成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8%2F7.jpg.avif&q=75"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOd7HQ8V3dm4PaBInNC8Vv8/7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>7.jpg</em></p>
 
 越共中央总书记、国家主席苏林与荷兰首相罗布·耶滕举行双边会见。（图片来源：越通社 ）
 
@@ -1060,13 +1060,13 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 在与印度总理纳伦德拉·莫迪交流时，苏林总书记、国家主席强调，越南始终重视并将对印关系置于高度优先地位。双方高度评价近年来两国合作成果，一致同意加强两国经济对接，在纺织服装、制药、机械制造、电子等优势互补领域加强供应链和价值链连接；进一步推动海运互联互通，发挥两国的优势与地缘战略地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk%2F8.jpg.avif&q=75"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMhhoquaeq87bkAtMmvnCSk/8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>8.jpg</em></p>
 
 越共中央总书记、国家主席苏林与印度总理纳伦德拉·莫迪举行双边会见。（图片来源：越通社）
 
 在会见新加坡总理黄循财期间，两国领导人重申继续保持双边关系的强劲势头的决心，并同意继续保持两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ%2F9.jpg.avif&q=75"></div><p align="center"><em>9.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPEKo5PoVYiH1OTKweHaJiQ/9.jpg.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>9.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见新加坡总理黄循财。（图片来源：越通社）
 
@@ -1074,7 +1074,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见印度尼西亚总统普拉博沃·苏比安托。（图片来源：越通社）
 
@@ -1084,13 +1084,13 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 两位领导人认为，科技是两国合作的重要领域，发展潜力广阔。苏林总书记、国家主席建议加强航空航天、高铁、矿产等领域的科研合作、技术转让和技术自主能力建设，同时及时解决合作项目推进过程中遇到的困难，确保项目顺利实施。苏林总书记、国家主席对法国议会批准《越南与欧盟投资保护协定》（EVIPA）表示欢迎，认为这将为越南、法国及欧盟企业深化投资合作创造更多机遇。双方还同意继续有效落实《越南与欧盟自由贸易协定》（EVFTA）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCxtS27OHpRqiMdi8PBT0p/11.jpg.avif"></div><p align="center"><em>11.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见法国总统埃马纽埃尔·马克龙。（图片来源：越通社）
 
 在与意大利总理焦尔吉娅·梅洛尼交谈时，苏林总书记、国家主席强调，意大利是越南在欧盟头等重要伙伴，希望在所有渠道进一步加强越意战略伙伴关系。梅洛尼总理表示希望在适当时候早日访问越南。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN7nDvB0DJiYuC0CWm6nroL/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见意大利总理焦尔吉娅·梅洛尼。（图片来源：越通社）
 
@@ -1098,13 +1098,13 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 在会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫时，苏林总书记、国家主席表示，越方一直重视对乌兹别克斯坦的各领域传统友好合作关系，始终铭记乌兹别克斯坦对越南的宝贵支持。沙夫卡特·米尔济约耶夫总统对越南革新40年来取得显著成就深感佩服，希望借鉴和研究越南发展经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNtAaV76QBFxU4Ze0LBTMcw/13.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>13.jpg</em></p>
 
 苏林总书记、国家主席会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。（图片来源：越通社）
 
 双方一致同意加强各级别、各渠道交往；通过有关政策、法律、市场情况与需求以及各自国家潜在出口产品清单的沟通与交流，为两国企业在各自市场上寻求商机创造便利条件，让双边贸易额与两国关系水平相称；推进艺术、体育代表团交流、旅游合作和民间交往等活动。越南愿意为力推乌兹别克斯坦与东南亚各国合作搭建桥梁；双方继续在国际和地区舞台上密切协调、相互支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO%2F14.jpg.avif&q=75"></div><p align="center"><em>14.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOc2qTVnsoZ_EekSWIzptcO/14.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>14.jpg</em></p>
 
 苏林总书记、国家主席会见威廉·鲁托总统。(图片来源：越通社)
 
@@ -1116,7 +1116,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 在与俄罗斯外长谢尔盖·拉夫罗夫交谈时，苏林总书记、国家主席高度评价双方在不断推动越俄全面战略伙伴关系方面所取得的成果。谢尔盖·拉夫罗夫外长表示，越南始终是俄罗斯在亚太地区政策中的可靠伙伴和优先方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zN2am-zIOusD5zRqaMWrR19/15.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>15.jpg</em></p>
 
 苏林总书记、国家主席出席在2026年二十国集团领导人峰会第一阶段会议。（图片来源：越通社）
 
@@ -1124,7 +1124,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 美国总统唐纳德·特朗普在签署仪式上对媒体发表讲话时表示，很高兴接待苏林总书记、国家主席，高度评价苏林总书记、国家主席的领导，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸关系为两国人民带来了巨大利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ%2F16.jpg.avif&q=75"></div><p align="center"><em>16.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPY7U0L4Q24wp2riaRbFZeQ/16.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>16.jpg</em></p>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普及各位代表合影。（图片来源：越通社）
 
@@ -1136,7 +1136,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 值此之际，越共中央总书记、国家主席苏林诚挚邀请美国总统唐纳德·特朗普对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时邀请美国企业赴越南考察，了解并把握投资经营合作机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP%2F17.jpg.avif&q=75"></div><p align="center"><em>17.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNwOCURS8E4csPul5dyNwbP/17.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>17.jpg</em></p>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署联合声明，结束越美《对等、公平与平衡贸易协定》（ART）谈判。（图片来源：越通社）
 
@@ -1154,7 +1154,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 《海峡时报》、《日经亚洲》、《福布斯》和财经日报《商业标准报》等国际新闻机构和媒体纷纷报道了此次事件，认为两国领导人签署确认结束ART谈判的联合声明，标志着越美经济关系向前迈进了一步，有助于落实越美全面战略伙伴关系框架，并为促进双边经济合作注入动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zM1cgctBNG__roTpmca5yhy%2F18.jpg.avif&q=75"></div><p align="center"><em>18.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zM1cgctBNG__roTpmca5yhy/18.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>18.jpg</em></p>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普。（图片来源：越通社）
 
@@ -1166,7 +1166,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展所取得的成就以及国际地位的不断提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA%2F19.jpg.avif&q=75"></div><p align="center"><em>19.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA/19.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>19.jpg</em></p>
 
 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信结束ART协定谈判将为双方开辟更多新的合作机遇。
 
@@ -1178,7 +1178,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 苏林总书记、国家主席建议越南与FedEx制定更具长远眼光的合作计划，重点发展航空货运枢纽，拓展航空网络和国际贸易连接，推进物流和通关数字化，支持发展越南企业和人才培养。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs%2F20.jpg.avif&q=75"></div><p align="center"><em>20.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNY9uythCSTL0Q0rNJoIjFs/20.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>20.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见联邦快递（FedEx）集团国际业务首席运营官兼航空业务首席执行官理查德·W·史密斯。（图片来源：越通社）
 
@@ -1190,7 +1190,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 会见阿特拉斯航空全球控股公司（Atlas Air Worldwide）的首席执行官是迈克尔·斯蒂恩时，苏林总书记、国家主席希望继续研究增加航班频次、提升服务质量、开发货运航线以满足实际需求，从而为促进越美贸易和谐可持续发展做出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy%2F21.jpg.avif&q=75"></div><p align="center"><em>21.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPM4i_N_NEDmSP7Zmf4Zovy/21.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>21.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见阿特拉斯航空全球控股公司的首席执行官是迈克尔·斯蒂恩。（图片来源：越通社）
 
@@ -1202,7 +1202,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 越共中央总书记、国家主席苏林相信，凭借越南航空市场的发展潜力以及FTAI Aviation的能力和经验，双方合作将继续扩大，为企业带来切实利益，为越南航空业发展和越美经济关系作出积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN%2F22.jpg.avif&q=75"></div><p align="center"><em>22.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOyssFHs6Np19cZhu0XSyxN/22.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>22.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见FTAI Aviation 总裁戴维·莫雷诺。（图片来源：越通社）
 
@@ -1212,7 +1212,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 在会见特朗普集团执行副总裁埃里克·特朗普（Eric Trump）时，越共中央总书记、国家主席苏林欢迎特朗普集团赴越南开展投资合作，为推动越美关系发展，特别是在旅游和服务领域的合作作出贡献。苏林总书记、国家主席强调，美国是越南最重要的战略伙伴之一，并表示，经济、投资和科技合作是越美全面战略伙伴关系框架下的重要支柱。越南将继续为美国企业在越南投资经营创造有利条件，推动将良好构想转化为具体合作项目，为两国企业和人民带来切实利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0%2F23.jpg.avif&q=75"></div><p align="center"><em>23.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNat4qtMPocb4au78XSsuh0/23.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>23.jpg</em></p>
 
 苏林总书记、国家主席会见特朗普集团执行副总裁埃里克·特朗普。（图片来源：越通社）
 
@@ -1224,7 +1224,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 越共中央总书记、国家主席苏林表示，越南正大力推进制度、基础设施和人力资源三大战略突破，朝着2045年成为高收入发达国家的目标迈进。越南优先吸引与技术转让、人才培养以及同本土企业联结挂钩的投资项目，愿积极为外国投资者深化与越南合作伙伴对接提供支持。苏林总书记、国家主席建议进一步推动双向投资，并诚挚邀请美国企业界赴越出席2027 APEC年系列活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B%2F24.jpg.avif&q=75"></div><p align="center"><em>24.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B/24.jpg.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>24.jpg</em></p>
 
 苏林总书记、国家主席与美国企业领导人。（图片来源：越通社）
 
@@ -1242,7 +1242,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴在政府驻地主持召开政府党委2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTomf8q0b3WqiGm9sYgI04MP8XG8fCSmVKghKMP9LMzuzQ%2Fa4.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTomf8q0b3WqiGm9sYgI04MP8XG8fCSmVKghKMP9LMzuzQ/a4.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 会议全面评估2026年政府党委和政府在党建工作以及领导与指导完成政治任务方面取得的成效；同时直面并客观指出存在的问题、局限及其原因，总结经验教训；准确预测形势、优势、潜力与机遇；明确2027年政府党委工作的重点方向、任务以及具体可行的解决方案。
 
@@ -1272,7 +1272,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南大使索帕拉特。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTry6TnJ3G6Kvb3qqQ0jJnSMg5iRBx2CAkKGNr_5l3Ja1hAIWw93f_epDIEuFXQ8T5qW8vkKvkc6XfPUXx2RfGrL_GOahQYxLIl43d0_iNzmNw%2Fc04fe15788797c73d02b1b97d5a181889f4e70c12ejpg-width3d780.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTry6TnJ3G6Kvb3qqQ0jJnSMg5iRBx2CAkKGNr_5l3Ja1hAIWw93f_epDIEuFXQ8T5qW8vkKvkc6XfPUXx2RfGrL_GOahQYxLIl43d0_iNzmNw/c04fe15788797c73d02b1b97d5a181889f4e70c12ejpg-width3d780.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 会见中，国会主席陈青敏祝贺索帕拉特女士获得柬埔寨国王诺罗敦·西哈莫尼和柬埔寨政府的信任，担任柬埔寨王国驻越南大使。
 
@@ -1294,7 +1294,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1320,7 +1320,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-10-28 10:14｜更新：2026-10-28 11:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=1"></div>
 
 10月27日上午，广义省人民委员会召开会议，听取关于打击非法、不报告和不受管制（IUU）捕捞行动计划实施情况的报告。广义省人民委员会副主席杜心显要求各厅局、部门和地方在11月10日前完成水产品来源追溯软件（eCDT）的安装工作，同时对存在较高违规风险的渔船实施全天候监管。
 
@@ -1344,7 +1344,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1376,7 +1376,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1400,7 +1400,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-05-06 10:26｜更新：2026-05-06 10:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 莱州省委日前召开专题会议，就新发展阶段若干重要内容提出意见。
 
@@ -1424,7 +1424,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1446,7 +1446,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1468,7 +1468,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1486,7 +1486,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1508,7 +1508,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 据联合国工业发展组织在11月4日至6日于奥地利维也纳举行的2026年全球质量论坛上公布的《2026年可持续发展质量基础设施指数》，越南得分为52.8分，在接受评估的170个国家和地区中排名第47位。与2024年相比，越南得分提高1.6分，从51.2分升至52.8分，但排名从第42位降至第47位，部分原因是接受评估的国家和地区数量从155个增加至170个。
 
@@ -1524,7 +1524,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 作为一部诞生于80多年前的儿童文学作品中的主人公，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《福尔摩斯探案集》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p%2Fvnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p/vnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
 
@@ -1546,7 +1546,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-12-18 23:59｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug/giaolluusua.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
 
@@ -1566,7 +1566,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 *2026-12-18 18:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y%2Fvnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y/vnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。
 
@@ -1596,7 +1596,7 @@ APEC财政部副部长和央行副行长会议预计于2027年2月27日至3月1�
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg%2F1-1572.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg/1-1572.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
 
@@ -1618,7 +1618,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw%2F2026-12.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw/2026-12.png.webp?w=800&ssl=1&quality=75"></div>
 
 庆和报与广播电视台经理、赛事组委会主任黎黄朝在致开幕辞时强调，本次赛事在芽庄坊和北芽庄坊沿海路线举行，设有5公里、10公里和21公里三个赛程。
 
@@ -1638,7 +1638,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀12月20日下午在河内同中共中央政治局常委、中国全国政协主席王沪宁举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_vlCuwWWgbtMio470DxEc8A%2F261220btmh04.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_vlCuwWWgbtMio470DxEc8A/261220btmh04.png.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，越南祖国阵线中央委员会主席裴氏明怀祝贺中国共产党、中国政府和中国人民在改革开放和现代化建设事业、提高人民生活水平中取得的巨大成就，其中中国全国政协发挥了凝聚力量、发扬团结、凝聚社会共识、为国家建设发展事业贡献智慧的重要作用。
 
@@ -1668,7 +1668,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 新加坡总理黄循财于12月16日至17日对加拿大进行的访问，标志着自1995年以来，新加坡政府首脑首次正式访问这一北美伙伴，从而推动两国关系实现战略性转变。此访期间签署的《经济伙伴关系框架》（EPF）反映了双方推动经贸合作朝着更加务实、可持续方向发展的决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2FzEHja1NuXF3nCuY0MbowXhdPmCF9acMhbuXhysfwxw%2F1-5293.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2FzEHja1NuXF3nCuY0MbowXhdPmCF9acMhbuXhysfwxw/1-5293.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 尽管相距遥远，但加拿大与新加坡经济却具有高度互补的优势。加拿大在能源、关键矿产和高质量农产品方面潜力丰厚，而新加坡凭借卓越的互联互通基础设施，发挥着世界领先的金融、贸易和物流中心作用。这种交融产生了协同效应，为两国拓展多领域合作空间创造了条件。2025年，加新双边贸易总额超过100亿加元。
 

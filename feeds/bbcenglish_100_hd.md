@@ -1,16 +1,8 @@
-### Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+### Man who ran towards my car seemed like 'hostile threat', Andrew tells court
 
-*2026-12-21 05:35*
+*2026-12-21 12:39*
 
-The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
-
-
----
-### Government says councils confident they can offer rough sleepers route off street by Christmas
-
-*2026-12-21 11:16*
-
-The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
@@ -30,6 +22,14 @@ The AI was meant to optimise computer chips, but it veered off course and began 
 
 
 ---
+### Government says councils confident they can offer rough sleepers route off street by Christmas
+
+*2026-12-21 11:16*
+
+The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
+
+
+---
 ### Tina Daheley named as new BBC Breakfast host
 
 *2026-12-21 11:00*
@@ -46,6 +46,22 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
+### Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+
+*2026-12-21 05:35*
+
+The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
+
+
+---
+### China threatens 'measures' against US laws to restrict AI chip exports
+
+*2026-12-21 12:40*
+
+It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+
+
+---
 ### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
 
 *2026-12-21 09:41*
@@ -54,35 +70,19 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
+### Our boy was our whole world, say parents whose son died on their wedding day
+
+*2026-12-21 11:49*
+
+Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
+
+
+---
 ### 'The young are dying': Drones carrying heroin plague skies of India's Punjab
 
 *2026-12-21 06:24*
 
 Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
-
-
----
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
-
-*2026-12-21 09:28*
-
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-
-
----
-### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
-
-*2026-12-21 07:25*
-
-William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
-
-
----
-### European investigators to help Serbia establish cause of deadly explosion
-
-*2026-12-21 10:36*
-
-A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 
 
 ---
@@ -126,9 +126,9 @@ The 21-year-old is through to the second round of this year's PDC World Darts Ch
 
 
 ---
-### Drying clothes indoors? Three expert tips to get the most out of your dehumidifier
+### Are you using your dehumidifier wrong? Three expert tips to get the most out of them
 
-*2026-12-21 08:12*
+*2026-12-21 11:45*
 
 More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
 
@@ -178,15 +178,39 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 *2026-12-21 06:31*
 
-Sir Jonathan Pryce has called for more support for families and people living with dementia.
+The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
 
 
 ---
-### Greaves makes history with comeback & Littler wins
+### European investigators to help Serbia establish cause of deadly explosion
 
-*2026-12-20 21:33*
+*2026-12-21 12:27*
 
-Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
+
+
+---
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+*2026-12-21 09:28*
+
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+
+---
+### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
+
+*2026-12-21 07:25*
+
+William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+
+
+---
+### Gold coins tucked away at home sell for nearly £70,000 at auction
+
+*2026-12-21 12:21*
+
+The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.
 
 
 ---
@@ -206,35 +230,19 @@ James Bexon used an aerosol and lighter to attack staff in two shops when they c
 
 
 ---
-### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-
-*2026-12-21 03:20*
-
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-
----
-### Former Australian councillor acquitted of stepfather's murder
-
-*2026-12-21 04:30*
-
-The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
-
-
----
-### 'Absolute devastation': Woman in critical condition after Londonderry fire that killed three
-
-*2026-12-20 22:30*
-
-Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
+
+
+---
+### 'People expected us to get smashed' - Atkinson on 'huge' win
+
+*2026-12-21 12:00*
+
+Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
 
 
 ---
@@ -254,11 +262,19 @@ Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal wort
 
 
 ---
-### Professional & disciplined England is just what was needed - Agnew
+### I block critics on social media - Kerkez
 
-*2026-12-21 06:23*
+*2026-12-21 12:01*
 
-Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.
+Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.
+
+
+---
+### After Fury-Joshua, British boxing heads into new era
+
+*2026-12-21 12:11*
+
+After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.
 
 
 ---
@@ -270,8 +286,8 @@ Manchester United are bottom of the Premier League at Christmas - but what does 
 
 
 ---
-### Pocognoli - from humble beginnings to Scotland job
+### Greaves makes history with comeback & Littler wins
 
-*2026-12-21 09:20*
+*2026-12-20 21:33*
 
-Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.
+Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.

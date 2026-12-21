@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T09:59:32+00:00</updated>
+  <updated>2026-12-21T11:50:48+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054</id>
+    <title>Snap election could be called in Malaysia after governing coalition quits</title>
+    <updated>2026-12-21T11:50:48+00:00</updated>
+    <author>
+      <name>Claire Campbell and Girish Sawlani</name>
+    </author>
+    <content type="html"><![CDATA[<p>The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"/>
+    <summary>The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.</summary>
+    <category term="World Politics"/>
+    <published>2026-12-21T11:50:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888</id>
     <title>Swans players Heeney and Warner move towards defamation claim</title>
@@ -369,19 +383,5 @@
     <summary>Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.</summary>
     <category term="Greyhound Racing"/>
     <published>2026-12-21T03:44:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/wa-police-to-enforce-numberplate-label-laws/107524086</id>
-    <title>Failure to fit a $10 sticker could cost WA EV owners $800 from 2027</title>
-    <updated>2026-12-21T03:27:08+00:00</updated>
-    <author>
-      <name>Emma Wynne</name>
-    </author>
-    <content type="html"><![CDATA[<p>A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/wa-police-to-enforce-numberplate-label-laws/107524086"/>
-    <summary>A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.</summary>
-    <category term="Electric Vehicles"/>
-    <published>2026-12-21T03:27:08+00:00</published>
   </entry>
 </feed>

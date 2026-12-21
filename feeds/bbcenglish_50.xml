@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T11:16:21+00:00</updated>
+  <updated>2026-12-21T12:40:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,24 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo</id>
-    <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
-    <updated>2026-12-21T05:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
+    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
+    <title>Man who ran towards my car seemed like 'hostile threat', Andrew tells court</title>
+    <updated>2026-12-21T12:39:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"/>
-    <summary>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.</summary>
-    <published>2026-12-21T05:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
-    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
-    <updated>2026-12-21T11:16:21+00:00</updated>
-    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
-    <summary>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.</summary>
-    <published>2026-12-21T11:16:21+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
+    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
+    <published>2026-12-21T12:39:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
@@ -51,6 +41,16 @@
     <published>2026-12-21T10:22:56+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
+    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
+    <updated>2026-12-21T11:16:21+00:00</updated>
+    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
+    <summary>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.</summary>
+    <published>2026-12-21T11:16:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
     <title>Tina Daheley named as new BBC Breakfast host</title>
     <updated>2026-12-21T11:00:09+00:00</updated>
@@ -71,6 +71,26 @@
     <published>2026-12-21T10:11:38+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo</id>
+    <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
+    <updated>2026-12-21T05:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"/>
+    <summary>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.</summary>
+    <published>2026-12-21T05:35:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
+    <title>China threatens 'measures' against US laws to restrict AI chip exports</title>
+    <updated>2026-12-21T12:40:14+00:00</updated>
+    <content type="html"><![CDATA[<p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"/>
+    <summary>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</summary>
+    <published>2026-12-21T12:40:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
     <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
     <updated>2026-12-21T09:41:29+00:00</updated>
@@ -81,6 +101,16 @@
     <published>2026-12-21T09:41:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
+    <title>Our boy was our whole world, say parents whose son died on their wedding day</title>
+    <updated>2026-12-21T11:49:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o"/>
+    <summary>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.</summary>
+    <published>2026-12-21T11:49:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cke898jj03g8o</id>
     <title>'The young are dying': Drones carrying heroin plague skies of India's Punjab</title>
     <updated>2026-12-21T06:24:40+00:00</updated>
@@ -89,36 +119,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cke898jj03g8o"/>
     <summary>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.</summary>
     <published>2026-12-21T06:24:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
-    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-    <updated>2026-12-21T09:28:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
-    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
-    <published>2026-12-21T09:28:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
-    <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
-    <updated>2026-12-21T07:25:04+00:00</updated>
-    <content type="html"><![CDATA[<p>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o"/>
-    <summary>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.</summary>
-    <published>2026-12-21T07:25:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
-    <title>European investigators to help Serbia establish cause of deadly explosion</title>
-    <updated>2026-12-21T10:36:32+00:00</updated>
-    <content type="html"><![CDATA[<p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"/>
-    <summary>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</summary>
-    <published>2026-12-21T10:36:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -172,13 +172,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
-    <title>Drying clothes indoors? Three expert tips to get the most out of your dehumidifier</title>
-    <updated>2026-12-21T08:12:43+00:00</updated>
+    <title>Are you using your dehumidifier wrong? Three expert tips to get the most out of them</title>
+    <updated>2026-12-21T11:45:35+00:00</updated>
     <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
     <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
-    <published>2026-12-21T08:12:43+00:00</published>
+    <published>2026-12-21T11:45:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9300d9gdjqo</id>
@@ -234,21 +234,51 @@
     <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
     <title>Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet</title>
     <updated>2026-12-21T06:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Sir Jonathan Pryce has called for more support for families and people living with dementia.
+    <content type="html"><![CDATA[<p>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz6q5zy4v1go"/>
-    <summary>Sir Jonathan Pryce has called for more support for families and people living with dementia.</summary>
+    <summary>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.</summary>
     <published>2026-12-21T06:31:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
-    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
-    <updated>2026-12-20T21:33:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+    <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
+    <title>European investigators to help Serbia establish cause of deadly explosion</title>
+    <updated>2026-12-21T12:27:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
-    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
-    <published>2026-12-20T21:33:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"/>
+    <summary>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</summary>
+    <published>2026-12-21T12:27:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
+    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
+    <updated>2026-12-21T09:28:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
+    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
+    <published>2026-12-21T09:28:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
+    <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
+    <updated>2026-12-21T07:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o"/>
+    <summary>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.</summary>
+    <published>2026-12-21T07:25:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq9884k78rdyo</id>
+    <title>Gold coins tucked away at home sell for nearly £70,000 at auction</title>
+    <updated>2026-12-21T12:21:30+00:00</updated>
+    <content type="html"><![CDATA[<p>The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq9884k78rdyo"/>
+    <summary>The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.</summary>
+    <published>2026-12-21T12:21:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy00ny6dre9o</id>
@@ -271,36 +301,6 @@
     <published>2026-12-21T09:03:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
-    <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-    <updated>2026-12-21T03:20:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
-    <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
-    <published>2026-12-21T03:20:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckpqqj1857j3o</id>
-    <title>Former Australian councillor acquitted of stepfather's murder</title>
-    <updated>2026-12-21T04:30:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckpqqj1857j3o"/>
-    <summary>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.</summary>
-    <published>2026-12-21T04:30:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o</id>
-    <title>'Absolute devastation': Woman in critical condition after Londonderry fire that killed three</title>
-    <updated>2026-12-20T22:30:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o"/>
-    <summary>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.</summary>
-    <published>2026-12-20T22:30:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -309,6 +309,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c32l4j47275eo"/>
     <summary>Top stories, breaking news, live reporting, and follow news topics that match your interests</summary>
     <published>2025-04-30T14:04:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
+    <title>'People expected us to get smashed' - Atkinson on 'huge' win</title>
+    <updated>2026-12-21T12:00:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
+    <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
+    <published>2026-12-21T12:00:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o</id>
@@ -331,14 +341,24 @@
     <published>2026-12-21T10:44:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o</id>
-    <title><![CDATA[Professional & disciplined England is just what was needed - Agnew]]></title>
-    <updated>2026-12-21T06:23:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o</id>
+    <title>I block critics on social media - Kerkez</title>
+    <updated>2026-12-21T12:01:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o"/>
-    <summary>Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.</summary>
-    <published>2026-12-21T06:23:45+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o"/>
+    <summary>Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.</summary>
+    <published>2026-12-21T12:01:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o</id>
+    <title>After Fury-Joshua, British boxing heads into new era</title>
+    <updated>2026-12-21T12:11:43+00:00</updated>
+    <content type="html"><![CDATA[<p>After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o"/>
+    <summary>After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.</summary>
+    <published>2026-12-21T12:11:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
@@ -351,13 +371,13 @@
     <published>2026-12-20T18:53:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo</id>
-    <title>Pocognoli - from humble beginnings to Scotland job</title>
-    <updated>2026-12-21T09:20:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
+    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
+    <updated>2026-12-20T21:33:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo"/>
-    <summary>Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.</summary>
-    <published>2026-12-21T09:20:06+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
+    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
+    <published>2026-12-20T21:33:46+00:00</published>
   </entry>
 </feed>

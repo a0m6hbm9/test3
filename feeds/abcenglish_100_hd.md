@@ -1,3 +1,13 @@
+### Snap election could be called in Malaysia after governing coalition quits
+
+*2026-12-21 11:50｜Claire Campbell and Girish Sawlani*
+
+The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
+
+標籤：World Politics
+
+
+---
 ### Swans players Heeney and Warner move towards defamation claim
 
 *2026-12-21 09:59｜Olivia Jenkins*
@@ -235,13 +245,3 @@ King Island's weekly shipment of groceries for its 1,600 residents has been dela
 Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.
 
 標籤：Greyhound Racing
-
-
----
-### Failure to fit a $10 sticker could cost WA EV owners $800 from 2027
-
-*2026-12-21 03:27｜Emma Wynne*
-
-A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.
-
-標籤：Electric Vehicles

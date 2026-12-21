@@ -2,7 +2,7 @@
 
 *2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
 
@@ -34,7 +34,7 @@
 
 *2026-12-21 10:53｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
 
@@ -68,7 +68,7 @@
 
 *2026-12-21 10:49｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
 
@@ -92,7 +92,7 @@
 
 *2026-12-21 10:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
 
@@ -114,7 +114,7 @@
 
 *2026-12-21 10:36｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_5638.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_5638.jpeg?w=800&ssl=1&quality=75"></div>
 
 （美里21日讯）砂交通部长拿督斯里李景胜表示，瓜拉峇南未来5至10年将迎来快速发展，当地消拯服务也须同步提升，包括改善消拯局设施及增加消拯人员，以确保居民及工业区的安全获得保障。
 
@@ -136,7 +136,7 @@
 
 *2026-12-20 13:39｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0190.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
 
@@ -162,7 +162,7 @@ Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaa
 
 *2026-12-20 13:32｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0194.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
 
@@ -186,7 +186,7 @@ Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan ke
 
 *2026-12-20 13:06｜Shafik Ahmad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193154.176.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-2026-12-20T193154.176.png?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 20 Dis: Jadual perlawanan yang padat membabitkan aksi domestik dan antarabangsa bukan alasan untuk Kuching City FC menerima kekalahan 2-0 kepada Selangor FC dalam saingan Liga Super di Stadium Taha Ariffin.
 
@@ -212,35 +212,11 @@ Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir 
 
 
 ---
-### Pan Gon bangga aksi anak buah jinakkan The Cats
-
-*2026-12-20 11:36｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
-
-KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
-
-Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
-
-“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
-
-“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
-
-Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
-
-“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
-
-“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
-
-Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
-
-
----
 ### KKM teliti dua tapak cadangan pembinaan klinik kesihatan di Saratok
 
 *2026-12-20 12:43｜Willy Jali*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-8.39.24-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-8.39.24-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 SARATOK, 20 Dis: Kementerian Kesihatan Malaysia (KKM) sedang meneliti dua lokasi cadangan bagi pembinaan Klinik Kesihatan Jenis 3 (KK3) di Saratok sebagai usaha meningkatkan kemudahan dan akses perkhidmatan kesihatan kepada penduduk setempat.
 
@@ -268,11 +244,45 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 
 ---
+### Anjung Kalaka sedia kemudahan penginapan, ruang komuniti di Saratok
+
+*2026-12-20 12:55｜Willy Jali*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-8.39.56-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+SARATOK, 20 Dis: Penduduk di kawasan Saratok bakal menikmati kemudahan penginapan sementara dan ruang aktiviti komuniti menerusi cadangan pembangunan Anjung Kalaka yang dianggarkan bernilai RM6 juta.
+
+Ahli Dewan Undangan Negeri (ADUN) Kalaka, Mohamad Duri berkata, projek berkenaan bertujuan menyediakan kemudahan penginapan kepada penduduk khususnya keluarga berdepan situasi kecemasan atau mempunyai urusan tertentu di Saratok.
+
+Menurutnya, kemudahan itu antaranya boleh dimanfaatkan oleh keluarga pesakit dan waris yang memerlukan tempat bermalam ketika menguruskan hal berkaitan di hospital.
+
+“Jika ada keluarga yang berdepan kecemasan, contohnya jenazah yang belum dapat dibawa pulang atau menghadapi masalah lain, mereka boleh menginap di situ dengan kadar sekitar RM80 hingga RM90 semalam,” katanya.
+
+Beliau berkata demikian ketika berucap pada Program Menyantuni Pesakit di Hospital Saratok sempena Sambutan Hari Krismas 2026 di Hospital Saratok di sini, hari ini.
+
+Mohamad menjelaskan, konsep pembangunan Anjung Kalaka mengambil inspirasi daripada kemudahan Anjung Rehat di Simunjan, namun reka bentuknya akan disesuaikan mengikut keperluan masyarakat setempat.
+
+Katanya, selain menyediakan dua bilik penginapan, bangunan itu turut dirancang dilengkapi ruang serbaguna yang mampu menampung kira-kira 150 orang pada satu-satu masa.
+
+Ruang berkenaan boleh digunakan bagi penganjuran kursus, majlis serta pelbagai program anjuran pejabat daerah dan komuniti setempat.
+
+Menurutnya, kemudahan itu akan diselia oleh pejabat daerah bagi memastikan pengurusan dan penggunaannya dapat dimanfaatkan secara optimum oleh masyarakat.
+
+“Tempat ini bukan sekadar untuk penginapan, tetapi juga kemudahan guna sama untuk masyarakat. Kita boleh mengadakan aktiviti seperti pickleball, zumba, karaoke dan pelbagai program komuniti,” ujarnya.
+
+Beliau berkata, pembangunan Anjung Kalaka juga penting bagi mewujudkan sebuah kemudahan yang mempunyai identiti tersendiri di Saratok, sekali gus menjadi lokasi tumpuan masyarakat untuk pelbagai aktiviti.
+
+Mohamad berharap perancangan pembangunan berkenaan dapat direalisasikan bagi memenuhi keperluan penduduk, khususnya dalam menyediakan kemudahan penginapan sementara serta ruang untuk aktiviti kemasyarakatan.-TVS
+
+sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan penginapan sementara serta ruang untuk menjalankan aktiviti kemasyarakatan.-TVS
+
+
+---
 ### 古晋济兴善社持续施医赠药 中医义诊惠及社区
 
 *2026-12-21 10:29｜更新：2026-12-21 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）古晋德教会济兴善社秉持德教精神，长期将中医义诊及施医赠药列为慈善服务之一，为社区有需要的民众提供医疗援助，传递关怀与温暖。
 
@@ -290,7 +300,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂同心善堂在古晋成立59年来，始终秉持主神宋大峰祖师“慈悲济世、扶危济困、诸善奉行”的精神，不分种族与背景，持续关怀及援助弱势群体。
 
@@ -326,7 +336,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 叶耀星也感谢古晋南市市政局官员的配合与协调，并表示将继续与相关政府部门及机构紧密合作，确保获批的发展项目真正惠及圣淘沙区居民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg&q=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg?w=800&ssl=1&quality=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
 
 
 ---
@@ -334,7 +344,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 08:48｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤表示，新一届砂内阁的职务分配由砂总理拿督巴丁宜丹斯里阿邦佐哈里全权决定，他尊重有关安排，并感谢砂总理给予信任，让他继续留在砂内阁服务。
 
@@ -354,7 +364,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0188.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
 
@@ -374,11 +384,37 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 
 ---
+### Dr Sim cadang pembinaan stadium khas bola tampar di Petra Jaya
+
+*2026-12-20 13:45｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 20 Dis: Pembinaan sebuah stadium khas bola tampar di Petra Jaya dicadangkan bagi memperkasa pembangunan sukan itu dan mengangkatnya sebagai antara sukan arus perdana di Sarawak menjelang 2030.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, beliau akan membantu Persatuan Bola Tampar Bahagian Kuching (KDVA) mendapatkan tapak tanah milik kerajaan di kawasan berkenaan bagi merealisasikan cadangan itu.
+
+“Saya akan berusaha sedaya upaya membantu KDVA mendapatkan sebidang tanah di Petra Jaya supaya menjelang 2030, bola tampar dapat menjadi sukan arus perdana seperti sukan lain di arena sukan Petra Jaya,” katanya.
+
+Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Dalam pada itu, Dr Sim turut memuji inisiatif KDVA menubuhkan akademi pembangunan bola tampar kanak-kanak bagi mencungkil bakat baharu dan melahirkan lebih ramai pemain berpotensi.
+
+Menurutnya, usaha membangunkan bakat sejak usia muda penting bagi mengembalikan kegemilangan Sarawak dalam sukan bola tampar seperti yang pernah dikecapi pada era 1980-an dan 1990-an.
+
+“Untuk menjadikan bola tampar lebih popular, kita perlu bermula sejak usia muda. Kita mahu mengembalikan kegemilangan Sarawak dalam sukan ini,” ujarnya.
+
+Kejohanan berkenaan menghimpunkan kira-kira 300 pemain berbilang kaum berusia antara 11 hingga 47 tahun.
+
+Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki, manakala Borneo Thunder dinobatkan sebagai juara kategori wanita.-TVS
+
+
+---
 ### 沈桂贤冀下放医疗权限 让砂自主聘用医护
 
 *2026-12-21 08:37｜更新：2026-12-21 08:51｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0190.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂拉越希望联邦政府下放部分医疗服务管理权限，让砂政府能够自行聘请医生及护士，同时加快医疗基础设施建设项目的落实。
 
@@ -406,7 +442,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 04:44｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （美里21日讯）美里地区致命车祸案件持续增加，2026年1月至11月共发生55宗致命车祸，较去年同期的40宗增加37.5%。
 
@@ -440,7 +476,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 04:36｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
 
@@ -466,7 +502,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 04:31｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
 
@@ -490,7 +526,7 @@ Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat dite
 
 *2026-12-21 04:01｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）尽管国阵宣布撤回对团结政府的支持，但首相拿督斯里安华领导的团结政府，仍拥有稳固及合法的执政授权。
 

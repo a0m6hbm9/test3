@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-21T17:27:12+08:00</updated>
+  <updated>2026-12-21T19:55:10+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -11,15 +11,58 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.pts.org.tw.ico</icon>
   <subtitle>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）及公眾</subtitle>
   <entry>
+    <id>https://news.pts.org.tw/article/840990</id>
+    <title>美參院通過新管制措施法案 限制高階晶片出售、建追蹤機制</title>
+    <updated>2026-12-21T19:55:10+08:00</updated>
+    <author>
+      <name>翁如玫</name>
+    </author>
+    <content type="html"><![CDATA[<p>美國對中國的AI晶片出口管制再升級，參議院最新通過了整合至少三項晶片管制措施的一系列法案，預計21日在眾院表決，要三分之二多數支持才能通過。這一套被稱為史上最嚴格的管制措施，不僅限制美國最高階AI晶片出售，也要求建立晶片流向的安全追蹤機制，此外，更針對向中國出售半導體製造設備及維修的盟友祭出更多限制。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305554/conversions/oto33tkZNc1DGB6x3F5NZCWoPdAf5WweO7QFOg5f-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>美國共和黨參議員甘迺迪17日曾表示，「既然你的部門在執行我國出口管制法規方面，表現得這麼出色，那中國共產黨究竟是怎麼，取得這麼多輝達先進晶片的？」
+</p>
+<p>輝達高階晶片流向中國的爭議持續延燒，除了黃仁勳與商務部長盧特尼克，近期分別在國會作證時遭議員嚴厲質疑，美國立法部門很快有了大動作。20日凌晨，參院經過徹夜協商終於出重手，全體一致通過了史上最嚴格的AI晶片出口管制。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/304567/cRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>擬改革輝達營運模式 黃仁勳第三度赴聽證會聲明重點一次看 ｜ 公視新聞 PNN</em>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"/>
+</p>
+<p>法案將賦予美國國會對美國最先進晶片的出口監督權，以遏止輝達等晶片大廠，向中國等受到關切的國家，出售Blackwell等級的高階晶片。
+</p>
+<p>此外，也強制要求出口的晶片具備位置追蹤或庫存監控機制，以防被轉賣或走私。
+</p>
+<p>美國盟友的企業，像是荷蘭艾司摩爾（ASML）、日本東京威力科創，對中國的銷售更必須進一步配合美國的出口限制，而業者也必須取得美國許可，才能維修及保養受管制設備。
+</p>
+<p>等於說，美國把高階晶片的管制從出口，擴大延伸到設備與製造、維修，甚至晶片出口後的追蹤管理。
+</p>
+<p>參議院民主黨領袖舒默表示，這項法案的目標就是告訴輝達，不要把利潤置於國家安全之上。
+</p>
+<p>參議員華倫也表示這是確保美國先進科技，不會落入中國或其他受關切國家手中的重要一步。
+</p>
+<p>而在政府監管的高壓下，原本聲稱「幾乎是不可能的」輝達公司，已經啟動清查客戶的客戶，要求運算服務供應商，必須審查客戶的下游對象，並在輝達要求時提供紀錄。至於緋聞纏身的黃仁勳本人在輝達的去留，川普日前這樣示警過。
+</p>
+<p>美國總統川普16日曾指出，「他們說黃仁勳永遠不會去為中國工作，如果你們對他太過分，他也有權利去為中國效力，不是嗎？」
+</p>
+<p>彭博資深編輯安斯蒂19日也在一篇評論中提醒，上世紀50年代美國頂尖航太工程師錢學森，在美國反共的紅色恐慌中被軟禁並驅逐出境。回到中國後，他反而成了中國飛彈之父。此外，他也提醒對中國加大限縮晶片科技與出口，美國恐將招致中國報復。
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840990"/>
+    <summary>美國對中國的AI晶片出口管制再升級，參議院最新通過了整合至少三項晶片管制措施的一系列法案，預計21日在眾院表決，要三分之二多數支持才能通過。這一套被稱為史上最嚴格的管制措施，不僅限制美國最高階AI晶片出售，也要求建立晶片流向的安全追蹤機制，此外，更針對向中國出售半導體製造設備及維修的盟友祭出更多限制。</summary>
+    <published>2026-12-21T19:55:10+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/840938</id>
     <title>空軍揭共機擾台架次年減近半 但東部空域增加</title>
-    <updated>2026-12-21T17:33:32+08:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
     <content type="html"><![CDATA[<p>國防安全研究院刊登一篇文章指出，今（2026）年1至11月共機擾台共2558架次，較去年同期減少約48%，但活動樣態出現變化，進入台灣東部空域架次較去年增加，施壓也更集中於聯合戰備警巡日。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305539%2Fconversions%2FnbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305539/conversions/nbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em>
 </p>
@@ -33,7 +76,7 @@
 </p>
 <p>若以進入防空識別區的架次觀察，壓力集中於「聯合戰備警巡」的情形更為明顯。今年中共僅實施36天警巡，約占全部日數的11%，但這些日數的總架次，卻占同期進入識別區架次的37%，顯示今年施壓重心就落在警巡日上。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305537%2Fconversions%2F01MABZ2GKZ1V2N68STVH46D6E2-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305537/conversions/01MABZ2GKZ1V2N68STVH46D6E2-webp.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em>
 </p>]]></content>
@@ -42,15 +85,331 @@
     <published>2026-12-21T17:27:12+08:00</published>
   </entry>
   <entry>
+    <id>https://news.pts.org.tw/article/840937</id>
+    <title>Lao động di trú xuống đường đòi tăng lương và quyền nghỉ phép</title>
+    <updated>2026-12-21T18:39:27+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ga Đài Bắc hôm qua trở thành tâm điểm chú ý, khi cả đại diện lao động di trú, lẫn các tổ chức chủ sử dụng lao động đều lần lượt xuống đường nêu tiếng nói riêng. Trong khi nhóm lao động đề nghị lập cơ chế tăng lương định kỳ, áp dụng mức lương cơ bản và được bảo vệ bởi Luật Lao động cơ bản, thì phía chủ sử dụng lại lo ngại gánh nặng chi phí dồn lên các gia đình cần người chăm sóc, đồng thời yêu cầu chính phủ cần ưu tiên bổ sung đủ nguồn nhân lực thay thế.
+</p>
+<p>Bất chấp mưa gió, đông đảo lao động di trú tập trung bên ngoài Ga xe lửa Đài Bắc ngay từ sáng sớm, hô vang khẩu hiệu đòi tăng lương và đảm bảo quyền nghỉ phép.
+</p>
+<p>Ngày 20/12 Công đoàn Ngành Lao động Chăm sóc tại Đài Loan kêu gọi các đoàn thể và người lao động xuống đường tuần hành. Phía công đoàn chỉ ra rằng, lương tháng của lao động ngành chăm sóc vẫn giậm chân tại chỗ ở mức 20.000 Đài tệ kể từ năm 2022, khiến khoảng cách so với mức lương tối thiểu tăng dần hằng năm, ngày càng nới rộng. Vì vậy kêu gọi chính phủ sớm lập diễn đàn đàm phán, tạo điều kiện cho khán hộ công thảo luận cùng Bộ Lao động và phía chủ sử dụng để điều chỉnh lương định kỳ, bám sát chi phí sinh hoạt lẫn tình hình kinh tế, hướng tới mục tiêu bình đẳng theo chuẩn lương cơ bản.
+</p>
+<p>==Tổng thư ký Kevin // Công đoàn Ngành Lao động Chăm sóc tại Đài Loan== Thứ nhất đưa người giúp việc gia đình và khán hộ công vào Luật Lao động Cơ bản. Thứ hai, giờ làm việc phải được xác định rõ ràng mức giới hạn và thời gian nghỉ ngơi. Thứ ba, phải đảm bảo quyền nghỉ phép nếu chủ thuê cấm người lao động nghỉ phép phải bị xử phạt.
+</p>
+<p>Đoàn thể Lao động cũng yêu cầu sửa đổi luật để đảm bảo lao động chăm sóc được nghỉ cố định và đầy đủ hằng tháng, và mỗi ngày nghỉ phép phải đủ 24 giờ liên tục, đồng thời không được phép trả tiền làm thêm để thay thế ngày nghỉ theo luật định.
+</p>
+<p>Cũng ngay tại Ga Đài Bắc, đại diện phía chủ sử dụng lao động cũng đưa ra quan điểm, việc ưu tiên trước mắt là bảo đảm đủ nhân lực luân phiên nhằm tránh khoảng trống chăm sóc. Về vấn đề tăng lương, họ cho rằng không nên để chi phí phát sinh dồn hết lên vai những gia đình đang cần người chăm sóc.
+</p>
+<p>==Chủ tịch Trương Hằng Yến // Hiệp hội Chủ sử dụng khán hộ công Đài Loan== Hiện nay không phải các chủ sử dụng không chịu tăng lương mà là một số người thực sự không đủ khả năng chi trả. Do đó về khoảng cách chênh lệch của mức lương phải do chính phủ bù đắp.
+</p>
+<p>Các đoàn thể chủ sử dụng lao động cho rằng chính phủ cần mau chóng xây dựng hệ thống bố trí nhân lực thay thế đối với lao động di trú, và thúc đẩy đối thoại giữa hai phía, đồng thời đã đệ trình bản kiến nghị lên Viện Hành chính.
+</p>
+<p>Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuất sửa đổi liên quan vào giữa tháng 1 sang năm, nhằm giảm bớt áp lực khoảng trống chăm sóc cho các gia đình thuê lao động.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840937"/>
+    <summary>Ga Đài Bắc hôm qua trở thành tâm điểm chú ý, khi cả đại diện lao động di trú, lẫn các tổ chức chủ sử dụng lao động đều lần lượt xuống đường nêu tiếng nói riêng. Trong khi nhóm lao động đề nghị lập cơ chế tăng lương định kỳ, áp dụng mức lương cơ bản và được bảo vệ bởi Luật Lao động cơ bản, thì phía chủ sử dụng lại lo ngại gánh nặng chi phí dồn lên các gia đình cần người chăm sóc, đồng thời yêu cầu chính phủ cần ưu tiên bổ sung đủ nguồn nhân lực thay thế.</summary>
+    <published>2026-12-21T18:39:27+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840936</id>
+    <title>Khí lạnh tràn về, nhiều vùng núi cao đón tuyết đầu mùa</title>
+    <updated>2026-12-21T18:38:47+08:00</updated>
+    <content type="html"><![CDATA[<p>Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
+</p>
+<p>Tại trạm khí tượng Ngọc Sơn, hiện tượng mưa tuyết cũng đã được ghi nhận từ tối hôm 20/12. Đến sáng hôm sau, khu vực núi vẫn phủ trắng tuyết, khiến các nhân viên tất bật dọn lớp băng đóng trên những tấm pin năng lượng mặt trời.
+</p>
+<p>Tại nhà nghỉ Tùng Tuyết Lâu trên núi He-huan, chiều 20/12, ban đầu xuất hiện mưa phùn lẫn mưa đá nhỏ, sau đó tuyết bắt đầu rơi. Du khách thích thú cầm ô ra ngoài ngắm tuyết, kính chắn gió của các phương tiện xe cũng phủ một lớp trắng xóa. Đến chiếu tối tuyết tích tụ dày khoảng 3cm.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840936"/>
+    <summary>Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.</summary>
+    <published>2026-12-21T18:38:47+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840935</id>
+    <title>Kẻ sát hại 2 cảnh sát Đài Nam thoát án tử, dư luận dậy sóng</title>
+    <updated>2026-12-21T18:37:50+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305551/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>==Chị gái của cảnh sát hy sinh== Đừng để sinh mạng của những cảnh sát tuyến đầu trở thành cái giá phải trả cho sự trì trệ của toàn hệ thống.
+</p>
+<p>Phán quyết phúc thẩm hoàn toàn bị đảo ngược, gia quyến không thể chấp nhận việc kẻ sát hại hai cảnh sát thoát án tử hình. Năm 2022, hai cảnh sát Đồ Minh Thành và Tào Thụy Kiệt ở Đài Nam, trong lúc truy tìm xe bị mất cắp đã bị Lâm Tín Ngô, một phạm nhân bỏ trốn khỏi trại giam lao động phục kích và dùng dao bấm tấn công. Cả hai cảnh sát bị đâm tổng cộng 55 nhát dao dẫn đến tử vong. Sau đó, Lâm Tín Ngô còn cướp súng của cảnh sát rồi bỏ trốn. Ở phiên tòa sơ thẩm, bị cáo bị tuyên hai án tử hình, nhưng đến phiên tòa phúc thẩm ngày 18, do xét thấy bị cáo mắc chứng rối loạn sử dụng rượu bia mức độ nặng, đồng thời vẫn còn khả năng cải tạo, vì vậy tòa quyết định giảm án xuống án tù chung thân và tước quyền công dân suốt đời.
+</p>
+<p>Gia đình cảnh sát bị sát hại đã đến Viện Lập pháp phản đối, biểu đạt không chấp nhận phán quyết phúc thẩm. Ủy viên lập pháp các đảng phái cũng nghi ngờ việc thẩm phán dựa vào lý do chứng rối loạn nghiện rượu mức độ nặng làm căn cứ tuyên án liệu có phù hợp luật y tế và luật hình sự hay không.
+</p>
+<p>==Ông Lâm Tuấn Hiến // Ủy viên lập pháp Đảng Dân Tiến== Việc thẩm phán nhận định là trường hợp rối loạn vì nghiện rượu nặng thực tế khác với sự nhận định của y tế và quyết định của Luật Hình sự.
+</p>
+<p>Nhóm ủy viên lập pháp Quốc Dân Đảng kêu gọi người dân tham gia biểu tình phản đối bản án vào tối ngày 23, trong khi nhóm ủy viên lập pháp Đảng Dân Tiến cũng lên tiếng nên xem xét lại. Hôm nay Viện Kiểm sát cấp cao Đài Nam đưa ra tuyên bố, cho rằng bản án trước đó có sai sót trong việc xác định tình tiết vụ án và áp dụng luật, vì vậy đệ đơn kháng cáo lần thứ 3 vào sáng nay.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840935"/>
+    <summary>Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.</summary>
+    <published>2026-12-21T18:37:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840934</id>
+    <title>Giải ngân sớm gói 10.000 Đài tệ, cơ hội nhận tiền trước Tết</title>
+    <updated>2026-12-21T18:35:03+08:00</updated>
+    <content type="html"><![CDATA[<p>Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305550/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngày 18 thì Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản ngân sách 235,7 tỷ Đài tệ và chuyển thẳng sang vòng thứ 2. Động thái này khiến Viện Lập Pháp một lần nữa diễn ra màn bỏ phiếu căng thẳng. Trong khi Đảng Dân Chúng phản đối, thì các nghị sĩ Đảng Dân Tiến không tham gia bỏ phiếu, đề xuất cuối cùng vẫn được thông qua với 45 phiếu tán thành. Chính phủ cũng dự kiến đẩy nhanh các thủ tục tiếp theo. Nếu thuận lợi, đợt tiền đầu tiên sớm nhất sẽ được chuyển vào tài khoản người dân vào ngày 26/1/2027. Từ ngày 15/2, người dân có thể đến các cây ATM để rút tiền mặt, còn từ 22/2, có thể đến quầy giao dịch tại các bưu điện để nhận tiền.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840934"/>
+    <summary>Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.</summary>
+    <published>2026-12-21T18:35:03+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840933</id>
+    <title>Pháp lại bùng phát biểu tình ngay trước thềm Giáng sinh</title>
+    <updated>2026-12-21T18:34:53+08:00</updated>
+    <author>
+      <name>Minh Hà</name>
+    </author>
+    <content type="html"><![CDATA[<p>Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305549/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>Cảnh sát dùng bình xịt hơi cay để giải tán người biểu tình, đường phố Paris ngập trong làn khói. Mặc dù trước đó đã có lệnh cấm tuần hành ở trung tâm thành phố, nhưng người biểu tình vẫn xuống đường, khiến các cuộc đụng độ và phá hoại lan tỏa ở một số khu vực. Bộ Nội vụ Pháp thông báo vào tối ngày 19/12, có khoảng 73.000 người đã tham gia các cuộc biểu tình trên toàn quốc, trong đó ở Paris có khoảng 5.500 người xuống đường biểu tình. Chính phủ đã huy động khoảng 70.000 cảnh sát và hiến binh dự phòng, hiện cả nước có hơn 600 người bị bắt.
+</p>
+<p>==Davian - Sinh viên y khoa== Mùa Giáng sinh đến rồi nhưng ở đây lại hoàn toàn không có không khí của ngày lễ
+</p>
+<p>Cuộc biểu tình ban đầu gây ra từ các học sinh trung học yêu cầu cải thiện hệ thống giáo dục, nhưng sau đó đã mở rộng sang các cuộc biểu tình chống lại chi phí sinh hoạt tăng cao. Mặc dù quy mô cuộc đụng độ lần này nhỏ hơn so với tháng 10, nhưng nhiều doanh nghiệp vẫn bị ảnh hưởng. Đoàn thể doanh nghiệp ước tính, vào thứ Bảy cuối cùng trước Giáng sinh, lượng người đi mua sắm ở trung tâm thành phố đã giảm khoảng 50% so với bình thường, các quán cà phê, khách sạn và nhà hàng ở khu trung tâm thành phố đều bị sụt giảm doanh thu từ 40% đến 80%.
+</p>
+<p>Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn lực để cải thiện dịch vụ công cộng, tạo việc làm và tăng lương. Đáp lại cuộc biểu tình của sinh viên phản đối chi phí sinh hoạt tăng cao và yêu cầu cải cách hệ thống tuyển sinh đại học, phong trào "Áo vàng" và các tổ chức biểu tình đã tuyên bố rằng làn sóng tiếp theo sắp được triển khai, trong đó các cuộc đình công ở một số bộ ngành về giao thông vận tải và dịch vụ công cộng, dự kiến ​​sẽ tiếp tục kéo dài đến đầu năm sau.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840933"/>
+    <summary>Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.</summary>
+    <published>2026-12-21T18:34:53+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840932</id>
+    <title>แรงงานต่างชาติประท้วงขอขึ้นค่าแรง วอนแก้กฎหมายสิทธิวันหยุด</title>
+    <updated>2026-12-21T18:23:02+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อวานนี้ (20 ธ.ค. 69) กลุ่มนายจ้างผู้อนุบาลและกลุ่มแรงงานต่างชาติรวมตัวกันที่สถานีรถไฟไทเป โดยฝั่งแรงงานต่างชาติเรียกร้องให้จัดตั้งกลไกปรับขึ้นค่าจ้างเป็นระยะ และบรรจุให้อยู่ภายใต้มาตรฐานกฎหมายแรงงานและค่าจ้างขั้นต่ำ ขณะที่ฝ่ายนายจ้างคัดค้านการผลักภาระต้นทุนการขึ้นค่าจ้างมายังครอบครัวผู้ป่วย พร้อมเรียกร้องให้ภาครัฐเร่งจัดสรรบุคลากรสับเปลี่ยนดูแลผู้ป่วยให้เพียงพอ
+</p>
+<p>แม้ฝนจะตก แรงงานต่างชาติก็ยังรวมตัวกันตั้งแต่ช่วงเช้าบริเวณหน้าสถานีรถไฟไทเป ตะโกนเรียกร้องให้ขึ้นค่าแรงและคุ้มครองสิทธิวันหยุดตามกฎหมาย
+</p>
+<p>ค่าแรงขั้นต่ำขึ้นทุกปี แต่ค่าแรงผู้อนุบาลในครัวเรือนไม่ขึ้น 4 ปี
+</p>
+<p>สหภาพแรงงานอาชีพดูแลผู้ป่วยแห่งไต้หวัน ระดมเครือข่ายแรงงานออกมาเดินขบวนเมื่อวันที่ 20 ธ.ค. เรียกร้องให้รัฐบาลแก้ปัญหาค่าจ้างผู้อนุบาลในครัวเรือนที่หยุดอยู่ที่ 20,000 เหรียญไต้หวันมาตั้งแต่ปี 2022 ขณะที่ค่าจ้างขั้นต่ำปรับเพิ่มขึ้นทุกปี ทำให้ช่องว่างกว้างขึ้น พร้อมเสนอให้จัดตั้งเวทีเจรจาระหว่างผู้อนุบาล นายจ้าง และกระทรวงแรงงาน เพื่อกำหนดแนวทางปรับค่าจ้างให้สอดคล้องกับค่าครองชีพและเศรษฐกิจ และผลักดันให้ผู้อนุบาลต่างชาติได้รับค่าจ้างตามอัตราค่าจ้างขั้นต่ำของไต้หวันในระยะต่อไป
+</p>
+<p>==Kevin // เลขาธิการสหภาพแรงงานอาชีพดูแลผู้ป่วยแห่งไต้หวัน== ข้อแรก ควรรวมผู้ใช้แรงงานในครัวเรือน ผู้อนุบาลในครัวเรือน ให้ได้รับการคุ้มครองกฎหมายมาตรฐานแรงงาน ข้อที่สอง กำหนดชั่วโมงทำงานให้ชัดเจน ระบุเวลาทำงานสูงสุด และมีเวลาพักผ่อน ข้อที่สาม รับประกันสิทธิในการลาหยุดงาน นายจ้างที่ห้ามลูกจ้างใช้สิทธิวันหยุด ต้องถูกลงโทษ
+</p>
+<p>เครือข่ายแรงงานยังเรียกร้องให้แก้กฎหมายรับรองสิทธิวันหยุดของผู้อนุบาลให้มีจำนวนแน่นอนและเพียงพอในแต่ละเดือน โดยวันหยุดแต่ละครั้งต้องต่อเนื่องอย่างน้อย 24 ชั่วโมง และห้ามใช้ค่าล่วงเวลาแทนวันหยุดตามกฎหมาย
+</p>
+<p>ด้านกลุ่มนายจ้างที่ร่วมชุมนุมบริเวณสถานีรถไฟไทเป ระบุว่า ควรจัดให้มีกำลังคนหมุนเวียนอย่างเพียงพอ เพื่อป้องกันปัญหาการดูแลขาดช่วง ในส่วนของการปรับขึ้นค่าจ้าง กลุ่มนายจ้างย้ำว่า ไม่ต้องการให้ค่าใช้จ่ายที่เพิ่มขึ้นกลายเป็นภาระของครอบครัวผู้ว่าจ้าง
+</p>
+<p>==จางเหิงเยี่ยน // นายกสมาคมครอบครัวผู้พิการและนายจ้างผู้อนุบาล== ไม่ใช่ว่านายจ้างไม่ขึ้นเงินเดือน แต่เป็นเพราะบางครอบครัวไม่มีความสามารถในการจ่ายเพิ่ม ดังนั้น ส่วนต่างของค่าจ้างที่เพิ่มขึ้นนี้ ควรเป็นฝ่ายรัฐบาลที่มาช่วยอุดหนุน
+</p>
+<p>กลุ่มนายจ้างเรียกร้องให้รัฐบาลจัดตั้งระบบจัดหาแรงงานต่างชาติทดแทนโดยเร็ว เพื่อเปิดทางให้แรงงานและนายจ้างได้พูดคุยเจรจากัน นอกจากนี้ยังได้เดินทางไปยื่นหนังสือร้องเรียนต่อสภาบริหารด้วย
+</p>
+<p>กระทรวงแรงงานระบุว่า คาดว่าจะเสนอร่างแก้ไขกฎหมายที่เกี่ยวข้องในช่วงกลางเดือนมกราคมปีหน้า ( ค.ศ. 2027) เพื่อบรรเทาปัญหาการดูแลขาดช่วงของครอบครัวนายจ้าง
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840932"/>
+    <summary>เมื่อวานนี้ (20 ธ.ค. 69) กลุ่มนายจ้างผู้อนุบาลและกลุ่มแรงงานต่างชาติรวมตัวกันที่สถานีรถไฟไทเป โดยฝั่งแรงงานต่างชาติเรียกร้องให้จัดตั้งกลไกปรับขึ้นค่าจ้างเป็นระยะ และบรรจุให้อยู่ภายใต้มาตรฐานกฎหมายแรงงานและค่าจ้างขั้นต่ำ ขณะที่ฝ่ายนายจ้างคัดค้านการผลักภาระต้นทุนการขึ้นค่าจ้างมายังครอบครัวผู้ป่วย พร้อมเรียกร้องให้ภาครัฐเร่งจัดสรรบุคลากรสับเปลี่ยนดูแลผู้ป่วยให้เพียงพอ</summary>
+    <published>2026-12-21T18:23:02+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840931</id>
+    <title>มวลอากาศเย็นถล่มไต้หวัน อวี้ซาน–เหอฮวนซาน–เจียหมิงหู มีหิมะตก</title>
+    <updated>2026-12-21T18:21:14+08:00</updated>
+    <author>
+      <name>จารุวรรณ สุทธิธนกูล</name>
+    </author>
+    <content type="html"><![CDATA[<p>อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
+</p>
+<p>สถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็งตั้งแต่ช่วงค่ำวานนี้ (20 ธ.ค. 69) จนถึงเช้าวันรุ่งขึ้นภูเขายังขาวโพลน เจ้าหน้าที่ต้องเร่งเคลียร์น้ำแข็งที่เกาะอยู่บนแผงโซลาร์เซลล์
+</p>
+<p>ช่วงบ่ายของวันเดียวกัน บริเวณหน้าอาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีฝนตกปนลูกเห็บ ก่อนจะมีหิมะตกลงมา นักท่องเที่ยวพากันกางร่มออกมาดู กระจกหน้ารถยนต์ปกคลุมไปด้วยหิมะขาวโพลน โดยช่วงเย็นมีหิมะสะสมหนาถึง 3 เซนติเมตร
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840931"/>
+    <summary>อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น</summary>
+    <published>2026-12-21T18:21:14+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840930</id>
+    <title>พลิกคำตัดสินคดีฆาตกรรมตำรวจ คนร้ายพ้นโทษประหารเหลือจำคุกตลอดชีวิต</title>
+    <updated>2026-12-21T18:24:21+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305546/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>==พี่สาวของเจ้าหน้าที่ตำรวจ ผู้เสียชีวิตขณะปฏิบัติหน้าที่ == อย่าปล่อยให้ชีวิตของตำรวจที่ปฏิบัติหน้าที่แนวหน้า ต้องแลกกับความหละหลวมของระบบอีกต่อไป
+</p>
+<p>ครอบครัวผู้เสียชีวิตรับไม่ได้ที่ศาลอุทธรณ์ลดโทษ “หลินซิ่นอู๋” จากประหารชีวิตเป็นจำคุกตลอดชีวิต ในคดีฆาตกรรมตำรวจไถหนาน “ถูหมิงเฉิง” และ “เฉารุ่ยเจี๋ย” เมื่อปี 2022 ซึ่งเกิดขณะที่ทั้งคู่ติดตามรถมอเตอร์ไซต์ที่ถูกขโมย แต่ถูกหลินซิ่นอู๋ซึ่งหลบหนีขณะใช้แรงงานนอกเรือนจำดักทำร้ายด้วยมีดสปริง จนเสียชีวิตจากบาดแผลรวม 55 แผล ก่อนชิงปืนหลบหนีไป โดยศาลชั้นต้นตัดสินประหารชีวิต แต่เมื่อวันที่ 18 ธ.ค. ศาลอุทธรณ์เห็นว่าจำเลยติดแอลกอฮอล์ขั้นรุนแรงและยังมีโอกาสกลับตัว จึงลดโทษเหลือจำคุกตลอดชีวิต พร้อมตัดสิทธิทางการเมืองตลอดชีวิต
+</p>
+<p>วันนี้ (21 ธ.ค.) ครอบครัวตำรวจผู้เสียชีวิตร้องเรียนต่อสภานิติบัญญัติ ประณามคำพิพากษาว่าไม่อาจยอมรับได้ ด้าน ส.ส. ทั้งฝ่ายรัฐบาลและฝ่ายค้าน ต่างตั้งคำถามว่าการนำภาวะติดสุราขั้นรุนแรงมาเป็นเหตุลดโทษนั้น สอดคล้องกับหลักการแพทย์และกฎหมายอาญาหรือไม่
+</p>
+<p>==หลินจวิ้นเซี่ยน // สมาชิกสภานิติบัญญัติ จากพรรค DPP== ภาวะติดแอลกอฮอล์ขั้นรุนแรงที่ผู้พิพากษาวินิจฉัย จากเกณฑ์การวินิจฉัยทางการแพทย์และ การพิจารณาตามกฎหมายอาญา อาจมีความแตกต่างกัน
+</p>
+<p>พรรคก๊กมินตั๋ง (KMT) เรียกร้องให้ประชาชนชุมนุมประท้วงในช่วงค่ำวันที่ 23 ธ.ค. ขณะที่พรรคประชาธิปไตยก้าวหน้า (DPP) เสนอให้มีการทบทวนระบบอีกครั้ง ด้านสำนักงานอัยการสูงสุดไถหนานออกแถลงการณ์ในวันนี้ โดยเห็นว่าคำพิพากษาขัดกับข้อเท็จจริงและการบังคับใช้กฎหมาย จึงได้ยื่นฎีกาแล้วเมื่อช่วงเช้าวันนี้
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840930"/>
+    <summary>เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม</summary>
+    <published>2026-12-21T18:20:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840929</id>
+    <title>งบแจกเงินหมื่นผ่านฉลุย! ลุ้นเงินเข้าบัญชีก่อนตรุษจีน</title>
+    <updated>2026-12-21T18:19:26+08:00</updated>
+    <author>
+      <name>จารุวรรณ สุทธิธนกูล</name>
+    </author>
+    <content type="html"><![CDATA[<p>เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305545/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>เมื่อวันที่ 18 ธันวาคม พรรคก๊กมินตั๋งยื่นญัตติขออนุมัติงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ทำให้ต้องเปิดศึกโหวตกันอีกรอบ สุดท้ายมติผ่านความเห็นชอบด้วยคะแนนเสียง 45 เสียง ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP ด้านรัฐบาลเร่งเดินหน้าดำเนินการเบิกจ่าย หากทุกอย่างราบรื่น คาดว่าเงินงวดแรกจะเข้าบัญชีเร็วสุดวันที่ 26 มกราคม 2570 พร้อมเปิดให้กดเงินสดผ่านตู้ ATM ในวันที่ 15 กุมภาพันธ์ และรับเงินสดหน้าเคาน์เตอร์ที่ทำการไปรษณีย์ในวันที่ 22 กุมภาพันธ์
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840929"/>
+    <summary>เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน</summary>
+    <published>2026-12-21T18:19:26+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840928</id>
+    <title>สุดสัปดาห์สุดท้ายก่อนคริสต์มาส ม็อบหวนชุมนุมกลางกรุงปารีส</title>
+    <updated>2026-12-21T18:24:49+08:00</updated>
+    <author>
+      <name>สุชาวดี ตันตารา</name>
+    </author>
+    <content type="html"><![CDATA[<p>การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305544/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>ตำรวจฝรั่งเศสใช้แก๊สน้ำตาสลายการชุมนุมในกรุงปารีส ท่ามกลางกลุ่มควันที่ปกคลุมถนน แม้ทางการประกาศห้ามเดินขบวนในย่านใจกลางเมืองล่วงหน้า แต่ยังมีผู้ประท้วงออกมาชุมนุม โดยบางพื้นที่เกิดการปะทะและทำลายทรัพย์สิน กระทรวงมหาดไทยฝรั่งเศสเปิดเผยสถิติเมื่อช่วงเย็นวันที่ 19 ธ.ค. ว่า มีผู้ร่วมชุมนุมทั่วประเทศราว 73,000 คน ในจำนวนนี้อยู่ในกรุงปารีส 5,500 คน ขณะที่รัฐบาลระดมกำลังตำรวจและทหารสารวัตร 70,000 นายดูแลความเรียบร้อย และมีผู้ถูกจับกุมทั่วประเทศมากกว่า 600 คน
+</p>
+<p>==นักศึกษาแพทย์== ทั้ง ๆ ที่เป็นช่วงคริสต์มาส แต่ที่นี่กลับไม่มีบรรยากาศของเทศกาลเลยสักนิด
+</p>
+<p>การประท้วงเริ่มต้นจากกลุ่มนักเรียนมัธยมที่เรียกร้องให้ปรับปรุงสภาพแวดล้อมทางการศึกษา ก่อนขยายวงเป็นการประท้วงต่อต้านค่าครองชีพที่พุ่งสูงขึ้น แม้การปะทะครั้งนี้จะไม่รุนแรงเท่าช่วงกลางเดือนตุลาคม แต่ภาคธุรกิจยังได้รับผลกระทบ กลุ่มธุรกิจประเมินว่า สุดสัปดาห์สุดท้ายก่อนคริสต์มาส จำนวนผู้จับจ่ายในย่านใจกลางเมืองลดลงราว 50% ขณะที่รายได้ของร้านกาแฟ โรงแรม และร้านอาหารในใจกลางเมืองใหญ่ลดลง 40–80%
+</p>
+<p>สหภาพแรงงานฝรั่งเศสเรียกร้องให้รัฐบาลนำงบประมาณไปพัฒนาบริการสาธารณะ สร้างงาน และปรับขึ้นค่าจ้าง ส่วนกลุ่มนักเรียนที่ประท้วงค่าครองชีพที่สูงขึ้น ก็เรียกร้องให้ปฏิรูประบบคัดเลือกเข้ามหาวิทยาลัย ขณะที่กลุ่มเสื้อกั๊กเหลืองและแกนนำผู้ประท้วงเตรียมประกาศวันเคลื่อนไหวระลอกใหม่ในเร็วๆ นี้ ทั้งนี้ การนัดหยุดงานของภาคขนส่งและบริการสาธารณะบางส่วนจะยืดเยื้อไปจนถึงต้นปี 2027
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840928"/>
+    <summary>การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด</summary>
+    <published>2026-12-21T18:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840927</id>
+    <title>PMA gelar unjuk rasa guna menuntut kenaikan gaji dan hak cuti</title>
+    <updated>2026-12-21T18:15:50+08:00</updated>
+    <author>
+      <name>Jonathan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Serikat majikan dan ormas pekerja migran mengadakan aksi unjuk rasa terpisah di luar Stasiun Taipei kemarin pagi. Ormas PMA menyerukan pembentukan mekanisme penyesuaian upah secara berkala dan dimasukkannya perawat migran ke dalam cakupan UU Standar Ketenagakerjaan. Sementara itu, serikat majikan meminta agar biaya yang timbul akibat kenaikan upah PMA jangan dilimpahkan kepada keluarga yang membutuhkan layanan perawatan. Pemerintah juga diimbau untuk memastikan terlebih dahulu ketersediaan tenaga pengganti guna memfasilitasi rotasi pekerja.
+</p>
+<p>Para PMA berkumpul di luar Stasiun Taipei sejak pagi hari dan menyerukan slogan untuk menuntut kenaikan upah dan memastikan agar PMA memiliki hak cuti sesuai hukum. Tanggal 20, Serikat Buruh Industri Perawatan Taiwan (SBIPT) menyoroti bahwa gaji bulanan para perawat migran rumah tangga terakhir kali dinaikkan menjadi NT$20.000 pada 2022, setelah itu angka ini stagnan dan tidak mengalami perubahan. Hal ini menciptakan kesenjangan yang kian melebar dibandingkan dengan upah minimum di Taiwan yang terus mengalami kenaikan hampir setiap tahunnya. Pemerintah diimbau untuk membentuk wadah negosiasi penyesuaian upah agar para perawat migran dapat berunding dengan Kementerian Ketenagakerjaan dan majikan dengan mempertimbangkan biaya kehidupan seiring dengan pertumbuhan ekonomi guna memastikan adanya kenaikan upah secara berkala. Kelak, mereka berharap dapat tercakup dalam ketentuan standar upah minimum Taiwan.
+</p>
+<p>Serikat pekerja juga menyerukan perubahan legislatif guna menjamin agar PMA sektor perawatan mendapatkan jumlah hari libur yang memadai setiap bulannya. Selain itu, periode istirahat per hari harus mencakup durasi 24 jam penuh secara berkelanjutan, dan cuti yang diatur oleh undang-undang tidak dapat digantikan dengan upah lembur.
+</p>
+<p>Di sisi lain, ormas majikan juga berkumpul di luar Stasiun Taipei guna menyampaikan keluhan dan tuntutan mereka yang berfokus pada ketersediaan tenaga perawat pengganti harus dipastikan terlebih dahulu agar layanan perawatan tidak terputus. Selain itu, mereka juga mendesak agar beban biaya tambahan terkait kenaikan upah PMA tidak dibebankan kepada keluarga yang membutuhkan layanan perawatan.
+</p>
+<p>Ormas majikan mendesak pemerintah untuk segera membentuk mekanisme tenaga pengganti dan memfasilitasi dialog antara PMA dan majikan. Mereka juga menyerahkan surat keluhan kepada Yuan Eksekutif. Menanggapi tuntutan terpolarisasi antara kedua kubu, Kementerian Ketenagakerjaan (MOL) akan meninjau kembali kebijakan terkait pekerja migran dan berencana melakukan amandemen kebijakan terkait paling lambat pada pertengahan Januari tahun depan, salah satunya mencakup eliminsi ketentuan masa jeda selama 30 hari bagi majikan sektor perawatan rumah tangga untuk meringankan beban perawatan yang ditanggung keluarga selama periode tersebut.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840927"/>
+    <summary>Serikat majikan dan ormas pekerja migran mengadakan aksi unjuk rasa terpisah di luar Stasiun Taipei kemarin pagi. Ormas PMA menyerukan pembentukan mekanisme penyesuaian upah secara berkala dan dimasukkannya perawat migran ke dalam cakupan UU Standar Ketenagakerjaan. Sementara itu, serikat majikan meminta agar biaya yang timbul akibat kenaikan upah PMA jangan dilimpahkan kepada keluarga yang membutuhkan layanan perawatan. Pemerintah juga diimbau untuk memastikan terlebih dahulu ketersediaan tenaga pengganti guna memfasilitasi rotasi pekerja.</summary>
+    <published>2026-12-21T18:15:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840926</id>
+    <title>Massa udara dingin turunkan salju di Gunung Yushan+Hehuanshan+Danau Jiaming</title>
+    <updated>2026-12-21T18:15:13+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305542/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>Tanggal 20 malam, Pondok Danau Jiaming, Taitung diguyur salju pertama yang mencapai ketebalan satu sentimeter dalam setengah jam. Meski matahari bersinar tanggal 21 pagi, salju tetap belum mencair.
+</p>
+<p>Stasiun Pengamat Cuaca Gunung Yushan turut mencatat presipitasi beku sejak tanggal 20 malam. Pegunungan masih tertutup salju pada keesokan paginya, dan petugas sibuk membersihkan salju dari panel surya.
+</p>
+<p>Hujan yang disertai graupel turun di Pondok Songxue Gunung Hehuanshan tanggal 20 sore, kemudian disusul dengan turunnya salju. Pengunjung pun berteduh dengan payung sambil menikmati panorama salju yang mulai menutupi kaca depan kendaraan. Akumulasi salju menjelang malam mencapai ketebalan tiga cm.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840926"/>
+    <summary>Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.</summary>
+    <published>2026-12-21T18:15:13+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840925</id>
+    <title>Sidang banding kasus pembunuhan satgas Tainan, Lin dipenjara seumur hidup</title>
+    <updated>2026-12-21T18:14:53+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305541/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>==Tu Yi-ting // Kakak kedua almarhum polisi== Jangan lagi biarkan nyawa polisi yang bertugas di garis depan Menjadi korban untuk menutupi kelemahan dan kelalaian hukum
+</p>
+<p>Keluarga korban menolak putusan banding yang membebaskan Lin Xin-wu, pembunuh dua polisi, dari hukuman mati. Pada 2022, Lin kabur dari penjara terbuka dan menyergap dua polisi Tainan, Tu Ming-cheng dan Cao Rui-jie yang saat itu sedang menyelidiki kasus motor curian, menyebabkan korban tewas akibat 55 luka tusukan, ia lalu merampas pistol mereka. Meski sempat divonis mati, pengadilan banding tanggal 18 mengubah vonis menjadi penjara seumur hidup serta pencabutan hak sipil permanen dengan pertimbangan gejala AUD (gangguan penggunaan alkohol) berat dan peluang pembinaan.
+</p>
+<p>Keluarga korban mendatangi Yuan Legislatif pada hari ini untuk mengecam putusan tersebut. Legislator kubu berkuasa dan oposisi turut mempertanyakan dasar diagnosis hakim terkait gejala AUD dari sisi medis maupun KUHP.
+</p>
+<p>==Lin Chun-hsien // Legislator Partai DPP== Keputusan hakim tentang gangguan penggunaan alkohol berat Terdapat perbedaan dengan kriteria yang digunakan kalangan medis Maupun ketentuan KUHP
+</p>
+<p>Fraksi Partai KMT mengajak warga untuk meluncurkan protes dan prosesi tirakatan tanggal 23 malam sebagai wujud penghormatan terhadap mendiang. Sedangkan DPP mendesak evaluasi sistem hukum. Di sisi lain, Kejaksaan Tinggi Distrik Tainan resmi mengajukan kasasi pagi ini karena menilai putusan ini tidak sesuai fakta maupun penerapan hukum.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840925"/>
+    <summary>Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.</summary>
+    <published>2026-12-21T18:14:53+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/840924</id>
+    <title>Pekan terakhir jelang Natal, demonstran kembali padati jalanan Kota Paris</title>
+    <updated>2026-12-21T18:14:28+08:00</updated>
+    <author>
+      <name>Shantina</name>
+    </author>
+    <content type="html"><![CDATA[<p>Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305540/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>Gas air mata ditembakkan untuk membubarkan massa yang mengikuti demonstrasi yang berakhir menjadi bentrokan dan perusakan di sejumlah kawasan Paris. Data Kementerian Dalam Negeri Prancis tanggal 19 sore menyebut sekitar 73.000 orang berunjuk rasa di seluruh negeri, termasuk 5.500 di Paris. Sekitar 7.000 personel polisi dan gendarmeri (pasukan bersenjata berstatus militer yang bertugas menjalankan fungsi kepolisian) dikerahkan, dan lebih dari 600 orang ditangkap.
+</p>
+<p>==Mahasiswa Kedokteran== Padahal sebentar lagi Natal Sama sekali tak terasa suasana perayaan
+</p>
+<p>Bermula dari tuntutan siswa SMA atas lingkungan pendidikan, protes ini merambah ke aspek biaya hidup. Meski skala bentrokan kali ini lebih ringan dibanding pertengahan Oktober, pelaku usaha tetap terdampak. Perkiraan awal menyebut pengunjung mal pada Sabtu terakhir jelang Natal turun sekitar 50%, sementara pendapatan kafe, hotel serta restoran di kota besar merosot 40%-80%.
+</p>
+<p>Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menciptakan lapangan kerja, serta menaikkan upah pekerja. Di sisi lain, demonstran mahasiswa menuntut reformasi penerimaan kampus terkait biaya hidup tinggi, sedangkan gerakan “Rompi Kuning” berencana mengumumkan jadwal aksi berikutnya. Mogok kerja di sektor transportasi dan layanan publik diprediksi berlanjut hingga awal 2027.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/840924"/>
+    <summary>Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.</summary>
+    <published>2026-12-21T18:14:28+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.pts.org.tw/article/840923</id>
     <title>林信吾殺警案二審改判無期 事件始末與判決理由一次看</title>
-    <updated>2026-12-21T09:42:44+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
     <content type="html"><![CDATA[<p>2022年逃犯林信吾殺害警員凃明誠、曹瑞傑，致兩人殉職，2023年一審判處死刑，日前二審則改判無期徒刑，台南高分檢今（21）日提起第三審上訴。此案一、二審對被告是否「可教化」做出不同判斷，且「重度酒精使用障礙症」是否能作為免死的依據，引發爭論。全案始末與判決理由究竟為何？
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>2022年8月，外役監逃犯林信吾持彈簧刀砍殺查緝贓車的員警凃明誠、曹瑞傑，兩人皆傷重不治殉職。該案於2023年 一審判決林信吾死刑 ，時隔逾2年， 二審於18日撤銷原判決 ，並改判無期徒刑，引發社會譁然；21日台南高分檢聲明，認為原判決事實認定與法律適用有違背法令之處，上訴三審。
 </p>
@@ -62,7 +421,7 @@
 </p>
 <p>林信吾隨即展開逃亡，經警方圍捕，隔日清晨4時多在新竹落網，逃亡17個小時。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305535%2Fconversions%2F01MABWH9MVMZFWJ8M92853ST1X-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305535/conversions/01MABWH9MVMZFWJ8M92853ST1X-webp.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>林信吾落網（圖／資料照）</em>
 </p>
@@ -87,7 +446,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/840884</id>
     <title>冷氣團來襲玉山降冰珠 週末再有新一波冷空氣</title>
-    <updated>2026-12-21T10:26:28.882982+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>張君豪</name>
     </author>
@@ -115,7 +474,7 @@
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840884"/>
     <summary>受冷氣團影響，雪霸國家公園內海拔3275公尺的桃山山屋，以及台東嘉明湖昨日都降下瑞雪，玉山也降下冰珠，而中部的合歡山，天氣轉晴後積雪未退，吸引遊客陸續上山。今（21）日中部以北局部地區，低溫只有10到12℃，雖然明天會明顯回暖，不過星期五又有冷空氣報到，強度可能來到強烈大陸冷氣團等級。</summary>
-    <published>2026-12-21T14:09:54+08:00</published>
+    <published>2026-12-21T14:09:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/840883</id>
@@ -147,7 +506,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/840882</id>
     <title>殺警案兇手林信吾改判無期 台南高分檢提三審上訴</title>
-    <updated>2026-12-21T10:26:28.882982+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>李晨宇</name>
     </author>
@@ -170,6 +529,12 @@
 <p>國民黨立委吳宗憲認為，「這個被告他都非常清楚知道，要躲警察、要持槍射擊，要持刀刺向兩位警察的要害。」
 </p>
 <p>國民黨立法院黨團號召民眾，23日晚間在法務部與司法院附近集結守夜，除了向警察致敬、也要捍衛司法正義；民進黨團表示尊重，認為制度要重新檢討，讓精神鑑定與法院量刑取得平衡，期盼朝野立委回到國會好好研議修法。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840882"/>
     <summary>台南雙警命案的嫌犯林信吾二審從死刑改判無期徒刑，讓各界嘩然，不只朝野立委同聲譴責，總統府秘書長潘孟安也表態，對判決無法接受；殉職員警家屬痛批二審判決是對犯罪變相縱容，警政署長張榮興也與家屬會面，承諾將全力協助爭取司法救濟和上訴。台南高分檢表示，判決事實認定與法律適用有違背之處，今（21）日已提起第三審上訴。台南高分院則回應，對檢方上訴樂觀其成，判決可受公評，就交由上級法院作定論。</summary>
@@ -532,23 +897,33 @@
   <entry>
     <id>https://news.pts.org.tw/article/840865</id>
     <title>3架F-16新機飛抵志航基地 雙座機首度交付台灣</title>
-    <updated>2026-12-21T06:59:56+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
-      <name>章明哲</name>
+      <name>邱福財</name>
     </author>
-    <content type="html"><![CDATA[<p>3架F-16新機飛抵志航基地 雙座機首度交付台灣
+    <content type="html"><![CDATA[<p>今（21）日又有3架空軍向美新購的F-16 Block 70戰機抵台，其中一架編號6832是首度交付我國的雙座機，飛官還在座艙前方放置國旗，目前累計交機11架。此外，台美持續深化合作，不過卻傳出美國國防授權法案NDAA闖關失敗，美國國會連續65年通過這項年度法案的紀錄恐告終。學者分析，涉台部分包含第一島鏈安全合作倡議等，不過美國會兩黨挺台態度明顯，評估即便法案有新版本，對台影響也不會太大。
 </p>
-<p>空軍向美國採購的F-16 Block70戰機，第3批第2波3架上午接近12時飛抵台東志航基地，其中一架編號6832是首度交付我國的雙座機，目前累計已有11架新機抵台。
+<p>再度有F-16 Block 70戰機飛抵台東志航基地，這次是第三批第二波3架抵台，編號分別是6730、6734、6832，其中6832，是首度交付我國的雙座機。
 </p>
-<p>這3架戰機從美國關島起飛，歷經多次空中加油，21日上午接近12時飛回空軍台東志航基地，我方則派出4架F16A前往接機。
+<p>仔細一看，飛官在座艙內放一面國旗。先前戰機還沒抵台，就有疑似美軍空中加油機組員在網路公開座艙放我國旗的影片，學者舒孝煌認為，代表美方釋放台美持續深化合作的訊號。
 </p>
-<p>這次向美採購的66架新機中規劃有10架雙座機，後座多一名飛行員，而這次是第1架雙座機交機返國，將戰機平穩落地。
+<p>空軍向美新購66架F-16 Block 70戰機，其中56架是單座、10架是雙座，目前累計交機10架單座，1架雙座。
 </p>
-<p>雙座的F-16 Block70戰機未來可分擔電子作戰、對地打擊與空中編隊指揮，也擔負換裝帶飛訓練。
+<p>國防院中共政軍所副研究員舒孝煌表示，「主要任務是以單座為主，這個其實大部分國家，在F-16大概都是這樣，所以可能雙座機會仍然是做為任務轉換訓練為主，這樣也可以減少目前現有的這批舊的F-16，它的這樣一個任務負擔。」
+</p>
+<p>台美持續深化合作，不過美國參議院20日進行表決，擋下1.15兆美元的2027國防授權法案（NDAA）。
+</p>
+<p>美參議院議場主席、共和黨參議員卡西迪指出，「本次表決結果為贊成56票、反對42票，該動議經重新審議後，未獲通過。」
+</p>
+<p>眾議院先前也已經否決，美國會連續65年通過這項年度法案的紀錄恐告終。2027年度國防授權法案涉及台灣部分，包含最高10億美元推進的台灣安全合作倡議調整為第一島鏈安全合作倡議，授權最高15億美元的安全援助，共同提供給台灣跟菲律賓。
+</p>
+<p>國防院中共政軍所副研究員舒孝煌表示，「 美國國會兩黨其實他們都是挺台的，基本上可能即使明（2027）年有新的版本出來，就是可能白宮對國會做妥協，對台的部分理論上影響可能也不會太大。」
+</p>
+<p>舒孝煌分析，美對台軍售都是獨立合約，跟NDAA較無直接關係。軍事專家陳國銘認為，受限於俄烏戰爭影響美國軍工產能，美對台軍售的實際交貨情況，是否受到衝擊，仍待進一步觀察。
 </p>]]></content>
     <link href="https://news.pts.org.tw/article/840865"/>
-    <summary>空軍向美國採購的F-16 Block70戰機，第3批第2波3架上午接近12時飛抵台東志航基地，其中一架編號6832是首度交付我國的雙座機，目前累計已有11架新機抵台。</summary>
-    <published>2026-12-21T14:46:08+08:00</published>
+    <summary>今（21）日又有3架空軍向美新購的F-16 Block 70戰機抵台，其中一架編號6832是首度交付我國的雙座機，飛官還在座艙前方放置國旗，目前累計交機11架。此外，台美持續深化合作，不過卻傳出美國國防授權法案NDAA闖關失敗，美國國會連續65年通過這項年度法案的紀錄恐告終。學者分析，涉台部分包含第一島鏈安全合作倡議等，不過美國會兩黨挺台態度明顯，評估即便法案有新版本，對台影響也不會太大。</summary>
+    <published>2026-12-21T14:46:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/840864</id>
@@ -729,13 +1104,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840797</id>
     <title>亞青射箭賽再傳捷報 複合弓U21男團逆轉印度奪金</title>
-    <updated>2026-12-20T11:22:13+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>謝其文</name>
     </author>
     <content type="html"><![CDATA[<p>2026年亞洲青年暨青少年射箭錦標賽，台灣小將接連2天傳出佳績，昨（19）日反曲弓U21混雙決賽，台灣組合劉泰宇、風佑築拿下金牌，20歲的風佑築更締造連續2屆亞青混雙摘金紀錄。今日複合弓U21男團決賽，台灣的林翰霆、顏子翔、高誠恩，聯手以總分203比194逆轉勝印度，勇奪金牌。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305466%2Fconversions%2FVhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305466/conversions/VhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>台灣小將接連射出10分箭，雖然分數暫時落後，但反攻追分的氣勢已經揚起，不過印度隊也不是省油的燈，分數持續拉鋸。
 </p>
@@ -928,15 +1303,15 @@
   <entry>
     <id>https://news.pts.org.tw/article/840790</id>
     <title>一週大事／通過普發1萬先動支 央行升息半碼（2026.12.14-12.20）</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>洪詩宸</name>
     </author>
     <content type="html"><![CDATA[<p>《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發1萬先行動支案通過、央行升息半碼、緊急事後避孕藥擬採雙軌制、中信金併安泰銀、川習四會、美商務部長出席聽證會
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305457%2Fconversions%2FnPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305457/conversions/nPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305451%2Fconversions%2F01MA992JGJEFEG5E0PR6Q67BSS-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305451/conversions/01MA992JGJEFEG5E0PR6Q67BSS-webp.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em>
 </p>
@@ -944,7 +1319,7 @@
 </p>
 <p>總統賴清德表示，會請行政團隊做好各項準備，確保後續發放作業順利進行；行政院長卓榮泰則再度喊話立法院，應該也要讓總預算案如期通過。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305452%2F01MA992JMNABPF7ZB0M4Z9NDDR.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305452/01MA992JMNABPF7ZB0M4Z9NDDR.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>央行宣布升息半碼。（圖／資料照）</em>
 </p>
@@ -952,7 +1327,7 @@
 </p>
 <p>央行強調，這次升息 不代表台灣邁入升息循環 ，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305453%2F01MA992JRNYWYTAKBXGK6GHKE1.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305453/01MA992JRNYWYTAKBXGK6GHKE1.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em>
 </p>
@@ -960,7 +1335,7 @@
 </p>
 <p>衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305454%2F01MA992JX32M6V4SKDH3W3BY7J.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305454/01MA992JX32M6V4SKDH3W3BY7J.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em>
 </p>
@@ -968,7 +1343,7 @@
 </p>
 <p>若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也將達到210家，全台第2多，總資產規模也將達8.1兆元，成為本國銀行第一。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305455%2Fconversions%2F01MA992K12G2ZKMFTKZZ01VEH0-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305455/conversions/01MA992K12G2ZKMFTKZZ01VEH0-webp.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>川普與習近平會晤。（圖／美聯社）</em>
 </p>
@@ -978,7 +1353,7 @@
 </p>
 <p>中國官媒《新華社》在會後聲稱，川普表示美方不支持台灣地區領導人的想法和舉動；川普本人澄清「幾乎沒有討論到台灣問題」，美國國務院也表示中國外交部的引述不準確，並重申美國對台政策沒有改變。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305456%2Fconversions%2F01MA992K58JPPF220W7NFV1D33-webp.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305456/conversions/01MA992K58JPPF220W7NFV1D33-webp.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em>
 </p>
@@ -1028,13 +1403,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840786</id>
     <title>對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>王龍韜</name>
     </author>
     <content type="html"><![CDATA[<p>天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305432%2Fconversions%2FldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
 </p>
@@ -1404,13 +1779,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840744</id>
     <title>中國新疆3人確診MERS 其中1人死亡</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>方雋淮</name>
     </author>
     <content type="html"><![CDATA[<p>中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 </p>
@@ -1431,13 +1806,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840743</id>
     <title>入冬首波大陸冷氣團明報到 估中部以北低溫下探12℃</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>郭俊麟</name>
     </author>
     <content type="html"><![CDATA[<p>入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 </p>
@@ -1491,13 +1866,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840727</id>
     <title>新疆通報3例MERS、1死 台灣升級旅遊疫情警示</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>吳仲安</name>
     </author>
     <content type="html"><![CDATA[<p>烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em>
 </p>
@@ -1804,11 +2179,11 @@
   <entry>
     <id>https://news.pts.org.tw/article/840704</id>
     <title>北海道東部外海 昨晚規模7.4淺層地震</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>蘇聖文</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 </p>
@@ -1871,13 +2246,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840689</id>
     <title>日新版「安保三文件」修訂通過 暫不修無核三原則</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>翁如玫</name>
     </author>
     <content type="html"><![CDATA[<p>日新版「安保三文件」修訂通過 暫不修無核三原則
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305394%2Fconversions%2FGxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305394/conversions/GxW1kVxOniMCLWq0ViuChioRynzsLXtsrf944fPk-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>日本高市早苗內閣今（18）日正式通過修改後的新版「安保三文件」，其中，最受矚目的無核三原則，決定暫時不修改。但是將在2027財政年度內，評估是否引進核動力潛艦。
 </p>
@@ -1950,13 +2325,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840682</id>
     <title>蘇澳軍港「宜陽號」火警 1士官送醫搶救不治</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>莊志成</name>
     </author>
     <content type="html"><![CDATA[<p>蘇澳軍港「宜陽號」火警 1士官送醫搶救不治
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305357%2Fconversions%2FYuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305357/conversions/YuC6I9bDl2xLPvAn0vQLz9yfi391wnwDyAMupqen-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>宜蘭蘇澳軍港，一艘正在維修的宜陽號巡防艦今（18）日下午傳出火警事故，軍艦先是冒出大量白煙，隨後疑似起火燃燒，警消獲報到場搶救。目前已知2人輕傷、1名官兵被救出時已無生命跡象。
 </p>
@@ -2345,13 +2720,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840631</id>
     <title>Ngân hàng Trung ương tăng lãi suất tái chiết khấu lên 2,125%/năm</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>Liên Hương</name>
     </author>
     <content type="html"><![CDATA[<p>Ngân hàng Trung ương Đài Loan chấm dứt chuỗi 10 lần liên tiếp giữ nguyên lãi suất, lần đầu tiên tăng thêm 0,125 điểm% sau 2 năm rưỡi, đưa lãi suất tái chiết khấu lên 2,125%/năm. Nguyên nhân chủ yếu là do áp lực lạm phát trong nước gia tăng. Đồng thời, nâng dự báo CPI cả năm nay lên 2,07% và tăng trưởng GDP lên 13,5%.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305350%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305350/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>Tại cuộc họp quý IV, Ngân hàng Trung ương Đài Loan quyết định tăng lãi suất thêm 0,125 điểm phần trăm, đưa lãi suất tái chiết khấu lên 2,125% /năm. Đây là biện pháp phòng ngừa nguy cơ lạm phát tăng trở lại. Đồng thời, ngân hàng nâng dự báo tăng trưởng kinh tế năm nay lên 13,5% và CPI lên 2,07%. Tuy nhiên, ngân hàng nhấn mạnh đây không phải là dấu hiệu bắt đầu chu kỳ tăng lãi suất và sẽ tiếp tục theo dõi diễn biến lạm phát theo từng quý. Về việc đồng Đài tệ gần đây mất giá, Ngân hàng cho biết nguyên nhân chủ yếu là các nhà đầu tư nước ngoài chốt lời, không liên quan đến chênh lệch lãi suất. Nếu tỷ giá biến động bất thường, ngân hàng sẽ kịp thời can thiệp để ổn định thị trường.
 </p>]]></content>
@@ -2362,13 +2737,13 @@
   <entry>
     <id>https://news.pts.org.tw/article/840630</id>
     <title>Ông Trump bác tuyên bố từ Trung Quốc về lập trường với Đài Loan</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
+    <updated>2026-12-21T12:44:24.276692+00:00</updated>
     <author>
       <name>Tố Nga</name>
     </author>
     <content type="html"><![CDATA[<p>Sau cuộc gặp thượng đỉnh lần thứ tư giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình, Trung Quốc tuyên bố "ông Trump không ủng hộ quan điểm và hành động của nhà lãnh đạo Đài Loan". Tuy nhiên, Bộ Ngoại giao Mỹ khẳng định Trung Quốc dẫn lời không chính xác, đồng thời nhấn mạnh chính sách của Mỹ đối với Đài Loan không thay đổi. Ủy ban các vấn đề Trung Quốc của Đài Loan cũng chỉ trích chính quyền Trung Quốc thường xuyên diễn giải sai lệch, đồng thời khẳng định Đài Loan và Mỹ vẫn duy trì liên lạc chặt chẽ.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305349%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/news-data.pts.org.tw/media/305349/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>Ngay sau thượng đỉnh Mỹ - Trung lần thứ tư, phía Trung Quốc tuyên bố Tổng thống Donald Trump "không ủng hộ quan điểm và hành vi của nhà lãnh đạo Đài Loan". Tuy nhiên, trả lời phỏng vấn, ông Trump đính chính rằng hai bên "hầu như không đề cập đến vấn đề Đài Loan". Bộ Ngoại giao Mỹ cũng nhận định cách dẫn chiếu của Bắc Kinh là không chính xác, đồng thời tái khẳng định chính sách của Washington đối với Đài Loan không đổi.
 </p>
@@ -2383,337 +2758,5 @@
     <link href="https://news.pts.org.tw/article/840630"/>
     <summary>Sau cuộc gặp thượng đỉnh lần thứ tư giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình, Trung Quốc tuyên bố  "ông Trump không ủng hộ quan điểm và hành động của nhà lãnh đạo Đài Loan". Tuy nhiên, Bộ Ngoại giao Mỹ khẳng định Trung Quốc dẫn lời không chính xác, đồng thời nhấn mạnh chính sách của Mỹ đối với Đài Loan không thay đổi. Ủy ban các vấn đề Trung Quốc của Đài Loan cũng chỉ trích chính quyền Trung Quốc thường xuyên diễn giải sai lệch, đồng thời khẳng định Đài Loan và Mỹ vẫn duy trì liên lạc chặt chẽ.</summary>
     <published>2026-12-18T17:38:11+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840628</id>
-    <title>EU phạt TikTok kỷ lục 1,91 tỷ euro vì "thiết kế gây nghiện"</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>Tố Nga</name>
-    </author>
-    <content type="html"><![CDATA[<p>Liên minh châu Âu (EU) vừa phạt TikTok gần 68 tỷ Đài tệ, mức phạt cao nhất kể từ khi Đạo luật Dịch vụ Kỹ thuật số có hiệu lực. EU cho rằng các tính năng như "cuộn video vô hạn" và "tự động phát", dễ gây nghiện cho người dùng. Vì vậy, EU yêu cầu TikTok hạn chế các tính năng gây nghiện và cấm trẻ vị thành niên sử dụng nền tảng vào ban đêm. TikTok không đồng tình với quyết định này và tuyên bố sẽ kháng cáo.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305347%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Ngày 17/12, Liên minh châu Âu (EU) thông báo áp mức phạt kỷ lục 1,91 tỷ Euro đối với nền tảng TikTok do vi phạm Đạo luật Dịch vụ Kỹ thuật số. Ủy ban châu Âu (EC) kết luận nền tảng này đã sử dụng loạt thiết kế gây nghiện như cuộn video vô hạn, tự động phát video, liên tục gửi thông báo đẩy cùng thuật toán đề xuất cá nhân hóa cao độ, khiến người dùng khó dứt khỏi màn hình, đặc biệt tiềm ẩn nhiều rủi ro cho sức khỏe thể chất và tinh thần của trẻ em lẫn thanh thiếu niên.
-</p>
-<p>==Người phát ngôn Thomas Regnier //Ủy ban châu Âu (EC)== Tại châu Âu, có 15% trẻ vị thành niên sử dụng TikTok hơn 4 tiếng mỗi ngày. Điều này tương đương với hơn 10 năm trong cuộc đời của các em. Những hậu quả gây ra là vô cùng nghiêm trọng, như thiếu ngủ, lo âu, trầm cảm, cảm giác cô đơn giảm sự tự tin vào bản thân, đây mới chỉ là một vài trong số đó.
-</p>
-<p>EU cũng yêu cầu TikTok chỉnh sửa thiết kế nền tảng, vô hiệu hóa các cơ chế dễ gây nghiện như cuộn video vô hạn, thiết lập các khoảng nghỉ sử dụng màn hình hiệu quả  và khóa quyền sử dụng vào ban đêm đối với trẻ vị thành niên. Nếu không tuân thủ, nền tảng có thể đối mặt với các chế tài tiếp theo.
-</p>
-<p>Đây là mức phạt cao nhất kể từ khi Đạo luật Dịch vụ Kỹ thuật số của EU có hiệu lực năm 2023. Trước đó, hồi tháng 12 năm ngoái, EU từng phạt mạng xã hội X vì dấu hiệu tích xanh trả phí gây hiểu lầm và quảng cáo thiếu minh bạch; đến tháng 7 năm nay, cũng đưa ra cảnh báo thiết kế gây nghiện trên Facebook và Instagram của Meta có dấu hiệu vi phạm và yêu cầu khắc phục. EU kỳ vọng động thái lần này sẽ buộc các nền tảng toàn cầu nhìn nhận nghiêm túc tác hại từ thiết kế sản phẩm. Tuy nhiên, điều này đã vấp phải sự phản đối từ phía TikTok, cho rằng phán quyết thiếu bằng chứng khách quan và sẽ kháng cáo lên Tòa án Liên minh châu Âu.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840628"/>
-    <summary>Liên minh châu Âu (EU) vừa phạt TikTok gần 68 tỷ Đài tệ, mức phạt cao nhất kể từ khi Đạo luật Dịch vụ Kỹ thuật số có hiệu lực. EU cho rằng các tính năng như "cuộn video vô hạn" và "tự động phát", dễ gây nghiện cho người dùng. Vì vậy, EU yêu cầu TikTok hạn chế các tính năng gây nghiện và cấm trẻ vị thành niên sử dụng nền tảng vào ban đêm. TikTok không đồng tình với quyết định này và tuyên bố sẽ kháng cáo.</summary>
-    <published>2026-12-18T17:37:13+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840627</id>
-    <title>จับชาวเวียดนาม.ไต้หวัน 16 คน ใช้มอเตอร์ไซค์กดเงินให้มิจฉาชีพ</title>
-    <updated>2026-12-18T09:39:52+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>กรมสอบสวนคดีอาญาไต้หวันทลายแก๊งสแกมเมอร์ที่ใช้ชื่อแรงงานต่างชาติสวมสิทธิ์ซื้อรถจักรยานยนต์ เพื่อขี่ตระเวนกดเงินสด จับกุมผู้ต้องหาได้ทั้งหมด 16 ราย พร้อมยึดทะเบียนรถได้ถึง 300 เล่ม โดยบางคันยังเป็นชื่อของแรงงานต่างชาติที่เดินทางกลับประเทศไปแล้ว ทั้งนี้เรื่องดังกล่าวเคยถูก ส.ส. เตือนไว้ตั้งแต่ 2 ปีก่อน ก่อนจะกลับมาเป็นประเด็นอีกครั้ง
-</p>
-<p>เจ้าหน้าที่จำนวนมากขึ้นตรวจค้นชั้นบน ซึ่งเป็นสำนักงานของชายชาวเวียดนามแซ่หลี่ในนครไทจง อีกด้าน ทีมเฉพาะกิจก็กระจายตัวไปในสายเส้นทาง เพื่อตรวจค้นรถผู้ต้องสงสัยอย่างละเอียด
-</p>
-<p>ตำรวจตรวจค้นที่พักชายแซ่หลี่วัย 25 ปี พบทะเบียนรถจักรยานยนต์ประมาณ 300 เล่ม นอกหอพักมีมอเตอร์ไซค์จอดอยู่กว่า 10 คัน ส่วนใหญ่ขึ้นทะเบียนเป็นชื่อแรงงานเวียดนามที่ออกจากไต้หวันไปแล้ว จึงสงสัยว่าเป็นรถที่มิจฉาชีพใช้
-</p>
-<p>==เซี่ยโย่วหลิน // ผู้กำกับการกอง 2 หน่วยสืบสวนที่ 4 กรมสอบสวนคดีอาญา== จากการตรวจสอบเบื้องต้นทั้งคดี พบมีผู้เสียหายกว่า 20 ราย ความเสียหายทางการเงินคาดว่าสูงถึง 1 ล้านเหรียญไต้หวัน
-</p>
-<p>ตำรวจสอบสวนพบว่า หลังจากชายแซ่หลี่รับซื้อรถมอเตอร์ไซค์เก่า ก็จะบวกราคาเพิ่ม 2000-3000 เหรียญไต้หวัน แล้วขายต่อให้กับเพื่อนร่วมชาติ หรือให้กลุ่มมิจฉาชีพเช่า จากนั้นก็จะชักชวนให้ชาวเวียดนามที่เป็นแรงงานหรือนักศึกษามาเป็นคนขับรถกดเงินตามตู้ ATM ให้มิจฉาชีพ ตำรวจจับกุมผู้ต้องสงสัยชาวเวียดนาม 10 คน ชาวไต้หวัน 6 คน ส่งดำเนินคดีแล้ว
-</p>
-<p>ความจริงแล้ว ในปี ค.ศ. 2022 รัฐบาลได้ยกเลิกกฎที่แรงงานต่างชาติต้องขอหนังสือยินยอมจากนายจ้างในการซื้อรถ เพื่อให้เกิดความเท่าเทียม แต่นั่นก็ทำให้เกิดความท้ายใหม่ในการจัดการข้อมูลทะเบียนรถ ซึ่งในปี ค.ศ. 2024 เคยมี ส.ส. ออกมาเตือนว่า มีผู้ประกอบการหัวหมอนำชื่อแรงงานต่างชาติไปจดทะเบียนซื้อรถจักรยานยนต์เป็นจำนวนมาก ถึงขั้นคนเดียวมีทะเบียนรถอยู่ภายใต้ชื่อถึงหลายสิบคัน ทั้งนี้เนื่องจากผู้ที่จดทะเบียนรถกับผู้ใช้งานจริงเป็นคนละคน ดังนั้นหากรถเข้าไปพัวพันกับอุบัติเหตุจราจรหรือคดีฉ้อโกง และผู้ที่มีบนทะเบียนรถเดินทางออกนอกประเทศไปแล้ว ก็จะทำให้การติดตามสืบสวนของตำรวจหยุดชะงัก และการเรียกร้องค่าเสียหายก็จะทำได้ยากยิ่งขึ้น ดังนั้นจะทำอย่างไรเพื่อป้องกันไม่ให้ทะเบียนรถถูกนำไปใช้ในทางมิชอบ จึงเป็นโจทย์สำคัญที่รัฐบาลต้องสร้างกลไกที่มีประสิทธิภาพขึ้นมาตรวจสอบ
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840627"/>
-    <summary>กรมสอบสวนคดีอาญาไต้หวันทลายแก๊งสแกมเมอร์ที่ใช้ชื่อแรงงานต่างชาติสวมสิทธิ์ซื้อรถจักรยานยนต์ เพื่อขี่ตระเวนกดเงินสด จับกุมผู้ต้องหาได้ทั้งหมด 16 ราย พร้อมยึดทะเบียนรถได้ถึง 300 เล่ม โดยบางคันยังเป็นชื่อของแรงงานต่างชาติที่เดินทางกลับประเทศไปแล้ว ทั้งนี้เรื่องดังกล่าวเคยถูก ส.ส. เตือนไว้ตั้งแต่ 2 ปีก่อน ก่อนจะกลับมาเป็นประเด็นอีกครั้ง</summary>
-    <published>2026-12-18T17:12:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840626</id>
-    <title>ธนาคารกลางไต้หวันประกาศขึ้นดอกเบี้ย 0.125% ขยับเป็น 2.125%</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>ธนาคารกลางไต้หวันยุติการตรึงอัตราดอกเบี้ยต่อเนื่อง 10 ครั้ง โดยมีมติปรับขึ้น 0.125% เป็นครั้งแรกในรอบ 2 ปีครึ่ง ส่งผลให้อัตราดอกเบี้ยขยับขึ้นสู่ระดับ 2.125% ธนาคารกลางเผยว่า จากแรงกดดันด้านเงินเฟ้อในประเทศที่เพิ่มขึ้น จึงปรับเพิ่มคาดการณ์ CPI ของไต้หวันปีนี้เป็น 2.07% และ GDP เพิ่มเป็น 13.5%
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305345%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>ในการประชุมธนาคารกลางไต้หวันไตรมาส 4 มีมติปรับขึ้นอัตราดอกเบี้ย 0.125% สู่ระดับ 2.125% และเพื่อสกัดความเสี่ยงเงินเฟ้อระลอกสองจากต้นทุนที่เพิ่มสูงขึ้น จึงปรับเพิ่มคาดการณ์ผลิตภัณฑ์มวลรวมภายในประเทศ (GDP) ปีนี้เป็น 13.5% และดัชนีราคาผู้บริโภค (CPI) เป็น 2.07% พร้อมกัน อย่างไรก็ตามธนาคารกลางย้ำว่านี่ไม่ใช่จุดเริ่มต้นวัฏจักรขาขึ้นของดอกเบี้ย และจะติดตามทิศทางเงินเฟ้อแบบรายไตรมาสต่อไป สำหรับเงินไต้หวันที่อ่อนค่าลงในช่วงนี้ ธนาคารกลางชี้ว่าเกิดจากแรงขายทำกำไรของต่างชาติเป็นหลัก ไม่เกี่ยวกับส่วนต่างอัตราดอกเบี้ย และหากผันผวนผิดปกติ ก็พร้อมเข้าดูแลเพื่อรักษาเสถียรภาพตลาด
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840626"/>
-    <summary>ธนาคารกลางไต้หวันยุติการตรึงอัตราดอกเบี้ยต่อเนื่อง 10 ครั้ง โดยมีมติปรับขึ้น 0.125% เป็นครั้งแรกในรอบ 2 ปีครึ่ง ส่งผลให้อัตราดอกเบี้ยขยับขึ้นสู่ระดับ 2.125% ธนาคารกลางเผยว่า จากแรงกดดันด้านเงินเฟ้อในประเทศที่เพิ่มขึ้น จึงปรับเพิ่มคาดการณ์ CPI ของไต้หวันปีนี้เป็น 2.07% และ GDP เพิ่มเป็น 13.5%</summary>
-    <published>2026-12-18T17:12:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840625</id>
-    <title>ทรัมป์โต้กลับหลังจีนแถลง สหรัฐฯ ไม่หนุนคำพูด+การกระทำของผู้นำไต้หวัน</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>หลังการพบปะกันครั้งที่ 4 ของปีนี้ระหว่างผู้นำสหรัฐฯ และจีน ทางการจีนก็ได้ออกแถลงการณ์ระบุว่า “ทรัมป์ไม่เห็นด้วยกับแนวคิดและการกระทำของผู้นำไต้หวัน” ขณะที่กระทรวงการต่างประเทศของสหรัฐฯ โต้ทันควันว่า คำกล่าวอ้างดังกล่าวคลาดเคลื่อน พร้อมยืนยันว่านโยบายต่อไต้หวันยังคงไม่เปลี่ยนแปลง ด้าน MAC ไต้หวันระบุว่า จีนมักตีความเกินจริงหรือบิดเบือนข้อเท็จจริงอยู่เสมอ และย้ำว่าไต้หวันกับสหรัฐฯ ยังคงสื่อสารกันอย่างใกล้ชิด
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305344%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>หลังการประชุมสุดยอดระหว่างประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ กับประธานาธิบดีสีจิ้นผิง ของจีน ครั้งที่ 4 ปิดฉากลง ทางการจีนได้ออกมาแถลงว่า ทรัมป์ไม่สนับสนุนมุมมองและพฤติกรรมของผู้นำไต้หวัน ขณะที่ทรัมป์ให้สัมภาษณ์ว่า แทบไม่ได้การหารือถึงประเด็นไต้หวัน ด้านกระทรวงการต่างประเทศสหรัฐฯ ชี้ว่า คำกล่าวของจีนนั้นไม่ถูกต้อง และย้ำว่านโยบายที่มีต่อไต้หวันยังไม่เปลี่ยนแปลง
-</p>
-<p>กระทรวงการต่างประเทศไต้หวันข้อโต้แย้งคำแถลงของทางการจีน ด้านคณะกรรมการกิจการจีนแผ่นดินใหญ่ (MAC) โต้กลับว่า จีนบิดเบือนและตีความคำพูดของทรัมป์เกินจริง
-</p>
-<p>==เสิ่นโหยวจง // รองประธานคณะกรรมการกิจการจีนแผ่นดินใหญ่ (MAC)== เราก็สังเกตเห็นว่า ในถ้อยแถลงของทำเนียบขาวและเจ้าหน้าที่ที่เกี่ยวข้อง ก็มีการกล่าวถึงเป็นพิเศษว่า คัดค้านการเปลี่ยนแปลงสถานะที่เป็นอยู่แต่เพียงฝ่ายเดียว ดังนั้นผมคิดว่าหากจะใช้ตรรกะของสำนักข่าวซินหัว หรือกระทรวงการต่างประเทศจีนที่ตีความเกินจริง ก็อาจแปลความหมายออกไปได้เช่นกันว่า สหรัฐฯ คัดค้านผู้นำจีน ที่มีความคิดและพยายามจะเปลี่ยนแปลงสถานะที่เป็นอยู่
-</p>
-<p>สนามบินเซียงอัน เมืองเซี่ยเหมินของจีน มีกำหนดเริ่มใช้งานเดือนมกราคมปีหน้า ซึ่งอยู่ห่างจากสนามบินจินเหมินเพียง 10 กิโลเมตร จึงเกิดความกังวลด้านความปลอดภัยการบิน โดยรองประธาน MAC ย้ำว่า ทั้งสองฝ่ายได้บรรลุข้อตกลงร่วมกันแล้วถึงการกำหนดเส้นทางบินและการแยกระดับความสูงของเที่ยวบิน ส่วนการจะให้สองฝั่งใช้พื้นที่ร่วมกัน เป็นแนวคิดจีนเพียงฝ่ายเดียว
-</p>
-<p>รองประธาน MAC ย้ำว่า กิจการสองฝั่งช่องแคบเป็นสิ่งที่หายไปไม่ได้เด็ดขาด แต่ก็ไม่ใช่ทุกประเด็นที่ต้องเชื่อมโยงเข้ากับ “ฉันทามติปี 1992” จึงจะสามารถหารือกันได้ ซึ่งข้อตกลงด้านความปลอดภัยการบินในครั้งนี้ถือเป็นตัวอย่างที่ดี พร้อมย้ำว่า ประเด็นต่างๆ ที่ทั้งสองฝ่ายจำเป็นต้องร่วมกัน โดยพื้นฐานแล้วก็ไม่ควรถูกแทรกแซงด้วยเงื่อนไขทางการเมือง
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840625"/>
-    <summary>หลังการพบปะกันครั้งที่ 4 ของปีนี้ระหว่างผู้นำสหรัฐฯ และจีน ทางการจีนก็ได้ออกแถลงการณ์ระบุว่า “ทรัมป์ไม่เห็นด้วยกับแนวคิดและการกระทำของผู้นำไต้หวัน” ขณะที่กระทรวงการต่างประเทศของสหรัฐฯ โต้ทันควันว่า คำกล่าวอ้างดังกล่าวคลาดเคลื่อน พร้อมยืนยันว่านโยบายต่อไต้หวันยังคงไม่เปลี่ยนแปลง ด้าน MAC ไต้หวันระบุว่า จีนมักตีความเกินจริงหรือบิดเบือนข้อเท็จจริงอยู่เสมอ และย้ำว่าไต้หวันกับสหรัฐฯ ยังคงสื่อสารกันอย่างใกล้ชิด</summary>
-    <published>2026-12-18T17:11:46+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840624</id>
-    <title>เด็ก ม.4 ในเจียอี้พูดไม่ดีต่อครูประจำชั้น นร.หลายร้อยคนสนับสนุนครู</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>นักเรียนชั้น ม.4 ของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ ถูกสงสัยว่าใช้คำพูดไม่เหมาะสมต่อครูประจำชั้น จนสร้างความไม่พอใจให้กลุ่มนักเรียน ทำให้มีนักเรียนหลายร้อยคนรวมตัวกันภายในโรงเรียน เพื่อแสดงจุดยืนสนับสนุนครูและต่อต้านการบูลลี่ โรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน พร้อมขอความร่วมมือให้เปิดโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305343%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>เมื่อช่วงเที่ยงของวันที่ 17 ธันวาคม ที่ผ่านมา นักเรียนหลายร้อยคนของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ มารวมตัวกันบริเวณลานของโรงเรียน เพื่อแสดงพลังสนับสนุนครูประจำชั้นที่ถูกนักเรียนชั้น ม.4 รายหนึ่ง พูดจาไม่เหมาะสมในช่วงพักกลางวัน จนสร้างความไม่พอใจให้กลุ่มนักเรียน โดยนักเรียนที่ประพฤติไม่เหมาะสมได้โพสต์ขอโทษแล้ว ขณะที่ทางโรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน แต่ขณะเดียวกันก็ขอโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว และหลีกเลี่ยงการรุมประณามหรือการแบ่งแยก ด้านสหภาพครูชี้ว่าเหตุการณ์นี้สะท้อนถึงอำนาจการดูแลและอบรมสั่งสอนของครูในปัจจุบันที่ค่อนข้างจำกัดและถูกตำหนิได้ง่าย จนทำให้นักเรียนต้องออกมาปกป้องแทน
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840624"/>
-    <summary>นักเรียนชั้น ม.4 ของโรงเรียนมัธยมแห่งหนึ่งในเมืองเจียอี้ ถูกสงสัยว่าใช้คำพูดไม่เหมาะสมต่อครูประจำชั้น จนสร้างความไม่พอใจให้กลุ่มนักเรียน ทำให้มีนักเรียนหลายร้อยคนรวมตัวกันภายในโรงเรียน เพื่อแสดงจุดยืนสนับสนุนครูและต่อต้านการบูลลี่ โรงเรียนชื่นชมความห่วงใยที่นักเรียนมีต่อครูผู้สอน พร้อมขอความร่วมมือให้เปิดโอกาสให้ผู้กระทำผิดได้ปรับปรุงตัว</summary>
-    <published>2026-12-18T17:11:15+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840623</id>
-    <title>ฟีเจอร์ TikTok ทำให้ผู้ใช้เสพติด EU สั่งปรับหนัก 1,910 ล้านยูโร</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>จารุวรรณ สุทธิธนกูล</name>
-    </author>
-    <content type="html"><![CDATA[<p>สหภาพยุโรป (EU) สั่งปรับ TikTok เป็นเงินราว 68,000 ล้านเหรียญไต้หวัน ทุบสถิติสูงสุดนับตั้งแต่มีการบังคับใช้กฎหมายบริการดิจิทัล โดย EU ชี้ว่าการออกแบบที่ให้เลื่อนดูได้ไม่รู้จบและการเล่นอัตโนมัติทำให้เสพติดได้ง่าย พร้อมสั่งจำกัดฟีเจอร์ที่กระตุ้นการเสพติด รวมถึงห้ามผู้เยาว์ใช้งานช่วงกลางคืน ขณะที่ TikTok แสดงจุดยืนไม่เห็นด้วยและเตรียมยื่นอุทธรณ์
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305342%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>เมื่อวันที่ 17 ธ.ค. ที่ผ่านมา สหภาพยุโรป (EU) ประกาศว่า ได้สั่งปรับ TikTok เป็นเงินสูงถึง 1,910 ล้านยูโร ฐานละเมิดกฎหมายบริการดิจิทัล คณะกรรมาธิการยุโรประบุว่า TikTok ใช้ฟีเจอร์ลักษณะกระตุ้นให้เกิดการเสพติด ได้แก่ การเลื่อนดูวิดีโอได้ไม่สิ้นสุด การเล่นวิดีโออัตโนมัติ การแจ้งเตือน รวมถึงระบบแนะนำเนื้อหา ที่ส่งผลให้ผู้ใช้รับชมวิดีโออย่างต่อเนื่องไม่หยุด ซึ่งมีความเสี่ยงต่อสุขภาพกายกับจิตใจของเด็กและเยาวชน
-</p>
-<p>==Thomas Regnier // โฆษกคณะกรรมาธิการยุโรป== ในยุโรป เยาวชนร้อยละ 15 ใช้เวลาอยู่บน TikTok มากกว่า 4 ชั่วโมงต่อวัน ซึ่งรวมแล้วคิดเป็นเวลามากกว่า 10 ปีในชีวิตของพวกเขา และผลกระทบที่ตามมาก็รุนแรงมาก ไม่ว่าจะเป็น การอดนอน ความวิตกกังวล ภาวะซึมเศร้า ความรู้สึกโดดเดี่ยว และความมั่นใจในตัวเองที่ลดลง นี่เป็นเพียงตัวอย่างบางส่วนเท่านั้น
-</p>
-<p>EU ยังเรียกร้องให้ TikTok ปรับแก้การออกแบบแพลตฟอร์ม ซึ่งรวมถึงการปิดใช้งานฟีเจอร์ที่ทำให้เสพติดได้ง่าย เพิ่มระบบพักหน้าจอที่มีประสิทธิภาพ และป้องกันไม่ให้เยาวชนใช้งานในช่วงเวลากลางคืน มิฉะนั้นอาจต้องเผชิญโทษเพิ่มเติมอีก
-</p>
-<p>นี่ถือเป็นค่าปรับสูงสุดนับตั้งแต่กฎหมายบริการดิจิทัลของ EU มีผลบังคับใช้เมื่อปี ค.ศ. 2023 ทั้งนี้ EU เคยสั่งปรับแพลตฟอร์ม X เมื่อเดือนธันวาคมปีที่แล้ว ด้วยเหตุผลหลายประการ ซึ่งรวมถึงระบบการยืนยันตัวตนแบบเสียเงิน และความไม่โปร่งใสของข้อมูลโฆษณา ขณะที่ในเดือนกรกฎาคมปีนี้ EU ยังได้พิจารณาเบื้องต้นว่า การออกแบบที่ทำให้เกิดการเสพติดของ Facebook กับ Instagram ในเครือ Meta เข้าข่ายละเมิดกฎหมาย และสั่งให้เร่งปรับปรุงแก้ไข โดย EU หวังใช้มาตรการเหล่านี้กดดันให้แพลตฟอร์มโซเชียลมีเดียทั่วโลกตระหนักถึงผลกระทบและอันตรายที่มีต่อผู้ใช้งาน ด้าน TikTok ออกมาคัดค้านอย่างรุนแรง โดยมองว่าคำตัดสินดังกล่าวขาดหลักฐานที่เป็นรูปธรรม และจะยื่นอุทธรณ์ต่อไป
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840623"/>
-    <summary>สหภาพยุโรป (EU) สั่งปรับ TikTok เป็นเงินราว 68,000 ล้านเหรียญไต้หวัน ทุบสถิติสูงสุดนับตั้งแต่มีการบังคับใช้กฎหมายบริการดิจิทัล โดย EU ชี้ว่าการออกแบบที่ให้เลื่อนดูได้ไม่รู้จบและการเล่นอัตโนมัติทำให้เสพติดได้ง่าย พร้อมสั่งจำกัดฟีเจอร์ที่กระตุ้นการเสพติด รวมถึงห้ามผู้เยาว์ใช้งานช่วงกลางคืน ขณะที่ TikTok แสดงจุดยืนไม่เห็นด้วยและเตรียมยื่นอุทธรณ์</summary>
-    <published>2026-12-18T17:10:58+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840622</id>
-    <title>Sindikat penipuan pakai motor tarik uang, 16 warga Vietnam-Taiwan diproses</title>
-    <updated>2026-12-18T09:06:45+00:00</updated>
-    <author>
-      <name>Shantina</name>
-    </author>
-    <content type="html"><![CDATA[<p>Biro Investigasi Kriminal baru-baru ini membongkar sindikat penipuan, yang mendaftarkan motor atas nama PMA untuk dipakai menarik dana hasil kejahatan. Polisi menangkap 16 orang, mencakup pemasok motor dan kurir asal Vietnam, serta menyita 300 STNK. Sebagian motor bahkan masih tercatat atas nama PMA yang sudah meninggalkan Taiwan. Hal ini sebenarnya sudah diperingatkan legislator dua tahun yang lalu, namun kini kembali mencuat.
-</p>
-<p>Sejumlah polisi menaiki tangga menuju kantor warga Vietnam bermarga Li di Taichung untuk menggeledah. Di lokasi lain, tim khusus berpencar untuk menggeledah setiap sudut kendaraan tersangka utama dengan teliti.
-</p>
-<p>Polisi menyita sekitar 300 STNK dan puluhan motor di luar asrama pria bermarga Li, 25 tahun, yang diduga memakai nama pekerja migran Vietnam yang telah pulang untuk dimanfaatkan sindikat penipuan.
-</p>
-<p>==Hsieh Yu-lin // Kepala Unit 2, Korps Investigasi IV, Biro Investigasi Kriminal (CIB)== Berdasarkan pemeriksaan awal, terdapat lebih dari 20 korban Dengan total kerugian finansial diperkirakan mencapai NT$1 juta
-</p>
-<p>Li diketahui menjual motor bekas ke warga Vietnam dengan selisih NT$2.000-3.000 atau menyewakannya ke sindikat, serta merekrut pekerja migran atau pelajar Vietnam sebagai kurir ATM. Sepuluh warga Vietnam dan tujuh warga Taiwan telah diamankan.
-</p>
-<p>Penghapusan kewajiban surat persetujuan majikan sejak 2022 memberi kesetaraan bagi pekerja migran membeli kendaraan, tetapi membuka celah pengawasan. Sejak 2024, legislator sudah memperingatkan soal oknum memakai nama pekerja migran untuk mendaftarkan banyak motor, yang bahkan mencapai puluhan motor atas satu nama. Ketidaksesuaian data pemilik dan pengendara menghambat pelacakan kasus kecelakaan maupun penipuan, terutama jika pemilik sudah meninggalkan Taiwan, serta mempersulit klaim ganti rugi. Hak pekerja migran dalam membeli kendaraan memang patut dilindungi. Untuk mencegah oknum tidak bertanggung jawab memanfaatkan nama pekerja migran untuk mendaftarkan kendaraan, kini pemerintah dituntut menata pengawasan yang efektif tanpa membatasi hak pekerja migran.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840622"/>
-    <summary>Biro Investigasi Kriminal baru-baru ini membongkar sindikat penipuan, yang mendaftarkan motor atas nama PMA untuk dipakai menarik dana hasil kejahatan. Polisi menangkap 16 orang, mencakup pemasok motor dan kurir asal Vietnam, serta menyita 300 STNK. Sebagian motor bahkan masih tercatat atas nama PMA yang sudah meninggalkan Taiwan. Hal ini sebenarnya sudah diperingatkan legislator dua tahun yang lalu, namun kini kembali mencuat.</summary>
-    <published>2026-12-18T17:06:45+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840621</id>
-    <title>Bank sentral naikkan suku bunga 0,125 poin persentase, rediskonto jadi 2,125%</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>Diana Lee</name>
-    </author>
-    <content type="html"><![CDATA[<p>Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase setelah 10 kali berturut-turut mempertahankannya, dalam dua setengah tahun, sehingga suku bunga rediskonto menjadi 2,125%. Pertimbangan utama adalah tekanan inflasi dalam negeri yang naik belakangan ini, sekaligus merevisi proyeksi IHK Taiwan tahun ini menjadi 2,07 persen, dan laju pertumbuhan PDB menjadi 13,5 persen.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305339%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga sebesar 0,125 poin persentase, sehingga suku bunga rediskonto naik menjadi 2,125%. Langkah preventif ini diambil untuk mencegah lonjakan biaya memicu inflasi putaran kedua, sekaligus menaikkan proyeksi pertumbuhan ekonomi tahun ini menjadi 13,5%, dan IHK menjadi 2,07%. Namun, Bank Sentral menekankan hal ini bukan berarti Taiwan memasuki siklus kenaikan suku bunga, dan ke depannya akan memantau perkembangan inflasi setiap kuartal. Terkait pelemahan dolar Taiwan belakangan ini, Bank Sentral menilai hal ini terutama dipicu oleh aksi ambil untung investor asing, bukan perbedaan suku bunga. Jika gejolak nilai tukar tidak terkendali, Bank Sentral akan turun tangan untuk menjaga stabilitas pasar.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840621"/>
-    <summary>Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase setelah 10 kali berturut-turut mempertahankannya, dalam dua setengah tahun, sehingga suku bunga rediskonto menjadi 2,125%. Pertimbangan utama adalah tekanan inflasi dalam negeri yang naik belakangan ini, sekaligus merevisi proyeksi IHK Taiwan tahun ini menjadi 2,07 persen, dan laju pertumbuhan PDB menjadi 13,5 persen.</summary>
-    <published>2026-12-18T17:06:03+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840620</id>
-    <title>Tak dukung pemimpin Taiwan? Trump bantah pernyataan Tiongkok</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>Shantina</name>
-    </author>
-    <content type="html"><![CDATA[<p>Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305338%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Tiongkok mengklaim Trump tak mendukung pemimpin Taiwan setelah pertemuan keempatnya dengan Xi Jinping. Namun, Trump membantah dengan menyebut isu Taiwan nyaris tak dibahas, sementara AS menegaskan kutipan Beijing keliru dan menegaskan kebijakan terhadap Taiwan tidak berubah.
-</p>
-<p>Kementerian Luar Negeri Taiwan (MOFA) membantah klaim Tiongkok, sementara Dewan Urusan Daratan (MAC) menilai Beijing memelintir pernyataan Trump.
-</p>
-<p>==Shen Yu-chung// Wakil Menteri Dewan Urusan Daratan (MAC)== Kami juga memperhatikan bahwa Dalam pernyataan Gedung Putih dan sejumlah pejabat terkait Secara khusus menyebutkan Mereka menentang tindakan sepihak yang mengubah status quo Jadi menurut saya, jika mengikuti penafsiran berlebihan Kantor Berita Xinhua Atau Kementerian Luar Negeri Tiongkok Pernyataan tersebut bisa diterjemahkan menjadi Amerika Serikat menentang segala pandangan, niat, maupun tindakan Pemimpin Tiongkok yang ingin mengubah status quo
-</p>
-<p>Bandara Xiang’an Xiamen yang berjarak 10 kilometer dari Kinmen dijadwalkan beroperasi Januari depan. Wakil Menteri MAC Shen Yu-zhong menyebut jalur dan ketinggian terbang sudah disepakati. Namun usulan “penggunaan bersama” masih rencana sepihak Tiongkok.
-</p>
-<p>Shen menegaskan komunikasi lintas selat tetap diperlukan. Urusan kesejahteraan warga tak perlu selalu dikaitkan dengan Konsensus 1992, seperti kesepakatan keselamatan penerbangan kali ini. Ia menegaskan bahwa berbagai persoalan yang dihadapi oleh kedua pihak pada dasarnya tidak seharusnya terganggu oleh persyaratan atau prasyarat politik.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840620"/>
-    <summary>Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.</summary>
-    <published>2026-12-18T17:05:53+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840619</id>
-    <title>Siswa SMA 1 dituding memaki wali kelas, ratusan siswa beri dukungan kepada guru</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>Diana Lee</name>
-    </author>
-    <content type="html"><![CDATA[<p>Seorang siswa SMA kelas satu di Chiayi diduga melontarkan kata tidak sopan kepada wali kelasnya, hingga membuat siswa lain geram. Ratusan siswa berkumpul di sekolah untuk menyerukan anti-perundungan. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar siswa yang bersalah diberi kesempatan memperbaiki diri, serta tidak dihakimi secara publik atau dikucilkan.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305337%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untuk membela wali kelas. Guru tersebut dikenal tekun mengajar, ramah dan sangat disukai siswa. Namun ia diduga mendapat ucapan tidak pantas dari seorang siswa SMA satu saat jam istirahat siang, sehingga memicu kekecewaan siswa lain yang menyerukan anti-perundungan. Siswa terkait kemudian mengunggah permintaan maaf di medsos. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar jangan melakukan penghakiman publik atau pengucilan terhadap siswa tersebut. Sementara itu, serikat guru menyatakan insiden ini menyoroti lemahnya kewenangan pendisiplinan guru, yang khawatir dan serba salah, sehingga justru siswa lain yang turun tangan dan membela.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840619"/>
-    <summary>Seorang siswa SMA kelas satu di Chiayi diduga melontarkan kata tidak sopan kepada wali kelasnya, hingga membuat siswa lain geram. Ratusan siswa berkumpul di sekolah untuk menyerukan anti-perundungan. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar siswa yang bersalah diberi kesempatan memperbaiki diri, serta tidak dihakimi secara publik atau dikucilkan.</summary>
-    <published>2026-12-18T17:05:29+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840618</id>
-    <title>Picu kecanduan, TikTok didenda Uni Eropa sebasar 1,91 miliar euro</title>
-    <updated>2026-12-20T11:07:28.006032+00:00</updated>
-    <author>
-      <name>Shantina</name>
-    </author>
-    <content type="html"><![CDATA[<p>Uni Eropa menjatuhkan denda sebesar hampir 68 miliar dolar Taiwan terhadap TikTok, tertinggi sejak UU Layanan Digital diberlakukan. Uni Eropa menilai fitur platform seperti gulir tanpa batas dan pemutaran video otomatis mudah memicu kecanduan. TikTok diminta membatasi fitur adiktif, serta melarang anak di bawah umur menggunakan platform tersebut pada malam hari. Namun, TikTok menyatakan keberatan dan akan mengajukan banding.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305336%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
-</p>
-<p>Uni Eropa menjatuhkan denda 1,91 miliar euro kepada TikTok pada tanggal 17 atas pelanggaran Undang-Undang Layanan Digital, menyamai rekor denda tertinggi. Komisi Eropa menilai fitur yang memicu kecanduan seperti gulir tanpa batas, putar otomatis, notifikasi berulang hingga rekomendasi personal membuat pengguna sulit berhenti. Kondisi ini dinilai membahayakan kesehatan fisik dan mental, terutama bagi anak-anak dan remaja.
-</p>
-<p>==Thomas Regnier // Juru Bicara Komisi Eropa== Di Eropa, 15 persen anak di bawah umur Menghabiskan lebih dari 4 jam sehari menggunakan TikTok (Jika diakumulasikan) ini setara dengan 10 tahun lebih dalam hidup mereka Dampaknya sangat serius, antara lain Kurang tidur, kecemasan, depresi, kesepian Serta menurunkan rasa percaya diri, dan ini hanya sebagiannya saja
-</p>
-<p>Uni Eropa juga meminta TikTok mengubah desain platform, termasuk mematikan fitur pemicu kecanduan seperti gulir tanpa batas, menyediakan pengingat istirahat efektif, serta mencegah akses anak dan remaja pada malam hari, atau menghadapi denda tambahan.
-</p>
-<p>Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada 2023. Sebelumnya, X didenda pada Desember tahun lalu terkait verifikasi berbayar dan transparansi iklan, disusul penilaian awal terhadap Facebook dan Instagram milik Meta pada Juli lalu atas dugaan fitur pemicu kecanduan. Langkah ini diharapkan mendorong platform global memperhatikan dampak desainnya. Namun, TikTok menolak tegas putusan tersebut karena dianggap tak berdasar bukti objektif dan akan mengajukan banding.
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840618"/>
-    <summary>Uni Eropa menjatuhkan denda sebesar hampir 68 miliar dolar Taiwan terhadap TikTok, tertinggi sejak UU Layanan Digital diberlakukan. Uni Eropa menilai fitur platform seperti gulir tanpa batas dan pemutaran video otomatis mudah memicu kecanduan. TikTok diminta membatasi fitur adiktif, serta melarang anak di bawah umur menggunakan platform tersebut pada malam hari. Namun, TikTok menyatakan keberatan dan akan mengajukan banding.</summary>
-    <published>2026-12-18T17:05:19+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840592</id>
-    <title>AI改變大學學習 英國大學改革評量制度</title>
-    <updated>2026-12-21T02:23:08+00:00</updated>
-    <author>
-      <name>張淑芬</name>
-    </author>
-    <content type="html"><![CDATA[<p>人工智慧顛覆傳統的學習方式，從資料搜尋、論文校對到作業撰寫，AI逐漸成為大學生的學習工具，卻也引發學術誠信的疑慮。英國高等教育監管機構警告，學生可能利用AI完成遠距考試，讓學位無法真實反映個人能力，衝擊學歷的公信力。面對這項挑戰，英國大學開始檢討評量制度，考慮增加口試、恢復閉卷考試，試圖找到新的平衡。
-</p>
-<p>大學向來被視為高等教育的殿堂，學生透過課堂與老師討論、思辨，並從圖書館蒐集文獻、研究資料，培養獨立思考與學術寫作能力。但隨著人工智慧AI快速發展，學習模式也出現改變。從協助讀書、複習，到理解課程內容，AI不僅提供新的學習管道，也有機會改善教學資源分配不均的問題。然而，當AI逐漸介入學習與作業完成過程，傳統的評量制度也面臨新的挑戰。
-</p>
-<p>英國學生事務監管機構策略主任佛里曼表示，「我們特別擔心遠距、無人監考的評量，這類考試通常會透過網路發送，學生可以在任何地方作答，像是自己的臥室、圖書館等等，令人擔憂的是，學生可能在作答過程中使用AI，而且使用方式難以被察覺。」
-</p>
-<p>學生使用AI的方式，從拼字檢查、論文校對、資料搜尋，到檢視文章推論是否合理，已經涵蓋學習過程的各個環節。不過，當學生進一步利用AI代寫論文、完成作業，甚至讓AI取代自己的思考，就可能衝擊學術誠信。
-</p>
-<p>倫敦大學學院副校長珍妮蕭指出，「你不會希望學生一路完成大學學位，到了畢業時，卻無法確認他們是否親自完成作業，或是否親自進行了大部分的思考與學習，長期下來，這將使學位貶值，也會損害大學的聲譽，這是大家都不樂見的。」
-</p>
-<p>面對AI帶來的教育衝擊，倫敦大學學院開始調整評量方式，除了增加口試，也恢復閉卷考試，包括手寫作答，以及使用筆記型電腦應試，希望透過不同形式的考核，確認學生真正具備應有的知識與能力。
-</p>
-<p>艾希特大學學生艾爾查瑪表示，「我不認為AI本身有問題，學生可以把它當作輔助工具，我認為這絕對是可行的，但使用方式必須受到嚴格規範，而且我認為學生必須誠實面對自己。」
-</p>
-<p>艾希特大學學生古隆認為，「學生還是必須具備批判性思考、分析等能力，但AI會是很好的工具，未來能幫助我提高工作效率。」
-</p>
-<p>AI已經成為未來職場的重要工具，大學不能因為擔心學生濫用，就限制他們接觸AI。但如何確保學生在運用科技提升效率的同時，仍保有獨立思考與專業判斷能力，也將是高等教育重新定義學習價值的重要課題。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840592"/>
-    <summary>人工智慧顛覆傳統的學習方式，從資料搜尋、論文校對到作業撰寫，AI逐漸成為大學生的學習工具，卻也引發學術誠信的疑慮。英國高等教育監管機構警告，學生可能利用AI完成遠距考試，讓學位無法真實反映個人能力，衝擊學歷的公信力。面對這項挑戰，英國大學開始檢討評量制度，考慮增加口試、恢復閉卷考試，試圖找到新的平衡。</summary>
-    <published>2026-12-21T10:21:31+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840591</id>
-    <title>南韓推集體授權機制 解決AI版權爭議</title>
-    <updated>2026-12-21T02:09:26+00:00</updated>
-    <author>
-      <name>翁如玫</name>
-    </author>
-    <content type="html"><![CDATA[<p>隨著人工智慧快速發展，如何取得龐大的訓練文本，並解決隨之而來的版權爭議，已成為全球出版業的焦點。為了在AI業者與書商之間搭起橋梁，南韓最大的出版組織「韓國出版文化協會」，近來主導推動了「集體授權機制」，希望在AI科技業者切實付費、合法使用出版品的同時，也能保障出版社與創作人的權益。
-</p>
-<p>走進書店，各式書籍琳瑯滿目。這些人類長時間累積下來的知識與創作，現在成了AI公司訓練模型的重要素材。2023年起，全球各地販售稀有或絕版品的書商，紛紛收到大量訂單，一名美國新聞調查媒體記者，與書商合作將追蹤器放進書頁裡，發現它們最後被送往拉斯維加斯的一座亞馬遜倉庫。
-</p>
-<p>「404 Media」的共同創辦人兼調查記者梅伯格指出，「與其打開一本書、掃描一頁，翻到下一頁，再掃描那一頁，這樣近乎無限次地重複，不如直接把書脊切掉，你就會得到一整疊的散頁，可以送進特製的掃描器裡，像電影裡的點鈔機那樣快速翻頁掃描。」
-</p>
-<p>《韓國中央日報》也曾報導，Anthropic的「巴拿馬計畫」曾向批發商採購超過165公噸的韓文書籍，對於這樣容易衍生爭議的行為，南韓出版界決定出手管理。
-</p>
-<p>南韓最大出版業協會韓國出版文化協會，12月中旬推出了名為AI PUBDATA的試行平台，草創初期，平台上已有超過3萬本書籍。AI公司可以透過這樣的平台，與書商統一交涉。
-</p>
-<p>韓國出版文化協會會長金泰憲表示，「根據我們評估合理的補償金額，大約是書籍定價的30到50倍，至於醫學教科書或其他專業出版品，補償金額可能超過定價的100倍。」
-</p>
-<p>南韓約有4000家出版社，已經有超過300家與協會簽署合作備忘錄，50家正式簽約。協會設定目標，希望到2028年，平台每年交易金額可以達到600億韓元，約新台幣13億元。
-</p>
-<p>不過對於書籍能否用來訓練AI，民眾的看法不一。
-</p>
-<p>南韓民眾金錫浩指出，「AI在許多領域需要被審慎監督並管制，不過我個人認為，只要不是免費使用，而是作者有獲得相應回報，我認為資料中心使用知識來訓練AI，是可以接受的。」
-</p>
-<p>南韓女大學生李俊瑞表示，「我認為AI的發展可以靠學習書籍內容，不過隨著AI持續發展，演算法不斷演進，我擔心人類的原創性會逐漸消失，因此，我不認為這樣的發展是理想的，一人出版社暴增，年出9000本書衝擊書市。」
-</p>
-<p>AI是否扼殺創作，可以從南韓AI生成書籍大量充斥市面略窺一二。《韓國時報》曾報導，一個人就能打理的「微型出版社」，竟然從2019年5580家，暴增到2023年6800家。其中一家由工程師創立的「一人出版社」，在短短一年「出版」了9000本書。由此看來，當AI大量取代人類書寫內容時，人類的創造力是否將日漸被稀釋，將是另一個值得思考的問題。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840591"/>
-    <summary>隨著人工智慧快速發展，如何取得龐大的訓練文本，並解決隨之而來的版權爭議，已成為全球出版業的焦點。為了在AI業者與書商之間搭起橋梁，南韓最大的出版組織「韓國出版文化協會」，近來主導推動了「集體授權機制」，希望在AI科技業者切實付費、合法使用出版品的同時，也能保障出版社與創作人的權益。</summary>
-    <published>2026-12-21T10:07:49+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/840590</id>
-    <title>日本同性婚姻判決 尼崎市府提起上訴爭議</title>
-    <updated>2026-12-21T02:11:08+00:00</updated>
-    <author>
-      <name>陳詩童</name>
-    </author>
-    <content type="html"><![CDATA[<p>日本同性婚姻平權運動，出現重大突破。一對日法同性伴侶，2018年在法國合法結婚，卻遭日本兵庫縣尼崎市拒絕承認，兩人因此提告。法院裁定海外合法同性婚姻，在日本法律上有效。不過，尼崎市政府15日提出上訴，案件將交由大阪高等法院審理。
-</p>
-<p>戴著毛帽、圍巾，穿著大衣的日本籍女子渡邊玲，挽著法國籍伴侶科拉莉的手，在街上逛街。這一對同性伴侶，2018年在法國合法結婚後，在2023年回到渡邊玲的家鄉兵庫縣尼崎市，向當地的市政府提交、寄出法國結婚證書，想要登記為已婚身分，卻遭到市府以「日本法律並沒有承認同性婚姻」為理由，拒絕受理，因此向法院提出異議。
-</p>
-<p>日籍同婚女子渡邊玲表示，「因為如果我們有了孩子，在日本法律上，我會被當成是單親媽媽，而科拉莉與孩子的親子關係在日本卻不會被承認，這樣我就無法自豪地對孩子們說，法國是你們的家鄉，日本也是。」
-</p>
-<p>日本神戶地院的尼崎分部受理案件後，經過3年的審理，終於在本（12）月1日作出裁決，認定兩人在法國的合法婚姻，在日本法律下也具有法律效力，並命令尼崎市要受理婚姻證書。
-</p>
-<p>法院的文件指出，《憲法》第24條對婚姻相關的規範，是以一男一女的婚姻為前提所制定。但這不能解釋為，婚姻制度只限於異性伴侶，或是把同性伴侶排除在婚姻制度外。因此《憲法》第24條，應該解釋為「允許同性婚姻」。
-</p>
-<p>這是日本法院第一次承認海外同婚，在日本國內有效成立，也是日本爭取同性婚姻的平權運動，出現的歷史性重大突破，讓兩人在法國接到消息時，一度不敢置信。
-</p>
-<p>渡邊玲指出，「真的非常驚訝，我們完全沒想到，也沒預料到會收到這個好消息。」
-</p>
-<p>法籍同婚女子科拉莉說，「我也是一樣的感覺，雖然距離判決已經過了一週多，但我還是有點不敢相信我們勝訴了，畢竟我們為了這件事奮鬥了這麼久，所以我們既驚訝，又非常開心。」
-</p>
-<p>這個判決，對長年旅居在法國、盼望未來能組建家庭的兩人來說，不只是一張戶籍登記證，更關乎在日本發生醫療緊急狀況或養育下一代時，能否獲得合法家庭身分的保障。
-</p>
-<p>日籍同婚女子渡邊玲指出，「在日本，我們在法律上並不會被當成是『家人』，舉例來說，如果我們一起去日本，她或我的身體發生不適或醫療狀況，我們是無法為彼此做醫療決定的。」
-</p>
-<p>日本是目前七大工業國集團（G7）中，唯一還沒有修法承認同性婚姻的國家。就在尼崎分部的裁決出爐後一週，這項歷史性裁決就遭到尼崎市政府與中央協商，認為這會對全國統一執行的戶籍事務，產生重大影響、「茲事體大」，因此在15日正式向法院提出「不服申訴」，預計整件案子，將會進入大阪高等法院審理，日本最高法院也宣布，將在明（2027）年3月24日，針對「現行法律不承認同性婚姻是否違憲」的議題，舉行辯論，並且整合全國6件相關訴訟，預計在2027年春季，作出統一判決。
-</p>
-<p>科拉莉表示，「當我們在日本遇到其他人，甚至是親友時，感覺比較像是他們根本沒意識到LGBT+這議題的存在，但只要我們稍微解釋一下我們是誰、我們的性傾向等等，大家其實都蠻開放的，我覺得這比較像是『缺乏認知』的問題。」
-</p>
-<p>從海外同婚效力的突破，到最高法院即將展開是否違憲的辯論，雖然日本距離修法同婚合法化，還有一段很長的路要走，但這場跨國的司法抗爭，已經為日本婚姻平權運動露出曙光。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/840590"/>
-    <summary>日本同性婚姻平權運動，出現重大突破。一對日法同性伴侶，2018年在法國合法結婚，卻遭日本兵庫縣尼崎市拒絕承認，兩人因此提告。法院裁定海外合法同性婚姻，在日本法律上有效。不過，尼崎市政府15日提出上訴，案件將交由大阪高等法院審理。</summary>
-    <published>2026-12-21T10:09:56+08:00</published>
   </entry>
 </feed>

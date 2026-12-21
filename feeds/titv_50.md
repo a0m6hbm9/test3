@@ -1,10 +1,56 @@
+### 台東嘉明湖迎入冬初雪 山屋披銀白外衣
+
+*2026-12-21 11:46｜更新：2026-12-21 11:56｜王景涵/數位編輯*
+
+受大陸冷氣團影響，高山氣溫驟降，海拔3000多公尺的台東嘉明湖山屋一帶，12/20晚間到12/21清晨陸續飄雪，12/21清晨山屋屋頂和周邊都覆蓋了一層約一公分的薄雪。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0jSDPcn4Ll0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+白雪覆蓋在山屋周邊，受冷氣團低溫與水氣影響，台東嘉明湖國家步道昨晚到21日清晨降下初雪。
+
+林保署台東森林育樂科技正 蔡耀組：「經嘉明湖國家步道，山屋管理員回報，昨晚至清晨期間，山屋開始飄雪，積雪厚度約一公分，但今早（21）已逐漸融化。」
+
+雖然積雪逐漸消融，但高山低溫加上融雪過後，部分步道仍容易出現結冰濕滑的情形，林保署台東分署也特別呼籲山友務必提高警覺。
+
+林保署台東森林育樂科技正 蔡耀組：「提醒登山民眾，嘉明湖國家步道仍有結冰等情形，務必做好保暖措施，以及穿著防寒衣物，並評估是否攜帶冰爪等雪地裝備，以確保行進安全，若有身體不適，請向山屋管理員尋求協助。」
+
+提醒近期規劃攀登嘉明湖的民眾，出發前務必評估天候狀況與自身體能，備齊防寒衣物與雪地裝備再上山，以確保登山安全。
+
+標籤：山海氣象
+
+
+---
+### 聖誕報佳音 玉里鎮公所邀集教會傳遞祝福
+
+*2026-12-21 11:36｜更新：2026-12-21 11:48｜Nxy/數位編輯*
+
+迎接聖誕佳節，玉里鎮公所21日舉辦聖誕祈福報佳音，邀集多個教會共同參與，透過詩歌傳唱，將聖誕節的平安與祝福送進社區。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q3SBdj7Tgx8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+玉里鎮聖誕報佳音活動溫馨登場，報佳音隊伍分成河西、河東北及河東南三個區域同步出發，走進公部門、學校、醫療院所、車站及部落文化健康站，透過一首首聖誕詩歌傳遞祝福，讓平安與喜樂傳遍玉里大街小巷 。
+
+中平教會牧師 高蘋元：「主要報佳音的目的，就是將我耶穌降生的好消息，分享給還不認識的弟兄姊妹，也透過報佳音，我們要奉耶穌基督的名，來祝福這邊的百姓。」
+
+玉里天主堂神父 劉一峰：「我覺得很棒，因為我們都是一家人，我們來的不分天主教徒，基督教徒或是佛教徒，我們都來一起慶祝耶穌的誕生 。」
+
+這次聖誕祈福報佳音活動，由玉里鎮公所邀集千禧教會、中平長老教會、瑪谷達璦教會及玉里天主堂等教會共同參與 。不同教會的信仰團體齊聚一堂，透過詩歌交流與祝福，展現跨宗教的友善與團結 。
+
+玉里鎮公所原民課員 吳伊嬋：「我們帶領大家一起，然後跟著我們教會的牧師、師母、長老這樣子一起，在鎮上報佳音，然後傳遞祝福，我們的目的就是，想說給大家在聖誕的前夕，給大家祝福平安。」
+
+報佳音傳遞的不只是動人的歌聲，更是關懷與陪伴 。玉里鎮公所每年舉辦聖誕報佳音活動，希望透過教會團隊的熱情參與，讓聖誕的愛與祝福走進每個角落，讓更多家庭感受聖誕節的平安與喜樂 。
+
+標籤：祭典活動
+
+
+---
 ### 全國首創！台東原民劇場搶先開箱明年啟用
 
 *2026-12-21 11:12｜黃聖逸/數位編輯*
 
 全國首創的「臺東縣原住民族劇場」工程進入最後階段！臺東縣政府12/21特別舉辦開箱茶會，邀請地方與藝文團隊搶先體驗，預計明年正式啟用，未來將成為培育在地原民表演藝術人才的重要基地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%85%A8%E5%9C%8B%E9%A6%96%E5%89%B5%EF%BC%81%E5%8F%B0%E6%9D%B1%E5%8E%9F%E6%B0%91%E5%8A%87%E5%A0%B4%E6%90%B6%E5%85%88%E9%96%8B%E7%AE%B1%E6%98%8E%E5%B9%B4%E5%95%9F%E7%94%A8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E5%85%A8%E5%9C%8B%E9%A6%96%E5%89%B5%EF%BC%81%E5%8F%B0%E6%9D%B1%E5%8E%9F%E6%B0%91%E5%8A%87%E5%A0%B4%E6%90%B6%E5%85%88%E9%96%8B%E7%AE%B1%E6%98%8E%E5%B9%B4%E5%95%9F%E7%94%A8.jpg?w=800&ssl=1&quality=75"></div>
 
 清亮純淨的古謠歌聲，迴盪在嶄新空間裡，由寧埔國小古謠隊帶來精彩演出，為全國首創的「原住民族劇場」開箱茶會揭開序幕。目前工程已進入最後階段，縣府21日也邀請藝文團隊與地方各界搶先開箱導覽，共同見證臺東原住民族表演藝術邁向專業化的重要里程碑。
 
@@ -24,7 +70,9 @@
 ---
 ### PLG賴廷恩關鍵挺身 勇士擊退獵鷹奪7連勝
 
-*2026-12-21 11:12｜Nxy/數位編輯*
+*2026-12-21 11:12｜更新：2026-12-21 11:35｜Nxy/數位編輯*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_I_cTAr1TgQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 PLG例行賽由臺北富邦勇士迎戰臺鋼獵鷹，兩隊都面臨傷兵的考驗，隊上的泰雅族好手也雙雙扛起大任 。最終臺北富邦勇士賴廷恩關鍵挺身帶領球隊，以101比92擊敗臺鋼獵鷹，強勢收下開季七連勝 。
 
@@ -50,9 +98,11 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 ---
 ### 勞退制度公聽會 聚焦雇主提繳率與傳產衝擊
 
-*2026-12-21 11:06｜黃聖逸/數位編輯*
+*2026-12-21 11:06｜更新：2026-12-21 11:39｜黃聖逸/數位編輯*
 
 立法院12/21針對勞工退休金制度召開公聽會，尤其勞方倡議多時，要提高雇主提繳率。不過要提高提繳率，勞動部評估雇主當年度人事成本將增加約444億元。當然公聽會上也有資方代表，指出提高提繳率恐怕對傳統產業等造成影響。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hZEcTKjsRPo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 勞退新制規定，雇主每月為勞工提繳至退休金專戶的比例不得少於月提繳工資6%。比例長年未調整，勞方高喊要調升。12/21立法院公聽會上，就有勞工代表呼籲立法院修法調高至9%，並逐年提高至15%。
 
@@ -76,11 +126,11 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 ---
 ### 傳承文化顧長者 小台東部落聚會所主體成形
 
-*2026-12-21 11:02｜Nxy/數位編輯*
+*2026-12-21 11:02｜更新：2026-12-21 11:23｜Nxy/數位編輯*
 
 吉安鄉小臺東部落聚會所及文化健康站新建工程，目前建築主體已逐漸成形。這項工程結合阿美族傳統文化元素，規劃多功能聚會空間及長者照護設施，歷經多年爭取，未來完工後將成為部落文化傳承與長者照顧的重要據點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%82%B3%E6%89%BF%E6%96%87%E5%8C%96%E9%A1%A7%E9%95%B7%E8%80%85-%E5%B0%8F%E5%8F%B0%E6%9D%B1%E9%83%A8%E8%90%BD%E8%81%9A%E6%9C%83%E6%89%80%E4%B8%BB%E9%AB%94%E6%88%90%E5%BD%A2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ssXW2omfATA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 走進施工現場，可以看到建築主體逐漸成形，小臺東部落聚會所融入阿美族傳統圖騰設計，從建築外觀到地面鋪設，都展現族群文化特色 。聚會所結合文化健康站共同規劃，除了提供族人集會、運動及文化交流，也將展示部落遷徙歷史，讓後代認識自己的文化根源 。
 
@@ -100,11 +150,11 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 ---
 ### 新竹縣助原鄉老屋用地合法 8戶獲頒建地權狀
 
-*2026-12-21 11:01｜Nxy/數位編輯*
+*2026-12-21 11:01｜更新：2026-12-21 11:27｜Nxy/數位編輯*
 
 新竹縣府著手協助原鄉老屋用地合法方案，今天（21）終於成功將建地權狀頒發給8戶族人。未來族人在房屋修繕、改造上就不再受限土地規範，對未來原鄉產業發展也有不小幫助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%8A%A9%E5%8E%9F%E9%84%89%E8%80%81%E5%B1%8B%E7%94%A8%E5%9C%B0%E5%90%88%E6%B3%95-8%E6%88%B6%E7%8D%B2%E9%A0%92%E5%BB%BA%E5%9C%B0%E6%AC%8A%E7%8B%80.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/B91Q2bl15Eo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 全國首例的原鄉老屋用地合法化，12/21在新竹尖石頒發建地權狀。由於過去土地政策，使得原鄉土地長期受限於「農牧用地」或「林業用地」使用分區管制，新竹縣府向原民會爭取經費，輔導協助族人完成一般建築用地更正編定。
 
@@ -128,7 +178,7 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 115學年度HBL高中籃球聯賽，在12/19-20進行外卡賽，爭搶最後晉級八強席次，能仁家商複賽二度對戰高苑工商，最終以80比73搶下八強門票，締造連續22年晉級八強的紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9I7CV86P1p8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9I7CV86P1p8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 球員帶球突破，尋找進攻空檔，雙方你來我往，場上攻防節奏相當緊湊 。115學年度HBL高中籃球聯賽外卡賽事，能仁家商與高苑工商再度交手，雙方比分一路緊咬，始終沒有擴大分差，直到最後關鍵時刻，能仁家商穩住攻勢，成功以80比73拿下勝利 。
 
@@ -154,7 +204,7 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 屏東縣城鄉藝文交流協會將古典弦樂帶進山林，在三地門鄉舉辦「琴弓下的魔法」小提琴音樂會，由在地小提琴手及移動學校學員輪番演出，結合古典樂曲與原民音樂元素，讓悠揚琴聲在山林間迴盪，也展現部落音樂教育的成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FP_Gc5jwqVoY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/P_Gc5jwqVoY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 隨著琴弓輕輕拉動，悠揚的小提琴旋律在戶外廣場響起，這場以「琴弓下的魔法」為主題的音樂會，邀請三地門鄉小提琴手創館及移動學校學員共同演出，從古典樂曲到熟悉的流行歌曲，展現不同年齡層學習音樂的成果。
 
@@ -180,7 +230,7 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 東華大學阿美族知識研究中心再度舉辦文化知識論壇，活動中大量使用族語分享，對談有關Likakawa知識體系，展現當代的族群韌性，研究中心共同主持人也提到，整場活動的族群能量非常大，感受到滿滿的文化溫度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fuh73_jKRcDI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uh73_jKRcDI/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參與人員在一旁靜默肅立，這裡是東華大學阿美族知識研究中心舉辦的知識論壇，探討當代阿美族面臨的議題與挑戰 。
 
@@ -210,7 +260,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 在台東縣原住民族全人發展關懷協會積極爭取，以及部落長者殷切期盼下，台東縣東河鄉巴阿尼豐文健站終於正式成立，並舉行揭牌儀式，成為台東縣第116個文健站，為部落長者提供在地化的健康促進與照護服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOlHzaoe6V88%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OlHzaoe6V88/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 東河鄉巴阿尼豐文化健康站，在原民會、縣府及與會來賓共同揭牌下正式成立，成為台東縣第116個文健站，實現部落長者長久以來的期待。
 
@@ -236,7 +286,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 歲末年終，台東長濱大俱來、真柄及樟原三個部落文健站，聯合舉辦「三站共行、山海共好」年度成果展，透過聯合展演與成果分享，展現長輩們一年來在文健站的學習成果，也藉由跨部落交流，促進彼此情誼，呈現部落文化與長者照顧結合的豐碩成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FELdDf4aKqSw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ELdDf4aKqSw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 熱力舞動，展現活力！長濱鄉大俱來、真柄及樟原三個部落文化健康站，聯合舉辦年終「三站共行、山海共好」成果展，各文健站輪番帶來舞蹈及健康操演出，展現長輩們平時學習的成果與活力。除了動態展演，現場也展出長輩們製作的各式手工藝品，其中大俱來文健站的月桃編織帽子及手提包，精緻的手工吸引不少人目光。
 
@@ -264,7 +314,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 一場排灣族傳統婚禮，從提親、下聘到迎娶，不只是兩個人的婚事，更是家族甚至部落之間的大事。這次桃園市舉辦的排灣族婚禮文化展演，特別還原屏東縣泰武鄉比優瑪部落的傳統婚禮，帶領民眾認識繁複的婚禮儀式，以及每項禮俗背後的文化意涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJl7lWqpaWhY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Jl7lWqpaWhY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 陶甕、琉璃珠、禮刀，就連鍋子和農耕用具，都成了婚禮上的聘禮，而且每一件物品都有不同的文化意涵。像是農耕用具，象徵男方有能力養起一個家庭，鍋子則有婚後共同生活的意思。
 
@@ -292,7 +342,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 在都市裡也能看見排灣族傳統婚禮！桃園市原民局12/19在市立圖書館總館戶外草坪，舉辦排灣族婚禮文化體驗活動，從傳統婚禮儀式、服飾到婚宴飲食，讓民眾化身婚禮賓客，近距離認識排灣族的婚俗文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FytnRECqCgN0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ytnRECqCgN0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 穿上華麗的排灣族傳統服飾，在親友見證和祝福下進行婚禮儀式，一道道講究的傳統禮俗，也吸引不少民眾。但這裡不是部落，而是在桃園市立圖書館外的草坪。
 
@@ -318,7 +368,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 新竹縣五峰鄉清泉溫泉會館在12/19正式重新啟用，鄉公所同步推出為期三個月的免費試營運，希望結合泡湯體驗與部落文化，為山城觀光注入新動能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fdq4CCyqdT6c%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dq4CCyqdT6c/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 新竹縣五峰鄉清泉溫泉會館19號正式重啟，推出三個月的免費試營運，吸引不少民眾上山搶先體驗。鄉公所表示，希望透過溫泉會館重新開放，讓遊客不只能享受山林湯泉，還能進一步走進部落、帶動地方產業。
 
@@ -342,7 +392,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 為了守住傳統領域的生態與文化，臺東成功鎮重安部落共管計畫和政府一起管理山林與海域。18日部落舉辦《都威溪流域調查》成果展，除了秀出豐富的生態紀錄，也希望藉此帶動地方產業，吸引年輕人回鄉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRuOu3QJa0DE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/RuOu3QJa0DE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 重安部落透過簡報分享都威溪的生態成果，調查發現這裡不僅有鰕虎、沼蝦、毛蟹，出海口甚至還能看到海龍，岸上的野生動物也不少，像是臺灣野豬、食蟹獴、麝香貓，還有臺灣野山羊，生態相當豐富 。
 
@@ -372,7 +422,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 隨著AI逐漸被企業運用，勞工開始擔心自己的勞動權益會不會受到AI影響。對此，勞動部發布勞權保障指引，除了要避免就業歧視及侵害勞工隱私，也強調企業不能單純以導入AI為由解僱員工。不過，由於這次指引並未增加新的法定義務，勞工代表也呼籲政府應訂定更具體的規範，保障勞工的就業權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwLnMd-apfHY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wLnMd-apfHY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 過去企業招募員工，要花不少時間做履歷篩選，現在透過AI就能快速完成。不過，當AI運用在員工考核或人力調整上，勞工的權益怎麼保障？勞動部12/15發布《雇主運用人工智慧之勞動權益保障指引》，除了要避免AI造成就業歧視、侵害勞工隱私及影響職場安全，也強調不論是錄取、升遷還是解僱員工，AI都只能提供建議，最後還是要由人來做決定。
 
@@ -394,7 +444,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 國人平均年薪衝破80萬元，創歷史新高，而原住民族的失業率也幾乎追平全國，但數據看似亮眼，回到現實生活，族人朋友有感嗎，再加上今年企業開始導入AI，族人的就業環境會不會有什麼變化，透過數據，帶您來一起看看。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F02lzViVuOBQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/02lzViVuOBQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 在這大缺工時代，各位族人朋友都有找到自己理想的工作嗎，根據最新勞動部資料，原住民族的失業率，也幾乎追上全國，只差0.09個百分點，看起來差不多，但是我們把原民會最新的就業調查，跟主計總處的全國數據放在一起，其實是兩回事，首先來看最直接的月薪，原住民族平均月薪大概是3萬6千多，而全體國人卻有5萬元左右，中間就差了1萬3，如果單看原住民女性，平均月薪更只有3萬3，而且這還只是帳面，主計總處算的總薪資，還包含科技業、金融業的年終還有分紅，平均年薪更是衝破了80萬，這樣一來一回算下來，族人跟全體國人的年收入，其實差距有25到30萬以上。
 
@@ -414,7 +464,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 歌手温嵐走過病痛考驗、以健康姿態重新出發，睽違十年帶著全新專輯《特有．種》回歸歌壇。發片記者會上，除了温嵐與主持人桑布伊有趣的原式互動之外，活動尾聲，温嵐的媽媽更親自準備烤乳豬現身祝福，為這場發片記者會增添滿滿的感動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuObRtvn13PE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uObRtvn13PE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 熟悉的歌聲再次響起，歌手温嵐在記者會上獻唱新歌〈去遠方走走〉。睽違十年推出全新專輯《特有．種》，專輯名稱象徵每個人都有獨特的特質與優勢，不需要隨波逐流。這張專輯不同於過去的音樂風格，將各族群古謠及傳統樂器都融入歌曲，展現族群特色，讓流行音樂有了更多的文化底蘊。
 
@@ -440,7 +490,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 全國語文競賽原住民族語讀者劇場，12/20在基隆市立明德國中登場。各地參賽學生透過族語朗讀和角色演出，展現平時學習成果，還得當場用族語回答評審的問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFyB3m5aO9PE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FyB3m5aO9PE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 學生們用宏亮的聲音，依照劇本角色，一人接著一句，用撒奇萊雅族語朗讀對白。準備站上全國賽舞臺，三人把握賽前時間，在休息區認真練習。
 
@@ -476,7 +526,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 台東鳳梨釋迦進入盛產季，外銷版圖大躍進，不僅拿下加拿大144公噸的大單，歐盟市場也傳來開放喜訊，國內行銷則由台北市政府率先預購2000箱禮盒暖身，希望多管齊下，推升冬季買氣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FswKsXcpHfnM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/swKsXcpHfnM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 將鮮奶和鳳梨釋迦一起打成奶昔，還有用鮮果做成的甜點，以及首次亮相的鳳梨釋迦小米酒，台東鳳梨釋迦進入盛產期，縣府19日舉辦推廣記者會，除了展示新的加工產品，更宣布已有在地業者接獲加拿大15個貨櫃、約144公噸的鮮果海運訂單，相較近5年來，每年僅約10到20公噸的銷量，今年大幅躍進，負責外銷的合作社強調，是多年嘗試調整的成果。
 
@@ -500,7 +550,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 跨年倒數，台東迎來強力卡司，帶動市區跨年夜訂房逼近9成，周邊原鄉民宿也幾乎客滿。不過外界卻質疑跨年連假房價過高，台東縣政府也啟動專案稽查，雖然沒發現惡意哄抬，但同步公布了75家列管中的未合法民宿，提醒民眾訂房前務必張大眼睛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKGnKPnZutRo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KGnKPnZutRo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 遊客舒服的泡湯，感受東部悠閒的旅遊生活，冬季旅遊淡季，有不少團體趁飯店便宜來台東旅遊，而年底跨年期間台東訂房率超過9成，部分還有空房的旅宿，跨年住兩晚房價超過1萬5千元，部分遊客認為偏高。
 
@@ -524,7 +574,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 為加強原民族語傳承，南投原民處今年已辦理四次甄選，招募族語保母，並且透過每個月的獎勵金補助，鼓勵長輩以全族語照顧家中孩童，此外原民處也再次強調，鼓勵南投縣內會說族語，家中又有小孩的長輩能踴躍參與，共同加入族語保母計畫，一起穩固母語傳承的永續發展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FefZqO7Q4nuU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/efZqO7Q4nuU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 南投縣有賽德克、泰雅、布農、邵族以及鄒族等五個族群，更是賽德克、泰雅、布農以及邵語的發祥地，因此縣府原民處致力推動族語保母計畫已有十多年，透過每個月的獎勵金，鼓勵族語保母以全族語照顧0至6歲的兒童，讓孩子在生活中自然學母語，並從小建立對族群文化的認同。
 
@@ -546,7 +596,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 透過歌聲分享生命故事，也在舞臺上尋找自我。弘光科技大學原資中心舉辦歌唱比賽，讓學生透過音樂展現個人特色，並結合跨校文化交流及學生展演，讓原住民族青年在音樂與文化互動中，展現多元的文化樣貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVa_EkQAyQws%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Va_EkQAyQws/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 隨著旋律唱出歌曲中的情感，參賽學生輪番登臺，以抒情歌曲展現歌唱實力，從聲音表現到情緒詮釋，透過歌聲傳達歌曲所蘊含的情感 。弘光科大原資源中心舉辦《原森帶－獵尋最強音》歌唱比賽，讓學生有機會站上舞臺，展現自我 。
 
@@ -572,7 +622,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 今年南投仁愛鄉賽德克年祭，12/19在春陽部落櫻花步道廣場盛大展開，一早族人依循傳統進行各項祭祖儀式後，隨即也展開各村校傳統樂舞及歌謠展演，年祭不僅是族人相聚的重要時刻，更承載著對祖先智慧的敬重與傳統文化的認同，同時更是展現賽德克族，獨特的民族特色與部落生命力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fdv0Iy-HXaRA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dv0Iy-HXaRA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 祭司帶領全體與會的賽德克族人，進行祭天祭祖靈的祈福儀式，隨後再帶領孩童進入傳統屋內分送食物，來象徵豐收與分享的傳統美德，一年一度的賽德克族年祭，12/19在南投仁愛鄉春陽部落盛大展開。
 
@@ -598,7 +648,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 每年12月底到隔年1月，是台東卑南族各部落的歲時祭儀期間。其中台東市南王普悠瑪（puyuma）部落的「少年祭」也率先在12/18晚上開始，青少年們不畏低溫打赤膊、臉抹炭灰，挨家挨戶驅邪除穢，隔天更透過「刺草猴」儀式，展現服從紀律，也為接下來的「大獵祭」揭開序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnikYWi_uJeo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nikYWi_uJeo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 頂著低溫打著赤膊，少年們臉上抹滿炭灰，手持芭蕉葉衝進家中，台東南王puyuma部落12/18晚上舉行（semimusimu）少年祭年終除穢儀式，希望以傳統方式將過去的霉運與晦氣通通掃出門外。
 
@@ -622,7 +672,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 高雄那瑪夏原住民文物館12/19舉辦「土與火的記憶」李文廣陶藝展，展出那瑪夏在地工藝師李文廣，以八部合音為靈感的陶藝作品，並分享創作歷程與陶藝文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FL4lxsLu_BaE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/L4lxsLu_BaE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 布農族陶藝師李文廣，將陶壺贈送給文物館。高雄那瑪夏原住民文物館，12/19舉辦「土與火的記憶李文廣陶藝展」，展出多件以布農文化為創作靈感的陶藝作品，包括布農族八部合音，以及雲豹、台灣黑熊等意象。
 
@@ -644,7 +694,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 聖誕節即將到來，花蓮縣豐濱鄉公所12/18舉辦115年「點亮豐濱！族語詩歌高聲唱耶誕嘉年華暨文化健康站成果展」，結合族語詩歌展演、教會耶誕布置競賽、文化健康站年度成果展，以及音樂演出、園遊市集和歲末摸彩等多元活動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FG9U0ACwGPH4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/G9U0ACwGPH4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 豐濱鄉耶誕嘉年華晚會熱鬧登場，活動特別邀請基督教港口教會、豐富天主堂及噶瑪蘭教會帶來溫馨的詩歌展演，以不同族群語言唱出對耶誕節的祝福。同時還有豐濱國中K-POP組曲演出，以及多位歌手接力獻唱，現場充滿歡樂與節慶氣氛。
 
@@ -672,7 +722,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 花蓮瑞穗國中12/18舉行兩年一度的運動會，許多家長也暫時放下手邊的工作參與活動，給孩子們大大的支持。由於該校目前也是原民重點學校之一，學校也將許多原民元素加入在流程當中，展現校內多元族群的文化樣貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E7%91%9E%E7%A9%97%E5%9C%8B%E4%B8%AD%E9%81%8B%E5%8B%95%E6%9C%83-%E8%9E%8D%E5%85%A5%E5%8E%9F%E6%B0%91%E5%85%83%E7%B4%A0%E5%B1%95%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E7%91%9E%E7%A9%97%E5%9C%8B%E4%B8%AD%E9%81%8B%E5%8B%95%E6%9C%83-%E8%9E%8D%E5%85%A5%E5%8E%9F%E6%B0%91%E5%85%83%E7%B4%A0%E5%B1%95%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96.jpg?w=800&ssl=1&quality=75"></div>
 
 起點裁判鳴槍，選手們齊力向前衝刺，爭取100公尺冠軍的榮譽，瑞穗國中舉行兩年一度的村校運動會，現場齊聚校內師生之外，許多家長也特別撥空參加，為孩子們加油鼓勵。
 
@@ -698,7 +748,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 冷氣團南下，今天晚間開始會明顯降溫，尤其明天到下周二最低溫可能會降到十度以下，因此晚歸的族人朋友們，記得多帶件外套，做好保暖！天氣變化快速，有時白天暖、早晚卻偏涼，有時氣溫說降就降。面對多變的冬季氣候，不同氣溫該怎麼穿衣保暖，家中長者與心血管患者又該注意哪些細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_lBJcFHH-wQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_lBJcFHH-wQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 明明已經12月了，但天氣還是忽冷忽熱，讓人出門真的很難穿衣服，其實只要針對不同氣溫變化，調整穿衣與保暖方式就能輕鬆應對。
 
@@ -718,7 +768,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中今天（17）下午對上宜蘭高商，靠著高壓防守，多次製造對手失誤，並透過快速攻守轉換拉開比分，終場以71比23拿下勝利，迎來預賽三連勝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fpip13kZ5T_4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/pip13kZ5T_4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 看準時機抄掉對手傳球，隨即發動快攻，一路殺進禁區，一個精準的背後傳球，助攻隊友得分，南澳高中展現快節奏的球風 。
 
@@ -748,7 +798,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 原本為了幫家人準備「原住民自製獵槍安全教育訓練」的測驗，沒想到意外成為更多族人的學習工具。兩位原住民青年運用資訊專長，自主將紙本題庫轉化成線上模擬測驗網站，讓族人拿起手機就能練習，也希望透過數位工具，讓獵槍安全知識更容易學習。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E7%8D%B5%E6%A7%8D%E7%B4%99%E6%9C%AC%E9%A1%8C%E5%BA%AB%E6%95%B8%E4%BD%8D%E5%8C%96-%E5%8E%9F%E6%B0%91%E9%9D%92%E5%B9%B4%E6%9E%B6%E7%B6%B2%E7%B7%9A%E4%B8%8A%E7%B7%B4%E7%BF%92.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E7%8D%B5%E6%A7%8D%E7%B4%99%E6%9C%AC%E9%A1%8C%E5%BA%AB%E6%95%B8%E4%BD%8D%E5%8C%96-%E5%8E%9F%E6%B0%91%E9%9D%92%E5%B9%B4%E6%9E%B6%E7%B6%B2%E7%B7%9A%E4%B8%8A%E7%B7%B4%E7%BF%92.jpg?w=800&ssl=1&quality=75"></div>
 
 宜蘭縣大同鄉泰雅傳統狩獵文化協會理事長 董駿森：「授權主管機關審查指定自然保護區的法律是 1（A） 《國家公園法》 B 《文化資產保存法》 C 野生動物保護（育）法 D 《動物保護法》 B 答對了。」
 
@@ -798,7 +848,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 讓族語學習更加日常，原語會12/18發布族語線上辭典APP，介面專為手機操作優化，還附延伸學習的功能。就是系統會依照使用者的搜尋紀錄，推播相關聯的詞彙，原語會也表示未來持續加速42語詞彙擴編，讓族語變成日常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6jxfdGuAdkE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/6jxfdGuAdkE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 互動答題得分歡呼，原語會12/18舉辦原住民族語言線上辭典APP發表會。APP聚焦AI智慧詞彙推薦，會依照使用者搜尋紀錄等，主動推播關聯詞彙，還能將詞彙收藏分類，並推出離線下載的功能，民眾在沒有網路的狀態下，也能使用。
 
@@ -822,7 +872,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 近期氣溫變化大，流感疫情不容輕忽，嘉義縣阿里山鄉衛生所提醒民眾，應儘早接種流感疫苗。而今年阿里山鄉疫苗接種情形良好，不只長輩、小孩，青壯年接種意願也逐漸提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fvjny6l_gBM0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vjny6l_gBM0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 全台近日氣溫變化大，擔心流感疫情在部落升溫，嘉義阿里山鄉衛生所提醒民眾，應及早接種流感疫苗，衛生所也統計目前疫苗接種率學生族群達96%，65歲以上長者也有57%，接種狀況良好人數也持續增加。
 
@@ -846,7 +896,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 為了打造「健康台灣」，政府訂下目標，希望在2032年國人平均餘命能提高到82歲。不過，根據內政部統計，113年原住民族的平均餘命只有73.23歲，加上族人在部分疾病的死亡率也明顯高於全國平均。為了改善族人健康，政府推出「原住民族健康韌性國家行動計畫」，規劃未來4年投入295億元，不過這筆經費將用在哪？又能為族人帶來哪些改變？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FekdnslMMNfY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ekdnslMMNfY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 「原住民族健康韌性國家行動計畫」。相信不少族人有這樣的經驗，平常在部落如果身體不舒服，簡單一點就是到附近衛生所看病、拿藥，但如果是大病或要進一步做檢查，可能就要到遠一點的大醫院，然而，部落到市區的交通往往就要花上一、兩個小時，光是交通就是一筆不小的負擔。
 
@@ -880,7 +930,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 下週當選的地方縣市首長及相關公職人員就要正式走馬上任。在立法院內共有八位立委當選地方首長，隨著職務的異動，他們的立委缺額也將在明(116)年三月前舉辦補選。不過補選都還沒開始，國民黨立法院黨團已早早呼籲2028總統人選儘快出爐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcLM6uow3W44%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/cLM6uow3W44/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 下週12/25新任地方首長就職，準備轉換職位的立委12/18在立院發表臨別感言。九合一選舉過後，分別有何欣純、蔡易餘、王美惠、陳亭妃、賴瑞隆、劉建國、陳素月，以及國民黨立委陳玉珍當選地方首長。而這些職位空缺，明年三月前就要舉辦補選。
 
@@ -904,7 +954,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 *2026-12-18 11:04｜更新：2026-12-18 11:35｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOrjvjaoGsag%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OrjvjaoGsag/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 無黨籍花蓮縣長候選人張峻在律師的陪同下前往花蓮地檢署，對花蓮選委會及游淑貞分別提出選舉無效及當選無效之訴，同時提出妨害投票、違反《選罷法》等刑事告訴 。
 
@@ -926,7 +976,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 娜麓灣樂舞劇團展演雅美達悟族歌舞，引發文化挪用爭議，蘭嶼族人質疑演出未獲充分授權、缺乏文化尊重，雖然舞團回應正建立部落合意機制，但事件也點出傳統智慧創作，在尚未完成專用權登記前，所面臨的法律保護漏洞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUBOziL8GZ7o%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UBOziL8GZ7o/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 娜麓灣樂舞劇團近期前往海委會活動中展演雅美達悟族歌舞，由於演出內容與呈現方式，被質疑未經部落充分授權，也缺乏對族群文化的理解，隨即引發蘭嶼族人強烈不滿，認為自身文化未受到應有的尊重，而舞團過去就曾因演出涉及不同族群的傳統文化，多次引發文化挪用爭議。
 
@@ -954,7 +1004,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 台中市和平區圖書館推動佳陽部落歷史人文調查，透過耆老口述、田野訪查及歷史文獻蒐集，梳理部落發展與遷移歷程，也重新看見佳陽在梨山地區歷史中的重要角色，並透過成果分享，保存部落歷史，讓部落故事持續傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDPkSZF7eBpU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/DPkSZF7eBpU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 泰雅族傳統樂舞演出，透過歌聲與舞步展現部落文化，也為佳陽部落歷史人文調查成果發表會增添文化傳承的意義。由台中市和平區圖書館舉辦，透過田野調查、耆老口述，以及歷史文獻蒐集，讓部落的故事可以世代共享，延續文化記憶。
 
@@ -980,7 +1030,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 國民法官制度上路邁入第三年，立法院司法及法制委員會今天（17）針對制度運作情形進行討論。立委林倩綺指出，國民法官案件轉回一般審判程序的比例逐年攀升，質疑制度適用標準是否過於寬鬆，也關注涉及國家安全的案件，是否適合交由國民法官參與審理。相關制度如何兼顧審判效能與案件性質，成為這次討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmyvDs7dhWgg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/myvDs7dhWgg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 國民法官制度上路至今邁入第三年，但案件轉回一般審判程序的比例卻逐年增加 。國民黨立委林倩綺17日指出，轉軌率已從112年的14%，增加到114年的42%，質疑制度適用標準是否過於寬鬆，要求司法院檢討轉軌條件，建立成效追蹤機制 。
 
@@ -1002,7 +1052,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 過去，高一生家族的生命故事曾透過報章雜誌、電影及歌舞展演等不同形式呈現，這次則首度以漫畫形式，聚焦高菊花的人生經歷。新書《誰在深邃處吟唱》以虛實交錯的方式，描繪高菊花從快樂童年到經歷白色恐怖的生命歷程，也讓家屬有機會重新面對過去，期盼透過新書出版，讓更多人認識這段歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJX8IrK2tZD4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/JX8IrK2tZD4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 透過漫畫形式，記錄白色恐怖受難者遺族高菊花的生命故事。新書《誰在深邃處吟唱》發表會上，高菊花家屬親自現身分享，家庭故事首次以漫畫呈現，讓家屬感到新鮮，也有不同的感受。
 
@@ -1028,7 +1078,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 為了迎接明年農曆新年，原視12/17錄製新春特別節目《Nga'ay ho！叔叔請客！Picaferan開桌了》，邀請戲劇《往Picaferan的路上》的演員們齊聚一堂，提前圍爐過新年，展現戲裡戲外的好交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKucbIbFrJB8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/KucbIbFrJB8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 終於有機會坐下來好好吃頓飯 。原視戲劇《往Picaferan的路上》演員民雄、黃莉，這回化身主持人，邀請同劇組的范逸臣、是元介、張本渝、小薰及Sakinu，齊聚一堂，錄製原視新春特別節目 。
 
@@ -1058,7 +1108,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 迎接即將到來的聖誕佳節，台東縣金峰鄉聖誕點燈活動，今年在賓茂國中舉行，邀集不同鄉鎮、不同宗派的教會共同參與，除了歌舞表演、義賣園遊會及親子趣味競賽，晚間也透過敬拜讚美及點燈儀式，凝聚部落情感，傳遞聖誕節歡慶救主誕生的喜悅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIHAfOJNHxkE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/IHAfOJNHxkE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 教友們隨著輕快的音樂節奏熱情舞動，小朋友也帶來活潑可愛的舞蹈表演，為聖誕佳節增添歡樂氣氛。金峰鄉聖誕點燈活動，邀集南迴地區各教會共同參與，除了歌舞表演，也規劃義賣園遊會及親子趣味競賽，透過跨鄉鎮、跨教派的合作，傳遞聖誕節救主誕生的歡慶喜悅。
 
@@ -1080,7 +1130,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 聖誕佳節即將到來，為了提供923堰塞湖受災的中繼屋住戶們一個溫馨過節的氣氛，光復鄉青年結合各項資源自主籌劃晚會提前舉辦，除了陪伴受災民眾回顧今年的歷程，同時祝福明年一切順遂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgFdFZYAtXKw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gFdFZYAtXKw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 眾人手持小蠟燭一同齊唱《平安夜》，迎接即將到來的聖誕佳節，現場充滿溫馨氣氛 。為了給中繼屋的受災民眾們加油打氣，Sakafiyaw工作站結合各界資源，舉辦聖誕晚會，將愛與溫暖帶給每一位住戶 。
 
@@ -1106,7 +1156,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 南投信義鄉久美國小施行民族教育已邁入第八年，為了復振布農族傳統文化，以及找回過去各項祭祀文化的記憶，特地舉辦目前部落裡顯少看見的下倉祭，希望藉此讓每位學生融會貫通各個祭祀儀的內涵，也讓學生深化對布農傳統文化的學習。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqJmzd835QHA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/qJmzd835QHA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 布農族在過去傳統生活裡，依循節氣在每個季節都有相對應的祭祀儀式，其中像是大家耳熟能詳的進倉祭，但進倉祭之後到播種祭之前，其實還有一個下倉祭，但目前在部落已不多見 。
 
@@ -1132,7 +1182,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 這個周末高中和大學籃球聯賽都非常熱鬧，HBL男子組 12 強複賽進入白熱化階段，各隊小將頂著換血壓力，力拚八強門票。而去年在高中舞臺發光發熱的原民學長們，升上 UBA 大學聯賽後也立刻站穩主力、大放異彩。最新戰況與原民好手表現，由記者Aitan為大家整理報導。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBAYpAX-GTWw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BAYpAX-GTWw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 帶大家了解這個禮拜學生籃球最高殿堂 HBL 戰況進入白熱化。
 
@@ -1154,7 +1204,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 *2026-12-17 11:23｜更新：2026-12-17 11:42｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6eoo9Xc4xTk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/6eoo9Xc4xTk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 在耆老悠揚的歌聲中，族人齊聚一堂，為新落成的泰雅獵人傳統家屋祈福，見證部落文化傳承的重要時刻 。
 
@@ -1182,7 +1232,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 來自法國的中研院學者齊莉莎，34年前因學術研究走入台灣部落，一路記錄下珍貴的族語資料，後來更進一步投入瀕危語言搶救與數位保存，長年貢獻讓她獲頒「行政院傑出科技貢獻獎」肯定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdN8m1rbnZps%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dN8m1rbnZps/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 從行政院長手中接過獎座，全場響起熱烈掌聲。今年行政院傑出科技貢獻獎共有32個推薦案角逐，最終僅兩件脫穎而出。其中一位得獎者是來自法國、長年投入台灣南島語言研究的齊莉莎，不過頒獎典禮上，齊莉莎因故未能到場，由兒女代為上臺領獎並發表感言。
 
@@ -1204,7 +1254,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 學了多年族語，卻仍然不知道如何開口表達，是不少族語教師與學習者共同面臨的困境。為了突破過去以華語思維學習族語的模式，政大原住民族研究中心昨天（16）發表阿美語、布農語及賽德克語進階教材，期盼從族人原有的語言思維出發，調整族語教學方式，讓學習者不只是記住詞彙與語法，更能真正理解並運用族語。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xzlmaF3leI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_xzlmaF3leI/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 歷經兩年的編輯及試教，政大原住民族研究中心12/16舉辦原住民族語文進階教材編輯成果發表會。這次由教育部國教署委託編輯的秀姑巒阿美語、巒群布農語及德鹿谷賽德克語三套族語進階教材，編輯團隊除了重新檢視過去的教材內容，也希望改變以華語思維編寫的方式。
 
@@ -1226,7 +1276,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 *2026-12-17 11:12｜更新：2026-12-17 11:41｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCiC-l0Jub_g%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/CiC-l0Jub_g/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 搭飛機使用手機拍照也可能觸法，臺東地檢署今年偵辦一起違反民用航空法案件，兩名遊客搭乘德安航空蘭嶼飛往臺東班機時，竟公然使用手機拍攝，遭同機乘客檢舉，最終檢方各罰2萬元並以緩起訴結案 。
 
@@ -1241,55 +1291,3 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 德安航空也表示，由於飛往蘭嶼離島的機型沒有原廠抗3C干擾認證，為了飛航安全，也呼籲遊客在飛行中全程禁用手機和3C產品，避免違規受罰 。
 
 標籤：生活
-
-
----
-### 台東豐榮、豐樂一期剪綵 居民盼納部落意見
-
-*2026-12-17 11:10｜更新：2026-12-17 11:32｜王景涵/數位編輯*
-
-東縣政府耗時11年，完成豐榮、豐樂區段以及馬當部落周邊共11.7公頃的土地徵收，並在12/16舉行第一期工程剪綵儀式，園區內除了規劃防災滯洪池、消防分隊與社會住宅，也興建了馬當部落聚會所，不過面對未來的第二期開發，當地族人期盼都市規劃能保留部落原本風貌，並納入更多部落意見。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fj8Ui8yvifos%2Fhqdefault.jpg&q=75"></div>
-
-耗時長達11年，台東縣政府終於完成豐榮、豐樂區段以及台東馬當部落附近約11.7公頃的土地徵收，12/16舉辦剪綵儀式，而目前徵收區段已完成道路、停車場、滯洪池和消防分隊，以及馬當部落聚會所等公共設施，並納入廉政平臺避免土地炒作，未來還會從7.4公頃住宅區中，規劃300多戶社會住宅，紓解舊市區擁擠的空間。
-
-台東縣地政處長 沈碧恕：「整個區域完成以後，它不但可以紓解市區的人口壓力，另外因為它兼具防災功能，將來我們面對天災的時候，會有更多的韌性。」
-
-台東市豐盛里長 邱涵：「這地方除了馬當聚會所之外，族人的期待，還有我們的大豐消防分隊，也是我們整個消防的核心。」
-
-這項區段徵收案2015年開始啟動，期間歷經工程流標10次才完成，未來還有第二期的工程，當地族人也希望未來的都市規劃，能更貼近部落需求。
-
-馬當部落傳統領袖 陽昇宏：「當時是因為經費不足，所以把工程分為兩期，目前看到的是第一期工程，第二期就是希望接棒的吳秀華縣長，能夠繼續。」
-
-馬當部落居民 陽小姐：「如果後來把它規劃成大樓的話，這邊就會變得比較都市化，原本被保留的原樣，可能就少了一些那種感覺。」
-
-族人建議未來的都市規劃，應納入部落意見，而縣府表示，未來會加強與民眾溝通，讓台東市區空間的發展，更符合市民的需要。
-
-標籤：原鄉
-
-
----
-### 花75線邊坡復建完工 花縣府辦謝土典禮
-
-*2026-12-17 11:08｜更新：2026-12-17 11:31｜王景涵/數位編輯*
-
-連接卓溪鄉與富里鄉的重要道路「花75線16K」，上方邊坡災後復建工程已順利完工，花蓮縣政府特別舉行謝土典禮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbdrpNo_Vmbo%2Fhqdefault.jpg&q=75"></div>
-
-竣工謝土典禮，部落族人帶來的阿美族舞蹈，特別為典禮增添熱鬧氣氛。連接卓溪鄉與富里鄉的重要道路「花75線16K+540」上方邊坡，受到小犬颱風重創，經過工程團隊積極復建，如今已經順利完工，花蓮縣政府特別舉行謝土典禮，宣告道路恢復正常通行。
-
-施工團隊工程設計師：「因為112年10月3日的小犬颱風，帶來豐沛的雨量，短時間的強降雨，造成我們邊坡即時性的沖刷，因為這個地區它先前土質的狀況，造成坡面流失，而造成坍塌無法通行。」
-
-花75線16K+540上方邊坡，因小犬颱風帶來的強降雨，造成嚴重崩塌、路基流失及道路排水系統受損，導致富里鄉明里社區與卓溪鄉石平社區之間的南北向交通中斷，不僅影響居民日常通行，也衝擊地方產業發展及觀光推動。工程團隊克服地形及環境限制，並歷經多次颱風考驗，透過邊坡穩定工程、監測系統、道路拓寬及排水設施改善等工程，逐步完成復建工作。
-
-花蓮縣長 徐榛蔚：「因為地形的不同，岩層的走向，還有水流怎麼引流導流，這些在在都考驗我們設計規劃的單位，還有施工團隊，更給花蓮縣政府有機會能夠把這些基礎建設做到更好，最好。」
-
-工程完工後，也讓地方居民感受到交通環境的改善，未來不僅能提升道路通行安全，也有助於地方觀光產業發展。
-
-卓溪鄉民代表會主席 李桂英：「在今年10月底的時候完工了，這一段時間我們也開始在通行的時候，我們部落裡面方便多了，而且它完工之後，這裡非常地漂亮，看起來更安全，而整條路更漂亮，剛好對我們石平部落，我們在做遊程這個也對我們有大大的收益。」
-
-這項復建工程總經費約1億5,600萬元，如今如期完工，並正式解除交通管制、恢復雙線通車，讓居民重新恢復便捷的交通往來，也為地方產業及觀光發展提供更安全的道路環境。
-
-標籤：交通
