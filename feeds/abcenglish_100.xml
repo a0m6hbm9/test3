@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-20T22:39:07+00:00</updated>
+  <updated>2026-12-20T23:13:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008</id>
+    <title>Retired octogenarian accountant enjoying second innings driving bobcats</title>
+    <updated>2026-12-20T23:13:50+00:00</updated>
+    <author>
+      <name>Olivia Thorn</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008"/>
+    <summary>The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="Agriculture"/>
+    <published>2026-12-20T23:13:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494</id>
     <title>Farmer who is 'not the best swimmer' becomes first to conquer Darling River</title>
@@ -63,7 +78,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976</id>
-    <title>Remote drug seizures spike as police crack down on suppliers</title>
+    <title>Remote cocaine and meth seizures flow from Kimberley drugs crackdown</title>
     <updated>2026-12-20T22:03:33+00:00</updated>
     <author>
       <name>Rachel Jackson</name>
@@ -165,10 +180,10 @@
     <author>
       <name>Nelli Saarinen</name>
     </author>
-    <content type="html"><![CDATA[<p>The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
+    <content type="html"><![CDATA[<p>The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520"/>
-    <summary>The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.</summary>
+    <summary>The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.</summary>
     <category term="Royalty"/>
     <category term="Celebrations"/>
     <category term="Religious Festivals"/>
@@ -256,15 +271,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310</id>
-    <title>Live: ASX set to gain as Wall Street rally rolls on</title>
+    <title>Live: ASX higher as Wall Street rally rolls on</title>
     <updated>2026-12-20T20:06:25+00:00</updated>
     <author>
       <name>Stephen Letts</name>
     </author>
-    <content type="html"><![CDATA[<p>Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+    <content type="html"><![CDATA[<p>The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"/>
-    <summary>Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <summary>The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -350,7 +365,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522</id>
-    <title>Man United to spend Christmas at the bottom of the Premier League</title>
+    <title>Man United to spend Christmas at bottom of Premier League</title>
     <updated>2026-12-20T19:30:27+00:00</updated>
     <content type="html"><![CDATA[<p>Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.
 </p>]]></content>
@@ -363,7 +378,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322</id>
-    <title>Hopes traffic cones will restore 'devastated' fish habitat</title>
+    <title>Algal bloom-destroyed reefs revived with traffic cones</title>
     <updated>2026-12-20T19:10:23+00:00</updated>
     <author>
       <name>Rachael Merritt</name>
@@ -381,23 +396,5 @@
     <category term="Marine Biology"/>
     <category term="Fishing and Aquaculture Industry"/>
     <published>2026-12-20T19:10:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966</id>
-    <title>Revenge killing of police witness prompts family to push for review</title>
-    <updated>2026-12-20T19:07:29+00:00</updated>
-    <author>
-      <name>Josie Taylor and Charmaine Manuel</name>
-    </author>
-    <content type="html"><![CDATA[<p>Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966"/>
-    <summary>Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.</summary>
-    <category term="Crime"/>
-    <category term="Police"/>
-    <category term="Courts"/>
-    <category term="Justice System"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-20T19:07:29+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### Retired octogenarian accountant enjoying second innings driving bobcats
+
+*2026-12-20 23:13｜Olivia Thorn*
+
+The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.
+
+標籤：Rural and Remote Communities、Agriculture
+
+
+---
 ### Farmer who is 'not the best swimmer' becomes first to conquer Darling River
 
 *2026-12-20 22:39｜Bill Ormonde*
@@ -28,7 +38,7 @@ South Australians will endure hot days and warm nights leading up to Christmas, 
 
 
 ---
-### Remote drug seizures spike as police crack down on suppliers
+### Remote cocaine and meth seizures flow from Kimberley drugs crackdown
 
 *2026-12-20 22:03｜Rachel Jackson*
 
@@ -102,7 +112,7 @@ French skier Antoine Azzolin has surrendered the first World Cup podium of his c
 
 *2026-12-20 21:01｜Nelli Saarinen*
 
-The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
+The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
 
 標籤：Royalty、Celebrations、Religious Festivals
 
@@ -158,11 +168,11 @@ Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic 
 
 
 ---
-### Live: ASX set to gain as Wall Street rally rolls on
+### Live: ASX higher as Wall Street rally rolls on
 
 *2026-12-20 20:06｜Stephen Letts*
 
-Wall Street's strong rebound extended into a third session while the ASX is priced build on Friday's gain. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
@@ -218,7 +228,7 @@ The university research centre that helped exonerate Kathleen Folbigg has paused
 
 
 ---
-### Man United to spend Christmas at the bottom of the Premier League
+### Man United to spend Christmas at bottom of Premier League
 
 *2026-12-20 19:30*
 
@@ -228,20 +238,10 @@ Manchester United will spend Christmas at the bottom of the English Premier Leag
 
 
 ---
-### Hopes traffic cones will restore 'devastated' fish habitat
+### Algal bloom-destroyed reefs revived with traffic cones
 
 *2026-12-20 19:10｜Rachael Merritt*
 
 A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.
 
 標籤：Environmental Management、Oceans、Reefs、Fish、Algal Blooms、Environmental Impacts、Marine Biology、Fishing and Aquaculture Industry
-
-
----
-### Revenge killing of police witness prompts family to push for review
-
-*2026-12-20 19:07｜Josie Taylor and Charmaine Manuel*
-
-Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.
-
-標籤：Crime、Police、Courts、Justice System、Regional Communities

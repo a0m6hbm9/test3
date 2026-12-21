@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-21T06:11:00+08:00</updated>
+  <updated>2026-12-21T07:20:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,45 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882267-20261221.htm</id>
+    <title>強烈季候風信號取消</title>
+    <updated>2026-12-21T07:20:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-21 HKT 07:20
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882267_1_20261221072031.jpg&q=75"/>
+</p>
+<p align="center"><em>強烈季候風信號取消</em>
+</p>
+<p>強烈季候風信號在早上7時05分取消。 編輯：許敬軒
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882267-20261221.htm"/>
+    <summary>強烈季候風信號在早上7時05分取消。 編輯：許敬軒</summary>
+    <published>2026-12-21T07:20:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882266-20261221.htm</id>
+    <title>寒冷天氣警告生效　天文台錄得最低氣溫9.5度是入冬以來最低</title>
+    <updated>2026-12-21T07:18:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>寒冷天氣警告生效 天文台錄得最低氣溫9.5度是入冬以來最低
+</p>
+<p>2026-12-21 HKT 07:18
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882266_1_20261221071811.jpg&q=75"/>
+</p>
+<p>寒冷天氣警告生效。 截至早上6時半，天文台錄得最低氣溫9.5度，是入冬以來的最低紀錄。由於天朗氣清，新界部分地區輻射冷卻較為明顯，氣溫降至7度或以下。 天文台預測早上寒冷，新界嚴寒，高地氣溫顯著較低，並可能結冰。展望冬至早上仍然相當清涼，星期三及平安夜日間氣溫回升，聖誕節北風增強，氣溫逐漸下降，隨後一兩日逐步轉冷。 編輯：許敬軒
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882266-20261221.htm"/>
+    <summary>寒冷天氣警告生效。 截至早上6時半，天文台錄得最低氣溫9.5度，是入冬以來的最低紀錄。由於天朗氣清，新界部分地區輻射冷卻較為明顯，氣溫降至7度或以下。 天文台預測早上寒冷，新界嚴寒，高地氣溫顯著較低，並可能結冰。展望冬至早上仍然相當清涼，星...</summary>
+    <published>2026-12-21T07:18:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882260-20261221.htm</id>
     <title>美股本周3日半市　關注PCE物價指數等數據</title>
-    <updated>2026-12-21T06:11:00+08:00</updated>
+    <updated>2026-12-20T22:11:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美股本周3日半市 關注PCE物價指數等數據
@@ -33,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882259-20261221.htm</id>
     <title>截至清晨5時半　天文台錄得最低氣溫9.5度是入冬以來最低紀錄</title>
-    <updated>2026-12-21T05:52:00+08:00</updated>
+    <updated>2026-12-20T21:52:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>截至清晨5時半 天文台錄得最低氣溫9.5度是入冬以來最低紀錄
@@ -1921,41 +1957,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882140-20261219.htm"/>
     <summary>天文台早上11時45分發出寒冷天氣警告。 天文台同時發出特別天氣提示，表示一道冷鋒正橫過廣東沿岸，受其相關的強烈冬季季候風影響，本港今日天氣轉冷，北風增強及有雨。明日及星期一早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣...</summary>
     <published>2026-12-19T11:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm</id>
-    <title>屯門山景邨發生火警　100人疏散無人傷</title>
-    <updated>2026-12-20T07:52:43.018269+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-19 HKT 11:37
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882139_1_20261219115924.jpg&q=75"/>
-</p>
-<p>屯門山景邨早上發生火警，100人疏散，無人受傷。
-</p>
-<p>屯門山景邨早上發生火警，100人疏散，無人受傷。 警方早上7時半接報，指山景邨景富樓低座有單位發生火警，大約半小時後救熄，初步懷疑涉及嬰兒暖墊。 編輯：鍾慧儀
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm"/>
-    <summary>屯門山景邨早上發生火警，100人疏散，無人受傷。 警方早上7時半接報，指山景邨景富樓低座有單位發生火警，大約半小時後救熄，初步懷疑涉及嬰兒暖墊。 編輯：鍾慧儀</summary>
-    <published>2026-12-19T11:37:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882136-20261219.htm</id>
-    <title>李家超明日至下周二到北京述職</title>
-    <updated>2026-12-20T22:45:06.717884+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-19 HKT 11:04
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882136_1_20261219111434.jpg&q=75"/>
-</p>
-<p>李家超將於明日至下星期二到北京述職。（港台圖片）
-</p>
-<p>行政長官李家超將於明日至下星期二到北京述職，向國家領導人匯報香港各方面的最新情況。行政長官辦公室主任葉文娟將會隨行。 在李家超離港期間，由政務司司長陳國基署理行政長官職務。 編輯：鍾慧儀
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882136-20261219.htm"/>
-    <summary>行政長官李家超將於明日至下星期二到北京述職，向國家領導人匯報香港各方面的最新情況。行政長官辦公室主任葉文娟將會隨行。 在李家超離港期間，由政務司司長陳國基署理行政長官職務。 編輯：鍾慧儀</summary>
-    <published>2026-12-19T11:04:00+08:00</published>
   </entry>
 </feed>

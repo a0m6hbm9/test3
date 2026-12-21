@@ -190,27 +190,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Match of the Day
-
-*2026-12-20 23:05*
-
-Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.
-
-
----
 ### Man Utd bottom of the table at Christmas - what does history tell us?
 
 *2026-12-20 18:53*
 
 Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-
-
----
-### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
-
-*2026-12-20 21:04*
-
-Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
 
 
 ---
@@ -224,9 +208,25 @@ Reigning champions Arsenal hold on for a 3-2 win over Manchester United to resto
 ---
 ### Ipswich sack manager O'Neil after just six months
 
-*2026-12-20 20:18*
+*2026-12-20 22:54*
 
 Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
+
+
+---
+### Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary
+
+*2026-12-20 21:04*
+
+Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
+
+
+---
+### England still 'miles off' despite SA win - Root
+
+*2026-12-20 17:47*
+
+England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
 
 
 ---
@@ -238,8 +238,8 @@ Beau Greaves produces an incredible comeback to become the second woman to reach
 
 
 ---
-### England still 'miles off' despite SA win - Root
+### Arsenal eye winger Nusa as Arteta bids to boost attack
 
-*2026-12-20 17:47*
+*2026-12-20 21:30*
 
-England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.

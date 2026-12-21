@@ -72,7 +72,7 @@ The US vice president was heckled while speaking to young conservatives at a Tur
 
 *2026-12-20 10:16*
 
-This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.
+This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.
 
 標籤：News
 

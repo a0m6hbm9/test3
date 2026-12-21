@@ -320,35 +320,41 @@
 
 
 ---
-### 美參院通過晶片出口管制法案　眾院料於21日表決
+### 早安世界》台股今年飆近5萬點後急殺　史上最大漲跌點紀錄接連改寫
 
-*2026-12-21 01:30｜更新：2026-12-21 06:39｜陳昱婷*
+*2026-12-21 07:18｜更新：2026-12-21 07:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_82412357503_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261220%2F2000x1333_wmky_97053050209999_202612080048000000.jpg&q=75"></div><p align="center"><em>2026年台股走過史詩級多空震盪，接連創下史上單日最大漲跌點紀錄。（中央社檔案照片）</em></p>
 
-（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
+2026年台股走過史詩級多空震盪，受惠AI浪潮，指數一度飆高逼近5萬點，漲幅逾7成，隨著AI浮現投資疑慮，指數急轉直下再反彈，接連創下史上單日最大漲跌點紀錄。台股18日收在38437點，較高點回檔逾2成。分析指出，台股目前仍處於反彈結構，但短線預料將轉為區間震盪。AI相關利空仍是市場主要疑慮，若明年第1季企業獲利表現不如預期悲觀，後續市場修正可能轉為個股表現，而非全面性下跌。（ 看完整報導 ）
 
-法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
+雇主協會 要求終止不合理的政策成本轉嫁； 移工團體 呼籲正視外籍家庭看護工的低薪、過勞及休假權缺乏實質保障等問題，雙方20日分別在北車召開記者會。對此，勞動部提出4項作法，包括修法免除家庭雇主30天法定空窗期，衛福部也將透過 人力培訓 補足空窗期間照顧需求，預計明年1月與勞動部公布試辦方案，優先照顧重症家庭。勞動部強調，移工基本權益保障與家庭雇主照顧需求並非「單選題」。（ 看完整報導 ）
 
-這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
+華碩董事長施崇棠20日澄清，並無輝達對華碩暫停出貨一事。不過，華碩已針對東南亞D：1國家組別專案主動暫停出貨、進行申請核准，同時將產能優先供應歐美雲端客戶。另一方面，美國商務部18日將台灣長頴國際貿易公司列入 貿易黑名單 。美媒報導，AIT官員曾於6個月前透過外交電文示警，長頴是一個涉嫌走私輝達晶片網路的核心。截至發稿為止，長頴未回覆中央社詢問。（ 看完整報導 ）
 
-議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
+美國國會通過「2026年美國國家航空暨太空總署（NASA）授權法案」，要求NASA於法案生效後90天內，與美國國家海洋暨大氣總署及國務院協調，尋求與台灣擴大民用太空領域合作，項目包括大氣研究、衛星計畫、科學教育及互惠的太空研究與應用活動。法案後續將送交白宮，待美國總統川普簽署後生效。推動相關立法倡議的FAPA表示，台灣在先進製造領域的優勢，有助強化美國太空產業的供應鏈韌性。（ 看完整報導 ）
 
-如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"></div><p align="center"><em>加入好友</em></p>
 
-這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
+美國民主黨在11月期中選舉大勝，2027年起將掌握兩院各委員會主席職位，主導聽證會、調查，以及法案交付表決的議程。儘管總統川普仍握有法案的簽署與否決權，民主黨承諾，未來對川普的制衡力道將遠超過去兩年共和黨同黨議員的作為。民主黨計劃運用國會預算權影響川普對伊朗的決策，並加強對烏克蘭抵抗俄羅斯入侵的支援。此外，兩黨也都希望採取更多行動鞏固北約聯盟。（ 看完整報導 ）
 
-美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
+以色列前總理尼坦雅胡的支持者19日在第二大城特拉維夫示威，抗議新任總理艾森科特，活動演變為暴力衝突，造成29名員警受傷。尼坦雅胡稍早呼籲全國示威，並透過視訊敦促群眾持續抗爭，直到推翻艾森科特政府。他表示，將「在街頭及各個地方」對抗政敵領導的新政府，並抨擊艾森科特仰賴阿拉伯裔少數族群國會議員的支持。法新社記者估計，集會開始時約有7000至8000人到場。（ 看完整報導 ）
 
-這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
+法國各地民眾持續抗議生活成本高漲，耶誕前夕購物週末再度走上街頭。當局透過法院禁令，禁止抗議活動在巴黎、西南部波爾多及其他城市的市中心舉行，警方施放催淚瓦斯控制局勢並逮捕數百人。內政部數據顯示，全國約有7萬3000人參與抗議。分析師與企業高層表示，進一步動盪將在繁忙的購物週末重創商機。近期動亂畫面傳遍全球，也使法國各地商家面臨國際旅客減少。（ 看完整報導 ）
+
+富比世日前公布2027「30歲以下30位傑出人士」榜單，多位具有台灣背景的青年創業者入選。在AI熱潮之外，他們選擇從食品和美妝領域嶄露頭角。出生於台灣的劉泰恩將台灣人熟悉的QQ口感融入鬆餅粉；移民第二代Michele Chen則以媽媽的奶茶配方為靈感，研發不同口味的高蛋白粉，將熟悉的飲食文化帶進美國市場。Elina Wang則以2.5萬美元貸款創立美妝保養品牌，去年營收破千萬美元。（ 看完整報導 ）
+
+中央氣象署提醒，21日天氣持續受大陸冷氣團影響，上半天新北、桃園等5縣市要注意攝氏10度左右低溫。不過，整體水氣減少，僅大台北及宜蘭地區仍有局部短暫雨，桃園以北及東半部地區則有零星短暫雨。22日大陸冷氣團減弱，24日之前水氣逐日減少，預估25日耶誕節至27日將有下一波大陸冷氣團南下。（ 看完整報導 ）
+
+普發現金1萬元實際發放時程及方式仍待公告，刑事局提醒，歹徒可能傳送偽冒官方網站的釣魚連結，呼籲民眾謹記「不點擊不明連結」、「不提供個人及金融資料」、「不依指示操作ATM或網路銀行」防詐原則。另一方面， 國泰世華銀行 20日傳出資安異常事件，多名用戶表示收到非本人操作的身分驗證簡訊。國泰世華證實，偵測到網路銀行出現外部異常嘗試行為，已立即啟動安全應變機制，並於晚間強調，已成功阻擋攻擊來源侵入， 客戶帳戶及資料 安全無虞。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -358,15 +364,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
-
 
 ---
 ### 歐洲之星傳資安事件　強調客戶護照資料及密碼未外洩
 
-*2026-12-21 05:54｜陳昱婷*
+*2026-12-21 05:54｜更新：2026-12-21 07:32｜陳昱婷*
 
 歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1527_wmkn_96804569499359_0.jpg&q=75"></div><p align="center"><em>歐洲之星列車。（圖取自pixabay圖庫）</em></p>
 
 （中央社倫敦20日綜合外電報導）歐洲高速鐵路營運商歐洲之星（Eurostar）今天表示，一家供應商使用的App 17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。
 
@@ -377,6 +383,12 @@
 歐洲運輸業近期接連發生資安事件，瑞恩航空（Ryanair）、Jet2及維茲航空（Wizz Air）最近都曾通報客戶資料外洩事件。
 
 歐洲之星提醒客戶，對於涉及行程或要求提供付款、密碼及個資的可疑電子郵件、簡訊或電話，應提高警覺。（編譯：）1151221
+
+英國資安事件頻傳 核能所稱已控制並分階段復原
+
+第三方支付商遭駭 歐洲3大廉航逾57萬乘客個資外洩
+
+澳洲內政部遇網攻 暫關部分線上表單與入口網站
 
 ---
 
@@ -436,9 +448,11 @@
 
 
 ---
-### 國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係
+### 國會接連爆性不當行為醜聞　美參院修規禁議員與幕僚發生性關係
 
-*2026-12-21 03:59｜陳昱婷*
+*2026-12-21 03:59｜更新：2026-12-21 07:33｜陳昱婷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1500_wmky_05485577474312_202509040001000000.jpg&q=75"></div><p align="center"><em>美國聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。圖為美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓20日綜合外電報導）美國國會爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。
 
@@ -516,9 +530,53 @@
 
 
 ---
+### 美參院通過晶片出口管制法案　眾院料於21日表決
+
+*2026-12-21 01:30｜更新：2026-12-21 06:39｜陳昱婷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_82412357503_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。
+
+法新社報導，這項立法也引發華府盟友的疑慮，因為部分盟國可能受到擬議限制措施的影響。
+
+這些法案接下來必須獲得美國聯邦眾議院通過，才能正式成為法律，預計明天進行表決，但能否過關仍有變數。
+
+議員可採取行動的時間所剩不多，本屆國會會期將於本週耶誕假期前結束。
+
+如果聯邦眾議院未能在此之前通過這3項法案，11月期中選舉後新當選的議員明年1月初上任時，參議院將必須重新開始立法程序。
+
+這些擬議措施將收緊晶片出口管制，勢必會激怒北京當局。
+
+美國聯邦參議院此次表決，起因於輝達執行長黃仁勳捲入一樁婚外情醜聞，事件後續延燒，演變成一起疑似間諜案，也引發外界對晶片可能轉運至中國的疑慮。
+
+這項收緊出口限制的倡議獲得許多民主黨與共和黨議員支持，但與美國總統川普的立場背道而馳。川普一直將自己定位為美國晶片巨擘輝達及執行長黃仁勳的堅定捍衛者，而黃仁勳長期主張對中國開放晶片出口。（編譯： 陳昱婷 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦眾議院、聯邦參議院、輝達、黃仁勳、川普、中國
+
+
+---
 ### 亞青暨亞青少射箭賽　陳芳翊奪複合弓U21女子組金牌
 
-*2026-12-20 23:22｜陳容琛*
+*2026-12-20 23:22｜更新：2026-12-21 07:26｜陳容琛*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_5892738557694_0.jpg&q=75"></div><p align="center"><em>陳芳翊20日在亞洲青年暨青少年射箭錦標賽摘下複合弓U21女子組金牌。（圖取自facebook.com/ctaa701）</em></p>
 
 （中央社記者 陳容琛 台北20日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手陳芳翊今天在複合弓U21女子組金牌戰，以125比118擊敗印度女將普拉迪普，摘下個人金牌。
 
@@ -531,6 +589,8 @@
 林振賢認為，在不利於射箭的環境下比賽，同時是選手提升經驗的方式，尤其陳芳翊是新生代選手成績較為穩定的，期許她在體能、技術持續成長，加上增進天氣應變能力，「未來絕對大有可為。」
 
 另外，由名古屋亞運銅牌得主顏子翔領軍，搭配林翰霆、高誠恩組成的複合弓U21男團，今天則在金牌戰與強敵印度隊正面交鋒，儘管一開始落後4分，但台灣男團表現漸入佳境，最後以203比194獲勝拿到金牌。（編輯：陳正健）1151220
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1333_wmkn_4173531449768_0.jpg&q=75"></div><p align="center"><em>（圖取自facebook.com/ctaa701）</em></p>
 
 ---
 
@@ -595,38 +655,6 @@ Google、維基百科以及眾多海外網站被中國封鎖多年，在中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：維基百科、中國教育部、Google
-
-
----
-### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
-
-*2026-12-20 22:53｜江明晏*
-
-（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
-
-豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
-
-豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
-
-豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：病毒、網路攻擊、豐興
 
 
 ---
@@ -1520,6 +1548,38 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 
 
 ---
+### 豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩
+
+*2026-12-20 22:53｜江明晏*
+
+（中央社記者 江明晏 台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。
+
+豐興說明，資訊系統遭受網路攻擊，資安團隊立即啟動防禦機制及備援作業，並與外部資訊技術專業人員共同合作處理。經全面檢視評估，目前未發現資料外洩或營運受重大影響跡象，後續將持續加強資訊安全監控與管理。
+
+豐興指出，在病毒尚未排除前，部分作業需改用人工處理，會影響作業速度，目前評估對公司營運無重大影響。
+
+豐興強調，已於第一時間啟動資安防禦，並對網路攻擊進行清查，亦同步持續檢視與提升網路及資訊基礎架構安全控管，以確保資訊安全。（編輯：林克倫）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：病毒、網路攻擊、豐興
+
+
+---
 ### 泰鼎-KY泰國一廠火災　1小時內撲滅無人傷亡
 
 *2026-12-20 22:50｜江明晏*
@@ -1943,35 +2003,3 @@ G20峰會於14、15日在美國邁阿密舉行。峰會會場上，會議主席�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
-
-
----
-### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
-
-*2026-12-18 20:27*
-
-機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
-
-竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：竣邦-KY、越南、Ltd.

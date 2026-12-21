@@ -1,3 +1,127 @@
+### Ipswich sack manager Gary O'Neil
+
+*2026-12-21 07:28*
+
+Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second botto...
+
+added by RTHK
+
+Ipswich sack manager Gary O'Neil
+
+2026-12-21 HKT 07:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div>
+
+Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
+
+Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second bottom of the Premier League. Former Wolves and Strasbourg boss O'Neil paid the price for a 10-game winless run, including four defeats in his final four matches in charge. "The club can confirm that it has parted company with manager Gary O'Neil with immediate effect," Ipswich said in a statement. O'Neil was appointed as boss at Portman Road in June after Kieran McKenna's surprise decision to step down after leading the club to a third promotion in four seasons. Ipswich started the season brightly with three wins in their opening six league games. But they have slipped into relegation trouble since with a solitary point from their last seven games. In doing so Ipswich set an unwanted Premier League record by making it 35 matches in a row in the top flight without a clean sheet. The Ipswich support turned on O'Neil during last weekend's 3-0 home defeat to Newcastle, in which all the goals came in the opening nine minutes. There were further chants of "you're getting sacked in the morning" by the frustrated visiting fans at the Amex Stadium as Brighton ran riot on Sunday. The club's hierarchy did not even wait until Monday with Ipswich sitting above only Manchester United in the table after the final round of matches before Christmas. However, they are only one point adrift of safety and have three of their next four matches at home over the busy festive period of Premier League games. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Man Utd hit rock bottom as Arsenal maintain lead
+
+*2026-12-21 07:23*
+
+added by RTHK
+
+Man Utd hit rock bottom as Arsenal maintain lead
+
+2026-12-21 HKT 07:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882268_1_20261221072312.jpg&q=75"></div>
+
+Manchester United manager Mauricio Pochettino looks dejected after the side's 3-2 defeat to Arsenal. Photo: Reuters
+
+Arsenal left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero Hincapie and Kai Havertz restored the defending champions' six-point lead at the top over Manchester City. Bruno Fernandes struck twice either side of half-time to give United hope and set up a nervy finale for the Gunners. But a fifth defeat in six league games since Mauricio Pochettino took charge leaves United at risk of being relegated from the top flight for the first time since 1974. Only four sides in the Premier League era have beaten the drop when bottom at Christmas. "It won't happen to Manchester United. It happened to other teams but it won't happen to us," said United captain Fernandes. "We won't be there any more. I'm sure of it. I believe in my team." Pochettino is the first United manager to lose five of his first six league games in charge. But the Argentine saw signs of hope in what could have been yet another dispiriting defeat. Despite trailing 2-0 and 3-1 at the Emirates Stadium, United refused to throw in the towel against the Premier League leaders. After Bruno Fernandes's second goal of the afternoon reduced the deficit, United laid siege to the Arsenal penalty area in the closing stages. Only David Raya's saves and some profligate finishing stopped United rescuing a most unexpected point. Asked if United would stay up, Pochettino said: "Of course. You see me sad or negative or pessimistic? "After four weeks we're seeing positive things. We are going to be better. "The performance was very good. Second half we dominated Arsenal, the Premier League winner." Arsenal manager Mikel Arteta, whose side are six points clear at the top, is close to Pochettino and believes his friend will eventually save United. "I was impressed with them. I think Mauricio will do an amazing job," Arteta said. "When I look at that level yes. They are very unlucky not to have got many more points. I'm sure Mauricio will add that personality and that conviction and they will be good." Earlier, Crystal Palace climbed off the foot of the table but were left with more regrets after blowing a late lead in a 2-2 draw at Sunderland. Dario Osorio scored twice and had a red card rescinded in an eventful first 45 minutes before the Chilean was replaced by Thomas Frank at half-time. But for the third time in four league games, Palace let a lead slip to remain in the bottom three. Nordi Mukiele pulled a goal back early in the second period and Kevin Danso's 94th-minute header salvaged a point that keeps Sunderland just above the drop zone. "Unfortunately, we're getting used to it. Of course this is tough to take," said Frank. "That would've been a massive win." Ipswich sink to second bottom after they were thrashed 4-0 by Brighton. Diego Gomez struck twice, while Pascal Gross and Yankuba Minteh were also on target as the Seagulls soared above Liverpool and back up to third in the table. Nottingham Forest eased their fears of being dragged into a relegation battle with a 2-1 win over Everton. Dan Ndoye and Liam Delap were on target for Forest as they climbed above Everton on goal difference into 13th. Harrison Armstrong pulled a goal back for the Toffees with 15 minutes remaining, but Everton are now winless in seven league games. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Nepalese FM visits UN base after deadly Israeli strike
+
+*2026-12-21 07:13*
+
+Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receivi...
+
+added by RTHK
+
+Nepalese FM visits UN base after deadly Israeli strike
+
+2026-12-21 HKT 07:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882265_1_20261221071326.jpg&q=75"></div>
+
+Four Nepalese peacekeepers were killed and seven injured by what Israel says was a stray artillery shell last Wednesday. Photo: Reuters
+
+Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receiving treatment following an Israeli strike on their position in a buffer zone in the Golan Heights that killed four others. An AFP correspondent saw the Nepalese delegation's convoy enter the base in Quneitra province, accompanied by the province's governor and security chief, under security escort. A source within the UN force and another government source told AFP that seven wounded Nepalese peacekeepers were being treated inside the Nabaa al-Fawwar headquarters, located several kilometres from the peacekeepers' position hit by the Israeli strike on Wednesday, in the buffer zone in the Golan Heights. Israel seized most of the Golan Heights during the 1967 Arab-Israeli war and later annexed the territory it held in a move not recognised by most of the world. Following the ousting of Syrian ruler Bashar al-Assad in December 2024, Israel invaded the UN-patrolled buffer zone that separated Israeli and Syrian forces on the Golan Heights for 50 years. Family members of Syrians detained by Israel gathered outside the base during the visit on Sunday, demanding the release of their loved ones. Speaking in Damascus on Saturday, Nepalese Foreign Minister Shisir Khanal had called for accountability over the deaths of the Nepalese peacekeepers. "To the international community, to the United Nations, to Israel, we demand full accountability," Khanal said. "In that, we have requested (the) government of Syria to stand by us in calling for (an) impartial United Nations-led... independent investigation." The Israeli military said on Wednesday that its forces fired an artillery shell that "deviated from its intended target" and "inadvertently" hit a UN post. New Prime Minister Gadi Eisenkot expressed "deep regret" over the deaths and ordered an investigation into the incident. Syrian Foreign Minister Asaad al-Shaibani on Sunday said: "We hope that international pressure will help bring about Israel's withdrawal from the Syrian territories that its forces entered after December 8, 2024." (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### SpaceX postpones Starship test flight
+
+*2026-12-21 07:06*
+
+added by RTHK
+
+SpaceX postpones Starship test flight
+
+2026-12-21 HKT 07:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882263_1_20261221070626.jpg&q=75"></div>
+
+SpaceX said it decided to delay the launch of its 16th Starship flight test due to launchpad glitches and other issues such as questionable weather. Photo: Reuters
+
+SpaceX on Sunday postponed the test flight of its next-generation Starship rocket, delaying the company's attempt to catch both stages of the spacecraft just minutes before the scheduled launch window. "During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation," the company said in a post on X. Elon Musk's company had previously said backup launch dates for Flight 16 were available on Monday, Tuesday and January 4. The company said it expects to make repairs quickly and was aiming for Monday afternoon for its next attempt, when it also expects weather to be significantly improved. SpaceX made history last month with the first-ever "catch" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas. SpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead. Pairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches. "If successful, this will mark the first full recovery of an orbital launch system," SpaceX said in a statement. Standing 124 metres tall, Starship is the world's biggest and most powerful rocket system. It is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions. Other versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres. Sunday's orbital flight was set to last about 22.5 hours, capped by another spaceship catch. The booster catch attempt was to take place about six minutes into the mission. SpaceX said it had identified "low fuel mass" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes. SpaceX plans to deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### One killed after major anti-government rally in Beirut
+
+*2026-12-21 06:57*
+
+added by RTHK
+
+One killed after major anti-government rally in Beirut
+
+2026-12-21 HKT 06:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882262_1_20261221065701.jpg&q=75"></div>
+
+A woman holds burning sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam during a rally by Hezbollah supporters in Beirut. Photo: Reuters
+
+One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said. The deadly incident has driven home fears of an outbreak of sectarian violence, as Hezbollah stages near-daily protests across the capital in an attempt to force the government to reverse decisions outlawing the Shi'ite Muslim group's military activities. Those decisions have in recent weeks brought to a head a long-simmering standoff over the group's arsenal. On Sunday, streams of Hezbollah supporters carrying the group's yellow flags and portraits of militants killed fighting Israel filled the main squares near the Lebanese cabinet's headquarters in the group's largest anti-government rally yet. After people started leaving Sunday's rally, shooting broke out near a group of protesters passing by a Sunni-majority district in Beirut, the two security officials told Reuters. The health ministry said one man was killed. It was not immediately clear what sparked the shooting or whether the victims were among the protesters. Lebanese Prime Minister Nawaf Salam ordered a judge to conduct a swift investigation to determine the identity of the shooter, saying anyone proved to have been involved would face "the harshest punishment," according to a statement from his office. The Lebanese army later said it had deployed to the area to secure it and that it had arrested the shooter. Hezbollah, founded by Iran's Revolutionary Guards in 1982, has cast the government's decisions as an existential threat to the entire Shi'ite Muslim community from which it draws its support, a narrative that has ratcheted up sectarian tensions in the country. Opponents of Hezbollah accuse the group of dragging Lebanon into wars in which it should not be involved and of undermining the state, whereas Hezbollah says its arsenal is vital to standing up against Israel. After weeks of rallies that have dampened the holiday mood in Lebanon, Hezbollah called on its supporters to gather on Sunday near the government's headquarters, known as the Serail. Several protesters climbed atop Beirut's famous Martyrs' Monument, sticking yellow Hezbollah flags in the statue's raised fist. In a speech broadcast on a large screen in front of protesters, Hezbollah chief Naim Qassem defended the group's protests and said they would continue. "There are no limits and no ceiling to our action until the objectives are achieved and this aggressive political course is halted, and this destructive and divisive course for Lebanon is stopped," Qassem said. Qassem also criticised the government for what he said were "politicised" decisions under US and Saudi pressure, calling on Beirut to expel the US ambassador to Lebanon, Michel Issa, whose public statements have reflected Washington's tough anti-Hezbollah policy. Lebanon's government has denied that it acted against Hezbollah under external pressure. Reuters reported earlier this month that Riyadh and Washington had intensified long-standing efforts to drive a wedge between Hezbollah and its main Shi'ite ally, Lebanese Speaker of Parliament Nabih Berri. Berri and his Amal Movement, notably, have not called on their supporters to join Hezbollah's protests, including the mass rally on Sunday. Kareem Awada said he had come to the Beirut rally from the southern port city of Tyre, which has been hit in Israeli strikes during two Hezbollah-Israel wars in as many years. "We came today to show these authorities that what they're doing is targeting a big part of the Lebanese people... We are here to get the authorities to walk back their decisions," Awada told Reuters. Several protesters said they saw the attempts by Salam, the Sunni Muslim prime minister, and Christian President Joseph Aoun to see Hezbollah disarmed as a move against the Shi'ite community as a whole. "Oh Nawaf, relax, relax! We won't hand over our weapons!" demonstrators chanted in Arabic. Salam and Aoun have denied that they are targeting Lebanon's Shi'ite constituency. Still, there are growing fears of a return to the deadly sectarian strife that ravaged the country during its 1975-1990 civil war. Hezbollah has said it does not seek to clash with other Lebanese, nor with the Lebanese army, widely considered the guarantor of civil peace since 1990. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Frost warning as temperatures plunge again
+
+*2026-12-21 06:48*
+
+added by RTHK
+
+Frost warning as temperatures plunge again
+
+2026-12-21 HKT 06:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882261_1_20261221064859.jpg&q=75"></div>
+
+The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graphic courtesy of the Hong Kong Observatory
+
+Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping. The Hong Kong Observatory warned the intense winter monsoon could even bring frost over inland areas of the New Territories, as well as icy conditions on high ground. Clear skies over Hong Kong also meant more efficient cooling, it added, with temperatures falling to 7 degrees or below over parts of the New Territories. At the Observatory, the mercury fell to 9.5 degrees early on Monday morning – the lowest so far this winter. It urged members of the public to keep warm and take care of the elderly and people with chronic medical conditions. The weather will remain cool in the morning for the Winter Solstice on Tuesday, though temperatures are forecast to rise during the day on Wednesday and Christmas Eve, before falling again on Christmas Day.
+
+Edited by Cecil Wong
+
+
+---
 ### Hezbollah holds major rally in Beirut
 
 *2026-12-20 22:41*
@@ -849,127 +973,5 @@ IShowSpeed livestreams HK on second Asian tour
 IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
 
 American YouTube star and streamer IShowSpeed arrived in Hong Kong on Friday as part of his second Asian tour. The 21-year-old, whose real name is Darren Watkins Jr, began his livestream around noon in Central, meeting fans as he made his way through the city. On the way to Central Pier, he played Beyblades and rode bikes with locals. Some fans were ecstatic to see their idol, including students who chased IShowSpeed to give him gifts. Before boarding the Aqua Luna, the iconic boat with red sails, he performed a deity-worshipping ritual in keeping with local customs. He went on to ride the city’s sightseeing bus, play rugby with the SAR team, and visit Kowloon Walled City Park, where he signed autographs and took photos with fans. With more than 63 million YouTube subscribers, IShowSpeed is making his second visit to Hong Kong after a first last April. His nearly 10-hour livestream last year took him across Hong Kong Island and Kowloon, with stops at iconic spots including Ocean Park and Temple Street Night Market.
-
-Edited by Tony Sabine
-
-
----
-### 'Only 20pc of HK firms meet cybersecurity standards'
-
-*2026-12-18 16:02*
-
-added by RTHK
-
-'Only 20pc of HK firms meet cybersecurity standards'
-
-2026-12-18 HKT 16:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75"></div>
-
-Hong Kong Productivity Council executive director Edmond Lai, left, urges local businesses to strengthen their cybersecurity governance. Photo: RTHK
-
-Edmond Lai speaks to Marcus Lum
-
-Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards. The study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year. The council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately. “We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said. “When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.” He noted that slow response times from service providers often leave clients unaware that their systems have been compromised. Lai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs. He also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape. “It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased. “Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added. The ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. Lai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.
-
-Edited by Tony Sabine
-
-
----
-### Banks take association, clearing websites offline
-
-*2026-12-18 15:50*
-
-added by RTHK
-
-Banks take association, clearing websites offline
-
-2026-12-18 HKT 15:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75"></div>
-
-The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
-
-The Hong Kong Association of Banks on Friday said it had detected abnormal activity on its website and immediately suspended the site's service and is taking additional security measures so it can resume operations as soon as possible. The association apologised for the inconvenience caused, and said the public could check the Hong Kong interbank offered rates on the website of the Treasury Markets Association. Separately, Hong Kong Interbank Clearing Limited said its public website had resumed normal operations and that other services, including its interbank clearing and settlement systems, were not affected. The company said it had temporarily suspended its public website's services as a precautionary arrangement because of cybersecurity considerations.
-
-Edited by Tony Sabine
-
-
----
-### Court fight looms as Trump races for project approvals
-
-*2026-12-18 15:29*
-
-added by RTHK
-
-Court fight looms as Trump races for project approvals
-
-2026-12-18 HKT 15:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75"></div>
-
-Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
-
-Washington DC officials are seeking to block a planning board from approving three of US President Donald Trump’s construction projects in the nation's capital, saying the process is being fast-tracked before Democrats take control of Congress next month. In a lawsuit filed in federal court in Washington on Thursday, local officials asked a judge to halt a December 31 meeting in which the Trump-aligned planning board is expected to approve his construction of a professional-level golf course at East Potomac Park, as well as his overhaul of the Tidal Basin reservoir and the Lincoln Memorial promenade. The lawsuit is one of several legal challenges to Trump's multi-billion-dollar effort to redesign and construct new landmarks across Washington, a campaign that has drawn fierce opposition from local officials and congressional Democrats. The lawsuit alleged that none of the three projects have undergone statutorily mandated review processes or have been explained in sufficient detail for the public to understand them. "Nonetheless, the commission has barrelled ahead to schedule a final vote on each one – all for the transparent purpose of securing approval of these significant projects before a new Congress is sworn in and the commission’s membership turns over in the new year," the lawsuit alleged. The lawsuit was brought by Brian Schwalb, an elected Democrat authorised to file lawsuits on behalf of Washington's residents. The lawsuit was joined by District of Columbia council chairman Phil Mendelson, who holds a seat on the planning commission. Schwalb and Mendelson say the public would be harmed by the destruction of cherry trees, the loss of recreation spaces and "detours stacked on detours" caused by road closures. The 12-strong commission has considerable influence over what gets built in the nation's capital. Under a 1952 federal law, its members represent a mix of presidential appointees, federal agency heads, congressional leadership and local officials. Trump has appointed allies to the planning board and it currently has an eight-to-four majority aligned with him. That balance is expected to shift on January 3 when Democrats take over two seats reserved for congressional leaders, potentially creating a even split that would deadlock on approving projects. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Seven more new drugs approved under '1+' mechanism
-
-*2026-12-18 15:20*
-
-added by RTHK
-
-Seven more new drugs approved under '1+' mechanism
-
-2026-12-18 HKT 15:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75"></div>
-
-The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
-
-Seven more new drugs have been approved for registration under the "1+" drug approval mechanism, bringing the total approved under it to 30, the government announced on Friday. The seven drugs include two in different dosages for treating symptomatic obstructive hypertrophic cardiomyopathy, one for treating advanced or metastatic non-small cell lung cancer, and four in different dosages for treating schizophrenia, offering patients more treatment options. A spokesman said the government would continue to accelerate the introduction of innovative drugs and medical devices so that patients can gain early access to advanced diagnosis and treatment, while developing Hong Kong into an international health and medical innovation hub. The "1+" mechanism has been in force since November 1, 2023, to facilitate the registration of new drugs used to treat serious or rare diseases. Of the 30 drugs approved under the mechanism, eight have been listed in the Hospital Authority Drug Formulary, six of them under the "Special Drug" category. If prescribed under specified clinical applications, patients pay only the standard fee of HK$20 every four weeks, significantly easing their financial burden and realising the concept of "good drugs for use in Hong Kong," the government said in a statement.
-
-Edited by Tony Sabine
-
-
----
-### JPMorgan racing for AI quantum of solace by July
-
-*2026-12-18 13:57*
-
-added by RTHK
-
-JPMorgan racing for AI quantum of solace by July
-
-2026-12-18 HKT 13:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75"></div>
-
-Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
-
-Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of next year as AI amplifies threats to the encryption protecting consumers, according to two people familiar with the matter. Banks are under increased pressure to replace the often decades-old encryption that protects online banking, messaging apps and software updates after urgent warnings from the US National Security Agency and a coalition of American tech companies in December. While quantum computing is still in its infancy, advances in AI models are accelerating its development and raising fears it would speed the breaking of classical encryption methods that traditional computers have so far not been able to unravel. In a private meeting with other bank chiefs, Dimon, JPMorgan's CEO, said the company is racing to approach post-quantum encryption by July 1, the two people said. The meeting happened this month, one of the sources said. One of the sources said the bank does not expect all work to be finished by the deadline, but certain areas will be adopting new encryption by then. Moving to post-quantum encryption is a massive undertaking for banks, according to analysts. Banks are under pressure to ensure their own systems as well as those of vendors that provide or run services are all ready. That requires them to identify where existing cryptography is used, coordinate with technology providers and test any potential changes before implementing new encryption. During the bank CEOs' meeting, Dimon said that JPMorgan is working with its vendors so they can be ready, one of the sources said. This person added that Dimon's comments have galvanised the industry to aim for a similar deadline. In a note published this week, Bank of America Securities analysts wrote that the National Security Agency warning had accelerated the banking industry's transition toward post-quantum cryptography, with banks reassessing timelines that had generally extended toward 2030 or beyond. "For banks, the challenge involves replacing or upgrading the encryption used to protect information stored within their systems and transmitted between banks, customers and third-party providers," the BofA analysts wrote. That's both a software and hardware undertaking, with encryption embedded throughout banking infrastructure, including servers, customer devices and employee laptops, they added. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Inquiry finds police outgunned in Bondi Beach attack
-
-*2026-12-18 13:47*
-
-added by RTHK
-
-Inquiry finds police outgunned in Bondi Beach attack
-
-2026-12-18 HKT 13:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882025_1_L_20261218125838.jpg&q=75"></div>
-
-Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
-
-An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
 
 Edited by Tony Sabine

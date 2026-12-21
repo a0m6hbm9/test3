@@ -54,6 +54,8 @@
 
 *2026-12-20*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fdc4456a91c850794bd3dd41c6cba3870.webp&q=75"></div>
+
 “阿尔及利亚制造”品质提升进一步得到印证
 
 2026年十二月20日 周日 19:24
@@ -256,7 +258,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/6e8fd2a93dfd4fb374b1506001182092.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6e8fd2a93dfd4fb374b1506001182092.webp&q=75"></div>
 
 国家行政学院与旺东公共行政学院签署谅解备忘录
 
@@ -345,6 +347,84 @@
 2026年十二月19日 周六 15:10
 
 阿尔及尔——阿拉伯语最高委员会（HCLA）周六授予共和国总统阿卜杜勒马吉德·特本荣誉表彰，以感谢他在推动阿拉伯语发展方面作出的持续努力。
+
+
+---
+### 2027年斋月：跨部门与经济运营商协调以强化国内市场供应
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd2ff80c5e5cd28448c1966d0e802c1e3.webp&q=75"></div>
+
+2027年斋月：跨部门与经济运营商协调以强化国内市场供应
+
+2026年十二月20日 周日 18:36
+
+阿尔及尔——国内贸易与全国市场调控部长阿梅勒·阿卜杜勒拉蒂夫（Amel Abdellatif）周日在阿尔及尔，与工业部长法里德·库尔特尔（Farid Kourtel）以及阿尔及利亚经济复兴理事会（CREA）主席卡迈勒·穆拉（Kamel Moula）共同主持召开了与经济运营商及各生产行业代表的协调会议，专题部署斋月期间国内市场供应的相关筹备工作。
+
+
+---
+### 中期宏观经济框架
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbcdd925580dedeeafb79dcc43816a9db.webp&q=75"></div>
+
+2026年十二月20日 周日 18:26
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生周日签署的2027年财政法，制定了中期宏观经济与预算框架以及三年期（2027—2029年）预测，旨在维护经济稳定、支持生产性投资，并延续非油气领域多元化的发展势头。
+
+
+---
+### 两批产自摩洛哥的克莱门氏小柑橘因卫生风险被拒入境
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F290f6321a86fcfcbde8452a7ffe9280d.webp&q=75"></div>
+
+两批产自摩洛哥的克莱门氏小柑橘因卫生风险被拒入境
+
+2026年十二月20日 周日 18:18
+
+莫斯科——据媒体报道，俄罗斯联邦兽医和植物检疫监督局（Rosselkhoznadzor）以受到有害昆虫幼虫污染为由，禁止两批合计重量超过85吨、产自摩洛哥的克莱门氏小柑橘入境。
+
+
+---
+### 实现《2063年议程》目标需要投资于新生代
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6442fed5a205ad24c1555132f2feadb3.webp&q=75"></div>
+
+实现《2063年议程》目标需要投资于新生代
+
+2026年十二月20日 周日 18:07
+
+比勒陀利亚——泛非议会（PAP）主席法泰赫·布特比格（Fateh Boutbig）强调，实现《2063年议程》的目标需要投资于新生代，他认为非洲若不培养塑造未来的这一代人，就无法建设自己的未来。
+
+
+---
+### 海外国家科学界高级委员会探讨国内外阿尔及利亚人才协调机制
+
+*2026-12-20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4db7b9ab9cbb0d2c4ad65bf8e53e7385.webp&q=75"></div>
+
+海外国家科学界高级委员会探讨国内外阿尔及利亚人才协调机制
+
+2026年十二月20日 周日 17:48
+
+阿尔及尔——海外国家科学界高级委员会周日在阿尔及尔召开会议，旨在落实路线图，明确国家优先事项，并建立国内外阿尔及利亚科研人才之间的协调与合作机制，以凝聚各方力量，助力国家发展进程。
+
+
+---
+### 第二届绿色工程国际研讨会开幕
+
+*2026-12-20*
+
+2026年十二月20日 周日 17:35
+
+布尔吉布阿雷里季——第二届绿色工程国际研讨会周日在布尔吉布阿雷里季穆罕默德·巴希尔·易卜拉希米大学（Mohamed El Bachir El Ibrahimi）开幕，来自多个国家的科研人员和专家以线上与线下相结合的方式参会，围绕合理开发自然资源的科技解决方案，以及应对工业和城市活动对环境产生的负面影响展开探讨。
 
 
 ---

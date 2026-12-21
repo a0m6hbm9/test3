@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T23:05:15+00:00</updated>
+  <updated>2026-12-20T22:54:58+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -251,16 +251,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0035xqv</id>
-    <title>Match of the Day</title>
-    <updated>2026-12-20T23:05:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0035xqv"/>
-    <summary>Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.</summary>
-    <published>2026-12-20T23:05:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
     <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
     <updated>2026-12-20T18:53:52+00:00</updated>
@@ -269,16 +259,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
     <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
     <published>2026-12-20T18:53:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po</id>
-    <title>Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary</title>
-    <updated>2026-12-20T21:04:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"/>
-    <summary>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.</summary>
-    <published>2026-12-20T21:04:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
@@ -293,12 +273,32 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
     <title>Ipswich sack manager O'Neil after just six months</title>
-    <updated>2026-12-20T20:18:17+00:00</updated>
+    <updated>2026-12-20T22:54:58+00:00</updated>
     <content type="html"><![CDATA[<p>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo"/>
     <summary>Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.</summary>
-    <published>2026-12-20T20:18:17+00:00</published>
+    <published>2026-12-20T22:54:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po</id>
+    <title>Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary</title>
+    <updated>2026-12-20T21:04:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po"/>
+    <summary>Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.</summary>
+    <published>2026-12-20T21:04:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
+    <title>England still 'miles off' despite SA win - Root</title>
+    <updated>2026-12-20T17:47:56+00:00</updated>
+    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
+    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
+    <published>2026-12-20T17:47:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
@@ -311,13 +311,13 @@
     <published>2026-12-20T21:33:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
-    <title>England still 'miles off' despite SA win - Root</title>
-    <updated>2026-12-20T17:47:56+00:00</updated>
-    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+    <id>https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o</id>
+    <title>Arsenal eye winger Nusa as Arteta bids to boost attack</title>
+    <updated>2026-12-20T21:30:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
-    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
-    <published>2026-12-20T17:47:56+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o"/>
+    <summary>Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.</summary>
+    <published>2026-12-20T21:30:14+00:00</published>
   </entry>
 </feed>
