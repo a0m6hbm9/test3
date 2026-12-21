@@ -620,7 +620,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 越共中央总书记、国家主席苏林同党和国家领导人、原领导人及与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd/3-4065.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3-4065.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLx7AQM0XTBRq0zNDlSwPcd/3-4065.jpg.avif"></div><p align="center"><em>3-4065.jpg</em></p>
 
 党和国家领导人、原领导人及与会代表向国旗敬礼。
 
@@ -650,7 +650,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLQAtnKmCSOz4cL6yGmMOu1/11-8362.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11-8362.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI/12-5847.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12-5847.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKQ0hHz6XNa9TQyjick5hFI/12-5847.jpg.avif"></div><p align="center"><em>12-5847.jpg</em></p>
 
 越共中央总书记、国家主席苏林在纪念典礼上发表讲话。
 

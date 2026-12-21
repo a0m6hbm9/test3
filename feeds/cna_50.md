@@ -200,7 +200,7 @@
 
 *2026-12-21 21:54｜更新：2026-12-21 22:05｜陳俊華*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20251223/2000x1492_wmky_85325495661291_202506170148000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對明德外役監逃犯林信吾殺警案，總統府發言人郭雅慧21日表示，司法在維護獨立的同時，也應回應社會對公平正義的期待。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251223%2F2000x1492_wmky_85325495661291_202506170148000000.jpg&q=75"></div><p align="center"><em>針對明德外役監逃犯林信吾殺警案，總統府發言人郭雅慧21日表示，司法在維護獨立的同時，也應回應社會對公平正義的期待。（中央社檔案照片）</em></p>
 
 （中央社記者 陳俊華 台北21日電）明德外役監逃犯林信吾殺警案，台灣高等檢察署台南檢察分署已提第三審上訴。總統府發言人郭雅慧今天說，司法在維護獨立的同時，也應回應社會對公平正義的期待，讓犯罪者受到應有的制裁，讓社會公平正義得以彰顯。
 
@@ -284,7 +284,7 @@
 
 *2026-12-21 20:13｜更新：2026-12-21 20:23｜楊堯茹*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/2000x1464_wmky_31221726439559_202612110050000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>行政院長卓榮泰。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1464_wmky_31221726439559_202612110050000000.jpg&q=75"></div><p align="center"><em>行政院長卓榮泰。（中央社檔案照片）</em></p>
 
 （中央社記者賴于榛台北21日電）明德外役監逃犯林信吾殺警案，台灣高等檢察署台南檢察分署已提第三審上訴。行政院長卓榮泰今天晚間指出，完全尊重司法獨立，但更相信司法正義，完全支持法務部做法。
 
@@ -318,7 +318,7 @@
 
 *2026-12-21 19:05｜更新：2026-12-21 19:48｜游凱翔*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1350x900_wmky_0_C20261217000155.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmky_0_C20261217000155.jpg&q=75"></div><p align="center"><em>內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）</em></p>
 
 （中央社記者 游凱翔 台北21日電）多名民選地方公職當選人遭羈押禁見，能否如期宣誓就職引關注。內政部今天表示，依法宣誓應公開為之，法院尚未解除當選人禁見前，無法於看守所內宣誓就職；其中地方民意代表由所屬議會最遲於該屆議會第2次定期會畢會前另定日期宣誓，屆期未宣誓視同缺額。
 
@@ -352,7 +352,7 @@
 
 *2026-12-21 18:46｜更新：2026-12-21 20:06｜楊堯茹*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1350x900_wmkn_0_C20261221000137.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>行政院長卓榮泰21日主持中央廉政委員會第33次委員會議，期許未來透過中央廉政委員會持續監督與協助，讓行政院推動廉政工作更為順暢。（行政院提供）中央社記者楊堯茹傳真 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmkn_0_C20261221000137.jpg&q=75"></div><p align="center"><em>行政院長卓榮泰21日主持中央廉政委員會第33次委員會議，期許未來透過中央廉政委員會持續監督與協助，讓行政院推動廉政工作更為順暢。（行政院提供）中央社記者楊堯茹傳真 115年12月21日</em></p>
 
 （中央社記者 楊堯茹 台北21日電）行政院長卓榮泰今天主持中央廉政委員會議時表示，政府機關內部紀律為國安防線之一，而韌性攸關人民信任，政府正積極將AI科技導入廉能治理，強化政府防衛能力。
 
@@ -398,7 +398,7 @@
 
 *2026-12-21 18:10｜更新：2026-12-21 20:46｜游凱翔*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x902_wmky_748854247599_202611090075000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為僑委會代理委員長李姸慧。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x902_wmky_748854247599_202611090075000000.jpg&q=75"></div><p align="center"><em>圖為僑委會代理委員長李姸慧。（中央社檔案照片）</em></p>
 
 （中央社記者 游凱翔 台北21日電）立委關切僑委會116年度辦理僑務委員會議等相關預算較今年增加。僑委會代理委員長李姸慧今天說明，主要考量近年物價上漲，住宿、場地及設備租賃等成本增加，加上會議議程由3天延長至3天半，因此盼勿刪凍預算，避免如過往動用預備金並自調科目支應。
 
@@ -438,7 +438,7 @@
 
 *2026-12-21 18:04｜更新：2026-12-21 18:34｜楊堯茹*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1350x900_wmky_0_C20261221000120.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時說，希望歐盟與台灣發展科技夥伴關係。中央社記者翁睿坤攝 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmky_0_C20261221000120.jpg&q=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時說，希望歐盟與台灣發展科技夥伴關係。中央社記者翁睿坤攝 115年12月21日</em></p>
 
 （中央社記者 楊堯茹 台北21日電）歐洲議會議員戈齊今天接受中央社專訪表示，民主夥伴團結至關重要，而台灣是重要民主、理念相近夥伴，在歐盟印太戰略中扮演關鍵角色，期望雙邊發展更廣泛的科技夥伴關係，雙方在半導體、人工智慧、數位創新等皆具共同利益。
 
@@ -452,7 +452,7 @@
 
 戈齊提到，歐盟長期聚焦於俄羅斯與中國等特定貿易夥伴，但在歷經Covid-19疫情、俄羅斯入侵烏克蘭及正在發生的中東危機，歐盟逐漸意識到戰略自主、多元化貿易關係的迫切性。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1350x900_wmky_0_C20261221000121.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，台灣是重要民主、理念相近夥伴，應提升與台連結。中央社記者翁睿坤攝 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmky_0_C20261221000121.jpg&q=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，台灣是重要民主、理念相近夥伴，應提升與台連結。中央社記者翁睿坤攝 115年12月21日</em></p>
 
 「民主並肩」宣言另敦促歐盟展開「歐盟—台灣雙邊投資協定」談判，戈齊表示，歐洲民主黨不僅力推雙邊投資協定，也期望與台灣發展更廣泛的科技夥伴關係，雙方在半導體、人工智慧、數位創新等皆具共同利益。
 
@@ -482,7 +482,7 @@
 
 *2026-12-21 18:04｜更新：2026-12-21 18:39｜楊堯茹*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1350x900_wmky_0_C20261221000119.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，邀請副總統蕭美琴於9月出訪義大利是正確的事，EDP不接受他人指手劃腳、施壓。中央社記者翁睿坤攝 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmky_0_C20261221000119.jpg&q=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，邀請副總統蕭美琴於9月出訪義大利是正確的事，EDP不接受他人指手劃腳、施壓。中央社記者翁睿坤攝 115年12月21日</em></p>
 
 （中央社記者 楊堯茹 台北21日電）副總統蕭美琴9月出訪義大利，幕後推手之一、歐洲議會議員戈齊今天接受中央社專訪表示，邀請蕭副總統是正確的事，可提升與台灣、民主國家之間的連結，「未來必要時也會持續促進此種合作」。
 
@@ -498,7 +498,7 @@
 
 然而，戈齊也說，歐洲執委會撤回對「文托泰內歐洲自由與民主論壇」的贊助，「這是一個錯誤」。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1350x900_wmky_0_C20261221000122.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，此行最遺憾的是沒有跑到台北馬拉松。中央社記者翁睿坤攝 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmky_0_C20261221000122.jpg&q=75"></div><p align="center"><em>歐洲民主黨（EDP）祕書長、歐洲議會議員戈齊（Sandro Gozi，另譯：郭齊）21日接受中央社專訪時表示，此行最遺憾的是沒有跑到台北馬拉松。中央社記者翁睿坤攝 115年12月21日</em></p>
 
 這次是戈齊首次訪台，期間晉見總統賴清德並拜會政府高層，另與立法院長韓國瑜、民進黨秘書長徐國勇等會晤。他來台第一天正好遇上年度台北馬拉松舉行。
 
@@ -528,7 +528,7 @@
 
 *2026-12-21 21:52｜更新：2026-12-21 22:16｜洪啓原*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/2000x1500_wmky_83305647866828_201811200014000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>家具品牌宜家家居（IKEA）。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1500_wmky_83305647866828_201811200014000000.jpg&q=75"></div><p align="center"><em>家具品牌宜家家居（IKEA）。（中央社檔案照片）</em></p>
 
 （中央社斯德哥爾摩21日綜合外電報導）全球最大家具品牌宜家家居（IKEA）今天表示，一名第三方合作夥伴遭駭客網攻，導致留言評論IKEA產品的顧客資料外洩。
 
@@ -542,7 +542,7 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -550,7 +550,7 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -720,7 +720,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -728,7 +728,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -888,7 +888,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -896,7 +896,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1052,7 +1052,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1060,7 +1060,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1198,7 +1198,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
@@ -1206,7 +1206,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1250,7 +1250,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 *2026-12-21 22:00｜更新：2026-12-21 22:21｜吳家豪*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x900_wmky_221534144264_202606020211000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為廣達執行副總經理暨雲達總經理楊麒令。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmky_221534144264_202606020211000000.jpg&q=75"></div><p align="center"><em>圖為廣達執行副總經理暨雲達總經理楊麒令。（中央社檔案照片）</em></p>
 
 （中央社記者 吳家豪 台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令今天下午向伺服器部門BU9及雲達員工發出內部信，宣布將於2027年1月4日退休，為將近28年的廣達職涯劃下句點。
 
@@ -1346,7 +1346,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
@@ -1354,7 +1354,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1366,7 +1366,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 *2026-12-21 19:28｜更新：2026-12-21 21:26｜何秀玲*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x800_wmky_43756616204_202607160106000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為藥華藥公司。 （中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x800_wmky_43756616204_202607160106000000.jpg&q=75"></div><p align="center"><em>圖為藥華藥公司。 （中央社檔案照片）</em></p>
 
 （中央社記者 何秀玲 台北21日電）藥華藥宣布與百奧賽圖（北京）醫藥科技簽訂授權合約，取得一項全人源奈米抗體全球研發、生產及銷售專屬授權，規劃結合藥華藥現有藥物，拓展實體腫瘤研發布局。
 
@@ -1502,7 +1502,7 @@ Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
@@ -1510,7 +1510,7 @@ Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1554,7 +1554,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 19:23｜更新：2026-12-21 20:01｜潘智義*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1199x900_wmkn_0_C20261221000134.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>誠美材料、東典光電宣布以股份交換建立長期策略合作關係，整合光學鍍膜、精密塗佈與濕式化學品優勢，共同布局半導體先進封裝材料市場。（東典光電提供）中央社記者潘智義傳真 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1199x900_wmkn_0_C20261221000134.jpg&q=75"></div><p align="center"><em>誠美材料、東典光電宣布以股份交換建立長期策略合作關係，整合光學鍍膜、精密塗佈與濕式化學品優勢，共同布局半導體先進封裝材料市場。（東典光電提供）中央社記者潘智義傳真 115年12月21日</em></p>
 
 （中央社記者 潘智義 台北21日電）面板偏光片及機能膜材廠誠美材料、光通訊薄膜濾光片及光學材料廠東典光電今天宣布以股份交換建立長期策略合作關係，整合光學鍍膜、精密塗佈與濕式化學品優勢，共同布局半導體先進封裝材料市場，暫定股份交換基準日為116年1月29日。
 
@@ -1624,7 +1624,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 18:42｜更新：2026-12-21 21:46｜曾仁凱*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x785_wmky_019939276723_202611250100000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為台北股市。 （中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x785_wmky_019939276723_202611250100000000.jpg&q=75"></div><p align="center"><em>圖為台北股市。 （中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北21日電）台股11月劇烈震盪，最低殺落35442.41點，11月底集中市場指數以41119.55點作收，單月下挫4092.28點。根據台灣證券交易所統計，11月全體證券商稅後純益新台幣14.02億元，較10月大幅縮水81.36%。
 
@@ -1640,7 +1640,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1648,7 +1648,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1660,7 +1660,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 18:32｜更新：2026-12-21 23:36｜潘智義*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x900_wmky_543927418085_202605120184000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>上緯控股召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmky_543927418085_202605120184000000.jpg&q=75"></div><p align="center"><em>上緯控股召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產。（中央社檔案照片）</em></p>
 
 （中央社記者 潘智義 台北21日電）上緯控股今天召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產，期望由材料供應角色進一步切入高階電子產業鏈。
 
@@ -1786,7 +1786,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 10:22｜更新：2026-12-21 11:16｜施施*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/960x640_wmkn_126666034220_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F960x640_wmkn_126666034220_0.jpg&q=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
 
 （中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。
 
@@ -1812,7 +1812,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1820,7 +1820,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1890,7 +1890,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
@@ -1898,7 +1898,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1910,7 +1910,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 *2026-12-18 14:20｜更新：2026-12-18 14:26｜施施*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmkn_794557997834_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智慧新創公司Anthropic。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmkn_794557997834_0.jpg&q=75"></div><p align="center"><em>人工智慧新創公司Anthropic。（路透社）</em></p>
 
 （中央社舊金山17日綜合外電報導）人工智慧（AI）新創公司Anthropic今天公布數百項由旗下AI模型Claude協助提出的生物學假說，並提供最高價值1億美元的研究補助，廣邀科學家協助驗證。
 
@@ -1934,7 +1934,7 @@ OpenAI於16日表示，已證明數學難題「畢爾猜想」（Beal conjecture
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
@@ -1942,7 +1942,7 @@ OpenAI於16日表示，已證明數學難題「畢爾猜想」（Beal conjecture
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1990,7 +1990,7 @@ Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
@@ -1998,7 +1998,7 @@ Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 

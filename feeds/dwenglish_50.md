@@ -1,3 +1,13 @@
+### Iceland kills two stray polar bears over public safety concerns
+
+*2026-12-21 19:48*
+
+Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.
+
+標籤：News
+
+
+---
 ### UK man gets life sentence for drugging, raping his wife
 
 *2026-12-21 15:10*
@@ -183,16 +193,6 @@ It's been more than 90 years since the Holodomor in Ukraine, a famine that kille
 *2026-12-20 19:04*
 
 Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.
-
-標籤：News
-
-
----
-### Lebanon: Hezbollah stages large anti-government protest in Beirut
-
-*2026-12-20 15:40*
-
-The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.
 
 標籤：News
 

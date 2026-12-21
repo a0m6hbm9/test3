@@ -24,7 +24,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -100,7 +100,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
@@ -170,7 +170,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -440,7 +440,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T15:10:00+00:00</updated>
+  <updated>2026-12-21T19:48:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iceland kills two stray polar bears over public safety concerns</title>
+    <updated>2026-12-21T19:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.</summary>
+    <category term="News"/>
+    <published>2026-12-21T19:48:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf</id>
     <title>UK man gets life sentence for drugging, raping his wife</title>
@@ -218,17 +229,6 @@
     <summary>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.</summary>
     <category term="News"/>
     <published>2026-12-20T19:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</id>
-    <title>Lebanon: Hezbollah stages large anti-government protest in Beirut</title>
-    <updated>2026-12-20T15:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.
-</p>]]></content>
-    <link href="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.</summary>
-    <category term="News"/>
-    <published>2026-12-20T15:40:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</id>

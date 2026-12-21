@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T19:37:53+00:00</updated>
+  <updated>2026-12-21T19:52:01+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434</id>
+    <title>Lauren Jackson to be inducted into FIBA Hall of Fame</title>
+    <updated>2026-12-21T19:52:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434"/>
+    <summary>Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-21T19:52:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074</id>
+    <title>Thousands of older Australians stranded for months in public hospital beds</title>
+    <updated>2026-12-21T19:47:21+00:00</updated>
+    <author>
+      <name>Janelle Miles and Emma Pollard</name>
+    </author>
+    <content type="html"><![CDATA[<p>Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074"/>
+    <summary>Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.</summary>
+    <category term="Older People"/>
+    <category term="Healthcare Facilities"/>
+    <published>2026-12-21T19:47:21+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394</id>
     <title>Smith urges Australia to find 'old school' cricket after Adelaide loss</title>
@@ -354,30 +381,5 @@
     <category term="Courts"/>
     <category term="Sexual Offences"/>
     <published>2026-12-21T14:53:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134</id>
-    <title>OpenAI shuts down experiment after agents stage wedding and create 'daughter'</title>
-    <updated>2026-12-21T13:47:47+00:00</updated>
-    <content type="html"><![CDATA[<p>OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"/>
-    <summary>OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.</summary>
-    <category term="AI"/>
-    <published>2026-12-21T13:47:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054</id>
-    <title>'Political crisis' hits Malaysia as governing coalition quits</title>
-    <updated>2026-12-21T11:50:48+00:00</updated>
-    <author>
-      <name>Claire Campbell and Girish Sawlani</name>
-    </author>
-    <content type="html"><![CDATA[<p>The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"/>
-    <summary>The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-21T11:50:48+00:00</published>
   </entry>
 </feed>

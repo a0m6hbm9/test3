@@ -702,7 +702,7 @@ APEC会展中心效果图 图自thanhnien.vn
 
 越南奠边省芒峰乡不仅是与奠边府战役密切相关的历史地名，还拥有泰族、赫蒙族等少数民族特色鲜明的传统村寨。历史遗迹、秀美的山林风光与丰富多彩的民族文化在这里交相辉映，形成了独特的旅游吸引力，也为当地发展生态旅游、文化旅游和体验式旅游展现出广阔前景
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
 
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
@@ -730,7 +730,7 @@ APEC会展中心效果图 图自thanhnien.vn
 
 得乐省咖啡种植面积超过21.7万公顷，年产量超过58万吨。依托规模化咖啡种植优势，该省正积极发展农业体验旅游。每年11月至12月的咖啡采收旺季，果实成熟饱满的咖啡园吸引众多游客前来体验。游客不仅可以亲身了解咖啡种植、管护和采收全过程，还能深入感受当地咖啡文化，进一步彰显特色农产品品质，展现西原地区独特的文化魅力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
 
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 

@@ -1,3 +1,23 @@
+### Lauren Jackson to be inducted into FIBA Hall of Fame
+
+*2026-12-21 19:52*
+
+Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.
+
+標籤：Basketball、Sport
+
+
+---
+### Thousands of older Australians stranded for months in public hospital beds
+
+*2026-12-21 19:47｜Janelle Miles and Emma Pollard*
+
+Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.
+
+標籤：Older People、Healthcare Facilities
+
+
+---
 ### Smith urges Australia to find 'old school' cricket after Adelaide loss
 
 *2026-12-21 19:37*
@@ -225,23 +245,3 @@ The former prince details how a dog walk around the Sandringham estate was derai
 British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.
 
 標籤：Courts、Sexual Offences
-
-
----
-### OpenAI shuts down experiment after agents stage wedding and create 'daughter'
-
-*2026-12-21 13:47*
-
-OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.
-
-標籤：AI
-
-
----
-### 'Political crisis' hits Malaysia as governing coalition quits
-
-*2026-12-21 11:50｜Claire Campbell and Girish Sawlani*
-
-The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
-
-標籤：World Politics

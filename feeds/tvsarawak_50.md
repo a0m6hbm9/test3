@@ -230,35 +230,11 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 
 
 ---
-### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
-
-*2026-12-21 04:31｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
-
-（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
-
-巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
-
-他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
-
-他在结束国会上议院问答环节后，随即离开国会大厦。
-
-另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
-
-他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
-
-较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
-
-他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
-
-
----
 ### 古晋济兴善社持续施医赠药 中医义诊惠及社区
 
 *2026-12-21 10:29｜更新：2026-12-21 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）古晋德教会济兴善社秉持德教精神，长期将中医义诊及施医赠药列为慈善服务之一，为社区有需要的民众提供医疗援助，传递关怀与温暖。
 
@@ -276,7 +252,7 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 
 *2026-12-21 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂同心善堂在古晋成立59年来，始终秉持主神宋大峰祖师“慈悲济世、扶危济困、诸善奉行”的精神，不分种族与背景，持续关怀及援助弱势群体。
 
@@ -312,7 +288,7 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 
 叶耀星也感谢古晋南市市政局官员的配合与协调，并表示将继续与相关政府部门及机构紧密合作，确保获批的发展项目真正惠及圣淘沙区居民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg&q=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg?w=800&ssl=1&quality=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
 
 
 ---
@@ -320,7 +296,7 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 
 *2026-12-21 08:48｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤表示，新一届砂内阁的职务分配由砂总理拿督巴丁宜丹斯里阿邦佐哈里全权决定，他尊重有关安排，并感谢砂总理给予信任，让他继续留在砂内阁服务。
 
@@ -340,7 +316,7 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 
 *2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0188.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
 
@@ -357,6 +333,30 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 与此同时，沈桂贤也感谢副首相兼能源及水务转型部长拿督阿玛法迪拉尤索夫积极争取拨款，推动这项防洪工程的落实。
 
 他强调，联邦政府与砂政府必须进一步加强合作，通过落实防洪基础设施建设，有效降低水灾风险，保障居民的生命及财产安全。
+
+
+---
+### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
+
+*2026-12-21 04:31｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+
+（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
+
+巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
+
+他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
+
+他在结束国会上议院问答环节后，随即离开国会大厦。
+
+另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
+
+他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
+
+较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
+
+他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
 
 
 ---
