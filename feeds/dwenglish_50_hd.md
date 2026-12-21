@@ -1,3 +1,23 @@
+### Pope Leo urges action on clerical abuse in Christmas speech
+
+*2026-12-21 13:15*
+
+Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.
+
+標籤：News
+
+
+---
+### EU investigators visit Serbia to review blasts at explosives factory
+
+*2026-12-21 12:45*
+
+Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.
+
+標籤：News
+
+
+---
 ### Mohamed Mounir, star Egyptian singer, dies at 72
 
 *2026-12-21 12:19*
@@ -8,7 +28,7 @@ Mohamed Mounir helped bring his native Nubian culture to popular success in Egyp
 
 
 ---
-### Germany: Resistance is mounting against the far-right AfD's policies
+### Germany: Resistance is mounting against the far-right AfD's measures
 
 *2026-12-21 11:51*
 
@@ -185,16 +205,6 @@ This weekend, Germany is honoring the victims of terror attacks on two Christmas
 Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
 
 標籤：World
-
-
----
-### Australia's Home Affairs Department hit in latest cyberattack
-
-*2026-12-20 07:13*
-
-Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey
 Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
 
 標籤：Environment
-
-
----
-### Saxony-Anhalt's AfD government moves to defund public broadcaster
-
-*2026-12-15 09:34*
-
-Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.
-
-標籤：Germany

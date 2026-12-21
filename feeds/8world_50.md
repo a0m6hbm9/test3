@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -36,7 +36,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Burhan%20Gafoor%20with%20President%20Tharman%20Shanmugaratnam%20credit%20MDDI.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FBurhan%2520Gafoor%2520with%2520President%2520Tharman%2520Shanmugaratnam%2520credit%2520MDDI.png%3Fitok%3DKJ0DvHYM&q=75"></div>
 
 总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部）
 
@@ -80,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_195921.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_195921.png%3Fitok%3D-OjOMzuD&q=75"></div>
 
 阿拉伯联合酋长国发生巴士和卡车相撞事故。（图：阿联酋沙迦酋长国警方）
 
@@ -110,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -174,7 +174,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_185407.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_185407.png%3Fitok%3DTcN4oZxK&q=75"></div>
 
 警方是从一辆在佛统府注册的罗厘上起获这批毒品。（图：泰国警方）
 
@@ -206,7 +206,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/nicky_tan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fnicky_tan.jpg%3Fitok%3DJEImpb8A&q=75"></div>
 
 67岁的陈运琼根据《1967年公司法令》受委为调查员，负责调查超速国际（Megaspeed）和另外三家公司。（图：律政部）
 
@@ -242,9 +242,9 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
 
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 
@@ -264,7 +264,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/istock-1369779373.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-1369779373.jpg%3Fitok%3Dxo3iMvK4&q=75"></div>
 
 瑞士名表制造商劳力士。（图：iStock）
 
@@ -312,7 +312,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180841.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180841.png%3Fitok%3DsmpaBpBa&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。
 
@@ -344,7 +344,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_grace_fu_finland_nuclear_site_visit.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_grace_fu_finland_nuclear_site_visit.png%3Fitok%3DKy53kCVX&q=75"></div>
 
 永续发展与环境部长傅海燕日前访问芬兰，参观当地的核电厂和地下深层乏核燃料永久处置库。（图：Facebook/Grace Fu）
 
@@ -378,7 +378,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180056.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180056.png%3Fitok%3DSYdy_mis&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 加拿大两所大学发出预警，要求属下教职员做好准备在未来六十天内离线办公和授课，以防万一大学遭受网络攻击。
 
@@ -414,7 +414,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_173438.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_173438.png%3Fitok%3DZV8SbxG8&q=75"></div>
 
 在跑道上滑行的一架印度航空客机（图：路透社）
 
@@ -431,32 +431,6 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 印度航空是在去年9月17日发生的一起企图盗窃事件后展开内部调查。结果发现一份伪造库存文件所列出的75个零部件中，66个不翼而飞。涉嫌主谋从今年2月起就没再上班，另外两名涉案人员则已潜逃。
 
 標籤：印度、印度航空、盗窃案、零部件
-
-
----
-### 中国坚决反对美国滥用出口管制 誓言维护中国企业正当权益
-
-*2026-12-21 17:57｜8world*
-
-中国表示，坚决反对美国滥用出口管制，并将采取坚决措施，保护中国企业正当权益。针对美国参议院通过出口管制法案，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-摘要：中国反对美国参议院通过出口管制法案，称将采取坚决措施保护中国企业正当权益。
-
-中国外交部批评美国泛化国家安全、滥用出口管制和非法制裁，进一步限制中国获取美国敏感技术。
-
-中方敦促美国停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-中国表示，坚决反对美国滥用出口管制，并将采取坚决措施，保护中国企业正当权益。
-
-针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
-
-郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-標籤：出口管制、中国企业、中国外交部、US Senate
 
 
 ---
@@ -550,7 +524,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/school_girls_students-file_cna.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fschool_girls_students-file_cna.png%3Fitok%3DVWmIb-UA&q=75"></div>
 
 资料画面：多名学生在校园建筑之间行走。（图：亚洲新闻台CNA）
 
@@ -574,7 +548,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/whatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fwhatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg%3Fitok%3DJ_M7ERxu&q=75"></div>
 
 配合平安夜街头派对，乌节路一带三个路段将从这个星期四（24日）傍晚6点起关闭，直到圣诞节当天（25日）凌晨2点。（图：吕思娴）
 
@@ -608,15 +582,15 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/man_looking_for_lost_bird_in_bedok_incident.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fman_looking_for_lost_bird_in_bedok_incident.png%3Fitok%3DdOURr12l&q=75"></div>
 
 一名男鸟主饲养的红耳鹎（右图）在帐篷倒塌后飞走，希望公众能帮忙寻回。（图：社媒，受访者提供）
 
 勿洛鸟儿歌唱比赛帐篷倒塌导致上百个鸟笼坠地损毁，不少鸟儿四散飞走，令许多鸟主感到心痛。一名鸟主通过社媒发文，表示愿悬赏3000元寻回飞走的得奖爱鸟。 鸟主李先生接受《8视界新闻网》访问时，声称自己有两个由“名家”制作、估计价值1万8000到2万元的古董鸟笼在事件中损毁，加上失踪的一只红耳鹎（Red-whiskered Bulbul），总损失接近3万元。 李先生说，自己饲养这只红耳鹎多年，爱鸟很会唱歌，过去曾多次在歌唱比赛中获奖。 “鸟儿的左脚扣着蓝色的环，右脚扣着红色的环。如果鸟儿找回时双脚的状况良好，我愿意给出赏钱3000元。” 他表示，昨天早上共带了两只鸟去参赛，帐篷倒塌后，他只来得及找回其中一只鸟。 至于他所拥有的两个古董鸟笼，则已完全损毁。他说两个鸟笼是由上世纪本地知名的鸟笼工匠制作，至今已有至少50年历史，笼身上有很多精细的木刻雕纹，还缀上了象牙和玉制的配件，价格不菲。 “这两个鸟笼可以说是鸟笼界中的爱马仕。我平时没想到要拍照，现在找不到第二个了。” 《8视界新闻网》早前报道，昨天（20日）早上在勿洛水池路第606座组屋附近的空地Eunos Petal Garden举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，令鸟主们措手不及。 事故波及红耳鹎A型鸟笼组别的参赛者，估计约50名参赛者受到影响，至少有20只鸟儿飞走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/Screenshot%202026-12-21%20152053.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FScreenshot%25202026-12-21%2520152053.png%3Fitok%3DyT68gWwD&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/hero_image_-_2026-12-20t191848.440.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191848.440.jpg%3Fitok%3DlhudpbZL&q=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
 
 標籤：勿洛水池路、鸟儿唱歌比赛、鸟笼、帐篷、倒塌、悬赏
 
@@ -660,7 +634,7 @@ Indeed指出，这项调查也从另一个角度反映了本地员工倾向留�
 
 根据人力部上个月公布的报告显示，本地在职居民的跳槽比率持续下降，从2024年的7.6%，降至去年的6.2%，今年进一步降至5.7%，反映员工流动率降低，招聘活动也有所放缓。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/28/istock-177836560.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>本地居民实际收入增长放缓 非PMET失业率升至3.5%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2Fistock-177836560.jpg%3Fitok%3DWKS6c_iU&q=75"></div><p align="center"><em>本地居民实际收入增长放缓 非PMET失业率升至3.5%</em></p>
 
 標籤：Indeed、求职者、就业、劳动力市场、job survey
 
@@ -680,13 +654,13 @@ Indeed指出，这项调查也从另一个角度反映了本地员工倾向留�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/the_hamper_story.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fthe_hamper_story.jpg%3Fitok%3DP4Lmp7Ia&q=75"></div>
 
 The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下单。（图：黄秋怡）
 
 圣诞节不少人会送礼篮给亲友、同事或客户表达心意。受访业者指出，今年收到的订单下降约两成，但顾客平均消费却增加近30%。 礼品公司The Hamper Story今年在包装设计上花心思，推出圣诞雪橇造型的礼篮。以圣诞小屋为造型、配上胡桃夹子士兵和灯饰等装饰的礼篮，是今年最畅销的款式之一。 公司至今已接到约4200份礼篮的订购，销量比去年同期减少约两成，但每份礼篮的平均消费额却从138元增加到178元。 业者观察到，今年顾客花更长时间考虑才下单，一些企业为节省经费而减少送礼预算，甚至取消送礼计划。 针对销量下滑、消费金额却上升的趋势，业者认为这是因为人们如今更看重产品的质量。 The Hamper Story总裁兼创办人Monica说：“如今人们更注重高档产品，认为少即是多。与其在礼篮里塞满各种东西，不如挑选一些有档次的产品。” 公司今年也扩大与本地品牌的合作，除了本地制作的巧克力和手工饼干等食品，也将本地品牌的香薰蜡烛加入圣诞礼篮系列。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/noel_gifts.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fnoel_gifts.jpg%3Fitok%3DIZ9J0E6b&q=75"></div>
 
 隆辉礼品国际表示，今年顾客对圣诞礼篮的消费趋势出现两极化趋势。（图：黄秋怡）
 
@@ -710,7 +684,7 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
 
 马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
@@ -746,7 +720,7 @@ The Hamper Story观察到今年圣诞期间，顾客花更长时间考虑才下�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -760,15 +734,15 @@ BN Withdraws Support For Unity Government
 
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -788,7 +762,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -800,7 +774,7 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -820,7 +794,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -836,15 +810,15 @@ BN Withdraws Support For Unity Government
 
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -864,7 +838,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>行动党秘书长陆兆福。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3DbR-7AGj6&q=75"></div><p align="center"><em>行动党秘书长陆兆福。（图：星洲网）</em></p>
 
 行动党秘书长陆兆福下达封口令，禁止该党国会议员不要就国阵退出团结政府一事发表任何评论。
 
@@ -882,15 +856,15 @@ BN Withdraws Support For Unity Government
 
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -910,7 +884,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/thai_police_launch_trafficking_probe_as_240_foreigners_found_on_islands_.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fthai_police_launch_trafficking_probe_as_240_foreigners_found_on_islands_.png%3Fitok%3Divqiy6yV&q=70"></div>
 
 泰国警方在岛屿上发现240名外国人，展开人口贩运调查。（图：甲米警方）
 
@@ -962,7 +936,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/istock-2272132304.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-2272132304.jpg%3Fitok%3Db_xidK15&q=75"></div>
 
 印度尼西亚雅加达苏加诺-哈达国际机场。（图：iStock）
 
@@ -986,7 +960,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_145216.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_145216.png%3Fitok%3D5OYjTd-a&q=75"></div>
 
 马来西亚砂拉越政党联盟（GPS）领袖阿都卡林。（图：马新社）
 
@@ -996,17 +970,17 @@ BN Withdraws Support For Unity Government
 
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、砂拉越政党联盟、GPS、阿都卡林、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -1026,11 +1000,11 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/16/screenshot-2026-08-16-091107.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F16%2Fscreenshot-2026-08-16-091107.png%3Fitok%3DMA9ognby&q=75"></div>
 
 马来西亚首相安华（右）和副首相兼国民阵线主席阿末扎希（左）。（图：马来邮报）
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/c9e6380f-da4c-4b89-9db4-b527008d4410/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Fc9e6380f-da4c-4b89-9db4-b527008d4410%2Fimage.jpg%3Ft%3D1797842113%26size%3DMedium&q=75"></div>
 
 马来西亚国民阵线宣布退出团结政府，首相安华虽然暂时仍掌握国会多数议席，却可能陷入更为复杂的执政困局。政治评论员指出，无论是重新分配政府职务、争取东马政党支持，还是向国阵作出让步，都可能让安华付出政治代价。
 
@@ -1120,7 +1094,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/screenshot_2026-02-26_212436.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2Fscreenshot_2026-02-26_212436.jpg%3Fitok%3DuD1DPGlK&q=75"></div>
 
 马来西亚国民联盟（Perikatan Nasional ）主席阿末山苏里。（图：马新社）
 
@@ -1130,17 +1104,17 @@ BN Withdraws Support For Unity Government
 
 马国内阁改组 原任国防部长出任副首相 安华接掌内政部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
 
 即使国阵议员全数撤回 安华仍有望继续执政
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DrNeTHr08&q=75"></div>
 
 国阵宣布退出团结政府后 安华今天在首相署召开会议
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DqQ9G28wI&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/07/2026-06-07_18h54_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F07%2F2026-06-07_18h54_13.png%3Fitok%3D7wFyLkzz&q=75"></div><p align="center"><em>陆兆福下封口令 禁止行动党议员评论</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar、国民联盟
 
@@ -1160,7 +1134,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/whatsapp_image_2026-12-21_at_5.20.47_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fwhatsapp_image_2026-12-21_at_5.20.47_pm.jpeg%3Fitok%3DMxR3kDVI&q=75"></div>
 
 斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作的绿色塑料钥匙，竟能转动锁芯。（图：X/Piotr Skalski)
 
@@ -1196,7 +1170,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/screenshot_2026-11-19_231318.png?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_231318.png%3Fitok%3DZLuGwMid&q=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
 
 韩国将加强措施，把校园暴力记录更严格地纳入大学招生考量，防止施暴者利用制度漏洞逃避责任。
 
@@ -1232,7 +1206,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/10/05/istock-1138800929.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F10%2F05%2Fistock-1138800929.jpg%3Fitok%3DblsifYoa&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 韩国表示，韩美两国国防部门从未讨论撤走或削减驻韩美军的问题。
 
@@ -1260,7 +1234,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/23/mitchell.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2Fmitchell.jpg%3Fitok%3D07fPkdPl&q=75"></div>
 
 嫌犯Mitchell Ong；死者方迪柔。（图：Instagram/strongestasian, Facebook/Fang Dirou）
 
@@ -1290,7 +1264,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_112028.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_112028.png%3Fitok%3D06v_g26X&q=75"></div>
 
 圣诞节前夕，购物者在英国伦敦市中心的牛津街购物。（图：英国国家通讯社）
 
@@ -1314,7 +1288,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/hpedyv4kcrnkjdt4sapktazg7u_1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>跨国高速铁路欧洲之星。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fhpedyv4kcrnkjdt4sapktazg7u_1.jpg%3Fitok%3DrtsZihDb&q=75"></div><p align="center"><em>跨国高速铁路欧洲之星。（图：路透社）</em></p>
 
 连接英国和欧洲大陆的跨国高速铁路欧洲之星（Eurostar）发生网络安全事件，部分顾客资料外泄。营运商证实，公司一个供应商使用的应用程序疑似遭到黑客入侵，导致部分顾客资料被窃取，外泄的可能包括电话号码、出生日期等，但不包括付款、护照、密码等信息。公司表示，已立即采取行动，控制情况，并同网安团队展开调查，同时通知所有受影响顾客。欧洲运输业近期接连发生网安事件，瑞安（Ryanair）、Jet2等航空公司都曾通报顾客资料外泄。
 
@@ -1336,7 +1310,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_66.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_66.png%3Fitok%3DluyW2wjm&q=75"></div>
 
 英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
 
@@ -1360,7 +1334,7 @@ AI代理还试图保留自身身份特征、自行训练“女儿”语言模型
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/screenshot_2026-11-11_085024.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_085024.png%3Fitok%3DMvBuxj9V&q=75"></div>
 
 聊天机器人ChatGPT开发商OpenAI。（图：路透社）
 
@@ -1369,6 +1343,32 @@ AI代理还试图保留自身身份特征、自行训练“女儿”语言模型
 artificial intelligence
 
 標籤：OpenAI、人工智能模型、人工智能、artificial intelligence
+
+
+---
+### 中国坚决反对美国滥用出口管制 誓言维护中国企业正当权益
+
+*2026-12-21 17:57｜8world*
+
+中国表示，坚决反对美国滥用出口管制，并将采取坚决措施，保护中国企业正当权益。针对美国参议院通过出口管制法案，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+摘要：中国反对美国参议院通过出口管制法案，称将采取坚决措施保护中国企业正当权益。
+
+中国外交部批评美国泛化国家安全、滥用出口管制和非法制裁，进一步限制中国获取美国敏感技术。
+
+中方敦促美国停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+中国表示，坚决反对美国滥用出口管制，并将采取坚决措施，保护中国企业正当权益。
+
+针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
+
+郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+標籤：出口管制、中国企业、中国外交部、US Senate
 
 
 ---
@@ -1386,7 +1386,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -1414,7 +1414,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -1444,7 +1444,7 @@ artificial intelligence
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_67.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -1508,7 +1508,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1588,7 +1588,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1636,7 +1636,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1652,7 +1652,7 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
@@ -1674,7 +1674,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1702,7 +1702,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1726,7 +1726,7 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -1784,7 +1784,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/28/istock-1218420840.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
 
 马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
 
@@ -1812,7 +1812,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 

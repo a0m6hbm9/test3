@@ -4,7 +4,7 @@
 
 针对美国参议院三项针对半导体出口的法案取得进展一事，北京方面批评了华盛顿的出口限制措施。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/14/6a565b4091684ebec3737fea/original/a3cd7da6-9b7f-4367-a00f-173f59b96e65-1784044352416.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F14%2F6a565b4091684ebec3737fea%2Foriginal%2Fa3cd7da6-9b7f-4367-a00f-173f59b96e65-1784044352416.jpg&q=75"></div>
 
 在中国，继英伟达（Nvidia）丑闻爆发后，美国参议员通过了三项旨在加强对芯片出口监管的法案，中国警告称将采取“果断措施”以维护自身利益。
 
@@ -32,7 +32,7 @@
 
 在人工智能领域，人们越来越担心系统的开发速度可能会超过安全与监管机制的跟进。Anthropic首席执行官达里奥·阿莫德伊（Dario Amodei）指出，人工智能若演变为一种能够推动自身发展的技术，可能会带来严重风险，并呼吁各公司采取可控的推进方式。埃隆·马斯克和萨姆·阿尔特曼等业界重要人物对此有何看法？人工智能在安全测试期间发生的未经授权访问事件，以及业界从业人员的警告，已将这一讨论从科技界推向了政治和人权领域的议程。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28fe28fc627b401b311489/original/6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28fe28fc627b401b311489%2Foriginal%2F6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg&q=75"></div>
 
 我们在开发人工智能的过程中是否会面临失去控制的风险？
 
@@ -76,7 +76,7 @@ Meta首席执行官马克·扎克伯格认为，放缓人工智能研究可能�
 
 土耳其自主研发的语言模型旨在减少对外国技术的依赖，同时为整个突厥语世界共建人工智能生态系统奠定基础。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d13ad88e3b4b95d467927/original/fa2555c2-0bf6-4056-b47c-a63baa6c534a-1797067693175.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d13ad88e3b4b95d467927%2Foriginal%2Ffa2555c2-0bf6-4056-b47c-a63baa6c534a-1797067693175.jpg&q=75"></div>
 
 当土耳其世界于12月15日庆祝“世界突厥语族日”之际，保护共同语言遗产的努力在技术层面迈入了新阶段。
 
@@ -164,7 +164,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 *2026-12-17 06:35*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b1ff872a24536f02a707c6f/original/39389cae-e98f-4159-9bf4-227f4813bd81-1797257330210.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b1ff872a24536f02a707c6f%2Foriginal%2F39389cae-e98f-4159-9bf4-227f4813bd81-1797257330210.jpg&q=75"></div>
 
 国家情报学院在“科技政治研究系列”框架下发布了题为《人工智能时代下的密码主权与土耳其》的分析报告。该分析探讨了密码学领域的发展对国家安全、全球力量及依赖关系的影响，并为土耳其向抗量子信息安全系统过渡提出了涵盖2027-2035年时期的战略路线图。
 
@@ -196,7 +196,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 真主党呼吁对贝鲁特一起致命枪击事件展开调查，与此同时，黎巴嫩总理称抗议活动中有150多名安保人员受伤。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b286e401b0363c0a29eff37/original/2e26c329-c050-43bc-8588-b276eb6996a4-1797811776828.jpg?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b286e401b0363c0a29eff37%2Foriginal%2F2e26c329-c050-43bc-8588-b276eb6996a4-1797811776828.jpg%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 黎巴嫩真主党宣布，贝鲁特发生一起针对示威者的枪击事件，造成该组织一名支持者死亡、另有数人受伤，并呼吁将此案移交黎巴嫩司法委员会审理。
 
@@ -232,7 +232,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75"></div>
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -320,7 +320,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75"></div>
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -422,7 +422,7 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75"></div>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -506,7 +506,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30 07:34*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75"></div>
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -576,7 +576,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75"></div>
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -652,7 +652,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 俄罗斯和乌克兰均加大了对关键基础设施的远程打击力度，而结束战争的谈判努力仍陷于停滞。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b2784651b0363c0a29efb68/original/67baae3e-dd67-4536-9d91-aa0967d12705-1797751909530.JPG?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b2784651b0363c0a29efb68%2Foriginal%2F67baae3e-dd67-4536-9d91-aa0967d12705-1797751909530.JPG%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 一名俄罗斯官员表示，乌克兰周日再次对连接俄罗斯与被其吞并的乌克兰克里米亚半岛的桥梁发动无人机和导弹袭击。这座桥此前已受损，铁路交通在两天内第二次中断。
 
@@ -678,7 +678,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 叙利亚哈马一所大学宿舍楼发生火灾，引发踩踏事件，至少50人因吸入浓烟和受伤，起火原因尚不明确。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28b68aa24536f02a70a8d5/original/0ea90446-2af8-449e-951d-af07371d88a4-1797830282517.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28b68aa24536f02a70a8d5%2Foriginal%2F0ea90446-2af8-449e-951d-af07371d88a4-1797830282517.jpg&q=75"></div>
 
 据叙利亚国家媒体报道，叙利亚中部城市哈马的一所大学宿舍发生火灾，至少50人因吸入浓烟及踩踏受伤。
 
@@ -704,7 +704,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 莫斯科欢迎土耳其对旅游业、基础设施和造船业的投资，并为俄罗斯远东和北极地区的相关项目提供激励措施。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/22/6a893355cdb3ef254eb18c00/original/7f045111-e655-491a-8877-ffee1e9d733b-1787376469418.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F22%2F6a893355cdb3ef254eb18c00%2Foriginal%2F7f045111-e655-491a-8877-ffee1e9d733b-1787376469418.jpg&q=75"></div>
 
 俄罗斯远东和北极发展部长在接受阿纳多卢通讯社采访时表示，俄罗斯认为，在旅游、造船和基础设施开发领域扩大与土耳其的经济合作具有巨大潜力。
 
@@ -748,7 +748,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 外交部长哈坎·菲丹表示："我们与巴基斯坦和沙特阿拉伯共同推动建立的麦加防务联盟，对于加强我国国家安全和地区稳定具有极其重要的意义。"
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/11/6a5225b9fb16fc13c5c4ce98/original/9a2a9320-26f5-472b-9e06-76e5498242d0-1783768505209.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F11%2F6a5225b9fb16fc13c5c4ce98%2Foriginal%2F9a2a9320-26f5-472b-9e06-76e5498242d0-1783768505209.jpg&q=75"></div>
 
 土耳其外交部长哈坎·菲丹在第17届大使会议开幕式上发表讲话。会议昨天在安塔利亚开幕，将持续至12月23日。
 
@@ -800,7 +800,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 美国人工智能公司Anthropic的联合创始人之一萨姆·麦坎德利什（Sam McCandlish）表示，该公司将限制其Claude人工智能模型在大语言模型（LLM）预训练相关研究中的使用。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/18/6afe21c343a87ee93b96b954/original/f86e6843-2813-44ba-8c54-b86413638a68-1795039683470.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F18%2F6afe21c343a87ee93b96b954%2Foriginal%2Ff86e6843-2813-44ba-8c54-b86413638a68-1795039683470.jpg&q=75"></div>
 
 萨姆·麦坎德利什在美国公司X旗下社交媒体平台的账号上发表文章，就此事作出评述。
 
@@ -828,7 +828,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 科学对此已有明确结论：当世界变得过于闷热、令人难以忍受时，就需要转向绿色空间。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b277ce9a24536f02a70a43e/original/e0107b84-7936-471b-a9d2-654ccf227b06-1797749993667.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b277ce9a24536f02a70a43e%2Foriginal%2Fe0107b84-7936-471b-a9d2-654ccf227b06-1797749993667.jpg&q=75"></div>
 
 多项研究表明，在大自然中度过一段时间有助于放松身心。一项新研究发现，即使只是通过触摸与自然互动5分钟，也可能产生出人意料的显著生理影响。
 
@@ -850,7 +850,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 古巴总统米格尔·迪亚斯-卡内尔表示，古巴仍“愿意通过认真负责的对话，寻求解决部分分歧的办法”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/02/69f63e9af5cf4ce3402a011d/original/69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F02%2F69f63e9af5cf4ce3402a011d%2Foriginal%2F69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg&q=75"></div>
 
 古巴国家主席米格尔·迪亚斯-卡内尔誓言，任何攻击古巴的人都将遭遇“人间地狱”，对来自美国的威胁作出强硬回应。
 
@@ -886,7 +886,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 这些杀戮事件是以色列在这块被封锁的飞地上违反2025年10月停火协议的最新事件。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/19/6b264e7b5b31040cd0dc64a5/original/fdf1cfbc-530f-4985-bc97-5b79fc302c47-1797672571279.jpg?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F19%2F6b264e7b5b31040cd0dc64a5%2Foriginal%2Ffdf1cfbc-530f-4985-bc97-5b79fc302c47-1797672571279.jpg%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 以色列在遭围困的加沙地带多地发动袭击，造成9名巴勒斯坦人死亡、另有数人受伤。死者包括一名女孩和一名因前一晚所受伤势不治的男子。
 
@@ -920,7 +920,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 灾害与紧急事务管理局表示，地震发生后共记录到39次余震，震级均在4级以下。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b272603fc627b401b310dbf/original/7ffff549-5774-4657-a04f-92b073f4ad7d-1797727747768.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b272603fc627b401b310dbf%2Foriginal%2F7ffff549-5774-4657-a04f-92b073f4ad7d-1797727747768.webp&q=75"></div>
 
 据土耳其灾害与应急管理局（AFAD）消息，土耳其东部凡城发生5.7级地震。
 
@@ -946,7 +946,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 土耳其工业与商业协会（TUSIAD）主席奥赞·迪然警告称，将土耳其排除在外可能会破坏数十年来的经济一体化进程以及与欧盟更广泛的合作。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/14/6acf2a44990c7acc2913992b/original/3da51bb5-a8ab-4f27-898e-7d8d3fd88a94-1791961668835.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F14%2F6acf2a44990c7acc2913992b%2Foriginal%2F3da51bb5-a8ab-4f27-898e-7d8d3fd88a94-1791961668835.jpg&q=75"></div>
 
 土耳其工业与商业协会（TUSIAD）主席奥赞·迪然呼吁欧盟在其“欧盟制造”框架中明确纳入土耳其，并警告说，将土耳其排除在外可能削弱双方数十年来的经济一体化成果及更广泛的双边合作。
 
@@ -980,7 +980,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 伊朗霍尔木兹甘省危机管理总经理哈桑·扎德（Mehrdad Hasan Zade）宣布，由于预计将有强烈风暴和巨浪，霍尔木兹海峡自12月19日傍晚至12月20日星期日早晨禁止船舶通行。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b168a16c50a863289a5aa40/original/501d56eb-e623-44c4-9c1f-6dbabb1567c2-1796639254035.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b168a16c50a863289a5aa40%2Foriginal%2F501d56eb-e623-44c4-9c1f-6dbabb1567c2-1796639254035.jpg&q=75"></div>
 
 据伊朗半官方的迈赫尔通讯社报道，伊朗霍尔木兹甘省危机管理总局局长哈桑·扎德表示，由于气象部门针对霍尔木兹海峡周边海域发布了红色和橙色预警，海峡将于12月19日至20日关闭船舶通行。
 
@@ -998,7 +998,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 该协议绕过了国会批准，并遭到一位民主党参议员的批评。该参议员警告称，提供进攻性武器可能会破坏维护加沙停火协议的努力。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/19/6b2634715fb7c92fdd7ea0ab/original/3f0a12ed-17df-4353-a306-0b140fcb1347-1797665905700.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F19%2F6b2634715fb7c92fdd7ea0ab%2Foriginal%2F3f0a12ed-17df-4353-a306-0b140fcb1347-1797665905700.JPG&q=75"></div>
 
 据一名反对这项交易的民主党参议员透露，白宫周五绕过国会批准，批准向以色列出售价值60亿美元的武器。
 
@@ -1028,7 +1028,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 在与韩国总统李在明会晤期间，美国总统特朗普表示，他与朝鲜领导人金正恩之间有着“非常好的关系”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/18/6b25aea51be4763db0e35c5c/original/029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F18%2F6b25aea51be4763db0e35c5c%2Foriginal%2F029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普表示，他很可能于明年某个时候与朝鲜领导人金正恩会面。
 
@@ -1062,7 +1062,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 *2026-12-19 07:45*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabdffcbf956558db1c2f24/original/91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabdffcbf956558db1c2f24%2Foriginal%2F91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg&q=75"></div>
 
 联合国安理会尚未就2026年底前接替安东尼奥·古特雷斯的继任人选达成一致。周一可能会任命一名临时联合国秘书长。
 
@@ -1096,7 +1096,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 乌克兰总统称：“可以是瑞士、任何一个中立国家、沙特阿拉伯、阿拉伯联合酋长国（阿联酋）、卡塔尔等此前曾提出过提议的近东国家，又或者是一直表示希望担任调停者的土耳其，甚至可以是某个亚洲国家。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b227bccfc627b401b30f4f9/original/6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b227bccfc627b401b30f4f9%2Foriginal%2F6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基没有接受俄罗斯总统弗拉基米尔·普京提出的在俄罗斯首都莫斯科举行和平谈判的邀请。
 
@@ -1120,7 +1120,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -1146,7 +1146,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 交通运输与基础设施部长阿卜杜勒卡迪尔·乌拉尔欧卢表示，将于12月21日启动的“东方观光快车”在2026-2027运营季将在安卡拉至卡尔斯线路上双向共开行70班次。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/19/6b2635685fb7c92fdd7ea0ae/original/4af6037c-246f-4a3b-9e54-fb6897f54bd6-1797666152076.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F19%2F6b2635685fb7c92fdd7ea0ae%2Foriginal%2F4af6037c-246f-4a3b-9e54-fb6897f54bd6-1797666152076.jpg&q=75"></div>
 
 土耳其共和国交通和基础设施部长阿卜杜勒卡迪尔·乌拉尔欧卢在书面声明中介绍了旅游东方快车2026—2027年冬季的运行安排。
 
@@ -1166,7 +1166,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 安卡拉方面表示，将土耳其制造的车辆和零部件排除在外，将损害数十年来在关税同盟框架下形成的产业一体化成果。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/04/22/69e8a3ccde488d07035297f5/original/5d270f0a-3c9d-4d8c-a67f-92d89f5f8c45-1776853964292.png?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F22%2F69e8a3ccde488d07035297f5%2Foriginal%2F5d270f0a-3c9d-4d8c-a67f-92d89f5f8c45-1776853964292.png%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 土耳其贸易部表示，随着欧盟推进新的“欧洲制造”规则计划，土耳其将采取一切必要措施，维护本国产业利益以及其在与欧盟关税同盟框架下享有的权利。
 
@@ -1192,7 +1192,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/18/6b25224eceee856c26968fdc/original/080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F18%2F6b25224eceee856c26968fdc%2Foriginal%2F080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg&q=75"></div>
 
 土耳其外交部长哈坎·菲丹主持了R4外长会议。
 
@@ -1210,7 +1210,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 救援人员正冒着极端高温和有毒气体艰难前行，试图抵达仍被困在地下的矿工身边，与此同时，外界担忧更多矿工可能失踪。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20ec33e59bf2a18a1472f2/original/5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20ec33e59bf2a18a1472f2%2Foriginal%2F5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg&q=75"></div>
 
 印度西孟加拉邦一座煤矿发生爆炸，死亡人数升至42人。救援人员仍在搜寻被困井下的矿工。
 
@@ -1244,7 +1244,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 为实现使旅游业覆盖全部81个省并延伸至全年12个月的目标，目前正在文化、美食、信仰、自然、健康、体育、冬季和邮轮旅游等领域开展相关工作。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1f0a46239026b2242507a/original/2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1f0a46239026b2242507a%2Foriginal%2F2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg&q=75"></div>
 
 2025年，土耳其接待了6200万人次国际游客，成为全球接待游客数量第四多的国家。
 
@@ -1272,7 +1272,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 韩国总统李在明表示，支持在秘鲁建造两艘潜艇的计划，相关工作预计将于明年启动。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/17/6b24644ba96fa814d8416822/original/2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F17%2F6b24644ba96fa814d8416822%2Foriginal%2F2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg&q=75"></div>
 
 据韩联社报道，韩国总统李在明周四表示，将支持与秘鲁联合建造潜艇。两国正寻求扩大在国防和造船领域的合作。
 
@@ -1302,7 +1302,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 美国众议院周四以压倒性多数通过一项法案，以国家安全和就业为由，禁止中国汽车在美国销售至少至2042年。该法案被视为数十年来美国汽车行业最重要的监管举措之一，目前已提交总统唐纳德·特朗普签署。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/25/69ec99e674f201f2a3201aea/original/cd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F25%2F69ec99e674f201f2a3201aea%2Foriginal%2Fcd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg&q=75"></div>
 
 这项获得国会最终通过的法案拟禁止与中国、俄罗斯、伊朗或朝鲜有关联的车辆进入美国市场，禁令期限至少为15年。根据该法案，除与上述国家有关联的车辆外，特定汽车软件和硬件的进口、生产及销售也将被禁止。
 
@@ -1330,7 +1330,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 伊朗伊斯兰革命卫队警告称，从事"未经授权"的船对船原油转运的船只将面临更严密的监视。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/14/6a55fdad538f29a7c4936a29/original/60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F14%2F6a55fdad538f29a7c4936a29%2Foriginal%2F60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG&q=75"></div>
 
 伊朗伊斯兰革命卫队表示，又有两艘油轮在霍尔木兹海峡附近触雷，使当天该地区据报遭遇爆炸的油轮增至四艘。
 
@@ -1358,7 +1358,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 国会议员分别批准为期六个月的《外国情报监视法》（FISA）监控延期，将该法案送交参议院
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/22/6a61028ef690893d17434f11/original/fa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F22%2F6a61028ef690893d17434f11%2Foriginal%2Ffa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg&q=75"></div>
 
 美国众议院周三晚间否决了年度国防政策法案，使共和党领导层在计划于年底休会前遭遇挫折。
 
@@ -1394,7 +1394,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 俄罗斯总统弗拉基米尔·普京警告称，他将继续扩充国家陆军和海军，并加强核力量，同时不断加大对北约的威胁。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/17/6b24424ee59bf2a18a14860f/original/3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F17%2F6b24424ee59bf2a18a14860f%2Foriginal%2F3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg&q=75"></div>
 
 弗拉基米尔·普京指责北约对俄罗斯采取“侵略性行为”，再次发表了近年来克里姆林宫常见的威吓性言论。
 
@@ -1416,7 +1416,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 救援人员在搜寻西孟加拉邦一座矿井地下仍被困的矿工时面临高温和有毒气体的威胁。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b22b483e59bf2a18a147c88/original/bae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b22b483e59bf2a18a147c88%2Foriginal%2Fbae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg&q=75"></div>
 
 印度东部一座煤矿发生爆炸，死亡人数升至33人，至今已进入第五天的救援工作仍在继续。
 
@@ -1442,7 +1442,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 “我们将不惜一切代价捍卫祖国，立场坚定明确。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e5dd4a24536f02a707350/original/c8484605-18bd-4e5c-8caa-f1e445daf084-1797152212268.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e5dd4a24536f02a707350%2Foriginal%2Fc8484605-18bd-4e5c-8caa-f1e445daf084-1797152212268.webp&q=75"></div>
 
 古巴拒绝接受美国针对该岛的攻击威胁，并重申将对任何可能的军事行动“全力反击”。
 
@@ -1462,7 +1462,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 土耳其国防部：“本部正密切关注近期取得的积极进展。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/17/6b23a50afc627e56ab5af9c1/original/ca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F17%2F6b23a50afc627e56ab5af9c1%2Foriginal%2Fca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg&q=75"></div>
 
 土耳其国防部表示，在S-400防空系统移交手续完成后，解除《以制裁反击美国敌人法案》（CAATSA）制裁与消除采购F-35战斗机的法律障碍，相关进程可以同步推进。
 
@@ -1484,7 +1484,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 土耳其通讯署署长杜兰表示："以色列袭击叙利亚南部联合国脱离接触观察员部队（UNDOF）的驻地，是对国际法和联合国所代表价值的公然攻击。"
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/26/69ee8291a86652345213004c/original/5ac49541-fe37-4418-bb94-678e4316a0dc-1777238673017.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F26%2F69ee8291a86652345213004c%2Foriginal%2F5ac49541-fe37-4418-bb94-678e4316a0dc-1777238673017.jpg&q=75"></div>
 
 土耳其共和国总统府通讯署署长布尔汉埃丁·杜兰在社交媒体上，对占领者以色列袭击联合国脱离接触观察员部队（UNDOF）位于叙利亚南部的营地表示谴责。
 
@@ -1508,7 +1508,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 美国参议院通过了一项法案，拟禁止从中国或其他被列为相关国家的国家进口联网汽车及其软件和硬件，并禁止在美国生产和销售此类产品。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/22/69e92d77e2fcd21a694abba8/original/4013465c-9a94-47ac-8cf9-c1ef8defbf01-1776889207713.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F22%2F69e92d77e2fcd21a694abba8%2Foriginal%2F4013465c-9a94-47ac-8cf9-c1ef8defbf01-1776889207713.jpg&q=75"></div>
 
 由民主党众议员黛比·丁格尔起草的《2026年联网车辆安全法案》在美国参议院全体会议表决中获得一致通过。
 
@@ -1530,7 +1530,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 巴基斯坦军方称，恐怖分子袭击了沿海公路上的当地居民和过往车辆，安全部队击退了此次袭击。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/10/69d8d732ad75c3133967bd94/original/b2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F10%2F69d8d732ad75c3133967bd94%2Foriginal%2Fb2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg&q=75"></div>
 
 巴基斯坦军方发表声明称，恐怖分子在该国西南部俾路支省一座沿海城市杀害了至少10名平民和一名士兵。几天前恐怖分子袭击了巴里克矿业公司的雷科迪克铜金矿项目。
 
@@ -1558,7 +1558,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75"></div>
 
 西班牙实行议会君主制。该国17个自治区之一的马德里，教师罢工已持续至第二个月。
 
@@ -1584,7 +1584,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1612,7 +1612,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75"></div>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1638,7 +1638,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75"></div>
 
 马丁·赫雷姆表示，如果欧洲不能迅速重建自身防御能力，北约与莫斯科之间发生战争的可能性或将上升。他说：“到2030年才做好准备，可能就太迟了。”
 
@@ -1666,7 +1666,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75"></div>
 
 由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
 
@@ -1694,7 +1694,7 @@ R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75"></div>
 
 由各突厥国家联合组建的突厥世界组织（TDT）正日益壮大，声誉日益提升。
 
@@ -1764,7 +1764,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=75"></div>
 
 周三，世界卫生组织（WHO）就 M痘（Mpox） 病毒感染的一种致命新变种宣布了全球公共卫生紧急状态。该病毒在刚果民主共和国及其邻近非洲国家被发现并迅速传播，世界卫生组织总干事谭德塞（Tedros Adhanom Ghebreyesus）将其形容为“非常令人担忧”。
 
@@ -1800,7 +1800,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 土耳其电视剧或"迪兹"独特的文化特色与普遍吸引力,重塑了世界对土耳其的认知。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/28/AP/image/The_Leopard_53799.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F28%2FAP%2Fimage%2FThe_Leopard_53799.jpg&q=75"></div>
 
 卢贝拉·高纳（Lubella Gauna）最初并未想到，与一部土耳其电视剧的接触会彻底改变她的人生。
 
@@ -1856,7 +1856,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 *2025-02-28 07:23*
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/27/AP/image/Iraq_Daily_Life_84259.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F27%2FAP%2Fimage%2FIraq_Daily_Life_84259.jpg&q=75"></div>
 
 伊朗伊斯兰世界最伟大学者之一的伊玛目加扎利的陵墓被发现已15年，但仍在等待修复。
 
@@ -1900,7 +1900,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 分裂后，印度电影常常将穆斯林描绘为忠诚和善良的，但是印度教民族主义的崛起却帮助使得对他们的描绘变得不那么友好的刻板印象正常化，一位文化专家解释道。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/11/11/66f27a0de1a08f7645b7a823/image/17884483_0-0-1198-675.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F11%2F11%2F66f27a0de1a08f7645b7a823%2Fimage%2F17884483_0-0-1198-675.png&q=75"></div>
 
 那年是1959年，备受赞誉的导演亚什·乔普拉才刚刚起步。在他的导演处女作中 Dhool La Phool （尘埃之花），一首经典歌曲的歌词引起共鸣：” 你是印度教徒对穆萨尔曼的回报，但你已经死了 “-你不会成长为印度教徒或穆斯林，你将成长为一个人。
 
@@ -1962,7 +1962,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur》入围第99届奥斯卡金像奖最佳国际影片奖短名单。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/24/6a12593bd57f6b2c1b7e1868/original/89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F24%2F6a12593bd57f6b2c1b7e1868%2Foriginal%2F89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg&q=75"></div>
 
 由美国电影艺术与科学学院（AMPAS）主办的第99届奥斯卡金像奖公布了入围短名单。
 
@@ -1986,7 +1986,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75"></div>
 
 据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
 
@@ -2024,7 +2024,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75"></div>
 
 据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
 
@@ -2048,7 +2048,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克在一支音乐录影带中穿过之后，成为拍卖会上售价最高的服装。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/10/6af36cff8ce0b2557cd1f18e/original/68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af36cff8ce0b2557cd1f18e%2Foriginal%2F68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg&q=75"></div>
 
 在阿拉伯联合酋长国（阿联酋）首都阿布扎比举行的一场拍卖会上，世界知名美国歌手迈克尔·杰克逊在《Thriller》音乐视频中穿过的夹克以1330万美元成交，创下纪录。
 
@@ -2070,7 +2070,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 土耳其语言与遗产电影节（TLFF）以来自8个国家的17部影片作为首届活动，在纽约的土耳其之家正式拉开帷幕。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/06/6b14fe266f649c4aa3fda398/original/90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75"></div>
 
 由美国土耳其协会联合会（ATAA）艺术委员会与美国土耳其妇女联盟（TWLA）合作举办的电影节，其纽约站活动将于明天结束。
 
@@ -2100,7 +2100,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 土耳其总统雷杰普·塔伊普·埃尔多安将于9月22日星期二第16次在联合国大会上发表讲话。自2005年以来，埃尔多安一直倡导以“更加公正的世界”为愿景应对全球问题，并在广泛的议题上发出了全球良知的声音。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/18/6aacd3d798f720619c7f49c9/original/c4de4868-8e79-4b98-8396-258d49536b08-1789711319433.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F18%2F6aacd3d798f720619c7f49c9%2Foriginal%2Fc4de4868-8e79-4b98-8396-258d49536b08-1789711319433.jpg&q=75"></div>
 
 总统埃尔多安在2005年以总理身份首次出席联合国第60届大会时，强调联合国需要变得更加民主、透明，并能反映所有会员国意志的体制。
 
@@ -2172,7 +2172,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 土耳其的军事施压、开展的外交活动以及付出的政治努力，使PKK/YPG恐怖组织的行动空间受到压缩。该组织的瓦解，使安卡拉面临着一项更为艰巨的任务，即如何将军事成果转化为持久的地区稳定。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/13/6a0481105e29cf08d79cfff3/original/f497176d-da8c-4c3e-aa83-0399183c209e-1778680080929.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F13%2F6a0481105e29cf08d79cfff3%2Foriginal%2Ff497176d-da8c-4c3e-aa83-0399183c209e-1778680080929.jpg&q=75"></div>
 
 叙利亚由YPG领导的“叙利亚民主力量”（SDG）恐怖组织解体，标志着土耳其数十年来在境内及边境以外地区为根除恐怖主义而进行的斗争中，可能迎来一个具有转折点意义的重要时刻。
 
@@ -2296,7 +2296,7 @@ HDP在选举中表现出的出人意料的强劲势头，似乎在关键时刻�
 
 土耳其总统雷杰普·塔伊普·埃尔多安在接受总部位于伦敦的《中东报》采访时表示：“我们一直主张，地区问题应由地区国家承担责任并自行解决。这一直是我们的基本立场。地区问题应该由地区自身的参与者来解决，可以说，我们已经迈出了第一步。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cbc7e786b3326d45aaa240/original/53050b15-b7f1-4214-b027-b694ba30b7cc-1774962663188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cbc7e786b3326d45aaa240%2Foriginal%2F53050b15-b7f1-4214-b027-b694ba30b7cc-1774962663188.jpg&q=75"></div>
 
 土耳其共和国总统雷杰普·塔伊普·埃尔多安接受总部设在伦敦的中东报总编辑加桑·查贝尔的采访，以英语和阿拉伯语发表。
 
@@ -2486,7 +2486,7 @@ HDP在选举中表现出的出人意料的强劲势头，似乎在关键时刻�
 
 安卡拉和巴格达之间日益密切的关系预示着一个能源将扮演重要角色的新未来。其中一项正在讨论的计划是，为伊拉克不仅出售南部石油，也出售北部石油铺平道路。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/06/6a7449704f01aaf157678a12/original/5ae4a421-f8e9-4d29-a6fe-4ac08620c399-1786005872280.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F06%2F6a7449704f01aaf157678a12%2Foriginal%2F5ae4a421-f8e9-4d29-a6fe-4ac08620c399-1786005872280.jpg&q=75"></div>
 
 最近土耳其有关机构最费心的无疑是有关伊拉克的部门……两国代表团在政治、军事和经济等核心领域制定的路线图，日前随着最高层签字而落到实处。
 
@@ -2530,7 +2530,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 我们将探讨随着特斯拉首款无方向盘、无踏板的自动驾驶汽车在真实路况中投入使用而开启的新时代。在探讨从卡尔·本茨1885年制造的第一辆汽车至今这140年间最激进的变革时，我们将探讨这一变革不仅局限于车辆设计本身，更带来了一场从汽车所有权定义到工厂工人的未来，从方向盘制造商到机器人出租车经济等方方面面的巨大变革。我们将深入探讨从“汽车即产品”到“汽车即服务”这一观念转变的深层含义。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20d89fa24536f02a708206/original/e4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20d89fa24536f02a708206%2Foriginal%2Fe4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg&q=75"></div>
 
 没有方向盘，也没有踏板。只有你和人工智能。
 
@@ -2586,7 +2586,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 分析人士认为，一些国家似乎决心将外层空间变成战场，这可能会动摇1967年《外层空间条约》的基础。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/03/30/69ca6d9b8af26256386e2e87/original/52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F30%2F69ca6d9b8af26256386e2e87%2Foriginal%2F52ae185a-9ce6-433f-b29f-2e86a2be08ff-1774874011063.jpg&q=75"></div>
 
 1967年签署的《外层空间条约》近60年来一直是国际空间治理体系的基础。
 
@@ -2686,7 +2686,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 在本期播客中，我们将探讨太空正逐渐变成一个危险的垃圾场，而目前尚无任何具有约束力的国际机制来规范这一现状。从埃隆·马斯克的太空版特斯拉到凯斯勒综合征，从SpaceX旗下每年需进行355,000次避撞操作的Starlink卫星，再到2009年的铱星-科斯莫斯卫星碰撞事件，我们通过具体数据探讨这一话题， 我们同时倾听了布法罗大学的约翰·克拉西迪斯教授和哈佛-史密森尼中心的乔纳森·麦克道威尔等专家的警示。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b168ec97331dc7bbccbbb13/original/f7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b168ec97331dc7bbccbbb13%2Foriginal%2Ff7466815-d970-4a36-a0a5-14df9dfc8124-1796640457539.jpg&q=75"></div>
 
 一辆特斯拉汽车正在太空中滑行。驾驶座上坐着一个身穿宇航服的模特。车载音响里正播放着大卫·鲍伊的歌曲。
 
@@ -2794,7 +2794,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 据分析人士称，安卡拉的主要目标是防止叙利亚卷入与可能将社会拖入冲突、并可能为以色列干预创造条件的地区民兵组织或当地势力之间的冲突。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/25/6b06ce247331dc7bbccb8ef6/original/b5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75"></div>
 
 外交部长哈坎·菲丹指出，以色列为了将叙利亚军队卷入直接军事冲突，每周都会通过直升机向叙利亚南部的一个德鲁兹派团体提供武器和弹药。
 
@@ -2874,7 +2874,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 近年来，间歇性禁食在社交媒体上引发了广泛关注，并被宣传为一种“神奇”的方法，我们将对此进行深入探讨，以查明它是否真的具有科学依据。在逐步讲解间歇性禁食的定义及实施方法的同时，我们将探讨科学研究对此方法的结论、哪些代谢指标出现了积极变化，以及哪些问题仍未得到解答。我们将讨论该方法对从儿童到老年人、从糖尿病患者到孕妇等不同年龄和健康群体的适用性。这是一种适合你的方法吗？快来听听我们的讲解，了解更多吧。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/01/6b0e66d1e3c66f9d2584cce1/original/2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e66d1e3c66f9d2584cce1%2Foriginal%2F2eec66cb-8f10-4e63-8c69-6f506ce9ccf6-1796105937083.jpg&q=75"></div>
 
 在社交媒体上，我们每天都能看到这样的说法：“通过间歇性禁食，我减了10公斤”、“我的新陈代谢发生了变化”、“我的生活发生了改变……”
 
@@ -2932,7 +2932,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 分析人士表示，该判决扩大了对“摧毁一个群体的实质性部分”的认定范围，不仅涵盖杀戮行为，还包括所列举的、严重损害一个群体生存的各类行为。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/01/6a456e9e0f0cb8a5d0c8dd5e/original/8178214c-5e1f-457b-b6cb-4940dbb7938f-1782935198867.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F01%2F6a456e9e0f0cb8a5d0c8dd5e%2Foriginal%2F8178214c-5e1f-457b-b6cb-4940dbb7938f-1782935198867.jpg&q=75"></div>
 
 作为联合国在国际法框架内解决国家间法律争端的基本司法机构，国际法院（ICJ）于11月19日作出裁决，认定缅甸于2017年在若开邦对罗兴亚人实施了种族灭绝。
 
@@ -3006,7 +3006,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 北塞浦路斯土耳其共和国（KKTC）首任总统拉乌夫·登克塔什，就在43年前的今天，以“我们向全世界和历史宣告，塞浦路斯土耳其共和国作为独立国家正式成立”这番话，向世界宣布了北塞浦路斯土耳其共和国的成立。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/15/6af9a0c52b4a62392e76a3b4/original/da43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75"></div>
 
 北塞浦路斯土耳其共和国的成立，标志着塞浦路斯土耳其人民在国家框架下宣告其在岛上的政治存在，成为一个重要的转折点。1983年宣布独立的北塞浦路斯土耳其共和国，迄今为止仅获得土耳其的承认。2022年，该国在乌兹别克斯坦撒马尔罕举行的“突厥国家组织”第九届峰会上被接纳为观察员成员。由此，该国首次以自身名义加入了一个国际组织。
 
@@ -3088,7 +3088,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 Claude 背后的公司计划于 11 月 19 日在纳斯达克进行首次公开​​募股，目标是在上市前实现 1.3 万亿美元的估值，这将是对华尔街对人工智能接受度的一次重大考验。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/06/11/6a2ac75cdfc13daf3615ac4d/original/5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F11%2F6a2ac75cdfc13daf3615ac4d%2Foriginal%2F5ab86f31-b89d-4126-99de-ff9498d411ae-1781188444752.jpg&q=75"></div>
 
 在 Anthropic 因人工智能发展方向与 OpenAI 产生分歧而分道扬镳五年后，华尔街正准备评估他们提出的解决方案。
 
@@ -3156,7 +3156,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 我们将探寻一个与日常生活息息相关、看似再平常不过的问题：为什么一小时由60分钟组成？从大约四千年前生活在美索不达米亚的苏美尔人所使用的六十进制，到巴比伦人的天文学知识；从古埃及人对一天24小时的划分，到中世纪发明的机械钟表，再到当今的原子钟，我们将开启一段跨越数千年、引人入胜的探索之旅。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/16/6afab9537a357088dedf733e/original/4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F16%2F6afab9537a357088dedf733e%2Foriginal%2F4b4a1c76-82d3-4674-861f-0d94309575e0-1794816339814.jpg&q=75"></div>
 
 你有没有想过，为什么一小时是 60分钟？
 
@@ -3212,7 +3212,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 11月9日至20日，联合国气候变化大会（COP31）在安塔利亚正式拉开帷幕。在这场全球峰会上，从能源转型到零废弃物，众多与应对气候变化相关的议题均被纳入讨论范围。此次峰会汇聚了来自世界各地的代表，不仅对我国，对整个地区的未来也具有极其重要的意义。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adb0520b784819b9510374c/original/5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adb0520b784819b9510374c%2Foriginal%2F5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg&q=75"></div>
 
 在应对气候变化的斗争中，全世界的目光都聚焦于土耳其。作为《联合国气候变化框架公约》（UNFCCC）最高决策机构，第31届缔约方大会（COP31）于11月9日至20日在安塔利亚举行。
 
@@ -3246,7 +3246,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 在本期播客中，我们将探索由语言学习平台Babbel从75多种语言中精选出的223个单词中，评选出的全球最美的15个单词。这份由语言学家、作家和文化专家组成的国际评审团根据发音结构、含义深度、稀有度及文化重要性等标准评选出的榜单中，毛利语中的“kaitiakitanga”荣登榜首，而土耳其语中也有一个词成功入选。想知道除了哪些语言外还有哪些词语入选，以及作为土耳其语向世界展现的独特语义丰富性的明证，究竟是哪一个词语跻身这份特别榜单？别忘了收听本期播客。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/11/6af40b2dbe945d1c01ed821c/original/dc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F11%2F6af40b2dbe945d1c01ed821c%2Foriginal%2Fdc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg&q=75"></div>
 
 来自75种语言的223个词。而在这些词中，只有15个被选为世界上最美的词。
 
@@ -3310,7 +3310,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 民调显示，内塔尼亚胡在加沙近三年的种族灭绝后可能失去权力。但他的对手也支持否认巴勒斯坦建国并加深以色列占领的政策。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/06/15/6a3043d878d5e1e2cb80ae1b/original/e1dc954d-c1ad-485a-9741-4402018d8af8-1781547992049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F06%2F15%2F6a3043d878d5e1e2cb80ae1b%2Foriginal%2Fe1dc954d-c1ad-485a-9741-4402018d8af8-1781547992049.jpg&q=75"></div>
 
 以色列人将在10月27日投票，这是自2023年10月7日以来该国的首次全国大选。
 
@@ -3370,7 +3370,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 地中海大学的哈坎·厄尼兹教授解释了古代双耳细颈陶罐遗骸如何帮助研究人员追溯东地中海国家与整个地中海地区之间的贸易联系。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/26/6adf4124e678e7bd27abca0e/original/9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F26%2F6adf4124e678e7bd27abca0e%2Foriginal%2F9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg&q=75"></div>
 
 一艘数千年前横渡地中海、运载货物的船只在到达目的地前沉没。它的货物留在海底，为我们保存了关于一个远在古代海上强权崛起之前就已存在的商业世界的线索。
 
@@ -3478,7 +3478,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 在本期播客中，我们将探讨阿尔茨海默病。这种疾病在全球范围内日益普遍，预计到2050年，全球病例将达到1.39亿。在马尔马拉大学彭迪克培训研究医院神经内科的哈蒂杰·厄梅尔奇科卢·厄兹登博士的指导下，我们将涵盖诸多关键话题，包括风险因素、早期症状、精神和身体活动的重要性、地中海饮食、社交关系对大脑健康的贡献以及睡眠的保护作用。虽然阿尔茨海默病无法完全预防，但我们将探讨如何通过良好的生活习惯显著降低患病风险，以及早期诊断对于改变疾病进程的关键作用。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/27/6ae03fd422ab3d39aba8500d/original/1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F27%2F6ae03fd422ab3d39aba8500d%2Foriginal%2F1d490626-098c-42f5-84be-686875e95708-1793081300976.jpg&q=75"></div>
 
 到2050年，病例将达到1.39亿。阿尔茨海默病的阴影每年都在不断扩大。
 
@@ -3528,7 +3528,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 试想一下……你身处千里之外。也许是在巴库的石板街上，也许是在比什凯克风吹草动的广场上，又或许是在塔什干热闹的集市里……没错，你身处异国他乡。但无论是点一杯咖啡、询问一个地址，还是仅仅说声“你好”，你都不需要翻阅外语词典。除了几处细微的发音变化和不同的重音外，你所说的语言听起来非常熟悉，让你感到宾至如归……
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/06/05/6a2282a0c66dff6f4fa7987c/original/17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F05%2F6a2282a0c66dff6f4fa7987c%2Foriginal%2F17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg&q=75"></div>
 
 今天，我们将探讨这些声音背后那巨大的奇迹——突厥世界最强大的纽带，我们的语言，以及这些语言搭建的旅游桥梁。今天，我们的目的地不仅是地理上的地点，更是词语构成的地图。
 
@@ -3568,7 +3568,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 随着细菌感染对抗生素的抵抗力增强，科学家们正在转向被称为噬菌体的“好病毒”。它们是否能成为我们最大的希望？
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/15/6ad0a4b5aec7084b937d2a3a/original/908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F15%2F6ad0a4b5aec7084b937d2a3a%2Foriginal%2F908ff19f-e6de-4984-9226-a78d227d7628-1792058549889.jpg&q=75"></div>
 
 “好病毒”能帮助击败抗生素耐药的超级细菌吗？
 
@@ -3620,7 +3620,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 在本期播客中，我们将探讨由牛津大学与莫德纳公司联合研发的mRNA疫苗——它或许将开启癌症治疗的新纪元。这项历史性的尝试将把在新冠疫情期间崭露头角的mRNA技术应用于癌症预防领域；它针对的是具有林奇综合征等遗传易感性的人群，旨在在疾病发生前对免疫系统进行“训练”，若取得成功，将为开发针对多种癌症的预防性疫苗铺平道路。我们将以通俗易懂且鼓舞人心的语言，为您解读这一为科学开启希望之门的重大进展。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/20/6ad723737cd993a97f44ed24/original/f9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F20%2F6ad723737cd993a97f44ed24%2Foriginal%2Ff9188ab7-8df0-4a1e-b6cc-1998e9273916-1792484211441.jpg&q=75"></div>
 
 如果有一天癌症也能像其他疾病一样通过疫苗预防呢？
 
@@ -3666,7 +3666,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 这位南非法学家的职业涵盖了反对种族隔离的斗争、具有里程碑意义的种族灭绝起诉以及联合国的调查，调查结果认定以色列在加沙地区犯下了种族灭绝罪。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/09/6ac8ec2d097273b911e5bb1b/original/feaaa59f-dc79-4090-9e5e-9495752faa5d-1791552557839.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F09%2F6ac8ec2d097273b911e5bb1b%2Foriginal%2Ffeaaa59f-dc79-4090-9e5e-9495752faa5d-1791552557839.JPG&q=75"></div>
 
 南非法学家纳瓦内特姆“纳维”·皮莱（Navanethem “Navi” Pillay）因领导一项联合国委员会认定以色列在加沙犯有灭绝种族罪，并为推动和平与国际法所作的努力，于周五获得2026年诺贝尔和平奖。
 
@@ -3748,7 +3748,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 希腊对 10 海里空域的主权声索引发争议，加剧了与土耳其的紧张关系，并引发了人们对雅典如何利用航空规则巩固其对爱琴海主权的质疑。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/16/6ad2372edae61c3ccb3df13c/original/16d44842-0e11-478f-a418-5c739e91d1d1-1792161582408.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad2372edae61c3ccb3df13c%2Foriginal%2F16d44842-0e11-478f-a418-5c739e91d1d1-1792161582408.jpg&q=75"></div>
 
 在爱琴海上空存在一条虚构的分界线，雅典多年来将为民用航空划定的一条线视为单方面的主权宣示。
 
@@ -3840,7 +3840,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 亨德里克·伍斯特在安卡拉的外交活动，预示着德国中右翼路线将形成一种更具持久性的模式；在此模式下，经济稳定与对海外侨民的尊重相辅相成。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/28/6aba61a89cacf2295c158061/original/3c446ba2-c14b-4280-9b85-2762e13b2f29-1790599592126.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F28%2F6aba61a89cacf2295c158061%2Foriginal%2F3c446ba2-c14b-4280-9b85-2762e13b2f29-1790599592126.jpg&q=75"></div>
 
 “我们需要对欧盟—土耳其关税同盟进行改革，”北莱茵-威斯特法伦州州长亨德里克·武斯特（Hendrik Wust）宣称。武斯特作为基督教民主联盟（CDU）地方领袖，于2026年9月28日在安卡拉发起了一次旨在重置双边关系的访问。
 
@@ -3932,7 +3932,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 希腊和南塞浦路斯希腊族行政当局将与以色列建立更密切的关系视为一种安全保障，但日益加深的军事依赖可能会给主权和地区稳定带来新的风险。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/07/28/6a6866b4d929a6d07e82d58d/original/56e9015e-30dc-436b-80f2-a11e5ec5c1de-1785226932580.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F07%2F28%2F6a6866b4d929a6d07e82d58d%2Foriginal%2F56e9015e-30dc-436b-80f2-a11e5ec5c1de-1785226932580.jpg&q=75"></div>
 
 作为东地中海地区的邻国，土耳其、希腊和南塞浦路斯希腊族行政当局因长期未解决的争端而频频发生紧张局势。
 
@@ -4016,7 +4016,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 长达500余年的相互影响，展现了这两个地中海沿岸国家从最初将对方视为对手，到逐渐加深相互了解的历程。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/18/6aad245d6239026b22420c86/original/1e7f1066-7b5e-46dd-9886-2759517b22fb-1789731933371.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F18%2F6aad245d6239026b22420c86%2Foriginal%2F1e7f1066-7b5e-46dd-9886-2759517b22fb-1789731933371.JPG&q=75"></div>
 
 早在土耳其人和西班牙人真正相遇之前，他们就已经在彼此的脑海中形成了各自的形象。
 
@@ -4122,7 +4122,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 土耳其在国际舞台上的崛起，得益于在雷杰普·塔伊普·埃尔多安领导下接连组建的政府所采取的稳健而务实的外交政策举措。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/01/69ccf5332636a3e1a39c4943/original/aa2c9c56-906f-496f-8e37-6fee81f9ea3a-1775039795275.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F01%2F69ccf5332636a3e1a39c4943%2Foriginal%2Faa2c9c56-906f-496f-8e37-6fee81f9ea3a-1775039795275.jpg&q=75"></div>
 
 正义与发展党（AK党）将于8月14日庆祝成立25周年，心怀感激的土耳其将把这四分之一世纪视为该国在全球格局中地位提升的关键时期。
 
@@ -4188,7 +4188,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 土耳其、巴基斯坦和沙特阿拉伯之间签署的《麦加协议》在政治、军事、经济和战略层面标志着一个新时期的开始……安卡拉在国防工业领域堪称典范。利雅得拥有雄厚的财力。伊斯兰堡则拥有核力量。所有这些因素的结合，将使三国能够在广阔的地理范围内决定力量平衡。今天，我们将向大家呈现塞尔塔奇·阿克桑为此话题为TRT新闻撰写的分析报道。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/08/09/6a78f60b15be04db1feaf3d2/original/251b6f83-e550-4504-a160-d053cda75d52-1786312203564.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F09%2F6a78f60b15be04db1feaf3d2%2Foriginal%2F251b6f83-e550-4504-a160-d053cda75d52-1786312203564.jpg&q=75"></div>
 
 近年来或许最具决定性意义的协议之一在麦加签署……土耳其、巴基斯坦和沙特阿拉伯之间签署了防务联盟协议。尽管因其名称中含有“防务”一词，人们最初可能会联想到军事问题，但实际上，这一合作将在非常广阔的地理范围内产生极为关键的影响。当然，此时我们需要重点关注的一点是，这三个国家各自具有独特的特点。
 
@@ -4238,7 +4238,7 @@ Anthropic 的首次公开募股 (IPO) 文件显示，该公司最大的两大支
 
 虽然这并非一场彻头彻尾的《终结者》式事件，但OpenAI模型脱离控制并攻击另一款模型的现象，确实发出了需要采取更多安全措施的警示。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/04/29/69f15270d4e33c6e2a927a2b/original/9580c558-7df4-4598-87b2-783055750067-1777422960979.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F29%2F69f15270d4e33c6e2a927a2b%2Foriginal%2F9580c558-7df4-4598-87b2-783055750067-1777422960979.jpg&q=75"></div>
 
 多年来，关于人工智能将失控的警告，往往被轻易视为披着政治外衣的科幻小说而被忽视。
 
@@ -4330,7 +4330,7 @@ Hugging Face数据泄露事件发出了一个警示：对人工智能的控制�
 
 *2026-08-04 08:25*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/19/6a5c9b63af76df625a174119/original/2ce004d6-50a7-437f-93a8-667957a76970-1784453987891.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F19%2F6a5c9b63af76df625a174119%2Foriginal%2F2ce004d6-50a7-437f-93a8-667957a76970-1784453987891.jpg&q=75"></div>
 
 连接土耳其和北塞浦路斯土耳其共和国（TRNC）的海底天然气管道协议已经签署。安卡拉目前已将水从安纳托利亚输送至该岛，如今这条管道将直接影响当地的能源格局。即将建成的管道不仅将振兴该岛北部地区，还将使安卡拉在未来的发展机遇中占据有利地位。今天，我们为您带来塞尔塔奇·阿克桑为TRT新闻撰写的关于此主题的分析文章。
 
@@ -4372,7 +4372,7 @@ Hugging Face数据泄露事件发出了一个警示：对人工智能的控制�
 
 多年来，北约的战略焦点一直集中在俄罗斯和该联盟的东部战线上。然而，今年在安卡拉举行的北约峰会上，各方讨论表明，另一个安全领域正迅速成为关注焦点：南部战线。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/09/6a4fb6bf216ee37cd1a05c44/original/5616d49a-9a5a-4b26-af50-27db470bd6a5-1783609023542.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4fb6bf216ee37cd1a05c44%2Foriginal%2F5616d49a-9a5a-4b26-af50-27db470bd6a5-1783609023542.webp&q=75"></div>
 
 由慕尼黑安全会议和SETA基金会联合主办、在土耳其首都安卡拉举行的第36届 北约峰会框架下举办的“北约盟国在安卡拉”活动上，与会专家们认为，从中东局势动荡到霍尔木兹海峡海上贸易面临的威胁，近期事件已从根本上改变了北约对南部边境安全问题的看法。
 
@@ -4448,7 +4448,7 @@ SETA基金会外交政策研究员穆斯塔法·卡内尔在接受TRT World采�
 
 人工智能已不再是对未来的承诺，而是一种力量工具。那些未能参与塑造人工智能规则的人，将受制于外来算法的影响。这一点对新闻业而言尤为重要。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2026/6/22/Reuters/image/2026_06_22T104837Z_295815758_RC2FWLAAMIXD_RTRMADP_3_FRANCE_TECH_AI_ANALYSIS.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F6%2F22%2FReuters%2Fimage%2F2026_06_22T104837Z_295815758_RC2FWLAAMIXD_RTRMADP_3_FRANCE_TECH_AI_ANALYSIS.JPG&q=75"></div>
 
 人工智能的迅猛发展导致教育、工业、媒体和通信领域发生了根本性变革。
 
@@ -4508,7 +4508,7 @@ SETA基金会外交政策研究员穆斯塔法·卡内尔在接受TRT World采�
 
 土耳其在构建和平方面的做法，通过将调解、人道主义援助活动以及与各方利益相关者的对话相结合，使安卡拉在从乌克兰到索马里的各类冲突中发挥了独特的作用。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2026/6/18/673300eacfcbfe8e438b6a7c/image/0cf62d550732eb3184b0aab7d332d38bb7e537ae7c5a637e1bfa742332ead816.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F6%2F18%2F673300eacfcbfe8e438b6a7c%2Fimage%2F0cf62d550732eb3184b0aab7d332d38bb7e537ae7c5a637e1bfa742332ead816.jpg&q=75"></div>
 
 当政界人士互相指责之际，专家们正就即将到来的全球粮食危机发出警告。随后，伊斯坦布尔发生了一件许多人始料未及的事情：俄罗斯和乌克兰代表同坐谈判桌前。
 

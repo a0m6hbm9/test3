@@ -1,3 +1,21 @@
+### Evening News on TV32 - Dec 21
+
+*2026-12-21 20:36*
+
+Top stories for Monday, Dec 21, 2026 &l...
+
+added by RTHK
+
+Evening News on TV32 - Dec 21
+
+2026-12-21 HKT 20:36
+
+- President Xi Jinping says the central government fully affirms the work of Chief Executive John Lee and his administration. - A cold snap triggers concerns about a potential surge in seasonal flu infections. - Hong Kong Exchanges and Clearing says it's aware of a suspected cybersecurity incident.
+
+Top stories for Monday, Dec 21, 2026
+
+
+---
 ### President Xi fully affirms Hong Kong's work
 
 *2026-12-21 17:47*
@@ -7,10 +25,6 @@ added by RTHK
 President Xi fully affirms Hong Kong's work
 
 2026-12-21 HKT 17:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882344_2_20261221183510.jpg&q=75"></div>
-
-John Lee told Xi Jinping Hong Kong has been upholding 'One Country, Two Systems', executive-led governance and the principle of patriots administering the SAR.
 
 President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his administration, including hosting the Apec Finance Ministers' Meeting in October. Xi met Lee in Beijing during the CE's annual duty visit to the capital. At the meeting, the president called on Lee and the SAR government to continue to uphold the principle of patriots administering Hong Kong to better coordinate security and development, ensure the city’s stability and implement its five-year plan. He urged the SAR to consolidate its traditional advantages and enhance new development momentum to contribute to the great rejuvenation of the Chinese nation. Xi also said Lee had been leading the SAR government in implementing the “One Country, Two Systems” principle, safeguarding the nation’s sovereignty, security, and development interests, and upholding the executive-led governance system. The SAR had held the Election Committee election, formulated the city’s first five-year plan, made efforts to resolve issues concerning the economy and people’s livelihoods and continuously improved its international competitiveness, he noted. Lee, for his part, thanked Xi and the central government for supporting the SAR. He said the SAR authorities had been upholding the “One Country, Two Systems” principle, the executive-led governance system and the principle of patriots administering Hong Kong. The government also safeguarded national security while boosting economic development and reforms to improve people’s livelihoods, Lee said. The CE added that Hong Kong formulated its first five-year blueprint in September to proactively align with the national 15th Five-Year Plan and turn development opportunities into concrete plans. The meeting at the central government's headquarters in Zhongnanhai was also attended by Premier Li Qiang, director of the General Office of the CPC Central Committee Cai Qi and Vice Premier Ding Xuexiang. Also in attendance were the Hong Kong and Macao Affairs Office’s director Xia Baolong and executive deputy director Xu Qifang, director of Beijing's liaison office in Hong Kong Zhou Ji, as well as the director of the Chief Executive's Office Carol Yip. _____________________________
 
@@ -971,21 +985,5 @@ Cost, war, AI curbs top plans for Dems in new Congress
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
 Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
-
-Edited by Edmond Fong
-
-
----
-### Cold weather warning in force
-
-*2026-12-19 16:22*
-
-added by RTHK
-
-Cold weather warning in force
-
-2026-12-19 HKT 16:22
-
-The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day. Urban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday. "Temperatures over high ground may even be close to the freezing point," the observatory said. The Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone. The Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather. The observatory forecasts temperature to go up above 20 degrees by next week.
 
 Edited by Edmond Fong

@@ -646,19 +646,13 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 ---
 ### 窮風流餓快活　尋覓跨性別自尊　《超風》編劇：我要為自己而寫
 
-*2026-10-04 09:00*
-
-主選單
-
-搜尋 搜尋關鍵字:
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_6_L1150517.jpg&q=75"></div><p align="center"><em>Image 8: Cyclone filmstill 6 L1150517</em></p>
+*2026-10-04 09:00｜更新：2026-10-04 12:56*
 
 「爸爸最後一個遺願，就是不想你在場。」李嘉怡一個人站在殮房外痛哭，就像自己的存在，被家人抹清一樣。因為跨性別的身分，不被爸爸接納，更被家人拒絕送別爸爸最後一面，令她渴望書寫，記錄這份被傷害的證據。她將經歷寫進電影《超風》，最大原因是：「我要為自己而寫，為了自己的生存而寫。」
 
 對她來說，電影最大的主題其實是尋找自尊，劇中無論是新移民、性工作者、吸毒者等，都有他們的尊嚴和生活方式，也可以「窮風流，餓快活」，在不利的環境中，尋得快樂。主角超風被強逼治療、被思想改造、甚至被囚禁，但卻在監獄外翩翩起舞，在萬馬奔騰的瀑布場景映襯下，洪亮地宣告，任何壓迫也不能抹殺一個人的絢麗內心，還有對自己的看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_1.jpg&q=75"></div><p align="center"><em>Image 9: Cyclone filmstill</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_1.jpg&q=75"></div><p align="center"><em>Cyclone filmstill</em></p>
 
 電影《超風》以跨性別為題材，訴說一個身分迷失、尋找屬土的故事。《超風》劇照
 
@@ -667,6 +661,8 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 留在香港這段時光，超風遇上阿變，一位不介意她跨性別身分的男生：「你是不是第一次和我這種人」、「我喜歡你不會問我為何想當女人」，愛得浪漫唯美，也是跨性別社群一直渴望建立的親密關係。後來二人相處磨擦，超風問阿變：「你敢帶我見你的家人嗎？」阿變不敢，但不是因為超風的跨性別身分，而是他也有不敢讓人看見的原生家庭，每個人都有他的壓抑。
 
 超風在賓館搭上一起工作的姊妹，正好訴說性別就是不斷流動。面對迷失與壓迫的世道該如何自處？劇中說：「想像力令我們更自由」、「幸不幸福由自己說了算」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_6_L1150517.jpg&q=75"></div><p align="center"><em>Cyclone filmstill 6 L1150517</em></p>
 
 超風（左）遇上阿變（右），一位不介意她跨性別身分的男生：「我喜歡你不會問我為何想當女人」。《超風》劇照
 
@@ -678,7 +674,7 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 直至爸爸去世，她在醫院被拒諸於門外。姑姐引述爸爸最後一個遺願，就是「不想你在場」。她一個人站在殮房門外痛哭，就像自己的存在、彼此的關係，被抹清一樣。發生這件事後，她不停地書寫，因為再無其他出口，可以記錄這種被傷害的證據，她甚至有一個衝動，要走進大海深淵，洪亮地讓世界看見這種傷害。寫這份電影劇本，她明言：「我是為自己而寫，我為了自己生存而寫，為了活下去而寫。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029368.jpg&q=75"></div><p align="center"><em>Image 11: P1029368</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029368.jpg&q=75"></div><p align="center"><em>P1029368</em></p>
 
 故事藍本來自劇中其中一位編劇李嘉怡的真實故事。
 
@@ -686,7 +682,7 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 她覺得某程度上，劇中的超風過得比現實的自己好，至少劇中的爸爸臨終前仍想見超風一面，彼此的關係留有一絲希望；而現實是，她被拒送別最後一面，就連爸爸的骨灰如今也不知身在何方，種種經歷都令她有很多內傷，要尋求心理輔導的幫助。對她來說，何謂家人，就是「真的接受你、愛你的人」，這才是一頭家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_14_L1150305-rotated.jpg&q=75"></div><p align="center"><em>Image 12: Cyclone filmstill 14 L1150305</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_14_L1150305-rotated.jpg&q=75"></div><p align="center"><em>Cyclone filmstill 14 L1150305</em></p>
 
 她認為，這是一套尋找自尊的電影，劇中無論是甚麼人，都有他們的生活方式和尊嚴。《超風》劇照
 
@@ -698,7 +694,7 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 即使超風被強逼治療、被思想改造、甚至被囚禁，但她出獄後，卻在監獄外翩翩起舞，就是帶出，囚禁也不能抹殺她的內心色彩、對自己的看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_24_Still009.jpg&q=75"></div><p align="center"><em>Image 13: Cyclone filmstill 24 Still009</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FCyclone_filmstill_24_Still009.jpg&q=75"></div><p align="center"><em>Cyclone filmstill 24 Still009</em></p>
 
 對她來說，家人就是「真的接受你、愛你的人」。《超風》劇照
 
@@ -706,73 +702,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 她記得幾個月前，香港國際電影節放映《超風》，當時有很多跨性別社群觀看電影，開場前大家去廁所，遇到很多奇異的眼光，但映後再去廁所，他們卻得到很多尊重。「我做了很多年倡議工作，很多時只有同溫層見到。可能我們為社群做二十年心理輔導，都不如一套好戲，藝術就是有這樣的力量。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029392.jpg&q=75"></div><p align="center"><em>Image 14: P1029392</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029392.jpg&q=75"></div><p align="center"><em>P1029392</em></p>
 
 李嘉怡最喜歡劇中有一句話：「想像力可以令我們更自由」。
 
-* 分享到 Facebook(在新視窗中開啟)Facebook * 分享到 WhatsApp(在新視窗中開啟)WhatsApp * 分享到 X(在新視窗中開啟)X * 分享到 Telegram(在新視窗中開啟)Telegram * 以電子郵件將連結傳送給朋友(在新視窗中開啟)電子郵件
-
-喜歡 正在載入...
-
-「當雪崩的時候，沒有一片雪花是無辜的。」去年因為宏福苑大火而延後放映的邱禮濤執導電影《我們不是什麼》…
-
-2026-03-10 在「文化誌」中
-
-補習老師形容男生叫Liana「變態」被指性別欺凌，傷害仍在探索自己的年輕人，扼殺多元和可能性。中五學…
-
-2022-09-18 在「影像故事」中
-
-「有人會話，阿雀好得意、好搞笑；又有人話，阿雀唔靚，個樣好奇怪；更有人話阿雀好似林敏驄，我即刻㩒舊相…
-
-2023-01-29 在「文化誌」中
-
-新增你的姓名
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%3Fs%3D80%26d%3Dmm%26r%3Dg&q=75"></div><p align="center"><em>Image 19</em></p>
-
-Δ
-
-前 上一篇文章：陳輝旺遭警箍頸亡｜刑事調查未立案 涉事警員仍在職 家屬： 無言以對
-
-下一個 下一篇文章：落馬洲變天丨記在村長卸任前 下灣村遷出倒數 「無名牌樓」遺未圓承諾
-
-邊欄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2022%2F02%2Fmegacity_web-icon-2_fb-icon.png&q=75"></div><p align="center"><em>Image 22</em></p>
-
-支持我們，繼續記錄社會。
-
-HK$50.00
-
-搜尋關鍵字:
-
-與 貳零壹貳主題 佈景主題：Canard，發表者： Automattic 。
-
-立即訂閱即可持續閱讀，還能取得所有封存文章。
-
-電子郵件地址
-
-訂閱
-
-載入迴響中...
-
-發表迴響…
-
-電子郵件 (必要) 名稱 (必要) 網站
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpixel.wp.com%2Fg.gif%3Fv%3Dext%26blog%3D162181362%26post%3D10640%26tz%3D8%26srv%3Dhkcitycreation.com%26hp%3Datomic%26ac%3D2%26amp%3D0%26j%3D1%253A16.5.1%26host%3Dhkcitycreation.com%26ref%3D%26rand%3D0.3254189974754863&q=75"></div><p align="center"><em>Image 45</em></p>
-
-%d
-
-搜尋
-
-排序：
-
-相關性•最新•最舊
-
-篩選
-
-Close Search
+標籤：翁子光、超風、跨性別、LGBTQ、李嘉怡
 
 
 ---

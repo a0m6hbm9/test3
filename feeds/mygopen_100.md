@@ -3670,9 +3670,9 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 網路流傳「棕色雞蛋還是白色雞蛋？這個真相很多人都不知道！」貼文及圖卡。傳言內文指出兩者營養成分相似，微量元素與 Omega-3 的差異主要來自母雞飲食，此觀點與食藥署的衛教宣導一致。然而，圖卡標示的營養數據與官方資料庫不符，部分項目更出現倍數差距且未標明出處。因此，傳言屬於「部分正確、部分易誤解」的資訊。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjArNkshimy8bZ7_8VTqh2n2OUc8sG_xmrF-ulYFMieAxvqF9wJHn5SPdPx35zfcXX6saDDgix6FI_Vut3Goz9CGFc8yw3_28BnYsHXVyqMhK2-xEy75FG_gXT73DRSJJ6YlPQNcnCgQDYLDvszkCZyLlrOpskyTe-yxxVn67CuRHZtRZeIaCNsGNc3Yf8/s1600/social-cover-1792746351370.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjArNkshimy8bZ7_8VTqh2n2OUc8sG_xmrF-ulYFMieAxvqF9wJHn5SPdPx35zfcXX6saDDgix6FI_Vut3Goz9CGFc8yw3_28BnYsHXVyqMhK2-xEy75FG_gXT73DRSJJ6YlPQNcnCgQDYLDvszkCZyLlrOpskyTe-yxxVn67CuRHZtRZeIaCNsGNc3Yf8%2Fs1600%2Fsocial-cover-1792746351370.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjROqdTxWwbY82BH_I9icdSY0KJhyphenhyphen-jYFp2w8UyYTfEtmObifQDzxbD_1raBBklLBxVxkmXOA8rNVS1leQNETBSozymQHc31-GZwGb9EwEz35_Vv3UYfVUbnZs21Hy8AyRqzvKnM1Fb7IV5psZbDTJX69bpNmTS-0GYhIUxA30aox6-YAR1x_S_vZIxjZ0/s1600/ed715938e8bf39c850e195b7f40180ac896ee0b7.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjROqdTxWwbY82BH_I9icdSY0KJhyphenhyphen-jYFp2w8UyYTfEtmObifQDzxbD_1raBBklLBxVxkmXOA8rNVS1leQNETBSozymQHc31-GZwGb9EwEz35_Vv3UYfVUbnZs21Hy8AyRqzvKnM1Fb7IV5psZbDTJX69bpNmTS-0GYhIUxA30aox6-YAR1x_S_vZIxjZ0%2Fs1600%2Fed715938e8bf39c850e195b7f40180ac896ee0b7.jpeg&q=75"></div>
 
 傳言提到「蛋殼的顏色並不能決定雞蛋的品質，真正有影響的是母雞的飼養方式與飲食」。食藥署《藥物食品安全週報》於 2024 年 7 月的中，邀請營養師公會全聯會副理事長陳珮蓉營養師，衛教雞蛋的小知識，主要內容包括： （1）雞蛋有紅、白殼之分，主要是「品種」造成蛋殼顏色不同。（2）白殼蛋的雞種數量較多，產蛋量多，因此，市場上以白殼蛋為主，紅殼蛋的雞種數量偏少。（3）雖然紅殼蛋的價格較高，但兩者的營養價值、主要營養成分並無明顯差異，微量元素可能受到飼料影響而有些微差異。MyGoPen 曾於 2022 年 6 月提出查核報告，報告中臺灣海洋大學食品科學系教授張正明表示，。而現已改制為農業部、當時為行政院農委會的畜牧處副處長江文全，則表示：（1）鳥類的蛋殼顏色，基本上由基因決定，一般禽蛋生成蛋殼過程當中，會有兩種色素沉澱，一種是膽綠素（biliverdin），另一種是原紫質（protoporphyrin），這兩種色素在生理上的分泌都是和基因有關，飼料不太會影響到蛋殼顏色。（2）臺灣本地的土雞蛋大多是「紅殼蛋」跟「褐殼蛋」，國外的商用蛋雞同樣有「黃殼蛋」和「褐殼蛋」的品種，例如國內養殖「紅殼蛋雞」數量最多的就是伊薩（ISA）品種。由上述資料可知，，傳言「棕色雞蛋與白色雞蛋的營養成分非常相似」是正確資訊。傳言貼文「棕色雞蛋和白色雞蛋並沒有絕對的優劣之分」，但是傳言圖卡卻是以「褐殼雞蛋」去比較，傳言一下子講「棕色雞蛋」、一下子講「褐殼雞蛋」，可見相關用語並不精確、沒有一致的說法。而根據食藥署臉書 2024 年 9 月的宣導，文中也是「黃殼雞蛋」、「橘黃色蛋殼的蛋」交錯使用，圖卡顯示的黃殼蛋也趨近於一般民眾口語所稱的褐色蛋、棕色蛋。MyGoPen 查詢食藥署食品營養成分資料庫，資料庫中以顏色區分的只有、二種，MyGoPen 比較發現，二者在「熱量、蛋白質、脂肪」這三大營養素上幾乎沒有差別。雖然資料庫中兩者的部分微量元素與維生素數據有高有低些微差距，但就像食藥署的衛教專家所講的，這不是蛋殼顏色造成的，而是因為受測的蛋雞飼料不同所致，即便拿不同蛋雞場的二顆白蛋、或是二顆褐蛋去檢驗，也會因為飼料不同而產生微量元素的差異，以資料庫的去比較就能看出，不同顏色的雞蛋並沒有絕對的優劣之分。MyGoPen 進一步以傳言圖卡的數字與食藥署官方資料庫比對，可以發現其實數字是正反交錯的，例如傳言圖卡中褐蛋的膽固醇明顯比白蛋高，但資料庫卻是白蛋比較高；而傳言圖卡中 Omega-3 白蛋明顯比較高、是褐蛋的 3 倍，但資料庫中卻是二者相差不大，由此可見，。總結而言，傳言說褐殼蛋和白殼蛋營養成分類似、沒有絕對的優劣之分，多年來食藥署也是這樣衛教宣導的，傳言正確。也就是說，有吃雞蛋補充營養、比起計較哪種顏色的蛋殼更重要。
 
@@ -3688,13 +3688,13 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 「破解迷思！黃殼雞蛋比白殼雞蛋更營養嗎？」
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSitdFQ1nTiO_prXm3uYL2wiEuDIs1uv4Kim8cT_Y83WY-9K2vviY2FPAlz9bHvjK4HTKn5s29duAOoo5DilXcRuqpI6cC_A-2wzpZYVdvT94ddUBcEp5-2ReOK8u7EBlm-jaR-uN0SYFoEJZQZyLHA9R8nCWpUDHDCYvavkqw5fTntD9znNeG8MX5LaQ/s1600/image.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgSitdFQ1nTiO_prXm3uYL2wiEuDIs1uv4Kim8cT_Y83WY-9K2vviY2FPAlz9bHvjK4HTKn5s29duAOoo5DilXcRuqpI6cC_A-2wzpZYVdvT94ddUBcEp5-2ReOK8u7EBlm-jaR-uN0SYFoEJZQZyLHA9R8nCWpUDHDCYvavkqw5fTntD9znNeG8MX5LaQ%2Fs1600%2Fimage.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4KJmPUbXyY_60id1bJvjfp03RuQoGm04qGPFRULRtKP7uZTfAv7H-3ylSVw9QSkpE0fIegjLjmbOe-AptdcZeCn1Y_3FiffKbFAufHfGtj9LDin18fOZR3P_Gd6UiYD7EqtnmO4CL3J9L5g0f_6KAQTXouhu1FId-sxm8-RSioa3L-m4TXRvDmKH_MUg/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh4KJmPUbXyY_60id1bJvjfp03RuQoGm04qGPFRULRtKP7uZTfAv7H-3ylSVw9QSkpE0fIegjLjmbOe-AptdcZeCn1Y_3FiffKbFAufHfGtj9LDin18fOZR3P_Gd6UiYD7EqtnmO4CL3J9L5g0f_6KAQTXouhu1FId-sxm8-RSioa3L-m4TXRvDmKH_MUg%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 即使同樣是褐蛋也存在差異、同樣是白蛋也存在差異，蛋殼的顏色和營養價值沒有比較的意義
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3Gjgxt71n8e2KRKZfSdqKdLBvlyQo_bJYQrqtGv8N_rJiqnMwKyfI5d3L1D5-qTxhgacHWC_seLCrEm904iRTP7vdEHhZ4E0QOpeyM7dZuXS6ynEfwO5i10XPs3xDeDyUeSX9CI402JVRrU2qlZEBfO1BB_MBUKLRT15w63tYDuZgp6QRTMl1BrG5l0c/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh3Gjgxt71n8e2KRKZfSdqKdLBvlyQo_bJYQrqtGv8N_rJiqnMwKyfI5d3L1D5-qTxhgacHWC_seLCrEm904iRTP7vdEHhZ4E0QOpeyM7dZuXS6ynEfwO5i10XPs3xDeDyUeSX9CI402JVRrU2qlZEBfO1BB_MBUKLRT15w63tYDuZgp6QRTMl1BrG5l0c%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 【易誤解】紅殼雞蛋是添加色素？偽裝土雞蛋販售？誤導說法！與蛋殼顏色無關
 
@@ -3758,7 +3758,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 二、簡訊寫的是 gamapass，但不是蝦皮優惠驗證
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow/s1600/messageImage_1792632457232_0-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75"></div>
 
 回傳代碼可能協助他人完成與門號相關的帳號驗證
 
@@ -3786,7 +3786,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 巴勒斯坦首都 ～巴黎 網：那些毫無選擇地引進移民的人是不是應該被追責？ #中共國 #輸出難民 #輸出災難 #輸出革命 #綏靖主義
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.35.04-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.35.04-stamped.png&q=75"></div>
 
 中文轉傳版本另外加上傳言字幕的影片，並非全球首發的貼文。經查證，發布於 2026 年 10 月 18 日，目前說明顯示「已編輯」，寫著「Bandera palestina en la Torre Eiffel (Contenido no real - IA)」，意思是「艾菲爾鐵塔上的巴勒斯坦旗（非真實內容－AI）」，。根據英國查核組織 指出，；另發現塔身構造與真實照片不符、金屬框架變形等問題。MyGoPen 實際透過 Meta 的 AI 檢測工具，確實出現 AI 生成訊號的結果（Created using Generative AI）。 經查證，顯示，在 2026 年 5 月 15 日確實有活動人士在巴黎艾菲爾鐵塔展開巴勒斯坦旗。但是根據 記錄，這是鐵塔較低層位置的抗議，並非網傳影片中塔尖與高處平台同時出現兩面大型旗幟的場景。網傳影片為社群 AI 創作，並非目前法國巴黎的現況，網傳貼文刻意將這段畫面連結誤導到移民政策與責任追究，為不實貼文資訊。
 
@@ -3798,11 +3798,11 @@ Full Fact 於 2026 年 10 月 20 日的報告
 
 將這段影片交由 Meta 的檢查後，得到含有 AI 生成訊號的結果
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.43.31.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.43.31.png&q=75"></div>
 
 AFP／The Straits Times 報導
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.51.15-side.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75"></div>
 
 Bandera palestina en la Torre Eiffel (Contenido no real - IA)
 
@@ -3824,17 +3824,17 @@ France arrests 6 over Palestinian flag on Eiffel Tower
 
 網傳「川普宣布退出聯合國」的影片及訊息，內容聲稱美國總統川普投下震撼彈，宣布美國將退出常任理事國，聯合國 193 國開會後，決議支持台灣填補空位。經查證，傳言出自 YouTube 農場頻道「台灣之光」，該頻道發布的影片，皆為 AI 產製的虛構內容，川普於 2026 年 9 月聯合國大會演說上，雖然提到美國削減對聯合國的預算，並且裁撤部分職位，但並沒有宣布退出聯合國，也沒有提到任何與台灣相關的資訊，網傳訊息與實際情況不符。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhLkkJix2h9QgvN5Vjyvm1rpNbn-0p006vsyOxSKabkmgdxdecDfuvEu4G7GdrmfB9bEZoNZnkHmlS-qtxmu2mdyXtWKu6-FEoUhWnByHqMv3lSt98BIZssMiNtvBdHTBwWm3_ExQ05_xWCWfh0ZLaKsuRY9lP0Zw5ChH7PJ2UlQ4Hy72Oqhd04nue8oc/s1600/social-cover-1792579720766.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhhLkkJix2h9QgvN5Vjyvm1rpNbn-0p006vsyOxSKabkmgdxdecDfuvEu4G7GdrmfB9bEZoNZnkHmlS-qtxmu2mdyXtWKu6-FEoUhWnByHqMv3lSt98BIZssMiNtvBdHTBwWm3_ExQ05_xWCWfh0ZLaKsuRY9lP0Zw5ChH7PJ2UlQ4Hy72Oqhd04nue8oc%2Fs1600%2Fsocial-cover-1792579720766.png&q=75"></div>
 
 川普退出聯合國，台灣迎來大好機會！中日出局，193國為何一致支持台灣成為安理會常任理事國？
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCWwJjDcXDFbEQwJ-V_FwQ1hpqhQQOkKfLH6TVRerYLceCxswQo4fAkIBFc8OZuSy9Y1koUiwgASkNRt9h3JE5UiY_YXezVRvd4eaEXfhppw8WzxyTVdCrW6bubZ_P8L8oVZqVuVUmetZLQGIROm5FQxy6YYNIh4u5jAaNSOAk62MUNl-cn7NMmq0Bgjk/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjCWwJjDcXDFbEQwJ-V_FwQ1hpqhQQOkKfLH6TVRerYLceCxswQo4fAkIBFc8OZuSy9Y1koUiwgASkNRt9h3JE5UiY_YXezVRvd4eaEXfhppw8WzxyTVdCrW6bubZ_P8L8oVZqVuVUmetZLQGIROm5FQxy6YYNIh4u5jAaNSOAk62MUNl-cn7NMmq0Bgjk%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「台灣之光」於 2026 年 10 月 12 日發布的影片，經檢視後，確認即為網傳影片原始出處。「台灣之光」屬於典型的 YouTube 農場頻道，自 2026 年 6 月 24 日創立以來，發布過 125 部影片，全部都是 AI 產製的內容，主題皆為台灣相關議題，但影片下方文字通常帶有「架空故事」、「海外感人故事」等描述，可以得知。 影片聲稱川普宣布美國將退出聯合國，以「Trump、UN speech」等關鍵字進行搜索，可以找到川普於 2026 年 9 月 22 日在聯合國大會上的，他大部分時間在宣揚美國的政績，也提到美伊衝突、烏俄戰爭；此外，川普提到美國削減聯合國預算 15%，裁減 4,000 多個職務等議題，不過。總結來說，網傳影片是 YouTube 農場頻道發布的虛構內容，與實際情況不符。
 
 這些影片的內容皆為虛構事件，不是優質的資訊獲取管道
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMzye4DQYjrdNfRZaF3lXFYMI59zKPXkILELJ1QC1P1Y7VpQpJhU6_EgjoBpPaL6g9kcvnsQmZKYJgjucgC1OM6id3HOK3R3gSDU2vpxHFb6umEIl_x5dJfc6FUQqsGiH4hTQRzELRWJV0P-qbFogZyyVodJSm1hc__rety-a8NjMFuuejQuyiYt9j61k/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhMzye4DQYjrdNfRZaF3lXFYMI59zKPXkILELJ1QC1P1Y7VpQpJhU6_EgjoBpPaL6g9kcvnsQmZKYJgjucgC1OM6id3HOK3R3gSDU2vpxHFb6umEIl_x5dJfc6FUQqsGiH4hTQRzELRWJV0P-qbFogZyyVodJSm1hc__rety-a8NjMFuuejQuyiYt9j61k%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 他並沒有提到美國要退出聯合國，或是任何與台灣相關的發言
 
@@ -3890,13 +3890,13 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40/s1600/social-cover-1792546779779.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75"></div>
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.37.23-stamped%20%281%29.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.37.23-stamped%2520%25281%2529.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.42.29-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.42.29-stamped.png&q=75"></div>
 
 傳言提到「十月十四日突發消息：五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」，該傳言源自社群平台「NFSCMultiTranslation」，影片中由一位專家說明上述內容。疾管署署長，他在貼文中指出，經過疾管署查證，這個訊息內容錯誤引導，他說明的重點包括：（1）：今年美國軍方 8 月 26 日已發布過一則相關的訊息，並非「10月14日突發消息」。（2）：今年 8 月 26 日美國軍方發布的內容是：雖然莫德納 mRNA 流感疫苗已於 2026 年 8 月 5 日被美國食藥署（FDA）核可使用於 50 歲以上成人，但軍方基於美國疾管中心（CDC）尚未將此疫苗納入建議，因此軍方醫療體系今年依規定不會納入，要等美國 CDC 正式納入疫苗建議，才能使用國防計畫基金來採購此疫苗。因此事情並非「禁止採購和接種莫德納流感疫苗」，而是尚待美國 CDC 納入建議才能依規定採購。（3）：美國 CDC 今年遲至 9 月 1 日才公布 2026 - 2027 流感疫苗「暫行建議」，聲明因疫苗諮詢委員會（ACIP）仍有適法疑慮（今年初ACIP遭聯邦法院判決違法組成）、無法開會做建議，2026 - 2027暫行建議只好沿用前一年度的疫苗建議，無任何更新。（4）羅一鈞補充解釋，因為前一年度還沒有莫德納流感疫苗，因此沿用前一年度的暫行建議，當然也不會有莫德納流感疫苗；。（5）羅一鈞在上述的貼文中已補充表示，國際核可的使用現況是「莫德納 mRNA 流感疫苗」正在歐盟、加拿大、澳洲藥品管理單位審查；臺灣尚未引進這個疫苗，莫德納預計明年向臺灣申請藥證。但莫德納同樣用到 mRNA 技術的「流感 / 新冠二合一疫苗」在今年 4 月已取得歐盟 EMA 核可和建議，今年秋冬已在歐洲使用。疾管署也於 」補充表示：依據美國軍方醫療保險（TRICARE）官方網站有關「流感疫苗給付重要資訊」說明，TRICARE 僅給付美國 CDC 所建議、且符合年齡規範之疫苗劑次，並載明「TRICARE 未給付 mFLUSIVA mRNA 流感疫苗」，惟「若未來美國 CDC 建議使用此疫苗，TRICARE 會更新其給付政策」。由上述說明可知，。傳言提到「與接種傳統流感疫苗的人群相比接種 mFLUSIVA 的人群面臨的『不明原因死亡』風險高出 155%」。上述影片中的內容來自於 ，但醫學界、科學界知名的專業平台「客觀科學」（Unbiased Science）已針對傳言內容：（1）病例數據來自臨床試驗，雖然正確、但「數據被操縱」。（2）在近 7 萬 2 千名參與者的總數據中，mRNA 組有102 人死亡，傳統疫苗對照組有 97 人死亡，兩組死亡人數基本持平。（3）但陰謀論者只選取了一個範圍較窄的類別，在「死因不明」的病例，mRNA 疫苗組有 23 例，傳統疫苗對照組有 9 例，並且把兩者之間的差距視為疫苗導致的死亡。（4）但如果從總死亡人數中減去這些「死因不明」的病例，就會發現 mRNA 組有明確死因的死亡人數實際上比傳統疫苗組少。從上述的專業說明可知，傳言宣稱的 155%，就是拿 23 除以 9、得到 2.55 倍，所以風險增加155%，傳言數據就是這樣算出來的，可見。螢幕上字卡顯示講話的人是「Nicolas Hulscher」，MyGoPen 在 2026 年 10 月 14 日，與包括美國心臟科醫師「彼得·麥卡洛」（Peter McCullough）、英國癌症醫師「安格斯·達格利」（Angus Dalgleish）等多位專家在國際上鼓吹 mRNA 新冠疫苗有害，多年來被各國的事實查核組織、專家團體不斷闢謠澄清。傳言提到「莫德納 Moderna 的 mRNA 流感疫苗」，由於自從新冠疫苗採用 mRNA 技術以後，一直是疫苗陰謀論者的抨擊重點，最主要的連結是指涉 mRNA 與癌症有關。疾管署也曾於 時指出：mRNA 疫苗的作用原理，是將含有一段可轉譯成某種病毒棘蛋白的 mRNA 注射至人體內，接種後會在人體細胞質內製造出這種病毒的棘蛋白、作為疫苗抗原，進而誘發人體產生免疫反應，以對抗這種病毒，。而有關 mRNA 疫苗與癌症是否有關聯的查核報告，提到：信使 RNA（messenger RNA）是一種單鏈分子，與基因的一條 DNA 鏈互補，在蛋白質合成中發揮著至關重要的作用，而蛋白質是維持身體正常運作的必要條件。例如某種類型的白血病中，因為 DNA 轉錄出不準確的 mRNA，使得抑癌蛋白可能無法正確合成，進而導致白血病的形成。也就是說，癌細胞的問題在於源頭的抑癌基因轉錄錯誤。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示上述資料說明了 DNA 轉錄（Transcription）出不準確的 mRNA，進而使得抑癌蛋白轉譯（Translation）失敗而無法抑制癌細胞，但疫苗打進去的是特定病毒的、準確的 mRNA，並沒有不準確 mRNA 的問題，也與後面一連串發生錯誤而無法抑癌的機轉無關；。MyGoPen 也曾於 2026 年 10 月 5 日發布查核報告，報告中也引用了「客觀科學」（Unbiased Science）於 2026 年 7 月發表的文章，提到：疫苗的 mRNA 在細胞質中發揮作用、半衰期很短，會被細胞本身的正常機制清除，它不會寫入人體的 DNA。有人提出疫苗會「耗盡」免疫系統，導致癌症發展，但這些機制只是假設，而非研究結果。疫苗問世才幾年，沒人能斷言這場持久戰已經完全結束，而一種潛伏期長達數十年的癌症，目前還不會出現在任何數據中。總結而言，傳言來自國際知名的疫苗陰謀論者，但「五角大廈禁止施打」的說法已遭臺灣疾管署闢謠，而風險多 155% 的說法，也被專業團體解釋「只是擷取片段數據比較」。傳言為「國際疫苗陰謀論者永動機」的中文版，為不實說法內容。
 
@@ -3942,15 +3942,15 @@ Trump Speaks at U.N.
 
 網傳「法國街頭抗議」的影片及訊息，內容聲稱法國於 2026 年 9 月底出現的學生抗議活動，近期升級成大規模暴動，社群平台流傳一段影片，顯示大批民眾闖入一棟金融大樓，揮舞旗幟並丟擲信號彈，聲稱是此次暴動的畫面。經查證，網傳影片原始拍攝者為法國自由記者 Luc Auffret，拍攝日期為 2023 年 4 月 20 日，當時法國發生反年改示威活動，大批民眾闖入泛歐交易所（Euronext）抗議，該片段與近期法國爆發的抗議活動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo/s1600/social-cover-1792478285234.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo%2Fs1600%2Fsocial-cover-1792478285234.png&q=75"></div>
 
 這幾天法國簡直教科書式的民主教學，難波萬可要好好學學嗎？這才叫抗議好嗎？你去街上站一個下午啥都不做，時間到了回家，那跟散步有什麼差別？誰鳥你啊？我大中華民國，難不成當初是靠散步把滿清給散倒的嗎？法國要不是當初把皇帝送上斷頭臺會有今天自由民主嗎？
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec/s1600/image.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 根據報導，這次法國學生抗議活動始於 2026 年 9 月中旬，並於 9 月底逐步擴大，到了 10 月 17 日，逾 80 萬人上街抗議，示威活動也升級成暴力衝突。MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 網站的影片，發布時間為 2 周前（以 2026 年 10 月 19 日起算），經檢視後確認與網傳畫面相同。The World Watch 上的影片有完整露出右下角的浮水印「@LucAuffret」，以此進行搜索，發現是一名法國的自由記者 Luc Auffret，他近期發布許多有關此次街頭暴動的影片，但檢視其 X 帳號 2 周前的貼文，並沒有找到網傳影片。以較清楚的影片版本進行反搜，可以找到 X 用戶「」於 2023 年 4 月 20 日發布的影片，內容提到這是（Euronext）被反年改抗議群眾佔領的畫面，以這個日期搜索「@LucAuffret」過去的貼文，即可找到網傳影片。以「Euronext、France protest」等關鍵字進行搜索，可以找到（Reuters）、法國（Le Monde）於 2023 年 4 月 21 日的報導，內容提到 4 月 20 日當天，一群抗議民眾闖入泛歐交易所辦公室，主張大公司必須支付退休金，有些人丟擲信號彈並揮舞鐵路工會旗幟，現場一片混亂。上述可知，網傳影片並非 2026 年 10 月法國暴動的畫面，而是 2023 年 4 月的反年改抗爭。以「Euronext、France protest」搜索近期的新聞，並沒有找到相關報導；檢視泛歐交易所，也沒有找到交易所遭闖入的訊息。總結來說，網傳影片是 2023 年 4 月反年改抗議的畫面，與 2026 年 10 月的暴動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0/s1600/image.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 法國生活成本與教育問題引爆抗爭 暴力衝突數十年罕見[影]
 
@@ -3976,21 +3976,21 @@ Marches, storming Euronext, and banging pots: Pension reform opponents look to k
 
 網傳社群貼文與 LINE 訊息，描述台北市長參選人沈伯洋自稱 78 歲的爺爺打過古寧頭與八二三砲戰。經查證，這段內容出自另一個 Threads 帳號的貼文，這是該帳號敘述自己的爺爺，頁面作者並不是沈伯洋帳號。流傳版本將網友敘事直接冠為沈伯洋宣稱，再據此指控造假，混淆了發言者，屬誤導資訊。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5ZeOsIN6hDZJ_HrtR9ct4ETFN1GFzkiInc3POTU1d4DWW7GR5s3k3O9sR5hAbcrgufbJSNo0PCwMYBJomB1NXp-TKCLhPV-UrW12PEMar4BKSl4nIuYEmW5HKw7mqnI2LCFKBHZXuzM_j742sLrLG4EajGqyR75JK41Bh5SqTwc8HNQxsX7sPDrFd9a4/s1600/social-cover-1792477332361.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5ZeOsIN6hDZJ_HrtR9ct4ETFN1GFzkiInc3POTU1d4DWW7GR5s3k3O9sR5hAbcrgufbJSNo0PCwMYBJomB1NXp-TKCLhPV-UrW12PEMar4BKSl4nIuYEmW5HKw7mqnI2LCFKBHZXuzM_j742sLrLG4EajGqyR75JK41Bh5SqTwc8HNQxsX7sPDrFd9a4%2Fs1600%2Fsocial-cover-1792477332361.png&q=75"></div>
 
 沈伯洋自稱 78 歲爺爺打過古寧頭與八二三砲戰？
 
 轉貼： 台北市長參選人沈伯洋居然宣稱：「我爺爺今年78歲，是當年親自打過古寧頭與八二三炮戰的國軍老榮民，一輩子都住在民生社區，看了沈伯洋直播感動到把文宣貼門口…」 拜託，要造謠編故事前，國小數學跟歷史可以先重讀嗎？ 今年是2026年，你爺爺今年78歲，代表他是1948年（民國37年）出生的！ 請問： 1. 1949年古寧頭戰役開打時，你爺爺才 1歲！是包著尿布拿奶瓶去金門搶灘嗎？ 2. 1958年八二三炮戰時，你爺爺才 10歲！國小四年級就能當國軍老榮民去金門扛砲彈？ 平常在街頭羞辱真正的老榮民，到了選舉需要騙票時，就編出這種「1歲打古寧頭」的鬼故事來消費為國犧牲的前輩。連基本算術都不會就敢出來洗腦大眾，這就是整天喊抗中保台、反認知作戰的青鳥水準嗎？真的可悲又可笑！
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpHbKQuleNgPI1wz6zr0w6KOtLls6ijAaqDoIQohXBbQeHfCCManRuHbVoGjHgTkqHqjabenasI5JEIL7OElAcg_7YWLKo6vGX0I2R-nhQjRIptRzxz5EkgM1MOsHYve_l3YlDWNq0cW7LcsCCZJH7-Uvjr8m67JE7cCiEZqjqukv3kpm7p3l3qb38Duo/s1600/%E6%88%AA%E5%9C%96%202026-10-20%20%E4%B8%8B%E5%8D%881.23.22.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgpHbKQuleNgPI1wz6zr0w6KOtLls6ijAaqDoIQohXBbQeHfCCManRuHbVoGjHgTkqHqjabenasI5JEIL7OElAcg_7YWLKo6vGX0I2R-nhQjRIptRzxz5EkgM1MOsHYve_l3YlDWNq0cW7LcsCCZJH7-Uvjr8m67JE7cCiEZqjqukv3kpm7p3l3qb38Duo%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25881.23.22.png&q=75"></div>
 
 MyGoPen 檢視流傳轉傳最多的 ，發布帳號為「rogor95279527」，頁面時間欄位顯示台灣時間 2026 年 10 月 18 日。內容以「我爺爺今年78歲」起頭，聲稱爺爺是打過古寧頭與八二三砲戰的老榮民，後文描述爺爺看了沈伯洋直播並把文宣貼在門口。。 2026 年 10 月 19 日的 以「脆友說」引述這段故事。同日的及 也寫「有一位民眾自稱他爺爺」，並未將這段話列為沈伯洋本人自述。 然而，在 LINE 以及提供查核的 Facebook 流傳版本將開頭改為「沈伯洋居然宣稱」，進而指控他編造故事。目前取得的資料沒有提出沈伯洋本人說出這段話的原始影音或貼文。 依，古寧頭戰役於 1949 年 10 月 25 日爆發；則記載八二三砲戰發生於民國 47 年（1958 年）8 月 23 日。 若按貼文所稱 2026 年 78 歲粗略回推，出生年約為 1948 年，兩場戰役發生時分別約 1 歲、10 歲，這與「親自打過兩場戰役的國軍老榮民」敘述有明顯年齡矛盾，相關資料背景無法判定發文作者是否誤植年齡或虛構故事。 這段「78歲爺爺」文字可追溯至另一個 Threads 帳號，而不是沈伯洋署名的貼文。流傳版本將網友敘事直接冠為沈伯洋宣稱，再據此指控他造假，混淆了發言者，屬誤導資訊。
 
 這是該帳號敘述自己的爺爺，頁面作者並非沈伯洋帳號
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwVNZL_GYXAE5VzBFPWytKZp0BtX91YR3awTPEm4SwXRjNOYcWcrhN_HpOX4Mz5MwDgxz5AIKgeWRSlRVnfSDsA721YbwHHHJhoMhBzwboF6GuRwNZGtMimvATHjYSmjwBgHAlN8IqZEtWf6AuzJQvgr0_THF_C1OuRYj_BIjm288B92IarnyAu19spKM/s1600/%E6%88%AA%E5%9C%96%202026-10-20%20%E4%B8%8B%E5%8D%882.01.06.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwVNZL_GYXAE5VzBFPWytKZp0BtX91YR3awTPEm4SwXRjNOYcWcrhN_HpOX4Mz5MwDgxz5AIKgeWRSlRVnfSDsA721YbwHHHJhoMhBzwboF6GuRwNZGtMimvATHjYSmjwBgHAlN8IqZEtWf6AuzJQvgr0_THF_C1OuRYj_BIjm288B92IarnyAu19spKM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.01.06.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoM6bDHK3flEKELQ6SVTzEGjS5reONu8ccAm5gku_twllO87SEX6L9MYDtytRp-ATepOZQlM74L3mxSBVVASFIKV21h_U3YxMOWk-qw6dPeaacNN-V-5OKAh6DrRwkgNnW-nJtaTvLCPtY7tb2BS-A-28tGJAnxi_NN4iXMKsJf2mV5D68Zdm04Nnz1PU/s1600/%E6%88%AA%E5%9C%96%202026-10-20%20%E4%B8%8B%E5%8D%882.04.24-side.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjoM6bDHK3flEKELQ6SVTzEGjS5reONu8ccAm5gku_twllO87SEX6L9MYDtytRp-ATepOZQlM74L3mxSBVVASFIKV21h_U3YxMOWk-qw6dPeaacNN-V-5OKAh6DrRwkgNnW-nJtaTvLCPtY7tb2BS-A-28tGJAnxi_NN4iXMKsJf2mV5D68Zdm04Nnz1PU%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-20%2520%25E4%25B8%258B%25E5%258D%25882.04.24-side.png&q=75"></div>
 
 rogor95279527：我爺爺今年78歲貼文
 
@@ -4050,13 +4050,13 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 網傳休旅車卡在台灣道路指示牌上的照片。經查證，並無相關事故新聞畫面，近期也沒有相關報導。網傳圖片經過 AI 檢測工具分析，畫面具有 OpenAI 生成或編輯的來源訊號，並非真實事故的照片。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A/s1600/social-cover-1792312497285.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A%2Fs1600%2Fsocial-cover-1792312497285.png&q=75"></div>
 
 休旅車卡在台灣道路指示牌上的照片，是 AI 製作的嗎？
 
 看什麼飛天車，特斯拉太慢了。台灣有現成的。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%884.29.39.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25884.29.39.png&q=75"></div>
 
 檢視上述 Facebook 貼文，照片呈現一輛深色休旅車卡在道路上方的綠色指示牌與支架之間，牌面可見「內湖」、「市區交流道」、「板橋 前方出口」等文字。貼文以「台灣有現成的」飛天車作為描述。經查證，該貼文未提供事故日期、確切路段或通報紀錄等核對資訊。實際透過 以及 的結果，都顯示「使用 OpenAI 工具來進行生成」，實際展開詳細資料後，主要。 經查證，台灣近期並無此類事故的新聞報導或通報紀錄，且網傳照片經檢測確定含有 AI 生成或編輯的來源訊號，並非真實事故現場。提醒民眾，隨意編造或散播涉及公共安全的假事故訊息與造假照片，恐觸犯《社會秩序維護法》，收到未經證實的畫面或訊息時請勿隨意轉傳，以免觸法。
 
@@ -4064,9 +4064,9 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 偵測到源自 OpenAI 的 SynthID 浮水印，表示圖片經由特定 AI 工具生成或編輯
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.30.25.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.31.04.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.31.04.png&q=75"></div>
 
 【錯誤】網傳「洋流」造勢畫面登上《時代雜誌》封面？經AI後製的真實現場照片
 
@@ -4084,13 +4084,13 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 網傳「印尼群組交戰攻略領補助」的影片及訊息，內容聲稱有印尼移工在社群平台發布圖片，顯示自己在台灣工作 11 年，即可拿到老年給付 100 萬元。經查證，傳言來自一名印尼籍移工在 TikTok 上的發文，紀錄她在 7 月離開台灣前，至勞保局桃園辦事處「申請」老年給付的過程，並非她「領到」老年給付的過程。該名移工現年 32 歲，在台灣工作投保年資為 11 年又 118 天，根據現行法規，她必須年滿 65 歲，才能領取「老年一次金給付」，即使以最高投保級距 45,800 元試算，該名移工 65 歲時，最多只能領到 50 至 51 萬元，不可能領到百萬，網傳訊息不正確。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs-ozdYBnz7mJmy6uLCran32tXsD9RhVEP1dJLgLd081iOEgvWbGyu0Fn7p3YuXsyNrWMVeuy8F5vMy509Inm5sJBAS8_0Cwasvc-fVJBV3uT3gSHyJPJZXK8rvidf5G0teBo-mQggDvRoyXfpPseEr-OTAmeGrAAkEwVnXAR-8dy50V_zZqm-nsRawJI/s1600/social-cover-1792147466767.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhs-ozdYBnz7mJmy6uLCran32tXsD9RhVEP1dJLgLd081iOEgvWbGyu0Fn7p3YuXsyNrWMVeuy8F5vMy509Inm5sJBAS8_0Cwasvc-fVJBV3uT3gSHyJPJZXK8rvidf5G0teBo-mQggDvRoyXfpPseEr-OTAmeGrAAkEwVnXAR-8dy50V_zZqm-nsRawJI%2Fs1600%2Fsocial-cover-1792147466767.png&q=75"></div>
 
 移工在台灣工作11年就能領老年給付100萬元？
 
 外勞部只負責引進外勞，不負責引進後的所有事項。印尼跟越南都已經在群組開交戰攻略領補助了，就外勞部還在睡？
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0PZzR0JDWLjrYCCgm7YvN5GinQE-P0Qp9wN4_fGOmi-OwxQxcDjylG3DSgWzMQOi415kiDEwML3TOTXbjeprKUMuXBzXbqn23JC2NKCrnv9WCUek0y9xbUJr-1e9NmvPmhCsze-VrwTvlJFJjn87PCvv9ZqjpREYfhKE9H0LeX_5v2FjFwCLeeATnbeo/s1600/image.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0PZzR0JDWLjrYCCgm7YvN5GinQE-P0Qp9wN4_fGOmi-OwxQxcDjylG3DSgWzMQOi415kiDEwML3TOTXbjeprKUMuXBzXbqn23JC2NKCrnv9WCUek0y9xbUJr-1e9NmvPmhCsze-VrwTvlJFJjn87PCvv9ZqjpREYfhKE9H0LeX_5v2FjFwCLeeATnbeo%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 TikTok 用戶「」於 2026 年 7 月 3 日發布的影片，經檢視後，確認即為網傳訊息原始出處。檢視「」過去發布的影片，發現她是一名曾在台灣工作的印尼籍移工，7 月時離開台灣，並於 9 月在印尼圖隆阿貢縣（Tulungagung）的「RSIA Amanda」母嬰專科醫院生下女兒，可以確認是真有其人，並非捏造資訊。網傳圖片一共有 7 張，紀錄她在離開台灣前，持《勞保（就保、災保）被保險人投保資料表》前往勞動部勞工保險局桃園辦事處辦理業務，第 5 張圖片可以看到《勞工保險老年給付申請書及給付收據》的中文申請表，第 6 張圖則為英文版申請表。。根據「nyambek711」以前發布的影片，確認她於 1994 年 7 月出生，現年 32 歲；MyGoPen 詢問勞保局，確認她是在民國 98 年（2009 年）1 月 1 日以後首次參加勞保，到她前去桃園辦事處申請時，投保年資為 11 年又 118 天，而。自 2009 年 1 月 1 日勞保年金施行後，分 3 種請領資格：老年年金給付、老年一次金給付、一次請領老年給付，其中「一次請領老年給付」，必須是 2009 年 1 月 1 日前有勞保年資者，該名移工並不符合這項資格，因此本文不多做討論。「」的條件，須為年滿 60 歲，保險年資合計滿 15 年，並辦理離職退保者。不過，60 歲就能領到老年一次金給付的族群，必須是民國 46 年次、1957年以前出生的勞工，因為自 2026 年 1 月 1 日起，只要是民國 51 年次、1962 年以後出生的勞工，勞保老年年金法定請領年齡都是 65 歲。該名移工在台灣工作未滿 15 年，同樣不符合這項資格。該移工真正適用的是「」，而且因為她是民國 51 年次、1962 年以後出生的勞工，。此外，根據第 5 張圖的資料，顯示該名移工一開始的為 20,008 元，隨著年資增加，投保級距有到最高的 45,800 元。根據「老年一次金給付」標準，保險年資合計每滿 1 年，按其平均月投保薪資發給 1 個月。正常來說，投保級距都是逐年增加，因此會取平均月投保薪資來計算，但傳言聲稱該名移工工作 11 年就能領到百萬，即使是以平均月投保薪資都是最高級距 45,800 元核算，該名移工投保 11 年又 118 天，。於 2026 年 11 月 3 日發布即時新聞澄清，提到目前在台工作的移工多屬青壯年，這些製造業、營造業、農漁業…的產業移工（非家事移工），。其次，目前的法規要求雇主針對在「同一事業單位」工作超過 10 年的移工，開始在「雇主」開立的勞工退休準備金專戶中提撥準備，並不是指移工年資只要超過 10 年就可以領退休金。。總結來說，網傳圖片僅是一名移工申請老年給付的過程，她必須要滿 65 歲以後才能領取，且根據她的平均月投保薪資，不可能領到 100 萬元，傳言錯誤解讀原始圖片內容，容易造成民眾誤解。
 
@@ -4100,7 +4100,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Tik
 
 「老年一次金給付」最高僅能領到 50 至 51 萬元，不可能出現 100 萬元這種數目
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW4ivQU11T4OoMyLkI5JD67nuOZqwRzJ_pDDUI9pqZU2lb74z1P_LkSYzpIfZbB1xThDjvZ_-MscxO-HWCWEIJ86cE4OVlvW_YiY4o6_DCJrdkk5QoL_MMf6HJkgvmcTVnP_RvOZICMffuY9gZhGtP6fV1nt2JtD2zxzuQylbbpCBPtH-CztIzld2VLPU/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgW4ivQU11T4OoMyLkI5JD67nuOZqwRzJ_pDDUI9pqZU2lb74z1P_LkSYzpIfZbB1xThDjvZ_-MscxO-HWCWEIJ86cE4OVlvW_YiY4o6_DCJrdkk5QoL_MMf6HJkgvmcTVnP_RvOZICMffuY9gZhGtP6fV1nt2JtD2zxzuQylbbpCBPtH-CztIzld2VLPU%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 工作 10 年還不能領老年給付，那勞退領得到嗎？
 

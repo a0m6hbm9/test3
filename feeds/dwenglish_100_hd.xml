@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T12:19:00+00:00</updated>
+  <updated>2026-12-21T13:15:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pope Leo urges action on clerical abuse in Christmas speech</title>
+    <updated>2026-12-21T13:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.</summary>
+    <category term="News"/>
+    <published>2026-12-21T13:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf</id>
+    <title>EU investigators visit Serbia to review blasts at explosives factory</title>
+    <updated>2026-12-21T12:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.</summary>
+    <category term="News"/>
+    <published>2026-12-21T12:45:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf</id>
     <title>Mohamed Mounir, star Egyptian singer, dies at 72</title>
@@ -22,12 +44,12 @@
     <published>2026-12-21T12:19:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-policies/a-80270065?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Resistance is mounting against the far-right AfD's policies</title>
+    <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
     <updated>2026-12-21T11:51:00+00:00</updated>
     <content type="html"><![CDATA[<p>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-policies/a-80270065?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf"/>
     <summary>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
     <category term="Germany"/>
     <published>2026-12-21T11:51:00+00:00</published>
@@ -218,17 +240,6 @@
     <summary>Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.</summary>
     <category term="World"/>
     <published>2026-12-20T08:07:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf</id>
-    <title>Australia's Home Affairs Department hit in latest cyberattack</title>
-    <updated>2026-12-20T07:13:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.
-</p>]]></content>
-    <link href="https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.</summary>
-    <category term="News"/>
-    <published>2026-12-20T07:13:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf</id>
@@ -801,17 +812,6 @@
     <summary>Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the red planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.</summary>
     <category term="Science"/>
     <published>2026-12-11T06:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ursula von der Leyen rules out third term as EU chief</title>
-    <updated>2026-12-11T04:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.</summary>
-    <category term="News"/>
-    <published>2026-12-11T04:01:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf</id>

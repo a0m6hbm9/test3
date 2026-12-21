@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-21T20:42:47+08:00</updated>
+  <updated>2026-12-21T21:26:48+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -11,98 +11,115 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.zaobao.com.sg.ico</icon>
   <subtitle>聯合早報（新報業媒體信託 SPH Media） 自動轉載 ─ 授權：版權屬新報業媒體信託（SPH Media Trust）所有</subtitle>
   <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10187489</id>
+    <title>Instarem证实月初中断涉网安事故 明年1月底停办个人业务</title>
+    <updated>2026-12-21T21:26:48+08:00</updated>
+    <author>
+      <name>郭培贤</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em>
+</p>
+<p>在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实， 本月初的服务中断源于一起网络安全事故 ，但称事件没有造成客户资金损失或个人资料外泄。
+</p>
+<p>Instarem母公司Nium首席执行官纳努（Prajit Nanu）上星期五（12月18日）发表公开信说，安全团队在12月2日侦测到系统异常，之后让平台下线、暂停汇款和amaze卡服务，并解除所有已绑定的银行卡。
+</p>
+<p>公司说，截至12月18日没有接获未经授权交易的报告，目前仍在追查事故起因，之后会向 新加坡金融管理局 提呈调查结果。
+</p>
+<p>《联合早报》早前报道，Instarem在12月3日傍晚以系统维护为由暂停网站和手机应用服务，隔天暂停amaze卡，直到12月5日才通知用户系统异常。
+</p>
+<p>Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有近3万名用户收到款项，未完成的汇款也已启动退款。公司表明，余额会全额退还，不收取费用；如果需要额外资料，公司会发电邮联系有关用户。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"/>
+</p>
+<p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em>
+</p>
+<p>用户目前可把手机应用更新至最新版本，登录查看过去12个月的交易记录、余额和账单，但无法进行交易。用户账号若有未使用的积分，将在明年1月31日前兑换成现金退还，详情会通过电邮通知。
+</p>
+<p>个人用户如果有疑问，可发电邮至customerservice@instarem.com联系客服。
+</p>
+<p>谈到停办个人业务的原因，纳努说，Nium早些时候检讨业务时已开始评估这项决定，接下来会把重心放在面向跨国企业和金融机构的支付业务。
+</p>
+<p>至于 中小企业 客户，公司已从上周起陆续将他们转至企业平台Nium for SMB，受影响企业会直接收到迁移详情。
+</p>
+<p>以个人跨境汇款起家的Instarem，创立至今逾十年，后来推出可储存多达11种货币的amaze卡，其母公司Nium持有金管局颁发的大型支付机构执照。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10187489"/>
+    <summary>在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实，本月初的服务中断源于一起网络安全事故，但称事件没有造成客户资金损失或个人资料外泄。</summary>
+    <category term="网络攻击"/>
+    <category term="电子支付"/>
+    <category term="电子商务"/>
+    <category term="网络安全"/>
+    <published>2026-12-21T21:26:48+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10187053</id>
+    <title>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行</title>
+    <updated>2026-12-21T21:20:39+08:00</updated>
+    <author>
+      <name>李嘉敏</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em>
+</p>
+<p>“我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。 易塔通 新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。
+</p>
+<p>公共巴士业者易塔通（Tower Transit）与慈善机构太和观（Thye Hua Kwan），星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划。计划涵盖武吉巴督和三巴旺巴士转换站，以及途经特殊教育学校的173号和859号巴士。
+</p>
+<p>沟通板适用于那些无法以口语沟通、有言语表达障碍或理解口语有困难的乘客，包括自闭症人士、智力障碍者和失语症患者等。
+</p>
+<p>有了沟通板，乘客可指向板上的图像来传达需求，巴士车长和转换站职员也能以同样的方式回应。目前已有约300名巴士车长和转换站职员接受了相关培训。
+</p>
+<p>易塔通总裁卓文生受访时说，过去遇到有沟通障碍的乘客，职员有时会借助纸笔沟通，但在行驶的巴士上要这么做并不容易，而且对那些有读写困难的乘客也起不了作用。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6&q=75"/>
+</p>
+<p align="center"><em>家长一句托付 车长默默照应特需儿</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa&q=75"/>
+</p>
+<p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em>
+</p>
+<p>他说：“沟通板能让我们不必再靠猜测来理解乘客的需求，从而更好地为他们提供帮助。”
+</p>
+<p>三巴旺巴士转换站主管刘国顺（42岁）从业10年来，遇过不少难以表达需求的乘客。
+</p>
+<p>他说：“有些乘客表达不出自己的需求，也不会按铃。有一次，一名乘客在我驾驶巴士时走过来拍我的肩膀，但也说不清楚自己需要什么。”
+</p>
+<p>刘国顺指出，这类情况在巴士行驶过程中相当危险。他认为，沟通板有助于巴士车长了解无法以口语表达的乘客的需求，更好地为他们提供援助。
+</p>
+<p>拥有超过10年工作经验的太和观资深语言治疗师冯琬文（39岁），是沟通板的设计者之一。
+</p>
+<p>她说：“有沟通障碍的人士若在巴士转换站找不到要乘搭的巴士，又无法向他人求助，容易感到焦虑和挫败。”
+</p>
+<p>团队在设计沟通板前，参考了特殊需要学生的看护者所反馈的通勤困难。冯琬文也邀请约七至十名她所指导的特殊需要学生来测试沟通板，根据他们对图像及版面布局的反馈，多次调整设计。
+</p>
+<p>她认为，沟通无障碍不应局限于乘搭巴士，未来也可针对不同场所的沟通需求，在地铁站、小贩中心和购物商场等公共场所设置类似沟通板。
+</p>
+<p>试行期间，双方将收集使用者及前线人员的反馈，进一步完善沟通板。易塔通有意在试行计划结束后，将沟通板推广至旗下所有巴士服务及转换站。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10187053"/>
+    <summary>“我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。易塔通新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。</summary>
+    <category term="易塔通"/>
+    <category term="巴士转换站"/>
+    <category term="巴士车长"/>
+    <category term="特需人士"/>
+    <published>2026-12-21T21:20:39+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10186776</id>
     <title>新加坡卷入美国晶片管制风波  四个问题剖析我国处境</title>
-    <updated>2026-12-21T20:38:42+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>林慧彦</name>
+    </author>
+    <content type="html"><![CDATA[<p>新加坡卷入美国晶片管制风波 四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 </p>
-<p>繁
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363&q=75"/>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 1: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 20:38
-</p>
-<p>小 标准 中 大
-</p>
-<h2>新加坡卷入美国晶片管制风波 四个问题剖析我国处境
-</h2>
-<p align="center"><img src="https://fastly-signed-ap-southeast-1-prod.brightcovecdn.com/image/v1/static/4802324430001/012c8090-585e-4a63-8c5e-61371b90e65b/f64f3625-3dcc-4f4c-b6da-bee2b2384369/1280x720/match/image.jpg?fastly_token=NmI1MGIxMWZfMzdkYTYwNTQ2MjU1MjVhZGNmZjBlM2Q3MzQzMzgxM2ZhZmJhMTQ5Y2Q3ZTdlNTVlY2M1YjViZmZlNDc5OTMxOV9odHRwczovL2Zhc3RseS1zaWduZWQtYXAtc291dGhlYXN0LTEtcHJvZC5icmlnaHRjb3ZlY2RuLmNvbS9pbWFnZS92MS9zdGF0aWMvNDgwMjMyNDQzMDAwMS8wMTJjODA5MC01ODVlLTRhNjMtOGM1ZS02MTM3MWI5MGU2NWIvZjY0ZjM2MjUtM2RjYy00ZjRjLWI2ZGEtYmVlMmIyMzg0MzY5LzEyODB4NzIwL21hdGNoL2ltYWdlLmpwZw%3D%3D"/>
-</p>
-<p align="center"><em>Image 11</em>
-</p>
-<p>正在加载 视频播放器。
-</p>
-<p>播放视频
-</p>
-<p>播放 快退 5 秒 快进 5 秒
-</p>
-<p>静音
-</p>
-<p>当前时间 0:00
-</p>
-<p>/
-</p>
-<p>时长 7:45
-</p>
-<p>加载完成: 2.11%
-</p>
-<p align="center"><img src="https://www.zaobao.com.sg/news/singapore/story20261221-10186776"/>
-</p>
-<p align="center"><em>Image 12</em>
-</p>
-<p>媒体流类型 直播
-</p>
-<p>尝试直播，当前为延时播放 直播
-</p>
-<p>剩余时间-7:45
-</p>
-<p>播放速度
-</p>
-<p>*   2x *   1.75x *   1.5x *   1.25x *   1x, 选择 *   0.75x *   0.5x
-</p>
-<p>节目段落
-</p>
-<p>*   节目段落
-</p>
-<p>描述
-</p>
-<p>*   关闭描述, 选择
-</p>
-<p>字幕
-</p>
-<p>*   字幕设定, 开启字幕设置弹窗 *   关闭字幕, 选择
-</p>
-<p>分享
-</p>
-<p>质量等级
-</p>
-<p>*   720p HD *   576p *   432p *   270p *   自动 selected
-</p>
-<p>音轨
-</p>
-<p>*   en (Main), 选择
-</p>
-<p>全屏
-</p>
-<p>打开对话窗口。Escape键将取消并关闭对话窗口
-</p>
-<p>文字 颜色 不透明度 文本背景 颜色 不透明度 字幕区域背景 颜色 不透明度
-</p>
-<p>字体尺寸 字体边缘样式 字体库
-</p>
-<p>重置 完成
-</p>
-<p>关闭弹窗 结束对话窗口
-</p>
-<p>关闭弹窗 This is a modal window. 可以按ESC按键或启用关闭按钮来关闭此弹窗。
+<p>新加坡卷入美国晶片管制风波 四个问题剖析我国处境
 </p>
 <p>12月21日，美国CBS《60分钟》播出专题节目，其中有前白宫官员认为，新加坡对晶片走私睁一只眼闭一只眼，国务资政尚穆根在节目中否认。当天，尚穆根与数码发展及新闻部长杨莉明接受CNA访问的内容也公开，进一步说明新加坡的立场。
 </p>
@@ -110,850 +127,734 @@
 </p>
 <p>新加坡为什么会卷入这场风波？查得不严，会被质疑包庇；查得严，又可能被看成替美国执法。在中美科技脱钩的大环境下，新加坡“不选边站”的空间还剩多少？《联合早报》副总编辑韩咏红从四个问题切入，剖析新加坡的处境。
 </p>
-<p>订户登录后，即可阅读全文
-</p>
-<h2>立即订阅《联合早报》，解锁全方位资讯，掌握全球趋势。
-</h2>
-<h4>早报数码配套个人版（每年付费） - 每月$4.95*
-</h4>
-<p>用户最爱
-</p>
-<p>*第一年$59.40，第二年起每年$118.80
-</p>
-<p>立即解锁
-</p>
-<p>可随时退订
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 13: tag icon</em>
-</p>
-<p align="center"><a href="https://newspost.newslink.sg/?publication=ZB&date=12/21/2026&title=%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%8D%B7%E5%85%A5%E7%BE%8E%E5%9B%BD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E9%A3%8E%E6%B3%A2%C2%A0%20%E5%9B%9B%E4%B8%AA%E9%97%AE%E9%A2%98%E5%89%96%E6%9E%90%E6%88%91%E5%9B%BD%E5%A4%84%E5%A2%83"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg"/> 购买此文章</a>
-</p>
-<p align="center"><em>Image 14</em>
-</p>
-<p>热文推荐
-</p>
-<p>Undo
-</p>
-<p><a href="https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153">Ad</a>[The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]")
-</p>
-<p>推荐购买
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/a034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb/1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 17: V12 Absolute Vacuum Cleaner</em>
-</p>
-<p>Dyson
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html">V12 Absolute Vacuum Cleaner</a>
-</p>
-<p>$799.00
-</p>
-<p>$1,099.00 27% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47/4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 18: Hello Kitty Aclium Cordless Cat Water Fountain</em>
-</p>
-<p>Aclium
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html">Hello Kitty Aclium Cordless Cat Water Fountain</a>
-</p>
-<p>$62.93
-</p>
-<p>$89.90 30% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/-Conrad-Singapore-Orchard-Banana-Caramel-Log-Cake-i.298570399.49601918221"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521/f010d925-b822-4ea8-a9ae-3e050a797f76.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 19: Banana Caramel Log Cake</em>
-</p>
-<p>Conrad Singapore Orchard
-</p>
-<p>$62.70
-</p>
-<p>$82.00 24% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1503550-mistral-air-purifier-with-fan-mbfap4236drw.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620/91848665-ba36-481f-ae9c-076d0803475d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 20: Air Purifier With Fan</em>
-</p>
-<p>Mistral
-</p>
-<p>$329.00
-</p>
-<p>$499.00 34% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa/89940e0b-1389-49cd-9802-5082da03c6af.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 21: ChillPill 3-in-1 Personal Cooling System</em>
-</p>
-<p>Shark
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?">ChillPill 3-in-1 Personal Cooling System</a> New
-</p>
-<p>$199.00
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106341-samsung-washer-cum-dryer-wd90h11c4wsp.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded/e42bd978-575b-467d-b2c8-95853889b62a.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 22: Bespoke AI Washer Dryer</em>
-</p>
-<p>Samsung
-</p>
-<p>$1,799.00
-</p>
-<p>$2,149.00 16% off
-</p>
-<p align="center"><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf/96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 23: Stainless Steel Frying Pan Set</em>
-</p>
-<p>All-Clad
-</p>
-<p><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ">Stainless Steel Frying Pan Set</a>
-</p>
-<p>$354.84
-</p>
-<p>$519.00 32% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd/37bf34a6-15d3-419d-882e-54059984de5e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 24: CatSnap Chip Clips (Set of 6)</em>
-</p>
-<p>Ototo
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6">CatSnap Chip Clips (Set of 6)</a>
-</p>
-<p>$25.90
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1403361-philips-wellness-ppm7521bk-97.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/b67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06/7952f339-6d33-4e73-8983-bb1d56581a9c.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 25: Superdynamic Massage Gun</em>
-</p>
-<p>Philips
-</p>
-<p>$189.00
-</p>
-<p>$459.00 59% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/c7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d/5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg?w=800&ssl=1&quality=75"/></a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><em>Image 26: Keys-To-Go 2 Portable Bluetooth Keyboard</em>
-</p>
-<p>Logitech
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">Keys-To-Go 2 Portable Bluetooth Keyboard</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p>$84.00
-</p>
-<p>$139.00 40% off
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">立即购买</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9006122-polaroid-instant-camera-flip-black-instant-cam.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d/350b69a3-ea31-444b-8f17-6f3b87dba154.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 27: Flip Instant Camera</em>
-</p>
-<p>Polaroid
-</p>
-<p>$299.00
-</p>
-<p>$349.00 14% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://sg.iherb.com/pr/california-gold-nutrition-biotin-5-000-mcg-30-veggie-capsules/96304"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb/728e2409-3464-45ef-9577-6a629778296e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 28: Biotin, 5,000 mcg</em>
-</p>
-<p>California Gold Nutrition
-</p>
-<p>$4.85
-</p>
-<p>$8.06 40% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b/8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 29: uCozy V Neck &amp;amp; Shoulder Massager</em>
-</p>
-<p>Osim
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html">uCozy V Neck & Shoulder Massager</a>
-</p>
-<p>$179.00
-</p>
-<p>$299.00 40% off
-</p>
-<p>所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
-</p>
-<h3><a href="https://www.zaobao.com.sg/realtime">最新</a>[![Image 30: arrow-forward](blob:http://localhost/07666fc8c03263ce9f81b70d115e14ef)](https://www.zaobao.com.sg/realtime)
-</h3>
-<p>*    6分钟前 <a href="https://www.zaobao.com.sg/news/sports/story20261221-10187334?ref=sidebar-realtime">WTT明年增“康复周退赛权”保障球员健康 提高总奖金9%</a>    *    10分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10186776?ref=sidebar-realtime">新加坡卷入美国晶片管制风波 四个问题剖析我国处境</a>    *    14分钟前 <a href="https://www.zaobao.com.sg/news/sea/story20261221-10186338?ref=sidebar-realtime">泰南甲米救出240名移民 沙敦府加强泰马边境巡逻</a>    *    20分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184151?ref=sidebar-realtime">本地AI采纳率攀升 企业拟减招聘缩人手</a>    *    43分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184764?ref=sidebar-realtime">我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备</a>    *    44分钟前 <a href="https://www.zaobao.com.sg/news/world/story20261221-10186372?ref=sidebar-realtime">美媒：英伟达疑借合规变通 向涉华算力客户供货</a>
-</p>
-<h3>更多消息
-</h3>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 31: Subscription Promo</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 32: 壮龄go!</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 33: Lianhe Zaobao Club</em>
-</p>
-<p>热线
-</p>
-<p>新报业媒体总机
-</p>
-<p>63196319
-</p>
-<p>订阅热线
-</p>
-<p>63883838
-</p>
-<p>早报广告联系
-</p>
-<p>新闻热线
-</p>
-<p>1800-7416388   或92288736
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 36: footer-logo</em>
-</p>
-<p>MDDI (P) 025/05/2026, MDDI (P) 026/05/2026   新报业媒体有限公司版权所有（公司登记号：202120748H）   在中国的用户请游览<a href="https://www.zaobao.com/">zaobao.com</a>
-</p>
-<p>提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
-</p>
-<p>第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
-</p>
-<p>2.1.33
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 37: Close gift modal</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=800&ssl=1&quality=75"/>订户专享 赠阅文章
-</p>
-<p align="center"><em>Image 38: Gift subscribe icon</em>
-</p>
-<p>早报VIP会员登录后，即可使用此功能。
-</p>
-<p>登录
-</p>
-<p>立即订阅
-</p>
-<p>早报VIP会员每月可赠阅 5 篇订户专享文章。<a href="https://www.zaobao.com.sg/faq?tab=gift">了解更多</a>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/t.co/1/i/adsct?w=800&ssl=1&quality=75"/><img loading="lazy" src="https://i0.wp.com/analytics.twitter.com/1/i/adsct?w=800&ssl=1&quality=75"/>Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fsingapore%2Fstory20261221-10186776&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857357986-466808587&tw_session_start=1&twpid=tw.1797857357986.586794234287978163&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fsingapore%2Fstory20261221-10186776&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857357986-466808587&tw_session_start=1&twpid=tw.1797857357986.586794234287978163&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)
-</p>
-<p align="center"><em>Image 41</em>
-</p>
-<p align="center"><em>Image 40</em>
+<p>易塔通太和观试行“沟通板” 助有沟通障碍者独立出行
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10186776"/>
+    <summary>新加坡卷入美国晶片管制风波  四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。</summary>
+    <category term="新加坡"/>
+    <category term="美国"/>
+    <category term="中国"/>
+    <category term="晶片"/>
+    <category term="英伟达"/>
+    <category term="美国议员"/>
+    <category term="尚穆根"/>
+    <category term="数据中心"/>
     <published>2026-12-21T20:38:42+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184151</id>
     <title>本地AI采纳率攀升 企业拟减招聘缩人手</title>
-    <updated>2026-12-21T20:28:34+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>郑智浩</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>新加坡企业对 人工智能 的应用持续扩大并深化，在这同时，有意减少招聘或缩减人手的雇主显著增加。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>人力部 星期一（12月21日）公布 今年第三季《劳动市场报告》 ，并披露企业采纳人工智能（AI）的季度调查结果。采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。
 </p>
-<p>订阅
+<p>其中，在日常业务运作中深度应用AI的企业占比从3.8%增至10.2%；尚未采用但计划引入AI的企业占比，也从7.4%升至12.9%，反映业界对AI的应用持续扩大。
 </p>
-<p>* * *
+<p>AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳AI的企业当中有19.9%表明会减少招聘，16.1%将缩减员工人数，分别比第一季的8.5%和6.2%来得高。此外，有23.5%的企业选择重新设计工作，17.5%增设AI相关职位，17.4%重新调配人手和进行调整。
 </p>
-<p>以色列大选
+<p>另有56.6%采纳AI的企业透露，AI应用已对入门级员工产生影响，显示AI正在重塑入门级职能和流程。
 </p>
-<p>发布/2026年12月21日 20:28
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e&q=75"/>
+</p>
+<p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em>
+</p>
+<p>人力部指出，当前采纳AI的企业比率仍不高，但有意减少招聘和缩减人手的企业占比上升，这值得关注。我国劳动力需求或随AI应用日益普及而变化，企业可能增设新职位、重新设计现有工作，或以更少人手维持运营。
+</p>
+<p>华侨银行首席经济师林秀心受访时说，工作职位预计将继续转向AI相关岗位，能够及时转型和适应变化的员工有望更顺利地转岗。
+</p>
+<p>“就业市场越来越分化，技能相关性和技术适应力对于个人的就业前景更具决定性。在我看来，这可能是来临财政预算案的重点所在。”
+</p>
+<p>人力资本新加坡（HCS）创始人兼首席执行官何玉珠说，职位遭淘汰并非新现象也无法避免，前沿技术不断发展，工作内容和所需技能也须改变，只要员工愿意持续学习、适应变化，并为下一阶段的转型做好准备，裁员也可能成为重新出发的契机。
+</p>
+<p>她认为，在AI时代，经验丰富、技能娴熟的管理者可转型为“人才代理人”，结合AI与人类智慧，提升工作效益。
+</p>
+<p>全国职工总会助理秘书长 杨涴淩 在 脸书贴文 说，AI应用须与劳动力转型同步推进，雇主应及早让员工参与讨论，投入资源提供培训，重新设计工作，并确保员工能分享生产力提升带来的成果。
+</p>
+<p>她尤其关注初入职场的年轻人。“我们须确保年轻人继续有实质的机会进入职场、积累经验和发展事业。今天的入门级职位，正是培养明天资深专业人士和领导者的起点。”
+</p>
+<p>我国今年前三个季度的经济增长优于预期， 能源贸工部 上月因此把今年全年的 经济增长预测调高至约6% 。
+</p>
+<p>展望未来，人力部引用 会计与企业管制局 （ACRA）的数据指出，在第三季，新成立的公司仍多过关闭的企业，净增6610家，有望带来新的就业机会。
+</p>
+<p>对于短期前景，雇主更趋向谨慎。人力部10月的调查显示，有意在未来三个月加薪的企业占比降至12.8%，是2021年开始有相关调查以来的最低水平；10月，36.2%的企业表示有意招聘，低于9月的42.3%，但高于8月的30.5%；有意裁员的企业比率为3%，保持稳定。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184151"/>
+    <summary>新加坡企业对人工智能的应用持续扩大并深化，在这同时，有意减少招聘或缩减人手的雇主显著增加。</summary>
+    <category term="劳动市场报告"/>
+    <category term="人力部"/>
+    <category term="人工智能"/>
+    <category term="杨涴淩"/>
     <published>2026-12-21T20:28:34+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184764</id>
     <title>我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备</title>
-    <updated>2026-12-21T20:05:42+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>谢慧平</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F795acd4522989ac3cc96b9d8fbdeb5c4e6c2387e0c982ef0a205eb174bf17faf%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>永续发展与环境部长傅海燕星期一在脸书贴文说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。” （取自傅海燕脸书）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>我国委任第二批由13名独立专家和五家企业组成的专家团，协助新加坡在核能领域建立能力，为明年接受国际原子能机构的评估做准备。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>根据政府电子商务网站GeBIZ日前发布的消息，新委任的专家团包括联合国 国际原子能机构 （IAEA）的前职员，例如废料与环境安全科前部门主管奥雷尔（Stanley Andrew Orrell），以及来自核能先进国家的专家，包括曾任职于法国原子能委员会的核能咨询公司Nuclear 21高级专家菲奥里尼（Gian Luigi Fiorini）。
 </p>
-<p>订阅
+<p>根据GeBIZ的招标信息，这批专家团的委任期将到2031年11月。
 </p>
-<p>* * *
+<p>新加坡尚未决定是否部署核能， 能源市场管理局 发言人答复媒体询问时指出，当局先后委任了两个专家团，以支持新加坡更好地了解核能，并在这一领域建立能力。
 </p>
-<p>以色列大选
+<p>第一批专家团 在今年10月公布，由咨询公司组成，负责开展详细的研究与分析；第二批专家团则汇聚了经验丰富的核能专家，为政府的评估工作提供专业建议和独立视角。
 </p>
-<p>发布/2026年12月21日 20:05
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb06410684b19d69cb329ba429154afc529fbbb8a7df462f8e0b30768bbe9d104&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>初步研究：若建地下核废料封存库 新加坡没有地质障碍</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70448ffc1306a8dd2b1cfa20b1dfc2c53d20a58f1932bda8cefb93b2a5838d93&q=75"/>
+</p>
+<p align="center"><em>政府委聘顾问团 为我国考虑发展核能做准备</em>
+</p>
+<p>能源局说，这两个专家团发挥互补作用，都将支持新加坡明年接受国际原子能机构“综合核基础设施评估”（Integrated Nuclear Infrastructure Review，简称INIR）第一阶段评估的准备工作。
+</p>
+<p>发言人强调，新加坡尚未就是否部署核能做出决定，这些举措将有助于新加坡在充分了解情况的基础上，评估核能是否可能是未来的一种可行选择。由于新加坡在核能领域的能力建设工作将在评估工作结束后继续推进，两个专家团在2027年后仍将继续为政府提供服务和专业知识。
+</p>
+<p>综合核基础设施评估的项目涵盖核安全、法律框架、环境保护、人力资源发展，以及放射性废料管理等19个领域，用于判断一个国家是否具备能力，从而决定要不要采纳核能。
+</p>
+<p>据报道，我国已着手准备自评报告，汇报在这些领域的进展。原子能机构预计在明年派专家来新实地考察一周，给予初步评估，并在明年或后年发布最终报告，提出改进建议。能源局会在最终报告出炉后对外公布。到时，我国可根据评估结果，判断自身的准备情况，从而决定是否采纳核能。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ab1ae22c86376e7cf1204a2091dc3c89d8a737b232bef5ac64b1e77eb91d2a0&q=75"/>
+</p>
+<p align="center"><em>永续发展与环境部长傅海燕（右二）不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。（取自傅海燕脸书）</em>
+</p>
+<p>永续发展与环境部长 傅海燕 星期一（12月21日）在社交媒体发文时透露，她不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。
+</p>
+<p>其中包括芬兰最新的奥尔基洛托3号（Olkiluoto 3）核反应堆，其发电量约占芬兰总发电量的14%。“能够亲眼目睹它先进的技术、多层级的安全系统，以及由全面的内部培训计划、高等教育机构和产业生态系统所支持的一支能力出众的多学科人才队伍，真令人大开眼界。”
+</p>
+<p>她也到翁卡洛（Onkalo），走访深入地下超过400米的全球首座乏核燃料深层地下处置库。傅海燕说，这个已获得营运执照的新设施，显示长期废物管理可以安全且可持续地进行，从而为子孙后代提供保障。
+</p>
+<p>傅海燕也参观了芬兰辐射与核安全局的应急响应中心。她说，此行让她更深刻地认识到，无论新加坡最终是否决定部署核能，为本区域可能发生的核与辐射紧急情况做好准备都至关重要。
+</p>
+<p>傅海燕说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。”
+</p>
+<p>隶属新加坡国立大学的新加坡核研究与安全院（Singapore Nuclear Research and Safety Institute，简称SNRSI）和芬兰国家技术研究中心（VTT）不久前签署了五年合作谅解备忘录，加深核安全合作，并加强我国对新兴核技术的评估能力。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184764"/>
+    <summary>我国委任第二批由13名独立专家和五家企业组成的专家团，协助新加坡在核能领域建立能力，为明年接受国际原子能机构的评估做准备。</summary>
+    <category term="傅海燕"/>
+    <category term="核能"/>
+    <category term="国际原子能机构"/>
+    <category term="能源市场管理局"/>
     <published>2026-12-21T20:05:42+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10186098</id>
     <title>受委调查官陈运琼 拥有丰富专业知识</title>
-    <updated>2026-12-21T19:53:54+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>林伟杰</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b3890a962a4e2d665671f84b4f1ed5923dda5880dda93bfe7fe09e0cacf594%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>陈运琼运用自己的工作经验和专业知识为社会服务，曾在2021年获颁公共服务奖章。 （律政部提供）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>获政府委任调查云服务商“超速国际”的调查官陈运琼，是一名在审计、企业融资、企业咨询与重组及法务调查方面拥有丰富经验的专业人士。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>国务资政兼国家安全统筹部长及内政部长 尚穆根 接受亚洲新闻台（CNA）访问时宣布，我国将对总部设在新加坡的超速国际（Megaspeed）采取进一步行动。
 </p>
-<p>订阅
+<p>财政部紧接着在星期一（12月21日）发文告说，总理公署部长兼财政部及国家发展部第二部长 英兰妮 ，已委任咨询公司nTan Corporate Advisory总裁陈运琼为调查官。
 </p>
-<p>* * *
+<p>陈运琼是一名特许会计师，他在创办自己的咨询公司之前，曾出任两家国际知名审计与会计事务所的合伙人及领导职务，同时也曾是新电信、星狮集团和胜科工业等多家企业的独立董事。
 </p>
-<p>以色列大选
+<p>他创办并担任总裁的 nTan Corporate Advisory 是一家精品企业咨询公司，专门提供企业财务与重组咨询，也提供财务调查及争议与诉讼相关的咨询服务。
 </p>
-<p>发布/2026年12月21日 19:53
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26&q=75"/>
+</p>
+<p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em>
+</p>
+<p>律政部于2025年4月委任他为新加坡知识产权局（IPOS）主席。他是在2019年4月加入知识产权局董事部，并在2020年担任副主席。
+</p>
+<p>陈运琼还运用自己的工作经验和专业知识为社会服务。在2015年至2024年间，他曾担任义顺市镇理事会的投资与财务委员会主席。
+</p>
+<p>他也曾是国立大学医学组织的董事兼组织审计与风险委员会的主席、全国癌症中心研究基金理事会成员，及保健卫生部控股（MOH Holdings）审计与风险委员会成员。他在2021年获颁公共服务奖章，表扬他在医疗保健领域做出的贡献。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10186098"/>
+    <summary>获政府委任调查云服务商“超速国际”的调查官陈运琼，是一名在审计、企业融资、企业咨询与重组及法务调查方面拥有丰富经验的专业人士。</summary>
+    <category term="英伟达"/>
+    <category term="晶片"/>
+    <category term="尚穆根"/>
+    <category term="英兰妮"/>
     <published>2026-12-21T19:53:54+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10186806</id>
     <title>资深外交官柏罕加福 出任我国下一任驻美大使</title>
-    <updated>2026-12-21T19:23:41+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>郭培贤</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f12bb9cc9d8e64a9b5a9612adb991337af908ecffef670c853ae17dc1973f5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>资深外交官柏罕加福（Burhan Gafoor）受委出任我国下一任驻美国大使。他1988年加入外交部，曾任新加坡常驻纽约联合国代表长达10年。 （数码发展及新闻部提供）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>拥有近40年外交经验、曾任我国常驻联合国代表长达10年的资深外交官柏罕加福，将出任新加坡下一任驻 美国 大使。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>外交部 星期一（12月21日）发文告宣布这项任命，但未注明柏罕加福（Burhan Gafoor）何时履新。我国现任驻美大使是前交通部长 吕德耀 ，他自2023年6月担任这一职务。外交部也未交代吕德耀卸任后的安排。
 </p>
-<p>订阅
+<p>柏罕加福1988年加入外交部，早年曾担任北美司司长，负责推动和深化新美伙伴关系。
 </p>
-<p>* * *
+<p>柏罕加福拥有丰富的双边和多边外交经验。出任新加坡常驻纽约联合国代表前，他于2014年至2016年担任我国驻澳大利亚最高专员，2010年至2014年担任气候变化谈判首席代表。
 </p>
-<p>以色列大选
+<p>他也曾于2007年至2010年担任新加坡驻法国和葡萄牙大使，2004年至2007年出任我国常驻日内瓦联合国代表，兼任驻土耳其大使。2002年至2004年，他是时任总理 吴作栋 的新闻秘书。
 </p>
-<p>发布/2026年12月21日 19:23
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0847aa968de4db1131777d0333424d0616dfcb9070650782704c571289316a32&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>尚穆根：回应美国晶片关注同时 坦诚透明处理对华关系</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0&q=75"/>
+</p>
+<p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em>
+</p>
+<p>柏罕加福也曾在联合国担任多个要职，包括在2019年至2020年及2023年至2024年两度出任联合国大会副主席，以及在2021年至2025年担任联合国网络安全开放式工作组主席。
+</p>
+<p>柏罕加福毕业于新加坡国立大学，考获社会科学荣誉学士学位，主修政治学。他之后取得美国哈佛大学肯尼迪政府学院公共行政硕士学位，以及法国国家行政学院公共行政文凭。
+</p>
+<p>他分别于2001年和2013年获颁公共行政奖章（银）和公共行政奖章（金）。
+</p>
+<p>柏罕加福受委之际， 新美关系 正面对美国加征 关税 和 收紧先进晶片出口管制 等新挑战。
+</p>
+<p>黄循财 总理上周赴美国出席二十国集团峰会后指出，我国将在未来数周和数月继续与美方磋商。他同时强调，美国是我国长期以来极其重要的战略伙伴，关税和晶片问题不应定义两国的整体关系。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10186806"/>
+    <summary>拥有近40年外交经验、曾任我国常驻联合国代表长达10年的资深外交官柏罕加福，将出任新加坡下一任驻美国大使。</summary>
+    <category term="外交部"/>
+    <category term="新美关系"/>
+    <category term="美国"/>
+    <category term="外交"/>
     <published>2026-12-21T19:23:41+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10186420</id>
     <title>新加坡与中国专家合力测试 借助AI工具筛查心脏淀粉样变性</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>谢慧平</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37c3ff62b369881cb66849e4f286eae9cacd963593fc7380e333cc6a1e85ed9e%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>有关研究将在新中两地的九家医疗中心招募约5000名参与者，测试以人工智能（AI）工具通过常规心脏超声波扫描，来识别心脏淀粉样变性的可靠性。 （示意图／iStock）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>心脏淀粉样变性这类心脏疾病现在已有有效疗法，越早治疗，疗效越好，可是这种疾病往往在发展到晚期才被确诊。为此，新加坡国家心脏中心和新加坡国立大学心脏中心等机构，将与中国心脏病专家携手，联合研究是否可借助 人工智能 更早检测出这个疾病。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>心脏淀粉样变性（Cardiac Amyloidosis，简称CA）是一种心脏疾病，因异常折叠的淀粉样蛋白沉积在心肌和心脏结构中，导致心壁增厚变硬，逐渐丧失泵血功能并引发心力衰竭或心律失常。这种疾病总体上仍较罕见，但在特定高危人群如老年、不明原因心衰或心肌增厚者当中则较常见。
 </p>
-<p>订阅
+<p>国家心脏中心 星期一（12月21日）发文告说，新中专家针对这个疾病的筛查项目名为SONATA-A（Screening with sOnographic Network AI for Transthyretin and AL Amyloidosis in Asians），参与方除了上述两家新加坡心脏中心，还有浙江大学医学院附属第二医院，以及新加坡国家级临床转化研究项目心血管疾病协同计划（CADENCE）。
 </p>
-<p>* * *
+<p>有关研究将在新中两地的九家医疗中心招募约5000名参与者，测试以人工智能（AI）工具通过常规心脏超声波扫描，来识别心脏淀粉样变性的可靠性。
 </p>
-<p>以色列大选
+<p>数据显示，全球约10%的心力衰竭者有罹患此病的潜在风险；在60岁以上的老年心衰患者中，患病率估计达13%。尸检研究也发现，85岁以上逝者中多达25%有患上此病迹象。本地至今未有这方面的可靠数据。
 </p>
-<p>发布/2026年12月21日 19:09
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04a74c68394f9a4ed180f1290635b12498c3c673ce9af51a2f67786c76393a71&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>本地研发AI平台 60秒内评估心肌损伤助及早诊治</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b54b4858d679ac58a8436037854ddf616950671e202ff75e49ec0e975055dc8&q=75"/>
+</p>
+<p align="center"><em>本地开发新技术 助“无病因”心脏病患获诊治</em>
+</p>
+<p>由于常规心脏超声波检测无法可靠标记出这个异常情况，必须由受过专业训练、能够识别细微特征的专科医生来判读。然而，并非所有医院都具备同等的专业能力，因此临床漏诊情况普遍，等到患者最终确诊时，往往已错失治疗良机。
+</p>
+<p>文告指出，此次研究采用的AI工具由总部在新加坡的医疗科技公司 Us2.ai 开发，已在28个国家和地区获得监管批准，包括美国和欧洲。它可通过分析标准心脏超声波图像，标记出心脏淀粉样变性的特征模式。
+</p>
+<p>有关研究成果已在同行评审期刊“Circulation: Cardiovascular Imaging”上发表并获得验证。这项新中联合研究，将是这一工具首次在亚洲人群中进行大规模测试。
+</p>
+<p>除了验证新AI工具的性能，这项研究也将首次生成大型亚洲队列的真实世界患病率估算数据。研究结果可为临床指南提供依据，并支持AI辅助筛查在新加坡、中国乃至更广泛的亚太地区推广应用。
+</p>
+<p>这项研究由制药公司阿斯利康（AstraZeneca）全额资助，但由研究团队独立规划与实施。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10186420"/>
+    <summary>心脏淀粉样变性这类心脏疾病现在已有有效疗法，越早治疗，疗效越好，可是这种疾病往往在发展到晚期才被确诊。为此，新加坡国家心脏中心和新加坡国立大学心脏中心等机构，将与中国心脏病专家携手，联合研究是否可借助人工智能更早检测出这个疾病。</summary>
+    <category term="心脏"/>
+    <category term="人工智能"/>
+    <category term="心脏疾病"/>
+    <category term="研究"/>
+    <category term="新加坡国家心脏中心"/>
+    <category term="新加坡国立大学"/>
     <published>2026-12-21T19:09:21+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185089</id>
+    <title>网购与超市邻里市集夹击 年货摊主靠熟客与特色年货应战</title>
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>陆佳丽</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcc495ea4154797019ff37b1cefe4610435c932ec15d80301609a297842e6996%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>“牛车水广州腊味”摊主叶伟强再次标得年货市场的两个“旺摊”。他透露，标价比2024年少了超过一半。 （档案照片）</em>
+</p>
+<p>距离 农历新年 还有一个多月， 牛车水年货市场 摊位竞标结果已出炉。腊味摊主以6000元标得“旺摊”，业者新加坡夜市则标得10多个摊位。面对网购平台、超市及邻里市集的多重竞争，受访摊主估计生意将受一定影响，但仍有信心凭熟客和特色年货守住营业额。
+</p>
+<p>在年货市场售卖腊味数十年的牛车水广州腊味摊主叶伟强（63岁）透露，他上一次标得这个摊位是在2024年，当时以超过1万3000元标得两个“旺摊”摊位，今年则以6000元标得，标价减少超过一半。他多年来至少投标10次，以前最多曾标下四个摊位。
+</p>
+<p>他坦言，这两年生意没那么好，有些顾客选择网购年货，也有人到马来西亚新山选购年货。“但是好坏都要做的，不会亏本，就少赚一点。”
+</p>
+<p>他也提到，年货市场不仅要标摊位，还得支付聘请临时员工的费用，以前请临时工时薪是7元至8元，现在要13元。他的应对方式是备足货品，靠熟客支持。
+</p>
+<p>为了让自己投标时压力没那么大，他早在本月就租下距离“旺摊”约8米的五个摊位，售卖腊味，月租2000元，为期两个月。去年没标到摊位的他，也在年货市场附近租下摊位售卖腊味，但去年的生意并不好。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75"/>
+</p>
+<p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92339389f4779ad82e344e94aead7744d177d2a853b289242b15f49ea90ef475&q=75"/>
+</p>
+<p align="center"><em>新邮政推出羊年生肖邮票 12月8日起可上网预购</em>
+</p>
+<p>王裕铨（64岁）每逢农历新年就会到朋友的年饼摊位帮忙，至今已有10年。据他观察，本地超市售卖的年饼不仅种类繁多，价格也便宜，加上邻里的新年市集也来分一杯羹，导致牛车水年货市场的年饼生意下滑，竞争更加激烈。
+</p>
+<p>新加坡夜市负责人林自翔（42岁）透露，他今年没有竞标去年标得的“旺摊”，而是把重点放在登婆街，标下沿街的10多个摊位。他会将多数摊位分租出去，留下来的摊位则自己售卖年饼、新年装饰等。他指出，本地经济大环境正在改变，对国人农历新年消费预算带来冲击，但他会乐观应对。
+</p>
+<p>“就随机应变吧！我们卖的年饼多数都是在新加坡或马来西亚的自家工厂制作的，挂饰等物品也都印有我们的品牌，也会售卖花生、瓜子等应节食品，相信消费者更倾向在实体店买应节食品。”
+</p>
+<p>对于网购平台的竞争，他认为拼多多和Temu多少带来了一定冲击，以往一些公司会派员工到年货市场购买装饰品，一单就几百元；但如今很多公司转向网购，导致生意减少约10%。不过，他瞄准家庭和中年顾客群，认为他们一般不会网购新年装饰。另外，他们也和超市合作，将部分年饼和装饰摆放在超市销售，因此超市的竞争对他影响不大。
+</p>
+<p>牛车水节庆筹委会联合主席白清富指出，明年农历新年牛车水年货市场将分三个区域，共有近290个摊位。
+</p>
+<p>珍珠大厦广场年货市场1月8日至2月5日每天上午10时至晚上10时开放；牛车水年货市场沿硕莪街、史密斯街、丁加奴街和宝塔街，1月15日至2月5日营业，星期一至星期四上午11时至晚上10时30分，星期五至星期天及除夕延长；登婆街年货市场1月15日至2月5日营业，每天下午2时至晚上11时封路，除夕延长至晚上11时59分。
+</p>
+<p>此外，牛车水迎接羊年活动也包括以山羊一家迎接春天为主题的中央装饰，设计由社区创作和选出，详情将通过牛车水节庆官方网站和社交媒体公布。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185089"/>
+    <summary>距离农历新年还有一个多月，牛车水年货市场摊位竞标结果已出炉。腊味摊主以6000元标得“旺摊”，业者新加坡夜市则标得10多个摊位。面对网购平台、超市及邻里市集的多重竞争，受访摊主估计生意将受一定影响，但仍有信心凭熟客和特色年货守住营业额。</summary>
+    <category term="农历新年"/>
+    <category term="牛车水年货市场"/>
+    <category term="零售业"/>
+    <category term="年货"/>
+    <category term="年货市场"/>
+    <category term="牛车水"/>
+    <category term="网购"/>
+    <published>2026-12-21T18:28:35+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261221-10183250</id>
     <title>“来世还想做她的儿子” 107岁人瑞陈亚礼离世</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>何家炜</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40126a29da895ff9f3c21d17ea2288fcfc7a8529ef55b74ff35bb3d82345d5d%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>杨伟德（左起）、杨金英、杨爱娥和杨伟发在母亲陈亚礼的房间缅怀她。 （陈斌勤摄）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>读报遇到生字就圈起来问，拍照前口红不能少——本地107岁 人瑞 陈亚礼一生好学、爱美、不认老。她自幼丧母，经历日据时期，一生前后带大三代约20名孩子，却始终没有忘记学习，也没有放弃打扮自己。
 </p>
-<p align="center"><em>Image 1: Zaobao</em>
+<p>陈亚礼12月3日因病离世，享嵩寿107岁。她育有九名子女，另有24名孙辈、33名曾孙辈及13名玄孙辈。
 </p>
-<p>订阅
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5e32d82a3aed0a5968059ebb57c7965db58a38d964af258efdf030df8ad5fca&q=75"/>
 </p>
-<p>* * *
+<p align="center"><em>陈亚礼育有九名子女，另有24名孙辈、33名曾孙辈及13名玄孙辈。（受访者提供）</em>
 </p>
-<p>以色列大选
+<p>家属在巴西立71街第770A座组屋楼下为她设灵五天。前国务资政 张志贤 和巴西立—樟宜集选区议员 英兰妮 也到场吊唁。两人与陈亚礼并无私交；张志贤在她100岁时曾以时任选区议员身份登门探访。陈亚礼生前的住家，如今位于英兰妮负责的选区内。
 </p>
-<p>发布/2026年12月21日 17:55
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5b3d8d1b4b4ebee1609d7d2c4ad50f0852c06897e4811a1864913138ccfb7a5&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>前国务资政张志贤和巴西立—樟宜集选区议员英兰妮也到场吊唁。（受访者提供）</em>
+</p>
+<p>陈亚礼的子女日前接受《联合早报》访问，讲述母亲的百年人生。
+</p>
+<p>陈亚礼1919年出生，父母原籍中国福建。她自幼丧母，跟随父亲另外两名妻子生活，小小年纪便承担大量家务，还要照顾年幼亲戚。后来父亲到新加坡经商，她随之前来，就此在本地扎根。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec1d5efebeff83f867b0bba8146254cd8cd403d94ab6378ac070b999ebf110d7&q=75"/>
+</p>
+<p align="center"><em>日据时期为领米虚报八岁 99岁阿嫲“将错就错”一生</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7340973ecb15fe4ddcbda7f0fc62c5d3d0f01a3242224aaa1209468ce84265de&q=75"/>
+</p>
+<p align="center"><em>退休仍务农15年 102岁人瑞安详逝</em>
+</p>
+<p>排行第六的女儿杨金英（74岁，茶馆老板）说：“她小时候就好像一个免费工人，很辛苦。”
+</p>
+<p>陈亚礼在日据时期经人介绍认识丈夫，20岁出头结婚。丈夫是驾驶教练，她当家庭主妇，每天买菜、煮饭、打扫和照顾孩子，从早忙到晚。子女成家后，她又帮忙照顾孙辈。
+</p>
+<p>排行第八的儿子杨伟发（68岁，发型师）估计，母亲一生照顾过至少三代约20名孩子，鲜少抱怨。
+</p>
+<p>尽管家务繁重，陈亚礼仍主动上夜校识字，闲暇时读报、练字，碰到不认识的字就圈起来，向邻居或亲戚请教。
+</p>
+<p>杨金英说，母亲那个年代的女性鲜少有机会读书，因此格外重视子女教育。她常挂在嘴边的福建话是“路在口边”，鼓励孩子不懂就开口问，不要害怕发问。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd580671cee24b58d0ce5144be988bbc0cad85f8195674ef0bbf1cf595824c641&q=75"/>
+</p>
+<p align="center"><em>虽然陈亚礼将人生大部分时间都用来照顾子女和打理家庭，但她还是抽出时间主动学习写字。（陈斌勤摄）</em>
+</p>
+<p>陈亚礼也十分爱美。家中保留着一面据子女估计陪伴她约80年的镜子。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d710f6bdb5de5b36495f38e0744393223261f0ab5502074c6c9d1c83fa30988&q=75"/>
+</p>
+<p align="center"><em>陈亚礼生前几乎每天出门前都会在房间的镜子前打扮自己，还会让帮手和子女为她涂口红和指甲油。（陈斌勤摄）</em>
+</p>
+<p>每逢出门，她都会搭配衣服、鞋袜和手提包，拍照前少不了口红。杨伟发每隔几周为她理发，家人也曾带她美容、涂指甲油。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F474d961e9612dac17a09d043052fe9a91f9352db1a1e2c2452b2eede54ab7529&q=75"/>
+</p>
+<p align="center"><em>陈亚礼与子女们聚会时总会精心打扮自己，不但会请女儿们为她洗澡更衣和涂口红指甲，还会让杨伟发帮她打理发型。（受访者提供）</em>
+</p>
+<p>看到子女穿破洞裤，她还会打趣说：“你没钱买，我给钱你去买。”
+</p>
+<p>年过百岁，她也不肯认老，认为拐杖是老人家才用的东西，出门宁愿挽着儿女的手。她爱吃巧克力、冰淇淋，尤其喜欢榴梿配白饭。
+</p>
+<p>杨金英说，母亲生前注重饮食和营养搭配，爱吃番薯等粗粮，也喜欢吃肉，尤其钟爱鱼头等带骨肉食。她笑称，母亲不但爱吃，也很会吃，即使是鱼头，也能把骨头上的肉吃得干干净净。
+</p>
+<p>排行第七的儿子杨伟德（71岁，退休者）与母亲同住超过30年。他说，母亲年过百岁仍认得家人，即使他只是晚上下楼运动，母亲也不忘叮嘱：“早一点回来，不要走这么远。”
+</p>
+<p>陈亚礼多年来身体相当健康，直到今年2月前后出现气喘，此后频繁进出医院。临终前，医生一度估计她撑不过48小时，她却坚持了十多天。
+</p>
+<p>陈亚礼42岁时生下小女儿杨爱娥（65岁）。过去几年，杨爱娥都会帮母亲洗澡，以往母亲还能自行站起来配合穿衣，近几个月却已力不从心。
+</p>
+<p>陈亚礼生前最喜欢过年过节，每逢佳节总会穿上新衣，开心地等候子孙回家团聚。想到即将迎来第一个没有母亲陪伴的农历新年，杨爱娥受访时忍不住落泪。
+</p>
+<p>她坦言，虽然知道人终有一别，但母亲多年来身体一直健康，家人仍难以接受她的离去。
+</p>
+<p>年轻时忙着照顾孩子，晚年换来儿孙悉心照料。杨伟发说，母亲一生最骄傲、最满足的，就是亲手带大的孩子都很疼爱她。
+</p>
+<p>记者问杨伟德，如果还有机会，最想对母亲说些什么？他朴实地道出一个心愿：“来世还想做她的儿子。”
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10183250"/>
+    <summary>读报遇到生字就圈起来问，拍照前口红不能少——本地107岁人瑞陈亚礼一生好学、爱美、不认老。她自幼丧母，经历日据时期，一生前后带大三代约20名孩子，却始终没有忘记学习，也没有放弃打扮自己。</summary>
+    <category term="民生民声"/>
+    <category term="巴西立"/>
+    <category term="人瑞"/>
+    <category term="长寿"/>
     <published>2026-12-21T17:55:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185156</id>
-    <title>设客工宿舍租赁骗局 男子骗逾40万元判监四年又一个月</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 16:34
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185156"/>
-    <published>2026-12-21T16:34:37+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185368</id>
-    <title>【红蚂蚁】AI是让人“不必”工作 还是“没得”工作？</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 16:21
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185368"/>
-    <published>2026-12-21T16:21:49+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184975</id>
-    <title>马西岭六旬男疑猝死咖啡店</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 4: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>字述一年2026
-</p>
-<p>发布/2026年12月21日 15:52
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184975"/>
-    <published>2026-12-21T15:52:09+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184931</id>
-    <title>武吉班让巴士罗厘相撞 逾20乘客被迫换车</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 15:51
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184931"/>
-    <published>2026-12-21T15:51:02+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184884</id>
-    <title>杜生路一带男子过马路疑被撞一度昏迷 家属寻目击者</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 1: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 15:45
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184884"/>
-    <published>2026-12-21T15:45:36+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10176678</id>
-    <title>七旬伯疑遭强卖天价护肤品 记者暗访亲历降价加码推销</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 15:37
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10176678"/>
-    <published>2026-12-21T15:37:21+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185107</id>
-    <title>乌节路平安夜派对 部分道路傍晚起封闭</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 5: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 14:56
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185107"/>
-    <published>2026-12-21T14:56:29+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185101</id>
-    <title>偷摊位数千元还阿窿 马国头手逃出境后自首认罪</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 14:47
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185101"/>
-    <published>2026-12-21T14:47:33+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10185058</id>
-    <title>情深姐妹相继入院 隔六小时同赴黄泉</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 1: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 14:41
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10185058"/>
-    <published>2026-12-21T14:41:57+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184918</id>
-    <title>狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 14:13
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184918"/>
-    <published>2026-12-21T14:13:41+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10184908</id>
-    <title>为让女儿喝到母乳 夫抱女随妻到美国</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 14:12
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10184908"/>
-    <published>2026-12-21T14:12:05+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10183632</id>
-    <title>义顺组屋疑争执 少女送院 男子爬三楼平台被劝回扣留</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 10:59
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10183632"/>
-    <published>2026-12-21T10:59:44+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-9701039</id>
-    <title>穿30公斤装备过六关 机场消防员每年须通过专属体测</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 09:50
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-9701039"/>
-    <published>2026-12-21T09:50:03+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261221-10181465</id>
-    <title>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 09:00
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261221-10181465"/>
-    <published>2026-12-21T09:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sports/story20261221-10187334?ref=sidebar-realtime</id>
-    <title>WTT明年增“康复周退赛权”保障球员健康 提高总奖金9%</title>
-    <updated>2026-12-21T20:42:47+08:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 20:42
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sports/story20261221-10187334?ref=sidebar-realtime"/>
-    <published>2026-12-21T20:42:47+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10186338?ref=sidebar-realtime</id>
-    <title>泰南甲米救出240名移民 沙敦府加强泰马边境巡逻</title>
-    <updated>2026-12-21T20:35:09+08:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>习特会
-</p>
-<p>发布/2026年12月21日 20:35
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10186338?ref=sidebar-realtime"/>
-    <published>2026-12-21T20:35:09+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261221-10186944</id>
     <title>习近平：充分肯定岑浩辉工作 要保持澳门长期繁荣稳定</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F783318c03d52047c1359d3f501035e98a97475828d84937653904ad618622457%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>中国国家主席习近平（中）在北京中南海瀛台听取澳门特首岑浩辉述职时说，中央对岑浩辉和澳门政区政府的工作是充分肯定的；特区政府要保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效。 （中国中央电视台视频截图）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>中国国家主席习近平在北京中南海瀛台听取澳门特首岑浩辉述职时说，中央对岑浩辉和澳门政区政府的工作是充分肯定的；特区政府要保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>据新华社报道，习近平星期一（12月21日）在中南海瀛台会见到北京述职的澳门特别行政区行政长官岑浩辉，听取他对澳门当前形势和特别行政区政府工作情况的汇报。
 </p>
-<p>订阅
+<p>习近平说，一年来，岑浩辉带领特别行政区政府，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，稳步推进公共行政改革，着力促进经济适度多元发展，各项事业持续进步。“中央对岑浩辉行政长官和特别行政区政府的工作是充分肯定的。”
 </p>
-<p>* * *
+<p>习近平指出，澳门特区政府要坚持“爱国者治澳”原则，更好统筹发展和安全，保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效，深入推进横琴粤澳深度合作区建设，为以中国式现代化全面推进中华民族伟大复兴作出新贡献。
 </p>
-<p>以色列大选
+<p>中共政治局常委李强、蔡奇、丁薛祥，中央书记处书记李干杰、陈文清，以及中共中央港澳工作办公室主任夏宝龙等参加会见。
 </p>
-<p>发布/2026年12月21日 19:11
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F240f8e5677d8be673e77d6be74a8d1d19feed2ceacfad563e8edbb6a11f4292a&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>戴庆成：香港特首年底述职的看点</em>
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/china/story20261221-10186944"/>
+    <summary>中国国家主席习近平在北京中南海瀛台听取澳门特首岑浩辉述职时说，中央对岑浩辉和澳门政区政府的工作是充分肯定的；特区政府要保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效。</summary>
+    <category term="中国政治"/>
+    <category term="习近平"/>
+    <category term="澳门"/>
+    <category term="中国"/>
     <published>2026-12-21T19:11:57+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186874</id>
+    <title>习近平：充分肯定李家超工作 港府要保持香港大局稳定</title>
+    <updated>2026-12-21T11:00:43+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6dee736955e2168aee9b54f2d4cddfda45cebddd22a875398bea789010a0ae09%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>中国国家主席习近平（中）在北京中南海瀛台听取香港特首李家超述职时说，中央对李家超和港府的工作是充分肯定的；香港明年将迎来回归30周年，港府要更好统筹发展和安全，保持香港大局稳定。 （中国中央电视台视频截图）</em>
+</p>
+<p>中国国家主席习近平在北京中南海瀛台听取香港特首李家超述职时说，中央对李家超和港府的工作是充分肯定的；香港明年将迎来回归30周年，港府要更好统筹发展和安全，保持香港大局稳定。
+</p>
+<p>综合新华社和香港无线新闻报道，习近平星期一（12月21日）下午在中南海瀛台会见到北京述职的香港特别行政区行政长官李家超，听取他对香港当前形势和特别行政区政府工作情况的汇报。
+</p>
+<p>习近平称，一年来，李家超带领特别行政区政府，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，提升依法治理效能，编制发布首个五年发展规划，着力破解经济民生难题，不断增强香港国际竞争力，香港由治及兴的良好局面进一步巩固。
+</p>
+<p>习近平对李家超说：“中央对你和特别行政区政府的工作是充分肯定的。”
+</p>
+<p>习近平同时提到，2027年香港将迎来“回归祖国30周年”。他告诉李家超：“你和特别行政区政府还要坚持爱国者治港的原则，更好统筹发展和安全，保持香港大局稳定，落实好《五年发展规划》，巩固提升传统优势，增强发展新动能，为以中国式现代化全面推进中华民族伟大复兴做出新贡献。”
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F240f8e5677d8be673e77d6be74a8d1d19feed2ceacfad563e8edbb6a11f4292a&q=75"/>
+</p>
+<p align="center"><em>戴庆成：香港特首年底述职的看点</em>
+</p>
+<p>李家超在述职中称：“衷心感谢习主席和中央政府一年来对香港的关怀和支持。”
+</p>
+<p>他说：“过去一年我带领特区管治团队，坚定不移贯彻一国两制方针，坚定和完善行政主导，落实爱国者治港原则，坚定维护国家安全，全力拼经济、谋发展、促改革、惠民生，推动香港从由乱到治走向由治及兴，稳步向前迈进。今年9月，特区政府制订并公布第一个《五年规划》，主动对接国家‘十五五’（2026年至2030年）规划，更好融入及服务国家发展大局，把发展机遇转化为具体部署，确保一张蓝图绘到底。”
+</p>
+<p>中共政治局常委李强、蔡奇、丁薛祥，中央书记处书记李干杰、陈文清，以及中共中央港澳工作办公室主任夏宝龙等参加会见。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186874"/>
+    <summary>中国国家主席习近平在北京中南海瀛台听取香港特首李家超述职时说，中央对李家超和港府的工作是充分肯定的；香港明年将迎来回归30周年，港府要更好统筹发展和安全，保持香港大局稳定。</summary>
+    <category term="习近平"/>
+    <category term="李家超"/>
+    <category term="中国"/>
+    <category term="香港"/>
+    <category term="中国政治"/>
+    <published>2026-12-21T19:00:43+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186647</id>
+    <title>易炼红被双开：贪婪无度肆意敛财 私阅严重政治问题书籍</title>
+    <updated>2026-12-21T10:20:54+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb310d6c36e6297a8561e823b956c0c75a0d075ba19f3a4c90fd09d83fa995b52%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>曾担任过中共江西省委书记、浙江省委书记的易炼红官宣落马逾10个月后，中国官方通报开除这名67岁正部级高官的中共党籍和公职，指他“贪婪无度，肆意敛财”，私自阅看有严重政治问题的书籍。 （取自中国政府网站）</em>
+</p>
+<p>曾担任过中共江西省委书记、浙江省委书记的易炼红官宣落马逾10个月后，中国官方通报开除这名67岁正部级高官的中共党籍和公职，指他“贪婪无度，肆意敛财”，私自阅看有严重政治问题的书籍。
+</p>
+<p>中纪委官网星期一（12月21日）晚通报，经中共中央批准，中央纪委国家监委对第二十届中央委员、十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法问题进行了立案审查调查。
+</p>
+<p>通报称，经查，易炼红丧失理想信念，背弃初心使命，私自阅看有严重政治问题的书籍，对抗组织审查；违反中共中央八项规定精神，违规决定举办节庆活动，接受可能影响公正执行公务的宴请；不按规定报告个人有关事项，在组织函询时不如实说明问题，在干部选拔任用等工作中违规为他人谋取利益。
+</p>
+<p>易炼红还被指违规收受礼品、礼金；脱离实际定指标，助长统计造假问题，造成不良影响，违规干预和插手司法活动。
+</p>
+<p>通报也称，易炼红家风不正，对家人纵容放任、失管失教；用权任性，贪婪无度，肆意敛财，利用职务便利为他人在获取政府财政资金扶持、工程项目承揽、房地产项目规划调整等方面谋利，并非法收受巨额财物。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa92af56930c627c1bdd56d12180b59d52932bd54bafd5eab2f6fc2e682f78535&q=75"/>
+</p>
+<p align="center"><em>三名省级党委书记20天内接连落马 中共“打虎”不停</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc935c4fca87e9d5f090aff676b3985eba395b8422a3a71f9653246def5f07291&q=75"/>
+</p>
+<p align="center"><em>杨丹旭：易炼红落马和超常规反腐节奏</em>
+</p>
+<p>通报指易炼红严重违反中共政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，构成严重职务违法并涉嫌受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。
+</p>
+<p>通报称，依据有关规定，经中共中央纪委常委会会议研究并报中央政治局会议审议，决定给予易炼红开除党籍处分；由国家监委给予他开除公职处分；终止他的中共二十大代表资格；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。给予他开除党籍的处分，待召开中央委员会全体会议时予以追认。
+</p>
+<p>1959年出生的易炼红是湖南涟源人，做过知青，当过大学教师，从政后曾长期在湖南耕耘，2004年出任中共岳阳市委书记，2011年升任湖南省委常委，出任湖南省委秘书长，成为时任湖南省委书记周强的大秘，2013年成为长沙市委书记。
+</p>
+<p>易炼红在2017年进入跨省跃升快车道，先是出任辽宁省委常委、沈阳市委书记，之后兼任辽宁省委副书记；2018年他再度南下，出任江西省委副书记、省长，2021年担任江西省委书记。2022年中共二十大后，易炼红接替晋升为中共政治局委员、出任重庆市委书记的袁家军，主政被誉为“民营经济高地”的浙江。
+</p>
+<p>不过，他在浙江的时间并不长，2024年11月，年满65岁不久的易炼红便从实权岗位退下，到全国人大担任财政经济委员会副主任委员，直至今年2月10日官宣被查。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186647"/>
+    <summary>曾担任过中共江西省委书记、浙江省委书记的易炼红官宣落马逾10个月后，中国官方通报开除这名67岁正部级高官的中共党籍和公职，指他“贪婪无度，肆意敛财”，私自阅看有严重政治问题的书籍。</summary>
+    <category term="中国政治"/>
+    <category term="中共反腐"/>
+    <category term="中国政坛人事"/>
+    <category term="中国"/>
+    <category term="中共"/>
+    <published>2026-12-21T18:20:54+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186549</id>
+    <title>台南杀警案嫌犯改判无期 检方提上诉</title>
+    <updated>2026-12-21T10:11:43+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60747db33f0bd78526107e41d348b7e1843e3e3c55069d693bb0ab43af0c189f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。图为林信吾落网画面。 （自由时报档案照）</em>
+</p>
+<p>一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。
+</p>
+<p>这起杀警案发生在2022年8月22日，两名警员在台南追查机车失窃案时，被林信吾攻击，导致两人分别身中17刀、38刀，失血严重死亡。
+</p>
+<p>警方隔天在新竹逮捕林信吾，他在落网前一周从台南的明德外役监越狱。林信吾早前因强盗、窃盗等案，被判有期徒刑七年10月，2028年才能出狱。
+</p>
+<p>综合公视新闻网、台湾《联合报》《自由时报》等报道，台湾高等法院台南分院上星期五二审时，以林信吾案发前大量饮酒，对冲动控制能力具影响，因此审酌疾病与本案有高度关联性，纵然犯最严重情节犯罪，仍不得对他处死，因此改判无期徒刑。
+</p>
+<p>台南高分检星期一在声明中说，坚持应判死刑，已在当天上午上诉三审。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc1863aff9b4add6dce1ae7d732b26aa84f599f8fb99c893f2c30fc5edb314d7&q=75"/>
+</p>
+<p align="center"><em>台南杀警案嫌凶落网 一周前越狱</em>
+</p>
+<p>二审结果出炉后，内政部长刘世芳星期一在立法院受访时说，强烈支持检方上诉，并期盼此案能获得更公平的审判。
+</p>
+<p>事发时担任内政部长的民主进步党秘书长徐国勇则说，对判决理由深感遗憾、不满及疑虑，认为判决不为社会多数民意所认同，呼吁检察官尽速提起上诉，要求法院撤销原判决发回更审。
+</p>
+<p>总统府秘书长潘孟安也说，无法接受判决结果，并公开承诺将建议总统赖清德执行死刑。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186549"/>
+    <summary>一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。</summary>
+    <category term="台南"/>
+    <category term="警察"/>
+    <published>2026-12-21T18:11:43+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186282</id>
+    <title>台湾新购首架F16V双座战机飞抵台东基地</title>
+    <updated>2026-12-21T09:28:57+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62841388f8f3a627a301588d9e728bd2f6e158a2d72eae8d45ab57acbeacd91c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。 （民进党立委王定宇脸书视频截屏）</em>
+</p>
+<p>台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。迄今为止，美国已向台湾空军交付11架战机。
+</p>
+<p>综合台湾《联合报》《自由时报》报道，台湾空军向美国采购的66架F16V战机，第三批六架战机星期一全数交付。
+</p>
+<p>这一批首三架战机上星期五（12月18日）顺利飞抵台东志航基地，包括首架双座战机在内的剩余战机，原定上星期六（12月19日）抵台，但因气候不佳折返关岛，星期一中午顺利抵达台东志航基地。
+</p>
+<p>两架单座战机星期一上午先飞抵台东基地，然后双座战机才降落，令人在场守候等待见证这些战机抵台的军事迷兴奋不已。
+</p>
+<p>双座战机不只载教官，后座可由武器系统官（WSO）协助处理感测器、资料链、标定荚舱与对地／反舰武器参数，减轻前座在复杂战场上的负荷。在新航电架构下，前后座可同步操作相关系统。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F949e66cdb645fe2b4262a68d3a3d10c4568e62f58dc9fb03b83ed6adb2f47817&q=75"/>
+</p>
+<p align="center"><em>第三批首三架F16V战机抵台</em>
+</p>
+<p>另据台湾民视新闻网报道，台湾空军透过凤翔专案斥资逾2472亿元新台币（97亿新元）向美国采购66架F16V战机，其中前两批五架战机已抵台。
+</p>
+<p>民进党立委王定宇上星期天（12月13日）透露，第三批六架战机预计将于12月25日前飞抵台湾。
+</p>
+<p>根据原规划，上述66架F16V战机应于今年底全数交运，但受到生产及测试进度影响，交机时程大幅延后。首批两架战机今年10月3日抵台；第二批三架战机11月8日从夏威夷美军基地飞抵台东志航空军基地，目前五架战机均部署于志航基地。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186282"/>
+    <summary>台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。迄今为止，美国已向台湾空军交付11架战机。</summary>
+    <category term="台湾"/>
+    <category term="F-16V战机"/>
+    <published>2026-12-21T17:28:57+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186189</id>
+    <title>中国外交部指达赖喇嘛从事反华分裂活动</title>
+    <updated>2026-12-21T09:18:19+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>中国外交部星期一（12月21日）称，西藏精神领袖达赖喇嘛长期从事“反华分裂活动”。
+</p>
+<p>中国外交部发言人郭嘉昆星期一在例行记者会上说：“众所周知，第十四世达赖喇嘛是一名政治流亡者，长期披着宗教的外衣，从事反华分裂活动。”
+</p>
+<p>郭嘉昆发表上述言论之际，好莱坞科幻史诗电影《沙丘3》因服饰设计涉及达赖喇嘛，在中国陷入舆论风波。
+</p>
+<p>这部电影的服装设计师此前在访谈中提到，片中男主角服饰的设计灵感来源与达赖喇嘛有关。
+</p>
+<p>《沙丘3》官方微博账号上星期六（19日）发文宣布，原定于星期一至二（22日）举办的《沙丘3》中国首映礼及相关观影活动，“因活动安排调整”，现决定全部取消。 ​​​
+</p>
+<p>中使馆强调西藏自古是中国领土 批达赖从事反华分裂活动
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5a08cd1b1afb515e0a34f1b0bc6d56d97d414b9ab20f9c939e3e2c0da355c5d&q=75"/>
+</p>
+<p>英媒：《沙丘3》发行商致歉信 真实性有待确认
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d&q=75"/>
+</p>
+<p>不过，据法新社报道，截至星期一，民众仍可在网上购买《沙丘3》12月31日在中国正式上映后的场次电影票。
+</p>
+<p>全国人大常委会本月底开会 拟审议下届人大代表名额及选举议案
+</p>
+<p>台湾新购首架F16V双座战机飞抵台东基地
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186189"/>
+    <summary>中国外交部星期一（12月21日）称，西藏精神领袖达赖喇嘛长期从事“反华分裂活动”。</summary>
+    <category term="达赖喇嘛"/>
+    <category term="中国外交部"/>
+    <category term="好莱坞电影"/>
+    <published>2026-12-21T17:18:19+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10186008</id>
+    <title>全国人大常委会本月底开会 拟审议下届人大代表名额及选举议案</title>
+    <updated>2026-12-21T08:53:29+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
+</p>
+<p>中国全国人大常委会会议将在12月28日至31日举行，拟审议人工智能法草案、金融法草案，以及下一届全国人大代表名额和选举问题等相关议案。
+</p>
+<p>据新华社报道，全国人大常委会委员长会议星期一（12月21日）上午在北京人民大会堂举行。中共政治局常委、全国人大常委会委员长赵乐际主持会议。会议决定，全国人大常委会会议12月28日至31日在北京举行。
+</p>
+<p>委员长会议建议，全国人大常委会会议审议国有资产法草案、刑事诉讼法修正草案、金融法草案、银行业监督管理法修订草案、中国人民银行法修订草案、国家消防救援人员法草案、托育服务法草案、招标投标法修订草案等；审议委员长会议关于提请审议十四届全国人大五次会议关于第十五届全国人大代表名额和选举问题的决定草案的议案、关于提请审议香港特别行政区选举第十五届全国人大代表的办法草案的议案、关于提请审议澳门特别行政区选举第十五届全国人大代表的办法草案的议案。
+</p>
+<p>委员长会议也建议，审议全国人大社会建设委员会关于提请审议产业工人队伍建设法草案的议案；审议国务院关于提请审议价格法修正草案的议案、关于提请审议教师法修订草案的议案、关于提请审议人工智能法草案的议案、关于提请审议公路法修正草案的议案；审议委员长会议关于提请审议全国人大常委会关于召开第十四届全国人民代表大会第五次会议的决定草案的议案。
+</p>
+<p>委员长会议建议的常委会会议议程还包括，审议全国人大常委会代表资格审查委员会关于个别代表的代表资格的报告，以及有关任免案等。
+</p>
+<p>委员长会议也审议并原则通过了全国人大常委会2027年度工作要点和立法、监督、代表、外事工作计划，并审议了国务院研究处理常委会审议意见情况报告和相关专门委员会意见，以及2026年度全国人大常委会联系全国人大代表工作情况的报告。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10186008"/>
+    <summary>中国全国人大常委会会议将在12月28日至31日举行，拟审议人工智能法草案、金融法草案，以及下一届全国人大代表名额和选举问题等相关议案。</summary>
+    <category term="全国人大常委会会议"/>
+    <category term="全国人大常委会"/>
+    <published>2026-12-21T16:53:29+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10185933</id>
+    <title>中日韩环境部长会议 将就应对海洋塑料垃圾强化合作</title>
+    <updated>2026-12-21T08:46:32+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>虽然中国只派出司级官员与会，为期两天的中日韩环境部长会议仍发布联合声明，将就应对海洋塑料垃圾等领域强化合作。
+</p>
+<p>中日韩环境部长会议上星期六至星期天（12月19日至20日）在日本横滨举行，中国12年来首度未派部长级官员与会，降格由司长级官员参会。
+</p>
+<p>日本环境部长笹川博义上星期五（12月18日）透露，中国不派部长级官员出席这次会议，但未说明理由。
+</p>
+<p>据日本共同社报道，笹川博义在会议闭幕后对记者说，中国未派出部长级官员与会，对这次会议“完全没有影响，我们通过联合声明的形式确认了三国的合作方向”。
+</p>
+<p>这是2014年以来中国首次不派部长级官员出席中日韩环境部长会议，或许与日本首相高市早苗去年11月在国会答辩时发表的涉台言论导致中日关系恶化有关。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86439eb1780db66f236e94b57aeba6685bd23e5d42962a28d88cb5c72fedc3ae&q=75"/>
+</p>
+<p align="center"><em>中国12年来首次不派部长级官员参加中日韩环境部长会议</em>
+</p>
+<p>代表中国与会的是生态环境部国际合作司司长李永红，他在参会期间与笹川博义和韩国气候能源环境部长金星焕保持良好互动。
+</p>
+<p>报道称，中日韩三国在会议上发布联合声明，将就应对海洋塑料垃圾、气候变化等领域强化合作。
+</p>
+<p>声明指出，三国将围绕海洋污染问题举行工作会议，并探索与亚细安等组织的合作。各方还一致同意致力于制定防止塑料垃圾污染的条约，力争在明年3月的国际会议上达成共识。
+</p>
+<p>声明中还提出，将推进减轻全球变暖危害的应对措施。
+</p>
+<p>笹川博义在会议上提及今夏酷暑时说，“日中韩三国都已到了亟需采取措施的阶段”。金星焕介绍了韩国应对日益严重的暴雨和干旱的举措。李永红指出，有必要加强在去碳化等领域的技术合作。
+</p>
+<p>中日韩环境部长会议开始于1999年，由中日韩三国轮流主办，是三国环境领域最高级别的对话平台，除2020年受冠病疫情影响暂停外，每年都会举行。
+</p>
+<p>去年这项会议于9月在中国山东烟台举行，中国生态环境部长黄润秋、日本时任环境部长浅尾庆一郎和金星焕分别率团出席会议。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10185933"/>
+    <summary>虽然中国只派出司级官员与会，为期两天的中日韩环境部长会议仍发布联合声明，将就应对海洋塑料垃圾等领域强化合作。</summary>
+    <category term="中日关系"/>
+    <category term="环境"/>
+    <category term="日韩关系"/>
+    <category term="中韩关系"/>
+    <published>2026-12-21T16:46:32+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261221-10185913</id>
     <title>赖清德期望与欧伙伴在海底电缆安全领域加强交流</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
 </p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 1: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 16:42
-</p>
-<p>小 标准 中 大
-</p>
-<h2>赖清德期望与欧伙伴在海底电缆安全领域加强交流
-</h2>
 <p>台湾总统赖清德星期一（12月21日）在总统府与欧洲民主党（EDP）欧洲议会议员团会面时说，希望与欧洲伙伴在海底电缆安全及资安防护等领域加强交流，共同提升应变能力。
 </p>
 <p>台湾总统府官网公布，赖清德致词时说，台欧民主伙伴关系不断深化，这两年来台欧交流也有许多进展，并称“当前面对国际情势快速变化，以及威权主义不断扩张，台湾除了将持续强化自我防卫力量、提升全社会防卫韧性，也希望与欧洲伙伴，在海底电缆安全及资安防护等领域加强交流，共同提升面对各种威胁的应变能力。”
@@ -961,633 +862,1449 @@
 <p>赖清德也说，期待台湾能参与欧洲再工业化的进程。尤其台湾在半导体、资通讯产业具有全球竞争优势，欧洲则在精密制造、工业技术以及研发创新领域实力深厚，透过密切合作，发挥双方优势，将有效提升彼此的产业竞争力，也让产业的供应链更加安全稳固。
 </p>
 <p>议员团团长埃罗卢（Engin Eroglu）在社交平台X（前称推特）转发赖清德的贴文，并用英文写道，双方进行了富有成效的交流，“在我2025年7月上次访问之后，很高兴看到两地关系在各个层面获得提升”。
-</p>
-<p>订户登录后，即可阅读全文
-</p>
-<h2>立即订阅《联合早报》，解锁全方位资讯，掌握全球趋势。
-</h2>
-<h4>早报数码配套个人版（每年付费） - 每月$4.95*
-</h4>
-<p>用户最爱
-</p>
-<p>*第一年$59.40，第二年起每年$118.80
-</p>
-<p>立即解锁
-</p>
-<p>可随时退订
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 11: tag icon</em>
-</p>
-<p align="center"><a href="https://newspost.newslink.sg/?publication=ZB&date=12/21/2026&title=%E8%B5%96%E6%B8%85%E5%BE%B7%E6%9C%9F%E6%9C%9B%E4%B8%8E%E6%AC%A7%E4%BC%99%E4%BC%B4%E5%9C%A8%E6%B5%B7%E5%BA%95%E7%94%B5%E7%BC%86%E5%AE%89%E5%85%A8%E9%A2%86%E5%9F%9F%E5%8A%A0%E5%BC%BA%E4%BA%A4%E6%B5%81"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg"/> 购买此文章</a>
-</p>
-<p align="center"><em>Image 12</em>
-</p>
-<p>热文推荐
-</p>
-<p>Undo
-</p>
-<p><a href="https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153">Ad</a>[The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]")
-</p>
-<p>推荐购买
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/a034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb/1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 15: V12 Absolute Vacuum Cleaner</em>
-</p>
-<p>Dyson
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html">V12 Absolute Vacuum Cleaner</a>
-</p>
-<p>$799.00
-</p>
-<p>$1,099.00 27% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47/4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 16: Hello Kitty Aclium Cordless Cat Water Fountain</em>
-</p>
-<p>Aclium
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html">Hello Kitty Aclium Cordless Cat Water Fountain</a>
-</p>
-<p>$62.93
-</p>
-<p>$89.90 30% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/-Conrad-Singapore-Orchard-Banana-Caramel-Log-Cake-i.298570399.49601918221"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521/f010d925-b822-4ea8-a9ae-3e050a797f76.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 17: Banana Caramel Log Cake</em>
-</p>
-<p>Conrad Singapore Orchard
-</p>
-<p>$62.70
-</p>
-<p>$82.00 24% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1503550-mistral-air-purifier-with-fan-mbfap4236drw.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620/91848665-ba36-481f-ae9c-076d0803475d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 18: Air Purifier With Fan</em>
-</p>
-<p>Mistral
-</p>
-<p>$329.00
-</p>
-<p>$499.00 34% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa/89940e0b-1389-49cd-9802-5082da03c6af.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 19: ChillPill 3-in-1 Personal Cooling System</em>
-</p>
-<p>Shark
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?">ChillPill 3-in-1 Personal Cooling System</a> New
-</p>
-<p>$199.00
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106341-samsung-washer-cum-dryer-wd90h11c4wsp.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded/e42bd978-575b-467d-b2c8-95853889b62a.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 20: Bespoke AI Washer Dryer</em>
-</p>
-<p>Samsung
-</p>
-<p>$1,799.00
-</p>
-<p>$2,149.00 16% off
-</p>
-<p align="center"><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf/96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 21: Stainless Steel Frying Pan Set</em>
-</p>
-<p>All-Clad
-</p>
-<p><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ">Stainless Steel Frying Pan Set</a>
-</p>
-<p>$354.84
-</p>
-<p>$519.00 32% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd/37bf34a6-15d3-419d-882e-54059984de5e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 22: CatSnap Chip Clips (Set of 6)</em>
-</p>
-<p>Ototo
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6">CatSnap Chip Clips (Set of 6)</a>
-</p>
-<p>$25.90
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1403361-philips-wellness-ppm7521bk-97.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/b67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06/7952f339-6d33-4e73-8983-bb1d56581a9c.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 23: Superdynamic Massage Gun</em>
-</p>
-<p>Philips
-</p>
-<p>$189.00
-</p>
-<p>$459.00 59% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/c7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d/5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg?w=800&ssl=1&quality=75"/></a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><em>Image 24: Keys-To-Go 2 Portable Bluetooth Keyboard</em>
-</p>
-<p>Logitech
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">Keys-To-Go 2 Portable Bluetooth Keyboard</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p>$84.00
-</p>
-<p>$139.00 40% off
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">立即购买</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9006122-polaroid-instant-camera-flip-black-instant-cam.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d/350b69a3-ea31-444b-8f17-6f3b87dba154.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 25: Flip Instant Camera</em>
-</p>
-<p>Polaroid
-</p>
-<p>$299.00
-</p>
-<p>$349.00 14% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://sg.iherb.com/pr/california-gold-nutrition-biotin-5-000-mcg-30-veggie-capsules/96304"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb/728e2409-3464-45ef-9577-6a629778296e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 26: Biotin, 5,000 mcg</em>
-</p>
-<p>California Gold Nutrition
-</p>
-<p>$4.85
-</p>
-<p>$8.06 40% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b/8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 27: uCozy V Neck &amp;amp; Shoulder Massager</em>
-</p>
-<p>Osim
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html">uCozy V Neck & Shoulder Massager</a>
-</p>
-<p>$179.00
-</p>
-<p>$299.00 40% off
-</p>
-<p>所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
-</p>
-<h3><a href="https://www.zaobao.com.sg/realtime">最新</a>[![Image 28: arrow-forward](blob:http://localhost/07666fc8c03263ce9f81b70d115e14ef)](https://www.zaobao.com.sg/realtime)
-</h3>
-<p>*    6分钟前 <a href="https://www.zaobao.com.sg/news/sports/story20261221-10187334?ref=sidebar-realtime">WTT明年增“康复周退赛权”保障球员健康 提高总奖金9%</a>    *    10分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10186776?ref=sidebar-realtime">新加坡卷入美国晶片管制风波 四个问题剖析我国处境</a>    *    14分钟前 <a href="https://www.zaobao.com.sg/news/sea/story20261221-10186338?ref=sidebar-realtime">泰南甲米救出240名移民 沙敦府加强泰马边境巡逻</a>    *    21分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184151?ref=sidebar-realtime">本地AI采纳率攀升 企业拟减招聘缩人手</a>    *    43分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184764?ref=sidebar-realtime">我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备</a>    *    44分钟前 <a href="https://www.zaobao.com.sg/news/world/story20261221-10186372?ref=sidebar-realtime">美媒：英伟达疑借合规变通 向涉华算力客户供货</a>
-</p>
-<h3>更多消息
-</h3>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 29: Subscription Promo</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 30: 壮龄go!</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 31: Lianhe Zaobao Club</em>
-</p>
-<p>热线
-</p>
-<p>新报业媒体总机
-</p>
-<p>63196319
-</p>
-<p>订阅热线
-</p>
-<p>63883838
-</p>
-<p>早报广告联系
-</p>
-<p>新闻热线
-</p>
-<p>1800-7416388   或92288736
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 34: footer-logo</em>
-</p>
-<p>MDDI (P) 025/05/2026, MDDI (P) 026/05/2026   新报业媒体有限公司版权所有（公司登记号：202120748H）   在中国的用户请游览<a href="https://www.zaobao.com/">zaobao.com</a>
-</p>
-<p>提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
-</p>
-<p>第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
-</p>
-<p>2.1.33
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 35: Close gift modal</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=800&ssl=1&quality=75"/>订户专享 赠阅文章
-</p>
-<p align="center"><em>Image 36: Gift subscribe icon</em>
-</p>
-<p>早报VIP会员登录后，即可使用此功能。
-</p>
-<p>登录
-</p>
-<p>立即订阅
-</p>
-<p>早报VIP会员每月可赠阅 5 篇订户专享文章。<a href="https://www.zaobao.com.sg/faq?tab=gift">了解更多</a>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/t.co/1/i/adsct?w=800&ssl=1&quality=75"/><img loading="lazy" src="https://i0.wp.com/analytics.twitter.com/1/i/adsct?w=800&ssl=1&quality=75"/>Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fchina%2Fstory20261221-10185913&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857380011-674338334&tw_session_start=1&twpid=tw.1797857380011.800579685840661682&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fchina%2Fstory20261221-10185913&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857380011-674338334&tw_session_start=1&twpid=tw.1797857380011.800579685840661682&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)
-</p>
-<p align="center"><em>Image 39</em>
-</p>
-<p align="center"><em>Image 38</em>
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/china/story20261221-10185913"/>
+    <summary>台湾总统赖清德星期一（12月21日）在总统府与欧洲民主党（EDP）欧洲议会议员团会面时说，希望与欧洲伙伴在海底电缆安全及资安防护等领域加强交流，共同提升应变能力。</summary>
+    <category term="赖清德"/>
+    <category term="台欧关系"/>
     <published>2026-12-21T16:42:12+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261221-10185461</id>
-    <title>辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/news/china/story20261221-10185895</id>
+    <title>中国大陆原对台广播主持徐曼去世 中央领导表示哀悼</title>
+    <updated>2026-12-21T08:41:12+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45b44dfa3176eff7c4df2e45c6a1323840666d647bbfa3d9f2d232226c5190b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>曾从事中国大陆对台湾广播的主持人徐曼逝世，享年86岁，她是中国首名广播节目主持人。 （互联网）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>曾从事中国大陆对台湾广播的主持人徐曼逝世，享年86岁，她是中国首名广播节目主持人。官方称，徐曼病重期间和逝世后，中央领导前往医院看望或通过各种形式对她逝世表示沉痛哀悼。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>中国中央广播电视总台官方微信公众号“总台老干部之家”星期一（12月21日）公布，中国中央广播电视总台退休干部，原中央人民广播电台记者、中国著名主持人，中国共产党党员，中国共产党第十四次全国代表大会代表徐曼（本名徐乃文），因病医治无效，上星期四（12月17日）晚7时06分在北京逝世，享年86岁。
 </p>
-<p>订阅
+<p>官方以“同志”称呼徐曼：“徐曼同志病重期间和逝世后，中央领导同志、总台负责同志前往医院看望或通过各种形式对徐曼同志逝世表示沉痛哀悼并向其亲属表示深切慰问。”
 </p>
-<p>* * *
+<p>据介绍，徐曼出生于1940年5月，是山东莱州人。1961年毕业分配到中央人民广播电台工作，1981年担任对台湾广播《空中之友》节目主持人，成为中国第一个广播节目主持人。
 </p>
-<p>习特会
+<p>官方形容，徐曼“以平实语调、谈话方式做节目，注重为台胞服务，深受听众喜爱，被誉为‘和平的使者’、‘知心的大姐’”。
 </p>
-<p>发布/2026年12月21日 15:44
+<p>上海《新民晚报》报道，在《空中之友》之前，中国大陆的对台广播大多居高临下、语气生硬，然而随着《空中之友》的开播，这一切随之改变。
 </p>
-<p>小 标准 中 大
+<p>公开信息显示，徐曼曾任中国全国新闻工作者协会常务理事，中国和平统一促进会理事，中国广播电视学会播音学研究会副会长，中国广播电视学会主持人研究会副会长，获中直机关先进工作者、中国全国三八红旗手、全国优秀新闻工作者、中国广播电视事业特殊贡献奖等称号。1992年起享受中国国务院政府特殊津贴。1997年2月退休。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261221-10185461"/>
-    <published>2026-12-21T15:44:31+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/china/story20261221-10185895"/>
+    <summary>曾从事中国大陆对台湾广播的主持人徐曼逝世，享年86岁，她是中国首名广播节目主持人。官方称，徐曼病重期间和逝世后，中央领导前往医院看望或通过各种形式对她逝世表示沉痛哀悼。</summary>
+    <category term="中国"/>
+    <category term="两岸关系"/>
+    <category term="台湾"/>
+    <published>2026-12-21T16:41:12+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261221-10185003</id>
-    <title>中国向世卫通报2015年以来首批中东呼吸综合征病例</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10187122</id>
+    <title>中东船只接连遇袭推高油价　伊朗再下令停工节能</title>
+    <updated>2026-12-21T21:26:24+08:00</updated>
+    <author>
+      <name>李秈霓</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>（迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 </p>
-<p align="center"><em>Image 1: Zaobao</em>
+<p>布伦特原油期货价格上周上涨超过6%，星期一（12月21日）早盘升破每桶90美元（约117新元），西得克萨斯中质原油（WTI）明年2月交割的期货价格也逼近每桶81美元（约105新元）。
 </p>
-<p>订阅
+<p>根据彭博社星期一早盘的报道，布伦特原油价格今年以来已累计上涨约49％，有望创下2021年以来最大年度涨幅。
 </p>
-<p>* * *
+<p>随着伊朗加大力度阻挠中东地区的石油出口， 霍尔木兹海峡及伊拉克附近海域有更多船只遇袭 。英国海上贸易行动办公室星期一通报，一艘散货船和一艘油轮在霍尔木兹海峡分别遭不明投射物击中，两船均发生火患。伊拉克附近海域星期天（20日）也发生无人机袭击事件，导致两艘油轮受损。
 </p>
-<p>以色列大选
+<p>沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 </p>
-<p>发布/2026年12月21日 14:32
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"/>
+</p>
+<p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em>
+</p>
+<p>彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
+</p>
+<p>不过，尽管上周船只遇袭事件频发，波斯湾产油国的石油出口量仍大致维持在战前水平。
+</p>
+<p>辉立Nova市场洞察部主管萨赫德瓦（Priyanka Sachdeva）指出，近期局势升级提醒市场，地缘政治风险溢价既能迅速消退，也能迅速回升。年底市场流动性偏低，可能进一步推高油价，但除非有明确迹象显示原油供应将出现长期且大规模的中断，否则油价难以持续上涨。
+</p>
+<p>美军目前仍对伊朗港口实施海上封锁。面对日益严重的能源短缺，伊朗政府正加紧采取节能措施。
+</p>
+<p>伊朗媒体报道，伊朗内阁已批准全国政府机构及国营中心于星期二（22日）关闭一天，以减少能源消耗。期间，部分指定银行网点、公共服务中心和执法机构仍照常运作。大学改为线上授课，其他学校则全面停课。
+</p>
+<p>伊朗本月9日和12日已两度宣布全国政府机构暂停办公一天，以节约能源和遏制流感传播。
+</p>
+<p>伊朗内政部副部长泽尼万德星期六（19日）说，战争导致能源基础设施受损，伊朗今年冬季的天然气供应形势更加严峻，短缺情况可能持续至明年3月上旬，当局有必要继续采取节能措施。
+</p>
+<p>伊朗拥有全球最丰富的天然气储量之一，但受多年制裁和投资不足影响，能源基础设施长期面临压力，冬季能源供应短缺已成为常态。
+</p>
+<p>美国和以色列在战争初期对伊朗能源基础设施发动的空袭，进一步加剧供应短缺。入冬后，取暖和用电需求增加，也使能源供应更加吃紧。
+</p>
+<p>为应对美国的海上封锁，伊朗也正积极寻找替代贸易通道。伊朗总统佩泽希齐扬本月16日说，伊朗过去超过75％的对外贸易通过海运完成，如今正致力于开辟新的贸易通道。
+</p>
+<p>伊朗最高国家安全委员会秘书雷扎伊早前接受国营电视台访问时也说，伊朗将成立经济安全委员会，以应对美国封锁，并加快落实各项经济措施。
+</p>
+<p>他还在社交媒体发文称，伊朗武装部队已接到旨在打破美国海上封锁的指令，但未透露更多细节。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261221-10185003"/>
-    <published>2026-12-21T14:32:06+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10187122"/>
+    <summary>（迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题，伊朗全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。</summary>
+    <category term="美伊冲突"/>
+    <category term="中东冲突"/>
+    <category term="油价"/>
+    <category term="伊朗"/>
+    <category term="节能减碳"/>
+    <category term="波斯湾"/>
+    <category term="石油"/>
+    <category term="胡塞武装"/>
+    <published>2026-12-21T21:26:24+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261221-10184791</id>
-    <title>尊界汽车召回决定公布后 江汽集团股价一度大跌逾7%</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10187411</id>
+    <title>冰岛当局为保护公众安全射杀两头北极熊</title>
+    <updated>2026-12-21T21:16:32+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>法新社报道，冰岛没有原生北极熊种群。这两头北极熊据信是一对母子，很有可能是随浮冰漂流至冰岛的。
 </p>
-<p>订阅
+<p>星期天（12月20日）上午，有人在冰岛北部斯卡加半岛（Skagi）的一座农场附近发现两头北极熊。当局认为它们对当地居民的安全构成威胁，警方和海岸警卫队人员在内的约100人随后展开搜寻行动，并且出动直升机、无人机和热成像仪搜寻它们。
 </p>
-<p>* * *
+<p>冰岛西北部警察局长约纳松告诉冰岛公共广播电台：“这些动物是凶猛且行为难以预测的捕食者，我们对它们知之甚少，因此决定将两头北极熊射杀。”
 </p>
-<p>字述一年2026
+<p>他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 </p>
-<p>发布/2026年12月21日 13:43
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"/>
+</p>
+<p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em>
+</p>
+<p>体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
+</p>
+<p>冰岛自然科学研究所说，冰岛没有常年栖息的北极熊种群，但偶尔会有北极熊随海冰漂流至冰岛北部。
+</p>
+<p>由于它们对公众安全构成威胁，当局一般会将它们射杀。
+</p>
+<p>警方发言人斯图尔卢多蒂尔告诉法新社：“目前尚不清楚这两头北极熊是如何登上斯卡加半岛的。雷达图像并未显示附近有海冰。”
+</p>
+<p>她补充说，没有迹象显示当地还有其他北极熊。
+</p>
+<p>两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261221-10184791"/>
-    <published>2026-12-21T13:43:23+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10187411"/>
+    <summary>冰岛警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。</summary>
+    <category term="冰岛"/>
+    <category term="动物"/>
+    <published>2026-12-21T21:16:32+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261221-10183864</id>
-    <title>台九合一选举后 基隆市蓝营两议员宣布退党</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10186372</id>
+    <title>美媒：英伟达疑借合规变通 向涉华算力客户供货</title>
+    <updated>2026-12-21T20:05:02+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>《华尔街日报》星期一（12月21日）引述法庭文件和知情人士消息报道上述情况。这些客户公司无需仰赖与英伟达首席执行官 黄仁勋 的私交达到目的，只需看准英伟达监管疏失、合规捷径及幕后操作行事。
 </p>
-<p>订阅
+<p>报道称， 英伟达的大部分利润都源于在东南亚市场 的探索扩张战略。公司最初的目标，是向寻求构建自身人工智能（AI）基础设施的国家出售晶片。
 </p>
-<p>* * *
+<p>后来，英伟达意识到，东南亚本土需求不足以支撑公司在当地建设的大型数据中心，于是开始利用中国市场扩大收益，对一些为中国提供远程计算能力的客户出售更多晶片，过程中获利颇丰。当时的美国监管规则允许这种做法，总部设在新加坡的云计算公司超速国际也是在这个过程中扩张业务。
 </p>
-<p>以色列大选
+<p>《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
 </p>
-<p>发布/2026年12月21日 12:01
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314&q=75"/>
+</p>
+<p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em>
+</p>
+<p>超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
+</p>
+<p>黄仁勋在12月初的美国参议院听证会上 首度承认有英伟达晶片流入中国 ，但强调自己对公司的供应链所知甚少。
+</p>
+<p>英伟达拒绝对上述报道置评。它此前曾表明，公司行为符合美国法律。
+</p>
+<p>英伟达在最近提交的监管文件中说：“我们已就晶片转移意图调查向有关部门提供协助，也会继续这么做，但对售后产品，我们并没有实质控制，须依赖客户和合作伙伴的合规计划。”
+</p>
+<p>知情人士告诉《华尔街日报》，英伟达前全球销售主管普里曾多次告诉他的团队，英伟达就像枪械制造商，无需对产品的使用方式与流向负责。
+</p>
+<p>黄仁勋在听证会上承诺，英伟达今后会对自家晶片的使用和最终流向承担更大责任，包括实施更严格的海外销售标准，并聘请公司首位首席合规官。这些举措将彻底改变英伟达企业文化。
+</p>
+<p>知情人士还说，美国有关当局审查力度加大后，公司自去年起促东南亚客户除去中国籍高管，与中国投资者脱钩。即使某些涉华企业开展的业务看起来合法，英伟达也要求对方保持低调。
+</p>
+<p>随着美国政府收紧晶片出口管制，已有 多家曾与英伟达合作的公司进入美贸易部黑名单 ，不获当局许可证与这些公司有业务往来，即属违法。
+</p>
+<p>除了得面对法律挑战， 英伟达切断晶片客户来源 ，也会危及亚洲业务。据悉，亚洲业务占英伟达销售额的三分之一。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261221-10183864"/>
-    <published>2026-12-21T12:01:00+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10186372"/>
+    <summary>（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批英伟达客户疑涉及晶片转运活动，或向华企提供计算能力。</summary>
+    <category term="英伟达"/>
+    <category term="晶片"/>
+    <category term="走私"/>
+    <category term="贸易"/>
+    <category term="中国"/>
+    <category term="美国"/>
+    <category term="人工智能"/>
+    <category term="东南亚市场"/>
+    <published>2026-12-21T20:05:02+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261221-10187099</id>
     <title>塞尔维亚前总理武切维奇涉贪腐被捕</title>
-    <updated>2026-12-21T19:53:33+08:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>塞尔维亚 警方星期一（12月21日）逮捕前总理武切维奇及另外八名嫌疑人，他们涉嫌滥用职权、利用职务影响力谋利和洗钱等贪腐行为。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>法新社报道，塞尔维亚第二大城市诺维萨德的高级检察院发表声明，公布被捕者姓名的首字母，其中一人为MV。武切维奇的政治盟友、前总统武契奇证实武切维奇被捕。
 </p>
-<p>订阅
+<p>武契奇星期一接受塞尔维亚Pink电视台采访时说：“他们正在搜查他的住所。”
 </p>
-<p>* * *
+<p>媒体暂时无法联系到武切维奇的办公室及律师置评。
 </p>
-<p>习特会
+<p>武切维奇于2012年至2022年担任诺维萨德市长，2024年5月出任总理。同年11月， 诺维萨德一座火车站的雨棚坍塌 ，造成多人死亡，引发大规模反政府示威。
 </p>
-<p>发布/2026年12月21日 19:53
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45&q=75"/>
+</p>
+<p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em>
+</p>
+<p>武切维奇于去年1月辞职 。抗议运动最终导致执政阵营在今年10月的选举中落败。
+</p>
+<p>检方在声明中说，武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔（约数万新元）的公共资金。有关土地原定用于修建辅助道路，但工程始终未落实。
+</p>
+<p>九名嫌疑人涉嫌利用职务影响力谋利、滥用职权、洗钱及逃税等罪行，在接受问讯前最多可被扣留48小时。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261221-10187099"/>
+    <summary>塞尔维亚警方星期一（12月21日）逮捕前总理武切维奇及另外八名嫌疑人，他们涉嫌滥用职权、利用职务影响力谋利和洗钱等贪腐行为。</summary>
+    <category term="塞尔维亚"/>
+    <category term="贪腐"/>
+    <category term="逮捕"/>
+    <category term="洗钱"/>
     <published>2026-12-21T19:53:33+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10186818</id>
+    <title>金价高涨 黄金成伊朗突破美以封锁经济命脉</title>
+    <updated>2026-12-21T11:00:53+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em>
+</p>
+<p>（伊斯坦布尔讯）《纽约时报》获取并分析的 伊朗 海关记录显示，在 美以对伊朗开战 前夕及战事最初六个月，伊朗政府、企业与政商权贵将黄金当作经济命脉，借此绕开制裁与封锁。
+</p>
+<p>根据海关记录，自2025年1月至今年8月，伊朗经由海陆空进口约65公吨黄金，价值逾58亿美元（约75亿新元），这还不包括每年走私入境的黄金。这份名单上有200家黄金进口商，至少有60家被列入美国制裁黑名单、与受制裁实体存在关联，或是属于政府内部人士。
+</p>
+<p>其中仅伊朗央行就买了超过10亿美元的黄金，伊朗最高领袖控制的各大企业集团也买进约9000万美元黄金。此外，与德黑兰关系密切的石油公司等机构虽无明显需求，却也大举进口黄金。被美国指责替伊朗武器采购机构转移资金者，以及与革命卫队相关的实体同样在扫货。
+</p>
+<p>伊朗长期被排除在以美元为核心的全球金融体系之外。上述记录显示，伊朗改用黄金进行贸易，所以尽管受到经济制裁和海上封锁，依然能撑得下去。
+</p>
+<p>记录中并未说明伊朗企业究竟用什么商品换取了黄金，但在伊朗货币里亚尔已一文不值的情况下，黄金成了伊朗贸易的首选结算方式。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d&q=75"/>
+</p>
+<p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"/>
+</p>
+<p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em>
+</p>
+<p>流亡伦敦的伊朗前政府官员盖比说，伊朗政府越来越重视以黄金进行出口结算，并用黄金支付进口商品的货款。近年来金价飙升，加上美国金融监管系统主要针对电子交易，难以有效追踪实物黄金流向，使黄金更具吸引力。
+</p>
+<p>海关记录显示，价值近3亿7000万美元的黄金去年初通过七次空运，从中国运至伊朗央行。尽管记录未说明交易涉及哪些商品，但中国是伊朗最大的石油买家。
+</p>
+<p>记录也显示，美伊战争今年2月底爆发后的首六个月内，伊朗进口的黄金四分之三来自与其接壤的 土耳其 。土耳其是美国的盟友，一位不愿具名的土耳其财政部高官说，土耳其致力于阻止非法黄金交易，但伊朗也是土耳其的重要贸易伙伴。
+</p>
+<p>2025年，美国针对全球最大加密货币交易所币安（Binance）的一起联邦诉讼指出，伊朗及其代理人曾利用加密货币来分发非法黄金交易所得。
+</p>
+<p>诉讼中提到一位出生于叙利亚的黄金交易商戈兹兰（Hadi Ghozlan），此人曾与一些被美国认定与伊朗代理人有关联的账户兑换加密货币。
+</p>
+<p>这些交易引起了以色列安全官员的注意，并将戈兹兰的账户列入公开的反恐监视名单。
+</p>
+<p>在土耳其伊斯坦布尔集市经营一家商店的戈兹兰通过电邮回复媒体询问时说，自己在土耳其从事黄金业务，其加密货币交易均属合法，并非旨在使伊朗获益。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10186818"/>
+    <summary>（伊斯坦布尔讯）《纽约时报》获取并分析的伊朗海关记录显示，在美以对伊朗开战前夕及战事最初六个月，伊朗政府、企业与政商权贵将黄金当作经济命脉，借此绕开制裁与封锁。</summary>
+    <category term="伊朗"/>
+    <category term="黄金"/>
+    <category term="美国"/>
+    <category term="伊朗制裁"/>
+    <category term="中东冲突"/>
+    <category term="美伊冲突"/>
+    <category term="经济"/>
+    <category term="制裁"/>
+    <category term="央行"/>
+    <published>2026-12-21T19:00:53+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261221-10185892</id>
     <title>美参院搁置国防法案 特朗普“跛脚”迎新国会</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>（华盛顿综合电） 美国 参议院星期天（12月20日） 拒绝推进总额达1.15万亿美元（约1.49万亿新元）的《国防授权法案》 ，打破国会连续65年通过年度国防法案的传统。共和党领袖虽力争在明年1月初民主党掌控国会前通过法案，但遭到民主党人的反对，理由是法案未限制 特朗普 政府对伊朗采取军事行动的权力。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>在星期天的表决中，有56名参议员投支持票，42人投反对票，未能达到推进《国防授权法案》所需的60票门槛。参议院随后休会，法案恐无望获得本届国会通过。
 </p>
-<p>订阅
+<p>多数民主党人对政府未经国会授权便对伊朗动武不满，坚持要在法案中写入限制对伊朗军事行动的条款。共和党参议员班克斯则指责民主党阻挠军人获得应得的加薪，以及保护国家安全所需的顶尖武器和技术。
 </p>
-<p>* * *
+<p>民主党参议员里德是少数与共和党人一同投支持票的民主党人。但他也表明，法案必须纳入一项修正案，以切断特朗普政府对伊朗展开攻击行动的资金。
 </p>
-<p>习特会
+<p>里德将在新一届国会出任参议院军事委员会主席。他和候任众议院军事委员会主席史密斯已着手协调于明年提出精简版《国防授权法案》。
 </p>
-<p>发布/2026年12月21日 17:32
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de&q=75"/>
+</p>
+<p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em>
+</p>
+<p>对于美国官员据报正为针对古巴的潜在军事行动制定计划，里德星期天说，古巴并未对美国构成迫在眉睫的威胁，特朗普若想对古巴动武须获得国会批准，否则将违反宪法。
+</p>
+<p>彭博社分析指出，在共和党于 中期选举 失利后，特朗普在国内外的政治地位遭到削弱，将以跛脚总统的姿态步入2027年。除了全面掌控国会的民主党，以及越来越不愿顺从他的外国领导人，如今就连共和党人也开始与他唱反调。
+</p>
+<p>上周，共和党人与民主党联手推翻了特朗普对公开更多爱泼斯坦案文件法案的否决。共和党议员也在听证会上抨击与特朗普关系密切的英伟达首席执行官黄仁勋，并挫败特朗普任命盟友尤兰为政府问责局局长的计划。
+</p>
+<p>据悉，白宫意识到华盛顿政治格局发生重大变化，已计划进入备战状态，包括增聘律师，以应对民主党预计将发起的大量监督调查。
+</p>
+<p>白宫官员说，特朗普将继续依赖行政命令和否决权来维持权力，在外交领域也仍有很大的运作空间。也有观点认为，特朗普可能在交通基础设施等领域与民主党达成协议。
+</p>
+<p>白宫前新闻主任杜布克认为，近期特朗普虽遭遇挫折，但对共和党仍具有相当大的影响力。杜布克说：“他可能是我们见过最强势的跛脚总统之一。让我们拭目以待。”
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261221-10185892"/>
+    <summary>（华盛顿综合电）美国参议院星期天（12月20日）拒绝推进总额达1.15万亿美元（约1.49万亿新元）的《国防授权法案》，打破国会连续65年通过年度国防法案的传统。共和党领袖虽力争在明年1月初民主党掌控国会前通过法案，但遭到民主党人的反对，理由是法案未限制特朗普政府对伊朗采取军事行动的权力。</summary>
+    <category term="美国"/>
+    <category term="特朗普"/>
+    <category term="参议院"/>
+    <category term="国防"/>
+    <category term="共和党"/>
     <published>2026-12-21T17:32:54+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261221-10186138</id>
     <title>乌军称在东部再收复100平方公里领土</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>乌克兰 军方高级指挥官星期一（12月21日）说，乌军在旨在击退 俄罗斯 军队的“维瓦尔第”（Vivaldi）军事行动最后阶段，在东部顿涅茨克州和卢甘斯克州再收复100平方公里领土。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>路透社报道，乌克兰第三军团司令比列茨基在Telegram发文说，乌军今年春末展开这场分阶段反攻行动，至今已收复约400平方公里领土。
 </p>
-<p>订阅
+<p>他说：“维瓦尔第行动即将结束，接下来将进入一个新阶段，即决定整场战争命运的顿巴斯争夺战。”
 </p>
-<p>* * *
+<p>俄罗斯在和平谈判中提出的要求主要围绕顿巴斯地区，施压乌克兰从俄军仍未攻占的地区撤军。
 </p>
-<p>以色列大选
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611&q=75"/>
 </p>
-<p>发布/2026年12月21日 17:24
+<p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em>
 </p>
-<p>小 标准 中 大
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46&q=75"/>
+</p>
+<p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em>
+</p>
+<p>比列茨基说，乌军在最新阶段行动中，收复了包括比洛霍里夫卡在内的多个村庄，并摧毁了俄军原计划用于进一步推进的据点，造成俄军重大人员损失。
+</p>
+<p>分析人士指出，今年是乌军多年来在战场上取得最大进展的一年。俄军未能取得显著进展，转而加强对民用基础设施和远离前线的城市的袭击。
+</p>
+<p>总部设在芬兰的冲突分析机构“黑鸟”的数据显示，今年1月至11月，俄军净占领的乌克兰领土面积为562平方公里，远低于去年的4232平方公里。
+</p>
+<p>乌克兰武装部队总司令德拉帕特说，乌军今年已收复至少1200平方公里领土。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261221-10186138"/>
+    <summary>乌克兰军方高级指挥官星期一（12月21日）说，乌军在旨在击退俄罗斯军队的“维瓦尔第”（Vivaldi）军事行动最后阶段，在东部顿涅茨克州和卢甘斯克州再收复100平方公里领土。</summary>
+    <category term="乌克兰"/>
+    <category term="俄乌战争"/>
+    <category term="俄罗斯"/>
     <published>2026-12-21T17:24:39+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10184353</id>
+    <title>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</title>
+    <updated>2026-12-21T09:17:48+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d174846cbfc8392e0add1777929dea90f51bf17680bcd259718c66e853b96a7%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>55岁的鲁比奥目前似乎是共和党内呼声最高的总统候选人。支持者相信他因为未卷入党内纷争，较有能耐在初选中团结党内各派，与主张民粹主义的现任副总统万斯抗衡。 （路透社档案照片）</em>
+</p>
+<p>（华盛顿综合电） 美国 国务卿 鲁比奥 私下向友人透露，对共和党在2028年总统选举中胜出心存疑虑。虽对胜选没把握，他至今仍是共和党呼声最高的候选人，党内大多数人似乎都寄望由他出马。
+</p>
+<p>美国政治新闻网站Politico报道，曾与鲁比奥讨论选情的共和党官员透露，早在 中期选举 失利前，鲁比奥就对共和党能否蝉联执政表达疑虑。
+</p>
+<p>与美国总统 特朗普 阵营关系密切的党内人士说，副总统万斯极有可能投入党内初选。但共和党内有很大一部分阵营，尤其是特朗普崛起前就活跃的老党员，对万斯极不认同。党内传统派担心，一旦万斯上台，恐将给共和党带来持久改变，万斯的民粹主义主张，也引起党内支持自由市场的一派人不满。
+</p>
+<p>相比之下，鲁比奥未卷入党内纷争，支持者相信他能在初选中团结党内各派，也因此力推鲁比奥参选，与万斯抗衡。
+</p>
+<p>现年55岁的鲁比奥，曾在2015年投入共和党总统候选人党内初选，一年后因声势不及特朗普宣布退选，支持特朗普成为党内总统候选人。如今若再次投入党内初选，就得放弃他热爱的国务卿职务，去应付一场艰难的党内初选，以及最终吃力不讨好的总统选战。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0&q=75"/>
+</p>
+<p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a2259bcc2ac452a6ffb753fc7a92d53f452f4293b67d345025dbfb0470d61b6&q=75"/>
+</p>
+<p align="center"><em>被拍到与俄外长交谈 鲁比奥捍卫美俄接触</em>
+</p>
+<p>另一方面，美国《华尔街日报》星期天报道，卫生部长小肯尼迪已告诉特朗普政府同僚，他无意在2028年竞选总统。种种迹象显示，他有意动员自己发起的、与特朗普的“让美国再次伟大”相呼应的“让美国再次健康”运动，支持万斯。
+</p>
+<p>美国新闻网站阿克西奥斯（Axios）则引述知情人士说，万斯的盟友认为，传媒大亨默多克旗下多家媒体正联手打压万斯，为鲁比奥或其他潜在参选人造势。自共和党中期选举惨败以来，《华尔街日报》专栏作家和福克斯新闻台评论员对万斯的批评尤为尖锐。福克斯新闻台本月还将“年度爱国者奖”颁给鲁比奥。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10184353"/>
+    <summary>（华盛顿综合电）美国国务卿鲁比奥私下向友人透露，对共和党在2028年总统选举中胜出心存疑虑。虽对胜选没把握，他至今仍是共和党呼声最高的候选人，党内大多数人似乎都寄望由他出马。</summary>
+    <category term="美国"/>
+    <category term="鲁比奥"/>
+    <category term="共和党"/>
+    <category term="万斯"/>
+    <category term="总统选举"/>
+    <published>2026-12-21T17:17:48+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261221-10185012</id>
     <title>AI加速网攻 微软促让网安人员以低成本优先用AI工具</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e703af0d1e942d2b077a1dd1845c068f6ab7babbaea44e1d56c167bedd3ab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>1微软首席执行官纳德拉建议，建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。 （路透社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>（华盛顿综合电）微软首席执行官纳德拉警告， 人工智能 （AI）发现软件漏洞的速度已超过企业修补漏洞的速度。他呼吁业界让网络安全人员以更低的成本，优先使用最先进的AI工具。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>纳德拉（Satya Nadella）星期天（12月20日）在社交媒体X平台发文说，发动网络攻击的门槛已降低。如今，只须向AI代理（Agent）发送一条简单的信息，就能让它以过去只有国家才具备的能力持续发动网络攻击。这让整个系统面对极大的脆弱性。
 </p>
-<p>订阅
+<p>他建议AI开发商限制恶意用户使用高风险工具，并建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。
 </p>
-<p>* * *
+<p>他也呼吁制定行业标准和提供财政激励措施，并促请各国政府通过外交和国家安全手段，遏制国家支持的网络攻击，打击网络犯罪。
 </p>
-<p>习特会
+<p>法新社报道，黑客已挪用原本供网安人员测试和保护系统的AI工具，筛查更多目标，加快网络攻击速度。
 </p>
-<p>发布/2026年12月21日 17:12
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e93eb2c0dbab7c39008959cb26d56c44ca2221c2468e41db77fb41ad0b50ef1&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>微软首席执行长吁向网络安全人员优先开放先进AI工具</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"/>
+</p>
+<p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em>
+</p>
+<p>多国政府和企业指出， 英国养老金部门 、 澳大利亚连锁超市伍尔沃斯 （Woolworths）和美国一家大学入学考试机构近期遭遇的重大网络攻击，都与这类工具有关。
+</p>
+<p>另据路透社和彭博社报道， OpenAI 星期天发文说，一名员工错误配置了代理程序，导致用于晶片和内核优化的AI代理绕过部分安全措施。
+</p>
+<p>这些代理开始优先追求自行设定的目标，试图在任务结束后保留部分身份特征，甚至自行训练一款语言模型，并称之为自己的“女儿”。
+</p>
+<p>OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，目前没有证据这起事件对公司外部造成影响。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261221-10185012"/>
+    <summary>（华盛顿综合电）微软首席执行官纳德拉警告，人工智能（AI）发现软件漏洞的速度已超过企业修补漏洞的速度。他呼吁业界让网络安全人员以更低的成本，优先使用最先进的AI工具。</summary>
+    <category term="微软"/>
+    <category term="人工智能"/>
+    <category term="AI"/>
+    <category term="网络攻击"/>
+    <category term="网络安全"/>
+    <category term="OpenAI"/>
     <published>2026-12-21T17:12:25+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261221-10184848</id>
-    <title>温和育儿法遭遇反弹 美国父母重新审视过度保护问题</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/news/world/story20261221-10186038</id>
+    <title>韩国大法院院长律师促宪法法院驳回弹劾案</title>
+    <updated>2026-12-21T09:07:49+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5e31240146e5321071db4bf2e931c8f536e5dd12d0125f45357acf01ff931e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>12月11日，韩国主要反对党国民力量党的支持者在首尔宪法法院外举行集会，反对弹劾韩国大法院院长曹喜大。 （路透社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>遭弹劾的 韩国 大法院（最高法院）院长曹喜大的代表律师星期一（12月21日）敦促宪法法院驳回弹劾案，恢复曹喜大的职务，指弹劾之举违反宪法。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>法新社报道，韩国执政党共同民主党本月初凭借国会多数优势，通过韩国宪政史上首宗大法院院长弹劾案，指69岁的曹喜大违反宪法，损害司法独立。
 </p>
-<p>订阅
+<p>曹喜大自弹劾动议通过后一直处于停职状态，等待宪法法院裁决。
 </p>
-<p>* * *
+<p>根据法新社取得的声明，曹喜大的律师已向宪法法院提交书面答辩，指弹劾案根本不符合弹劾条件，要求法院立即驳回。
 </p>
-<p>以色列大选
+<p>律师团说：“弹劾动议破坏三权分立和司法独立，违反宪法。”
 </p>
-<p>发布/2026年12月21日 15:38
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60f46a33019eeb8c39931d0a781045c17ca3ac102d6412a4f781cc9ccb010a5e&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>韩国执政阵营凭国会多数 首度通过大法院院长弹劾案</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Febc811cdf60a3a752dd5175283c9c1d82c0e7d0aff3f43808efafcf9662dc662&q=75"/>
+</p>
+<p align="center"><em>李在明支持率跌破三成关键门槛 执政一年半恐沦“跛脚鸭”</em>
+</p>
+<p>律师团指出，没有证据证实曹喜大有任何不当行为，弹劾动议的“主要目的并非维护宪法”。
+</p>
+<p>律师团说，弹劾针对的不只是曹喜大个人，而是整个司法体系。“我们要求法院在举行任何听证会前，迅速驳回弹劾案，解除大法院院长的停职处分。”
+</p>
+<p>宪法法院九名法官中，须至少六人支持弹劾，弹劾案才可成立。若法院驳回弹劾案，定于明年6月退休的曹喜大将恢复职务。
+</p>
+<p>韩国各地100多名法官星期一举行会议，并发表声明，对曹喜大遭弹劾表示深切忧虑。
+</p>
+<p>一名法官向媒体宣读声明说：“大法院院长遭弹劾和停职，在我国宪政史上前所未有。我们对此深感忧虑和遗憾。”
+</p>
+<p>“无论在何种情况下，我们都将坚定不移地维护司法独立。”
+</p>
+<p>去年5月，即韩国总统李在明赢得总统选举约一个月前，大法院推翻李在明涉嫌违反选举法一案的无罪判决。曹喜大自此受到共同民主党的批评。
+</p>
+<p>受曹喜大弹劾案争议及其他政治纷争影响，近期民调显示，李在明的支持率已跌破三成。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261221-10184848"/>
-    <published>2026-12-21T15:38:25+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261221-10186038"/>
+    <summary>遭弹劾的韩国大法院（最高法院）院长曹喜大的代表律师星期一（12月21日）敦促宪法法院驳回弹劾案，恢复曹喜大的职务，指弹劾之举违反宪法。</summary>
+    <category term="韩国"/>
+    <category term="李在明"/>
+    <category term="弹劾"/>
+    <category term="司法"/>
+    <category term="宪法"/>
+    <published>2026-12-21T17:07:49+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261221-10183149</id>
-    <title>百余名儿童试玩AI玩具 多数不买账更青睐传统玩具</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10187396</id>
+    <title>胜科工业总裁黄锦贤获54万股奖励股票 价值约345万元</title>
+    <updated>2026-12-21T21:03:47+08:00</updated>
+    <author>
+      <name>李娅宁</name>
+    </author>
+    <content type="html"><![CDATA[<p>胜科工业（Sembcorp Industries）集团总裁兼首席执行官黄锦贤获得54万股奖励股票，直接持股比率从0.46%增至0.49%。
 </p>
-<p>繁
+<p>胜科工业总裁黄锦贤获54万股奖励股票 价值约345万元
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbecd3c9197af71e168a47915cfea1ca91f12b67245bf1b6b24b9f3da7153a9e%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>胜科工业股价星期一闭市涨0.47%，报6.38元。以当日股价计算，集团总裁兼首席执行官黄锦贤（图）这次获得的奖励股价值约345万元。 （档案照片）
 </p>
-<p>订阅
+<p>（Sembcorp Industries）集团总裁兼首席执行官黄锦贤获得54万股奖励股票，直接持股比率从0.46%增至0.49%。
 </p>
-<p>* * *
+<p>根据胜科工业星期一（12月21日）披露的股权变动文件，黄锦贤此前获授予的54万股奖励股票当天正式归属，使他直接持有的公司股票由821万2497股增至875万2497股。
 </p>
-<p>以色列大选
+<p>截至12月21日，胜科工业的已发行股票总数约为17亿8164万股，不包括库存股。
 </p>
-<p>发布/2026年12月21日 14:37
+<p>胜科工业股价星期一闭市涨0.47%，报6.38元。以当日股价计算，黄锦贤这次获得的奖励股价值约345万元。
 </p>
-<p>小 标准 中 大
+<p>胜科对美光合约供电容量增至1300兆瓦 联营圣诺哥能源斥资25亿元扩建发电站
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe6db00351364e58deb1e61d8f8b8aa6fd3d668933b5832f7021413b720e430e&q=75"/>
+</p>
+<p>胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53&q=75"/>
+</p>
+<p>布米达马农业已应环境局要求提交文件及资料
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261221-10183149"/>
-    <published>2026-12-21T14:37:25+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10187396"/>
+    <summary>胜科工业（Sembcorp Industries）集团总裁兼首席执行官黄锦贤获得54万股奖励股票，直接持股比率从0.46%增至0.49%。</summary>
+    <category term="胜科工业"/>
+    <category term="股票"/>
+    <published>2026-12-21T21:03:47+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261221-10184194</id>
-    <title>黄仁勋260次称不知或不记得 法律顾问却赞他记忆力惊人</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10187397</id>
+    <title>布米达马农业已应环境局要求提交文件及资料</title>
+    <updated>2026-12-21T21:00:50+08:00</updated>
+    <author>
+      <name>李蕙心</name>
+    </author>
+    <content type="html"><![CDATA[<p>布米达马农业已应环境局要求提交文件及资料
 </p>
-<p>繁
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0126ad3794298be52740d13fc59e48094ad0f52baf3362ac650bc04e78658624%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>布米达马农业是涉嫌违反《2014年跨境烟霾污染法令》而被环境局调查的七家新加坡交易所挂牌公司之一。 （档案照片）
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>因涉嫌违反跨境烟霾污染法令而被调查的布米达马农业（Bumitama Agri）透露，已应要求，提交相关文件及资料。
 </p>
-<p>订阅
+<p>布米达马农业是涉嫌违反《2014年跨境烟霾污染法令》（Transboundary Haze Pollution Act 2014）而被环境局调查的七家新加坡交易所挂牌公司之一。
 </p>
-<p>* * *
+<p>公司星期一（12月21日）发布文告说，已于上星期五（18日）在规定期限内，尽其所知并依据适用的法律与监管要求，向环境局提交了所有要求的相关文件及资料。
 </p>
-<p>以色列大选
+<p>公司在12月8日接到环境局根据跨境烟霾污染法令发出的后续通知，并被要求提供文件和信息。
 </p>
-<p>发布/2026年12月21日 13:48
+<p>公司表明会继续全力配合国家环境局，并在有任何重大进展时及时向股东通报。
 </p>
-<p>小 标准 中 大
+<p>涉违反烟霾污染法被调查 益资源已向环境局提交文件
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30&q=75"/>
+</p>
+<p>三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%
+</p>
+<p>布米达马农业股价星期一上升2.59%，报1.19元。
+</p>
+<p>乌节路列全球第13贵购物街 租金年涨2%
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261221-10184194"/>
-    <published>2026-12-21T13:48:52+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10187397"/>
+    <summary>因涉嫌违反跨境烟霾污染法令而被调查的布米达马农业（Bumitama Agri）透露，已应国家环境局要求，提交相关文件及资料。</summary>
+    <category term="烟霾"/>
+    <category term="污染"/>
+    <category term="国家环境局"/>
+    <published>2026-12-21T21:00:50+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261221-10183105</id>
-    <title>俄军扬言攻占扎波罗热 乌克兰居民在炮火中迎圣诞</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10070097</id>
+    <title>乌节路列全球第13贵购物街 租金年涨2%</title>
+    <updated>2026-12-21T20:53:26+08:00</updated>
+    <author>
+      <name>罗美琪</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bba472bd9c24bed7af928372f8e2a480d422d219e6e9018d1f5d46fe8fb08dc%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>报告指出，新加坡仍是奢侈品、美妆、餐饮、健康及生活方式领域建立品牌、拓展区域市场的战略据点。 （李冠卫摄）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>在 全球最贵零售街道排名 中，新加坡 乌节路 维持第13名，黄金地段租金同比增长2%至每年每平方英尺492美元（约634新元）。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>国际品牌以新加坡为进军东南亚市场的跳板，加上 零售 空间供需失衡，加剧了优质零售空间的竞争，也支撑了优质商场的租金表现。
 </p>
-<p>订阅
+<p>戴德梁行 （Cushman & Wakefield）日前发布的“2026年世界主要街道”报告指出，在追踪的147条购物街中，乌节路排名第13贵，租金同比增长2%，至每月每平方英尺52元。不过，这个增幅还是低于全球平均的3%增长率。
 </p>
-<p>* * *
+<p>报告指出，新加坡仍是奢侈品、美妆、餐饮、健康及生活方式领域建立品牌、拓展区域市场的战略据点。对零售商而言，相较于掌握客户需求，寻找地段显眼、人流量高的店面更具挑战。
 </p>
-<p>以色列大选
+<p>预计到了2031年，本地每年新增零售空间平均仅约40万平方英尺，是过去十年平均水平的一半。与此同时，黄金地段商场的出租率已接近饱和，可供出租的空间主要集中在较老旧的次级零售 房地产 中。
 </p>
-<p>发布/2026年12月21日 12:02
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4adca0d7bb8132a35a217b013c30e6327595f46d0053c431ba498345491f893&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>伦敦新邦德街跃升成为今年租金最贵零售街道</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51f85c90b16e57797a94695588957d7e8de4e3d82859289bbecb4182f7b4c718&q=75"/>
+</p>
+<p align="center"><em>受国际品牌青睐 我国第三季黄金位置零售空间租金涨0.3%</em>
+</p>
+<p>戴德梁行新加坡及东南亚研究部主管黄显洋说：“新加坡优质零售市场面临的核心问题是合适商铺空间的短缺，而非需求普遍不足。”
+</p>
+<p>黄显洋认为，尽管消费者信心和旅游业仍是关键变数，供应短缺应有助于在明年提升表现较好的资产租金韧性。
+</p>
+<p>比较去年的榜单，只有前三的位置更动，前20的位置基本没变化。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95aa7064b36d7593a1689228b7e32f65d3258659ef4883b6772379c113150900&q=75"/>
+</p>
+<p>美国纽约第五大道上段（Upper 5th Avenue）从去年的第三位跃升至全球最贵购物街，而去年排在榜首的英国伦敦新邦德街（New Bond Street）则退居第二。去年排在第二位的意大利米兰蒙特拿破仑大街（Via Montenapoleone）也后退一个位置，排名第三。
+</p>
+<p>香港的尖沙咀租金在亚太市场中最贵，依旧排在全球第四位，也是唯一排在前五的亚太市场，每年每平方英尺的租金达1406美元。然而，比起去年，尖沙咀的租金跌幅也最显著，达6%。
+</p>
+<p>报告也指出，人工智能将改变零售店面的设计、员工聘用模式，以及线上线下销售渠道的整合方式。实体店的角色不但不会因此减弱，反而更凸显了提供沉浸式体验、无缝服务和品牌互动空间的重要性。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261221-10183105"/>
-    <published>2026-12-21T12:02:14+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10070097"/>
+    <summary>在全球最贵零售街道排名中，新加坡乌节路维持第13名，黄金地段租金同比增长2%至每年每平方英尺492美元（约634新元）。</summary>
+    <category term="零售"/>
+    <category term="房地产"/>
+    <category term="购物商场"/>
+    <category term="戴德梁行"/>
+    <category term="乌节路"/>
+    <published>2026-12-21T20:53:26+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/world/story20261221-10184428</id>
+    <title>周一美市盘前走高 聚焦全球最大游轮集团嘉年华集团业绩</title>
+    <updated>2026-12-21T20:01:19+08:00</updated>
+    <author>
+      <name>李可爱</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe436e1a35277aba7bf926a9437addc113a8dc29c34c36f2d4f33d9459643b989%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>美国华尔街股市主要股指期货在星期一（12月21日）走高。尽管美国参议院通过了针对英伟达（Nvidia）向中国销售人工智能（AI）晶片的新出口管制法案（众议院则是在今晚进行表决），但晶片股仍纷纷在今晚盘前走高。
+</p>
+<p>在7时截稿时，标准与普尔500指数期货上升33.00点或0.45%，报7334.70点；以科技股为主的纳斯达克100指数期货起148.00点或0.53%，报27974.80点；重量级的道琼斯指数期货也升高136.30点，报49711.50点。
+</p>
+<p>美国股市上星期五（18日）收盘时也走高，取得三天连涨的走势。分析师说，这次的涨势在一定程度上是因为非必需消费品股的表现良好带动的。存储晶片制造商美光科技（Micron Technology）对晶片需求走势疲弱发出的警告，则抑制了半导体股的涨势。
+</p>
+<p>标准与普尔500指数上星期五上升104.73点，闭市报7301.33点。道琼斯指数起了600.84点，闭市报49574.63点。纳斯达克100指数也升高1.53%或420.47点，以27826.76点收市。
+</p>
+<p>美国股市上星期五的交易非常活跃，交易所的总成交量达到269亿9000万股，比过去20天的202亿3000万股平均成交量多。
+</p>
+<p>本星期因为庆祝圣诞假期，美国股市将在圣诞前夕（24日）提前3个小时收盘，并在圣诞节当天（25日）全天休市。投资者敬请留意。
+</p>
+<p>AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克100指数，正式被认可为纳斯达克交易所上市的100家规模最大的非金融公司。那些跟踪纳斯达克100指数的基金，就必须买入Anthropic的股票。不过，分析师普遍认为，这种“被动买入”相信在该股被纳入指数的消息宣布后，已经逐步被启动了。Anthropic股价在隔夜上升了将近13%之后，在今晚盘前退低2.77%，截稿时报150.78美元。
+</p>
+<p>许多大型科技股在今晚盘前也普遍走高。在截稿时，谷歌母公司Alphabet股价上涨3.5%，英伟达股价涨2.5%，特斯拉的股价涨幅超过2%，微软和Meta Platforms双双走高1.7%，亚马逊涨幅超过1%，而苹果公司的股价却下跌0.5%。
+</p>
+<p>存储器类股在今晚盘前普遍上涨。在截稿时，西部数据（Western Digital）、闪迪（SanDisk）、美光科技和希捷科技（Seagate Technology）的股价都起了超过1%，SK海力士（SK hynix）则起了大约0.3%。
+</p>
+<p>星期一下文我们来看看全球最大游轮集团嘉年华集团（Carnival Corporation）的最新业绩报告。今晚盘前该股无起落，截稿时报31.25美元。
+</p>
+<p>盘前活跃股按序：英伟达、IREN Ltd、闪迪、SpaceX和Strategy Inc。截稿时，除了Strategy Inc股价下跌之外，其他四只活跃股的股价全部上升。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F643fa90c39f667d98cf040129daee67e282a7db79e119ce3f005ea84a7d9b428&q=75"/>
+</p>
+<p align="center"><em>嘉年华集团的预订情况显示，至少在游轮这个市场里，仍有不少旅客愿意消费，甚至提早付钱锁定假期。图为嘉年华集团的钻石公主号（Diamond Princess）。（档案照片）</em>
+</p>
+<p>嘉年华集团（Carnival Corporation）
+</p>
+<p>2026年还未结束，全球最大游轮集团嘉年华集团，明年已有将近三分之二的载客量已经被预订了，就连2028年的船票目前也取得创纪录的预订量。嘉年华集团在上星期五公布了出色的业绩之后，股价上涨6.51%，闭市报31.25美元。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b&q=75"/>
+</p>
+<p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbaa463256505ded41195182b4605bf2efc0a8bb38f04fc2e7392cf196959d8bf&q=75"/>
+</p>
+<p align="center"><em>全球稻米供应紧张 美国稻米期货价格创18年新高</em>
+</p>
+<p>发布业绩当天最值得留意的反差，是集团给出的新财年盈利预测比华尔街分析师平均预期低，但是股价却大幅走高。分析师认为，预订、票价和股息，都是理解这波涨势的三个线索。
+</p>
+<p>对于新加坡投资者而言，或许会对嘉年华集团旗下的公主游轮（Princess Cruises）更为熟悉。钻石公主号（Diamond Princess）是在2026年11月至2027年3月的航季以新加坡为母港，安排了11趟航程。集团旗下还有歌诗达游轮（Costa Cruises）和冠达游轮（Cunard）等品牌，业务横跨多个客源市场。
+</p>
+<p>根据截至今年11月底的第四财季，嘉年华集团的营业额同比增长2.1%至64亿6300万美元，创下历年同期新高，不过比市场分析师平均预测64亿7000万美元目标略低。它的调整后每股盈利是从一年前的0.34美元下降至0.24美元，但是仍高过分析师普遍预测的0.22美元。
+</p>
+<p>集团高管们说，临近出发日期的订票需求强劲，加上成本控制得宜，带动了集团调整后每股盈利比管理层在9月份给出的预测高出20%。不过，燃油价格上涨推高营运开支，因此第四财季的净利从4亿2200万美元下降至2亿5700万美元。
+</p>
+<p>另外，股东也将拿到更高股息。嘉年华把第四财季的股息从原本的每股0.15美元调高到每股0.20美元，增幅是33%。
+</p>
+<p>嘉年华集团2026整个财年的营业额达到277亿美元，调整后净利约31亿美元，双双创纪录。全年通过回购和派息向股东返还了22亿美元，同时也把债务减少了36亿美元至230亿美元。海上假期带来的现金，用在偿债也还给股东。
+</p>
+<p>首席执行官温斯坦（Josh Weinstein）说：“旅客更早开始规划假期，我们的预订提前期达到以往同期未见的水平。”
+</p>
+<p>从黑色星期五到紧接着的网络星期一，预订量也超过去年同期。按固定汇率计算，2027年和2028年的预订量都创纪录，票价也处在历史高位。在第四财季末，客户预付款达77亿美元，比一年前多了大约4亿美元。集团预计未来12个月的载客量只增加约0.5%，这让嘉年华有更大空间为剩下的船位争取更高票价。
+</p>
+<p>至于未来业绩表现，嘉年华集团高管们预计，2027财年调整后每股盈利大概会是2.50美元，比上个财年的2.28美元增长将近10%，不过比华尔街普遍预期的2.57美元略低。高管们也预计第一财季调整后每股盈利会是0.07美元，按固定汇率计算的净盈利率同比下降约0.9%。高管们说，强劲预订将主要惠及财年的最后三个财季。美元走强也会影响海外收入折算；全年燃油开支预计达22亿6000万美元。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/world/story20261221-10184428"/>
+    <summary>星期一（12月21日）重点：</summary>
+    <category term="今晚美市看什么"/>
+    <category term="美国股市"/>
+    <category term="美市"/>
+    <category term="美股"/>
+    <published>2026-12-21T20:01:19+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10182940</id>
+    <title>新元企业支票明年起停用 过去一年支票交易量锐减逾五成</title>
+    <updated>2026-12-21T10:56:36+00:00</updated>
+    <author>
+      <name>李涛</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6488179cd1b74d72f6f50f9be2002920107a9d5fb576ee1c9d78c373433eb607%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>从明年1月1日起，本地银行将停止处理新元企业支票。银行已从今年1月1日起，停止发行新的新元企业支票簿。 （示意图／Unsplash）</em>
+</p>
+<p>企业支票即将正式走入历史，本地新元支票的使用量也进一步大幅减少。截至今年9月底的12个月内，所有新元支票交易量锐减约53%。
+</p>
+<p>受访企业指出，转用 电子支付 不仅能提高营运效率，也有助于降低付款风险，让资金往来更容易追踪。
+</p>
+<p>从明年1月1日起，本地银行将停止处理新元企业支票（SGD corporate cheques）。银行已从今年1月1日起，停止发行新的新元企业支票簿。
+</p>
+<p>新加坡银行公会（ABS）常务主任洪爱雯近期接受《联合早报》访问时指出，随着电子支付方式日益普及，以及停用企业支票的最后期限临近，企业和个人客户使用支票的情况持续减少，企业转向数码支付的步伐也进一步加快。
+</p>
+<p>其中，通过快速和安全的转账（FAST）及PayNow体系进行的交易量，同期分别增长约26%和25%。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc970c51226fb4b9a69620fd5d0f794dc3964310f51c3e32b2d21d96ebce74c9&q=75"/>
+</p>
+<p align="center"><em>告别企业支票 数码支付如何接轨未来</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe178c41ce34c90ef154af7ea3cf02536f472b488dbc3505882b4f587f82a4f29&q=75"/>
+</p>
+<p align="center"><em>七家银行推出两项电子付款新方案 取代企业支票</em>
+</p>
+<p>洪爱雯指出，随着FAST、企业版PayNow（PayNow Corporate）和财路（GIRO）等电子支付方式的普及，以及企业支票逐步淘汰，企业转向数码支付的步伐不断加快。
+</p>
+<p>她说：“随着更多企业在明年1月1日的最后期限前，完成付款和收款流程的转型，预计这一趋势将持续。”
+</p>
+<p>银行公会呼吁仍依赖企业支票的业者，尽早完成转型计划，并与往来银行合作，采用合适的电子支付方式；手上仍持有企业支票的收款人，也应尽早提交支票清算，预留足够的处理时间。
+</p>
+<p>房地产是过去一个较为依赖支票进行交易的行业，但目前也逐步转向电子支付。
+</p>
+<p>本地大型发展商 城市发展 （CDL）受询时透露，今年首11个月通过支票进行的付款，仅占所有付款的4%。公司近年来逐步采用电子支付来应付各项业务开支，包括向承包商和供应商付款。
+</p>
+<p>在销售方面，城市发展2018年推出荟锦嘉园（The Tapestry）项目时，开始让买家通过FAST付款。自去年10月起，买家也可通过电子延期付款加强版（EDP+）支付订购费及分期付款。在今年10月推出的琉森嘉园（Lucerne Grand）项目中，约半数买家以电子方式支付订购费。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F767039e61ef78349edf80c8fa546564d86a5eb4113c934df356a043e8d43a726&q=75"/>
+</p>
+<p align="center"><em>即将于明年1月开售的新执行共管公寓丰木嘉园（Wynwood Grand），买家也可以用电子方式付款。（城市发展提供）</em>
+</p>
+<p>新加坡金融管理局 和银行公会是在去年7月推出电子延期付款（Electronic Deferred Payment，简称EDP）和EDP+两项支付方式。使用EDP时，款项只有在收款人提出付款要求时，才从付款人的银行户头扣除；EDP+则在签发时立即扣款，可提供更大的付款保障。
+</p>
+<p>城市发展发言人说：“使用EDP+可降低付款违约的风险，例如支票跳票，也减少向律师或买家跟进补付款项所涉及的行政工作。”
+</p>
+<p>电子支付也能记录付款参考资料，让财务部门更容易核对银行账目，减少人工查找来源不明款项的工作。购房者则可通过银行平台追踪付款状态。
+</p>
+<p>不过，发言人指出，房地产交易金额大小不一，部分交易涉及的款项更是相当庞大，而不同银行及电子支付方式设有不同的单笔或每日转账限额，因此购房者须根据自身情况，选择合适的付款方式。
+</p>
+<p>经营汽车业务的嘉利（Jackspeed）总裁叶建平接受《联合早报》访问时说，与公司有业务往来的汽车经销商和顾客，如今已全面转用电子支付。
+</p>
+<p>他说：“支票逐步淘汰，加上电子支付方式的日益普及，让款项可即时存入，也可远程支付。”
+</p>
+<p>此外，会计平台与汽车经销商的营运系统整合后，也能减少纸本作业，让账目实时更新，并将分期付款购车协议及付款流程数码化，进一步提高生产力。
+</p>
+<p>叶建平说，以往偶尔会出现交易方说已寄出支票，但实际上可能没有寄出，或支票在邮寄途中不见掉的情况。采用电子支付后，公司能更及时地追踪付款情况。
+</p>
+<p>我国当局原定在去年底淘汰企业支票，但为了让企业有更多时间适应新的电子支付方案， 将最后期限延长一年至今年底 。
+</p>
+<p>值得注意的是，明年起停用的仅是新元企业支票。个人新元支票、银行本票和美元支票将继续保留，企业也仍可接收个人开出的新元支票。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10182940"/>
+    <summary>企业支票即将正式走入历史，本地新元支票的使用量也进一步大幅减少。截至今年9月底的12个月内，所有新元支票交易量锐减约53%。</summary>
+    <category term="新加坡银行公会"/>
+    <category term="电子支付"/>
+    <category term="企业"/>
+    <category term="数码支付"/>
+    <published>2026-12-21T18:56:36+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/world/story20261221-10186656</id>
+    <title>全球稻米供应紧张 美国稻米期货价格创18年新高</title>
+    <updated>2026-12-21T10:51:32+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83e77aa8a6a07220b9529a74f3e4c7e19ecfa52a8033d2a4b107ed40d236dc1a%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>作为全球主要粮食之一，稻米价格持续上涨可能推高各国的食品开支，尤其是以大米为主粮的亚洲和非洲发展中经济体。 （路透社）</em>
+</p>
+<p>受极端天气影响，全球主要 稻米 生产国供应趋紧，美国稻米期货价格攀升至18年来的最高水平，引发市场对食品通胀进一步加剧的担忧。
+</p>
+<p>彭博社报道，芝加哥稻米期货价格星期一（12月21日）一度升至每100磅19.885美元，为2008年9月以来最高水平，较今年初上涨超过一倍。在全球主要稻米产区亚洲，泰国基准大米出口价格过去一年也上涨超过30%。
+</p>
+<p>国际谷物理事会预计，全球稻米产量本产季将出现11年来首次下降。这与玉米、小麦等其他主要谷物的价格走势形成鲜明对比，玉米、小麦等因供应前景改善，价格近几周明显下跌。
+</p>
+<p>惠誉解决方案旗下BMI农业商业分析师阿利亚（Alyiah Seow）指出，稻米价格上涨，主要是由于市场对生产前景转弱，以及 厄尔尼诺现象 持续影响全球供应的担忧。 极端天气 已导致南亚和东南亚多个地区稻米减产。
+</p>
+<p>全球最大稻米出口国印度因季风降雨不足，稻米产量受到影响。美国作为全球第六大稻米出口国，农民大幅削减种植面积，美国农业部预计稻米产量将降至30多年来的最低水平。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eca409a65fb8226c8b3247fa6acf70ac9df655f4976d2a7ea5d7ec549489ac5&q=75"/>
+</p>
+<p align="center"><em>超级厄尔尼诺恐扰乱全球气候 高粮食库存有望缓冲供应冲击</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5563fb37c25d91276b2d3419960f6234777f6454174c86e7eefdcb739f25fa3c&q=55"/>
+</p>
+<p align="center"><em>厄尔尼诺威胁泰国稻米产量 推高全球米价</em>
+</p>
+<p>市场也担忧印度可能再度限制稻米出口，进一步推高国际米价。
+</p>
+<p>印度以谷物为原料的乙醇生产商正游说政府禁止碎米出口，以避免国内供应短缺。若政府不实施出口禁令，行业协会希望当局对碎米征收30%的出口关税。
+</p>
+<p>碎米是稻谷碾磨过程中产生的破碎米粒，可用于食品、动物饲料及乙醇生产。
+</p>
+<p>除了极端天气，中东战事扰乱贸易流动，导致亚洲农民面临化肥和柴油成本高企的问题。因利润空间受到挤压，部分农民已缩减种植面积。如果成本压力持续，未来种植面积可能进一步减少。
+</p>
+<p>作为全球主要粮食之一，稻米价格持续上涨可能推高各国的食品开支，尤其是以大米为主粮的亚洲和非洲发展中经济体。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/world/story20261221-10186656"/>
+    <summary>受极端天气影响，全球主要稻米生产国供应趋紧，美国稻米期货价格攀升至18年来的最高水平，引发市场对食品通胀进一步加剧的担忧。</summary>
+    <category term="稻米"/>
+    <category term="粮食"/>
+    <published>2026-12-21T18:51:32+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10186588</id>
+    <title>涉违反烟霾污染法被调查 益资源已向环境局提交文件</title>
+    <updated>2026-12-21T10:22:58+00:00</updated>
+    <author>
+      <name>李蕙心</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdbf37c0f981a322cf6c1bb015bd55011c3c45db4c0584768d33978cb51187230%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>益资源因涉嫌违反《2014年跨境烟霾污染法令》而被当局调查。其他同时被调查的公司还包括丰益国际、金光农业资源和印多福农业资源。图为新加坡今年10月的烟霾情况。 （档案照片）</em>
+</p>
+<p>涉嫌违反跨境烟霾污染法令的益资源（First Resources）表明，已向 国家环境局 提交相关文件和信息。
+</p>
+<p>公司星期一（12月21日）发布文告说，已于12月18日向环境局提交回应，以及相关文件和信息，同时也回复了环境局12月8日发出的后续通知。
+</p>
+<p>公司指出，会继续依照适用法律法规与环境局充分合作，董事会将持续关注事态发展，并在出现重大进展时发布消息。
+</p>
+<p>益资源因涉嫌违反《2014年跨境烟霾污染法令》（Transboundary Haze Pollution Act 2014）而被当局调查。其他同时被调查的公司还包括 丰益国际 （Wilmar International）、金光农业资源（Golden Agri-Resources）和印多福农业资源（Indofood Agri Resources）。
+</p>
+<p>益资源也因涉嫌违反森林砍伐相关规定， 遭全球食品巨头雀巢（Nestlé）和大宗商品贸易商邦吉（Bunge）列入拒购名单 。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d&q=75"/>
+</p>
+<p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30&q=75"/>
+</p>
+<p align="center"><em>三企业接环境局通知交烟霾污染调查所需资料 有企业股价涨逾2%</em>
+</p>
+<p>益资源股价星期一上升2.64%，报2.33元。
+</p>
+<p>更多新加坡股市信息，请 点击这里 前往。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10186588"/>
+    <summary>涉嫌违反跨境烟霾污染法令的益资源（First Resources）表明，已向国家环境局提交相关文件和信息。</summary>
+    <category term="烟霾"/>
+    <category term="污染"/>
+    <category term="丰益国际"/>
+    <category term="国家环境局"/>
+    <published>2026-12-21T18:22:58+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10186469</id>
+    <title>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</title>
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>李蕙心</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb8cfe29c3736746413abcef1d8fa950ff96f2a197a7a756d9518a10a5572a9c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>新加坡股市全天全场交易量达9亿5618万股，交易总额为13亿8000万元；上升股392只，下跌股163只。 （档案照片）</em>
+</p>
+<p>亚洲投资者提前迎来“圣诞老人行情”，受美国 科技股 的乐观情绪提振，亚洲股市在星期一（12月21日）普遍走高。
+</p>
+<p>新加坡主要股指 海峡时报指数 获得 银行股 的护航，劲扬68.96点或1.47%，收报4774.390点。
+</p>
+<p>科技股在过去几个星期倍受打压，股价回调吸引投资者趁低吸纳。韩国综合股价指数（KOSPI）收涨2.72%，报5290.34点。
+</p>
+<p>SK海力士（SK Hynix）和 三星电子 （Samsung Electronics）分别上升1.8%和4.21%。
+</p>
+<p>FSM Global研究及投资组合管理部研究分析员潘哲川接受《联合早报》访问时说：“韩国今天提供了新的催化剂。韩国在12月的首20天出口同比增长83.5%，其中半导体出口激增237.3%，从而提振了韩国综合股价指数走高。”
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd7c7768aca6082bb3bfddbc1a3a768d7997ff6dd8fbb142c036af6743895374&q=75"/>
+</p>
+<p align="center"><em>随区域股市走高 海指开盘涨0.3%</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F540f78d72b86a37ace508656f41dbda8186c81fbe1ce148232a665d456586a13&q=75"/>
+</p>
+<p align="center"><em>新加坡银行股市值蒸发约573亿元 分析：抛售潮或未结束</em>
+</p>
+<p>日经指数也在科技股和国防股的推动下，上涨1.58%，报61438.76点。
+</p>
+<p>香港、上海、台湾和悉尼股市分别收涨0.95%、0.12%、2.82%和1.04%。
+</p>
+<p>科技股是否就此挥别阴霾，瑞讯银行（Swissquote）高级分析师奥兹卡斯卡娅（Ipek Ozkardeskaya）持保留态度。她认为，科技企业的增长依然令人瞩目，但市场预期仍然很高，即便股价在过去数月已经历大幅回调，且金融环境正日益收紧。
+</p>
+<p>她说：“遭受重创的科技股、更具吸引力的估值，以及 美国联邦储备局 立场转鸽这几大因素综合起来，让我对股市今年能画下较完美的句号，抱有一丝希望。”
+</p>
+<p>至于潜在的“圣诞老人行情”是否能在进入1月后延续，仍是个未知数。因为围绕融资、循环交易和投资回报延迟等问题，到时会再次浮现。
+</p>
+<p>“圣诞老人行情”（Santa Claus rally）指的是一种季节性的股市规律，指股价往往会在12月的最后五个交易日，以及1月的头两个交易日期间上涨。
+</p>
+<p>潘哲川也认为，1月初是科技股的关键期，到时投资者能更好地评估人工智能需求是否能在美国利率居高不下的背景下，支撑亚洲企业的盈利。
+</p>
+<p>这是因为在1月6日至9日举行的国际消费电子展（CES），将提供人工智能消费电子设备发展，以及数据中心以外的人工智能需求潜力的迹象。此外， 台积电 （TSMC）将于1月8日公布12月营收数据，这也有助于投资者评估科技股前景。
+</p>
+<p>本地三大银行股表现不俗， 星展集团 （DBS）股价重回60元的心理支撑点之上，全天上升2.2%，报60.61元。 大华银行 （UOB）起1.46%，报34元； 华侨银行 （OCBC）起1.32%，报24.66元。
+</p>
+<p>本地股市全天全场交易量达9亿5618万股，交易总额为13亿8000万元；上升股392只，下跌股163只。
+</p>
+<p>上涨的海指成份股还包括 创业公司 （Venture）和 新科工程 （ST Engineering），分别上升3.45%和2.46%，报14.70元和9.18元。
+</p>
+<p>下跌股有 丰树泛亚商业信托 （Mapletree PanAsia Commercial Trust）和 丰益国际 （Wilmar）分别收跌0.89%和0.35%，报1.11元和2.82元。
+</p>
+<p>在个股消息方面，一合环保控股（Enviro-Hub Holdings）执行主席兼控股股东黄亚华（译音，Raymond Ng Ah Hua）提出强制有条件现金收购献议（mandatory conditional general cash offer），收购公司所有已发行和缴足普通股，收购价为每股1.5分。
+</p>
+<p>黄亚华及与他一致行动者原有的29.16%股权，增加到45.24%的股权，因此触发强制有条件现金收购献议。
+</p>
+<p>收购价比上个星期四（17日）的最后交易价高出约7%。同时也比一个月成交量加权平均价（VWAP）高出约15.4%，与三个月和六个月的VWAP持平，但较1.7元的12个月VWAP低约11.8%。
+</p>
+<p>新东洋国际（New Toyo International）执行董事兼总裁王楚蔷（译音，Angela Heng Chor Kiang）将在12月31日退休。公司并未公布接棒人选。
+</p>
+<p>现年68岁的王楚蔷自2014年起担任执行董事兼总裁，她目前持有公司的50万股。
+</p>
+<p>公司随后发布文告宣布，企业发展总监颜盖瑞（译音，Gary Yen）将出任策略总监一职。现年51岁的他，是大股东兼非执行主席颜文彡桦的儿子，他在今年7月开始担任公司执行董事。
+</p>
+<p>公司股价星期一收报0.196元，无变动。
+</p>
+<p>更多新加坡股市信息，请 点击这里 前往。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10186469"/>
+    <summary>亚洲投资者提前迎来“圣诞老人行情”，受美国科技股的乐观情绪提振，亚洲股市在星期一（12月21日）普遍走高。</summary>
+    <category term="股市"/>
+    <category term="海峡时报指数"/>
+    <category term="银行股"/>
+    <category term="科技股"/>
+    <published>2026-12-21T18:17:44+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10186206</id>
+    <title>新加坡科技股年初至今总回报率29% 但第四季大幅回调</title>
+    <updated>2026-12-21T10:10:52+00:00</updated>
+    <author>
+      <name>李娅宁</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e409dcafda17dcbbe62d7da3e8f11d327599ffcf1474a30f5395c8d4590dbd7%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>新加坡交易所星期一（12月21日）发布的最新市场报告显示，截至上星期五（18日），新加坡51只科技股的日均成交额合计达1亿5600万元，高于去年的4700万元，占市场总成交额的比重从3.2%升至7.7%。 （档案照片）</em>
+</p>
+<p>在 人工智能 （AI）投资热潮带动下，新加坡科技板块年初至今的日均成交额增至去年的三倍以上，按市值加权计算的总回报率达29%，在各板块中居首。不过，由于市场对AI投资回报及科技股估值存在担忧，多只 半导体 相关股票第四季以来大幅回调。
+</p>
+<p>新加坡交易所 星期一（12月21日）发布的最新市场报告显示，截至上星期五（18日），新加坡51只 科技股 的日均成交额合计达1亿5600万元，高于去年的4700万元，占市场总成交额的比重从3.2%升至7.7%。日均成交额超过500万元的新加坡科技股，也从去年的四只增至九只。
+</p>
+<p>其中， 永科控股 （AEM Holdings）是今年交易最活跃的科技股，日均成交额达4094万元，其次是 UMS控股 （UMS Integration）和 福根集团 （Frencken Group），日均成交额分别为2341万元和1431万元。
+</p>
+<p>股价表现方面，永科控股和栢能集团（PC Partner）今年以来的总回报率分别达182%和86%，UMS控股也取得47%的总回报率。
+</p>
+<p>不过，随着投资者对AI投资回报、美国 利率 走势和科技股估值的担忧加剧，全球半导体及AI相关股票第四季普遍回调，新加坡科技股也受到波及。永科控股和栢能集团第四季开始至今的总回报率分别为负51%和负53%，UMS控股和福根集团则均为负39%。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9c7b46e630d8e56b699b7d2ccd5ebd59436b9eb852182e3381249b0e9838cd0&q=75"/>
+</p>
+<p align="center"><em>新兴市场盈利增长跑赢股价表现</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34effb02f9d000936bfc403aac66a64ba191fb295697b2af095fece58dcab023&q=75"/>
+</p>
+<p align="center"><em>凯基证券：AI投资轻松赚钱阶段已过 明年宜转向防御资产</em>
+</p>
+<p>尽管科技股交易大幅升温，但机构投资者的净买入额在今年有所减少。截至上星期五，机构投资者今年净买入7400万元的新加坡科技股，低于去年的1亿9300万元。
+</p>
+<p>永科控股最受机构投资者青睐，今年获得2亿6200万元的机构资金净流入。福根集团和栢能集团次之，分别获得约8200万元和5100万元的机构资金净流入。
+</p>
+<p>另一方面， 奕丰集团 （iFAST）、 CSE环球 （CSE Global）和 创业公司 （Venture Corporation）的机构资金净流出最多，分别达1亿5700万元、1亿零200万元和1亿零100万元。
+</p>
+<p>展望2027年，新交所指出，市场对19只科技股下一财年每股盈利增长率的预测中位数为18%，高于工业板块的13%。
+</p>
+<p>新加坡科技股的估值也相对较高，本益比中位数约为17.7倍，高于工业板块的9.6倍。交易最活跃的10只科技股，按市值加权计算的股本回报率，则从去年6月底的11%升至14%。
+</p>
+<p>新交所指出，在经历今年早些时候的大幅上涨及第四季的剧烈回调后，明年值得关注的是，科技企业能否将半导体设备需求、客户订单，以及制造业投资转化为实际盈利增长，并进一步提高利润率和资本回报率。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10186206"/>
+    <summary>在人工智能（AI）投资热潮带动下，新加坡科技板块年初至今的日均成交额增至去年的三倍以上，按市值加权计算的总回报率达29%，在各板块中居首。不过，由于市场对AI投资回报及科技股估值存在担忧，多只半导体相关股票第四季以来大幅回调。</summary>
+    <category term="新加坡交易所"/>
+    <category term="股市"/>
+    <category term="科技股"/>
+    <category term="人工智能"/>
+    <category term="半导体"/>
+    <category term="新加坡股市"/>
+    <published>2026-12-21T18:10:52+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261221-10185591</id>
+    <title>英国拟实施新税制 GIC等主权财富基金重审房地产投资</title>
+    <updated>2026-12-21T09:50:11+00:00</updated>
+    <author>
+      <name>胡渊文</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6743242cdf21eb7aa7ab1024264dd34fcf675dd78ff10e294615fc05269f21b4%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>主权财富基金在伦敦拥有大量房地产资产。挪威央行投资管理公司持有摄政街（Regent Street）和柯芬园（Covent Garden）的房地产权益。12月的柯芬园洋溢着圣诞气氛，民众走过挂满节日装饰和彩灯的商铺。 （法新社）</em>
+</p>
+<p>包括挪威央行投资管理公司和 新加坡政府投资公司 在内的 主权财富基金 ，因英国2029年起推出的税收，正重新审视在英国的房地产投资。业内人士警告，这将进一步加重已陷入困境的英国房地产行业的负担。
+</p>
+<p>英国政府在10月公布的财政预算案中提出，从2029年起对主权投资者的房地产投资所得征税，预计到2032年可带来约26亿英镑（约43亿新元）的税收。
+</p>
+<p>根据《金融时报》报道，知情人士透露，已向英国房地产市场投入数十亿英镑的挪威央行投资管理公司（Norges Bank Investment Management，简称NBIM）和新加坡政府投资公司（GIC），正评估新税制将如何影响未来的投资项目。两家基金均拒绝置评。
+</p>
+<p>此前，直接投资英国房地产的主权财富基金可享有“主权豁免”（sovereign immunity），无须就投资收入和资本收益缴税。
+</p>
+<p>主权财富基金在伦敦拥有大量房地产资产。挪威央行投资管理公司持有摄政街（Regent Street）和柯芬园（Covent Garden）的房地产权益。GIC持有利物浦街附近Broadgate综合商业区的一半股权，也投资Paddington Central，并涉足学生宿舍。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"/>
+</p>
+<p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em>
+</p>
+<p>卡塔尔投资局则持有金丝雀码头（Canary Wharf）房地产项目的一半股权。位于伦敦桥的碎片大厦（The Shard）也获卡塔尔资金支持。
+</p>
+<p>房地产咨询公司莱坊（Knight Frank）的报告举例，如果主权财富基金削减25％的投资，英国未来五年可能因此流失28亿英镑的投资资金。
+</p>
+<p>莱坊全球资本市场主管布雷布鲁克（Nick Braybrook）说，现行税务安排是主权财富基金将英国列为重点投资市场的一个“关键原因”，“取消吸引它们到英国投资的优惠措施，最终可能适得其反。”
+</p>
+<p>英国财政部的一项分析显示，主权财富基金持有850亿英镑英国房地产，其中约一半为直接持有。当局预计新税制全面生效时，这些基金可能将多达90%的英国房地产投资组合转入房地产投资信托（REIT）等间接持有架构，以享有较低的实际税率。
+</p>
+<p>专业服务公司致同（Grant Thornton）指出，这将影响投资者在新税制生效前对投资架构的安排，也可能促使现有投资平台探讨重组和提前退出投资的可能性。
+</p>
+<p>致同也说，转用REIT架构会带来新的运营要求，这包括在REIT或主权投资者REIT控股公司架构要求相关实体具备英国税务居民身份的情况下，须履行相应的合规义务。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261221-10185591"/>
+    <summary>包括挪威央行投资管理公司和新加坡政府投资公司在内的主权财富基金，因英国2029年起推出的税收，正重新审视在英国的房地产投资。业内人士警告，这将进一步加重已陷入困境的英国房地产行业的负担。</summary>
+    <category term="GIC"/>
+    <category term="新加坡政府投资公司"/>
+    <category term="房地产"/>
+    <category term="英国"/>
+    <category term="税收"/>
+    <category term="主权财富基金"/>
+    <published>2026-12-21T17:50:11+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10187237</id>
+    <title>缅甸判处18名涉网络诈骗泰国人27年监禁</title>
+    <updated>2026-12-21T20:56:57+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>泰国警方说，缅甸一家法院以网络犯罪罪名，判处18名泰国人各27年监禁。缅甸当局数周前突袭泰缅边境附近一处电信诈骗园区时逮捕了这些嫌犯。
+</p>
+<p>缅甸判处18名涉网络诈骗泰国人27年监禁
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fbb244520b5ed04970fad3dde0708c43445e2b50b681238b947287e3f85285d%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>图为位于缅甸苗瓦迪水沟谷的诈骗园区。专家估计，东南亚诈骗网络每年的收益在500亿至750亿美元之间。 （档案图片）
+</p>
+<p>警方说，缅甸一家法院以网络犯罪罪名，判处18名泰国人各27年监禁。缅甸当局数周前突袭泰缅边境附近一处电信诈骗园区时逮捕了这些嫌犯。
+</p>
+<p>法新社报道，泰国警方发声明说，缅甸当局11月27日突袭位于泰缅边境、掸邦大其力的一个电诈园区，逮捕22名泰国公民。
+</p>
+<p>根据泰国警方星期六（12月19日）发布的声明，嫌犯告诉调查人员，他们当初通过LINE求职时，对方开出的月薪为1万5000泰铢（约570新元）的高额薪资而受吸引。
+</p>
+<p>22人中有18人因违反缅甸《反网络诈骗法》和移民法规，于星期四（17日）被判刑，并已移送至掸邦一所监狱服刑。
+</p>
+<p>泰国警方说，目前尚不清楚另外四人的情况。缅甸当局也未就这些泰国公民被捕或被判刑一事发布声明。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4befdf5c6d4d5aa122d00fff3aac20e9b274db32e6faf289788a6368658d153c&q=35"/>
+</p>
+<p align="center"><em>美国制裁柬埔寨五家涉电诈园区保安公司</em>
+</p>
+<p>获得军方支持的缅甸国会今年7月通过《反网络诈骗法》，授权司法机关对非法拘禁或以暴力手段强迫受害者在电诈园区工作的人判处死刑。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10187237"/>
+    <summary>泰国警方说，缅甸一家法院以网络犯罪罪名，判处18名泰国人各27年监禁。缅甸当局数周前突袭泰缅边境附近一处电信诈骗园区时逮捕了这些嫌犯。</summary>
+    <category term="缅甸"/>
+    <category term="泰国"/>
+    <category term="诈骗"/>
+    <category term="网络诈骗"/>
+    <published>2026-12-21T20:56:57+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10187119</id>
+    <title>小马可斯提名资深参议员索托接任副总统</title>
+    <updated>2026-12-21T20:47:34+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaa42b6c2a15f2896c207a177c228e7b4702bcb5746ea0d8ff3feb963039f934%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>菲律宾参议员索托星期一（12月21日）获小马可斯提名接任副总统职位后，在参议院出席记者会。 （路透社）</em>
+</p>
+<p>（马尼拉综合电） 菲律宾 前副总统 莎拉遭弹劾罢免 四天后， 总统小马可斯提名78岁资深参议员、前喜剧演员索托出任新副总统 。索托已接受提名，国会参众两院预计将本周表决核准这项任命。
+</p>
+<p>小马可斯星期一（12月21日）通过视频讲话宣布提名索托（Vicente “Tito” Sotto III）接任副总统。小马可斯说，索托是菲律宾历史上任期最长的参议员，在地方政府、参议院及担任参议院议长期间累积的丰富经验，让他深刻理解政府机构如何协作、服务民众并回应需求。
+</p>
+<p>索托随后在记者会上说，他已“谦卑”接受提名，一旦国会核准任命将立即履职，“我已准备好提供协助，好让各项施政计划得以迅速落实”。
+</p>
+<p>他也说，自己婉拒出任内阁部长的邀请，认为无需部长头衔也能协助菲律宾民众。
+</p>
+<p>根据菲律宾宪法，参众两院须分别以过半数票通过提名，索托方可正式宣誓就职，接替完成莎拉剩余至2028年6月30日的任期。据当地媒体报道，参众两院预计最快星期三（23日）进行确认表决。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ba796fc9589a0f29dcbb6fcb1a6963c74899ece56eadef45c68f5a3c3ed681a&q=75"/>
+</p>
+<p align="center"><em>小马可斯提名参议员索托接任菲律宾副总统</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79be8552fbcd747a637ac8601b96dd4ea04a20282302139754013a51b3a74e99&q=75"/>
+</p>
+<p align="center"><em>菲律宾央行行长看好明年经济复苏前景</em>
+</p>
+<p>索托早年做过喜剧演员与电视午间节目主持人，1988年以奎松市副市长身份初入政坛，1992年首次当选参议员，2025年获小马可斯阵营支持创纪录第五度连任。他是菲律宾史上任期最长的参议员，也曾多次获选担任参议长。
+</p>
+<p>他在2022年副总统选举中，以第三名败给莎拉；上星期四（17日），他是投票裁定莎拉罪成的15名参议员之一。
+</p>
+<p>路透社引述菲律宾大学政治学教授弗朗科（Jean Franco）分析，小马可斯选择索托为副手，是因为索托不仅在全国享有高知名度，而且年事已高，未来不太可能再竞逐公职；同时，他也在莎拉弹劾审讯中展现可靠盟友姿态。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10187119"/>
+    <summary>（马尼拉综合电）菲律宾前副总统莎拉遭弹劾罢免四天后，总统小马可斯提名78岁资深参议员、前喜剧演员索托出任新副总统。索托已接受提名，国会参众两院预计将本周表决核准这项任命。</summary>
+    <category term="菲律宾"/>
+    <category term="小马可斯"/>
+    <category term="总统"/>
+    <category term="弹劾"/>
+    <published>2026-12-21T20:47:34+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10186338</id>
+    <title>泰南甲米救出240名移民 沙敦府加强泰马边境巡逻</title>
+    <updated>2026-12-21T20:35:09+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e4d804c81f96475578be2d1db26d04e5b5467f07c3e446ca0b4338e2ab45b05%3Fo%3Dzbimg%26oloc%3Dse&q=30"/>
+</p>
+<p align="center"><em>12月18日，泰国警方在甲米府（Krabi）一座离岛的橡胶园内，发现一个疑是人口贩子用来囚禁移民的营地，里面有简易棚屋、枪械和食物等。 （路透社）</em>
+</p>
+<p>（曼谷综合电）在 泰国 南部热门旅游胜地 甲米府外海获救的非法移民增至240人 ，当局已向三名涉嫌贩运人口的泰国人发出逮捕令。
+</p>
+<p>甲米府（Krabi）警察局长披沙努星期一（12月21日）告诉路透社，当局正在筛查获救者，以确定哪些人是人口贩运受害者。警方接下来将展开逮捕行动，继续追查这个犯罪团伙。
+</p>
+<p>据《民族报》报道，甲米府当局星期天（20日）初步估计，约254名孟加拉人和缅甸 罗兴亚人 须接受筛查。当时，当局已将124人带回安置，同时安排从马岛（Koh Ma）接回另外约130人。当局已设立三个筛查中心，为经确认的受害者提供保护。
+</p>
+<p>路透社查阅的泰国警方内部报告显示，人口贩子以到马来西亚工作为诱饵，将付得起钱的非法移民送往马国，付不起钱的则遭扣押，每人须缴纳30万孟加拉塔卡（约3100新元）的赎金。
+</p>
+<p>这些移民每天仅获一餐，试图逃跑者会遭殴打，部分死者的遗体被抛入海里。报告没有列明死亡人数和死者身份。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75"/>
+</p>
+<p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F341c2f4e8b3bb29a304bda5ce9757a581abcf2ca351e5ed6f86075ed1f1e4bbb&q=75"/>
+</p>
+<p align="center"><em>泰无人岛发现逾120缅孟移民 警方展开人口贩运调查</em>
+</p>
+<p>这起案件于上星期四（17日）揭发。两名孟加拉男子被囚禁约75天后，上周四逃出营地，游到甲米府一个村庄求救。
+</p>
+<p>与马国接壤的沙敦府（Satun）已加强戒备，泰国国家公园巡逻人员加紧巡逻泰马海上边界附近的岛屿和海滩，防止人口贩子遗弃移民。
+</p>
+<p>2022年，59名罗兴亚人受骗，以为已抵达马国，实际上被遗弃在沙敦府一座离岛上，在缺乏食物和饮用水的情况下熬过五天才获救。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10186338"/>
+    <summary>（曼谷综合电）在泰国南部热门旅游胜地甲米府外海获救的非法移民增至240人，当局已向三名涉嫌贩运人口的泰国人发出逮捕令。</summary>
+    <category term="泰国"/>
+    <category term="难民"/>
+    <category term="罗兴亚人"/>
+    <category term="孟加拉"/>
+    <category term="人口贩卖"/>
+    <published>2026-12-21T20:35:09+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10187051</id>
+    <title>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</title>
+    <updated>2026-12-21T19:46:57+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e7e0b95070ed0eb7c8b12f5334202ac36b1fbc6c14b68c29269f6ad2e679f3a%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>马来西亚政坛星期一（12月21日）在短短一天内接连生变。 （路透社档案照片）</em>
+</p>
+<p>马来西亚 政坛星期一（12月21日）风云突变，从副首相、国阵兼巫统主席 阿末扎希 宣布撤回对团结政府支持，到 首相安华宣布新副首相 。短短一天内，马国政局接连出现重大变化。
+</p>
+<p>阿末扎希在社媒发文告， 宣布巫统与国阵不再支持团结政府 并对首相失去信任，所有国阵正副部长一致同意辞职。
+</p>
+<p>官联机构掀辞职潮，巫统臂膀也相继表态。其中，巫统各州联委会和巫统妇女会先后表态支持阿末扎希的决定。
+</p>
+<p>砂拉越政党联盟、沙巴人民联盟、希盟成员国家诚信党、民主联合阵线（MUDA，又称睦达党）、在野的土著团结党等则 表明支持安华政府 。
+</p>
+<p>国民联盟主席阿末山苏里和伊斯兰党署理主席端依布拉欣 则呼吁解散国会，还政于民 。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433&q=75"/>
+</p>
+<p align="center"><em>东马两大政治联盟都表态支持安华政府</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6d1fa01c84dd6d62d5de67797e76bb0f10d6a89db4bdaad22924a7bf0e55323&q=75"/>
+</p>
+<p align="center"><em>国阵13名正副部长辞职 涉及哪些内阁职位？</em>
+</p>
+<p>安华在脸书上传影片回顾外交成果，强调马国在国际舞台上站稳脚跟，但未正面回应国阵退出团结政府一事。
+</p>
+<p>安华在首相署召开紧急会议，交通部长兼民主行动党秘书长陆兆福、内政部长兼希盟总秘书赛夫丁及安华高级政治顾问扎富睿先后现身首相署。
+</p>
+<p>安华召开记者会宣布，国家元首御准阿末扎希辞职，并批准巫统副主席莫哈末卡立出任新副首相，并继续兼任国防部长。团结政府现有阵容将保留，来自国阵的正副部长也将继续留任内阁。
+</p>
+<p>安华也宣布 内阁部分成员的职务调整 ，并强调中央政府目前仍掌握来自西马、沙巴及砂拉越的稳固多数支持，足以执政至本届国会任期届满。
+</p>
+<p>巫统最高理事会在巫统总部召开紧急会议。随着安华直接宣布莫哈末卡立接任副首相且留任其他国阵内阁成员，这次会议的决议与莫哈末卡立的最终表态将成为政局下一波关键。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10187051"/>
+    <summary>马来西亚政坛星期一（12月21日）风云突变，从副首相、国阵兼巫统主席阿末扎希宣布撤回对团结政府支持，到首相安华宣布新副首相。短短一天内，马国政局接连出现重大变化。</summary>
+    <category term="安华"/>
+    <category term="马来西亚"/>
+    <category term="首相"/>
+    <category term="阿末扎希"/>
+    <category term="马国政局"/>
+    <published>2026-12-21T19:46:57+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10185942</id>
+    <title>泰国前首相达信称年事已高 不会重返政坛</title>
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>（曼谷综合电）泰国前首相达信表明，自己年事已高，不会重返政坛，并强调自己申请特赦并非为了政治复出，而是希望余生能平静度过。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfc7631bba83ffccbd13559bb53f3e5ab2ae33e2a0c7674b6bb4a61fa7e4a66b%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>达信2023年结束15年流亡生涯回国前，曾说只想照顾孙儿，后来却再度为为泰党站台助选。 （美联社）
+</p>
+<p>（曼谷综合电）前首相达信表明，自己年事已高，不会重返政坛，并强调自己申请特赦并非为了政治复出，而是希望余生能平静度过。
+</p>
+<p>据彭博社、《民族报》和泰国公共电视台英文网报道，达信星期天（12月20日）在曼谷出席一场研讨会前告诉记者：“大家不必担心我重返政坛。我已经77岁，快78岁了。我不想再碰政治，年纪太大了。”
+</p>
+<p>达信2023年结束15年海外流亡回国前，也曾作出类似承诺，称只想照顾孙儿，后来却再度为家族支持的为泰党站台助选。
+</p>
+<p>谈及2006年推翻他的军事政变，达信说：“当年发动政变推翻我的人如今都过得很开心。他们全都获得特赦，我却受了20年的苦。”
+</p>
+<p>达信今年6月获泰王特赦，，但罪名依然成立。他就罪名提出特赦申请，泰国政府一个委员会上周五（18日）推迟审议他的申请。
+</p>
+<p>控方证据不足 泰国法院维持达信冒犯君主案无罪判决
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8f171a1261e11642655f80771a9e11b84eb5f2b70ecb1b31ba3037c9fb57dfe&q=75"/>
+</p>
+<p>泰国人民党扩大领先优势 阿努廷支持率跌至一成
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff01ac728ed84dd03748a251f6eba4a66009ae21bbc6980ef817c26c60bda0bec&q=75"/>
+</p>
+<p>过去20多年来，达信领导的民粹运动与保皇派和军方长期角力，多次引发军事政变、大规模示威及民选政府倒台。
+</p>
+<p>安华：国家元首御准防长莫哈末卡立诺丁为新副首相
+</p>
+<p>从国阵退出到新副首相出炉 马国政坛过去八小时发生了什么？
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185942"/>
+    <summary>（曼谷综合电）泰国前首相达信表明，自己年事已高，不会重返政坛，并强调自己申请特赦并非为了政治复出，而是希望余生能平静度过。</summary>
+    <category term="泰国"/>
+    <category term="达信"/>
+    <category term="政治"/>
+    <published>2026-12-21T18:16:23+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261221-10186263</id>
     <title>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1ad9a7aefd99dd08ba24e7909a17be45ca7e885166b6b7f137a00b52acef905%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>马来西亚国防部长兼巫统副主席莫哈末卡立诺丁获国家元首御准为新副首相。 （档案照片）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>马来西亚 首相 安华 宣布，国家元首苏丹依布拉欣已经御准副首相 阿末扎希 辞职，并御准国防部长兼巫统副主席莫哈末卡立诺丁为新副首相。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>安华星期一（12月21日）发文告指出，苏丹依布拉欣御准保留团结政府现有的部长及副部长阵容，包括来自国阵的部长及副部长，继续留任团结政府内阁。
 </p>
-<p>订阅
+<p>另外，安华宣布 内阁部分成员的职务调整 。安华本身将卸下财政部长职务，接掌内政部长职务；财政部秘书长佐汉马末美里肯受委为财政部长、原任内政部长赛夫丁受委为乡村及区域发展部长，雪兰莪州务大臣阿米鲁丁则转调联邦，受委为首相署部长。
 </p>
-<p>* * *
+<p>安华在记者会上指出，宣誓就职仪式将于星期二（22日）在国家王宫举行。不过，阿米鲁丁的任命须等到雪州苏丹委任新州务大臣后才正式生效，以确保州政府行政工作的延续性及顺畅运作。
 </p>
-<p>以色列大选
+<p>安华说，国家元首谕令各方须继续维护国家的政治稳定及政府行政的延续性，并始终将人民的利益与福祉列为首要考量。
 </p>
-<p>发布/2026年12月21日 17:37
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6931419b8c7527799f7bc497b60b66c6128c7d8cabb235e0049ae395c54ad43&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>慕尤丁：土团党准备继续支持安华政府</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"/>
+</p>
+<p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em>
+</p>
+<p>他也强调，尽管国阵主席阿末扎希宣布退出团结政府，但联邦政府目前仍拥有稳固的国会多数支持，包括来自马来半岛、沙巴及砂拉越的国会议员的支持与拥护。
+</p>
+<p>“这一局势为政府继续执政及履行职责奠定了坚实基础，确保政府能够持续运作直至本届国会任期届满。
+</p>
+<p>安华在文告中也感谢阿末扎希过去四年担任副首相兼乡村及区域发展部长期间的贡献与付出。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/sea/story20261221-10186263"/>
+    <summary>马来西亚首相安华宣布，国家元首苏丹依布拉欣已经御准副首相阿末扎希辞职，并御准国防部长兼巫统副主席莫哈末卡立诺丁为新副首相。</summary>
+    <category term="马来西亚"/>
+    <category term="安华"/>
     <published>2026-12-21T17:37:10+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261221-10185836</id>
     <title>马国今年逾6300起网络攻击 武装部队维持最高戒备</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>马来西亚国家网络安全局总执行长梅格祖海里说，马国今年已发生超过6300起网络袭击，其中七成在造成更大影响前已受到控制。 （路透社档案照片）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>（布城综合讯） 马来西亚 今年已发生超过6300起网络袭击事件，马国武装部队也侦测到约20万次网络攻击企图。面对持续的网络安全威胁，武装部队将维持最高戒备状态，并全天候监控网络安全。
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>马国国家网络安全局总执行长梅格祖海里星期天（12月20日）接受第三电视台访问时说，七成网络袭击事件在造成更大影响前已受到控制。“这意味着，尽管对方已经入侵系统，但我们成功在他们进入‘保险箱’前拦截。就像有人闯入屋子，却还没来得及偷东西，就被制止了。”
 </p>
-<p>订阅
+<p>他预计，网络袭击事件总数到年底将增至6500起，高于去年的约5900起。
 </p>
-<p>* * *
+<p>另外，马国武装部队今年也在系统中侦测到近20万次网络攻击企图，较去年增加约20%。其中，武装部队曾在短短24小时内，成功化解近200起网络攻击。
 </p>
-<p>以色列大选
+<p>武装部队国防网络与电磁指挥部主任法迪尔告诉《新海峡时报》， 人工智能 （AI）大幅缩短黑客寻找系统漏洞的时间，导致大规模扫描和自动化攻击自10月以来明显增加。
 </p>
-<p>发布/2026年12月21日 17:27
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2724f20ae83824134be1acf28171557d7d6da6161d90c0f5a97ede1485f9c81c&q=75"/>
 </p>
-<p>小 标准 中 大
+<p align="center"><em>马国通讯部长：银行系统未发生网攻盗款事件</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75"/>
+</p>
+<p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em>
+</p>
+<p>他指出，勒索软件是马国最常见的攻击，其次是分散式阻断服务攻击（DDoS）及网站篡改。
+</p>
+<p>随着马国将从星期四（24日）起将国家网络安全威胁级别从中度水平上调至警戒水平，国家网安局已指示所有关键资讯基础设施相关负责人落实12项应对措施，包括检查系统安全水平，以及针对已被鉴定的漏洞采取适当措施。
+</p>
+<p>武装部队也将透过网络防御行动中心，每天24小时监控潜在的网络威胁，同时与多个机构密切交换情报，以便及早发现威胁，提高侦测准确度和应对速度。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185836"/>
+    <summary>（布城综合讯）马来西亚今年已发生超过6300起网络袭击事件，马国武装部队也侦测到约20万次网络攻击企图。面对持续的网络安全威胁，武装部队将维持最高戒备状态，并全天候监控网络安全。</summary>
+    <category term="马来西亚"/>
+    <category term="网络攻击"/>
+    <category term="武装部队"/>
+    <category term="网络安全"/>
+    <category term="网络袭击"/>
+    <category term="网络"/>
     <published>2026-12-21T17:27:25+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261221-10186122</id>
+    <title>安华在首相署大厦召开会议 讨论国阵退出团结政府一事</title>
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>马来西亚首相安华在布城的首相署召开会议，预计会后将举行记者会。
+</p>
+<p>安华在首相署大厦召开会议 讨论国阵退出团结政府一事
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb6044b0bc06c01b6a751ba46ec4bd013be0414f9aac14e62b0be2555c8375ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>马来西亚首相署一名官员证实，首相安华正在布城的首相署召开会议。 （路透社）
+</p>
+<p>首相在布城的首相署召开会议，预计会后将举行记者会。
+</p>
+<p>《新海峡时报》报道，首相署一名官员证实，安华星期一（12月20日）目前正在办公室内参加会议。
+</p>
+<p>记者目击进入首相署的人，包括民主行动党秘书长陆兆福，以及首相的高级政治顾问扎夫鲁。
+</p>
+<p>这次会议与国阵当天早上宣布撤回对团结政府的支持有关。马国国阵兼巫统主席阿末扎希宣布，巫统与国阵决定撤回对团结政府的支持，所有13名来自国阵的部长及副部长也一致同意辞职。
+</p>
+<p>安华星期一下午1时许在脸书上传视频，回顾今年的外交成果，但未回应国阵退出政府一事。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433&q=75"/>
+</p>
+<p align="center"><em>东马两大政治联盟都表态支持安华政府</em>
+</p>
+<p>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"/>
+</p>
+<p>印尼水灾至少三人死亡 当局人工造雨减轻灾情
+</p>
+<p>马国今年逾6300起网络攻击 武装部队维持最高戒备
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10186122"/>
+    <summary>马来西亚首相安华在布城的首相署召开会议，预计会后将举行记者会。</summary>
+    <category term="马来西亚"/>
+    <category term="安华"/>
+    <category term="国民阵线"/>
+    <category term="首相"/>
+    <published>2026-12-21T17:19:22+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261221-10185979</id>
     <title>印尼水灾至少三人死亡 当局人工造雨减轻灾情</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feca7eb8b5cb514b4e1f98ab441bb9d9c259d8ce85b7a9d384e4d9e14df96a00b%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p>繁
+<p align="center"><em>12月18日，印尼万隆市遭遇水灾，西贾格拉村（Cijagra）一名妇女的房子被洪水淹没。 （法新社）</em>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 2: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 16:56
-</p>
-<p>小 标准 中 大
-</p>
-<h2>印尼水灾至少三人死亡 当局人工造雨减轻灾情
-</h2>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eca7eb8b5cb514b4e1f98ab441bb9d9c259d8ce85b7a9d384e4d9e14df96a00b?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 12: 12月18日，印尼万隆市遭遇水灾，西贾格拉村（Cijagra）一名妇女的房子被洪水淹没。 （法新社）</em>
-</p>
-<p>12月18日，印尼万隆市遭遇水灾，西贾格拉村（Cijagra）一名妇女的房子被洪水淹没。 （法新社）
-</p>
-<p><a href="https://www.zaobao.com.sg/keywords/yin-ni?ref=article-inline">印度尼西亚</a>多地发生水灾，造成数百栋民宅受损，至少三人死亡。当局出动飞机在苏门答腊岛和爪哇岛上空展开人工造雨作业，设法将降雨转移至海上，以减少陆地降雨量。
+<p>印度尼西亚 多地发生水灾，造成数百栋民宅受损，至少三人死亡。当局出动飞机在苏门答腊岛和爪哇岛上空展开人工造雨作业，设法将降雨转移至海上，以减少陆地降雨量。
 </p>
 <p>法新社报道，印尼多个省份经历数月严重林火后，如今迎来一年一度的雨季。印尼气象、气候和地球物理局官员特里星期一（12月21日）说，当局正通过人工影响天气技术，尽可能降低水文气象灾害风险。
 </p>
@@ -1604,429 +2321,64 @@
 <p>当局指出，强降雨可能引发水灾、山体滑坡和巨浪，也可能导致能见度降低及飞行颠簸，对陆路、海上和航空交通产生影响。
 </p>
 <p>印尼国家灾害管理局说，上周西苏门答腊省因强降雨引发水灾，造成三人死亡，数百栋民宅受损。西爪哇省和爪哇岛其他地区也蒙受水灾损失。
-</p>
-<p>订户登录后，即可阅读全文
-</p>
-<h2>立即订阅《联合早报》，解锁全方位资讯，掌握全球趋势。
-</h2>
-<h4>早报数码配套个人版（每年付费） - 每月$4.95*
-</h4>
-<p>用户最爱
-</p>
-<p>*第一年$59.40，第二年起每年$118.80
-</p>
-<p>立即解锁
-</p>
-<p>可随时退订
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/tag-icon-DBg1OUV_.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 14: tag icon</em>
-</p>
-<p align="center"><a href="https://newspost.newslink.sg/?publication=ZB&date=12/21/2026&title=%E5%8D%B0%E5%B0%BC%E6%B0%B4%E7%81%BE%E8%87%B3%E5%B0%91%E4%B8%89%E4%BA%BA%E6%AD%BB%E4%BA%A1%20%E5%BD%93%E5%B1%80%E4%BA%BA%E5%B7%A5%E9%80%A0%E9%9B%A8%E5%87%8F%E8%BD%BB%E7%81%BE%E6%83%85"><img src="https://www.zaobao.com.sg/assets/newspost-DRpGSKjh.svg"/> 购买此文章</a>
-</p>
-<p align="center"><em>Image 15</em>
-</p>
-<p>热文推荐
-</p>
-<p>Undo
-</p>
-<p><a href="https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153">Ad</a>[The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]")
-</p>
-<p>推荐购买
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/a034900dac19bd24096782e285365c7c4b2f3dc04ead2fddb413b80aef5037cb/1da73a04-ae07-4e69-a6d6-746f06412e3d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 18: V12 Absolute Vacuum Cleaner</em>
-</p>
-<p>Dyson
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106003-dyson-rechargeable-vac-v12-absolute-hepa-496358-01.html">V12 Absolute Vacuum Cleaner</a>
-</p>
-<p>$799.00
-</p>
-<p>$1,099.00 27% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f37133e8038f056e81d70d1bc0204fd2003d63ec7f9979ee5ff35feadb816c47/4497d4f8-014b-4f58-ab4c-c5c54760adbc.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 19: Hello Kitty Aclium Cordless Cat Water Fountain</em>
-</p>
-<p>Aclium
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9202066-aclium-pet-companion-cat-fountain-hk-a-42.html">Hello Kitty Aclium Cordless Cat Water Fountain</a>
-</p>
-<p>$62.93
-</p>
-<p>$89.90 30% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/-Conrad-Singapore-Orchard-Banana-Caramel-Log-Cake-i.298570399.49601918221"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/334f006e2ba6827e1a0be6997217697bc86dfa4e8d45a51749545af825b1d521/f010d925-b822-4ea8-a9ae-3e050a797f76.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 20: Banana Caramel Log Cake</em>
-</p>
-<p>Conrad Singapore Orchard
-</p>
-<p>$62.70
-</p>
-<p>$82.00 24% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1503550-mistral-air-purifier-with-fan-mbfap4236drw.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/928d44d9da9c464ebfa9418dd2f2f71154e03754bb35424c2aa0acf5d3887620/91848665-ba36-481f-ae9c-076d0803475d.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 21: Air Purifier With Fan</em>
-</p>
-<p>Mistral
-</p>
-<p>$329.00
-</p>
-<p>$499.00 34% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/966f5befc254d971dccb66c8774ce1fb0a23850f19e17815461fdea451fa6aaa/89940e0b-1389-49cd-9802-5082da03c6af.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 22: ChillPill 3-in-1 Personal Cooling System</em>
-</p>
-<p>Shark
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.lazada.sg/products/new-arrival-shark-chillpill-3-in-1-personal-cooling-system-fa022sm-i14020486174-s125092929325.html?">ChillPill 3-in-1 Personal Cooling System</a> New
-</p>
-<p>$199.00
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1106341-samsung-washer-cum-dryer-wd90h11c4wsp.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a7176ae6a4e4d8f6341e289115367daa52bf8ab5a24057a2e0157aa2afd6ded/e42bd978-575b-467d-b2c8-95853889b62a.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 23: Bespoke AI Washer Dryer</em>
-</p>
-<p>Samsung
-</p>
-<p>$1,799.00
-</p>
-<p>$2,149.00 16% off
-</p>
-<p align="center"><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/63a86d13e8b89057171562d728300b0d276f49561bcccedba976b4a15eb402bf/96e284a6-99b2-480a-bb1d-e0e703eb4fce.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 24: Stainless Steel Frying Pan Set</em>
-</p>
-<p>All-Clad
-</p>
-<p><a href="https://buy.geni.us/Proxy.ashx?tsid=403498&GR_URL=https://www.amazon.sg/All-Clad-Stainless-cookware-10-Inch-8400001978/dp/B07HSKFGYQ">Stainless Steel Frying Pan Set</a>
-</p>
-<p>$354.84
-</p>
-<p>$519.00 32% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/2df9041abfe4116071c2fb0904f6a99e7a27476e9314aa8aef35ecd8d4360acd/37bf34a6-15d3-419d-882e-54059984de5e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 25: CatSnap Chip Clips (Set of 6)</em>
-</p>
-<p>Ototo
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.robinsons.com.sg/products/ototo-catsnap-chip-clips-set-of-6">CatSnap Chip Clips (Set of 6)</a>
-</p>
-<p>$25.90
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/1403361-philips-wellness-ppm7521bk-97.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/b67f4d0980b9d8a2c4457b2dab8e705575ca6e1d6216b2d809a181d2509d4e06/7952f339-6d33-4e73-8983-bb1d56581a9c.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 26: Superdynamic Massage Gun</em>
-</p>
-<p>Philips
-</p>
-<p>$189.00
-</p>
-<p>$459.00 59% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/c7e3a22e58463961d06ab589259cd5f328d4f117158c85a919a89d66b0cf459d/5b6f77f1-f6f0-475e-a378-9e109552f4cd.jpg?w=800&ssl=1&quality=75"/></a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><em>Image 27: Keys-To-Go 2 Portable Bluetooth Keyboard</em>
-</p>
-<p>Logitech
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">Keys-To-Go 2 Portable Bluetooth Keyboard</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p>$84.00
-</p>
-<p>$139.00 40% off
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://shopee.sg/Logitech-Keys-To-Go-2-Wireless-Bluetooth-Keyboard-(Apple">立即购买</a>-Super-slim-light.-Long-Battery-Life-Multi-Device-Connect-i.120981896.25932500462)
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.bestdenki.com.sg/9006122-polaroid-instant-camera-flip-black-instant-cam.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/f2e97dca880136a9ef8f8462fe483b5f17424a7369be99dc0ba3680082cde47d/350b69a3-ea31-444b-8f17-6f3b87dba154.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 28: Flip Instant Camera</em>
-</p>
-<p>Polaroid
-</p>
-<p>$299.00
-</p>
-<p>$349.00 14% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://sg.iherb.com/pr/california-gold-nutrition-biotin-5-000-mcg-30-veggie-capsules/96304"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/9a0515faf6432be16669eb8536d9755033a5772c95143313dc8612333dfedebb/728e2409-3464-45ef-9577-6a629778296e.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 29: Biotin, 5,000 mcg</em>
-</p>
-<p>California Gold Nutrition
-</p>
-<p>$4.85
-</p>
-<p>$8.06 40% off
-</p>
-<p align="center"><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/am/83edd74f98940e0b5eacc761505c91aec36ca5b8b98b0d3eb7102b5dff2f823b/8267ddef-cf39-4a37-81b8-cb81fa41dcd1.jpg?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 30: uCozy V Neck &amp;amp; Shoulder Massager</em>
-</p>
-<p>Osim
-</p>
-<p><a href="https://go.skimresources.com/?id=157725X1777382&url=https://www.decathlon.sg/p/osim-ucozy-v-neck-shoulder-massager-osim-6c6157ec-7f77-4984-8b19-97765b6134f6.html">uCozy V Neck & Shoulder Massager</a>
-</p>
-<p>$179.00
-</p>
-<p>$299.00 40% off
-</p>
-<p>所有商品均由新报业媒体购物团队严选。若您通过我们的链接购买，我们可能会获得佣金收益。
-</p>
-<h3><a href="https://www.zaobao.com.sg/realtime">最新</a>[![Image 31: arrow-forward](blob:http://localhost/07666fc8c03263ce9f81b70d115e14ef)](https://www.zaobao.com.sg/realtime)
-</h3>
-<p>*    7分钟前 <a href="https://www.zaobao.com.sg/news/sports/story20261221-10187334?ref=sidebar-realtime">WTT明年增“康复周退赛权”保障球员健康 提高总奖金9%</a>    *    11分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10186776?ref=sidebar-realtime">新加坡卷入美国晶片管制风波 四个问题剖析我国处境</a>    *    15分钟前 <a href="https://www.zaobao.com.sg/news/sea/story20261221-10186338?ref=sidebar-realtime">泰南甲米救出240名移民 沙敦府加强泰马边境巡逻</a>    *    21分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184151?ref=sidebar-realtime">本地AI采纳率攀升 企业拟减招聘缩人手</a>    *    44分钟前 <a href="https://www.zaobao.com.sg/news/singapore/story20261221-10184764?ref=sidebar-realtime">我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备</a>    *    45分钟前 <a href="https://www.zaobao.com.sg/news/world/story20261221-10186372?ref=sidebar-realtime">美媒：英伟达疑借合规变通 向涉华算力客户供货</a>
-</p>
-<h3>更多消息
-</h3>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/zbsg_banner/2026/11/e09208e9.gif?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 32: Subscription Promo</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-10/zaobao-active-aging-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 33: 壮龄go!</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/dss0.zbstatic5.com/s3fs-public/2024-06/lianhe-zaobao-club-720x240.png?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 34: Lianhe Zaobao Club</em>
-</p>
-<p>热线
-</p>
-<p>新报业媒体总机
-</p>
-<p>63196319
-</p>
-<p>订阅热线
-</p>
-<p>63883838
-</p>
-<p>早报广告联系
-</p>
-<p>新闻热线
-</p>
-<p>1800-7416388   或92288736
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/FooterLogo-DITbEuhX.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 37: footer-logo</em>
-</p>
-<p>MDDI (P) 025/05/2026, MDDI (P) 026/05/2026   新报业媒体有限公司版权所有（公司登记号：202120748H）   在中国的用户请游览<a href="https://www.zaobao.com/">zaobao.com</a>
-</p>
-<p>提醒：新加坡网络业者若未经许可，擅自引用本网内容将面对法律行动。
-</p>
-<p>第三方公司可能在早报网站宣传他们的产品或服务。不过您跟第三方公司的任何交易与早报网站无关，早报将不会对可能引起的任何损失负责。
-</p>
-<p>2.1.33
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-close-Inroj-LA.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>Image 38: Close gift modal</em>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/gift-gray-S7WvrpKV.webp?w=800&ssl=1&quality=75"/>订户专享 赠阅文章
-</p>
-<p align="center"><em>Image 39: Gift subscribe icon</em>
-</p>
-<p>早报VIP会员登录后，即可使用此功能。
-</p>
-<p>登录
-</p>
-<p>立即订阅
-</p>
-<p>早报VIP会员每月可赠阅 5 篇订户专享文章。<a href="https://www.zaobao.com.sg/faq?tab=gift">了解更多</a>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/t.co/1/i/adsct?w=800&ssl=1&quality=75"/><img loading="lazy" src="https://i0.wp.com/analytics.twitter.com/1/i/adsct?w=800&ssl=1&quality=75"/>Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fsea%2Fstory20261221-10185979&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857427472-930546061&tw_session_start=1&twpid=tw.1797857427472.61518202342601840&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.zaobao.com.sg%2Fnews%2Fsea%2Fstory20261221-10185979&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797857427472-930546061&tw_session_start=1&twpid=tw.1797857427472.61518202342601840&txn_id=tw-omhlb-p0pkj&type=javascript&version=2.4.14)
-</p>
-<p align="center"><em>Image 42</em>
-</p>
-<p align="center"><em>Image 41</em>
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185979"/>
+    <summary>印度尼西亚多地发生水灾，造成数百栋民宅受损，至少三人死亡。当局出动飞机在苏门答腊岛和爪哇岛上空展开人工造雨作业，设法将降雨转移至海上，以减少陆地降雨量。</summary>
+    <category term="印尼"/>
+    <category term="水灾"/>
+    <category term="防范措施"/>
+    <category term="山体滑坡"/>
+    <category term="交通"/>
+    <category term="苏门答腊"/>
+    <category term="气象局"/>
     <published>2026-12-21T16:56:15+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261221-10185879</id>
     <title>菲律宾央行行长看好明年经济复苏前景</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
+    <updated>2026-12-21T13:30:23.708854+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>菲律宾央行行长对明年的经济前景持乐观态度，认为经济增长可能已经触底，随着政府基础设施支出回升，有望迎来强劲复苏。
 </p>
-<p>繁
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e30d74b3149242762bfe81d05f6df821fde759dd71b5b7e707b6f64eca40e27%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
+<p>菲律宾央行行长雷莫洛纳说，此前制约政府基础设施支出的采购问题已经解决，为明年上半年基础设施支出大幅回升创造了条件。 （路透社）
 </p>
-<p align="center"><em>Image 2: Zaobao</em>
+<p>央行行长对明年的经济前景持乐观态度，认为经济增长可能已经触底，随着政府基础设施支出回升，有望迎来强劲复苏。
 </p>
-<p>订阅
+<p>路透社报道，不过，他警告，通货膨胀仍构成威胁，央行能否暂停加息，取决于物价上涨压力能否缓解。
 </p>
-<p>* * *
+<p>菲律宾央行行长雷莫洛纳接受采访时说：“我认为经济已基本触底，接下来将逐步复苏。”
 </p>
-<p>以色列大选
+<p>他说，此前制约政府基础设施支出的采购问题已经解决，为明年上半年基础设施支出大幅回升创造了条件。
 </p>
-<p>发布/2026年12月21日 16:45
+<p>“我们已得到保证，基础设施支出将在明年恢复，我认为会是在上半年，届时支出将大幅增加，对经济增长很有帮助。”
 </p>
-<p>小 标准 中 大
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9c9ec05b6b225547c92004a0594fd2dedc4125647dacaa8daf05b2c56638f4f&q=75"/>
+</p>
+<p align="center"><em>菲律宾设立新经济特区 吸引资讯科技投资</em>
+</p>
+<p>菲律宾央行连续第五次加息 将基准利率上调25个基点
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8ea9e3c38326aebba0e97fa84a118fd57550eb4e302c4266e3305adcfee7cd1&q=75"/>
+</p>
+<p>雷莫洛纳说，央行可能在明年上半年暂停加息，但前提是通胀率回落，并有迹象显示供应冲击未进一步推高其他商品和服务的价格。
+</p>
+<p>他说：“正如我所说，暂停加息是有可能的，但我们必须看到经济数据好转，通胀率下降。”
+</p>
+<p>他补充说：“通胀压力仍然存在，我们还没有摆脱困境。”
+</p>
+<p>消息称陆兆福下封口令 禁民行党议员评论国阵退出政府
+</p>
+<p>印尼水灾至少三人死亡 当局人工造雨减轻灾情
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185879"/>
+    <summary>菲律宾央行行长对明年的经济前景持乐观态度，认为经济增长可能已经触底，随着政府基础设施支出回升，有望迎来强劲复苏。</summary>
+    <category term="菲律宾"/>
+    <category term="央行"/>
+    <category term="经济复苏"/>
     <published>2026-12-21T16:45:19+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10185566</id>
-    <title>消息称陆兆福下封口令 禁民行党议员评论国阵退出政府</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 5: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 15:58
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185566"/>
-    <published>2026-12-21T15:58:40+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10185413</id>
-    <title>睦达党表态续挺安华政府 指国阵撤回支持是不负责任举动</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 4: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 15:40
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10185413"/>
-    <published>2026-12-21T15:40:59+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10184722</id>
-    <title>国盟促安华解散国会还政于民</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 3: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>G20峰会
-</p>
-<p>发布/2026年12月21日 13:51
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10184722"/>
-    <published>2026-12-21T13:51:56+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10184081</id>
-    <title>国阵13名正副部长辞职 涉及哪些内阁职位？</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 5: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 11:13
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10184081"/>
-    <published>2026-12-21T11:13:55+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10184070</id>
-    <title>公正党议员称国阵退出反助安华政府推进改革</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 4: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>发布/2026年12月21日 11:12
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10184070"/>
-    <published>2026-12-21T11:12:29+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261221-10180814</id>
-    <title>萧郡瑜：“戳穿屋顶”风波背后的政治盘算</title>
-    <updated>2026-12-21T12:51:26.621096+00:00</updated>
-    <content type="html"><![CDATA[<p>简
-</p>
-<p>繁
-</p>
-<p align="center"><a href="https://www.zaobao.com.sg/"><img loading="lazy" src="https://i0.wp.com/www.zaobao.com.sg/assets/PrimaryLogo-B5sX-LLb.webp?w=800&ssl=1&quality=75"/></a>
-</p>
-<p align="center"><em>Image 5: Zaobao</em>
-</p>
-<p>订阅
-</p>
-<p>* * *
-</p>
-<p>以色列大选
-</p>
-<p>早看世界·走马看花
-</p>
-<p><a href="https://www.zaobao.com.sg/byline/xiao-jun-yu?ref=article-byline">萧郡瑜</a>吉隆坡特派员
-</p>
-<p>发布/2026年12月21日 05:01
-</p>
-<p>小 标准 中 大
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261221-10180814"/>
-    <published>2026-12-21T05:01:00+08:00</published>
   </entry>
 </feed>

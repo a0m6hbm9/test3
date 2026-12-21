@@ -42,7 +42,7 @@ Before this day, New Zealand had never won a Test in Adelaide. Never again will 
 
 *2026-12-21 09:07｜Henry Hanson*
 
-Cam Green is involved in yet another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.
+Cam Green is involved in another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.
 
 標籤：Cricket、Sport
 

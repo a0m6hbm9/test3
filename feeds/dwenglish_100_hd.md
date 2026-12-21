@@ -1,3 +1,23 @@
+### Pope Leo urges action on clerical abuse in Christmas speech
+
+*2026-12-21 13:15*
+
+Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.
+
+標籤：News
+
+
+---
+### EU investigators visit Serbia to review blasts at explosives factory
+
+*2026-12-21 12:45*
+
+Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.
+
+標籤：News
+
+
+---
 ### Mohamed Mounir, star Egyptian singer, dies at 72
 
 *2026-12-21 12:19*
@@ -8,7 +28,7 @@ Mohamed Mounir helped bring his native Nubian culture to popular success in Egyp
 
 
 ---
-### Germany: Resistance is mounting against the far-right AfD's policies
+### Germany: Resistance is mounting against the far-right AfD's measures
 
 *2026-12-21 11:51*
 
@@ -185,16 +205,6 @@ This weekend, Germany is honoring the victims of terror attacks on two Christmas
 Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
 
 標籤：World
-
-
----
-### Australia's Home Affairs Department hit in latest cyberattack
-
-*2026-12-20 07:13*
-
-Australia's Home Affairs department has reported a "cyber incident" affecting "non-core online services." The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.
-
-標籤：News
 
 
 ---
@@ -715,16 +725,6 @@ Nazis are common villains in video games. They require little explanation and gi
 Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the red planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
 
 標籤：Science
-
-
----
-### Ursula von der Leyen rules out third term as EU chief
-
-*2026-12-11 04:01*
-
-Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
-
-標籤：News
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
 
 （古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
 
@@ -34,7 +34,7 @@
 
 *2026-12-21 10:53｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg&q=75"></div>
 
 （古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
 
@@ -68,7 +68,7 @@
 
 *2026-12-21 10:49｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg&q=75"></div>
 
 （布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
 
@@ -92,7 +92,7 @@
 
 *2026-12-21 10:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
 
 （古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
 
@@ -114,7 +114,7 @@
 
 *2026-12-21 10:36｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_5638.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_5638.jpeg&q=75"></div>
 
 （美里21日讯）砂交通部长拿督斯里李景胜表示，瓜拉峇南未来5至10年将迎来快速发展，当地消拯服务也须同步提升，包括改善消拯局设施及增加消拯人员，以确保居民及工业区的安全获得保障。
 
@@ -136,7 +136,7 @@
 
 *2026-12-20 13:39｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0190.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
 
 KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
 
@@ -162,7 +162,7 @@ Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaa
 
 *2026-12-20 13:32｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0194.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
 
 KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
 
@@ -182,99 +182,75 @@ Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan ke
 
 
 ---
-### Jadual padat bukan alasan, kami terima kekalahan - Aidil
+### Dr Sim cadang pembinaan stadium khas bola tampar di Petra Jaya
 
-*2026-12-20 13:06｜Shafik Ahmad*
+*2026-12-20 13:45｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-2026-12-20T193154.176.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
 
-KUCHING, 20 Dis: Jadual perlawanan yang padat membabitkan aksi domestik dan antarabangsa bukan alasan untuk Kuching City FC menerima kekalahan 2-0 kepada Selangor FC dalam saingan Liga Super di Stadium Taha Ariffin.
+KUCHING, 20 Dis: Pembinaan sebuah stadium khas bola tampar di Petra Jaya dicadangkan bagi memperkasa pembangunan sukan itu dan mengangkatnya sebagai antara sukan arus perdana di Sarawak menjelang 2030.
 
-Ketua jurulatihnya, Aidil Sharin Sahak tetap menerima keputusan kekalahan itu sambil menegaskan pasukannya perlu segera memperbaiki kelemahan serta bangkit menjelang perlawanan seterusnya.
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, beliau akan membantu Persatuan Bola Tampar Bahagian Kuching (KDVA) mendapatkan tapak tanah milik kerajaan di kawasan berkenaan bagi merealisasikan cadangan itu.
 
-Menurutnya, beliau tidak mahu menjadikan kepadatan jadual sebagai alasan, sebaliknya mahu anak buahnya terus bekerja keras bagi meningkatkan prestasi pasukan.
+“Saya akan berusaha sedaya upaya membantu KDVA mendapatkan sebidang tanah di Petra Jaya supaya menjelang 2030, bola tampar dapat menjadi sukan arus perdana seperti sukan lain di arena sukan Petra Jaya,” katanya.
 
-“Kita kalah, dan kita terima kekalahan ini. Kita memberikan tekanan kepada Selangor, tetapi dalam bola sepak ada masanya kita menang dan ada masanya kita kalah.
+Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
 
-“Apa pun akan cuba memperbaiki kelemahan dan bangkit untuk perlawanan seterusnya. Saya tidak akan memberikan alasan kekalahan ini disebabkan jadual padat, sama ada dalam saingan domestik mahupun antarabangsa,” katanya.
+Dalam pada itu, Dr Sim turut memuji inisiatif KDVA menubuhkan akademi pembangunan bola tampar kanak-kanak bagi mencungkil bakat baharu dan melahirkan lebih ramai pemain berpotensi.
 
-Beliau berkata demikian pada sidang media selepas perlawanan itu di Stadium Taha Ariffin.
+Menurutnya, usaha membangunkan bakat sejak usia muda penting bagi mengembalikan kegemilangan Sarawak dalam sukan bola tampar seperti yang pernah dikecapi pada era 1980-an dan 1990-an.
 
-Pengendali dari Singapura itu turut menegaskan The Cats akan terus bekerja keras untuk memperbaiki prestasi pasukan dan kembali mendapatkan keputusan positif.
+“Untuk menjadikan bola tampar lebih popular, kita perlu bermula sejak usia muda. Kita mahu mengembalikan kegemilangan Sarawak dalam sukan ini,” ujarnya.
 
-“Kita akan terus berusaha dengan lebih keras. Pada akhirnya, kita tewas dan kita menerima keputusan itu. Kita akan bangkit dan menjadi lebih baik selepas ini,” katanya.
+Kejohanan berkenaan menghimpunkan kira-kira 300 pemain berbilang kaum berusia antara 11 hingga 47 tahun.
 
-Dalam pada itu, beliau turut merakamkan penghargaan kepada penyokong yang hadir memberikan sokongan kepada skuad The Cats, selain memohon maaf kerana gagal menghadiahkan kemenangan kepada mereka.
-
-“Terima kasih kepada semua penyokong yang hadir. Kami ingin memohon maaf kerana tidak berjaya menghadiahkan kemenangan kepada mereka hari ini.
-
-“Kami akan bangkit dan menjadi lebih baik selepas ini,” katanya. — TVS
+Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki, manakala Borneo Thunder dinobatkan sebagai juara kategori wanita.-TVS
 
 
 ---
-### KKM teliti dua tapak cadangan pembinaan klinik kesihatan di Saratok
+### BN tidak lagi sokong Kerajaan Perpaduan - Ahmad Zahid
 
-*2026-12-20 12:43｜Willy Jali*
+*2026-12-21 01:30｜Azib Zikry Abdul Halim*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-8.39.24-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T093000.898.png&q=75"></div>
 
-SARATOK, 20 Dis: Kementerian Kesihatan Malaysia (KKM) sedang meneliti dua lokasi cadangan bagi pembinaan Klinik Kesihatan Jenis 3 (KK3) di Saratok sebagai usaha meningkatkan kemudahan dan akses perkhidmatan kesihatan kepada penduduk setempat.
+KUALA LUMPUR, 21 Dis: Semua Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) mengambil keputusan untuk meletakkan jawatan dalam kabinet serta-merta.
 
-Ahli Dewan Undangan Negeri (ADUN) Kalaka, Mohamad Duri berkata, beliau telah mengemukakan beberapa cadangan lokasi kepada pihak KKM untuk dipertimbangkan, namun keputusan berhubung pemilihan tapak masih belum dimuktamadkan.
+Pengerusi BN, Datuk Seri Dr Ahmad Zahid Hamidi berkata, langkah itu diambil serentak dengan ketetapan Majlis Kerja Tertinggi (MKT) serta persetujuan ketua-ketua parti komponen BN untuk tidak lagi menyokong Kerajaan Perpaduan dan menarik balik kepercayaan terhadap Perdana Menteri, Datuk Seri Anwar Ibrahim.
 
-Menurutnya, pemilihan lokasi perlu mengambil kira kesesuaian bentuk muka bumi serta kos pembangunan, sama ada di kawasan berbukit atau berpaya.
+Ahmad Zahid menjelaskan bahawa tindakan Perdana Menteri menghubungi salah seorang pimpinan tertinggi UMNO bagi menawarkan jawatan Timbalan Perdana Menteri bagi menggantikan beliau, dengan majlis angkat sumpah dijadualkan pada Selasa disifatkan sebagai tidak bertanggungjawab.
 
-“Setakat ini, belum ada keputusan lagi. Pihak KKM akan memilih tapak yang paling sesuai, sama ada kawasan berbukit atau berpaya.
+“Tindakan tersebut jelas melanggar Perkara 5 dan 9 dalam Perjanjian Penubuhan Kerajaan Perpaduan bertarikh 21 November 2022 yang menetapkan bahawa sebarang pelantikan jawatan kabinet mesti mendapat persetujuan kepimpinan tertinggi parti masing-masing,” katanya menerusi kenyataan media sebentar tadi.
 
-“Pada pandangan saya, kawasan berbukit lebih mudah untuk kerja pemotongan tanah berbanding kawasan berpaya yang mungkin memerlukan kos pembangunan lebih tinggi,” katanya.
-
-Beliau berkata demikian ketika berucap pada Program Menyantuni Pesakit di Hospital Saratok sempena Sambutan Hari Krismas 2026 di sini, hari ini.
-
-Mohamad menjelaskan, keputusan akhir mengenai pemilihan tapak berkenaan akan ditentukan melalui pertimbangan pihak KKM bersama wakil rakyat berkaitan bagi memastikan lokasi yang dipilih memenuhi keperluan serta kepentingan masyarakat setempat.
-
-Dalam perkembangan lain, beliau turut merakamkan penghargaan kepada pihak pengurusan Hospital Saratok dan seluruh warga kerja kesihatan atas komitmen serta dedikasi mereka dalam memberikan perkhidmatan kepada masyarakat.
-
-Katanya, peranan Hospital Saratok bukan sahaja tertumpu kepada penduduk di kawasan DUN Kalaka, malah turut meliputi kawasan sekitar termasuk Debak, Saribas dan Pusa.
-
-Beliau turut menyifatkan program menyantuni pesakit sebagai inisiatif bermakna dalam memberikan sokongan moral dan menyuntik semangat kepada pesakit yang sedang menjalani rawatan.
-
-“Apabila kita melawat orang sakit, ia dapat memberikan suntikan semangat kepada mereka serta membuatkan mereka merasakan bahawa masih ada pihak yang mengambil berat tentang keadaan mereka,” ujarnya.
-
-Beliau berharap usaha mempertingkatkan kemudahan kesihatan di Saratok dapat diteruskan bagi memastikan penduduk menikmati akses kepada perkhidmatan kesihatan yang lebih baik dan berkualiti pada masa hadapan.-TVS
+Berita lanjut menyusul. – TVS.
 
 
 ---
-### Anjung Kalaka sedia kemudahan penginapan, ruang komuniti di Saratok
+### Arsenal bermandi peluh tewaskan kelab tangga ke-20 liga
 
-*2026-12-20 12:55｜Willy Jali*
+*2026-12-20 23:11｜更新：2026-12-21 07:12｜Luqman Muhammad*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-8.39.56-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261220__E33N8VD__v1__HighRes__FblEngPrArsenalManUtd.jpg&q=75"></div>
 
-SARATOK, 20 Dis: Penduduk di kawasan Saratok bakal menikmati kemudahan penginapan sementara dan ruang aktiviti komuniti menerusi cadangan pembangunan Anjung Kalaka yang dianggarkan bernilai RM6 juta.
+LONDON, 21 Dis: Pendahulu Liga Perdana Inggeris (EPL), Arsenal, terpaksa berhempas pulas sebelum mengesahkan kemenangan 3-2 ke atas Manchester United dalam aksi mendebarkan di Stadium Emirates, awal pagi tadi.
 
-Ahli Dewan Undangan Negeri (ADUN) Kalaka, Mohamad Duri berkata, projek berkenaan bertujuan menyediakan kemudahan penginapan kepada penduduk khususnya keluarga berdepan situasi kecemasan atau mempunyai urusan tertentu di Saratok.
+Kemenangan itu menyaksikan skuad kendalian Mikel Arteta terus mengukuhkan kedudukan di puncak liga, meskipun berdepan tentangan sengit daripada pasukan yang menghuni tangga ke-20.
 
-Menurutnya, kemudahan itu antaranya boleh dimanfaatkan oleh keluarga pesakit dan waris yang memerlukan tempat bermalam ketika menguruskan hal berkaitan di hospital.
+Arsenal terlebih dahulu membuka jaringan menerusi Christos Tzolis pada minit ketujuh sebelum Piero Hincapie menggandakan kelebihan pada minit ke-32.
 
-“Jika ada keluarga yang berdepan kecemasan, contohnya jenazah yang belum dapat dibawa pulang atau menghadapi masalah lain, mereka boleh menginap di situ dengan kadar sekitar RM80 hingga RM90 semalam,” katanya.
+Bagaimanapun, Manchester United kembali menghidupkan peluang apabila Bruno Fernandes menyempurnakan sepakan penalti pada masa kecederaan babak pertama untuk merapatkan kedudukan sebelum rehat.
 
-Beliau berkata demikian ketika berucap pada Program Menyantuni Pesakit di Hospital Saratok sempena Sambutan Hari Krismas 2026 di Hospital Saratok di sini, hari ini.
+Memasuki babak kedua, Kai Havertz melebarkan semula kelebihan Arsenal menerusi jaringan pada minit ke-49.
 
-Mohamad menjelaskan, konsep pembangunan Anjung Kalaka mengambil inspirasi daripada kemudahan Anjung Rehat di Simunjan, namun reka bentuknya akan disesuaikan mengikut keperluan masyarakat setempat.
+Namun, Fernandes sekali lagi mencetak nama sebagai penjaring empat minit kemudian untuk menjadikan kedudukan 3-2.
 
-Katanya, selain menyediakan dua bilik penginapan, bangunan itu turut dirancang dilengkapi ruang serbaguna yang mampu menampung kira-kira 150 orang pada satu-satu masa.
+Walaupun berusaha memburu gol penyamaan, Manchester United gagal memanfaatkan baki perlawanan untuk mengelak kekalahan, sekali gus menyaksikan Arsenal mengutip tiga mata penting di laman sendiri.
 
-Ruang berkenaan boleh digunakan bagi penganjuran kursus, majlis serta pelbagai program anjuran pejabat daerah dan komuniti setempat.
+Dalam perkembangan lain, keputusan seri 2-2 Crystal Palace ketika menentang Sunderland pada aksi lebih awal menyaksikan Palace keluar daripada kedudukan tercorot, sekali gus memintas Manchester United.
 
-Menurutnya, kemudahan itu akan diselia oleh pejabat daerah bagi memastikan pengurusan dan penggunaannya dapat dimanfaatkan secara optimum oleh masyarakat.
+United kini ketinggalan dua mata daripada zon selamat, berdepan risiko tersingkir daripada Liga Perdana Inggeris buat kali pertama sejak 1974 sekiranya gagal memperbaiki kedudukan mereka dalam saingan liga musim ini.
 
-“Tempat ini bukan sekadar untuk penginapan, tetapi juga kemudahan guna sama untuk masyarakat. Kita boleh mengadakan aktiviti seperti pickleball, zumba, karaoke dan pelbagai program komuniti,” ujarnya.
-
-Beliau berkata, pembangunan Anjung Kalaka juga penting bagi mewujudkan sebuah kemudahan yang mempunyai identiti tersendiri di Saratok, sekali gus menjadi lokasi tumpuan masyarakat untuk pelbagai aktiviti.
-
-Mohamad berharap perancangan pembangunan berkenaan dapat direalisasikan bagi memenuhi keperluan penduduk, khususnya dalam menyediakan kemudahan penginapan sementara serta ruang untuk aktiviti kemasyarakatan.-TVS
-
-sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan penginapan sementara serta ruang untuk menjalankan aktiviti kemasyarakatan.-TVS
+Sementara itu, Arsenal terus mengungguli carta liga dengan 37 mata, lima mata di hadapan Manchester City yang menghuni tangga kedua.-TVS
 
 
 ---
@@ -282,7 +258,7 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 *2026-12-21 10:29｜更新：2026-12-21 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg&q=75"></div>
 
 （古晋21日讯）古晋德教会济兴善社秉持德教精神，长期将中医义诊及施医赠药列为慈善服务之一，为社区有需要的民众提供医疗援助，传递关怀与温暖。
 
@@ -300,7 +276,7 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 *2026-12-21 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg&q=75"></div>
 
 （古晋21日讯）砂同心善堂在古晋成立59年来，始终秉持主神宋大峰祖师“慈悲济世、扶危济困、诸善奉行”的精神，不分种族与背景，持续关怀及援助弱势群体。
 
@@ -336,7 +312,7 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 叶耀星也感谢古晋南市市政局官员的配合与协调，并表示将继续与相关政府部门及机构紧密合作，确保获批的发展项目真正惠及圣淘沙区居民。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg&q=75"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
 
 
 ---
@@ -344,7 +320,7 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 *2026-12-21 08:48｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤表示，新一届砂内阁的职务分配由砂总理拿督巴丁宜丹斯里阿邦佐哈里全权决定，他尊重有关安排，并感谢砂总理给予信任，让他继续留在砂内阁服务。
 
@@ -364,7 +340,7 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 *2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0188.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
 
@@ -384,37 +360,11 @@ sikan bagi memenuhi keperluan penduduk, khususnya mereka yang memerlukan pengina
 
 
 ---
-### Dr Sim cadang pembinaan stadium khas bola tampar di Petra Jaya
-
-*2026-12-20 13:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 20 Dis: Pembinaan sebuah stadium khas bola tampar di Petra Jaya dicadangkan bagi memperkasa pembangunan sukan itu dan mengangkatnya sebagai antara sukan arus perdana di Sarawak menjelang 2030.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, beliau akan membantu Persatuan Bola Tampar Bahagian Kuching (KDVA) mendapatkan tapak tanah milik kerajaan di kawasan berkenaan bagi merealisasikan cadangan itu.
-
-“Saya akan berusaha sedaya upaya membantu KDVA mendapatkan sebidang tanah di Petra Jaya supaya menjelang 2030, bola tampar dapat menjadi sukan arus perdana seperti sukan lain di arena sukan Petra Jaya,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Dalam pada itu, Dr Sim turut memuji inisiatif KDVA menubuhkan akademi pembangunan bola tampar kanak-kanak bagi mencungkil bakat baharu dan melahirkan lebih ramai pemain berpotensi.
-
-Menurutnya, usaha membangunkan bakat sejak usia muda penting bagi mengembalikan kegemilangan Sarawak dalam sukan bola tampar seperti yang pernah dikecapi pada era 1980-an dan 1990-an.
-
-“Untuk menjadikan bola tampar lebih popular, kita perlu bermula sejak usia muda. Kita mahu mengembalikan kegemilangan Sarawak dalam sukan ini,” ujarnya.
-
-Kejohanan berkenaan menghimpunkan kira-kira 300 pemain berbilang kaum berusia antara 11 hingga 47 tahun.
-
-Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki, manakala Borneo Thunder dinobatkan sebagai juara kategori wanita.-TVS
-
-
----
 ### 沈桂贤冀下放医疗权限 让砂自主聘用医护
 
 *2026-12-21 08:37｜更新：2026-12-21 08:51｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0190.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂拉越希望联邦政府下放部分医疗服务管理权限，让砂政府能够自行聘请医生及护士，同时加快医疗基础设施建设项目的落实。
 
@@ -442,7 +392,7 @@ Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki,
 
 *2026-12-21 04:44｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg&q=75"></div>
 
 （美里21日讯）美里地区致命车祸案件持续增加，2026年1月至11月共发生55宗致命车祸，较去年同期的40宗增加37.5%。
 
@@ -476,7 +426,7 @@ Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki,
 
 *2026-12-21 04:36｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
 
 （吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
 
@@ -502,7 +452,7 @@ Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki,
 
 *2026-12-21 04:31｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
 
 （吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
 
@@ -526,7 +476,7 @@ Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki,
 
 *2026-12-21 04:01｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg&q=75"></div>
 
 （吉隆坡21日讯）尽管国阵宣布撤回对团结政府的支持，但首相拿督斯里安华领导的团结政府，仍拥有稳固及合法的执政授权。
 
