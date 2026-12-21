@@ -56,7 +56,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 21 December 2026 4:02 pm
 
-Updated 4 min ago, 5:27 pm
+Updated 44 min ago, 5:27 pm
 
 聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
 
@@ -178,7 +178,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:58 pm
 
-Updated 8 hrs ago, 9:08 am
+Updated 9 hrs ago, 9:08 am
 
 Presented by Aaron Wan
 
@@ -220,7 +220,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:32 pm
 
-Updated 8 hrs ago, 9:27 am
+Updated 9 hrs ago, 9:27 am
 
 Presented by Aaron Wan
 
@@ -260,7 +260,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 8 hrs ago, 9:16 am
+Updated 9 hrs ago, 9:16 am
 
 Presented by Aaron Wan
 

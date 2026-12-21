@@ -78,6 +78,48 @@
 
 
 ---
+### 政府总理黎明兴会见中国全国政协主席王沪宁
+
+*2026-12-21 14:08*
+
+2026年12月21日上午，在河内，党中央政治局委员、政府总理黎明兴会见了中共中央政治局常委、中国全国政协主席王沪宁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F1thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-2-7610-9859.jpeg&q=75"></div><p align="center"><em>政府总理黎明兴迎接中国全国政协主席王沪宁。（图：杨江/越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1-612-9859.jpeg&q=75"></div><p align="center"><em>2thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-1.jpeg</em></p>
+
+﻿ 政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3-6170-7050.jpeg&q=75"></div><p align="center"><em>3thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-3.jpeg</em></p>
+
+政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5-1703-9512.jpeg&q=75"></div><p align="center"><em>4thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-5.jpeg</em></p>
+
+﻿政府总理黎明兴会见中国全国政协主席王沪宁。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8-1196-5680.jpeg&q=75"></div><p align="center"><em>5thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4-712-5420.jpeg&q=75"></div><p align="center"><em>6thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-4.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7-1185-3515.jpeg&q=75"></div><p align="center"><em>7thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-7.jpeg</em></p>
+
+﻿政府总理黎明兴发表讲话。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9-4262-7295.jpeg&q=75"></div><p align="center"><em>8thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6-5109-1880.jpeg&q=75"></div><p align="center"><em>9thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpeg</em></p>
+
+中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10-1409-6581.jpeg&q=75"></div><p align="center"><em>10-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-10.jpeg</em></p>
+
+中国全国政协主席王沪宁发表讲话。（图：杨江/越通社）
+
+標籤：政府总理黎明兴、中国全国政协主席王沪宁、中国共产党、中共中央政治局、中共中央政治局常委、中国人民政治协商会议
+
+
+---
 ### 主动发展态势中的外交工作
 
 *2026-12-21 12:22*
@@ -198,44 +240,6 @@
 
 
 ---
-### 越南祖国阵线与中国全国政协加强务实交流与合作
-
-*2026-12-20 20:54｜林源*
-
-12月20日下午，在党中央办事处，党中央政治局委员、党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀与率领中国共产党代表团对越南进行访问和工作的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁举行会谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-hoai-3965-6161-2797-559.jpg&q=75"></div><p align="center"><em>2026年12月20日下午，裴氏明怀同志迎接到访的王沪宁同志。图：越通社</em></p>
-
-据外交部消息，在会谈中，裴氏明怀同志热烈欢迎王沪宁同志及中国共产党代表团访越，并高度评价此访的重要意义。裴氏明怀同志强调，此访是具体落实两党、两国最高领导人重要共识的具体步骤，同时也是进一步加强越南祖国阵线与中国全国政协友好交流与合作的重要里程碑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-6718-8357-9453-9444.jpg&q=75"></div><p align="center"><em>1-6718-8357.jpg</em></p>
-
-越南祖国阵线中央委员会主席裴氏明怀与中国全国政协主席王沪宁举行会谈。图：光福
-
-裴氏明怀同志重申，越南党和国家始终将巩固和发展同中国的传统友谊与全面战略合作伙伴关系置于头等优先地位，并建议双方继续保持经常性的高层战略沟通。
-
-裴氏明怀同志还提议，两组织进一步发挥在动员社会资源、对接企业与专家方面的积极作用，推动务实合作朝着平衡、可持续方向拓展；大力推进人民交流，协调高效落实越中旅游合作年（2026—2027年），并加强对两国传统友谊的宣传工作，特别是面向年轻一代开展宣传，从而为双边关系夯实坚固的社会民意基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-5412-9372-2301-848.jpg&q=75"></div><p align="center"><em>2-5412-9372.jpg</em></p>
-
-﻿2026年12月20日下午，越南祖国阵线中央委员会主席裴氏明怀出席会谈。图：光福
-
-中国全国政协主席王沪宁肯定，中方始终高度重视并将发展对越关系置于周边外交优先方向；建议双方紧扣两党、两国最高领导人达成的重要共识，保持高层交往，巩固政治互信，推动各领域务实合作走深走实，不断扩大人民友好交流。
-
-王沪宁同志强调，中国全国政协愿同越南祖国阵线进一步加强理论与实践经验交流，丰富合作内涵，创新合作形式，从而为两国地方、组织及社会各界人士之间的交往创造便利条件，充分发挥各自在凝聚社会力量、调动资源服务国家发展建设方面的独特优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-1258-7120-2109-2838.jpg&q=75"></div><p align="center"><em>3-1258-7120.jpg</em></p>
-
-﻿2026年12月20日下午，中国全国政协主席王沪宁出席会谈。图：光福
-
-在友好、真诚、坦诚的气氛中，双方领导人对过去两党、两国关系保持积极、全面发展势头表示高兴并给予高度评价：政治互信不断巩固，高层交往互动频繁，各领域务实合作日益深入并取得实效，多边协调配合更加紧密。
-
-双方还高度肯定越南祖国阵线与中国全国政协之间友好交流与合作取得的丰硕成果，认为这为增进两国社会各界人民之间的相互了解与信任、促进人民交往以及旅游和地方合作作出了积极贡献，从而为越中关系持续健康发展筑牢了坚实的社会基础。
-
-標籤：越南、中国全国政协主席、王沪宁、越南祖国阵线中央委员会主席、裴氏明怀、中国、越中关系、越南祖国阵线、越中旅游合作年（2026—2027年）、越中全面战略合作伙伴关系
-
-
----
 ### 徐氏宗祠祭祀偃王远祖暨敬老活动
 
 *2026-12-20 16:25｜国泰*
@@ -255,6 +259,30 @@
 敬老活动在欢笑、祝福与和谐的气氛中圆满结束，理事会成员与长者合照留念。理事会并准备简单茶点，与各位宗亲欢聚一堂。
 
 標籤：徐氏宗祠、东海堂、徐偃王、祭祖活动、敬老活动、徐有灿、宗亲联谊、尊祖敬宗、敬老祝寿、长者关怀
+
+
+---
+### 以创新驱动旅游业实现跨越式发展
+
+*2026-12-21 13:54*
+
+据越通社报道，胡志明市旅游厅与相关单位正式推出“国际客源市场监测、分析与预测系统”（HCMC Global Traveler Barometer），同时举行2026年第四届胡志明市旅游创新创业大赛（HIST 2026）颁奖仪式。上述活动旨在推动创新发展，助力国内及国际旅游市场全面提升。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fpotal-thanh-pho-ho-chi-minh-thuc-day-doi-moi-sang-tao-but-pha-du-lich-9231844-7568-43.jpeg&q=75"></div><p align="center"><em>第四届胡志明市旅游创新创业大赛获奖者合影。</em></p>
+
+随着“HCMC Global Traveler Barometer”的正式推出，胡志明市成为全国首个在目的地层面建立该类系统的地方，充分体现了从实际问题出发、创造可落地应用价值的创新精神。目前，该系统已拓展至对15个以上重点客源市场的监测，为管理部门和企业提供有关旅游需求、游客行为及目的地形象的数据支持。
+
+胡志明市旅游厅副厅长黎张贤和表示，尽管2026年仍面临诸多挑战，本市旅游业仍努力同步推进各项任务和举措，并取得积极成效。全市共接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿元，三大主要指标均超额完成既定计划。
+
+值得关注的是，旅游总收入较2025年增长31.3%，增加约87万亿元。总收入增速高于游客总人次增速，人均旅游消费（按总收入计算）预计达572万元/人次。
+
+黎张贤和副厅长认为，在旅游业面临持续创新要求的背景下，创新不仅在于应用新技术，更重要的是为游客、企业和目的地所面临的问题寻找更加有效的解决方案。以“旅游创新创业——可持续突破”为主题的2026年第四届胡志明市旅游创新创业大赛（HIST 2026）继续彰显了本市在发挥创新资源优势、推动创业群体参与旅游业发展进程中的坚定导向。该项赛事不仅着眼于发掘和表彰富有潜力的创意与项目，还逐步拓展桥梁纽带作用，有效连接国家管理机关、培训单位、企业、专家、投资者以及各创业团队。
+
+2026年第四届胡志明市旅游创新创业大赛（HIST 2026）共收到来自15个国家和地区的274份报名申请。其中，207份（占比75.5%）来自在越南开展业务的项目；67份（占比24.5%）来自在越南境外开展业务或业务范围覆盖多国的项目。
+
+作为国家旅游网络中的重要目的地，胡志明市的创新举措有助于为越南旅游业的整体发展注入动力，宣传推广国家形象，并进一步扩大与国内外游客的联系。通过本次赛事，HIST 2026继续鼓励与实际需求紧密结合的创业倡议，着力推动旅游业实现充满活力、富有创造力且可持续的发展。
+
+標籤：国际客源市场、监测系统、分析与预测系统、旅游市场、旅游需求、目的地形象、国际游客、国内游客、旅游总收入、人均旅游消费
 
 
 ---
@@ -433,20 +461,6 @@
 据南部气象水文台预报，12月21日，增强的冷空气对南部地区产生轻微影响。夜间气温下降约1至2摄氏度，同奈市北面地区可能出现微凉天气。白天炎热天气减弱，比前几天更加舒适。
 
 標籤：国家气象水文预报中心、寒冷天气、严寒天气、降雨、阵雨、降雨量、雷暴、冷空气、气温、高温天气
-
-
----
-### 推动文化产业和旅游业发展的数字平台和创新举措
-
-*2026-12-21 09:31*
-
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
-
-党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
-
-標籤：文化、旅游、数字平台、创新举措、数字生态体系、产业价值、越南国家形象、越南人民风貌
 
 
 ---
@@ -716,6 +730,20 @@
 
 
 ---
+### 推动文化产业和旅游业发展的数字平台和创新举措
+
+*2026-12-21 09:31*
+
+文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+
+党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+標籤：文化、旅游、数字平台、创新举措、数字生态体系、产业价值、越南国家形象、越南人民风貌
+
+
+---
 ### 2027 APEC“越南年”：庆和省力争在2027年1月1日前完成各项筹备工作
 
 *2026-12-21 08:19*
@@ -908,77 +936,41 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 胡志明市少年儿童建言心理健康关爱举措
+### 越南祖国阵线与中国全国政协加强务实交流与合作
 
-*2026-12-20 20:30｜锦雪*
+*2026-12-20 20:54｜林源*
 
-12月20日，共青团胡志明市市委与市少先队委员会在胡志明市法律大学以“城市少儿呼唤情感之名”为主题举办了胡志明市少儿委员会第十八次会议。斯次会议吸引了131名少儿代表参加。
+12月20日下午，在党中央办事处，党中央政治局委员、党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀与率领中国共产党代表团对越南进行访问和工作的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-ky-hop-lan-thu-18-hoi-dong-tre-em-tphcm-dien-ra-ngay-20-12-8589-7402.jpg&q=75"></div><p align="center"><em>胡志明市少儿委员会第十八次会议于12月20日举行。图：锦雪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-hoai-3965-6161-2797-559.jpg&q=75"></div><p align="center"><em>2026年12月20日下午，裴氏明怀同志迎接到访的王沪宁同志。图：越通社</em></p>
 
-会上，少儿代表们围绕议题展开热烈交流，并从儿童自身的视角提出了多项心理健康关爱解决方案。
+据外交部消息，在会谈中，裴氏明怀同志热烈欢迎王沪宁同志及中国共产党代表团访越，并高度评价此访的重要意义。裴氏明怀同志强调，此访是具体落实两党、两国最高领导人重要共识的具体步骤，同时也是进一步加强越南祖国阵线与中国全国政协友好交流与合作的重要里程碑。
 
-平兴乡平兴小学校五年级第10班学生阮邓登名建议，本市应在居民区投资建设更多免费的文化和体育活动场所；同时进一步完善少年宫体系，开设丰富多彩的兴趣社团、特长培训班及文化艺术活动，让少年儿童有更多机会参与集体生活、交流互动并与伙伴建立联系。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-6718-8357-9453-9444.jpg&q=75"></div><p align="center"><em>1-6718-8357.jpg</em></p>
 
-平盛坊黎文八初学校八年级第6班学生黎黄芳玲希望进一步加强家庭与学校在学生关爱与教育方面的协同配合。她还建议搭建名为“倾听情绪——倾听自己”的在线信息平台，帮助孩子们主动学习相关知识，分享学习与生活中的困惑与烦恼。
+越南祖国阵线中央委员会主席裴氏明怀与中国全国政协主席王沪宁举行会谈。图：光福
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-em-nguyen-dang-dang-danh-thao-luan-tai-ky-hop-2724-7947.jpg&q=75"></div><p align="center"><em>1-Em Nguyễn Đặng Đăng Danh thảo luận tại kỳ họp.jpg</em></p>
+裴氏明怀同志重申，越南党和国家始终将巩固和发展同中国的传统友谊与全面战略合作伙伴关系置于头等优先地位，并建议双方继续保持经常性的高层战略沟通。
 
-﻿阮邓登名同学在会上参与讨论。图：锦雪
+裴氏明怀同志还提议，两组织进一步发挥在动员社会资源、对接企业与专家方面的积极作用，推动务实合作朝着平衡、可持续方向拓展；大力推进人民交流，协调高效落实越中旅游合作年（2026—2027年），并加强对两国传统友谊的宣传工作，特别是面向年轻一代开展宣传，从而为双边关系夯实坚固的社会民意基础。
 
-该信息平台可定期发布关于情绪识别与心理健康护理技巧的内容，设置互动游戏，并由心理专家主持开设“青少年问题解答”专栏。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-5412-9372-2301-848.jpg&q=75"></div><p align="center"><em>2-5412-9372.jpg</em></p>
 
-共青团胡志明市市委副书记、市少先队委员会主席郑氏贤珍表示，斯次会议收集到的各项意见和建议将进行系统汇总，并递交各相关职能机关研究、审议和落实。
+﻿2026年12月20日下午，越南祖国阵线中央委员会主席裴氏明怀出席会谈。图：光福
 
-胡志明市少儿委员会第十八次会议进一步彰显了共青团组织在代表少年儿童心声、关爱保护儿童权益以及推动儿童参与相关事务方面的重要作用。
+中国全国政协主席王沪宁肯定，中方始终高度重视并将发展对越关系置于周边外交优先方向；建议双方紧扣两党、两国最高领导人达成的重要共识，保持高层交往，巩固政治互信，推动各领域务实合作走深走实，不断扩大人民友好交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-chu-tich-hoi-dong-doi-tphcm-trinh-thi-hien-tran-phat-bieu-tai-ky-hop-8872-9096.jpg&q=75"></div><p align="center"><em>2-Chủ tịch Hội đồng Đội TPHCM Trịnh Thị Hiền Trân phát biểu tại kỳ họp.jpg</em></p>
+王沪宁同志强调，中国全国政协愿同越南祖国阵线进一步加强理论与实践经验交流，丰富合作内涵，创新合作形式，从而为两国地方、组织及社会各界人士之间的交往创造便利条件，充分发挥各自在凝聚社会力量、调动资源服务国家发展建设方面的独特优势。
 
-﻿胡志明市少先队委员会主席郑氏贤珍在会上发言。图：锦雪
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-1258-7120-2109-2838.jpg&q=75"></div><p align="center"><em>3-1258-7120.jpg</em></p>
 
-自2017年起，胡志明市成为全国首批试行推行“少儿委员会”模式的省市之一，并坚持定期召开会议。历经多次会议实践，该模式已逐步成为连接少年儿童与各级领导以及承担儿童保护、关爱和教育职责的机关组织之间的重要桥梁。
+﻿2026年12月20日下午，中国全国政协主席王沪宁出席会谈。图：光福
 
-標籤：胡志明市、胡志明市少先队委员会、郑氏贤珍、少儿委员会、共青团胡志明市市委、胡志明市少儿委员会第十八次会议、平盛坊、黎文八初学校、平兴乡、平兴小学校
+在友好、真诚、坦诚的气氛中，双方领导人对过去两党、两国关系保持积极、全面发展势头表示高兴并给予高度评价：政治互信不断巩固，高层交往互动频繁，各领域务实合作日益深入并取得实效，多边协调配合更加紧密。
 
+双方还高度肯定越南祖国阵线与中国全国政协之间友好交流与合作取得的丰硕成果，认为这为增进两国社会各界人民之间的相互了解与信任、促进人民交往以及旅游和地方合作作出了积极贡献，从而为越中关系持续健康发展筑牢了坚实的社会基础。
 
----
-### 国会常务副主席杜文战走访慰问胡志明市教区总主教座堂
-
-*2026-12-20 19:47｜意玲*
-
-12月20日下午，值2026年圣诞节暨2027年元旦即将来临之际，由党中央政治局委员、国会常务副主席杜文战率领的党、国家、越南祖国阵线及胡志明市代表团已前往胡志明市教区总主教座堂走访慰问并致以节日祝贺。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-doan-dai-bieu-cua-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-toa-tong-giam-muc-tphcm-7246-6224.jpg&q=75"></div><p align="center"><em>党、国家、越南祖国阵线及胡志明市代表团走访慰问胡志明市教区总主教座堂。图：越勇</em></p>
-
-随团参加慰问的有：党中央委员、中央民运、阵线和各团体党委副书记阮光德；党中央委员、民族与宗教部常务副部长阮怀英；党中央委员、胡志明市市委副书记、市人民议会主席武文明。
-
-越南主教团主席、胡志明市总教区总主教若瑟·阮能以及胡志明市总教区各位神职人士热情接待代表团一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-dong-chi-do-van-chien-uy-vien-bo-chinh-tri-pho-chu-tich-thuong-truc-quoc-hoi-tham-chuc-mung-giang-sinh-tai-toa-tong-giam-muc-tphcm-2340-951.jpg&q=75"></div><p align="center"><em>1-Đồng chí Đỗ Văn Chiến, Ủy viên Bộ Chính trị, Phó Chủ tịch Thường trực Quốc hội, thăm, chúc mừng Giáng sinh tại Tòa Tổng Giám mục TPHCM.jpg</em></p>
-
-﻿党中央政治局委员、国会常务副主席杜文战在胡志明市总主教座堂走访并祝贺圣诞节。图：越勇
-
-杜文战同志代表党、国家、越南祖国阵线和胡志明市领导，向若瑟·阮能总主教以及胡志明市总教区全体主教、神父、修士、修女和广大天主教同胞致以亲切问候，祝愿大家度过一个平安、幸福的2026年圣诞佳节。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-hoi-chuc-mung-giang-sinh-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-7859-1016.jpg&q=75"></div><p align="center"><em>2-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM thăm hỏi, chúc mừng Giáng sinh các vị chức sắc thuộc Tổng Giáo phận TPHCM.jpg</em></p>
-
-﻿党、国家、越南祖国阵线及胡志明市代表团向胡志明市总教区各位神职人士致以圣诞问候与祝福。图：越勇
-
-国会常务副主席杜文战高度评价各位神职人士和天主教同胞在践行“益于道法、利于人世”生活方针方面作出的务实贡献，积极与各级政府和越南祖国阵线携手推进社会民生保障工作。
-
-这种仁爱博爱精神通过关爱贫困群体、帮助困难家庭等诸多具体行动得到了生动体现。
-
-迈向2027年新年，杜文战同志希望各位神职人士及修道人士继续动员广大天主教同胞同心协力，与全国人民一道推动国家可持续发展，为家家户户、人人带来温饱幸福的生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-chup-anh-luu-niem-cung-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-1798-4810.jpg&q=75"></div><p align="center"><em>3-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM chụp ảnh lưu niệm cùng các vị chức sắc thuộc ﻿Tổng Giáo phận TPHCM.jpg</em></p>
-
-﻿党、国家、越南祖国阵线及胡志明市代表团与胡志明市总教区神职人士合影留念。图：越勇
-
-若瑟·阮能总主教对党、国家、越南祖国阵线及胡志明市领导长期以来给予天主教同胞的关怀表示衷心感谢，并对过去一年国家在社经发展等方面取得的显着成就，以及越南在国际舞台上的地位和威望日益提升深感振奋。
-
-若瑟·阮能总主教肯定，越南天主教同胞始终努力做遵纪守法的好公民，积极为社会发展贡献力量，并携手保护共同的生态环境。
-
-標籤：胡志明市、胡志明市总教区神职人士、若瑟·阮能总主教、天主教同胞、杜文战、国会常务副主席、阮光德、阮怀英、武文明、2026年圣诞节暨2027年元旦
+標籤：越南、中国全国政协主席、王沪宁、越南祖国阵线中央委员会主席、裴氏明怀、中国、越中关系、越南祖国阵线、越中旅游合作年（2026—2027年）、越中全面战略合作伙伴关系
 
 
 ---
@@ -2470,6 +2462,80 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 胡志明市少年儿童建言心理健康关爱举措
+
+*2026-12-20 20:30｜锦雪*
+
+12月20日，共青团胡志明市市委与市少先队委员会在胡志明市法律大学以“城市少儿呼唤情感之名”为主题举办了胡志明市少儿委员会第十八次会议。斯次会议吸引了131名少儿代表参加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-ky-hop-lan-thu-18-hoi-dong-tre-em-tphcm-dien-ra-ngay-20-12-8589-7402.jpg&q=75"></div><p align="center"><em>胡志明市少儿委员会第十八次会议于12月20日举行。图：锦雪</em></p>
+
+会上，少儿代表们围绕议题展开热烈交流，并从儿童自身的视角提出了多项心理健康关爱解决方案。
+
+平兴乡平兴小学校五年级第10班学生阮邓登名建议，本市应在居民区投资建设更多免费的文化和体育活动场所；同时进一步完善少年宫体系，开设丰富多彩的兴趣社团、特长培训班及文化艺术活动，让少年儿童有更多机会参与集体生活、交流互动并与伙伴建立联系。
+
+平盛坊黎文八初学校八年级第6班学生黎黄芳玲希望进一步加强家庭与学校在学生关爱与教育方面的协同配合。她还建议搭建名为“倾听情绪——倾听自己”的在线信息平台，帮助孩子们主动学习相关知识，分享学习与生活中的困惑与烦恼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-em-nguyen-dang-dang-danh-thao-luan-tai-ky-hop-2724-7947.jpg&q=75"></div><p align="center"><em>1-Em Nguyễn Đặng Đăng Danh thảo luận tại kỳ họp.jpg</em></p>
+
+﻿阮邓登名同学在会上参与讨论。图：锦雪
+
+该信息平台可定期发布关于情绪识别与心理健康护理技巧的内容，设置互动游戏，并由心理专家主持开设“青少年问题解答”专栏。
+
+共青团胡志明市市委副书记、市少先队委员会主席郑氏贤珍表示，斯次会议收集到的各项意见和建议将进行系统汇总，并递交各相关职能机关研究、审议和落实。
+
+胡志明市少儿委员会第十八次会议进一步彰显了共青团组织在代表少年儿童心声、关爱保护儿童权益以及推动儿童参与相关事务方面的重要作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-chu-tich-hoi-dong-doi-tphcm-trinh-thi-hien-tran-phat-bieu-tai-ky-hop-8872-9096.jpg&q=75"></div><p align="center"><em>2-Chủ tịch Hội đồng Đội TPHCM Trịnh Thị Hiền Trân phát biểu tại kỳ họp.jpg</em></p>
+
+﻿胡志明市少先队委员会主席郑氏贤珍在会上发言。图：锦雪
+
+自2017年起，胡志明市成为全国首批试行推行“少儿委员会”模式的省市之一，并坚持定期召开会议。历经多次会议实践，该模式已逐步成为连接少年儿童与各级领导以及承担儿童保护、关爱和教育职责的机关组织之间的重要桥梁。
+
+標籤：胡志明市、胡志明市少先队委员会、郑氏贤珍、少儿委员会、共青团胡志明市市委、胡志明市少儿委员会第十八次会议、平盛坊、黎文八初学校、平兴乡、平兴小学校
+
+
+---
+### 国会常务副主席杜文战走访慰问胡志明市教区总主教座堂
+
+*2026-12-20 19:47｜意玲*
+
+12月20日下午，值2026年圣诞节暨2027年元旦即将来临之际，由党中央政治局委员、国会常务副主席杜文战率领的党、国家、越南祖国阵线及胡志明市代表团已前往胡志明市教区总主教座堂走访慰问并致以节日祝贺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-doan-dai-bieu-cua-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-toa-tong-giam-muc-tphcm-7246-6224.jpg&q=75"></div><p align="center"><em>党、国家、越南祖国阵线及胡志明市代表团走访慰问胡志明市教区总主教座堂。图：越勇</em></p>
+
+随团参加慰问的有：党中央委员、中央民运、阵线和各团体党委副书记阮光德；党中央委员、民族与宗教部常务副部长阮怀英；党中央委员、胡志明市市委副书记、市人民议会主席武文明。
+
+越南主教团主席、胡志明市总教区总主教若瑟·阮能以及胡志明市总教区各位神职人士热情接待代表团一行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-dong-chi-do-van-chien-uy-vien-bo-chinh-tri-pho-chu-tich-thuong-truc-quoc-hoi-tham-chuc-mung-giang-sinh-tai-toa-tong-giam-muc-tphcm-2340-951.jpg&q=75"></div><p align="center"><em>1-Đồng chí Đỗ Văn Chiến, Ủy viên Bộ Chính trị, Phó Chủ tịch Thường trực Quốc hội, thăm, chúc mừng Giáng sinh tại Tòa Tổng Giám mục TPHCM.jpg</em></p>
+
+﻿党中央政治局委员、国会常务副主席杜文战在胡志明市总主教座堂走访并祝贺圣诞节。图：越勇
+
+杜文战同志代表党、国家、越南祖国阵线和胡志明市领导，向若瑟·阮能总主教以及胡志明市总教区全体主教、神父、修士、修女和广大天主教同胞致以亲切问候，祝愿大家度过一个平安、幸福的2026年圣诞佳节。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-hoi-chuc-mung-giang-sinh-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-7859-1016.jpg&q=75"></div><p align="center"><em>2-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM thăm hỏi, chúc mừng Giáng sinh các vị chức sắc thuộc Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团向胡志明市总教区各位神职人士致以圣诞问候与祝福。图：越勇
+
+国会常务副主席杜文战高度评价各位神职人士和天主教同胞在践行“益于道法、利于人世”生活方针方面作出的务实贡献，积极与各级政府和越南祖国阵线携手推进社会民生保障工作。
+
+这种仁爱博爱精神通过关爱贫困群体、帮助困难家庭等诸多具体行动得到了生动体现。
+
+迈向2027年新年，杜文战同志希望各位神职人士及修道人士继续动员广大天主教同胞同心协力，与全国人民一道推动国家可持续发展，为家家户户、人人带来温饱幸福的生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F3-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-chup-anh-luu-niem-cung-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-1798-4810.jpg&q=75"></div><p align="center"><em>3-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM chụp ảnh lưu niệm cùng các vị chức sắc thuộc ﻿Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团与胡志明市总教区神职人士合影留念。图：越勇
+
+若瑟·阮能总主教对党、国家、越南祖国阵线及胡志明市领导长期以来给予天主教同胞的关怀表示衷心感谢，并对过去一年国家在社经发展等方面取得的显着成就，以及越南在国际舞台上的地位和威望日益提升深感振奋。
+
+若瑟·阮能总主教肯定，越南天主教同胞始终努力做遵纪守法的好公民，积极为社会发展贡献力量，并携手保护共同的生态环境。
+
+標籤：胡志明市、胡志明市总教区神职人士、若瑟·阮能总主教、天主教同胞、杜文战、国会常务副主席、阮光德、阮怀英、武文明、2026年圣诞节暨2027年元旦
+
+
+---
 ### 自12月20日晚起 南部地区夜间及清晨转为微凉
 
 *2026-12-20 17:20｜福厚*
@@ -2717,49 +2783,3 @@ quangcaohoavan09@gmail.com;
 此次会议在国际移民日（12月18日）之际举行，聚焦移民的愿望、能力及其对家庭、社区和社会作出的贡献，体现《GCM契约》以人为本的原则。
 
 標籤：国际移民、全球契约、越南外交部、国际移民组织、德国国际合作机构、欧盟、人工智能、人口结构、社会治安秩序、合法权益
-
-
----
-### 政府总理关于2027年丁未年春节前加强消防工作
-
-*2026-12-19 20:03｜林原*
-
-12月19日下午，政府常务副总理范家足签署政府总理关于芹苴市忠一坊盛利地区发生的民宅火灾《电文》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2Fanh-man-hinh-2026-12-19-luc-173201-8589-1248-9774-9064.png&q=75"></div><p align="center"><em>12月19日，芹苴市火灾现场。图：嘉慧</em></p>
-
-政府总理在《电文》中向遇难者家属表示深切慰问和哀悼；要求芹苴市人委会指导开展慰问和援助工作，为遇难者家属早日稳定生活创造一切有利条件；指导抓紧调动力量和设备搜寻遇难者，调查火灾原因，查明相关组织和个人的责任，并依法严肃处理违规行为（如有）。
-
-政府总理要求，从即日起至2027年丁未年春节，公安部主持，并与各部委、部门和地方配合，继续严格落实党中央书记处、政府和政府总理关于消防与救援工作的各项规定与指导；加强法律和技能的宣传、普及与教育，同时开展防火防爆工作的检查和指引，尤其是在生产经营单位、仓库，以及服务于商业活动的货物集结和存放地点。
-
-此外，要立即克服主观、疏忽、轻视消防安全规定、不预见火灾爆炸造成的严重后果的状况；对造成严重后果的违规行为严肃处理。
-
-此前，12月19日凌晨0时30分左右，芹苴市忠一坊盛利地区发生民房火灾。火灾造成严重后果，导致多人死亡。
-
-標籤：民宅火灾、消防工作、救援工作、遇难者家属、消防安全、防火防爆、法律规定
-
-
----
-### 成功救活一名因绳圈缠颈导致窒息的男童
-
-*2026-12-19 18:30｜玉威*
-
-乂安省边防部队指挥处12月19日表示，该单位军医力量及时急救，成功救回一名因绳圈缠颈导致窒息的男童G.Ng.M.（9岁，寓居乂安省知礼乡怀赛村）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825361-3234326977340521281-3234326977340521281-a8ed6aec326de9701138e3f191f44a65-26-2799-4646-7325.jpg&q=75"></div><p align="center"><em>乂安省边防部队军医力量抢救男童。图：英柏</em></p>
-
-此前，男童M.在家门口玩耍挂钥匙的绳子时，不慎被绳圈缠住颈部。家人发现后，迅速解开绳子，并联系在附近值守的边防军医力量求助。
-
-闻讯后，正在芒隆（Mường Lống）工作组执行增援任务的知礼边防哨所军医黎文龙中校立即通过电话指引家属实施初步急救，并与一名干部一同赶到现场。两名干部冒着雨天路滑，翻越10多公里山路，30多分钟后抵达男童家中。
-
-此时，男童M.已全身青紫，失去反射，没有明显的呼吸迹象。黎文龙中校迅速采取复苏急救措施，同时劝说家属停止祭拜仪式，不要点火、喷洒燃油，并保持空间通风，以便集中施救。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756-1044-2756.jpg&q=75"></div><p align="center"><em>1797668825348-3234326977340521281-3234326977340521281-c772f39635d94efcd2f95892add48689-2328-9756.jpg</em></p>
-
-门锁绳索导致男童M.的脖子被缠住，引发窒息。图：英柏
-
-经过50多分钟的急救，男童M.恢复心跳，出现肌肉收缩反射，有了呼吸，肤色逐渐红润。
-
-随后，边防干部与家属骑摩托车，带着孩子穿越30多公里山林道路，前往与救护车约定的地点，再将其转送至上线医疗单位继续观察和治疗。
-
-標籤：乂安省、边防部队、军医力量、男童、窒息、绳圈、急救、边防哨所、初步急救、复苏急救措施

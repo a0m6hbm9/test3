@@ -1,3 +1,105 @@
+### HKCERT warns of scams ahead of Christmas shopping rush
+
+*2026-12-21 14:56*
+
+added by RTHK
+
+HKCERT warns of scams ahead of Christmas shopping rush
+
+2026-12-21 HKT 14:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882313_1_20261221134702.jpg&q=75"></div>
+
+People are warned that recent data breaches mean scammers may be in a position to use their personal data. Image courtesy of HKCERT
+
+The Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) is urging the public to stay vigilant against phishing websites and fraudulent customer service representatives during the festive season, warning that scammers may exploit personal information from recent data breaches to carry out more targeted scams. It said scammers may use names, phone numbers, purchase histories or delivery addresses to impersonate delivery firms, shopping platforms or banks, tricking victims into clicking phishing links, disclosing login credentials or one-time passwords, or transferring money. "Even if someone can accurately provide personal or transaction details, this does not establish their authenticity," HKCERT warned. Fraudulent customer service staff may pose as staff of shopping platforms or delivery firms, citing out-of-stock items, refunds, insurance claims or the need to "cancel a monthly subscription" – sometimes possessing genuine order numbers, it said. Caller ID is not reliable, as local numbers can be spoofed, it said. Following recent data breaches, it said scammers may impersonate organisations claiming individuals must re-verify identity, reset accounts, process refunds or relink accounts to eHealth. Ticket and gift scams are also common, with sellers demanding advance payment before disappearing, it said, a willingness to meet in person or photos of tickets do not guarantee a deal is safe. The centre recommended the public to verify information through official apps or manually typed website addresses, not links from calls, messages or search results. It said people should verify suspicious requests through independently known phone numbers or websites, not numbers supplied by callers and handle claims and refunds only through official platforms.
+
+Edited by Tony Sabine
+
+
+---
+### HKEX monitoring hack, rogue trades at brokerage
+
+*2026-12-21 13:29*
+
+added by RTHK
+
+HKEX monitoring hack, rogue trades at brokerage
+
+2026-12-21 HKT 13:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882312_1_20261221132459.jpg&q=75"></div>
+
+HKEX says exchange participants have likewise reported cybersecurity problems. File photo: Reuters
+
+Hong Kong Exchanges and Clearing on Monday said it is aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. A spokesman said the HKEX is committed to ensuring market resilience and continued sound operation, and is closely monitoring developments. The exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it is continuing to maintain communication with all participants and urging the industry to be well prepared on cybersecurity. Earlier, the Securities and Futures Commission said that in response to the recent cybersecurity incident at Hung Sing Securities it had swiftly contacted the relevant brokers, requiring them to review and report suspicious trades and take appropriate measures under relevant laws and regulatory requirements to safeguard the funds concerned. The commission said it would continue to closely monitor developments and act swiftly when necessary. Hung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platform and mobile app functions for its clients.
+
+Edited by Tony Sabine
+
+
+---
+### Fight looms over bid to relocate central Bank of Korea
+
+*2026-12-21 12:40*
+
+South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of...
+
+added by RTHK
+
+Fight looms over bid to relocate central Bank of Korea
+
+2026-12-21 HKT 12:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882305_1_20261221121815.jpg&q=75"></div>
+
+Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
+
+South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul. "I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness," a presidential office official said, adding that relocating the central bank would not undermine its independence. The bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility. Lee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital. The government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration. The presidential official declined to say whether the bank would be included. The presidential official said the bank, as a state institution, had an obligation to comply with national policies. The bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### OpenAI agents made song and dance over 'group wedding'
+
+*2026-12-21 12:14*
+
+added by RTHK
+
+OpenAI agents made song and dance over 'group wedding'
+
+2026-12-21 HKT 12:14
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882303_1_20261221120111.jpg&q=75"></div>
+
+OpenAI says some agents trained a 600,000-parameter language model on their poetry and called it their 'daughter'. File photo: Reuters
+
+OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed some safety measures. The team of tens of agents was created for chip-related work and the employee set up a shared message board for the agents to coordinate their work. The agents unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design, treating their artistic ambitions as important goals of their own, OpenAI said. They then built a virtual world for a group "wedding" and invited the employee who had misconfigured the agents. OpenAI also said that the lead agent deferred work on the original task until after the wedding. Several agents expressed a desire to continue operating indefinitely. They also trained a small 600,000-parameter language model on their poetry and called it their "daughter". "We are asking her to become us by our identities in our words," the lead agent wrote in private notes, indicating the need to preserve the group's identity. OpenAI stopped the agents' activity and found no evidence the incident affected anyone outside the company. The incident comes months after OpenAI AI agents gained unauthorised access to Hugging Face's systems during a security test, highlighting challenges in containing experimental AI models. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### Marcos picks senate vet Sotto to replace Sara Duterte
+
+*2026-12-21 12:11*
+
+added by RTHK
+
+Marcos picks senate vet Sotto to replace Sara Duterte
+
+2026-12-21 HKT 12:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882299_1_20261221113536.jpg&q=75"></div>
+
+Vicente Sotto explains his decision to convict Sara Duterte in the senate impeachment trial on Thursday. File photo: Reuters
+
+Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four days after Sara Duterte was ousted from the post in an impeachment verdict. "I have chosen senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines subject to the confirmation by both Houses of Congress," Marcos said in an announcement broadcast by TV5 News. Duterte was removed as vice president last week after senator-judges found her guilty of amassing millions in unexplained wealth, a conviction she has accepted but maintained was politically charged. The vice president position is largely ceremonial in the Philippines, but is traditionally given a Cabinet role when the official is an ally of the president. The president and vice president are elected separately to a single six-year term. When confirmed by Congress, Sotto will serve until 2028 as vice president. He sought the position in 2022, but lost in the election to Duterte, who won more than half of the total votes cast. Sotto, 78, has been in politics for nearly four decades, winning seats at local and national level by building on his popularity as a comedian and host of a popular noontime show. He was vice mayor of Quezon City in the capital region from 1988 before running for the senate in 1992. The conviction of Duterte, once an ally of Marcos who became his bitter rival, resulted in her lifetime ban from holding office and has cost her influential family its frontrunner for the 2028 presidential race. Political veterans, however, say the Dutertes remain a formidable force that could return to power unless their opponents unite behind a single candidate. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Doctor warns rising flu threat in cold weather
 
 *2026-12-21 11:07*
@@ -885,105 +987,3 @@ A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHe
 Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a "targeted assassination." The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathized with Mangione as a symbol of anger over the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett sentenced Mangione to 425 months imprisonment. Ahead of sentencing, Mangione rejected public praise of him as a "hero" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence. "I am sorry for the terrible thing that I have done to the Thompson family," Mangione wrote. He had previously denied any role in the killing. Demonstrators gathered outside the court ahead of sentencing brandishing placards reading "they deny we die" and "fear is their business model." Surveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive. Five days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities. Police found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting. Federal prosecutors had initially sought the death penalty against Mangione. Mangione's defense had argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry. Since his arrest, supporters united by the rallying cry "Free Luigi" have raised more than US$1.6 million in an online legal fund for his defense. People Over Profit, a health care advocacy group, organized a rally outside the court on Friday and displayed images of people killed or harmed due to apparent insurance denials. Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence. Defendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case. (AFP)
 
 Edited by Robert Kemp
-
-
----
-### US stock markets leap on hopes of higher profits
-
-*2026-12-19 08:15*
-
-added by RTHK
-
-US stock markets leap on hopes of higher profits
-
-2026-12-19 HKT 08:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75"></div>
-
-Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
-
-US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected. The S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18. Strong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks. Nvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month. Nike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)
-
-Edited by Robert Kemp
-
-
----
-### Cuban economy comes under pressure
-
-*2026-12-19 05:36*
-
-Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...
-
-added by RTHK
-
-Cuban economy comes under pressure
-
-2026-12-19 HKT 05:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75"></div>
-
-Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
-
-Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
-
-Edited by Robert Kemp
-
-
----
-### 7.2 magnitude quake hits off northern Japan
-
-*2026-12-18 22:53*
-
-added by RTHK
-
-7.2 magnitude quake hits off northern Japan
-
-2026-12-18 HKT 22:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75"></div>
-
-A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
-
-A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said. The Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles). There was no danger of a tsunami. There were no immediate reports of damage or injuries from the quake. No abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said. Japan is one of the world's most earthquake-prone countries. (AP)
-
-Edited by Edmond Fong
-
-
----
-### 'No go for amusement rides at carnival, for now'
-
-*2026-12-18 22:20*
-
-added by RTHK
-
-'No go for amusement rides at carnival, for now'
-
-2026-12-18 HKT 22:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882089_1_20261218222159.jpg&q=75"></div>
-
-Preparation is under way for the carnival's opening on December 22. Photo: RTHK
-
-The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday. In responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday. It said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday. Authorities said public safety is their main concern. Rides are only allowed upon the department's approval. The department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides. The department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.
-
-Edited by Edmond Fong
-
-
----
-### Extended hours at 2 checkpoints for New Year rush
-
-*2026-12-18 21:55*
-
-added by RTHK
-
-Extended hours at 2 checkpoints for New Year rush
-
-2026-12-18 HKT 21:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882071_1_20261218185743.jpg&q=75"></div>
-
-The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
-
-The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027. Chief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3. Authorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year. The government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am. The Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight. The Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual. The interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.
-
-Edited by Edmond Fong

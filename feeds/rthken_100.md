@@ -1,3 +1,105 @@
+### HKCERT warns of scams ahead of Christmas shopping rush
+
+*2026-12-21 14:56*
+
+added by RTHK
+
+HKCERT warns of scams ahead of Christmas shopping rush
+
+2026-12-21 HKT 14:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882313_1_20261221134702.jpg&q=75"></div>
+
+People are warned that recent data breaches mean scammers may be in a position to use their personal data. Image courtesy of HKCERT
+
+The Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) is urging the public to stay vigilant against phishing websites and fraudulent customer service representatives during the festive season, warning that scammers may exploit personal information from recent data breaches to carry out more targeted scams. It said scammers may use names, phone numbers, purchase histories or delivery addresses to impersonate delivery firms, shopping platforms or banks, tricking victims into clicking phishing links, disclosing login credentials or one-time passwords, or transferring money. "Even if someone can accurately provide personal or transaction details, this does not establish their authenticity," HKCERT warned. Fraudulent customer service staff may pose as staff of shopping platforms or delivery firms, citing out-of-stock items, refunds, insurance claims or the need to "cancel a monthly subscription" – sometimes possessing genuine order numbers, it said. Caller ID is not reliable, as local numbers can be spoofed, it said. Following recent data breaches, it said scammers may impersonate organisations claiming individuals must re-verify identity, reset accounts, process refunds or relink accounts to eHealth. Ticket and gift scams are also common, with sellers demanding advance payment before disappearing, it said, a willingness to meet in person or photos of tickets do not guarantee a deal is safe. The centre recommended the public to verify information through official apps or manually typed website addresses, not links from calls, messages or search results. It said people should verify suspicious requests through independently known phone numbers or websites, not numbers supplied by callers and handle claims and refunds only through official platforms.
+
+Edited by Tony Sabine
+
+
+---
+### HKEX monitoring hack, rogue trades at brokerage
+
+*2026-12-21 13:29*
+
+added by RTHK
+
+HKEX monitoring hack, rogue trades at brokerage
+
+2026-12-21 HKT 13:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882312_1_20261221132459.jpg&q=75"></div>
+
+HKEX says exchange participants have likewise reported cybersecurity problems. File photo: Reuters
+
+Hong Kong Exchanges and Clearing on Monday said it is aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. A spokesman said the HKEX is committed to ensuring market resilience and continued sound operation, and is closely monitoring developments. The exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it is continuing to maintain communication with all participants and urging the industry to be well prepared on cybersecurity. Earlier, the Securities and Futures Commission said that in response to the recent cybersecurity incident at Hung Sing Securities it had swiftly contacted the relevant brokers, requiring them to review and report suspicious trades and take appropriate measures under relevant laws and regulatory requirements to safeguard the funds concerned. The commission said it would continue to closely monitor developments and act swiftly when necessary. Hung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platform and mobile app functions for its clients.
+
+Edited by Tony Sabine
+
+
+---
+### Fight looms over bid to relocate central Bank of Korea
+
+*2026-12-21 12:40*
+
+South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of...
+
+added by RTHK
+
+Fight looms over bid to relocate central Bank of Korea
+
+2026-12-21 HKT 12:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882305_1_20261221121815.jpg&q=75"></div>
+
+Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
+
+South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul. "I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness," a presidential office official said, adding that relocating the central bank would not undermine its independence. The bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility. Lee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital. The government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration. The presidential official declined to say whether the bank would be included. The presidential official said the bank, as a state institution, had an obligation to comply with national policies. The bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### OpenAI agents made song and dance over 'group wedding'
+
+*2026-12-21 12:14*
+
+added by RTHK
+
+OpenAI agents made song and dance over 'group wedding'
+
+2026-12-21 HKT 12:14
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882303_1_20261221120111.jpg&q=75"></div>
+
+OpenAI says some agents trained a 600,000-parameter language model on their poetry and called it their 'daughter'. File photo: Reuters
+
+OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed some safety measures. The team of tens of agents was created for chip-related work and the employee set up a shared message board for the agents to coordinate their work. The agents unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design, treating their artistic ambitions as important goals of their own, OpenAI said. They then built a virtual world for a group "wedding" and invited the employee who had misconfigured the agents. OpenAI also said that the lead agent deferred work on the original task until after the wedding. Several agents expressed a desire to continue operating indefinitely. They also trained a small 600,000-parameter language model on their poetry and called it their "daughter". "We are asking her to become us by our identities in our words," the lead agent wrote in private notes, indicating the need to preserve the group's identity. OpenAI stopped the agents' activity and found no evidence the incident affected anyone outside the company. The incident comes months after OpenAI AI agents gained unauthorised access to Hugging Face's systems during a security test, highlighting challenges in containing experimental AI models. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### Marcos picks senate vet Sotto to replace Sara Duterte
+
+*2026-12-21 12:11*
+
+added by RTHK
+
+Marcos picks senate vet Sotto to replace Sara Duterte
+
+2026-12-21 HKT 12:11
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882299_1_20261221113536.jpg&q=75"></div>
+
+Vicente Sotto explains his decision to convict Sara Duterte in the senate impeachment trial on Thursday. File photo: Reuters
+
+Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four days after Sara Duterte was ousted from the post in an impeachment verdict. "I have chosen senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines subject to the confirmation by both Houses of Congress," Marcos said in an announcement broadcast by TV5 News. Duterte was removed as vice president last week after senator-judges found her guilty of amassing millions in unexplained wealth, a conviction she has accepted but maintained was politically charged. The vice president position is largely ceremonial in the Philippines, but is traditionally given a Cabinet role when the official is an ally of the president. The president and vice president are elected separately to a single six-year term. When confirmed by Congress, Sotto will serve until 2028 as vice president. He sought the position in 2022, but lost in the election to Duterte, who won more than half of the total votes cast. Sotto, 78, has been in politics for nearly four decades, winning seats at local and national level by building on his popularity as a comedian and host of a popular noontime show. He was vice mayor of Quezon City in the capital region from 1988 before running for the senate in 1992. The conviction of Duterte, once an ally of Marcos who became his bitter rival, resulted in her lifetime ban from holding office and has cost her influential family its frontrunner for the 2028 presidential race. Political veterans, however, say the Dutertes remain a formidable force that could return to power unless their opponents unite behind a single candidate. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Doctor warns rising flu threat in cold weather
 
 *2026-12-21 11:07*
@@ -1887,91 +1989,3 @@ IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon 
 American YouTube star and streamer IShowSpeed is expected to return to Hong Kong as part of his second Asian tour, with the Tourism Board confirming that it is aware of the visit. Darren Watkins Jr, known online as IShowSpeed, has more than 63 million YouTube subscribers. He released a trailer on December 4 announcing his return to Asia, following his previous tour last year. His second Asian tour began on December 7 and takes him to 13 countries and regions, including China, Singapore, Japan and South Korea. A livestream is scheduled to begin at noon on Friday, and media reports say he is expected to visit Hong Kong that day. His recent YouTube livestream showed that the 21-year-old is currently in Chongqing. Responding to media enquiries, the Tourism Board said it is aware that IShowSpeed will visit Hong Kong to film a programme. At the request of the Youtuber's production team, the board helped contact the operators of the relevant filming locations to facilitate filming-permit applications and discussions on venue arrangements. It also provided suggestions and information on how the programme could showcase the SAR’s unique features. The board stressed, however, that the production team decides the final content of the programme. During his first visit in April 2025, IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon, visiting spots including Ocean Park, Temple Street Night Market and the Canal Road Flyover in Wan Chai. The stream drew more than 11 million views. In an interview with Dot Dot News after IShowSpeed’s visit last year, Secretary for Culture, Sports and Tourism Rosanna Law said the online star’s livestream was an excellent promotional opportunity for Hong Kong. She said his content showcased the city as a safe, engaging and open destination. Law noted that IShowSpeed had arranged his own itinerary and argued that, because his appeal lies in his enthusiasm and improvisation, excessive official intervention could strip his content of its distinctive style. That unscripted charm, she had said, generates free exposure that traditional travel advertisements struggle to replicate. _____________________________
 
 Last updated: 2026-12-17 HKT 16:10
-
-
----
-### AI welfare push to comply with privacy laws: Chris Sun
-
-*2026-12-17 14:47*
-
-added by RTHK
-
-AI welfare push to comply with privacy laws: Chris Sun
-
-2026-12-17 HKT 14:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881877_1_20261217144717.jpg&q=75"></div>
-
-Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK
-
-The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence in social welfare services comply with data-privacy laws, Secretary for Labour and Welfare Chris Sun said on Thursday. The assurance came in line with Chief Executive John Lee's announcement in his Policy Address that the government would allocate HK$300 million to set up an "AI for welfare lab". Proposed applications include speech-to-text transcription and summary generation to help social workers, psychologists and other professionals keep track of service users' case histories. In response to privacy concerns raised in a Legislative Council welfare services panel meeting on Thursday, Sun stressed that organisations would not need to share sensitive information with others. "We can see the technology being used in the business sector and also being tried out in other places," he said. "It removes the need to type everything. Once social workers finish a case, a text version will be automatically generated as they speak. "That's it, and it doesn't involve the transmission of personal data or data used for AI training." Sun said AI would significantly speed up workflows and boost efficiency for social workers and other such professionals. This, he said, includes minimising the burden of heavy documentation on them and ensuring social workers can stay up to date on the latest circumstances of service users who may change addresses frequently. Sun stressed that officials would continue to consult the sector to identify right-use cases.
-
-
----
-### Trump vetoes bill ordering more Epstein file releases
-
-*2026-12-17 14:17*
-
-added by RTHK
-
-Trump vetoes bill ordering more Epstein file releases
-
-2026-12-17 HKT 14:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881879_1_20261217135116.jpg&q=75"></div>
-
-Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters
-
-US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate. The clerk for the US House of Representatives "read a veto message from the president regarding HR185 – Epstein Files Transparency Act II," the House Daily Press Gallery said in a post on X. Democratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials. "This guy's all over the Epstein files," she said. Ocasio-Cortez said Trump faced a choice between having to "veto it in front of the entire country" or allowing it to become law without his signature. Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges. The president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business. Despite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January. The legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates. Although millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges. The legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges. The Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities. Republican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it. Massie also said that Congress has time to override a veto before lawmakers adjourn. Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)
-
-
----
-### Travel platforms 'must play gatekeeper over bookings'
-
-*2026-12-17 14:12*
-
-added by RTHK
-
-Travel platforms 'must play gatekeeper over bookings'
-
-2026-12-17 HKT 14:12
-
-Consumer Council's Kenneth Chan speaks to Janice Lo
-
-Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes on to customers on bookings for overseas attractions, transport passes and day tours. The call by the Consumer Council came as complaints reached almost 500 from the start of 2023 to November this year. This included one filed by a customer, Leung, who was initially told by a platform that she would be given a full refund after the attraction passes she purchased were not accepted. However, when she followed up on the refund days later, Leung was only offered a partial one as she had been told that the passes had expired. Another complainant, Ho, turned to the watchdog after he and his friends failed to gain entry to a museum in Pattaya with tickets that a service platform had claimed to be "book now, use today", with staff at the attraction informing them that the tickets were only valid two hours after completion of the purchase. Ho stressed that nowhere was the two-hour restriction specified in the product information and terms of use. Council chief executive Alaina Shum said platform operators act as a channel between consumers and service providers and that they have to shoulder the responsibility of informing customers on a proactive basis of any service changes and updates. They should, she added, also verify information and list out refund policies clearly. "They should always be gatekeepers to try to select those reliable suppliers that could offer trustful services," Shum said. "And platforms should also provide quality customer service to handle enquiries and disputes." Consumers, for their part, must also study the terms and conditions on top of the details of the travel package that they are about to purchase, Shum said. They are also urged to keep relevant communication records as evidence when discussing refunds and compensation with customer services personnel.
-
-
----
-### 700 organisations sign up for free AI security scans
-
-*2026-12-17 12:21*
-
-added by RTHK
-
-700 organisations sign up for free AI security scans
-
-2026-12-17 HKT 12:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881868_1_20261217122112.jpg&q=75"></div>
-
-Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK
-
-About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the launch of the programme this month, the government said. The programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools. Speaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences. "To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions," he said. Authorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill. The contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services. Sun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence. Cola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk. A second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.
-
-
----
-### Telcos reminded to make services more elderly-friendly
-
-*2026-12-17 12:16*
-
-added by RTHK
-
-Telcos reminded to make services more elderly-friendly
-
-2026-12-17 HKT 12:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_3_20261217142159.jpg&q=75"></div>
-
-The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
-
-The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."

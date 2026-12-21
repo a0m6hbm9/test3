@@ -1,3 +1,33 @@
+### Protesters rally against K'gari name change
+
+*2026-12-21 07:13｜Peta Johansen*
+
+Traditional owners will launch a parliamentary petition to demand results of the state government's public consultation on reverting the name K'gari back to Fraser Island (K'gari) are made public.
+
+標籤：State and Territory Government、Indigenous Culture、Indigenous Australians
+
+
+---
+### Aussie young gun makes NBA return after injury layoff
+
+*2026-12-21 06:52*
+
+Coming off the bench for his first NBA game since February, Johnny Furphy helps the Indiana Pacers defeat the Los Angeles Clippers.
+
+標籤：Basketball、Sport
+
+
+---
+### Officer concedes to 'major oversight' at alleged antisemitic incident
+
+*2026-12-21 06:41｜Victoria Pengilley*
+
+Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.
+
+標籤：Courts
+
+
+---
 ### Melbourne childcare centre shut down after child burnt, another fed allergens
 
 *2026-12-21 06:25*
@@ -28,7 +58,7 @@ Victoria's new parliament sat for the first time today as the Coalition pushed a
 
 
 ---
-### Grant scheme under fire as volunteer fire brigades left to drive 'lemons'
+### Shire loses faith in DFES equipment after repeated failures
 
 *2026-12-21 05:32｜Brianna Melville and Kirsty Lichtenstein*
 
@@ -148,7 +178,7 @@ Consumer groups criticise a government decision to delay the introduction of tou
 
 
 ---
-### Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve
+### Government bows to pressure on apprenticeship subsidy for cooks, butchers
 
 *2026-12-21 02:57｜Holly Tregenza*
 
@@ -215,33 +245,3 @@ Spinner Matt Kuhnemann has been added to the ever-growing injury list in Austral
 Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.
 
 標籤：Horse Racing、Harness Racing、Greyhound Racing
-
-
----
-### Roosters captain Tedesco signs contract extension
-
-*2026-12-21 01:13*
-
-Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.
-
-標籤：NRL、Sport、Rugby League
-
-
----
-### Taiwanese lychees could extend summer harvest
-
-*2026-12-21 01:02｜Jessica D'Souza*
-
-Growers say the lychees are easier to open and can extend the season for the fruit.
-
-標籤：Agriculture、Fruit Growing
-
-
----
-### Russia behind Serbia's deadly factory blasts, US intelligence finds
-
-*2026-12-21 00:58*
-
-A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.
-
-標籤：World Politics、Explosions

@@ -126,6 +126,16 @@
 
 
 ---
+### 体育赛场上的激烈角逐，我国同胞在国际比赛中的成功
+
+*2026-12-20 09:30｜Sherzod Isayev*
+
+我国各项体育运动的比赛和重要活动仍在继续。塔什干的水球国际锦标赛正激烈进行，而乌尔根奇的手球乌兹别克斯坦锦标赛已结束。此外，在“2026年世界大学生运动会”框架内，街头健身的获胜者已产生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F30%2F14%2F32%2F97oTXlZ0ePLLkpSePd9vflgfobfL71JL_low.jpg&q=75"></div><p align="center"><em>我们的运动员渴望在下一届锦标赛中夺冠</em></p>
+
+
+---
 ### 阿卜杜科迪尔·胡萨诺夫成为“曼城”最快的球员
 
 *2026-12-20 09:14｜Sherzod Isayev*
@@ -247,16 +257,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F09%2F26%2F13%2F00%2Fb9xCRuycTKSEfCd40kyuSipqDtxdGeqM_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统支持“比亚迪”公司在我国全面启动汽车生产的计划
-
-
----
-### 英国将对在线平台提出新要求
-
-*2026-12-16 22:45｜Sherzod Isayev*
-
-英国将对“Netflix”、“Amazon Prime Video”和“Disney+”等大型在线平台实施新规。根据2027年12月生效的决定，相关服务必须保护观众免受有害和侮辱性内容的影响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2F8219f51584c1089dda72d09639f07815_low.webp&q=75"></div><p align="center"><em>英国将禁止16岁以下儿童使用社交网络</em></p>
 
 
 ---

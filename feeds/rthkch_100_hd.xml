@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-21T14:24:00+08:00</updated>
+  <updated>2026-12-21T14:48:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,83 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882318-20261221.htm</id>
+    <title>日股高收1.6%</title>
+    <updated>2026-12-21T14:48:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-21 HKT 14:48
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882318_1_20261221144407.jpg&q=75"/>
+</p>
+<p>日經指數收市報61438點，升956點，升幅1.58%。（交易所圖片）
+</p>
+<p>東京股市造好。日經指數收市報61438點，升956點，升幅1.58%。 編輯：李意琴
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882318-20261221.htm"/>
+    <summary>東京股市造好。日經指數收市報61438點，升956點，升幅1.58%。 編輯：李意琴</summary>
+    <published>2026-12-21T14:48:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882320-20261221.htm</id>
+    <title>韓股收市升近3%</title>
+    <updated>2026-12-21T14:47:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-21 HKT 14:47
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882320_1_20261221144701.jpg&q=75"/>
+</p>
+<p>首爾綜合指數收報5290點，升139點，升幅2.72%。（法新社資料圖片）
+</p>
+<p>韓股高收近3%。 首爾綜合指數收報5290點，升139點，升幅2.72%。 編輯：宋家樑
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882320-20261221.htm"/>
+    <summary>韓股高收近3%。 首爾綜合指數收報5290點，升139點，升幅2.72%。 編輯：宋家樑</summary>
+    <published>2026-12-21T14:47:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882315-20261221.htm</id>
+    <title>金管局成立量子金融專家小組　提升香港金融業量子準備度</title>
+    <updated>2026-12-21T14:38:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>金管局成立量子金融專家小組 提升香港金融業量子準備度
+</p>
+<p>2026-12-21 HKT 14:38
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882315_1_20261221142212.jpg&q=75"/>
+</p>
+<p>金管局成立量子金融專家小組，提升香港金融業量子準備度。（港台圖片）
+</p>
+<p>金管局宣布成立量子金融專家小組，將共同制訂措施，應對量子技術帶來的風險，並發掘量子運算在金融業的實際應用場景，提升香港金融業量子準備度。 專家小組初期工作涵蓋3個範疇，包括就後量子密碼學（PQC）制訂及試行過渡方案，協助金融機構在各項系統及服務中，分階段採用PQC，提升系統的密碼敏捷性，減低更換密碼算法對服務的影響；透過先導計劃，評估量子密鑰分發，能否加強金融通訊保安。衡量成效時，會一併考慮成本及現有網絡所需的改動；因應風險建模、投資組合優化等業務需要，開發及測試量子運算方案。比較量子運算與傳統方法的速度、成本及結果質素。 金管局說，據目前所知，量子電腦尚未能破解現時銀行業廣泛採用的公鑰密碼技術，但更換密碼技術需時。金管局早前公布量子準備度指數，並與香港科技大學共同開發PQC工具包，以評估銀行的準備程度，及協助銀行有序過渡至PQC。 金管局亦宣布為PQC工具包引入開放授權，推動銀行業以外的機構採用工具包。屆時，保險公司、經紀行等非銀行金融機構及服務供應商，以及其他行業機構，都可自由及免費使用、改編及分享工具包，促進更廣泛的應用。 專家小組成員包括金融機構代表，包括證監會、保監局、會財局等，銀行界包括3間發鈔行、政府的數字政策辦公室，學術界包括科大、城大及理工大學教授等，亦有螞蟻科技、香港電訊代表等。 編輯：宋家樑
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882315-20261221.htm"/>
+    <summary>金管局宣布成立量子金融專家小組，將共同制訂措施，應對量子技術帶來的風險，並發掘量子運算在金融業的實際應用場景，提升香港金融業量子準備度。 專家小組初期工作涵蓋3個範疇，包括就後量子密碼學（PQC）制訂及試行過渡方案，協助金融機構在各項系統及...</summary>
+    <published>2026-12-21T14:38:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882317-20261221.htm</id>
+    <title>台股高收近3%</title>
+    <updated>2026-12-21T14:36:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-21 HKT 14:36
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882317_1_20261221143113.jpg&q=75"/>
+</p>
+<p>台灣加權指數收市報39520點，升1083點，升幅2.82%。（港台圖片）
+</p>
+<p>台灣股市上升。 加權指數收市報39520點，升1083點，升幅2.82%。 編輯：李意琴
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882317-20261221.htm"/>
+    <summary>台灣股市上升。 加權指數收市報39520點，升1083點，升幅2.82%。 編輯：李意琴</summary>
+    <published>2026-12-21T14:36:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882316-20261221.htm</id>
     <title>分析指內地加快化債進程　有利銀行資產質量</title>
-    <updated>2026-12-21T14:24:00+08:00</updated>
+    <updated>2026-12-21T06:24:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>分析指內地加快化債進程 有利銀行資產質量
@@ -39,7 +113,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882308-20261221.htm</id>
     <title>鴻昇證券：網絡安全事故涉及未經授權交易　正更換伺服器清除病毒</title>
-    <updated>2026-12-21T13:27:00+08:00</updated>
+    <updated>2026-12-21T05:27:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>鴻昇證券：網絡安全事故涉及未經授權交易 正更換伺服器清除病毒
@@ -59,7 +133,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882311-20261221.htm</id>
     <title>楊何蓓茵：如公務員持續交「輕工紙」部門會考慮是否需轉職或退休</title>
-    <updated>2026-12-21T13:21:00+08:00</updated>
+    <updated>2026-12-21T07:10:53.565750+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p><a href="#" </a> <a href="#" </a>
@@ -77,7 +151,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882310-20261221.htm</id>
     <title>韓方稱近期韓美磋商沒討論駐韓美軍撤減問題</title>
-    <updated>2026-12-21T13:10:00+08:00</updated>
+    <updated>2026-12-21T05:10:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>韓方稱近期韓美磋商沒討論駐韓美軍撤減問題
@@ -97,7 +171,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882309-20261221.htm</id>
     <title>港股下午初段升近1%</title>
-    <updated>2026-12-21T13:10:00+08:00</updated>
+    <updated>2026-12-21T05:10:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-21 HKT 13:10
@@ -115,7 +189,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882307-20261221.htm</id>
     <title>北京中小學明年9月取消送餐　校內設智能飯堂助學生掌握均衡飲食</title>
-    <updated>2026-12-21T12:47:00+08:00</updated>
+    <updated>2026-12-21T04:47:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>北京中小學明年9月取消送餐 校內設智能飯堂助學生掌握均衡飲食
@@ -135,16 +209,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882306-20261221.htm</id>
     <title>甯漢豪：渠務署全數接納審計署建議　致力提升排水設施能力</title>
-    <updated>2026-12-21T12:37:00+08:00</updated>
+    <updated>2026-12-21T07:10:53.565750+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>甯漢豪：渠務署全數接納審計署建議 致力提升排水設施能力
 </p>
 <p>2026-12-21 HKT 12:37
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882306_1_20261221131030.jpg&q=75"/>
-</p>
-<p>甯漢豪表示，近年渠務署致力提升排水設施防洪能力。
 </p>
 <p>發展局局長甯漢豪出席立法會政府帳目委員會公開聆訊渠務署活化和改善河道及明渠的工作，表示審計署長報告書提出各項建議，渠務署全數接納。 甯漢豪表示，近年渠務署致力提升排水設施防洪能力，啟德河的排洪能力已由大約兩年一遇，大幅提升至現時200年一遇的水浸情況也能處理得到，亦獲定位為全港首條「市區綠化河道走廊」，沿河道的6個水質監測點全部達到「良好」或「普通」評級。至於翠屏河，不單提升易行九龍東的連接性，亦為社區提供新特色景點。自2024年底啓用以來，已有超過30項公眾活動於翠屏河舉辦。 這兩項工程的最後結算開支，均低於立法會審批的核准預算。至於是否如期完工，如果以政府當年提交立法會爭取撥款的文件來看，當中翠屏河項目如期完工及投入服務；啟德河項目的工程延遲大約31個月，雖然主體工程稍遲約一年，主要因為工程期間，正如審計報告有記錄，受到天雨影響，以及為提升工程期間的臨時防洪能力進行額外工程，以致需要額外時間。 審計署署長就這兩個河道活化及改善的衡工量值式審計，更微觀地審視渠務署的項目管理、成本控制、前期勘測、設施成效及後續保養，以及工地安全和地區溝通方面等工作。審計署報告提出的意見，可以讓渠務署更好地做好工作，而部分提議對其他工務部門都有很好的提醒作用。渠務署會總結這兩項工程項目的經驗，為現時正在設計和施工階段的同類工程項目提升表現，並向發展局匯報。 編輯：譚佩貞
 </p>]]></content>
@@ -155,7 +227,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882304-20261221.htm</id>
     <title>恒指半日升194點　成交逾998億元</title>
-    <updated>2026-12-21T12:16:00+08:00</updated>
+    <updated>2026-12-21T04:16:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-21 HKT 12:16
@@ -173,7 +245,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882302-20261221.htm</id>
     <title>港交所：有交易所參與者系統出現懷疑未授權交易　已自願暫停交易</title>
-    <updated>2026-12-21T12:04:00+08:00</updated>
+    <updated>2026-12-21T04:04:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>港交所：有交易所參與者系統出現懷疑未授權交易 已自願暫停交易
@@ -193,7 +265,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882300-20261221.htm</id>
     <title>滬股半日升約0.4%　創業板指數升近1.7%</title>
-    <updated>2026-12-21T12:02:00+08:00</updated>
+    <updated>2026-12-21T04:02:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>滬股半日升約0.4% 創業板指數升近1.7%
@@ -1859,81 +1931,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882185-20261220.htm"/>
     <summary>沙特阿拉伯主導的多國聯軍發言人馬利基表示，聯軍打擊了也門胡塞武裝控制的也門拉斯伊薩港，並對三艘向該港口走私關鍵資源的船隻採取了行動。 馬利基說，胡塞武裝走私物資以支持軍事行動，這三艘船違反了聯合國核查和檢查機制，未經許可進入並停留在也門領海...</summary>
     <published>2026-12-20T05:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882184-20261220.htm</id>
-    <title>強烈季候風信號生效　預料本港吹偏北強風</title>
-    <updated>2026-12-21T01:26:43.431320+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-20 HKT 04:52
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882184_1_20261220045255.jpg&q=75"/>
-</p>
-<p align="center"><em>強烈季候風信號生效 預料本港吹偏北強風</em>
-</p>
-<p>強烈季候風信號生效，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。 天文台表示，在凌晨4時30分的過去一小時，長洲錄得的最高持續風速為每小時58公里，最高陣風為每小時89公里。 編輯：許敬軒
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882184-20261220.htm"/>
-    <summary>強烈季候風信號生效，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。 天文台表示，在凌晨4時30分的過去一小時，長洲錄得的最高持續風速為每小時58公里，最高陣風為每小時89公里。 編輯：許敬軒</summary>
-    <published>2026-12-20T04:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882183-20261220.htm</id>
-    <title>內塔尼亞胡呼籲民眾抗衡艾森科特新政府</title>
-    <updated>2026-12-20T07:52:43.018269+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-20 HKT 04:49
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882183_1_20261220044927.jpg&q=75"/>
-</p>
-<p>內塔尼亞胡透過視像向民眾發表講話。（法新社）
-</p>
-<p>以色列特拉維夫有數千名右翼支持者上街，抗議新任總理艾森科特政府，前總理內塔尼亞胡呼籲示威者抗衡新政府。 內塔尼亞胡透過視像向民眾發表講話，強調會在議會、街頭以及每個角落，為身份認同與生存而戰，重申政府的組成不應該包含阿拉伯裔政黨，需要穩固的猶太人多數。 在近期的抗議活動中，部分施襲者攻擊阿拉伯裔的以色列司機與路人。新任公共安全部長戈蘭呼籲民眾透過發聲來表達訴求，但切勿訴諸暴力，認為針對無辜阿拉伯裔民眾的私刑，絕非抗議。 編輯：許敬軒
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882183-20261220.htm"/>
-    <summary>以色列特拉維夫有數千名右翼支持者上街，抗議新任總理艾森科特政府，前總理內塔尼亞胡呼籲示威者抗衡新政府。 內塔尼亞胡透過視像向民眾發表講話，強調會在議會、街頭以及每個角落，為身份認同與生存而戰，重申政府的組成不應該包含阿拉伯裔政黨，需要穩固的...</summary>
-    <published>2026-12-20T04:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882182-20261220.htm</id>
-    <title>王毅：中方始終認為人工智能應當以人為本、向上向善、安全可靠</title>
-    <updated>2026-12-21T01:26:43.431320+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>王毅：中方始終認為人工智能應當以人為本、向上向善、安全可靠
-</p>
-<p>2026-12-20 HKT 04:14
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882182_1_20261220041428.jpg&q=75"/>
-</p>
-<p>王毅在上海出席世界人工智能合作組織理事會全體會議並致辭。（新華社）
-</p>
-<p>中共中央政治局委員、外長王毅表示，世界人工智能合作組織正式投入運作，要讓安全可控成為壓艙石，加強技術監測、風險預警、應急響應，共同構築保障人工智能安全的政策框架和技術護欄，避免無節制的發展和競爭。 王毅出席世界人工智能合作組織理事會全體會議致辭說，當前人工智能發展突飛猛進，技術迭代日新月異，但全球治理碎片化問題仍較突出，各國應當以團結合作姿態，擁抱人工智能帶來的重大機遇，應對人工智能伴生的各種風險。中方始終認為，人工智能應當以人為本、向上向善、普惠包容、安全可靠。 編輯：許敬軒
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882182-20261220.htm"/>
-    <summary>中共中央政治局委員、外長王毅表示，世界人工智能合作組織正式投入運作，要讓安全可控成為壓艙石，加強技術監測、風險預警、應急響應，共同構築保障人工智能安全的政策框架和技術護欄，避免無節制的發展和競爭。 王毅出席世界人工智能合作組織理事會全體會議...</summary>
-    <published>2026-12-20T04:14:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882181-20261220.htm</id>
-    <title>李家超今赴北京向國家領導人述職　匯報香港各方面最新情況</title>
-    <updated>2026-12-21T01:26:43.431320+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>李家超今赴北京向國家領導人述職 匯報香港各方面最新情況
-</p>
-<p>2026-12-20 HKT 03:46
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882181_1_20261220034644.jpg&q=75"/>
-</p>
-<p>習近平去年在中南海會見李家超。（新華社資料圖片）
-</p>
-<p>行政長官李家超今日至星期二前往北京述職，向國家領導人匯報香港各方面最新情況，特首辦主任葉文娟將會隨行。李家超離港期間，由政務司司長陳國基署理行政長官職務。 今次是李家超上任後第五次述職，上次是在去年12月16日，當時國家主席習近平在中南海，聽取李家超對香港形勢和特區政府工作情況的匯報，國務院總理李強等領導人亦有參與會面。 澳門特區政府亦公布，行政長官岑浩輝同樣在今日至星期二到北京述職，向國家領導人匯報過去一年的施政工作和明年施政重點。 編輯：許敬軒
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882181-20261220.htm"/>
-    <summary>行政長官李家超今日至星期二前往北京述職，向國家領導人匯報香港各方面最新情況，特首辦主任葉文娟將會隨行。李家超離港期間，由政務司司長陳國基署理行政長官職務。 今次是李家超上任後第五次述職，上次是在去年12月16日，當時國家主席習近平在中南海，...</summary>
-    <published>2026-12-20T03:46:00+08:00</published>
   </entry>
 </feed>

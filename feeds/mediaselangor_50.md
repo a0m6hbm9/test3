@@ -1,3 +1,171 @@
+### TNG明年起征交易费 民众酝酿转用其他平台
+
+*2026-12-21 07:25｜Nurdini Rosliza*
+
+TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑转用其他免手续费支付平台，忧商家转嫁成本推高物价，TNG Digital坚持如期落实不展延。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F21c6398492477d4f1dc616d70707acb3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3b2e01c95db337c1be50189f46e4debc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4375e33fddc71472322c1e47034ca753.jpg&q=75"></div>
+
+（鹅唛20日讯） 一触即通电子钱包 （TNG eWallet） 将从2027年1月1日起向部分商家征收0.5%交易手续费，引起消费者关注，部分民众已开始考虑转用其他二维码支付平台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fac40665539fe1394571d329e439caafd.jpg&q=75"></div>
+
+32岁的私人界职员阿米拉接受《雪兰莪媒体》访问时指出，市面上有不少提供免手续费交易的数码支付平台，加上担心新收费措施会对商家造成影响，因此让她开始考虑其他支付选择。
+
+“目前有很多数码支付平台都提供免手续费交易，因此，我们可能不再使用TNG eWallet，转而寻找能够提供更多优惠的其他二维码支付平台。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0fb802524801236c0c40cfae2a903cbb.jpg&q=75"></div>
+
+42岁的林嘉伦（译音，Lim Kar Loon）则表示，他没有特别依赖任何一个二维码支付平台，而是根据各个账户的余额，选择适合的支付方式。
+
+“消费者其实有很多选择，我比较喜欢使用马银行二维码（Maybank QR），只有在TNG eWallet账户有多余余额时，才会使用该平台。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1159e7adb3237c7994a39ee741615c80.jpg&q=75"></div>
+
+玛拉工艺大学（UiTM）打巴分校学生伊曼指出，二维码支付方式方便，无须随身携带现金，因此成为他购物时的首选。
+
+“商家和消费者都有其他选择，不一定非要使用TNG。如果商家不想承担手续费，也可以选择其他二维码支付平台。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc5f6e3668f8f9d09db2d042e6667799d.jpg&q=75"></div>
+
+42岁的用户陈美雯（译音，Tan Mei Mun）则担心，商家可能将额外手续费转嫁给消费者，进而推高商品价格。
+
+“我很同情小商家，因为这笔额外收费可能对他们的生意造成一些影响。同时，我也担心商品价格会因此上涨。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F695eee78a5f5487fd719d513f82a52c4.jpg&q=75"></div>
+
+另一方面，1st Cafe业者维多利亚（Victoria Yow，29岁）表示，该店目前仍会继续提供TNG eWallet支付服务，并计划在新收费措施落实一个月后，评估有关措施对交易的影响。
+
+“我比较倾向于使用二维码支付，因为这有助于我们更方便地追踪收款记录及查阅账单。”
+
+尽管面对商家及商业团体可能发起抵制行动，一触即通数字私人有限公司（TNG Digital）坚持从明年1月1日起，向符合条件的商家征收0.5%商家折扣率（MDR）手续费，不会展延落实日期，也无意调低收费。
+
+根据《每日新闻》报道，TNG Digital总执行长倪翔指出，公司过去7年来一直免费提供相关服务，即使再延迟一个月、两个月或半年，也不会带来太大改变。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3f091b97bcc62c11398624c044f185c.jpg&q=75"></div><p align="center"><em>TNG征商家0.5%手续费 林家全促检讨收费机制</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2F248f1a1a5a60330c19c0973a0c6ca5d9.jpg&q=75"></div><p align="center"><em>TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免</em></p>
+
+標籤：TNG eWallet、交易手续费
+
+
+---
+### 3男教师涉性侵儿童及青少年 今面控否认有罪
+
+*2026-12-21 07:17｜马新社*
+
+淡马鲁3名男教师涉嫌性侵数名儿童及青少年在推事庭面控，各面对2至6项控状均否认有罪，法庭批准每项控状4000令吉保释，案件明年2月4日重新过堂。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5854d6da6771eb56715422c24a64c9e5.webp&q=75"></div><p align="center"><em>3男教师涉性侵儿童及青少年 今面控否认有罪</em></p>
+
+（淡马鲁21日讯）彭亨淡马鲁3名男教师涉嫌在1月至7月期间性侵数名儿童及青少年，今日在推事庭面控，惟3人均否认有罪。
+
+3名被告分别为35岁的莫哈末费兹、38岁的陈家发（Tan Kah Fat，音译）及50岁的沙姆鲁尼占。他们各面对2至6项控状，在聆听控状后均否认所有指控。
+
+根据控状，莫哈末费兹被控于去年7月17日至21日期间，在吉道一所学校的课室及图书馆内，猥亵两名分别为9岁及10岁的女童。
+
+沙姆鲁尼占则被控于去年4月29日下午3时，在瓜拉吉劳一所学校性侵两名16岁女学生。
+
+两人的行为抵触2017年儿童性犯罪法令第14（a）条文，并可援引同一法令第16条文提控。
+
+陈家发面对6项控状，包括对一名13岁男少年进行口交，以及在手机内持有儿童性虐待材料。相关行为据称于去年1月至6月期间，发生在瓜拉吉劳一间住家，抵触同一法令第14（a）、14（b）及第10条文。
+
+上述性侵罪名一旦成立，每项可判处最高20年监禁及鞭笞。至于根据第10条文提控的罪名，一旦罪成，可判处最高5年监禁、最高1万令吉罚款，或两者兼施。
+
+法庭批准3名被告以每项控状4000令吉保释，附加条件包括审讯期间不得骚扰受害者及证人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fb71866377a53b95be01c190352d86c1c.png&q=75"></div><p align="center"><em>儿童遭性侵勿因顾及名声噤声 专家：举报才能阻止罪案重演</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>涉残疾女子性侵案 警再捕2缅甸男助查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F12%2F27031d78d28c4d062d8dab5353a5b391.jpg&q=75"></div><p align="center"><em>高庭推翻性侵13岁少女定罪 传教士无罪释放</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F0781a220c989c8d09c3dd74f017c0b0c.png&q=75"></div><p align="center"><em>警方透明专业调查学校刑案 内长：也将援引刑事法典</em></p>
+
+標籤：性侵案、教师、儿童性犯罪法令
+
+
+---
+### TNG征商家0.5%手续费 林家全促检讨收费机制
+
+*2026-12-21 07:10｜雪兰莪媒体团队*
+
+华总总会长林家全针对TNG电子钱包明年1月1日起向商家征收0.5%交易手续费提出3项建议，包括检讨每月4000令吉豁免门槛、提高豁免额度及采取分层收费机制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd3f091b97bcc62c11398624c044f185c.jpg&q=75"></div><p align="center"><em>TNG征商家0.5%手续费 林家全促检讨收费机制</em></p>
+
+（吉隆坡21日讯）针对 一触即通电子钱包 （TNG eWallet）明年1月1日起向商家征收0.5%交易手续费，马来西亚中华大会堂总会（华总）总会长拿督林家全提出3项建议，包括检讨每月4000令吉的手续费豁免门槛，以减轻商家营运负担。
+
+林家全于12月19日受邀出席马来西亚华团总商会联盟（华商联）6周年纪念暨第3届理事就职典礼晚宴，并在会上发表致词。
+
+他指出，针对交易手续费措施，建议检讨现有每月4000令吉的豁免门槛，并明确规定仅对超出门槛的交易额征收手续费。
+
+他认为，一触即通电子钱包也可进一步提高每月手续费豁免额度，以减轻小型及微型商家的营运压力。
+
+此外，他建议根据商家的营业规模、交易量及交易额，采取渐进式或分层收费机制，而非统一征收0.5%手续费。
+
+“我也呼吁政府通过财政部或国家银行，积极关注有关措施的发展，并广泛聆听商家，尤其是小型商家的意见，通过各方协商寻求合理且能够获得各方接受的方案。”
+
+他说，政府应避免商家因承担额外手续费而将增加的营运成本转嫁给消费者，进一步加重物价上涨的压力。
+
+另一方面，他也祝贺由拿督斯里林家仪领导的华商联理事团队成功蝉联，获得会员认同与支持，并肯定华商联凝聚超过70个属会的力量，在团结合作的精神下，共同为国家发展作出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8b880611625f6c7846e0ecf88363423a.jpg&q=75"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdc118fde22d1d7dce0278f10ec715028.jpg&q=75"></div><p align="center"><em>TNG明年起征交易费 民众酝酿转用其他平台</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8badb2edbf72b25f92a8083652077b3e.jpg&q=75"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
+
+標籤：TNG eWallet、交易手续费、华总、林家全
+
+
+---
+### 部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会
+
+*2026-12-21 07:00｜刘淑美*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div><p align="center"><em>部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会</em></p>
+
+（班登21日讯）安邦再也市议员李文彬指出，市议会发现部分工业厂家委任没有合法执照的垃圾承包商处理垃圾，有者甚至涉及非法倾倒，因此希望通过指定承包商制度，加强垃圾管理。
+
+他说，据他了解，部分业者甚至将垃圾带回家丢弃，或倾倒在其他巴刹，在其他地区制造垃圾问题，因此市议会希望通过有关措施加以管控。
+
+“市议会的出发点是好的，可能只是在落实方面仍有改善空间。”
+
+他今日陪同莲花苑区州议员游佳豪在选区派汤圆召开记者会时，这么回应。
+
+游佳豪要求安邦再也市议会（MPAJ）暂缓落实工业区指定垃圾承包商制度，以便与业者进一步探讨更符合实际需求的垃圾处理及收费方案。
+
+他指出，由于部分业者无法与指定承包商就收费及服务安排达成共识，导致营业执照更新手续受阻，因此他已致函安邦再也市议会副主席哈斯鲁尼占，要求暂缓落实有关措施。
+
+同时，李文彬说，目前市议会指定的垃圾承包商约有8家，若业者已有合适的承包商，也可向市议会申请列为指定承包商，惟必须符合相关条件。
+
+此外，他认为，业者与市议会之间可能存在沟通落差，因此安邦再也市议员薇玛菈将于本月28日安排莲花苑州选区内的两个工业区，即班登英达工业区及武吉柏迈工业区，与市议会官员举行对话会，让业者进一步了解相关措施，并反映实际面对的问题。
+
+李文彬补充，若业者处理的仅是生活垃圾或家庭垃圾，也可致函市议会申请处理，当局将派员视察后再作决定。
+
+“如果市议会指定的垃圾承包商在收费方面不愿妥协，厂家和业者可以直接向市议会反映问题。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3f3347f33bc1a361a104fe69691148a7.jpg&q=75"></div><p align="center"><em>工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
+
+標籤：MPAJ、李文彬、垃圾承包商
+
+
+---
 ### 王诗棋雷健强联手设中心 龙溪居民无需再跨区求助
 
 *2026-12-21 06:57｜雪兰莪媒体团队*
@@ -742,48 +910,6 @@ Siti Rohaizah Zainal
 
 
 ---
-### 特拉柏兰岭B11路倒树阻路 雪邦市议会派8人清理
-
-*2026-12-21 04:05｜雪兰莪媒体团队*
-
-蒲种特拉柏兰岭B11路昨日发生大树倒塌事故阻碍交通，雪邦市议会接获投报后派出8名快速行动队成员，出动2辆四驱车及5把油锯到场清理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd02962bf105db2c5b83c955dc6f8b4a2.jpg&q=60"></div><p align="center"><em>特拉柏兰岭B11路倒树阻路 雪邦市议会派8人清理</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff16f477abbe2bb06953f5348d2b5fb75.jpg&q=70"></div>
-
-（莎阿南21日讯）（Putra Perdana）B11路昨日发生大树倒塌事故，阻碍部分路段通行。雪邦市议会（MPSepang）随即派出8名快速行动队（Skuad Pantas）成员到场清理。
-
-当局接获民众投报，指倒树可能危及公路使用者安全后，立即展开清理行动。
-
-雪邦市议会今日在脸书发文指出，行动队共出动2辆Hilux四轮驱动车，并配备5把油锯及1台吹风机，进行锯树及清理工作。
-
-市议会表示，当局迅速采取行动，确保路段恢复畅通，让公路使用者安全通行。
-
-此次行动成功清除了阻碍道路的倒树，降低了公路使用者面临的潜在风险。
-
-雪邦市议会强调，快速行动队时刻保持戒备，随时准备在接获紧急投报后迅速采取行动，以保障公众安全与社区福祉。
-
-雪邦严打非法垃圾倾倒活动 揪14地充公120罗里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3fb526d05521545c9ae83a1a97a8b33c.jpg&q=75"></div>
-
-雪邦市议会联合移民局取缔 查封6无牌商铺捕29非法外劳
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4752b48f7a9badf912e2890a194090da.jpg&q=75"></div>
-
-雪邦市议会本周六展开灭鸦行动 覆盖赛城等10个地区
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F80dc015ca47544c70f6be67e106fc9e8.jpg&q=75"></div>
-
-雪邦市会启动数码平台 助承包商简化工程申请
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2e555b6403dcbf913e028af5ff5e2879.jpg&q=75"></div>
-
-標籤：雪邦市议会、倒树、布特拉柏兰岭
-
-
----
 ### 佐哈里：尚未阅读文告 婉拒评论国阵撤回支持
 
 *2026-12-21 03:58｜马新社*
@@ -859,62 +985,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fceab3bca06e3f56b25e70d0ad91c1e78.jpg&q=75"></div><p align="center"><em>T411巴士与摩托车碰撞 骑士及乘客受伤</em></p>
 
 標籤：兄弟、摩托车、死亡、亚罗牙也警区
-
-
----
-### 《守护粮仓2》稻田再不赚钱也要保留 专家：粮食安全不能妥协
-
-*2026-12-21 03:41｜Amirahwani Rahimi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F90660b9c537a7d917fe1e27cbb216482.jpg&q=75"></div><p align="center"><em>《守护粮仓2》稻田再不赚钱也要保留 专家：粮食安全不能妥协</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F304690c9aa29f4e24225d082475d9cc9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F21217305ff5dbb80159eb1bbf9813d8b.jpg&q=50"></div>
-
-（莎阿南21日讯）尽管工业发展可能带来更高的经济回报，但农业专家强调，我国不应为了追求短期利益，而持续将稻田转换成其他工业用途，以免危及国家 粮食安全 。
-
-马来西亚博特拉大学（UPM）农业学院土地管理系高级讲师达吉星博士指出，农业土地的价值不能单纯以经济收益衡量，更必须考虑国家长期粮食供应的需要。
-
-他接受《雪兰莪媒体》时事访谈节目訪談時表示，随着国家发展步伐加快，土地开发虽然创造更多经济机会，但也必须兼顾粮食生产的重要性。
-
-“我们的稻田不能因为其他工业用途可能带来更高利润，就不断被转换用途。我们必须确保国家粮食安全。”
-
-达吉星指出，稻米是马来西亚人的主要粮食，因此国内稻米生产在国家发展规划中具有不可取代的重要地位。
-
-他说，无论种植稻米是否能够带来丰厚利润，国家都必须确保每年拥有稳定的稻米供应。
-
-“稻米是我们的主食，我们每年都必须有足够供应。不管种植稻米是否赚钱，都必须确保它持续存在。”
-
-他认为，农业土地除了具有经济价值，更承担保障人民基本生活需求的重要责任。
-
-因此，政府及相关单位在推动工业发展与土地开发时，必须谨慎衡量农业土地转换用途可能造成的长期影响。
-
-达吉星警告，粮食供应不足所造成的影响，可能远远超出一般经济活动受干扰的程度，甚至可能引发国家不稳定。
-
-他指出，粮食是人民日常生活不可或缺的基本需求，一旦供应受到严重影响，将直接冲击社会及国家发展。
-
-因此，他强调，国家必须在工业发展与粮食生产之间取得平衡，不能为了经济增长而牺牲人民的基本利益。
-
-他认为，保护稻田及其他粮食生产区，是确保国家长期粮食安全的重要措施。
-
-随着气候变化对农业生产带来更多挑战，维护现有农业土地也显得更加迫切。
-
-除了提升农业生产技术，国家也必须确保粮食生产区不会因过度开发而不断减少。
-
-达吉星强调，经济发展固然重要，但保障人民拥有稳定、充足的粮食供应，同样是国家发展的核心责任。
-
-唯有在推动工业发展的同时，兼顾农业生产及粮食安全，才能确保国家未来持续发展，并让下一代拥有足够的粮食供应。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F48cb5395c8251c1d8fde2978885893a9.jpg&q=75"></div><p align="center"><em>《守护粮仓1》农业不能再靠天吃饭 专家促善用AI应对极端天气</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F65b68a9a31052dd1e3330880407a5ebe.jpg&q=75"></div><p align="center"><em>联合国警告：厄尔尼诺现象加剧非洲和中美洲粮食危机</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F2b6ff2481ce634be2a84382e01b5c9e4.png&q=75"></div><p align="center"><em>学者促检讨稻米价格机制 缓解农耕成本压力保生计</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>政府加强粮水及能源供应保障 安华：做好准备应对地缘政治威胁</em></p>
-
-標籤：粮食安全、农业
 
 
 ---
@@ -1128,113 +1198,101 @@ Siti Rohaizah Zainal
 
 
 ---
-### 马拉松途中突倒地 43岁男子送院不治
+### 特拉柏兰岭B11路倒树阻路 雪邦市议会派8人清理
 
-*2026-12-21 02:44｜雪兰莪媒体团队*
+*2026-12-21 04:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75"></div><p align="center"><em>马拉松途中突倒地 43岁男子送院不治</em></p>
+蒲种特拉柏兰岭B11路昨日发生大树倒塌事故阻碍交通，雪邦市议会接获投报后派出8名快速行动队成员，出动2辆四驱车及5把油锯到场清理。
 
-（怡保21日讯）一名43岁男子今日上午在霹雳州慕亚林县参加马拉松赛事时，突然倒地昏迷，送院后证实不治。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd02962bf105db2c5b83c955dc6f8b4a2.jpg&q=60"></div><p align="center"><em>特拉柏兰岭B11路倒树阻路 雪邦市议会派8人清理</em></p>
 
-慕亚林警区主任卡立莫哈末警监指出，事发于上午7时01分，死者当时正在参与跑步赛事，岂料途中突然倒地。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff16f477abbe2bb06953f5348d2b5fb75.jpg&q=70"></div>
 
-他说，救护车随后将男子送往仕林河医院，惟院方最终证实男子死亡。
+（莎阿南21日讯）（Putra Perdana）B11路昨日发生大树倒塌事故，阻碍部分路段通行。雪邦市议会（MPSepang）随即派出8名快速行动队（Skuad Pantas）成员到场清理。
 
-“仕林河医院法医单位解剖后，未发现任何涉及刑事犯罪的迹象。”
+当局接获民众投报，指倒树可能危及公路使用者安全后，立即展开清理行动。
 
-“不过，死因目前尚未确定，仍须等待实验室完整分析报告出炉。”
+雪邦市议会今日在脸书发文指出，行动队共出动2辆Hilux四轮驱动车，并配备5把油锯及1台吹风机，进行锯树及清理工作。
 
-卡立莫哈末昨晚发文告指出，警方已将案件列为猝死案处理，并将在等待化验结果期间继续展开调查。
+市议会表示，当局迅速采取行动，确保路段恢复畅通，让公路使用者安全通行。
 
-他也提醒公众，在参与考验体能与耐力的体育活动前，应优先关注自身健康与安全，并事先接受健康检查。
+此次行动成功清除了阻碍道路的倒树，降低了公路使用者面临的潜在风险。
 
-另一方面，2026年慕亚林半程马拉松主办单位Absolute Wellness，也通过社交媒体Threads证实这起事件，并对参赛者不幸离世表示哀悼。
+雪邦市议会强调，快速行动队时刻保持戒备，随时准备在接获紧急投报后迅速采取行动，以保障公众安全与社区福祉。
 
-事件在社交媒体引起关注，数名相信曾参与赛事的网民纷纷分享自身经历，并对事件表达担忧。
+雪邦严打非法垃圾倾倒活动 揪14地充公120罗里
 
-其中一名网民在Threads发文声称，死者是在参加10公里组别赛事时，接近跑程中途突然倒地。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3fb526d05521545c9ae83a1a97a8b33c.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>马拉松赛道遭摩托车闯入 2参赛者受伤骑士酒测阳性</em></p>
+雪邦市议会联合移民局取缔 查封6无牌商铺捕29非法外劳
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa223cb90eacd012771feaa2847137a4a.jpg&q=75"></div><p align="center"><em>让路马拉松活动 莎阿南4路段26日暂封</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4752b48f7a9badf912e2890a194090da.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Ff1abd1281f980249ae671a88d328ff2f.jpg&q=75"></div><p align="center"><em>雪州AI黑客松激发创新 88份作品破解民生难题</em></p>
+雪邦市议会本周六展开灭鸦行动 覆盖赛城等10个地区
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F11%2Fbc472cd3ad2fb6887a6587208b45bc33.jpg&q=75"></div><p align="center"><em>金马仑本周六办CULTRA赛 警：多条道路临时关闭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F80dc015ca47544c70f6be67e106fc9e8.jpg&q=75"></div>
 
-標籤：马拉松、猝死、慕亚林警区
+雪邦市会启动数码平台 助承包商简化工程申请
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2e555b6403dcbf913e028af5ff5e2879.jpg&q=75"></div>
 
----
-### 与叔叔河中张网捕鱼 21岁男子被急流冲走身亡
-
-*2026-12-21 02:35｜马新社*
-
-彭亨百乐金马扬沙汀河发生溺毙案，21岁男子法欣慕克里兹与叔叔张网捕鱼时被急流冲走，叔叔自救后救人未果，搜救队寻获其遗体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6fe999534d576a74a87584caa97277d0.jpg&q=75"></div><p align="center"><em>与叔叔河中张网捕鱼 21岁男子被急流冲走身亡</em></p>
-
-（莎阿南21日讯）彭亨州百乐发生一起溺毙案。一名21岁男子于20日下午，在金马扬（Kemayan）Ladang Felda Tembangau 02附近的沙汀河（Sungai Serting）捕鱼时，不幸被急流冲走身亡。
-
-百乐警区主任祖基菲里证实，死者为21岁的法欣慕克里兹。事发时，他与叔叔正在河中张设渔网，不料两人双双被湍急的河水冲走。
-
-祖基菲里在今日发出的文告中指出，死者的叔叔随后成功自救，并尝试救起死者，但因水流过于湍急而未能成功。
-
-他说，搜救队伍于下午5时出动一艘船只展开搜索，并于下午5时55分，在距离死者据报落水地点约4公尺处寻获其遗体。
-
-死者遗体随后被送往百乐医院法医部，以作进一步处理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>华裔男子昨坠河失踪 今证实溺毙</em></p>
-
-与友人结伴出游戏水酿悲剧 41岁电召车司机溺毙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcd8d43c2557e1560c19248e227fb9277.webp&q=50"></div>
-
-疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F80b8b07d730e7dd0f47535bd3567b8cf.webp&q=75"></div><p align="center"><em>怡保九洞峰瀑布山洪 3人获救一女溺毙</em></p>
-
-標籤：溺毙、捕鱼、彭亨
+標籤：雪邦市议会、倒树、布特拉柏兰岭
 
 
 ---
-### 缉毒犬协助侦破186宗毒品案 关税局增购20只加强执法
+### 《守护粮仓2》稻田再不赚钱也要保留 专家：粮食安全不能妥协
 
-*2026-12-21 02:27｜雪兰莪媒体团队*
+*2026-12-21 03:41｜Amirahwani Rahimi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F891df533eb64e96fd3236cf9fea8a1e9.jpg&q=60"></div><p align="center"><em>缉毒犬协助侦破186宗毒品案 关税局增购20只加强执法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F90660b9c537a7d917fe1e27cbb216482.jpg&q=75"></div><p align="center"><em>《守护粮仓2》稻田再不赚钱也要保留 专家：粮食安全不能妥协</em></p>
 
-（吉隆坡21日讯）马来西亚皇家关税局（JKDM）指出，从2025年1月至今年11月，缉毒犬（APD）共协助侦破186宗毒品案件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F304690c9aa29f4e24225d082475d9cc9.jpg&q=75"></div>
 
-关税局昨日发文告指出，其中98宗案件发生于2025年，另88宗则是今年1月至11月期间侦破的案件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F21217305ff5dbb80159eb1bbf9813d8b.jpg&q=50"></div>
 
-文告指出，关税局致力加强缉毒犬的行动能力，以协助打击毒品走私活动。
+（莎阿南21日讯）尽管工业发展可能带来更高的经济回报，但农业专家强调，我国不应为了追求短期利益，而持续将稻田转换成其他工业用途，以免危及国家 粮食安全 。
 
-“截至目前，关税局已展开采购20只缉毒犬的工作，以进一步提升执法能力。”
+马来西亚博特拉大学（UPM）农业学院土地管理系高级讲师达吉星博士指出，农业土地的价值不能单纯以经济收益衡量，更必须考虑国家长期粮食供应的需要。
 
-关税局强调，评估缉毒犬的工作成效，不能单凭侦破案件数量判断，还须综合考量侦测准确率、训练表现、健康状况，以及与训犬员之间的配合程度。
+他接受《雪兰莪媒体》时事访谈节目訪談時表示，随着国家发展步伐加快，土地开发虽然创造更多经济机会，但也必须兼顾粮食生产的重要性。
 
-关税局将持续展开训练、监督及改善工作，确保缉毒犬在综合执法策略中发挥有效作用。
+“我们的稻田不能因为其他工业用途可能带来更高利润，就不断被转换用途。我们必须确保国家粮食安全。”
 
-此前，媒体报道指出，关税局辖下9个执法站的缉毒行动成效受到质疑，原因是当局采购的缉毒犬被指缺乏应有的侦测能力，引发外界关注。
+达吉星指出，稻米是马来西亚人的主要粮食，因此国内稻米生产在国家发展规划中具有不可取代的重要地位。
 
-麻袋印白糖字样内藏走私货 丹关税局3行动起获80.5吨白米
+他说，无论种植稻米是否能够带来丰厚利润，国家都必须确保每年拥有稳定的稻米供应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F3a9e1f8a111453ab2977cf072236cd82.jpg&q=75"></div>
+“稻米是我们的主食，我们每年都必须有足够供应。不管种植稻米是否赚钱，都必须确保它持续存在。”
 
-关税特工队取得233万额外税收 总监：严查货物申报不实货柜
+他认为，农业土地除了具有经济价值，更承担保障人民基本生活需求的重要责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F7c70234a79753cdf3ebf8cd69ddef7f6.jpg&q=75"></div>
+因此，政府及相关单位在推动工业发展与土地开发时，必须谨慎衡量农业土地转换用途可能造成的长期影响。
 
-雪州3地点起获走私烟酒 槟关税局充公310万令吉私货
+达吉星警告，粮食供应不足所造成的影响，可能远远超出一般经济活动受干扰的程度，甚至可能引发国家不稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd54fac91081947ad92862783f0e527e4.png&q=75"></div>
+他指出，粮食是人民日常生活不可或缺的基本需求，一旦供应受到严重影响，将直接冲击社会及国家发展。
 
-雪州关税局破两起走私违规案 充公15辆电动车货柜总值634万
+因此，他强调，国家必须在工业发展与粮食生产之间取得平衡，不能为了经济增长而牺牲人民的基本利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faed19155b1b7c8cf62682ade8c30be3e.webp&q=75"></div>
+他认为，保护稻田及其他粮食生产区，是确保国家长期粮食安全的重要措施。
 
-標籤：关税局、缉毒犬、走私毒品
+随着气候变化对农业生产带来更多挑战，维护现有农业土地也显得更加迫切。
+
+除了提升农业生产技术，国家也必须确保粮食生产区不会因过度开发而不断减少。
+
+达吉星强调，经济发展固然重要，但保障人民拥有稳定、充足的粮食供应，同样是国家发展的核心责任。
+
+唯有在推动工业发展的同时，兼顾农业生产及粮食安全，才能确保国家未来持续发展，并让下一代拥有足够的粮食供应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F48cb5395c8251c1d8fde2978885893a9.jpg&q=75"></div><p align="center"><em>《守护粮仓1》农业不能再靠天吃饭 专家促善用AI应对极端天气</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F65b68a9a31052dd1e3330880407a5ebe.jpg&q=75"></div><p align="center"><em>联合国警告：厄尔尼诺现象加剧非洲和中美洲粮食危机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F2b6ff2481ce634be2a84382e01b5c9e4.png&q=75"></div><p align="center"><em>学者促检讨稻米价格机制 缓解农耕成本压力保生计</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>政府加强粮水及能源供应保障 安华：做好准备应对地缘政治威胁</em></p>
+
+標籤：粮食安全、农业
 
 
 ---
@@ -1330,7 +1388,7 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2203ff5cbb58ff27dfcf1b9f0ae1ccd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=65"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8735225fe5770ce429ded6a83c0eebd7.jpg&q=75"></div>
 
@@ -1733,68 +1791,6 @@ Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff89688bcb09a677e7e3d204474e6bdb6.png&q=75"></div><p align="center"><em>购屋者苦等26年 莎阿南U5组屋计划仍未获准证</em></p>
 
 標籤：Aneka Walk、莎阿南
-
-
----
-### 长期作物未成熟先有收入 专家建议小农多元种植
-
-*2026-12-20 06:38｜Amirahwani Rahimi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F3173972d09a376f16077d299e2aac644.jpg&q=75"></div><p align="center"><em>长期作物未成熟先有收入 专家建议小农多元种植</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F48cb5395c8251c1d8fde2978885893a9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fc54af9de8fabe32f288a4cfd9134a322.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2F196797b86e9d2d51ea493172c2b99441.webp&q=75"></div>
-
-（莎阿南20日讯）对于小农而言，变幻莫测的天气是一大挑战，尤其豪雨、水灾及长期干旱，不仅可能影响农作物收成，也会直接冲击收入来源。
-
-若农作物在收割前受损，农民不仅面对经济损失，也必须设法维持生计。
-
-面对气候变化带来的不确定性，采用多元化种植方式，成为协助农民分散风险、减少损失的可行策略之一。
-
-马来西亚博特拉大学（UPM）农业学院土地管理系高级讲师达尔吉星博士指出，农民可通过种植不同收成期的作物，在等待长期作物成熟期间，继续获得收入。
-
-他说，农民可同时种植短期及长期作物，让收入来源更具持续性，降低因单一作物受损而面对的经济风险。
-
-“短期作物可选择生长期较短、能较快收成的品种，让农民在长期作物成熟前先获得收入，待长期作物收成后，也能继续带来收益。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc48f2a187271ab468cc672d3d20b472d.webp&q=75"></div>
-
-他日前接受《雪兰莪媒体》时事访谈节目访问时指出，农民在选择种植作物时，必须考量土壤状况、当地农业条件及市场需求。
-
-他也强调，专家提供的咨询与指导同样重要，有助农民更妥善地规划种植活动，尤其是在天气不稳定的情况下。
-
-“我们也必须与农民保持密切联系，实地了解当地情况，并评估有关地区是否适合种植。”
-
-天气异常不只冲击农民 消费者也面对粮价压力
-
-极端天气带来的冲击不只局限于农业领域，农作物一旦受到影响，农产品供应也可能随之减少，进而波及消费者。
-
-马来西亚博特拉大学农业学院作物科学系高级讲师莫哈末哈迪博士指出，天气变化对农作物的影响，不仅体现在树木倒塌、枯萎或遭水灾破坏等肉眼可见的损害，气温过高同样会干扰作物的生长及繁殖过程，导致产量下降。
-
-他说，以稻米为例，极端高温便可能造成稻米产量减少。
-
-他指出，农作物产量下滑不仅会加重农民的收入压力，也可能推高食品价格，增加消费者购买粮食的负担。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F318f9681908d93d70cdda9a5cf14c92d.webp&q=75"></div>
-
-“当农田生产受到冲击，食品价格便可能随之上涨，消费者购买相关粮食的成本也会增加。”
-
-他说，尽管天气变化难以掌控，但通过更完善的农业规划，包括推行多元化种植，有助农民降低损失风险，维持收入来源。
-
-这不仅关系到依靠农业维持生计的农民，也与每一名仰赖农产品满足日常饮食需求的消费者息息相关。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F3ca34245f5c1acb400f25c090b2b3f2f.jpg&q=75"></div><p align="center"><em>阿克玛：长期烟霾灾害 或影响农民收入与农作物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2b0a33d36d5898c4ae830eaf6fc2859a.webp&q=75"></div><p align="center"><em>超级厄尔尼诺恐来袭 日本警惕极端高温冲击稻米</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>农民在儿子住处前被枪杀 警方捕一人助查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F02%2F94387b26ab9ad326514ed24251dda4dc.webp&q=75"></div><p align="center"><em>雪州7387名稻农获现金援助 每公顷稻田获500令吉</em></p>
-
-標籤：农民、天气、农作物、收成
 
 
 ---

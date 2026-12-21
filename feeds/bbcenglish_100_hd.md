@@ -14,19 +14,11 @@ The Sun on Sunday reports the two diplomats fled the UK after allegations of rap
 
 
 ---
-### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-
-*2026-12-21 06:32*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
-
-
----
 ### Joanne Young says she will look ex-husband in the eye at sentencing over abuse
 
 *2026-12-21 06:16*
 
-Philip Young and five other men will be sentenced for sexually abusing Joanne Young over 13 years.
+Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.
 
 
 ---
@@ -38,11 +30,27 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 
 
 ---
+### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+
+*2026-12-21 06:32*
+
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
 ### Drug-carrying drones leave India's Punjab gripped by fear and addiction
 
 *2026-12-21 00:12*
 
 As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+
+
+---
+### Man Utd bottom of the table at Christmas - what does history tell us?
+
+*2026-12-20 18:53*
+
+Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 
 
 ---
@@ -83,14 +91,6 @@ A team from Eurojust will help local prosecutors compare suspected sabotage and 
 *2026-12-20 15:38*
 
 A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.
-
-
----
-### Man Utd bottom of the table at Christmas - what does history tell us?
-
-*2026-12-20 18:53*
-
-Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 
 
 ---
@@ -166,14 +166,6 @@ The vice-president hits out at "ankle-biters" as protesters in the crowd chant a
 
 
 ---
-### 'Dunesday' helps smash US box office record with $465m weekend
-
-*2026-12-20 20:05*
-
-Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
-
-
----
 ### China detains 60 people in diseased pork scandal
 
 *2026-12-21 05:06*
@@ -187,6 +179,14 @@ Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a loca
 *2026-12-21 04:30*
 
 The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
+
+
+---
+### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
+
+*2026-12-21 06:31*
+
+Sir Jonathan Pryce has called for more support for families and people living with dementia.
 
 
 ---
