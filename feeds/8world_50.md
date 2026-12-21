@@ -130,6 +130,8 @@
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
 
@@ -169,6 +171,16 @@
 陆交局说，公共交通业者也为受影响的员工提供援助，包括辅导、医疗支援，以及在必要时提供法律援助。
 
 当局将继续同公共交通业者合作，提醒乘客以礼相待，尊重公共交通从业人员。
+
+“我们呼吁乘客举报任何欺凌事件，并强调维护安全、愉快的通勤环境，人人有责。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2FScreenshot%25202026-12-18%2520231121.png%3Fitok%3DRb_cLRj6&q=75"></div><p align="center"><em>任职八年首次被乘客攻击 女车长：仍热爱工作 盼早日复工</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：公共交通、public transport、公共交通从业员、Public Transport Workers、巴士车长、bus captain、肢体攻击、abuse
 
@@ -728,9 +740,9 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
 
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 

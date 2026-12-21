@@ -42,7 +42,7 @@
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
@@ -68,7 +68,7 @@
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
@@ -92,7 +92,7 @@
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
@@ -144,7 +144,7 @@
 
 戈希尔强调，为应对巴基斯坦日益严峻的气候挑战，必须加强联邦与省级之间的协调，采用创新的气候融资方式，推进技术本土化和科学驱动的治理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -162,7 +162,7 @@
 
 值得注意的是，哈萨克斯坦科学家已将21项科学创新推向市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -184,7 +184,7 @@
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -714,7 +714,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月17日电真纳大学（QAU）校长扎法尔·纳瓦兹·贾斯帕尔教授博士将这所著名学府比作“迷你巴基斯坦”，反映了巴基斯坦丰富的文化、语言和地域多样性。强调，有效运用人工智能（AI）对于提升学术水平、科研和创新至关重要。
 

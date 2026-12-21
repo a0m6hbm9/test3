@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T15:25:25+00:00</updated>
+  <updated>2026-12-21T17:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226</id>
+    <title>Our critics reveal their favourite movies from 2026</title>
+    <updated>2026-12-21T17:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/best-movies-of-2026/107513226"/>
+    <summary>From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-21T17:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278</id>
     <title>Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'</title>
@@ -25,7 +37,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/joanne-young-husband-sentenced-for-rape/107526130</id>
-    <title>Breaking: 'Chemical rapist' Philip Young jailed for campaign of abuse against wife</title>
+    <title>Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life</title>
     <updated>2026-12-21T14:53:34+00:00</updated>
     <author>
       <name>Bridget Rollason</name>
@@ -361,20 +373,5 @@
     <category term="State and Territory Parliament"/>
     <category term="Government and Politics"/>
     <published>2026-12-21T05:00:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314</id>
-    <title>Corruption watchdog investigates Sydney council over alleged fraud</title>
-    <updated>2026-12-21T04:50:00+00:00</updated>
-    <author>
-      <name>Nick Dole</name>
-    </author>
-    <content type="html"><![CDATA[<p>The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314"/>
-    <summary>The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.</summary>
-    <category term="Anti Corruption Agencies"/>
-    <category term="Local Government"/>
-    <published>2026-12-21T04:50:00+00:00</published>
   </entry>
 </feed>

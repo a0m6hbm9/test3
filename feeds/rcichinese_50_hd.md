@@ -1,3 +1,57 @@
+### 美國限制先進芯片出口中國，中國誓言堅決回應
+
+*2026-12-21 17:36*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+
+在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
+
+在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。
+
+照片：Getty Images / Benjamin Fanjoy
+
+美國參議院最近通過三項收緊芯片出口管制的法案，中國對此回應表示保證堅決反擊。
+
+中國外交部發言人郭嘉昆表示，中方將采取堅決措施，堅定維護自身主權安全發展利益，保護中國企業正當權益。
+
+他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+
+美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
+
+美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。
+
+照片：Getty Images / Anna Moneymaker
+
+法案也令部分華盛頓盟友擔憂，可能同樣受到限制措施所影響。
+
+例如，歐盟、尤其是荷蘭強烈反對其中一項法案，因為荷蘭巨頭阿斯麥（ASML）是該行業的重要參與者。
+
+民主黨參議員沃倫（Elizabeth Warren）對法案獲通過表示歡迎，認為這是確保美國尖端技術不落入中國或其他受關注國家手中的決定性一步。
+
+法案的時間緊迫，因為本屆國會會期將在圣誕節前結束。假如三項法案未能在之前獲眾議院通過，隨著新議員一月就職，參議院將不得不將法案推倒重來。
+
+提出法案的共和黨參議員科頓（Tom Cotton）周日在社交平臺X上表示： 中共企圖購買、走私、竊取和復制我們尖端技術的行為，對美國的國家安全和長期技術優勢構成了直接威脅。
+
+另一方面，新加坡政府宣布已任命一名監督，負責調查Megaspeed以及另外三家公司：Monster Investment、Aurica和Luxuriate Your Life，并擴大對涉將人工智能芯片轉移至中國的調查。
+
+處于指控中心的Megaspeed International，被指違反華盛頓實施的出口限制，將英偉達制造的先進人工智能芯片轉運至中國。
+
+由于黃仁勛與Megaspeed前高管黃樂被爆有婚外情，而美國情報機構懷疑黃樂是中國間諜，丑聞將黃仁勛推上了風口浪尖。
+
+新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，監督將擁有廣泛權力，遠超刑事調查的權限范圍。
+
+該國財政部表示，Megaspeed本月已向新加坡會計與企業管制局（ACRA）提交賬目，當中顯示該公司在2025財年的營收和資產大幅增長，引發外界的疑問。
+
+法新社獲得的文件顯示，Megaspeed在2025財年申報的資產為88億元，而2024年為31.4億元，2023年為3289萬元。
+
+根據這些文件，該公司2025年的營收達到8.4912億元，而2024年為1.0645億元，2023年則為零。
+
+Agence France-Presse, adaptation en chinois par Donna Chan.
+
+
+---
 ### 網絡攻擊金融機構風險致人心惶惶，財長派定心丸
 
 *2026-12-21 16:50*
@@ -196,8 +250,6 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
@@ -316,8 +368,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
@@ -423,88 +473,6 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
 
 Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
-
-
----
-### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
-
-*2026-12-17 21:21*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
-
-美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
-
-美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。
-
-照片：Reuters / Kevin Lamarque
-
-美國商務部長盧特尼克（Howard Lutnick）周四出席美國參議院銀行委員會聽證會，就英偉達（亦稱輝達，Nvidia）間諜丑聞接受質詢。 除了要為商務部在阻止芯片被運到中國問題上涉失職辯護外，盧特尼克亦提及黃樂及新加坡公司Megaspeed 在涉轉口英偉達芯片到中國一事，指相信黃樂 “很快就會被起訴”。
-
-黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
-
-英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
-
-英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。
-
-公司去年被美國商務部列入禁售名單，早前美國亦 起訴一名中國商人 ，指他代表Megaspeed協助有關走私活動。
-
-除了黃樂外，盧特尼克也對康偉作出同樣預測。《華爾街日報》和路透社稱，康偉是黃樂的丈夫。
-
-民主黨參議員沃諾克（Raphael Warnock）問盧特尼克，他是否認為黃仁勛將美國國家安全置于風險之中。
-
-盧特尼克表示， 據我所知沒有 ，他認為黃仁勛不應該被起訴。
-
-盧特尼克在作證甫開場時，提及在美國建立工業供應鏈的使命，包括支撐美國在AI領域領導地位所需的先進芯片和關鍵礦產。
-
-我們正試圖打破臺灣生產所有芯片的壟斷局面，改變我們現在談論的所有芯片都是在臺灣制造、而非美國制造的現實 ，他說。
-
-如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
-
-英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
-
-英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。
-
-照片：Getty Images / PATRICK T. FALLON
-
-遲遲未將Megaspeed列入貿易黑名單
-
-在聽證會上，議員炮轟商務部行動遲緩，未有及時將Megaspeed列入實體清單（entity list，即貿易黑名單），令上十億美元的芯片流入到中國。
-
-盧特尼克辯稱，Megaspeed在去年六月已被列入英偉達的禁售名單（no-sell list），這實際上與列入 實體清單 效果相同。
-
-但參議員斯科特（Tim Scott）直言兩者大有分別。他說英偉達的禁售清單是公司內部、非公開、無強制執行力的企業政策；商務部的實體清單，則要求每一家出口商在向清單上的公司銷售產品時都必須申請許可證。
-
-事實上，商務部僅在今年11月才終于將Megaspeed列入 實體清單 。
-
-盧特尼克說，相信目前令中國獲取受限英偉達芯片的 漏洞 已被堵住。同時商務部也在制定新規則，要求芯片制造商使用類似GPS的技術，將進入中國的芯片 變磚并關閉 。
-
-委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
-
-民主黨參議員里德（Jack Reed） 指控盧特尼克在處理芯片問題上利用職權為其前公司——目前由其兩子控制——謀利。
-
-參議員金安迪（Andy Kim）直接呼吁盧特尼克辭職，指控他逆轉國家安全政策，讓中國得以獲取受限的英偉達芯片。
-
-盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
-
-美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
-
-美國參議員沃倫（Elizabeth Warren）
-
-照片：Radio-Canada / Raphaël Bouvier-Auclair
-
-參議員沃倫（Elizabeth Warren）駁斥了盧特尼克的說法，指商務部下屬的工業與安全局（Bureau of Industry and Security, BIS）放寬了對英偉達先進芯片的出口管制，使其更容易流向中國。BIS還批準向與中國國防工業有關聯的公司出口。
-
-沃倫稱，盧特尼克和BIS允許英偉達的總法律顧問修改這些出口管制規則。她還說，據報道盧特尼克曾親自介入，叫停了數十項涉及英偉達芯片的正在進行的調查。
-
-她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
-
-Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -648,9 +616,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -965,8 +931,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
-
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
 
 
 ---
@@ -2338,8 +2302,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2752,8 +2714,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 以哈戰事
@@ -3140,9 +3100,7 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -3246,8 +3204,6 @@ Le navire Concience (Photo d'archives)
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3334,9 +3290,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -3428,8 +3382,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3506,9 +3458,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -3633,8 +3583,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
-
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
 
 
 ---
@@ -4562,59 +4510,87 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
-### 消息：黃仁勛向美國議員披露更多婚外情
+### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
 
-*2026-12-16 16:12*
+*2026-12-17 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
 
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
+美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
 
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。
 
-照片：Reuters / Eric Lee
+照片：Reuters / Kevin Lamarque
 
-兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
+美國商務部長盧特尼克（Howard Lutnick）周四出席美國參議院銀行委員會聽證會，就英偉達（亦稱輝達，Nvidia）間諜丑聞接受質詢。 除了要為商務部在阻止芯片被運到中國問題上涉失職辯護外，盧特尼克亦提及黃樂及新加坡公司Megaspeed 在涉轉口英偉達芯片到中國一事，指相信黃樂 “很快就會被起訴”。
 
-幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
+黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
-黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
+英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
-有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
+英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。
 
-《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+公司去年被美國商務部列入禁售名單，早前美國亦 起訴一名中國商人 ，指他代表Megaspeed協助有關走私活動。
 
-《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
+除了黃樂外，盧特尼克也對康偉作出同樣預測。《華爾街日報》和路透社稱，康偉是黃樂的丈夫。
 
-根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
+民主黨參議員沃諾克（Raphael Warnock）問盧特尼克，他是否認為黃仁勛將美國國家安全置于風險之中。
 
-官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
+盧特尼克表示， 據我所知沒有 ，他認為黃仁勛不應該被起訴。
 
-此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
+盧特尼克在作證甫開場時，提及在美國建立工業供應鏈的使命，包括支撐美國在AI領域領導地位所需的先進芯片和關鍵礦產。
 
-知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
+我們正試圖打破臺灣生產所有芯片的壟斷局面，改變我們現在談論的所有芯片都是在臺灣制造、而非美國制造的現實 ，他說。
 
-拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
+如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
 
-特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
 
-康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
+英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
 
-英偉達在上周的季度文件中承認，該公司正接受多個州調查。
+英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。
 
-美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
+照片：Getty Images / PATRICK T. FALLON
 
-12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
+遲遲未將Megaspeed列入貿易黑名單
 
-美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
+在聽證會上，議員炮轟商務部行動遲緩，未有及時將Megaspeed列入實體清單（entity list，即貿易黑名單），令上十億美元的芯片流入到中國。
 
-Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
+盧特尼克辯稱，Megaspeed在去年六月已被列入英偉達的禁售名單（no-sell list），這實際上與列入 實體清單 效果相同。
+
+但參議員斯科特（Tim Scott）直言兩者大有分別。他說英偉達的禁售清單是公司內部、非公開、無強制執行力的企業政策；商務部的實體清單，則要求每一家出口商在向清單上的公司銷售產品時都必須申請許可證。
+
+事實上，商務部僅在今年11月才終于將Megaspeed列入 實體清單 。
+
+盧特尼克說，相信目前令中國獲取受限英偉達芯片的 漏洞 已被堵住。同時商務部也在制定新規則，要求芯片制造商使用類似GPS的技術，將進入中國的芯片 變磚并關閉 。
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
+民主黨參議員里德（Jack Reed） 指控盧特尼克在處理芯片問題上利用職權為其前公司——目前由其兩子控制——謀利。
+
+參議員金安迪（Andy Kim）直接呼吁盧特尼克辭職，指控他逆轉國家安全政策，讓中國得以獲取受限的英偉達芯片。
+
+盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+
+美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
+
+美國參議員沃倫（Elizabeth Warren）
+
+照片：Radio-Canada / Raphaël Bouvier-Auclair
+
+參議員沃倫（Elizabeth Warren）駁斥了盧特尼克的說法，指商務部下屬的工業與安全局（Bureau of Industry and Security, BIS）放寬了對英偉達先進芯片的出口管制，使其更容易流向中國。BIS還批準向與中國國防工業有關聯的公司出口。
+
+沃倫稱，盧特尼克和BIS允許英偉達的總法律顧問修改這些出口管制規則。她還說，據報道盧特尼克曾親自介入，叫停了數十項涉及英偉達芯片的正在進行的調查。
+
+她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
+
+Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4869,6 +4845,58 @@ C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如�
 參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
 
 Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
+
+
+---
+### 消息：黃仁勛向美國議員披露更多婚外情
+
+*2026-12-16 16:12*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勛。</em></p>
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
+照片：Reuters / Eric Lee
+
+兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
+
+幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
+
+自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
+
+黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
+
+有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
+《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
+
+根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
+
+官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
+
+此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
+
+知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
+
+拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
+
+特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
+
+康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
+
+英偉達在上周的季度文件中承認，該公司正接受多個州調查。
+
+美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
+
+12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
+
+美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
+
+Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5230,8 +5258,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5344,11 +5370,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
-
-除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -5431,8 +5453,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 照片：Radio Canada International / Samir Bendjafer
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
-
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
 
 
 ---
@@ -5524,9 +5544,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -5562,7 +5580,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5616,9 +5634,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -5734,8 +5750,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5831,8 +5845,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 照片：Radio-Canada / Statistics Canada/CBC
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
-
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
 
 
 ---
@@ -6070,9 +6082,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 
 ---
@@ -6156,92 +6166,4 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
-
-
----
-### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
-
-*2026-10-27 20:29*
-
-老牛：傳統能源業衰退不可避免我在這個行業三十多年，當然不希望石油行業沒落。但如果看一個國家的未來，目前投資清潔能源、環保的大方向是對的。
-
-老牛：我在這個行業三十多年，當然不希望石油行業沒落。但如果看一個國家的未來，目前投資清潔能源、環保的大方向是對的。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alberta-drilling-rig.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh</em></p>
-
-在艾省克雷莫納（Cremona）附近，一座石油鉆井平臺正在作業，周圍環繞著油菜田和干草地。 照片：The Canadian Press / Jeff McIntosh
-
-在艾省克雷莫納（Cremona）附近，一座石油鉆井平臺正在作業，周圍環繞著油菜田和干草地。
-
-照片：The Canadian Press / Jeff McIntosh
-
-Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，職業經理人，從事石油業三十五年。
-
-在艾伯塔公投結束之后，他接受了加廣中文臺的專訪。
-
-閱讀： 75%艾伯塔人選擇留在加拿大，如何解讀公投結果與未來影響？
-
-他認為，公投能夠舉行，實際上是艾省人這些年來是憋了一肚子火的總爆發，他們對聯邦政府是很不滿的。他們這么大一個省，對國家貢獻這么大，但是在聯邦層面他們的話語權比較弱，對過去多年政府的能源政策也很不滿意，覺得受到了打壓。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/steven-nue-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>老牛接受本臺專訪。</em></p>
-
-老牛接受本臺專訪。 照片：Radio-Canada / Yan Liang / RCI
-
-照片：Radio-Canada / Yan Liang / RCI
-
-傳統能源業衰退不可避免 今年以來，由于美國與伊朗戰爭導致原油價格飆升，加上油砂礦開發以及輸油管道輸送能力加強等因素，艾省的石油產量有望創下年度歷史新高。
-
-根據 阿爾伯塔省經濟概覽 （Alberta Economic Dashboard）的數據，2026年1月至8月期間，該省石油總產量平均達到1.618億立方米，較2025年同期增長了2.7%。
-
-即便如此，老牛堅持說，無論是國際上的數字，還是他個人了解的狀況，石油行業起起伏伏，但總體上，輝煌不再，退場只是時間問題。
-
-福布斯雜志在今年六月的一篇文章稱，全球在傳統能源上每投入1美元，在清潔能源上就會投入近2美元。盡管面臨前所未有的政治阻力，資金流向依然保持著這個趨勢。
-
-國際能源署（IEA）發布的最新《2026年世界能源投資》報告稱，今年全球能源投資總額預計將達到約3.4萬億美元。其中，約2.2萬億美元預計將投入清潔能源領域；另有約1.2萬億美元投向石油、天然氣和煤炭。
-
-清潔能源中表現突出的是太陽能，僅太陽能基礎設施一項就吸引了3650億美元的投資— 相當于每天投入約10億美元。過去十年間，太陽能電池板的成本已大幅下降了80%。
-
-而同時，專業人士對于傳統能源的未來預測是，全球石油需求將在未來十年內趨于平穩，并可能在2030年代初達到峰值。
-
-加拿大生態與環境智庫E3G在九月初發布的一項研究顯示，許多產油國家會試圖盡可能長時間地維持其資源收入。那些資源豐富且生產成本最低的國家——例如沙特阿拉伯和阿拉伯聯合酋長國——很可能會在競爭中勝出，而基礎設施相對落后的國家則處于劣勢。
-
-不少專家分析，艾伯塔省因高度依賴石油，面臨著顯著的長期經濟與財政脆弱性。在全球能源市場的演變、技術替代過程中，該省的經濟面臨長期的結構性風險。
-
-他們認為，艾伯塔省如果希望繼續以能源業領先的話，是時候考慮多元化生產，包括清潔能源生產，未雨綢繆。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-vote.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
-
-阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。 照片：The Canadian Press / Jack Farrell
-
-阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。
-
-照片：The Canadian Press / Jack Farrell
-
-艾省獨立公投背后 曾有支持艾省獨立公投的華裔受訪者告訴加廣，來到加拿大是為了尋求更好的生活。但現在感覺，離開的那個國家不是原來的樣子了，加拿大也不是當年我來到時的加拿大了。過去十年來，阿省石油產業哀鴻遍野， 反觀中國，這些年是蒸蒸日上的，走上坡的。
-
-老牛表示，自己的感受也很相似。離開中國這20多年，正是中國大發展的20多年。 自己也感慨，錯過了黃金的發展期。而艾伯塔在這20多年，恰好是在走下坡，這兩者的對比是非常強烈的。
-
-老牛是九零年代初的大學畢業生。他的父母從事煤炭行業，所以順理成章，就學習了石油。他曾開玩笑說，這是
-
-1996年，他辭去了中石油的政府公司工作，進入了當時排名美國第二大的石油公司雪佛龍。之后，他進入了美國雪佛龍公司，最終移民艾伯塔省。
-
-2012年，老牛在卡爾加里市創立了 中加石油工程協會，ASPE) 。最興盛時，協會成員有幾百人。
-
-他解釋說，石油業高低起伏過程中，會有很多殘酷的東西，會有很多很丑陋的東西，這都是不可避免的。對艾伯塔人來說，石油行業占了全省GDP的25%。那么，如果他感到石油行業的衰落過程中，聯邦政府甚至都幫著踩一腳的話，那就會更引起這部分人的怒火。
-
-他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
-
-他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=1200&ssl=1&quality=75"></div>
-
-2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
-
-2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>

@@ -474,7 +474,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -570,7 +570,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -702,6 +702,34 @@ Photo credit: Unsplash.com
 
 
 ---
+### 哈萨克斯坦队夺得电子竞技世锦赛银牌
+
+*2026-12-21 18:20*
+
+中文
+
+* 分析
+
+18:20, 21 12月 2026
+
+（哈萨克国际通讯社讯）由国际电子竞技联合会主办的2026年电子竞技世锦赛（IESF World Esports Championship）12月20日 在印度尼西亚落幕。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d66b540e-702b-4b6b-b1dd-1d878e1b5ab8.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 哈萨克斯坦队夺得电子竞技世锦赛银牌</em></p>
+
+Фото: olympic.kz
+
+据olympic.kz消息，哈萨克斯坦国家队在《反恐精英2》（CS2）项目中先后击败美国、立陶宛、印尼、伊拉克、埃及、阿根廷和蒙古国队，最终获得了银牌。
+
+值得一提的是，哈萨克斯坦队在决赛中以0:2的比分不对立陶宛。
+
+闭幕式上，哈萨克斯坦正式接过IESF旗帜，将于2027年在阿斯塔纳举办第19届电子竞技世锦赛。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
 ### 特朗普称美国中期选举结果被伪造
 
 *2026-12-21 17:15*
@@ -753,6 +781,38 @@ Photo credit: Unsplash.com
 > - 今年，共修缮了377公里地方级公路。因此，区域级公路良好或合格率已达96%。-州长说。
 
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/6d2510cc-0700-47c4-b844-8b9f949caf52.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+
+
+---
+### 过去四年杰特苏州地区生产总值翻一番
+
+*2026-12-21 16:19*
+
+中文
+
+* 分析
+
+16:19, 21 12月 2026
+
+（哈萨克国际通讯社讯）过去四年，杰特苏州地区生产总值（GRP）翻了一番，达到2.8万亿坚戈。自该地区成立以来，平均经济增长率一直保持在10%。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/08b6fc40-5c51-4535-aabf-763fc4350600.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: жұмысшы</em></p>
+
+Фото: Жетісу облысы әкімінің баспасөз қызметі
+
+杰特苏州州长贝布特·伊萨巴耶夫21日在地区新闻发布中心召开的新闻发布会上做出了上述表示。
+
+州长表示，受税收增长的推动，该地区自身财政收入翻了一番。因此，该州的财政自给率已提升至22%。
+
+> - 在衡量民众福祉的关键指标方面，也出现了积极变化。与2023年相比，平均月薪升至35.4万坚戈（增幅为36%），人均收入增至18万坚戈（增幅为38%）。失业率降至4.6%，青年失业率则降至2.7%。-他说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d5171a05-5296-4849-bb6b-f9cc830e2a5b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Бейбіт Исабаев</em></p>
+
+Фото: Жетісу облысының әкімдігі
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -916,7 +976,7 @@ Photo credit: Akorda
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1488,7 +1548,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1690,7 +1750,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1751,6 +1811,36 @@ Photo credit: Yuz.uz
 跻身赴乌游客数量前十的国家还包括俄罗斯（119万人）、阿富汗（48.13万人）、中国（47.77万人）、土库曼斯坦（32.08万人）、土耳其（18.48万人）、印度（7.04万人）和德国（5.28万人）。
 
 此前曾有统计显示，乌兹别克斯坦接待的外国游客中，约每四名游客里就有一位来自哈萨克斯坦。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈萨克斯坦今年清淤疏浚灌溉渠道超2600公里
+
+*2026-12-21 14:43*
+
+中文
+
+* 分析
+
+14:43, 21 12月 2026
+
+（哈萨克国际通讯社讯）据哈通社报道，哈萨克斯坦水资源和灌溉部下属国有企业“Kazvodkhoz”（哈萨克斯坦水资源管理公司）各分支机构正在全国各地持续开展灌溉渠道清淤疏浚工作。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1f3b2544-db87-499f-b744-1d44762eb835.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Above 2,600 km of irrigation canals cleaned in Kazakhstan</em></p>
+
+Photo credit: Water Resources Ministry
+
+自2026年初以来，“Kazvodkhoz”累计清理灌溉渠道2625公里，较去年的1840公里增长42%。
+
+数据显示，2024年“Kazvodkhoz”各分支机构共清理渠道1147.6公里，而2023年的清淤里程为678公里。
+
+自2025年初以来，“Kazvodkhoz”各分支机构已陆续接收636台套新型特种机械与设备，使企业设备总量扩大27%，达到2114台套。
+
+与此同时，哈萨克斯坦正同步推进大规模灌溉管网改造工程，目前已有4600公里渠道处于施工改造中。
 
 达娜 努尔巴克提 编译
 
@@ -1824,7 +1914,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2036,7 +2126,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2094,7 +2184,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2166,7 +2256,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2312,7 +2402,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2346,7 +2436,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2384,7 +2474,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2530,6 +2620,32 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 
 ---
+### 12月18日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+
+*2026-12-18 19:53*
+
+19:53, 18 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦证券交易所（KASE）公布了12月18日外币兑坚戈的最新平均汇率与现货市场交易统计结果。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-07/28d68082-6a29-4db9-a7f7-4f6cc7d5da3a.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Астана мен Алматы ақша айырбастау орындарында шетелдік валюта бағамы ұсынылды.</em></p>
+
+Фото: Kazinform\ЖИ
+
+在本次现货市场交易中，共有32个KASE成员参与。
+
+根据现货市场交易结果：
+
+* 美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 463.10 坚戈（较前一交易日下跌 0.83 坚戈）。外汇交易总额为 610,390.56 千美元（增加 89,074.66 千美元）。交易过程中，最高报价为 1 : 464.45 坚戈，最低报价为 1 : 461.80 坚戈。
+
+* 欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 496.71 坚戈（较前一交易日上涨 0.89 坚戈）。外汇交易总额为 9,066.52 千欧元（增加 4,281.62 千欧元）。交易过程中，最高报价为 1 : 497.92 坚戈，最低报价为 1 : 495.98 坚戈。
+
+* 卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5842 坚戈（较前一交易日上涨 0.0159 坚戈）。外汇交易总额为 1,439,427.49 千卢布（增加 396,473.54 千卢布）。交易过程中，最高报价为 1 : 5.6010 坚戈，最低报价为 1 : 5.5500 坚戈。
+
+* 人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.1374 坚戈（较前一交易日上涨 0.0664 坚戈）。外汇交易总额为 38,086.83 千人民币（减少 1,913.17 千人民币）。交易过程中，最高报价为 1 : 69.2300 坚戈，最低报价为 1 : 68.8510 坚戈。
+
+
+---
 ### 托卡耶夫总统会见约旦国王阿卜杜拉二世
 
 *2026-12-06 22:12*
@@ -2592,7 +2708,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2760,7 +2876,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---

@@ -184,7 +184,7 @@ lizhengyun@yna.co.kr
 
 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率下降3.9个百分点至29.3%，首次跌破30%。Realmeter分析称，在执政党推进弹劾大法院院长招致各大高校学生反弹的此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221002400881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
@@ -228,7 +228,7 @@ lizhengyun@yna.co.kr
 
 代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力。鉴于被申请人将在审判期间内到退休年龄，有必要立刻中止对被申请人的停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -442,7 +442,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
 

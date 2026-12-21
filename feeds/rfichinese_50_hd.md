@@ -1,3 +1,29 @@
+### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
+
+*2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
+
+路透社报道，中国海军周一表示，中国航母“辽宁舰”完成了持续两个多月的远海战备训练任务，于周一返回位于青岛的母港，时长创下中国海军海上部署记录。
+
+发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+
+新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
+
+报道指，中国希望增强军队在远离本土海域开展军事行动的能力。中国航母编队的此类远海部署也受到日本和菲律宾等地区国家的密切关注。
+
+作为年度例行训练计划的一部分，“辽宁号“海军航母编队10月14日前往西太平洋。中国海军声明表示，此次部署期间，航母编队完成了30项预定训练任务，在远海进行持续作战的能力取得“新的进展”。
+
+航母编队不靠港，先后在南中国海、苏禄海、苏拉威西海以及西太平洋等海域进行训练， 训练科目包括制空防空、海上打击、联合火力打击、空海体系对抗及搜救演练等。
+
+中国海军表示，此次部署标志着航母编队在远海实战化行动能力取得了多项突破，但并没有进一步说明具体内容。
+
+声明还称，在此次部署期间，外国军舰和军机曾接近并监视该编队。针对其所称的危险行动，“辽宁舰”出动舰载战斗机予以应对。
+
+標籤：中国、军备
+
+
+---
 ### 英国前地方议员迷奸妻子并招人性侵 被判终身监禁
 
 *2026-12-21 15:42｜更新：2026-12-21 15:42｜娜塔莎*
@@ -92,7 +118,7 @@
 
 发表时间： 21/12/2026 - 14:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6d897c34-fd44-11f1-8b2c-c96e65c7c051/w:1024/p:16x9/2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d897c34-fd44-11f1-8b2c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
 
 2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。 © via REUTERS - YOAN VALAT
 
@@ -116,7 +142,7 @@
 
 发表时间： 21/12/2026 - 14:33 更改时间： 21/12/2026 - 15:04
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
 
 资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
 
@@ -142,7 +168,7 @@
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -185,30 +211,6 @@
 新华社还报道称，全国人大常委会会议还将审议人事任命和免职提案。
 
 標籤：习近平、中国、政治、中美关系、中欧关系
-
-
----
-### 缅甸打击网络诈骗 18名泰国籍人员被判27年监禁
-
-*2026-12-21 12:06｜更新：2026-12-21 12:07｜娜塔莎*
-
-据法新社报道，缅甸法院以网络犯罪罪名判处18名泰国籍人员27年监禁。此前，缅甸当局突袭了靠近泰缅边境的一处诈骗园区，逮捕多名涉案人员。
-
-发表时间： 21/12/2026 - 13:06 更改时间： 21/12/2026 - 13:07
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f399a6ae-fd36-11f1-8c4c-c96e65c7c051/w:1024/p:16x9/AP25350613549311-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
-
-资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。 © AP
-
-近年来，缅甸、柬埔寨和老挝已成为跨国诈骗集团聚集地，大量犯罪团伙通过“杀猪盘”、虚假投资和加密货币骗局，向全球受害者诈骗巨额资金。联合国数据显示，湄公河地区诈骗园区内，已有来自至少80个国家和地区的人员被发现。
-
-泰国警方表示，缅甸当局11月27日在掸邦大其力镇展开行动后，共逮捕22名泰国公民。其中18人因违反缅甸反网络诈骗法律及移民规定，于星期四被判刑，并被转移至掸邦监狱。其余4人的情况目前仍不清楚。
-
-警方称，这些人员向调查人员表示，他们原本通过通讯软件LINE应聘工作，并被承诺每月获得约1.5万泰铢薪资。
-
-缅甸今年7月通过反诈骗法，严惩拘禁或强迫他人从事诈骗活动的行为，最高可判死刑。这也是军方领导人敏昂莱主导的新政府通过的首项立法。
-
-標籤：缅甸、柬埔寨、泰国、亚洲
 
 
 ---
@@ -270,7 +272,7 @@
 
 *2026-12-21 14:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社布鲁塞尔21日电） 一名官员表示，欧盟各国今天未能就检讨欧洲汽车制造商的气候目标，以及订定车商取得公共补助所须符合条件的相关规则达成协议，相关磋商将延至明年继续进行。
 
@@ -294,7 +296,7 @@
 
 *2026-12-21 14:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 IKEA称供应服务商遭网攻 顾客资料外泄
 
@@ -336,6 +338,30 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 
 ---
+### 缅甸打击网络诈骗 18名泰国籍人员被判27年监禁
+
+*2026-12-21 12:06｜更新：2026-12-21 12:07｜娜塔莎*
+
+据法新社报道，缅甸法院以网络犯罪罪名判处18名泰国籍人员27年监禁。此前，缅甸当局突袭了靠近泰缅边境的一处诈骗园区，逮捕多名涉案人员。
+
+发表时间： 21/12/2026 - 13:06 更改时间： 21/12/2026 - 13:07
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f399a6ae-fd36-11f1-8c4c-c96e65c7c051/w:1024/p:16x9/AP25350613549311-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
+
+资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。 © AP
+
+近年来，缅甸、柬埔寨和老挝已成为跨国诈骗集团聚集地，大量犯罪团伙通过“杀猪盘”、虚假投资和加密货币骗局，向全球受害者诈骗巨额资金。联合国数据显示，湄公河地区诈骗园区内，已有来自至少80个国家和地区的人员被发现。
+
+泰国警方表示，缅甸当局11月27日在掸邦大其力镇展开行动后，共逮捕22名泰国公民。其中18人因违反缅甸反网络诈骗法律及移民规定，于星期四被判刑，并被转移至掸邦监狱。其余4人的情况目前仍不清楚。
+
+警方称，这些人员向调查人员表示，他们原本通过通讯软件LINE应聘工作，并被承诺每月获得约1.5万泰铢薪资。
+
+缅甸今年7月通过反诈骗法，严惩拘禁或强迫他人从事诈骗活动的行为，最高可判死刑。这也是军方领导人敏昂莱主导的新政府通过的首项立法。
+
+標籤：缅甸、柬埔寨、泰国、亚洲
+
+
+---
 ### 贝鲁特大爆炸案调查再推进 黎巴嫩前军方高层遭逮捕
 
 *2026-12-21 11:25｜更新：2026-12-21 13:53｜娜塔莎*
@@ -344,7 +370,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 12:25 更改时间： 21/12/2026 - 14:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F41265af8-fd31-11f1-bc33-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg&q=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/41265af8-fd31-11f1-bc33-216aed18483f/w:1024/p:16x9/2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
 
 资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。 © Mohamed Azakir, Reuters
 
@@ -368,7 +394,7 @@ IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前
 
 发表时间： 21/12/2026 - 10:16 更改时间： 21/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2daf7b06-fd1f-11f1-ac24-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2daf7b06-fd1f-11f1-ac24-93f4f5b28d02/w:1024/p:16x9/2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
 
 资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。 © Dado Ruvic, Reuters
 
@@ -392,7 +418,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 11:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88eaacd0-b115-11f1-9933-edd4bc1846ea/w:1024/p:16x9/2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
 
 2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
 
@@ -416,7 +442,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/edbde560-fd22-11f1-af1e-b345180e84f4/w:1024/p:16x9/2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fedbde560-fd22-11f1-af1e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg&q=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
 
 2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。 © via REUTERS - KRABI PROVINCIAL ADMINISTRATIVE
 
@@ -440,7 +466,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:36 更改时间： 21/12/2026 - 10:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88c51df0-fc86-11f1-9d99-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg&q=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
 
 这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。 © AFP
 
@@ -462,13 +488,13 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 *2026-12-21 10:20｜更新：2026-12-21 11:36｜娜塔莎*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 11:20
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 上集，我们谈到她如何踏入新闻媒体，以及那三年多失去自由的日子。这一集，我们将继续与成蕾探讨中国媒体环境的变化、新闻自由空间的收窄，以及北京如何透过跨境镇压，持续影响她在海外的工作。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/77a6d930-fd32-11f1-884f-b345180e84f4/w:1024/p:16x9/AP26134094954003.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F77a6d930-fd32-11f1-884f-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26134094954003.jpg&q=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
 
 2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。 AP Photo/Rod McGuirk - Rod McGuirk
 
@@ -554,7 +580,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -580,7 +606,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -604,7 +630,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 09:35
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70c3e63a-fd19-11f1-8b24-216aed18483f/w:1024/p:16x9/2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70c3e63a-fd19-11f1-8b24-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
 
 2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。 © Tingshu Wang, Reuters
 
@@ -632,7 +658,7 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 
 发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/50c9182a-fd1c-11f1-8ed9-c96e65c7c051/w:1024/p:16x9/AP25036347886932.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
 
 2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
 
@@ -645,34 +671,6 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 报道称，这项立法获得民主、共和两党不少议员支持，但与总统特朗普的立场并不一致。特朗普一直公开支持英伟达和黄仁勋，并主张继续向中国开放部分芯片出口。
 
 標籤：中国、美国、芯片
-
-
----
-### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
-
-*2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
-
-在预期出口保持强劲的情况下，中国社会科学院副院长李雪松表示，在基准情况下，中国经济明年可望增长4.5%至4.6%。有关估计，达到甚至超过市场预估的上限。另外，世界银行虽然上调今年中国经济增长(GDP)预期至 4.5%，但维持明年和後年的GDP将分别放缓至 4.3% 和 4.2%的预期。
-
-发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ccf2a8e-fd18-11f1-875c-93f4f5b28d02/w:1024/p:16x9/2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
-
-2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
-
-及至今(21日)早，世界银行发表最新一期中国经济简报，指在高科技投资和出口拉动下，今年第三季度中国经济增速有所回升，因此上调全年增速预测，较 7月时上调 0.1个百分点。但报告预期，受到全球能源供应持续受扰以及贸易政策不确定性加剧，中国出口增长将会趋缓，加上房地产行业持续调整影响，中国2027年和28年的经济增速将分别放缓至 4.3%和 4.2%，与7月时的预期相同。
-
-另外，世银预期，在社会保障体系进一步完善的支持下，预计未来两年居民消费增速将基本保持稳定。该行中国局局长罗熙丹解释，中国增加於人的投资，有助於改善居民福祉丶提高生产率并提振内需；而将更多资源用於公共服务和社会保障，能够增强居民收入保障；加上通过改革提升地方政府财政能力，亦可以使这些投资具有长期可持续性。
-
-李雪松：新动能料占中国GDP 40%以上
-
-面对人工智能(AI)泡沫风险，李雪松仍然相信，以高阶装备丶数位与智慧经济丶新材料丶新能源为代表的新动能，对中国经济成长的贡献率有望继续保持在40%以上。AI产业亦将会由算力基础设施和硬体制造，向工业软体丶智慧制造丶研发设计及资讯技术服务等应用领域延伸。而全球AI投资仍将扩张，但增速较今年放缓；投资重心将由算力晶片向电力丶连接等配套设施转移。
-
-此外，他预计，明年居民消费将延续温和改善态势，服务消费增速继续快於商品消费，消费对经济增长的贡献度较今年有所回升。
-
-第18届中国经济年会由中国社科院主办丶中国国际经济交流中心承办，李雪松身兼该中心的副理事长。此外，中央财办分管日常工作的副主任丶中央农办主任韩文秀及中国宏观经济研究院院长黄汉权等人亦有发表主旨演讲。
-
-標籤：香港、中国
 
 
 ---
@@ -938,6 +936,34 @@ Une photo prise par un drone montre des partisans de la droite israélienne mani
 
 
 ---
+### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
+
+*2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
+
+在预期出口保持强劲的情况下，中国社会科学院副院长李雪松表示，在基准情况下，中国经济明年可望增长4.5%至4.6%。有关估计，达到甚至超过市场预估的上限。另外，世界银行虽然上调今年中国经济增长(GDP)预期至 4.5%，但维持明年和後年的GDP将分别放缓至 4.3% 和 4.2%的预期。
+
+发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ccf2a8e-fd18-11f1-875c-93f4f5b28d02/w:1024/p:16x9/2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
+
+2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
+
+及至今(21日)早，世界银行发表最新一期中国经济简报，指在高科技投资和出口拉动下，今年第三季度中国经济增速有所回升，因此上调全年增速预测，较 7月时上调 0.1个百分点。但报告预期，受到全球能源供应持续受扰以及贸易政策不确定性加剧，中国出口增长将会趋缓，加上房地产行业持续调整影响，中国2027年和28年的经济增速将分别放缓至 4.3%和 4.2%，与7月时的预期相同。
+
+另外，世银预期，在社会保障体系进一步完善的支持下，预计未来两年居民消费增速将基本保持稳定。该行中国局局长罗熙丹解释，中国增加於人的投资，有助於改善居民福祉丶提高生产率并提振内需；而将更多资源用於公共服务和社会保障，能够增强居民收入保障；加上通过改革提升地方政府财政能力，亦可以使这些投资具有长期可持续性。
+
+李雪松：新动能料占中国GDP 40%以上
+
+面对人工智能(AI)泡沫风险，李雪松仍然相信，以高阶装备丶数位与智慧经济丶新材料丶新能源为代表的新动能，对中国经济成长的贡献率有望继续保持在40%以上。AI产业亦将会由算力基础设施和硬体制造，向工业软体丶智慧制造丶研发设计及资讯技术服务等应用领域延伸。而全球AI投资仍将扩张，但增速较今年放缓；投资重心将由算力晶片向电力丶连接等配套设施转移。
+
+此外，他预计，明年居民消费将延续温和改善态势，服务消费增速继续快於商品消费，消费对经济增长的贡献度较今年有所回升。
+
+第18届中国经济年会由中国社科院主办丶中国国际经济交流中心承办，李雪松身兼该中心的副理事长。此外，中央财办分管日常工作的副主任丶中央农办主任韩文秀及中国宏观经济研究院院长黄汉权等人亦有发表主旨演讲。
+
+標籤：香港、中国
+
+
+---
 ### 12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识
 
 *2026-12-21 01:36｜更新：2026-12-21 17:01｜安东尼*
@@ -1070,7 +1096,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 发表时间： 20/12/2026 - 22:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/116c9e52-a39f-11ed-bffe-005056a90321/w:1024/p:16x9/2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F116c9e52-a39f-11ed-bffe-005056a90321%2Fw%3A1024%2Fp%3A16x9%2F2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG&q=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
 
 资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。 REUTERS - DADO RUVIC
 
@@ -1094,7 +1120,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 发表时间： 20/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1119,48 +1145,6 @@ Chine © 网络
 王晟宇认为，这种“官方翻墙”的特殊开放模式，未来可能“扩展到政府部门和需要与政府合作开展科技项目的企业”。
 
 標籤：中国、教育、网控
-
-
----
-### 世卫组织：中国发现3例中东呼吸综合征病例 1人死亡
-
-*2026-12-20 21:14｜安娜*
-
-世界卫生组织周日（12月20日）通报，中国发现3例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中1例死亡。
-
-发表时间： 20/12/2026 - 22:14
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
-
-Chine © 网络
-
-世卫组织在一份疫情通报中称：“2026年12月18日，中国国家疾病预防控制局向世卫组织通报了”新疆乌鲁木齐市发现的3例中东呼吸综合征冠状病毒感染病例，其中包括1例死亡病例。
-
-世卫组织指出，这3名感染者在确诊感染时年龄均超过50岁。
-
-中方强调，3名感染者在出现症状前14天内均未离开过乌鲁木齐。
-
-世卫组织并指出，没有报告显示这3人曾接触中东呼吸综合征患者、单峰骆驼或单峰骆驼制品。
-
-据世卫组织介绍，人类可通过直接或间接接触受感染的单峰骆驼而感染这种病毒。单峰骆驼是目前已知的中东呼吸综合征冠状病毒的主要动物宿主，也是这种病毒由动物传播给人类的感染源。
-
-中东呼吸综合征冠状病毒于2012年首次在沙特出现，与引发严重急性呼吸综合征（SARS，俗称“非典”）的病毒同属冠状病毒家族，但其致死率更高，传染性则较低。
-
-中东呼吸综合征冠状病毒可发生人际传播，尤其是在密切接触或医疗机构内。
-
-中国有关部门表示，迄今尚未发现这3例病例之间存在流行病学关联，目前也未发现二代病例。
-
-世卫组织称：“目前共确定367名曾与这3例确诊病例有过接触的人员。迄今，在已完成医学观察的接触者中尚未发现二代病例，但相关调查仍在继续。”
-
-有关部门正在调查感染者可能的病毒暴露途径，并已采取公共卫生应对措施。
-
-2012年至2015年，中东呼吸综合征冠状病毒疫情曾在全球造成数百人死亡，死亡病例主要集中在沙特。
-
-从2012年至2026年12月20日，全球累计向世卫组织报告2649例中东呼吸综合征冠状病毒感染病例，其中967例死亡。
-
-世卫组织在2026年1月29日发布的最新全球风险评估中，将中东呼吸综合征冠状病毒的风险等级评定为“中等”。
-
-標籤：中国、医疗卫生、世卫组织
 
 
 ---
@@ -1468,6 +1452,48 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 世卫组织：中国发现3例中东呼吸综合征病例 1人死亡
+
+*2026-12-20 21:14｜安娜*
+
+世界卫生组织周日（12月20日）通报，中国发现3例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中1例死亡。
+
+发表时间： 20/12/2026 - 22:14
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+
+Chine © 网络
+
+世卫组织在一份疫情通报中称：“2026年12月18日，中国国家疾病预防控制局向世卫组织通报了”新疆乌鲁木齐市发现的3例中东呼吸综合征冠状病毒感染病例，其中包括1例死亡病例。
+
+世卫组织指出，这3名感染者在确诊感染时年龄均超过50岁。
+
+中方强调，3名感染者在出现症状前14天内均未离开过乌鲁木齐。
+
+世卫组织并指出，没有报告显示这3人曾接触中东呼吸综合征患者、单峰骆驼或单峰骆驼制品。
+
+据世卫组织介绍，人类可通过直接或间接接触受感染的单峰骆驼而感染这种病毒。单峰骆驼是目前已知的中东呼吸综合征冠状病毒的主要动物宿主，也是这种病毒由动物传播给人类的感染源。
+
+中东呼吸综合征冠状病毒于2012年首次在沙特出现，与引发严重急性呼吸综合征（SARS，俗称“非典”）的病毒同属冠状病毒家族，但其致死率更高，传染性则较低。
+
+中东呼吸综合征冠状病毒可发生人际传播，尤其是在密切接触或医疗机构内。
+
+中国有关部门表示，迄今尚未发现这3例病例之间存在流行病学关联，目前也未发现二代病例。
+
+世卫组织称：“目前共确定367名曾与这3例确诊病例有过接触的人员。迄今，在已完成医学观察的接触者中尚未发现二代病例，但相关调查仍在继续。”
+
+有关部门正在调查感染者可能的病毒暴露途径，并已采取公共卫生应对措施。
+
+2012年至2015年，中东呼吸综合征冠状病毒疫情曾在全球造成数百人死亡，死亡病例主要集中在沙特。
+
+从2012年至2026年12月20日，全球累计向世卫组织报告2649例中东呼吸综合征冠状病毒感染病例，其中967例死亡。
+
+世卫组织在2026年1月29日发布的最新全球风险评估中，将中东呼吸综合征冠状病毒的风险等级评定为“中等”。
+
+標籤：中国、医疗卫生、世卫组织
+
+
+---
 ### 马克龙将赴黎巴嫩与法国维和官兵共度圣诞节
 
 *2026-12-20 21:17｜更新：2026-12-20 21:18｜安娜*
@@ -1476,7 +1502,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -1518,7 +1544,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -1552,7 +1578,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -1602,7 +1628,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 16:53 更改时间： 20/12/2026 - 16:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b41ab4c-fc8d-11f1-ac14-c96e65c7c051/w:1024/p:16x9/AP26341351270614.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People walk through an outdoor shopping mall in Beijing, Monday, Dec. 7, 2026. (AP Photo/Andy Wong)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b41ab4c-fc8d-11f1-ac14-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26341351270614.jpg&q=75"></div><p align="center"><em>People walk through an outdoor shopping mall in Beijing, Monday, Dec. 7, 2026. (AP Photo/Andy Wong)</em></p>
 
 2026年12月7日星期一，人们在北京的一家露天购物中心内行走。（美联社照片/Andy Wong） AP Photo/Andy Wong - Andy Wong
 
@@ -1634,7 +1660,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 15:56 更改时间： 20/12/2026 - 16:02
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/888eaf4e-fc82-11f1-871a-dda51d11c6f2/w:1024/p:16x9/AFP-20261220-E33B6JM-v1-HighRes-IsraelPalestinianFranceDiplomacy.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F888eaf4e-fc82-11f1-871a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261220-E33B6JM-v1-HighRes-IsraelPalestinianFranceDiplomacy.jpg&q=75"></div><p align="center"><em>2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。</em></p>
 
 2026年12月20日，法国外交部长让-诺埃尔·巴罗（左）与以色列外交部长亚伊尔·拉皮德在耶路撒冷的外交部举行会晤后，共同出席了新闻发布会。 © AFP - ILIA YEFIMOVICH
 
@@ -1662,7 +1688,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -1700,7 +1726,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 20/12/2026 - 15:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1b93f6c-fba2-11f1-8bd4-93f4f5b28d02/w:1024/p:16x9/2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，朝鲜领导人金正恩在朝鲜平壤出席朝鲜劳动党第九届中央委员会第三次全体会议扩大会议。此照片由朝鲜官方媒体朝中社（KCNA）于2026年12月19日发布。图片来源：朝中社/路透社。编辑注意：本图片由第三方提供，路透社无法对其进行独立核实。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1b93f6c-fba2-11f1-8bd4-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月18日，朝鲜领导人金正恩在朝鲜平壤出席朝鲜劳动党第九届中央委员会第三次全体会议扩大会议。此照片由朝鲜官方媒体朝中社（KCNA）于2026年12月19日发布。图片来源：朝中社/路透社。编辑注意：本图片由第三方提供，路透社无法对其进行独立核实。</em></p>
 
 2026年12月18日，朝鲜领导人金正恩在朝鲜平壤出席朝鲜劳动党第九届中央委员会第三次全体会议扩大会议。此照片由朝鲜官方媒体朝中社（KCNA）于2026年12月19日发布。图片来源：朝中社/路透社。编辑注意：本图片由第三方提供，路透社无法对其进行独立核实。 via REUTERS - KCNA
 
@@ -1713,32 +1739,6 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 美国总统特朗普与朝鲜领导人金正恩曾在特朗普第一个总统任期内三次会面。然而，自2019年双方在越南河内举行的第二次峰会未能达成协议以来，平壤加快推进核武器计划。
 
 標籤：朝鲜、政治
-
-
----
-### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
-
-*2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
-
-路透社报道，中国海军周一表示，中国航母“辽宁舰”完成了持续两个多月的远海战备训练任务，于周一返回位于青岛的母港，时长创下中国海军海上部署记录。
-
-发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
-
-新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
-
-报道指，中国希望增强军队在远离本土海域开展军事行动的能力。中国航母编队的此类远海部署也受到日本和菲律宾等地区国家的密切关注。
-
-作为年度例行训练计划的一部分，“辽宁号“海军航母编队10月14日前往西太平洋。中国海军声明表示，此次部署期间，航母编队完成了30项预定训练任务，在远海进行持续作战的能力取得“新的进展”。
-
-航母编队不靠港，先后在南中国海、苏禄海、苏拉威西海以及西太平洋等海域进行训练， 训练科目包括制空防空、海上打击、联合火力打击、空海体系对抗及搜救演练等。
-
-中国海军表示，此次部署标志着航母编队在远海实战化行动能力取得了多项突破，但并没有进一步说明具体内容。
-
-声明还称，在此次部署期间，外国军舰和军机曾接近并监视该编队。针对其所称的危险行动，“辽宁舰”出动舰载战斗机予以应对。
-
-標籤：中国、军备
 
 
 ---

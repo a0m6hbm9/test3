@@ -16,17 +16,17 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 ---
 ### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 16:25*
+*2026-12-21 17:36*
 
 Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
-### OpenAI shuts down AI model after it created virtual world for 'wedding'
+### Two rides shut down by inspectors day before Glasgow carnival accident
 
-*2026-12-21 14:53*
+*2026-12-21 17:15*
 
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
 
 
 ---
@@ -46,11 +46,11 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
-### Aliens and Terminator actor Lance Henriksen dies at 86
+### OpenAI shuts down AI model after it created virtual world for 'wedding'
 
-*2026-12-21 13:01*
+*2026-12-21 14:53*
 
-The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 
 
 ---
@@ -182,6 +182,14 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
+### Aliens and Terminator actor Lance Henriksen dies at 86
+
+*2026-12-21 13:01*
+
+The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+
+
+---
 ### 'A whole city is in mourning': Tributes paid to three killed after house fire
 
 *2026-12-21 16:42*
@@ -211,14 +219,6 @@ Two 16-year-old boys have been arrested on suspicion of causing death by dangero
 *2026-12-21 15:23*
 
 The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
-
-
----
-### Shoplifter with homemade 'flamethrower' jailed for eight years
-
-*2026-12-21 09:03*
-
-James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
 
 
 ---

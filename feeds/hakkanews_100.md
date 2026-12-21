@@ -3868,7 +3868,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-05-file-1793864382.webp&q=30"></div><p align="center"><em>屏東培育農村「績優股」 內埔黎明、萬巒硫黃擦亮社區品牌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-05-2026-1-1.webp&q=75"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-2026-1-1.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
 
 客家委員會此次以客家主題館參展，以「遊台灣。尞客庄」為題，展現「樟之細路」22條重要古道，與「水與客庄」自然風貌，同時與新竹縣、南投縣、高雄市及屏東縣等地方政府合作，並攜手21家業者在現場推出精彩豐富的客庄伴手禮；與可樂旅遊、淘寶國際旅行社合作出推出逾百條團體遊及自由行的客庄小旅行遊程。
 

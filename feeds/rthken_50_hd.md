@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -26,7 +26,7 @@ Falling TV screen injures worker in Kai Tak
 
 2026-12-21 HKT 21:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882369_1_20261221212111.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
 
 Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
 
@@ -44,7 +44,7 @@ Thailand finds 240 migrants on uninhabited islands
 
 2026-12-21 HKT 21:27
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882370_1_20261221212749.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
 
 Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
 
@@ -100,7 +100,7 @@ Inflation holds steady in November
 
 2026-12-21 HKT 17:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882335_1_20261221165200.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882335_1_20261221165200.jpg&q=75"></div>
 
 For the first 11 months of 2026, the composite CPI rose 1.8 percent year on year. File photo: RTHK
 
@@ -120,7 +120,7 @@ Hang Seng Index rises as Beijing keeps rates on hold
 
 2026-12-21 HKT 17:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882331_1_20261221164603.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882331_1_20261221164603.jpg&q=75"></div>
 
 The Hang Seng Index ended trading for the day 208 points, or 0.9 percent, up at 22,214 in Hong Kong on Monday. File photo: RTHK
 
@@ -140,7 +140,7 @@ added by RTHK
 
 2026-12-21 HKT 16:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882330_1_20261221161638.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882330_1_20261221161638.jpg&q=75"></div>
 
 The special investigation team of traffic in New Territories South is looking into the accident. File photo: RTHK
 
@@ -160,7 +160,7 @@ Man arrested over alleged jewellery shop knife robbery
 
 2026-12-21 HKT 16:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882326_1_20261221153054.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882326_1_20261221153054.jpg&q=75"></div>
 
 Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
 
@@ -180,7 +180,7 @@ added by RTHK
 
 2026-12-21 HKT 16:19
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882325_1_20261221161958.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882325_1_20261221161958.jpg&q=75"></div>
 
 The Consumer Council recommends that private Residential Care Homes for the Elderly update their information regularly so consumers can make informed decisions. Photo: RTHK.
 
@@ -200,7 +200,7 @@ Crooner of all seasons Frankie Valli dies at 92
 
 2026-12-21 HKT 15:07
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882314_1_20261221140539.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882314_1_20261221140539.jpg&q=75"></div>
 
 Frankie Valli performs in Beverly Hills in 2009. File photo: Reuters
 
@@ -220,7 +220,7 @@ HKCERT warns of scams ahead of Christmas shopping rush
 
 2026-12-21 HKT 14:56
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882313_1_20261221134702.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882313_1_20261221134702.jpg&q=75"></div>
 
 People are warned that recent data breaches mean scammers may be in a position to use their personal data. Image courtesy of HKCERT
 
@@ -260,7 +260,7 @@ Fight looms over bid to relocate central Bank of Korea
 
 2026-12-21 HKT 12:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882305_1_20261221121815.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882305_1_20261221121815.jpg&q=75"></div>
 
 Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
 
@@ -296,7 +296,7 @@ Marcos picks senate vet Sotto to replace Sara Duterte
 
 2026-12-21 HKT 12:11
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882299_1_20261221113536.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882299_1_20261221113536.jpg&q=75"></div>
 
 Vicente Sotto explains his decision to convict Sara Duterte in the senate impeachment trial on Thursday. File photo: Reuters
 
@@ -316,7 +316,7 @@ Doctor warns rising flu threat in cold weather
 
 2026-12-21 HKT 11:07
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882295_1_20261221105259.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
 
 Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
 
@@ -336,7 +336,7 @@ HK stocks rise amid wait for US inflation direction
 
 2026-12-21 HKT 10:59
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882287_1_20261221105946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882287_1_20261221105946.jpg&q=75"></div>
 
 The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in Hong Kong on Monday. File photo: RTHK
 
@@ -358,7 +358,7 @@ Malaysia's BN coalition to withdraw support for PM
 
 2026-12-21 HKT 10:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882289_1_20261221102912.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882289_1_20261221102912.jpg&q=75"></div>
 
 Malaysia's Prime Minister Anwar Ibrahim will have a slim majority in parliament after Barisan Nasional said it would pull out of his unity government. File photo: Reuters
 
@@ -398,7 +398,7 @@ Hundreds of Santas race for charity in Kosovo
 
 2026-12-21 HKT 07:50
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882274_1_20261221075040.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882274_1_20261221075040.jpg&q=75"></div>
 
 People dressed up as Santa raced to raise money for children and families in need. Photo: Reuters
 
@@ -418,7 +418,7 @@ Baby dies of cold in Gaza, fourth since November
 
 2026-12-21 HKT 07:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882271_1_20261221074158.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882271_1_20261221074158.jpg&q=75"></div>
 
 Many people in Gaza struggle to stay warm at night as their makeshift homes are buffeted by strong winds. File photo: Reuters
 
@@ -458,11 +458,11 @@ Real Madrid down Depor, Atletico win
 
 2026-12-21 HKT 07:30
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882264_1_20261221071201.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_1_20261221071201.jpg&q=75"></div>
 
 Real Madrid remain eight points behind leaders Barcelona after winning 3-0 at Depor. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882264_2_20261221071201.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_2_20261221071201.jpg&q=75"></div>
 
 Atletico steadied their La Liga campaign before the winter break with a 2-0 away win over Celta Vigo. Photo: Reuters
 
@@ -484,7 +484,7 @@ Ipswich sack manager Gary O'Neil
 
 2026-12-21 HKT 07:28
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882269_1_20261221072825.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div>
 
 Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
 
@@ -720,7 +720,7 @@ Vance faces hecklers as he makes his case in Phoenix
 
 2026-12-20 HKT 13:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882217_1_20261220133244.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882217_1_20261220133244.jpg&q=75"></div>
 
 US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters
 
@@ -794,7 +794,7 @@ added by RTHK
 
 2026-12-20 HKT 09:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882197_1_20261220093231.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882197_1_20261220093231.jpg&q=75"></div>
 
 Israeli security personnel scuffle with right-wing supporters during a protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv. Photo: Reuters
 

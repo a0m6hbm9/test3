@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/1A4ARMkrDA/
+
+*2026-12-21 17:53｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1A4ARMkrDA/
+
+
+---
+### https://youtube.com/shorts/sbkq11bjsko?si=N19lJGyJW3KmflYO
+
+*2026-12-21 17:52｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/sbkq11bjsko?si=N19lJGyJW3KmflYO
+
+
+---
 ### https://www.facebook.com/share/r/16WmYYwnaiH/
 
 *2026-12-21 16:09｜Cofacts 真的假的（社群查核資料）*
@@ -2477,19 +2493,3 @@ https://www.facebook.com/share/r/1CV4E2Fgpf/?mibextid=wwXIfr
 支援中心客服 Line：https://line.me/ti/p/~@513zmejo
 
 支援中心 Line ID：@513zmejo
-
-
----
-### 牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！
-
-*2026-12-20 12:33｜Cofacts 真的假的（社群查核資料）*
-
-牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！
-
-
----
-### https://www.threads.com/share/ERlrjKAzo
-
-*2026-12-20 12:32｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/ERlrjKAzo

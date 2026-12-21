@@ -2306,7 +2306,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 “JER 仔” 那 “誇張” 謾罵的表達手法，臉部表情豐富，帶有幽默效果，在網絡上受到追捧，一時成為新一代針對“小粉紅”的網絡“打手”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w33_r1.png?w=1200&ssl=1&quality=75"></div>
 
 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 

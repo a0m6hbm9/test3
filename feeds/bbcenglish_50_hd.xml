@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T17:18:26+00:00</updated>
+  <updated>2026-12-21T17:36:01+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,22 +33,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
     <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T16:25:12+00:00</updated>
+    <updated>2026-12-21T17:36:01+00:00</updated>
     <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
     <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T16:25:12+00:00</published>
+    <published>2026-12-21T17:36:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
-    <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
-    <updated>2026-12-21T14:53:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
+    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
+    <updated>2026-12-21T17:15:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
-    <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
-    <published>2026-12-21T14:53:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
+    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
+    <published>2026-12-21T17:15:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
@@ -71,14 +71,14 @@
     <published>2026-12-21T10:11:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
-    <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
-    <updated>2026-12-21T13:01:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+    <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
+    <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
+    <updated>2026-12-21T14:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
-    <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
-    <published>2026-12-21T13:01:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
+    <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
+    <published>2026-12-21T14:53:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
@@ -241,6 +241,16 @@
     <published>2026-12-21T09:41:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
+    <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
+    <updated>2026-12-21T13:01:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
+    <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
+    <published>2026-12-21T13:01:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9335jden2xo</id>
     <title>'A whole city is in mourning': Tributes paid to three killed after house fire</title>
     <updated>2026-12-21T16:42:49+00:00</updated>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o"/>
     <summary>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.</summary>
     <published>2026-12-21T15:23:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm899wxqw828o</id>
-    <title>Shoplifter with homemade 'flamethrower' jailed for eight years</title>
-    <updated>2026-12-21T09:03:42+00:00</updated>
-    <content type="html"><![CDATA[<p>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm899wxqw828o"/>
-    <summary>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.</summary>
-    <published>2026-12-21T09:03:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq1kk3291jlvo</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T16:09:05.068000+00:00</updated>
+  <updated>2026-12-21T17:53:52.764000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/35o98xgz0og3i</id>
+    <title>https://www.facebook.com/share/r/1A4ARMkrDA/</title>
+    <updated>2026-12-21T17:53:52.764000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1A4ARMkrDA/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/35o98xgz0og3i"/>
+    <summary>https://www.facebook.com/share/r/1A4ARMkrDA/</summary>
+    <published>2026-12-21T17:53:52.764000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/yz3rubydzyn8</id>
+    <title>https://youtube.com/shorts/sbkq11bjsko?si=N19lJGyJW3KmflYO</title>
+    <updated>2026-12-21T17:52:55.249000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/sbkq11bjsko?si=N19lJGyJW3KmflYO
+</p>]]></content>
+    <link href="https://cofacts.tw/article/yz3rubydzyn8"/>
+    <summary>https://youtube.com/shorts/sbkq11bjsko?si=N19lJGyJW3KmflYO</summary>
+    <published>2026-12-21T17:52:55.249000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1cmlpr2g4r1vk</id>
     <title>https://www.facebook.com/share/r/16WmYYwnaiH/</title>
@@ -2955,31 +2981,5 @@
     <link href="https://cofacts.tw/article/30v3kpefmqp9c"/>
     <summary>您的 Apple ID 帳戶近日發生了一件令人在意的事。系統在 2026/12/20 偵測到一筆不尋常的訂單：數量 30 張、單價 3000元的 Apple Store 禮品卡，總金額達 NT$ 90,000。由於付款失敗，目前該筆交易仍處於等待付款狀態。</summary>
     <published>2026-12-20T12:35:47.375000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/16txfpup93c2a</id>
-    <title>牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！</title>
-    <updated>2026-12-20T12:33:00.557000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！
-</p>]]></content>
-    <link href="https://cofacts.tw/article/16txfpup93c2a"/>
-    <summary>牧師，最近line通知，在12/31以前要確認是否有綁定手機號碼，不然會被刪除帳號，星期四再幫你們設定確認喔！</summary>
-    <published>2026-12-20T12:33:00.557000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/31gnevh6eias7</id>
-    <title>https://www.threads.com/share/ERlrjKAzo</title>
-    <updated>2026-12-20T12:32:03.684000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/ERlrjKAzo
-</p>]]></content>
-    <link href="https://cofacts.tw/article/31gnevh6eias7"/>
-    <summary>https://www.threads.com/share/ERlrjKAzo</summary>
-    <published>2026-12-20T12:32:03.684000+00:00</published>
   </entry>
 </feed>

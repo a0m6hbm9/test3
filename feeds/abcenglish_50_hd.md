@@ -1,3 +1,13 @@
+### Our critics reveal their favourite movies from 2026
+
+*2026-12-21 17:30*
+
+From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.
+
+標籤：Movies、Arts, Culture and Entertainment
+
+
+---
 ### Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'
 
 *2026-12-21 15:25*
@@ -8,7 +18,7 @@ The former prince details how a dog walk around the Sandringham estate was derai
 
 
 ---
-### Breaking: 'Chemical rapist' Philip Young jailed for campaign of abuse against wife
+### Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life
 
 *2026-12-21 14:53｜Bridget Rollason*
 
@@ -235,13 +245,3 @@ A charity on the NSW South Coast opens a pop-up toy store to help struggling fam
 WA treasurer Rita Saffioti paints an optimistic picture of the state's economy next year, in stark contrast to gloomy national outlooks for 2027.
 
 標籤：Budget、State and Territory Government、State and Territory Parliament、Government and Politics
-
-
----
-### Corruption watchdog investigates Sydney council over alleged fraud
-
-*2026-12-21 04:50｜Nick Dole*
-
-The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.
-
-標籤：Anti Corruption Agencies、Local Government
