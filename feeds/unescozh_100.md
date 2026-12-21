@@ -2318,65 +2318,41 @@ UNESCO Office in Beijing
 
 *2026-03-03 17:10*
 
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
+中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切
 
 联合国教科文组织对文化遗产地的保护状况表示关切。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-03%2FUNESCO%2520Statement_CH.png.webp%3Fitok%3D6w0kyjHM&q=75"></div><p align="center"><em>Image 22: UNESCO statement visual_CH</em></p>
-
-UNESCO
-
-3 March 2026
-
-Last update:2 July 2026
 
 据报道，在3月2日（星期一）阿拉格广场遭空袭后，位于伊朗首都德黑兰的联合国教科文组织世界遗产地“古列斯坦宫”受到爆炸冲击波及碎片波及而受损。
 
 教科文组织正持续密切关注该国及整个地区文化遗产的状况，以确保它们得到有效保护。为此，本组织已向有关各方通报《世界遗产名录》所列遗产地以及具有国家级重要意义遗址的地理坐标，以避免任何潜在损害。
 
-教科文组织重申，文化财产受国际法保护，尤其是《关于武装冲突情况下保护文化财产的海牙公约》（1954年）及其强化保护机制，以及《保护世界文化和自然遗产公约》（1972年）。
+教科文组织重申，文化财产受国际法保护，尤其是及其强化保护机制，以及保护世界文化和自然遗产公约1972年）。
 
-Copied to clipboard
+《关于武装冲突情况下保护文化财产的海牙公约》（1954年）
 
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+Opens in a new window
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+Respond to Crises (Emergency, Post Conflict…)
 
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+Country page: 阿拉伯联合酋长国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+Country page: 伊朗（伊斯兰共和国）
 
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+Country page: 阿拉伯叙利亚共和国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+Topics: Middle East Crisis
 
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+Region: Asia and the Pacific
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+Region: Europe and North America
 
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设
 
-Decline 接受
+非遗即时尚：项目成果展览呈现非遗的当代设计新表达
+
+联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
+
+联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来
 
 
 ---
@@ -2624,38 +2600,6 @@ Region: Europe and North America
 
 *2026-01-05 18:15*
 
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 5: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 6: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fbanner_mobile%2Farticle%2F2025-12%2FMAN04741.JPG%3Fitok%3DuH0xxZci&q=75"></div><p align="center"><em>Image 26: story_nepal_indigenous</em></p>
-
-© UNESCO
-
-故事
-
-在喜马拉雅山脉腹地，一项联合国教科文组织项目正在为当地社区提供所需工具，以守护干城章嘉峰保护区丰富的生物多样性，并推动保护区获得更广泛的全球认可。
-
-5 January 2026
-
-Last update:6 January 2026
-
 几个世纪以来，尼泊尔境内雄伟的干城章嘉峰周边森林孕育着令人惊叹的生物多样性，涵盖雪豹和小熊猫等珍稀物种。当地社区利用世代相传的土著知识——如植树和火灾管理技术——帮助维系着这一微妙平衡。
 
 1997年，干城章嘉峰保护区成立，旨在为生物多样性保护工作注入新动力。而如今，气候变化、猖獗的偷猎活动以及缺乏管理的基础设施等一系列挑战，已经开始扰乱人与自然的和谐。
@@ -2666,35 +2610,13 @@ Last update:6 January 2026
 
 我们因自然而存在。如果没有自然，就没有我们。我们所有人都必须保护自然，我也将为此全力以赴。
 
-塔普勒琼县帕克塔隆第6区居民夏尔巴（Chheten Sherpa）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FDSC_8985.JPG%3Fitok%3D7h0covwn&q=75"></div><p align="center"><em>Image 27: txt-media_story_nepal</em></p>
-
 在具体实践层面，该项目通过赋予当地社区主导权，让他们在弥补生物多样性记录关键知识空白的工作中发挥核心作用。为此，项目培训社区居民使用全球定位系统和70台野外监测相机等现代科学工具，对物种进行监测，并编制调查成果清单。对林布而言，这次培训改变了他的人生：
 
 过去如果有人报告该区域有野生动物出现，我们很难相信。但现在，相机提供了证据，帮助我们核实信息的真实性。
 
-林布
-
-Thumbnail _play\_arrow_
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_full_mobile%2Farticle%2Fmedias%2Fimage%2Fvideo_thumbnail%2F2026%2F01%2Fmangroves%2520%25285%2529.png.webp%3Fitok%3DAKSbPB9u&q=75"></div><p align="center"><em>Image 28: thumbnail</em></p>
-
 除培训外，项目还通过重构地方管理体系，在治理层面推动变革，使其更加高效、透明、公平。该方法的核心是一种包容性治理模式，将妇女、母亲群体和边缘化社区积极纳入领导与决策角色。
 
 这种综合性方法不仅加强了保护成效和生物多样性记录工作，还为干城章嘉峰保护区赢得更广泛的全球认可奠定基础。
-
-* © UNESCO * © UNESCO * © UNESCO
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04883.JPG%3Fitok%3D6CnbtSl1&q=75"></div><p align="center"><em>Image 29: txt-media_story_nepal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04682.jpg.webp%3Fitok%3Dw8IKlh-1&q=75"></div><p align="center"><em>Image 30: txt-media_story_nepal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04661.JPG%3Fitok%3DxxlP5Xby&q=75"></div><p align="center"><em>Image 31: txt-media_story_nepal</em></p>
-
-1/
-
-Previous _chevron\_left_ Next _chevron\_right_
 
 项目为该区域纳入世界自然保护联盟（IUCN）绿色名录所需的严格标准进行了试点，同时与教科文组织“人与生物圈计划”（MAB）框架保持一致——从而助力其未来被指定为“教科文组织生物圈保护区”。
 
@@ -2702,45 +2624,13 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 世世代代的人们为我们守护了干城章嘉。如今，延续这项事业是我们这一代人的责任。
 
-夏尔巴（Mingma Phuji Sherpa），塔普勒琼县帕克塔隆学生
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-Copied to clipboard
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 32: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 33: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 34: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 35: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 36: 在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-故事 教育领导层中的性别差距有多大？ 12 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 37: 教育领导层中的性别差距有多大？</em></p>
-
-故事 信息就是生命线：支持灾区记者 15 October 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 38: 信息就是生命线：支持灾区记者</em></p>
-
-故事 守护国家记忆之声 31 August 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 39: 守护国家记忆之声</em></p>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-Decline 接受
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T02:28:17.338000+00:00</updated>
+  <updated>2026-12-21T03:45:09.295000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1gq2h146gezsa</id>
+    <title>https://youtube.com/shorts/eSIOPOz6MlM?si=wUkjTNhI5IlIvFNK</title>
+    <updated>2026-12-21T03:45:09.295000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/eSIOPOz6MlM?si=wUkjTNhI5IlIvFNK
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1gq2h146gezsa"/>
+    <summary>https://youtube.com/shorts/eSIOPOz6MlM?si=wUkjTNhI5IlIvFNK</summary>
+    <published>2026-12-21T03:45:09.295000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/11b1qkhlfzbq5</id>
+    <title>❤️加好友送7-ELEVEN拿鐵咖啡！❤️</title>
+    <updated>2026-12-21T03:40:01.171000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>❤️加好友送7-ELEVEN拿鐵咖啡！❤️
+</p>
+<p>🎄聖誕愛分享！首次加入愛．Sharing LINE 官方帳號，立即送中杯熱拿鐵咖啡🎄☕️
+</p>
+<p>🎁限時加碼暖心回饋新好友，數量有限，送完為止！
+</p>
+<p>🎅立即點擊活動圖片或連結：
+</p>
+<p>📌小提醒：若瞬間人流較多，可能會影響序號發送速度，系統將依序派發，請耐心稍候喔！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/11b1qkhlfzbq5"/>
+    <summary>❤️加好友送7-ELEVEN拿鐵咖啡！❤️</summary>
+    <published>2026-12-21T03:40:01.171000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/RTltlqIBEY7yIwhpo-g9</id>
     <title>2027</title>
@@ -1338,31 +1372,5 @@
     <link href="https://cofacts.tw/article/225knk5rfzt7g"/>
     <summary>https://youtu.be/Ij3fEgWdRww?si=xZbSNkF364oGz9cm</summary>
     <published>2026-12-20T09:54:13.570000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3hl73n1avr31</id>
-    <title>https://www.threads.com/share/HfDWjlw9p</title>
-    <updated>2026-12-20T09:33:55.736000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/HfDWjlw9p
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3hl73n1avr31"/>
-    <summary>https://www.threads.com/share/HfDWjlw9p</summary>
-    <published>2026-12-20T09:33:55.736000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3qfc8al3fh0u1</id>
-    <title>https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI</title>
-    <updated>2026-12-20T09:28:22.940000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3qfc8al3fh0u1"/>
-    <summary>https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI</summary>
-    <published>2026-12-20T09:28:22.940000+00:00</published>
   </entry>
 </feed>

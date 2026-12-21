@@ -1,3 +1,43 @@
+### Doctor warns rising flu threat in cold weather
+
+*2026-12-21 11:07*
+
+added by RTHK
+
+Doctor warns rising flu threat in cold weather
+
+2026-12-21 HKT 11:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
+
+Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
+
+A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
+
+Edited by Tony Sabine
+
+
+---
+### HK stocks rise amid wait for US inflation direction
+
+*2026-12-21 10:59*
+
+added by RTHK
+
+HK stocks rise amid wait for US inflation direction
+
+2026-12-21 HKT 10:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882287_1_20261221105946.jpg&q=75"></div>
+
+The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in Hong Kong on Monday. File photo: RTHK
+
+Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. In Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading. The tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525. Up north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613. The Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343. In Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch. In Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon. The tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology. Lawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week. "The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny," wrote analysts at Citi in a note. "A hawkish Fed has added to the angst. "Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning." Citi recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials. For bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied. Two-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation. Markets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June. Those odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November. That would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent. "Inflation still above target with robust activity makes the bar high for the Fed to not hike in January," analysts at TD Securities said. They also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting. "The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures," they added. "A declining stock market is a feature, not a bug." (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### Malaysia's BN coalition to withdraw support for PM
 
 *2026-12-21 10:35*
@@ -945,43 +985,5 @@ Extended hours at 2 checkpoints for New Year rush
 The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
 
 The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027. Chief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3. Authorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year. The government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am. The Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight. The Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual. The interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 18
-
-*2026-12-18 20:50*
-
-Top stories for Friday, Dec 18, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 18
-
-2026-12-18 HKT 20:50
-
-- The Hong Kong Association of Banks pauses online services after detecting abnormal activity. - YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong. - US Congress overrides Donald Trump's veto of a bill to release more Epstein files.
-
-Top stories for Friday, Dec 18, 2026
-
-
----
-### China speaks out against new Japan military strategy
-
-*2026-12-18 19:35｜Edmond Fong*
-
-added by RTHK
-
-China speaks out against new Japan military strategy
-
-2026-12-18 HKT 19:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_20261218193506.jpg&q=75"></div>
-
-The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
-
-The Foreign Ministry has reminded Japan of its obligations under the nuclear non-proliferation treaty after Tokyo unveiled a new national security strategy and a surge in defence spending over the next five years. "China has reiterated many times that Japan, as a non-nuclear-weapon state party to the Treaty on the Non-Proliferation of Nuclear Weapons, has an indisputable and inescapable obligation under international law not to receive, manufacture, possess or proliferate nuclear weapons," Foreign Ministry spokesman Guo Jiakun told a regular briefing on Friday. "The international community will closely monitor Japan's subsequent actions." Guo's comments came after Prime Minister Sanae Takaichi's government announced the country's biggest military buildup since the Second World War, in a further retreat from postwar pacifism. Tokyo outlined measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones. It also earmarked a record US$410 billion in military budget to fund the new initiatives in the next five years. Japan said ensuring national security is a task for the entire nation. (Agencies)
 
 Edited by Edmond Fong

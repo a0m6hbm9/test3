@@ -1,3 +1,43 @@
+### Lack of dogs sees support for new greyhound track withdrawn
+
+*2026-12-21 03:44｜Emily Middleton*
+
+Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.
+
+標籤：Greyhound Racing
+
+
+---
+### Failure to fit a $10 sticker could cost WA EV owners $800 from 2027
+
+*2026-12-21 03:27｜Emma Wynne*
+
+A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.
+
+標籤：Electric Vehicles
+
+
+---
+### Couple banned after trying to hide their ownership of NDIS business
+
+*2026-12-21 03:08｜Lily Kristanto*
+
+The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.
+
+標籤：Business and Industry Regulation、People With Disability、Corporate Governance
+
+
+---
+### Consumer groups 'blindsided' by government decision to delay scam obligations
+
+*2026-12-21 03:07｜Joshua Boscaini*
+
+Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.
+
+標籤：Scams and Fraud、Government and Politics
+
+
+---
 ### Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve
 
 *2026-12-21 02:57｜Holly Tregenza*
@@ -205,43 +245,3 @@ More than 30 flights through major Australian cities are cancelled as hundreds o
 Thousands have rallied in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
 
 標籤：Protests and Demonstrations、State and Territory Parliament、Indigenous Australians
-
-
----
-### Geelong's south is epicentre of disability housing oversupply
-
-*2026-12-20 21:31｜Harrison Tippet*
-
-Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.
-
-標籤：People With Disability、Disability Access
-
-
----
-### Man critically injured in alleged axe attack by partner's ex
-
-*2026-12-20 21:13*
-
-A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.
-
-標籤：Crime、Domestic Violence
-
-
----
-### Government takes $500 from man's bank account to pay someone else's fine
-
-*2026-12-20 21:11｜Lucy Murray and Rebecca Trigger*
-
-The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?
-
-標籤：Scams and Fraud、Government Debt、Personal Debt、State and Territory Parliament、Cyber Crime
-
-
----
-### Skier gives up maiden podium after 'vile, hurtful and devastating' comments
-
-*2026-12-20 21:10*
-
-French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.
-
-標籤：Winter Sports、Skiing、Sport

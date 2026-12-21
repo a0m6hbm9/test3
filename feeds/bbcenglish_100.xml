@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T01:55:08+00:00</updated>
+  <updated>2026-12-21T03:20:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,24 @@
     <published>2026-12-20T22:19:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
+    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
+    <updated>2026-12-20T21:06:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
+    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
+    <published>2026-12-20T21:06:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
     <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-    <updated>2026-12-20T17:57:08+00:00</updated>
+    <updated>2026-12-21T03:20:39+00:00</updated>
     <content type="html"><![CDATA[<p>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
     <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
-    <published>2026-12-20T17:57:08+00:00</published>
+    <published>2026-12-21T03:20:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
@@ -39,16 +49,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
     <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
     <published>2026-12-20T13:33:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
-    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-    <updated>2026-12-20T21:06:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
-    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
-    <published>2026-12-20T21:06:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo</id>
@@ -151,6 +151,16 @@
     <published>2026-12-21T01:55:08+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo</id>
+    <title>Stanford student charged with rape is back in class - many on campus want to know why</title>
+    <updated>2026-12-21T02:48:47+00:00</updated>
+    <content type="html"><![CDATA[<p>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo"/>
+    <summary>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.</summary>
+    <published>2026-12-21T02:48:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
     <title>Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them</title>
     <updated>2026-12-21T00:41:33+00:00</updated>
@@ -181,16 +191,6 @@
     <published>2026-12-21T00:43:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
-    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
-    <updated>2026-12-20T13:11:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
-    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
-    <published>2026-12-20T13:11:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
     <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
     <updated>2026-12-20T16:23:27+00:00</updated>
@@ -199,6 +199,26 @@
     <link href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"/>
     <summary>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</summary>
     <published>2026-12-20T16:23:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
+    <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
+    <updated>2026-12-21T02:10:32+00:00</updated>
+    <content type="html"><![CDATA[<p>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o"/>
+    <summary>William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.</summary>
+    <published>2026-12-21T02:10:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
+    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
+    <updated>2026-12-20T13:11:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
+    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
+    <published>2026-12-20T13:11:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>

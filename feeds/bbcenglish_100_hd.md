@@ -6,9 +6,17 @@ Services across the bridge have been suspended as officials inspect the structur
 
 
 ---
+### UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+*2026-12-20 21:06*
+
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+
+---
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
-*2026-12-20 17:57*
+*2026-12-21 03:20*
 
 The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 
@@ -19,14 +27,6 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 *2026-12-20 13:33*
 
 The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
-
-
----
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
-
-*2026-12-20 21:06*
-
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
 
 
 ---
@@ -110,6 +110,14 @@ Anonymous criticism of the King by anonymous government figures features heavily
 
 
 ---
+### Stanford student charged with rape is back in class - many on campus want to know why
+
+*2026-12-21 02:48*
+
+It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+
+
+---
 ### Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them
 
 *2026-12-21 00:41*
@@ -134,19 +142,27 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### Maldives says it has documents showing historic claim to Chagos Islands
-
-*2026-12-20 13:11*
-
-Its government releases documents dating back to the 16th Century it says support the historic claim.
-
-
----
 ### Watch: BBC reports from Hezbollah protest in Beirut
 
 *2026-12-20 16:23*
 
 More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+
+
+---
+### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
+
+*2026-12-21 02:10*
+
+William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.
+
+
+---
+### Maldives says it has documents showing historic claim to Chagos Islands
+
+*2026-12-20 13:11*
+
+Its government releases documents dating back to the 16th Century it says support the historic claim.
 
 
 ---

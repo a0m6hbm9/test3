@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T02:57:55+00:00</updated>
+  <updated>2026-12-21T03:44:59+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,65 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/greyhound-racing-governing-body-drops-support-for-new-track/107522832</id>
+    <title>Lack of dogs sees support for new greyhound track withdrawn</title>
+    <updated>2026-12-21T03:44:59+00:00</updated>
+    <author>
+      <name>Emily Middleton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/greyhound-racing-governing-body-drops-support-for-new-track/107522832"/>
+    <summary>Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.</summary>
+    <category term="Greyhound Racing"/>
+    <published>2026-12-21T03:44:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/wa-police-to-enforce-numberplate-label-laws/107524086</id>
+    <title>Failure to fit a $10 sticker could cost WA EV owners $800 from 2027</title>
+    <updated>2026-12-21T03:27:08+00:00</updated>
+    <author>
+      <name>Emma Wynne</name>
+    </author>
+    <content type="html"><![CDATA[<p>A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/wa-police-to-enforce-numberplate-label-laws/107524086"/>
+    <summary>A requirement for owners to fit numberplate labels that warn emergency services if a vehicle is fully electric or a hybrid will be enforced from January 1 in WA, as a 12-month grace period comes to an end.</summary>
+    <category term="Electric Vehicles"/>
+    <published>2026-12-21T03:27:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748</id>
+    <title>Couple banned after trying to hide their ownership of NDIS business</title>
+    <updated>2026-12-21T03:08:35+00:00</updated>
+    <author>
+      <name>Lily Kristanto</name>
+    </author>
+    <content type="html"><![CDATA[<p>The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748"/>
+    <summary>The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.</summary>
+    <category term="Business and Industry Regulation"/>
+    <category term="People With Disability"/>
+    <category term="Corporate Governance"/>
+    <published>2026-12-21T03:08:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528</id>
+    <title>Consumer groups 'blindsided' by government decision to delay scam obligations</title>
+    <updated>2026-12-21T03:07:13+00:00</updated>
+    <author>
+      <name>Joshua Boscaini</name>
+    </author>
+    <content type="html"><![CDATA[<p>Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528"/>
+    <summary>Consumer groups criticise a government decision to delay the introduction of tougher scam prevention obligations on banks and telecommunications companies.</summary>
+    <category term="Scams and Fraud"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-21T03:07:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894</id>
     <title>Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve</title>
@@ -314,63 +373,5 @@
     <category term="State and Territory Parliament"/>
     <category term="Indigenous Australians"/>
     <published>2026-12-20T21:51:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322</id>
-    <title>Geelong's south is epicentre of disability housing oversupply</title>
-    <updated>2026-12-20T21:31:52+00:00</updated>
-    <author>
-      <name>Harrison Tippet</name>
-    </author>
-    <content type="html"><![CDATA[<p>Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322"/>
-    <summary>Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.</summary>
-    <category term="People With Disability"/>
-    <category term="Disability Access"/>
-    <published>2026-12-20T21:31:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</id>
-    <title>Man critically injured in alleged axe attack by partner's ex</title>
-    <updated>2026-12-20T21:13:04+00:00</updated>
-    <content type="html"><![CDATA[<p>A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618"/>
-    <summary>A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.</summary>
-    <category term="Crime"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-20T21:13:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824</id>
-    <title>Government takes $500 from man's bank account to pay someone else's fine</title>
-    <updated>2026-12-20T21:11:22+00:00</updated>
-    <author>
-      <name>Lucy Murray and Rebecca Trigger</name>
-    </author>
-    <content type="html"><![CDATA[<p>The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824"/>
-    <summary>The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?</summary>
-    <category term="Scams and Fraud"/>
-    <category term="Government Debt"/>
-    <category term="Personal Debt"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-20T21:11:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722</id>
-    <title>Skier gives up maiden podium after 'vile, hurtful and devastating' comments</title>
-    <updated>2026-12-20T21:10:26+00:00</updated>
-    <content type="html"><![CDATA[<p>French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722"/>
-    <summary>French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.</summary>
-    <category term="Winter Sports"/>
-    <category term="Skiing"/>
-    <category term="Sport"/>
-    <published>2026-12-20T21:10:26+00:00</published>
   </entry>
 </feed>

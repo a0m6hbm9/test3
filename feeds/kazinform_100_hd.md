@@ -906,6 +906,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 四名联合国维和人员在叙利亚南部遭以军炮击身亡
@@ -2298,13 +2300,11 @@ Photo credit: dimashnews.com
 ---
 ### 研究：全球生育率首次跌破人口更替水平
 
-*2026-08-31 08:33｜达娜 努尔巴克提*
+*2026-08-31 08:33*
+
+08:33, 31 8月 2026
 
 （哈萨克国际通讯社讯）一项最新研究显示，2026年全球生育率可能在有记录以来首次跌破维持人口自然更替所需的水平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010040844im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-30%2F8257b06a-bbff-47c5-98c8-267278f5589f.webp&q=75"></div><p align="center"><em>研究：全球生育率首次跌破人口更替水平</em></p>
-
-Фото: Kazinform
 
 这一结论来自美国西北大学和宾夕法尼亚大学研究人员开展的《未知领域：世界萎缩的经济学》（Terra Incognita: The Economics of a Shrinking World）研究。
 
@@ -2338,7 +2338,7 @@ Photo credit: dimashnews.com
 
 （哈萨克国际通讯社讯）据德国之声援引欧盟哥白尼气候变化服务局（Copernicus）数据报道，2026年6月至7月，西欧平均气温创有气象观测记录以来同期最高纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007150535im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-10%2F4a3585c0-ef62-4e78-aefd-95fde956314d.webp&q=75"></div><p align="center"><em>Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007150535im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-10%2F4a3585c0-ef62-4e78-aefd-95fde956314d.webp&q=75"></div><p align="center"><em>Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
 
 Фото: People.com
 
@@ -2392,7 +2392,7 @@ Photo credit: dimashnews.com
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007154540im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-09-03%2F0b308b9c-9a7b-41a3-bdff-4772369bf781.webp&q=75"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007154540im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-09-03%2F0b308b9c-9a7b-41a3-bdff-4772369bf781.webp&q=75"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2416,7 +2416,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125345im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-26%2Fce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp&q=75"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125345im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-26%2Fce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp&q=75"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
 
 Фото: служба новостей ООН
 
@@ -2454,7 +2454,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -2478,7 +2478,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
 
 Фото: Anadolu
 
@@ -2666,6 +2666,38 @@ Legacy multi-author rendering via news.Authors removed
 
 
 ---
+### 哈萨克斯坦跻身全球劳动力市场效率前20强
+
+*2026-12-18 10:45*
+
+中文
+
+* 分析
+
+10:45, 18 12月 2026
+
+（哈萨克国际通讯社讯）在2026年瑞士洛桑国际管理发展学院（IMD）世界竞争力排名中，哈萨克斯坦在70个参评经济体的“劳动力市场”指标中从第24位上升至第20位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fdd803409-ee8e-4975-be65-fca3284cbe35.avif&q=75"></div><p align="center"><em>Image 6: Kazakhstan breaks into global top 20 for labor market efficiency</em></p>
+
+Photo credit: The Ministry of Labor and Social Protection of the Population
+
+一年内，哈萨克斯坦在这一领域的国际排名跃升四位，成功跻身全球前二十大经济体行列，进一步巩固了本国在劳动领域的国际地位。IMD世界竞争力排名是全球最具权威性的国际研究之一，重点评估各国经济体的竞争力、制度环境质量、营商条件以及劳动力资源利用效率。
+
+哈萨克斯坦在劳动立法评估方面表现尤为突出。在“劳动关系监管”分项指标中，哈萨克斯坦位居全球第8位。受访企业高管对哈萨克斯坦在招聘、解雇、薪酬支付及其他劳动关系问题上的监管质量给予了6.99分（满分10分）的评价，而参评经济体的平均分为5.35分。这一结果体现了商界对现行劳动立法质量与可预见性的高度认可。
+
+确保劳资双方利益平衡是哈萨克斯坦发展劳动关系的核心原则之一。对劳动者而言，这意味着劳动权益和社会保障能够得到切实维护；对雇主而言，则意味着能够享有清晰且可预见的经营环境。
+
+在专业技能发展与人才培养方面，哈萨克斯坦同样取得了亮眼成绩。在IMD排名中，哈萨克斯坦在“职业培训体系发展”指标中位列第9位，在“企业员工培训重视程度”指标中位列第12位。在经济技术转型、数字化以及人工智能加速普及的背景下，持续提升公民职业技能显得尤为重要。加强雇主与教育机构之间的互动、发展实践导向型培训、提升员工技能水平及推进职业再培训，已成为保障本国劳动力市场竞争力的关键条件。
+
+哈萨克斯坦在国际排名中的地位提升，对增强国家投资吸引力也具有重要意义。拥有高素质劳动力资源、具备可预见的劳动立法以及劳动力市场能够灵活适应经济不断变化的需求，都是投资者作出决策时的核心考量因素。
+
+哈萨克斯坦劳动和社会保障部表示，未来将继续把推进高质量就业、提升工作岗位质量、完善劳动立法、推动劳动关系数字化以及开发公民专业潜力作为工作重点。核心目标是构建一个顺应经济发展需求、切实保障劳动权益、并助力每位公民实现职业抱负与增收的现代化、高竞争力劳动力市场。
+
+达娜 努尔巴克提 编译
+
+
+---
 ### 阿斯塔纳和阿拉木图最新外币汇率公布
 
 *2026-12-18 10:38*
@@ -2746,6 +2778,42 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 
 ---
+### 2026年前11个月库雷克港货物吞吐量达170万吨
+
+*2026-12-18 09:36*
+
+中文
+
+* 分析
+
+09:36, 18 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦交通部消息，2026年前11个月，库雷克港货物吞吐量达170万吨，期间共保障484艘次渡轮靠泊作业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fae21da51-455d-4472-a650-54a82a0a986c.avif&q=75"></div><p align="center"><em>Image 6: порт Курык</em></p>
+
+Фото: Министерство транспорта РК
+
+港口主要货运量由渡轮综合体承担，累计完成转运160万吨。从货流结构看，出口货运量占54%，进口占46%。此外，报告期内粮食码头完成转运11.6万吨。
+
+7月至10月是港口货运作业最活跃的时期，期间吞吐量同比增长28.1%。单月最高吞吐量出现在9月，达到22.4万吨。
+
+今年12月初，库雷克港渡轮码头一期工程正式迎来投运十周年。
+
+据哈交通部介绍，今年港口已全面完成两座升降渡桥的改造升级工程，为铁路车厢和汽车滚装上船提供了保障。
+
+与此同时，港口生产流程数字化转型持续推进。哈交通部与“TransTeleCom”股份公司联合开展了码头操作系统试点测试，以推动实现无纸化单证流转。该部指出：
+
+> “引入该系统将有助于加快货物办理流程、提升码头作业效率，并进一步增强物流环节的透明度。”
+
+2027年，库雷克港计划实施多项基础设施项目，包括升级改造码头泊位并更换护舷设施，以及购置现代化破冰拖轮，以保障海上航行安全和港口全年常态化运营。交通部表示，上述举措将进一步增强港口生产潜力，提升货物处理效率，为国际运输物流通道的发展创造有利条件。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 哈萨克斯坦国产建材占比升至73.8% 创近十年新高
 
 *2026-12-18 09:10*
@@ -2771,6 +2839,8 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 回顾此前数据，2024年1月至8月，国产建材占比为66.8%。目前，哈萨克斯坦从国外进口的主要建筑材料包括大理石、洞石（石灰华）、雪花石膏、矿渣棉、矿棉及硅酸棉等。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2842,37 +2912,31 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 ---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
 
-*2026-09-12 21:45｜木合塔尔 木拉提*
+*2026-09-12 21:45*
+
+21:45, 12 9月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在出席第十八届金砖国家峰会期间，会见了美国总统南亚和中亚事务特使塞尔吉奥·戈尔。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2cb413fb-f1a7-4570-9eac-6f966c98cf4c.webp&q=75"></div><p align="center"><em>Трамп передал Токаеву личное послание через спецпосланника США</em></p>
-
-Фото: Акорда
 
 会谈开始时，塞尔吉奥·戈尔向托卡耶夫转交了美国总统唐纳德·特朗普在哈萨克斯坦独立35周年前夕发来的贺信。
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 Фото: Акорда
 
 托卡耶夫指出，哈美战略伙伴关系正保持积极发展势头，并强调进一步拓展和深化两国合作的重要性。
 
-“目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
+> “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div>
-
-Фото: Акорда
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
 
-“目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
+> “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div>
-
-Фото: Акорда
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
 
@@ -2882,11 +2946,17 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 ---
 ### 托卡耶夫总统会见塔吉克斯坦总统拉赫蒙
 
-*2026-07-29 21:38｜更新：2026-07-30 08:35｜达娜 努尔巴克提*
+*2026-07-29 21:38*
+
+中文
+
+* 分析
+
+21:38, 29 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007145123im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-29%2Fe627e974-fef3-4790-8692-2b9799d386d3.webp&q=75"></div><p align="center"><em>Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-29%2Fe627e974-fef3-4790-8692-2b9799d386d3.webp&q=75"></div><p align="center"><em>Image 6: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
 
 Фото: Акорда
 
@@ -2900,7 +2970,9 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 双方还就地区和国际议程中的热点问题交换意见，并讨论了未来在多边框架下共同参与活动的日程安排。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2996,7 +3068,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010033045im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010033045im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Ақорда</em></p>
 
 Фото: Kazinform
 
@@ -3010,7 +3082,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （ 哈萨克国际通讯社讯 ）据外交部新闻处消息，哈萨克斯坦外交部部长叶尔梅克·阔谢尔巴耶夫24日在乔尔蓬阿塔出席上海合作组织（上合组织）成员国外长理事会例行会议。
 
-<div align="center"><img src="http://web.archive.org/web/20261007150934im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/6dd3a4c4-9aa6-4620-b976-3fb12861a1d0.webp"></div><p align="center"><em>Қазақстан ШЫҰ-ны жаңа қауіп-қатерлерге бейімдеуді ұсынды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007150934im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F6dd3a4c4-9aa6-4620-b976-3fb12861a1d0.webp&q=75"></div><p align="center"><em>Қазақстан ШЫҰ-ны жаңа қауіп-қатерлерге бейімдеуді ұсынды</em></p>
 
 Фото: ҚР СІМ баспасөз қызметі
 

@@ -1,3 +1,43 @@
+### Doctor warns rising flu threat in cold weather
+
+*2026-12-21 11:07*
+
+added by RTHK
+
+Doctor warns rising flu threat in cold weather
+
+2026-12-21 HKT 11:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
+
+Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
+
+A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
+
+Edited by Tony Sabine
+
+
+---
+### HK stocks rise amid wait for US inflation direction
+
+*2026-12-21 10:59*
+
+added by RTHK
+
+HK stocks rise amid wait for US inflation direction
+
+2026-12-21 HKT 10:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882287_1_20261221105946.jpg&q=75"></div>
+
+The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in Hong Kong on Monday. File photo: RTHK
+
+Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. In Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading. The tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525. Up north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613. The Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343. In Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch. In Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon. The tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology. Lawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week. "The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny," wrote analysts at Citi in a note. "A hawkish Fed has added to the angst. "Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning." Citi recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials. For bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied. Two-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation. Markets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June. Those odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November. That would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent. "Inflation still above target with robust activity makes the bar high for the Fed to not hike in January," analysts at TD Securities said. They also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting. "The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures," they added. "A declining stock market is a feature, not a bug." (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### Malaysia's BN coalition to withdraw support for PM
 
 *2026-12-21 10:35*
@@ -1935,39 +1975,3 @@ Telcos reminded to make services more elderly-friendly
 The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
 
 The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
-
-
----
-### Kai Tak transit meeting arranged to expedite project
-
-*2026-12-17 10:48*
-
-added by RTHK
-
-Kai Tak transit meeting arranged to expedite project
-
-2026-12-17 HKT 10:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881857_1_20261217100036.jpg&q=75"></div>
-
-The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department
-
-A project manager at the government department overseeing the Kai Tak transit scheme said a working meeting with the contractor had already been arranged to speed up the process. The Civil Engineering and Development Department's Michael Leung’s comments came as authorities signed a provisional agreement with Smart and Green Transit Holdings Limited (SGT), a joint venture between Sun Hung Kai Properties and Transport International Holdings, after SGT was awarded the HK$3.3 billion Kai Tak Smart and Green Mass Transit System project. The transit system will feature six elevated stations linking the cruise terminal and Kai Tak MTR Station, with operations expected to begin in 2031. Speaking on an RTHK radio programme, Leung said several procedural steps remain before the formal project agreement could be signed. "The Land-based Mass Transit Systems Bill is being considered by the Legislative Council. In other words, the bill will of course regulate this and also future smart and green systems," he said. "Going forward, we already signed a provisional agreement on Wednesday. After the Legislative Council considers the legislation and the Executive Council grants the franchise, the project agreement will be formally signed." Once the working meeting takes place, Leung said the contractor will proceed to design work, which will then go through statutory and consultation processes involving the District Council and the Harbourfront Commission. "We hope our design will be optimised and strengthened to be people-oriented. The timeframe from 2027 to 2030 is actually quite tight. Besides building the system, we need to reserve time for trial operation," he said. "For all these trial runs, perhaps we need to leave half a year or nine months to ensure that all systems operate normally and safely before they are opened to the public." Leung said the line will adopt the Autonomous Rail Rapid Transit system supplied by the CRRC Group, which has considerable experience on the mainland. He added that the company’s technical proposal includes using prefabricated components and electromechanical parts made off-site and delivered to the site for assembly "like building blocks". The aim, he said, is to speed up progress, improve quality and safety, and reduce the impact on residents. Leung noted that earlier visits to stakeholders produced suggestions that the system be extended to other important facilities, such as Kai Tak Hospital. The contractor has therefore been required to reserve space in the design for future extension, though Leung stressed that completing the main line is the priority at the moment.
-
-
----
-### HK stocks slip as US gains lift rest of region
-
-*2026-12-17 10:35*
-
-added by RTHK
-
-HK stocks slip as US gains lift rest of region
-
-2026-12-17 HKT 10:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881861_1_20261217103057.jpg&q=75"></div>
-
-The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters
-
-Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842. The tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457. Up north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627. The Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375. In Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon. In Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch. "The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "The markets are far from out of the woods yet," he added. "There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend." The opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later. Both are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)

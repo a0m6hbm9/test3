@@ -172,32 +172,6 @@
 
 
 ---
-### 佳节毒检4人呈阳性 陆交局加强长巴筛检
-
-*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
-
-（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
-
-国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
-
-砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
-
-他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
-
-“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
-
-除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
-
-他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
-
-因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
-
-此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
-
-
----
 ### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
 
 *2026-12-20 13:39｜Ahmad Burhanuddin*
@@ -224,35 +198,53 @@ Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaa
 
 
 ---
-### Dua daripada tiga perkara rundingan PETROS-PETRONAS dimuktamadkan
+### 佳节毒检4人呈阳性 陆交局加强长巴筛检
 
-*2026-12-20 05:03｜Izzah Kamilah Yunus*
+*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIBRAHIM-BAKI-2.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
 
-KUCHING, 20 Dis: Dua daripada tiga perkara utama dalam rundingan penyelesaian pertikaian antara Petroleum Sarawak Berhad (PETROS) dan Petroliam Nasional Berhad (PETRONAS) dimuktamadkan, manakala aspek komersial masih dalam peringkat rundingan.
+（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
-Timbalan Menteri Utiliti (Sarawak Energy Berhad dan PETROS), Datuk Ibrahim Baki berkata, dua perkara yang telah mencapai persetujuan itu melibatkan pengiktirafan terhadap undang-undang negeri Sarawak serta keperluan bekalan gas domestik bagi menyokong pembangunan industri di negeri ini.
+国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
 
-“Dua perkara telah diselesaikan dan ditandatangani. Paling penting ialah pengiktirafan terhadap undang-undang negeri Sarawak, khususnya Ordinan Pengagihan Gas (DGO).
+砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
 
-“Pada masa sama, kita juga telah mencapai persetujuan berhubung jumlah bekalan gas domestik yang diperlukan Sarawak untuk tujuan pembangunan khususnya bagi Kuching Low Carbon Hub yang memerlukan bekalan gas bagi menyokong kemasukan pelabur,” katanya.
+他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
 
-Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Program Agihan Christmas Gift N8 Satok anjuran SUPP Cawangan Satok dan Pusat Khidmat DUN N8 Satok, di sini, hari ini.
+“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
 
-Mengulas lanjut, Ibrahim menjelaskan bahawa berdasarkan persefahaman yang dicapai, Akta Pembangunan Petroleum 1974 (PDA) akan terus terpakai bagi aktiviti huluan, manakala aktiviti pertengahan dan pengagihan gas tertakluk kepada bidang kuasa Sarawak menerusi undang-undang negeri.
+除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
 
-Menurutnya, kedua-dua pihak perlu terus bekerjasama dan beroperasi secara saling melengkapi dengan mengambil kira kepentingan negeri serta negara bagi memastikan pembangunan sektor minyak dan gas dapat diteruskan.
+他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
 
-Bagaimanapun, beliau berkata aspek komersial masih memerlukan penelitian dan rundingan lanjut kerana membabitkan nilai kewangan serta terma perjanjian yang perlu dipersetujui kedua-dua pihak.
+因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
 
-“Dua perkara tersebut telah dimuktamadkan. Satu-satunya perkara yang masih belum selesai ialah aspek komersial, seperti yang telah disebut oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg kira-kira seminggu lalu.
+此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
 
-“Perkara ini perlu diselesaikan menjelang akhir tahun,” ujarnya.
 
-Beliau berkata, sekiranya persetujuan tidak dapat dicapai dalam tempoh ditetapkan, prosiding mahkamah boleh diteruskan atau kedua-dua pihak boleh memohon penangguhan singkat, tertakluk kepada persetujuan bersama.
+---
+### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
 
-Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu dasar berkaitan pengagihan gas di Sarawak telah diselesaikan, manakala rundingan berhubung perkara komersial masih diteruskan.-TVS
+*2026-12-20 13:32｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
+
+“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
+
+Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
+
+Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
+
+“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
 
 
 ---
@@ -358,30 +350,6 @@ Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu das
 
 
 ---
-### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
-
-*2026-12-20 13:32｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
-
-“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
-
-Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
-
-Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
-
-“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
-
-
----
 ### 美里老翁坠投资骗局 24次转账损失逾28万
 
 *2026-12-20 04:37｜Siaw Yan*
@@ -457,29 +425,3 @@ Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan ke
 消拯员随即展开救援行动，成功将受困女子移出车外。然而，经卫生部医护人员现场检查后，证实两人均已不幸身亡。
 
 两名死者的遗体随后交由警方接手，以作进一步处理。
-
-
----
-### 叶耀星：应对人口老龄化 鼓励青年多捐血 ‎‎
-
-*2026-12-19 10:28｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
-
-（古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
-
-他希望年轻一代积极响应，成为新一批自愿捐血者，让捐血文化得以延续，同时确保社会拥有稳定的血液供应。
-
-他指出，社会应鼓励更多年轻人首次参与捐血。
-
-“随着砂拉越人口逐渐老龄化，更需要年轻一代挺身而出，带动捐血风气，因为这不仅是个人责任，更是社会各界共同肩负的使命。”
-
-‎叶耀星是今日于古晋出席捐血者表扬颁奖礼后，接受媒体访问时，这么表示。
-
-他强调，要提升民众对捐血重要性的醒觉，需要各造携手合作，包括政府机构、医护人员、商界、教育机构及人民代议士。
-
-另一方面，叶耀星也强调了砂政府所推行的社会包容性政策，是为了确保社会各阶层无论种族或宗教背景，都能享有同等的发展机会与福利。
-
-其中一项备受瞩目的举措，就是砂免费高等教育计划，让所有符合入学资格的学生，都能在制定的大专学府享有免费高等教育。
-
-同时，叶耀星也说到，社会包容性政策并不局限于教育领域，还涵盖了各类惠及全民的政府援助，确保不同背景的群体都能受惠。 ‎ 他希望砂人民继续发扬关怀、团结与互助精神，共同打造和谐繁荣的社会，确保在砂拉越的发展洪流中，没有任何群体被边缘化。

@@ -870,24 +870,6 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 
 ---
-### 越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
-
-*2026-12-18 20:47｜Nhan Dan Online*
-
-12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
-
-2026年12月21日星期一 06:22
-
-国会主席陈青敏在大叻市造访花卉种植基地【组图】
-
-值此出席2026年第十一届大叻花卉节之际，国会主席陈青敏及工作代表团12月20日上午在林同省大叻市林园坊造访Dalat Hasfarm有限责任公司。这是专门种植、分销和出口鲜花、盆栽植物及种苗的企业。
-
-標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
-
-
----
 ### 中国全国政协主席王沪宁即将访问越南
 
 *2026-12-18 18:27｜Nhan Dan Online*
@@ -903,6 +885,24 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 12月17日，越南政府副总理阮文胜在政府驻地会见了三星（越南）公司总经理罗基洪（Na Ki Hong）。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
+
+
+---
+### 越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
+
+*2026-12-18 20:47｜Nhan Dan Online*
+
+12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
+
+2026年12月21日星期一 06:22
+
+国会主席陈青敏在大叻市造访花卉种植基地【组图】
+
+值此出席2026年第十一届大叻花卉节之际，国会主席陈青敏及工作代表团12月20日上午在林同省大叻市林园坊造访Dalat Hasfarm有限责任公司。这是专门种植、分销和出口鲜花、盆栽植物及种苗的企业。
+
+標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
 
 ---

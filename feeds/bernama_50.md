@@ -128,6 +128,40 @@
 
 
 ---
+### 【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
+
+*2026-12-21 11:47｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26&q=75"></div>
+
+（吉隆坡21日马新社讯）随着副首相拿督斯里阿末扎希宣布国阵总辞后，巫统总秘书拿督阿斯拉夫及最高理事拿督斯里里扎马力甘也宣布共进退，辞去政府机构高职。
+
+阿斯拉夫是人民信托局（MARA）主席，他在面子书发文说，他在担任MARA主席接近4年，为民族服务及肩负委托之后，作出这项决定。
+
+“到了我该卸任的时候。真主啊！祈求您接纳我的一切善行，让我在后世持续获得善报。”
+
+阿斯拉夫曾担任首相署（宗教事务）副部长，他在2023年受委为MARA主席。
+
+另外，里扎马力甘则在一篇文告，宣布辞去大马对外贸易发展局（MATRADE）主席职，即时生效。
+
+“我受委为MATRADE主席，是基于巫统与国阵参与团结政府的身份。
+
+“因此，当巫统与国阵不再参与国家行政阵营时，我若继续担任这项政治委任职务，将是不恰当的，也有违政治尊严原则。”
+
+他坚持认为，官职并非一切，但对政党的忠诚、领导层的尊严，以及巫统与国阵的集体决定，都凌驾于任何个人利益之上。
+
+“接下来，我将继续为人民提供最好的服务，尤其是甲抛峇底选区的人民，同时以一个具建设性、有原则及负责任的反对党阵营身份，继续捍卫巫统与国阵的议程。”
+
+阿末扎希今早毫无预警的宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
+
+扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe789144626171142909cf1f7ad31b6eb6b2798a944982-medium&q=75"></div>
+
+標籤：【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职、news malaysia
+
+
+---
 ### 脱售莫实得种植股权非审计建议·审计局：属于LTAT战略规划范畴
 
 *2026-12-20 17:19｜BERNAMA*
@@ -274,6 +308,36 @@
 
 
 ---
+### 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+
+*2026-12-19 18:30｜BERNAMA*
+
+隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
+
+（吉隆坡19日马新社讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
+
+金马警区主任阿末阿兹万助理总监说，警方是在检查身穿军事风格服装，以及携带仿真枪道具的访客后，充公有关物品。
+
+他今日发文告：“警方也劝告和提醒相关人士遵守保安指示，别携带任何类似枪械的道具。”
+
+阿末阿兹万指出，动漫展主办方此前已通过横幅和传单等线下宣传物料，提醒访客禁止携带任何形式的武器，包括仿真武器或危险器具。
+
+该动漫展吸引大量民众参与，尤其是动漫、漫画和角色扮演文化爱好者，他们身穿各式以动漫、电子游戏、电影和虚构角色为灵感的服装亮相。
+
+RelatedNews Recommended
+
+【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
+
+不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
+
+斯里士曼丹非法黄金投资案·警方传召创办人和高层录供
+
+標籤：隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具、news malaysia
+
+
+---
 ### 14食材列圣诞节统制品·627场昌明促销减轻负担
 
 *2026-12-19 15:17｜BERNAMA*
@@ -320,66 +384,6 @@
 
 
 ---
-### 【国阵总辞】阿斯拉夫共进退辞玛拉主席职
-
-*2026-12-21 10:49｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26&q=75"></div>
-
-（吉隆坡21日马新社讯）随着副首相拿督斯里阿末扎希宣布国阵总辞后，巫统总秘书拿督阿斯拉夫也宣布共进退，辞去人民信托局（MARA）主席一职。
-
-他在面子书发文说，他在担任MARA主席接近4年，为民族服务及肩负委托之后，作出这项决定。
-
-“到了我该卸任的时候。真主啊！祈求您接纳我的一切善行，让我在后世持续获得善报。”
-
-阿斯拉夫曾担任首相署（宗教事务）副部长，他在2023年受委为MARA主席。
-
-阿末扎希今早毫无预警的宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-RelatedNews Recommended
-
-不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
-
-斯里士曼丹非法黄金投资案·警方传召创办人和高层录供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe789144626171142909cf1f7ad31b6eb6b2798a944982-medium&q=75"></div>
-
-脱售莫实得种植股权非审计建议·审计局：属于LTAT战略规划范畴
-
-標籤：【国阵总辞】阿斯拉夫共进退辞玛拉主席职、news malaysia
-
-
----
-### 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-*2026-12-19 18:30｜BERNAMA*
-
-隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
-
-（吉隆坡19日马新社讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
-
-金马警区主任阿末阿兹万助理总监说，警方是在检查身穿军事风格服装，以及携带仿真枪道具的访客后，充公有关物品。
-
-他今日发文告：“警方也劝告和提醒相关人士遵守保安指示，别携带任何类似枪械的道具。”
-
-阿末阿兹万指出，动漫展主办方此前已通过横幅和传单等线下宣传物料，提醒访客禁止携带任何形式的武器，包括仿真武器或危险器具。
-
-该动漫展吸引大量民众参与，尤其是动漫、漫画和角色扮演文化爱好者，他们身穿各式以动漫、电子游戏、电影和虚构角色为灵感的服装亮相。
-
-RelatedNews Recommended
-
-不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
-
-斯里士曼丹非法黄金投资案·警方传召创办人和高层录供
-
-標籤：隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具、news malaysia
-
-
----
 ### 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
 
 *2026-12-19 12:35｜BERNAMA*
@@ -405,6 +409,8 @@ RelatedNews Recommended
 他补充，该部也鼓励工程提前竣工，以提高国家基础设施建设的效率。
 
 RelatedNews Recommended
+
+【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
 
 不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
 
@@ -521,6 +527,8 @@ RelatedNews Recommended
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
 RelatedNews Recommended
+
+【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
 
 不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
 
@@ -866,19 +874,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
+*2026-12-14 16:24｜BERNAMA*
 
-|
+用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-14/12/2026 04:24 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -886,7 +886,15 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
+RelatedNews Recommended
+
+【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
+
+不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
+
+斯里士曼丹非法黄金投资案·警方传召创办人和高层录供
+
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---
@@ -1143,6 +1151,8 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 RelatedNews Recommended
+
+【国阵总辞】阿斯拉夫与里扎马力甘共进退辞政府机构高职
 
 不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
 

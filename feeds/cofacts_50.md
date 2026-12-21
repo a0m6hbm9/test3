@@ -1,3 +1,27 @@
+### https://youtube.com/shorts/eSIOPOz6MlM?si=wUkjTNhI5IlIvFNK
+
+*2026-12-21 03:45｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/eSIOPOz6MlM?si=wUkjTNhI5IlIvFNK
+
+
+---
+### ❤️加好友送7-ELEVEN拿鐵咖啡！❤️
+
+*2026-12-21 03:40｜Cofacts 真的假的（社群查核資料）*
+
+❤️加好友送7-ELEVEN拿鐵咖啡！❤️
+
+🎄聖誕愛分享！首次加入愛．Sharing LINE 官方帳號，立即送中杯熱拿鐵咖啡🎄☕️
+
+🎁限時加碼暖心回饋新好友，數量有限，送完為止！
+
+🎅立即點擊活動圖片或連結：
+
+📌小提醒：若瞬間人流較多，可能會影響序號發送速度，系統將依序派發，請耐心稍候喔！
+
+
+---
 ### 2027
 
 *2026-12-21 02:28｜Cofacts 真的假的（社群查核資料）*
@@ -1079,19 +1103,3 @@ https://youtu.be/Z-iVhyobU1o?si=g_kCyhpC9yG-7QQ9求証
 *2026-12-20 09:54｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/Ij3fEgWdRww?si=xZbSNkF364oGz9cm
-
-
----
-### https://www.threads.com/share/HfDWjlw9p
-
-*2026-12-20 09:33｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/HfDWjlw9p
-
-
----
-### https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
-
-*2026-12-20 09:28｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/I5UmsKV-85k?si=-ylXC3BrWNc92htI
