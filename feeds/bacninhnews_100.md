@@ -1508,9 +1508,9 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市领导与洲峰工业集群的企业进行对话
 
@@ -1544,7 +1544,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct8.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
@@ -1852,7 +1852,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年北宁水果节绚丽色彩
 
@@ -2306,7 +2306,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 被联合国教科文组织列入世界遗产名录一年后，东胡民间画的影响力持续渗透到人们的日常生活中。值得注意的是，科技的支持，以及艺人、设计师和年轻一代的创造力，为这种独特的画派开辟了许多新的获取方式。过去，东胡画多以简单的形式悬挂在家中；而如今，其在设计、尺寸和展示形式上都更加丰富多样。。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 装裱好、精心设计成收藏品或木版画的画作也成为具有不同审美价值的展示品。尤其值得一提的是，许多年轻人充分开发东胡画的特色形象和主题，创作出融合传统元素与现代设计风格的应用产品，满足了年轻一代的爱好和需求。
 
@@ -2320,7 +2320,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 公共行政与治理学院讲师严春满博士强调年轻一代在遗产保护中的作用，认为遗产保护需要与遗产价值弘扬有机结合，为遗产得以持续传承、创造并适应生活提供便利条件。美术、设计、传媒、文化和旅游专业的学生可以参与研究、制作产品、制作宣传内容，并在现代媒体平台上讲述关于东胡画的新故事。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 

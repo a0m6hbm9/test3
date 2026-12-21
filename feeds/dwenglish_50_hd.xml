@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T13:15:00+00:00</updated>
+  <updated>2026-12-21T13:44:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why Asia continues to struggle with deadly mining accidents</title>
+    <updated>2026-12-21T13:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf"/>
+    <summary>From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.</summary>
+    <category term="World"/>
+    <published>2026-12-21T13:44:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why are Iran's top universities slipping in the rankings?</title>
+    <updated>2026-12-21T13:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.</summary>
+    <category term="World"/>
+    <published>2026-12-21T13:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany handball: Silver, pride, and structural problems</title>
+    <updated>2026-12-21T13:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.</summary>
+    <category term="Sports"/>
+    <published>2026-12-21T13:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf</id>
     <title>Pope Leo urges action on clerical abuse in Christmas speech</title>
@@ -196,39 +229,6 @@
     <summary>Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.</summary>
     <category term="News"/>
     <published>2026-12-20T15:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</id>
-    <title>Companies exploit lack of labor rights for remote workers in Pakistan</title>
-    <updated>2026-12-20T12:52:00+00:00</updated>
-    <content type="html"><![CDATA[<p>International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
-</p>]]></content>
-    <link href="https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf"/>
-    <summary>International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.</summary>
-    <category term="World"/>
-    <published>2026-12-20T12:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf</id>
-    <title>JD Vance booed by young conservatives at Turning Point event</title>
-    <updated>2026-12-20T12:02:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.
-</p>]]></content>
-    <link href="https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.</summary>
-    <category term="News"/>
-    <published>2026-12-20T12:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Magdeburg marks 2 years since Christmas market attack</title>
-    <updated>2026-12-20T10:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf"/>
-    <summary>This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.</summary>
-    <category term="News"/>
-    <published>2026-12-20T10:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</id>

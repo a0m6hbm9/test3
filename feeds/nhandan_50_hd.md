@@ -1,3 +1,103 @@
+### 越共中央总书记、国家主席苏林会见越南佛教协会代表团
+
+*2026-12-21 20:32｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ_5mxT0vje8YXR_QEw-mW7mFLzBh14Wvk0x9fM_m6xxA%2Fphatgiao.jpg.webp&q=75"></div>
+
+据越通社报道，值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+
+会见中，越南佛教协会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝协会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了协会的工作情况以及僧尼、佛教信众的心声。
+
+苏林总书记、国家主席在会见中发表讲话，祝贺越南佛教协会在成立45周年之际成功举办代表大会。他强调，回顾协会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。
+
+苏林总书记、国家主席高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
+
+苏林总书记、国家主席强调，要在当今生活中弘扬佛教的文化和道德价值。他指出，在掌握立身创业所需知识的同时，还应具备仁爱之心，懂得对社区负责。家庭、学校和协会可以通过创造机会，让人们在自己生活的地方开展善行，来培养这些品德。
+
+苏林总书记、国家主席对一些寺庙收养孤儿、照顾孤寡老人的善举深受感动，并高度评价在救援活动结束后仍留在民众身边的僧尼和佛教信众。他向医务人员、直接参与照护的人员以及为这些人道主义工作贡献力量的佛教信众表示感谢。
+
+苏林总书记、国家主席希望越南佛教协会继续培育亲情，促进各宗教团结。在每个村庄、每个街区，不同宗教的信众和不信教的人都是同胞，都可以为共同事务建言献策、贡献力量。
+
+苏林总书记、国家主席强调，党和国家始终坚持尊重并保障每个人的信仰和宗教自由。每个人都有信仰或不信仰任何宗教的权利。各宗教在法律面前一律平等。
+
+苏林总书记、国家主席要求，各级党委和政府应定期与佛教界高僧大德及信众会面，认真听取他们对孩子教育、民众生计以及地方发展方向等问题的意见，确保佛教信众充分享有作为国家主人应有的权利并履行相应责任。政府指示民族与宗教部与各地方协调，指导实施将于2027年1月1日起生效的2026年《信仰和宗教法》。
+
+苏林总书记、国家主席强调，国家机关必须彻底解决属于自身职权范围内的事务。各级祖国阵线组织应如实反映民众的愿望，监督各项建议的处理情况，并向民众反馈处理结果。（完）
+
+標籤：越南佛教教会、佛教代表大会、越共中央总书记、国家主席、苏林、'越南佛教教会、苏林'
+
+
+---
+### 2027—2028年柬埔寨对原产于越南的25类进口商品实行零关税
+
+*2026-12-21 20:31｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFGUZw0Vs8ZAOd8SQ4aCFWQ%2Fimg.jpg.webp&q=75"></div>
+
+根据2027—2028年越柬双边贸易促进协定，自2027年1月1日起，柬埔寨对从越南进口的芒果、菠萝、山竹、西瓜及部分蔬菜、水果等农产品实行零关税优惠政策。
+
+越南财政部近日公布了关于实施越南政府与柬埔寨政府2027—2028年双边贸易促进协定的特别优惠进口税税则法令草案。
+
+此前，2026年10月9日，越南工贸部长和柬埔寨商业部大臣受两国政府委托，在柬埔寨首都金边签署了2027—2028年双边贸易促进协定。该协定自2027年1月1日起生效，有效期至2028年12月31日。
+
+根据协定附件二，柬埔寨对原产于越南的25个税目商品实行零进口关税优惠。享受优惠关税的商品包括：豆类、南瓜、各类瓜类、菠萝、鲜芒果和干芒果、山竹、干橙、西瓜及其他部分瓜类水果。
+
+原产于越南的货物进口柬埔寨时须持有由主管部门签发的X格式原产地证书（C/O Form X），并通过越柬双方规定的对应口岸办理通关手续，方可享受协定规定的关税优惠。
+
+作为对等安排，越南对原产于柬埔寨的28个税目商品给予零进口关税优惠。优惠商品包括活禽、禽肉及可食用副产品、部分柑橘类水果、稻米和未加工烟叶。其中，稻米和未加工烟叶适用零进口关税特别优惠税率的进口数量受到关税配额限制。
+
+为落实上述承诺，越南财政部在法令草案中规定，原产于柬埔寨的商品进口越南时要满足以下三项条件，方可适用特别优惠进口税税率，即：货物须列入越南为实施2027—2028年双边贸易促进协定而制定的特别优惠进口税税则；货物须持有由柬方主管部门签发的S格式原产地证书（C/O Form S）；货物须经法令草案规定清单所列的越柬对应口岸办理通关手续。
+
+根据两国达成的协议，2027年和2028年，原产于柬埔寨的稻米零关税进口配额均为每年30万吨。双方商定，稻谷与大米的折算比例为2:1，即2公斤稻谷折合1公斤大米。
+
+原产于柬埔寨的未加工烟叶，每年适用的进口关税配额为3000吨，该配额计入越南工贸部每年公布的WTO成员关税配额总量。
+
+根据越南工贸部制定的通知草案，稻米进口关税配额将分配给有进口需求的贸易商。配额分配拟由海关机关通过自动扣减方式实施，直至配额用完为止。
+
+对于未加工烟叶，进口商须持有主管部门颁发的烟草制品生产许可证或烟草原料加工许可证，同时确有使用进口原料生产或加工烟草原料，以供生产在国内市场销售的卷烟的需求。
+
+财政部法令草案还对超出关税配额的进口货物适用税率作出了具体规定。
+
+据此，对于超出关税配额的进口稻谷，超出关税配额部分在符合相关条件的情况下，可适用越南与柬埔寨共同参加的自由贸易协定规定的特别优惠进口税税率或适用现行规定的优惠进口税税率。
+
+根据协议，双方将在协商一致的基础上，每6个月或每年对享受优惠待遇的商品清单进行审查和更新，并每年举行会议，检查协议执行情况。（完）
+
+標籤：贸易促进协定、柬埔寨、关税优惠、农产品、'贸易促进协定、农产品'
+
+
+---
+### 越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任【组图】
+
+*2026-12-21 20:31｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSJ5v7UOsiU-oIB7f_iHw3EJ_qCQ0WvAxDacU64z4HPug%2Flao.jpg.webp&q=75"></div>
+
+2026年12月21日星期一 20:31
+
+越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任【组图】
+
+12月21日，越共中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
+
+標籤：越共中央总书记、国家主席、苏林、会见、老挝人民革命党中央办公厅主任、佩·蓬皮帕、'越共中央总书记、佩·蓬皮帕'
+
+
+---
+### 越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
+
+*2026-12-21 20:31｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg%2Fgiiaohoi.jpg.webp&q=75"></div>
+
+2026年12月21日星期一 20:31
+
+越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
+
+值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+
+標籤：越共中央总书记、国家主席苏林、越南佛教教会代表团、'越共中央总书记、越南佛教教会代表团'
+
+
+---
 ### 2026年经济回顾与2027年展望：推动鞋类供应链贸易朝着深度方向转型
 
 *2026-12-21 20:30｜Nhan Dan Online*
@@ -31,6 +131,72 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 经济专家阮明峰博士认为，鞋类行业应从粗放式推广转向靶向招商与精准促进，明确高端皮革、鞋底、辅料及功能性材料等优先重点品类，并结合专业化工业园区规划，建立国家、行业协会与企业之间具备充分统筹权限的协调机制。（完）
 
 標籤：越美ART协定、鞋类箱包、原辅材料自给率、绿色标准与溯源、LEFASO、FDI与内资联动、EVFTA与CPTPP市场、'越美ART协定、EVFTA与CPTPP市场'
+
+
+---
+### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁【组图】
+
+*2026-12-21 19:56｜更新：2026-12-21 20:32｜Nhan Dan Online*
+
+12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
+
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
+
+標籤：越南、中国、越中关系、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
+
+
+---
+### 越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁
+
+*2026-12-21 20:22｜更新：2026-12-21 20:31｜Nhan Dan Online*
+
+据越通社报道，12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
+
+陈锦秀同志表示珍视并高度评价王沪宁同志在不同岗位上一直关心、支持推动越中两党、两国关系发展，祝贺中国共产党第二十届中央委员会第五次全体会议成功举办。
+
+王沪宁同志祝贺并高度评价越南近年来取得的新成就，特别是在整党建党和精简机构工作中取得的进展，同时分享了中国近期情况，特别是二十届五中全会关于推动全面从严治党的新点。
+
+陈锦秀同志表示，2026年是越南落实越共十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越共中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBybdauJFKzNNFTfgquBCxX8PhUp7sLWMCG3-N8gLx7_DDTONXvcUh7cb54gEYdct7Tc7RyHk7Ni75vqof7QOVOk9Xn0mV3aWUF1ZoiP7Dn1Y2TTlHBnf4R5q1LCQrLjjJRxh7aoXN5Ce5mavmq3OOZgk%2F1797851624759-5015684456111584091-5015684456111584091-59911ae6b85fd83a0367333dcf7ffd09.jpg.avif&q=75"></div><p align="center"><em>1797851624759-5015684456111584091-5015684456111584091-59911ae6b85fd83a0367333dcf7ffd09.jpg</em></p>
+
+会见场景。（维灵 摄）
+
+陈锦秀同志还分享了近年来整党建党、自我革新工作的重要成果和突破性措施以及越共十四大及二中、三中、四中全会重点内容，希望双方加强在走向社会主义建设过程中的理论和实践交流。
+
+王沪宁同志建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来实实在在的利益。（完）
+
+標籤：越南、中国、越中友谊、越共中央书记处常务书记、陈锦秀、中国全国政协主席、王沪宁、'越南、王沪宁'
+
+
+---
+### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
+
+*2026-12-21 20:14｜更新：2026-12-21 20:30｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhBVARqD1Kn2x51ouyUylwvJ_qCQ0WvAxDacU64z4HPug%2F3-2086.jpg.webp&q=75"></div>
+
+据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
+
+会见中，苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。
+
+王沪宁同志祝贺越南人民在以苏林总书记、国家主席为首的越共中央领导下取得的巨大、突出成就，强调中国党和国家相信越南党和国家、人民将胜利完成越共十四大提出的各项目标，成功实现民族新发展纪元愿景。
+
+双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。
+
+苏林总书记、国家主席高度评价中国全国政协主席王沪宁此次访问的意义，这标志着中共二十大任期内中国所有主要领导人访问越南，充分体现中国对越关系的重视和优先。
+
+为进一步深化两党、两国关系，苏林总书记、国家主席提议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。
+
+苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席提议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。
+
+王沪宁同志表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁同志重申，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。
+
+双方还就共同关心的地区和国际问题交换了意见，为维护地区和世界和平、稳定与发展作出贡献。（完）
+
+標籤：越南、中国、越中友谊、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
 
 ---
@@ -98,40 +264,6 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 
 ---
-### 越南能源安全保障面临'试金石'考验
-
-*2026-12-21 20:29｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpeEE029Yw1GuC6C6TvRemlkMfCEPMYdedRs1ro_YjvczuxYQxkOo27YfyBa_Z05DZrOlxHvcpegkZYxynGNqvFSDMprL7be40E5iIsr1bdwQ%2Fvnanet-potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu.jpg.webp&q=75"></div>
-
-2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。
-
-越共中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70-NQ/TW号决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，中央政治局于2026年3月20日继续发布第14-KL/TW号结论，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。
-
-在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36/NQ-CP号决议为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55/NQ-CP号决议进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22/CĐ-TTg号电文强调严防供应断链；2026年3月4日颁布的第385/QĐ-TTg号决定成立了国家能源安全保障工作组，建立了跨部门协调机制。
-
-在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482/QĐ-TTg号决定，对相关税率作出临时规定；3月27日，又颁布第483/QĐ-TTg号决定，向工贸部追加2026年财政预算支出8万亿越盾，用于垫付成品油价格平抑基金。
-
-面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过第19/2026/QH16号决议，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。
-
-紧扣中央指示，工贸部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。
-
-越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。
-
-据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿越盾。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。
-
-在企业层面，越南国家工业与能源集团保持榕橘和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。
-
-在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕橘炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕橘生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。
-
-越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。
-
-经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。（完）
-
-標籤：越南、能源安全、试金石、'越南、试金石'
-
-
----
 ### 越南经济2026年回顾与2027年展望：VEFTA拓展越南融入国际经济的空间
 
 *2026-12-21 20:29｜Nhan Dan Online*
@@ -157,74 +289,6 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 为提高2027年各项自由贸易协定的实施成效，专家认为，今后需要加强市场信息提供工作，指导企业落实原产地规则，及时更新各市场的标准和进口条件。对于VEFTA，应尽早完成批准手续，推动协定生效，同时企业也需主动提升产品质量和管理能力，满足市场标准。这也是越南更好地利用18个自由贸易协定组成的网络、拓展市场并为2027年进出口增长注入新动力的路径。（完）
 
 標籤：越南、欧洲自由贸易联盟、EFTA、自由贸易协定、VEFTA、发达经济体、贸易投资合作、'越南、贸易投资合作'
-
-
----
-### 越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
-
-*2026-12-21 20:31｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg%2Fgiiaohoi.jpg.webp&q=75"></div>
-
-2026年12月21日星期一 20:31
-
-越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
-
-值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
-
-標籤：越共中央总书记、国家主席苏林、越南佛教教会代表团、'越共中央总书记、越南佛教教会代表团'
-
-
----
-### 越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁
-
-*2026-12-21 20:22｜更新：2026-12-21 20:31｜Nhan Dan Online*
-
-据越通社报道，12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
-
-陈锦秀同志表示珍视并高度评价王沪宁同志在不同岗位上一直关心、支持推动越中两党、两国关系发展，祝贺中国共产党第二十届中央委员会第五次全体会议成功举办。
-
-王沪宁同志祝贺并高度评价越南近年来取得的新成就，特别是在整党建党和精简机构工作中取得的进展，同时分享了中国近期情况，特别是二十届五中全会关于推动全面从严治党的新点。
-
-陈锦秀同志表示，2026年是越南落实越共十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越共中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBybdauJFKzNNFTfgquBCxX8PhUp7sLWMCG3-N8gLx7_DDTONXvcUh7cb54gEYdct7Tc7RyHk7Ni75vqof7QOVOk9Xn0mV3aWUF1ZoiP7Dn1Y2TTlHBnf4R5q1LCQrLjjJRxh7aoXN5Ce5mavmq3OOZgk%2F1797851624759-5015684456111584091-5015684456111584091-59911ae6b85fd83a0367333dcf7ffd09.jpg.avif&q=75"></div><p align="center"><em>1797851624759-5015684456111584091-5015684456111584091-59911ae6b85fd83a0367333dcf7ffd09.jpg</em></p>
-
-会见场景。（维灵 摄）
-
-陈锦秀同志还分享了近年来整党建党、自我革新工作的重要成果和突破性措施以及越共十四大及二中、三中、四中全会重点内容，希望双方加强在走向社会主义建设过程中的理论和实践交流。
-
-王沪宁同志建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来实实在在的利益。（完）
-
-標籤：越南、中国、越中友谊、越共中央书记处常务书记、陈锦秀、中国全国政协主席、王沪宁、'越南、王沪宁'
-
-
----
-### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
-
-*2026-12-21 20:14｜更新：2026-12-21 20:30｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhBVARqD1Kn2x51ouyUylwvJ_qCQ0WvAxDacU64z4HPug%2F3-2086.jpg.webp&q=75"></div>
-
-据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
-
-会见中，苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。
-
-王沪宁同志祝贺越南人民在以苏林总书记、国家主席为首的越共中央领导下取得的巨大、突出成就，强调中国党和国家相信越南党和国家、人民将胜利完成越共十四大提出的各项目标，成功实现民族新发展纪元愿景。
-
-双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。
-
-苏林总书记、国家主席高度评价中国全国政协主席王沪宁此次访问的意义，这标志着中共二十大任期内中国所有主要领导人访问越南，充分体现中国对越关系的重视和优先。
-
-为进一步深化两党、两国关系，苏林总书记、国家主席提议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。
-
-苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席提议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。
-
-王沪宁同志表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁同志重申，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。
-
-双方还就共同关心的地区和国际问题交换了意见，为维护地区和世界和平、稳定与发展作出贡献。（完）
-
-標籤：越南、中国、越中友谊、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
 
 ---
@@ -314,145 +378,31 @@ G-Campus坐落于和乐正在成型的科技空间内，这里聚集了众多高
 
 
 ---
-### 越共中央总书记、国家主席苏林出席河内师范大学重点高中建校60周年纪念活动【组图】
+### 越南与韩国加强对接，推动贸易与投资合作
 
-*2026-12-21 12:13｜更新：2026-12-21 14:28｜Nhan Dan Online*
+*2026-12-21 15:57｜更新：2026-12-21 20:32｜Nhan Dan Online*
 
-12月21日上午，河内师范大学举行师范大学重点高中建校60周年纪念活动暨劳动英雄称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。
+亚洲产业信息促进协会（AIPA）与越南有关机构日前在韩国首尔共同举办2026年越韩企业论坛，旨在加强两国企业界对接，推动贸易、投资、技术转让、创新合作及市场拓展。论坛于12月18日举行，是越南在韩国开展贸易促进活动的一项具体举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMYBh4TURzuqMCtdpIIyfJ2-%2F2-9208.jpg.avif&q=75"></div><p align="center"><em>2-9208.jpg</em></p>
+论坛为两国政府管理部门、促进机构、专家及企业代表搭建了面对面交流平台。通过交流、企业能力推介和企业对企业（B2B）洽谈，双方得以了解市场需求、寻找潜在合作伙伴，并探讨具体合作方向。在国际供应链和贸易格局不断调整的背景下，建立可靠的合作伙伴网络、推动技术创新、提升竞争力，对于将合作倡议转化为具体行动计划、项目和商业机会具有重要意义。
 
-越共中央总书记、国家主席苏林前来出席河内师范大学重点高中建校60周年纪念活动。
+越南驻韩国大使武胡在论坛上表示，越韩合作关系持续强劲发展，尤其是在经济、贸易和投资领域。武胡大使高度评价论坛在促进交流、增进相互了解和拓展合作机遇方面发挥的作用，并希望两国企业继续主动把握机遇、发挥自身优势、加强创新，开展务实合作项目，为越韩全面战略伙伴关系可持续发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrx0XqN7Ugx958lXZ85ypdm0%2F3-9938.jpg.avif&q=75"></div><p align="center"><em>3-9938.jpg</em></p>
+韩国AIPA会长李承浩表示，该协会将继续发挥桥梁作用，支持两国企业开展贸易和投资促进、技术转让，并拓展国际合作伙伴网络。他希望论坛形成的各项协议和合作机遇尽快转化为具体项目。
 
-纪念活动上的表演节目。
+与会代表还围绕韩国市场、投资与贸易机遇、房地产、法律、金融以及企业对接等议题进行了深入交流。推动越南农产品进入韩国市场是论坛受到关注的议题之一。韩国有关组织和企业在农业、食品加工及商品分销等领域提供的关注与支持，为双方深化合作带来新的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal1aNdz6zfk2ogqnLHO28XHa%2F4-8398.jpg.avif&q=75"></div><p align="center"><em>4-8398.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfOx4b6ndHLJxnC82g-W9dyAdbaAPUVlvmwa2AORgFDVQ%2Fdnvh-vinhdanh.jpg.avif&q=75"></div><p align="center"><em>组委会向积企业及企业家颁发证书及纪念章。</em></p>
 
-河内师范大学重点高中校长、优秀老师武文进博士在纪念活动上发表讲话。
+林同省企业协会代表介绍了该省合并后的发展潜力及森林、海洋、农业和旅游等优势，并希望加强与韩国企业、进口商及分销体系的对接，推动咖啡、夏威夷果、胡椒、榴莲以及高附加值加工农产品拓展韩国市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eaDmZT8Y4LKeRCuyE_1qLk%2F5-994.jpg.avif&q=75"></div><p align="center"><em>5-994.jpg</em></p>
+论坛重点关注具有互补潜力的领域，包括信息技术和人工智能（AI）、技术转让、农业与食品、大米和农产品、纺织服装、法律服务、旅游、医疗及健康护理。越南企业有望借此接触韩国技术、管理经验和分销网络；韩国企业则可进一步了解越南投资环境、供应来源和消费市场。
 
-越共中央总书记、国家主席苏林在活动上发表讲话。
+论坛期间，两国机构和企业进行了能力推介与合作需求交流，并签署了多份合作谅解备忘录（MOU），包括越南-新加坡国际企业家联合会与CrownTrust Vietnam、韩国AIPA与越南TICKSMART智能解决方案有限责任公司、旅韩越南企业协会（BAViK）与亚洲企业发展研究中心之间的合作备忘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah6Ysw1_eG5hKDHgx1T3VVi%2F6-4627.jpg.avif&q=75"></div><p align="center"><em>6-4627.jpg</em></p>
+此外，组委会向积极推动越南产品和品牌走向国际市场的企业及企业家颁发了“2026年亚洲领先信誉品牌”“2026年亚洲信誉企业”和“2026年亚洲杰出企业家”等证书及纪念章。（完）
 
-越共中央总书记、国家主席苏林在活动上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcYiItJbeZYh3z8JKNFpRF5Q%2F7-925.jpg.avif&q=75"></div><p align="center"><em>7-925.jpg</em></p>
-
-越共中央总书记、国家主席苏林向河内师范大学重点高中赠送胡志明主席雕像。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVqSVpy6xCXe5qM6u7JSdRMd%2F8-9437.jpg.avif&q=75"></div><p align="center"><em>8-9437.jpg</em></p>
-
-越共中央总书记、国家主席苏林在河内师范大学重点高中传统荣誉簿上题词。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDkeQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=75"></div><p align="center"><em>9.jpg</em></p>
-
-越共中央总书记、国家主席苏林和与会代表合影留念。
-
-標籤：越共中央总书记、越南国家主席、苏林、师范大学重点高中、'越共中央总书记、师范大学重点高中'
-
-
----
-### 越南国会主席陈青敏会见中国全国政协主席王沪宁【组图】
-
-*2026-12-21 12:50｜更新：2026-12-21 14:19｜Nhan Dan Online*
-
-12月21日上午，越南国会主席陈青敏在国会大厦会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr%2F2-1172.jpg.avif&q=75"></div><p align="center"><em>2-1172.jpg</em></p>
-
-越南国会主席陈青敏会见中国全国政协主席王沪宁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km%2F3-3373.jpg.avif&q=75"></div><p align="center"><em>3-3373.jpg</em></p>
-
-越南国会主席陈青敏向中国全国政协主席王沪宁介绍越南代表团成员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO%2F4-1001.jpg.avif&q=75"></div><p align="center"><em>4-1001.jpg</em></p>
-
-越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1%2F5-5766.jpg.avif&q=75"></div><p align="center"><em>5-5766.jpg</em></p>
-
-越南国会主席陈青敏与中国全国政协主席王沪宁参观两国关系图片展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz%2F6-2639.jpg.avif&q=75"></div><p align="center"><em>6-2639.jpg</em></p>
-
-越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv%2F7-1731.jpg.avif&q=75"></div><p align="center"><em>7-1731.jpg</em></p>
-
-越南国会主席陈青敏在会见中发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx%2F8-1350.jpg.avif&q=75"></div><p align="center"><em>8-1350.jpg</em></p>
-
-中国全国政协主席王沪宁在会见中发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc%2F9-5475.jpg.avif&q=75"></div><p align="center"><em>9-5475.jpg</em></p>
-
-出席会见的越南代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D%2F10-8237.jpg.avif&q=75"></div><p align="center"><em>10-8237.jpg</em></p>
-
-出席会见的越南代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr%2F11-2303.jpg.avif&q=75"></div><p align="center"><em>11-2303.jpg</em></p>
-
-出席会见的中国代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q%2F12-9792.jpg.avif&q=75"></div><p align="center"><em>12-9792.jpg</em></p>
-
-標籤：越南、中国、越中友谊、越南国会主席、陈青敏、中国全国政协主席、王沪宁、'越南、王沪宁'
-
-
----
-### 越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
-
-*2026-12-21 12:26｜更新：2026-12-21 14:18｜Nhan Dan Online*
-
-12月21日上午，胡志明国家政治学院在河内举行2026年工作总结暨2027年任务部署会议。越共中央政治局委员、中央书记处常务书记、中央党政机关党委书记陈锦秀出席会议并发表指导讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMbp82KDmvNF56gW83Wr2PXs%2F2-9972.jpg.avif&q=75"></div><p align="center"><em>2-9972.jpg</em></p>
-
-越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrziLLSWqDXX8wyaKeiFSR3H%2F3-2097.jpg.avif&q=75"></div><p align="center"><em>3-2097.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal0jpBMjlb7pVOEEykA22UCN%2F4-5025.jpg.avif&q=75"></div><p align="center"><em>4-5025.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64fI7aRDaqaS3jIKv_A685TK%2F5-3721.jpg.avif&q=75"></div><p align="center"><em>5-3721.jpg</em></p>
-
-越共中央政治局委员、中央书记处常务书记陈锦秀和各位代表出席胡志明国家政治学院2027年工作任务部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah14hcUZ6QbwT4YnB1WW89L%2F6-8984.jpg.avif&q=75"></div><p align="center"><em>6-8984.jpg</em></p>
-
-胡志明国家政治学院常务副院长黎海平在会上作报告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcaNWYqbqgn5OVFr53Iro1of%2F7-3386.jpg.avif&q=75"></div><p align="center"><em>7-3386.jpg</em></p>
-
-胡志明国家政治学院干部、教师出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVp5y2bGL9hfS5DYZQryXaLy%2F8-5018.jpg.avif&q=75"></div><p align="center"><em>8-5018.jpg</em></p>
-
-中央书记处常务书记陈锦秀向胡志明国家政治学院院长段明训颁发三级劳动勋章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDnCfqZz5fcBmyCQkkXHGFZC%2F9-7254.jpg.avif&q=75"></div><p align="center"><em>9-7254.jpg</em></p>
-
-胡志明国家政治学院院长段明训向获奖个人颁发“全国竞赛战士”称号。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8N1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
-
-越共中央政治局委员、中央书记处常务书记陈锦秀在会议上发表指导性讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8Ncq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8NkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
-
-胡志明国家政治学院副院长阮维北、黄福林向各集体颁发学院竞赛锦旗。
-
-標籤：越南、中央书记处常务书记、陈锦秀、胡志明国家政治学院、部署会议、'越南、部署会议'
+標籤：韩国、越南与韩国、亚洲产业信息促进协会、越韩企业论坛、'韩国、越韩企业论坛'
 
 
 ---
@@ -574,34 +524,6 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 
 ---
-### 阿根廷专家高度评价越南日益提升的国际地位
-
-*2026-12-21 10:30｜更新：2026-12-21 11:57｜Nhan Dan Online*
-
-阿根廷—越南文化研究院（ICAV）院长、研究员加斯东·菲奥尔达博士评价说，越共中央总书记、国家主席苏林出席二十国集团（G20）峰会，以及越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明都是积极的里程碑，彰显了越南日益提升的国际地位和声誉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgfvPJa591pOCdR_XmCX6978XG8fCSmVKghKMP9LMzuzQ%2Fargen.jpg.webp&q=75"></div>
-
-阿根廷—越南文化研究院（ICAV）院长、研究员加斯东·菲奥尔达（Gastón Fiorda）博士评价说，越共中央总书记、国家主席苏林出席二十国集团（G20）峰会，以及越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明都是积极的里程碑，彰显了越南日益提升的国际地位和声誉。
-
-菲奥尔博士达在接受越通社驻布宜诺斯艾利斯记者采访时认为，苏林总书记、国家主席出席G20峰会，这是越南多年来保持较高增长速度、实现经济社会稳定发展的必然成果，同时也反映出越南在国际舞台上的作用和影响力日益增强。
-
-这位阿根廷研究员认为，越南坚持在国际关系中坚持一贯的路线和原则，同时积极推动外交与贸易合作，走在正确的发展道路上。这些因素有助于提升国家地位，使越南成为受到国际社会重视的合作伙伴。
-
-谈及越美双方在《互惠、公平和平衡贸易协定》（ART）谈判中基本达成共识一事时，菲奥尔达博士强调了这一进展对两国关系的历史意义。他认为，自两国关系正常化数十年来，双方高层领导人举行会晤，共同推动经济和政治领域的合作协议，是一个积极信号，表明双边关系日趋成熟并取得实质性发展。
-
-从经济角度看，菲奥尔达博士认为，在美国近期关税政策给全球贸易带来冲击和不确定性的背景下，谈判成果具有重要意义。双方基本达成共识，有助于巩固贸易合作框架，为维持两国稳定且可预见的经济关系提供更多依据。
-
-菲奥尔达博士表示，美国也清楚地认识到越南在东盟中的作用。东盟地区市场规模庞大，经济潜力巨大。他认为，加强与越南的贸易合作不仅能够为两国企业拓展机遇，还可能对地区经济和贸易互联互通产生积极影响。
-
-展望未来，ICAV院长表示，相信所取得的成果将有助于巩固越美全面战略伙伴关系，拓展合作空间，并为两国双边关系今后的发展注入更多动力。
-
-菲奥尔达博士还高度评价越南一贯奉行的对外路线，即独立自主、和平、友好、合作与发展；奉行对外关系多边化、多样化政策；坚持做国际社会的朋友、可信赖的伙伴和负责任的成员。越南积极参与多边机制，推动与包括美国在内的各伙伴发展关系，有助于为国家发展营造有利的国际环境，同时为地区和世界的和平、稳定与合作作出贡献。（完）
-
-標籤：越南、阿根廷、阿根廷—越南文化研究院、国际地位、'越南、国际地位'
-
-
----
 ### 中国人民政治协商会议全国委员会主席王沪宁对越南进行工作访问
 
 *2026-12-20 11:17｜Nhan Dan Online*
@@ -708,13 +630,47 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月17日星期四 16:20
+2026年12月21日星期一 20:31
 
-越共中央书记处常务书记陈锦秀出席越南电视台2027年工作部署会议【组图】
+越共中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任【组图】
 
-12月17日上午，越南电视台在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席并指导会议。
+12月21日，越共中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
+
+
+---
+### 越南能源安全保障面临'试金石'考验
+
+*2026-12-21 20:29｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpeEE029Yw1GuC6C6TvRemlkMfCEPMYdedRs1ro_YjvczuxYQxkOo27YfyBa_Z05DZrOlxHvcpegkZYxynGNqvFSDMprL7be40E5iIsr1bdwQ%2Fvnanet-potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu.jpg.webp&q=75"></div>
+
+2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。
+
+越共中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70-NQ/TW号决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，中央政治局于2026年3月20日继续发布第14-KL/TW号结论，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。
+
+在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36/NQ-CP号决议为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55/NQ-CP号决议进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22/CĐ-TTg号电文强调严防供应断链；2026年3月4日颁布的第385/QĐ-TTg号决定成立了国家能源安全保障工作组，建立了跨部门协调机制。
+
+在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482/QĐ-TTg号决定，对相关税率作出临时规定；3月27日，又颁布第483/QĐ-TTg号决定，向工贸部追加2026年财政预算支出8万亿越盾，用于垫付成品油价格平抑基金。
+
+面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过第19/2026/QH16号决议，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。
+
+紧扣中央指示，工贸部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。
+
+越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。
+
+据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿越盾。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。
+
+在企业层面，越南国家工业与能源集团保持榕橘和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。
+
+在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕橘炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕橘生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。
+
+越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。
+
+经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。（完）
+
+標籤：越南、能源安全、试金石、'越南、试金石'
 
 
 ---
@@ -897,70 +853,6 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 80多年来，联合国始终肩负着维护和平与安全、促进人权和可持续发展的使命。当前，联合国亟须从组织架构到运作方式进行全面改革，以适应新的形势变化。然而，这需要所有会员国共同参与、携手贡献，而不能仅仅在资源日益紧张、危机压力不断加大的情况下一味对联合国寄予更多期待。（完）
 
 標籤：联合国、联合国秘书长、古特雷斯、改革、'联合国、改革'
-
-
----
-### 时评：莫让网络空间沦为散布恐惧与谎言之地
-
-*2026-12-21 11:54｜更新：2026-12-21 14:13｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIixWtTr475a2qaaoVHARcg7uWafxWO0-rtqzZLnhpDFUBXS7IKKOLx03z_kYWHubIxxH1uc3XIQNGA5DkBPBShy%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so.jpg.webp&q=75"></div>
-
-关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
-
-网络空间为人们沟通交流、共享知识、获取信息以及传播美好价值提供了巨大机遇。然而，数字平台传播速度快、覆盖范围广、互动性强等特点也正被部分用户利用来散布虚假信息。
-
-如今的虚假新闻不再必然以赤裸裸的歪曲文章形式出现，而是可能伪装成耸人听闻的标题、令人震惊的画面、煽情的悲惨故事，或是看似言之凿凿的断言。仅仅一段断章取义的视频，就可能让观众对事件本质产生误解。人工智能（AI），特别是深度伪造（deepfake）技术的发展使真假辨别变得更加困难。借助日益普及的工具，一个人的图像、面孔和声音都可能被用来伪造从未存在过的视频、言论或场景。当博取眼球和追求互动率被置于真相之上，虚假信息便获得了更易滋生蔓延的土壤，甚至可能引发难以预料的严重后果。
-
-多地实践表明，社交媒体上散布不良、有害及虚假信息的情况日益复杂，手段花样翻新。
-
-不少不法分子利用社交媒体歪曲党的主张路线和国家政策法律；蓄意曲解重大决策，夸大局限与不足，甚至凭空捏造故事，以此制造怀疑情绪、引发舆论不安。这些信息一旦广泛传播，不仅会扰乱信息环境，还可能侵蚀社会信任根基，给舆论引导和捍卫党的思想基础工作带来困难。
-
-值得注意的是，网络上的捏造信息往往依托现实生活中真实存在的问题，或精准迎合民众的焦虑与好奇心理。2026年11月，广宁市公安机关通报称，发现部分账号发布帖文，呼吁网民转发信息，为一名约6岁的男童寻找亲属，并声称该男童是公安力量近期在跨境人口贩卖案件中解救的。
-
-帖文配有一名身上带有伤痕的男童照片，并附带极具冲击力的情节描述，令不少网友动容并纷纷转发。然而，经核查确认，公安机关认定该照片实为从国外一起案件中拼凑剪辑而成，所谓“男童在广宁获救并急需寻亲”的消息纯属捏造。
-
-除了利用人们的焦虑与同情心，虚假新闻还将矛头指向金融市场，黄金价格便是典型例证。
-
-近几周来，网络空间涌现出大量声称金价可能暴跌、甚至跌破每两1亿越盾的预测与论断。这些信息迅速吸引民众关注，直接影响民众心理及买卖决策。
-
-将缺乏依据的猜测包装成确定无疑的“跌价剧本”并当作事实扩散，极易误导民众对市场走势的判断，导致其草率做出决定，甚至蒙受财产损失。
-
-另一起直接涉及劳动者权益的事件同样凸显了传播未经核实信息的危害。在Zalo、脸书（Facebook）及部分粉丝专页上曾出现消息称，2027年丁未年春节之际，同奈市所有工人和劳动者都将获得该市劳动联合会发放的春节慰问金。
-
-但实际上，预计仅向符合特定标准的工会会员和劳动者发放一定数额的礼品或慰问金，其中优先关照生活困难群体。关于覆盖范围和受助对象的不实信息极易催生不切实际的预期，引发误解，甚至导致不必要的攀比与不满情绪。
-
-从上述案例不难看出，每一条捏造信息的背后，都潜藏着损害个人名誉、机构声誉、公众心理、经济权益乃至民众信任的风险。
-
-面对日益复杂的形势，提升对网络虚假、不实及有害信息的识别、分析、研判与处置能力已成为当务之急。
-
-12月9日下午，越南政府党委35号指导委员会举行2026年业务培训暨演练会议，旨在更新相关知识，全面提升对网络虚假、不实及有害信息的识别、分析、研判与处置能力。
-
-政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
-
-网络空间中的各类问题与政治、经济、社会生活和国家治理的联系日益密切。新出台的政策、涉及群众和企业切身利益的热点问题，以及政策落实过程中存在的不足，如果得不到及时回应、解释和妥善解决，很容易引发社会关注和舆论争议。
-
-这表明，各职能部门在主动驳斥错误观点的同时，也要及时发布准确、透明的信息，回应民众关切。对于客观存在的问题和不足，应当正视并认真听取意见，采取切实措施加以解决，不能以打击虚假信息为由，回避本应回应和解决的现实问题。
-
-越南新闻工作者协会常务副主席阮德利表示，近年来，社交媒体平台上的不良、有害信息问题复杂严峻，严重扰乱信息环境，对民众认知与思想产生负面影响，削弱了公众信任。
-
-面对这一现状，每一位新闻工作者、每一家新闻机构都要切实发挥自身作用和责任，勇于同错误、歪曲信息作斗争；同时主动提供准确、客观、及时的信息，以正能量信息抵制负面信息，用主流、人文、有益于社会的信息持续净化和覆盖网络空间。
-
-打击虚假、不良和有害信息不能仅寄望于职能部门或新闻媒体，而必须成为科技平台、监管机构、相关组织及每一位网民的共同责任。
-
-数字平台须提高在对违规内容的发现、管控与处置，严厉遏制假冒账号、恶意诽谤以及为牟利而蓄意散布虚假信行为等方面的责任。
-
-主流媒体须充分发挥信息可信度和真实性“支撑”的作用。面对热点、敏感问题，媒体机构要主动核实、及时反映、厘清事实真相，为公众提供可靠依据，引导理性判断。
-
-对于每一位社交媒体用户而言，其责任首先始于看似微小的举动：不因一条信息拥有成千上万次互动就轻信盲从；不凭一段短视频就草率点击转发或妄下结论。
-
-绝不能将杜撰事实、伪造画面、歪曲言论、侮辱他人名誉或散布引发恐慌的消息视作社交媒体上的寻常行为。
-
-如果信任不断被虚假信息侵蚀，谎言得以肆意传播而无需承担责任，社会便无法实现健康发展。因此，绝不能为了博取流量或追逐一时名气，而牺牲真相、名誉和公共利益。
-
-在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。（完）
-
-標籤：网络空间、拐卖儿童、假信息、'网络空间、假信息'
 
 
 ---
@@ -1398,45 +1290,103 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 
 ---
-### 越共中央总书记、国家主席苏林走访慰问顺成伤残军人疗养中心【组图】
+### 越南国会主席陈青敏会见中国全国政协主席王沪宁【组图】
 
-*2026-12-20 23:27｜更新：2026-12-21 06:27｜Nhan Dan Online*
+*2026-12-21 12:50｜更新：2026-12-21 14:19｜Nhan Dan Online*
 
-越共中央总书记、国家主席苏林以及中央、北宁市工作代表团12月20日下午莅临北宁市顺成伤残军人疗养中心看望慰问伤病残军人并赠送礼物。
+12月21日上午，越南国会主席陈青敏在国会大厦会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w6o4PPTWb_oKjvR8KBpf6GjNUqQyBcGmdmLPtSXfXS7A%2F261220-tbt1-8413.png.avif&q=75"></div><p align="center"><em>261220-tbt1-8413.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr%2F2-1172.jpg.avif&q=75"></div><p align="center"><em>2-1172.jpg</em></p>
 
-苏林总书记、国家主席莅临北宁市顺成伤残军人疗养中心看望慰问伤病残军人并赠送礼物。
+越南国会主席陈青敏会见中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wv7TX_DQUIAKxnf5fViW7QQp24aufrx8U01fiTOyFneQ%2F261220-tbt1-6247.png.avif&q=75"></div><p align="center"><em>261220-tbt1-6247.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km%2F3-3373.jpg.avif&q=75"></div><p align="center"><em>3-3373.jpg</em></p>
 
-苏林总书记、国家主席看望慰问北宁市顺成伤残军人疗养中心的伤病残军人。
+越南国会主席陈青敏向中国全国政协主席王沪宁介绍越南代表团成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1w0FTlsy3pRvJ2GW-TkT-ajFdaVLAKdl3t5UQFue-cXJQ%2F261220-tbt1-973.png.avif&q=75"></div><p align="center"><em>261220-tbt1-973.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO%2F4-1001.jpg.avif&q=75"></div><p align="center"><em>4-1001.jpg</em></p>
 
-苏林总书记、国家主席在北宁市顺成伤残军人疗养中心讲话。
+越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yBx-GtWLilHL_08BVfcmil2sySrKa2gli7Si3KP6_YiA%2F261220-tbt1-5612.png.avif&q=75"></div><p align="center"><em>261220-tbt1-5612.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1%2F5-5766.jpg.avif&q=75"></div><p align="center"><em>5-5766.jpg</em></p>
 
-伤病残军人在北宁市顺成伤残军人疗养中心接受治疗。
+越南国会主席陈青敏与中国全国政协主席王沪宁参观两国关系图片展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1yTh0kH0Jg2JaHR6ncI2-Y_OS6F1UhFiQNZ2GDe9Klc9A%2F261220-tbt1-9201.png.avif&q=75"></div><p align="center"><em>261220-tbt1-9201.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz%2F6-2639.jpg.avif&q=75"></div><p align="center"><em>6-2639.jpg</em></p>
 
-苏林总书记、国家主席向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
+越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wfWxfN4ZZCjtEcl2L7jE3eOS6F1UhFiQNZ2GDe9Klc9A%2F261220-tbt1-9811.png.avif&q=75"></div><p align="center"><em>261220-tbt1-9811.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv%2F7-1731.jpg.avif&q=75"></div><p align="center"><em>7-1731.jpg</em></p>
 
-越共中央组织部部长阮维玉向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
+越南国会主席陈青敏在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1y6Wrft7thDqe2Wzs419X3dQp24aufrx8U01fiTOyFneQ%2F261220-tbt1-6197.png.avif&q=75"></div><p align="center"><em>261220-tbt1-6197.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx%2F8-1350.jpg.avif&q=75"></div><p align="center"><em>8-1350.jpg</em></p>
 
-阮新疆大将向北宁市顺成伤残军人疗养中心的伤病残军人赠送礼物。
+中国全国政协主席王沪宁在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iENTbM0mAB5pVaSftvbaHH1wf4Z_Gn8J2_XGCgvY2JenAjNUqQyBcGmdmLPtSXfXS7A%2F261220-tbt1-8823.png.avif&q=75"></div><p align="center"><em>261220-tbt1-8823.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc%2F9-5475.jpg.avif&q=75"></div><p align="center"><em>9-5475.jpg</em></p>
 
-苏林总书记、国家主席一行与北宁市顺成伤残军人疗养中心干部、工作人员合影。
+出席会见的越南代表。
 
-標籤：北宁市顺成伤残军人疗养中心、伤病残军人、'北宁市顺成伤残军人疗养中心、伤病残军人'
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D%2F10-8237.jpg.avif&q=75"></div><p align="center"><em>10-8237.jpg</em></p>
+
+出席会见的越南代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr%2F11-2303.jpg.avif&q=75"></div><p align="center"><em>11-2303.jpg</em></p>
+
+出席会见的中国代表。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q%2F12-9792.jpg.avif&q=75"></div><p align="center"><em>12-9792.jpg</em></p>
+
+標籤：越南、中国、越中友谊、越南国会主席、陈青敏、中国全国政协主席、王沪宁、'越南、王沪宁'
+
+
+---
+### 越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
+
+*2026-12-21 12:26｜更新：2026-12-21 14:18｜Nhan Dan Online*
+
+12月21日上午，胡志明国家政治学院在河内举行2026年工作总结暨2027年任务部署会议。越共中央政治局委员、中央书记处常务书记、中央党政机关党委书记陈锦秀出席会议并发表指导讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMbp82KDmvNF56gW83Wr2PXs%2F2-9972.jpg.avif&q=75"></div><p align="center"><em>2-9972.jpg</em></p>
+
+越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrziLLSWqDXX8wyaKeiFSR3H%2F3-2097.jpg.avif&q=75"></div><p align="center"><em>3-2097.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal0jpBMjlb7pVOEEykA22UCN%2F4-5025.jpg.avif&q=75"></div><p align="center"><em>4-5025.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64fI7aRDaqaS3jIKv_A685TK%2F5-3721.jpg.avif&q=75"></div><p align="center"><em>5-3721.jpg</em></p>
+
+越共中央政治局委员、中央书记处常务书记陈锦秀和各位代表出席胡志明国家政治学院2027年工作任务部署会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueah14hcUZ6QbwT4YnB1WW89L%2F6-8984.jpg.avif&q=75"></div><p align="center"><em>6-8984.jpg</em></p>
+
+胡志明国家政治学院常务副院长黎海平在会上作报告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcaNWYqbqgn5OVFr53Iro1of%2F7-3386.jpg.avif&q=75"></div><p align="center"><em>7-3386.jpg</em></p>
+
+胡志明国家政治学院干部、教师出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVp5y2bGL9hfS5DYZQryXaLy%2F8-5018.jpg.avif&q=75"></div><p align="center"><em>8-5018.jpg</em></p>
+
+中央书记处常务书记陈锦秀向胡志明国家政治学院院长段明训颁发三级劳动勋章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDnCfqZz5fcBmyCQkkXHGFZC%2F9-7254.jpg.avif&q=75"></div><p align="center"><em>9-7254.jpg</em></p>
+
+胡志明国家政治学院院长段明训向获奖个人颁发“全国竞赛战士”称号。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8N1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
+
+越共中央政治局委员、中央书记处常务书记陈锦秀在会议上发表指导性讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8Ncq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8NkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
+
+胡志明国家政治学院副院长阮维北、黄福林向各集体颁发学院竞赛锦旗。
+
+標籤：越南、中央书记处常务书记、陈锦秀、胡志明国家政治学院、部署会议、'越南、部署会议'
 
 
 ---
@@ -1629,25 +1579,3 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
 
 標籤：体育舞蹈、宁平省、世界体育舞蹈联合会、'体育舞蹈、世界体育舞蹈联合会'
-
-
----
-### 宁平迎来数千名体育舞蹈选手参赛
-
-*2026-12-14 19:39｜更新：2026-12-14 20:55｜Nhan Dan Online*
-
-12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg%2F1-1572.jpg.webp&q=75"></div>
-
-系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
-
-组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。
-
-本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。
-
-WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁表演舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上夺得的首枚铜牌。
-
-本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
-
-標籤：宁平省、体育舞蹈、亚洲世界级赛事、'宁平省、亚洲世界级赛事'

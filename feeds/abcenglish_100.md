@@ -1,3 +1,13 @@
+### OpenAI shuts down experiment after agents stage wedding and create 'daughter'
+
+*2026-12-21 13:47*
+
+OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.
+
+標籤：AI
+
+
+---
 ### Snap election could be called in Malaysia after governing coalition quits
 
 *2026-12-21 11:50｜Claire Campbell and Girish Sawlani*
@@ -235,13 +245,3 @@ The New Jersey singer was best known for hits such as Sherry, Can’t Take My Ey
 King Island's weekly shipment of groceries for its 1,600 residents has been delayed until after Christmas due to a mechanical issue on the vessel.
 
 標籤：Food Delivery Services、Transport Industry、Marine Transport Industry
-
-
----
-### Lack of dogs sees support for new greyhound track withdrawn
-
-*2026-12-21 03:44｜Emily Middleton*
-
-Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.
-
-標籤：Greyhound Racing

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T11:50:48+00:00</updated>
+  <updated>2026-12-21T13:47:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134</id>
+    <title>OpenAI shuts down experiment after agents stage wedding and create 'daughter'</title>
+    <updated>2026-12-21T13:47:47+00:00</updated>
+    <content type="html"><![CDATA[<p>OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"/>
+    <summary>OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.</summary>
+    <category term="AI"/>
+    <published>2026-12-21T13:47:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054</id>
     <title>Snap election could be called in Malaysia after governing coalition quits</title>
@@ -369,19 +380,5 @@
     <category term="Transport Industry"/>
     <category term="Marine Transport Industry"/>
     <published>2026-12-21T04:18:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/greyhound-racing-governing-body-drops-support-for-new-track/107522832</id>
-    <title>Lack of dogs sees support for new greyhound track withdrawn</title>
-    <updated>2026-12-21T03:44:59+00:00</updated>
-    <author>
-      <name>Emily Middleton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/greyhound-racing-governing-body-drops-support-for-new-track/107522832"/>
-    <summary>Despite getting plans being approved earlier in the year, Greyhound Racing NSW will not go ahead with a proposed track in Orange, citing a decline in breeding numbers.</summary>
-    <category term="Greyhound Racing"/>
-    <published>2026-12-21T03:44:59+00:00</published>
   </entry>
 </feed>

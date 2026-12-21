@@ -132,82 +132,6 @@
 
 
 ---
-### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
-
-*2026-12-20 13:39｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
-
-Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
-
-“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
-
-“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
-
-Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
-
-Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
-
-
----
-### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
-
-*2026-12-20 13:32｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
-
-“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
-
-Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
-
-Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
-
-“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
-
-
----
-### Dr Sim cadang pembinaan stadium khas bola tampar di Petra Jaya
-
-*2026-12-20 13:45｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Pembinaan sebuah stadium khas bola tampar di Petra Jaya dicadangkan bagi memperkasa pembangunan sukan itu dan mengangkatnya sebagai antara sukan arus perdana di Sarawak menjelang 2030.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, beliau akan membantu Persatuan Bola Tampar Bahagian Kuching (KDVA) mendapatkan tapak tanah milik kerajaan di kawasan berkenaan bagi merealisasikan cadangan itu.
-
-“Saya akan berusaha sedaya upaya membantu KDVA mendapatkan sebidang tanah di Petra Jaya supaya menjelang 2030, bola tampar dapat menjadi sukan arus perdana seperti sukan lain di arena sukan Petra Jaya,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Dalam pada itu, Dr Sim turut memuji inisiatif KDVA menubuhkan akademi pembangunan bola tampar kanak-kanak bagi mencungkil bakat baharu dan melahirkan lebih ramai pemain berpotensi.
-
-Menurutnya, usaha membangunkan bakat sejak usia muda penting bagi mengembalikan kegemilangan Sarawak dalam sukan bola tampar seperti yang pernah dikecapi pada era 1980-an dan 1990-an.
-
-“Untuk menjadikan bola tampar lebih popular, kita perlu bermula sejak usia muda. Kita mahu mengembalikan kegemilangan Sarawak dalam sukan ini,” ujarnya.
-
-Kejohanan berkenaan menghimpunkan kira-kira 300 pemain berbilang kaum berusia antara 11 hingga 47 tahun.
-
-Dalam pertandingan itu, Magic King Volleyball Club muncul juara kategori lelaki, manakala Borneo Thunder dinobatkan sebagai juara kategori wanita.-TVS
-
-
----
 ### BN tidak lagi sokong Kerajaan Perpaduan - Ahmad Zahid
 
 *2026-12-21 01:30｜Azib Zikry Abdul Halim*
@@ -251,6 +175,82 @@ Dalam perkembangan lain, keputusan seri 2-2 Crystal Palace ketika menentang Sund
 United kini ketinggalan dua mata daripada zon selamat, berdepan risiko tersingkir daripada Liga Perdana Inggeris buat kali pertama sejak 1974 sekiranya gagal memperbaiki kedudukan mereka dalam saingan liga musim ini.
 
 Sementara itu, Arsenal terus mengungguli carta liga dengan 37 mata, lima mata di hadapan Manchester City yang menghuni tangga kedua.-TVS
+
+
+---
+### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
+
+*2026-12-21 01:39｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fairborneo-klia.jpg-e1784538065437.jpeg&q=75"></div>
+
+KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
+
+Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
+
+Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
+
+“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
+
+AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
+
+Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
+
+Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
+
+Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
+
+
+---
+### 国阵撤回团结政府支持 扎希揭安华拟撤换副揆
+
+*2026-12-21 03:52｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T093000.898.png&q=75"></div>
+
+（吉隆坡21日讯）国阵兼巫统主席拿督斯里阿末扎希宣布，国阵及巫统决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
+
+阿末扎希今日发表媒体声明指出，首相安华曾致电巫统其中一名最高领导层成员，告知将行使其建议权，向国家元首建议委任该名领袖接替他出任副首相。
+
+他说，有关领袖也获通知，宣誓就职仪式已定于2026年12月22日（星期二）举行。
+
+阿末扎希形容，首相此举极不负责任，并明显违反2022年11月21日由国阵与希望联盟签署的《团结政府组建协议》第5条及第9条。有关条款规定，任何内阁职务的委任，必须获得各自政党最高领导层的同意。
+
+他认为，首相此举有分化巫统最高领导层及破坏党内团结之嫌，并将此事与柔佛、森美兰及马六甲三州选举后的政治局势联系起来。
+
+他声称，选民在有关州选中给予巫统、国阵及其他战略伙伴支持，同时拒绝安华及希望联盟的领导。
+
+针对首相所提出的“戳穿屋顶”（Tebuk Atap）说法，阿末扎希则指有关论述是刻意制造的政治叙事，目的是转移人民对巫统立场的关注。
+
+他强调，巫统一直坚持应尽快解散国会，以重新寻求人民委托。
+
+阿末扎希表示，根据巫统最高理事会的授权，以及国阵各成员党主席达成的共识，巫统与国阵正式宣布不再支持团结政府，并撤回对首相的信任。
+
+与此同时，所有来自国阵的内阁部长及副部长，也在与巫统主席兼国阵主席达成共识后，决定集体辞职。
+
+
+---
+### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
+
+*2026-12-21 04:31｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+
+（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
+
+巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
+
+他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
+
+他在结束国会上议院问答环节后，随即离开国会大厦。
+
+另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
+
+他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
+
+较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
+
+他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
 
 
 ---
@@ -445,30 +445,6 @@ Sementara itu, Arsenal terus mengungguli carta liga dengan 37 mata, lima mata di
 不过，截至12月20日，部分日期的航班仍有经济舱座位可供预订：
 
 婆航呼吁民众通过官方网站或手机应用程式，查询最新机票价格及座位供应情况。
-
-
----
-### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
-
-*2026-12-21 04:31｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
-
-（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
-
-巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
-
-他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
-
-他在结束国会上议院问答环节后，随即离开国会大厦。
-
-另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
-
-他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
-
-较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
-
-他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
 
 
 ---

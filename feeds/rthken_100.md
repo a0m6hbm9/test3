@@ -1,3 +1,39 @@
+### Worker injured after TV screen falls in Kai Tak
+
+*2026-12-21 21:43*
+
+added by RTHK
+
+Worker injured after TV screen falls in Kai Tak
+
+2026-12-21 HKT 21:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
+
+Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
+
+Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him during dismantling work. Officers were told that a screen fell from a height of about two metres and struck the worker at around 2pm. He was taken to Queen Elizabeth Hospital for treatment. The force has classified the case as an industrial accident involving injury. In response to enquiries, Kai Tak Sports Park said a contractor hired by the event organiser was injured at about 1.30pm while carrying out dismantling work in the main stadium. It is known that the worker was wearing a safety helmet at the time and he was conscious on the way to the hospital. The park said it attaches great importance to the incident and immediately required the contractor to suspend the relevant works to ensure site safety. The cause of the accident is still under investigation. The park added that it would fully cooperate with police and other relevant departments, and that work may resume only after the site has been confirmed to be safe.
+
+
+---
+### Thailand finds 240 migrants on uninhabited islands
+
+*2026-12-21 21:27*
+
+added by RTHK
+
+Thailand finds 240 migrants on uninhabited islands
+
+2026-12-21 HKT 21:27
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
+
+Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
+
+Thailand has found 240 migrants, mostly Bangladeshis, on uninhabited islands, police there said on Monday, after two fled a jungle camp where scores were allegedly held for ransom by traffickers. The Southeast Asian nation is a common transit country for thousands of migrants from neighbouring Myanmar and Bangladesh, including members of the persecuted Rohingya minority, who are often seeking work or safety and smuggled to Malaysia. Bangladeshis and Myanmar nationals, including 18 ethnic Rohingya, were among more than 120 people found over the weekend on Koh Kam, a small island off southern Thailand's popular tourist destination Krabi, according to Thai police. They were discovered after two Bangladeshi men escaped the jungle camp with a barbed-wire perimeter on another island, where scores of migrants were allegedly held by human smugglers until they paid ransoms, police said. Authorities found the abandoned camp on Friday inside a rubber plantation on Koh Tao Than, with makeshift shelters, firearms and food scattered around and no people in sight. Police said suspects "may have been alerted and moved the victims elsewhere" before officials arrived. Narong Onthong, a border police commander in coastal Krabi, had said that 105 Bangladeshis and 11 Myanmar nationals were found by Thai authorities on Sunday on Koh Mha, a small island southeast of the tourist destination Phi Phi Islands in the Andaman Sea. "The total is now 240 people," including 124 who were picked up at Koh Kam on Saturday and Sunday, Narong said. The migrants were undergoing screening to identify any victims of human trafficking, he added. Krabi is home to more than 150 islands, some major tourist draws known for beautiful beaches and diving, but most uninhabited. A Thai national has been arrested and charged with unlawful detention, kidnapping for ransom and related offences, Krabi provincial police chief Pitsanu Atchanaponkul said. The investigation was ongoing and two others suspects were wanted by police, he added. The two Bangladeshis who escaped told authorities that they had been lured by promises of jobs in Malaysia and held at the camp for two months with more than 170 people, including women and children, according to police. Migrants unable to pay a ransom were deprived of food and tortured, with some allegedly beaten to death, the men told police. After initially paying smugglers an approximately 14,000 baht (US$400) transit fee per person, the men told authorities that their captors demanded an additional payment of about 83,000 baht per person to continue their journey. "Every 20-30 days, victims would arrive regularly. Hundreds of victims who had the money to pay the ransom were allowed to continue to Malaysia," a police statement said. Thai authorities clamped down on trafficking networks in 2015, after the discovery of mass graves of Rohingya and Bangladeshi migrants along the border with Malaysia. More than 100 bodies were discovered buried deep in the jungle, triggering an investigation. Migrants were reportedly held in inhumane jungle camps where they faced physical violence and were often denied adequate access to food and water. (AFP)
+
+
+---
 ### Evening News on TV32 - Dec 21
 
 *2026-12-21 20:36*
@@ -1951,41 +1987,3 @@ Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Commi
 Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday. He succeeded his father Timothy Fok, who stepped down from the position after 28 years. Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community. It'll also facilitate the development of athletes, he said. Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
 
 Edited by Edmond Fong
-
-
----
-### 'New Asean HK centre will boost trade'
-
-*2026-12-17 21:25*
-
-added by RTHK
-
-'New Asean HK centre will boost trade'
-
-2026-12-17 HKT 21:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881939_1_20261217204631.jpg&q=75"></div>
-
-Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK
-
-Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said. Speaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP. Kao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges. He also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation. Kao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 17
-
-*2026-12-17 20:34*
-
-Top stories for Thursday, Dec 17, 2026 ...
-
-added by RTHK
-
-Evening News on TV32 - Dec 17
-
-2026-12-17 HKT 20:34
-
-- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans. - Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth. - Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.
-
-Top stories for Thursday, Dec 17, 2026

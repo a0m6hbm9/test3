@@ -3386,6 +3386,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？

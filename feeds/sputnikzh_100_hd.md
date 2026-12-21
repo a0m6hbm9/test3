@@ -30,7 +30,7 @@
 
 认为台湾地区是中国不可分割的一部分，坚持“一个中国”原则是其他国家希望与中国建立或维持外交关系的先决条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F07%2F1073518153_0%3A107%3A800%3A427_1920x0_80_0_0_6c7e2d284d71499bdf363b420a0a93b2.png&q=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/07/1073518153_0:107:800:427_1920x0_80_0_0_965edcb9542c8a4dff5a285e928f375f.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 台媒：从美国购买的首架双座F-16V抵达台湾
 
@@ -938,11 +938,21 @@ __ 俄罗斯卫星通讯社
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 京ICP备2020045094号-1 京公网安备11010502053235号 18+
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fservices%2Fcounter%3Fproject%3D%26obj_id%3D1068321698%26obj_type%3Dwhite_longread%26action_type%3D%26ts%3D1797858168&q=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i0.wp.com/sputniknews.cn/services/counter?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
 
 新闻时间线
 
 0
+
+22:24 俄对外情报局局长：法国和英国确实有意迈出走向战争的一步
+
+22:06 俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息
+
+22:00 专家：除俄罗斯外，中国也将成为北约的目标
+
+21:27 俄对外情报局长：西方希望让亚美尼亚重蹈乌克兰的覆辙
+
+21:06 美“星链”的中国竞争对手2027年将在巴西开启商业运营
 
 20:40 美国会议员提议考虑取消美国核三位一体的陆基部分
 
@@ -973,14 +983,6 @@ __ 俄罗斯卫星通讯社
 18:46 俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备
 
 18:40 欧盟委员会已拨款6120万欧元用于支持首批共同防务采购项目
-
-18:35 媒体：波兰将把发放给乌货运承运商的许可证数量削减30%
-
-18:23 俄议员：部分欧洲国家已无力继续资助乌克兰
-
-18:17 前往俄克里米亚和克拉斯诺达尔边疆区的列车将通过刻赤海峡轮渡转运
-
-18:01 媒体：加拿大正寻求德国同意其成为欧盟联席成员
 
 
 ---
@@ -1538,6 +1540,28 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 专家：除俄罗斯外，中国也将成为北约的目标
+
+*2026-12-21 22:00｜俄罗斯卫星通讯社*
+
+土耳其国际关系专家比利亚尔·桑布尔就北约副助理秘书长詹姆斯·阿帕图赖呼吁大型企业为战争做好准备向俄罗斯卫星通讯社发表评论。专家表示，应当结合武器库存耗尽和全球武器制造商的利益背景来看待这一声明。
+
+桑布尔说：“首先，北约是一个国际军事组织。乌克兰战争实际上就是一套在北约理念框架下研发的军事技术的实战运用。”他指出，由于乌克兰战争、伊朗冲突和也门局势升级，武器和弹药库存“已严重消耗”。专家补充道：“这一声明应被解读为向全球武器制造商发出的指向：战争将继续下去，而通过战争的持续，耗尽的武器库存将得到补充。”
+
+他说：“在北约的核心利益框架内，它希望现有战争继续并铺开新的战争。”按照他的观点，北约官员的声明可以理解为“全球军事巨头游说集团的成功，他们的经济胃口只会越来越大，而代价可能是成千上万、甚至数百万人的生命”。
+
+桑布尔还指出，陆上、海上和空中的传统战争正在成为过去，而网络空间正成为最重要的领域。
+
+专家说：“未来的战争在很大程度上将是网络部队、网络空间之间的冲突，”他认为，将网络战概念纳入其学说，表明在接下来的一段时期，北约的目标除了俄罗斯之外，还将包括中国：“通过这些网络战，北约将试图实现削弱或损害中国工业和生产技术的构想。”
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038565433_0:409:3076:1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+
+媒体：尽管北约承认俄罗斯不构成威胁但仍不断扩充军备
+
+標籤：北约、中国、俄罗斯、国际
+
+
+---
 ### 美“星链”的中国竞争对手2027年将在巴西开启商业运营
 
 *2026-12-21 21:06｜俄罗斯卫星通讯社*
@@ -1552,7 +1576,7 @@ MIA „Rossiya Segodnya“
 
 上海垣信卫星科技有限公司（SpaceSail） 计划在2030年前在轨道部署15000颗卫星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0a%2F1064435063_0%3A236%3A1787%3A950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg&q=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/0a/1064435063_0:236:1787:950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 加总理：加拿大计划减少对美国“星链”的依赖
 
@@ -1580,7 +1604,7 @@ MIA „Rossiya Segodnya“
 
 历史上，MERS-CoV感染病例主要集中在中东地区；另外在亚洲、欧洲、非洲和北美的一些国家也发现过零星病例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103127%2F23%2F1031272305_0%3A410%3A3072%3A1639_1920x0_80_0_0_af6dc225925f54bd0e1358f89c5e9fb0.jpg&q=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103127/23/1031272305_0:410:3072:1639_1920x0_80_0_0_af6dc225925f54bd0e1358f89c5e9fb0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
 
 中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒
 
@@ -1600,7 +1624,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 中国外交部：中方坚决反对没有国际法依据的非法单边制裁
 
@@ -1630,7 +1654,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A67%3A3072%3A1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg&q=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:67:3072:1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中俄都支持对方同中亚国家开展友好互利合作。
 
@@ -1638,7 +1662,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，是中国和俄罗斯的共同邻邦，中俄都支持对方同中亚国家开展友好互利合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101882%2F70%2F1018827079_0%3A38%3A1005%3A440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg&q=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101882/70/1018827079_0:38:1005:440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1668,7 +1692,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Andy Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A195%3A3072%3A1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:195:3072:1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法单边制裁。
 
@@ -1676,7 +1700,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法。将采取必要措施，坚定维护本国企业的正当合法权益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
 
 俄外交部：越来越多国家认识到单边制裁不可接受
 
@@ -1708,7 +1732,7 @@ MIA „Rossiya Segodnya“
 
 2023年上半年俄罗斯中文教材销量增长4%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F08%2F1054780998_0%3A160%3A3072%3A1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg&q=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/08/1054780998_0:160:3072:1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动，12月21日在京揭晓2026年度字词。
 
@@ -1716,7 +1740,7 @@ MIA „Rossiya Segodnya“
 
 “汉语盘点”以盘点年度字词的方式为过去一年作出总结，现已迈入第21个年头。主办方表示，在“十五五”新征程上，“盘点”将持续以字词触动时代脉搏，凝聚精神力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102728%2F08%2F1027280896_0%3A628%3A1000%3A1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg&q=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102728/08/1027280896_0:628:1000:1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 外国人眼中的2026年俄语年度词汇为“发展”
 
@@ -1740,7 +1764,7 @@ MIA „Rossiya Segodnya“
 
 多年来，俄罗斯一直是中国的主要石油供应国。根据官方统计，2025年中国从俄罗斯购买了1.0072亿吨石油，比2024年减少了7.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101500%2F87%2F1015008772_0%3A267%3A2000%3A1067_1920x0_80_0_0_2f66cd3e5ba1017738160380e312f8c0.jpg&q=75"></div><p align="center"><em>俄石油总裁：俄对华石油出口创新高 - 俄罗斯卫星通讯社, 1920, 04.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101500/87/1015008772_0:267:2000:1067_1920x0_80_0_0_2f66cd3e5ba1017738160380e312f8c0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄石油总裁：俄对华石油出口创新高 - 俄罗斯卫星通讯社, 1920, 04.09.2026</em></p>
 
 標籤：俄罗斯、石油、中国
 
@@ -1760,7 +1784,7 @@ MIA „Rossiya Segodnya“
 
 传奇东方表示，正积极与有关方面沟通，争取尽快敲定后续安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101697%2F16%2F1016971636_0%3A124%3A1025%3A534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg&q=75"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101697/16/1016971636_0:124:1025:534_1920x0_80_0_0_0519de09c0c68c74109126681f68ef88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电影院大厅（资料图片） - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
 
 中国动画电影《燃比娃》获莫斯科大型动画电影节最佳长篇动画电影奖
 
@@ -1788,7 +1812,7 @@ MIA „Rossiya Segodnya“
 
 在周四的国会证词中，卢特尼克说，实际上负责黑名单的是贝森特和格里尔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068818938_0%3A0%3A1329%3A532_1920x0_80_0_0_ab340ddc991b392a560036870751ce7b.png&q=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068818938_0:0:1329:532_1920x0_80_0_0_ab340ddc991b392a560036870751ce7b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 媒体：美国务院数月前曾就英伟达芯片被“系统性”运往中国发出警告
 
@@ -1810,7 +1834,7 @@ MIA „Rossiya Segodnya“
 
 报告还指出，韩国对华重点出口品已从成品转向材料和零部件。以电池为例，成品出口额从10.62亿美元降至4.08亿美元，材料出口额则从4.26亿美元增至33.58亿美元，增幅约八倍。显示器成品出口额同样减少，但相关材料及零部件出口额从11.08亿美元增至25.98亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1d%2F1069527380_0%3A410%3A3071%3A1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg&q=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 14.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1d/1069527380_0:410:3071:1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 14.09.2026</em></p>
 
 韩国修法扩大间谍罪范围，应对中国芯片技术威胁
 
@@ -1834,7 +1858,7 @@ MIA „Rossiya Segodnya“
 
 对此，中国外交部发言人指出，中方强烈不满、坚决反对，已向日方提出严正交涉。发言人表示，日本作为加害方、战败国，理应切实遵守《开罗宣言》《波茨坦公告》等安排及“专守防卫”原则，但日方仍在否认和美化侵略历史，妄图为军国主义招魂，此次修订再次给国际社会敲响警钟。发言人强调，各方必须高度警惕、坚决遏止日本“再军事化”图谋，共同捍卫二战胜利成果和战后国际秩序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102967%2F16%2F1029671655_0%3A244%3A4160%3A1908_1920x0_80_0_0_7b1f47b00432466b359c8205226202c2.jpg&q=75"></div><p align="center"><em>日本新《安保战略》仍称中国是“最大战略挑战” - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102967/16/1029671655_0:244:4160:1908_1920x0_80_0_0_7b1f47b00432466b359c8205226202c2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本新《安保战略》仍称中国是“最大战略挑战” - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 日本新版《国家安全保障战略》仍称中国是“最大战略挑战”
 
@@ -1854,7 +1878,7 @@ MIA „Rossiya Segodnya“
 
 2026年7月16日，俄罗斯、中国及其他27个国家签署了关于成立世界人工智能合作组织的协定。该组织总部设在上海，旨在根据《联合国宪章》的原则扩大人工智能领域的国际合作，提高人工智能技术和服务的可及性，并推动安全、符合伦理规范且值得信赖的人工智能解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F0f%2F1069313694_0%3A383%3A3208%3A1666_1920x0_80_0_0_1e426e4c969f678de01b9d206091318c.jpg&q=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/0f/1069313694_0:383:3208:1666_1920x0_80_0_0_1e426e4c969f678de01b9d206091318c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯政府大楼 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 俄罗斯政府已批准关于成立世界人工智能合作组织的协定
 
@@ -1882,21 +1906,61 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 俄驻华大使：俄科研基础和中国生产制造能力结合有望成为保障两国技术主权的支撑
+### 俄对外情报局局长：法国和英国确实有意迈出走向战争的一步
 
-*2026-12-19 17:16｜更新：2026-12-19 17:29｜俄罗斯卫星通讯社*
+*2026-12-21 22:24｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社北京12月19日电 俄罗斯驻华大使莫尔古洛夫在接受《环球时报》专访时表示，俄罗斯科研基础和中国生产制造能力的有机结合，有望成为保障两国技术主权的重要支撑。
+俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金表示，法国和英国确实有意迈出走向战争的一步，并企图让自己的盟友参与这一进程中。
 
-说：“我们由衷地为中国朋友在人工智能、机器人技术、数字经济以及其他高科技和创新领域取得的显著成就感到高兴。这些成就也为两国深化务实合作开辟了新的空间、创造了新的机遇。”
+俄罗斯卫星通讯社记者问到，俄对外情报部门如何评估欧洲大陆爆发冲突威胁的可能性，俄罗斯对外情报局局长纳雷什金回答说，俄罗斯对外情报局获取的情报证实了英国首相伯纳姆与法国总统马克龙谈话文字记录中所包含的观点。
 
-他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
+纳雷什金说：“国人确实有意迈出走向战争的一步，并试图让自己所有的盟友参与这一进程。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+纳雷什金强调，俄罗斯对外情报局获取大量有关欧洲国家为全面冲突做准备的信息。
 
-普京：2026年俄中贸易额将达约2900亿美元
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1b/1072492089_0:184:3003:1385_1920x0_80_0_0_fe9ddaf1fa8a20a78e054ccd15ff1f75.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
 
-標籤：俄罗斯、俄中关系、中国
+佩斯科夫：英法两国领导人正在制定针对俄罗斯的侵略性计划 这已不仅仅是单纯讨论
+
+標籤：俄罗斯、英国、法国、国际、冲突
+
+
+---
+### 俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息
+
+*2026-12-21 22:06｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息
+
+俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金回答卫星通讯社记者提问时表示，该机构获取大量有关欧洲国家为与俄罗斯发生全面冲突做准备的信息。 2026年12月21日, 俄罗斯卫星通讯社
+
+2026-12-21T22:06+0800
+
+此前，网上出现了一份法国总统马克龙与英国首相伯纳姆谈话的文字记录。双方讨论了拖延谈判以及将乌克兰冲突延长至2029年的意图。此外，双方还讨论了夺取加里宁格勒和克里米亚，以及剥夺俄罗斯通往地中海的通道等问题。鉴于此，法国和英国驻俄罗斯大使于12月4日被召至俄罗斯外交部。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+© Sputnik / Stanislav Krasilnikov
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:160:3072:1888_1920x0_80_0_0_79d6dff2433e466bec3468d4fd5c3a8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：对外情报局获取大量有关欧洲为与俄罗斯发生冲突所做准备工作的信息 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金回答卫星通讯社记者提问时表示，该机构获取大量有关欧洲国家为与俄罗斯发生全面冲突做准备的信息。
+
+此前，网上出现了一份法国总统马克龙与英国首相伯纳姆谈话的文字记录。双方讨论了拖延谈判以及将冲突延长至2029年的意图。此外，双方还讨论了夺取加里宁格勒和克里米亚，以及剥夺俄罗斯通往地中海的通道等问题。鉴于此，法国和英国驻俄罗斯大使于12月4日被召至俄罗斯外交部。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/17/1057907565_0:440:3049:1660_1920x0_80_0_0_b59a6a08dbac3818b3f6973755a0839f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局局长：欧洲将乌克兰当作与俄罗斯进行武装对抗的前沿试验场 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+
+俄对外情报局局长：欧洲将乌克兰当作与俄罗斯进行武装对抗的前沿试验场
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：俄罗斯、国际、欧洲、冲突
 
 
 ---
@@ -1912,7 +1976,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金强调：“西方企图在格鲁吉亚组织另一场‘颜色革命’的持续行径，遭到骄傲的格鲁吉亚人民和格鲁吉亚政府的顽强抵抗。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:410:3072:1639_1920x0_80_0_0_a091ac524e42adf230c110168d3e6e9a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -1932,7 +1996,7 @@ MIA „Rossiya Segodnya“
 
 据俄罗斯国防部信息，新年和圣诞节期间，在特别军事行动区将实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间，在整条前线上实施停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6a005552d545f7c47b485fd0c01288c6.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -1960,13 +2024,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A43%3A1025%3A619_1920x0_80_0_0_7a28964838d6803543e15fce8189eefe.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:43:1025:619_1920x0_80_0_0_7a28964838d6803543e15fce8189eefe.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯总统新闻秘书佩斯科夫表示，俄方对乌克兰问题三方谈判保持开放，希望新年节日后继续进行谈判。
 
 佩斯科夫向俄罗斯电视台说：“俄罗斯对三方形式的立场仍然保持开放。我方认为这一形式非常重要。谈判代表正在继续付出努力，我方对此表示欢迎。因此我方希望，在新年节日结束后的一段时间内，这一形式（谈判——编注）能够得以继续。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259551_0%3A26%3A321%3A154_1920x0_80_0_0_fcaa9209666870cf2e27c9da9ad6b02e.jpg&q=75"></div><p align="center"><em>俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259551_0:26:321:154_1920x0_80_0_0_fcaa9209666870cf2e27c9da9ad6b02e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄议员：欧盟希望参加乌克兰问题谈判的目的是破坏谈判
 
@@ -1988,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金在莫斯科举行的第59次独联体国家安全和情报机关领导人理事会会议上说：“最先走上了这条道路，西方向它承诺过‘可加入欧盟’。如今，欧洲将乌克兰当作前沿试验场，用来测试新的军事技术以及与俄罗斯进行武装对抗的方法。显然，下一个轮到的是摩尔多瓦。欧洲也向它承诺过欧洲一体化以及解决领土问题，而现在，我们几乎正在实时目睹摩尔多瓦交出主权，而且它甚至不是交给布鲁塞尔，而是交给布加勒斯特。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1c%2F1069508461_0%3A63%3A768%3A370_1920x0_80_0_0_8f8dd2574580210272e7a8103be0b8f1.png&q=75"></div><p align="center"><em>俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1c/1069508461_0:63:768:370_1920x0_80_0_0_8f8dd2574580210272e7a8103be0b8f1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄对外情报局长：欧洲计划在2030年前为与俄发生军事冲突做好充分准备
 
@@ -2006,7 +2070,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯对外情报局新闻处发布了纳雷什金的讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F01%2F1b%2F1038565433_0%3A409%3A3076%3A1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg&q=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038565433_0:409:3076:1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 媒体：尽管北约承认俄罗斯不构成威胁但仍不断扩充军备
 
@@ -2026,7 +2090,7 @@ MIA „Rossiya Segodnya“
 
 纳雷什金指出，英国还将其国防政策转为“长期备战”状态，将2030年定为北约与俄罗斯可能发生冲突的时间界限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F10%2F1073652164_0%3A608%3A3071%3A1836_1920x0_80_0_0_9160c6ccda9f22367f3129f39e30dd64.jpg&q=75"></div><p align="center"><em>专家：欧洲不太可能有能力对俄罗斯开战 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/10/1073652164_0:608:3071:1836_1920x0_80_0_0_9160c6ccda9f22367f3129f39e30dd64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：欧洲不太可能有能力对俄罗斯开战 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 美专家：欧洲不太可能具备对俄罗斯开战的能力
 
@@ -2050,7 +2114,7 @@ MIA „Rossiya Segodnya“
 
 研究作者认为，新数据表明哪些人需要在病毒性疾病的预防和治疗方面特别警惕。相关措施可包括接种疫苗、服用抗病毒药物，以及及时治疗已有的消化系统疾病。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F04%2F18%2F1033566325_0%3A410%3A3072%3A1639_1920x0_80_0_0_5ee83da58c2508c84cbd6b8bf270efd0.jpg&q=75"></div><p align="center"><em>俄罗斯病毒学家指出新冠病毒新毒株特点 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/04/18/1033566325_0:410:3072:1639_1920x0_80_0_0_5ee83da58c2508c84cbd6b8bf270efd0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯病毒学家指出新冠病毒新毒株特点 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
 
 標籤：新冠病毒、俄罗斯、科学
 
@@ -2098,7 +2162,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯总统普京此前指出，俄罗斯愿意与欧洲就乌克兰问题开展对话，但俄方需要明确，欧洲持何种立场进行谈判。普京表示，俄方已通过外交渠道邀请欧盟代表前来莫斯科，以明确欧盟关于解决乌克兰问题的立场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F18%2F1068544643_0%3A258%3A3568%3A1685_1920x0_80_0_0_88dfac61c3c558eb05aeb38f3805d4f3.jpg&q=75"></div><p align="center"><em>Мария Захарова - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/18/1068544643_0:258:3568:1685_1920x0_80_0_0_88dfac61c3c558eb05aeb38f3805d4f3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Мария Захарова - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄外交部：欧盟一边向乌克兰输送武器 一边却谋求参与谈判
 
@@ -2125,56 +2189,6 @@ MIA „Rossiya Segodnya“
 俄外交部：乌军在德涅斯特河沿岸附近集结引发担忧
 
 標籤：俄罗斯、军事
-
-
----
-### 美议员称不排除乌克兰问题达成协议前取消对俄制裁
-
-*2026-12-21 12:17｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月21日电 美国佛罗里达州众议员安娜·保利娜·卢娜认为，美国可能在就解决乌克兰冲突达成协议之前解除对俄罗斯的制裁。
-
-美国总统特朗普10月拒绝实施“对和伊朗制裁法”规定的一些新限制措施。特朗普解释其决定的原因是，实施这些限制可能妨碍华盛顿方面推动乌克兰问题解决的努力。
-
-卢娜在接受卫星通讯社采访时回答关于在签署和平协议前解除制裁前景的问题时说：“我认为这种可能性始终存在。”
-
-据其称，闭门谈判的内容可能与公众所知的情况不同。同时，卢娜对取消制裁可能发生在谈判进程的哪个阶段表示难以判断。
-
-她指出：“这会在签署和平协议之前发生吗，我不知道。但当然，我认为这是非常大的激励，尤其对俄罗斯而言。”
-
-卢娜还表示希望俄罗斯与美国达成一项大规模贸易协议，其中规定取消限制措施。
-
-她最后说：“我认为，最终我们希望会达成一项大型贸易协议，并在其框架内取消这些限制。”
-
-俄罗斯总统普京此前多次表示，俄罗斯希望尽快通过和平解决方式停止在乌克兰的军事行动。普京同时指出，莫斯科方面愿意进行谈判，但没有看到基辅政权方面的意愿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0b%2F1074055499_0%3A82%3A2904%3A1244_1920x0_80_0_0_3c6b27e157b172a757fb73b96f329c25.jpg&q=75"></div><p align="center"><em>美国总统特使贾里德·库什纳 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
-
-美国总统特使库什纳呼吁继续推进乌克兰问题调解工作
-
-標籤：乌克兰、俄罗斯、美国、制裁
-
-
----
-### 俄常驻欧安组织代表：西方将欧安组织变成反俄平台，所有议题都与乌克兰扯上关系
-
-*2026-12-21 11:52｜更新：2026-12-21 13:37｜俄罗斯卫星通讯社*
-
-俄罗斯常驻欧安组织代表德米特里∙波利扬斯基表示，西方已将欧安组织变成一个反俄平台，并将几乎所有议题都与乌克兰问题联系在一起。
-
-波利扬斯基在接受德国门户网站Berlin 24/7采访时指出：“西方国家已将变成一个反对俄罗斯的平台。几乎所有议题都与乌克兰扯上关系，导致其他议题几乎没有讨论空间。”
-
-这位外交官还指出，欧安组织目前处境艰难。他认为，该组织目前只处理技术性任务，而最重要的地缘政治问题则在其他平台解决。
-
-波利扬斯基回顾称，欧安组织活动的基础是在冷战高峰时期奠定的，当时对立阵营的代表于1975年坐上了赫尔辛基的谈判桌。
-
-俄常驻欧安组织代表强调：“因此，我并不是说欧安组织已经死亡，而是说它病了。只有回归履行其首要任务，才能恢复元气。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F11%2F1073285867_0%3A156%3A800%3A476_1920x0_80_0_0_25a22f080bb88950cf2edc25fee83d52.jpg&q=75"></div><p align="center"><em>尤利娅·日丹诺娃 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
-
-日丹诺娃：俄罗斯质疑欧安组织参与军控机制
-
-標籤：国际、俄罗斯、西方、欧安组织
 
 
 ---
@@ -2254,6 +2268,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄驻华大使：俄科研基础和中国生产制造能力结合有望成为保障两国技术主权的支撑
+
+*2026-12-19 17:16｜更新：2026-12-19 17:29｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社北京12月19日电 俄罗斯驻华大使莫尔古洛夫在接受《环球时报》专访时表示，俄罗斯科研基础和中国生产制造能力的有机结合，有望成为保障两国技术主权的重要支撑。
+
+说：“我们由衷地为中国朋友在人工智能、机器人技术、数字经济以及其他高科技和创新领域取得的显著成就感到高兴。这些成就也为两国深化务实合作开辟了新的空间、创造了新的机遇。”
+
+他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+
+普京：2026年俄中贸易额将达约2900亿美元
+
+標籤：俄罗斯、俄中关系、中国
+
+
+---
 ### 俄阿穆尔天然气化工综合体正继续推进2027年投产筹备工作
 
 *2026-12-19 03:01｜更新：2026-12-19 03:40｜俄罗斯卫星通讯社*
@@ -2268,7 +2300,7 @@ MIA „Rossiya Segodnya“
 
 火灾导致热解装置数台设备受损。维修需要时间，加之冬季调试难度较大，因此决定明年一次性启动所有装置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053634863_0%3A591%3A3072%3A1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg&q=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053634863_0:591:3072:1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
 
 俄州长：2027年后天然气产业集群将大大改变阿穆尔州宏观经济指标
 
@@ -2290,7 +2322,7 @@ MIA „Rossiya Segodnya“
 
 刘慈欣的其他作品也已被翻译成俄文，包括长篇小说《黑暗森林》《死神永生》《球状闪电》《超新星纪元》，以及短篇小说集《流浪地球》和《朝闻道》。这些作品大部分是从英文版转译而来的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0c%2F1074090891_0%3A72%3A1280%3A584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg&q=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/0c/1074090891_0:72:1280:584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
 
 中国导演牟森： 话剧《静静的顿河》一定会到中国巡演 希望能将契诃夫作品搬上舞台
 
@@ -2314,7 +2346,7 @@ MIA „Rossiya Segodnya“
 
 米努林娜表示，最大外资投资者-中国海尔集团已在鞑靼斯坦建成有六座工厂，并正继续扩大对当地的投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102854%2F77%2F1028547725_0%3A405%3A3072%3A1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg&q=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102854/77/1028547725_0:405:3072:1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验
 
@@ -2338,7 +2370,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，中俄贸易总额达2717.96亿美元，同比增长33.4%。其中，前11个月，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；中国自俄罗斯进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F08%2F09%2F1052371017_0%3A397%3A3138%3A1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png&q=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/08/09/1052371017_0:397:3138:1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄罗斯建筑师考察中国成都城市规划实践经验
 
@@ -2362,7 +2394,7 @@ MIA „Rossiya Segodnya“
 
 首届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2025年12月12日在莫斯科举行。此前中国传统太极拳研究会依托俄罗斯科学院中国与现代亚洲研究所开展活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069758814_0%3A410%3A3072%3A1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg&q=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069758814_0:410:3072:1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行
 
@@ -2382,7 +2414,7 @@ MIA „Rossiya Segodnya“
 
 第二届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2026年12月18日在莫斯科举行。本次国际学术会议由俄罗斯科学院中国与现代亚洲研究所、俄中友好协会与中国传统太极拳研究会共同主办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F11%2F1069809779_0%3A43%3A3072%3A1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg&q=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/11/1069809779_0:43:3072:1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
 
 標籤：俄中关系、文化、国际
 
@@ -2404,7 +2436,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中俄友谊历久弥坚，两国合作前景广阔。展望2027年，相信在两国元首领航掌舵下，中俄双方将牢牢把握新时代发展机遇，夯实永久睦邻友好，深化全面战略协作，提升互利合作水平，不断推动两国各自发展振兴，完善全球治理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F14%2F1071414383_0%3A140%3A1024%3A550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg&q=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/14/1071414383_0:140:1024:550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
 
 標籤：中国、俄罗斯、俄中关系、合作、友谊
 
@@ -2422,7 +2454,7 @@ MIA „Rossiya Segodnya“
 
 问：你们实验室目前有哪些技术和产品已经引起市场和落地应用的兴趣？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F02%2F1043634026_0%3A410%3A3073%3A1639_1920x0_80_0_0_a9d06103c57757ddb239d6974070d593.jpg&q=75"></div><p align="center"><em>俄能源部：俄煤炭行业扶持措施重心将转向刺激投资 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/02/1043634026_0:410:3073:1639_1920x0_80_0_0_a9d06103c57757ddb239d6974070d593.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄能源部：俄煤炭行业扶持措施重心将转向刺激投资 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
 
 俄能源部：俄煤炭行业扶持措施重心将转向刺激投资
 
@@ -2432,7 +2464,7 @@ MIA „Rossiya Segodnya“
 
 问：在你们中心学习对未来的职业生涯有什么帮助？学生能否在就读期间参与企业感兴趣的项目？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101822%2F58%2F1018225869_0%3A138%3A2774%3A1248_1920x0_80_0_0_d902a13d67826fb38c58a148798f400d.jpg&q=75"></div><p align="center"><em>切尔尼科娃校长：俄罗斯国立科技大学工程技术中心竣工 - 俄罗斯卫星通讯社, 1920, 01.04.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101822/58/1018225869_0:138:2774:1248_1920x0_80_0_0_d902a13d67826fb38c58a148798f400d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>切尔尼科娃校长：俄罗斯国立科技大学工程技术中心竣工 - 俄罗斯卫星通讯社, 1920, 01.04.2026</em></p>
 
 俄莫斯科国立钢铁合金学院文凭将获得中国等国认证
 
@@ -2462,13 +2494,13 @@ MIA „Rossiya Segodnya“
 
 莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074687813_0%3A241%3A2560%3A1681_1920x0_80_0_0_4a7475bee145cd65e42b5e9cdde98a04.jpg&q=75"></div><p align="center"><em>莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074687813_0:241:2560:1681_1920x0_80_0_0_4a7475bee145cd65e42b5e9cdde98a04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 莫斯科市旅游委员会主席叶夫根尼·科兹洛夫在全球会奖旅游大会（Meet Global MICE Congress）期间表示：“赴莫斯科商务客流的增速持续保持高位。2022年至2026年期间，这一增速实际上约为莫斯科整体客流增速的1.5倍。远程外国以‘商务出行’为目的赴莫斯科的客人数量实现了翻倍增长。”
 
 他指出：“来自远程外国的商务出行中，约三分之二集中在四个国家，分别是中国、印度、土耳其和越南。并且，这四个国家每四名赴莫斯科的中，就有一人是出于商务目的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A16%3A3075%3A1246_1920x0_80_0_0_88657af0a7b8d9b9013cd5b88dc911ad.jpg&q=75"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:16:3075:1246_1920x0_80_0_0_88657af0a7b8d9b9013cd5b88dc911ad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 中俄友好、和平与发展委员会：中国游客数量增长有望带动俄旅游产业发展
 
@@ -2500,7 +2532,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，贸易总额达2717.96亿美元，同比增长33.4%。其中，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；自俄进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F0f%2F1073635685_0%3A156%3A1920%3A924_1920x0_80_0_0_ee88b9eb5891697d8d0915af7b638e38.jpg&q=75"></div><p align="center"><em>俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/0f/1073635685_0:156:1920:924_1920x0_80_0_0_ee88b9eb5891697d8d0915af7b638e38.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
 
 俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展
 
@@ -2522,7 +2554,7 @@ MIA „Rossiya Segodnya“
 
 通报还称：“双方高度评价油气和核能领域一系列大型联合项目的顺利实施。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg&q=75"></div><p align="center"><em>俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061556094_0:413:3055:1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026</em></p>
 
 標籤：俄中关系、能源合作、北京、会晤
 
@@ -2540,7 +2572,7 @@ MIA „Rossiya Segodnya“
 
 此前有报道称，与以往的实验性热核聚变装置不同，BEST 的设计初衷是演示氘氚等离子体的实际“燃烧”。该装置的组装工作于今年5月启动，其底部是一个重达400 余吨、直径约18 米、高5 米的杜瓦底座，功能相当于一个巨大的高真空保温瓶。它隔离了须在零下269 摄氏度下运行的超导磁体，使其能够承受加热到超过 1 亿摄氏度的等离子体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0a%2F17%2F1032365103_0%3A160%3A1201%3A640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg&q=75"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/0a/17/1032365103_0:160:1201:640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
 
 国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺
 
@@ -2558,7 +2590,7 @@ MIA „Rossiya Segodnya“
 
 列维金在12月15日举行的新闻发布会上说：“昨天我们迎接了‘秦始皇兵马俑：永恒的守卫’展览的展品。目前所有展品均位于俄国家馆内。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074233652_0%3A171%3A1280%3A683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg&q=75"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:171:1280:683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 俄文化部：俄国家历史博物馆将于2027年举办秦始皇兵马俑特展
 
@@ -2580,7 +2612,7 @@ MIA „Rossiya Segodnya“
 
 杂志评论道，进一步延长“民兵III”导弹服役寿命的能力已经耗尽。因此在放弃“哨兵”导弹研发的情况下美国核三位一体将只剩下战略轰炸机和携带弹道导弹的潜艇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071306575_0%3A7%3A3071%3A1235_1920x0_80_0_0_03518a70a4b1135de1e4aa061c90230c.jpg.webp&q=75"></div><p align="center"><em>特朗普：中国军费创新高，美国会两院须批准1.5万亿美元国防预算 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071306575_0:7:3071:1235_1920x0_80_0_0_f529c395b5590055738a68debb42d0b5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：中国军费创新高，美国会两院须批准1.5万亿美元国防预算 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 特朗普：中国军费创新高，美国会两院须批准1.5万亿美元军事预算
 
@@ -2602,7 +2634,7 @@ MIA „Rossiya Segodnya“
 
 美国与以色列于2月28日开始对伊朗境内目标发动打击，伊朗方面则以打击回应。6月中旬，德黑兰与华盛顿签署了停火备忘录，但此后双方再度交火。目前冲突仍未解决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A153%3A960%3A537_1920x0_80_0_0_fe8d789df42b96ff1a64dac8ea4c7084.jpg.webp&q=75"></div><p align="center"><em>以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:153:960:537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 以色列总理承诺“在一年半内摧毁哈马斯政权”
 
@@ -2632,7 +2664,7 @@ MIA „Rossiya Segodnya“
 
 Data Security Breach
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102264%2F90%2F1022649092_0%3A0%3A2048%3A1153_1920x0_80_0_0_a89acdd2098a8611c52df2cd2c571b0b.jpg&q=75"></div><p align="center"><em>美参议员：美国面临类似“9·11”规模网络攻击风险 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102264/90/1022649092_0:0:2048:1153_1920x0_80_0_0_a89acdd2098a8611c52df2cd2c571b0b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美参议员：美国面临类似“9·11”规模网络攻击风险 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月21日电 美国民主党参议员、中央情报局前任分析师埃莉萨·斯洛特金在接受美国阿克西奥斯新闻网站采访时表示，未来12至18个月内，美国可能面临规模堪比2001年“9·11”恐怖袭击的网络安全或人工智能威胁，因此有必要由参众两院共同设立一个联合特别委员会来应对人工智能问题。
 
@@ -2640,7 +2672,7 @@ Data Security Breach
 
 她认为，设立特别委员会将有助于加快该领域立法进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103105%2F97%2F1031059729_0%3A410%3A3072%3A1639_1920x0_80_0_0_b0195604bd3eecab755a1a606e7763c3.jpg&q=75"></div><p align="center"><em>微软首席执行官：人工智能赋予黑客过去只有国家才具备的能力 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103105/97/1031059729_0:410:3072:1639_1920x0_80_0_0_b0195604bd3eecab755a1a606e7763c3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>微软首席执行官：人工智能赋予黑客过去只有国家才具备的能力 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 微软首席执行官：人工智能赋予黑客过去只有国家才具备的能力
 
@@ -2692,7 +2724,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexey Vitvitsky
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0c%2F07%2F1032669005_0%3A97%3A3299%3A1952_1920x0_80_0_0_e84328263bc83765d8b6dae95aba727c.jpg.webp&q=75"></div><p align="center"><em>欧盟委员会已拨款6120万欧元用于支持首批共同防务采购项目 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/0c/07/1032669005_0:97:3299:1952_1920x0_80_0_0_486efcca6a71b6a4af876279e43492ee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟委员会已拨款6120万欧元用于支持首批共同防务采购项目 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 欧盟委员会在自己网站上发布的声明中称，欧盟委员会已拨款6120万欧元用于支持欧洲防务工业计划（EDIP）下的首批五个共同防务采购项目。
 
@@ -2702,7 +2734,7 @@ MIA „Rossiya Segodnya“
 
 共有16个国家和联合军备合作组织（OCCAR）将参与选定的获得资助的联合采购项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074562162_0%3A63%3A768%3A370_1920x0_80_0_0_93909776af63be8282863f7f559c1528.jpg.webp&q=75"></div><p align="center"><em>俄对外情报局长：欧盟增加对在乌冲突中证明效能的军事研发投资规模 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074562162_0:63:768:370_1920x0_80_0_0_6d7572916c1a39becac1cee0c19beb68.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄对外情报局长：欧盟增加对在乌冲突中证明效能的军事研发投资规模 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄对外情报局长：欧盟增加对在乌冲突中已证明效能的军事研发投资
 
@@ -2734,7 +2766,7 @@ MIA „Rossiya Segodnya“
 
 《共和国报》指出，与此同时，波兰仍是欧盟最大的公路运输国，2025年其货运量占欧盟货运总量的20.2%，相比之下，德国占14.7%，西班牙占14.5%，法国占9.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102472%2F31%2F1024723166_0%3A0%3A3157%3A1264_1920x0_80_0_0_4b67753cbb94ed32e0e6189ae30a59de.jpg.webp&q=75"></div><p align="center"><em>美国军人在波兰 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102472/31/1024723166_0:0:3157:1264_1920x0_80_0_0_75daff62a8c169ea7d8b2cbce2a561fa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国军人在波兰 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 波兰国防部长：波兰准备在未来的美军基地接受2.5万人
 
@@ -2768,28 +2800,8 @@ MIA „Rossiya Segodnya“
 
 俄罗斯多次表示，西方对基辅的财政和军事支持只会延长乌克兰冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F1c%2F1061220074_0%3A0%3A3075%3A1231_1920x0_80_0_0_21a7aab5b109af9fc18d915306ed45ff.jpg.webp&q=75"></div><p align="center"><em>基辅 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/08/1c/1061220074_0:0:3075:1231_1920x0_80_0_0_50b84544700b5fa0b2f5ef6ffa42d191.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 媒体：欧洲部分情报机构开始向美国隐瞒乌克兰的袭击计划
 
 標籤：乌克兰、欧盟、国际
-
-
----
-### 媒体：加拿大正寻求德国同意其成为欧盟联席成员
-
-*2026-12-21 18:01｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月21日电 据欧洲新闻网站Rapporteur消息，加拿大正寻求德国同意其成为欧盟首个联席成员。
-
-该网站指出，欧委会主席冯德莱恩9月向加拿大提出联席成员国家的地位，德国是这一提议的主要反对国家。同时，德国此前也有计划使用这一做法。
-
-驻欧盟大使乔纳森·威尔金森向Rapporteur表示：“默茨总理表示，这一专有名词可能应该用于乌克兰。”
-
-据美国政治新闻网站《政治报》此前报道，根据欧委会的构想，仅有永远无法成为欧盟正式成员国的国家才能够获得联席成员地位。这一立场排除了德国所希望的把这一地位提供给乌克兰的可能性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F11%2F1074699384_0%3A494%3A3072%3A1723_1920x0_80_0_0_734b08c2fa0a3eaac01999c9e49ec570.jpg&q=75"></div><p align="center"><em>印加自贸协定生效在即：中国劳动密集型产品在加拿大市场将迎直接竞争 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
-
-印加自贸协定生效在即：中国劳动密集型产品在加拿大市场将迎直接竞争
-
-標籤：加拿大、欧盟、德国、国际

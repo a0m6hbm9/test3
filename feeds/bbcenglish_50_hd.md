@@ -1,4 +1,4 @@
-### Andrew tells court man who ran towards car seemed like a 'hostile threat'
+### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
 *2026-12-21 13:03*
 
@@ -46,27 +46,11 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
-### China threatens 'measures' against US laws to restrict AI chip exports
+### Hormuz ship attacks reach new weekly record
 
-*2026-12-21 13:12*
+*2026-12-21 14:02*
 
-It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
-
-
----
-### Government says councils confident they can offer rough sleepers route off street by Christmas
-
-*2026-12-21 11:16*
-
-The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
-
-
----
-### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
-
-*2026-12-21 09:41*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
+Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
 
 
 ---
@@ -78,11 +62,27 @@ The US actor also starred in Steven Spielberg's Close Encounters of the Third Ki
 
 
 ---
-### 'The young are dying': Drones carrying heroin plague skies of India's Punjab
+### China threatens measures against US laws to restrict AI chip exports
 
-*2026-12-21 06:24*
+*2026-12-21 14:30*
 
-Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+
+
+---
+### Government says councils confident they can offer rough sleepers route off street by Christmas
+
+*2026-12-21 13:49*
+
+The data does not show how many people accepted offers or what they were offered.
+
+
+---
+### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
+
+*2026-12-21 09:41*
+
+Services across the bridge have been suspended as officials inspect the structure for damage.
 
 
 ---
@@ -166,19 +166,19 @@ The Welsh actor, who has played characters with dementia, reflects on experience
 
 
 ---
+### 'The young are dying': Drones carrying heroin plague skies of India's Punjab
+
+*2026-12-21 06:24*
+
+Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+
+
+---
 ### Our boy was our whole world, say parents whose son died on their wedding day
 
 *2026-12-21 11:49*
 
 Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.
-
-
----
-### European investigators to help Serbia establish cause of deadly explosion
-
-*2026-12-21 13:08*
-
-A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 
 
 ---
@@ -206,11 +206,11 @@ James Bexon used an aerosol and lighter to attack staff in two shops when they c
 
 
 ---
-### Five children among 19 dead after flash flood engulfs Ecuadorean coastal town
+### One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027
 
-*2026-12-21 12:47*
+*2026-12-21 12:15*
 
-San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.
+The "big three" of Japanese comics and animation lead announcements at the fan convention.
 
 
 ---
@@ -219,6 +219,22 @@ San Vicente has been hit by flash floods as torrential rains associated with El 
 *2025-04-30 14:04*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
+
+
+---
+### Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan
+
+*2026-12-21 14:14*
+
+Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
+
+
+---
+### England assistant Barry on Ipswich job shortlist
+
+*2026-12-21 12:35*
+
+England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
 
 
 ---
@@ -238,14 +254,6 @@ A depleted New Zealand earn a first Test victory over Australia in 15 years by b
 
 
 ---
-### England assistant Barry on Ipswich job shortlist
-
-*2026-12-21 12:35*
-
-England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
-
-
----
 ### Tottenham agree to sell Richarlison to Trabzonspor
 
 *2026-12-21 10:44*
@@ -254,24 +262,16 @@ Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal wort
 
 
 ---
-### I block critics on social media - Kerkez
+### Wimbledon expansion plans survive legal challenge
 
-*2026-12-21 12:01*
+*2026-12-21 13:16*
 
-Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.
-
-
----
-### After Fury-Joshua, British boxing heads into new era
-
-*2026-12-21 12:11*
-
-After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.
+The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.
 
 
 ---
-### Man Utd bottom of the table at Christmas - what does history tell us?
+### Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points
 
-*2026-12-20 18:53*
+*2026-12-21 14:22*
 
-Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.

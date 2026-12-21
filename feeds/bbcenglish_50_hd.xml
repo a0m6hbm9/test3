@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T13:12:53+00:00</updated>
+  <updated>2026-12-21T14:30:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,7 +12,7 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
-    <title>Andrew tells court man who ran towards car seemed like a 'hostile threat'</title>
+    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
     <updated>2026-12-21T13:03:48+00:00</updated>
     <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
@@ -71,34 +71,14 @@
     <published>2026-12-21T10:11:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
-    <title>China threatens 'measures' against US laws to restrict AI chip exports</title>
-    <updated>2026-12-21T13:12:53+00:00</updated>
-    <content type="html"><![CDATA[<p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+    <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
+    <title>Hormuz ship attacks reach new weekly record</title>
+    <updated>2026-12-21T14:02:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"/>
-    <summary>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</summary>
-    <published>2026-12-21T13:12:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
-    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
-    <updated>2026-12-21T11:16:21+00:00</updated>
-    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
-    <summary>The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.</summary>
-    <published>2026-12-21T11:16:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
-    <updated>2026-12-21T09:41:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-21T09:41:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"/>
+    <summary>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.</summary>
+    <published>2026-12-21T14:02:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
@@ -111,14 +91,34 @@
     <published>2026-12-21T13:01:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cke898jj03g8o</id>
-    <title>'The young are dying': Drones carrying heroin plague skies of India's Punjab</title>
-    <updated>2026-12-21T06:24:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+    <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
+    <title>China threatens measures against US laws to restrict AI chip exports</title>
+    <updated>2026-12-21T14:30:59+00:00</updated>
+    <content type="html"><![CDATA[<p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cke898jj03g8o"/>
-    <summary>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.</summary>
-    <published>2026-12-21T06:24:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"/>
+    <summary>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</summary>
+    <published>2026-12-21T14:30:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
+    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
+    <updated>2026-12-21T13:49:54+00:00</updated>
+    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
+    <summary>The data does not show how many people accepted offers or what they were offered.</summary>
+    <published>2026-12-21T13:49:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
+    <updated>2026-12-21T09:41:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-21T09:41:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -221,6 +221,16 @@
     <published>2026-12-21T06:31:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cke898jj03g8o</id>
+    <title>'The young are dying': Drones carrying heroin plague skies of India's Punjab</title>
+    <updated>2026-12-21T06:24:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cke898jj03g8o"/>
+    <summary>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.</summary>
+    <published>2026-12-21T06:24:40+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
     <title>Our boy was our whole world, say parents whose son died on their wedding day</title>
     <updated>2026-12-21T11:49:35+00:00</updated>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o"/>
     <summary>Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury.</summary>
     <published>2026-12-21T11:49:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
-    <title>European investigators to help Serbia establish cause of deadly explosion</title>
-    <updated>2026-12-21T13:08:30+00:00</updated>
-    <content type="html"><![CDATA[<p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"/>
-    <summary>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</summary>
-    <published>2026-12-21T13:08:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9884k78rdyo</id>
@@ -271,14 +271,14 @@
     <published>2026-12-21T09:03:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8y5542lpp35o</id>
-    <title>Five children among 19 dead after flash flood engulfs Ecuadorean coastal town</title>
-    <updated>2026-12-21T12:47:35+00:00</updated>
-    <content type="html"><![CDATA[<p>San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.
+    <id>https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko</id>
+    <title>One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027</title>
+    <updated>2026-12-21T12:15:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The "big three" of Japanese comics and animation lead announcements at the fan convention.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8y5542lpp35o"/>
-    <summary>San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.</summary>
-    <published>2026-12-21T12:47:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko"/>
+    <summary>The "big three" of Japanese comics and animation lead announcements at the fan convention.</summary>
+    <published>2026-12-21T12:15:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -289,6 +289,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c32l4j47275eo"/>
     <summary>Top stories, breaking news, live reporting, and follow news topics that match your interests</summary>
     <published>2025-04-30T14:04:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo</id>
+    <title>Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan</title>
+    <updated>2026-12-21T14:14:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo"/>
+    <summary>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy</summary>
+    <published>2026-12-21T14:14:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo</id>
+    <title>England assistant Barry on Ipswich job shortlist</title>
+    <updated>2026-12-21T12:35:27+00:00</updated>
+    <content type="html"><![CDATA[<p>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
+    <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
+    <published>2026-12-21T12:35:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
@@ -311,16 +331,6 @@
     <published>2026-12-21T09:41:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo</id>
-    <title>England assistant Barry on Ipswich job shortlist</title>
-    <updated>2026-12-21T12:35:27+00:00</updated>
-    <content type="html"><![CDATA[<p>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
-    <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
-    <published>2026-12-21T12:35:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o</id>
     <title>Tottenham agree to sell Richarlison to Trabzonspor</title>
     <updated>2026-12-21T10:44:59+00:00</updated>
@@ -331,33 +341,23 @@
     <published>2026-12-21T10:44:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o</id>
-    <title>I block critics on social media - Kerkez</title>
-    <updated>2026-12-21T12:01:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.
+    <id>https://www.bbc.co.uk/news/articles/c5744lry7g0po</id>
+    <title>Wimbledon expansion plans survive legal challenge</title>
+    <updated>2026-12-21T13:16:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o"/>
-    <summary>Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.</summary>
-    <published>2026-12-21T12:01:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5744lry7g0po"/>
+    <summary>The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.</summary>
+    <published>2026-12-21T13:16:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o</id>
-    <title>After Fury-Joshua, British boxing heads into new era</title>
-    <updated>2026-12-21T12:11:43+00:00</updated>
-    <content type="html"><![CDATA[<p>After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o</id>
+    <title>Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points</title>
+    <updated>2026-12-21T14:22:07+00:00</updated>
+    <content type="html"><![CDATA[<p>An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o"/>
-    <summary>After Anthony Joshua beat Tyson Fury, BBC Sport takes a look at what the future of British boxing holds in 2027.</summary>
-    <published>2026-12-21T12:11:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
-    <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
-    <updated>2026-12-20T18:53:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
-    <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
-    <published>2026-12-20T18:53:52+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o"/>
+    <summary>An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores.</summary>
+    <published>2026-12-21T14:22:07+00:00</published>
   </entry>
 </feed>

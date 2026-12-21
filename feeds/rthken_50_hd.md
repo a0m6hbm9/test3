@@ -1,3 +1,39 @@
+### Worker injured after TV screen falls in Kai Tak
+
+*2026-12-21 21:43*
+
+added by RTHK
+
+Worker injured after TV screen falls in Kai Tak
+
+2026-12-21 HKT 21:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
+
+Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
+
+Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him during dismantling work. Officers were told that a screen fell from a height of about two metres and struck the worker at around 2pm. He was taken to Queen Elizabeth Hospital for treatment. The force has classified the case as an industrial accident involving injury. In response to enquiries, Kai Tak Sports Park said a contractor hired by the event organiser was injured at about 1.30pm while carrying out dismantling work in the main stadium. It is known that the worker was wearing a safety helmet at the time and he was conscious on the way to the hospital. The park said it attaches great importance to the incident and immediately required the contractor to suspend the relevant works to ensure site safety. The cause of the accident is still under investigation. The park added that it would fully cooperate with police and other relevant departments, and that work may resume only after the site has been confirmed to be safe.
+
+
+---
+### Thailand finds 240 migrants on uninhabited islands
+
+*2026-12-21 21:27*
+
+added by RTHK
+
+Thailand finds 240 migrants on uninhabited islands
+
+2026-12-21 HKT 21:27
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
+
+Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
+
+Thailand has found 240 migrants, mostly Bangladeshis, on uninhabited islands, police there said on Monday, after two fled a jungle camp where scores were allegedly held for ransom by traffickers. The Southeast Asian nation is a common transit country for thousands of migrants from neighbouring Myanmar and Bangladesh, including members of the persecuted Rohingya minority, who are often seeking work or safety and smuggled to Malaysia. Bangladeshis and Myanmar nationals, including 18 ethnic Rohingya, were among more than 120 people found over the weekend on Koh Kam, a small island off southern Thailand's popular tourist destination Krabi, according to Thai police. They were discovered after two Bangladeshi men escaped the jungle camp with a barbed-wire perimeter on another island, where scores of migrants were allegedly held by human smugglers until they paid ransoms, police said. Authorities found the abandoned camp on Friday inside a rubber plantation on Koh Tao Than, with makeshift shelters, firearms and food scattered around and no people in sight. Police said suspects "may have been alerted and moved the victims elsewhere" before officials arrived. Narong Onthong, a border police commander in coastal Krabi, had said that 105 Bangladeshis and 11 Myanmar nationals were found by Thai authorities on Sunday on Koh Mha, a small island southeast of the tourist destination Phi Phi Islands in the Andaman Sea. "The total is now 240 people," including 124 who were picked up at Koh Kam on Saturday and Sunday, Narong said. The migrants were undergoing screening to identify any victims of human trafficking, he added. Krabi is home to more than 150 islands, some major tourist draws known for beautiful beaches and diving, but most uninhabited. A Thai national has been arrested and charged with unlawful detention, kidnapping for ransom and related offences, Krabi provincial police chief Pitsanu Atchanaponkul said. The investigation was ongoing and two others suspects were wanted by police, he added. The two Bangladeshis who escaped told authorities that they had been lured by promises of jobs in Malaysia and held at the camp for two months with more than 170 people, including women and children, according to police. Migrants unable to pay a ransom were deprived of food and tortured, with some allegedly beaten to death, the men told police. After initially paying smugglers an approximately 14,000 baht (US$400) transit fee per person, the men told authorities that their captors demanded an additional payment of about 83,000 baht per person to continue their journey. "Every 20-30 days, victims would arrive regularly. Hundreds of victims who had the money to pay the ransom were allowed to continue to Malaysia," a police statement said. Thai authorities clamped down on trafficking networks in 2015, after the discovery of mass graves of Rohingya and Bangladeshi migrants along the border with Malaysia. More than 100 bodies were discovered buried deep in the jungle, triggering an investigation. Migrants were reportedly held in inhumane jungle camps where they faced physical violence and were often denied adequate access to food and water. (AFP)
+
+
+---
 ### Evening News on TV32 - Dec 21
 
 *2026-12-21 20:36*
@@ -945,45 +981,5 @@ Anthropic moves to rein in AI advances
 Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
 
 Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI. Under the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes. Anthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area. Anthropic is limiting Claude's AI research capabilities to tackle the issue of "compute multipliers", which are algorithmic improvements that let developers train a model with less computing power. It believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public. The company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours. Anthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted. Anthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)
-
-Edited by Edmond Fong
-
-
----
-### Gradual resumption of eClass services days after hack
-
-*2026-12-19 16:33*
-
-added by RTHK
-
-Gradual resumption of eClass services days after hack
-
-2026-12-19 HKT 16:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75"></div>
-
-eClass says it has filed a report with the police. Image courtesy of eClass website
-
-Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools. The platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them. The gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data. The company added that it had filed a report with the police over the incident.
-
-Edited by Edmond Fong
-
-
----
-### Cost, war, AI curbs top plans for Dems in new Congress
-
-*2026-12-19 16:27*
-
-added by RTHK
-
-Cost, war, AI curbs top plans for Dems in new Congress
-
-2026-12-19 HKT 16:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75"></div>
-
-Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
-
-Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
 
 Edited by Edmond Fong

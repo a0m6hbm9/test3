@@ -1008,49 +1008,19 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 
 ---
-### 原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”
+### 「视中国最大战略挑战」日本军费8年增2.4倍
 
-*2026-12-20 01:00｜萧雨*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57e45fb1-99ef-416a-0ce9-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”</em></p>
-
-2018年， 年仅28岁的薛健接手文峰集团，迎来了商业生涯的高峰。然而那时的他，感受到的不是成功的喜悦而是恐惧。在薛健看来，2018年是一个分水岭。那一年习近平修宪取消国家主席任期限制。同年《监察法》出台，民营企业家也可能成为留置对象。薛健回忆，身边的朋友吃一顿饭少了一个，再吃一顿饭又少了一个，第二天睡醒又少了一个。没有人知道下一个会是谁。2022年薛健离开中国，移居日本。四年后他向习近平发出了一封近万字的公开信。信的措辞温和而克制，但薛健说，字字都带着血泪。从改革开放的受益者到自称流亡的海外企业家。薛健经历了怎样的人生转折，曾经生活在恐惧中的他，为什么选择站出来做这颗“出头的锥子”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18e6501c-f247-4283-99c9-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe19551aa-634e-4050-f1fe-08df3efe22be_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcee2f4fb-664c-40d5-0f6c-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d6e2618-417b-4da3-0c19-08df3efe32e2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbfe26d3b-0374-41a2-c09e-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>roll the tape hu ping</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F098630d1-34a8-490c-ccd1-08df13be6519_w33_r1.png&q=75"></div><p align="center"><em>roll the tape xin lijian</em></p>
-
-標籤：原声带
-
-
----
-### 中国官媒删掉蒋万安“敏感句”　北京只想要和平假象？
-
-*2026-12-17 22:54｜美国之音*
-
-中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w250_r1.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F416f014b-f503-4c54-0ccb-08df5c402d69_w100_r6.jpg&q=75"></div>
-
-12月16日，台北上海双城论坛在台北登场。台北市长蒋万安致词时说“两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多”，在台湾被批评明明是中国对台威吓，却说成双方各打五十大板。中国官媒虽正面报道双城论坛，却刻意删去“飞机对峙”这段话，只想呈现一个没有任何负面讯息的和平交流平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dab583c-1ee5-433b-ea9d-08df5c48ddaa_cx0_cy10_cw0_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-特习峰会刚结束，美售台第三批F-16新型战机飞抵台湾
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+*2026-12-21 13:21｜美国之音*
 
 「视中国最大战略挑战」日本军费8年增2.4倍
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
+
+12月18号日本防卫省提出今后五年的防卫力量整备计画，2027年开始的5年中，日本的防卫预算将高达66.3兆日币，作为对比，2019年度由安倍晋三内阁提出的军费为5年27.47兆、2023年度由岸田内阁提出的军费是5年43兆，来到2027年则会变成66兆，等于说在8年间增长2.4倍，其中最主要的改变就是，日本如今把中国定位为「前所未有的最大战略挑战」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
+
+中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1216</em></p>
 
@@ -1073,6 +1043,30 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？
 
 標籤：矢板明夫印太时事三分钟
+
+
+---
+### 原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”
+
+*2026-12-20 01:00｜萧雨*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57e45fb1-99ef-416a-0ce9-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”</em></p>
+
+2018年， 年仅28岁的薛健接手文峰集团，迎来了商业生涯的高峰。然而那时的他，感受到的不是成功的喜悦而是恐惧。在薛健看来，2018年是一个分水岭。那一年习近平修宪取消国家主席任期限制。同年《监察法》出台，民营企业家也可能成为留置对象。薛健回忆，身边的朋友吃一顿饭少了一个，再吃一顿饭又少了一个，第二天睡醒又少了一个。没有人知道下一个会是谁。2022年薛健离开中国，移居日本。四年后他向习近平发出了一封近万字的公开信。信的措辞温和而克制，但薛健说，字字都带着血泪。从改革开放的受益者到自称流亡的海外企业家。薛健经历了怎样的人生转折，曾经生活在恐惧中的他，为什么选择站出来做这颗“出头的锥子”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18e6501c-f247-4283-99c9-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe19551aa-634e-4050-f1fe-08df3efe22be_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcee2f4fb-664c-40d5-0f6c-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d6e2618-417b-4da3-0c19-08df3efe32e2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbfe26d3b-0374-41a2-c09e-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>roll the tape hu ping</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F098630d1-34a8-490c-ccd1-08df13be6519_w33_r1.png&q=75"></div><p align="center"><em>roll the tape xin lijian</em></p>
+
+標籤：原声带
 
 
 ---

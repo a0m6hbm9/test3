@@ -1,3 +1,33 @@
+### Why Asia continues to struggle with deadly mining accidents
+
+*2026-12-21 13:44*
+
+From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.
+
+標籤：World
+
+
+---
+### Why are Iran's top universities slipping in the rankings?
+
+*2026-12-21 13:36*
+
+The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.
+
+標籤：World
+
+
+---
+### Germany handball: Silver, pride, and structural problems
+
+*2026-12-21 13:22*
+
+Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.
+
+標籤：Sports
+
+
+---
 ### Pope Leo urges action on clerical abuse in Christmas speech
 
 *2026-12-21 13:15*
@@ -163,36 +193,6 @@ The Iran-backed group is resisting government moves to disarm it. One person was
 *2026-12-20 15:15*
 
 Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
-
-標籤：News
-
-
----
-### Companies exploit lack of labor rights for remote workers in Pakistan
-
-*2026-12-20 12:52*
-
-International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
-
-標籤：World
-
-
----
-### JD Vance booed by young conservatives at Turning Point event
-
-*2026-12-20 12:02*
-
-The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.
-
-標籤：News
-
-
----
-### Germany news: Magdeburg marks 2 years since Christmas market attack
-
-*2026-12-20 10:16*
-
-This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.
 
 標籤：News
 
