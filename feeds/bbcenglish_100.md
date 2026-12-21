@@ -14,14 +14,6 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 
 ---
-### PM vows to take action after anonymous briefings against the King
-
-*2026-12-21 12:58*
-
-Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
-
-
----
 ### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
 *2026-12-21 21:13*
@@ -70,9 +62,25 @@ Israel's military says it was targeting Hamas fighters in the strikes, one of wh
 
 
 ---
-### US Congress passes AI chip export control legislation in wake of Nvidia scandal
+### SpaceX successfully catches booster after Starship rocket launch
 
-*2026-12-21 21:43*
+*2026-12-21 22:13*
+
+The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+
+
+---
+### Man City appeal hearing concludes with outcome expected in January
+
+*2026-12-21 21:09*
+
+Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+
+
+---
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+
+*2026-12-21 22:31*
 
 Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 
@@ -83,14 +91,6 @@ Lawmakers have been increasingly concerned in recent weeks about the US maintain
 *2026-12-21 16:47*
 
 Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-
-
----
-### Tina Daheley named as new BBC Breakfast host
-
-*2026-12-21 11:00*
-
-The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
 
 
 ---
@@ -190,6 +190,22 @@ Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and n
 
 
 ---
+### Tina Daheley named as new BBC Breakfast host
+
+*2026-12-21 11:00*
+
+The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+
+
+---
+### PM vows to take action after anonymous briefings against the King
+
+*2026-12-21 12:58*
+
+Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
+
+
+---
 ### Boy, 16, dies and two teens arrested after e-motorbike crash
 
 *2026-12-21 16:30*
@@ -203,22 +219,6 @@ Two 16-year-old boys have been arrested on suspicion of causing death by dangero
 *2026-12-21 14:53*
 
 The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-
-
----
-### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
-
-*2026-12-21 09:41*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
-
-
----
-### Aliens and Terminator actor Lance Henriksen dies at 86
-
-*2026-12-21 13:01*
-
-The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
 
 
 ---
@@ -243,14 +243,6 @@ The wooden box with a rectangular window has received mixed reaction from locals
 *2025-04-30 14:04*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
-
-
----
-### Man City appeal hearing concludes with outcome expected in January
-
-*2026-12-21 21:09*
-
-Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
 
 
 ---

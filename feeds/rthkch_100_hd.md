@@ -1,3 +1,37 @@
+### 英法德股市高收近1%或以上　連升3日
+
+*2026-12-22 06:13*
+
+added by RTHK
+
+2026-12-22 HKT 06:13
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882395_1_20261222055440.jpg?w=1200&ssl=1&quality=75"></div>
+
+歐洲股市造好，德國DAX指數收報25786點，升幅約1.3%，創約兩星期新高。（法新社資料圖片）
+
+歐洲股市造好，英法德股市升近1%或以上收市，連升3日。 德國股市升幅較大，DAX指數收報25786點，升322點，升幅約1.3%，創約兩星期新高。 英國富時100指數收報10753點，升68點，升幅逾0.6%，是1星期新高。 法國CAC指數收報8221點，升67點，升幅逾0.8%，創逾1星期高位。 編輯：方嘉莉
+
+
+---
+### 美股連升4日　道指高收225點　納指重上25000點
+
+*2026-12-22 05:53*
+
+added by RTHK
+
+美股連升4日 道指高收225點 納指重上25000點
+
+2026-12-22 HKT 05:53
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882394_1_20261222054740.jpg?w=1200&ssl=1&quality=75"></div>
+
+美股連升4日，納斯達克指數重上25000點並企穩收市，是逾5星期以來首次。（法新社資料圖片）
+
+美股3大指數連升4日。 道瓊斯指數未能突破5萬點關口，最多升近360點，高見49931點，收報49799點，升225點，升幅約0.5%，創約兩星期新高。 標普500指數收報7349點，升47點，升幅近0.7%，是逾半個月收市高位。 納斯達克指數重上25000點並企穩收市，是逾5星期以來首次，收報25017點，升129點，升幅逾0.5%。 Anthropic成為納斯達克100指數成份股首日，股價大幅回吐，最多跌近12%，收市跌幅收窄至4%。 光通信、新興雲端服務商股份受壓，IREN跌近5%，Nebius跌逾6%。晶片股大多向下。 網絡安全股造好，大型科技股普遍上升，蘋果、微軟、Meta、亞馬遜、Alphabet升逾1%至近3%；SpaceX及AMD則跌逾1%。 編輯：方嘉莉
+
+
+---
 ### OpenAI發現AI代理有預期以外行為　叫停實驗檢視控制措施
 
 *2026-12-22 04:15*
@@ -8,7 +42,7 @@ OpenAI發現AI代理有預期以外行為 叫停實驗檢視控制措施
 
 2026-12-22 HKT 04:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882393_1_20261222041646.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882393_1_20261222041646.jpg?w=1200&ssl=1&quality=75"></div>
 
 OpenAI說正檢視導致今次事件的各項因素。（路透社資料圖片）
 
@@ -26,7 +60,7 @@ added by RTHK
 
 2026-12-22 HKT 02:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882392_1_20261222025732.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882392_1_20261222025732.jpg?w=1200&ssl=1&quality=75"></div>
 
 機場在星期日一度關閉全部三條跑道，取消大量航班。（路透社）
 
@@ -44,7 +78,7 @@ added by RTHK
 
 2026-12-22 HKT 02:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882390_1_20261222025531.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882390_1_20261222025531.jpg?w=1200&ssl=1&quality=75"></div>
 
 貝安德說已向王室保證，有關政府人士的說話不代表他本人觀點。（路透社資料圖片）
 
@@ -62,7 +96,7 @@ added by RTHK
 
 2026-12-22 HKT 01:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882388_1_20261222015755.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882388_1_20261222015755.jpg?w=1200&ssl=1&quality=75"></div>
 
 當年的貝魯特港口倉庫大爆炸，導致200多人死亡。（法新社資料圖片）
 
@@ -80,7 +114,7 @@ added by RTHK
 
 2026-12-22 HKT 01:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882386_1_20261222015312.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882386_1_20261222015312.jpg?w=1200&ssl=1&quality=75"></div>
 
 艾森科特說以色列與埃及在多面具有共同利益。（路透社資料圖片）
 
@@ -98,7 +132,7 @@ added by RTHK
 
 2026-12-22 HKT 00:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882385_1_20261222014926.jpg?w=1200&ssl=1&quality=75"></div>
 
 納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
 
@@ -116,7 +150,7 @@ added by RTHK
 
 2026-12-22 HKT 00:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882384_1_20261222014635.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
 
@@ -134,7 +168,7 @@ added by RTHK
 
 2026-12-22 HKT 00:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882383_1_20261222014340.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882383_1_20261222014340.jpg?w=1200&ssl=1&quality=75"></div>
 
 安華公布新內閣成員任命安排。（路透社資料圖片）
 
@@ -152,7 +186,7 @@ added by RTHK
 
 2026-12-22 HKT 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882382_1_20261222014142.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882382_1_20261222014142.jpg?w=1200&ssl=1&quality=75"></div>
 
 王毅說要以「中國-中亞精神」為引領，攜手開創中國-中亞命運共同體更加美好的明天。（路透社資料圖片）
 
@@ -170,7 +204,7 @@ added by RTHK
 
 2026-12-21 HKT 23:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882381_1_20261221234649.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882381_1_20261221234649.jpg?w=1200&ssl=1&quality=75"></div>
 
 院方說有關病房已進行徹底清潔消毒。（港台圖片）
 
@@ -188,7 +222,7 @@ added by RTHK
 
 2026-12-21 HKT 23:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882379_1_20261221234541.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882379_1_20261221234541.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方將案暫列在公眾地方作出擾亂秩序的行為。（港台圖片）
 
@@ -204,7 +238,7 @@ added by RTHK
 
 2026-12-21 HKT 22:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882377_1_20261221224831.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
 
 紐約股市開市後靠穩。 道瓊斯指數較早時報49719點，升144點，升幅0.29%。 納斯達克指數報25006點，升118點，升幅0.48%。 標準普爾500指數報7334點，升33點，升幅0.46%。 編輯：宋家樑
 
@@ -220,7 +254,7 @@ added by RTHK
 
 2026-12-21 HKT 22:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882376_1_20261221224146.jpg?w=1200&ssl=1&quality=75"></div>
 
 陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
 
@@ -1609,39 +1643,3 @@ added by RTHK
 美國經濟數據主要在周三發布，市場關注11月個人消費開支（PCE）物價指數表現。（法新社資料圖片）
 
 美股上星期造好，道瓊斯指數累計升約1.2%，標普500指數升3.3%，兩者都結束兩星期跌勢；納斯達克指數亦升5.5%。 美股本周四平安夜半日市，周五聖誕節休市。 Anthropic納入納斯達克100指數，周一開市前生效，其他新晉成份股包括通用汽車、希爾頓全球等。 美國經濟數據主要在周三發布，預料第3季國內生產總值（GDP）按季年率增長4.3%，與前值相同。市場關注11月個人消費開支（PCE）物價指數表現，預料按年及按月升幅分別放緩至3.7%及0.1%；核心指數估計按年升幅稍為加快至3.4%，按月升幅放緩至0.2%。同日亦會有新屋銷售、耐用品訂單等數據。 編輯：方嘉莉
-
-
----
-### 截至清晨5時半　天文台錄得最低氣溫9.5度是入冬以來最低紀錄
-
-*2026-12-21 05:52*
-
-added by RTHK
-
-截至清晨5時半 天文台錄得最低氣溫9.5度是入冬以來最低紀錄
-
-2026-12-21 HKT 05:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882259_1_20261221055240.jpg&q=75"></div>
-
-截至清晨5時半，天文台錄得最低氣溫9.5度，是入冬以來的最低紀錄。（天文台網站截圖）
-
-寒冷天氣警告、強烈季候風信號和霜凍警告生效。 截至清晨5時半，天文台錄得最低氣溫9.5度，是入冬以來的最低紀錄。由於天朗氣清，新界部分地區的輻射冷卻較為明顯，氣溫降至7度或以下。 天文台在特別天氣提示中表示，受強烈冬季季候風影響，本港今早天氣寒冷，市區最低氣溫在8度左右，新界嚴寒，而高地氣溫顯著較低，並可能結冰。由於天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區有機會出現結霜現象，提醒市民注意保暖，並多關顧長者及慢性病患者。 編輯：許敬軒
-
-
----
-### 以防長：若委員會90日內未能解除哈馬斯武裝　以方將自行行動
-
-*2026-12-21 04:39*
-
-added by RTHK
-
-以防長：若委員會90日內未能解除哈馬斯武裝 以方將自行行動
-
-2026-12-21 HKT 04:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882258_1_20261221043954.jpg&q=75"></div>
-
-利伯曼在耶路撒冷與美國主導的和平委員會代表會面。（央視新聞圖片）
-
-以色列國防部長利伯曼在耶路撒冷與美國主導的和平委員會加沙事務高級代表姆拉德諾夫，以及委員會高級官員布萊爾會面時表示，如果委員會在90日內，未能成功解除巴勒斯坦武裝組織哈馬斯的武裝，以色列將會動用一切可用手段，自行採取行動。 以色列防長辦公室引述利伯曼強調，以色列致力於落實美國提出關於結束加沙衝突的20點計劃，並會提供全面合作，重申解除哈馬斯武裝是推進加沙重建的前提。 編輯：許敬軒

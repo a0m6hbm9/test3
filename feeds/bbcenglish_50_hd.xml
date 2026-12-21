@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T21:47:23+00:00</updated>
+  <updated>2026-12-21T22:31:20+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -29,16 +29,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cmwyy3znn471o"/>
     <summary>Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.</summary>
     <published>2026-12-21T17:07:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
-    <title>PM vows to take action after anonymous briefings against the King</title>
-    <updated>2026-12-21T12:58:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1jjlkn8254o"/>
-    <summary>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.</summary>
-    <published>2026-12-21T12:58:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
@@ -101,14 +91,34 @@
     <published>2026-12-21T19:58:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
+    <title>SpaceX successfully catches booster after Starship rocket launch</title>
+    <updated>2026-12-21T22:13:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
+    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
+    <published>2026-12-21T22:13:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
+    <title>Man City appeal hearing concludes with outcome expected in January</title>
+    <updated>2026-12-21T21:09:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
+    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
+    <published>2026-12-21T21:09:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
-    <title>US Congress passes AI chip export control legislation in wake of Nvidia scandal</title>
-    <updated>2026-12-21T21:43:20+00:00</updated>
+    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
+    <updated>2026-12-21T22:31:20+00:00</updated>
     <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
     <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
-    <published>2026-12-21T21:43:20+00:00</published>
+    <published>2026-12-21T22:31:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6reed4zxn88o"/>
     <summary>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.</summary>
     <published>2026-12-21T16:47:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
-    <title>Tina Daheley named as new BBC Breakfast host</title>
-    <updated>2026-12-21T11:00:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy88x125nz7o"/>
-    <summary>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.</summary>
-    <published>2026-12-21T11:00:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
@@ -251,6 +251,26 @@
     <published>2026-12-21T14:02:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
+    <title>Tina Daheley named as new BBC Breakfast host</title>
+    <updated>2026-12-21T11:00:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy88x125nz7o"/>
+    <summary>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.</summary>
+    <published>2026-12-21T11:00:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
+    <title>PM vows to take action after anonymous briefings against the King</title>
+    <updated>2026-12-21T12:58:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq1jjlkn8254o"/>
+    <summary>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.</summary>
+    <published>2026-12-21T12:58:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo</id>
     <title>Boy, 16, dies and two teens arrested after e-motorbike crash</title>
     <updated>2026-12-21T16:30:30+00:00</updated>
@@ -269,26 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
     <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
     <published>2026-12-21T14:53:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Ukraine says strikes on Putin's Crimean Bridge halted rail traffic</title>
-    <updated>2026-12-21T09:41:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-21T09:41:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
-    <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
-    <updated>2026-12-21T13:01:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmr44019er32o"/>
-    <summary>The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.</summary>
-    <published>2026-12-21T13:01:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5evvjwm0l7no</id>
@@ -319,16 +319,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c32l4j47275eo"/>
     <summary>Top stories, breaking news, live reporting, and follow news topics that match your interests</summary>
     <published>2025-04-30T14:04:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
-    <title>Man City appeal hearing concludes with outcome expected in January</title>
-    <updated>2026-12-21T21:09:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
-    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
-    <published>2026-12-21T21:09:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>

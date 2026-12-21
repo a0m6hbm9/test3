@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-22T05:44:00+08:00</updated>
+  <updated>2026-12-22T05:56:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -11,9 +11,54 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.cna.com.tw.ico</icon>
   <subtitle>中央社 CNA 全球書面語新聞 自動轉載 ─ 授權：版權屬中央通訊社（中央社 CNA）及公眾</subtitle>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612220010.aspx</id>
+    <title>美眾院通過晶片出口管制法案　將交由川普簽署</title>
+    <updated>2026-12-22T05:56:00+08:00</updated>
+    <author>
+      <name>楊惟敬</name>
+    </author>
+    <content type="html"><![CDATA[<p>美眾院通過晶片出口管制法案 將交由川普簽署
+</p>
+<p>（中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
+</p>
+<p>路透社報導，法案接下來會送交美國總統川普（Donald Trump）簽署。
+</p>
+<p>法案將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。（編譯：）1151222
+</p>
+<p>黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
+</p>
+<p>路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612220010.aspx"/>
+    <summary>美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。</summary>
+    <category term="輝達"/>
+    <category term="黃仁勳"/>
+    <category term="美國眾議院"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-22T05:56:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612220009.aspx</id>
     <title>市場關注中東航運持續遇襲　國際油價小升</title>
-    <updated>2026-12-22T05:44:00+08:00</updated>
+    <updated>2026-12-21T21:44:00+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
@@ -52,7 +97,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612220008.aspx</id>
     <title>安理會選出聯合國代理秘書長　待聯大會議批准</title>
-    <updated>2026-12-22T05:34:00+08:00</updated>
+    <updated>2026-12-21T21:34:00+00:00</updated>
     <author>
       <name>楊惟敬</name>
     </author>
@@ -289,59 +334,6 @@
     <category term="東京都警視廳"/>
     <category term="早稻田大學"/>
     <published>2026-12-22T02:43:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612220003.aspx</id>
-    <title>歐盟與英國再延電動車關稅　盼減輕車廠負擔</title>
-    <updated>2026-12-21T17:49:00+00:00</updated>
-    <author>
-      <name>楊惟敬</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社布魯塞爾21日綜合外電報導）歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。
-</p>
-<p>法新社報導，歐盟與英國今天宣布談妥此事。這項協議能避開原定明年1月生效、脫歐後實施的10%關稅。原定下月生效的這項關稅，令英國及歐盟27個會員國的車廠深感不滿。
-</p>
-<p>這項關稅是脫歐（Brexit）談判期間達成的協議之一，原定鎖定電池未達英國或歐盟當地製造門檻的車輛課稅，目的是鼓勵車廠在當地生產。
-</p>
-<p>儘管雙方已在2023年同意延後實施3年，車廠仍抱怨當地製造的車用電池至今尚未達成標準，因此一旦開徵關稅，將衍生龐大成本。
-</p>
-<p>英國貿易大臣雷諾茲（Jonathan Reynolds）表示，「這項協議為製造商及其供應鏈提供亟需的穩定性。」
-</p>
-<p>根據歐洲聯盟執行委員會（簡稱歐盟執委會）提出的替代方案，供應商聲明的有效期限將延長2年，實際上等同提供2年的關稅豁免。
-</p>
-<p>此外，在2029年底前，車廠可把符合當地原產標準、但最終銷往其他市場的電池，則能抵銷英國與歐盟之間貿易車輛未達標準的電池。
-</p>
-<p>歐洲汽車製造商協會（ACEA）樂見達成這項協議，認為這是「令人欣慰的紓困措施」；英國的汽車製造商和貿易商協會（SMMT）也表示，「雙方業界長期尋求的這項協議得來不易，讓英國與歐盟兩地的製造商能暫時喘息，免於承擔總額18億歐元的關稅」。
-</p>
-<p>彭博報導，這是歐盟與英國第2度延後課徵這項關稅。
-</p>
-<p>英國與歐盟在發展本土電池產業均舉步維艱。瑞典車用電池製造公司Northvolt與英國車用電池新創公司Britishvolt等企業的相關努力均以失敗告終。全球電池製造和精煉加工仍由中國主導。（編譯： 楊惟敬 ）1151222
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612220003.aspx"/>
-    <summary>歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。</summary>
-    <category term="歐盟"/>
-    <category term="英國"/>
-    <category term="脫歐"/>
-    <published>2026-12-22T01:49:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612210299.aspx</id>
@@ -897,6 +889,59 @@
     <published>2026-12-21T21:52:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612220003.aspx</id>
+    <title>歐盟與英國再延電動車關稅　盼減輕車廠負擔</title>
+    <updated>2026-12-21T17:49:00+00:00</updated>
+    <author>
+      <name>楊惟敬</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社布魯塞爾21日綜合外電報導）歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。
+</p>
+<p>法新社報導，歐盟與英國今天宣布談妥此事。這項協議能避開原定明年1月生效、脫歐後實施的10%關稅。原定下月生效的這項關稅，令英國及歐盟27個會員國的車廠深感不滿。
+</p>
+<p>這項關稅是脫歐（Brexit）談判期間達成的協議之一，原定鎖定電池未達英國或歐盟當地製造門檻的車輛課稅，目的是鼓勵車廠在當地生產。
+</p>
+<p>儘管雙方已在2023年同意延後實施3年，車廠仍抱怨當地製造的車用電池至今尚未達成標準，因此一旦開徵關稅，將衍生龐大成本。
+</p>
+<p>英國貿易大臣雷諾茲（Jonathan Reynolds）表示，「這項協議為製造商及其供應鏈提供亟需的穩定性。」
+</p>
+<p>根據歐洲聯盟執行委員會（簡稱歐盟執委會）提出的替代方案，供應商聲明的有效期限將延長2年，實際上等同提供2年的關稅豁免。
+</p>
+<p>此外，在2029年底前，車廠可把符合當地原產標準、但最終銷往其他市場的電池，則能抵銷英國與歐盟之間貿易車輛未達標準的電池。
+</p>
+<p>歐洲汽車製造商協會（ACEA）樂見達成這項協議，認為這是「令人欣慰的紓困措施」；英國的汽車製造商和貿易商協會（SMMT）也表示，「雙方業界長期尋求的這項協議得來不易，讓英國與歐盟兩地的製造商能暫時喘息，免於承擔總額18億歐元的關稅」。
+</p>
+<p>彭博報導，這是歐盟與英國第2度延後課徵這項關稅。
+</p>
+<p>英國與歐盟在發展本土電池產業均舉步維艱。瑞典車用電池製造公司Northvolt與英國車用電池新創公司Britishvolt等企業的相關努力均以失敗告終。全球電池製造和精煉加工仍由中國主導。（編譯： 楊惟敬 ）1151222
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612220003.aspx"/>
+    <summary>歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。</summary>
+    <category term="歐盟"/>
+    <category term="英國"/>
+    <category term="脫歐"/>
+    <published>2026-12-22T01:49:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612210309.aspx</id>
     <title>路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額</title>
     <updated>2026-12-21T15:21:00+00:00</updated>
@@ -998,68 +1043,6 @@
     <category term="德國"/>
     <category term="中國"/>
     <published>2026-12-21T22:58:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612210305.aspx</id>
-    <title>新加坡擴大Megaspeed調查　再納3家公司</title>
-    <updated>2026-12-21T16:43:50.048622+00:00</updated>
-    <author>
-      <name>楊昭彥</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社新加坡21日綜合外電報導）新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。
-</p>
-<p>路透社報導，新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，已找到對Megaspeed採取進一步行動的法律依據。Megaspeed涉嫌違反美國出口管制規定，將輝達（Nvidia）晶片走私至中國。
-</p>
-<p>尚穆根接受亞洲新聞台（Channel NewsAsia）訪問時說，總檢察署（AGC）調查了Megaspeed是否涉及其他公司的不實申報行為，且這些公司被控轉運受管制的人工智慧（AI）晶片。
-</p>
-<p>尚穆根表示，可能在數日內宣布對Megaspeed採取進一步行動。
-</p>
-<p>依據新加坡財政部的聲明，另外3家被調查的公司為Monster Investment、Aurica及Luxuriate Your Life。
-</p>
-<p>「聯合早報」報導，財政部聲明並提到，諮詢公司nTan Corporate Advisory總裁陳運瓊（Nicky Tan Ng Kuang）已獲委任為調查官，他將根據公司法，調查Megaspeed及另外3家公司，之後政府將審視他的調查報告，在必要時採取適當的後續行動。
-</p>
-<p>路透社指出，Monster Investment的唯一董事是Megaspeed執行長兼董事長陳勇邦（Tan Yong Pong，音譯）。企業登記資料顯示，他也是Megaspeed母公司Swiftdata的唯一股東。
-</p>
-<p>Aurica則於本月18日與另外12家新加坡公司一同被列入美國貿易黑名單。企業登記資料顯示，Aurica是Aperia集團（Aperia Group）的最大股東。
-</p>
-<p>警方7月指控，Aperia的高階主管共謀於2023年11月至2025年2月間，向戴爾（Dell）、美超微（Super Micro Computer）及華碩謊稱，Aperia旗下一家子公司將是其採購伺服器的終端使用者。
-</p>
-<p>至於Luxuriate Your Life，新加坡警方7月曾以兩項涉及伺服器採購的虛假陳述詐欺罪名，起訴這家公司。
-</p>
-<p>警方表示，掌控Luxuriate Your Life的人叫做李明（Li Ming，音譯）。警方另於2025年2月以涉及伺服器採購的虛假陳述詐欺罪名起訴他。根據法院文件，李明被控謊稱Luxuriate Your Life將是某些伺服器的終端使用者。
-</p>
-<p>兩名知情人士透露，李明曾與Megaspeed前高階主管黃樂（Alice Huang）密切合作。美國官員懷疑黃樂與中國情報單位有關，而黃樂與輝達執行長黃仁勳的婚外情，曾導致黃仁勳短暫離職。
-</p>
-<p>Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆路透社的置評請求。（編譯： 楊昭彥 ）1151221
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612210305.aspx"/>
-    <summary>新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。</summary>
-    <category term="Megaspeed"/>
-    <category term="尚穆根"/>
-    <category term="人工智慧"/>
-    <category term="輝達"/>
-    <category term="新加坡"/>
-    <category term="黃仁勳"/>
-    <published>2026-12-21T22:42:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612210099.aspx</id>

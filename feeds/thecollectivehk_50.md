@@ -1,12 +1,10 @@
 ### 李家超述職｜習近平：充分肯定工作　回應連任　特首：多謝關心
 
-*2026-12-21 18:39*
+*2026-12-21 18:39｜更新：2026-12-21 21:54｜集誌社記者*
 
 行政長官李家超今日（21日）下午，在中南海向國家主席習近平等中央領導人述職，是今屆政府任期內的最後一次述職。國家主席習近平一如過往四年，「充分肯定」李家超和特區政府的工作，指李家超認真履責、進一步鞏固香港由治及興的良好局面。習近平又提到李家超和政府「還要」保持香港大局穩定，有記者問特首是否意味連任？李家超沒正面回應，指目前正聚精會神處理落實五年規劃、回歸 30 年的工作，表示「多謝關心」。
 
-_特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（新華社相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1.jpg"></div><p align="center"><em>Image 1</em></p>
+特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（新華社相片）
 
 國家主席習近平表示，李家超一年來認真履行職責，帶領特區政府全面準確貫徹一國兩制方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布香港首個《五年發展規劃》，著力破解經濟民生難題，不斷增強香港國際競爭力，「香港由治及興的良好局面進一步鞏固」。他又指前段時間，李家超帶團參加了亞太經合組織會議，香港亦承辦了亞太經合組織財長會，「中央對你和特別行政區政府的工作是充分肯定的」。
 
@@ -14,9 +12,7 @@ _特首李家超赴京述職，除國家主席習近平外，三名中共中央�
 
 李家超帶同施政報告述職，他表示感謝習近平與中央政府對香港的關愛和支持，指過去一年帶領特區管治團隊，堅定不移貫徹一國兩制方針，堅定和完成行政主導，落實愛國者治港原則，堅定維護國家安全，全力拼經濟、謀發展、促改革、為民生，推動香港從由亂到治，走向由治及興，穩步向前邁進。他又說，特區政府已制定和公布首個五年規劃，主動對接國家十五五規劃，更好融入國家發展大局，把發展機遇轉化為具體部署，「確保一張藍圖繪到底」。
 
-_李家超任內最後一次述職，外界關注他會否連任特首。（新華社相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee2.jpg"></div><p align="center"><em>Image 2</em></p>
+李家超任內最後一次述職，外界關注他會否連任特首。（新華社相片）
 
 習近平稱「還要保持大局穩定」意味連任？ 特首：多謝關心
 
@@ -34,7 +30,9 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221192430im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+
+標籤：充分肯定、李家超述職、習近平
 
 
 ---
@@ -60,41 +58,27 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 
 ---
-### 寒冷天氣｜大帽山 -0.5度　運輸署一度「封山」　冷鋒下市民紅磡游早水
+### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
 
-*2026-12-21 08:28*
+*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
 
 寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
 
 寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07881-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07890-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08020-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
 天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07904-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+---
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07845-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1024x658.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221010321im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_0087-1024x754.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9777-1024x701.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9725-1024x672.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+標籤：天氣
 
 
 ---
@@ -216,35 +200,19 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 ---
 ### 膳心辦館｜最後營業日　貓店長「臨別喵喵」　負責人：結業後不會影響派飯
 
-*2026-12-17 17:08*
+*2026-12-17 17:08｜更新：2026-12-17 17:09｜集誌社記者*
 
 社企「膳心小館」旗下位於將軍澳雍明苑的「膳心辦館」，因房屋署收回舖位，今（17 日）結業。負責人認為被收舖對他們不公道，亦因沒其他賣日用品的小店而令街坊受害。房署早前回覆查詢，指考慮到屋苑具潛力發展更多元化的店舖組合等原因，決定不再續租。
 
 記者下午所見，貨架上只剩下少許汽水、飲品、紙巾，店員之後亦將貨品整理入箱，仍有零星客人前來購物和取貨。店外有人送貨經過，望到店內的「貓店長」，亦不禁駐足細看。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9035-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 即將「被失業」、不願透露姓名的女店員說，工作三年多，不捨「貓店長」和「好嘅人」，「呢度基本上啲客都有人情味嘅」，例如不少客人知道店舖即將結業，前來買走朱古力、薯片等零食「清貨」。
-
-寄賣被家暴者手作收房署警告信
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9079-1024x736.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 負責人林先生對於「被結業」感到不公道。他們曾因為寄賣曾受家暴的單親媽媽的手作公仔收到房署警告信，指違反租約規定售賣貨品種類。但他發現有鄰近麵包店疑違反租約規定，售賣其他食物如雪糕，但就沒有被收舖，他投訴亦無人理會。該麵包店亦疑有預先包裝食物沒有貼上標籤，亦未見食環巡查，林先生說：「你巡查呢度嗰時，點解唔巡查埋隔離嗰啲呢？隔離嗰啲犯法你又唔理嘅？」
 
 房屋署早前回覆《集誌社》查詢，表示考慮到將軍澳雍明苑的商舖鄰近海濱，具潛力發展更多元化的店舖組合，以提升整體社區生活氛圍與居民的購物體驗，房委會經審視後決定有關商舖的租約於今日屆滿後，不再續租。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9048-1024x751.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-附近沒有類近小店
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9089-1024x732.jpeg"></div><p align="center"><em>Image 4</em></p>
-
 林先生強調，收舖最大傷害並不是他們。一方面，收鋪會影響曾受家暴的單親媽媽在店舖寄賣手作品，外間有店舖很難只收取數元、用於支付運輸成本的上架費。另一方面，附近亦沒有其他售賣日常用品的小店，「你係咪保證到其他舖賣嘅嘢係多過我、平過我先？最終受害嘅係街坊㗎咋嘛其實。」
-
-結業後不會影響派飯
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9107-1024x689.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 林先生指，店舖賺到錢不多，結業後不會影響派飯、派物資等，但會影響物資收集，例如最近正為長者收集月曆。店內「貓店長」暫時將安置到他們的貓舍，他坦言貓面對新環境必然會不適應。
 
@@ -252,23 +220,21 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 林先生亦提及房屋署的清拆費用過高，他們難以負擔，「9000 幾蚊影印費你點畀呀？講唔通啦！」房署早前回覆查詢則表示，根據租約條款，清拆及還原舖位和清理店舖內雜物，均屬承租人的責任，承租人可選擇自行安排，或委託署方代辦，署方及管理公司早前已向承租人發出報價，供其自由選擇。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9169-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-近年多番受食環關注
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9112-1024x727.jpeg"></div><p align="center"><em>Image 7</em></p>
-
 翻查資料，「膳心小館」石硤尾店址去年七月在房署「先暫緩、後終止」續約後結業。「膳心小館」近年亦多番受到食環署關注。「膳心小館」月餅前年被食環署指來歷不明被檢走，母公司及持牌公司被控「無牌食物製造廠」、「預先包裝食物未有適當地加上標籤」等四罪。
 
 去年「膳心辦館」門市及廠房亦有食環職員到場巡查，被要求提供月餅客戶資料、原材料單據等。同年被票控未有在月餅上的營養標籤加上雙語對照、未在「黑糖馬仔」附上食物配料標籤。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9069-1024x686.jpeg"></div><p align="center"><em>Image 8</em></p>
-
 今年「膳心辦館」門市再被食環放蛇取走兩盒「贈品」月餅，指盒上標籤缺供應商資料，又指「贈品」的說法，不影響署方按實際情況、整體交易安排及所掌握證據作出的執法判斷。宣布結業後，他們月初在社交媒體提及，再有食環署人員到店巡查。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
+相關報道： 食環放蛇｜兩臥底查膳心辦館「贈品」月餅 指缺供應商資料 食環查月餅｜基隆未有貨已被查 搬新舖如一被指標籤地址未更新 膳心門市廠房被查 要求交客戶資料 膳心小館｜被控阻塞逃生通道 消防開庭撤控 膳心小館：如律政司及早介入是否無需提控？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220192347im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：膳心小館
 
 
 ---

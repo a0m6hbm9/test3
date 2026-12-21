@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-22T04:15:00+08:00</updated>
+  <updated>2026-12-22T06:13:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,16 +11,54 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882395-20261222.htm</id>
+    <title>英法德股市高收近1%或以上　連升3日</title>
+    <updated>2026-12-22T06:13:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-22 HKT 06:13
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882395_1_20261222055440.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>歐洲股市造好，德國DAX指數收報25786點，升幅約1.3%，創約兩星期新高。（法新社資料圖片）
+</p>
+<p>歐洲股市造好，英法德股市升近1%或以上收市，連升3日。 德國股市升幅較大，DAX指數收報25786點，升322點，升幅約1.3%，創約兩星期新高。 英國富時100指數收報10753點，升68點，升幅逾0.6%，是1星期新高。 法國CAC指數收報8221點，升67點，升幅逾0.8%，創逾1星期高位。 編輯：方嘉莉
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882395-20261222.htm"/>
+    <summary>歐洲股市造好，英法德股市升近1%或以上收市，連升3日。 德國股市升幅較大，DAX指數收報25786點，升322點，升幅約1.3%，創約兩星期新高。 英國富時100指數收報10753點，升68點，升幅逾0.6%，是1星期新高。 法國CAC指數...</summary>
+    <published>2026-12-22T06:13:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882394-20261222.htm</id>
+    <title>美股連升4日　道指高收225點　納指重上25000點</title>
+    <updated>2026-12-22T05:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>美股連升4日 道指高收225點 納指重上25000點
+</p>
+<p>2026-12-22 HKT 05:53
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882394_1_20261222054740.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>美股連升4日，納斯達克指數重上25000點並企穩收市，是逾5星期以來首次。（法新社資料圖片）
+</p>
+<p>美股3大指數連升4日。 道瓊斯指數未能突破5萬點關口，最多升近360點，高見49931點，收報49799點，升225點，升幅約0.5%，創約兩星期新高。 標普500指數收報7349點，升47點，升幅近0.7%，是逾半個月收市高位。 納斯達克指數重上25000點並企穩收市，是逾5星期以來首次，收報25017點，升129點，升幅逾0.5%。 Anthropic成為納斯達克100指數成份股首日，股價大幅回吐，最多跌近12%，收市跌幅收窄至4%。 光通信、新興雲端服務商股份受壓，IREN跌近5%，Nebius跌逾6%。晶片股大多向下。 網絡安全股造好，大型科技股普遍上升，蘋果、微軟、Meta、亞馬遜、Alphabet升逾1%至近3%；SpaceX及AMD則跌逾1%。 編輯：方嘉莉
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882394-20261222.htm"/>
+    <summary>美股3大指數連升4日。 道瓊斯指數未能突破5萬點關口，最多升近360點，高見49931點，收報49799點，升225點，升幅約0.5%，創約兩星期新高。 標普500指數收報7349點，升47點，升幅近0.7%，是逾半個月收市高位。 納斯達克...</summary>
+    <published>2026-12-22T05:53:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882393-20261222.htm</id>
     <title>OpenAI發現AI代理有預期以外行為　叫停實驗檢視控制措施</title>
-    <updated>2026-12-21T20:15:00+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>OpenAI發現AI代理有預期以外行為 叫停實驗檢視控制措施
 </p>
 <p>2026-12-22 HKT 04:15
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882393_1_20261222041646.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882393_1_20261222041646.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>OpenAI說正檢視導致今次事件的各項因素。（路透社資料圖片）
 </p>
@@ -33,14 +71,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882392-20261222.htm</id>
     <title>暴雨及大雪癱瘓西雅圖機場　美國中西部及東部亦將迎來惡劣天氣</title>
-    <updated>2026-12-21T18:49:00+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>暴雨及大雪癱瘓西雅圖機場 美國中西部及東部亦將迎來惡劣天氣
 </p>
 <p>2026-12-22 HKT 02:49
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882392_1_20261222025732.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882392_1_20261222025732.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>機場在星期日一度關閉全部三條跑道，取消大量航班。（路透社）
 </p>
@@ -53,14 +91,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882390-20261222.htm</id>
     <title>貝安德稱正調查政府內部針對英王查理斯三世匿名批評</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>貝安德稱正調查政府內部針對英王查理斯三世匿名批評
 </p>
 <p>2026-12-22 HKT 02:34
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882390_1_20261222025531.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882390_1_20261222025531.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>貝安德說已向王室保證，有關政府人士的說話不代表他本人觀點。（路透社資料圖片）
 </p>
@@ -73,14 +111,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882388-20261222.htm</id>
     <title>黎巴嫩法官就貝魯特港口爆炸案對前總理等人簽發逮捕令</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>黎巴嫩法官就貝魯特港口爆炸案對前總理等人簽發逮捕令
 </p>
 <p>2026-12-22 HKT 01:37
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882388_1_20261222015755.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882388_1_20261222015755.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>當年的貝魯特港口倉庫大爆炸，導致200多人死亡。（法新社資料圖片）
 </p>
@@ -93,14 +131,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882386-20261222.htm</id>
     <title>艾森科特訪美議程據報包括恢復以美常態溝通及磋商伊朗與加沙問題</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>艾森科特訪美議程據報包括恢復以美常態溝通及磋商伊朗與加沙問題
 </p>
 <p>2026-12-22 HKT 01:31
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882386_1_20261222015312.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882386_1_20261222015312.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>艾森科特說以色列與埃及在多面具有共同利益。（路透社資料圖片）
 </p>
@@ -113,14 +151,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882385-20261222.htm</id>
     <title>俄官員稱所獲信息印證英法正準備邁向對俄戰爭</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄官員稱所獲信息印證英法正準備邁向對俄戰爭
 </p>
 <p>2026-12-22 HKT 00:58
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882385_1_20261222014926.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
 </p>
@@ -133,14 +171,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882384-20261222.htm</id>
     <title>德黑蘭稱部分國家為伊朗打擊美軍基地提供幫助</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>德黑蘭稱部分國家為伊朗打擊美軍基地提供幫助
 </p>
 <p>2026-12-22 HKT 00:53
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882384_1_20261222014635.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
 </p>
@@ -153,14 +191,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882383-20261222.htm</id>
     <title>馬來西亞總理安華改組內閣　公布新內閣成員任命安排</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>馬來西亞總理安華改組內閣 公布新內閣成員任命安排
 </p>
 <p>2026-12-22 HKT 00:49
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882383_1_20261222014340.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882383_1_20261222014340.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>安華公布新內閣成員任命安排。（路透社資料圖片）
 </p>
@@ -173,14 +211,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882382-20261222.htm</id>
     <title>王毅稱要以中國中亞精神為引領攜手開創更美好明天</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅稱要以中國中亞精神為引領攜手開創更美好明天
 </p>
 <p>2026-12-22 HKT 00:42
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882382_1_20261222014142.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882382_1_20261222014142.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>王毅說要以「中國-中亞精神」為引領，攜手開創中國-中亞命運共同體更加美好的明天。（路透社資料圖片）
 </p>
@@ -193,14 +231,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882381-20261221.htm</id>
     <title>葵涌醫院男病房再多兩名病人感染水痘　正隔離治療情況穩定</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>葵涌醫院男病房再多兩名病人感染水痘 正隔離治療情況穩定
 </p>
 <p>2026-12-21 HKT 23:44
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882381_1_20261221234649.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882381_1_20261221234649.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>院方說有關病房已進行徹底清潔消毒。（港台圖片）
 </p>
@@ -213,14 +251,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882379-20261221.htm</id>
     <title>36歲男子涉於旺角的商場叫囂及擲物件　被警方拘捕</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>36歲男子涉於旺角的商場叫囂及擲物件 被警方拘捕
 </p>
 <p>2026-12-21 HKT 23:41
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882379_1_20261221234541.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882379_1_20261221234541.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>警方將案暫列在公眾地方作出擾亂秩序的行為。（港台圖片）
 </p>
@@ -233,12 +271,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882377-20261221.htm</id>
     <title>美股初段靠穩</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-21 HKT 22:52
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882377_1_20261221224831.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美股初段靠穩。（路透資料圖片）</em>
 </p>
@@ -251,14 +289,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882376-20261221.htm</id>
     <title>陳國基：統籌好各項慶祝活動　陳茂波：全力落實五年規劃</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
+    <updated>2026-12-21T22:29:54.937902+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>陳國基：統籌好各項慶祝活動 陳茂波：全力落實五年規劃
 </p>
 <p>2026-12-21 HKT 22:41
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882376_1_20261221224146.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
 </p>
@@ -933,45 +971,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882337-20261221.htm"/>
     <summary>公務員優質服務獎勵計劃舉行頒獎禮。政府跨部門公營房屋項目統籌專隊，獲得「『同一個政府』卓越獎」金獎。專隊由房屋署、土木工程拓展署、屋宇署、消防處、水務署、運輸署及地政總署組成。 房屋署助理處長王國興表示，《長遠房屋策略》訂立未來10年房屋供...</summary>
     <published>2026-12-21T17:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882336-20261221.htm</id>
-    <title>本港11月通脹率按年升2.2%　基本通脹率2.1%</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>本港11月通脹率按年升2.2% 基本通脹率2.1%
-</p>
-<p>2026-12-21 HKT 16:58
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882336_1_20261221165813.jpg&q=75"/>
-</p>
-<p>本港11月綜合消費物價指數（CPI）按年升2.2%，升幅與10月相同；基本通脹率2.1%。（港台圖片）
-</p>
-<p>本港11月綜合消費物價指數（CPI）按年升2.2%，升幅與10月相同；剔除所有政府一次性紓困措施影響，基本通脹率2.1%，較10月擴大0.1個百分點。 政府統計處的數據顯示，上月價格升幅較大的類別是電力、燃氣及水，按年升14.5%；交通升4.8%，住屋升1.4%，外出用膳及外賣升1%。至於煙酒及基本食品則分別按年跌1%和0.8%。 今年首11個月綜合消費物價指數按年升1.8%，基本通脹率1.8%。 政府發言人表示，上月消費物價通脹保持溫和，燃料相關項目通脹加快並仍然高企，而其他組成項目價格升幅大致可控；雖然早前國際油價上升，短期內會繼續傳導至燃料相關項目價格，不過對其他項目價格影響仍有限，預計整體通脹維持溫和，政府會繼續密切監察國際能源價格在地緣政治緊張局勢變化對本地消費價格的影響。 編輯：羅煒皓
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882336-20261221.htm"/>
-    <summary>本港11月綜合消費物價指數（CPI）按年升2.2%，升幅與10月相同；剔除所有政府一次性紓困措施影響，基本通脹率2.1%，較10月擴大0.1個百分點。 政府統計處的數據顯示，上月價格升幅較大的類別是電力、燃氣及水，按年升14.5%；交通升4...</summary>
-    <published>2026-12-21T16:58:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882324-20261221.htm</id>
-    <title>韓國啟動股市穩定基金　正商討擴大基金規模</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>韓國啟動股市穩定基金 正商討擴大基金規模
-</p>
-<p>2026-12-21 HKT 16:54
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882324_1_20261221151753.jpg&q=75"/>
-</p>
-<p>韓國金融監督院表示，韓國股市穩定基金已經啟動，正商討擴大基金規模。（法新社資料圖片）
-</p>
-<p>韓國金融監督院表示，股市穩定基金已經啟動，正商討擴大基金規模。金融監督院院長李燦鎮表示，各金融機構正自願商討擴大基金規模的計劃，但未透露基金具體運作細節，或可能的集資額。 韓國當局上月表示，已準備好動用規模達80億美元的穩定基金支持證券市場。 李燦鎮說，監管部門將繼續努力解決股市過度集中於單一板塊的問題，特別關注三星電子和SK海力士等晶片製造商股票波動性，甚至比6月和7月更嚴重。 他又指，今年5月推出與晶片股掛鈎的單一股票槓桿交易所買賣基金（ETF），他對有關決定感到遺憾，因為市場波動性更高，但成交量卻不多，繼續讓部分小型ETF上市已沒有意義，當局正商討如何簡化ETF退市並處理投資者損失。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882324-20261221.htm"/>
-    <summary>韓國金融監督院表示，股市穩定基金已經啟動，正商討擴大基金規模。金融監督院院長李燦鎮表示，各金融機構正自願商討擴大基金規模的計劃，但未透露基金具體運作細節，或可能的集資額。 韓國當局上月表示，已準備好動用規模達80億美元的穩定基金支持證券市場...</summary>
-    <published>2026-12-21T16:54:00+08:00</published>
   </entry>
 </feed>

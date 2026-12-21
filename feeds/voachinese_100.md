@@ -1068,25 +1068,37 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 
 ---
-### VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼
+### VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
 
-*2026-12-18 22:24｜美国之音*
+*2026-12-21 22:23｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w250_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼</em></p>
+VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
 
-2026年12月18日《VOA今日焦点》重点新闻内容包括：特朗普总统会晤韩国总统李在明，聚焦韩国发展核潜艇计划；纽约州长市长出席梁杰财葬礼，大批民众聚集现场哀悼；美国国务院向美国之音表示：美国正推进乌克兰欧洲安全框架；美官员对VOA说：中方不准确引述特朗普涉台言论；"特习会"后 美售台第三批F-16新型战机抵台；日本通过新版“安保三文件”大幅增加军事预算；走进美国历史名镇米德尔堡 感受浓浓节日气氛。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F189d3fdc-adc5-462b-fd4b-08df5c4820b1_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏</em></p>
+2026年12月21日《VOA今日焦点》重点新闻内容包括： 特朗普要求延长对中国干预美国大选调查，更多细节披露 ；参院民主党领导舒默列举民主党2027年首要任务：智能体优先追求自身目标，OpenAI暂停实验模型 ；罗伯托·马丁内斯将出任美国男足国家队主教练 ；华盛顿冬季文化节汇聚世界各国文化 ；美国植物园节日展览致敬美国国家公园与历史遗迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F149303a5-de84-4f9e-9a49-08df3efe2be5_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w33_r1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w33_r1.jpg&q=75"></div><p align="center"><em>G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
+VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F189d3fdc-adc5-462b-fd4b-08df5c4820b1_w33_r1.jpg&q=75"></div>
+
+VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F149303a5-de84-4f9e-9a49-08df3efe2be5_w33_r1.jpg&q=75"></div>
+
+VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w33_r1.jpg&q=75"></div>
+
+G20特别报道：特朗普总统记者会与美中元首峰会
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg&q=75"></div><p align="center"><em>G20峰会特别报道</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤
 
 標籤：VOA今日焦点
 

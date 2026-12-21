@@ -1,3 +1,37 @@
+### 英法德股市高收近1%或以上　連升3日
+
+*2026-12-22 06:13*
+
+added by RTHK
+
+2026-12-22 HKT 06:13
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882395_1_20261222055440.jpg?w=1200&ssl=1&quality=75"></div>
+
+歐洲股市造好，德國DAX指數收報25786點，升幅約1.3%，創約兩星期新高。（法新社資料圖片）
+
+歐洲股市造好，英法德股市升近1%或以上收市，連升3日。 德國股市升幅較大，DAX指數收報25786點，升322點，升幅約1.3%，創約兩星期新高。 英國富時100指數收報10753點，升68點，升幅逾0.6%，是1星期新高。 法國CAC指數收報8221點，升67點，升幅逾0.8%，創逾1星期高位。 編輯：方嘉莉
+
+
+---
+### 美股連升4日　道指高收225點　納指重上25000點
+
+*2026-12-22 05:53*
+
+added by RTHK
+
+美股連升4日 道指高收225點 納指重上25000點
+
+2026-12-22 HKT 05:53
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882394_1_20261222054740.jpg?w=1200&ssl=1&quality=75"></div>
+
+美股連升4日，納斯達克指數重上25000點並企穩收市，是逾5星期以來首次。（法新社資料圖片）
+
+美股3大指數連升4日。 道瓊斯指數未能突破5萬點關口，最多升近360點，高見49931點，收報49799點，升225點，升幅約0.5%，創約兩星期新高。 標普500指數收報7349點，升47點，升幅近0.7%，是逾半個月收市高位。 納斯達克指數重上25000點並企穩收市，是逾5星期以來首次，收報25017點，升129點，升幅逾0.5%。 Anthropic成為納斯達克100指數成份股首日，股價大幅回吐，最多跌近12%，收市跌幅收窄至4%。 光通信、新興雲端服務商股份受壓，IREN跌近5%，Nebius跌逾6%。晶片股大多向下。 網絡安全股造好，大型科技股普遍上升，蘋果、微軟、Meta、亞馬遜、Alphabet升逾1%至近3%；SpaceX及AMD則跌逾1%。 編輯：方嘉莉
+
+
+---
 ### OpenAI發現AI代理有預期以外行為　叫停實驗檢視控制措施
 
 *2026-12-22 04:15*
@@ -8,7 +42,7 @@ OpenAI發現AI代理有預期以外行為 叫停實驗檢視控制措施
 
 2026-12-22 HKT 04:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882393_1_20261222041646.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882393_1_20261222041646.jpg?w=1200&ssl=1&quality=75"></div>
 
 OpenAI說正檢視導致今次事件的各項因素。（路透社資料圖片）
 
@@ -26,7 +60,7 @@ added by RTHK
 
 2026-12-22 HKT 02:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882392_1_20261222025732.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882392_1_20261222025732.jpg?w=1200&ssl=1&quality=75"></div>
 
 機場在星期日一度關閉全部三條跑道，取消大量航班。（路透社）
 
@@ -44,7 +78,7 @@ added by RTHK
 
 2026-12-22 HKT 02:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882390_1_20261222025531.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882390_1_20261222025531.jpg?w=1200&ssl=1&quality=75"></div>
 
 貝安德說已向王室保證，有關政府人士的說話不代表他本人觀點。（路透社資料圖片）
 
@@ -62,7 +96,7 @@ added by RTHK
 
 2026-12-22 HKT 01:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882388_1_20261222015755.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882388_1_20261222015755.jpg?w=1200&ssl=1&quality=75"></div>
 
 當年的貝魯特港口倉庫大爆炸，導致200多人死亡。（法新社資料圖片）
 
@@ -80,7 +114,7 @@ added by RTHK
 
 2026-12-22 HKT 01:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882386_1_20261222015312.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882386_1_20261222015312.jpg?w=1200&ssl=1&quality=75"></div>
 
 艾森科特說以色列與埃及在多面具有共同利益。（路透社資料圖片）
 
@@ -98,7 +132,7 @@ added by RTHK
 
 2026-12-22 HKT 00:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882385_1_20261222014926.jpg?w=1200&ssl=1&quality=75"></div>
 
 納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
 
@@ -116,7 +150,7 @@ added by RTHK
 
 2026-12-22 HKT 00:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882384_1_20261222014635.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
 
@@ -134,7 +168,7 @@ added by RTHK
 
 2026-12-22 HKT 00:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882383_1_20261222014340.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882383_1_20261222014340.jpg?w=1200&ssl=1&quality=75"></div>
 
 安華公布新內閣成員任命安排。（路透社資料圖片）
 
@@ -152,7 +186,7 @@ added by RTHK
 
 2026-12-22 HKT 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882382_1_20261222014142.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882382_1_20261222014142.jpg?w=1200&ssl=1&quality=75"></div>
 
 王毅說要以「中國-中亞精神」為引領，攜手開創中國-中亞命運共同體更加美好的明天。（路透社資料圖片）
 
@@ -170,7 +204,7 @@ added by RTHK
 
 2026-12-21 HKT 23:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882381_1_20261221234649.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882381_1_20261221234649.jpg?w=1200&ssl=1&quality=75"></div>
 
 院方說有關病房已進行徹底清潔消毒。（港台圖片）
 
@@ -188,7 +222,7 @@ added by RTHK
 
 2026-12-21 HKT 23:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882379_1_20261221234541.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882379_1_20261221234541.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方將案暫列在公眾地方作出擾亂秩序的行為。（港台圖片）
 
@@ -204,7 +238,7 @@ added by RTHK
 
 2026-12-21 HKT 22:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882377_1_20261221224831.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
 
 紐約股市開市後靠穩。 道瓊斯指數較早時報49719點，升144點，升幅0.29%。 納斯達克指數報25006點，升118點，升幅0.48%。 標準普爾500指數報7334點，升33點，升幅0.46%。 編輯：宋家樑
 
@@ -220,7 +254,7 @@ added by RTHK
 
 2026-12-21 HKT 22:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882376_1_20261221224146.jpg?w=1200&ssl=1&quality=75"></div>
 
 陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
 
@@ -795,39 +829,3 @@ added by RTHK
 公務員優質服務獎勵計劃舉行頒獎禮。（鍾家銘攝）
 
 公務員優質服務獎勵計劃舉行頒獎禮。政府跨部門公營房屋項目統籌專隊，獲得「『同一個政府』卓越獎」金獎。專隊由房屋署、土木工程拓展署、屋宇署、消防處、水務署、運輸署及地政總署組成。 房屋署助理處長王國興表示，《長遠房屋策略》訂立未來10年房屋供應量為29萬4000個單位，由基建、上蓋、驗收，到交通配套，環環相扣，每個環節都要不同部門參與，單靠房屋署無法成事，因此房屋局於2022年成立統籌專隊，打破部門壁壘、精簡流程、及早解決問題，團隊一直透過「提量、提速、提效、提質」壓縮工程時間和開支，令每個環節都可以快一些完成，讓輪候的市民快些上樓。 另外，水務署、懲教署、土木工程拓展署、警務處、機電工程署，亦憑不同工作項目，分別獲得部門卓越獎金獎。 水務署總水務化驗師蔡德業表示，水塘一直以來都會投放魚苗，用來抑制多餘水藻、維持生態平衡、優化水質，署方去年於儲存東江水的船灣淡水湖展開「好水好魚」計劃，聯絡漁護署、漁統處和本地漁業界，將水塘中達到約1.2米長的魚， 製成魚類產品在超級市場售賣，包括魚湯、魚肉燒賣、魚餅、魚蛋等，並將10%漁獲送給慈善機構，有關計劃除了確保飲用水的水質，亦體現環境保育、資源持續運用和社會關愛。 編輯：任順熙
-
-
----
-### 本港11月通脹率按年升2.2%　基本通脹率2.1%
-
-*2026-12-21 16:58*
-
-added by RTHK
-
-本港11月通脹率按年升2.2% 基本通脹率2.1%
-
-2026-12-21 HKT 16:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882336_1_20261221165813.jpg&q=75"></div>
-
-本港11月綜合消費物價指數（CPI）按年升2.2%，升幅與10月相同；基本通脹率2.1%。（港台圖片）
-
-本港11月綜合消費物價指數（CPI）按年升2.2%，升幅與10月相同；剔除所有政府一次性紓困措施影響，基本通脹率2.1%，較10月擴大0.1個百分點。 政府統計處的數據顯示，上月價格升幅較大的類別是電力、燃氣及水，按年升14.5%；交通升4.8%，住屋升1.4%，外出用膳及外賣升1%。至於煙酒及基本食品則分別按年跌1%和0.8%。 今年首11個月綜合消費物價指數按年升1.8%，基本通脹率1.8%。 政府發言人表示，上月消費物價通脹保持溫和，燃料相關項目通脹加快並仍然高企，而其他組成項目價格升幅大致可控；雖然早前國際油價上升，短期內會繼續傳導至燃料相關項目價格，不過對其他項目價格影響仍有限，預計整體通脹維持溫和，政府會繼續密切監察國際能源價格在地緣政治緊張局勢變化對本地消費價格的影響。 編輯：羅煒皓
-
-
----
-### 韓國啟動股市穩定基金　正商討擴大基金規模
-
-*2026-12-21 16:54*
-
-added by RTHK
-
-韓國啟動股市穩定基金 正商討擴大基金規模
-
-2026-12-21 HKT 16:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882324_1_20261221151753.jpg&q=75"></div>
-
-韓國金融監督院表示，韓國股市穩定基金已經啟動，正商討擴大基金規模。（法新社資料圖片）
-
-韓國金融監督院表示，股市穩定基金已經啟動，正商討擴大基金規模。金融監督院院長李燦鎮表示，各金融機構正自願商討擴大基金規模的計劃，但未透露基金具體運作細節，或可能的集資額。 韓國當局上月表示，已準備好動用規模達80億美元的穩定基金支持證券市場。 李燦鎮說，監管部門將繼續努力解決股市過度集中於單一板塊的問題，特別關注三星電子和SK海力士等晶片製造商股票波動性，甚至比6月和7月更嚴重。 他又指，今年5月推出與晶片股掛鈎的單一股票槓桿交易所買賣基金（ETF），他對有關決定感到遺憾，因為市場波動性更高，但成交量卻不多，繼續讓部分小型ETF上市已沒有意義，當局正商討如何簡化ETF退市並處理投資者損失。 編輯：宋家樑

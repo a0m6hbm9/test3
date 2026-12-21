@@ -1,3 +1,13 @@
+### The sand pile central to ending China's rare earths monopoly
+
+*2026-12-21 21:59｜Joanna Prendergast and Chris Lewis*
+
+As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.
+
+標籤：Mining and Metals Industry、Industry、Electric Vehicles、Defence Industry
+
+
+---
 ### Breaking: UN recommends Catherine Pollard as interim secretary-general
 
 *2026-12-21 21:44*
@@ -184,7 +194,7 @@ Fifty years after fleeing her violent husband, Helen Cummings still feels lucky 
 
 Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
 
-標籤：Weather Warnings、Emergency Services、Heatwaves、Weather、Public Emergencies
+標籤：Weather Warnings、Emergency Services、Heatwaves、Public Emergencies
 
 
 ---
@@ -235,13 +245,3 @@ From your shopping habits to your personal details, data brokers are building pr
 A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
 
 標籤：World Politics、Defence and National Security、Unrest, Conflict and War
-
-
----
-### How well do you know Christmas food traditions around the world?
-
-*2026-12-21 18:30｜Christine Flatley*
-
-Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?
-
-標籤：Christmas Food、Christmas、Holidays

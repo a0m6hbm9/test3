@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T21:44:22+00:00</updated>
+  <updated>2026-12-21T21:59:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768</id>
+    <title>The sand pile central to ending China's rare earths monopoly</title>
+    <updated>2026-12-21T21:59:37+00:00</updated>
+    <author>
+      <name>Joanna Prendergast and Chris Lewis</name>
+    </author>
+    <content type="html"><![CDATA[<p>As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768"/>
+    <summary>As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.</summary>
+    <category term="Mining and Metals Industry"/>
+    <category term="Industry"/>
+    <category term="Electric Vehicles"/>
+    <category term="Defence Industry"/>
+    <published>2026-12-21T21:59:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688</id>
     <title>Breaking: UN recommends Catherine Pollard as interim secretary-general</title>
@@ -280,7 +297,6 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Weather Warnings"/>
     <category term="Emergency Services"/>
     <category term="Heatwaves"/>
-    <category term="Weather"/>
     <category term="Public Emergencies"/>
     <published>2026-12-21T19:11:01+00:00</published>
   </entry>
@@ -360,21 +376,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Defence and National Security"/>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-21T18:49:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878</id>
-    <title>How well do you know Christmas food traditions around the world?</title>
-    <updated>2026-12-21T18:30:00+00:00</updated>
-    <author>
-      <name>Christine Flatley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878"/>
-    <summary>Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?</summary>
-    <category term="Christmas Food"/>
-    <category term="Christmas"/>
-    <category term="Holidays"/>
-    <published>2026-12-21T18:30:00+00:00</published>
   </entry>
 </feed>
