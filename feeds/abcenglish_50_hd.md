@@ -1,3 +1,13 @@
+### More than 330 older Victorians stranded in hospital
+
+*2026-12-21 22:57｜Jean Bell*
+
+Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.
+
+標籤：Aged Care、Doctors and Medical Professionals、Health Policy、Older People
+
+
+---
 ### Christmas Day to bring humid, stormy weather to Top End, BOM says
 
 *2026-12-21 22:36｜Roxanne Fitzgerald*
@@ -18,7 +28,7 @@ As global demand for rare earths grows, Australia is positioning itself as a key
 
 
 ---
-### Breaking: UN recommends Catherine Pollard as interim secretary-general
+### UN recommends Catherine Pollard as interim secretary-general
 
 *2026-12-21 21:44*
 
@@ -235,13 +245,3 @@ The forecast is for intense heat and severe fire danger followed by a cool chang
 Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.
 
 標籤：Immigration、Government、Government and Politics、World Politics、Family and Relationships
-
-
----
-### The hidden business of collecting and selling your personal data
-
-*2026-12-21 18:51｜Hanan Dervisevic*
-
-From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?
-
-標籤：Data Privacy、Cyber Security

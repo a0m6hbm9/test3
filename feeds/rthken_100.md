@@ -8,7 +8,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -28,7 +28,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -46,7 +46,7 @@ Falling TV screen injures worker in Kai Tak
 
 2026-12-21 HKT 21:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882369_1_20261221212111.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
 
 Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
 
@@ -64,7 +64,7 @@ Thailand finds 240 migrants on uninhabited islands
 
 2026-12-21 HKT 21:27
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882370_1_20261221212749.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
 
 Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
 

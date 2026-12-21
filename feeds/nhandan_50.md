@@ -1,8 +1,48 @@
+### 题为“山水同鸣”的越中友好音乐会在河内举行
+
+*2026-12-22 06:06｜Nhan Dan Online*
+
+12月21日晚，越南剑湖剧院与越南国家音乐学院、中国国家大剧院在剑湖剧院联合举办题为“山水同鸣”的越中友好音乐会。
+
+越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a00.jpg</em></p>
+
+越中两国领导人观看音乐会。（图片来源：越通社）
+
+本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_/003a.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>003a.jpg</em></p>
+
+《升龙之流》节目演奏。（耀玉 摄）
+
+来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq/261221a03.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a03.jpg</em></p>
+
+月琴协奏曲《故乡的情怀》。（耀玉 摄）
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q/261221a04.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a04.jpg</em></p>
+
+二胡协奏曲《红梅随想曲》。（耀玉 摄）
+
+传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz/261221a05.jpg.avif"></div><p align="center"><em>261221a05.jpg</em></p>
+
+越南艺术家范庆玉演唱《河内人》歌曲。（耀玉 摄）
+
+通过音乐这一共同语言，题为“山水同鸣”的越中友好音乐会传递两国人民之间友谊、团结和相互理解的寄语，为深化越中友好关系和加强越双边文化交流作出应有贡献。（完）
+
+標籤：越中友谊、越中关系、友好音乐会、'越中友谊、友好音乐会'
+
+
+---
 ### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
 
 *2026-12-21 23:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug%2Fcam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug/cam.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
 
@@ -26,7 +66,7 @@
 
 *2026-12-21 22:20｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpJtF4q7mADpE4sLQtNBHVwV9uKiSzjovbjHJE8tGSVuA%2Fvnanet-mps-with-cambodia.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpJtF4q7mADpE4sLQtNBHVwV9uKiSzjovbjHJE8tGSVuA/vnanet-mps-with-cambodia.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，12月21日，越共中央政治局委员、越南公安部部长梁三光大将在河内与柬埔寨王国政府副首相、国家禁毒委主席奈萨文举行会谈。
 
@@ -52,37 +92,37 @@
 
 值此越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，越共中央军委、国防部在河内举行一级军功勋章授勋仪式暨民兵自卫队先进典型见面会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU2w4h1IF7c1ZDVIAyAaqEw%2Ftbt.jpg.avif&q=75"></div><p align="center"><em>tbt.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU2w4h1IF7c1ZDVIAyAaqEw/tbt.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林向民兵自卫队授予一级军功勋章授勋仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVwzJC0SFupIWTlKZc19Lpc%2Ftbt3.jpg.avif&q=75"></div><p align="center"><em>tbt3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVwzJC0SFupIWTlKZc19Lpc/tbt3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt3.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林亲切慰问中央军委领导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW-IUK3Nt1rIas9LWyLqKNk%2Ftbt4.jpg.avif&q=75"></div><p align="center"><em>tbt4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW-IUK3Nt1rIas9LWyLqKNk/tbt4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt4.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林前来出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW8vUIHhmI4G7gt8Yd-n1G9%2Ftbt5.jpg.avif&q=75"></div><p align="center"><em>tbt5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW8vUIHhmI4G7gt8Yd-n1G9/tbt5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt5.jpg</em></p>
 
 与会代表在仪式上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtpbi8afiT-H3-LS4WFisU%2Ftbt6.jpg.avif&q=75"></div><p align="center"><em>tbt6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtpbi8afiT-H3-LS4WFisU/tbt6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt6.jpg</em></p>
 
 越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在仪式上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXEzTx8ehqAnhTEpzMykjjx%2Ftbt7.jpg.avif&q=75"></div><p align="center"><em>tbt7.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXEzTx8ehqAnhTEpzMykjjx/tbt7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt7.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW%2Ftbt8.jpg.avif&q=75"></div><p align="center"><em>tbt8.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW/tbt8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt8.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林在活动上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXhSz_-sITm0CTJIuJoDqcT%2Ftbt9.jpg.avif&q=75"></div><p align="center"><em>tbt9.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXhSz_-sITm0CTJIuJoDqcT/tbt9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt9.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林亲切问候代表们。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXqnWrD6rd1l9TJa--0gq1m%2Ftbt10.jpg.avif&q=75"></div><p align="center"><em>tbt10.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXqnWrD6rd1l9TJa--0gq1m/tbt10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt10.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林与各位代表合影。
 
@@ -104,7 +144,7 @@
 
 黎明兴总理认为，今后工贸行业任务不仅是扩大生产规模、拓展市场、增加进出口额或保障充足能源供应，最重要的是必须迈出坚实步伐，在能源、生产链和市场三方面实现经济自主能力的实质转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWQW83rO1J6FebYESxD35NE%2Fquangcanh.jpg.avif&q=75"></div><p align="center"><em>quangcanh.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWQW83rO1J6FebYESxD35NE/quangcanh.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>quangcanh.jpg</em></p>
 
 在此基础上，黎明兴总理要求工贸行业加强内部团结统一，从政策制定环节主动预防腐败、消极和利益集团；集中完善与组织实施同步的体制，同时根本革新行业治理和调控思维，以实质结果作为评估尺度。
 
@@ -123,42 +163,6 @@
 凭借团结、革新、创新、坚决有效行动传统，黎明兴总理相信工贸行业将出色完成被交付任务，并在2027年取得更多新成绩。（完）
 
 標籤：越南政府总理黎明兴、工贸行业、工贸部、工贸、'越南政府总理黎明兴、'
-
-
----
-### 宣光省迎来投资热潮 为山区劳动者拓展就业机会
-
-*2026-12-21 22:19｜Nhan Dan Online*
-
-2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。
-
-12月18日，丽美（Limei）越南玩具有限责任公司在渭川乡平黄工业区动工建设儿童玩具生产厂，投资总额逾2610亿越盾，主要向美国、日本、中国香港和欧盟（EU）等市场出口。
-
-该工厂投产初期预计招聘约1000名员工；运营三年后，将用工规模扩大至约3000人，为当地民众寻找就业机会、逐步接触工业化生产环境、提升技能水平和增加收入创造了良好机遇。
-
-据宣光省各工业区和经济区管理委员会汇总数据，截至目前，全省各工业区和经济区共有96个有效投资项目，注册资金总额约12.29万亿越盾，其中包括5个外商直接投资（FDI）项目和91个国内投资项目。目前，各企业共为3114名劳动者创造就业机会。2026年，各工业区和经济区工业产值预计达6.47万亿越盾。
-
-2026年内，宣光省已批准汝溪—队艮工业区（一区、二区）及三多工业区的3个基础设施建设与经营投资项目，规划总面积约264.15公顷，注册资金总额逾3.21万亿越盾，为吸引二级投资者、逐步形成新的生产中心和扩大省内劳动力市场创造了有利条件。
-
-当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q%2Fpotal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif&q=75"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
-
-位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。（图片来源：越通社）
-
-为让山区民众真正成为工厂、企业的主力军，关键在于人力资源素质必须跟上生产需求。
-
-2026年，宣光省受过培训的劳动者比例预计达67.9%，超过67.6%的既定计划目标；其中，拥有学历和职业证书的劳动者比例达24.6%。
-
-为满足企业用工需求，职业培训工作需要从项目动工建设之初就同步启动。各职业教育机构可根据不同企业的招聘计划，量身定制与具体岗位相匹配的培训课程，注重实践操作、技能训练和工业化作风培养。这一做法有助于提升职业培训实效性，逐步缓解劳动力供需失衡问题，同时为当地民众获得收入稳定的就业岗位创造条件。
-
-与此同时，各乡、坊政府须主动摸排适龄劳动力资源，重点关注少数民族青年、贫困户和相对贫困户劳动力，以及有意返乡就业人员。招聘行业、薪资水平、福利待遇和工作条件等信息须及时传递至村寨。各类招聘会和职业指导活动也需符合山区特点，帮助民众获取官方信息，选择适合自身能力与家庭情况的工作。
-
-宣光省人民委员会常务副主席阮孟俊表示，当地正集中完善规划、筹备洁净用地，着力破解影响项目实施进度的困难和瓶颈；提升招商引资质量和效率，优先吸引能够为经济作出实质性贡献的项目。同时，注重在投资及生产经营全过程中陪伴和支持企业，充分发挥投资资源效能，培育增长动力，进一步拓展民众就业渠道。
-
-凭借日益完善的交通网络优势，土地储备的不断扩大，各工业区、工业集群基础设施的投资不断提升，宣光省正迎来承接新一轮投资浪潮的宝贵机遇。与各大经济、工业中心日趋便捷的互联互通，将有效降低物流成本、提升企业竞争力，推动生产链和供应链的形成，并进一步拓宽劳动力市场，从而为推动经济结构与劳动力结构向工业和服务业转型注入新动力。（完）
-
-標籤：宣光省、迎来投资热潮、山区劳动者、少数民族、'宣光省、少数民族'
 
 
 ---
@@ -340,25 +344,39 @@
 
 
 ---
-### 越南外交部长黎怀忠高度评价联合国驻越协调员为推动越南与联合国关系所作努力
+### 宣光省迎来投资热潮 为山区劳动者拓展就业机会
 
-*2026-12-21 22:15｜Nhan Dan Online*
+*2026-12-21 22:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS40K9zG68HkVQNiqrMfgrt3kFD0ZiqvIW1CfYLXJLIHw%2Fpx0a1634.jpg.webp&q=75"></div>
+2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。
 
-据越通社报道，12月21日，越南外交部长黎怀忠在河内会见了前来辞行拜会的联合国驻越协调员宝琳·塔梅西斯（Pauline Tamesis）。
+12月18日，丽美（Limei）越南玩具有限责任公司在渭川乡平黄工业区动工建设儿童玩具生产厂，投资总额逾2610亿越盾，主要向美国、日本、中国香港和欧盟（EU）等市场出口。
 
-会见中，黎怀忠部长祝贺宝琳·塔梅西斯女士圆满完成在越任期，并高度评价她在4年多来协调联合国各机构在越活动、推动联合国与越南各部委合作方面作出的积极贡献。
+该工厂投产初期预计招聘约1000名员工；运营三年后，将用工规模扩大至约3000人，为当地民众寻找就业机会、逐步接触工业化生产环境、提升技能水平和增加收入创造了良好机遇。
 
-黎怀忠部长强调，越南珍视联合国在战后国家重建以及革新、经济社会发展和融入国际社会进程中给予的宝贵陪伴与支持。越南一贯重视联合国在维护世界和平与安全、促进全球合作与发展等目标中的作用。越南与联合国关系已迈入新的发展阶段，越南将继续作为联合国事务中积极且负责任的成员，愿为应对全球性挑战的共同努力作出贡献。
+据宣光省各工业区和经济区管理委员会汇总数据，截至目前，全省各工业区和经济区共有96个有效投资项目，注册资金总额约12.29万亿越盾，其中包括5个外商直接投资（FDI）项目和91个国内投资项目。目前，各企业共为3114名劳动者创造就业机会。2026年，各工业区和经济区工业产值预计达6.47万亿越盾。
 
-黎怀忠部长建议联合国继续通过政策咨询、知识与经验分享以及资源对接等方式，支持越南国家发展事业，特别是在优先领域。
+2026年内，宣光省已批准汝溪—队艮工业区（一区、二区）及三多工业区的3个基础设施建设与经营投资项目，规划总面积约264.15公顷，注册资金总额逾3.21万亿越盾，为吸引二级投资者、逐步形成新的生产中心和扩大省内劳动力市场创造了有利条件。
 
-宝琳·塔梅西斯女士感谢越南政府及各机构，特别是外交部在她任内给予的支持与密切配合，欢迎越南在多边机制中发挥日益主动、积极的作用，并在打击网络犯罪、人工智能治理、数字化转型等新兴议题上率先垂范。她强调联合国与越南之间的特殊伙伴关系，并表示联合国驻越各机构将继续与越南同行，提供政策咨询、动员各种资源，并同其他伙伴一道支持与配合越南实现两个百年目标。
+当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
 
-值2027年越南加入联合国50周年之际，黎怀忠部长建议联合国驻越协调员办公室及各驻越机构与越南外交部配合，筹备富有意义的纪念活动，同时明确提升下一阶段双方合作质量与实效的方向，切实助力越南落实优先事项。（完）
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q/potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
 
-標籤：越南外交部长黎怀忠、联合国驻越协调员、越南与联合国关系、融入国际社会、'越南外交部长黎怀忠、融入国际社会'
+位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。（图片来源：越通社）
+
+为让山区民众真正成为工厂、企业的主力军，关键在于人力资源素质必须跟上生产需求。
+
+2026年，宣光省受过培训的劳动者比例预计达67.9%，超过67.6%的既定计划目标；其中，拥有学历和职业证书的劳动者比例达24.6%。
+
+为满足企业用工需求，职业培训工作需要从项目动工建设之初就同步启动。各职业教育机构可根据不同企业的招聘计划，量身定制与具体岗位相匹配的培训课程，注重实践操作、技能训练和工业化作风培养。这一做法有助于提升职业培训实效性，逐步缓解劳动力供需失衡问题，同时为当地民众获得收入稳定的就业岗位创造条件。
+
+与此同时，各乡、坊政府须主动摸排适龄劳动力资源，重点关注少数民族青年、贫困户和相对贫困户劳动力，以及有意返乡就业人员。招聘行业、薪资水平、福利待遇和工作条件等信息须及时传递至村寨。各类招聘会和职业指导活动也需符合山区特点，帮助民众获取官方信息，选择适合自身能力与家庭情况的工作。
+
+宣光省人民委员会常务副主席阮孟俊表示，当地正集中完善规划、筹备洁净用地，着力破解影响项目实施进度的困难和瓶颈；提升招商引资质量和效率，优先吸引能够为经济作出实质性贡献的项目。同时，注重在投资及生产经营全过程中陪伴和支持企业，充分发挥投资资源效能，培育增长动力，进一步拓展民众就业渠道。
+
+凭借日益完善的交通网络优势，土地储备的不断扩大，各工业区、工业集群基础设施的投资不断提升，宣光省正迎来承接新一轮投资浪潮的宝贵机遇。与各大经济、工业中心日趋便捷的互联互通，将有效降低物流成本、提升企业竞争力，推动生产链和供应链的形成，并进一步拓宽劳动力市场，从而为推动经济结构与劳动力结构向工业和服务业转型注入新动力。（完）
+
+標籤：宣光省、迎来投资热潮、山区劳动者、少数民族、'宣光省、少数民族'
 
 
 ---
@@ -1370,13 +1388,15 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:31｜Nhan Dan Online*
 
+值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTdo2u1HVDCeYPdeSUkvjjY4_IXaROHH8-BycPEuqZWkg%2Fgiiaohoi.jpg.webp&q=75"></div>
 
-2026年12月21日星期一 20:31
+2026年11月02日星期一 09:04
 
-越共中央总书记、国家主席苏林会见越南佛教协会代表团【组图】
+磨砺坚强意志，提升应对海上各种局面的能力，主动过捍卫祖国【组图】
 
-值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
+10月31日下午，2026年越南海警“优秀舰船”及舰上训练竞赛圆满落幕。此次竞赛历时16天，在安江、胡志明市、岘港和海防四个地区分别举行。这场竞赛既是一次技能展示，也是对越南海警舰艇编队实力的一次检阅。
 
 標籤：越共中央总书记、国家主席苏林、越南佛教教会代表团、'越共中央总书记、越南佛教教会代表团'
 

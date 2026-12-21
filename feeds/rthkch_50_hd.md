@@ -1,3 +1,21 @@
+### 今早新界氣溫普遍降至12度以下　天文台料明日及平安夜天氣和暖
+
+*2026-12-22 06:55*
+
+added by RTHK
+
+今早新界氣溫普遍降至12度以下 天文台料明日及平安夜天氣和暖
+
+2026-12-22 HKT 06:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882403_1_20261222070633.jpg&q=75"></div>
+
+今早新界氣溫普遍下降至12度以下。（天文台網頁截圖）
+
+寒冷天氣警告繼續生效。 今早新界氣溫普遍下降至12度以下。天文台預測今日日間短暫時間有陽光，最高氣溫約19度。 明日及平安夜天氣和暖，部分時間有陽光。聖誕節北風增強，氣溫逐漸下降，週末期間早晚寒冷，最低氣溫在11度左右。 編輯：羅宇光
+
+
+---
 ### 布蘭特期油迫近91美元　創約兩星期新高
 
 *2026-12-22 06:31*
@@ -6,7 +24,7 @@ added by RTHK
 
 2026-12-22 HKT 06:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882401_1_20261222062612.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882401_1_20261222062612.jpg&q=75"></div>
 
 布蘭特期油2月合約最多升約1.1%，迫近每桶91美元，創約兩星期新高。（法新社資料圖片）
 
@@ -24,7 +42,7 @@ added by RTHK
 
 2026-12-22 HKT 06:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882400_1_20261222062214.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882400_1_20261222062214.jpg&q=75"></div>
 
 設於中環海濱的友邦嘉年華場地。（友邦嘉年華網站截圖）
 
@@ -40,7 +58,7 @@ added by RTHK
 
 2026-12-22 HKT 06:16
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882398_1_20261222060556.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882398_1_20261222060556.jpg&q=75"></div>
 
 現貨金一度跌至每盎司3612美元以下，跌逾1.2%，創近3星期新低。（法新社資料圖片）
 
@@ -58,7 +76,7 @@ added by RTHK
 
 2026-12-22 HKT 06:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882397_1_20261222060020.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882397_1_20261222060020.jpg&q=75"></div>
 
 港股ADR個別發展，阿里巴巴、京東集團ADR比昨日港股收市價跌近2%。（港台圖片）
 
@@ -74,7 +92,7 @@ added by RTHK
 
 2026-12-22 HKT 06:13
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882395_1_20261222055440.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882395_1_20261222055440.jpg&q=75"></div>
 
 歐洲股市造好，德國DAX指數收報25786點，升幅約1.3%，創約兩星期新高。（法新社資料圖片）
 
@@ -92,7 +110,7 @@ added by RTHK
 
 2026-12-22 HKT 05:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882394_1_20261222054740.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882394_1_20261222054740.jpg&q=75"></div>
 
 美股連升4日，納斯達克指數重上25000點並企穩收市，是逾5星期以來首次。（法新社資料圖片）
 
@@ -110,7 +128,7 @@ OpenAI發現AI代理有預期以外行為 叫停實驗檢視控制措施
 
 2026-12-22 HKT 04:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882393_1_20261222041646.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882393_1_20261222041646.jpg&q=75"></div>
 
 OpenAI說正檢視導致今次事件的各項因素。（路透社資料圖片）
 
@@ -128,7 +146,7 @@ added by RTHK
 
 2026-12-22 HKT 02:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882392_1_20261222025732.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882392_1_20261222025732.jpg&q=75"></div>
 
 機場在星期日一度關閉全部三條跑道，取消大量航班。（路透社）
 
@@ -146,7 +164,7 @@ added by RTHK
 
 2026-12-22 HKT 02:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882390_1_20261222025531.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882390_1_20261222025531.jpg&q=75"></div>
 
 貝安德說已向王室保證，有關政府人士的說話不代表他本人觀點。（路透社資料圖片）
 
@@ -164,7 +182,7 @@ added by RTHK
 
 2026-12-22 HKT 01:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882388_1_20261222015755.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882388_1_20261222015755.jpg&q=75"></div>
 
 當年的貝魯特港口倉庫大爆炸，導致200多人死亡。（法新社資料圖片）
 
@@ -182,7 +200,7 @@ added by RTHK
 
 2026-12-22 HKT 01:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882386_1_20261222015312.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882386_1_20261222015312.jpg&q=75"></div>
 
 艾森科特說以色列與埃及在多面具有共同利益。（路透社資料圖片）
 
@@ -200,7 +218,7 @@ added by RTHK
 
 2026-12-22 HKT 00:58
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882385_1_20261222014926.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"></div>
 
 納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
 
@@ -218,7 +236,7 @@ added by RTHK
 
 2026-12-22 HKT 00:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882384_1_20261222014635.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"></div>
 
 巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
 
@@ -236,7 +254,7 @@ added by RTHK
 
 2026-12-22 HKT 00:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882383_1_20261222014340.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882383_1_20261222014340.jpg&q=75"></div>
 
 安華公布新內閣成員任命安排。（路透社資料圖片）
 
@@ -254,7 +272,7 @@ added by RTHK
 
 2026-12-22 HKT 00:42
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882382_1_20261222014142.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882382_1_20261222014142.jpg&q=75"></div>
 
 王毅說要以「中國-中亞精神」為引領，攜手開創中國-中亞命運共同體更加美好的明天。（路透社資料圖片）
 
@@ -272,7 +290,7 @@ added by RTHK
 
 2026-12-21 HKT 23:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882381_1_20261221234649.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882381_1_20261221234649.jpg&q=75"></div>
 
 院方說有關病房已進行徹底清潔消毒。（港台圖片）
 
@@ -290,7 +308,7 @@ added by RTHK
 
 2026-12-21 HKT 23:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882379_1_20261221234541.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882379_1_20261221234541.jpg&q=75"></div>
 
 警方將案暫列在公眾地方作出擾亂秩序的行為。（港台圖片）
 
@@ -306,7 +324,7 @@ added by RTHK
 
 2026-12-21 HKT 22:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882377_1_20261221224831.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
 
 紐約股市開市後靠穩。 道瓊斯指數較早時報49719點，升144點，升幅0.29%。 納斯達克指數報25006點，升118點，升幅0.48%。 標準普爾500指數報7334點，升33點，升幅0.46%。 編輯：宋家樑
 
@@ -322,7 +340,7 @@ added by RTHK
 
 2026-12-21 HKT 22:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882376_1_20261221224146.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"></div>
 
 陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
 
@@ -819,21 +837,3 @@ added by RTHK
 長實逾32億元投得沙田石門住宅地。（地政總署圖片）
 
 地政總署公布，上星期五截標的沙田石門大涌橋路住宅地，由長實以32.08億元投得，每平方呎樓面地價約5997元，符合市場預期。 長實物業投資及估價部首席經理陳文偉回應時表示，香港任何項目只要有合理回報，集團將會繼續在本地投資。 市場估值分歧，預計介乎約24.1億元至42.8億元，相當於每平方呎樓面地價4500至8000元。 項目上周合共收到7份標書。 編輯：宋家樑
-
-
----
-### 外交部：日防衛費連續14年增長　國際社會應高度警惕
-
-*2026-12-21 17:11*
-
-added by RTHK
-
-外交部：日防衛費連續14年增長 國際社會應高度警惕
-
-2026-12-21 HKT 17:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882341_1_20261221171146.jpg&q=75"></div>
-
-郭嘉昆說，日本不斷強化進攻性軍事力量，嚴重背離日方承諾的「專守防衛」原則。（外交部）
-
-在北京，外交部發言人郭嘉昆說，日本防衛費已經連續14年增長，日本政府修訂「安保三文件」，進一步將防衛費增幅提至戰後最高水平。 他說，日本不斷強化進攻性軍事力量，嚴重背離日方承諾的「專守防衛」原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序，威脅地區和平穩定。中方注意到此舉已經引發日本國內的廣泛擔憂和周邊鄰國的強烈警惕。日本現政權在強軍擴武的道路上越走越遠，究竟要把國家引向何方，值得日本各界深思。國際社會更應高度警惕，共同遏制日本再軍事化。 編輯：方潤南

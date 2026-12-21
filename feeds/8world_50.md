@@ -1,3 +1,51 @@
+### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
+
+*2026-12-22 07:05｜8world*
+
+摘要：格陵兰自治政府总理尼尔森透露，曾担心自己会像马杜罗一样被美军抓走。
+
+今年1月，美军突袭加拉加斯并抓走马杜罗后，格陵兰因特朗普多次表明有意取得控制权而高度警觉。
+
+尼尔森和格陵兰外交部长埃格德当时讨论防范措施和应急预案，确保自治政府能继续运作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
+
+標籤：Greenland、格陵兰
+
+
+---
+### 暴风雪袭美国西北部 西雅图机场一度瘫痪逾50万户停电
+
+*2026-12-22 06:56｜8world*
+
+摘要：北美洲西北部沿岸暴雨大雪，西雅图国际机场一度瘫痪，当地逾50万户停电。
+
+20日开始的风暴比预期猛烈，造成车辆失控、树倒和道路受阻；暂无伤亡报告。
+
+西雅图机场三条跑道曾因积雪结冰全关，多趟航班取消，21日早上仍有大批旅客滞留。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
+
+美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
+
+北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
+
+標籤：Seattle、西雅图、大雪、heavy snow
+
+
+---
 ### 美国国会通过出口管制法案 进一步限制中国获取先进晶片
 
 *2026-12-22 06:49｜8world*
@@ -14,7 +62,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -40,7 +88,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
@@ -58,7 +106,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
 
@@ -76,7 +124,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
 
 切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 
@@ -414,32 +462,6 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 
 ---
-### 香港今早录9.5摄氏度入冬最低 料明日市区降至7摄氏度
-
-*2026-12-21 22:50｜8world*
-
-摘要：强烈冬季季候风影响香港，天文台今早录得9.5摄氏度，创入冬以来最低。
-
-市区明天气温预计降至7摄氏度，寒冷天气预警持续；大帽山清晨一度跌至零下0.6摄氏度。
-
-医生提醒患慢性病年长者注意保暖；未来几天早晨气温略回升，周末再转冷。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-受强烈冬季季候风影响，香港近来气温明显降低。天文台今早录得9.5摄氏的最低气温，是入冬以来最低记录。当局预计市区一带明天的气温将降到7摄氏度。寒冷天气预警将持续。
-
-强烈冬季季候风造成香港许多地区近日刮冷风。当地最高峰大帽山除了刮强风，空气中还夹杂着雨水和雾气，气温清晨一度跌到零下0.6摄氏度。当地有民众觉得天气很冷，但也有人觉得还好。
-
-也有人不畏寒风，在红磡大环山公园附近海域晨泳。尽管气温在天亮后略微回升，但仍可见外出民众穿上羽绒服，戴上手套和毛线帽御寒。一些市民表示打算通过热食来取暖。
-
-当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
-
-標籤：气温、香港天文台、寒冷天气
-
-
----
 ### 商场室内垃圾桶装太阳能板引热议 管理层：属室内外两用设计
 
 *2026-12-21 22:10｜8world*
@@ -454,19 +476,19 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fdesign_untitled_31.png%3Fitok%3DlXPix3GM&q=75"></div>
 
 淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
 
 有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsmart_bin_at_outdoor_area_of_century_square.jpg%3Fitok%3Du0DIiv09&q=75"></div>
 
 在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
 
 管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsensor_at_ceiling_to_track_restroom_visitor_numbers.jpg%3Fitok%3DUjuipV_G&q=75"></div>
 
 商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
 
@@ -528,7 +550,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
 
 全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 
@@ -568,7 +590,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"></div>
 
 总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 
@@ -610,7 +632,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -780,7 +802,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -806,8 +828,6 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
 
@@ -826,7 +846,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"></div>
 
 巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 
@@ -858,7 +878,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
 
 马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
@@ -920,7 +940,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
 涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
@@ -934,19 +954,19 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
 
 马国SPM试卷外泄案 涉案教师面控后放声痛哭
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
 
 马国SPM试卷外泄案 三教师不认罪不获保释
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
 
 標籤：考卷、外泄、SPM、保释
 
@@ -966,7 +986,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -1022,7 +1042,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
 
 马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
@@ -1058,7 +1078,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -1104,7 +1124,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -1116,7 +1136,7 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -1136,7 +1156,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -1150,6 +1170,14 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
+
+【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
@@ -1157,10 +1185,6 @@ BN Withdraws Support For Unity Government
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3Do9W9cN6_&q=75"></div><p align="center"><em>砂盟尊重国阵决定 支持安华续掌政至届满</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -1210,7 +1234,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1468,97 +1492,29 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 
 ---
-### 韩国收紧大学招生规定 更严格审查校园暴力记录
+### 香港今早录9.5摄氏度入冬最低 料明日市区降至7摄氏度
 
-*2026-12-21 16:16｜8world*
+*2026-12-21 22:50｜8world*
 
-摘要：韩国将更严格把校园暴力记录纳入大学招生审查，防止施暴者利用制度漏洞逃避责任。
+摘要：强烈冬季季候风影响香港，天文台今早录得9.5摄氏度，创入冬以来最低。
 
-各大学2月下旬将复查已录取学生在校记录；高中校长须在2月第三周前提交截止日后新增纪律处分资料。
+市区明天气温预计降至7摄氏度，寒冷天气预警持续；大帽山清晨一度跌至零下0.6摄氏度。
 
-教育部拟赋予大学法律依据，必要时可重新审议录取决定，甚至撤销涉校园暴力学生入学资格。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_231318.png%3Fitok%3DZLuGwMid&q=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
-
-韩国将加强措施，把校园暴力记录更严格地纳入大学招生考量，防止施暴者利用制度漏洞逃避责任。
-
-《韩联社》报道，韩国教育部宣布新措施，各所大学将在2月下旬再次审查已获录取学生的在校记录，确认是否有新增的校园暴力记录。
-
-目前，大学在提前招生和常规招生时，分别只审查截至8月31日和11月30日的学生在校记录。
-
-根据新措施，高中校长必须在2月第三个星期之前，提交学生在上述截止日期后受到纪律处分的最新资料。大学将在2月下旬再次审查相关记录。
-
-教育部也计划制定相关法律依据，允许大学在必要时通过内部审议程序，撤销学生的入学资格。
-
-新措施也将堵住法律申诉程序的漏洞。过去，施暴者可通过申请暂缓执行处分，暂时从在校记录中移除校园暴力记录，避开大学的审查。
-
-根据新规定，即使学生已入学，只要法院裁定学生涉及校园暴力，大学仍可重新审议录取决定，甚至撤销学生的入学资格
-
-標籤：校园暴力、招生、大学、disciplinary
-
-
----
-### 韩国：韩美从未讨论撤走或削减驻韩美军兵力事宜
-
-*2026-12-21 15:52｜8world*
-
-韩国表示，韩美两国国防部门从未讨论撤走或削减驻韩美军的问题。《韩联社》报道，韩国国防部发言人说，无论是上星期举行的韩美防长会谈，还是期间举行的会议，双方都未讨论过相关问题。发言人指出，长期以来，驻韩美军和韩军保持坚固的联合防卫态势，有效遏制朝鲜的侵略和挑衅，为朝鲜半岛及区域和平与稳定作出贡献。韩国国防部将同美方保持紧密合作，促使韩美同盟朝着这一方向发展。较早前，美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
-
-摘要：韩国国防部表示，韩美防务部门从未讨论撤走或削减驻韩美军。
-
-韩国称，上周韩美防长会谈及相关会议均未涉及这一议题。
-
-此前特朗普警告，若美韩无法就美国对韩贸易逆差达成协议，美国将从韩国撤军。
+医生提醒患慢性病年长者注意保暖；未来几天早晨气温略回升，周末再转冷。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F10%2F05%2Fistock-1138800929.jpg%3Fitok%3DblsifYoa&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+受强烈冬季季候风影响，香港近来气温明显降低。天文台今早录得9.5摄氏的最低气温，是入冬以来最低记录。当局预计市区一带明天的气温将降到7摄氏度。寒冷天气预警将持续。
 
-韩国表示，韩美两国国防部门从未讨论撤走或削减驻韩美军的问题。
+强烈冬季季候风造成香港许多地区近日刮冷风。当地最高峰大帽山除了刮强风，空气中还夹杂着雨水和雾气，气温清晨一度跌到零下0.6摄氏度。当地有民众觉得天气很冷，但也有人觉得还好。
 
-《韩联社》报道，韩国国防部发言人说，无论是上星期举行的韩美防长会谈，还是期间举行的会议，双方都未讨论过相关问题。
+也有人不畏寒风，在红磡大环山公园附近海域晨泳。尽管气温在天亮后略微回升，但仍可见外出民众穿上羽绒服，戴上手套和毛线帽御寒。一些市民表示打算通过热食来取暖。
 
-发言人指出，长期以来，驻韩美军和韩军保持坚固的联合防卫态势，有效遏制朝鲜的侵略和挑衅，为朝鲜半岛及区域和平与稳定作出贡献。韩国国防部将同美方保持紧密合作，促使韩美同盟朝着这一方向发展。
+当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
-，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
-
-標籤：美军、削减、韩军
-
-
----
-### 方迪柔西班牙遇害案 检方要求判处嫌犯最长23年监禁
-
-*2026-12-21 15:01｜8world*
-
-摘要：西班牙检方要求判处涉嫌谋杀本地建筑师方迪柔的新加坡籍男子王章毅最长23年监禁。
-
-检方指王章毅蓄意把方迪柔带到偏僻地点并残忍袭击；家属律师认为他可能为钱财干案。
-
-王章毅是唯一嫌犯，承认载死者到案发地点但否认杀人；案件将由陪审团审理。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2Fmitchell.jpg%3Fitok%3D07fPkdPl&q=75"></div>
-
-嫌犯Mitchell Ong；死者方迪柔。（图：Instagram/strongestasian, Facebook/Fang Dirou）
-
-本地女建筑师方迪柔在西班牙遇害，当地检方要求判处涉嫌谋杀她的新加坡籍男子王章毅最长23年监禁，并要求他赔偿死者家属超过15万新元。 西班牙媒体《La Verdad》今天（21日）报道，45岁的王章毅（Mitchell Ong）目前仍被还押候审，案件将由陪审团审理。 检方也要求法庭下令王章毅赔偿方迪柔（Audrey Fang）的父亲7万8261欧元（约10万8900新元），以及她的弟弟2万9847欧元（约4万1500新元），另加利息。 此外，检方也建议在王章毅出狱后，继续对他实施监督。
-
-检方在初步结论文件中指出，王章毅涉嫌蓄意将方迪柔带到西班牙东南部穆尔西亚地区阿巴尼利亚（Abanilla）的一处偏僻地点，以防止她向他人求助。 检方指，王章毅涉嫌朝方迪柔的脸部挥拳多达六次，并在她身上刺了至少29刀。方迪柔似乎曾试图反抗，但未能阻止袭击。 检察官在书面陈词中形容犯案手法残忍，但没有详细说明王章毅涉嫌干案的动机。
-
-代表方迪柔家属的律师则认为，王章毅可能是为了钱财而干案。 据报道，家属律师认为，王章毅涉嫌为了在方迪柔死后获得她的一大笔公积金款项而杀害她。方迪柔的家人对此并不知情。 检方指出，两人此前关系似乎颇为亲密，但王章毅并未回应方迪柔的感情。两人虽然关系密切，却并非情侣，方迪柔身边的亲友也不知道两人之间的关系。
-
-方迪柔于2024年4月10日被发现陈尸在西班牙阿巴尼利亚一处货车停车区附近，身上有超过30处刀伤。初步验尸报告显示，她的死因与刀伤及头部创伤有关。 王章毅在案发六天后被捕，是此案唯一嫌犯。他曾承认载方迪柔到案发地点，但否认杀害她。 西班牙法院今年3月批准方迪柔家属的申请，将王章毅的审前羁押期延长两年。 调查法官当时认为，案件性质严重，加上王章毅获准保释后可能潜逃，因此有必要继续羁押他。 根据西班牙法律，谋杀罪一旦罪成，可判处15年至25年监禁。
-
-標籤：狮城女西班牙遇害、王章毅、Mitchell Ong、Audrey Fang、方迪柔、西班牙
+標籤：气温、香港天文台、寒冷天气
 
 
 ---
@@ -1901,3 +1857,37 @@ artificial intelligence
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
 
 標籤：加护病房、女童、formula milk、配方奶粉
+
+
+---
+### 哈尔滨濒死病猪遭非法屠宰销售 中国四部门约谈市政府负责人
+
+*2026-12-19 16:10｜8world*
+
+摘要：哈尔滨发生濒死病猪被非法屠宰销售事件，国务院食安办等4部门约谈市政府主要负责人，要求彻查并严惩。
+
+媒体揭露猪贩低价收购病猪、换假耳标后送正规屠宰企业；部分猪肉流入当地市场，并销往吉林、山东等地。
+
+哈尔滨已成立联合调查组，控制相关责任人、查封涉事场所；国务院食安办将跟进整改落实。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
+
+《凤凰网》报道，参与约谈的部门还包括公安部、农业农村部和国家市场监督管理总局。
+
+有关部门要求哈尔滨市政府切实履行监管责任，彻查事件的来龙去脉，及时回应公众关切，并依法严肃追究所有涉事人员的责任。
+
+当局也要求哈尔滨市政府深入调查问题根源，堵塞监管漏洞，确保肉类产品的质量和安全。
+
+国务院食品安全委员会办公室将联合相关部门，全程跟进哈尔滨市政府落实整改措施的情况。
+
+中国媒体《澎湃新闻》这个月11日揭露，哈尔滨有猪贩低价收购濒死病猪，为它们换上未经登记的假耳标，再送往当地两家正规屠宰企业宰杀。部分猪肉混入正常猪肉后流入当地市场，还有部分肉类产品销往吉林和山东等地。
+
+事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
+
+標籤：哈尔滨、非法屠宰、food safety、猪肉

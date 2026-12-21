@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T22:36:38+00:00</updated>
+  <updated>2026-12-21T22:57:57+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792</id>
+    <title>More than 330 older Victorians stranded in hospital</title>
+    <updated>2026-12-21T22:57:57+00:00</updated>
+    <author>
+      <name>Jean Bell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792"/>
+    <summary>Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.</summary>
+    <category term="Aged Care"/>
+    <category term="Doctors and Medical Professionals"/>
+    <category term="Health Policy"/>
+    <category term="Older People"/>
+    <published>2026-12-21T22:57:57+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954</id>
     <title>Christmas Day to bring humid, stormy weather to Top End, BOM says</title>
@@ -45,7 +62,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688</id>
-    <title>Breaking: UN recommends Catherine Pollard as interim secretary-general</title>
+    <title>UN recommends Catherine Pollard as interim secretary-general</title>
     <updated>2026-12-21T21:44:22+00:00</updated>
     <content type="html"><![CDATA[<p>The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.
 </p>]]></content>
@@ -361,20 +378,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="World Politics"/>
     <category term="Family and Relationships"/>
     <published>2026-12-21T18:54:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290</id>
-    <title>The hidden business of collecting and selling your personal data</title>
-    <updated>2026-12-21T18:51:02+00:00</updated>
-    <author>
-      <name>Hanan Dervisevic</name>
-    </author>
-    <content type="html"><![CDATA[<p>From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290"/>
-    <summary>From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?</summary>
-    <category term="Data Privacy"/>
-    <category term="Cyber Security"/>
-    <published>2026-12-21T18:51:02+00:00</published>
   </entry>
 </feed>

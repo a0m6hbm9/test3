@@ -178,27 +178,35 @@ Sementara itu, Arsenal terus mengungguli carta liga dengan 37 mata, lima mata di
 
 
 ---
-### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
+### Pendirian GPS berhubung politik Persekutuan diumum tidak lama lagi
 
-*2026-12-21 01:39｜Amirah Shawel*
+*2026-12-21 12:18｜Nur Suhaida Muliyono*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fairborneo-klia.jpg-e1784538065437.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=1200&ssl=1&quality=75"></div>
 
-KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
+KUCHING, 21 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg dijangka mengeluarkan kenyataan rasmi bagi pihak Gabungan Parti Sarawak (GPS) dalam masa terdekat berhubung perkembangan politik semasa di peringkat Persekutuan.
 
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, kenyataan itu penting bagi memastikan pendirian rasmi GPS disampaikan secara jelas dan menyeluruh, sekali gus mengelakkan sebarang kekeliruan.
 
-Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
+Menurutnya, beliau yakin Abang Johari akan memberikan penjelasan berhubung perkembangan politik semasa termasuk keputusan Barisan Nasional (BN) menarik balik sokongan terhadap kerajaan Persekutuan.
 
-“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
+“Saya yakin Premier Sarawak akan membuat kenyataan terbuka dalam masa terdekat bagi pihak keseluruhan GPS.
 
-AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
+“Lebih baik kita mempunyai satu pendirian rasmi daripada masing-masing mengeluarkan kenyataan berbeza sehingga menimbulkan kekeliruan,” katanya.
 
-Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
+Beliau berkata demikian ketika ditemui selepas pelancaran pakaian bertemakan Krismas dan Tahun Baharu pada maskot kucing putih di Kuching, hari ini.
 
-Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
+Mengulas kemungkinan perkembangan politik itu membawa kepada Pilihan Raya Umum (PRU) lebih awal, Dr Sim menjelaskan, Sarawak perlu sentiasa bersedia kerana wilayah ini turut terlibat dalam proses pilihan raya mengikut tempoh perundangan.
 
-Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
+Katanya, berdasarkan tempoh penggal semasa, PRU berkemungkinan diadakan sekitar tempoh yang sama tahun depan, justeru persediaan perlu dilakukan tanpa mengira sama ada pilihan raya berlangsung lebih awal atau mengikut jadual.
+
+“Sama ada kita suka atau tidak, menjelang tempoh ini tahun depan, kita mungkin berdepan PRU. Jadi, sama ada pilihan raya diadakan lebih awal atau lewat, kita tetap perlu membuat persediaan,” ujarnya.
+
+Dalam perkembangan berkaitan, Dr Sim berpandangan perubahan landskap politik di peringkat Persekutuan tidak semestinya memberi kesan segera terhadap usaha Sarawak mendapatkan autonomi kesihatan.
+
+Jelasnya, proses itu memerlukan masa serta komitmen berterusan kerajaan Persekutuan, sama ada pentadbiran semasa mahupun kerajaan yang bakal dibentuk pada masa hadapan, bagi memastikan pelaksanaannya dapat dipercepatkan.
+
+Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh direalisasikan dalam tempoh singkat menerusi keputusan seorang menteri atau Perdana Menteri sahaja.-TVS
 
 
 ---
@@ -329,6 +337,30 @@ Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh 
 与此同时，沈桂贤也感谢副首相兼能源及水务转型部长拿督阿玛法迪拉尤索夫积极争取拨款，推动这项防洪工程的落实。
 
 他强调，联邦政府与砂政府必须进一步加强合作，通过落实防洪基础设施建设，有效降低水灾风险，保障居民的生命及财产安全。
+
+
+---
+### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
+
+*2026-12-21 01:39｜Amirah Shawel*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/airborneo-klia.jpg-e1784538065437.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
+
+Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
+
+Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
+
+“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
+
+AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
+
+Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
+
+Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
+
+Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
 
 
 ---

@@ -72,11 +72,49 @@
 
 
 ---
+### APEC 2027：越南将成为连接亚太与世界的重要桥梁
+
+*2026-12-22 06:00*
+
+阿塞拜疆、俄罗斯、白俄罗斯和捷克驻越南大使在接受越南通讯社采访时，高度评价越南的国际地位和影响力，对越南成功举行2027年亚太经合组织（APEC）领导人会议周充满信心。他们认为，这不仅是亚太地区的重要经济盛会，也是越南深化国际合作、发挥连接亚太与世界桥梁作用的重要契机。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/screenshot-2026-11-19-at-122443-1586-7949.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027 APEC“越南年”标志。图自越南外交部</em></p>
+
+阿塞拜疆驻越南大使肖夫吉·梅赫季扎达（Shovgi Mehdizada）表示，越南是全球发展较快的国家之一，充分展现了其发展潜力、人力资源优势以及长期坚持既定发展路线取得的成效。他认为，2027年APEC领导人会议将为越南展示发展成就、国际声誉和大型国际活动组织能力提供重要平台。目前，富国岛各项会议配套工程正在加快建设。
+
+白俄罗斯驻越南大使巴拉维科夫·弗拉基米尔·弗拉基米罗维奇（Baravikou Uladzimir Uladzimiravich）认为，越南已成为地区增长与稳定的重要力量，这得益于其坚持奉行多边化、多样化的对外路线，持续推进改革，保持政治社会稳定以及人民勤劳务实的精神。
+
+他指出，2025年越南GDP增长8.02%，达到5140亿美元；2026年上半年增长8.18%，预计全年增速将达到10%。2025年，越南吸引外国直接投资（FDI）注册资金384.2亿美元，实际到位资金276.2亿美元。2026年7月，世界银行将越南列入中高收入国家行列。越南还提出力争在2026-2030年跻身全球30大经济体之列的目标。
+
+巴拉维科夫认为，越南承办APEC 2027，体现了国际社会对越南的信任及其协调区域和全球经济议程能力的认可。他相信，越南提出的倡议将有助于建设更加公平、开放和包容的世界经济。
+
+俄罗斯驻越南大使别兹杰特科·根纳季·斯捷潘诺维奇（Bezdetko Gennady Stepanovich）表示，俄罗斯高度评价越南推动多边经济合作、加强亚太区域合作所作出的贡献。越南积极参与APEC各领域活动，并不断提出倡议，推动解决经济社会发展面临的紧迫问题。
+
+他援引俄罗斯总统弗拉基米尔·普京近期在中国会见苏林总书记、国家主席时的讲话指出，俄罗斯对2006年河内和2017年岘港两次APEC领导人会议的成功举行记忆犹新，相信越南将圆满举办2027年APEC会议。
+
+别兹杰特科表示，越南担任APEC主席国，将有助于增强区域生产和物流供应链韧性，推动数字经济发展，拓展贸易和投资合作。俄罗斯支持越南提出的APEC优先事项，并愿提供全面支持。
+
+白俄罗斯和捷克驻越南大使认为，APEC 2027将为两国加强与亚太地区的联系、拓展经贸合作创造新的机遇。
+
+巴拉维科夫指出，成功举办APEC将进一步巩固越南连接不同地区和区域一体化机制的桥梁作用，包括欧亚经济联盟。对白俄罗斯而言，越南既是值得信赖的朋友，也是进入东南亚、东亚及整个亚太市场的重要门户。
+
+目前，两国正探讨拖拉机组装、农业机械和城市设备生产、乳制品加工厂建设等合作项目，并有望将相关产品销往东盟市场。双方还可在人工智能、半导体、数字经济和绿色转型等领域深化合作。
+
+捷克驻越南大使卢卡什·考茨基（Lukáš Kaucký）认为，承办APEC 2027将进一步提升越南作为贸易枢纽的地位，帮助欧洲企业对接亚太市场。越南拥有广泛的自由贸易协定网络，也是欧洲企业推动供应链多元化的重要选择。
+
+他指出，越南为APEC 2027确定的重点议题，包括提高生产率、推动数字化转型、发展人工智能和增强绿色韧性，与欧洲的技术标准和投资方向高度契合。捷克可成为越南商品进入中欧市场的重要门户，越南也可成为捷克企业拓展东南亚及其他APEC经济体市场的平台，双方合作优势互补。
+
+各国大使的积极评价，体现了国际社会对APEC 2027的关注与期待。对越南而言，这既是信任，也是责任。越南将借此进一步提升国际影响力，展现开放、进取、深度融入国际社会的国家形象，彰显其作为国际社会可靠伙伴的地位。
+
+標籤：亚太经合组织、APEC 2027、国际地位、国际影响力、对外路线、外国直接投资、区域合作、经济合作、生产和物流供应链、数字经济
+
+
+---
 ### 党中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
 *2026-12-21 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2-3994-4531.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林与中国全国政协主席王沪宁。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2-3994-4531.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林与中国全国政协主席王沪宁。图自越通社</em></p>
 
 据越通社报道，12月21日下午，越南党中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
 
@@ -106,7 +144,7 @@
 
 据越通社报道，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》（VEFTA）经过14年的谈判正式签署，标志着越南国际经济融入进程迈出新步伐，为越南与发达经济体开展贸易和投资合作开辟了新的空间。作为越南签署的第18项自由贸易协定，VEFTA为拓展市场、提升竞争力以及推动2027年进出口增长创造了更多机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg&q=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
 
 2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。该协定承诺范围全面，涵盖货物贸易、服务、投资、知识产权、政府采购和可持续发展等领域。
 
@@ -134,7 +172,7 @@
 
 据越通社报道，俄罗斯联邦科学院经济研究所高级专家、经济学博士阮国雄就越南完成与美国《互惠、公平和平衡贸易协定》（ART）谈判所产生的影响作出分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_21%2F1000044782-1900-4567.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_21/1000044782-1900-4567.jpg?w=800&ssl=1&quality=75"></div>
 
 越南与美国完成《互惠、公平和平衡贸易协定》（ART）谈判，并不仅仅是一项双边协议。这是一个重要信号，表明亚太地区经济秩序正在发生深刻重塑。
 
@@ -157,40 +195,6 @@
 因此，ART将有助于越南消除短期不确定性，维护与美国之间2000亿美元的贸易往来。从长远来看，越南经济乃至亚洲经济的韧性，取决于能否维持多边平衡。其中，深化与俄罗斯联邦及欧亚地区的经济联系，将发挥不可或缺的战略补充支柱作用。
 
 標籤：互惠、公平和平衡贸易协定、越美贸易、贸易顺差、关税、出口市场、价值链、原产地规则、供应链、纺织服装业
-
-
----
-### 苏林总书记、国家主席：在人民心中传播民兵自卫队“方星”战士形象
-
-*2026-12-21 19:27*
-
-据越通社报道，值越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，党中央军委、国防部在河内举行一等军功勋章授勋仪式暨民兵自卫队先进典型见面会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fquan-uy-9992-4336.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席、中央军委书记苏林会见中央军委领导。图自越通社</em></p>
-
-党中央总书记、国家主席、中央军委书记苏林出席仪式并发言。
-
-1935年3月28日，党的第一次全国代表大会作出关于“自卫队”的《决议》。经过90年建设、战斗和成长，民兵自卫队在质量、数量和编制装备方面全面发展，综合素质不断提高，满足新时期任务要求。
-
-仪式上，各先进典范分享了实践经验，牢牢掌握当地和居民情况，及时处理突发情况，保护居民区平安；在防灾减灾、搜救中走在前列；积极开展群众工作，支持优抚对象、困难户；严守纪律，将决胜竞赛运动传播到每个单位。
-
-苏林总书记、国家主席在仪式上对自卫民兵队的战绩给予充分肯定，并向他们颁发了一等军功勋章，表彰其在巩固全民国防防线、建设社会主义和保卫祖国中的突出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fquan-uy-1-4961-3270.jpg&q=75"></div><p align="center"><em>quan-uy-1.jpg</em></p>
-
-党中央总书记、国家主席、中央军委书记苏林与各位代表合影。图自越通社
-
-苏林总书记、国家主席强调，世界形势正快速、复杂、难以预测地变化。建设和保卫祖国、建设革命化、正规化、精锐化、现代化人民军队和强大、现代的全民国防防线与人民安全防线相结合，特别是新形势下牢固“民心防线”的任务，正对民兵自卫队提出越来越高要求。
-
-苏林总书记、国家主席建议民兵自卫队集中深入贯彻党关于军事、国防的主张路线，建设政治立场坚定、对祖国、党和国家及人民绝对忠诚的民兵自卫队，无愧于基层“祖国铁墙”。按照“强大、覆盖”方针集中建设民兵自卫队。
-
-苏林总书记、国家主席要求提高国防工作、国防和安全知识教育工作效率；重视干部培训，提升乡级军事党支部和民兵自卫队活动效果，满足新时期任务要求。
-
-苏林总书记、国家主席表示，今后国家快速、可持续发展事业非常需要全民族大团结力量，希望民兵自卫队伍继续修养、锻炼，成为基层各领域先锋战士；同全党、全民、全军成功建设和平、独立、富强、繁荣、文明、幸福的越南，牢牢保卫社会主义越南祖国。
-
-苏林总书记、国家主席建议中央军委、国防部、中央机关、各地方党委和政府继续关心，使民兵自卫队圆满完成各项任务作出更多贡献。
-
-標籤：越南、党中央总书记、国家主席、中央军委书记、苏林、民兵自卫队、越南人民军建军82周年、全民国防日37周年、国防部、党中央军委
 
 
 ---
@@ -444,6 +448,40 @@
 
 
 ---
+### 苏林总书记、国家主席：在人民心中传播民兵自卫队“方星”战士形象
+
+*2026-12-21 19:27*
+
+据越通社报道，值越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，党中央军委、国防部在河内举行一等军功勋章授勋仪式暨民兵自卫队先进典型见面会。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/quan-uy-9992-4336.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席、中央军委书记苏林会见中央军委领导。图自越通社</em></p>
+
+党中央总书记、国家主席、中央军委书记苏林出席仪式并发言。
+
+1935年3月28日，党的第一次全国代表大会作出关于“自卫队”的《决议》。经过90年建设、战斗和成长，民兵自卫队在质量、数量和编制装备方面全面发展，综合素质不断提高，满足新时期任务要求。
+
+仪式上，各先进典范分享了实践经验，牢牢掌握当地和居民情况，及时处理突发情况，保护居民区平安；在防灾减灾、搜救中走在前列；积极开展群众工作，支持优抚对象、困难户；严守纪律，将决胜竞赛运动传播到每个单位。
+
+苏林总书记、国家主席在仪式上对自卫民兵队的战绩给予充分肯定，并向他们颁发了一等军功勋章，表彰其在巩固全民国防防线、建设社会主义和保卫祖国中的突出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/quan-uy-1-4961-3270.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>quan-uy-1.jpg</em></p>
+
+党中央总书记、国家主席、中央军委书记苏林与各位代表合影。图自越通社
+
+苏林总书记、国家主席强调，世界形势正快速、复杂、难以预测地变化。建设和保卫祖国、建设革命化、正规化、精锐化、现代化人民军队和强大、现代的全民国防防线与人民安全防线相结合，特别是新形势下牢固“民心防线”的任务，正对民兵自卫队提出越来越高要求。
+
+苏林总书记、国家主席建议民兵自卫队集中深入贯彻党关于军事、国防的主张路线，建设政治立场坚定、对祖国、党和国家及人民绝对忠诚的民兵自卫队，无愧于基层“祖国铁墙”。按照“强大、覆盖”方针集中建设民兵自卫队。
+
+苏林总书记、国家主席要求提高国防工作、国防和安全知识教育工作效率；重视干部培训，提升乡级军事党支部和民兵自卫队活动效果，满足新时期任务要求。
+
+苏林总书记、国家主席表示，今后国家快速、可持续发展事业非常需要全民族大团结力量，希望民兵自卫队伍继续修养、锻炼，成为基层各领域先锋战士；同全党、全民、全军成功建设和平、独立、富强、繁荣、文明、幸福的越南，牢牢保卫社会主义越南祖国。
+
+苏林总书记、国家主席建议中央军委、国防部、中央机关、各地方党委和政府继续关心，使民兵自卫队圆满完成各项任务作出更多贡献。
+
+標籤：越南、党中央总书记、国家主席、中央军委书记、苏林、民兵自卫队、越南人民军建军82周年、全民国防日37周年、国防部、党中央军委
+
+
+---
 ### 胡志明市领导探访并向模范个人祝贺圣诞
 
 *2026-12-21 14:39｜更新：2026-12-21 17:23*
@@ -454,23 +492,23 @@
 
 在圣若翰洗者大十字骑士黎德盛家中，文氏白雪同志亲切问候其健康状况及家庭生活，并介绍胡志明市2026年取得的部分突出成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fdc-van-thi-bach-tuyet-7557-5749.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪探访并向圣若翰洗者大十字骑士黎德盛致以节日祝福。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/dc-van-thi-bach-tuyet-7557-5749.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪探访并向圣若翰洗者大十字骑士黎德盛致以节日祝福。图：越勇</em></p>
 
 胡志明市市委副书记对圣若翰洗者大十字骑士黎德盛一直以来与各级越南祖国阵线委员会，其中包括胡志明市越南祖国阵线委员会保持密切联系、积极同行表示诚挚感谢；同时，对宗教活动以及当地民众生活相关问题提出许多意见和建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fdc-van-thi-bach-tuyet-1-2974-2183.jpg&q=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/dc-van-thi-bach-tuyet-1-2974-2183.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-1.jpg</em></p>
 
 胡志明市市委副书记文氏白雪与市领导代表团走访并向圣若翰洗者大十字骑士黎德盛致以节日祝福。图：越勇
 
 代表团还探访发艳教区主教伯多禄乔功松的母亲玛利亚杜氏草。期间，文氏白雪同志代表胡志明市领导向她及家人致以圣诞节和新年祝福，并通过玛利亚杜氏草大娘向伯多禄乔功松主教转达节日祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fdc-van-thi-bach-tuyet-2-7342-6984.jpg&q=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/dc-van-thi-bach-tuyet-2-7342-6984.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-2.jpg</em></p>
 
 胡志明市市委副书记文氏白雪探访并向伯多禄乔功松主教的母亲玛利亚杜氏草致以节日祝福。图：秋红
 
 胡志明市市委副书记对伯多禄乔功松主教为国家及胡志明市共同发展所作出的贡献表示敬意和感谢，尤其感谢他在增进宗教组织与地方政府之间团结、紧密联系方面发挥的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fdc-van-thi-bach-tuyet-3-8711-4806.jpg&q=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/dc-van-thi-bach-tuyet-3-8711-4806.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>dc-van-thi-bach-tuyet-3.jpg</em></p>
 
 胡志明市市委副书记文氏白雪与市领导代表团走访并向伯多禄乔功松主教的母亲玛利亚杜氏草致以节日祝福。图：秋红
 
@@ -488,7 +526,7 @@
 
 从12月21日上午至22日，广治省南面区域至岘港市、广义省至德乐省东面地区以及庆和省继续出现降雨、阵雨。降雨量普遍为10至30毫米，局部地区有大雨，超过60毫米。同时，上述区域北面天气转寒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fimg-4714-8830-9497-1953-870.jpeg&q=75"></div><p align="center"><em>从12月25日起，北部地区再迎来一轮大范围严寒、寒冷天气。资料图：福厚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/img-4714-8830-9497-1953-870.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>从12月25日起，北部地区再迎来一轮大范围严寒、寒冷天气。资料图：福厚</em></p>
 
 国家气象水文预报中心警示，12月25日至28日，北部地区可能再次出现大范围严寒天气。
 
@@ -516,7 +554,7 @@
 
 然而，由于进口增速高于出口，全年商品贸易平衡概算出现约70亿美元逆差。工商部指出，主要原因在于企业为扩大生产规模（尤其是电子产业领域）而大幅增加了原材料、零配件及机械设备的进口需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-cang-gemalink-mot-trong-cang-nuoc-sau-don-tau-tren-200000-tan-vao-lam-hang-anh-thanh-huy-2166-2870-4081-185.jpg&q=75"></div><p align="center"><em>胡志明市Gemalink港口——能够接靠20万吨以上大型货轮装卸作业的深水港之一。图：成辉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/anh-cang-gemalink-mot-trong-cang-nuoc-sau-don-tau-tren-200000-tan-vao-lam-hang-anh-thanh-huy-2166-2870-4081-185.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市Gemalink港口——能够接靠20万吨以上大型货轮装卸作业的深水港之一。图：成辉</em></p>
 
 从商品架构来看，加工制造业继续发挥主力军作用，出口额概算达5510亿美元，同比增长36.2%，占出口总额的88.3%。
 
@@ -524,7 +562,7 @@
 
 与科技类产品的强劲突破形成鲜明对比的是，传统产业增速较为温和，其中纺织成衣品仅增长1%，鞋类产品增长1.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-img-4035-5368-2446-3114-2601.jpeg&q=75"></div><p align="center"><em>1-img-4035-5368-2446.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/1-img-4035-5368-2446-3114-2601.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-img-4035-5368-2446.jpeg</em></p>
 
 ﻿2026年，工业生产指数概算增长逾13%。示意图：福厚
 
@@ -548,7 +586,7 @@
 
 从这些潜力和优势出发，国会主席陈青敏指出该省四大突出发展支柱，包括发展连接高原与海洋的物流链；发展可再生能源、风电、太阳能；发展“上山下海”独特旅游生态体系；发展与绿色经济相结合的高科技农业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-1-2826-9452.jpg&q=75"></div><p align="center"><em>国会主席陈青敏在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-1-2826-9452.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在会议上发表讲话。图自越通社</em></p>
 
 国会主席陈青敏建议林同省省委常务处研究、分析、深入评估这些潜力和优势，以制定今后5至10年发展战略，为两位数增长目标奠定坚实基础。
 
@@ -562,7 +600,7 @@
 
 同时，该省大力推进落实党中央政治局关于促进科技、创新和国家数字化转型取得突破性发展的第57号《决议》；彻底解决逾期文件、长期申诉案件；确保社会治安秩序；重视政治思想教育、锤炼道德品质；巩固、发扬整个党委和政治体系中的团结统一精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2-6875-1272.jpg&q=75"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2-6875-1272.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2.jpg</em></p>
 
 国会主席陈青敏走访林同省大勒市林园坊Dalat Hasfarm有限责任公司。图自越通社
 
@@ -580,59 +618,59 @@
 
 当天，郑氏宗祠第八届理事会成员、各位宗长及宗亲齐集宗祠，敬备祭品，举行庄严隆重的祭祖仪式，共同缅怀始祖郑桓公及历代先祖，感念祖先恩泽，祈愿郑氏子孙平安健康、家庭和睦、宗族兴旺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9292-5410-8451.jpeg&q=70"></div><p align="center"><em>郑氏宗祠理事会成员、宗亲及嘉宾合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9292-5410-8451.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>郑氏宗祠理事会成员、宗亲及嘉宾合影留念。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9295-9809-2049.jpeg&q=75"></div><p align="center"><em>Nguoi_hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9295-9809-2049.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Nguoi_hoa</em></p>
 
 宗亲齐聚宗祠，参加冬至祭祖仪式。
 
 祭祖仪式上，该宗祠理事长郑学才介绍郑桓公的历史渊源，让后代了解家族历史，铭记祖德，不忘根本。同时，理事长郑学才还勉励宗亲珍惜宗亲情谊，秉承团结互助、孝敬长辈、勤劳刻苦的优良家风，同心协力传承家族文化，共同推动宗族发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2F1ka91ptms-2vvmka-5526-9502.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/1ka91ptms-2vvmka-5526-9502.jpeg?w=800&ssl=1&quality=75"></div>
 
 郑氏宗祠理事长郑学才在祭祖仪式上致辞。
 
 同日，为弘扬尊老敬老的传统美德，该宗祠向35位高龄宗亲赠送敬老礼物。其中，80岁以上长者11位，每位获赠120万元利是及金牌（金牌由副理事长郑永铨赠送 ）；70岁以上长者24位，每位获赠80万元利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9300-2108-2588.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9300-2108-2588.jpeg?w=800&ssl=1&quality=75"></div>
 
 郑氏宗祠向80岁以上的高龄宗长赠送敬老礼物，祝愿长者福寿安康。
 
 敬老环节中，郑氏宗祠常值副理事长郑学信向诸位长者致以诚挚祝福，祝愿大家福寿康宁、身体健康、阖家平安。对于因身体欠佳未能到场的宗长，理事会将安排登门探望，送上新春问候。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9302-308-5427.jpeg&q=75"></div><p align="center"><em>Nguoi-hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9302-308-5427.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Nguoi-hoa</em></p>
 
 郑氏宗祠向高龄宗亲赠送敬老礼物，表达关怀与祝福。
 
 活动最后，理事会成员、宗亲及贵宾合影留念，随后移步大喜酒楼聚餐联欢，共叙宗谊，现场气氛温馨融洽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9299-2427-773.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9299-2427-773.jpeg?w=800&ssl=1&quality=75"></div>
 
 郑氏宗祠理事长郑学才向宗老赠送敬老礼物，表达诚挚祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9301-4906-3591.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9301-4906-3591.jpeg?w=800&ssl=1&quality=75"></div>
 
 宗祠常值副理事长郑家福向宗长赠送贺岁利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9298-6260-9633.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9298-6260-9633.jpeg?w=800&ssl=1&quality=75"></div>
 
 郑氏宗祠常值副理事长郑学信向宗长派发贺岁利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9270-4428-8367.jpeg&q=75"></div><p align="center"><em>IMG_9270.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9270-4428-8367.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_9270.jpeg</em></p>
 
 郑氏宗祠常值副理事兼财政郑伟光向宗长派发敬老礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9305-4500-9719.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9305-4500-9719.jpeg?w=800&ssl=1&quality=75"></div>
 
 郑氏宗祠副理事长郑永铨向宗长赠送金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9306-2491-1973.jpeg&q=75"></div><p align="center"><em>IMG_9306.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9306-2491-1973.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>IMG_9306.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9307-5550-5814.jpeg&q=75"></div><p align="center"><em>IMG_9307.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9307-5550-5814.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_9307.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9308-955-1135.jpeg&q=75"></div><p align="center"><em>IMG_9308.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9308-955-1135.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_9308.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9309-5479-614.jpeg&q=75"></div><p align="center"><em>IMG_9309.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9309-5479-614.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_9309.jpeg</em></p>
 
 標籤：郑氏宗祠、荥阳堂、冬至祭祖、敬老赠礼、郑桓公、郑氏宗亲、郑学才、郑学信、郑永铨、胡志明市
 
@@ -648,19 +686,19 @@
 
 来自大勒地区5所学校的1000名学生参加活动，装饰着鲜花的自行车连成长龙，环绕春香湖巡游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5675-5525-5403.jpg.webp&q=75"></div><p align="center"><em>林同省委常务副书记邓鸿仕和林同省人委会副主席丁文俊一同骑车环绕春香湖。图：段坚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5675-5525-5403.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>林同省委常务副书记邓鸿仕和林同省人委会副主席丁文俊一同骑车环绕春香湖。图：段坚</em></p>
 
 活动结束后，所有自行车将赠送给林同省家境困难的学生，鼓励他们努力学习、不断进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5719-5556-2693.jpg.webp&q=75"></div><p align="center"><em>自行车队伍环绕春香湖行进。图：段坚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5719-5556-2693.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>自行车队伍环绕春香湖行进。图：段坚</em></p>
 
 林同省人委会副主席丁文俊表示：“自行车巡游活动是一大亮点，意义深远。每一名学生都是传播林同人民文明、好客之美的使者，传递保护环境、绿色交通的理念；同时也体现了社会各界的关爱与分享，为年轻一代的学习和成长之路增添动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5704-8697-1027.jpg.webp&q=75"></div><p align="center"><em>身穿长衫的大勒女学生骑车参加巡游。图：段坚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5704-8697-1027.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿长衫的大勒女学生骑车参加巡游。图：段坚</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5659-945-8600.jpg.webp&q=75"></div><p align="center"><em>游客与鲜花自行车合影。图：段坚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5659-945-8600.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>游客与鲜花自行车合影。图：段坚</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5668-9935-7799.jpg.webp&q=75"></div><p align="center"><em>越南纪录组织向林同省人委会颁发“越南参加巡游的鲜花自行车队伍数量最多”纪录认证。图：段坚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5668-9935-7799.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>越南纪录组织向林同省人委会颁发“越南参加巡游的鲜花自行车队伍数量最多”纪录认证。图：段坚</em></p>
 
 標籤：鲜花自行车、春香湖、大勒、2026年第十一届大勒花卉节、越南纪录组织、西贡解放日报
 
@@ -672,7 +710,7 @@
 
 据越通社报道，根据广宁市人民议会新通过的决议，国内外游客每年11月23日和24日可免费游览下龙湾、拜子龙湾以及广宁部分旅游景点和博物馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251-6282-4991.jpg&q=75"></div><p align="center"><em>世界自然遗产——下龙湾汇聚越南自然奇观的瑰丽之地。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251-6282-4991.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>世界自然遗产——下龙湾汇聚越南自然奇观的瑰丽之地。图自越通社</em></p>
 
 该政策在《关于广宁市文化、体育与旅游领域收费标准、征收、缴纳、管理和使用制度的2026年第12号《决议》中作出规定。该决议于2026年12月8日通过，自2026年12月18日起正式生效。
 
@@ -694,13 +732,13 @@
 
 12月21日下午，值2026年圣诞节及2027年元旦即将来临之际，由党中央委员、胡志明市市委副书记、市人民议会主席武文明率领的胡志明市市委、市人民议会、市人委会、市越南祖国阵线委员会代表团已前往越南南方基督教会走访慰问并致以节日祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chu-tich-hdnd-tphcm-vo-van-minh-lam-truong-doan-tham-chuc-mung-hoi-thanh-tin-lanh-viet-nam-mien-nam-9078-1092.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明率团走访慰问越南南方基督教会。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/anh-chu-tich-hdnd-tphcm-vo-van-minh-lam-truong-doan-tham-chuc-mung-hoi-thanh-tin-lanh-viet-nam-mien-nam-9078-1092.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明率团走访慰问越南南方基督教会。图：越勇</em></p>
 
 在走访慰问期间，市人民议会主席武文明祝愿各位牧师及家属度过一个平安祥和的圣诞佳节，新年身体健康、幸福安康。他同时祝贺越南南方基督教会成功召开代表大会，并祝贺阮友平牧师荣任会长。
 
 谈及胡志明市的发展情况，武文明同志表示，2026年全市社经发展取得多项积极成果，其中经济增长实现两位数增长，财政预算收入突破1000万亿元；多个重点工程和投资项目集中推进落实。市人民议会主席指出，这些成绩凝聚着全市各阶层人民的共同努力，其中包括各宗教同胞和各民族同胞携手共建城市的积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-7799-6178.jpg&q=75"></div><p align="center"><em>1-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/1-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-7799-6178.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
 
 市人民议会主席武文明与越南南方基督教会会长阮友平牧师亲切交谈。图：越勇
 
@@ -708,7 +746,7 @@
 
 武文明同志强调，胡志明市领导班子希望继续与基督教会保持密切联系、携手同行，本着共同履行对城市发展责任的精神，随时倾听、分享并协助解决教会活动过程中出现的实际困难与问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F2-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-6159-8486.jpg&q=75"></div><p align="center"><em>2-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/2-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-6159-8486.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
 
 ﻿胡志明市人民议会主席武文明与越南南方基督教会会长阮友平牧师亲切交谈。图：越勇
 
@@ -724,7 +762,7 @@
 
 据越通社报道，12月21日，党中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Funtitled-3078-73.jpg&q=75"></div><p align="center"><em>政府副总理潘文江造访各宗教组织并致以圣诞节祝福</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/untitled-3078-73.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府副总理潘文江造访各宗教组织并致以圣诞节祝福</em></p>
 
 造访河内总教区总主教时，潘文江大将代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。
 
@@ -857,32 +895,6 @@
 凭借80多年建设与发展的光荣传统，黎明兴总理相信内务部门将继续团结一心、勇毅前行、锐意创新，出色完成各项任务，在2027年取得更多成就，为新发展阶段国家建设事业作出更加卓越的贡献。
 
 標籤：越南、政府总理、黎明兴、内务部、两级地方政府、分权、权力下放、干部、公务员、反腐败
-
-
----
-### 党中央总书记、国家主席苏林会见老挝人民革命党中央办公厅主任
-
-*2026-12-21 17:06*
-
-据越通社报道，12月21日，党中央总书记、国家主席苏林在河内会见了来访的老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕（Phet Phomphiphak）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-tong-bi-thu-chu-tich-nuoc-tiep-chanh-van-phong-trung-uong-dang-nhan-dan-cach-mang-lao-9236264-7668-4967.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林会见老挝人民革命党中央政治局委员、中央书记处书记、中央办公厅主任佩·蓬皮帕 图自越通社</em></p>
-
-苏林总书记、国家主席表示，此次访问正值两党、两国积极落实各自党代会决议和高层协议，进一步深化越老伟大友谊、特殊团结、全面合作和战略对接关系之际，具有重要意义。
-
-苏林总书记、国家主席祝贺老挝党、国家和人民近年来取得的重大成就，特别是老挝于2026年11月底正式退出最不发达国家行列。他相信，在老挝人民革命党的领导下，老挝人民将胜利落实老挝人民革命党第十二次全国代表大会决议，实现国家发展目标，不断提升老挝在地区和国际舞台上的地位与影响力。
-
-苏林总书记、国家主席强调，越南始终高度重视越老关系，愿与老挝分享落实越南共产党第十四次全国代表大会决议的经验，特别是在完善体制机制、创新领导方式、提高国家治理效能、推进整党建档工作、加强干部队伍建设以及推动数字化转型等方面的实践经验。
-
-佩·蓬皮帕转达老挝人民革命党中央总书记、国家主席通伦·西苏里对苏林及越南党和国家领导人的亲切问候和良好祝愿。他还介绍了老挝近期形势、老挝党中央办公厅的工作情况以及此次访越的主要活动，特别是两党中央办公厅会谈取得的成果。
-
-苏林总书记、国家主席高度评价两党中央办公厅会谈取得的积极成果，对双方近年来密切、高效的合作表示赞赏。他指出，两党中央办公厅切实履行战略参谋和服务保障职责，为各自党中央委员会、政治局和书记处开展工作提供了有力支持。两个部门还积极配合筹备和组织党代会后两党高层领导人的互访与接触，为增进政治互信、巩固越老特殊团结关系发挥了积极作用。
-
-苏林总书记、国家主席建议，进入新阶段，两党中央办公厅继续发扬团结协作的优良传统，保持代表团互访，进一步加强干部业务培训；密切配合，做好今后两党高层双边对外活动的组织工作；结合各自党的实际情况和国家发展需求，深化务实交流，特别是在为党中央委员会、政治局和书记处提供战略参谋等方面加强经验分享与合作，相互支持，共同落实好既定目标和任务，进一步深化两党、两国关系。
-
-佩·蓬皮帕表示，老挝人民革命党中央办公厅将继续与越南共产党中央办公厅密切合作，切实落实两党高层达成的各项协议，为维护和发展越老特殊关系，使这一关系世代相传、历久弥坚作出贡献。
-
-標籤：苏林、佩·蓬皮帕、通伦·西苏里、越老关系、越老特殊团结、越老全面合作、越老战略对接、越南共产党、老挝人民革命党、两党中央办公厅
 
 
 ---

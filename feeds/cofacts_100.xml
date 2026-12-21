@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T21:40:08.850000+00:00</updated>
+  <updated>2026-12-21T22:53:48.380000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2qfexrg1wp2es</id>
+    <title>https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr</title>
+    <updated>2026-12-21T22:53:48.380000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2qfexrg1wp2es"/>
+    <summary>https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr</summary>
+    <published>2026-12-21T22:53:48.380000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3holaflshz69y</id>
     <title>Apple 官方在此向您發出通知。</title>
@@ -2982,18 +2995,5 @@
     <link href="https://cofacts.tw/article/1l0m0w6068jhe"/>
     <summary>https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5</summary>
     <published>2026-12-20T13:00:23.089000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1u60caenqs0xc</id>
-    <title>https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc</title>
-    <updated>2026-12-20T12:54:52.518000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1u60caenqs0xc"/>
-    <summary>https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc</summary>
-    <published>2026-12-20T12:54:52.518000+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T22:52:24+00:00</updated>
+  <updated>2026-12-21T22:52:40+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -331,6 +331,16 @@
     <published>2026-12-21T21:47:23+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o</id>
+    <title>Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run</title>
+    <updated>2026-12-21T22:52:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o"/>
+    <summary>Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.</summary>
+    <published>2026-12-21T22:52:40+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo</id>
     <title>Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan</title>
     <updated>2026-12-21T14:14:15+00:00</updated>
@@ -349,16 +359,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
     <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
     <published>2026-12-21T12:00:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo</id>
-    <title>England assistant Barry on Ipswich job shortlist</title>
-    <updated>2026-12-21T12:35:27+00:00</updated>
-    <content type="html"><![CDATA[<p>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
-    <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
-    <published>2026-12-21T12:35:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>

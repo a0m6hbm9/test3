@@ -4,7 +4,7 @@
 
 美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_29593385812490_0.jpg&q=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
 
 （中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
 
@@ -38,7 +38,9 @@
 ---
 ### AI交易情緒回升　美國股市多收漲
 
-*2026-12-22 06:24｜陳彥鈞*
+*2026-12-22 06:24｜更新：2026-12-22 06:56｜陳彥鈞*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
 
@@ -80,7 +82,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 美眾院通過晶片出口管制法案 將交由川普簽署
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_01446623248494_202603030003000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmky_01446623248494_202603030003000000.jpg&q=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
 
@@ -120,7 +122,9 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 ---
 ### 市場關注中東航運持續遇襲　國際油價小升
 
-*2026-12-22 05:44｜陳彥鈞*
+*2026-12-22 05:44｜更新：2026-12-22 06:56｜陳彥鈞*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250503%2F1280x720_wmkn_866334539523_0.jpg&q=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。
 
@@ -152,7 +156,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 安理會選出聯合國代理秘書長 待聯大會議批准
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_788423099734_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_788423099734_0.jpg&q=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
 
 （中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
 
@@ -190,7 +194,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 *2026-12-22 04:49｜更新：2026-12-22 06:42｜陳彥鈞*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_513824368482_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_513824368482_0.jpg&q=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 （中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
 
@@ -230,9 +234,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
 
-*2026-12-22 04:43｜更新：2026-12-22 06:39｜楊惟敬*
+*2026-12-22 04:43｜更新：2026-12-22 07:00｜楊惟敬*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1499_wmky_60275920635675_202305300083000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1499_wmky_60275920635675_202305300083000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
 （中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。
 
@@ -270,7 +274,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 以色列新總理將會晤川普　預告主要商討議題為伊朗
 
-*2026-12-22 03:19｜陳彥鈞*
+*2026-12-22 03:19｜更新：2026-12-22 06:54｜陳彥鈞*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_266315357321_0.jpg&q=75"></div><p align="center"><em>以色列新任總理艾森科特。（路透社）</em></p>
 
 （中央社耶路撒冷21日綜合外電報導）以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。
 
@@ -762,7 +768,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額
 
-*2026-12-21 23:21｜張正芊*
+*2026-12-21 23:21｜更新：2026-12-22 07:11｜張正芊*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260928/800x600_wmky_914032072751_0.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>圖為輝達企業標誌。（中央社檔案照片）</em></p>
 
 （中央社紐約21日綜合外電報導）根據路透社記者所見，美國人工智慧（AI）晶片大廠輝達（Nvidia）面臨2名積極主義派股東各提出1份股東提案，要求強化董事會問責及公司遊說透明度，令輝達董事面臨更大壓力。
 
@@ -778,7 +786,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 澤文表示，根據美國哥倫比亞廣播公司新聞網（CBS News）的1則報導，有個晶片產業團體針對賣晶片到中國一事，投入了1050萬美元（約新台幣3億4700萬元）進行遊說，因此他們希望要求輝達對於其在州及聯邦層級的遊說支出提供更多細節。
 
-澤文的永續投資部主任皮尼亞（Marcela Pinilla）透過電子郵件表示，他們要求的資訊有助投資人理解輝達的策略，「輝達究竟是遊說放寬對中國銷售晶片的限制，還是收緊限制？股東不應只能靠猜測」。（編譯： 張正芊 ）1151221
+澤文的永續投資部主任皮尼亞（Marcela Pinilla）透過電子郵件表示，他們要求的資訊有助投資人理解輝達的策略，「輝達究竟是遊說放寬對中國銷售晶片的限制，還是收緊限制？股東不應只能靠猜測」。（編譯：張正芊）1151221
 
 ---
 
@@ -802,7 +810,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 德國央行：中國全球競爭成阻力　拖累德出口成長
 
-*2026-12-21 22:58｜陳正健*
+*2026-12-21 22:58｜更新：2026-12-22 07:01｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1920x1000_wmkn_109463909669_0.jpg&q=75"></div><p align="center"><em>德國央行聯邦銀行總部大樓外的標示。（路透社）</em></p>
 
 （中央社法蘭克福21日綜合外電報導）德國央行聯邦銀行（Bundesbank）今天表示，中國在全球市場的競爭阻礙德國經濟成長，顯示德國傳統出口導向產業面臨的困境。
 
@@ -842,7 +852,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 新加坡擴大Megaspeed調查　再納3家公司
 
-*2026-12-21 22:42｜楊昭彥*
+*2026-12-21 22:42｜更新：2026-12-22 06:57｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1304x890_wmky_535316538852_202611100072000000.jpg&q=75"></div><p align="center"><em>圖為Megaspeed新加坡辦公室。（中央社檔案照片）</em></p>
 
 （中央社新加坡21日綜合外電報導）新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。
 
@@ -894,7 +906,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 *2026-12-21 13:11｜更新：2026-12-21 20:01｜呂佳蓉*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1266x900_wmky_0_C20261221000036.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西藏台灣人權連線、台灣國會西藏連線21日在台北舉辦研討會，圖伯特流亡議會議長卓瑪次仁（圖）致詞表示，達賴喇嘛尊者帶來的啟發，是他以慈悲與祝福，終其一生傳遞和平、非暴力的精神，這個精神不只是帶給圖伯特，也帶給台灣，希望每個人都可以實踐自己的認同與信仰，帶著希望與尊嚴生活。中央社記者張皓安攝 115年12月21日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1266x900_wmky_0_C20261221000036.jpg&q=75"></div><p align="center"><em>西藏台灣人權連線、台灣國會西藏連線21日在台北舉辦研討會，圖伯特流亡議會議長卓瑪次仁（圖）致詞表示，達賴喇嘛尊者帶來的啟發，是他以慈悲與祝福，終其一生傳遞和平、非暴力的精神，這個精神不只是帶給圖伯特，也帶給台灣，希望每個人都可以實踐自己的認同與信仰，帶著希望與尊嚴生活。中央社記者張皓安攝 115年12月21日</em></p>
 
 （中央社記者 呂佳蓉 台北21日電）圖伯特流亡議會議長卓瑪次仁今天表示，達賴喇嘛的轉世傳承是圖伯特宗教傳統與精神正當性的問題，不可以交由中共政治任命。她並指出，中共主張掌控下一世達賴喇嘛的認定，是對圖伯特宗教事務的侵犯。
 
@@ -1512,48 +1524,6 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 
 ---
-### Anthropic納入那指100成分股　首日交易股價面臨考驗
-
-*2026-12-21 21:15｜更新：2026-12-21 21:31｜洪啓原*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1280x853_wmkn_108962501841_0.jpg&q=75"></div><p align="center"><em>時代廣場大樓的Anthropic標誌。（路透社）</em></p>
-
-（中央社紐約21日綜合外電報導）美國人工智慧（AI）公司Anthropic於21日盤前列入那斯達克100指數，開盤後生效，儘管市場預期有助吸引數十億美元被動型基金買盤需求，但它盤前下跌近2%，首日交易可能開低。
-
-路透社報導，Anthropic今天盤前表現與其他AI類股漲勢背道而馳。
-
-據報導，個股納入指數通常會引發被動型基金買進，但納入指數後漲幅往往會受限，因投資人已提前將這股預期需求反映在股價中。
-
-Anthropic在11月推動金額創紀錄的首次公開募股（IPO）後，受投資人歡迎的程度更勝6月上市的太空探索科技公司（SpaceX）。
-
-Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲約87%，為連續第6個交易日上揚，截至當日收盤市值約2.07兆美元。不過，今天盤前下挫1.79%，來到152.30美元。
-
-華爾街投銀摩根大通（JPMorgan Chase）估算，Anthropic在那指100的權重約2.78%，有望帶來約128億美元被動型基金買盤需求。
-
-投資人接下來將聚焦於Anthropic上市後的首份財報，設法尋找有關成長展望和鉅額投資能否帶來足夠報酬的蛛絲馬跡。Anthropic暫未公布財報發布日。
-
-那斯達克100指數是華爾街備受關注的其中一項基準指數，主要追蹤在那斯達克交易所上市的前100大非金融業公司。（編譯： 洪啓原 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、摩根大通、太空探索科技公司
-
-
----
 ### 歐元區12月消費者信心改善　歐洲股市收高
 
 *2026-12-22 01:24｜陳彥鈞*
@@ -1600,8 +1570,6 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 彭博（Bloomberg News）則報導，Anthropic早盤股價大跌11%，恐創首次公開募股（IPO）以來最差單日表現。（編譯：）1151221
 
-黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
-
 金融時報：Anthropic資料中心工地部分坍塌
 
 ---
@@ -1619,6 +1587,48 @@ Anthropic納入那指100首日 早盤股價大跌11%
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：標普500指數、Anthropic、那斯達克綜合指數、道瓊工業指數、美國股市、早盤
+
+
+---
+### Anthropic納入那指100成分股　首日交易股價面臨考驗
+
+*2026-12-21 21:15｜更新：2026-12-21 21:31｜洪啓原*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1280x853_wmkn_108962501841_0.jpg&q=75"></div><p align="center"><em>時代廣場大樓的Anthropic標誌。（路透社）</em></p>
+
+（中央社紐約21日綜合外電報導）美國人工智慧（AI）公司Anthropic於21日盤前列入那斯達克100指數，開盤後生效，儘管市場預期有助吸引數十億美元被動型基金買盤需求，但它盤前下跌近2%，首日交易可能開低。
+
+路透社報導，Anthropic今天盤前表現與其他AI類股漲勢背道而馳。
+
+據報導，個股納入指數通常會引發被動型基金買進，但納入指數後漲幅往往會受限，因投資人已提前將這股預期需求反映在股價中。
+
+Anthropic在11月推動金額創紀錄的首次公開募股（IPO）後，受投資人歡迎的程度更勝6月上市的太空探索科技公司（SpaceX）。
+
+Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲約87%，為連續第6個交易日上揚，截至當日收盤市值約2.07兆美元。不過，今天盤前下挫1.79%，來到152.30美元。
+
+華爾街投銀摩根大通（JPMorgan Chase）估算，Anthropic在那指100的權重約2.78%，有望帶來約128億美元被動型基金買盤需求。
+
+投資人接下來將聚焦於Anthropic上市後的首份財報，設法尋找有關成長展望和鉅額投資能否帶來足夠報酬的蛛絲馬跡。Anthropic暫未公布財報發布日。
+
+那斯達克100指數是華爾街備受關注的其中一項基準指數，主要追蹤在那斯達克交易所上市的前100大非金融業公司。（編譯： 洪啓原 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、摩根大通、太空探索科技公司
 
 
 ---
@@ -1866,7 +1876,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 10:22｜更新：2026-12-21 11:16｜施施*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/960x640_wmkn_126666034220_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F960x640_wmkn_126666034220_0.jpg&q=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
 
 （中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。
 

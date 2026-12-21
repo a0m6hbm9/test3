@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr
+
+*2026-12-21 22:53｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr
+
+
+---
 ### Apple 官方在此向您發出通知。
 
 *2026-12-21 21:40｜Cofacts 真的假的（社群查核資料）*
@@ -2499,11 +2507,3 @@ https://www.youtube.com/watch?v=e27WmoFnubo
 *2026-12-20 13:00｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/frCLLpezDps?si=G_Aek2QSI2fUbcI5
-
-
----
-### https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc
-
-*2026-12-20 12:54｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/XK6mF4_v-jg?si=UXarMPp-WWH0iOSc

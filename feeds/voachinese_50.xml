@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-21T22:50:07+00:00</updated>
+  <updated>2026-12-22T07:00:04+08:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -17,7 +17,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/b4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg&q=75"/>
 </p>
 <p align="center"><em>美国国会大厦(2026年12月21日)</em>
 </p>
@@ -74,7 +74,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/c1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png&q=75"/>
 </p>
 <p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em>
 </p>
@@ -84,7 +84,7 @@
 </p>
 <p>当局没有公布他就读的学校，只提到他是居住在路易斯安那州新奥尔良市的中国籍研究生，自2021年起持有学术类签证。根据校报《杜兰喧嚣报》(The Tulane Hullabaloo)等当地媒体报道，田佳鑫是杜兰大学(Tulane University)的研究生。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg&q=75"/>
 </p>
 <p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em>
 </p>
@@ -115,7 +115,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/e70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg&q=75"/>
 </p>
 <p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em>
 </p>
@@ -159,7 +159,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/cdc20137-1e83-48e7-c89a-08decd2a5d35_w250_r1_s.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcdc20137-1e83-48e7-c89a-08decd2a5d35_w250_r1_s.jpg&q=75"/>
 </p>
 <p align="center"><em>资料照片：美国国务院大楼位于华盛顿西北区23街的入口。(2026年6月17日)</em>
 </p>
@@ -1400,18 +1400,22 @@
     <published>2026-12-21T22:23:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/8231424.html</id>
-    <title>美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”</title>
-    <updated>2026-12-19T07:00:04+08:00</updated>
+    <id>https://www.voachinese.com/a/8232396.html</id>
+    <title>美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特</title>
+    <updated>2026-12-22T07:00:04+08:00</updated>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"/>
 </p>
 <p align="center"><em>美国之音中文广播</em>
 </p>
+<p>美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w250_r1.jpg&q=75"/>
+</p>
+<p>今天的重点新闻内容包括：1) 特朗普总统将于星期二会晤以色列新总理艾森科特，预计议题将包括伊朗问题以及美国主导的加沙停火计划2 )参议院民主党领袖舒默说，民主党明年一月掌控参议院以后，将迅速推进相关立法，重点解决生活成本、人工智能等问题 3) 乌克兰发动的袭击损坏了连接俄罗斯与被占领的克里米亚的刻赤大桥，导致这条路线的铁路交通中断 4)美国国会参议院通过了针对先进人工智能芯片及相关设备的新的出口管制立法，旨在限制中国获取此类技术。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg&q=75"/>
+</p>
 <p>美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w250_r1.jpg&q=75"/>
-</p>
-<p>今天的重点新闻内容包括：1)克里米亚地区领导人说，乌克兰再次对俄罗斯与克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时 2)特朗普在国会推翻了他对一项要求公开更多有关爱泼斯坦记录法案的否决之后说，自己“没什么可隐瞒的” 3)日本通过了国家安全保障战略三文件的修订，并延续过去称中国为前所未有最大战略挑战的说法 4)美国国务院说，特朗普政府正在推进一项安全保障框架，由欧洲在保障乌克兰安全方面发挥主导作用。
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0f0e33c8-6b3a-45d6-ea92-08df5c48ddaa_w33_r1.jpg&q=75"/>
 </p>
@@ -1432,15 +1436,11 @@
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcaba7c5e-594a-44af-f29a-08df3efe22be_w33_r1.jpg&q=75"/>
 </p>
 <p>美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1d4ae712-9d04-4a31-999f-08df3efe2be5_w33_r1.jpg&q=75"/>
-</p>
-<p>美国之音中文广播 (2026年12月10日)
 </p>]]></content>
-    <link href="https://www.voachinese.com/a/8231424.html"/>
-    <summary>今天的重点新闻内容包括：1)克里米亚地区领导人说，乌克兰再次对俄罗斯与克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时 2)特朗普在国会推翻了他对一项要求公开更多有关爱泼斯坦记录法案的否决之后说，自己“没什么可隐瞒的” 3)日本通过了国家安全保障战略三文件的修订，并延续过去称中国为前所未有最大战略挑战的说法 4)美国国务院说，特朗普政府正在推进一项安全保障框架，由欧洲在保障乌克兰安全方面发挥主导作用。</summary>
+    <link href="https://www.voachinese.com/a/8232396.html"/>
+    <summary>今天的重点新闻内容包括：1) 特朗普总统将于星期二会晤以色列新总理艾森科特，预计议题将包括伊朗问题以及美国主导的加沙停火计划2 )参议院民主党领袖舒默说，民主党明年一月掌控参议院以后，将迅速推进相关立法，重点解决生活成本、人工智能等问题 3) 乌克兰发动的袭击损坏了连接俄罗斯与被占领的克里米亚的刻赤大桥，导致这条路线的铁路交通中断 4)美国国会参议院通过了针对先进人工智能芯片及相关设备的新的出口管制立法，旨在限制中国获取此类技术。</summary>
     <category term="美国之音中文广播"/>
-    <published>2026-12-19T07:00:04+08:00</published>
+    <published>2026-12-22T07:00:04+08:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/president-trump-to-host-south-korea-s-lee-for-security-trade-talks--20261218/8237591.html</id>

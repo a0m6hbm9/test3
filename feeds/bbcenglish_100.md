@@ -254,6 +254,14 @@ Archie Self got the better of Joe Hunt as the 17-year-old marched on to round th
 
 
 ---
+### Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run
+
+*2026-12-21 22:52*
+
+Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.
+
+
+---
 ### Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan
 
 *2026-12-21 14:14*
@@ -267,14 +275,6 @@ Manchester United need to buy their way out of trouble at the bottom of the Prem
 *2026-12-21 12:00*
 
 Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
-
-
----
-### England assistant Barry on Ipswich job shortlist
-
-*2026-12-21 12:35*
-
-England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
 
 
 ---
