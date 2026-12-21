@@ -1,26 +1,164 @@
-### 連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C　今起一路冷到明年初 - 氣象
+### 殺警案凶手林信吾二審逃死　台南高分檢今正式上訴 - 社會
 
-*2026-12-21 10:06｜華視新聞網*
+*2026-12-21 11:00｜華視新聞網*
+
+殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+台南殺警案凶手林信吾殺害員警凃明誠、曹瑞傑，一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。台南高分檢署今(21)日正式提起三審上訴，台南高分檢強調，雖尚未收到判決書，但經研析法院公布的判決要旨及審理過程，認為原判決的事實認定及法律適用有違背法令之處，已正式提起第三審上訴，堅持林信吾應判處死刑。
+
+台南高分檢指出，二審判決背離多數民眾的法感，讓正義的天秤遭受質疑，令人無法接受。高分檢表示，雖然至今尚未收到判決書，但經研析法院發布的新聞資料，並對照二審審理過程，隨即著手撰擬上訴書，認為原判決在事實認定及法律適用上有違背法令之處，已於21日上午提起第3審上訴，先行敘明部分具體理由，待收到判決書後，將持續補提上訴理由。
+
+台南高分檢也提到，追訴本案期間，蒞庭檢察官曾多次邀請告訴代理人及殉職員警家屬開會，說明訴訟進度，共同研商訴訟主張及因應策略；開庭時更邀請家屬坐在檢察官身旁，隨時交換意見，並積極向法院爭取讓家屬充分表達意見的機會。
+
+針對二審法院委託專家鑑定林信吾的「教化可能性」，檢方認為，教化可能性無法透過科學方法鑑定，也沒有鑑定的必要，更不應成為是否判處死刑的關鍵標準。
+
+檢察官曾多次從刑罰理論提出質疑，並在論告時綜合專家鑑定意見，透過簡報完整說明林信吾應判處死刑的相關事證及法律依據，無奈二審死刑仍遭撤銷。
+
+檢方透露，為了將被害人家屬難以用法律語言表達的心聲呈現在法庭上，檢察官盡力將家屬的傷痛與訴求轉化為具體法律主張，家屬還特地準備潤喉散給檢察官，並遞送小紙條，感謝檢察官為追訴本案所付出的努力。
+
+標籤：死刑、上訴、無期徒刑、殺警案、林信吾
+
+
+---
+### 國泰飛印度波音777客機　疑故障中止起飛 - 社會
+
+*2026-12-21 10:50｜華視新聞網*
+
+國泰飛印度波音777客機 疑故障中止起飛
+
+昨(20)日下午5點40分香港要飛印度新德里的國泰航空，班機在跑道準備起飛，疑似因系統警報緊急煞停，也導致制動系統過熱。
+
+國泰航空客機起飛過程中，突發出故障警報，機師見狀決定緊急煞停，最後成功將航機停在滑行道，但也造成飛機制動系統過熱。大批消防人員趕至戒備，受影響乘客也都分批離開，轉乘其他航班。國泰航空及相關單位正在調查事發原因。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+桃機白牌車違規載客 駕駛拒檢衝撞員警遭逮送辦
+
+逾期滯台3年8個月 印尼男遇警攔查棄車逃農田仍遭逮
+
+高雄槍擊！知名角頭「細漢達達」遭開5槍傷重亡
+
+狙擊「細漢達達」槍手逃屏東棄車 放火燒剩骨架
+
+殺警案改判無期引公憤 網號召「全台鳴笛15秒」抗議
+
+北捷案1週年！ 紀念碑湧悼念花海 余母：生了偉大的兒
+
+高雄苓雅疑傳槍響釀1死 警到場發現5枚彈殼
+
+普發現金尚未發放慎遭詐 刑事局籲3大防詐原則
+
+台北馬拉松交管疏失 市警局：交通大隊長、中山分局長等申誡2次
+
+桃園男毒駕拒檢衝撞警遭逮 保溫杯藏海洛因安毒
+
+彰化芳苑工廠廢塑膠大火 下風處二林、雲林縣關門窗
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/fe/6e/aa/defe6eaa738a6125e75a67fbad13ac69.webp"></div>
+
+不滿鄭麗文沒下台負責、遭白營政治威脅！ 國民黨6連霸議員宣布「退黨」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/22/a6/15/4f22a6152aa7d946308dc2f38161fad3.webp"></div>
 
 連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/22/a6/15/4f22a6152aa7d946308dc2f38161fad3.webp"></div><p align="center"><em>圖／資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb7%2F28%2F1a%2Fdd%2Fb7281addb9363ca832e36b93e6b61378.webp&q=1"></div>
 
-今(21)日受大陸冷氣團影響，北部、東北部及東部天氣偏冷，其他地區早晚亦冷，明起則冷氣團減弱，白天起氣溫回升。對此，氣象專家賈新興指出，從現在一路到明年1月初，平均氣流仍以北方冷空氣影響較明顯，其中行憲紀念日連續假期25至26日將挑戰今年首波寒流，若有水氣與零度線配合下，玉山附近有機會降雪，部分高山路段也有結冰機會。
+已是累犯！違規載運廚餘辯稱餵雞 新北業者遭重罰100萬
 
-賈新興表示，今天受大陸冷氣團影響，整天體感偏冷，夜晚至明天清晨新竹以南平地需留意輻射冷卻效應；22日受大陸冷氣團影響，清晨體感偏冷，台北白天約21-22°C上下，高雄白天約24°C上下；23至24日氣溫逐步回升，台北白天約25–26°C上下，高雄白天約26–27°C上下。
+標籤：飛機、國泰航空、過熱
 
-來到連假，25至27日清晨則是冷空氣明顯轉強。對此，賈新興指出，保守先看強烈大陸冷氣團，但依最新資料有機會挑戰寒流標準，26日晚至27日清晨台北約10°C、高雄約12°C左右。而在降雨與高山狀況，預估25至26日受北部冷空氣影響，桃園以北及宜蘭水氣較多；高山方面，在水氣與零度線配合下，玉山附近有機會降雪。後續高山氣溫仍需持續追蹤，部分路段有結冰機會。
 
-此外，有關大氣背景觀察，賈新興指出，未來2週北極震盪（AO）負相位不明顯，搭配高緯度阻塞高壓擺盪，日、韓與中國長江以南至台灣一帶都需要留意冷空氣南下，提醒大家，23至24日回溫空檔別大意，留意聖誕節後的降溫幅度，務必提前準備過冬衣物應對寒冷天氣。
+---
+### 打造多元息收+低波動高息3.0策略 1招籌銀彈加碼台股 - 財經
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b7/28/1a/dd/b7281addb9363ca832e36b93e6b61378.webp"></div>
+*2026-12-21 10:46｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F85%2F3b%2F4d%2F9c853b4d825a240bbc1082d6747edf55.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a1/94/7f/5a/a1947f5ac5ff77427dbf2b18dc9ac857.webp"></div><p align="center"><em>打造多元息收+低波動高息3.0策略 1招籌銀彈加碼台股</em></p>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114064.jpg"></div>
+台股從 49,968 距離 5 萬點一步之遙，指數回落到 3 萬 6 、 3 萬 7 千點附近徘徊， AI 相關的疑雲與管制風險尚未解除，短期利空若無解除，美股和台股就難以見到反彈跡象，雖然 AI 長期趨勢未變，台股上市櫃企業獲利依然看好，但風險或股災來的時候，台股的千點震盪就越頻繁，理財專家阮慕驊認為，許多投資人滿手 AI 概念股、市值型 ETF 或半導體 ETF ，在股災來臨時要適時降低自己投資組合的 Beta 值，才能走得久遠，他推薦利用高股息 3.0 策略來降低波動度。
 
-標籤：下雪、寒流、溫度、冷氣團、連假、高山、聖誕節
+阮慕驊表示，台灣 ETF 市場至今已經超過 20 年，指數編制也都持續進化中，高股息身為投資人心頭好，已經從 1.0 進化到 3.0 版本，從原本僅有股息率排序與篩選，到加上基本面，至今出現高股息 3.0 ，增加債息收入和景氣循環策略，他以即將在 2027 年 1 月 6 日至 1 月 8 日募集的 00983T 為例，這檔 ETF 利用台股收息淡旺季的循環，打造全年有息且多元息收的策略。
+
+00983T 在台股收息旺季 (6-11 月 ) ，會變成股票高曝險期間，高息股票會佔 80% 比例，債券比例佔 20% ，到了收息淡季 (12-5 月 ) ，會變成債券高曝險期間，債券比例變成 80% ，股票比例變成 20% ，每年的 6 月和 12 月進行股債比例轉換，好處是息收來源會較多元，全年有債息收入，搭配旺季股息。 00983T 另外搭配經濟指標檢視，一旦國發會的景氣對策信號和製造業採購經理人指數，兩者綜合分數小於 13.5 分，景氣循環策略將會發動，強制將股票部位拉升到 80% ，藉此買到低本益比的股票，買在低價位拉高殖利率。
+
+阮慕驊指出， 00983T 為「台美策略精準高息股債平衡指數」，回測過去 10 年數據顯示，該指數年化波動度為 9% ，低於台灣高股息指數 16.1% ；若投資人自行股債 50/50 配置，年化波動度也有 10.5% ， 00983T 指數的波動度亦小於此配置方法的波動。息率部分， 00983T 的指數息率回測過去 10 年，幾乎高於台灣高股息指數，平均是 10.3% 。
+
+阮慕驊補充，高股息 3.0 策略低波動加上全年有息收，可以降低資產配置，而這些息收進來，除了應對日常使用以外，還可以趁台股低檔時，當成銀彈加碼股票，避免前一波投資人「加碼到無錢可加」的窘境。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610153090279.jpg&q=75"></div>
+
+標籤：投資、台股、00983T
+
+
+---
+### 不滿鄭麗文沒下台負責、遭白營政治威脅！　國民黨6連霸議員宣布「退黨」 - 政治
+
+*2026-12-21 10:45｜華視新聞網*
+
+不滿鄭麗文沒下台負責、遭白營政治威脅！ 國民黨6連霸議員宣布「退黨」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/fe/6e/aa/defe6eaa738a6125e75a67fbad13ac69.webp"></div><p align="center"><em>圖／翻攝藍敏煌臉書</em></p>
+
+國民黨本次九合一大選慘丟6縣市，引發黨內檢討聲浪，黨主席鄭麗文卻未下台。對此，國民黨基隆市六連霸議員藍敏煌今(21)日發表聲明，正式宣布退出國民黨。他表示，如今面對國民黨當前的政治路線及領導方向，深感遺憾亦難以認同，經過審慎思考，基於個人政治理念與價值的堅持，正式宣布退黨。
+
+藍敏煌表示，從政以來，始終堅信政黨存在的價值，在於回應人民的期待、捍衛民主的精神，以及勇於承擔政治責任，如今面對國民黨當前的政治路線及領導方向，深感遺憾亦難以認同。此次九合一大選，國民黨痛失六個原執政縣市，全國議員席次更減少二十三席。面對如此重大的選舉挫敗，身為政黨最高領導人的黨主席，卻未能以辭職展現承擔政治責任的態度。敗選並不可怕，可怕的是失去自我反省、勇於負責的政治精神。
+
+藍敏煌指出，推動藍白合作，不但未能壯大國民黨，反而助長民眾黨的政治實力，甚至使國民黨開始面臨民眾黨的政治威脅，他直呼，一個擁有百年歷史、曾經長期執政的政黨，應堅定自身的政治路線，而非寄望透過政黨合作尋求政治出路，最終喪失自身的主體性與獨立執政的能力，這樣的政治路線，是他所無法認同與接受的。
+
+藍敏煌也表示，面對行政院長11度拒絕副署立法院三讀通過的法案，所引發的憲政爭議，憲法早已賦予立法院提出不信任案（倒閣）的制衡權力，但國民黨既無法有效化解朝野僵局，又缺乏啟動倒閣機制的政治決心。對此，他質疑，一個有志於重新執政的政黨，在關鍵時刻缺乏決斷的魄力與承擔的勇氣，要如何讓人民相信國民黨有重新執政的能力。
+
+藍敏煌強調，基於上述原因，他已無法認同現任黨主席的領導與政治路線，經過審慎思考，基於個人政治理念與價值的堅持，正式宣布退出國民黨。即日起，將以無黨籍市議員的身分，秉持良知與專業，不受黨派束縛，以市民福祉為優先，繼續為基隆的建設與發展全力以赴。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106332.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106311.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611153101353.jpg&q=75"></div>
+
+標籤：基隆、國民黨、退黨、市議員、藍敏煌
+
+
+---
+### 共同社：高市G20座位近習近平　確保對話機會 - 國際
+
+*2026-12-21 10:45｜華視新聞網*
+
+共同社：高市G20座位近習近平 確保對話機會
+
+日本共同社報導，在14、15日舉行的G20領袖峰會前，日本政府有向主辦國美國提出請求，安排首相高市早苗的位置靠近中國國家主席習近平，確保對話的機會。
+
+當時會議上，習近平跟高市早苗之間，只隔了英國首相柏南。報導指出，習近平在與柏南握手後，高市早苗也上前問候，並向中國甘肅地震傳達慰問之意，也詢問是否需要日本提供援助。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日中領袖會談喬不攏 共同社：高市恐在APEC受冷落
+
+深圳峰會談和平、百艦部署第一島鏈 國安官員示警
+
+G20前夕 傳中國秘密審判華裔地震學家陳友麟
+
+共同社：日中關係僵局難解 對美傾斜日益明顯
+
+日媒：日方曾請求美國 安排高市早苗G20座位靠近習近平
+
+國安人士評川習會效益遞減 台美安全合作有其必要
+
+日媒：APEC峰會習近平與各國首腦會談 日本恐遭獨漏
+
+是否舉行中日領導人會晤？中國外交部稱立場明確
+
+日學者：高市早苗在中國遭怠慢 在國內可能反增支持
+
+日相高市下週赴深圳出席APEC峰會 任內首訪中國
+
+川習4會 外交部：北京誤導國際有關美國對台政策認知
+
+習近平會見歐洲代表：願妥處經貿分歧 盼勿去中國化
+
+標籤：日本、中國、習近平、G20、柏南
 
 
 ---
@@ -71,6 +209,12 @@
 花蓮縣議員(民)張美慧說：「花蓮縣政府還有46億元的長期債務，那你如果花蓮縣每個人普發兩萬，要用掉64億元，所以你的歲計賸餘跟你的長期債務的這個部分，你根本不夠來讓你發64億元，所以你就勢必要要舉債。」
 
 花蓮縣府曾公布，預估累計歲計賸餘約82億元，如果普發兩萬，這帳目與預算分配，是否能兼顧擴大內需以及應急救助，都將被各界一一檢視。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fcf%2Fc2%2Fce%2F64cfc2ce91a24ef8ca3f6812b9dfc4f2.webp&q=75"></div>
 
@@ -125,6 +269,12 @@
 民眾黨中央隨後也正式發布新聞稿說明，推出副議長人選張志豪與議長人選陳炳甫搭檔參選，若雙方無法達成合作共識，民眾黨將自行推出人選參選正副議長，但國民黨原定推出現任副議長葉林傳競選連任，如今民眾黨表態角逐，陳炳甫事後透露，會再和黨團討論，但還是希望以國民黨人選為主。
 
 台北市議員(眾)陳宥丞說：「不管是六個議員，還是剛剛的協商討論，是沒有討論到有任何民進黨來協商，或者來致電的這個選項，目前是沒有的。」至於原先也遞出橄欖枝的民進黨，看來並未在民眾黨討論的範圍內，這25日的正副議長選舉，有沒有可能藍白合，仍有變數。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107167.jpg&q=75"></div>
 
@@ -182,7 +332,7 @@
 
 立法院國民黨團書記長許宇甄說：「選後深刻的反省檢討，提出改革建言，本來就是國民黨立法院黨團該做的事，請不要把善意的建言，當作是挑戰。」國民黨布局2028大選，不僅要談藍白合，黨內檢討的炮口對準誰也有分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113920.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113920.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100870.jpg&q=75"></div>
 
@@ -360,63 +510,13 @@
 
 前新埔鎮長林保祿(聲源)說：「檢討以後變合法以後，他就給我們1600萬做整個市場的排水，通風，然後我們就做了一個遮陽傘。」新竹的新埔市場與台北市信義區，都透過陽傘設置，希望能為民眾遮陽避雨，不過實際使用成效如何，民眾心中自有答案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113880.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114090.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113875.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a1/94/7f/5a/a1947f5ac5ff77427dbf2b18dc9ac857.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113873.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/fe/6e/aa/defe6eaa738a6125e75a67fbad13ac69.webp"></div>
 
 標籤：陽傘、新埔
-
-
----
-### 已是累犯！違規載運廚餘辯稱餵雞　新北業者遭重罰100萬 - 生活
-
-*2026-12-21 09:35｜華視新聞網*
-
-已是累犯！違規載運廚餘辯稱餵雞 新北業者遭重罰100萬
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/b7/28/1a/dd/b7281addb9363ca832e36b93e6b61378.webp"></div><p align="center"><em>圖／新北動保處提供</em></p>
-
-為嚴防非洲豬瘟疫情入侵，新北動保處近日會同相關單位，前往泰山區一處畜牧場進行聯合稽查。現場查獲場內有3個裝有剩飯、發糕及果皮等混雜食物的廚餘桶。動保處指出，黃姓業者雖辯稱廚餘僅供雞隻食用，豬隻都是餵食一般飼料，但私自搬運廚餘進場已違反《動物傳染病防治條例》第28條第1項第1款禁止搬運中央主管機關公告的廢棄物至豬隻飼養場所，由於該場為累犯，依法重罰100萬。
-
-動保處表示，該畜牧場原飼養約700頭豬隻，在去(114)年非洲豬瘟防疫禁用廚餘期間，曾因違規使用廚餘遭裁罰5萬，並遭環保局取消核發事業廢棄物再利用許可；今年11月動保處稽查時，又發現違規情形，再度裁罰50萬。
-
-動保處透露，12月9日新北市聯合小組業者前往複查，發現場內仍飼養14頭豬、558隻雞及3隻羊，並查獲3桶廚餘。場主供稱，廚餘是向板橋區殯葬園區附近店家收受，僅用於餵食雞隻，豬隻則餵食一般飼料，誤以為沒有餵豬就不算違法。
-
-動保處指出，農業部已於115年10月22日修正「違反動物傳染病防治條例第28條第1項第1款公告禁止搬運廢棄物案件裁罰基準」，第1次違規裁處50萬，第2次以上違規裁處100萬。本案經查屬累犯，依法裁處100萬。除裁罰外，動保處也立即開立移動管制書，限制場內動物移動及進出，並採集豬隻檢體送交台灣大學獸醫系檢驗，結果非洲豬瘟及傳統豬瘟均為陰性。
-
-動保處表示，非洲豬瘟防疫不能有任何僥倖，依農業部政策，自116年1月1日起全面禁止使用廚餘餵飼豬隻，請養豬業者需做好飼料轉型及相關準備。動保處將持續加強畜牧場稽查，發現違規情形依法查處，請業者確實落實防疫管理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112613.jpg&q=75"></div>
-
-標籤：廚餘、累犯、畜牧場、新北市、動保處、非洲豬瘟
-
-
----
-### 台南殺警案二審逃死　國民黨12/23上街「守夜」、12/24台南高分院前默哀 - 政治
-
-*2026-12-21 09:17｜華視新聞網*
-
-台南殺警案二審逃死 國民黨12/23上街「守夜」、12/24台南高分院前默哀
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F85%2F3b%2F4d%2F9c853b4d825a240bbc1082d6747edf55.webp&q=1"></div><p align="center"><em>圖/翻攝蔡宗豪臉書</em></p>
-
-台南殺警案的兇嫌林信吾，日前二審由死刑改判無期徒刑，引發各界關注。國民黨發言人、台南市議員蔡宗豪今（21）日表示，四年過去，2名殉職員警再也回不了家，2個破碎家庭卻還在等待司法給他們一個交代。而即將又到家人團聚的平安夜，對家屬而言，餐桌前永遠少一個人，再多的歲月也無法填補失去至親的傷痛。對此，他宣布國民黨立法院黨團將於23日晚間上街頭表達不滿；24日上午，他則會在台南高分院及高分檢前發起默哀活動。
-
-蔡宗豪指出，警察冒著生命危險守護人民，當警察因公殉職，國家又該如何守護他們的家人？司法保障被告的人權，又怎能忽視被害者的人權及家屬所承受的傷痛？蔡宗豪也提出三大訴求：支持檢方上訴、檢討外役監及假釋制度、強化警察執勤安全。
-
-蔡宗豪表示，國民黨立法院黨團將於12月23日晚間7時，在台北市愛國西路與博愛路口舉辦「正義守夜」活動；12月24日平安夜上午11時，他也將在台南高分院及高分檢前發起默哀55秒行動，追悼殉職員警凃明誠與曹瑞傑。邀請關心此案的民眾參與台北、台南兩場活動，以和平、理性、合法的方式表達對殉職員警的追思及對司法制度的關切。
-
-蔡宗豪喊話，無法親赴現場的民眾，也可以透過社群平台表達追思與聲援。55秒的默哀終究會結束，但兩個家庭失去至親的傷痛，卻可能伴隨他們一輩子。再多的追思也換不回兩條寶貴的生命，國家有責任正視判決引發的爭議、補上制度的漏洞，讓第一線員警獲得應有的保障，讓殉職員警家屬不必獨自承受悲劇留下的傷痛。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611083098783.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610283094789.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610103088345.jpg&q=1"></div>
-
-標籤：抗議、國民黨、台南、台北、判決、林信吾
 
 
 ---
@@ -456,6 +556,12 @@
 
 俄軍數度襲擊！ 扎波羅熱官員稱至少5死10傷
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
+
 標籤：美國、表決、參議院、晶片、眾議院、出口管制
 
 
@@ -476,9 +582,9 @@
 
 現任民進黨立委沈伯洋，早在2023年直播節目上透漏，中國多年前曾有一份統戰名單被外洩，上面就寫著吳克群的名字，這回吳克群又在武漢機場下跪引發討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114055.jpg&q=75"></div>
 
@@ -540,11 +646,37 @@ Wawrinka瑞士辦告別賽 網壇大咖現身戰雙打
 
 活動的最後，時間留給主角Wawrinka。他走到場中央，向球迷感性告別。瑞士退役網球選手Stan Wawrinka說：「而能夠像這樣劃下句點，在瑞士日內瓦有1萬名觀眾，美妙的現場氣氛，還有我的朋友家人，以及特地來到球場的好友們，這是一個完美結局所以，真的感謝感謝再感謝。」Wawrinka走向看台，向眾人致意，萬名球迷也用掌聲陪他走完球員生涯的最後一夜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114054.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114054.jpg&q=75"></div>
 
 標籤：網球、費德勒、瓦林卡、告別賽
+
+
+---
+### 連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C　今起一路冷到明年初 - 氣象
+
+*2026-12-21 10:06｜華視新聞網*
+
+連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/22/a6/15/4f22a6152aa7d946308dc2f38161fad3.webp"></div><p align="center"><em>圖／資料照</em></p>
+
+今(21)日受大陸冷氣團影響，北部、東北部及東部天氣偏冷，其他地區早晚亦冷，明起則冷氣團減弱，白天起氣溫回升。對此，氣象專家賈新興指出，從現在一路到明年1月初，平均氣流仍以北方冷空氣影響較明顯，其中行憲紀念日連續假期25至26日將挑戰今年首波寒流，若有水氣與零度線配合下，玉山附近有機會降雪，部分高山路段也有結冰機會。
+
+賈新興表示，今天受大陸冷氣團影響，整天體感偏冷，夜晚至明天清晨新竹以南平地需留意輻射冷卻效應；22日受大陸冷氣團影響，清晨體感偏冷，台北白天約21-22°C上下，高雄白天約24°C上下；23至24日氣溫逐步回升，台北白天約25–26°C上下，高雄白天約26–27°C上下。
+
+來到連假，25至27日清晨則是冷空氣明顯轉強。對此，賈新興指出，保守先看強烈大陸冷氣團，但依最新資料有機會挑戰寒流標準，26日晚至27日清晨台北約10°C、高雄約12°C左右。而在降雨與高山狀況，預估25至26日受北部冷空氣影響，桃園以北及宜蘭水氣較多；高山方面，在水氣與零度線配合下，玉山附近有機會降雪。後續高山氣溫仍需持續追蹤，部分路段有結冰機會。
+
+此外，有關大氣背景觀察，賈新興指出，未來2週北極震盪（AO）負相位不明顯，搭配高緯度阻塞高壓擺盪，日、韓與中國長江以南至台灣一帶都需要留意冷空氣南下，提醒大家，23至24日回溫空檔別大意，留意聖誕節後的降溫幅度，務必提前準備過冬衣物應對寒冷天氣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb7%2F28%2F1a%2Fdd%2Fb7281addb9363ca832e36b93e6b61378.webp&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/85/3b/4d/9c853b4d825a240bbc1082d6747edf55.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114064.jpg&q=75"></div>
+
+標籤：下雪、寒流、溫度、冷氣團、連假、高山、聖誕節
 
 
 ---
@@ -568,11 +700,17 @@ Wawrinka瑞士辦告別賽 網壇大咖現身戰雙打
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114022.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203114022.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -643,6 +781,12 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -793,6 +937,12 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
 
 今白天雲量增各地有雨 越晚越冷低溫探15度
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhka8-0aTRUc%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMYUChic-tRE%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0pFjwN0_B8g%2Fmaxresdefault.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114050.jpg&q=75"></div>
 

@@ -362,6 +362,16 @@
 
 
 ---
+### 乌兹别克斯坦国家银行推出人民币兑换服务
+
+*2025-06-02 14:28｜Sherzod Isayev*
+
+自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+
+
+---
 ### 视频
 
 *2026-09-06*
@@ -551,15 +561,3 @@
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
-
-
----
-### 在塔什干举行了约旦国王著作的推介会
-
-*2026-11-17 15:12｜Sherzod Isayev*
-
-在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75"></div>
-
-乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章

@@ -1854,63 +1854,11 @@ UNESCO Office in Beijing
 
 *2026-04-26 22:15*
 
-联合国教科文组织《信使》
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: Home</em></p>
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: Home</em></p>
-
-快速链接
-
-联合国教科文组织《信使》
-
-* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
-
-* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
-
-* Global Priorities * Gender Equality * Priority Africa
-
-* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
-
-* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
-
-* UNESCO in the World * Member States * Field Offices * Networks
-
-* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
-
-* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
-
-* Latest activities * News * Credentials * Calls
-
-* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
-
-* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
-
-* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
-
-All UNESCO websites
-
-中文
-
-* 订阅教科文组织《信使》杂志
-
-Search
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fbanner_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3Dls820m2C&q=75"></div><p align="center"><em>Image 4: bibliothèque Ahmed Mahmoud, à Chinguetti en Mauritanie</em></p>
-
-© Camille MOIRENC / hemis.fr
-
-故事
-
-图片：hemis.fr图片社
-
-26 April 2026
-
 文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
 
 在墨西哥城，巴斯孔塞洛斯图书馆（Vasconcelos Library）宛如一座由光影筑成的艺术品拔地而起。玻璃幕墙、钢架线条、裸露的混凝土——处处流露着通透之美。馆内，悬空走廊在空间中蜿蜒延伸。书架层层叠起，相互交错，循环往复，令人目眩神迷。
 
-此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（_The Library of Babel_）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
+此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（ The Library of Babel ）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
 
 这种对包罗万象的追求，可以追溯到遥远的古代。建立于公元前3世纪的亚历山大图书馆，是人类历史上首次对“普遍知识”理想的追求。虽一度毁于火灾与战乱，但在联合国教科文组织协调的全球共同努力下，这座图书馆于2002年重获新生。
 
@@ -1920,79 +1868,21 @@ Search
 
 这里或许是我们最后能够“迷失”自我的地方之一，而“迷失”，恰是为了更好地找回自我。意大利作家翁贝托·埃科（Umberto Eco）曾说道：“图书馆的根本使命，是引领读者发现那些他们从未察觉其存在却对自身至关重要的书籍。”
 
-* The Vasconcelos Library in Mexico City, inaugurated in 2006, is named after the 20th-century Mexican author José Vasconcelos. The building is defined by a vast open space where a network of walkways connects bookshelves that appear to float across seven levels. © Alamy / hemis.fr * Close to the site of the ancient library – a great intellectual centre of Antiquity – the new Library of Alexandria was built in 2002 with the support of UNESCO. The building, shaped like a solar disc, is engraved with the scripts of 120 different languages. © Alamy / hemis.fr
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_02.jpg.webp%3Fitok%3D-85tQbps&q=75"></div><p align="center"><em>Image 5: bibliothèque Vasconcelos à Mexico</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_03.jpg.webp%3Fitok%3DJq_6DcP8&q=75"></div><p align="center"><em>Image 6: Bibliothèque d’Alexandrie</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
 
-1/
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 
-Previous _chevron\_left_ Next _chevron\_right_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
-* Inaugurated in 1997, the Malmö City Library in Sweden is distinguished by its contemporary extension and its striking glass facade. Known as the “Calendar of light”, this structure overlooks the surrounding park, inviting visitors to contemplate the rhythm of the seasons. © Walter BIBIKOW / hemis.fr * Left: A gem of Baroque architecture, the Biblioteka Joanina Library in Coimbra (Portugal) is home to a colony of bats that protects the woodwork and books by eating insects. Every evening, the reading tables are covered to protect them from the bats' nocturnal activity. Right: The Byeolmadang Library, located in a shopping mall in Seoul’s Gangnam business district (Republic of Korea), is a bustling hub. In this shared space, library-goers and shoppers cross paths every day. © Philippe RENAULT & © Camille MOIRENC / hemis.fr
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_04.jpg.webp%3Fitok%3DL-pubpqH&q=75"></div><p align="center"><em>Image 7: La bibliothèque municipale de Malmö, en Suède</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_05.jpg.webp%3Fitok%3DSnG3ce_Y&q=75"></div><p align="center"><em>Image 8: Portugal, Coimbra, l'université, la bibliothèque Joanina La bibliothèque Byeolmadang,</em></p>
-
-* The Qatar National Library in Doha is defined by its vast, light-filled interior. It features creative spaces dedicated to photography, 3D printing, and a music studio, as well as a laboratory for the preservation of ancient manuscripts and documents. © Jon Arnold Images / hemis.fr * Established in 1837 by Portuguese immigrants, the Royal Portuguese Cabinet of Reading in Rio de Janeiro (Brazil) holds the largest collection of Portuguese-language works outside Portugal. Its main room is striking for its carved woodwork, coffered ceiling, glass dome, and shelves of ancient volumes. © Marc Dozier / hemis.fr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_06.jpg.webp%3Fitok%3DKzm0ro0b&q=75"></div><p align="center"><em>Image 9: Qatar, Doha, bibliothèque nationale du Qatar</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_07.jpg.webp%3Fitok%3DaeWs4-uh&q=75"></div><p align="center"><em>Image 10: Brésil, région du Sudeste, Rio de Janeiro</em></p>
-
-* A treasure of medieval art created in the 9th century, the Book of Kells is preserved in the library of Trinity College Dublin (Ireland), where visitors can admire the richness and meticulous detail of its illuminations. © Philippe Renault / hemis.fr * Inaugurated in 2017 in Tianjin, about a hundred kilometres southeast of Beijing (China), this library is striking for its bold architecture. Nicknamed “The Eye”, it houses a collection of 300,000 volumes. © Alamy / hemis.fr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_08.jpg.webp%3Fitok%3D4u5-Z_p8&q=75"></div><p align="center"><em>Image 11: Irlande, Dublin, Trinity College,</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_09.jpg.webp%3Fitok%3DQqydGt42&q=75"></div><p align="center"><em>Image 12: Chine, Tianjin, la bibliothèque Tianjin Binhai,</em></p>
-
-影像中的世界
-
-印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-以孩童之视角审视流亡现象 28 January 2026
-
-重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
-
-走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-观点 联合国教科文组织：一个大家庭 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 13: 联合国教科文组织：一个大家庭</em></p>
-
-观点 保护脑力，不容他人觊觎 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 14: 保护脑力，不容他人觊觎</em></p>
-
-观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 15: 的里雅斯特：理论物理正开拓新领域</em></p>
-
-观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 16: 打破沉默的记者：迈·阿尔-阿尼</em></p>
-
-故事 印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 17: 印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
-
-故事 以孩童之视角审视流亡现象 28 January 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 18: 以孩童之视角审视流亡现象</em></p>
-
-故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 19: 走进艺术家韩枫的内心世界，看四季流转</em></p>
-
-故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 20: 埃尔奥拉，沙特的沙漠明珠</em></p>
-
-We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
-
-Decline 接受
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
 
 
 ---
@@ -2296,38 +2186,6 @@ Decline 接受
 
 *2026-03-09 12:49*
 
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
-
-自2月28日敌对行动爆发以来，多处具有重要文化意义的遗址据报受到影响并遭到破坏，其中包括列入教科文组织《世界遗产名录》的古列斯坦宫（伊朗）、特拉维夫白城（以色列）和提尔城（黎巴嫩）。同时，局势持续升级，已在该地区造成巨大的人道主义苦难、大规模流离失所和大量人员伤亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2025-11%2FUNESCO%2520Statement.png.webp%3Fitok%3DmdKZSB3R&q=75"></div><p align="center"><em>Image 22: UNESCO statement visual</em></p>
-
-UNESCO
-
-9 March 2026
-
-Last update:2 July 2026
-
 自2月28日敌对行动爆发以来，多处具有重要文化意义的遗址据报受到影响并遭到破坏，其中包括列入教科文组织《世界遗产名录》的古列斯坦宫（伊朗）、特拉维夫白城（以色列）、提尔城（黎巴嫩）。同时，局势的持续升级已在该地区造成巨大的人道主义苦难、大规模流离失所和大量人员伤亡。
 
 该地区及其周边其他国家的多处遗址也正面临威胁，尤其在亚美尼亚、阿塞拜疆、巴林、塞浦路斯、伊拉克、约旦、科威特、阿曼、巴勒斯坦、卡塔尔、沙特阿拉伯、叙利亚、土耳其、阿拉伯联合酋长国、也门。
@@ -2342,27 +2200,7 @@ Last update:2 July 2026
 
 根据其职责和联合国安全理事会第1738号（2006年）、第2222号（2015年）、第2601号（2021年）决议，教科文组织进一步重申各方保护学校、学生、教育人员，及记者、媒体专业人员和相关人员的义务。
 
-Copied to clipboard
-
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-Decline 接受
+標籤：信息与传播
 
 
 ---

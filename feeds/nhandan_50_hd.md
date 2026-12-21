@@ -896,11 +896,11 @@ C分区为旧街区，面积约190.54公顷，含7个居住单元。规划建议
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
 
-2026年12月20日星期日 20:53
+2026年12月17日星期四 19:12
 
-中国全国政协主席王沪宁抵达河内 开始对越南进行访问
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
+12月17日，越南政府副总理阮文胜在政府驻地会见了三星（越南）公司总经理罗基洪（Na Ki Hong）。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T02:17:45+00:00</updated>
+  <updated>2026-12-21T02:57:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894</id>
+    <title>Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve</title>
+    <updated>2026-12-21T02:57:55+00:00</updated>
+    <author>
+      <name>Holly Tregenza</name>
+    </author>
+    <content type="html"><![CDATA[<p>The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894"/>
+    <summary>The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.</summary>
+    <category term="Apprenticeships"/>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <category term="Work"/>
+    <published>2026-12-21T02:57:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836</id>
     <title>Man admits to killing woman who disappeared 24 years ago</title>
@@ -42,7 +60,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980</id>
-    <title>How to protect your money and maintain access to it during cyber attacks</title>
+    <title>How to lock down your money in preparation for a cyber attack</title>
     <updated>2026-12-21T02:00:41+00:00</updated>
     <author>
       <name>Amy Sheehan</name>
@@ -56,7 +74,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506</id>
-    <title>Breaking: Ryan Bayldon-Lumsden acquitted of stepfather's murder</title>
+    <title>Ryan Bayldon-Lumsden acquitted of stepfather's murder</title>
     <updated>2026-12-21T01:59:01+00:00</updated>
     <author>
       <name>Nicholas McElroy</name>
@@ -179,10 +197,10 @@
     <author>
       <name>Dean Bilton and Chris De Silva</name>
     </author>
-    <content type="html"><![CDATA[<p>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.
+    <content type="html"><![CDATA[<p>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW, leaving Australia with a mountain to climb on day five in Adelaide. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"/>
-    <summary>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.</summary>
+    <summary>Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW, leaving Australia with a mountain to climb on day five in Adelaide. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-21T00:00:31+00:00</published>
@@ -354,21 +372,5 @@
     <category term="Skiing"/>
     <category term="Sport"/>
     <published>2026-12-20T21:10:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520</id>
-    <title>Prince William retrieves Christmas tree in festive family photos</title>
-    <updated>2026-12-20T21:01:20+00:00</updated>
-    <author>
-      <name>Nelli Saarinen</name>
-    </author>
-    <content type="html"><![CDATA[<p>The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520"/>
-    <summary>The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.</summary>
-    <category term="Royalty"/>
-    <category term="Celebrations"/>
-    <category term="Religious Festivals"/>
-    <published>2026-12-20T21:01:20+00:00</published>
   </entry>
 </feed>

@@ -198,6 +198,32 @@
 
 
 ---
+### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
+
+*2026-12-20 13:39｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
+
+Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
+
+“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
+
+“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
+
+Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
+
+Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
+
+
+---
 ### Dua daripada tiga perkara rundingan PETROS-PETRONAS dimuktamadkan
 
 *2026-12-20 05:03｜Izzah Kamilah Yunus*
@@ -227,32 +253,6 @@ Bagaimanapun, beliau berkata aspek komersial masih memerlukan penelitian dan run
 Beliau berkata, sekiranya persetujuan tidak dapat dicapai dalam tempoh ditetapkan, prosiding mahkamah boleh diteruskan atau kedua-dua pihak boleh memohon penangguhan singkat, tertakluk kepada persetujuan bersama.
 
 Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu dasar berkaitan pengagihan gas di Sarawak telah diselesaikan, manakala rundingan berhubung perkara komersial masih diteruskan.-TVS
-
-
----
-### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
-
-*2026-12-20 13:39｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
-
-Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
-
-“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
-
-“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
-
-Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
-
-Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
 
 
 ---
@@ -355,6 +355,30 @@ Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaa
 另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
 
 至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
+
+
+---
+### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
+
+*2026-12-20 13:32｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
+
+“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
+
+Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
+
+Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
+
+“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
 
 
 ---

@@ -708,10 +708,6 @@ lizhengyun@yna.co.kr
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122006240088100_P2.jpg&q=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261220%2Fck_339_20261220141954_P2.jpg&q=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
-
 
 ---
 ### 韩新任外长：望韩美元首会谈加快安全领域协商
@@ -729,10 +725,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121711800001300_P4.jpg&q=75"></div>
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122006240088100_P2.jpg&q=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261220%2Fck_339_20261220141954_P2.jpg&q=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
 
 
 ---
@@ -796,10 +788,6 @@ lizhengyun@yna.co.kr
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122006240088100_P2.jpg&q=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261220%2Fck_339_20261220141954_P2.jpg&q=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
-
 
 ---
 ### 金正恩参谒锦绣山太阳宫纪念金正日去世15周年
@@ -836,10 +824,6 @@ lizhengyun@yna.co.kr
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122006240088100_P2.jpg&q=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261220%2Fck_339_20261220141954_P2.jpg&q=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
-
 
 ---
 ### 中国自韩进口额近十年增近8% 半导体激增60%
@@ -863,10 +847,6 @@ lizhengyun@yna.co.kr
 *2026-12-18 15:33｜中文新闻组*
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122006240088100_P2.jpg&q=75"></div><p align="center"><em>韩中日环境部长会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261220%2Fck_339_20261220141954_P2.jpg&q=75"></div><p align="center"><em>“圣诞老人”集体攀岩</em></p>
 
 
 ---

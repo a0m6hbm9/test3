@@ -1,3 +1,13 @@
+### Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve
+
+*2026-12-21 02:57｜Holly Tregenza*
+
+The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.
+
+標籤：Apprenticeships、Federal Government、Government and Politics、Federal Parliament、Work
+
+
+---
 ### Man admits to killing woman who disappeared 24 years ago
 
 *2026-12-21 02:17｜Eva Blandis*
@@ -18,7 +28,7 @@ Desserts don't need to be difficult to be impressive. These easy make-ahead opti
 
 
 ---
-### How to protect your money and maintain access to it during cyber attacks
+### How to lock down your money in preparation for a cyber attack
 
 *2026-12-21 02:00｜Amy Sheehan*
 
@@ -28,7 +38,7 @@ Experts recommend increasing account security, monitoring transactions, keeping 
 
 
 ---
-### Breaking: Ryan Bayldon-Lumsden acquitted of stepfather's murder
+### Ryan Bayldon-Lumsden acquitted of stepfather's murder
 
 *2026-12-21 01:59｜Nicholas McElroy*
 
@@ -122,7 +132,7 @@ In Ukraine's frontline cities and towns, humanitarian organisations are coming u
 
 *2026-12-21 00:00｜Dean Bilton and Chris De Silva*
 
-Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.
+Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW, leaving Australia with a mountain to climb on day five in Adelaide. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ The WA government seizes $2.3 million people's bank accounts without their permi
 French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.
 
 標籤：Winter Sports、Skiing、Sport
-
-
----
-### Prince William retrieves Christmas tree in festive family photos
-
-*2026-12-20 21:01｜Nelli Saarinen*
-
-The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.
-
-標籤：Royalty、Celebrations、Religious Festivals

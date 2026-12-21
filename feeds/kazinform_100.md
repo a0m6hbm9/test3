@@ -186,6 +186,8 @@ Photo credit: Soltan Zheksenbekov / Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -253,6 +255,8 @@ Photo credit: Soltan Zheksenbekov / Qazinform News Agency
 至此，哈萨克斯坦正式进入以穆斯林人口为主的经济体前十行列。需要说明的是，名义国内生产总值是指一定时期内一国境内按当期价格计算的最终商品和服务总价值。该指标主要反映经济总量规模，但并不直接等同于民众的富裕程度或实际购买力。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -482,6 +486,54 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈通社12月21日简报：哈萨克斯坦历史上的今天
+
+*2026-12-21 07:00*
+
+07:00, 21 12月 2026
+
+哈通社为各位读者总结12月21日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+
+12月21日是阳历一年中的第355天 （闰年第356天） ，离全年的结束还有10天。
+
+填字游戏发明日 填字游戏(crossword puzzle)是一种常见的益智纸上游戏，该游戏于1913年12月21日由英国作家阿瑟•温发明。
+
+1992年 哈萨克斯坦最高理事会通过《哈萨克斯坦共和国检察官法》。
+
+1995年 哈萨克斯坦驻以色列大使馆举行开馆仪式。
+
+2007年 首任总统纳扎尔巴耶夫获莫斯科国立国际关系学院名誉博士学位。
+
+2010年 阿拜诗歌集德语版正式出版。
+
+2011年 哈萨克斯坦与俄罗斯就建立纳米科技基金会签署协议。
+
+2015年 首任总统纳扎尔巴耶夫出席在莫斯科举行的欧亚经济联盟最高理事会小范围会议。
+
+2015年 首任总统纳扎尔巴耶夫获得圣谢尔盖一等奖章。
+
+2018年 阿斯塔纳国际金融中心交易所成为欧亚证券交易所联盟正式成员，该联盟联合了来自欧洲、亚洲和地中海地区33个成员。
+
+2019年 突厥世界电影界联盟接纳哈萨克电影制片厂总裁阿尔曼·阿森诺夫为新成员。
+
+2019年 “哈萨克斯坦年”闭幕晚会在乌兹别克斯坦首都塔什干国际宫隆重举行。这一年，在“哈萨克斯坦年”框架下，乌境内共举行了220多场各类型文化活动，促进了哈萨克斯坦与乌兹别克斯坦人文交流互动，极大地拉近了两国人民之间的感情。
+
+2020 年 作为第 35 届国际MOSTRATEC教育展一部分，在巴西新汉堡市举行的国际科学竞赛中，来自哈萨克斯坦的学生获得了最佳成绩。
+
+2021年 哈萨克斯坦央行推出“哈吉穆罕∙穆奈特巴索夫诞辰150周年（QAJYMUQAN MUŃAITPASULY. 150 JYL）”纪念币。面值为100坚戈的“哈吉穆罕∙穆奈特巴索夫诞辰150周年”纪念币属于“难忘历史和伟大人物”系列。
+
+2022年 托卡耶夫总统飞抵塔什干，开始对乌兹别克斯坦进行国事访问。为期两天的国事访问期间，两国元首举行了大小范围会谈，并签署了一系列协议。
+
+2022年 哈萨克斯坦著名学者阿曼格勒德·阿伊塔勒逝世，托卡耶夫总统向其家人致唁电。
+
+2023年 哈萨克历史学会公共协会在阿斯塔纳宣告成立。
+
+2023年 全长272公里的巴克特-阿亚古兹铁路工程开工仪式在阿拜州举行。
+
 
 ---
 ### 托卡耶夫总统祝贺谢尔佐德·达夫拉托夫在国际柔道大师赛上夺冠
@@ -514,6 +566,8 @@ Photo credit: Akorda
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 致敬电影大师！哈萨克斯坦央行发行阿卜杜拉·卡尔萨克巴耶夫诞辰100周年纪念币
@@ -542,6 +596,8 @@ Photo credit: National Bank
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦拟发展本土无人机生产技术
@@ -569,6 +625,8 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 值得一提的是，哈萨克斯坦此前已批准《2026—2029年无人机系统发展综合规划》，其中明确提出推进生产本地化、设立科研中心以及培养至少1000名专业人才等目标。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -599,6 +657,152 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 此外，上赛季凯拉特队曾亮相欧冠联赛正赛阶段，先后对阵葡萄牙体育（1:4）、皇家马德里（0:5）、国际米兰（1:2）、奥林匹亚科斯（0:1）、哥本哈根（2:3）、布鲁日（1:4）、阿森纳（2:3）以及塞浦路斯帕福斯队（0:0）。
 
 达娜 努尔巴克提 编译
+
+
+---
+### 哈通社12月20日简报：哈萨克斯坦历史上的今天
+
+*2026-12-20 07:00*
+
+07:00, 20 12月 2026
+
+（哈萨克国际通讯社讯）哈通社为各位读者总结12月20日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+
+12月20日，星期日
+
+12月20日是阳历一年中的第354天，离全年的结束还有11（闰年则还有12）。
+
+世界各国/地区节日
+
+国际人类团结日 为了纪念联合国第一个消除贫穷十年(1997-2006)，2005年12月22日，大会决定宣布每年12月20日为国际人类团结日。国际人类团结日，旨在提醒我们对社会发展的国际协定，包括国际会议和多边协定的行动方案成果的重要性。
+
+这一天在哈萨克斯坦历史上
+
+1923年 哈萨克苏维埃社会主义共和国中央执行委员会通过了关于过渡到拉丁文字的决议。
+
+1954年 根据哈萨克苏维埃社会主义共和国最高委员会主席团法令，正式设立杰兹卡兹甘市。
+
+1970年 哈萨克斯坦经典故事片《克兹吉别克》举行首映。
+
+1991年 《哈萨克斯坦共和国国籍法》获得通过。
+
+2002年 哈萨克斯坦亚洲汽车制造厂注册成立，这是哈萨克斯坦最大的汽车制造企业。
+
+2011年 哈萨克斯坦成为集安组织轮值主席国。
+
+2012年 哈萨克斯坦共和国司法部启动了免费法律信息系统Adilet。
+
+2013年 阿拉木图地铁被授予欧洲质量研究学会（ESQR）最佳实践白金奖。
+
+2017年 首趟经哈萨克斯坦至欧洲的集拼集运中欧班列开行。
+
+2018 年 学术论文集《阿拉什奥尔达在哈萨克国家历史上的重要意义》阿塞拜疆语版首发式在巴库举行。
+
+2018年 约旦首都一条主要街道以哈萨克斯坦首都阿斯塔纳命名。
+
+2021 年 哈萨克斯坦国家档案馆档案工作人员高级培训中心落成。
+
+2022年 首届阿斯塔纳媒体论坛开幕。中亚媒体论坛主要议题是建立中亚地区统一的媒体平台。托卡耶夫总统会见出席首届中亚媒体论坛的外国嘉宾，并表示相信中亚媒体论坛将有助于加强各国之间的多边友谊合作的发展。
+
+2022年 托卡耶夫总统接见突厥国家组织秘书长库巴尼奇别克·奥米拉利耶夫。总统强调，突厥国家组织的重要性日益增加，多个国际组织有意加强与突厥国家组织的经贸文化人文交往。
+
+2022年 哈萨克斯坦攀岩队成功征服难度级别为6B的韦尔尼峰（海拔5250米），夺得世界攀岩锦标赛的冠军。
+
+
+---
+### 哈萨克斯坦公民赴中国香港和澳门免签停留期将延长至30天
+
+*2026-12-19 14:38*
+
+中文
+
+* 分析
+
+14:38, 19 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦外交部消息，哈萨克斯坦公民在中国香港和澳门两个特别行政区的免签停留期限将由14天延长至30天。日前，哈萨克斯坦方面在与两特区代表举行会谈期间签署了相关议定书。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-19%2F6f8a4fa6-f153-4f79-ae18-a7f4f1efd775.avif&q=75"></div><p align="center"><em>Image 6: 哈萨克斯坦公民赴中国香港和澳门免签停留期将延长至30天</em></p>
+
+Фото: Kazinform
+
+哈萨克斯坦驻华大使沙赫拉特·努雷舍夫代表哈方签署文件；中国香港特别行政区政府保安局局长邓炳强和中国澳门特别行政区政府行政法务司司长黄少泽分别代表两特区签署文件。
+
+根据新签署的协议，哈萨克斯坦公民单次赴香港和澳门免签停留的最长期限将延长至30天。由此，两特区的免签政策条件将与哈萨克斯坦和中国内地现行的互免签证安排保持一致。
+
+同时，中国香港和澳门居民赴哈萨克斯坦也将享有同等的免签待遇。相关议定书将在各方相互通报已完成全部必要国内法律程序之日起30天后正式生效。
+
+值得一提的是，上述协议是在哈萨克斯坦与中国建交35周年即将到来之际签署的。
+
+此外，直飞航线的开通也将为深化双方交流注入新动力。自2027年1月9日起，国泰航空将正式开通阿拉木图至香港的定期直飞航线，每周执飞三班。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈通社12月19日简报：哈萨克斯坦历史上的今天
+
+*2026-12-19 07:00*
+
+07:00, 19 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈通社为各位读者总结12月19日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+
+12月19日，星期六
+
+12月19日是阳历一年中的第353天 （闰年第354天） ，离全年的结束还有12天。
+
+世界各国/地区节日
+
+联合国南南合作日 联合国在2003年12月23日通过的58/220决议中, 大会决定每年12月19日为南南合作日，以增强人们对南南合作重要性的认识。
+
+哈萨克斯坦能源日 1998年11月20日，根据总统令，决定每年12月19日为能源日。
+
+这一天在哈萨克斯坦历史上
+
+1931年 恶名昭彰的卡拉干达劳动改造营正式成立，利用囚犯劳动力为中部矿业提供支持，其存续至1959年。
+
+1991年 内阁签署《关于组建哈萨克斯坦共和国国家安全委员会》的行政命令。这是建立主权国家安全机构的第一步。
+
+1996年 哈萨克斯坦第一届法官大会举行，会中哈萨克斯坦法官协会正式成立。
+
+1997年 土耳其首都安卡拉举行哈萨克斯坦独立日庆典。
+
+2011年 哈俄白三国元首在莫斯科签署协议，正式决定成立欧亚经济理事会。
+
+2012年 哈萨克斯坦担任经济合作与发展组织中亚倡议联合主席国。
+
+2012年 美国第一所哈萨克学校正式开学。它是由居住在德克萨斯州休斯敦的同胞在哈萨克斯坦驻美国大使馆的积极支持下创办的。
+
+2014年 央行发行濒危稀缺动物系列“大天鹅”纪念银币，采用镀金工艺。
+
+2015年 哈萨克斯坦驻埃及大使馆在开罗国家翻译中心举办了哈萨克汗国建国550周年纪念活动。
+
+2016年 首届“萨热阿尔卡短片电影节”在阿斯塔纳举行。包括23部电影和5场非竞赛作品参展。
+
+2017 年 世界银行华盛顿特区分部会议室以哈萨克女性阿勒玛·沃拉扎林诺瓦的名字命名。
+
+2017年 哈萨克作家阿赫梅特詹·阿希里凭借作品《围栏》获得土耳其库尔克特阿塔国际戏剧比赛一等奖。
+
+2018年 欧洲理事会威尼斯委员会对哈萨克斯坦最高法院理事会改革理念法案及法官选拔制度给予了高度评价。
+
+2019 年 英国 OneWeb公司首批近地轨道航天器运抵拜科努尔，旨在通过卫星通信直接为地面消费者提供高速互联网。
+
+2020 年 首届冬季音乐节“2020 PHILHARMONIC 新年音乐会"盛大开幕。
+
+2021 年 阿根廷罗萨里奥市举行阿拜·库南拜吾勒大街和"哈萨克斯坦共和国"广场命名仪式。
+
+2021 哈萨克童话三部曲《巴图的冒险》签约亚马逊出版。
+
+2022年 农业部出台刺激糖业发展一揽子政策措施。
+
+2022年 托卡耶夫总统同卡塔尔埃米尔阿勒萨尼通电话。双方高度评价了两国在加强经贸和投资领域合作前景。
+
+2023年 在托卡耶夫总统的提议下，联合国宣布2026年为“国际志愿者年”。
+
+2023年 《牛津哈英词典》在纳扎尔巴耶夫大学正式发布。
 
 
 ---
@@ -915,8 +1119,6 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1337,6 +1539,8 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 此前，托卡耶夫总统在 会见欧盟委员会主席 时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2274,7 +2478,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
 
-<div align="center"><img src="http://web.archive.org/web/20261010023527im_/https://img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
 
 Фото: Anadolu
 
@@ -2292,13 +2496,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 伊朗称美军在巴林和科威特的军事设施被摧毁
 
-*2026-07-21 08:52｜更新：2026-07-21 15:05｜达娜 努尔巴克提*
+*2026-07-21 08:52*
 
-伊朗称美军在巴林和科威特的军事设施被摧毁
+中文
+
+* 分析
+
+08:52, 21 7月 2026
 
 （哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
 
-<div align="center"><img src="http://web.archive.org/web/20261007145644im_/https://img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F983d2926-2fb2-4f64-a477-234df7352dc0.webp&q=75"></div><p align="center"><em>Image 6: 伊朗称美军在巴林和科威特的军事设施被摧毁</em></p>
 
 Фото: Fars News
 
@@ -2312,7 +2520,9 @@ Legacy multi-author rendering via news.Authors removed
 
 截至消息发布时，美国、巴林和科威特官方尚未就伊朗方面的上述说法作出回应。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2390,9 +2600,19 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
 
-*2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
+*2026-07-16 11:05*
+
+中文
+
+* 分析
+
+11:05, 16 7月 2026
 
 （哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-16%2F8466693a-640b-4e09-971b-f493c7a5f054.webp&q=75"></div><p align="center"><em>Image 6: Иран соққы жасағанын мәлімдеді</em></p>
+
+фото: AP
 
 据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
 
@@ -2405,6 +2625,10 @@ Legacy multi-author rendering via news.Authors removed
 受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
 
 截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2550,13 +2774,79 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 
 ---
+### 托卡耶夫总统会见约旦国王阿卜杜拉二世
+
+*2026-12-06 22:12*
+
+22:12, 06 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
+
+托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
+
+国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F089f5019-4621-4af5-917f-805be6ef7fa0.webp&q=75"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
+
+Фото: Ақорда
+
+托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
+
+国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2Faa1cc1ba-5466-47b6-bdac-fda48d813338.webp&q=75"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+Фото: Акорда
+
+托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
+
+阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
+
+约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp&q=75"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
+
+此外，双方还就两国合作的一系列议题交换了意见。
+
+
+---
+### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
+
+*2026-10-28 10:58*
+
+中文
+
+* 分析
+
+10:58, 28 10月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-27%2F542a732a-1a11-4887-9693-7b0fd99f517b.avif&q=75"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+
+Фото: Kazinform
+
+出席会议的包括库鲁尔泰议员、政府成员、哈萨克斯坦人民理事会成员、中央及地方国家机关负责人、社会各界代表和劳动者代表。
+
+这是哈萨克斯坦通过新宪法并据此组建单院制议会以来，总统首次向全国人民发表国情咨文。
+
+此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
 
 *2026-09-12 21:45｜木合塔尔 木拉提*
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在出席第十八届金砖国家峰会期间，会见了美国总统南亚和中亚事务特使塞尔吉奥·戈尔。
 
-<div align="center"><img src="http://web.archive.org/web/20261111112342im_/https://img.inform.kz/kazinform-photobank/media/2026-09-12/2cb413fb-f1a7-4570-9eac-6f966c98cf4c.webp"></div><p align="center"><em>Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2cb413fb-f1a7-4570-9eac-6f966c98cf4c.webp&q=75"></div><p align="center"><em>Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 Фото: Акорда
 
@@ -2564,7 +2854,7 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="http://web.archive.org/web/20261111112342im_/https://img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div>
 
 Фото: Акорда
 
@@ -2572,7 +2862,7 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="http://web.archive.org/web/20261111112342im_/https://img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div>
 
 Фото: Акорда
 
@@ -2580,7 +2870,7 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="http://web.archive.org/web/20261111112342im_/https://img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261111112342im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div>
 
 Фото: Акорда
 
@@ -2706,7 +2996,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="http://web.archive.org/web/20261010033045im_/https://img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp"></div><p align="center"><em>Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010033045im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Ақорда</em></p>
 
 Фото: Kazinform
 
@@ -2754,21 +3044,25 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 哈乌两国正推进80个总值18亿美元合作项目
 
-*2026-07-24 13:50｜更新：2026-07-25 10:21｜达娜 努尔巴克提*
+*2026-07-24 13:50*
+
+13:50, 24 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总理沃勒扎斯·别克帖诺夫与乌兹别克斯坦总理阿卜杜拉·阿里波夫日前在阿克套共同主持召开哈乌双边合作联合政府间委员会第二十三次会议，就深化经贸、投资、工业、交通运输等领域合作进行深入磋商。
-
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/c45f5885-7f07-45fe-ba17-1fd269dbf899.webp"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
-
-Фото: пресс-служба Правительства РК
 
 会议首先以小范围形式举行，双方回顾了两国元首达成共识的落实情况，并确定了下一阶段合作重点。
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp&q=75"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
+Фото: пресс-служба Правительства РК
+
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Fc089346b-e45a-44f0-845b-1355cbac437d.webp&q=75"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -2776,17 +3070,23 @@ Legacy multi-author rendering via news.Authors removed
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp&q=75"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
 会议还指出，哈萨克斯坦港口基础设施利用率持续提升，双方在公路运输领域合作不断深化。通过在E-Permit系统中实施外国运输许可证电子交换机制，四年来许可证发放数量增长逾10倍，边境通关时间由9小时缩短至30分钟。
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp&q=75"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
 会议期间，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫、交通部长努尔兰·绍兰巴耶夫、水资源和灌溉部副部长塔尔加特·莫梅舍夫，以及乌兹别克斯坦投资、工业和贸易部长拉济兹·库德拉托夫、交通部长伊尔霍姆·马赫卡莫夫、水利部第一副部长佐基尔·伊什普拉托夫分别作专题汇报。
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F7c1b9b38-4a61-4c49-bf67-087ec4354512.webp&q=75"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 
 ---
@@ -2796,7 +3096,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯） 哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫24日同乌兹别克斯坦总统沙夫卡特·米尔济约耶夫通电话，并向其致以生日祝福，祝愿他在造福兄弟般的乌兹别克斯坦人民的国家治理事业中不断取得新成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010040516im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-11%2Ffa715c4a-d314-4ac9-aeab-134b32037fcc.webp&q=75"></div><p align="center"><em>Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
+<div align="center"><img src="http://web.archive.org/web/20261010040516im_/https://img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp"></div><p align="center"><em>Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -2814,13 +3114,11 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 哈萨克斯坦库鲁尔泰选举竞选宣传期启动：媒体、候选人和网络平台需遵守哪些规定？
 
-*2026-07-23 14:19｜更新：2026-07-23 14:24｜木合塔尔 木拉提*
+*2026-07-23 14:19*
+
+14:19, 23 7月 2026
 
 （哈萨克国际通讯社讯）随着哈萨克斯坦库鲁尔泰（Құрылтай）选举竞选宣传期正式开启，哈萨克斯坦总检察院日前发布声明，提醒各政党、候选人、大众媒体及网络平台严格遵守选举宣传相关法律规定。根据现行法律，多项违规行为将面临行政处罚。
-
-<div align="center"><img src="http://web.archive.org/web/20261007124335im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/b9a2df8d-9063-44e2-80f1-08a75766466e.webp"></div><p align="center"><em>Құрылтай сайлау</em></p>
-
-Фото: Kazinform
 
 本次库鲁尔泰选举将产生145个议员席位，共有来自7个政党的545名候选人参与角逐。竞选宣传期将于7月23日18时01分开始，持续至8月21日，8月22日为“静默日”，选举投票将于8月23日举行。
 
@@ -2831,6 +3129,8 @@ Legacy multi-author rendering via news.Authors removed
 哈萨克斯坦总检察长副手叶尔兰·乌捷格诺夫表示，公民和社会团体有权在法律框架内支持或反对特定候选人和政党，并依法开展竞选宣传活动。
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F45862105-3cde-410b-925c-9563abf8a7ed.webp&q=75"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
 
 Фото: Kazinform
 
@@ -2858,33 +3158,55 @@ Legacy multi-author rendering via news.Authors removed
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-Фото: Kazinform
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2Fe442603c-3ed5-45ba-b08d-eef4a2d2b452.webp&q=75"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
+* 制作单位信息；
+
+* 印刷地点及印刷数量（适用于印刷品）；
+
+* 委托制作人员信息；
+
+* 宣传材料资金来源。
+
+此外，法律还明确禁止：
+
+* 在哈萨克斯坦境外制作竞选宣传材料；
+
+* 发布匿名竞选宣传材料；
+
+* 使用并非为本次选举专门制作的宣传材料。
+
 根据《行政违法法典》的相关规定，不同违规行为将面临相应处罚，包括：
 
-新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
+* 新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
 
-候选人身份记者参与选举报道：罚款20个月计算指数；
+* 候选人身份记者参与选举报道：罚款20个月计算指数；
 
-未平等提供媒体宣传机会：罚款20至50个月计算指数；
+* 未平等提供媒体宣传机会：罚款20至50个月计算指数；
 
-未依法申报有偿宣传服务：罚款30至50个月计算指数；
+* 未依法申报有偿宣传服务：罚款30至50个月计算指数；
 
-制作或传播不符合规定的宣传材料：罚款25个月计算指数；
+* 制作或传播不符合规定的宣传材料：罚款25个月计算指数；
 
-故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
+* 故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
 
 据了解，本次库鲁尔泰选举共有545名候选人参与145个议员席位的竞争。其中：
 
-“Adilet（公正）”党：186名候选人；
+* “Adilet（公正）”党：186名候选人；
 
-“Auil（乡村）”人民民主爱国党：69名候选人；
+* Respublica党：75名候选人；
 
-“Ak Zhol（光明之路）”民主党：63名候选人；
+* 哈萨克斯坦人民党：72名候选人；
 
-“Baitaq（拜塔克）”绿党：47名候选人；
+* “Auil（乡村）”人民民主爱国党：69名候选人；
+
+* “Ak Zhol（光明之路）”民主党：63名候选人；
+
+* “Baitaq（拜塔克）”绿党：47名候选人；
+
+* 全国社会民主党：33名候选人。
 
 哈萨克斯坦总检察院呼吁所有竞选活动参与方严格遵守相关法律规定，确保本次库鲁尔泰选举竞选宣传活动依法、公平、有序进行。
 
@@ -2892,11 +3214,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 托卡耶夫总统致电祝贺埃及革命日
 
-*2026-07-23 12:35｜更新：2026-07-23 12:35｜达娜 努尔巴克提*
+*2026-07-23 12:35*
+
+中文
+
+* 分析
+
+12:35, 23 7月 2026
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
 
-<div align="center"><img src="http://web.archive.org/web/20261007134326im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp"></div><p align="center"><em>Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp&q=75"></div><p align="center"><em>Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -2904,17 +3232,25 @@ Legacy multi-author rendering via news.Authors removed
 
 托卡耶夫祝愿塞西总统在履职过程中取得更大成就，并祝愿埃及人民幸福安康、国家繁荣昌盛。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
 ### 国家元首向比利时国王菲利普致国庆贺电
 
-*2026-07-21 10:45｜达娜 努尔巴克提*
+*2026-07-21 10:45*
+
+中文
+
+* 分析
+
+10:45, 21 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="http://web.archive.org/web/20261010023638im_/https://img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp"></div><p align="center"><em>Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F02ba2be5-c135-4cec-bb3c-243f6d51108f.webp&q=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -2924,4 +3260,6 @@ Legacy multi-author rendering via news.Authors removed
 
 托卡耶夫祝愿菲利普国王各项事业取得成功，并祝友好的比利时人民繁荣昌盛、幸福安康。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

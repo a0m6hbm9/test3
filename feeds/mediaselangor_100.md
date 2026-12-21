@@ -1,10 +1,160 @@
+### 吉辇华中喜获10万元捐款 倪可敏：再穷不能穷教育
+
+*2026-12-21 03:12｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F36584aedba2089199562f065d0cb05de.jpg&q=75"></div><p align="center"><em>吉辇华中喜获10万元捐款 倪可敏：再穷不能穷教育</em></p>
+
+（太平21日讯）房屋及地方政府部长倪可敏日前移交10万令吉捐款给吉辇华中，身体力行支持母语教育。
+
+也是行动党全国署理主席的他受邀出席拨款移交仪式时表示，这笔款项早在11月16日，也就是学校11月29日举办华教义演之前，就已经汇入学校户口。
+
+据火箭报，倪可敏曾多次协助吉辇华中，累计拨款估计30万令吉，确保吉辇华中办学经费永续发展，造福广大师生。
+
+他说，办教育是长远的事，学校最需要的是及时的支持，所以款项宁可先到位，也不要等到义演之后。
+
+“再穷不能穷教育、再苦不能苦孩子”是华人的中心思想。
+
+“所谓‘教育乃立国之本’，华文教育数十年来靠华社自力更生，走到今天真的不容易。所幸由首相拿督斯里安华领导的昌明政府执政以后，不但华小拨款增加到一亿令吉、华中也获特别拨款2千万元。”
+
+他说，全国64间独中更成功落实制度化拨款，每间独中皆获得中央政府资助32万令吉，甚至拉曼年度拨款也增加到4000万元，相信华社有目共睹。
+
+他表示，只要华校有需要，他一定会尽力支持，让每一位孩子都有好的学习环境。
+
+吉辇中学筹款目标为100万令吉，用来安装太阳能光伏板、设立人工智能教学室，以及提升和维修设备，通过各界人士大力支持筹款成功超越百万元目标。
+
+出席移交仪式者包括吉辇中学董事长拿督杨才成、署理董事长拿督马瑞泽、行动党太平保阁亚三州议员王星元、家教协会主席黄绍华以及该校师生等，场面温馨热闹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F10%2Fcc306467feed051610dfd2af3175b4ba.jpg&q=75"></div><p align="center"><em>全国98项房屋计划沦烂尾 雪州占41项</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F006bf55b875cd99bcce1b8ef8ea21d20.jpg&q=75"></div><p align="center"><em>倪可敏访中联部交流廉政建设 探讨深化马中合作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc351a9c76c4d9495e955ab6b8a371631.jpg&q=75"></div><p align="center"><em>倪可敏今考察北京雄安新区 推动马中城市规划交流合作</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F826a2f161d0b468bd479f7e64c430465.jpg&q=75"></div><p align="center"><em>房地部获部门成果评估第一 倪可敏：达标率增至93.1%</em></p>
+
+標籤：倪可敏、母语教育、拨款
+
+
+---
+### 泗里街泛婆罗洲大道夺命车祸 2男子当场丧命1人受伤
+
+*2026-12-21 02:57｜马新社*
+
+砂拉越泗里街泛婆罗洲大道靠近武吉实邦戈花园路段发生夺命车祸，皮卡车意外导致2名男子当场丧命，另有1名19岁男子受伤送院治疗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>泗里街泛婆罗洲大道夺命车祸 2男子当场丧命1人受伤</em></p>
+
+（泗里街21日讯）砂拉越泗里街今日凌晨发生夺命车祸，一辆皮卡车在泛婆罗洲大道（Lebuhraya Pan Borneo）行驶时发生意外，导致2名男子当场丧命，另有1人受伤。
+
+这起事故发生在靠近武吉实邦戈花园（Taman Bukit Sebangkoi）的路段。
+
+泗里街消拯局（BBP）局长文森巴林今日发文告证实，2名死者分别是24岁的艾德森马约罗梅尔（Edeson Mayaw Romel）及27岁的拉内克伊加特（Laneker Igat）。
+
+文森巴林指出，当局于清晨6时接获投报后，立即派员赶往现场展开救援。
+
+“2名死者较后由消拯员成功从车内移出，并经卫生部人员证实当场身亡。”
+
+至于受伤的19岁男子，则在公众协助下被救出，随后送往泗里街医院接受进一步治疗。
+
+南北大道休旅车撞罗里尾部 51岁男子当场身亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb6527b551342d71ee2375438a237fddf.png&q=75"></div>
+
+19岁少年过马路遭货车撞死 司机疑打瞌睡失控
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F746bc510832e8e2546aa8fd14ee9ca65.webp&q=75"></div>
+
+车祸后突呼吸困难倒地 75岁老翁死于心脏病
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75"></div>
+
+標籤：泗里街、车祸
+
+
+---
+### 【国阵总辞】阿斯拉夫共进退辞玛拉主席职
+
+*2026-12-21 02:52｜马新社*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F519e20b2c746103a1d211be8e9a78a8c.webp&q=75"></div><p align="center"><em>【国阵总辞】阿斯拉夫共进退辞玛拉主席职</em></p>
+
+（吉隆坡21日讯）随着副首相拿督斯里阿末扎希宣布国阵总辞后，巫统总秘书拿督阿斯拉夫也宣布共进退，辞去人民信托局（MARA）主席一职。
+
+他在脸书发文说，他在担任MARA主席接近4年，为民族服务及肩负委托之后，作出这项决定。
+
+“到了我该卸任的时候。真主啊！祈求您接纳我的一切善行，让我在后世持续获得善报。”
+
+阿斯拉夫曾担任首相署（宗教事务）副部长，他在2023年受委为MARA主席。
+
+阿末扎希今早毫无预警的宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
+
+扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并。
+
+MARA明年拟增一倍赴土耳其留学生 扎希：扩大优秀学生国际深造机会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F575c718c6208d71fe34146c32b7a206c.jpg&q=75"></div>
+
+玛拉政策不随领导层更迭改变 年杪呈修正案确保土著权益延续
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fb713cbe26ec0b19f970943259a83bbba.png&q=75"></div>
+
+扎希：修正MARA法令作法律堡垒 确保土著议程不受政权更迭影响
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F21143a685d1c5dec91abf3b4a4e68520.jpg&q=75"></div>
+
+国阵希盟在政府内合作顺利 扎希：立场不同不影响施政
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fba520bf7c635f79f8febbf6127125de0.png&q=75"></div>
+
+標籤：MARA、阿末扎希、团结政府、辞官
+
+
+---
+### 马拉松途中突倒地 43岁男子送院不治
+
+*2026-12-21 02:44｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75"></div><p align="center"><em>马拉松途中突倒地 43岁男子送院不治</em></p>
+
+（怡保21日讯）一名43岁男子今日上午在霹雳州慕亚林县参加马拉松赛事时，突然倒地昏迷，送院后证实不治。
+
+慕亚林警区主任卡立莫哈末警监指出，事发于上午7时01分，死者当时正在参与跑步赛事，岂料途中突然倒地。
+
+他说，救护车随后将男子送往仕林河医院，惟院方最终证实男子死亡。
+
+“仕林河医院法医单位解剖后，未发现任何涉及刑事犯罪的迹象。”
+
+“不过，死因目前尚未确定，仍须等待实验室完整分析报告出炉。”
+
+卡立莫哈末昨晚发文告指出，警方已将案件列为猝死案处理，并将在等待化验结果期间继续展开调查。
+
+他也提醒公众，在参与考验体能与耐力的体育活动前，应优先关注自身健康与安全，并事先接受健康检查。
+
+另一方面，2026年慕亚林半程马拉松主办单位Absolute Wellness，也通过社交媒体Threads证实这起事件，并对参赛者不幸离世表示哀悼。
+
+事件在社交媒体引起关注，数名相信曾参与赛事的网民纷纷分享自身经历，并对事件表达担忧。
+
+其中一名网民在Threads发文声称，死者是在参加10公里组别赛事时，接近跑程中途突然倒地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>马拉松赛道遭摩托车闯入 2参赛者受伤骑士酒测阳性</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa223cb90eacd012771feaa2847137a4a.jpg&q=75"></div><p align="center"><em>让路马拉松活动 莎阿南4路段26日暂封</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Ff1abd1281f980249ae671a88d328ff2f.jpg&q=75"></div><p align="center"><em>雪州AI黑客松激发创新 88份作品破解民生难题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F11%2Fbc472cd3ad2fb6887a6587208b45bc33.jpg&q=75"></div><p align="center"><em>金马仑本周六办CULTRA赛 警：多条道路临时关闭</em></p>
+
+標籤：马拉松、猝死、慕亚林警区
+
+
+---
 ### 与叔叔河中张网捕鱼 21岁男子被急流冲走身亡
 
 *2026-12-21 02:35｜马新社*
 
 彭亨百乐金马扬沙汀河发生溺毙案，21岁男子法欣慕克里兹与叔叔张网捕鱼时被急流冲走，叔叔自救后救人未果，搜救队寻获其遗体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F91cb3803f454cb2876a078b055166f20.webp&q=75"></div><p align="center"><em>与叔叔河中张网捕鱼 21岁男子被急流冲走身亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6fe999534d576a74a87584caa97277d0.jpg&q=75"></div><p align="center"><em>与叔叔河中张网捕鱼 21岁男子被急流冲走身亡</em></p>
 
 （莎阿南21日讯）彭亨州百乐发生一起溺毙案。一名21岁男子于20日下午，在金马扬（Kemayan）Ladang Felda Tembangau 02附近的沙汀河（Sungai Serting）捕鱼时，不幸被急流冲走身亡。
 
@@ -280,7 +430,7 @@ SPM泄题影响42万考生 教总促教部检讨考试机制
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2203ff5cbb58ff27dfcf1b9f0ae1ccd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=65"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8735225fe5770ce429ded6a83c0eebd7.jpg&q=75"></div>
 
@@ -857,174 +1007,6 @@ NSRC今年拦截876万 已归还1502万给网诈受害者
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5cfca30606f58174d614b2147daba662.jpg&q=75"></div>
 
 標籤：日本、大雪、警报、关闭
-
-
----
-### 烟霾影响健康与经济 “霾”字当选年度汉字
-
-*2026-12-20 07:30｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbdbe40d0c6f1ab689932187fe4858edd.jpg&q=75"></div><p align="center"><em>烟霾影响健康与经济 “霾”字当选年度汉字</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F507c8d4800be78c7fa8068bd14143824.jpg&q=75"></div>
-
-（莎阿南20日讯）“霾”字当选2026年马来西亚年度汉字，反映烟霾问题对我国人民健康及经济活动所带来的影响，受到社会关注。
-
-2026年马来西亚年度汉字揭晓仪式今日在莎阿南IDCC会展中心举行，由马来西亚中华大会堂总会（华总）主催、马来西亚汉文化中心主办，正式公布今年的年度汉字为“霾”。
-
-华总总会长兼工委会顾问拿督林家全因要事未克出席，由华总副总会长黄俊棠代表出席，并代为致词。
-
-林家全指出，“霾”字是今年极具代表性的民意反馈，烟霾问题曾一度笼罩我国，不仅影响人民的身体健康，也对经济活动造成冲击，隆雪华堂此前也曾针对烟霾问题发动大规模签名运动。
-
-他说，马来西亚年度汉字活动自2011年举办以来，今年已迈入第16个年头，在各方共同努力及社会各界积极响应下，活动一届比一届成功，也逐渐获得全球华人社会的关注。
-
-他也感谢全体工委、评选团成员、联办及协办单位、赞助单位和媒体的支持与付出，同时感谢国内外同胞及友族朋友踊跃参与，让活动得以顺利举行。
-
-出席揭晓仪式的嘉宾包括华总副总会长黄俊棠、年度汉字工委会拿督吴恒灿、华总法律顾问兼年度汉字法律顾问郑懿铭律师、华总妇女部理事兼森美兰妇女组主席黎金香，以及华总青年团中委李琇萍等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F37b8f8906129a763c973028ceb775f1c.jpg&q=75"></div><p align="center"><em>华总启动今年汉字评选 邀全民一字道出民心</em></p>
-
-標籤：年度汉字、霾
-
-
----
-### 轿车失控冲墓园及翻覆 彭亨两车祸伤4人
-
-*2026-12-20 07:22｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>轿车失控冲墓园及翻覆 彭亨两车祸伤4人</em></p>
-
-（关丹20日讯）关丹及劳勿今日凌晨分别发生两宗车祸，共造成4人受伤，其中一名女伤者因受困车内，蒙受脸部受伤及手部骨折。
-
-彭亨州消拯局行动与拯救组副局长莫哈末沙拉胡丁指出，首宗车祸于凌晨约3时发生在关丹武吉乌美路（Jalan Bukit Ubi），一辆第二国产迈薇失控，冲入一处基督教墓园。
-
-他说，事故涉及一名26岁男子及一名27岁女子，两人在消拯队抵达前，已在公众协助下脱困。
-
-“消拯员于凌晨3时25分抵达现场后，立即为两名伤者进行初步检查及急救，随后使用紧急医疗救援服务（EMRS）车辆，将他们送往东姑安潘阿夫占医院（HTAA）接受治疗。”
-
-他指出，第二宗车祸则于凌晨约4时30分发生在劳勿至文冬路，一辆宝腾赛佳轿车失控，造成车内两人受伤。
-
-他说，一名32岁男子蒙受轻伤，另一名26岁女子则受困乘客座位，导致脸部受伤及手部骨折。
-
-“男伤者由公众协助救出，女伤者则由消拯人员使用救援工具救出。”
-
-他说，两名伤者随后交由卫生部医护人员接手，并送往劳勿医院接受治疗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa51445555faab532ff7f23da844ff940.jpg&q=75"></div><p align="center"><em>林明废弃度假村沦诈骗基地 警再捕12外籍嫌犯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>19岁女学院生命案 警方向3人录供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa517d5aed778491f9e4815fb5d42e326.jpg&q=75"></div><p align="center"><em>关丹19岁女学生卧尸房内 同龄男友遭警方扣查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F06%2F78af021acc0c4dba96f7ca3c3d712871.jpg&q=75"></div><p align="center"><em>坠爱情骗局投资黄金 女商人被骗逾115万</em></p>
-
-標籤：关丹、劳勿、车祸
-
-
----
-### 拟统一执法机构官方电话防诈骗 法米：银行系统安全无存款失窃
-
-*2026-12-20 06:48｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F83308e55c66914f3a69d9939f99e014b.jpg&q=75"></div><p align="center"><em>拟统一执法机构官方电话防诈骗 法米：银行系统安全无存款失窃</em></p>
-
-（吉隆坡20日讯）通讯部长拿督斯里法米指出，该部与通讯及多媒体委员会（MCMC）正研究为我国执法机构设立统一官方电话号码或号码前缀，以打击电话诈骗集团。
-
-他说，这项措施参考包括新加坡在内的数个国家所采用的制度，以提高民众对官方来电真实性的信心。
-
-“如果我们接到来自这个号码的电话，就能确认这是警方号码，而不是有人冒充反洗黑钱罪案调查组（AMLA）、刑事调查局或其他官员。”
-
-法米也是班底谷国会议员，他今日在斯里圣淘沙花园社区礼堂出席班底谷国会议席返校活动后，向记者这么说。
-
-他说，这项措施至关重要，可避免民众轻易陷入恐慌，以及成为不法分子冒充政府及司法机构人员进行诈骗的受害者。
-
-“法庭不会在公共假期致电我们。通讯部不会致电要求我们停用电话服务，MCMC也没有权终止我们的电话服务。
-
-“因此，如果接到自称来自法庭、MCMC或通讯部的来电，很可能就是诈骗电话。”
-
-他也提醒民众，切勿向任何不认识的人透露一次性密码（OTP）、账户密码或个人识别码（PIN）。
-
-另一方面，法米指出，我国银行系统安全且处于可控状态，迄今没有发生因网络攻击导致民众银行存款被窃的事件。
-
-他说，根据国家网络安全机构（NACSA）提供的简报及报告，社交媒体流传有关银行账户资金因网络入侵被盗的指控并不属实。
-
-“我们的银行系统安全且受到监管，目前没有发生银行账户存款遭窃的事件。”
-
-针对大马银行公会（ABM）及大马伊斯兰银行与金融机构协会（AIBIM）昨日宣布，DuitNow系统实施1万令吉转账限额的声明，法米说，这是国家银行经过研究后采取的预防措施。
-
-他解释，此举旨在防止诈骗集团一旦获取受害者账户访问权限后，一次性转移巨额资金。
-
-因此，他已要求NACSA与MCMC尽快磋商，并发布一系列有关网络安全及数码安全习惯的公众教育资讯。
-
-他也呼吁互联网用户提高个人安全意识，启用双重验证机制，每3至6个月更换重要应用程序的密码，并使用字母与数字组合的密码。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F20f451ca7c6f1c9e6e189f6764c32e3a.png&q=75"></div><p align="center"><em>应对网络攻击威胁 法米促加强防护及账户管理</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F253bfe5d7704ba5b50e8a985055c2e11.png&q=75"></div><p align="center"><em>法米：电讯塔AI监控系统 太阳能供电24小时运作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa7cb5ff5c688c4a05af2945da10afb33.jpg&q=75"></div><p align="center"><em>法米促韩沙撤回不尊重司法独立言论</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe15db15bab8dfc74ace37c67aff47adc.png&q=75"></div><p align="center"><em>明年斋戒月国人获100令吉援金 法米：扩大使用范围至FAMA市集</em></p>
-
-標籤：法米、MCMC、执法机构、官方电话、诈骗集团
-
-
----
-### 强化中小微企业生态系统 企合部扩大融资市场准入
-
-*2026-12-20 06:07｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fc18f9bca869c8ae73eb12bd351a94a6e.jpg&q=75"></div><p align="center"><em>强化中小微企业生态系统 企合部扩大融资市场准入</em></p>
-
-（吉隆坡20日讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
-
-企合部长沈志强通过Instagram官方账号发布成绩单，列出上述举措，并称这是他掌管该部一年来所取得的部分成就。
-
-根据该帖文，本年度总额150亿令吉的融资目标中，已有130亿令吉的融资申请获批，惠及35万名企业家；培训10万名企业家的目标也超额完成，以及逾10万2000人接受培训，以推动生产力跃升议程。
-
-在提升企业竞争力方面，近7000家企业成功扩大营运规模，包括近4000家非正规经济单位转型为微型企业、逾2000家微型企业升级为小型企业，以及近600家小型企业升级为中型企业。
-
-企合部加快企业家融资审批程序，通过国家创业集团商业基金（TEKUN Nasional）申请最高2万令吉的融资，最快可在24小时内获批，最高10万令吉的融资则可在7天内获批。
-
-至于人民银行和中小型企业银行提供的最高100万令吉融资，审批时间则为14天，且人民银行也简化融资申请程序，将申请表格从16页缩减至仅3页。
-
-企合部也通过全国各国会选区的国家资讯传播中心（NADI）设立222所昌明企业家包容性咨询中心（PRIME MADANI）服务柜台，进一步扩大融资渠道，方便企业家获取融资相关服务。
-
-截至11月30日，共有35万家中小微企业获得资金援助，包括总额达45亿令吉的微型融资，其中6万6400名企业家首次获得融资。
-
-在拓展国内市场方面，通过TEKUN x TikTok Shop计划，与TikTok Shop直播中心合作设立12间免费直播室，供吉隆坡、柔佛新山、槟城大山脚、吉兰丹哥打峇鲁、彭亨关丹和沙巴兵南邦的企业家预约直播带货，并提供直播销售培训和数码营销指导，累计销售额达4800万令吉。
-
-中小微企业也有机会从大型活动中受惠，包括10月在雪邦国际赛车场（SIC）举行的一级方程式赛车（F1）海湾航空巴林大奖赛，近100名本地小贩取得近100万令吉的销售额，同时在企合部承担摊位租金的情况下，节省高达6000令吉的租赁成本。
-
-在国际市场方面，本地企业今年参与3项主要贸易展览会，也成功开拓高价值商机。
-
-其中，31家企业参加在东京举行的2026年日本国际食品展（FOODEX Japan 2026），取得3200万令吉的实际销售额；5家企业参与沙地阿拉伯麦加清真论坛，则达成总值20亿令吉的协议。
-
-此外，12家企业参与在中国广州举行的第21届中国国际中小企业博览会（CISMEF），开拓价值1亿5000万令吉的商机。
-
-为协助更多本地企业进军海外市场，企合部也向符合资格的企业提供最高20万令吉的出口发展补助金（BEP）。
-
-在合作社改革方面，政府提供2亿5400万令吉拨款，被形容为自1922年推介合作社运动以来，史上最高的拨款额。
-
-通过上述拨款，马来西亚合作社委员会（SKM）已向331家合作社提供总额逾1亿令吉的融资，并通过融资费用支付数码化，将融资申请处理时间从40天缩短至14天。
-
-该帖文指出，合作社伊斯兰典当计划（Ar-Rahnu）也推行改革，取消2.5%的额外典当收费，让客户在典当价值1万令吉的黄金时，可节省高达250令吉。
-
-根据这份成绩单，2027年财政预算案也为中小微企业取得3项历史性成就，即拨款679亿令吉用于该领域的融资、培训和发展；调降税率，以及豁免中小微企业执行明年6月起生效的2000令吉最低薪金制新规定。
-
-为延续发展势头，企合部制定2027年行动计划（SCALER），聚焦6大重点，以增强中小微企业的韧性并推动成长。
-
-该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
-
-其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fd8f57081911630217e7ca84beae8b197.webp&q=75"></div><p align="center"><em>企合部通过全球电商平台支持 协助中小企业进军国际市场</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F5673bc051f6db0b4b5d8b5abb8768c56.jpg&q=75"></div><p align="center"><em>2027财案：企合部放眼为中小企提供更多资金</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F1fb11749b7e52a2f4636ff397e3240d9.png&q=75"></div><p align="center"><em>FMBA促扩大企业暂缓还贷援助 沈志强：依个案处理应对瓶颈</em></p>
-
-標籤：企合部、中小微型企业、沈志强、融资计划
 
 
 ---
