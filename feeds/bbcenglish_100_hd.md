@@ -1,8 +1,8 @@
-### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+### Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
 
-*2026-12-20 22:19*
+*2026-12-21 05:35*
 
-Services across the bridge have been suspended as officials inspect the structure for damage.
+The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
 
 
 ---
@@ -14,19 +14,27 @@ The Sun on Sunday reports the two diplomats fled the UK after allegations of rap
 
 
 ---
+### Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+
+*2026-12-21 06:32*
+
+Services across the bridge have been suspended as officials inspect the structure for damage.
+
+
+---
+### Joanne Young says she will look ex-husband in the eye at sentencing over abuse
+
+*2026-12-21 06:16*
+
+Philip Young and five other men will be sentenced for sexually abusing Joanne Young over 13 years.
+
+
+---
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
 *2026-12-21 03:20*
 
 The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-
----
-### William drags Christmas tree as family laugh in festive photos
-
-*2026-12-20 13:33*
-
-The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 
 
 ---
@@ -46,11 +54,11 @@ Tomasz Schafernaker presented his last BBC weather forecast during the News at T
 
 
 ---
-### Snow is on the way - but will it last until Christmas?
+### William drags Christmas tree as family laugh in festive photos
 
-*2026-12-20 13:34*
+*2026-12-20 13:33*
 
-Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself
+The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 
 
 ---
@@ -62,19 +70,11 @@ The Conservatives had called for an investigation after an unnamed government so
 
 
 ---
-### Man Utd bottom of the table at Christmas - what does history tell us?
+### European investigators to arrive in Serbia to help establish cause of deadly explosion
 
-*2026-12-20 18:53*
+*2026-12-21 05:14*
 
-Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
-
-
----
-### 'Get yourself up here!': Vance calls out heckler after being booed during speech
-
-*2026-12-20 15:29*
-
-The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
+A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 
 
 ---
@@ -86,27 +86,11 @@ A child was injured and two women were badly hurt, one of them critically, when 
 
 
 ---
-### 'Dunesday' helps smash US box office record with $465m weekend
+### Man Utd bottom of the table at Christmas - what does history tell us?
 
-*2026-12-20 20:05*
+*2026-12-20 18:53*
 
-Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
-
-
----
-### How much damage can a Christmas break actually do to your diet and fitness?
-
-*2026-12-21 00:36*
-
-Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
-
-
----
-### The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'
-
-*2026-12-21 01:55*
-
-Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
+Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 
 
 ---
@@ -118,6 +102,30 @@ It comes after a case at another elite US university, Cornell, went viral and re
 
 
 ---
+### How much damage can a Christmas break actually do to your diet and fitness?
+
+*2026-12-21 00:36*
+
+Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+
+
+---
+### Frankie Valli: The Four Seasons falsetto star who rose to the top
+
+*2026-12-21 04:50*
+
+Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.
+
+
+---
+### Watch: A look back at Frankie Valli's life and biggest hits
+
+*2026-12-21 05:41*
+
+The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
+
+
+---
 ### Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them
 
 *2026-12-21 00:41*
@@ -126,11 +134,11 @@ More condensation occurs in cold houses which can lead to problems with damp, mo
 
 
 ---
-### Discovering birdsong's secret language during my painful year
+### The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'
 
-*2026-12-20 00:17*
+*2026-12-21 04:01*
 
-BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
+Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
 
 
 ---
@@ -142,14 +150,6 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### Watch: BBC reports from Hezbollah protest in Beirut
-
-*2026-12-20 16:23*
-
-More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
-
-
----
 ### Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
 
 *2026-12-21 02:10*
@@ -158,35 +158,35 @@ William Tyrrell, whose body has never been found, vanished while playing with hi
 
 
 ---
-### Maldives says it has documents showing historic claim to Chagos Islands
+### 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
-*2026-12-20 13:11*
+*2026-12-20 15:29*
 
-Its government releases documents dating back to the 16th Century it says support the historic claim.
-
-
----
-### Jordan executes three men over deadly church shooting
-
-*2026-12-20 11:32*
-
-They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
+The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
 
 
 ---
-### Seven arrested after teenager injured in suspected shooting
+### 'Dunesday' helps smash US box office record with $465m weekend
 
-*2026-12-20 12:31*
+*2026-12-20 20:05*
 
-Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
 
 
 ---
-### Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
+### China detains 60 people in diseased pork scandal
 
-*2026-12-20 11:14*
+*2026-12-21 05:06*
 
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.
+
+
+---
+### Former Australian councillor acquitted of stepfather's murder
+
+*2026-12-21 04:30*
+
+The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
 
 
 ---
@@ -214,11 +214,19 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
+### Greaves makes history with comeback & Littler wins
 
-*2026-12-20 20:03*
+*2026-12-20 21:33*
 
-Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+
+
+---
+### Professional & disciplined England is just what was needed - Agnew
+
+*2026-12-21 06:23*
+
+Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.
 
 
 ---
@@ -238,16 +246,8 @@ Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manches
 
 
 ---
-### England still 'miles off' despite SA win - Root
+### Arsenal edge five-goal contest to leave Man Utd bottom at Christmas
 
-*2026-12-20 17:47*
+*2026-12-20 20:03*
 
-England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
-
-
----
-### Greaves makes history with comeback & Littler wins
-
-*2026-12-20 21:33*
-
-Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
+Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.

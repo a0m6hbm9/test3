@@ -1,3 +1,135 @@
+### 股市收盘:KOSDAQ▲12.27
+
+*2026-12-21 15:33｜中文新闻组*
+
+KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+
+---
+### 股市收盘:KOSPI▲139.86
+
+*2026-12-21 15:31｜中文新闻组*
+
+KOSPI收盘报5290.34点，较前一交易日上升139.86点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+
+---
+### 15：30外汇汇率:1美元=1332.4韩元
+
+*2026-12-21 15:31｜中文新闻组*
+
+韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+15：30外汇汇率:1美元=1332.4韩元
+
+
+---
+### LE SSERAFIM第二轮世巡圆满落幕
+
+*2026-12-21 15:29｜尹洪京*
+
+韩联社首尔12月21日电 经纪公司SOURCE MUSIC21日表示，旗下女团LE SSERAFIM于19至20日在日本大阪京瓷巨蛋开唱，为第二轮世界巡演“PUREFLOW”画上圆满句号。
+
+LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。她们发表感言称，本轮世巡是我们得以进一步成长的宝贵篇章，这些经验会成为组合未来发展的基础。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001800881_03_i_P4.jpg&q=75"></div>
+
+资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
+
+RESCENE和aespa分别成为韩中最红K-POP歌手
+
+防弹少年团和CORTIS荣膺MAMA大奖
+
+LE SSERAFIM《HOT》Spotify播放量破2亿
+
+LE SSERAFIM《Smart》MV播放量破2亿次
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+LE SSERAFIM第二轮世巡圆满落幕
+
+
+---
+### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
+
+*2026-12-21 15:16｜全寅庆*
+
+韩联社首尔12月21日电 韩国总统府青瓦台21日就大法院（最高法院）院长曹喜大遭弹劾引发的舆情表示严重关切。
+
+青瓦台一名负责人当天会见媒体记者时作如上表述，并说，青瓦台已屡次申明，未提前与执政党就弹劾大法院长一事进行沟通。
+
+就各大院校纷纷召开学生大会讨论相关问题，该负责人表示，多所大学召开学生大会就有关问题总结意见是众所周知的事情，青瓦台不宜对此置评。
+
+对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+
+资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
+
+韩法官代表开会讨论对最高院院长弹劾案立场
+
+韩多所高校学生会拟开会讨论最高院长遭弹劾事态
+
+韩执政党党首：倾听大学生对弹劾最高院长的意见
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+韩总统府对最高院长遭弹劾引发舆情表示严重关切
+
+
+---
+### 韩国防部：韩美国防部门从未讨论驻韩美军撤离或裁员
+
+*2026-12-21 15:03｜朴慧润*
+
+韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+
+当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
+
+郑缤娜表示，不管是上周举行的韩美防长会谈，还是其间举行的例行或随时会议，都未讨论过驻韩美军撤离或裁员事宜。长期以来，驻韩美军与韩军保持坚固的联合防卫态势，有效遏制朝鲜侵略和挑衅，为韩半岛及地区和平与稳定作出贡献。国防部将与美方保持紧密合作，促使韩美同盟朝着这一方向发展。
+
+韩国总统李在明和美国总统特朗普于18日（以下均为当地时间）在美国佛罗里达州棕榈滩的海湖庄园举行会谈。特朗普在会上以韩国对美贸易实现顺差为由，公开提及驻韩美军撤离的可能性。分析认为，国防部上述表态被解读为两国国防部门未研究过相关事宜。
+
+被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+
+---
+### 腾讯音乐收购YG娱乐4.3%股份
+
+*2026-12-21 14:16｜尹洪京*
+
+韩联社首尔12月21日电 经纪公司YG娱乐21日表示，中国腾讯音乐娱乐集团（TME）旗下“腾讯音乐娱乐香港有限公司”日前收购公司股份，进一步加强双边合作关系。
+
+据YG娱乐18日发布的公示，腾讯音乐娱乐香港有限公司于本月11日收购腾讯移动（Tencent Mobility）所持YG娱乐全部股份80.3658万股，持股比例为4.3%。
+
+YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此次股东变更有望进一步深化双边合作体系。双方今年以港澳台等地为主围绕YG娱乐旗下艺人的演唱会及IP周边产品流通开展了合作。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001500881_01_i_P4.jpg&q=75"></div>
+
+资料图片：YG娱乐标志 YG娱乐供图（图片严禁转载复制）
+
+SM与腾讯音乐成立合资公司 将推出中国本土组合
+
+韩中日音乐平台下月携手推出全球K-POP榜单
+
+BIGBANG世巡台北站演出吸引约10万观众捧场
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
+
+
+---
 ### 韩法官代表开会讨论对最高院院长弹劾案立场
 
 *2026-12-21 11:13｜尹洪京*
@@ -18,7 +150,7 @@
 
 韩国法官代表发表联合声明反对弹劾最高法院院长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 韩法官代表开会讨论对最高院院长弹劾案立场
 
@@ -36,9 +168,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -60,7 +190,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -78,7 +208,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -108,9 +238,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 2026年12月15日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 2026年12月21日韩国主要报纸头条新闻
 
@@ -122,9 +250,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -134,9 +260,7 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -162,7 +286,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221006200038_P1.jpg&q=75"></div><p align="center"><em>韩国冻结明年一季度电价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -184,7 +308,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -224,7 +348,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 2024年 韩国第三颗军事侦察卫星在美国加利福尼亚州范登堡太空军基地发射升空。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221006200038_P1.jpg&q=75"></div><p align="center"><em>韩国冻结明年一季度电价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -244,7 +368,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 12月18日，高丽大学召开学生大会，谴责国会弹劾大法院长曹喜大。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -266,7 +390,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 
 ---
@@ -284,9 +408,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221008500038_P1.jpg&q=75"></div><p align="center"><em>民调：李在明施政好评率首次跌破30%</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -308,10 +430,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
-
 
 ---
 ### 李在明批准国情院院长、统一部长任命案
@@ -331,8 +449,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 韩情报机构首长被提名人回应在华任职经历争议
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221006200038_P1.jpg&q=75"></div><p align="center"><em>韩国冻结明年一季度电价</em></p>
 
 
 ---
@@ -363,76 +479,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221006200038_P1.jpg&q=75"></div><p align="center"><em>韩国冻结明年一季度电价</em></p>
-
-
----
-### 金正恩出席朝鲜劳动党九届三中全会部署发展方针
-
-*2026-12-20 10:02｜刘羽安*
-
-韩联社首尔12月20日电 据朝中社20日报道，朝鲜劳动党第九届中央委员会第三次全会第二天会议前一天举行，国务委员会委员长金正恩就推动国家发展等战略性斗争方针发表“重要讲话”。
-
-据报道，金正恩提出了2027年度工作方向，以及旨在有力保障全党强化的蓬勃发展和国家全面发展，高度发扬并巩固发展社会主义制度优越性的任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122000400004200_P4.jpg&q=75"></div>
-
-朝中社12月20日报道称，朝鲜劳动党第九届中央委员会第三次全会第二天会议前一天继续举行，金正恩发表重要讲话。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-金正恩在讲话中明确阐明了当前阶段的战略性斗争方针，以及为实现全国同步、均衡发展而制定的短期和中长期目标的重要计划。这些计划将为实现上述目标提供坚实保障。
-
-朝鲜于18日召开劳动党九届三中全会，讨论今年党和国家政策执行情况、党中央检查委员会工作情况、改善残疾人保护工作、加强执法机关职能和作用等议题。全会第二天的会议继续讨论上述议题，同时组建国家预算审议小组，开始审查和讨论将提交最高人民会议的今年国家预算执行情况及明年国家预算案。
-
-鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
-
-
----
-### 2026年12月20日韩国历史上的今天
-
-*2026-12-20 00:00｜尹洪京*
-
-1927年 韩国前总统金泳三（1927—2015）出生。1940年 韩国画家崔郁卿（1940—1985）出生。1942年 神父卢基南被任命为韩国首位主教。1945年 国际通信和联合...
-
-1927年 韩国前总统金泳三（1927—2015）出生。
-
-1940年 韩国画家崔郁卿（1940—1985）出生。
-
-1942年 神父卢基南被任命为韩国首位主教。
-
-1945年 国际通信和联合通信合并后成立韩国合同通信社。
-
-1974年 开枪杀害总统朴正熙夫人陆英修的旅日韩侨文世光被执行死刑。
-
-1979年 韩国戒严司令部普通军法会议判处前中央情报部长金载圭等涉嫌杀害总统朴正熙的7人死刑。
-
-1980年 韩国第一支职业足球队“哈利路亚”成立。
-
-1989年 韩国政府选定美国麦克唐纳道格拉斯公司FA-18大黄蜂战斗攻击机为新一代战斗机（FX）项目机型。
-
-1997年 总统金泳三会见新当选总统金大中，两位总统就特别赦免前总统卢泰愚、全斗焕达成一致。
-
-1998年 韩国在曼谷举行的第13届亚运会上排名综合奖牌榜第二。
-
-2002年 大国家党总统候选人李会昌宣布退出政坛。
-
-2003年 韩朝发表联合新闻稿，介绍“韩朝经济合作制度工作协议会第四次会议”“清算及结算工作会谈”“韩朝确认原产地工作协议会第一次会议”结果。
-
-2005年 韩国成功研发领先全球的超宽带（UWB）无线传输技术。
-
-2007年 大国家党总统候选人李明博当选韩国第17届总统。
-
-2007年 韩国最后一条电视机显像管生产线——三星SDI釜山工厂显像管生产线全线停产。
-
-2013年 总统朴槿惠批准新设掌管外交和安全政策的国家安全保障会议（NSC）常任委员会和秘书处。
-
-2015年 韩国与中国、越南、澳大利亚自由贸易协定（FTA）正式生效，首次降税同时启动。
-
-2016年 韩国空军战术航控大队下属空军地面联合作战学校获得“国际公认的联合终端攻击控制员（JTAC）课程”认证。由此，韩国成为全球第17个获得航空火力支援国际认证的国家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
 
 
 ---
@@ -472,8 +518,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div><p align="center"><em>韩法官代表开会讨论对最高院院长弹劾案立场</em></p>
-
 
 ---
 ### 韩美领导人在海湖庄园举行会谈
@@ -495,10 +539,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
 韩美元首将实现近一年半四度会晤 或主谈安全
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221005300038_P1.jpg&q=75"></div>
-
-韩法官代表开会讨论对最高院院长弹劾案立场
 
 
 ---
@@ -742,41 +782,23 @@ lizhengyun@yna.co.kr
 
 
 ---
-### 李在明飞抵利马开启对秘鲁正式访问
+### 金正恩出席朝鲜劳动党九届三中全会部署发展方针
 
-*2026-12-17 09:38｜尹洪京*
+*2026-12-20 10:02｜刘羽安*
 
-韩联社利马12月16日电 韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。
+韩联社首尔12月20日电 据朝中社20日报道，朝鲜劳动党第九届中央委员会第三次全会第二天会议前一天举行，国务委员会委员长金正恩就推动国家发展等战略性斗争方针发表“重要讲话”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700310001300_P4.jpg&q=75"></div>
+据报道，金正恩提出了2027年度工作方向，以及旨在有力保障全党强化的蓬勃发展和国家全面发展，高度发扬并巩固发展社会主义制度优越性的任务。
 
-当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122000400004200_P4.jpg&q=75"></div>
 
-当天，李在明将与当地韩人韩侨举行座谈会。17日，李在明将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。据悉，韩国综合产业集团HD现代会长郑基宣及军工企业相关人士陪同访秘，此访能否在韩国潜艇出口南美等军工领域取得成果备受关注。
+朝中社12月20日报道称，朝鲜劳动党第九届中央委员会第三次全会第二天会议前一天继续举行，金正恩发表重要讲话。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700370001300_P4.jpg&q=75"></div>
+金正恩在讲话中明确阐明了当前阶段的战略性斗争方针，以及为实现全国同步、均衡发展而制定的短期和中长期目标的重要计划。这些计划将为实现上述目标提供坚实保障。
 
-当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社
+朝鲜于18日召开劳动党九届三中全会，讨论今年党和国家政策执行情况、党中央检查委员会工作情况、改善残疾人保护工作、加强执法机关职能和作用等议题。全会第二天的会议继续讨论上述议题，同时组建国家预算审议小组，开始审查和讨论将提交最高人民会议的今年国家预算执行情况及明年国家预算案。
 
-国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
-
-
----
-### 李在明批准外交部长官任命案
-
-*2026-12-17 09:27｜李政芸*
-
-韩联社利马12月16日电 韩国总统府青瓦台宣传沟通首秘成耆洪16日表示，正在秘鲁进行正式访问的总统李在明当天批准外交部长官被提名人任雄淳任命案。
-
-因国会未能在15日前通过任雄淳的人事听证报告，李在明再次要求国会于16日前提交报告。国会逾期仍未提交，李在明随即批准任命。
-
-青瓦台有关人士表示，考虑到外长缺席韩美首脑会谈有欠妥当，李在明将报告提交期限设为16日，并于期限届满后立即批准任命。预计任雄淳将出席定于韩国时间19日在美国佛罗里达州海湖庄园举行的韩美首脑会谈。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121012960001300_P4.jpg&q=75"></div>
-
-资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
-
-lizhengyun@yna.co.kr
+鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
 
 
 ---
@@ -801,24 +823,6 @@ lizhengyun@yna.co.kr
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
-
-
----
-### 金正恩参谒锦绣山太阳宫纪念金正日去世15周年
-
-*2026-12-18 08:28*
-
-韩联社首尔12月18日电 据朝中社18日报道，朝鲜国务委员会委员长金正恩17日参谒锦绣山太阳宫，纪念其父、已故国防委员会委员长金正日去世15周年。
-
-金正恩率朝鲜党政军高层向金日成和金正日的立像致以崇高敬意。当天，金正恩还出席时隔五年在锦绣山太阳宫举行的中央追悼大会。劳动党中央委员会书记赵甬元、内阁总理朴泰成、外务相崔善姬、劳动党中央总务部长金与正等出席。
-
-锦绣山太阳宫是安放金日成和金正日遗体的场所。自金正日于2011年12月17日去世以来，除2022年外，金正恩每年都会在其忌日前后参谒锦绣山太阳宫。在金正日去世后的前三年，以及此后逢五、逢十的周年纪念日，朝鲜均在平壤举行中央追悼大会。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802620004200_P4.jpg&q=75"></div>
-
-据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-lizhengyun@yna.co.kr
 
 
 ---
@@ -997,39 +1001,3 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 *2026-12-17 15:33｜中文新闻组*
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
-
-
----
-### 15：30外汇汇率:1美元=1344.8韩元
-
-*2026-12-17 15:30｜中文新闻组*
-
-韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
-
-15：30外汇汇率:1美元=1344.8韩元
-
-
----
-### 韩财政部绿皮书：出口翻番 消费趋缓
-
-*2026-12-17 10:55｜李政芸*
-
-韩联社世宗12月17日电 韩国财政经济部17日发布《最新经济动向》（绿皮书）12月刊指出，得益于出口大幅增长和投资持续增加，韩国经济保持稳健增长势头，但此前温和回暖的消费有所放缓。韩国政府连续两个月维持经济稳健增长的判断，对消费形势的评估则趋于谨慎。
-
-数据显示，韩国11月出口额同比增长100.2%，其中半导体和计算机出口分别大增265%和410%，化妆品和船舶出口各增53%和35%。三季度设备投资环比增长4.6%，同比增长10%。
-
-相比之下，内需表现明显承压。三季度民间消费环比下降0.2%。10月零售额环比下降4.2%，创2020年7月(-4.6%）以来最大降幅。进入11月，国内刷卡消费额同比增幅由上月的5.9%大幅收窄至0.7%，消费者信心指数也由105.4降至103.1。不过，访韩中国游客人数同比增长30.6%，成为拉动内需的积极因素。
-
-财政经济部指出，中东战事带来的不确定性持续，在高油价推升物价、利率上行及弱势群体就业困难等多重因素叠加下，民生负担恐进一步加重。数据显示，11月居民消费价格同比上涨2.7%，青年就业率已连续31个月下滑，降至2020年以来同期最低水平。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F06%2FPYH2026120603960001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
-
-lizhengyun@yna.co.kr
-
-
----
-### 股市开盘:KOSPI▲152.61
-
-*2026-12-17 09:01｜中文新闻组*
-
-KOSPI开盘报5192.30点，较前一交易日上升152.61点。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T03:20:39+00:00</updated>
+  <updated>2026-12-21T06:32:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
-    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-    <updated>2026-12-20T22:19:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+    <id>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo</id>
+    <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
+    <updated>2026-12-21T05:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
-    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
-    <published>2026-12-20T22:19:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"/>
+    <summary>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.</summary>
+    <published>2026-12-21T05:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
@@ -31,6 +31,26 @@
     <published>2026-12-20T21:06:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
+    <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
+    <updated>2026-12-21T06:32:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Services across the bridge have been suspended as officials inspect the structure for damage.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"/>
+    <summary>Services across the bridge have been suspended as officials inspect the structure for damage.</summary>
+    <published>2026-12-21T06:32:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o</id>
+    <title>Joanne Young says she will look ex-husband in the eye at sentencing over abuse</title>
+    <updated>2026-12-21T06:16:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Philip Young and five other men will be sentenced for sexually abusing Joanne Young over 13 years.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"/>
+    <summary>Philip Young and five other men will be sentenced for sexually abusing Joanne Young over 13 years.</summary>
+    <published>2026-12-21T06:16:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o</id>
     <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
     <updated>2026-12-21T03:20:39+00:00</updated>
@@ -39,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"/>
     <summary>The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.</summary>
     <published>2026-12-21T03:20:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
-    <title>William drags Christmas tree as family laugh in festive photos</title>
-    <updated>2026-12-20T13:33:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
-    <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
-    <published>2026-12-20T13:33:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo</id>
@@ -71,14 +81,14 @@
     <published>2026-12-20T23:52:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c60rrwgerpzno</id>
-    <title>Snow is on the way - but will it last until Christmas?</title>
-    <updated>2026-12-20T13:34:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself
+    <id>https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro</id>
+    <title>William drags Christmas tree as family laugh in festive photos</title>
+    <updated>2026-12-20T13:33:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c60rrwgerpzno"/>
-    <summary>Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself</summary>
-    <published>2026-12-20T13:34:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"/>
+    <summary>The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.</summary>
+    <published>2026-12-20T13:33:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o</id>
@@ -91,24 +101,14 @@
     <published>2026-12-20T19:08:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
-    <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
-    <updated>2026-12-20T18:53:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
+    <id>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o</id>
+    <title>European investigators to arrive in Serbia to help establish cause of deadly explosion</title>
+    <updated>2026-12-21T05:14:59+00:00</updated>
+    <content type="html"><![CDATA[<p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
-    <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
-    <published>2026-12-20T18:53:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
-    <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
-    <updated>2026-12-20T15:29:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
-    <summary>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.</summary>
-    <published>2026-12-20T15:29:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"/>
+    <summary>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</summary>
+    <published>2026-12-21T05:14:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c83vvxr5k903o</id>
@@ -121,34 +121,14 @@
     <published>2026-12-20T15:38:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>
-    <title>'Dunesday' helps smash US box office record with $465m weekend</title>
-    <updated>2026-12-20T20:05:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o</id>
+    <title>Man Utd bottom of the table at Christmas - what does history tell us?</title>
+    <updated>2026-12-20T18:53:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"/>
-    <summary>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.</summary>
-    <published>2026-12-20T20:05:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
-    <title>How much damage can a Christmas break actually do to your diet and fitness?</title>
-    <updated>2026-12-21T00:36:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
-    <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
-    <published>2026-12-21T00:36:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c699904zmj8vo</id>
-    <title>The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'</title>
-    <updated>2026-12-21T01:55:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c699904zmj8vo"/>
-    <summary>Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.</summary>
-    <published>2026-12-21T01:55:08+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o"/>
+    <summary>Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?</summary>
+    <published>2026-12-20T18:53:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo</id>
@@ -161,6 +141,36 @@
     <published>2026-12-21T02:48:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
+    <title>How much damage can a Christmas break actually do to your diet and fitness?</title>
+    <updated>2026-12-21T00:36:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr1ew4y994ylo"/>
+    <summary>Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.</summary>
+    <published>2026-12-21T00:36:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o</id>
+    <title>Frankie Valli: The Four Seasons falsetto star who rose to the top</title>
+    <updated>2026-12-21T04:50:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o"/>
+    <summary>Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.</summary>
+    <published>2026-12-21T04:50:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
+    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
+    <updated>2026-12-21T05:41:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
+    <summary>The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.</summary>
+    <published>2026-12-21T05:41:56+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
     <title>Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them</title>
     <updated>2026-12-21T00:41:33+00:00</updated>
@@ -171,14 +181,14 @@
     <published>2026-12-21T00:41:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c933gxxexlkpo</id>
-    <title>Discovering birdsong's secret language during my painful year</title>
-    <updated>2026-12-20T00:17:49+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
+    <id>https://www.bbc.co.uk/news/articles/c699904zmj8vo</id>
+    <title>The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'</title>
+    <updated>2026-12-21T04:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c933gxxexlkpo"/>
-    <summary>BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.</summary>
-    <published>2026-12-20T00:17:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c699904zmj8vo"/>
+    <summary>Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.</summary>
+    <published>2026-12-21T04:01:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
@@ -191,16 +201,6 @@
     <published>2026-12-21T00:43:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro</id>
-    <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
-    <updated>2026-12-20T16:23:27+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"/>
-    <summary>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</summary>
-    <published>2026-12-20T16:23:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o</id>
     <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
     <updated>2026-12-21T02:10:32+00:00</updated>
@@ -211,44 +211,44 @@
     <published>2026-12-21T02:10:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo</id>
-    <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
-    <updated>2026-12-20T13:11:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Its government releases documents dating back to the 16th Century it says support the historic claim.
+    <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
+    <title>'Get yourself up here!': Vance calls out heckler after being booed during speech</title>
+    <updated>2026-12-20T15:29:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"/>
-    <summary>Its government releases documents dating back to the 16th Century it says support the historic claim.</summary>
-    <published>2026-12-20T13:11:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
+    <summary>The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.</summary>
+    <published>2026-12-20T15:29:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw144zz42exeo</id>
-    <title>Jordan executes three men over deadly church shooting</title>
-    <updated>2026-12-20T11:32:25+00:00</updated>
-    <content type="html"><![CDATA[<p>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
+    <id>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo</id>
+    <title>'Dunesday' helps smash US box office record with $465m weekend</title>
+    <updated>2026-12-20T20:05:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw144zz42exeo"/>
-    <summary>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</summary>
-    <published>2026-12-20T11:32:25+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"/>
+    <summary>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.</summary>
+    <published>2026-12-20T20:05:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyylvj20ldo</id>
-    <title>Seven arrested after teenager injured in suspected shooting</title>
-    <updated>2026-12-20T12:31:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.
+    <id>https://www.bbc.co.uk/news/articles/cmy00ny6dre9o</id>
+    <title>China detains 60 people in diseased pork scandal</title>
+    <updated>2026-12-21T05:06:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyylvj20ldo"/>
-    <summary>Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.</summary>
-    <published>2026-12-20T12:31:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmy00ny6dre9o"/>
+    <summary>Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.</summary>
+    <published>2026-12-21T05:06:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</id>
-    <title>Israeli PM Eisenkot says government 'will not surrender' after protests turn violent</title>
-    <updated>2026-12-20T11:14:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+    <id>https://www.bbc.co.uk/news/articles/ckpqqj1857j3o</id>
+    <title>Former Australian councillor acquitted of stepfather's murder</title>
+    <updated>2026-12-21T04:30:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"/>
-    <summary>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.</summary>
-    <published>2026-12-20T11:14:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckpqqj1857j3o"/>
+    <summary>The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.</summary>
+    <published>2026-12-21T04:30:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -281,14 +281,24 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
-    <title>Arsenal edge five-goal contest to leave Man Utd bottom at Christmas</title>
-    <updated>2026-12-20T20:03:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
+    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
+    <updated>2026-12-20T21:33:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do"/>
-    <summary>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.</summary>
-    <published>2026-12-20T20:03:21+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
+    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
+    <published>2026-12-20T21:33:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o</id>
+    <title><![CDATA[Professional & disciplined England is just what was needed - Agnew]]></title>
+    <updated>2026-12-21T06:23:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o"/>
+    <summary>Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.</summary>
+    <published>2026-12-21T06:23:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo</id>
@@ -311,23 +321,13 @@
     <published>2026-12-20T21:04:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo</id>
-    <title>England still 'miles off' despite SA win - Root</title>
-    <updated>2026-12-20T17:47:56+00:00</updated>
-    <content type="html"><![CDATA[<p>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.
+    <id>https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do</id>
+    <title>Arsenal edge five-goal contest to leave Man Utd bottom at Christmas</title>
+    <updated>2026-12-20T20:03:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo"/>
-    <summary>England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.</summary>
-    <published>2026-12-20T17:47:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo</id>
-    <title><![CDATA[Greaves makes history with comeback & Littler wins]]></title>
-    <updated>2026-12-20T21:33:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo"/>
-    <summary>Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.</summary>
-    <published>2026-12-20T21:33:46+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do"/>
+    <summary>Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.</summary>
+    <published>2026-12-20T20:03:21+00:00</published>
   </entry>
 </feed>

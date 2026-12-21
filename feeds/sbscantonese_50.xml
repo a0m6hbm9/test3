@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-21T11:41:00+11:00</updated>
+  <updated>2026-12-21T14:40:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/pre-christmas-heat-waves-and-christmas-day-2026-weather-forecast-australia/ygwarxwbf</id>
+    <title>【聖誕前熱浪】全澳多州極端高溫 阿德雷德墨爾本料升破40度</title>
+    <updated>2026-12-21T14:40:00+11:00</updated>
+    <content type="html"><![CDATA[<p>全澳多個州在聖誕前受熱浪侵襲，南部地區未來兩日氣溫預計突破攝氏 40度，氣象局已經向新州、維州、塔州、南澳及西澳發出熱浪警告，在聖誕前夕會出現酷熱天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/pre-christmas-heat-waves-and-christmas-day-2026-weather-forecast-australia/ygwarxwbf"/>
+    <summary><![CDATA[全澳多個州在聖誕前受熱浪侵襲，南部地區未來兩日氣溫預計突破攝氏 40度，氣象局已經向新州、維州、塔州、南澳及西澳發出熱浪警告，在聖誕前夕會出現酷熱天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-21T14:40:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-first-known-ai-assisted-hack/vv0iplxvm</id>
     <title>【澳洲網絡攻擊潮升級】AI助黑客攻勢 企業政府防線受考驗</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/choose-a-soft-bristle-toothbrush-proper-brushing-techniques-differ-for-manual-and-electric-toothbrushes/jrlayn1b3"/>
     <summary><![CDATA[牙刷種類繁多，刷毛有軟硬之分，刷頭亦有大小選擇。近年電動牙刷成為不少人的日常用品，應該如何選擇？雪梨牙醫尹元晧醫生 (Dr Y.H. Wan) 在【醫家等你Call】表示，選擇牙刷最重要使用軟毛刷頭，避免長期使用中毛或硬毛牙刷，以免日積月累磨損牙肉及牙根位置。至於刷毛長短及平頭或波浪形設計分別不大，正確刷牙方法反而更重要。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-15T17:32:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-16122026/x2sc9j5fk</id>
-    <title>【網絡安全股急升】AI的隱藏代價 企業加碼保安誰是贏家？</title>
-    <updated>2026-12-15T17:03:00+11:00</updated>
-    <content type="html"><![CDATA[<p>全球接連發生網絡攻擊，企業用 AI 省下的人力成本，會否被新增的網絡保安開支抵銷？網絡安全股急升後，股價又反映多少未來增長？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-16122026/x2sc9j5fk"/>
-    <summary><![CDATA[全球接連發生網絡攻擊，企業用 AI 省下的人力成本，會否被新增的網絡保安開支抵銷？網絡安全股急升後，股價又反映多少未來增長？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-15T17:03:00+11:00</published>
   </entry>
 </feed>

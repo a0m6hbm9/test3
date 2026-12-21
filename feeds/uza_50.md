@@ -68,6 +68,76 @@
 
 
 ---
+### “Uzbekistan Aquatics 1”队成为国际锦标赛冠军
+
+*2026-12-21 09:20｜Sherzod Isayev*
+
+在塔什干市举行的乌兹别克斯坦工会联合会杯水球国际比赛已结束。在为期四天的比赛中，由乌兹别克斯坦、哈萨克斯坦、俄罗斯、白俄罗斯代表组成的七支队伍争夺了头奖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F31%2F10%2F31%2Fce2SEyLoHcNQFu8Z4d0Z2DY4j55ZBIkT_low.jpg&q=75"></div>
+
+我们的年轻游泳运动员在世界锦标赛上获得了4枚奖牌
+
+
+---
+### 鲁比奥会离开特朗普团队吗？
+
+*2026-12-20 21:05｜Sherzod Isayev*
+
+美国国务卿马尔科·鲁比奥已制定计划，打算于2027年初离开总统唐纳德·特朗普的团队，以启动自己的未来总统竞选活动。据ABC电视台援引未具名消息人士报道。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2020%2F11%2F27%2F10%2F14%2FgJo43ruJHYyiubPVuujgj8nRhKHX9Hsk_low.jpg&q=75"></div><p align="center"><em>唐纳德·特朗普什么时候离开白宫？</em></p>
+
+
+---
+### 金融时报：美国和以色列推翻伊朗政权的计划是如何破产的？
+
+*2026-12-20 20:55｜Sherzod Isayev*
+
+美国和以色列曾预测，对伊朗的军事行动将导致伊斯兰共和国垮台。该计划的核心内容是，据称由美国和以色列情报部门支持的伊朗库尔德人应当发动武装叛乱。因此，地面进攻并未实施，伊朗政权保住了权力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F09%2F19%2F14%2FUWQcx0YPsdgpXXHDAt3aiHCXqKoNiF43_low.jpg&q=75"></div>
+
+对伊朗的战争对欧洲和亚洲经济的打击比对美国的打击更大
+
+
+---
+### 德国为乌克兰订购了近6000架军用无人机
+
+*2026-12-20 20:25｜Sherzod Isayev*
+
+总部位于慕尼黑的“Helsing”防务公司在德国资助的项目框架内，获得了为乌克兰供应约6000架军用无人机的订单。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F25%2F11%2F20%2FWbkEQzia1oi3otwRBUjEbMirHKHDkLGX_low.jpg&q=75"></div>
+
+德国基于人工智能的新无人机是否违反国际法？
+
+
+---
+### 特朗普的度假地从未G20峰会中赚了多少收入？
+
+*2026-12-20 17:00｜Sherzod Isayev*
+
+据《独立报》报道，位于佛罗里达州的美国总统唐纳德·特朗普所属度假地“Trump National Doral”从G20峰会代表团接待中获得了约65万美元的收入。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F28%2F10%2F21%2Fzjww80jLs49wHtovLQ8NUKo1RtZX5fP4_low.webp&q=75"></div>
+
+西方媒体：尽管峰会办得非常奢华，但特朗普与习近平的峰会最终以失败告终
+
+
+---
+### 阿卜杜科迪尔·胡萨诺夫成为“曼城”最快的球员
+
+*2026-12-20 09:14｜Sherzod Isayev*
+
+在英格兰、西班牙、意大利、德国和土耳其联赛中，进行了下一轮比赛。在这些比赛中，我国同胞阿卜杜科迪尔·胡萨诺夫和埃尔多尔·肖穆罗多夫在场上的表现引起了我国球迷的特别关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F24%2F10%2F04%2Fh01aQzMDQbIf2Q5g5uqZrnpVPk3kOHcg_low.webp&q=75"></div>
+
+阿卜杜卡迪尔·胡萨诺夫在英超联赛的首场比赛中表现尚可
+
+
+---
 ### 塞维尔·尤尔多舍娃在泰国瞄准头奖
 
 *2026-12-18 13:55｜Sherzod Isayev*
@@ -190,74 +260,6 @@
 
 
 ---
-### 一枚射向利雅得的胡塞导弹被击落
-
-*2026-12-16 22:15｜Sherzod Isayev*
-
-支持也门国际承认政府的沙特阿拉伯领导阿拉伯联军宣布，胡塞武装向利雅得方向发射的一枚巡航导弹被拦截。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F09%2Fe989afdd31a46daa963e77c0889c2817_low.jpg&q=75"></div><p align="center"><em>沙特阿拉伯首都的摩天大楼成为袭击目标</em></p>
-
-
----
-### 中国再次发生地震：62人死亡
-
-*2026-12-16 21:15｜Sherzod Isayev*
-
-中国西北部发生5.8级地震，造成至少62人死亡，147名公民受伤。数千座房屋被毁或严重受损。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2Fe4460340dd583b05c99d740d416cd992_low.webp&q=75"></div><p align="center"><em>中国地震造成至少61人死亡</em></p>
-
-
----
-### 世界市场油价小幅上涨
-
-*2026-12-16 17:57｜Sherzod Isayev*
-
-12月16日，由于美国原油库存意外下降以及中东供应中断持续，世界市场油价小幅上涨。不过，对需求疲软和供应过剩的担忧使油价维持在近四个月最低水平附近。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F07%2F21%2F03%2FAsI8bIJ4hWLNWlGJQj1whezhVKWdwynJ_low.jpg&q=75"></div>
-
-世界金融市场上的石油价格超过了110美元
-
-
----
-### 乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
-
-*2026-12-16 17:55｜Sherzod Isayev*
-
-最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F20%2F14%2F25%2FywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg&q=75"></div>
-
-塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”
-
-
----
-### 乌兹别克斯坦主持女性领导人对话，并为其注入务实内容
-
-*2026-12-16 17:36｜Sherzod Isayev*
-
-在塔什干市举行了中亚国家和阿塞拜疆女性领导人对话的例行会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75"></div>
-
-联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
-
-
----
-### 乌兹别克斯坦与欧盟的关系被认定提升到了一个新的质量阶段
-
-*2026-12-16 16:00｜Sherzod Isayev*
-
-最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F19%2F17%2Fv0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg&q=75"></div>
-
-乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题
-
-
----
 ### 齐罗阿特·米尔济约耶娃出席了以美国第一夫人名义举办的正式午宴
 
 *2026-12-15 10:04｜Sherzod Isayev*
@@ -279,6 +281,18 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
+
+
+---
+### 乌兹别克斯坦主持女性领导人对话，并为其注入务实内容
+
+*2026-12-16 17:36｜Sherzod Isayev*
+
+在塔什干市举行了中亚国家和阿塞拜疆女性领导人对话的例行会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75"></div>
+
+联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
 
 
 ---
@@ -362,6 +376,18 @@
 
 
 ---
+### 会议讨论了苏尔汉河地区全面发展的优先事项
+
+*2026-02-27 15:10｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75"></div>
+
+在安集延，确保经济增长和人民福祉的优先任务已经确定
+
+
+---
 ### 视频
 
 *2026-09-06*
@@ -413,6 +439,30 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F08%2F32%2FAa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg&q=75"></div>
 
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
+
+
+---
+### 乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+
+*2026-12-16 17:55｜Sherzod Isayev*
+
+最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F20%2F14%2F25%2FywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg&q=75"></div>
+
+塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”
+
+
+---
+### 乌兹别克斯坦与欧盟的关系被认定提升到了一个新的质量阶段
+
+*2026-12-16 16:00｜Sherzod Isayev*
+
+最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F19%2F17%2Fv0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg&q=75"></div>
+
+乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题
 
 
 ---
@@ -517,49 +567,3 @@
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
-
-
----
-### 将扩大欧洲和中亚国家在保障性别平等方面的工作
-
-*2026-12-02 12:11｜Sherzod Isayev*
-
-参议院与联合国妇女署合作，在联合国妇女地位委员会第71届会议筹备框架内举行了一场在线次区域活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75"></div>
-
-联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
-
-
----
-### 第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军
-
-*2026-11-30 23:55｜Sherzod Isayev*
-
-在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F17%2Fa236e09fe79a6ea1ddc43d7f5b5bcb53_low.jpg&q=75"></div>
-
-辛达罗夫击败美国选手，阿卜杜萨托罗夫今天将与德国棋手交锋
-
-
----
-### “宪法之旅”：为儿童创作了首部互动法律书籍和动画片
-
-*2026-11-18 15:10｜Sherzod Isayev*
-
-在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
-
-
----
-### 在塔什干举行了约旦国王著作的推介会
-
-*2026-11-17 15:12｜Sherzod Isayev*
-
-在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75"></div>
-
-乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章

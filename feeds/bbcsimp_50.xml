@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/zhongwen/simp</id>
   <title>BBC News 中文（简体）</title>
-  <updated>2026-12-21T00:20:43.561000+00:00</updated>
+  <updated>2026-12-21T04:49:45.584000+00:00</updated>
   <author>
     <name>BBC News 中文（简体）</name>
   </author>
@@ -33,9 +33,9 @@
 </p>
 <p>這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F516d%2Flive%2F49613700-f94a-11f1-8195-9b194497d3ab.png.webp&q=75"/>
 </p>
-<p align="center"><em>一架亞馬遜送貨無人機</em>
+<p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em>
 </p>
 <p>另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
 </p>
@@ -88,6 +88,165 @@
     <category term="經濟"/>
     <category term="貿易"/>
     <published>2026-12-20T08:14:52.708000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad</id>
+    <title>在人工智能時代，還能公平地評核學生嗎？</title>
+    <updated>2026-12-21T04:49:45.584000+00:00</updated>
+    <author>
+      <name>曾雁凌（Ellen Tsang）</name>
+    </author>
+    <content type="html"><![CDATA[<p>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"/>
+</p>
+<p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em>
+</p>
+<p>圖像來源， BBC/Getty Images
+</p>
+<p>「這令人沮喪，因為他們沒有付出應有的努力，卻取得了那些成績。」
+</p>
+<p>與許多人一樣，李奎珉（Lee Gyu Min，音譯）在上個月參加韓國大學修學能力考試（Suneung）前感到焦慮。這場以嚴苛著稱、長達九小時的大學入學考試，被視為韓國人一生中最重要的考試之一。
+</p>
+<p>但今年，考試的公平性引發了額外憂慮，因為在考試前幾星期，有多名學生被發現在其他考試中偷偷攜帶人工智能（AI；人工智慧）眼鏡。
+</p>
+<p>就在考試前幾天，今年稅務會計師資格考試的最高分考生承認作弊，利用微型攝影機拍下試題，再將題目傳送至生成式人工智能工具。
+</p>
+<p>在一個高度重視考試成績的社會，作弊是嚴重的問題。這不僅令涉嫌作弊者承受巨大壓力，也令人質疑應如何定義成功。
+</p>
+<p>因此，當局針對全國性的韓國大學修學能力考試（正式名稱為College Scholastic Ability Test，簡稱CSAT），採取了嚴厲措施，包括在考試當天向全國所有手機發送緊急警報，以查找被偷偷藏起的智能手機。
+</p>
+<p>據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em>
+</p>
+<p>圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
+</p>
+<p>圖像來源， Song Kyung-Seok/AFP via Getty Images
+</p>
+<p>對利用AI輔助作弊的憂慮，遠非韓國獨有。
+</p>
+<p>今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
+</p>
+<p>墨西哥當局亦正展開調查，此前一所知名大學的入學考試中，取得接近滿分成績的考生人數創下紀錄。
+</p>
+<p>評核制度從來都不完美，但生成式AI的出現，意味着「情況正變得更加複雜……更具挑戰性」，香港教育大學助理教授駱嘉惠（Jess Luo）接受BBC訪問時表示。
+</p>
+<p>隨着AI的能力愈來愈強大，學術機構不得不作出調整。有些機構更加努力地杜絕AI的使用，另一些則轉而積極擁抱這項技術。
+</p>
+<p>美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em>
+</p>
+<p>圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
+</p>
+<p>圖像來源， JUNG YEON-JE/AFP via Getty Images
+</p>
+<p>但非實體考試的評核及課程作業尤其具有挑戰性。學者指出，如今幾乎所有學生都在使用生成式人工智能。
+</p>
+<p>許多院校都訂有政策，規定學生可以使用哪些人工智能工具，但德賽表示，實際上無法監管學生如何使用這些工具。
+</p>
+<p>英國高等教育政策研究所（Higher Education Policy Institute）今年發表的一項調查訪問了1,054名英國大學生，其中94%表示曾使用生成式人工智能協助完成計分作業。
+</p>
+<p>在香港，駱教授認為，學生的成績可能受到人工智能使用情況的影響。
+</p>
+<p>她對中國粵港澳大灣區33名大學教師進行的一項研究顯示，部分教師表示，會給聲稱沒有使用人工智能的學生更高分數，因為這反映他們付出了更多努力。另一些教師則表示，會給主動申報使用人工智能的學生更高分數，因為這顯示他們更加誠實。
+</p>
+<p>她強調，評分一直帶有主觀性。但如今，對生成式人工智能的看法可能正「令這種主觀性變得更加突出」。
+</p>
+<p>駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em>
+</p>
+<p>圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
+</p>
+<p>圖像來源， Xavier Laine via Getty Images
+</p>
+<p>英國公開大學（The Open University）進行了一項研究，探討能否透過培訓，讓教師辨別學生未有事先申報使用生成式人工智能的情況。
+</p>
+<p>研究共同作者、前高級講師瓊奎爾·洛（Jonquil Lowe）表示，研究發現，教師接受培訓後，識別人工智能生成作品的可能性「提高至原來的三倍」。
+</p>
+<p>「但與此同時，他們準確判斷學生作品為真實原創的可能性卻下降了70%。換句話說……這些剛提高了警覺性的教師，開始覺得生成式人工智能無處不在。」
+</p>
+<p>洛建議，與其試圖從學生的原創作品中辨別人工智能生成的內容，不如重新設計評核方式。
+</p>
+<p>她表示，這意味着不再獎勵學生「照本宣科地複述知識」，因為生成式人工智能可以輕易完成這類任務，而是轉向評核學生的高階思考能力。
+</p>
+<p>教師可以要求學生將所學知識應用於複雜的現實世界情境，例如透過角色扮演，讓學生就某項食品政策擔任決策者。
+</p>
+<p>她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em>
+</p>
+<p>圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
+</p>
+<p>圖像來源， andresr via Getty Images
+</p>
+<p>這類評核方式或許更能抵禦現有版本人工智能帶來的挑戰。但香港教育大學的駱教授提醒，隨着科技迅速發展，認為單靠某一種評核方式就能防止人工智能介入的想法，「並不太可持續」。
+</p>
+<p>她建議，無論是互動式口試、筆試、匯報還是其他評核方式，各有不同的局限，因此教育工作者應考慮結合多種方式。
+</p>
+<p>「一種方式的弱點，可以由另一種方式的優勢來彌補。」
+</p>
+<p>其中一種方式，或許正是要求學生使用生成式AI。
+</p>
+<p>在英國倫敦國王學院（King's College London）教授公共政策的芭芭拉·皮奧特羅夫斯卡博士（Dr Barbara Piotrowska），要求學生就某個國家的新聞自由撰寫一份政策簡報。
+</p>
+<p>學生須要求生成式AI分別從語言專家、國別專家、記者或受影響少數群體成員的角度，對他們的作品提供意見。
+</p>
+<p>皮奧特羅夫斯卡解釋，這讓學生能夠討論「不同的回饋如何以不同方式改善（他們的）作品」。
+</p>
+<p>在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em>
+</p>
+<p>圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
+</p>
+<p>圖像來源， Maskot via Getty Images
+</p>
+<p>她的目標是讓學生培養僱主所尋求的人工智能技能。
+</p>
+<p>皮奧特羅夫斯卡表示：「要了解人工智能如何改善事物……你需要具備創造力和相當開放的態度，但同時也要以批判性眼光看待這項技術的能力。」
+</p>
+<p>美國阿肯色州立大學的德賽亦將人工智能融入教學和評核之中。但他認為，在某些學科中，不依賴人工智能來學習基礎知識，仍然有「非常重要的地位」。
+</p>
+<p>他問道：「如果我是一名醫生、律師或會計師，向客戶提供了錯誤的建議，而客戶第二天因此蒙受某種損失……誰應該負責？」
+</p>
+<p>「我可以直接告訴客戶……你應該怪責工具，而不是我嗎？顯然，在這些專業領域，提供建議的人必須為自己的建議負責。」
+</p>
+<p>部分課程現在會按照允許使用人工智能的程度，將作業分為不同級別，從完全禁止使用，到有限度使用，再到廣泛使用。
+</p>
+<p>許多院校如今正以各自的方式擁抱生成式人工智能。德賽認為，院校在未來維持評核公平性方面，扮演着重要角色。
+</p>
+<p>他建議：「我認為大學應確保每一名入學的學生，都能使用所有主要的人工智能工具。」
+</p>
+<p>「不應出現市場上有某種人工智能工具，卻只有少數富裕學生能夠使用的情況。」
+</p>
+<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+</p>]]></content>
+    <link href="https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad"/>
+    <summary>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。</summary>
+    <category term="教育概況"/>
+    <category term="人工智慧"/>
+    <category term="AI-generated content"/>
+    <category term="Exams"/>
+    <category term="學生生活"/>
+    <category term="Universities"/>
+    <category term="Higher education"/>
+    <category term="學院"/>
+    <category term="Cheating"/>
+    <category term="韓國"/>
+    <published>2026-12-21T04:49:45.584000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad</id>
@@ -194,9 +353,9 @@
 </p>
 <p>高市早苗在深夜舉行的記者會上表示：「自戰爭結束以來，我國一直奉行專守防衛政策，作為愛好和平的國家，為國際社會和平與繁榮作出貢獻。」
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F516d%2Flive%2F49613700-f94a-11f1-8195-9b194497d3ab.png.webp&q=75"/>
 </p>
-<p align="center"><em>一架亞馬遜送貨無人機</em>
+<p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em>
 </p>
 <p>面對來自俄羅斯、朝鮮及中國日益增長的威脅，以及三國之間不斷加強的軍事合作，日本正進行自第二次世界大戰以來最大規模的軍事擴張。中國的軍事現代化，以及在領土爭端中日益強硬的姿態，令地區緊張局勢升溫。
 </p>
@@ -234,77 +393,6 @@
     <published>2026-12-20T08:30:36.084000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad</id>
-    <title>電影《沙丘3》中國首映禮取消</title>
-    <updated>2026-12-20T04:22:20.570000+00:00</updated>
-    <author>
-      <name>海倫·戴維森（Helen Davidson）</name>
-    </author>
-    <content type="html"><![CDATA[<p>首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
-</p>
-<p>圖像來源， AFP via Getty Images
-</p>
-<p>電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
-</p>
-<p>劇組在中國社交媒體平台微博發佈公告稱，原定於週一和週二在北京舉行的首映禮及相關觀影活動「因活動安排調整」而取消，但未進一步解釋原因。
-</p>
-<p>中國多個城市的電影院也證實，該片的提前點映場次已取消，但目前仍可購買正式上映後的電影票。
-</p>
-<p>此前有報道指，這一決定與該片服裝設計師近日的言論有關。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服裝，靈感來自流亡藏人領袖達賴喇嘛。
-</p>
-<p>中國政府對任何承認達賴喇嘛地位的行為都高度敏感。1959年，西藏爆發反抗中國以軍事手段吞併當地的起義，失敗後，達賴喇嘛逃離西藏，此後一直被北京斥為分裂主義者。西藏是受到中國政府最嚴密監控和管制的地區之一。
-</p>
-<p>美國娛樂媒體《好萊塢報導》（The Hollywood Reporter）稱，由於有人觸碰了「紅線」，中國監管部門下令電影院取消放映。該媒體引述匿名消息人士稱，事件與服裝設計師賈桂琳·韋斯特（Jacqueline West）在12月11日刊登於時尚雜誌《W》的訪問中發表的言論有關。
-</p>
-<p>該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em>
-</p>
-<p>圖像來源， Press Association
-</p>
-<p>北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一架亞馬遜送貨無人機</em>
-</p>
-<p>北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
-</p>
-<p>北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
-</p>
-<p>據報，一個有關取消點映的話題週五一度登上微博熱搜榜首，其後消失，顯示該話題可能遭到屏蔽。BBC在微博上仍可見的留言中看到，不少《沙丘》系列的影迷對此感到震驚。
-</p>
-<p>一名北京網民在微博上寫道：「什麼叫《沙丘3》沒了？？」
-</p>
-<p>另一名浙江網民說：「不要啊，非要撤一部的話，就撤《復仇者聯盟5》吧，別撤《沙丘3》。」他指的是漫威最新推出的電影，該片雖然廣受批評，但仍於本週末在中國上映。
-</p>
-<p>BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責《沙丘3》在中國的發行，尋求回應。
-</p>
-<p>中國電影監管部門每年批准在國內上映的外國電影數量寥寥可數，近年尤其如此。為了進入這個擁有龐大觀眾群、利潤豐厚的市場，電影公司似乎不惜千方百計避免觸怒中國政府。
-</p>
-<p>2019年，當時尚未上映的電影《壯志凌雲：獨行俠》（Top Gun: Maverick，台譯《捍衛戰士：獨行俠》）發佈預告片。片中由湯姆·克魯斯（Tom Cruise）飾演的主角所穿的飛行夾克，與原版電影中的有所不同， 原本繡有日本和台灣旗幟的布章被移除 。該片因此被指迎合中國，但最終仍未能在中國上映。電影於2022年正式上映時，夾克上的兩面旗幟已經恢復。
-</p>
-<p>2021年，《速度與激情》（Fast and Furious，港譯《狂野時速》、台譯《玩命關頭》）系列電影的演員之一約翰·塞納（John Cena，中文暱稱趙喜娜），因在接受訪問時將台灣稱為一個國家，其後在社交媒體上發佈一段以普通話錄製的影片，向中國民眾作出長篇道歉。
-</p>
-<p>中國政府聲稱台灣是中國的一個省，並經常反對任何將台灣視為主權國家的做法。
-</p>
-<p>本文早前曾報道，《沙丘3》的中國發行商就電影服裝設計師發表的言論致歉。由於編輯過程中出現錯誤，我們根據一封據稱來自發行商、並分享給我們的道歉信作出更新，但該信件未經核實。該信件的真實性仍有待確認，因此報道已恢復至原始版本。
-</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-</p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad"/>
-    <summary>首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。</summary>
-    <category term="中國"/>
-    <category term="審查"/>
-    <category term="達賴喇嘛"/>
-    <category term="電影"/>
-    <category term="娛樂"/>
-    <category term="亞洲"/>
-    <published>2026-12-19T09:01:02.281000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad</id>
     <title>AI聊天機械人代打電話，顛覆客服中心運作</title>
     <updated>2026-12-21T00:20:43.561000+00:00</updated>
@@ -312,10 +400,6 @@
       <name>喬·泰迪（Joe Tidy）</name>
     </author>
     <content type="html"><![CDATA[<p>數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一群女性在打電話</em>
 </p>
 <p>多年來，這段預先錄製的訊息一直是客服電話線上的標準開場白，令不少等候接聽、感到沮喪的來電者無可奈何。
 </p>
@@ -330,6 +414,10 @@
 <p>這股趨勢仍處於起步階段，但我試用了其中一項服務，發現這一波人工智能助理技術潛力巨大，同時也存在一些問題。
 </p>
 <p>我測試的服務名為OsmO，透過ChatGPT的插件運作。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F516d%2Flive%2F49613700-f94a-11f1-8195-9b194497d3ab.png.webp&q=75"/>
+</p>
+<p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em>
 </p>
 <p>我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 </p>
@@ -413,6 +501,77 @@
     <category term="金融財經"/>
     <category term="互聯網"/>
     <published>2026-12-21T00:20:43.561000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad</id>
+    <title>電影《沙丘3》中國首映禮取消</title>
+    <updated>2026-12-20T04:22:20.570000+00:00</updated>
+    <author>
+      <name>海倫·戴維森（Helen Davidson）</name>
+    </author>
+    <content type="html"><![CDATA[<p>首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
+</p>
+<p>圖像來源， AFP via Getty Images
+</p>
+<p>電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
+</p>
+<p>劇組在中國社交媒體平台微博發佈公告稱，原定於週一和週二在北京舉行的首映禮及相關觀影活動「因活動安排調整」而取消，但未進一步解釋原因。
+</p>
+<p>中國多個城市的電影院也證實，該片的提前點映場次已取消，但目前仍可購買正式上映後的電影票。
+</p>
+<p>此前有報道指，這一決定與該片服裝設計師近日的言論有關。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服裝，靈感來自流亡藏人領袖達賴喇嘛。
+</p>
+<p>中國政府對任何承認達賴喇嘛地位的行為都高度敏感。1959年，西藏爆發反抗中國以軍事手段吞併當地的起義，失敗後，達賴喇嘛逃離西藏，此後一直被北京斥為分裂主義者。西藏是受到中國政府最嚴密監控和管制的地區之一。
+</p>
+<p>美國娛樂媒體《好萊塢報導》（The Hollywood Reporter）稱，由於有人觸碰了「紅線」，中國監管部門下令電影院取消放映。該媒體引述匿名消息人士稱，事件與服裝設計師賈桂琳·韋斯特（Jacqueline West）在12月11日刊登於時尚雜誌《W》的訪問中發表的言論有關。
+</p>
+<p>該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em>
+</p>
+<p>圖像來源， Press Association
+</p>
+<p>北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F516d%2Flive%2F49613700-f94a-11f1-8195-9b194497d3ab.png.webp&q=75"/>
+</p>
+<p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em>
+</p>
+<p>北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
+</p>
+<p>北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
+</p>
+<p>據報，一個有關取消點映的話題週五一度登上微博熱搜榜首，其後消失，顯示該話題可能遭到屏蔽。BBC在微博上仍可見的留言中看到，不少《沙丘》系列的影迷對此感到震驚。
+</p>
+<p>一名北京網民在微博上寫道：「什麼叫《沙丘3》沒了？？」
+</p>
+<p>另一名浙江網民說：「不要啊，非要撤一部的話，就撤《復仇者聯盟5》吧，別撤《沙丘3》。」他指的是漫威最新推出的電影，該片雖然廣受批評，但仍於本週末在中國上映。
+</p>
+<p>BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責《沙丘3》在中國的發行，尋求回應。
+</p>
+<p>中國電影監管部門每年批准在國內上映的外國電影數量寥寥可數，近年尤其如此。為了進入這個擁有龐大觀眾群、利潤豐厚的市場，電影公司似乎不惜千方百計避免觸怒中國政府。
+</p>
+<p>2019年，當時尚未上映的電影《壯志凌雲：獨行俠》（Top Gun: Maverick，台譯《捍衛戰士：獨行俠》）發佈預告片。片中由湯姆·克魯斯（Tom Cruise）飾演的主角所穿的飛行夾克，與原版電影中的有所不同， 原本繡有日本和台灣旗幟的布章被移除 。該片因此被指迎合中國，但最終仍未能在中國上映。電影於2022年正式上映時，夾克上的兩面旗幟已經恢復。
+</p>
+<p>2021年，《速度與激情》（Fast and Furious，港譯《狂野時速》、台譯《玩命關頭》）系列電影的演員之一約翰·塞納（John Cena，中文暱稱趙喜娜），因在接受訪問時將台灣稱為一個國家，其後在社交媒體上發佈一段以普通話錄製的影片，向中國民眾作出長篇道歉。
+</p>
+<p>中國政府聲稱台灣是中國的一個省，並經常反對任何將台灣視為主權國家的做法。
+</p>
+<p>本文早前曾報道，《沙丘3》的中國發行商就電影服裝設計師發表的言論致歉。由於編輯過程中出現錯誤，我們根據一封據稱來自發行商、並分享給我們的道歉信作出更新，但該信件未經核實。該信件的真實性仍有待確認，因此報道已恢復至原始版本。
+</p>
+<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+</p>]]></content>
+    <link href="https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad"/>
+    <summary>首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。</summary>
+    <category term="中國"/>
+    <category term="審查"/>
+    <category term="達賴喇嘛"/>
+    <category term="電影"/>
+    <category term="娛樂"/>
+    <category term="亞洲"/>
+    <published>2026-12-19T09:01:02.281000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad</id>
@@ -797,10 +956,6 @@
 </p>
 <p>「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c7c%2Flive%2F7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一架亞馬遜送貨無人機</em>
-</p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"/>
 </p>
 <p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em>
@@ -1080,135 +1235,6 @@
     <category term="美國移民問題"/>
     <category term="移民"/>
     <published>2026-12-18T09:26:22.604000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad</id>
-    <title>BBC收費白皮書：各國如何為公共廣播服務籌措經費？</title>
-    <updated>2026-12-17T14:38:37.349000+00:00</updated>
-    <author>
-      <name>朱永雄（Ben Chu）</name>
-    </author>
-    <content type="html"><![CDATA[<p>公共廣播機構透過電視、廣播及數位平台，製作新聞、教育及娛樂節目。BBC Verify深入研究了其他國家如何為公共廣播服務籌措經費。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc03f%2Flive%2Fda0c0b60-f948-11f1-a177-cdd300155b36.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>藍色BBC Verify邊框內，分別有白、紅、黑、藍四色的美國全國公共廣播電台（NPR）標誌、紅白色的BBC標誌、藍白色的德國公共廣播聯盟（ARD）標誌，以及綠黑色的加拿大廣播公司（CBC）標誌。</em>
-</p>
-<p>在政府提出強制徵收150英鎊（192美元；1,281元人民幣；6,350元新台幣）費用的計劃後，英國首相貝安德（Andy Burnham）表示：「每個人都將被要求為英國廣播公司（BBC）的經費作出貢獻。」
-</p>
-<p>他表示，這項費用將於2028年開始徵收，並透過現有的電視牌照制度向每個家庭收取。
-</p>
-<p>目前為180英鎊的電視牌照費，以及BBC未來的資金來源，近幾週一直受到密切關注。牌照費是全球公共廣播機構（public service broadcasters, PSB）採用的主要資金模式之一。
-</p>
-<p>公共廣播服務通常被定義為不受政治干預及商業力量施壓的廣播服務。公共廣播機構透過電視、廣播及數位平台，向大眾提供新聞、教育、娛樂等各類節目內容。
-</p>
-<p>BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播服務籌措經費。
-</p>
-<p>在英國，目前民眾如果透過任何頻道或服務觀看或錄製直播電視節目，或使用BBC iPlayer，都必須持有電視牌照（TV Licence）。
-</p>
-<p>其他一些國家也採用牌照費制度，規定擁有電視機或收音機的家庭必須繳費。
-</p>
-<p>牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
-</p>
-<p>為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
-</p>
-<p>意大利自2016年起，透過家庭電費帳單徵收牌照費。只要該家庭有電力供應合約，當局便假設其擁有電視機，除非住戶自行聲明並無擁有。
-</p>
-<p>支持者指出，制度改變後，逃繳牌照費的比例顯著下降。
-</p>
-<p>批評者則認為，這種模式仍將資金來源與是否擁有特定設備，或是否使用特定媒體服務掛鈎。但隨著民眾的收視習慣及科技不斷改變，這些條件已愈來愈難以確認。
-</p>
-<p>德國、奧地利及瑞士過去都採用傳統牌照費制度，但如今已改為向家庭強制徵收年度費用，收入直接撥給公共廣播機構。
-</p>
-<p>在這三個國家，費用均由專門機構負責收取，並向住戶寄送帳單或繳費通知。
-</p>
-<p>每個家庭支付固定金額，不論同住人數多寡。
-</p>
-<p>在德國，收費標準由獨立專家委員會提出建議；瑞士的收費金額由政府制定；奧地利根據廣播機構的需求決定，並透過法律確立。
-</p>
-<p>各國都為特定群體設有豁免或減費措施，包括部分低收入人士及身心障礙者，但各國的資格標準存在相當大的差異。
-</p>
-<p>支持者認為，這種模式的優點在於，繳費義務不再與是否擁有電視機、收音機等設備，或是否使用特定服務掛鉤，讓民眾更清楚知道誰必須付費。
-</p>
-<p>批評者則指出，這是一種相對粗略的收費機制，難以充分考量不同家庭的財務狀況。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5388%2Flive%2Fac1c40b0-fa26-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
-</p>
-<p align="center"><em>一張題為「公共媒體主要收入來源」的歐洲地圖，以不同顏色標示各國公共廣播服務的主要資金來源，包括稅收或政府撥款、牌照費，以及家庭徵費。</em>
-</p>
-<p>部分國家透過一般稅收為公共廣播服務提供資金，而非向家庭徵收專項費用或牌照費。
-</p>
-<p>例如挪威與丹麥，便透過國家預算資助公共廣播機構。支持者認為，這是更直接的資金籌措方式。
-</p>
-<p>但批評者指出，這種模式讓當屆政府對廣播機構的收入來源擁有更大影響力，政治人物可能藉此施加政治壓力，損害公共廣播機構的獨立性。
-</p>
-<p>部分國家則嘗試將公共廣播資金與特定稅收掛鉤，以提高收入穩定性及財務獨立性。
-</p>
-<p>芬蘭徵收「公共廣播稅」（public broadcasting tax），透過所得稅制度收取。個人繳納金額取決於收入高低，每年最高160歐元（134英鎊；171美元；1,147元人民幣；5,675新台幣）。
-</p>
-<p>2022年，法國取消牌照費，改採由銷售稅，也就是增值稅（VAT）收入提供資金的制度。
-</p>
-<p>在泰國，公共廣播機構則獲分配部分煙酒稅收。
-</p>
-<p>支持者認為，將特定稅收指定用於公共廣播，有助保障相關經費，避免政府為了其他優先支出項目而削減公共廣播預算。
-</p>
-<p>然而，批評者認為，這種安排仍無法完全排除政治因素對最終撥款決策的影響。
-</p>
-<p>他們也指出，廣播機構的收入可能隨特定稅種的稅收變化而波動。
-</p>
-<p>在美國，私人資金，包括個人捐款及企業贊助，是公共廣播服務的重要收入來源，例如美國全國公共廣播電台（NPR）及公共廣播電視網（PBS）。
-</p>
-<p>美國聯邦政府對這些公共廣播機構的資助，向來只佔其總收入相對較小的比例。
-</p>
-<p>支持者認為，這種模式的優點，是免除向家庭徵費所帶來的財務負擔。
-</p>
-<p>批評者則指出，依賴捐款會使公共廣播機構的收入充滿不確定性，而且機構必須投入資源籌募資金。
-</p>
-<p>此外，美國公共廣播服務的規模，也遠小於英國及大多數其他可比較的已開發經濟體。
-</p>
-<p>全球部分公共廣播機構，例如加拿大及愛爾蘭的公共廣播機構，也透過廣告獲取收入。
-</p>
-<p>支持者認為，這讓公共廣播機構無須向家庭收費，也能籌措資金。
-</p>
-<p>然而，公共廣播機構可播放的廣告數量通常受到限制，而民營廣播機構也經常反對公共廣播機構提高其在廣告市場的市佔率。
-</p>
-<p>部分國家的公共廣播機構，例如日本及加拿大，會針對高級內容收取訂閱費。
-</p>
-<p>但批評者認為，這可能與公共廣播服務的普及性使命產生衝突。公共廣播機構的職責，是不論民眾是否有能力付費，都應向所有人提供優質內容。
-</p>
-<p>在採用這些商業收入模式的國家，相關收入通常只是公共資金主要來源的補充，而非取而代之。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"/>
-</p>
-<p align="center"><em>水平分隔線</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f02%2Flive%2Fb15d2b70-f927-11f1-8195-9b194497d3ab.png.webp&q=75"/>
-</p>
-<p align="center"><em>BBC iplayer 功能表</em>
-</p>
-<p>牌照費也用於支持向全球廣播新聞資訊的 BBC國際部（BBC World Service） 。
-</p>
-<p>有別於其他廣播機構，BBC在英國境內的公共廣播服務並不依靠傳統廣告資金。
-</p>
-<p>尼古拉斯・巴雷特（Nicholas Barrett）補充報導；貝琪・戴爾（Becky Dale）提供數據報導
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc41%2Flive%2Fc31db310-18a5-11f1-801d-ed3cff6bf876.png.webp&q=75"/>
-</p>
-<p align="center"><em>BBC Verify logo</em>
-</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-</p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad"/>
-    <summary>公共廣播機構透過電視、廣播及數位平台，製作新聞、教育及娛樂節目。BBC Verify深入研究了其他國家如何為公共廣播服務籌措經費。</summary>
-    <category term="BBC"/>
-    <category term="Public broadcasting"/>
-    <category term="UK TV licence fee"/>
-    <category term="媒體"/>
-    <category term="英國"/>
-    <category term="收音機"/>
-    <category term="娛樂"/>
-    <category term="電視"/>
-    <published>2026-12-17T14:38:37.349000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad</id>

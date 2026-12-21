@@ -1,3 +1,171 @@
+### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
+
+*2026-12-21 16:59*
+
+涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+
+杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
+
+Published 21 December 2026 4:59 pm
+
+58 歲杜根 (Daniel Duggan)，曾是美國海軍陸戰隊戰鬥機機師，2002 年以少校軍階退役，2016 年放棄美國國籍，成為澳洲公民。
+
+美國司法部證實，杜根上星期四 (12 月 17 日) 被引渡美國，原定上星期五或今日星期一，於華盛頓首次出庭，目前未有進一步消息確認聆訊結果。
+
+杜根早於 2017 年被美國當局起訴，涉嫌 2009 至 2012 年期間，為南非一間飛行學校工作時，未經美國政府批准，訓練中國軍方機師於航空母艦上降落。
+
+被控違反美國《武器出口管制法》及《國際武器貿易條例》，以及串謀洗黑錢。如果所有罪名成立，最高可被判監 65 年。
+
+杜根曾在中國工作 10 年，2022 年由中國返回澳洲後，於新州被捕，此後一直被關押，並透過法律程序阻止引渡。
+
+美國調查人員最初透過杜根與中國籍人士蘇斌 (Su Bin，又名 Stephen Su) 電郵往來，開始留意他的活動。蘇斌 2016 年在美國因串謀或共謀入侵美國國防承包商電腦系統而被定罪。
+
+美國聯邦調查局指控，中國政府涉嫌透過招攬現役及退役美軍人員，利用專業知識提升中國軍事能力。
+
+杜根妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲，與妻子及六名子女團聚。
+
+杜根目前只是被起訴，所有指控仍有待法庭審理。
+
+另外，美國當局今年亦拘捕另外兩名前軍方機師，包括曾經在美國空軍服役 24 年的布朗 (Gerald Brown)，以及擁有美國與厄瓜多爾雙重國籍，前厄瓜多爾空軍機師雷耶斯昆卡 (Augusto Borys Reyes Cuenca)。
+
+兩人分別涉嫌未經授權向中國軍方機師提供軍事訓練，其中雷耶斯昆卡亦面對洗黑錢相關控罪，目前未有資料顯示案件已審結。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 聖誕假期現金供應或受干擾 專家籲民眾預留現金
+
+*2026-12-21 16:02｜Mikele Syron*
+
+澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+
+聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
+
+Published 21 December 2026 4:02 pm
+
+Updated 4 min ago, 5:27 pm
+
+聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
+
+近期多間澳洲大型企業接連遭受網絡攻擊，引起外界關注。澳洲國民銀行 (NAB) 上星期受到網絡攻擊影響，一度無法使用網上及手機銀行服務。銀行表示，沒有證據顯示客戶戶口或個人資料遭入侵。
+
+此外，負責現金運送服務公司 Armaguard，數百名員工計劃在聖誕節前兩天，即周三罷工 24 小時，令外界對現金供應可能受阻的憂慮加劇。
+
+代表 Armaguard 員工的運輸工人工會 (Transport Workers' Union, TWU) 表示，公司負責運送全澳約九成現金。工會指出，如果公司能夠由今天起，實施原定於今年 7 月生效、但一直延遲的加薪安排，罷工不會進行。
+
+蒙納殊大學 (Monash University) 網絡安全學教授菲爾 (Nigel Phair) 接受 SBS 新聞訪問時表示，必須區分兩種情況：存款真正遺失，以及暫時無法提取或使用存款。
+
+菲爾以 NAB 受網絡攻擊為例，即使銀行服務受干擾，不代表客戶存款受影響。
+
+不過他表示，澳洲民眾日漸依賴電子銀行服務，電子支付服務中斷逐漸成為新常態，即使短暫的服務故障，也可能對消費者及商戶造成重大影響。
+
+澳洲儲備銀行今年 4 月公布研究顯示，2025 年消費者支付調查中，四份之三受訪者表示平日會隨身攜帶現金，而有攜帶現金人士，持有金額中位數約為 65 元。
+
+另外約五份之二受訪者表示，在其他地方存放現金，通常作緊急用途。
+
+財務顧問公司 Rask Advice 理財顧問米切爾 (Gemma Mitchell) 表示，即使沒有近期的網絡攻擊事件，澳洲民眾一直都有預留現金。她指出，天災、停電及科技故障，可能影響民眾購買日常必需品的能力。
+
+米切爾指，自己會預留足夠應付一星期食品、汽油及藥物開支的現金。估計對大部份澳洲家庭而言，金額約為 200 至 500 元。
+
+但她提醒，這樣除了會失去原本可以透過儲蓄戶口賺取的利息，將大量現金存放家中，亦涉及財務及保安風險，如家中可能遭爆竊、發生火災等。
+
+投資者常用的分散風險原則，亦適用於日常銀行服務。可以包括在兩間不同金融機構開設戶口，或夫婦分別使用不同銀行。
+
+科學、科技及數碼經濟助理部長查爾頓 (Andrew Charlton) 接受七號台節目訪問時表示，隨著越來越多企業及政府部門成為黑客攻擊目標，澳洲銀行已具備足夠能力，應對日益複雜的網絡安全威脅。
+
+澳洲審慎監管局 (APRA) 多年來一直與銀行合作，加強網絡安全防禦能力。呼籲澳洲民眾採取簡單措施保障網絡安全，包括使用高強度密碼、定期安裝軟件更新，以及啟用多重身份驗證。
+
+查爾頓向民眾保證，目前澳洲經濟體系內流通的現金超過 1,100 億元，供應充足。
+
+他表示政府已採取措施，確保澳洲人能夠繼續取得及使用實體貨幣，包括規定大部份超級市場及油站必須接受現金付款。
+
+政府亦已建立法律框架，支持現金分發；並取得主要銀行承諾，維持偏遠地區銀行服務；並擴大澳洲郵政 (Australia Post) 銀行服務。
+
+如果銀行倒閉，澳洲民眾可透過聯邦政府財務索賠計劃 (Financial Claims Scheme, FCS)，獲得一定程度的存款保障。
+
+財務索賠計劃發言人向 SBS 新聞表示，計劃於 2008 年全球金融危機期間成立，保障每名用戶在每間獲授權接受存款的金融機構 (Authorised Deposit-taking Institution, ADI）合資格存款，最高金額為 25 萬元。
+
+受保障機構，包括在澳洲註冊銀行、信用合作社 (Credit Unions) 及房屋互助社。一旦財務索賠計劃啟動，目標是在七日內向存戶退還存款。
+
+單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
+
+*2026-12-21 15:57｜Josie Harvey*
+
+失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
+
+此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
+
+Published 21 December 2026 3:57 pm
+
+事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
+
+死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
+
+失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
+
+她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
+
+沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
+
+格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
+
+她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
+
+她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
+
+她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
+
+儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
+
+男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
+
+她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
+
+男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### Head連續五場Test賽事取得過百分 南澳州長倡以其名字命名球場看台
 
 *2026-12-20 13:58*
@@ -10,7 +178,7 @@
 
 Published 20 December 2026 1:58 pm
 
-Updated 6 hrs ago, 9:08 am
+Updated 8 hrs ago, 9:08 am
 
 Presented by Aaron Wan
 
@@ -52,7 +220,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 1:32 pm
 
-Updated 5 hrs ago, 9:27 am
+Updated 8 hrs ago, 9:27 am
 
 Presented by Aaron Wan
 
@@ -92,7 +260,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 20 December 2026 12:52 pm
 
-Updated 6 hrs ago, 9:16 am
+Updated 8 hrs ago, 9:16 am
 
 Presented by Aaron Wan
 
@@ -178,7 +346,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 19 December 2026 12:09 pm
 
-Updated 5 hrs ago, 9:57 am
+Updated 8 hrs ago, 9:57 am
 
 根據航班分析網站 Skyscanner 研究，64% 澳洲人表示，生活成本壓力影響旅遊計劃。雖然如此，仍有 78% 受訪者打算明年維持相同的旅遊次數，甚至出遊更多。
 
@@ -1461,54 +1629,6 @@ Share this with family and friends
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 澳洲超市巨頭疑遭網絡攻擊 暫未發現資料外洩
-
-*2026-11-16 13:40*
-
-超市巨頭 Coles 正調查一宗網絡安全事件，強調顧客仍可如常在實體門市及網上購物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F4f%2F8d%2F26f0ffba475da3a93d52839f558b%2F20250826162407968750-original.jpg&q=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
-
-Coles 表示，目前未有發現任何顧客、員工或供應商資料在網絡攻擊中遭到外洩，但建議顧客更新帳戶密碼，以保安全。 Source: AAP / Steven Markham/AAP Image
-
-Published 16 November 2026 1:40 pm
-
-Updated 16 November 2026 5:35 pm
-
-澳洲龍頭企業之一的超市 Coles 疑遭受網絡攻擊，目前仍未能確定有沒有任何數據被盜取或外洩。
-
-Coles 周一 (11 月 16 日) 早上披露事件，表示正與澳洲網絡安全中心 (Australian Cyber Security Centre) 及國際網絡安全專家合作調查事件。
-
-公司向澳洲證券交易所提交聲明中表示：「目前我們未有發現任何證據，顯示顧客、員工或供應商的資料遭洩露，或被人從 Coles 系統中盜取。」
-
-又指：「公司業務維持正常運作，顧客仍可如常在 Coles 實體門市及網上購物。」
-
-Coles 表示，鑑於澳洲及全球各地網絡安全事件有增加趨勢，公司就事件可能令顧客感到憂慮致歉。
-
-「我們已採取安全措施，保障顧客及供應商帳戶安全，並會繼續密切監察系統運作情況。」
-
-「我們建議顧客定期更新密碼，為帳戶設定安全性高、獨一無二的密碼，避免在不同平台或服務重複使用相同密碼。」
-
-Coles 同時提醒顧客，若收到聲稱來自 Coles 的不明電郵或手機短訊，應提高警覺，切勿點擊當中任何連結。「我們絕不會透過電郵或短訊，要求顧客提供密碼或其他私人帳戶資料。如果顧客對任何聲稱來自 Coles 的訊息存有疑慮，請聯絡客戶服務團隊。」
-
-另外，競爭對手 Woolworths 遭數十名顧客投訴，指透過 Everyday Rewards 網站或應用程式購買 WISH 電子禮品卡，被人未經授權盜用，部份人損失 500 元。
-
-有顧客表示，禮品卡在未曾使用或向他人透露資料的情況下，被人在其他州份 Big W 分店消費。根據澳洲廣播公司 (ABC) 報道，事件涉及 4% 折扣優惠期間售出的禮品卡。Woolworths 承認部份電子禮品卡出現問題，正在調查，表示會與受影響顧客聯絡及補發禮品卡。
-
-公司暫未確認事件是否涉及網絡安全漏洞或資料外洩，呼籲顧客如發現不明交易，應聯絡禮品卡支援團隊。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---

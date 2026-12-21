@@ -1,3 +1,23 @@
+### Frankie Valli, lead singer of the Four Seasons, dies at 92
+
+*2026-12-21 06:02*
+
+Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.
+
+標籤：News
+
+
+---
+### AI wedding bells set off alarm bells at OpenAI
+
+*2026-12-21 05:40*
+
+OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.
+
+標籤：News
+
+
+---
 ### Gunmen kill several in shooting as Colombia sees surge in violence
 
 *2026-12-21 00:21*
@@ -32,7 +52,7 @@ It's been more than 90 years since the Holodomor in Ukraine, a famine that kille
 
 *2026-12-20 19:04*
 
-Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.
+Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.
 
 標籤：News
 
@@ -175,26 +195,6 @@ Some 70,000 officers were deployed across France due to fears of a repeat of the
 A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
 
 標籤：Germany
-
-
----
-### Sudan war still world's largest humanitarian crisis
-
-*2026-12-19 16:49*
-
-The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.
-
-標籤：World
-
-
----
-### Romania says Russia is targeting ships in Black Sea drone attacks
-
-*2026-12-19 16:48*
-
-Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.
-
-標籤：News
 
 
 ---

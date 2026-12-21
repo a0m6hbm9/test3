@@ -1,3 +1,183 @@
+### 美里致命车祸增37.5% 首11个月夺走56条人命
+
+*2026-12-21 04:44｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg&q=75"></div>
+
+（美里21日讯）美里地区致命车祸案件持续增加，2026年1月至11月共发生55宗致命车祸，较去年同期的40宗增加37.5%。
+
+砂交通部长拿督斯里李景胜指出，交通事故死亡人数也增加33.3%，从去年同期的42人增至今年的56人。
+
+他说，有关数据令人担忧，需要各方严正看待，尤其是道路使用者，驾驶时必须时刻把安全放在首位。
+
+李景胜指出，交通事故的主要原因在于驾驶者态度及人为疏失，因此社会必须加强道路安全意识，并确保所有道路使用者遵守交通规则。
+
+他强调，道路安全不仅是警方或陆路交通局的责任，也是每一名道路使用者的共同责任，因为这关系到自身及他人的生命安全。
+
+李景胜今日在美里柏迈再也的Shell油站出席2026年圣诞节道路安全醒觉运动时，如是表示。
+
+他说，配合圣诞节、2027年元旦及学校假期来临，预计道路车辆将增加，因此有必要加强道路安全宣传，提高民众的防范意识。
+
+他也提醒驾驶者，长途驾驶时应每隔两至三个小时停车休息，若感到疲倦或困倦，更不应勉强继续驾驶。
+
+“不要在感到困倦时勉强开车，应先停车休息，再继续行程。”
+
+他强调，佳节期间最珍贵的不是礼物，而是生命，希望所有人都能平安回家，与家人团聚庆祝。
+
+此外，当局也通过教育活动，包括让学生参与交通安全游戏，从小培养道路安全意识。
+
+他指出，美里道路安全理事会、警方、陆路交通局及相关机构也必须继续加强合作，共同降低交通事故风险。
+
+这项活动由美里省道路安全理事会联同陆路交通局、警方及Shell合作举办。
+
+
+---
+### 婆航经济舱佳节不涨价 千元票价仅限商务舱
+
+*2026-12-21 04:36｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+
+（吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
+
+婆航首席执行员梅格阿迪安指出，近日在网络上广泛流传的上千令吉机票价格，实际上仅适用于商务舱。
+
+梅格阿迪安指出，该航线的经济舱机票需求殷切，部分日期的座位已被乘客提前预订一空。
+
+他呼吁乘客提早规划行程及预订机票，尤其是在佳节期间，以免因机票售罄而影响出行安排。
+
+“该航线的经济舱机票价格（包含所有费用）维持固定收费，而商务舱票价相较于市场价格，也具备竞争力。”
+
+婆罗洲航空强调，商务舱机票采用动态定价机制，根据市场供需调整价格，符合航空业惯例。
+
+婆航也解释，目前官方网站及手机应用程式所显示的部分航班票价为商务舱价格，主要是因为有关航班的经济舱座位已经售罄，仅剩商务舱座位可供预订。
+
+不过，截至12月20日，部分日期的航班仍有经济舱座位可供预订：
+
+婆航呼吁民众通过官方网站或手机应用程式，查询最新机票价格及座位供应情况。
+
+
+---
+### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
+
+*2026-12-21 04:31｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+
+（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
+
+巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
+
+他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
+
+他在结束国会上议院问答环节后，随即离开国会大厦。
+
+另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
+
+他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
+
+较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
+
+他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
+
+
+---
+### 国阵撤支持不影响多数 团结政府仍掌126席
+
+*2026-12-21 04:01｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg&q=75"></div>
+
+（吉隆坡21日讯）尽管国阵宣布撤回对团结政府的支持，但首相拿督斯里安华领导的团结政府，仍拥有稳固及合法的执政授权。
+
+社区通讯局（J-KOM）总监莫哈末希沙慕丁指出，目前团结政府仍获得国会下议院126名国会议员支持，超过组成联邦政府所需的112席简单多数门槛。
+
+他说，现有支持包括希望联盟75席、砂政党联盟23席，以及沙巴人民联盟7席。
+
+其余支持则来自8名独立议员、6名通过信任与供应协议（CSA）支持政府的土团党议员、3名沙巴民兴党议员、2名睦达党（MUDA）议员（其中1人通过CSA支持），以及沙巴社会民主和谐党（KDM）、沙巴立新党（STAR）和大马全民党（PBM）各1席。
+
+较早前，国阵主席拿督斯里阿末扎希宣布，根据巫统最高理事会授权及国阵成员党领袖达成的共识，国阵决定撤回对团结政府的支持及对首相的信任。
+
+随着有关决定，国阵旗下8名部长及5名副部长也同意即刻辞去内阁职务。
+
+针对当前政治局势，莫哈末希沙慕丁呼吁民众不要受到政治不稳定的揣测影响，并强调政府行政体系仍照常运作，继续推动国家经济增长及保障人民福祉。
+
+
+---
+### 国阵撤回团结政府支持 扎希揭安华拟撤换副揆
+
+*2026-12-21 03:52｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T093000.898.png&q=75"></div>
+
+（吉隆坡21日讯）国阵兼巫统主席拿督斯里阿末扎希宣布，国阵及巫统决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
+
+阿末扎希今日发表媒体声明指出，首相安华曾致电巫统其中一名最高领导层成员，告知将行使其建议权，向国家元首建议委任该名领袖接替他出任副首相。
+
+他说，有关领袖也获通知，宣誓就职仪式已定于2026年12月22日（星期二）举行。
+
+阿末扎希形容，首相此举极不负责任，并明显违反2022年11月21日由国阵与希望联盟签署的《团结政府组建协议》第5条及第9条。有关条款规定，任何内阁职务的委任，必须获得各自政党最高领导层的同意。
+
+他认为，首相此举有分化巫统最高领导层及破坏党内团结之嫌，并将此事与柔佛、森美兰及马六甲三州选举后的政治局势联系起来。
+
+他声称，选民在有关州选中给予巫统、国阵及其他战略伙伴支持，同时拒绝安华及希望联盟的领导。
+
+针对首相所提出的“戳穿屋顶”（Tebuk Atap）说法，阿末扎希则指有关论述是刻意制造的政治叙事，目的是转移人民对巫统立场的关注。
+
+他强调，巫统一直坚持应尽快解散国会，以重新寻求人民委托。
+
+阿末扎希表示，根据巫统最高理事会的授权，以及国阵各成员党主席达成的共识，巫统与国阵正式宣布不再支持团结政府，并撤回对首相的信任。
+
+与此同时，所有来自国阵的内阁部长及副部长，也在与巫统主席兼国阵主席达成共识后，决定集体辞职。
+
+
+---
+### 公寓泳池积水恐成蚊患 砂消协促当局介入
+
+*2026-12-20 08:09｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
+
+（古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
+
+砂消费者协会发文告指出，该会近期接获多名公寓业主投诉，反映住宅区公共设施的卫生、安全及健康问题，尤其是游泳池疑长期未获得妥善维护。
+
+该会接获投诉后，随即派员前往现场视察，发现泳池内存有大量积水，池底布满污垢及疑似藻类物质，水中也漂浮着塑料垃圾及其他废弃物。
+
+泳池周边同样出现污垢及积水，显示有关区域可能长期未获得妥善清理及维护。
+
+砂消费者协会主席王得宾指出，若大面积积水问题长期未获处理，恐成为蚊虫滋生的温床，尤其是传播骨痛热症的伊蚊。
+
+他说，这已不仅是公寓内部管理及卫生问题，更是一项不容忽视的潜在公共卫生威胁。一旦发生骨痛热症传播，受影响的除了公寓住户，也可能波及附近住宅区的居民。
+
+尽管目前尚无证据证实泳池内存在伊蚊幼虫，但他强调，任何潜在的公共卫生风险都不应被忽视。
+
+“公共设施可以暂停使用，但维护责任不能因此停止。公寓管理层有责任确保住户的居住环境安全及卫生。”
+
+此外，泳池周边的积水及污垢也可能导致地面湿滑，增加住户跌倒及受伤的风险，尤其是年长者、儿童及行动不便人士。
+
+为此，砂消费者协会促请相关执法单位、地方政府及卫生部门立即介入，并采取以下措施：
+
+检查是否存在伊蚊幼虫，并评估骨痛热症传播风险。
+
+指示管理层立即清除积水、污垢及垃圾，并落实蚊虫防治措施。
+
+全面检查公寓其他公共设施的卫生及安全状况。
+
+若发现违反相关法律或卫生条例，应采取适当执法行动，并勒令责任方限期整改。
+
+他强调，当局不应仅进行现场检查或口头警告，而应要求责任方在指定期限内完成整改，并展开后续检查，确保问题获得解决。
+
+他指出，预防骨痛热症并非卫生部门的单一责任，地方政府、公寓管理层及社会各界也应共同维护环境卫生及居民安全。
+
+“我们不应该等到有居民感染骨痛热症，甚至出现严重病例后，才开始关注长期存在的卫生问题。预防胜于治疗，居民的健康与生命安全不应因管理及维护疏忽而受到威胁。”
+
+砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
+
+民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
+
+
+---
 ### 传闻升任部长 依布拉欣不作揣测
 
 *2026-12-20 09:28｜更新：2026-12-20 09:30｜Bong Yi Sien*
@@ -19,6 +199,80 @@
 他指出，砂总理拿督巴丁宜阿邦佐哈里在制定砂政府施政方向方面自有考量，其中包括各部门职责的重组及内阁成员的部署。
 
 他也补充，砂总理的领导在推动砂多项发展方面扮演关键角色，包括增加砂拉越收入、推进能源领域发展，以及持续维护多元种族与宗教社会的和谐。
+
+
+---
+### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
+
+*2026-12-20 13:39｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
+
+Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
+
+“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
+
+“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
+
+Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
+
+Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
+
+
+---
+### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
+
+*2026-12-20 13:32｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
+
+KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
+
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
+
+“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
+
+Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
+
+Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
+
+Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
+
+“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
+
+
+---
+### Pan Gon bangga aksi anak buah jinakkan The Cats
+
+*2026-12-20 11:36｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
+
+KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
+
+Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
+
+“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
+
+“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
+
+Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
+
+“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
+
+“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
+
+Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
 
 
 ---
@@ -126,128 +380,6 @@
 
 
 ---
-### 公寓泳池积水恐成蚊患 砂消协促当局介入
-
-*2026-12-20 08:09｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-3.54.53-PM.jpeg&q=75"></div>
-
-（古晋20日讯）古晋达万达雅一处公寓的游泳池因疑长期缺乏妥善管理及维护，出现大量积水、污垢及垃圾，引发居民对骨痛热症传播风险的担忧。砂消费者协会（PPS）促请执法单位、地方政府及卫生部门立即介入调查。
-
-砂消费者协会发文告指出，该会近期接获多名公寓业主投诉，反映住宅区公共设施的卫生、安全及健康问题，尤其是游泳池疑长期未获得妥善维护。
-
-该会接获投诉后，随即派员前往现场视察，发现泳池内存有大量积水，池底布满污垢及疑似藻类物质，水中也漂浮着塑料垃圾及其他废弃物。
-
-泳池周边同样出现污垢及积水，显示有关区域可能长期未获得妥善清理及维护。
-
-砂消费者协会主席王得宾指出，若大面积积水问题长期未获处理，恐成为蚊虫滋生的温床，尤其是传播骨痛热症的伊蚊。
-
-他说，这已不仅是公寓内部管理及卫生问题，更是一项不容忽视的潜在公共卫生威胁。一旦发生骨痛热症传播，受影响的除了公寓住户，也可能波及附近住宅区的居民。
-
-尽管目前尚无证据证实泳池内存在伊蚊幼虫，但他强调，任何潜在的公共卫生风险都不应被忽视。
-
-“公共设施可以暂停使用，但维护责任不能因此停止。公寓管理层有责任确保住户的居住环境安全及卫生。”
-
-此外，泳池周边的积水及污垢也可能导致地面湿滑，增加住户跌倒及受伤的风险，尤其是年长者、儿童及行动不便人士。
-
-为此，砂消费者协会促请相关执法单位、地方政府及卫生部门立即介入，并采取以下措施：
-
-检查是否存在伊蚊幼虫，并评估骨痛热症传播风险。
-
-指示管理层立即清除积水、污垢及垃圾，并落实蚊虫防治措施。
-
-全面检查公寓其他公共设施的卫生及安全状况。
-
-若发现违反相关法律或卫生条例，应采取适当执法行动，并勒令责任方限期整改。
-
-他强调，当局不应仅进行现场检查或口头警告，而应要求责任方在指定期限内完成整改，并展开后续检查，确保问题获得解决。
-
-他指出，预防骨痛热症并非卫生部门的单一责任，地方政府、公寓管理层及社会各界也应共同维护环境卫生及居民安全。
-
-“我们不应该等到有居民感染骨痛热症，甚至出现严重病例后，才开始关注长期存在的卫生问题。预防胜于治疗，居民的健康与生命安全不应因管理及维护疏忽而受到威胁。”
-
-砂消费者协会将持续关注事件进展，并采取适当的跟进行动，确保居民的投诉及权益获得重视。
-
-民众若有任何涉及消费者权益、公共设施管理及居住环境的问题，可拨打砂消费者协会投诉及咨询热线 017-710 9299 。
-
-
----
-### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
-
-*2026-12-20 13:39｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
-
-Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
-
-“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
-
-“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
-
-Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
-
-Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
-
-
----
-### 佳节毒检4人呈阳性 陆交局加强长巴筛检
-
-*2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
-
-（美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
-
-国家反毒机构今年在砂拉越配合各项佳节展开特别行动，共对327名道路使用者及乘客进行毒品筛检，其中4人的检测结果呈阳性反应。
-
-砂交通部长拿督斯里李景胜周六出席圣诞节道路安全宣导及执法行动后接受媒体访问时表示，尽管毒品检测呈阳性的人数不多，但有关当局绝不能因此掉以轻心。
-
-他说，陆路交通局及各相关机构始终高度关注巴士司机的情况，并将更频密地展开随机毒品筛检，确保巴士司机没有涉及毒品。
-
-“这一点非常重要，因为这关系到乘客的生命安全。我们也呼吁所有巴士业者密切配合，时刻监督旗下司机的情况。”
-
-除了毒品问题，李景胜也提醒巴士业者及司机，务必确保乘客在整个乘车过程中系好安全带，尤其是在长途行驶期间。
-
-他透露，美里周边多条路段已被列为车祸黑区，包括美里至民都鲁路第14至第22公里及第30至第39公里、美里至民都鲁沿海公路第44至第52公里，以及美里机场路和柏鲁鲁至巴贡路。
-
-因此，他提醒巴士司机必须严格遵守车速限制，以降低交通事故风险，保障乘客及其他道路使用者的安全。
-
-此外，为应对学校假期及圣诞节期间的交通流量，当局也将在古晋、诗巫、美里及民都鲁四个主要巴士总站加强检查行动，确保佳节期间的道路交通安全。
-
-
----
-### Sarawak mahu penurunan kuasa pengurusan perkhidmatan kesihatan
-
-*2026-12-20 13:32｜Ahmad Burhanuddin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0194.jpg.jpeg&q=75"></div>
-
-KUCHING, 20 Dis: Sarawak mahu Kerajaan Persekutuan menurunkan kuasa dalam pengurusan perkhidmatan kesihatan bagi membolehkan kerajaan negeri melantik doktor dan jururawat sendiri, sekali gus mempercepatkan pelaksanaan projek pembangunan infrastruktur kesihatan.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, pendekatan penurunan kuasa itu lebih praktikal berbanding pemberian autonomi kesihatan sepenuhnya yang memerlukan pindaan terhadap 41 undang-undang.
-
-“Ini adalah penurunan kuasa, bukannya pengambilalihan. Penurunan kuasa itu membolehkan kita melantik doktor dan jururawat sendiri,” katanya.
-
-Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
-
-Menurutnya, Kerajaan Sarawak telah melaksanakan pelbagai inisiatif bagi membantu Kementerian Kesihatan Malaysia (KKM) meningkatkan mutu perkhidmatan kesihatan, termasuk menyediakan pembiayaan untuk pembangunan Pusat Kanser Sarawak serta memperuntukkan RM10 juta bagi pendigitalan klinik kesihatan.
-
-Bagaimanapun katanya, pelaksanaan projek Pusat Kanser Sarawak masih tertakluk kepada prosedur perolehan Kerajaan Persekutuan walaupun pembiayaan pendahuluan disediakan oleh Kerajaan Sarawak.
-
-Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan kekangan dari segi kelulusan dan proses pentadbiran.
-
-“Sekiranya kuasa itu diberikan kepada kita, kerja pemasangan cerucuk sudah pun bermula. Wang daripada kita, namun kita masih perlu mendapatkan kebenaran mereka,” ujarnya.-TVS
-
-
----
 ### 沈桂贤拨款近50万 石角逾20条沟渠获清理
 
 *2026-12-20 07:38｜Bong Yi Sien*
@@ -347,81 +479,3 @@ Beliau berkata, keadaan itu menyebabkan pelaksanaan projek berkenaan berdepan ke
 另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
 
 至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
-
-
----
-### 美里老翁坠投资骗局 24次转账损失逾28万
-
-*2026-12-20 04:37｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
-
-（美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
-
-美里警区主任李炳强助理总监发文告指出，警方接获有关诈骗案件的投报。
-
-他说，受害者于今年10月初在脸书浏览到一则投资广告后受到吸引，随后通过WhatsApp联系提供有关投资机会的人士。
-
-受害者信以为真，答应参与有关投资计划，并通过现金存款机（CDM），将款项存入嫌犯所提供的银行账户。
-
-“初步调查发现，受害者于今年10月22日至12月1日期间，分阶段进行24次交易，将款项汇入12个不同的银行账户。”
-
-他说，美里警区商业罪案调查组目前援引刑事法典第420条文（欺骗）调查此案。
-
-李炳强也提醒民众，对于社交媒体上所宣传的任何投资计划，务必保持警惕。
-
-“民众切勿在未经核实的情况下，轻信任何承诺丰厚回酬的投资计划。”
-
-他强调，民众在参与任何投资计划前，必须核实有关投资项目的真实性及合法性，以免成为诈骗集团的受害者。
-
-
----
-### 诗巫圣诞大游行 2万人齐庆展团结
-
-*2026-12-20 04:30｜更新：2026-12-20 04:31｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4709.jpg&q=75"></div>
-
-（诗巫20日讯）2026年诗巫联合教会圣诞大游行昨晚热闹登场，吸引约2万名来自不同种族与宗教背景的民众共襄盛举。游行队伍带着欢乐与祝福走上街头，沿途洋溢着浓厚的圣诞气息，展现诗巫多元族群和谐共融的景象。
-
-这场由砂联合教会诗巫分会主催、婆罗洲福音教会主办的圣诞大游行，汇集65间教会、14辆花车及10支乐队，不仅为诗巫增添佳节气氛，也充分展现砂拉越独有的团结精神与宗教和谐。
-
-尽管圣诞大游行是一项宗教庆典，但活动同样吸引大批非基督徒民众参与。不同族群及宗教背景的民众齐聚一堂，共享节庆喜悦，进一步拉近彼此的距离。
-
-受访民众苏菲雅西尔伊卡表示，今年的圣诞大游行反应十分热烈，参与人数众多，甚至连停车位都一位难求。
-
-“无论是华裔、伊班裔还是巫裔，大家都齐聚一堂，共同庆祝圣诞节，充分展现团结精神与爱。”
-
-另一名受访民众罗伯特（Robert Teoh）表示，这项活动充分体现砂多元种族与宗教的团结，也吸引来自不同地区的民众，包括内陆地区及诗巫市区居民参与。
-
-他认为，除了促进各族团结，圣诞大游行也有助于提升诗巫作为旅游目的地的吸引力。
-
-学生伊丝特艾薇保罗则表示，现场气氛十分热闹，不仅让她结识许多新朋友，也有机会与久未见面的朋友重聚。
-
-“团结精神确实存在于我们砂人民之间。游行期间，我看到穆斯林和佛教徒在旁为我们加油打气，支持这场圣诞游行。”
-
-今年的圣诞大游行以“以马内利，神与我们同在”为主题，游行队伍从敦端姑部长广场第一期出发，途经诗巫市中心多条主要道路，最终返回起点。
-
-活动也安排各教派领袖共同点燃“合一蜡烛”，象征团结与共融。
-
-出席嘉宾包括柏拉旺区候任议员拿督程明智、武吉阿瑟区候任议员钱进一、诗巫区国会议员林财耀，以及诗巫市议会主席丁永豪。
-
-
----
-### 马当路轿车翻覆坠沟 男女受困双双丧命
-
-*2026-12-20 04:26｜更新：2026-12-20 04:27｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-20-at-7.22.53-AM.jpeg&q=75"></div>
-
-（古晋20日讯）古晋马当路今天凌晨发生致命车祸，一辆轿车疑失控冲出路面，翻覆坠入路旁沟渠，导致车内一男一女双双丧命。
-
-根据砂消拯局行动中心发出的文告，当局于凌晨2时10分接获投报，随即调派柏特拉再也消拯局的9名消拯员赶往现场展开救援行动。
-
-初步资料显示，涉事轿车疑在行驶途中失控，冲出路面后翻覆坠入沟渠，导致车内两人受困。
-
-消拯员抵达现场前，受困男子已由公众协助救出，惟伤势严重，女子则仍受困车内。
-
-消拯员随即展开救援行动，成功将受困女子移出车外。然而，经卫生部医护人员现场检查后，证实两人均已不幸身亡。
-
-两名死者的遗体随后交由警方接手，以作进一步处理。

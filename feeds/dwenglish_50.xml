@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T00:21:00+00:00</updated>
+  <updated>2026-12-21T06:02:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf</id>
+    <title>Frankie Valli, lead singer of the Four Seasons, dies at 92</title>
+    <updated>2026-12-21T06:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.
+</p>]]></content>
+    <link href="https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.</summary>
+    <category term="News"/>
+    <published>2026-12-21T06:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf</id>
+    <title>AI wedding bells set off alarm bells at OpenAI</title>
+    <updated>2026-12-21T05:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"/>
+    <summary>OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.</summary>
+    <category term="News"/>
+    <published>2026-12-21T05:40:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf</id>
     <title>Gunmen kill several in shooting as Colombia sees surge in violence</title>
@@ -47,10 +69,10 @@
     <id>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
     <updated>2026-12-20T19:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.
+    <content type="html"><![CDATA[<p>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.
 </p>]]></content>
     <link href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.</summary>
+    <summary>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.</summary>
     <category term="News"/>
     <published>2026-12-20T19:04:00+00:00</published>
   </entry>
@@ -207,28 +229,6 @@
     <summary>A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.</summary>
     <category term="Germany"/>
     <published>2026-12-19T16:54:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sudan war still world's largest humanitarian crisis</title>
-    <updated>2026-12-19T16:49:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.
-</p>]]></content>
-    <link href="https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.</summary>
-    <category term="World"/>
-    <published>2026-12-19T16:49:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf</id>
-    <title>Romania says Russia is targeting ships in Black Sea drone attacks</title>
-    <updated>2026-12-19T16:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.
-</p>]]></content>
-    <link href="https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.</summary>
-    <category term="News"/>
-    <published>2026-12-19T16:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf</id>

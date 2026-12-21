@@ -1,3 +1,11 @@
+### 【聖誕前熱浪】全澳多州極端高溫 阿德雷德墨爾本料升破40度
+
+*2026-12-21 14:40*
+
+全澳多個州在聖誕前受熱浪侵襲，南部地區未來兩日氣溫預計突破攝氏 40度，氣象局已經向新州、維州、塔州、南澳及西澳發出熱浪警告，在聖誕前夕會出現酷熱天氣。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【澳洲網絡攻擊潮升級】AI助黑客攻勢 企業政府防線受考驗
 
 *2026-12-21 11:41*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項
-
-*2026-12-09 15:07*
-
-聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese
