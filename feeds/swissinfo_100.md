@@ -1,3 +1,23 @@
+### 阿联卡车撞巴士　酿12死
+
+*2026-12-21 09:35｜更新：2026-12-21 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577150.jpg%3Fver%3D28ef53f9&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社杜拜21日电） 阿拉伯联合大公国沙迦邦（Sharjah）警方表示，一辆巴士与一辆卡车今天相撞，造成12人死亡。
+
+警方在声明中表示：「这起事故造成12人死亡、31人受伤，其中11人伤势严重。」
+
+警方并表示，今天凌晨接获通报，得知通往杜拜（Dubai）的一条公路发生车祸。
+
+声明指出：「初步调查显示，一辆卡车偏离车道，撞上一辆巴士，导致巴士翻覆。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 澳洲加速生产长程飞弹　因应全球供应短缺
 
 *2026-12-21 08:50｜更新：2026-12-21 09:06｜SWI swissinfo.ch*
@@ -30,7 +50,7 @@
 
 据慈善组织明爱(Caritas)称，物价上涨给家庭带来越来越大的经济压力，单亲家庭尤其如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fa-happy-family.jpg%3Fver%3D306b7f63&q=1"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fa-happy-family.jpg%3Fver%3D306b7f63&q=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
 
 此内容发布于 2026年08月08日 瑞士常常让人联想到财富、自然风光和井然有序的社会生活，而瑞士电影也大多善于维护这种形象。然而，在影片《幸福家庭》中，导演扬-埃里克·马克颠覆了这一刻板印象，将瑞士的贫穷人群的真实生活展现得淋漓尽致。
 

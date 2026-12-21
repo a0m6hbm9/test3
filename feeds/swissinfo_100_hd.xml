@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.swissinfo.ch/chi</id>
   <title>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</title>
-  <updated>2026-12-21T08:50:01+00:00</updated>
+  <updated>2026-12-21T09:35:01+00:00</updated>
   <author>
     <name>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.swissinfo.ch.ico</icon>
   <subtitle>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR） 自動轉載 ─ 授權：版權屬瑞士廣播電視集團（SRG SSR）所有</subtitle>
+  <entry>
+    <id>https://www.swissinfo.ch/chi/%e9%98%bf%e8%81%94%e5%8d%a1%e8%bd%a6%e6%92%9e%e5%b7%b4%e5%a3%ab%e3%80%80%e9%85%bf12%e6%ad%bb/92577163</id>
+    <title>阿联卡车撞巴士　酿12死</title>
+    <updated>2026-12-21T10:06:36+00:00</updated>
+    <author>
+      <name>SWI swissinfo.ch</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577150.jpg%3Fver%3D28ef53f9&q=75"/>
+</p>
+<p align="center"><em>afp_tickers</em>
+</p>
+<p>（法新社杜拜21日电） 阿拉伯联合大公国沙迦邦（Sharjah）警方表示，一辆巴士与一辆卡车今天相撞，造成12人死亡。
+</p>
+<p>警方在声明中表示：「这起事故造成12人死亡、31人受伤，其中11人伤势严重。」
+</p>
+<p>警方并表示，今天凌晨接获通报，得知通往杜拜（Dubai）的一条公路发生车祸。
+</p>
+<p>声明指出：「初步调查显示，一辆卡车偏离车道，撞上一辆巴士，导致巴士翻覆。」
+</p>
+<p>在 Google 上优先显示 Swissinfo
+</p>
+<p>在 Google 搜索结果中查看更多 Swissinfo 报道。
+</p>]]></content>
+    <link href="https://www.swissinfo.ch/chi/%e9%98%bf%e8%81%94%e5%8d%a1%e8%bd%a6%e6%92%9e%e5%b7%b4%e5%a3%ab%e3%80%80%e9%85%bf12%e6%ad%bb/92577163"/>
+    <summary>（法新社杜拜21日电）  阿拉伯联合大公国沙迦邦（Sharjah）警方表示，一辆巴士与一辆卡车今天相撞，造成12人死亡。</summary>
+    <published>2026-12-21T09:35:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e5%8a%a0%e9%80%9f%e7%94%9f%e4%ba%a7%e9%95%bf%e7%a8%8b%e9%a3%9e%e5%bc%b9%e3%80%80%e5%9b%a0%e5%ba%94%e5%85%a8%e7%90%83%e4%be%9b%e5%ba%94%e7%9f%ad%e7%bc%ba/92576571</id>
     <title>澳洲加速生产长程飞弹　因应全球供应短缺</title>
@@ -40,7 +67,7 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/various/%e7%91%9e%e5%a3%ab%e4%bd%8e%e6%94%b6%e5%85%a5%e5%ae%b6%e5%ba%ad%e7%bb%8f%e6%b5%8e%e5%8e%8b%e5%8a%9b%e5%8a%a0%e5%89%a7/92561539</id>
     <title>瑞士低收入家庭经济压力加剧</title>
-    <updated>2026-12-21T08:30:00+00:00</updated>
+    <updated>2026-12-21T10:34:35.697670+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
@@ -95,7 +122,7 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e/%e9%9a%86%e5%a5%a5%e9%93%b6%e8%a1%8c%ef%bc%9a%e7%91%9e%e5%a3%ab%e9%93%b6%e8%a1%8c%e9%87%8d%e6%96%b0%e5%90%b8%e5%bc%95%e6%8b%89%e7%be%8e%e5%af%8c%e8%a3%95%e5%ae%a2%e6%88%b7/92561303</id>
     <title>瑞士私人银行重获拉美富裕客户青睐</title>
-    <updated>2026-12-21T08:30:00+00:00</updated>
+    <updated>2026-12-21T10:34:35.697670+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>

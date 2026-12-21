@@ -76,7 +76,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 ---
 ### 朝鮮領導人金正恩新裝修住宅意味了什麼？
 
-*2026-12-21 06:58｜更新：2026-12-21 07:14｜理查德・金（Richard Kim）*
+*2026-12-21 06:58｜更新：2026-12-21 10:19｜理查德・金（Richard Kim）*
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
 
@@ -86,7 +86,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c85%2Flive%2F3d7caea0-fa13-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -96,7 +96,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -144,7 +144,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98a5%2Flive%2F9d782730-f9ff-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -156,7 +156,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2804%2Flive%2Fb7bcc380-fa13-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -198,7 +198,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
 
@@ -396,7 +396,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 我測試的服務名為OsmO，透過ChatGPT的插件運作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 
@@ -554,7 +554,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 

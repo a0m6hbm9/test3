@@ -8,7 +8,7 @@ Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step toward
 
 
 ---
-### Man admits to setting woman on fire in daylight attack
+### Man admits setting woman on fire in horrifying daylight attack
 
 *2026-12-21 09:30｜Neve Brissenden*
 

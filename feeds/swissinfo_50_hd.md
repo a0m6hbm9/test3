@@ -1,3 +1,23 @@
+### 阿联卡车撞巴士　酿12死
+
+*2026-12-21 09:35｜更新：2026-12-21 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577150.jpg%3Fver%3D28ef53f9&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社杜拜21日电） 阿拉伯联合大公国沙迦邦（Sharjah）警方表示，一辆巴士与一辆卡车今天相撞，造成12人死亡。
+
+警方在声明中表示：「这起事故造成12人死亡、31人受伤，其中11人伤势严重。」
+
+警方并表示，今天凌晨接获通报，得知通往杜拜（Dubai）的一条公路发生车祸。
+
+声明指出：「初步调查显示，一辆卡车偏离车道，撞上一辆巴士，导致巴士翻覆。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 澳洲加速生产长程飞弹　因应全球供应短缺
 
 *2026-12-21 08:50｜更新：2026-12-21 09:06｜SWI swissinfo.ch*

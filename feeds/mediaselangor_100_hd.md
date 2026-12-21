@@ -1,3 +1,87 @@
+### 截至傍晚6时 佐汉斯迪亚空气仍不健康
+
+*2026-12-21 10:39｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F674ae18d90a97006c58dacc736ea4f5d.jpg&q=75"></div><p align="center"><em>截至傍晚6时 佐汉斯迪亚空气仍不健康</em></p>
+
+（莎阿南21日讯）截止今日傍晚6时，雪兰莪州的佐汉斯迪亚的空气污染指数（API），仍通报152点而处于不健康水平。
+
+据《雪兰莪媒体》早前报道，从今日上午9时起，佐汉斯迪亚成为雪州乃至全国，唯一通报不健康空气污染指数的监测站。
+
+据空气污染指数管理系统（APIMS）显示，雪州另4个监测站的空气污染指数处于中等水平，分别是巴生（63）、莎阿南（62）、八打灵再也（60）及万津（56）。
+
+瓜拉雪兰莪则是唯一空气污染指数处于良好水平的监测站，录得44点。
+
+全国方面，只有亚庇理工学院监测站的空气污染指数，处于非常不健康水平，录得224点。
+
+根据空气污染指数标准，0至50点为良好，51至100点为中等，101至200点为不健康，201至300点为非常不健康，超过300点则属危险水平。
+
+空气污染指数数据每小时更新一次，全国共设有68个空气质量监测站。
+
+巴生佐汉斯迪亚IPU达152点 雪州唯一不健康地区
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F03%2F3636d0c76d18eda832019b17a46e9a94.jpg&q=75"></div>
+
+雪州多区空气污染恶化 佐汉斯迪亚及巴生居全国前列
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F85af2e75c353d03f1911a0684adbae09.jpg&q=75"></div>
+
+雪州5监测站空气亮红灯 佐汉斯迪亚指数172点全国最高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F7c5f5cba2115a038eaadecdf566e6626.jpg&q=75"></div>
+
+泰国16府空气品质不达标 曼谷及周边污染最严重
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fac2545f6eea6b562ffd553a7e0793048.png&q=75"></div>
+
+標籤：空气污染指数、佐汉斯迪亚
+
+
+---
+### 巴莪老妇遭捆绑抢劫毙命 5罗兴亚男女落网
+
+*2026-12-21 10:31｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>巴莪老妇遭捆绑抢劫毙命 5罗兴亚男女落网</em></p>
+
+（莎阿南21日讯）柔佛麻坡巴莪一名 76岁老妇遭捆绑劫杀案 ，警方逮捕5名罗兴亚族男女协助调查，包括一对夫妻。
+
+根据《每日新闻》报道，这起案件于本月9日上午约7时，在麻坡巴莪华校路一间住家发生，76岁女死者被发现时双手遭捆绑，气绝身亡。
+
+警方也在现场发现死者80岁的本地籍丈夫，以及51岁的外籍女佣，两人同样遭捆绑双手。
+
+验尸报告显示，死者脸部及胸部遭受钝器重击，因钝力创伤致死。
+
+麻坡警区主任赖兹慕克里助理总监指出，警方根据情报及调查线索，由麻坡警区总部刑事调查组联合柔佛州警察总部刑事调查组（D9），成功在吉隆坡一带逮捕5名嫌犯。
+
+他说，尿液初步检测显示，4名男嫌犯对甲基安非他命（冰毒）呈阳性反应，另一名女嫌犯则对毒品呈阴性反应。
+
+“警方检查犯罪记录后发现，其中3名男嫌犯涉及共10项刑事及毒品前科。”
+
+他在麻坡警区总部召开记者会，汇报案件调查进展时指出，警方也起获一辆第二国产迈薇轿车、多件珠宝首饰、现金及个人物品，相信属于遭抢劫的年长夫妇。
+
+赖兹慕克里说，所有嫌犯年龄介于30岁出头至40多岁，均没有工作。
+
+他说，5名嫌犯最初延扣7天，随后再获延长扣留7天，以协助警方调查。
+
+他指出，警方已将调查报告提呈柔佛州检察署。
+
+“警方援引刑事法典第302条文（谋杀）、第395条文（结伙抢劫）并与第109条文（教唆）同读，以及第411条文（不诚实接收赃物）展开调查。”
+
+此外，警方也援引刑事法典第323条文（蓄意伤人），以及1952年危险毒品法令第15（1）（a）条文调查此案。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F9b01860aaf1aef6653a1615ae7f4a0bf.webp&q=75"></div><p align="center"><em>虐待7岁男童致伤 64岁老妇否认控状获保释</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F96cef2eda1796c0d949310a76771fe5f.webp&q=75"></div><p align="center"><em>哥打丁宜两车相撞 两名老妇魂断公路</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75"></div><p align="center"><em>峇都古楼河岸惊现73岁老妇遗体</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F21e3aee6566e8cf1969ec99e7f022216.jpg&q=75"></div><p align="center"><em>七旬老妇坠河失踪3天 遗体今30公里外寻获</em></p>
+
+標籤：老妇、捆绑、劫杀、麻坡警区主任
+
+
+---
 ### GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 *2026-12-21 10:06｜马新社*
@@ -88,7 +172,7 @@
 
 他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
 
-【即时】安华卸任财长职掌内政部 元首御准扎希辞职卡立接替
+【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
 
@@ -106,11 +190,11 @@
 
 
 ---
-### 【即时】安华卸任财长职掌内政部 元首御准扎希辞职卡立接替
+### 【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
 
 *2026-12-21 09:43｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职掌内政部 元首御准扎希辞职卡立接替</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替</em></p>
 
 （布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣陛下御准副首相拿督斯里阿末扎希辞职，并谕令团结政府的现有正副部长留任，包括国阵的正副部长。
 
@@ -119,6 +203,14 @@
 他也宣布，元首御准他兼任内政部长职，至于原任赛夫丁则获御准调任乡村及区域发展部长；财政部秘书长佐汉马末则将接替其财长职位。
 
 此外，雪州苏丹沙拉夫丁殿下则御准州务大臣阿米鲁丁，受委联邦的首相署部长。
+
+安华说，他是在国阵主席阿末扎希宣布撤回对团结政府的支持后，作出上述委任。
+
+“陛下也御准现有的正副部长，包括来自国阵，都留任团结政府的行政。”
+
+安华说，新任副首相和内阁部长的宣誓就职仪式，预料会在明天于国家王宫进行。
+
+他也向阿末扎希致谢，感谢他在过去4年来，肩任乡村及区域发展部长的尽心服务，以及所作出的各种贡献。
 
 国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定
 
@@ -550,7 +642,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职掌内政部 元首御准扎希辞职卡立接替</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div><p align="center"><em>【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替</em></p>
 
 標籤：安华、马来西医、友好国家、经济合作
 
@@ -765,74 +857,6 @@ TNG电子钱包明年起向部分商家征收0.5%交易手续费，民众考虑�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F8badb2edbf72b25f92a8083652077b3e.jpg&q=75"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
 
 標籤：TNG eWallet、交易手续费、华总、林家全
-
-
----
-### 巫统丹州主席阿末嘉兹兰 辞FELCRA主席职即日生效
-
-*2026-12-21 06:47｜马新社*
-
-巫统吉兰丹州主席阿末嘉兹兰辞去FELCRA主席职即日生效，已致函首相安华通知辞职决定，配合阿末扎希宣布的国阵总辞决定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F2157c89998a6ebb37b387f4454565ebb.jpg&q=75"></div><p align="center"><em>巫统丹州主席阿末嘉兹兰 辞FELCRA主席职即日生效</em></p>
-
-（吉隆坡21日讯）巫统吉兰丹州主席拿督斯里阿末嘉兹兰辞去联邦土地统一及复兴公司（FELCRA）主席职，即日起生效。
-
-根据阿末嘉兹兰签署的辞职公函，他已正式致函首相拿督斯里安华，通知对方有关辞职决定。
-
-较早前，阿末嘉兹兰也在面子书发布视频，表明将签署辞职信，并于即日生效，以配合阿末扎希宣布的决定。
-
-他表示，祈愿FELCRA持续发展，并迎来新的领导人。他也强调，自己已尽最大努力做好工作及制定规划，确保FELCRA步上正轨。
-
-阿末嘉兹兰也是国阵吉兰丹州主席，曾于2021年和2023年受委为FELCRA主席。
-
-今早突然宣布国阵总辞，撤回对团结政府的支持，以及对首相拿督斯里安华的信任。
-
-赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
-
-佐哈里：尚未阅读文告 婉拒评论国阵撤回支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div>
-
-巫统国阵撤回对安华支持 国阵部长副部长一致辞职
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fe53f6983dfc7fc9315e6f7f4b981cc29.png&q=75"></div><p align="center"><em>巫统留守团结政府 阿末扎希否认策反</em></p>
-
-標籤：阿末嘉兹兰、巫统、FELCRA、辞职
-
-
----
-### 3米长蟒蛇 从光大3楼天花板掉落
-
-*2026-12-21 05:50｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F08ecb4a785aed83bb0df60b8c6107ea9.png&q=75"></div><p align="center"><em>3米长蟒蛇 从光大3楼天花板掉落</em></p>
-
-（乔治市21日讯）槟城光大（KOMTAR）大厦3楼惊现3米长蟒蛇从天花板掉落，引起现场一阵混乱。
-
-东北县民防部队官员莫哈末艾扎指出，当局于今早11时07分接获上述事件的投报，随即派出4名队员赶往现场。
-
-他今日发文告表示，队员于上午11时20分抵达现场，成功捕获该条网纹蟒蛇。
-
-他说，整个捕蛇行动耗时约15分钟，随后队员已将蟒蛇移交给槟州野生动物保护及国家公园局（PERHILITAN）。
-
-天花板掉下逾80公斤巨蟒 吓坏屋主一家人！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb0bcd890072b603b2ba4ab8eaae19230.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fa107f7c0ffbb72eadf193fef678fc264.jpg&q=75"></div><p align="center"><em>大蟒蛇造访羊圈被捉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fa7b17b70c649cd094235df031c9086dd.jpg&q=75"></div><p align="center"><em>KLIA天花板漏水源于承包商失误所致</em></p>
-
-曹观友接获坠楼案部分监控画面 光大设施安全检查过关允续运作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fb6610e307ded84f86d317e3f8b6c334f.jpg&q=75"></div>
-
-標籤：蟒蛇、天花板、槟城光大
 
 
 ---

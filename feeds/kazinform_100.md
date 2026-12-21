@@ -1814,6 +1814,36 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 
 ---
+### 独联体国家领导人非正式峰会将于21日在圣彼得堡举行
+
+*2026-12-21 08:30*
+
+中文
+
+* 分析
+
+08:30, 21 12月 2026
+
+（哈萨克国际通讯社讯）据塔斯社报道，俄罗斯总统弗拉基米尔·普京将于12月21日在圣彼得堡同独立国家联合体（独联体）成员国领导人举行传统的新年前夕会晤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2025-09-29%2Fa9a46370-f8ce-4e6a-9477-a522197a1c20.webp&q=75"></div><p align="center"><em>Image 6: ТМД</em></p>
+
+Фото: Үкімет
+
+独联体国家领导人非正式峰会于每年12月下旬举行。普京表示，此类会晤为各国领导人在友好氛围中探讨当前合作状况及未来发展方向提供了机会。
+
+俄罗斯总统新闻秘书德米特里·佩斯科夫此前表示，此次会晤将为各国领导人讨论当前热点问题、开展双边会谈创造条件。按照惯例，峰会议程还将包括为与会嘉宾安排的文化活动。
+
+12月22日，欧亚经济联盟峰会也将在圣彼得堡举行。与会各方将围绕联盟当前运行情况、深化一体化合作的可能性以及共同市场发展等问题展开讨论。
+
+欧亚经济联盟现有哈萨克斯坦、亚美尼亚、白俄罗斯、吉尔吉斯斯坦和俄罗斯五个成员国，均为独联体成员国。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
 ### 亚美尼亚专家高度评价哈萨克斯坦政治经济发展成就
 
 *2026-12-18 11:31*
@@ -1979,6 +2009,32 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 * 聚焦贸易、投资与国际合作：托卡耶夫总统在G20峰会上谈了什么？
 
 * 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
+
+
+---
+### 托卡耶夫总统就巴林国庆日向巴林国王致贺电
+
+*2026-12-16 12:32*
+
+中文
+
+* 分析
+
+12:32, 16 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫就巴林王国国庆日向巴林国王谢赫哈马德·本·伊萨·阿勒哈利法致贺电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F5a78fc5c-2155-48b3-8c5e-40915e05da7f.avif&q=75"></div><p align="center"><em>Image 6: Тоқаев Бахрейн Королін Тәуелсіздік күнімен құттықтады</em></p>
+
+Фото: Ақорда
+
+托卡耶夫在贺电中指出，这一天象征着国家主权，也是民族团结与可持续发展的坚实根基。同时，他表示相信，建立在深厚友谊和相互理解基础上的哈巴两国关系，将造福两国人民并持续稳步发展。
+
+托卡耶夫祝愿谢赫哈马德·本·伊萨·阿勒哈利法在崇高岗位上取得新的更大成就，祝愿巴林人民幸福安康。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2680,13 +2736,17 @@ _单位：坚戈/升。_
 ---
 ### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
-*2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
+*2026-07-27 08:54*
 
-联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
+中文
+
+* 分析
+
+08:54, 27 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007154540im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-09-03%2F0b308b9c-9a7b-41a3-bdff-4772369bf781.webp&q=75"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-09-03%2F0b308b9c-9a7b-41a3-bdff-4772369bf781.webp&q=75"></div><p align="center"><em>Image 6: Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2694,13 +2754,15 @@ _单位：坚戈/升。_
 
 古特雷斯表示，以色列违反1974年《部队脱离接触协议》的行为不可接受，并呼吁立即停止此类行动。
 
-他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
+> 他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
 
 此前有报道称，在巴沙尔·阿萨德政权倒台后，以色列军队违反1974年签署的《部队脱离接触协议》，并在叙利亚南部已被以色列控制的德拉省和库奈特拉省修建了10余处军事基地和设施。
 
-值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问，。
+值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问， 这也是他在阿萨德政权倒台后首次访问该国 。
 
-Legacy multi-author rendering via news.Authors removed
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3018,6 +3080,34 @@ Legacy multi-author rendering via news.Authors removed
 
 
 ---
+### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
+
+*2026-10-28 10:58*
+
+中文
+
+* 分析
+
+10:58, 28 10月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-27%2F542a732a-1a11-4887-9693-7b0fd99f517b.avif&q=75"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+
+Фото: Kazinform
+
+出席会议的包括库鲁尔泰议员、政府成员、哈萨克斯坦人民理事会成员、中央及地方国家机关负责人、社会各界代表和劳动者代表。
+
+这是哈萨克斯坦通过新宪法并据此组建单院制议会以来，总统首次向全国人民发表国情咨文。
+
+此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
 
 *2026-09-12 21:45｜木合塔尔 木拉提*
@@ -3176,29 +3266,35 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
 
-*2026-07-25 09:07｜更新：2026-07-25 09:11｜木合塔尔 木拉提*
+*2026-07-25 09:07*
 
-国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
+中文
+
+* 分析
+
+09:07, 25 7月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010033045im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
 
 Фото: Kazinform
 
-Legacy multi-author rendering via news.Authors removed
+据悉，论坛期间，两国元首还将举行会晤。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
 ### 阔谢尔巴耶夫出席上合组织外长理事会会议
 
-*2026-07-24 16:53｜更新：2026-07-25 08:47｜木合塔尔 哈力木拉*
+*2026-07-24 16:53*
+
+16:53, 24 7月 2026
 
 （ 哈萨克国际通讯社讯 ）据外交部新闻处消息，哈萨克斯坦外交部部长叶尔梅克·阔谢尔巴耶夫24日在乔尔蓬阿塔出席上海合作组织（上合组织）成员国外长理事会例行会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007150934im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F6dd3a4c4-9aa6-4620-b976-3fb12861a1d0.webp&q=75"></div><p align="center"><em>Қазақстан ШЫҰ-ны жаңа қауіп-қатерлерге бейімдеуді ұсынды</em></p>
-
-Фото: ҚР СІМ баспасөз қызметі
 
 与会者就当前国际形势下进一步深化上合组织成员国外交政策协调交换了意见，并讨论了将于2026年9月1日在比什凯克举行的上合组织峰会的筹备进展情况。
 
@@ -3206,11 +3302,13 @@ Legacy multi-author rendering via news.Authors removed
 
 此外，哈萨克斯坦外长特别强调了进一步完善上合组织，并使其机构适应现代挑战和威胁的必要性。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Ffa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp&q=75"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
+
 Фото: ҚР СІМ
 
 他同时还指出，在国际形势快速变化的背景下，确保全球经济稳定和国际贸易安全的问题具有特别重要的意义。
 
-- 地缘政治不稳定，且日益军事化，正严重影响贸易关系的稳定。如今，保障包括哈萨克斯坦在内的供应链安全问题变得愈发重要。不明无人机袭击能源基础设施和用于运输哈萨克斯坦石油的油轮便是明证。在此背景下，共同努力保障贸易路线安全显得尤为重要。-哈萨克斯坦外长说。
+> - 地缘政治不稳定，且日益军事化，正严重影响贸易关系的稳定。如今，保障包括哈萨克斯坦在内的供应链安全问题变得愈发重要。不明无人机袭击能源基础设施和用于运输哈萨克斯坦石油的油轮便是明证。在此背景下，共同努力保障贸易路线安全显得尤为重要。-哈萨克斯坦外长说。
 
 阔谢尔巴耶夫表示，哈方认为任何旨在破坏合法国际贸易、全球能源市场以及国际运输和物流供应链安全的行为都是完全不可接受的。
 
@@ -3218,7 +3316,7 @@ Legacy multi-author rendering via news.Authors removed
 
 根据会议结果，旨在提高上合组织效力的关键文件草案获得批准，其中包括为纪念上合组织成立25周年而制定的《比什凯克宣言》。
 
-Фото: ҚР СІМ
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp&q=75"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
 
 会议框架下，上合组织成员国外交部长集体会见吉尔吉斯斯坦总统萨德尔·扎帕罗夫。
 
@@ -3234,7 +3332,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）哈萨克斯坦总理沃勒扎斯·别克帖诺夫与乌兹别克斯坦总理阿卜杜拉·阿里波夫日前在阿克套共同主持召开哈乌双边合作联合政府间委员会第二十三次会议，就深化经贸、投资、工业、交通运输等领域合作进行深入磋商。
 
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/c45f5885-7f07-45fe-ba17-1fd269dbf899.webp"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007165705im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Fc45f5885-7f07-45fe-ba17-1fd269dbf899.webp&q=75"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 Фото: пресс-служба Правительства РК
 
@@ -3242,13 +3340,9 @@ Legacy multi-author rendering via news.Authors removed
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp"></div>
-
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
-
-<div align="center"><img src="http://web.archive.org/web/20261007165705im_/https://img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp"></div>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -3276,7 +3370,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯） 哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫24日同乌兹别克斯坦总统沙夫卡特·米尔济约耶夫通电话，并向其致以生日祝福，祝愿他在造福兄弟般的乌兹别克斯坦人民的国家治理事业中不断取得新成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010040516im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-11%2Ffa715c4a-d314-4ac9-aeab-134b32037fcc.webp&q=75"></div><p align="center"><em>Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
+<div align="center"><img src="http://web.archive.org/web/20261010040516im_/https://img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp"></div><p align="center"><em>Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -3294,13 +3388,11 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 哈萨克斯坦库鲁尔泰选举竞选宣传期启动：媒体、候选人和网络平台需遵守哪些规定？
 
-*2026-07-23 14:19｜更新：2026-07-23 14:24｜木合塔尔 木拉提*
+*2026-07-23 14:19*
+
+14:19, 23 7月 2026
 
 （哈萨克国际通讯社讯）随着哈萨克斯坦库鲁尔泰（Құрылтай）选举竞选宣传期正式开启，哈萨克斯坦总检察院日前发布声明，提醒各政党、候选人、大众媒体及网络平台严格遵守选举宣传相关法律规定。根据现行法律，多项违规行为将面临行政处罚。
-
-<div align="center"><img src="http://web.archive.org/web/20261007124335im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/b9a2df8d-9063-44e2-80f1-08a75766466e.webp"></div><p align="center"><em>Құрылтай сайлау</em></p>
-
-Фото: Kazinform
 
 本次库鲁尔泰选举将产生145个议员席位，共有来自7个政党的545名候选人参与角逐。竞选宣传期将于7月23日18时01分开始，持续至8月21日，8月22日为“静默日”，选举投票将于8月23日举行。
 
@@ -3311,6 +3403,8 @@ Legacy multi-author rendering via news.Authors removed
 哈萨克斯坦总检察长副手叶尔兰·乌捷格诺夫表示，公民和社会团体有权在法律框架内支持或反对特定候选人和政党，并依法开展竞选宣传活动。
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F45862105-3cde-410b-925c-9563abf8a7ed.webp&q=75"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
 
 Фото: Kazinform
 
@@ -3338,35 +3432,55 @@ Legacy multi-author rendering via news.Authors removed
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-<div align="center"><img src="http://web.archive.org/web/20261007124335im_/https://img.inform.kz/kazinform-photobank/media/2026-07-23/e442603c-3ed5-45ba-b08d-eef4a2d2b452.webp"></div>
-
-Фото: Kazinform
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2Fe442603c-3ed5-45ba-b08d-eef4a2d2b452.webp&q=75"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
+* 制作单位信息；
+
+* 印刷地点及印刷数量（适用于印刷品）；
+
+* 委托制作人员信息；
+
+* 宣传材料资金来源。
+
+此外，法律还明确禁止：
+
+* 在哈萨克斯坦境外制作竞选宣传材料；
+
+* 发布匿名竞选宣传材料；
+
+* 使用并非为本次选举专门制作的宣传材料。
+
 根据《行政违法法典》的相关规定，不同违规行为将面临相应处罚，包括：
 
-新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
+* 新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
 
-候选人身份记者参与选举报道：罚款20个月计算指数；
+* 候选人身份记者参与选举报道：罚款20个月计算指数；
 
-未平等提供媒体宣传机会：罚款20至50个月计算指数；
+* 未平等提供媒体宣传机会：罚款20至50个月计算指数；
 
-未依法申报有偿宣传服务：罚款30至50个月计算指数；
+* 未依法申报有偿宣传服务：罚款30至50个月计算指数；
 
-制作或传播不符合规定的宣传材料：罚款25个月计算指数；
+* 制作或传播不符合规定的宣传材料：罚款25个月计算指数；
 
-故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
+* 故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
 
 据了解，本次库鲁尔泰选举共有545名候选人参与145个议员席位的竞争。其中：
 
-“Adilet（公正）”党：186名候选人；
+* “Adilet（公正）”党：186名候选人；
 
-“Auil（乡村）”人民民主爱国党：69名候选人；
+* Respublica党：75名候选人；
 
-“Ak Zhol（光明之路）”民主党：63名候选人；
+* 哈萨克斯坦人民党：72名候选人；
 
-“Baitaq（拜塔克）”绿党：47名候选人；
+* “Auil（乡村）”人民民主爱国党：69名候选人；
+
+* “Ak Zhol（光明之路）”民主党：63名候选人；
+
+* “Baitaq（拜塔克）”绿党：47名候选人；
+
+* 全国社会民主党：33名候选人。
 
 哈萨克斯坦总检察院呼吁所有竞选活动参与方严格遵守相关法律规定，确保本次库鲁尔泰选举竞选宣传活动依法、公平、有序进行。
 
@@ -3400,11 +3514,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 国家元首向比利时国王菲利普致国庆贺电
 
-*2026-07-21 10:45｜达娜 努尔巴克提*
+*2026-07-21 10:45*
+
+中文
+
+* 分析
+
+10:45, 21 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="http://web.archive.org/web/20261010023638im_/https://img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp"></div><p align="center"><em>Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F02ba2be5-c135-4cec-bb3c-243f6d51108f.webp&q=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3414,4 +3534,6 @@ Legacy multi-author rendering via news.Authors removed
 
 托卡耶夫祝愿菲利普国王各项事业取得成功，并祝友好的比利时人民繁荣昌盛、幸福安康。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

@@ -1,3 +1,45 @@
+### 資料外洩｜限 48 小時內通報　最高罰 800 萬　政府部門違規可照罰錢　邵家輝指罰款過高
+
+*2026-12-21 18:13*
+
+近月超過 40 間機構爆出大型資料外洩事故，政府擬修例訂立 48 小時強制通報機制、不通報最高可處 800 萬元罰款等。立法會政制事務委員會今午（21日）討論修訂，多名議員關注罰款金額與 48 小時限期。政制與內地事務局局長謝小華指，新修訂涵蓋政府部門在內的所有機構，強調 800 萬屬罰則上限，實際情況，要視乎外洩規模、資料具體程度等。
+
+最長四個月後才通報 有機構不通報
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-43-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+委員會今就修訂《個人資料(私隱)條例》討論，局方提交文件揭今年 10 月至 11 月，私隱專員公署接獲 128 宗資料外洩通報，佔全年 345 宗的 37%。私隱專員鍾麗玲指，現時通報屬自願性質，出現機構在外洩事件發生後幾日，甚至最長四個月後才通報，有機構因影響聲譽而不通報，因此政府擬設立強制性個人資料外洩通報機制。
+
+新修例同時擬引入行政罰款制度，違反強制性通報要求最高可罰款 800 萬，或機構上一年財政年度本地年營業額高於 8000 萬，最高罰款為營業額10%；而違保障資料原則同樣可罰800 萬。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-10-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+新例將涵蓋政府部門
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-25-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+近日多個部門、機構通報資料外洩，包括康文署、醫務衞生局、水務署、環保署，先後於上月底、本月初通報旗下服務出現資料外洩，料至少影響十萬人。經民聯梁美芬關注如何處罰政府部門，以及再加重大型機構罰則。
+
+部門被罰款後會撥入公共收入
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-24-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+謝小華接受質詢時表明，新例將涵蓋政府部門、公營機構、私人企業。她指 800 萬是懲罰沒通報機構，她強調通報機制原意是並非要懲罰，而是希望機構投放適當資源保障資料，罰款視乎外洩資料性質、洩漏嚴重程度、數量規模等，屆時會有指引。政制及內地事務局首席助理秘書長戚瑜暉補充指，部門被罰款後會撥入公共收入，如涉惡意或魯莽、蓄意洩漏資料，新例亦不排除負上刑事責任。
+
+邵家輝指罰款過高
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+早前稱市民只要不配合不協作，騙徒「咩都做唔到」的邵家輝，今關注 48 小時需通報的可行性，以及罰款過高。
+
+謝小華回應指，800萬罰則非全球最高，她指新加坡、內地罰款更高，且罰則要視不通報原因，以及機構知悉外洩後是否盡快通報。鍾麗玲指，內地、加拿大分別需要即時、在可行情況下盡快通報，如資料未齊全後續可作補充。鍾又指，現時已有個案出現精準詐騙，甚至「嗰頭買嘢，嗰一日已經收到詐騙電話，或者第二日已經收到詐騙電話」，因此需要在 48 小時內通報，減少受害者損失風險。
+
+謝小華指，如機構有合理懷疑資料外洩後已可即時通報，用意是盡快讓受影響市民知道，以及保障市民私隱。她冀明年上半年提交修例草案，但有部分修例仍需時研究；如涉及境外第三方管理機構，涉及域外司法管轄等「非常複雜法律問題」，現階段暫未考慮。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-07-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+
+---
 ### 寒冷天氣｜大帽山 -0.5度　運輸署一度「封山」　冷鋒下市民紅磡游早水
 
 *2026-12-21 08:28*
@@ -32,7 +74,7 @@
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
@@ -60,7 +102,7 @@
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -102,7 +144,7 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 16</em></p>
 
@@ -188,7 +230,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -298,7 +340,7 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -390,7 +432,7 @@ _豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -419,75 +461,3 @@ _豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
 官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM-1024x558.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-
----
-### 調解之都｜拆解「一邦」財務報表揭「警號」　核數師四度質疑持續經營能力
-
-*2026-12-17 08:00*
-
-政府撥款 1.6 億元的「一邦國際網上仲調中心」 KPI 不達標 ， 調解員及仲裁學者質疑營運能力 。《集誌社》翻查一邦七年的財務報告，發現核數師曾四度發「預警」，表明一邦能否持續營運存「重大不確定性」，取決於政府是否撥款。
-
-財務報表顯示一邦近年帳面有「盈餘」，實際是依賴公帑補貼，每年有 77％ 至98％ 「收入」都屬公帑；如撇除政府資助，其實際收入佔總收入，過去五年由 1.7% 增至 22％，仍屬情況嚴峻。有會計師及核數師認為，財報顯示一邦營運屬高風險，財政自給能力薄弱、或無法持續經營。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/2022%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A81-1024x407.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-_《集誌社》翻查一邦七年的財務報表，發現由 2020 至 2023 年度，編製財報的核數師表明，公司能否持續經營存重大不確定性。（2022 年度一邦財務報表截圖）_
-
-財報四度「預警」 核數師：能否持續營運取決政府注資
-
-《集誌社》查閱一邦七年的財務報表，揭示一邦在 2018/2019 年度，至 2024/2025 年度財政表現。資料顯示，一邦在 2020 至 2023 年度、連續四年錄得高額淨流動負債，負責核帳的核數師四度就一邦營運發出「警號」，表明其持續經營存在「重大不確定性」(material uncertainty relating to the going concern basis)。一邦直至 2024 和 2025 年度，始由淨流動負債轉為淨流動資產，財政回復「健康」。
-
-一邦有四年出現龐大流動負債，應如何解讀？2020 年首次出現的財政危機，源於一邦帳面出現虧損，有逾 499 萬元淨流動負債。公司的核數師在報告表明，一邦持續營運存在重大不確定性，未必能在短期內還債。不過，一邦其實在該年已收到政府就疫情爭議、籌建網上平台等提供的資助，但因未實際使用、構成 6, 745 萬元的「未實現收入」；這筆款項在會計上納入流動負債，拉高了數額。
-
-2022 年帳面上的負債情況更嚴峻，錄得 681 萬元淨流動負債，是七年來最高。核數師在報告稱，一邦有 6,049 萬元未實現收入，對一邦能否持續經營有重大疑慮（significant doubt），直言一邦能否繼續經營，取決於政府的後續注資。直至過去兩年，政府未再就疫情爭議撥款，一邦的未實現收入自 2024 年起減銳，財報才不再響「警號」。
-
-有不願具名的核數師分析報表指，核數師將未使用的政府補貼列為負債，做法公允，報告正正揭示一邦能否營運取決於政府注資。他指即使一邦無明顯資金困境，但如果摒除補助，其營運能力薄弱，顯示其欠缺永續經營的能力。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/2022%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A83-1024x631.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-_核數師在財報指一邦能否繼續經營，取決於律政司的財務支持。（2022 年度一邦財務報表截圖）_
-
-撥款佔「收入」77 至 98 ％ 核數師指風險高
-
-拆解一邦的財政情況，收入方面，立法會 2021 年向一邦批出一億元撥款、加上政府資助一邦處理疫情糾紛約 6000 萬元，公帑成為一邦重要收入來源。2019 年至 2025 年間，一邦只曾在 2020 年錄得 8000 多元虧損，近五個財政年度均有「盈餘」，由 2021 年的 32 萬元大幅增至去年的 677 萬元。不過「盈餘」背後其實靠公帑支撐，政府每年向一邦注資，最新一年的補助為 2,370 萬元。
-
-過去 6 年間，一邦有 77% 至 98% 的「收入」來自政府資助，其餘是雲端系統訂閱費、平台案件服務費等收入。有不具名的會計師表示，非牟利公司將政府資助列為「收入」符合審計標準，但一邦的收入逾七成靠公帑屬情況不理想，「如果冇公帑『包底』，你點樣 run 落去呢？」另一名不具名的核數師則指，一邦非常依賴政府資金。根據業界標準，若政府補助比例佔非牟利公司收入 75% 以上，意味相當高風險，佔收入一半以上則屬中度風險；即使一邦近年不再嚴重依賴補助，仍屬高風險個案。
-
-_2021 年是一邦依賴公帑的高峰，補助佔總收入 98%，近兩個財政年度才回落至七成。_
-
-撇除資助六年現赤字 現金儲備夠撐一年半
-
-如撇除政府補助，一邦近六年內其實面臨 980 萬至 2,262 萬元的巨額赤字、累計已逾一億元。以 2025 年為例，單靠一邦真正收入、扣除政府補貼，全年赤字高達 1,612 萬元，而非帳面上的 677 萬元盈餘，即平均每月虧蝕 134 萬元。核數師表示，有關赤字是一邦「資助結束後的資金缺口」（post-subsidy financial gap），而公司營運 6 年仍出現負數資金缺口，顯示一邦財政高度依賴公帑，令人憂慮。
-
-核數師亦提議計算「現金耗盡月份」，即一邦在不再獲得政府資助之下，現金儲備可以支撐多久。以 2025 年為例，一邦的銀行與現金結餘為 2,405 萬元；若一邦持續面對資金缺口，手上現金只夠支持營運多 18 個月。核數師認為反映公司現金具流動性，但無法財政自給自足。
-
-案件收費佔實際收入不足 3% 部分訂閱費來自政府
-
-依賴政府補貼，一邦透過提供服務獲取的實際收入佔總收入比例，從 2021 年的 1.7% 增至 2025 年的 22％，仍然不高。其中，理應為一邦「生招牌」的調解及仲裁服務案件收費，在 2023 年只有 6,900 元。案件服務費收入在 2025 年增至 18.5 萬元，但僅佔一邦其服務收入的 2.7%。拆解其實際收入，「訂閱費」由 2022 年的 88 萬元、增至 2025 年的 558 萬元，成為實際收入最大來源。
-
-《集誌社》向一邦查詢何謂訂閱費，一邦稱訂閱費主要來自「香港法律雲端服務」、交易促成平台及法律科技平台的訂閱費用。翻查資料， 律政司 2021 年選中一邦為供應商，為法律界提供雲端服務 ，當中包含約 100 GB 線上儲存空間，用戶可儲存法律文件，並在數據庫搜尋法律資料。律政司當時注資約 1,570 萬元，向供應商發放訂戶的訂閱費。換言之，這筆訂閱費收入，部分輾轉也是源自公帑。
-
-核數師指出，非牟利公司的自創收入佔總收入一半屬理想，佔 75% 或以上屬良好，一邦靠自身服務獲取收入的能力較低，屬情況嚴峻。
-
-立法會 2021 年通過向一邦撥款一億元，綜合資料，撥款尚餘 1,300 萬元便發放完畢，律政司回覆指目前無計劃向立法會申請新一輪撥款。面對資助即將耗盡，一邦會否加快改革「止血」，抑或如業界流傳要劃上句號、免成公帑「黑洞」？
-
-集誌社檔案：歷三任 CEO 期間招聘費曾暴增至百萬元
-
-一邦每年花費近半開支在員工薪酬，2022 年以 1,458 萬元支付員工薪金，佔六成開支；2025 年減至 1,227 萬元，佔開支約五成。 據早期立法會文件 ，財委會撥款一億元涵蓋 15 名員工首年運作所需的薪酬開支，包括行政、市場推廣及資訊科技人員，員工數目會在運作第五年逐步增至全組 29 人。《集誌社》向一邦查詢編制，一邦稱目前員工少於 20 人，一直以精簡及高效的團隊架構營運，確保公帑運用妥善。
-
-值得留意的是，一邦 2021 年招聘開支高達 157 萬元，是 2020 年的 189 倍，到 2022 年驟降至 28 萬元；有關費用為何暴增，財報未披露細節。有會計師表示，招聘開支過百萬不太尋常，不知道是否涉及管理層的「獵頭費」。翻查資料，一邦首任 CEO 林濬離任後，專長國際仲裁的謝珮琪 2021 年 9 月接任。
-
-謝在任期間，一邦網上調解及仲裁平台開始投入運作，惟平台 2023 至 2024 年間僅接 9 宗調解和仲裁案。謝珮琪在任的第 3 年，立法會討論一邦營運表現欠佳， 律政司司長林定國表明一邦人事要「有大刀闊斧的新思維」 ；到 2025 年，具科技和工程界背景、原為一邦首席技術官的梁振聲出任署理 CEO。梁上任後，一邦未公布平台具體接案量，但開拓雲端訂閱費作為新的收入來源。
-
-集誌社檔案｜150 萬元購時任董事轄下平台 一邦：董事曾避席
-
-財務報表透露，一邦 2020 年 5 月花費 150 萬元，購入物流及供應鏈多元技術研發中心（LSCM） 旗下的線上糾紛解決平台，LSCM 行政總裁黃廣揚正是一邦時任董事。LSCM 是港府創新及科技基金撥款資助成立的公營研發中心，和一邦同樣是非牟利擔保公司。黃廣揚曾為德昌電機管理層，有商界背景，現已離任一邦董事。
-
-《集誌社》向一邦查詢，一邦購入 LSCM 平台是否涉利益衝突。一邦回覆指，為確保審批程序公平公正，黃廣揚就相關項目於董事局審議期間已按公司程序作申報，在議程討論及決策時避席，沒參與討論及表決。一邦指項目由董事局按既定程序集體審議及決定，款項全數支付予 LSCM 作為技術轉移對價，並無任何個人從交易中獲取私人利益。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>

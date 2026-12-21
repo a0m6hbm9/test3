@@ -6,7 +6,7 @@ The American singer rose to fame in the 60s and 70s and was known for hits such 
 
 
 ---
-### Councils confident they can offer all rough sleepers route off street by Christmas, government says
+### Government says councils confident they can offer rough sleepers route off street by Christmas
 
 *2026-12-21 08:36*
 
@@ -16,7 +16,7 @@ The data does not show how many people accepted offers or what they were offered
 ---
 ### Briefings against King over Lords plan are unacceptable, Rayner says
 
-*2026-12-21 09:05*
+*2026-12-21 10:05*
 
 The housing secretary says an investigation is under way to find the person responsible.
 
@@ -30,11 +30,11 @@ The Sun on Sunday reports the two diplomats fled the UK after allegations of rap
 
 
 ---
-### Drug-carrying drones leave India's Punjab gripped by fear and addiction
+### Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
 
-*2026-12-21 00:12*
+*2026-12-21 09:41*
 
-As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+Services across the bridge have been suspended as officials inspect the structure for damage.
 
 
 ---
@@ -43,6 +43,14 @@ As drones ferry heroin across the border from Pakistan, families in India's Punj
 *2026-12-20 23:52*
 
 Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.
+
+
+---
+### Drug-carrying drones leave India's Punjab gripped by fear and addiction
+
+*2026-12-21 00:12*
+
+As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
 
 
 ---
@@ -62,14 +70,6 @@ William Tyrrell, whose body has never been found, vanished while playing with hi
 
 
 ---
-### Ukraine says strikes on Putin's Crimean Bridge halted traffic
-
-*2026-12-21 09:41*
-
-Services across the bridge have been suspended as officials inspect the structure for damage.
-
-
----
 ### Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
 *2026-12-21 03:20*
@@ -86,11 +86,19 @@ A team from Eurojust will help local prosecutors compare suspected sabotage and 
 
 
 ---
+### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
+
+*2026-12-21 10:11*
+
+There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+
+
+---
 ### Watch: A look back at Frankie Valli's life and biggest hits
 
 *2026-12-21 05:41*
 
-The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
+The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 
 
 ---
@@ -99,6 +107,14 @@ The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.
 *2026-12-21 02:48*
 
 It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
+
+
+---
+### Charlie Manby on darts getting younger, lively Ally Pally crowds and his 'champagne' nickname
+
+*2026-12-21 09:52*
+
+The 21-year-old is through to the second round of this year's PDC World Darts Championship.
 
 
 ---
@@ -158,11 +174,19 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 
 ---
-### 'Get yourself up here!': Vance calls out heckler after being booed during speech
+### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
 
-*2026-12-20 15:29*
+*2026-12-21 06:31*
 
-The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.
+Sir Jonathan Pryce has called for more support for families and people living with dementia.
+
+
+---
+### Greaves makes history with comeback & Littler wins
+
+*2026-12-20 21:33*
+
+Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
 
 
 ---
@@ -187,14 +211,6 @@ James Bexon used an aerosol and lighter to attack staff in two shops when they c
 *2026-12-21 04:30*
 
 The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.
-
-
----
-### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
-
-*2026-12-21 06:31*
-
-Sir Jonathan Pryce has called for more support for families and people living with dementia.
 
 
 ---
@@ -235,14 +251,6 @@ A depleted New Zealand earn a first Test victory over Australia in 15 years by b
 *2026-12-21 06:23*
 
 Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.
-
-
----
-### Greaves makes history with comeback & Littler wins
-
-*2026-12-20 21:33*
-
-Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.
 
 
 ---

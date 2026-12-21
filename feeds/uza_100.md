@@ -68,6 +68,18 @@
 
 
 ---
+### 我国同胞在水球国际锦标赛中取得胜利
+
+*2026-12-21 15:25｜Sherzod Isayev*
+
+正如我们此前报道的，我国首都举行了乌兹别克斯坦工会联合会杯水球国际锦标赛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F21%2F351d063a5e1512e849bf3d57321a8102_low.jpg&q=75"></div>
+
+“Uzbekistan Aquatics 1”队成为国际锦标赛冠军
+
+
+---
 ### 乌兹别克斯坦—中国农业协议：20万头牛、40万只羊和3亿美元投资
 
 *2026-12-21 13:53｜Sherzod Isayev*
@@ -243,18 +255,6 @@
 我国各项体育运动的比赛和重要活动仍在继续。塔什干的水球国际锦标赛正激烈进行，而乌尔根奇的手球乌兹别克斯坦锦标赛已结束。此外，在“2026年世界大学生运动会”框架内，街头健身的获胜者已产生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F30%2F14%2F32%2F97oTXlZ0ePLLkpSePd9vflgfobfL71JL_low.jpg&q=75"></div><p align="center"><em>我们的运动员渴望在下一届锦标赛中夺冠</em></p>
-
-
----
-### 阿卜杜科迪尔·胡萨诺夫成为“曼城”最快的球员
-
-*2026-12-20 09:14｜Sherzod Isayev*
-
-在英格兰、西班牙、意大利、德国和土耳其联赛中，进行了下一轮比赛。在这些比赛中，我国同胞阿卜杜科迪尔·胡萨诺夫和埃尔多尔·肖穆罗多夫在场上的表现引起了我国球迷的特别关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F24%2F10%2F04%2Fh01aQzMDQbIf2Q5g5uqZrnpVPk3kOHcg_low.webp&q=75"></div>
-
-阿卜杜卡迪尔·胡萨诺夫在英超联赛的首场比赛中表现尚可
 
 
 ---
