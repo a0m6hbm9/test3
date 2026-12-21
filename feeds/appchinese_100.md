@@ -218,77 +218,207 @@
 
 
 ---
-### 国际新闻机构齐聚伊斯兰世界联盟，表达对巴勒斯坦人的声援，打击仇恨和暴力言论
+### 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
-*2023-11-27*
+*2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F11%2Fimage-125.png&q=75"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred & violence</em></p>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/1-129.jpeg?w=800&ssl=1&quality=75"></div>
 
-巴通社吉达11月26日电 伊斯兰世界联盟（MWL）召集了由57个国家组成的伊斯兰会议组织通讯社联盟，以及来自亚洲、欧洲和美洲的最重要的国际通讯社，参加了周日在这里开幕的“媒体在煽动仇恨和暴力中的作用”国际论坛。
+巴通社穆扎法拉巴德12月15日电 巴基斯坦总理Shehbaz Sharif周二宣布，政府将在阿扎德查谟和克什米尔（AJK）为有才华但家境贫困的儿童开办免费寄宿式Daanish Schools。
 
-这次活动是在穆斯林世界联盟秘书长兼穆斯林学者组织主席谢赫·穆罕默德·本·阿卜杜勒·卡里姆（Sheikh Dr Mohammed bin Abdul Karim）博士的主持下举行的，巴勒斯坦国官方媒体总监督员艾哈迈德·阿萨夫（Ahmed Assaf）部长参加了会议。
+总理在出席 PakTurk Maarif International Schools and Colleges 穆扎法拉巴德校区启用仪式时发表了上述讲话。
 
-出席论坛的有多位部长、伊斯兰和国际媒体领导人、大使、宗教、知识分子和人权人士以及国际组织领导人。
+Shehbaz Sharif表示，位于比姆贝尔和巴格的Daanish Schools预计将于明年4月开放，并于同月开始授课。
 
-该论坛是在伊斯兰会议组织通讯社联盟和伊斯兰世界联盟负责企业传播的助理秘书处的密切伙伴关系下举行的。
+他补充说，与Maarif Schools不同，这些学校将完全免费，为学生提供免费的住宿、膳食和衣物。他还指出，学校的教育质量将达到甚至超过巴基斯坦顶尖学院和文法学校的水平。
 
-在论坛开幕式开始时，MWL秘书长伊萨（Sheikh Dr. Mohammed bin Abdul Karim Al-Issa）对与会者表示欢迎。
+他说，Daanish Schools将与Maarif Schools形成良性竞争。这些学校旨在帮助那些有才华、父母勤奋工作并诚实谋生，但无力承担子女教育费用的家庭。
 
-他指出，这论坛是在两个国际组织的主持下举行的，即伊斯兰世界联盟由其负责企业传播的助理秘书处代表和伊斯兰会议组织通讯社联盟。
+他指出，这些家庭甚至可能因为孩子生病而花光整个月的工资。
 
-伊萨强调，论坛的主题是“媒体在煽动仇恨和暴力中的作用”，这与人们的良知产生了共鸣。
+他表示，这些学校将培养医生、工程师、政治家和政府官员，为巴基斯坦及AJK的发展作出贡献。
 
-“论坛讨论的全球性问题在许多国际问题中都很普遍，其宽泛的标题包含了多个维度。MWL和政府及非政府的国际组织对这些方面进行了长时间的辩论，非常有益。”
+总理称，让所有人都能接受教育是巴基斯坦建国的宗旨，也是对国家先辈所作牺牲的最好纪念。在讲话最后，他用乌尔都语鼓励年轻人认识自身价值，并表示年轻人的成功就是国家的进步。
 
-他补充说，尽管认识到问题的严重性，并亲眼目睹了其后果，但世界已经确认，物质科学的进步不一定与伦理道德的发展齐头并进，这表明只有在价值的尊严伴随着知识的伟大时，才能实现伦理道德的发展。
+Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的兄弟”，同时向Maarif Foundation表示感谢。他指出，这可能是该基金会在巴基斯坦建立的第26所学校。
 
-伊萨指出，尽管国际社会希望消灭仇恨现象，但由于抽象的立法和停滞不前的执行之间的差距，这种俨然成为流行病般的疾病仍然存在，仍然是无法克服的，除非通过集体、积极和真诚的意愿。
+他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
 
-伊萨警告说，这种情况导致了令人遗憾的混乱状态和智力衰退，导致了文明世界的挫败。
 
-伊萨指出，尽管如此，敌意还是出现了，接着是仇恨、敌对、对抗和冲突。他指出，当与个人、群体或国家信念有关的满足感和意识形态或智力欲望的差异变成对抗，不能调和时，这种冲突就会发生，这种现实只能用精神衰退来形容。
+---
+### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
-伊萨强调，媒体在有效引导我们的世界远离危险方面发挥着重要作用。它在应对仇恨言论和煽动危险事件方面发挥着至关重要的作用，其中最重要的是歧视和排斥，导致冲突、对抗和暴力。
+*2026-12-15*
 
-伊萨指出，他们在加沙目睹了对无辜儿童、妇女和其他人的犯罪袭击，这是全人类头上的一个污点。
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/thumbs_b_c_123376ab1a662169157a77e02c004d15.jpg?w=800&ssl=1&quality=75"></div>
 
-他说，这场人道主义灾难深深烙印在每个活着的人的良知之上，正义的理念与总体上积极而真诚的多元国际人权团结在一起，为其提供支持。
+巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
 
-他说，“对我们来说，巴勒斯坦问题除了是一个阿拉伯和伊斯兰问题外，还成为一个公正的国际问题，受有待通过的国际决议的支配。
+外交部表示，习近平主席将参加此次高级别国际会议，该会议汇聚了世界主要经济体的领导人，共同探讨重要的全球经济和政治问题。
 
-伊萨代表穆斯林世界联盟框架内的伊斯兰民族学者和思想家，对支持巴勒斯坦事业和坚决反对加沙罪行的重大努力深表赞赏，其中包括沙特阿拉伯王国为举行历史性首脑会议所作的努力。
+此次峰会的宣布标志着北京和华盛顿之间重要的外交互动，两国在全球经济和地缘政治事务中仍然扮演着举足轻重的角色。
 
-随后，巴勒斯坦国官方媒体总监督员艾哈迈德·阿萨夫指出，这次论坛是在“我们巴勒斯坦人民，特别是加沙人民正在经历这场屠杀和暴行的关键时刻”举行的。
+预计此次峰会将为世界各国领导人就国际合作和应对共同的全球挑战交换意见提供一个重要平台。
 
-他强调，自从这场对巴勒斯坦人民及其土地的侵略开始以来，一直有人企图抹杀巴勒斯坦人的说法。
+阿赫桑强调及时改革以适应不断变化的国家挑战
 
-“巴勒斯坦的叙述受到世界各地主要媒体的偏见和歪曲，这些媒体不想看到真相，试图掩盖、抹去和消除真相。”
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
-他解释说，当这些有偏见的国际媒体关注巴勒斯坦问题时，他们对发生在巴勒斯坦土地上的犯罪、压迫、杀戮和破坏视而不见。他指出，与犹太复国主义占领的斗争始于他们试图在巴勒斯坦没有人居住的土地的基础上建立自己的国家，从而试图抹去巴勒斯坦的叙述。
+巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
 
-“他们把自己的故事建立在长辈会死，年轻人会忘记的基础上，事实上，虽然长辈死了，但年轻人对这片土地和这项事业的依恋和坚持增加了。”
+巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
-他强调，媒体的最终目标是在人们之间传播宽容、正义和爱的文化，化解危机，避免挑起不和、仇恨和社会分裂。
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
-他补充说:“当一些有偏见的媒体掩盖这些事实时，你认为巴勒斯坦人民或阿拉伯和伊斯兰人民会有什么反应?
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
-索马里联邦共和国新闻、文化和旅游部部长申明，巴勒斯坦领土上目前发生的事件暴露了许多国际新闻媒体的偏见及其对客观和真相的漠视。
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
-他强调，伊斯兰国家需要加强其媒体机构，并根据国际标准建设其能力，以填补这一空白。
 
-伊斯兰会议组织新闻机构联盟代理总干事Mohammed Abd Rabbo Al-Yami申明，媒体在建立文化观念、人们普遍看法的形成以及对国际事件和问题的舆论导向方面发挥着中心作用，无论是消极的还是积极的。
+---
+### 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
-Al-Yami指出，这次论坛恰逢加沙的巴勒斯坦人民由于以色列最近的暴力升级而导致的广泛且悲惨的人道主义状况。
+*2026-12-10*
 
-Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Karim Issa领导的伊斯兰世界联盟热心加强其与国际新闻机构的关系。
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=800&ssl=1&quality=75"></div>
 
-开幕式上，来自巴勒斯坦领土的几名记者现场发言，讨论了面对以色列侵略的新闻现实以及记者在履行其专业职责时面临的挑战。
+巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
-论坛继续进行小组讨论，第一场会议的重点是“宗教机构和领导人在打击媒体平台上的仇恨言论和暴力方面的作用”。第二场小组讨论回顾了“以巴勒斯坦为例，国际媒体的偏见和歪曲”。第三场小组讨论的主题是“国际媒体的道德责任”，而第四场小组讨论的主题是“国际宗教和媒体联盟对抗仇恨言论和极端主义”。
+本次论坛以“团结合作，共创金砖第三个黄金十年”为主题，涵盖了扩大金砖国家合作、现代化、人工智能和文化交流等一系列议题。
 
-伊斯兰世界联盟机构传播助理秘书处与伊斯兰会议组织通讯社联盟签署了一份合作备忘录。
+讨论使与会者有机会更好地了解彼此的发展路径和合作重点，并探讨如何发挥各自优势，将互补优势转化为新的合作机遇。
 
-联盟总干事Mohammed bin Abdulrab Al-Yami代表联盟签名，主管企业传播的助理秘书长Abdulwahab Al-Shehri代表伊斯兰世界联盟签名。
+据中国环球电视网（CGTN）报道，明年将是中国担任金砖国家轮值主席国的第四个年头。
+
+印度新德里社会科学研究所前所长阿什·纳拉扬·罗伊表示，他对中国即将于2027年担任金砖国家轮值主席国抱有很高的期望。
+
+罗伊说：“世界正在关注中国的发展模式、以人为本的方针以及生态发展方面的进展。世界也期待中国在人工智能领域取得的成就。”
+
+他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
+
+
+---
+### 总统扎尔达里祝贺坦桑尼亚独立日
+
+*2026-12-09*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=800&ssl=1&quality=75"></div>
+
+巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
+
+总统表示，巴基斯坦与坦桑尼亚长期保持友好关系，双方关系建立在共同价值观、相互信任以及对和平、进步与繁荣的共同追求之上。
+
+他表示相信，未来两国之间现有的友谊和互利合作关系将在各个领域进一步深化和拓展。
+
+巴基斯坦与波兰同意加强能源和矿产领域的合作
+
+巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
+
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+
+---
+### 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
+
+*2026-12-08*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=800&ssl=1&quality=75"></div>
+
+巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
+
+总理向澳大利亚总理保证，政府将把此次袭击事件的所有责任人，包括袭击实施者、协助者及外部幕后支持者绳之以法。
+
+Shehbaz Sharif代表巴基斯坦政府、人民以及他本人，向澳大利亚政府和人民，以及在此次悲剧中遇难的澳大利亚公民Shane Hudson的家属，表达诚挚慰问。
+
+Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展并成功完成的营救行动。此次行动成功疏散了1000多名员工，其中包括多名外国公民。
+
+他强调，此类恐怖主义行径不会阻止巴基斯坦继续推进和平、稳定与经济发展的议程，特别是在俾路支省的发展进程。
+
+澳大利亚总理Anthony Albanese对人员伤亡表示哀悼，并赞赏巴基斯坦为保障外国公民安全所作出的努力。
+
+两国领导人还讨论了巴基斯坦与澳大利亚长期友好的双边关系，并同意继续保持沟通与联系。
+
+随后，Shehbaz Sharif在其社交媒体平台X账号上发文表示：“今天上午，我与我的亲密朋友、总理Anthony Albanese进行了通话……我代表巴基斯坦政府和人民，对一名澳大利亚公民不幸遇难表示诚挚慰问。我们的心与祈祷与遇难者家属同在。”
+
+他强调，此类懦弱的恐怖主义行径不会动摇巴基斯坦追求和平、稳定与经济发展的决心，尤其是在俾路支省。
+
+
+---
+### 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+
+*2026-12-07*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP48-181126Islamabad-768x516-1.jpg?w=800&ssl=1&quality=75"></div>
+
+巴通社伊斯兰堡12月5日电 巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员周六在第24届多哈论坛期间与埃及外交部长Dr. Badr Abdelatty举行了亲切友好的会晤。
+
+外交部发言人在一份新闻稿中表示，两国领导人对巴基斯坦与埃及关系的积极发展势头表示满意，并重申致力于进一步加强双边合作。
+
+中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
+
+巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
+
+巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
+
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+
+---
+### 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
+
+*2026-12-04*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-22.jpg?w=800&ssl=1&quality=75"></div>
+
+巴通社伊斯兰堡12月3日电 中国国际新闻传播中心媒体研究员穆罕默德·扎米尔·阿萨迪周四表示，加强巴基斯坦、俄罗斯和伊朗之间的经济合作可以促进区域贸易，吸引投资，改善互联互通，为共同经济增长和发展创造新的机遇。
+
+他在接受巴基斯坦通讯社采访时表示，加强三国之间的经济伙伴关系不仅可以扩大区域贸易，还可以为共同发展和繁荣开辟新的途径。
+
+阿萨迪指出，巴基斯坦、俄罗斯和伊朗在该地区具有重要的地理和经济地位，加强三国合作有助于增强区域经济实力。通过加强贸易关系、促进商业活动和开展联合经济项目，三国可以相互借鉴彼此的市场和经济潜力。
+
+他观察到，在全球经济格局不断变化的情况下，区域合作、贸易多元化和扩大经济伙伴关系比以往任何时候都更加重要。巴基斯坦、俄罗斯和伊朗之间牢固的经济联系可以开辟新的贸易路线，为商界创造更广阔的机遇。
+
+他表示，三国在能源、农业、工业、交通运输、物流和基础设施等多个领域拥有巨大的合作潜力。在这些领域开展联合行动，既能提升贸易额，又能促进工业发展、技术交流和投资。
+
+阿萨迪强调，区域互联互通和高效贸易走廊的建设对巴基斯坦及该地区其他国家至关重要。改善陆路和贸易联系有助于货物流通，降低企业成本，并拓展区域市场。
+
+他指出，巴基斯坦凭借其战略地理位置，有潜力在加强南亚、中亚和西亚之间的贸易联系方面发挥重要作用。
+
+
+---
+### 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
+
+*2026-12-03*
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ambassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp?w=800&ssl=1&quality=75"></div>
+
+巴通社联合国12月3日电 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装对沙特阿拉伯和红海航运的袭击。
+
+巴基斯坦警告称，战火重燃、对也门城市塔伊兹的“非法围困”以及联合国工作人员被扣押，正将也门推向更深的人道主义灾 。常驻联合国代表赛义德·海德尔·沙阿大使在向安理会15个成员国通报也门局势恶化情况时表示：“当务之急是缓和局势，恢复可信的政治进程。”
+
+他警告说，战火重燃、对沙特基础设施的袭击、对红海航运的威胁以及日益恶化的人道主义危机，都迫切需要国际社会采取紧急行动。
+
+此次冲突升级终结了由联合国斡旋的胡塞武装（正式名称为安萨尔真主）与也门军队（由沙特领导的联军支持）之间长达四年的停火协议。
+
+巴基斯坦特使在讲话中谴责胡塞武装使用无人机和导弹袭击沙特基础设施，并重申沙特阿拉伯的自卫权。
+
+海德尔·沙阿大使敦促安理会各方团结一致，制止暴力，并支持由联合国和阿曼斡旋、也门主导的政治进程。
+
+他强调，必须保障红海和曼德海峡的国际航运路线和海员免受胡塞武装的威胁。
+
+巴基斯坦特使指出，流离失所问题严重，资金严重短缺，他支持救援物资进入该地区的呼吁，并要求解除胡塞武装对塔伊兹的封锁。
 
 
 ---
@@ -320,7 +450,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月16日电 巴基斯坦总统阿西夫·阿里·扎尔达里周三对安全部队挫败帕斯尼恐怖袭击表示赞扬，称赞他们在击毙六名受印度庇护的恐怖分子时展现出的专业精神和英勇无畏。
 
@@ -358,7 +488,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP51-291126PM-Islamabad-768x569-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP51-291126PM-Islamabad-768x569-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月16日电 巴基斯坦总理 Muhammad Shehbaz Sharif 周三强烈谴责恐怖分子在俾路支省 Gwadar 地区 Pasni 袭击未遂失败后，向当地平民开枪的行为。
 
@@ -382,7 +512,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月15日电巴基斯坦总理夏巴兹·谢里夫周二对信德省海尔布尔地区阿克里警察局爆炸案造成两人死亡表示深切哀悼。
 
@@ -410,7 +540,7 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月14日电中华人民共和国驻巴基斯坦大使姜再冬周一在巴基斯坦外交部拜会了巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员。
 
@@ -442,7 +572,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月14日电 巴基斯坦总统阿西夫·阿里·扎尔达里周一就中国甘肃省地震造成的宝贵生命损失和巨大破坏表示深切哀悼。
 
@@ -470,7 +600,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -506,7 +636,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -528,7 +658,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/gold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月16日电 据巴基斯坦全境珠宝首饰商协会（All Pakistan Sarafa Gems and Jewelers Association）发布的数据显示，周三，巴基斯坦本地市场黄金价格下跌，24K黄金每托拉价格下跌2500卢比，至390236卢比。
 
@@ -560,7 +690,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-59.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社北京12月16日电 10月下旬举行的第二届京津冀国际汽车展上，一幕鲜明的对比令人印象深刻。中国国家会议中心内，中国汽车制造商占据了显眼的展位，展示了种类繁多的新能源汽车（NEV），吸引了络绎不绝的参观者。相比之下，一些国际知名汽车品牌的展位则显得较为冷清，现场人流明显较少。
 
@@ -588,7 +718,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月15日电 联邦计划、发展和特别倡议部长阿赫桑·伊克巴尔教授周二强调，需要及时调整体制结构和治理体系，以有效应对不断变化的国家挑战。
 
@@ -614,7 +744,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -644,7 +774,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -662,7 +792,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月9日电 巴基斯坦-中国研究所主席、参议员穆沙希德·侯赛因·赛义德周三呼吁加强巴中在工程、科学、技术和创新领域的合作，并表示两国可以共同为发展、繁荣和地区稳定做出贡献。
 
@@ -688,7 +818,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=800&ssl=1&quality=75"></div>
 
 巴基斯坦副总理兼外交部长参议员穆罕默德·伊沙克·达尔（Senator Mohammad Ishaq Dar）周二与澳大利亚外交部长佩妮·黄（Senator Penny Wong）通电话，对澳大利亚公民肖恩·哈德森（Shane Hudson）在雷科迪克（Reko Diq）矿业项目遭受的恐怖袭击中不幸遇难，向其家属表达深切哀悼。
 
@@ -718,7 +848,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月2日电 巴基斯坦总理穆罕默德·夏巴兹·谢里夫周三强调，有必要扩大与俄罗斯联邦的双边贸易。他指出，目前的贸易额应该反映出两国在各个领域共享的巨大经济潜力。
 
@@ -748,7 +878,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
 
 巴通社北京12月12日电 9月21日，一辆比亚迪Atto 3在泰国东海岸的罗勇府下线。这是这家中国汽车制造商在两年多一点的时间里，在泰国生产的第10万辆汽车。
 
@@ -786,7 +916,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP51-291126PM-Islamabad-768x569-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP51-291126PM-Islamabad-768x569-1.jpg?w=800&ssl=1&quality=75"></div>
 
 在对俄罗斯进行为期四天访问期间，总理在莫斯科会见了来自俄罗斯多所大学的巴基斯坦学生。他表示，2023年6月本届政府上任时，外界普遍担忧巴基斯坦即将面临经济违约。
 
@@ -818,7 +948,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-12-01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-11-27-131933.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-11-27-131933.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡11月27日电 一场精彩纷呈的巴基斯坦文化节——2026年巴基斯坦文化节（Lok Mela 2026）于周五在伊斯兰堡盛大开幕，汇聚了来自全国各地的数百名工匠和艺术家。此次文化节由巴基斯坦联邦国家遗产和文化部长奥朗则布·汗·基奇（Aurangzeb Khan Khichi）主持开幕。
 
@@ -854,7 +984,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-11-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fgold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/gold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡11月24日电据巴基斯坦全境金银珠宝商协会（All Pakistan Sarafa Gems and Jewellers Association）发布的最新价格，周二当地市场金价上涨。其中，24K金每托拉价格上涨1300卢比，达到385,436卢比。 与此同时，10克24K金的价格上涨1115卢比，至330,449卢比；10克22K金的价格则上涨1022卢比，至302,922卢比。
 
@@ -880,7 +1010,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-26-160137-768x422-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Screenshot-2026-10-26-160137-768x422-1.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月26日电 埃塞俄比亚联邦民主共和国驻巴基斯坦特命全权大使奥马尔·侯赛因·奥巴（Oumer Hussein Oba）拜会了巴基斯坦财政部长穆罕默德·奥朗泽布（Muhammad Aurangzeb）参议员。双方就加强两国间的双边贸易、投资以及金融和银行业互联互通等议题进行了探讨。
 
@@ -898,7 +1028,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社德黑兰10月21日电 巴基斯坦驻德黑兰大使馆在经济合作组织文化研究所（ECI）举办了题为“跨越时代的巴基斯坦”的文化展览，旨在展示巴基斯坦丰富的历史文化遗产，及其与周边地区文明之间源远流长的联系。
 
@@ -922,7 +1052,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaanish.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/daanish.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月12日的 巴基斯坦总理夏巴兹·谢里夫（Shehbaz Sharif）周一指示有关部门，通过学术界与产业界的有效合作，将伊斯兰堡Daanish IT园区（Daanish IT Park Islamabad）建设成为世界级的科技中心，并将其打造为现代信息技术（IT）生态系统的核心枢纽。
 
@@ -944,7 +1074,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fpolitical-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/political-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月1日电 巴基斯坦联邦内政部长莫辛·纳克维（Mohsin Naqvi）就中华人民共和国成立77周年向中国领导层及人民表示祝贺，并重申了巴中之间牢固的伙伴关系与友谊。
 
@@ -974,7 +1104,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-09-29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FPBS-1-1280x720-2-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/PBS-1-1280x720-2-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
 
@@ -984,7 +1114,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-08-31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡8月30日电 巴基斯坦和沙特阿拉伯已达成共识，双方将在未来两年内努力将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元，以深化两国在粮食安全和农业领域的合作。
 

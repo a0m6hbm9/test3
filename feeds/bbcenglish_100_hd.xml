@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T14:30:59+00:00</updated>
+  <updated>2026-12-21T15:54:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
-    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T13:03:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+    <id>https://www.bbc.co.uk/news/videos/cqkgg13ydzleo</id>
+    <title>Watch: Moment Philip Young is sentenced for 'campaign of rape'</title>
+    <updated>2026-12-21T15:38:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
-    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T13:03:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqkgg13ydzleo"/>
+    <summary>Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.</summary>
+    <published>2026-12-21T15:38:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
@@ -31,24 +31,24 @@
     <published>2026-12-21T12:58:47+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
+    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
+    <updated>2026-12-21T13:03:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
+    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
+    <published>2026-12-21T13:03:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
     <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
-    <updated>2026-12-21T10:22:56+00:00</updated>
+    <updated>2026-12-21T14:53:39+00:00</updated>
     <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
     <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
-    <published>2026-12-21T10:22:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
-    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
-    <updated>2026-12-21T05:41:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
-    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
-    <published>2026-12-21T05:41:56+00:00</published>
+    <published>2026-12-21T14:53:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
@@ -81,6 +81,16 @@
     <published>2026-12-21T14:02:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crjww3pj4pzyo</id>
+    <title>Alzheimer's jab trial shows early signs of promise - but experts are cautious</title>
+    <updated>2026-12-21T14:44:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crjww3pj4pzyo"/>
+    <summary>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.</summary>
+    <published>2026-12-21T14:44:25+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmr44019er32o</id>
     <title>Aliens and Terminator actor Lance Henriksen dies at 86</title>
     <updated>2026-12-21T13:01:36+00:00</updated>
@@ -92,23 +102,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo</id>
-    <title>China threatens measures against US laws to restrict AI chip exports</title>
-    <updated>2026-12-21T14:30:59+00:00</updated>
+    <title>China vows measures against US laws to restrict AI chip exports</title>
+    <updated>2026-12-21T15:54:41+00:00</updated>
     <content type="html"><![CDATA[<p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"/>
     <summary>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</summary>
-    <published>2026-12-21T14:30:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
-    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
-    <updated>2026-12-21T13:49:54+00:00</updated>
-    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
-    <summary>The data does not show how many people accepted offers or what they were offered.</summary>
-    <published>2026-12-21T13:49:54+00:00</published>
+    <published>2026-12-21T15:54:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo</id>
@@ -131,6 +131,36 @@
     <published>2026-12-19T15:32:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/c6742x7npkywo</id>
+    <title>How to spot the peak of the Ursid meteor shower this week</title>
+    <updated>2026-12-21T15:00:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The peak of the last meteor shower of the year is set to light up the night sky this week.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/c6742x7npkywo"/>
+    <summary>The peak of the last meteor shower of the year is set to light up the night sky this week.</summary>
+    <published>2026-12-21T15:00:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
+    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
+    <updated>2026-12-21T05:41:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
+    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
+    <published>2026-12-21T05:41:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
+    <title>Are you using your dehumidifier wrong? Three expert tips to get the most out of them</title>
+    <updated>2026-12-21T11:45:35+00:00</updated>
+    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
+    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
+    <published>2026-12-21T11:45:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/ckgeedqwndrro</id>
     <title>Watch: Tomasz Schafernaker says farewell to BBC Weather</title>
     <updated>2026-12-20T23:52:22+00:00</updated>
@@ -149,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo"/>
     <summary>It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.</summary>
     <published>2026-12-21T02:48:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
-    <title>Are you using your dehumidifier wrong? Three expert tips to get the most out of them</title>
-    <updated>2026-12-21T11:45:35+00:00</updated>
-    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
-    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
-    <published>2026-12-21T11:45:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9300d9gdjqo</id>
@@ -211,24 +231,24 @@
     <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
-    <title>Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet</title>
-    <updated>2026-12-21T06:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
+    <id>https://www.bbc.co.uk/news/articles/cm9335jden2xo</id>
+    <title>'A whole city is in mourning': Tributes paid to three killed after house fire</title>
+    <updated>2026-12-21T15:20:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz6q5zy4v1go"/>
-    <summary>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.</summary>
-    <published>2026-12-21T06:31:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm9335jden2xo"/>
+    <summary>Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.</summary>
+    <published>2026-12-21T15:20:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cke898jj03g8o</id>
-    <title>'The young are dying': Drones carrying heroin plague skies of India's Punjab</title>
-    <updated>2026-12-21T06:24:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+    <id>https://www.bbc.co.uk/news/articles/ckreed217w3zo</id>
+    <title>Government says councils confident they can offer rough sleepers route off street by Christmas</title>
+    <updated>2026-12-21T13:49:54+00:00</updated>
+    <content type="html"><![CDATA[<p>The data does not show how many people accepted offers or what they were offered.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cke898jj03g8o"/>
-    <summary>Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.</summary>
-    <published>2026-12-21T06:24:40+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckreed217w3zo"/>
+    <summary>The data does not show how many people accepted offers or what they were offered.</summary>
+    <published>2026-12-21T13:49:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o</id>
@@ -241,6 +261,26 @@
     <published>2026-12-21T11:49:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6d99dp90v28o</id>
+    <title>Lawsuit challenges Trump renaming of Lake Ontario to Lake America</title>
+    <updated>2026-12-21T15:23:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o"/>
+    <summary>The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.</summary>
+    <published>2026-12-21T15:23:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go</id>
+    <title>Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet</title>
+    <updated>2026-12-21T06:31:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz6q5zy4v1go"/>
+    <summary>The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.</summary>
+    <published>2026-12-21T06:31:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9884k78rdyo</id>
     <title>Gold coins tucked away at home sell for nearly £70,000 at auction</title>
     <updated>2026-12-21T12:21:30+00:00</updated>
@@ -251,16 +291,6 @@
     <published>2026-12-21T12:21:30+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw98859qnl0do</id>
-    <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-    <updated>2026-12-21T09:28:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw98859qnl0do"/>
-    <summary>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</summary>
-    <published>2026-12-21T09:28:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm899wxqw828o</id>
     <title>Shoplifter with homemade 'flamethrower' jailed for eight years</title>
     <updated>2026-12-21T09:03:42+00:00</updated>
@@ -269,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm899wxqw828o"/>
     <summary>James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.</summary>
     <published>2026-12-21T09:03:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko</id>
-    <title>One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027</title>
-    <updated>2026-12-21T12:15:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The "big three" of Japanese comics and animation lead announcements at the fan convention.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko"/>
-    <summary>The "big three" of Japanese comics and animation lead announcements at the fan convention.</summary>
-    <published>2026-12-21T12:15:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -321,16 +341,6 @@
     <published>2026-12-21T12:00:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o</id>
-    <title>New Zealand pull off last-gasp win over Australia</title>
-    <updated>2026-12-21T09:41:04+00:00</updated>
-    <content type="html"><![CDATA[<p>A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o"/>
-    <summary>A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.</summary>
-    <published>2026-12-21T09:41:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o</id>
     <title>Tottenham agree to sell Richarlison to Trabzonspor</title>
     <updated>2026-12-21T10:44:59+00:00</updated>
@@ -339,6 +349,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"/>
     <summary>Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.</summary>
     <published>2026-12-21T10:44:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo</id>
+    <title>Stokes named Kolkata Knight Riders captain</title>
+    <updated>2026-12-21T15:34:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo"/>
+    <summary>Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.</summary>
+    <published>2026-12-21T15:34:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5744lry7g0po</id>

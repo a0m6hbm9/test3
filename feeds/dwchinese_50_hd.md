@@ -2002,13 +2002,65 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 
 ---
+### 德國製造遭遇中國挑戰：從汽車、機械到電氣工程產品
+
+*2026-12-21 15:11｜德才*
+
+從汽車到機械，中國企業正不斷搶佔德國出口商的市場份額。德國聯邦銀行最新研究顯示，來自中國的競爭顯著抑制了德國出口，令出口增長損失約兩成。但德國央行建議通過改善投資環境、促進創新、深化歐盟內部市場等方式提高競爭力，而非採取全面保護主義措施。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68898652_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國國旗（左）與中國國旗</em></p>
+
+德國聯邦銀行最新研究顯示，來自中國的競爭顯著抑制了德國出口 圖片來源： Michael Kappeler/dpa/picture alliance
+
+（德國之聲中文網）德國聯邦銀行（Bundesbank）一項研究顯示， 中國企業正對德國出口商構成越來越大的競爭壓力 。
+
+根據周一公佈的一項針對2012年至2023年的分析，如果沒有中國企業奪取市場份額，德國商品在中國以外市場的出口增長幅度本可以高出約五分之一。
+
+德國聯邦銀行總結道：「在過去15年裡，來自中國供應商在海外市場日益激烈的競爭，顯著放緩了德國商品出口的增速。」
+
+德國聯邦銀行首次在這項研究中採用新的估算方法，將詳細的企業數據與貿易數據相結合。無論是汽車、機械還是電氣工程產品，研究發現，德國在所有主要產品類別中的市場份額均有所下降，而中國的市場份額則不斷上升。
+
+這種變化在有機化學產品領域尤為明顯：中國的市場份額增加了約9個百分點，而德國則損失了近12個百分點。
+
+德國出口不僅在第三方市場 受到中國企業的競爭壓力 ，在中國本土市場也面臨同樣的挑戰。
+
+德國聯邦銀行強調：「這兩種趨勢都是導致近期德國出口疲軟的重要原因。」
+
+2015年至2019年間，德國對華業務曾增長約35%；但從2022年至2025年，這一業務規模萎縮了近四分之一。
+
+德國聯邦銀行解釋稱：「憑借技術進步，中國企業越來越能夠生產技術含量較高的產品，而中國此前在很大程度上依賴進口這些產品。」僅德國汽車出口一項，在2022年至2025年間就減少了一半以上。
+
+不過，德國出口業面臨的逆風並非完全源於中國競爭力的增強。德國主要出口產品需求疲軟，以及成本和營商環境方面的不利因素，同樣發揮了作用。
+
+德國聯邦銀行指出，與中國的經濟關係也為德國企業帶來了一些好處：「三分之一的工業企業報告稱，它們從中國的低價進口產品中受益。」
+
+研究顯示，因中國競爭而損失的出口增長中，略高於一半源於企業終止現有出口關係，或減少了新出口關係的建立。其餘部分則來自在持續出口關係下，出口增長放緩。
+
+德國聯邦銀行寫道：「企業既無法通過向其他市場出口，或增加國內銷售來彌補這些損失。因此，競爭壓力不僅削弱了出口增長，也拖累了企業整體銷售額的增長。」
+
+研究還發現，產品品質較高或性價比較好的供應商能夠更好地應對競爭。德國出口商在高科技產品領域的表現也相對較好。更便利的市場準入和較低的貿易成本，則有助於緩解競爭帶來的壓力。
+
+德國聯邦銀行建議政府改善投資和創新環境，包括減少官僚主義障礙、為初創企業創造更好的發展條件、深化 歐盟 單一市場，以及增加自由貿易協定。
+
+不過，研究結果並不能為廣泛實施貿易保護措施提供依據，例如美國總統川普对中國商品徵收 高額進口關稅 的做法。
+
+但若能證實個別產品存在扭曲競爭的補貼行為，歐盟委員會可以考慮采 取相應的反補貼措施 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
+
+
+---
 ### 路透：華為力爭明年AI晶片出貨量倍增，存儲晶片短缺構成挑戰
 
 *2026-12-18 13:27｜德才*
 
 知情人士向路透社透露，中國科技巨頭華為計畫在2027年將其AI晶片出貨量翻倍，達到200萬顆以上。但是，該目標可能難以實現，原因在於中國製造先進晶片的產能十分有限，並且面臨高頻寬記憶體（HBM）短缺問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79300550_605.jpg&q=75"></div><p align="center"><em>華為標識</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79300550_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>華為標識</em></p>
 
 美國對晶片的出口管制給中國科技巨頭華為提供了搶佔市場新的機遇 圖片來源： Wang Zhao/AFP
 
@@ -2052,7 +2104,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -2066,7 +2118,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -2104,7 +2156,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 *2026-12-13 07:55｜德才*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76919021_605.jpg&q=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76919021_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
 
 知情人士稱，DeepSeek在IPO中尋求約2500億美元估值，接近10月融資時的三倍。 資料圖片 圖片來源： CFOTO/IMAGO
 
@@ -2148,7 +2200,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148184_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -2194,7 +2246,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2258,7 +2310,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2272,7 +2324,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2306,7 +2358,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2340,7 +2392,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2364,7 +2416,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 *2026-12-20 10:20｜德聞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67540494_605.jpg&q=75"></div><p align="center"><em>中國網路審查資料圖片</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67540494_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國網路審查資料圖片</em></p>
 
 中國正在全國高校推廣「國際學術資源訪問通道」，師生實名認證後可訪問谷歌學術、維基百科等被封網站。 資料圖片 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -2396,7 +2448,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2424,7 +2476,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2440,7 +2492,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 
@@ -2472,7 +2524,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198003_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
 
 2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -2494,7 +2546,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198324_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -2572,7 +2624,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。她接受DW專訪，細談她對女性、身體與自由的獄中覺察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80186134_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
 
 成蕾在中國從事新聞工作將近20年，她以央視英語財經節目主播的身份聞名，2020年遭到中國國安抓捕，失去自由1154天。 圖片來源： DW
 
@@ -2604,7 +2656,7 @@ DW：人怎麼介紹自己是很有意思的觀察。你在國安看守所沒有
 
 當你能夠一點、一點用你找到的這個自我來充實生活的時候，你就找到了與痛苦並存，並帶有悲憫的一種平靜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80195986_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
 
 成蕾出生中國，10歲跟家人移居澳洲，千禧年後又回到中國進入新聞業。她認為自己在語言及文化方面，有著「雙重人格」。 圖片來源： Cheng Lei
 
@@ -2620,7 +2672,7 @@ DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
 還有一個我記得眉毛長得很好看的警衛，她說：「我看過你節目。」我說：「那現在你可以看我直播，上廁所睡覺了」（笑）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61312332_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
 
 成蕾被捕前不久，中澳關係因為澳方呼籲調查新冠疫情起源，正處於歷史谷底。輿論廣泛將成蕾事件視為中國「人質外交」的典型案例，中國則否認這項說法。 圖片來源： Noel Celis/AFP/Getty Images
 
@@ -2670,7 +2722,7 @@ DW：他們一個班是4個小時，24小時在輪值？
 
 成蕾： 對。他們一天要看我需要6組人，還有攝像頭。所以國安的錢真的很多，我們也是在創造就業（笑）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75"></div><p align="center"><em>成蕾與女兒合照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80195999_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>成蕾與女兒合照。</em></p>
 
 「我一定要讓他們看到媽媽沒有垮，媽媽沒有瘋。」成蕾在獄中最牽掛的是她的孩子們。 圖片來源： Cheng Lei
 
@@ -2692,7 +2744,7 @@ DW：你長期在中國做新聞，CGTN事實上是中國的官媒，你提到�
 
 我所感受到的，更多的是因為貿易戰導致財經領域被政治化。以前我覺得中國企業、外國企業、中國業績、外國業績，經濟數據基本上是客觀的，因為你經濟增長了10%，你說他經濟增長不好嗎？或者是反的也是一樣的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67073836_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
 
 在失去自由1154天後，成蕾2023年10月獲釋並遭驅逐出境。她回到澳洲，繼續從事新聞工作。 圖片來源： Sarah Hodges/DFAT/AP/picture alliance
 
@@ -2719,42 +2771,6 @@ DW：你很常跟媒體訴說這段記憶與經歷，甚至自己寫了書。反
 如果我當時知道外面有一個人在講這樣的事情的話，我會心裡覺得欣慰很多，因為在那裡的感覺就是全世界都遺忘了你，沒有人知道你在經歷什麼。
 
 德國之聲致力於為您提供調查中立的新聞報導，以及進行多個角度的評論分析。文中評論及分析僅代表作者或專家個人立場。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-
----
-### 鴿糞壓壞漢堡中央火車站天花板　德國如何應對城市鴿患？
-
-*2026-12-13 07:55｜德聞*
-
-德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
-
-漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
-
-(德國之聲中文網）德國漢堡中央火車站近日迎來啟用120周年，卻面臨一個意想不到的問題：數十年來累積的鴿糞重量過大，導致車站一處出口的天花板飾板下沉，甚至出現坍塌風險。
-
-據德國《圖片報》報導，自1970年代起，鴿子便在車站約80平方米的夾層天花板內棲息及繁殖，大量排洩物經年累月堆積。為防止天花板坍塌，相關飾板目前已被拆除。
-
-德鐵 發言人表示：「我們無法提供可靠的數量估算，但累積的重量已足以將天花板飾板向下壓。」
-
-過去，車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但始終未能有效阻止鴿子在這座歷史悠久的建築內筑巢。
-
-德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
-
-漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
-
-如何有效控制城市鴿子數量，也是德國許多城市長期面對的難題。據《明鏡》周刊報導，德國已有逾80座城市採用所謂的「奧格斯堡模式」，設置專人管理的鴿舍，並以人工製作的假蛋替換鴿蛋，讓鴿子繼續孵蛋，卻不會孵出幼鳥，借此逐步減少鴿群數量。這種做法在德國已推行近30年，並獲多個聯邦州推薦。
-
-根據德國《動物保護法》及相關司法判例，撲殺鴿子須經主管機關個案批准，且只有在其他替代措施經證實無效的情況下才可實施。德國動物保護聯盟則認為，系統性撲殺鴿子的做法原則上違法。
 
 ---
 

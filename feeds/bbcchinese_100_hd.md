@@ -24,7 +24,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"></div><p align="center"><em>一群女性在打電話</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -100,6 +100,8 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"></div><p align="center"><em>一群女性在打電話</em></p>
+
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
 世衛通報指出，三名患者均有基礎慢性疾病，其中兩名女患者由同一家醫院收治，但處於不同樓層。世衛與烏魯木齊市的通報均未提及三名患者具體由哪家醫院收治，但說明了各病例密切接觸者的監測情況。
@@ -168,7 +170,9 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"></div><p align="center"><em>一群女性在打電話</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -292,8 +296,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
-
 她已成為積極倡導大自然有助改善身心健康的人士。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
@@ -322,6 +324,8 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"></div><p align="center"><em>一群女性在打電話</em></p>
+
 多年來，這段預先錄製的訊息一直是客服電話線上的標準開場白，令不少等候接聽、感到沮喪的來電者無可奈何。
 
 但現在，大大小小的人工智能（AI；人工智慧）公司都推出了聊天機械人，代替我們撥打這些電話，而且已有數百萬人開始使用。
@@ -335,8 +339,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 這股趨勢仍處於起步階段，但我試用了其中一項服務，發現這一波人工智能助理技術潛力巨大，同時也存在一些問題。
 
 我測試的服務名為OsmO，透過ChatGPT的插件運作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 
@@ -440,7 +442,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a71%2Flive%2Fb9f56f30-faf4-11f1-80c4-a99833a66197.jpg.webp&q=75"></div><p align="center"><em>一群女性在打電話</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -565,6 +567,8 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 在美國新增的實體清單中，有三間企業列在中國一欄，分別為阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他們都有在香港設址。
 
 這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
 
@@ -693,8 +697,6 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 圖像來源， Press Association
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
@@ -877,8 +879,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
@@ -1190,6 +1190,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -1278,6 +1280,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -1319,6 +1323,8 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1438,6 +1444,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1533,6 +1541,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1684,6 +1694,8 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
 英國首相貝安德向各國領導人表示：「現在有一個人能夠結束殺戮，實現永久停火，那就是普京總統。」
@@ -1818,7 +1830,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -1979,6 +1991,8 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -2178,6 +2192,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
@@ -2366,6 +2382,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
 美國生育率已降至歷史低點。女性一生平均生育子女數，從2007年的2.1——維持人口替代所需水準——降至2024年的1.60。
@@ -2439,6 +2457,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2606,6 +2626,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2699,6 +2721,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2795,6 +2819,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2930,6 +2956,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3064,6 +3092,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
 預訂住宿的過程同樣可能相當複雜，資料會在預訂平台、酒店，以及用於管理預訂或與住客溝通的系統之間傳遞。
@@ -3192,6 +3222,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
 過去這類案例一度被認為極其罕見，但如今有些研究人員認為，我們大多數、甚至所有人的身體，都由超過一個個體的細胞組成。
@@ -3318,6 +3350,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3377,6 +3411,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3535,6 +3571,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 他表示，影響酒精吸收速度的因素之一，就是胃有多空或多飽。因此，他建議不要只是出門前隨便吃點零食，而是應該吃一頓完整的正餐。
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 

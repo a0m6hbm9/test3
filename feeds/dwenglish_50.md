@@ -1,3 +1,13 @@
+### UK man gets life sentence for drugging, raping his wife
+
+*2026-12-21 15:10*
+
+Philip Young is being sentenced to life after pleading guilty to 56 charges that involved drugging and raping wife in a case that had similarities to the abuse endured by Gisele Pelicot.
+
+標籤：News
+
+
+---
 ### Why Asia continues to struggle with deadly mining accidents
 
 *2026-12-21 13:44*
@@ -12,13 +22,13 @@ From India and Pakistan to Indonesia, being a miner often means putting your lif
 
 *2026-12-21 13:36*
 
-The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.
+The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
 
 標籤：World
 
 
 ---
-### Germany handball: Silver, pride, and structural problems
+### Germany women's handball is on a run but lack vital league structures
 
 *2026-12-21 13:22*
 
@@ -183,16 +193,6 @@ Ukraine says its latest attacks have fully cut transport links between Russia an
 *2026-12-20 15:40*
 
 The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.
-
-標籤：News
-
-
----
-### Israel: Eisenkot 'won't surrender' after violent far-right protests
-
-*2026-12-20 15:15*
-
-Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.
 
 標籤：News
 

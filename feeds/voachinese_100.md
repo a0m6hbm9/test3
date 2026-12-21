@@ -1654,7 +1654,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
 

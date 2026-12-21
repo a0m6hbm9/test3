@@ -1,3 +1,339 @@
+### 今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+*2026-12-21 23:16｜8world*
+
+摘要：陆路交通管理局今年首11个月共接获33起公共交通从业人员遭肢体攻击的通报，其中28起涉及巴士车长，占逾八成。
+
+去年全年共有35起巴士车长遭肢体攻击的个案，比前年的26起增加约35%。
+
+陆交局强调，绝不容忍任何形式的骚扰或欺凌行为，将同公共交通业者和警方合作调查及提控涉案者，并呼吁乘客尊重公共交通从业人员。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=800&ssl=1&quality=75"></div>
+
+民众在雨中排队上巴士。（图：CNA/Lan Yu）
+
+我国今年首11个月共接获33起公共交通从业人员遭肢体攻击的通报，其中超过八成涉及巴士车长。
+
+陆路交通管理局今天（21日）答复新传媒亚洲新闻台CNA询问时表示，今年1月至11月接获的33起个案中，有28起涉及巴士车长，其余五起涉及轨道交通从业人员。
+
+当局去年全年共接获35起巴士车长遭肢体攻击的通报，比前年的26起增加约35%。
+
+最新数据是在一名 新捷运女巴士车长遭乘客挥拳攻击 后公布的。这名女车长因提醒一名乘客上车后支付车资，结果遭对方挥拳打了两下。
+
+新捷运表示，女车长被打后眼睛红肿，牙齿也被打缺一角，被送往医院接受治疗。
+
+陆交局表示，绝不容忍任何形式的骚扰或欺凌公共交通从业人员的行为。
+
+“我们同公共交通业者和新加坡警察部队紧密合作，调查接获通报的事件，并提控违法者。”
+
+陆交局说，公共交通业者也为受影响的员工提供援助，包括辅导、医疗支援，以及在必要时提供法律援助。
+
+当局将继续同公共交通业者合作，提醒乘客以礼相待，尊重公共交通从业人员。
+
+標籤：公共交通、public transport、公共交通从业员、Public Transport Workers、巴士车长、bus captain、肢体攻击、abuse
+
+
+---
+### 巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+*2026-12-21 23:45｜8world*
+
+摘要：巫统最高理事会一致拒绝马国首相安华的内阁改组安排。
+
+巫统表明不接受任何涉及巫统及国阵的政府官职任命。
+
+被拒任命包括卡立诺丁出任副首相，以及所有部长和副部长职位。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统主席阿末扎希。（图：新海峡时报）</em></p>
+
+巫统最高理事会一致决定拒绝马国首相安华宣布的内阁改组，并明确表示不会接受包括副首相在内的任何政府官职。
+
+《新海峡时报》报道，巫统主席阿末扎希表示，巫统最高理事会一致同意拒绝所有涉及巫统及国阵的内阁任命。
+
+阿末扎希指出，这包括卡立诺丁被任命为副首相，以及所有部长和副部长职位。
+
+巫统此次决定显示其对安华内阁改组的明确立场，拒绝接受任何政府官职。
+
+BN Withdraws Support For Unity Government
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
+
+安华换副首相为何换人不换党？ 分析：或意在分化巫统
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+
+標籤：马国国阵退出团结政府
+
+
+---
+### 超速国际案扩大调查 三家受查公司有何背景？
+
+*2026-12-21 22:38｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=800&ssl=1&quality=75"></div>
+
+我国委派调查员对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。（图：法新社）
+
+我国委派调查员 对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。
+
+这三家公司经营什么业务？与超速国际及早前的晶片转运案件有何关联？《8视界新闻网》查阅会计与企业管制局（ACRA）的企业注册资料，并结合早前的案件资料，梳理三家受查公司的背景及相关企业之间的关系。
+
+Aurica私人有限公司近期也被美国列入出口管制名单。
+
+据亚洲新闻台CNA报道，Aurica也直接持有A-Speed Infotech的股权，并通过Aperia Cloud Services间接持有Aperia International的股权。
+
+今年7月， Aurica持股的这两家公司因涉及虚报可能装有英伟达晶片的服务器的去向而被控。
+
+这两家公司近期也被美国列入出口管制名单。
+
+根据我国企业注册资料，Aurica成立于2010年2月，主要从事投资控股业务，也从事电脑软件批发业务，实缴资本超过775万元。
+
+公司的两名股东分别是新加坡人Wee Lee King和中国籍的Wei Desen，两人各持有一半股权。 Wee Lee King也是Aurica的唯一董事，同时担任A-Speed Infotech和Aperia International的董事。
+
+Aurica的注册地址位于宏茂桥62街3号Link@AMK大楼的01-46号单位，美国商务部工业与安全局公布的文件显示，A-Speed Infotech和Aperia International所列地址也是同一个单位。
+
+Luxuriate Your Life同样涉及虚报可能装有英伟达晶片的服务器的去向而被控。
+
+企业注册资料显示，Luxuriate Your Life成立于2021年1月，主要从事电信服务转售业务，也从事数据中心业务，实缴资本为10万元。
+
+公司的注册地址位于直落布兰雅弯第10座组屋。
+
+新加坡籍的Chin Michelle持有公司九成股权，其余一成股权由中国籍的Zhao Yuanyuan持有。后者也是公司的唯一董事。
+
+不过，警方针对诈欺案的调查发现，一名叫Li Ming的男子是公司的实际控制人。
+
+他并没有被列在企业注册资料的股东和董事名单中。
+
+Li Ming涉嫌向超微电脑作出虚假陈述，声称自己是Luxuriate Your Life的职员，公司将持有所购的服务器，再出租给其他公司。
+
+Luxuriate Your Life因此面对两项诈欺控状。
+
+有报道指，Li Ming也是超速国际的幕后关键人物，深入参与公司的业务及重大决策。 他多年前已同超速国际前高管黄乐及其丈夫康伟合作。
+
+企业注册资料显示，超速国际主席兼首席执行长James Tan Yong Pong自2019年8月起担任Monster Investment的董事，目前是公司的唯一董事和股东。
+
+James Tan Yong Pong也是超速国际母公司Swiftdata的唯一股东。
+
+Monster Investment成立于2011年3月，主要从事投资控股业务，注册地址位于裕廊东的Vision Exchange，实缴资本为1000美元。
+
+财政部今天（21日）发文告说，财政部及国家发展部第二部长英兰妮昨天（20日）根据《1967年公司法令》第九部分条文，委任企业顾问公司nTan创办人陈运琼（Nicky Tan Ng Kuang）为调查员，彻查超速国际、Aurica、Monster Investment和Luxuriate Your Life四家公司。
+
+国务资政兼国家安全统筹部长及内政部长尚穆根指出，我国早在2025年初就开始调查多个涉嫌虚假申报的企业和个人。这些企业涉嫌申报晶片供自身使用，却将晶片转交他人。当局在调查过程中发现这些企业同超速国际存在关联，所以也对超速国际展开调查。
+
+超速国际这个月1日向会计与企业管制局（ACRA）提交的财务报表显示，公司在2025财年的营收和资产大幅增加，引发外界对这家公司及相关实体的活动范围和规模的疑问。
+
+標籤：超速国际、Megaspeed、人工智能晶片、出口管制、Aurica、Luxuriate Your Life、Monster Investment
+
+
+---
+### 优质洋房平均尺价创21年来新高 高价有地住宅全年交易额创新高
+
+*2026-12-21 22:21｜8world*
+
+摘要：本地优质洋房今年下半年的平均土地尺价达2137元，创2005年有相关交易记录以来的半年度新高，交易量也比上半年增加45.5%。
+
+高价有地住宅市场今年的全年交易量和总值也双双创下新高。今年共售出179间高价有地住宅，总值达26亿3000万元，平均土地尺价也创新高。交易量同比增加7.2%，总值则上涨13%。
+
+经济增长放缓及借贷成本上升等不确定因素影响，明年高档有地住宅交易或放缓。但我国政经稳定，加上供应有限及业主财务稳定，预计将继续支撑房价。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/23/queenastridpark01.jpg?w=800&ssl=1&quality=75"></div>
+
+优质洋房。（图：Samuel Isaac Chua/EdgeProp Singapore）
+
+本地一项房地产调查显示，今年下半年，本地优质洋房（Good Class Bungalows）的平均土地尺价达到2137元，创下自2005年有相关交易记录以来的半年度新高。尽管市场面对不确定因素，买家对高价有地住宅的需求依然保持稳健。
+
+博纳产业（PropNex）今天（21日）公布的2026年下半年优质洋房及有地住宅报告显示，截至12月1日，优质洋房市场下半年共录得16宗交易，总值4亿6690万元。相较于上半年的11宗交易及3亿3210万元的交易额，交易量和交易额分别增加了45.5%和40.6%。
+
+与此同时，今年下半年优质洋房的平均土地尺价达到2137元，比去年同期上涨10.4%，也比今年上半年上升约0.9%。与2021年上半年的1689元相比，平均土地尺价累计上涨26.5%。
+
+不过，若以全年表现来看，今年优质洋房市场共录得27宗交易，成交总值为7亿9900万元，比去年减少20.8%，交易量也下滑一成。交易量和交易额分别比过去五年的年均水平低约34.5%和32%。
+
+今年下半年成交价最高的优质洋房，位于白宫园优质洋房区（White House Park GCB Area）的大威路（Dalvey Road），在9月以5600万元成交。洋房占地超过1万8000平方英尺，平均尺价约3029元。
+
+另一方面，成交价达1000万元及以上、不包括优质洋房在内的高价有地住宅市场，今年的全年交易表现也创下新高。
+
+今年共售出179间高价有地住宅，总值26亿3000万元。交易量同比增加7.2%，交易额则上涨13%，两者均比2021年至2025年的年均水平高出约36%。
+
+这类住宅的平均土地尺价也同比上涨2.2%，达到2269元，创至少2020年以来的新高。
+
+不过，高价有地住宅市场在上半年表现强劲后，下半年交易有所放缓，共录得73宗交易，总值约10亿2000万元，交易量和交易额分别比上半年减少31.1%和36.8%。
+
+展望明年，优质洋房和高价有地住宅市场或面对阻力。经济增长放缓、借贷成本上升、地缘政治局势紧张、能源价格上涨及市场不确定性，可能令买家在购买高价房地产时更加谨慎。
+
+不过，我国政局和经济稳定，加上本地富裕买家，包括企业老板，预计将继续支撑市场需求。新公民持续增加，也可能扩大有资格购买有地住宅的买家群体。
+
+此外，有地住宅供应有限，加上业主财务状况稳健，预计能为房价提供支撑，避免大幅下跌。博纳产业预计，明年优质洋房及高价有地住宅的价格将保持稳定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+標籤：优质洋房、有地住宅、GCB、landed property
+
+
+---
+### 香港今早录9.5摄氏度入冬最低 料明日市区降至7摄氏度
+
+*2026-12-21 22:50｜8world*
+
+摘要：强烈冬季季候风影响香港，天文台今早录得9.5摄氏度，创入冬以来最低。
+
+市区明天气温预计降至7摄氏度，寒冷天气预警持续；大帽山清晨一度跌至零下0.6摄氏度。
+
+医生提醒患慢性病年长者注意保暖；未来几天早晨气温略回升，周末再转冷。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+受强烈冬季季候风影响，香港近来气温明显降低。天文台今早录得9.5摄氏的最低气温，是入冬以来最低记录。当局预计市区一带明天的气温将降到7摄氏度。寒冷天气预警将持续。
+
+强烈冬季季候风造成香港许多地区近日刮冷风。当地最高峰大帽山除了刮强风，空气中还夹杂着雨水和雾气，气温清晨一度跌到零下0.6摄氏度。当地有民众觉得天气很冷，但也有人觉得还好。
+
+也有人不畏寒风，在红磡大环山公园附近海域晨泳。尽管气温在天亮后略微回升，但仍可见外出民众穿上羽绒服，戴上手套和毛线帽御寒。一些市民表示打算通过热食来取暖。
+
+当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：气温、香港天文台、寒冷天气
+
+
+---
+### 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+*2026-12-21 21:54｜8world*
+
+摘要：莫哈末卡立诺丁获委任马来西亚副首相兼国防部长，政治生涯再攀高峰。
+
+他曾连续五届当选国会议员，2013年至2018年出任柔佛州务大臣。
+
+2018年国州选双双落败后，他继续担任巫统副主席，并于2022年重返国会和内阁。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
+
+综合马国政府网站和马国媒体南洋报业控股旗下的《LifePost爱生活》报道，卡立诺丁1958年11月30日出生于柔佛麻坡，今年68岁。1982年，他从马来亚大学法律系毕业，随后进入马国国家石油公司担任法律官员。
+
+1983年至1987年间，他先后担任联邦直辖区部长及社会福利部长的政治秘书，逐步累积政治经验。
+
+卡立诺丁于1990年首次当选国会议员，代表柔佛新山国会议席，并于1995年和1999年成功连任。
+
+2004年，他转战巴西古当国会议席，并在2008年大选中成功守土，连续五届当选国会议员。
+
+2004年至2013年间，他先后出任企业及合作社发展部长、高等教育部长等职务。
+
+2013年，卡立诺丁转战柔佛州议会，赢得柏迈斯州议席，并出任柔佛第15任州务大臣，领导州政府直至2018年。
+
+2018年全国大选，卡立诺丁同时竞选巴西古当国会议席和柏迈斯州议席，却双双落败。
+
+尽管在大选中失利，卡立诺丁并未就此淡出政坛。他于同年当选巫统副主席，并在2023年成功连任。
+
+2022年全国大选，他出征哥打丁宜国会议席，以8390张选票胜出。同年12月3日，他第二度出任高等教育部长。
+
+2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
+
+从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
+
+
+---
+### 商场室内垃圾桶装太阳能板引热议 管理层：属室内外两用设计
+
+*2026-12-21 22:10｜8world*
+
+摘要：有网民发现淡滨尼世纪广场的室内垃圾桶装有太阳能板，引发讨论。
+
+商场管理层解释，这类智能垃圾桶在室内使用普通电力，在室外则利用太阳能发电，并具备垃圾压缩和远程监测功能。
+
+星狮地产已在旗下四家商场引进这类垃圾桶，并计划最迟在明年第一季扩大使用范围。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=800&ssl=1&quality=75"></div>
+
+淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
+
+有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=800&ssl=1&quality=75"></div>
+
+在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
+
+管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=800&ssl=1&quality=75"></div>
+
+商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+標籤：淡滨尼世纪广场、century square、绿色科技、太阳能板、智能垃圾桶、星狮地产、Frasers Property Singapore
+
+
+---
+### 韩国白菜丰收价格暴跌 数千农民上街抗议促政府稳定菜价
+
+*2026-12-21 22:34｜林妍叔*
+
+摘要：韩国白菜丰收遇需求下滑，11月初批发价同比跌逾四成，数千名农民上街抗议。
+
+农民指进口泡菜涌入进一步挤压本土市场；有农民以拖拉机碾碎白菜或在首尔堆放白菜表达不满。
+
+韩国政府正收购1万吨秋季白菜并补贴减少3万吨供应，若腌制季后价格仍低迷，将考虑增购冬季白菜。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国正值泡菜腌制季节，然而今年白菜大丰收，种植户陷入供过于求的困境，加上进口泡菜冲击本土市场，导致白菜价格暴跌。数以千计的农民因此上街抗议，要求政府采取措施稳定菜价。
+
+韩国中部的农民出动拖拉机，将田里的白菜碾碎，再翻埋进泥土里。也有农民将大批白菜堆放在首尔全国农业合作社总部外，宣泄对菜价暴跌的不满。
+
+在韩国最大的冬季白菜产区海南郡，良好的天气条件带来丰收。秋季白菜产量估计增加近两成，家庭腌制泡菜的需求却减少了近一成。韩国农业部门的数据显示，白菜批发价11月初同比下跌超过四成。
+
+这名种植白菜已有30年的农民说，去年每330平方米土地的收成能卖到120万韩元，今年收入却几乎减半。
+
+韩国白菜种植户协会指出，农民面对的困境不只是产量过剩的问题。
+
+协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
+
+標籤：泡菜、Kimchi、农民、白菜、价格暴跌
+
+
+---
 ### 乌称东部反攻再夺回100平方公里 行动至今收复约400平方公里
 
 *2026-12-21 22:16｜8world*
@@ -25,6 +361,10 @@
 芬兰一家冲突分析组织的数据显示，俄军今年首11个月控制的土地面积增加了562平方公里，增幅远低于去年的4232平方公里。
 
 乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
@@ -102,68 +442,6 @@
 
 
 ---
-### 安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-*2026-12-21 21:50｜陈筠惠*
-
-摘要：马国首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相；国阵宣布退出团结政府。
-
-评论员戴子豪分析，安华或借委任另一巫统高层分化巫统、争取部分议员支持，但反跳槽法使难度较高。
-
-学者黄进发认为，阿末扎希率国阵退出政府，是为保住对巫统和国阵的控制权。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
-
-马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
-
-马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。有评论员分析，安华此举或意在分化巫统；另有学者认为，阿末扎希率国阵退出政府，是为了保住对巫统和国阵的控制权。
-
-早前报道，阿末扎希今天（21日）较早时发表文告，宣布国阵退出团结政府，并指安华绕过国阵领导层，有意委任另一名巫统高层取代他出任副首相。
-
-安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务， 并御准也是巫统副主席的卡立诺丁接任副首相 。他也表示，国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
-
-国阵原有13名正副部长，其中七名部长和五名副部长来自巫统。
-
-马国时事评论员戴子豪接受《8视界新闻网》访问时指出，安华和阿末扎希之间的政治矛盾并非一朝一夕形成，双方在政治方向上的分歧，也可能增加政府施政的难度。
-
-不过，安华撤换阿末扎希，却仍选择另一名巫统高层接任，背后可能还有更深一层的政治考量。
-
-他分析，安华绕过巫统主席，直接委任另一名巫统领袖出任副首相，就可能让巫统内部形成两股不同的政治力量。如果新任副首相在党内拥有一定支持基础，也可能凭借自身影响力，带动部分巫统国会议员继续支持安华。
-
-他说：“如果该名领袖真的是接纳了首相的邀请，成为副首相的话呢，党就直接是分裂了。因为有一方说要支持，另一方说不要支持，还去接受首相的要求，这对首相的政党是非常有利的。”
-
-不过，戴子豪指出，在反跳槽法已经生效的情况下，安华要通过这种方式争取个别巫统国会议员的支持，难度相对较高。
-
-他强调，分化巫统只是其中一种可能的政治考量，安华作出有关决定的真正原因，只有安华本人最清楚。
-
-马国媒体星洲网报道，双威大学政治学者黄进发在社交媒体发文分析，阿末扎希宣布国阵退出团结政府，本质上是为了自保，也是巫统早前被指试图通过“后门”更换政府失败后出现的连锁反应。
-
-黄进发认为，有关行动因缺乏东马政党甚至巫统内部足够支持而没有成功，可能促使安华转而寻求由另一名巫统领袖担任副首相。
-
-他分析，一旦另一名巫统领袖接任副首相，阿末扎希面对的不只是失去副首相职位，也可能逐渐失去对巫统和国阵的控制权，甚至连反对阵营国民联盟也可能转而同新任副首相接洽谈判。
-
-因此，他认为阿末扎希选择率领国阵退出政府，是为了巩固自身的党内领导地位。
-
-针对阿末扎希为何赶在有关委任落实前宣布退出政府，戴子豪认为，这也可能是在向党内领袖传达明确信号。
-
-他说，国阵既然已经公开表明立场，任何接受安华委任或继续支持安华的巫统领袖，都可能面对违背党意的压力，同时也必须考虑马来选民的反应。
-
-他表示：“他（安华）应该要通过所有政党的同意才去遴选。但是如果是首相自己好像没有征得其他党的同意，就越过这个党魁，又去委任其中一名国会议员当副首相的话，就可能是违背了一开始组织政府的那个协议的。”
-
-戴子豪认为，巫统内部未必所有领袖都希望在这个时候退出政府。除了国家元首早前曾表达希望政府完成任期的意愿，一些部长也可能希望继续留任，以完成任内推动的政策。
-
-不过，他强调，自己并非巫统党员，也不掌握党内实际情况，因此无法断定哪些领袖持不同立场。
-
-黄进发则分析，如果安华领导的政府能够维持超过三个月，失去政府资源的国阵反而可能陷入困境，在未来同国盟谈判时处于较为弱势的地位。
-
-標籤：马国国阵退出团结政府、马来西亚、Malaysia、国阵、Barisan Nasional、巫统、UMNO、团结政府、阿末扎希、Ahmad Zahid Hamidi
-
-
----
 ### 人工智能冲击就业市场 杨涴淩：须确保员工从转型中受益
 
 *2026-12-21 21:45｜8world*
@@ -178,7 +456,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=800&ssl=1&quality=75"></div>
 
 全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 
@@ -204,146 +482,6 @@
 
 
 ---
-### 日本山口县隧道大型卡车起火 约60人不适约半数送院
-
-*2026-12-21 21:41｜8world*
-
-摘要：日本山口县防府市一条隧道21日上午发生大型卡车起火事故，约60人申报身体不适。
-
-约半数不适者被送院；消防厅称62名疏散人员接受伤情分级，2人须最优先治疗。
-
-火势约35分钟后扑灭，但数十辆车仍滞留隧道内，事发路段已封闭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_214138.png%3Fitok%3DnJuPaApa&q=75"></div>
-
-日本西部山口县发生大型卡车在隧道内起火的事故。（图：共同社）
-
-日本西部山口县（Yamaguchi）发生大型卡车在隧道内起火的事故，约60人申报身体不适，其中约半数被送往医院。
-
-《共同网》报道，当地警方和消防部门说，警方今早（21日）9点35分左右接到卡车司机的紧急通报，指卡车在防府市（Hofu）一条全长1.8公里的隧道内起火。火势在约35分钟后被扑灭。
-
-警方相信，卡车是在距离防府第三隧道出口约200米处起火。出现身体不适症状的人员，事发时都在途经隧道的车辆内。
-
-日本消防厅表示，从隧道疏散的62人接受了伤情分级评估，其中两人被列为红色级别，须最优先接受治疗；三人被列为黄色级别，其余人员则被列为绿色级别，症状较轻。
-
-目前仍有数十辆汽车滞留在隧道内，事发路段已封闭，禁止车辆通行。
-
-標籤：起火、tunnel、卡车、身体不适
-
-
----
-### 两喜剧演员称英航母放置追踪器 英海军紧急调查
-
-*2026-12-21 21:28｜8world*
-
-摘要：两名YouTube喜剧演员声称去年在英国“威尔士亲王号”航母上藏AirTag，英国皇家海军正紧急调查。
-
-两人称曾追踪航母航行路线，并试图在广州向中国共产党出售信息，但因语言障碍未成。
-
-英国皇家海军说搜查后未发现追踪器，并相信这类设备无法从舰上传输位置数据。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_213205.png%3Fitok%3D4nPOcy3W&q=75"></div><p align="center"><em>英国航空母舰。（图：美联社）</em></p>
-
-两名喜剧演员声称在英国航空母舰上放置苹果AirTag追踪器，并一度试图向中国出售相关信息。英国皇家海军表示，正紧急调查事件。
-
-《法新社》报道，经营YouTube频道Boy Boy的两名喜剧演员武洛维奇（Aleksa Vulovic）和阿波洛诺夫（Alex Apollonov）昨天（20日）发布视频，声称他们去年登上停驻在澳大利亚达尔文外海的英国“威尔士亲王号”（HMS Prince of Wales）航空母舰，并在舰上藏了一枚追踪器。
-
-两人说，他们是应英国海军一名媒体联络官的邀请登舰。当时，澳洲国防部长马尔斯（Richard Marles）和时任英国国防部长希利（John Healey）也到访这艘航母。
-
-视频显示，武洛维奇将追踪器藏在航母的厕所内，随后追踪航母在巴布亚新几内亚以南海域的航行路线。
-
-武洛维奇也声称，他今年曾前往中国广州，试图向中国共产党出售相关信息，但最终因语言障碍而没有成功。
-
-英国皇家海军发表声明说，当局搜查航母后，没有发现追踪器存在的证据，并表示有信心这类设备无法从舰上传输位置数据。
-
-发言人强调，皇家海军非常重视任何潜在的安全漏洞，正紧急调查相关指控。
-
-武洛维奇告诉《法新社》，他不认为自己在制作视频的过程中触犯法律，并表示这么做的目的是引起外界对美国在澳洲日益扩大的军事存在的关注。
-
-澳洲国防部没有回应置评请求，澳洲联邦警察则拒绝就两人的行为是否合法发表评论。
-
-標籤：英国航空母舰、AirTag、英国皇家海军航空母舰
-
-
----
-### SPM考卷外泄案三名男教师获准保释 各以3万令吉保外候审
-
-*2026-12-21 21:19｜8world*
-
-摘要：SPM考卷外泄案3名男教师获怡保高庭批准，各以3万令吉保外候审。
-
-3人须遵守9项条件，包括交出旅行证件、每两周报到、不得接触证人，并在相关科目重考前禁止进入学校和考试相关场所。
-
-泄题涉及6科8份试卷，导致全国逾42万名考生明年1月重考；3名教师各面对8项控状，均不认罪。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
-
-涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
-
-《东方日报》报道，法官在庭上谕令三名被告必须遵守九项附加条件，包括交出护照和其他旅行证件，且在案件审结前不得申请新的旅行证件；他们也必须每两个星期前往邻近警局报到一次。
-
-此外，三人受禁联系、恐吓或干扰任何控方证人、相关证人或投报者；在2027年1月马来西亚教育文凭相关科目重考结束之前，他们也不得进入任何学校范围、考试中心或考试局相关建筑物。
-
-马国上个月底举行的教育文凭考试发生泄题事件，多份试卷在社交媒体上流传。考试局调查后发现，试卷是从霹雳州怡保一所学校的试卷保管库泄露的。事件涉及数学、历史、生物、商业、科学和物理六个科目的八份试卷，导致全国超过42万名考生须在明年1月重考。
-
-三名教师这个月7日在怡保地庭面控，各面对八项控状，三人均不认罪。
-
-邀举报SPM泄题女考生上节目惹议 马国网红再道歉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
-
-【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
-
-马国SPM试卷外泄案 涉案教师面控后放声痛哭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
-
-马国SPM试卷外泄案 三教师不认罪不获保释
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
-
-標籤：考卷、外泄、SPM、保释
-
-
----
-### 砂盟尊重国阵决定 支持安华续掌政至届满
-
-*2026-12-21 19:21｜8world*
-
-摘要：砂盟尊重国阵退出团结政府及集体辞职，但强调安华若仍获国会多数支持，应继续任相。
-
-砂盟认为国阵撤回支持未使团结政府失去多数议席，安华应执政至本届国会结束。
-
-砂盟警告此举可能加剧政局不确定性，影响行政运作和投资者信心。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
-
-砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
-
-砂拉越政党联盟尊重国阵退出团结政府及集体辞职的决定，但强调，只要安华仍获得国会多数议员支持，就应继续担任首相。 马国媒体 Newswav 报道，砂盟（GPS）宣传主任阿都卡林表示，国阵有权决定是否继续留在团结政府，他尊重国阵撤回支持及集体辞职的决定。 不过，他提醒，国阵此举可能为马国政局带来不确定性，尤其影响国家行政运作，也可能令外国投资者对政府管理经济的能力失去信心，最终波及人民。 阿都卡林指出，既然国阵撤回支持并未导致团结政府失去国会多数议席，首相安华就应继续执政，直至本届国会任期结束。 他说，人民真正期待的是政治稳定与社会安宁，而不是政党和领袖之间无休止的争斗，以及一场接一场的选举。他认为，民众早已对持续不断的政治纷争感到疲倦。 副首相阿末扎希今早（21日）突然宣布，国阵决定退出团结政府，并撤回对安华的支持与信任。他以国阵主席身份发表声明说，国阵所有正副部长已同意跟随他辞去政府职务。
-
-標籤：马国国阵退出团结政府、马来西亚、安华、Malaysia、Anwar、GPS、砂拉越政党联盟
-
-
----
 ### 资深外交官柏罕加福获委任为我国驻美国大使
 
 *2026-12-21 20:03｜8world*
@@ -358,9 +496,9 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FBurhan%2520Gafoor%2520with%2520President%2520Tharman%2520Shanmugaratnam%2520credit%2520MDDI.png%3Fitok%3DKJ0DvHYM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=800&ssl=1&quality=65"></div>
 
-总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部）
+总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 
 过去10年担任新加坡常驻联合国代表的柏罕加福（Burhan Gafoor）获委任为我国驻美国大使。
 
@@ -382,6 +520,10 @@
 
 柏罕加福与妻子Zarina Varukatty育有两名儿子。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
 標籤：新加坡驻美国大使、ambassador、United States of America、柏罕加福、Burhan Gafoor
 
 
@@ -400,7 +542,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -464,7 +606,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fnicky_tan.jpg%3Fitok%3DJEImpb8A&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/nicky_tan.jpg?w=800&ssl=1&quality=75"></div>
 
 67岁的陈运琼根据《1967年公司法令》受委为调查员，负责调查超速国际（Megaspeed）和另外三家公司。（图：律政部）
 
@@ -500,9 +642,13 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 
@@ -522,7 +668,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-1369779373.jpg%3Fitok%3Dxo3iMvK4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/istock-1369779373.jpg?w=800&ssl=1&quality=75"></div>
 
 瑞士名表制造商劳力士。（图：iStock）
 
@@ -612,143 +758,135 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 
 ---
-### 无须开口也能表达需求 两路线两转换站巴士沟通板试行六个月
+### 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-*2026-12-21 17:12｜8world*
+*2026-12-21 21:50｜陈筠惠*
 
-摘要：公共巴士业者易塔通携手太和观慈善机构推出为期六个月的沟通图板试点计划，涵盖173号及859号巴士路线，以及武吉巴督和三巴旺巴士转换站。有沟通困难的乘客可通过指向图板上的图片表达需求。这两条路线均途经特殊教育学校。
+摘要：马国首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相；国阵宣布退出团结政府。
 
-沟通图板共有两款，分别供乘客和工作人员在巴士上及巴士转换站使用，帮助双方更有效地沟通。
+评论员戴子豪分析，安华或借委任另一巫统高层分化巫统、争取部分议员支持，但反跳槽法使难度较高。
 
-目前，约300名巴士车长及转换站工作人员已接受相关培训。展望未来，易塔通希望在试点计划结束后，将沟通图板推广至旗下所有的营运服务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-易塔通与太和观慈善机构合作，让有不同沟通需求的乘客通过图像与巴士车长及转换站工作人员沟通。
-
-有不同沟通需求的乘客，今后搭巴士时即使无法通过言语表达，也能通过指向图像与巴士车长沟通。易塔通（Tower Transit）与太和观慈善机构（Thye Hua Kwan Moral Charities）推出为期六个月的巴士沟通图板试点计划，在173号及859号巴士路线，以及武吉巴督和三巴旺巴士转换站试行。
-
-沟通图板以浅显易懂的图像和日常用语，协助乘客表达出行需求、身体状况或寻求协助。乘客只须指向图板上相应的图片，巴士车长或转换站工作人员便可通过图板回应。
-
-这项试点计划今天（21日）在武吉巴督巴士转换站正式启动。两家机构在联合新闻稿中指出，太和观慈善机构的言语治疗师在易塔通提供意见下，设计了两款沟通图板，分别供巴士上及巴士转换站的乘客服务处使用。
-
-目前已有约300名巴士车长及转换站工作人员接受了沟通图板的使用培训。
-
-沟通图板涵盖乘客在公共交通出行时可能遇到的不同情况。例如，乘客可以通过图像表达要前往的地点，包括住家、学校、地铁站及购物中心，也可以说明自己迷路、错过巴士站，或易通卡及车资卡出现问题。
-
-乘客也能通过图板表达身体不适或其他需求，例如需要上厕所、座位或饮用水，以及感到疼痛、害怕或环境太吵等。
-
-两款图板所采用的图片及用语也会因应不同的使用场景做出调整，例如，转换站使用的图板设有“我需要一个休息的地方”的选项，而巴士上的图板则设有“我需要一个座位”的选项。
-
-乘客除了可以表达肯定或否定的意思，也能通过图板上的字母拼出其他词语，并表达自己的感受。工作人员则可指向图板上的选项回应乘客，例如询问是否需要协助，或表示会打电话求助。
-
-供转换站使用的图板为A2尺寸，设置在武吉巴督及三巴旺巴士转换站的乘客服务处；巴士上的图板则为A5尺寸，放置在巴士车长的随身工作包内，方便使用。
-
-这项计划主要服务无法通过口语沟通、说话或发音困难，以及难以理解口语的乘客。这些不同的沟通需求可能与自闭症、智力障碍、失语症及读写能力有限等情况有关，但并不限于上述群体。
-
-易塔通选择在173号及859号巴士路线展开这项试点计划，是因为这两条路线均途经特殊教育学校。
-
-太和观慈善机构主席萧永康表示，真正的包容体现在日常生活中。
-
-“我们与易塔通携手推出这项无障碍沟通试点计划，让有不同沟通需求的乘客能够更有信心和独立出行，同时展现了实际解决方案与真挚关怀相结合的成果。”
-
-易塔通总裁卓文生则指出，过去当乘客遇到沟通困难时，巴士车长及转换站工作人员有时会使用纸笔协助，但在巴士上并不方便，也无法帮助读写能力有限的乘客。
-
-他说：“沟通图板能减少双方沟通时的猜测，让工作人员更有效地为乘客提供协助。”
-
-这项试点计划的另一个主要目标，是评估沟通板上的图片及用语是否符合实际需求，以及是否需要进一步调整，同时检视沟通图板在巴士车长及转换站工作人员日常工作中的实用性。
-
-易塔通和太和观慈善机构将收集使用者及工作人员的反馈，以进一步完善图板设计。易塔通也有意在试点结束后，将沟通图板推广至旗下所有的营运服务。计划有望提高公众对无障碍沟通的意识，打造更具包容性的公共交通通勤环境。
-
-標籤：Tower Transit、易塔通、bus、disability、乘客
-
-
----
-### 今年近三成DSA申请者成功获录取 占同届小六生约11%
-
-*2026-12-21 16:36｜8world*
-
-摘要：今年有近三成申请直接收生计划（Direct School Admission，简称DSA）的小六生，凭借体育、艺术等方面的专长，成功获选进入心仪中学。
-
-今年共有1万6900名小六生申请通过直接收生计划报读中学，其中约4600人获得确定录取通知书，最终有约4500名学生通过DSA成功报读中学，占申请人数的约26.6%。
-
-这部分人数也是小六毕业生人数的约11%，与去年持平。
+学者黄进发认为，阿末扎希率国阵退出政府，是为保住对巫统和国阵的控制权。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fschool_girls_students-file_cna.png%3Fitok%3DVWmIb-UA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
-资料画面：多名学生在校园建筑之间行走。（图：亚洲新闻台CNA）
+马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
-今年有近三成申请直接收生计划（Direct School Admission，简称DSA）的小六生，凭借体育、艺术等方面的专长，成功获选进入心仪中学。 《8视界新闻网》早前报道 ，教育部表示，今年共有1万6900名小六生申请通过直接收生计划报读中学，相较去年的1万5700人增加了7.6%。 教育部今天（21日）受询时表示，约4600名申请学生获得确定录取通知书，最终有约4500名学生通过DSA成功报读中学，占申请人数的约26.6%。 这部分人数也是小六毕业生人数的约11%，与去年持平。 教育部指出，开办直通车课程的学校，在通过直接收生计划录取直通车课程学生方面享有自主权，录取比例可能因学校情况和申请者群体而逐年有所不同。 这类学校一般有约30%到35%的直通车课程中一新生，是通过直接收生计划录取的；非直通车学校则可通过计划录取最多两成的中一新生。 教育部提醒，中学直接收生计划并不适合每名学生。 “我们鼓励家长与孩子进行讨论，在决定中学直接收生计划适不适合的时候，考量孩子自身的强项和兴趣，同时考虑心仪学校的课程，以及学校培养学生特定专长的能力。”
+马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。有评论员分析，安华此举或意在分化巫统；另有学者认为，阿末扎希率国阵退出政府，是为了保住对巫统和国阵的控制权。
 
-標籤：中学直接收生计划、direct school admission、DSA、直通车学校
+早前报道，阿末扎希今天（21日）较早时发表文告，宣布国阵退出团结政府，并指安华绕过国阵领导层，有意委任另一名巫统高层取代他出任副首相。
+
+安华傍晚召开记者会，宣布国家元首苏丹依布拉欣已御准国民阵线兼巫统主席阿末扎希辞去副首相职务， 并御准也是巫统副主席的卡立诺丁接任副首相 。他也表示，国家元首也御准保留现有的正副部长阵容，包括来自国阵的正副部长。
+
+国阵原有13名正副部长，其中七名部长和五名副部长来自巫统。
+
+马国时事评论员戴子豪接受《8视界新闻网》访问时指出，安华和阿末扎希之间的政治矛盾并非一朝一夕形成，双方在政治方向上的分歧，也可能增加政府施政的难度。
+
+不过，安华撤换阿末扎希，却仍选择另一名巫统高层接任，背后可能还有更深一层的政治考量。
+
+他分析，安华绕过巫统主席，直接委任另一名巫统领袖出任副首相，就可能让巫统内部形成两股不同的政治力量。如果新任副首相在党内拥有一定支持基础，也可能凭借自身影响力，带动部分巫统国会议员继续支持安华。
+
+他说：“如果该名领袖真的是接纳了首相的邀请，成为副首相的话呢，党就直接是分裂了。因为有一方说要支持，另一方说不要支持，还去接受首相的要求，这对首相的政党是非常有利的。”
+
+不过，戴子豪指出，在反跳槽法已经生效的情况下，安华要通过这种方式争取个别巫统国会议员的支持，难度相对较高。
+
+他强调，分化巫统只是其中一种可能的政治考量，安华作出有关决定的真正原因，只有安华本人最清楚。
+
+马国媒体星洲网报道，双威大学政治学者黄进发在社交媒体发文分析，阿末扎希宣布国阵退出团结政府，本质上是为了自保，也是巫统早前被指试图通过“后门”更换政府失败后出现的连锁反应。
+
+黄进发认为，有关行动因缺乏东马政党甚至巫统内部足够支持而没有成功，可能促使安华转而寻求由另一名巫统领袖担任副首相。
+
+他分析，一旦另一名巫统领袖接任副首相，阿末扎希面对的不只是失去副首相职位，也可能逐渐失去对巫统和国阵的控制权，甚至连反对阵营国民联盟也可能转而同新任副首相接洽谈判。
+
+因此，他认为阿末扎希选择率领国阵退出政府，是为了巩固自身的党内领导地位。
+
+针对阿末扎希为何赶在有关委任落实前宣布退出政府，戴子豪认为，这也可能是在向党内领袖传达明确信号。
+
+他说，国阵既然已经公开表明立场，任何接受安华委任或继续支持安华的巫统领袖，都可能面对违背党意的压力，同时也必须考虑马来选民的反应。
+
+他表示：“他（安华）应该要通过所有政党的同意才去遴选。但是如果是首相自己好像没有征得其他党的同意，就越过这个党魁，又去委任其中一名国会议员当副首相的话，就可能是违背了一开始组织政府的那个协议的。”
+
+戴子豪认为，巫统内部未必所有领袖都希望在这个时候退出政府。除了国家元首早前曾表达希望政府完成任期的意愿，一些部长也可能希望继续留任，以完成任内推动的政策。
+
+不过，他强调，自己并非巫统党员，也不掌握党内实际情况，因此无法断定哪些领袖持不同立场。
+
+黄进发则分析，如果安华领导的政府能够维持超过三个月，失去政府资源的国阵反而可能陷入困境，在未来同国盟谈判时处于较为弱势的地位。
+
+標籤：马国国阵退出团结政府、马来西亚、Malaysia、国阵、Barisan Nasional、巫统、UMNO、团结政府、阿末扎希、Ahmad Zahid Hamidi
 
 
 ---
-### 乌节路平安夜举行街头派对 三个路段将关闭八小时
+### SPM考卷外泄案三名男教师获准保释 各以3万令吉保外候审
 
-*2026-12-21 16:45｜8world*
+*2026-12-21 21:19｜8world*
 
-摘要：配合平安夜街头派对，乌节路一带三个路段将从12月24日傍晚6点关闭至25日凌晨2点，为期八小时。
+摘要：SPM考卷外泄案3名男教师获怡保高庭批准，各以3万令吉保外候审。
 
-封路范围包括史各士路和必德福路之间的乌节路、从史各士路转入乌节路的支路，以及伊丽莎白山介于纳麦路和乌节路之间，往乌节路方向的车道。
+3人须遵守9项条件，包括交出旅行证件、每两周报到、不得接触证人，并在相关科目重考前禁止进入学校和考试相关场所。
 
-封路期间，只有获准通行的车辆、警车和紧急服务车辆可以进入受影响路段。警方将部署辅警在这些路段协助和指挥驾车人士。
+泄题涉及6科8份试卷，导致全国逾42万名考生明年1月重考；3名教师各面对8项控状，均不认罪。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fwhatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg%3Fitok%3DJ_M7ERxu&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
-配合平安夜街头派对，乌节路一带三个路段将从这个星期四（24日）傍晚6点起关闭，直到圣诞节当天（25日）凌晨2点。（图：吕思娴）
+涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
-配合平安夜街头派对，乌节路一带三个路段将从这个星期四（24日）傍晚6点起关闭，直到圣诞节当天（25日）凌晨2点。
+《东方日报》报道，法官在庭上谕令三名被告必须遵守九项附加条件，包括交出护照和其他旅行证件，且在案件审结前不得申请新的旅行证件；他们也必须每两个星期前往邻近警局报到一次。
 
-警察部队今天（21日）在Facebook发文说，受影响的路段包括介于史各士路（Scotts Road）和必德福路（Bideford Road）之间的乌节路，以及从史各士路转入乌节路的支路。
+此外，三人受禁联系、恐吓或干扰任何控方证人、相关证人或投报者；在2027年1月马来西亚教育文凭相关科目重考结束之前，他们也不得进入任何学校范围、考试中心或考试局相关建筑物。
 
-伊丽莎白山（Mount Elizabeth）介于纳麦路（Nutmeg Road）和乌节路之间的路段，则只关闭往乌节路方向的车道。
+马国上个月底举行的教育文凭考试发生泄题事件，多份试卷在社交媒体上流传。考试局调查后发现，试卷是从霹雳州怡保一所学校的试卷保管库泄露的。事件涉及数学、历史、生物、商业、科学和物理六个科目的八份试卷，导致全国超过42万名考生须在明年1月重考。
 
-警方也将严格执行停车限制，违例停放或阻碍交通的车辆将被拖走。
+三名教师这个月7日在怡保地庭面控，各面对八项控状，三人均不认罪。
 
-公众如有疑问，可拨打6242-8032向活动主办方查询。
+邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-《8视界新闻网》 早前报道 ，19条巴士路线将从平安夜傍晚6点起改道，受影响巴士服务将不会停靠乌节路和巴德申路的三个巴士站，直到当天巴士服务结束。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
 
-標籤：乌节路、平安夜、圣诞节、街头派对、封路、交通安排、巴士改道
+【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
+
+马国SPM试卷外泄案 涉案教师面控后放声痛哭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
+
+马国SPM试卷外泄案 三教师不认罪不获保释
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
+
+標籤：考卷、外泄、SPM、保释
 
 
 ---
-### 帐篷倒塌约2万元古董鸟笼损毁 男子悬赏3000元寻找爱鸟
+### 砂盟尊重国阵决定 支持安华续掌政至届满
 
-*2026-12-21 15:03｜8world*
+*2026-12-21 19:21｜8world*
 
-摘要：昨天（20日）早上在勿洛水池路第606座组屋附近空地举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，压毁多个名贵鸟笼，造成至少20只鸟儿飞走。一名鸟主通过社媒发文，表示愿悬赏3000元找回飞走的爱鸟。
+摘要：砂盟尊重国阵退出团结政府及集体辞职，但强调安华若仍获国会多数支持，应继续任相。
 
-该只失踪的红耳鹎（Red-whiskered Bulbul）左脚扣着蓝色的环，右脚扣着红色的环。
+砂盟认为国阵撤回支持未使团结政府失去多数议席，安华应执政至本届国会结束。
 
-他也声称自己在事件中损失了两个古董鸟笼，估计价值1万8000到2万元。加上失踪的红耳鹎（Red-whiskered Bulbul），总损失接近3万元。
+砂盟警告此举可能加剧政局不确定性，影响行政运作和投资者信心。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fman_looking_for_lost_bird_in_bedok_incident.png%3Fitok%3DdOURr12l&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
 
-一名男鸟主饲养的红耳鹎（右图）在帐篷倒塌后飞走，希望公众能帮忙寻回。（图：社媒，受访者提供）
+砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
-勿洛鸟儿歌唱比赛帐篷倒塌导致上百个鸟笼坠地损毁，不少鸟儿四散飞走，令许多鸟主感到心痛。一名鸟主通过社媒发文，表示愿悬赏3000元寻回飞走的得奖爱鸟。 鸟主李先生接受《8视界新闻网》访问时，声称自己有两个由“名家”制作、估计价值1万8000到2万元的古董鸟笼在事件中损毁，加上失踪的一只红耳鹎（Red-whiskered Bulbul），总损失接近3万元。 李先生说，自己饲养这只红耳鹎多年，爱鸟很会唱歌，过去曾多次在歌唱比赛中获奖。 “鸟儿的左脚扣着蓝色的环，右脚扣着红色的环。如果鸟儿找回时双脚的状况良好，我愿意给出赏钱3000元。” 他表示，昨天早上共带了两只鸟去参赛，帐篷倒塌后，他只来得及找回其中一只鸟。 至于他所拥有的两个古董鸟笼，则已完全损毁。他说两个鸟笼是由上世纪本地知名的鸟笼工匠制作，至今已有至少50年历史，笼身上有很多精细的木刻雕纹，还缀上了象牙和玉制的配件，价格不菲。 “这两个鸟笼可以说是鸟笼界中的爱马仕。我平时没想到要拍照，现在找不到第二个了。” 《8视界新闻网》早前报道，昨天（20日）早上在勿洛水池路第606座组屋附近的空地Eunos Petal Garden举行的鸟儿歌唱比赛中，一个挂着几百个鸟笼的帐篷突然倒塌，令鸟主们措手不及。 事故波及红耳鹎A型鸟笼组别的参赛者，估计约50名参赛者受到影响，至少有20只鸟儿飞走。
+砂拉越政党联盟尊重国阵退出团结政府及集体辞职的决定，但强调，只要安华仍获得国会多数议员支持，就应继续担任首相。 马国媒体 Newswav 报道，砂盟（GPS）宣传主任阿都卡林表示，国阵有权决定是否继续留在团结政府，他尊重国阵撤回支持及集体辞职的决定。 不过，他提醒，国阵此举可能为马国政局带来不确定性，尤其影响国家行政运作，也可能令外国投资者对政府管理经济的能力失去信心，最终波及人民。 阿都卡林指出，既然国阵撤回支持并未导致团结政府失去国会多数议席，首相安华就应继续执政，直至本届国会任期结束。 他说，人民真正期待的是政治稳定与社会安宁，而不是政党和领袖之间无休止的争斗，以及一场接一场的选举。他认为，民众早已对持续不断的政治纷争感到疲倦。 副首相阿末扎希今早（21日）突然宣布，国阵决定退出团结政府，并撤回对安华的支持与信任。他以国阵主席身份发表声明说，国阵所有正副部长已同意跟随他辞去政府职务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FScreenshot%25202026-12-21%2520152053.png%3Fitok%3DyT68gWwD&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fhero_image_-_2026-12-20t191848.440.jpg%3Fitok%3DlhudpbZL&q=75"></div><p align="center"><em>勿洛鸟儿歌唱赛帐篷倒塌 鸟飞笼毁有人损失近3万元</em></p>
-
-標籤：勿洛水池路、鸟儿唱歌比赛、鸟笼、帐篷、倒塌、悬赏
+標籤：马国国阵退出团结政府、马来西亚、安华、Malaysia、Anwar、GPS、砂拉越政党联盟
 
 
 ---
@@ -766,7 +904,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_185407.png%3Fitok%3DTcN4oZxK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_185407.png?w=800&ssl=1&quality=75"></div>
 
 警方是从一辆在佛统府注册的罗厘上起获这批毒品。（图：泰国警方）
 
@@ -848,7 +986,7 @@ BN Withdraws Support For Unity Government
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
@@ -856,7 +994,7 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3Do9W9cN6_&q=75"></div><p align="center"><em>砂盟尊重国阵决定 支持安华续掌政至届满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797851752-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -924,7 +1062,7 @@ BN Withdraws Support For Unity Government
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
@@ -932,7 +1070,7 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3Do9W9cN6_&q=75"></div><p align="center"><em>砂盟尊重国阵决定 支持安华续掌政至届满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797851752-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -970,7 +1108,7 @@ BN Withdraws Support For Unity Government
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
@@ -978,81 +1116,79 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3Do9W9cN6_&q=75"></div><p align="center"><em>砂盟尊重国阵决定 支持安华续掌政至届满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1797851752-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
 ---
-### 泰国警方发现疑似人口贩运营地 三个小岛救出240名外国人
+### 日本山口县隧道大型卡车起火 约60人不适约半数送院
 
-*2026-12-21 15:37｜8world*
+*2026-12-21 21:41｜8world*
 
-摘要：泰国警方在甲米府发现疑似拘禁偷渡者营地，并在3个小岛救出240名来自孟加拉和缅甸的外国人。
+摘要：日本山口县防府市一条隧道21日上午发生大型卡车起火事故，约60人申报身体不适。
 
-他们原拟偷渡到马来西亚，却被人蛇集团带到泰国小岛并勒索赎金；警方已展开人口贩运调查。
+约半数不适者被送院；消防厅称62名疏散人员接受伤情分级，2人须最优先治疗。
 
-法院已批准逮捕3名涉案泰国公民；获救者被送往临时拘留中心，是否属人口贩运受害者仍待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泰国警方在南部甲米府发现一处疑似人口贩运集团用来拘禁偷渡者的营地，并陆续在三个小岛救出240名外国人。这些人原本打算偷渡到马来西亚，却被人蛇集团带到泰国的小岛，还遭勒索赎金。警方已展开人口贩运调查。
-
-英国广播公司（BBC）报道，这批外国人来自孟加拉和缅甸，当中包括罗兴亚人。
-
-甲米府警察首长披萨努·阿差纳蓬坤（Pitsanu Atchanapornkul）说，这些人原本付钱给人蛇集团，安排他们偷渡到马来西亚，不料却被带到泰国的小岛，还遭索取赎金。
-
-两名男子逃离营地后向外界求助，事件因此曝光。
-
-警方上星期五（18日）在甲米府发现一处已被废弃的临时营地，并从上星期六（19日）起陆续在三个小岛寻获共240名外国人。
-
-警方也呼吁观光船业者和当地渔民协助留意岛上是否还有其他受困者。
-
-当地法院已批准对三名涉嫌参与人口贩运活动的泰国公民发出逮捕令。
-
-甲米警方发表声明说，这座临时营地位于一处橡胶园内，四周围有带刺铁丝网。警方抵达时，营地已无人看守，也没有发现被拘禁者。
-
-披萨努说，营地虽然设有厨房，但受困者声称，他们每天只能吃一餐。
-
-获救的240名外国人已被送往甲米府三个临时拘留中心。
-
-当局将进一步调查，以确定他们是否为人口贩运受害者。未被认定为受害者的人可能面对非法入境的指控。
-
-甲米府以海滩和石灰岩峭壁闻名，深受游客欢迎。当地有超过150座岛屿，其中大部分无人居住。
-
-根据联合国国际移民组织的资料，泰国是罗兴亚人和孟加拉人前往马来西亚的重要中转站。
-
-缅甸军方 2017 年展开镇压行动，导致数千名罗兴亚人死亡，超过 70 万人被迫逃离家园。
-
-大部分人逃往孟加拉的难民营，但由于当地生活条件恶劣，不少人冒险前往马来西亚，希望寻求庇护和谋生机会。
-
-標籤：泰国、人口贩卖、Thailand
-
-
----
-### 印尼圣诞元旦假期加强监管全国257座机场确保安全
-
-*2026-12-21 14:57｜8world*
-
-摘要：印尼交通部圣诞和元旦假期期间加强监管全国257座机场，确保航空安全和服务质量。
-
-民航局18日至明年1月5日检查飞机适航、机场设施、空中导航和乘客服务等准备情况。
-
-期间航空客运量预计达515万1528人次，年比增约2%；当局呼吁旅客提前规划并关注航班动态。
+火势约35分钟后扑灭，但数十辆车仍滞留隧道内，事发路段已封闭。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fistock-2272132304.jpg%3Fitok%3Db_xidK15&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_214138.png?w=800&ssl=1&quality=75"></div>
 
-印度尼西亚雅加达苏加诺-哈达国际机场。（图：iStock）
+日本西部山口县发生大型卡车在隧道内起火的事故。（图：共同社）
 
-印度尼西亚交通部在圣诞节和元旦假期期间，加强对全国257座机场的监管，以确保航空和机场运作的安全和服务质量。印尼时代网（tempo.com）报道，印尼民航局从上星期五（18日）到明年1月5日期间，加强监管工作，包括检查飞机的适航状况、机场设施和空中导航服务的准备情况，以及乘客服务是否达标。预计，监管期间的航空客运量将达到515万1528人次，比去年同期增加约2%。其中，国际航线乘客达122万2526人次。当局呼吁旅客提前规划行程和预订机票，通过官方渠道留意天气情况和航班动态，并提早抵达机场。
+日本西部山口县（Yamaguchi）发生大型卡车在隧道内起火的事故，约60人申报身体不适，其中约半数被送往医院。
 
-標籤：印度尼西亚、Indonesia、机场、监管、airport、圣诞节、元旦
+《共同网》报道，当地警方和消防部门说，警方今早（21日）9点35分左右接到卡车司机的紧急通报，指卡车在防府市（Hofu）一条全长1.8公里的隧道内起火。火势在约35分钟后被扑灭。
+
+警方相信，卡车是在距离防府第三隧道出口约200米处起火。出现身体不适症状的人员，事发时都在途经隧道的车辆内。
+
+日本消防厅表示，从隧道疏散的62人接受了伤情分级评估，其中两人被列为红色级别，须最优先接受治疗；三人被列为黄色级别，其余人员则被列为绿色级别，症状较轻。
+
+目前仍有数十辆汽车滞留在隧道内，事发路段已封闭，禁止车辆通行。
+
+標籤：起火、tunnel、卡车、身体不适
+
+
+---
+### 两喜剧演员称英航母放置追踪器 英海军紧急调查
+
+*2026-12-21 21:28｜8world*
+
+摘要：两名YouTube喜剧演员声称去年在英国“威尔士亲王号”航母上藏AirTag，英国皇家海军正紧急调查。
+
+两人称曾追踪航母航行路线，并试图在广州向中国共产党出售信息，但因语言障碍未成。
+
+英国皇家海军说搜查后未发现追踪器，并相信这类设备无法从舰上传输位置数据。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_213205.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英国航空母舰。（图：美联社）</em></p>
+
+两名喜剧演员声称在英国航空母舰上放置苹果AirTag追踪器，并一度试图向中国出售相关信息。英国皇家海军表示，正紧急调查事件。
+
+《法新社》报道，经营YouTube频道Boy Boy的两名喜剧演员武洛维奇（Aleksa Vulovic）和阿波洛诺夫（Alex Apollonov）昨天（20日）发布视频，声称他们去年登上停驻在澳大利亚达尔文外海的英国“威尔士亲王号”（HMS Prince of Wales）航空母舰，并在舰上藏了一枚追踪器。
+
+两人说，他们是应英国海军一名媒体联络官的邀请登舰。当时，澳洲国防部长马尔斯（Richard Marles）和时任英国国防部长希利（John Healey）也到访这艘航母。
+
+视频显示，武洛维奇将追踪器藏在航母的厕所内，随后追踪航母在巴布亚新几内亚以南海域的航行路线。
+
+武洛维奇也声称，他今年曾前往中国广州，试图向中国共产党出售相关信息，但最终因语言障碍而没有成功。
+
+英国皇家海军发表声明说，当局搜查航母后，没有发现追踪器存在的证据，并表示有信心这类设备无法从舰上传输位置数据。
+
+发言人强调，皇家海军非常重视任何潜在的安全漏洞，正紧急调查相关指控。
+
+武洛维奇告诉《法新社》，他不认为自己在制作视频的过程中触犯法律，并表示这么做的目的是引起外界对美国在澳洲日益扩大的军事存在的关注。
+
+澳洲国防部没有回应置评请求，澳洲联邦警察则拒绝就两人的行为是否合法发表评论。
+
+標籤：英国航空母舰、AirTag、英国皇家海军航空母舰
 
 
 ---
@@ -1072,7 +1208,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_195921.png%3Fitok%3D-OjOMzuD&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_195921.png?w=800&ssl=1&quality=75"></div>
 
 阿拉伯联合酋长国发生巴士和卡车相撞事故。（图：阿联酋沙迦酋长国警方）
 
@@ -1102,7 +1238,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180841.png%3Fitok%3DsmpaBpBa&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180841.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。
 
@@ -1134,7 +1270,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180056.png%3Fitok%3DSYdy_mis&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_180056.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 加拿大两所大学发出预警，要求属下教职员做好准备在未来六十天内离线办公和授课，以防万一大学遭受网络攻击。
 
@@ -1170,7 +1306,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_173438.png%3Fitok%3DZV8SbxG8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_173438.png?w=800&ssl=1&quality=75"></div>
 
 在跑道上滑行的一架印度航空客机（图：路透社）
 
@@ -1204,7 +1340,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fwhatsapp_image_2026-12-21_at_5.20.47_pm.jpeg%3Fitok%3DMxR3kDVI&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/whatsapp_image_2026-12-21_at_5.20.47_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 斯卡尔斯基利用人工智能生成钥匙的3D模型，再通过3D打印技术制作的绿色塑料钥匙，竟能转动锁芯。（图：X/Piotr Skalski)
 
@@ -1240,7 +1376,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2Fscreenshot_2026-11-19_231318.png%3Fitok%3DZLuGwMid&q=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/screenshot_2026-11-19_231318.png?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国高考。（图：路透社）</em></p>
 
 韩国将加强措施，把校园暴力记录更严格地纳入大学招生考量，防止施暴者利用制度漏洞逃避责任。
 
@@ -1276,7 +1412,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F10%2F05%2Fistock-1138800929.jpg%3Fitok%3DblsifYoa&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/10/05/istock-1138800929.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 韩国表示，韩美两国国防部门从未讨论撤走或削减驻韩美军的问题。
 
@@ -1304,7 +1440,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2Fmitchell.jpg%3Fitok%3D07fPkdPl&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/23/mitchell.jpg?w=800&ssl=1&quality=75"></div>
 
 嫌犯Mitchell Ong；死者方迪柔。（图：Instagram/strongestasian, Facebook/Fang Dirou）
 
@@ -1317,30 +1453,6 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 方迪柔于2024年4月10日被发现陈尸在西班牙阿巴尼利亚一处货车停车区附近，身上有超过30处刀伤。初步验尸报告显示，她的死因与刀伤及头部创伤有关。 王章毅在案发六天后被捕，是此案唯一嫌犯。他曾承认载方迪柔到案发地点，但否认杀害她。 西班牙法院今年3月批准方迪柔家属的申请，将王章毅的审前羁押期延长两年。 调查法官当时认为，案件性质严重，加上王章毅获准保释后可能潜逃，因此有必要继续羁押他。 根据西班牙法律，谋杀罪一旦罪成，可判处15年至25年监禁。
 
 標籤：狮城女西班牙遇害、王章毅、Mitchell Ong、Audrey Fang、方迪柔、西班牙
-
-
----
-### 英国今年圣诞节或创最暖纪录 气温料达摄氏15度
-
-*2026-12-21 11:20｜8world*
-
-摘要：英国今年圣诞节气温可能达15摄氏度，成为有记录以来最暖圣诞节之一。
-
-这一预测接近1920年德文郡基勒顿15.6摄氏度的全国圣诞节最高纪录。
-
-英国圣诞节通常为6至7摄氏度；气候变化被视为今年冬季异常温暖的原因之一。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_112028.png%3Fitok%3D06v_g26X&q=75"></div>
-
-圣诞节前夕，购物者在英国伦敦市中心的牛津街购物。（图：英国国家通讯社）
-
-英国今年的圣诞节可能成为有记录以来最暖的圣诞节之一。英国媒体《卫报》报道，当地气象局预测，圣诞节当天的气温可能达到摄氏15度，接近或有望打破1920年创下的全国圣诞节最高气温纪录。当年，位于英格兰德文郡（Devon）的基勒顿（Killerton）录得15.6度的高温。英国在圣诞节期间的气温通常介于6度到7度。气候变化已被视为是英国今年冬季至今异常温暖的原因之一。
-
-標籤：英国、圣诞节、UK、Christmas、气温、temperature
 
 
 ---
@@ -1384,7 +1496,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?w=800&ssl=1&quality=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -1412,7 +1524,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?w=800&ssl=1&quality=75"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -1442,7 +1554,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_67.png?w=800&ssl=1&quality=75"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -1506,7 +1618,7 @@ Examsoft表示，微软这个月8号通报内部系统出现广泛的漏洞后�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=800&ssl=1&quality=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1586,7 +1698,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=800&ssl=1&quality=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1634,7 +1746,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image.png?w=800&ssl=1&quality=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1650,7 +1762,7 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_1.png?w=800&ssl=1&quality=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
@@ -1672,7 +1784,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1700,7 +1812,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1724,7 +1836,7 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -1733,38 +1845,6 @@ artificial intelligence
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
-
-
----
-### 中国海南自贸港封关运作一周年 免税销售额增长但经济转型仍面临挑战
-
-*2026-12-18 22:33｜陈诗慧*
-
-摘要：海南自由贸易港全岛封关运作一周年，零关税政策扩大带动免税销售和受惠企业增加。
-
-今年首11个月，海南免税销售额同比增近一成，受惠零关税进口政策的企业数增近四成。
-
-贸易和港口增长未根本改变经济结构；首九个月海南经济仅增1.2%，受房地产投资和消费疲弱拖累。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-中国南部的海南自由贸易港迎来全岛封关运作一周年，将全岛建成海关监管特殊区域。今年首11个月，海南免税销售额同比增长近一成，受惠于零关税进口政策的企业数目也增加近四成。不过当地经济增长放缓，经济转型仍面对挑战。
-
-海南种植可可已有数十年历史。如今当地生产的巧克力更远销欧洲。一家比利时巧克力制造商今年开始拓展中国市场，希望将国外成熟的制作工艺同海南可可豆相结合，把产品推向全球。
-
-海南沃尔夫投资有限公司（外资） 总经理吴可说：“海南的可可豆它制作出来的巧克力口味上来说是偏酸的。有丰富的花果香味，像我的合作伙伴也是想把这个成熟的巧克力发酵技术，制作工艺带到海南来结合海南的可可豆走向全球。”
-
-随着海南全岛封关运作，自贸港“零关税”政策商品范围大幅扩大至更多进口商品，企业引进海外设备的成本也降低。作为海南最大的货运枢纽，洋浦港已跻身中国集装箱港口20强，去年集装箱吞吐量激增超过65%，外贸集装箱吞吐量更是增加了一倍以上。
-
-海南港航国际港务有限公司生产操作中心副总经理杜成财说：“主要出口货类有纸浆、石化新石材料、粮油等。下一步我们会持续关注区域贸易的发展，不断织密港口航线网络。”
-
-不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
-
-经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-標籤：中国海南、免税、free trade、经济转型
 
 
 ---

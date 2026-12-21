@@ -1,3 +1,55 @@
+### 2026年12月22日韩国历史上的今天
+
+*2026-12-22｜尹洪京*
+
+1145年 高丽王朝文臣金富轼等官员写就《三国史记》。1876年 韩国语言学家周时经（1876—1914）出生。1899年 画家李锺禹（1899—1981）出生。1902年 韩国首...
+
+1145年 高丽王朝文臣金富轼等官员写就《三国史记》。
+
+1876年 韩国语言学家周时经（1876—1914）出生。
+
+1899年 画家李锺禹（1899—1981）出生。
+
+1902年 韩国首批夏威夷移居团121人从仁川港启程出发。
+
+1909年 抗日独立运动家李在明在汉城（现首尔）明洞教堂前刺杀大韩帝国内阁总理大臣李完用失败后被当场抓捕。李完用是朝鲜王朝后期大臣，早年曾出使美国，是亲美派及亲俄派的代表人物。日俄战争后迅速倒向日本，成为亲日派领袖。1905年，他全力赞成《乙巳条约》（又称《乙巳勒约》），1907年逼退高宗，1910年代表大韩帝国在《韩日合并条约》上签字，由此日本吞并半岛。
+
+1938年 淑明女子专门学校（现淑明女子大学）成立。
+
+1947年 抗日独立运动家金九发表声明反对南韩单独建立政府。
+
+1961年 韩国首次实施学士学历国家考试。
+
+1977年 韩国年出口额突破100亿美元大关。
+
+1988年 韩国外务部宣布自1989年1日起全面取消出国旅游年龄限制。
+
+1993年 国立扶馀博物馆在忠清南道扶馀陵山里古坟中挖掘出1400多年前的镀金铜香炉“金铜龙凤蓬莱山香炉”。
+
+1997年 韩国前总统全斗焕和卢泰愚因特赦获释。
+
+1999年 大韩航空波音747货机在英国斯坦斯特德机场坠毁，4名机组人员遇难。
+
+2000年 国民银行和住宅银行宣布合并。
+
+2003年 韩国国会表决通过《关于证券的集体诉讼法》等34项法案。
+
+2012年 在尼日利亚遭绑架的4名韩国公民全部获释。韩国现代重工的4名员工同月17日在尼日利亚被武装分子绑架。
+
+2015年 韩中举行海域划界会议，商讨海域划界问题。双方时隔7年召开会议，并将首席代表级别升级为副部长级。
+
+2015年 韩国第一高楼、世界第五高楼——乐天世界大厦举行上梁仪式。乐天世界大厦共123层，高555米。
+
+2017年 韩国银行（央行）和企划财政部指定12家银行作为次年银行间外汇市场韩元对人民币直接交易做市商。
+
+2017年 韩国忠清北道堤川市一栋8层建筑发生火灾，造成29人遇难，26人受伤。
+
+2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+
+
+---
 ### 韩国襄阳至上海定期航线首航仪式举行
 
 *2026-12-21 21:07｜李政芸*
@@ -8,7 +60,7 @@
 
 江原道计划以此次通航为契机，积极吸引上海及华东地区的团体游客和自由行游客，并依托雪岳山、东海岸等特色旅游资源，开发更多冬季及四季过夜游产品，带动机场运营和当地经济复苏。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F30%2FPYH2025093004640006200_P4.jpg&q=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/30/PYH2025093004640006200_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -28,7 +80,7 @@ lizhengyun@yna.co.kr
 
 姜锡柱率领的统营市政府代表团一行7人近日应邀访问儋州，对当地经济、产业设施进行参观考察。姜锡柱表示，儋州市拥有丰富的历史与旅游资源，而且经济与产业向好发展，是一座富有魅力的城市。统营市与儋州市将基于此次合作在多领域开展交流。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221003400881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221003400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月19日，在儋州市洋浦经济开发区展示馆，统营市与儋州市签署友好城市协议。左二为统营市市长姜锡柱。 韩联社/统营市政府供图（图片严禁转载复制）
 
@@ -56,7 +108,7 @@ lizhengyun@yna.co.kr
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -78,7 +130,7 @@ lizhengyun@yna.co.kr
 
 宪院公报官千才玹当天下午召开记者会介绍法官会议及评议结果，并作上述表述。她说，待国会在明天（22日）之前提交举证计划书之后，宪院将对其和被申请人答辩意见进行综合检查，并将在28日举行的法官会议上进行讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122103350001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103350001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 据千才玹介绍，当天会议还对法官回避、中止大法院长停职效力等问题进行了讨论。她说，一旦被申请人申请法官回避，援用《民事诉讼法》相关规定，相关诉讼程序被叫停，当事人不能不接受相关决定。截至目前，韩国弹劾审判案件中未曾有法官回避申请获批的案例，但有过法官自行回避的案例。
 
@@ -98,7 +150,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -106,7 +158,7 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -132,7 +184,7 @@ lizhengyun@yna.co.kr
 
 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率下降3.9个百分点至29.3%，首次跌破30%。Realmeter分析称，在执政党推进弹劾大法院院长招致各大高校学生反弹的此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221002400881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
@@ -148,7 +200,7 @@ lizhengyun@yna.co.kr
 
 全国法官代表大会是全国各级别法官参与的协商机制。当天有103名法官参会，就曹喜大弹劾案的联合立场文件文案进行投票，70票赞成修正案，31票赞成原案，2票弃权，修正案最终获得通过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122116180006000_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122116180006000_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在京畿道高阳市司法研修院，全国法官代表大会举行临时会议。图为大会主席姜东远（中）宣读联合立场文件。 韩联社
 
@@ -158,7 +210,7 @@ lizhengyun@yna.co.kr
 
 在执政党共同民主党和四大进步派政党的主导下， 国会本月10日召开全体会议 ，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时不走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024240001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -176,7 +228,7 @@ lizhengyun@yna.co.kr
 
 代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力。鉴于被申请人将在审判期间内到退休年龄，有必要立刻中止对被申请人的停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -202,7 +254,7 @@ lizhengyun@yna.co.kr
 
 按产业看，采矿业和制造业从业人员占44.3%，为52.3万人，其后依次为批发零售业·住宿业·餐饮业（24.1万人），事业·个人·公共服务业（15.9万人）等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112015720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112015720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
@@ -256,7 +308,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。她们发表感言称，本轮世巡是我们得以进一步成长的宝贵篇章，这些经验会成为组合未来发展的基础。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001800881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221001800881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
 
@@ -288,7 +340,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -310,7 +362,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -320,7 +372,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -336,7 +388,7 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此次股东变更有望进一步深化双边合作体系。双方今年以港澳台等地为主围绕YG娱乐旗下艺人的演唱会及IP周边产品流通开展了合作。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001500881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221001500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：YG娱乐标志 YG娱乐供图（图片严禁转载复制）
 
@@ -362,7 +414,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 若议案获得通过，法官代表会议议长将亲自宣读决议文。此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。法官代表们此次是否会进一步‌提高表态力度‌，备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221000800881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在京畿道高阳市的司法研修院，各级法院法官代表召开临时会议。图为法官走入会场。 韩联社
 
@@ -390,7 +442,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
 
@@ -412,27 +464,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
-
-
----
-### 朝鲜九届三中全会进入第三天 各部门分组会议举行
-
-*2026-12-21 10:01｜朴慧润*
-
-韩联社首尔12月21日电 据朝中社21日报道，朝鲜劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。
-
-朝鲜国务委员会委员长金正恩于18日全会开幕首日主持会议，并于19日举行的第二天会议上发表“重要讲话”。但当天有关20日会议的报道未介绍金正恩讲话的具体内容，只介绍了各部门小组协议会的举行情况。据报道，劳动党中央政治局扩大会议将于21日在金正恩指导下举行，就决议草案进行最终审议。
-
-朝鲜自2019年起通常于12月底召开为期三至五天的党中央委员会全体会议，确定下一年度政策方向，并由金正恩在会议最后一天作总结。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100450004200_P4.jpg&q=75"></div>
-
-据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
@@ -806,6 +840,22 @@ lizhengyun@yna.co.kr
 
 
 ---
+### 朝鲜九届三中全会进入第三天 各部门分组会议举行
+
+*2026-12-21 10:01｜朴慧润*
+
+韩联社首尔12月21日电 据朝中社21日报道，朝鲜劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。
+
+朝鲜国务委员会委员长金正恩于18日全会开幕首日主持会议，并于19日举行的第二天会议上发表“重要讲话”。但当天有关20日会议的报道未介绍金正恩讲话的具体内容，只介绍了各部门小组协议会的举行情况。据报道，劳动党中央政治局扩大会议将于21日在金正恩指导下举行，就决议草案进行最终审议。
+
+朝鲜自2019年起通常于12月底召开为期三至五天的党中央委员会全体会议，确定下一年度政策方向，并由金正恩在会议最后一天作总结。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100450004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+
+---
 ### 金正恩出席朝鲜劳动党九届三中全会部署发展方针
 
 *2026-12-20 10:02｜刘羽安*
@@ -1102,7 +1152,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 另外，全国法官代表会议当天上午将在京畿道高阳市的司法研修院召开临时会议，以“就国会通过大法院长弹劾案表态”为议题进行讨论。执政党共同民主党曾将弹劾曹喜大列为党内统一立场之后，全国法官代表会议上月30日在定期会议上表示反对。预计此次临时会议也将通过措辞较为强硬的共同立场声明，对曹喜大弹劾案表示坚决反对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023620001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023620001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访</em></p>
 
 首尔中央地方法院法官集体反对弹劾最高院院长
 
@@ -1164,9 +1214,9 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 本月18日，高丽大学召开学生大会，谴责国会弹劾大法院院长，之后各大院校学生们纷纷采取集体行动。延世大学和中央大学分别将于22日和21日召开学生大会；梨花女大和汉阳大学也已达到召开学生大会的条件；西江大学、庆熙大学、成均馆大学、东国大学等高校正在征集签名，以达到召开要求。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F01%2F06%2FPCM20261001000006990_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔大学冠岳校区正门 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/01/06/PCM20261001000006990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔大学冠岳校区正门 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801950000401_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，高丽大学召开学生大会，谴责国会弹劾大法院长曹喜大。 韩联社
 
@@ -1266,7 +1316,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 大韩贸易投资振兴公社（KOTRA）18日发布一份报告，介绍对2015年至2025年中国自韩国进口结构变化的分析结果。据报告，近10年来，中国自韩国进口额从2015年的1703.5亿美元增至2025年的1833.9亿美元，增长7.7%，其中半导体进口额大增60.4%。这显示中国自韩进口重点正转向高新技术产业所需的核心材料和零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002700881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002700881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 ▲韩政府决定为首个对美投资项目追加汇款76亿美元
 
@@ -1384,27 +1434,9 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 韩国大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。韩亚航空于前一天结束最后一次执飞，沿用38年的航司名称正式退出历史舞台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
-
-
----
-### 韩国友利银行和SC第一银行遭黑客攻击致信息外泄
-
-*2026-12-17 16:43｜尹洪京*
-
-韩联社首尔12月17日电 据韩国金融界17日消息，在金融机构遭黑客攻击事件频发的情况下，友利银行和渣打韩国第一银行（SC第一银行）也遭黑客攻击，导致大量个人信息泄露。
-
-据消息，友利银行合作服务申请系统遭黑客入侵，导致共1.4175万条个人信息外泄，包括738条合作服务申请商个人信息及1.3437万条职员个人信息。外泄信息包括姓名、账户名、电话号码、电子邮件，不涉及身份证号码和金融信息。
-
-据悉，此次黑客攻击利用了人工智能（AI）技术‌，攻击源头IP地址分布全球15地，包括巴西、哥伦比亚、英国、科威特等。友利银行方面表示，受害者是合作服务申请商相关人士而非银行顾客，银行已关闭涉事系统，并正在对外部访问系统进行全面检查。
-
-SC第一银行当天也在官网发布公告称，该行网上银行附加服务13日遭遇异常查询，造成236名用户个人信息泄露，包括网银用户号码和网银账号。截至目前，尚未发现相关信息被用于外部金融交易的情况。SC第一银行方面表示，公司14日得知相关情况后，随即暂停相关服务并屏蔽疑似攻击源头的IP地址。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F31%2FPCM20261217000031990_P4.jpg&q=75"></div>
-
-资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
 
 
 ---

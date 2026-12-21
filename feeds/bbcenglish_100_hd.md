@@ -1,8 +1,8 @@
-### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+### Watch: Moment Philip Young is sentenced for 'campaign of rape'
 
-*2026-12-21 13:03*
+*2026-12-21 15:38*
 
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+Philip Young, drugged and raped his wife, Joanne Young, and advertised her for sex online with strangers over a 13 year period.
 
 
 ---
@@ -14,19 +14,19 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 
 
 ---
-### OpenAI shuts down AI model after it created virtual world for 'wedding'
+### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 10:22*
+*2026-12-21 13:03*
 
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
-### Watch: A look back at Frankie Valli's life and biggest hits
+### OpenAI shuts down AI model after it created virtual world for 'wedding'
 
-*2026-12-21 05:41*
+*2026-12-21 14:53*
 
-The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 
 
 ---
@@ -54,6 +54,14 @@ Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and n
 
 
 ---
+### Alzheimer's jab trial shows early signs of promise - but experts are cautious
+
+*2026-12-21 14:44*
+
+The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
+
+
+---
 ### Aliens and Terminator actor Lance Henriksen dies at 86
 
 *2026-12-21 13:01*
@@ -62,19 +70,11 @@ The US actor also starred in Steven Spielberg's Close Encounters of the Third Ki
 
 
 ---
-### China threatens measures against US laws to restrict AI chip exports
+### China vows measures against US laws to restrict AI chip exports
 
-*2026-12-21 14:30*
+*2026-12-21 15:54*
 
 It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
-
-
----
-### Government says councils confident they can offer rough sleepers route off street by Christmas
-
-*2026-12-21 13:49*
-
-The data does not show how many people accepted offers or what they were offered.
 
 
 ---
@@ -94,6 +94,30 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
+### How to spot the peak of the Ursid meteor shower this week
+
+*2026-12-21 15:00*
+
+The peak of the last meteor shower of the year is set to light up the night sky this week.
+
+
+---
+### Watch: A look back at Frankie Valli's life and biggest hits
+
+*2026-12-21 05:41*
+
+The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+
+
+---
+### Are you using your dehumidifier wrong? Three expert tips to get the most out of them
+
+*2026-12-21 11:45*
+
+More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+
+
+---
 ### Watch: Tomasz Schafernaker says farewell to BBC Weather
 
 *2026-12-20 23:52*
@@ -107,14 +131,6 @@ Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, af
 *2026-12-21 02:48*
 
 It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.
-
-
----
-### Are you using your dehumidifier wrong? Three expert tips to get the most out of them
-
-*2026-12-21 11:45*
-
-More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
 
 
 ---
@@ -158,19 +174,19 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 
 ---
-### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
+### 'A whole city is in mourning': Tributes paid to three killed after house fire
 
-*2026-12-21 06:31*
+*2026-12-21 15:20*
 
-The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
+Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.
 
 
 ---
-### 'The young are dying': Drones carrying heroin plague skies of India's Punjab
+### Government says councils confident they can offer rough sleepers route off street by Christmas
 
-*2026-12-21 06:24*
+*2026-12-21 13:49*
 
-Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.
+The data does not show how many people accepted offers or what they were offered.
 
 
 ---
@@ -182,6 +198,22 @@ Silver Englefield, five, was found on Tuesday after extensive searches at the we
 
 
 ---
+### Lawsuit challenges Trump renaming of Lake Ontario to Lake America
+
+*2026-12-21 15:23*
+
+The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.
+
+
+---
+### Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet
+
+*2026-12-21 06:31*
+
+The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
+
+
+---
 ### Gold coins tucked away at home sell for nearly £70,000 at auction
 
 *2026-12-21 12:21*
@@ -190,27 +222,11 @@ The gold proof £5 coin from the collection found in mid Wales sold for £2,700 
 
 
 ---
-### UK warns Saudi Arabia that diplomats must obey law after report two fled country
-
-*2026-12-21 09:28*
-
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
-
-
----
 ### Shoplifter with homemade 'flamethrower' jailed for eight years
 
 *2026-12-21 09:03*
 
 James Bexon used an aerosol and lighter to attack staff in two shops when they challenged him.
-
-
----
-### One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027
-
-*2026-12-21 12:15*
-
-The "big three" of Japanese comics and animation lead announcements at the fan convention.
 
 
 ---
@@ -246,19 +262,19 @@ Gus Atkinson says England's win in the first Test against South Africa is "huge"
 
 
 ---
-### New Zealand pull off last-gasp win over Australia
-
-*2026-12-21 09:41*
-
-A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
-
-
----
 ### Tottenham agree to sell Richarlison to Trabzonspor
 
 *2026-12-21 10:44*
 
 Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.
+
+
+---
+### Stokes named Kolkata Knight Riders captain
+
+*2026-12-21 15:34*
+
+Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
 
 
 ---

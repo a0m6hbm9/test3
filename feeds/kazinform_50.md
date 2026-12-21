@@ -10,7 +10,7 @@
 
 （哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫21日晚乘专机，飞抵圣彼得堡。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/7eb91f1a-bd54-40e2-ac78-7b2516eda5d5.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Президент Касым-Жомарт Токаев прибыл в Санкт-Петербург</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/7eb91f1a-bd54-40e2-ac78-7b2516eda5d5.avif"></div><p align="center"><em>Image 8: Президент Касым-Жомарт Токаев прибыл в Санкт-Петербург</em></p>
 
 Фото: Акорда
 
@@ -18,15 +18,15 @@
 
 据此前报道 ，托卡耶夫总统将于12月21日至22日期间对圣彼得堡进行工作访问。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/a6086419-fdae-4720-8b23-1db3ad86bdab.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Тоқаев</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/a6086419-fdae-4720-8b23-1db3ad86bdab.webp"></div><p align="center"><em>Image 9: Тоқаев</em></p>
 
 Фото: Ақорда
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/7d69c4be-30fc-4355-adc6-80e16963d95c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: Тоқаев</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/7d69c4be-30fc-4355-adc6-80e16963d95c.webp"></div><p align="center"><em>Image 10: Тоқаев</em></p>
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 11: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 11: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -54,7 +54,7 @@
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -74,7 +74,7 @@
 
 > “配送时间将缩短，订单配送将更加稳定且具有可预见性，商品退货也将更加便捷。同时，对跨境货运中介的依赖程度将有所降低。这对国家而言同样有利，因为财政预算将获得额外税收收入，并创造新的就业岗位。”卡希科夫说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-30/f3efb256-d6ed-4663-9e19-3d2828b0976b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Pinduoduo, сауда</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-11-30/f3efb256-d6ed-4663-9e19-3d2828b0976b.webp"></div><p align="center"><em>Image 1: Pinduoduo, сауда</em></p>
 
 Коллаж: Kazinform/ Nano Bananа
 
@@ -108,7 +108,7 @@
 
 目前，根据欧亚经济联盟相关规定，个人自用商品单个包裹价值不超过200欧元、重量不超过31公斤的，可免缴关税。超过规定限额的，需按超出金额的15%缴纳关税。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-19/026eaa94-45c1-4ab7-a980-02f8871bab84.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Pinduoduo и Claude после налоговой проверки уплатили в бюджет Казахстана 8 млрд теңге</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-10-19/026eaa94-45c1-4ab7-a980-02f8871bab84.webp"></div><p align="center"><em>Image 2: Pinduoduo и Claude после налоговой проверки уплатили в бюджет Казахстана 8 млрд теңге</em></p>
 
 Фото: Kazinform/ИИ
 
@@ -148,7 +148,7 @@
 
 此次获批的重点科研方向涵盖原子能与核技术、农业产业综合体、工业、医疗卫生与制药、道路建设、航天技术及劳动安全等领域。相关科研项目和计划的资金支持将覆盖2027—2029年，以保障完整科研周期的实施。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1c583b71-bf2b-4bf7-9557-6d937752fcc8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 66 приоритетных научных исследований утвердили в Казахстане на ближайшие три года</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/1c583b71-bf2b-4bf7-9557-6d937752fcc8.webp"></div><p align="center"><em>Image 1: 66 приоритетных научных исследований утвердили в Казахстане на ближайшие три года</em></p>
 
 Фото: Правительство РК
 
@@ -156,7 +156,7 @@
 
 科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）介绍了进一步推动国内科学事业发展的相关建议，重点包括加强科研与实体经济的联系、提高科研资金使用效率，以及明确现有科研管理机构之间的职责分工。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f2a95f4e-528f-48cb-a46c-aec47d5ba7fe.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/f2a95f4e-528f-48cb-a46c-aec47d5ba7fe.webp"></div><p align="center"><em>Image 2: а</em></p>
 
 Фото: Үкімет
 
@@ -164,37 +164,37 @@
 
 道路建设领域，会议批准了高模量沥青混凝土研发及水泥混凝土道路施工技术改进项目。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1fc91f0f-a469-43d4-8b8c-edfd3397745f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/1fc91f0f-a469-43d4-8b8c-edfd3397745f.webp"></div><p align="center"><em>Image 3: а</em></p>
 
 政府副总理兼交通部部长阿赛勒·扎纳索娃（Әсел Жанасова）介绍称，计划针对不同气候区域研发至少三种沥青混凝土配方，以提高路面质量和耐久性，将道路维修间隔延长至少15%，并降低道路养护成本。
 
 航天技术领域，政府副总理兼人工智能和数字发展部部长扎苏兰·马迪耶夫（Жаслан Мәдиев）介绍了哈萨克斯坦首个近月空间望远镜项目。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/8ed1add2-31c1-4764-bfa1-12b54a766094.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/8ed1add2-31c1-4764-bfa1-12b54a766094.webp"></div><p align="center"><em>Image 4: а</em></p>
 
 2027—2029年，计划开展该望远镜工程模型的研发和测试工作，用于空间探测及潜在危险小行星的识别。项目实施将进一步提升哈萨克斯坦在空间科学研究及太空威胁监测方面的能力。
 
 工业领域，政府副总理兼工业和建设部部长叶尔玛甘别特·布列克帕耶夫（Ермағанбет Бөлекпаев）介绍了研制6种农业机械试验样机、完善国内认证检测体系，以及开发复杂矿物原料和工业固体废弃物加工技术、提取关键金属等方面的科研计划。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4cd2ac57-2809-4997-aa7f-b53c7b3f349d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Ермағанбет Бөлекпаев</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/4cd2ac57-2809-4997-aa7f-b53c7b3f349d.webp"></div><p align="center"><em>Image 5: Ермағанбет Бөлекпаев</em></p>
 
 原子能与核技术领域，哈萨克斯坦原子能署署长阿勒玛斯阿达姆·萨特卡利耶夫（Алмасадам Сәтқалиев）提出了10项科学技术任务，旨在扩大辐射技术和核物理技术在工业、医疗、农业及生态环保领域的实际应用范围。
 
 相关任务包括研发水净化、医疗产品灭菌、废弃物无害化处理及农产品加工技术，其中包括减少粮食储存过程中的损耗。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e2b577de-3634-4e38-ac17-963da3c09308.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/e2b577de-3634-4e38-ac17-963da3c09308.webp"></div><p align="center"><em>Image 6: а</em></p>
 
 农业领域，农业部部长阿依达尔别克·萨帕若夫（Айдарбек Сапаров）提出了涵盖作物育种、农产品深加工、植物检疫安全及农业数字化等方面的科研任务。
 
 其中，计划利用生物技术和人工智能培育26个新的粮食作物品种及杂交种，并探索建立集科研、教育和生产于一体的农业科技创新中心。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/0f146e62-7763-4376-b685-a0686b068987.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/0f146e62-7763-4376-b685-a0686b068987.webp"></div><p align="center"><em>Image 7: а</em></p>
 
 医疗卫生领域，卫生部部长阿赫马拉尔·阿勒纳扎尔沃娃（Ақмарал Әлназарова）介绍了人工智能技术在疾病诊断和治疗方面的应用前景。
 
 相关科研计划包括建立心血管疾病临床决策智能辅助平台，开展人工智能技术在四种癌症检测中的应用测试，以及为建立国家肿瘤组织生物样本库奠定科学技术基础。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/8bfc061a-cb9c-4690-ae2c-ee524c6c74db.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Ақмарал Әлназарова</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/8bfc061a-cb9c-4690-ae2c-ee524c6c74db.webp"></div><p align="center"><em>Image 8: Ақмарал Әлназарова</em></p>
 
 劳动安全领域，劳动和社会保障部部长阿斯哈尔别克·叶尔塔耶夫（Асқарбек Ертаев）介绍了残疾人工作岗位评估及适应性改造方法、劳动条件数字化监测工具，以及不利气候条件下安全作业与休息制度的研发计划。
 
@@ -202,7 +202,7 @@
 
 与会人员重点讨论了跨学科研究发展、人工智能在科研活动中的应用，以及扩大企业参与科研项目融资等问题。会议还指出，有必要调整科研项目竞争性遴选程序的时间安排，确保科研资金自年初起及时到位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f0276a55-e12a-47fc-8a42-c11e8fd28e5b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: а</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/f0276a55-e12a-47fc-8a42-c11e8fd28e5b.webp"></div><p align="center"><em>Image 9: а</em></p>
 
 别克帖诺夫强调，完善科研管理体系首先应着眼于为科研人员创造良好的工作条件，提高科研工作成效。为此，有必要明确现有机构的职责权限，避免职能重叠和不必要的行政障碍，提高科研资金使用透明度，并强化对最终成果的责任落实。
 
@@ -234,7 +234,7 @@
 
 两国外长高度评价两国间高水平的政治互信，以及在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与中国国家主席习近平建设性对话引领下保持的强劲合作势头，并重点讨论了落实两国元首达成的重要共识。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-20/243f09df-ac33-47c9-a8f4-41623bb37061.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Kazakhstan seeks to attract China’s leading battery and metals producers</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-20/243f09df-ac33-47c9-a8f4-41623bb37061.webp"></div><p align="center"><em>Image 1: Kazakhstan seeks to attract China’s leading battery and metals producers</em></p>
 
 Photo credit: The Kazakh Ministry of Foreign Affairs
 
@@ -252,7 +252,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 * 庆祝2027年哈中建交35周年系列活动计划。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-20/2d710335-2039-4013-ab10-07e5629f7ddf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Kazakhstan to open Consulate General in China’s Chengdu</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-20/2d710335-2039-4013-ab10-07e5629f7ddf.webp"></div><p align="center"><em>Image 2: Kazakhstan to open Consulate General in China’s Chengdu</em></p>
 
 值得一提的是，哈萨克斯坦正不断拓展与中国经济大省江苏省的经贸联系。作为中国第二大经济省份，江苏2025年地区生产总值达1.93万亿美元。去年6月，“中亚—江苏”中心在阿斯塔纳正式揭牌。数据显示，2025年哈萨克斯坦与江苏的双边贸易额达29.5亿美元，今年前9个月已达29.1亿美元，哈萨克斯坦占江苏与中亚国家贸易总额的近60%。
 
@@ -298,7 +298,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 （哈萨克国际通讯社讯）据哈萨克斯坦外交部消息，正在中国进行工作访问的哈萨克斯坦外交部长穆合塔尔·特列吾别尔德日前与中国龙头企业宁德时代（CATL）和紫金矿业集团（Zijin Mining Group）高层举行会谈，探讨在哈萨克斯坦落实联合投资项目的前景。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/15a2c678-7b8f-45e5-ac6e-03dd0b6cc1e5.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қозоғистон хитойлик инвесторлар билан аккумлятор ишлаб чиқаришда ҳамкорликни кўриб чиқди</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/15a2c678-7b8f-45e5-ac6e-03dd0b6cc1e5.avif"></div><p align="center"><em>Image 6: Қозоғистон хитойлик инвесторлар билан аккумлятор ишлаб чиқаришда ҳамкорликни кўриб чиқди</em></p>
 
 Фото: ҚР ТИВ
 
@@ -330,7 +330,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 卡拉干达州两家生产企业相继投产，分别为一家可创造500个就业岗位的管材制造厂，以及一家年产能达1万辆货运及特种车辆的汽车制造厂。后者将创造多达1000个就业岗位。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4593e1ea-1aa9-4f72-a2e5-49e2d98fff9f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: бөтелке-сусын зауыты</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/4593e1ea-1aa9-4f72-a2e5-49e2d98fff9f.webp"></div><p align="center"><em>Image 1: бөтелке-сусын зауыты</em></p>
 
 Фото: Үкімет
 
@@ -340,7 +340,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 交通和水利基础设施领域，阿克套市一座占地5.6公顷的新汽车客运站正式启用。该客运站配备26辆运营客车，将曼格斯套州首府与州内各区及扎瑙津市相连接。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e8b55af0-b72b-4858-9cf2-c87083a2350f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: жұмысшы</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/e8b55af0-b72b-4858-9cf2-c87083a2350f.webp"></div><p align="center"><em>Image 2: жұмысшы</em></p>
 
 克孜勒奥尔达州“卡扎勒—霍扎巴克—博兹科勒—考凯”公路32公里处的一座新桥正式通车。该项目投资额为3.827亿坚戈，设计日通行能力超过500辆汽车，将为7000多名居民提供更加安全、便捷的出行条件。
 
@@ -348,7 +348,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 医疗卫生领域，突厥斯坦市一家拥有80张床位的妇产医院正式启用。该项目投资额为83亿坚戈，创造了100个就业岗位。医院设有重症监护科室，并配备应对复杂分娩情况的现代化医疗设备，每年可为多达3000名母婴提供医疗服务。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/4f251fe5-19c6-4f70-9391-30ff8179a269.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: құбыр</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/4f251fe5-19c6-4f70-9391-30ff8179a269.webp"></div><p align="center"><em>Image 3: құбыр</em></p>
 
 曼格斯套州在阿克套市、扎瑙津市和贝纽村分别启用了面向有特殊教育需求儿童的康复中心，三家中心共可接纳275名儿童。
 
@@ -356,7 +356,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 教育和体育领域，阿克托别州一所可容纳100名儿童的新建幼儿园正式启用，园内配备体育馆、医务室及盐疗室等设施。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/e6d45961-60a2-42c8-b466-1c99166dee7a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: вокзал</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/e6d45961-60a2-42c8-b466-1c99166dee7a.webp"></div><p align="center"><em>Image 4: вокзал</em></p>
 
 卡拉干达州努拉村儿童艺术学校新建的两层教学楼正式投入使用，设有可容纳24人的舞蹈教室及多个艺术创作教室。阿克托别州也启用了一所可容纳150名学生的艺术学校，为儿童提供音乐、声乐、舞蹈及美术等专业课程。
 
@@ -440,6 +440,74 @@ Photo credit: Unsplash.com
 
 
 ---
+### 斋桑机场获得IATA三字代码 预计开通国际航班
+
+*2026-12-21 20:55*
+
+中文
+
+* 分析
+
+20:55, 21 12月 2026
+
+（哈萨克国际通讯社讯）据交通部消息，斋桑县新机场正式获得国际航空运输协会（IATA）机场代码。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/0144356d-7b17-44dd-bf5a-2ddcf5f5c110.avif"></div><p align="center"><em>Image 6: Новому аэропорту Зайсана присвоили международный код IATA — ZAA</em></p>
+
+Фото: КГА
+
+根据国际航空运输协会12月18日的决定，斋桑县“萨特巴耶夫”机场三字代码确定为：ZAA。
+
+交通部称，这一独特代码使得新建的斋桑机场能够接入全球国际航空旅行信息系统——包括机票预订与出票系统、航班时刻表以及其他国际民航系统。
+
+据悉，旧斋桑机场的 SZI 代码即将停用，因为该设施已不再用于民航用途。
+
+值得一提的是，斋桑机场12月4日顺利通过认证检查，这标志着其在投入运营的筹备工作中迈出了重要一步。哈萨克斯坦航空管理局已向该机场颁发了机场适航证书。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
+### 哈萨克斯坦外长出席 “中亚—中国” 机制外长第七次会晤
+
+*2026-12-21 20:18*
+
+20:18, 21 12月 2026
+
+（哈萨克国际通讯社讯）据外交部消息，哈萨克斯坦外交部部长穆合塔尔·特列吾别尔德20日在中国泉州出席 “中亚—中国” 机制外长第七次会晤。
+
+会晤期间，各国外长审议了多边合作的现状与发展规划，并就地区和国际议程上的热点问题交换意见。
+
+穆合塔尔·特列吾别尔德在发言中指出，中亚各国与中国之间的协作持续巩固，强调该机制在保障地区可持续发展、经济互联互通与稳定方面发挥重要作用。
+
+哈方确认，有意进一步深化经贸合作，发展投资和产业协作、数字化以及人工智能技术应用。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/4af64d2c-54f5-44c6-bc53-9a021c84f40d.webp"></div><p align="center"><em>Image 1: Сыртқы істер министрлігі</em></p>
+
+Фото: Сыртқы істер министрлігі
+
+各方强调，加强地区交通互联互通、发展跨里海国际运输通道（中间走廊）、提升跨境运输效率具有重要意义。
+
+合作前景方向包括共同应对跨境威胁、拓展人文交流。
+
+各方重点关注 2025 年6 月在阿斯塔纳举行的第二届 “中亚—中国” 峰会所达成共识的务实落实，以及筹备将于 2027 年在中国举办的第三届该机制峰会。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/17d9b0e3-5c50-4c27-825c-e08fb6d001c8.webp"></div><p align="center"><em>Image 2: Сыртқы істер министрлігі</em></p>
+
+在此背景下，各方指出，应尽快通过由哈方倡议提出的《“中亚—中国”机制长期发展战略》和《议事规则》，夯实地区合作的制度基础。此外，哈方提出多项建议，旨在提升该机制各领域工作机制和执行机构的运行效能。
+
+中国外交部长王毅介绍了中国 2026 年担任“中亚—中国” 机制轮值主席国的工作进展，阐述了中方对第三届峰会优先方向和预期成果的设想。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/b81cef26-5497-43ff-81a7-88b1b231afd0.webp"></div><p align="center"><em>Image 3: Сыртқы істер министрлігі</em></p>
+
+会晤各方确认，将致力于增进互信、开展建设性对话，推进符合地区各国长远利益的联合倡议。
+
+会晤结束后，通过了外长联合声明，并签署了多项与“中亚—中国”机制秘书处工作相关的决议。
+
+
+---
 ### 12月18日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
 
 *2026-12-21 19:50*
@@ -452,7 +520,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）哈萨克斯坦证券交易所（KASE）公布了12月18日外币兑坚戈的最新平均汇率与现货市场交易统计结果。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/b4dd1010-faf5-48e2-9de1-a2f803854772.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: теңге, доллар</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-11/b4dd1010-faf5-48e2-9de1-a2f803854772.avif"></div><p align="center"><em>Image 7: теңге, доллар</em></p>
 
 Фото: Kazinform/ЖИ
 
@@ -470,7 +538,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -486,7 +554,7 @@ Photo credit: Unsplash.com
 
 （ 哈萨克国际通讯社讯 ）据总统府新闻局消息，国家元首哈斯穆-卓玛尔特·托卡耶夫签署了有关欧亚经济联盟内的证券交易的法案。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-01/7f431d03-20eb-4958-8a73-cd254585f795.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Мемлекет басшысы бірқатар заңға қол қойды</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-07-01/7f431d03-20eb-4958-8a73-cd254585f795.webp"></div><p align="center"><em>Image 6: Мемлекет басшысы бірқатар заңға қол қойды</em></p>
 
 Фото: Ақорда
 
@@ -496,7 +564,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -512,7 +580,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）由国际电子竞技联合会主办的2026年电子竞技世锦赛（IESF World Esports Championship）12月20日 在印度尼西亚落幕。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d66b540e-702b-4b6b-b1dd-1d878e1b5ab8.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 哈萨克斯坦队夺得电子竞技世锦赛银牌</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/d66b540e-702b-4b6b-b1dd-1d878e1b5ab8.avif"></div><p align="center"><em>Image 6: 哈萨克斯坦队夺得电子竞技世锦赛银牌</em></p>
 
 Фото: olympic.kz
 
@@ -524,7 +592,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -540,7 +608,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）据俄罗斯卫星通讯社报道，美国总统特朗普表示，美中期选举结果被伪造。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/f1ec5955-7ed3-4aef-ad77-04fd0b539d79.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Трамп заявил о фальсификации результатов промежуточных выборов в США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Ff1ec5955-7ed3-4aef-ad77-04fd0b539d79.avif&q=75"></div><p align="center"><em>Image 7: Трамп заявил о фальсификации результатов промежуточных выборов в США</em></p>
 
 Фото: nbcnews.
 
@@ -552,7 +620,7 @@ Photo credit: Unsplash.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -564,7 +632,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）杰特苏州正在持续推进交通基础设施建设和道路质量提升。值得一提的是，该州所有国家级公路均已达到相关标准。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/43b6931e-3a8f-469d-883b-304c3536a5d0.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F43b6931e-3a8f-469d-883b-304c3536a5d0.avif&q=75"></div><p align="center"><em>Image 1: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 Фото: Жетісу облысының әкімдігі
 
@@ -572,13 +640,13 @@ Photo credit: Unsplash.com
 
 据他介绍，今年已修复了阿拉木图至塔勒德库尔干公路109公里路段。剩余50公里路段的修复工作计划于2027年完成。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/277da264-3812-4800-aeff-75e79795a151.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F277da264-3812-4800-aeff-75e79795a151.webp&q=75"></div><p align="center"><em>Image 2: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 此外，塔勒德库尔干市绕城公路一段28公里长的路段以及塔勒德库尔干至乌什托别之间一段40公里长的路段也已完成维修。
 
 > - 今年，共修缮了377公里地方级公路。因此，区域级公路良好或合格率已达96%。-州长说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/6d2510cc-0700-47c4-b844-8b9f949caf52.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F6d2510cc-0700-47c4-b844-8b9f949caf52.webp&q=75"></div><p align="center"><em>Image 3: Жетісу облысында автожолдардың 96%-ы жақсы жағдайда — Әкім есебі</em></p>
 
 
 ---
@@ -594,7 +662,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）过去四年，杰特苏州地区生产总值（GRP）翻了一番，达到2.8万亿坚戈。自该地区成立以来，平均经济增长率一直保持在10%。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/08b6fc40-5c51-4535-aabf-763fc4350600.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: жұмысшы</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F08b6fc40-5c51-4535-aabf-763fc4350600.avif&q=75"></div><p align="center"><em>Image 8: жұмысшы</em></p>
 
 Фото: Жетісу облысы әкімінің баспасөз қызметі
 
@@ -604,13 +672,13 @@ Photo credit: Unsplash.com
 
 > - 在衡量民众福祉的关键指标方面，也出现了积极变化。与2023年相比，平均月薪升至35.4万坚戈（增幅为36%），人均收入增至18万坚戈（增幅为38%）。失业率降至4.6%，青年失业率则降至2.7%。-他说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/d5171a05-5296-4849-bb6b-f9cc830e2a5b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Бейбіт Исабаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2Fd5171a05-5296-4849-bb6b-f9cc830e2a5b.webp&q=75"></div><p align="center"><em>Image 9: Бейбіт Исабаев</em></p>
 
 Фото: Жетісу облысының әкімдігі
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 10: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -626,7 +694,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）哈萨克斯坦延长了禁止从本国境内出口部分木材及木制品的期限。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/93d9479d-4ad9-4672-971b-b55ad774dbab.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 哈萨克斯坦延长部分木材及木制品出口禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F93d9479d-4ad9-4672-971b-b55ad774dbab.avif&q=75"></div><p align="center"><em>Image 7: 哈萨克斯坦延长部分木材及木制品出口禁令</em></p>
 
 Фото: Kazinform
 
@@ -637,6 +705,36 @@ Photo credit: Unsplash.com
 达娜 努尔巴克提 编译
 
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+
+
+---
+### 人权高专：必须加强人工智能监管 确保人权和人类控制
+
+*2026-12-21 15:23*
+
+15:23, 21 12月 2026
+
+（哈萨克国际通讯社讯）联合国人权事务高级专员蒂尔克周三在日内瓦举行的人权论坛关于“具有自主行为能力的人工智能”会议上表示，不受监管的人工智能可能加剧不平等和不公正，并带来网络安全、隐私和武器应用等方面的风险。人工智能的发展必须以人权原则为基础。
+
+蒂尔克指出，目前人工智能几乎完全掌握在少数国家和少数人手中，缺乏有效制衡，而劳动者、数据中心周边社区居民以及无法获得新疗法和创新成果的人群却承担着相关风险。
+
+他强调，人工智能的开发、部署和治理必须纳入公众参与机制和人权原则，确保所有受到影响的人都有发言权，并解决由此产生的不平等问题。
+
+蒂尔克表示，具有自主行为能力的人工智能能够在人类有限监督下自主追求目标，可能在无人察觉的情况下实施有害行为，甚至掩盖行踪。
+
+这类系统可能被用于大规模监控、数据窃取和信息操纵，也可能使网络攻击更具破坏性。他指出，近期瑞士企业和关键基础设施运营商遭到人工智能代理攻击，英国也曾因人工智能攻击导致在线社会保障服务中断。
+
+蒂尔克强调，网络安全是人权问题，将自主人工智能应用于武器和战争更会带来严重风险。
+
+蒂尔克呼吁加强公众参与和透明度，将人权尽职调查作为人工智能产品发布前的质量控制标准，并明确禁止或严格限制某些应用，包括军事用途、自主监控、执法、移民管理以及涉及基本服务获取的决策。
+
+他指出，人工智能通过互联网跨越国界运行，治理不能局限于单个国家。同时，必须明确人工智能造成损害时由谁承担法律责任。
+
+联合国人权高专办正与合作伙伴合作，为各国司法系统提供工具，帮助其依据国际人权法落实人工智能治理。
+
+蒂尔克强调，人工智能治理必须遵循以下原则：自主权受到人权和人类控制的限制；责任在法律上归属于可识别的个人和机构；决策不由企业或少数强权国家主导；治理从自愿承诺转向可强制执行的义务、独立审查和有效补救；人工智能具有可持续性和非歧视性，其惠益得到广泛共享。
+
+他表示，社会赋予技术的权力越大，人们就必须拥有越大的权力，追究技术设计者和部署者的责任。
 
 
 ---
@@ -652,7 +750,7 @@ Photo credit: Unsplash.com
 
 （哈萨克国际通讯社讯）据哈通社报道，哈萨克斯坦水资源和灌溉部下属国有企业“Kazvodkhoz”（哈萨克斯坦水资源管理公司）各分支机构正在全国各地持续开展灌溉渠道清淤疏浚工作。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/1f3b2544-db87-499f-b744-1d44762eb835.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Above 2,600 km of irrigation canals cleaned in Kazakhstan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F1f3b2544-db87-499f-b744-1d44762eb835.avif&q=75"></div><p align="center"><em>Image 6: Above 2,600 km of irrigation canals cleaned in Kazakhstan</em></p>
 
 Photo credit: Water Resources Ministry
 
@@ -667,6 +765,78 @@ Photo credit: Water Resources Ministry
 达娜 努尔巴克提 编译
 
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 国家元首将于12月21日至22日访问圣彼得堡
+
+*2026-12-21 14:01*
+
+中文
+
+* 分析
+
+14:01, 21 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于12月21日至22日访问俄罗斯圣彼得堡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-12%2Fc5028652-a734-4380-ba79-d7698b7c28e2.webp&q=75"></div><p align="center"><em>Image 7: Акорда</em></p>
+
+Фото: Агибай Аяпбергенов/ Kazinform
+
+哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫在其官方Telegram频道发文称：
+
+> “国家元首将出席独立国家联合体（独联体）成员国元首非正式会晤以及欧亚经济联盟最高理事会会议。”
+
+据悉，俄罗斯总统弗拉基米尔·普京将于12月21日在圣彼得堡主持召开独联体成员国元首年末惯例性非正式会晤。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+
+
+---
+### 安理会一致通过决议 延长驻叙利亚维和部队授权
+
+*2026-12-18 17:22*
+
+17:22, 18 12月 2026
+
+（哈萨克国际通讯社讯）据联合国新闻处消息，联合国秘书长古特雷斯12月17日强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。
+
+以色列国防军承认其炮火击中了该联合国阵地，称这是一起意外事件，并表示将展开调查。事件的具体情况仍有待全面查明。
+
+古特雷斯向遇难维和人员的家属、亲友和同事，以及尼泊尔人民和政府表示深切哀悼，并祝愿伤员早日完全康复。
+
+联合国安理会周四举行会议，审议中东局势，并一致通过由美国和俄罗斯共同提交的决议，将联合国脱离接触观察员部队的授权延长六个月。
+
+安理会五个常任理事国美国、俄罗斯、中国、英国和法国均投票赞成。各国代表在会后发言中对四名尼泊尔维和人员遇难表示哀悼，并强调必须保障联合国人员的安全。
+
+美国和俄罗斯作为决议共同提案国，表示联合国部队在戈兰维护和平与稳定方面发挥重要作用。俄罗斯谴责袭击事件，要求查明事件原因，并追究责任，同时强调必须执行1974年《部队脱离接触协定》，停止在叙利亚境内持续开展军事行动。
+
+中国对袭击事件表示严重关切和强烈谴责，强调任何攻击联合国维和人员的行为都绝不能接受。中方敦促以色列会同联合国部队对事件展开严肃、全面、公开的调查，并采取一切必要措施保护维和人员安全。中国同时呼吁以色列尊重叙利亚主权、独立、统一和领土完整，停止在叙利亚境内的一切军事行动，并尽快撤出叙利亚领土。
+
+英国谴责针对维和人员的袭击，欢迎以色列承诺调查事件并追究责任。法国要求以色列政府和联合国彻查事件，并采取切实措施防止类似悲剧再次发生。两国均强调必须遵守1974年协定，保障联合国部队安全履职。
+
+叙利亚代表在安理会发言时向尼泊尔人民和政府表示哀悼，并表示愿意提供一切必要支持和援助。
+
+叙利亚指出，过去两年来，以色列在叙利亚南部的军事行动和对叙利亚领土的侵犯持续发生，联合国部队记录了数百起违反1974年协定的行为。叙利亚强调，袭击事件不仅涉及叙利亚主权，也冲击了维和人员安全、联合国公信力以及维护国际和平与安全的国际体系。叙利亚呼吁以色列新政府遵守安理会重申的1974年协定。
+
+以色列代表对事件表示深切遗憾，承认以军行动中发射的炮弹意外击中了联合国部队设施。以色列表示，事发后已与联合国官员协调，提供紧急医疗救助和撤离服务，并将调查事件各方面情况，与联合国和尼泊尔政府分享调查进展，采取必要措施防止类似事件再次发生。
+
+以色列同时表示，将继续致力于维护联合国脱离接触观察员部队人员的安全。
+
+尼泊尔代表强烈谴责袭击事件，要求对事件展开全面、独立、公正和透明的调查，查明事实，保留相关证据，并与尼泊尔及时分享调查结果。
+
+尼泊尔表示，政府将派遣由外交部长率领的高级别代表团前往事发地区，与联合国脱离接触观察员部队领导层及有关方面接触，了解事件情况，并评估保障尼泊尔维和人员安全所需的措施。
+
+尼泊尔强调，袭击联合国维和人员绝不能有罪不罚，必须追究肇事者责任。尼泊尔还呼吁落实安理会相关决议，加强调查、证据保存和问责机制，采取切实措施防止类似事件再次发生。
+
+尼泊尔指出，该国70多年来持续参与联合国维和行动，累计派遣超过18.3万名维和人员，已有91名尼泊尔维和人员在执行维和任务期间遇难，95人受伤。尽管付出了巨大牺牲，尼泊尔对联合国维和事业的承诺不会改变。
+
+古特雷斯重申，以色列国防军在分离区内的存在和活动违反1974年《部队脱离接触协定》。他呼吁以色列履行国际法规定的义务，确保联合国人员的安全与安保，以及联合国财产和资产不受侵犯。
+
+古特雷斯强调，任何人都不应因服务和平事业而丧生。他向所有在联合国脱离接触观察员部队服役的人员表示感谢，并重申对该特派团履行任务的全力支持。
 
 
 ---
@@ -696,7 +866,7 @@ Photo credit: Water Resources Ministry
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -712,7 +882,7 @@ Photo credit: Water Resources Ministry
 
 （哈萨克国际通讯社讯）近日，吉尔吉斯斯坦首都比什凯克一名小学生从雪中拾起哈萨克斯坦国旗的视频在社交媒体上广泛传播，引发两国民众的关注和赞扬。哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫向这名女孩表示感谢，并邀请她与父母一同在新年假期期间访问阿斯塔纳。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/fdde9616-8817-46b4-b828-4843046bbc5b.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Тоқаев Қазақстан туын қастерлеген қырғыз қызына алғыс білдірді</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/fdde9616-8817-46b4-b828-4843046bbc5b.avif"></div><p align="center"><em>Image 6: Тоқаев Қазақстан туын қастерлеген қырғыз қызына алғыс білдірді</em></p>
 
 Фото: Qaz365.kz
 
@@ -767,6 +937,40 @@ Photo credit: Akorda
 谢尔佐德·达夫拉托夫 在男子60公斤级比赛中先后击败日本名将近藤隼斗和福田大和，夺得冠军。
 
 达娜 努尔巴克提 编译
+
+
+---
+### 俄罗斯专家评托卡耶夫出席G20峰会：哈萨克斯坦正加速向高科技经济转型
+
+*2026-12-15 22:34*
+
+22:34, 15 12月 2026
+
+（哈萨克国际通讯社讯）俄罗斯政治学者、“政治专家小组”负责人康斯坦丁·卡拉切夫日前在接受哈萨克国际通讯社驻莫斯科记者采访时表示，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫赴美出席二十国集团（G20）峰会，是哈萨克斯坦外交取得的显著成就，也是其国际影响力持续增强的有力印证。
+
+卡拉切夫认为，哈萨克斯坦总统应美国总统唐纳德·特朗普的亲自邀请出席此次峰会，具有特殊的重要意义。访问期间，托卡耶夫与多位世界领导人举行了双边会晤，并推介了一系列经济合作倡议。
+
+> “在我看来，哈萨克斯坦国家元首应美国总统的亲自邀请出席这一峰会，本身就是一项重大成就，反映出哈萨克斯坦在全球舞台上的影响力正在不断提升。”康斯坦丁·卡拉切夫说道。
+
+这位政治学者指出，哈萨克斯坦确认愿积极参与“特朗普路线”这一新型国际运输走廊的建设与发展，体现了该国进一步巩固自身在全球交通互联互通体系中地位的努力。
+
+他表示，哈萨克斯坦独特的地理与地缘政治区位，为发展过境运输以及打造深度融入全球经济的现代化综合物流枢纽创造了有利条件。
+
+卡拉切夫还指出，托卡耶夫在迈阿密开展的一系列会谈表明，哈萨克斯坦正着力突破传统资源型经济模式的局限，积极向高科技领域拓展。
+
+> “哈萨克斯坦并没有局限于传统的矿产资源开采，而是将重点投向高科技产业、数据中心以及人工智能的发展。这是一个面向未来的国家。”他表示。
+
+在卡拉切夫看来，发展高科技产业将为哈萨克斯坦带来新的竞争优势，进一步巩固其在国际经济格局中的地位。
+
+此外，卡拉切夫也关注到托卡耶夫在国际贸易议题上的立场——哈萨克斯坦国家元首主张加强贸易政策协调、消除冗余壁垒并扩大贸易自由度。他认为，这些主张不仅契合G20峰会的议程方向，也顺应了全球经济的长期发展趋势。
+
+> “围绕人工智能、数字化、能源、制药及物流等领域项目的探讨，以及邀请外国企业参与新的‘全民建设’项目，都将有助于推动哈萨克斯坦更深入地融入全球经济体系。”他分析道。
+
+卡拉切夫评估认为，上述倡议的落地将有助于哈萨克斯坦吸引新的经济合作伙伴、拓展其在国际分工中的参与维度，并为实现可持续发展营造更加有利的外部环境。
+
+他表示，拓展同世界主要国家及国际机构的联系，将为哈萨克斯坦吸引投资、推进创新以及深化国际伙伴关系开辟更广阔的空间。
+
+> “哈萨克斯坦致力于实现可持续发展。总统哈斯穆-卓玛尔特·托卡耶夫正全力为此创造必要条件，因为他深知投资与创新是支撑可持续发展的核心要素。他是一位能够有效维护国家利益、并为国家经济发展注入强劲动力的出色推动者。”康斯坦丁·卡拉切夫总结道。
 
 
 ---
@@ -1084,6 +1288,70 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 
 ---
+### 联合国下任秘书长将花落谁家？
+
+*2026-12-17 07:54*
+
+07:54, 17 12月 2026
+
+（哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯的任期将于今年年底届满，但联合国安全理事会成员至今未能就其继任人选达成共识。据英国广播公司（BBC）报道，这是近30年来联合国新任秘书长遴选工作首次延续至12月。
+
+自2017年起担任联合国秘书长的古特雷斯于12月14日最后一次在联合国大会上发表讲话。
+
+他指出，当前全球武装冲突不断增多，气候危机持续加剧，人工智能无序发展也带来了新的威胁。
+
+> “对于当前的世界局势，我不抱任何幻想，怀着沉重的心情离开这一岗位。地缘政治分歧不断加深，助长了冲突蔓延和有罪不罚现象。”古特雷斯说。
+
+在古特雷斯任职期间，加沙地带、约旦河西岸、黎巴嫩、伊朗、苏丹、也门和缅甸等地的冲突不断加剧。
+
+与此同时，由于部分会员国未缴纳会费，联合国陷入财政危机。其中，作为联合国最大资金捐助国的美国，拖欠款项已超过42亿美元。
+
+哪些人有望出任联合国秘书长？
+
+根据《联合国宪章》第97条规定，联合国秘书长由安全理事会推荐，经联合国大会任命。
+
+候选人须获得安理会至少9个成员国的支持，且美国、英国、法国、中国和俄罗斯五个常任理事国均未行使否决权。
+
+迄今为止，安理会举行的10轮投票均未取得结果。原定于12月4日举行的第11轮投票因各方存在分歧，被推迟至12月16日。
+
+被视为主要候选人之一的阿拉伯联合酋长国外交官拉娜·努赛贝（Лана Нусейбе）的参选遭到英国反对，原因是阿联酋被指涉嫌介入苏丹内战。
+
+在投票中，努赛贝获得安理会8个成员国支持，另有5个成员国投反对票，2个成员国弃权。
+
+哥斯达黎加代表丽贝卡·格林斯潘（Ребека Гринспан）也是主要候选人之一。不过，据BBC报道，她的候选资格可能遭到美国和俄罗斯的反对。
+
+其他联合国秘书长候选人包括：
+
+* 国际原子能机构总干事拉斐尔·格罗西（Рафаэль Гросси，阿根廷）；
+
+* 圭亚那常驻联合国代表卡罗琳·罗德里格斯-伯基特（Кэролайн Родригес-Биркетт）；
+
+* 伊冯娜·巴基（Ивонн Баки，厄瓜多尔）；
+
+* 奥拉拉·奥通努（Олара Отунну，乌干达）；
+
+* 欧洲安全与合作组织秘书长费里敦·西尼尔利奥卢（Феридун Синирлиоғлу，土耳其）。
+
+如果未能选出新任秘书长，将会发生什么？
+
+联合国历史上曾多次出现秘书长遴选工作久拖不决的情况。
+
+1981年，由于美国和中国存在分歧，相关投票历经16轮，最终秘鲁外交官哈维尔·佩雷斯·德奎利亚尔当选联合国秘书长。
+
+1996年，尽管埃及外交官布特罗斯·布特罗斯-加利获得安理会其余14个成员国支持，但美国对其连任行使了否决权。最终，加纳外交官科菲·安南被任命为联合国新任秘书长。
+
+联合国历史上最晚确定新任秘书长人选的纪录出现在1971年12月22日。当时，奥地利外交官库尔特·瓦尔德海姆获任联合国秘书长。
+
+《联合国宪章》并未明确规定秘书长职位出现空缺时应采取何种措施。
+
+一些外交官曾建议古特雷斯继续留任，直至继任者获任命。不过，古特雷斯拒绝了这一提议，并表示将于2027年1月1日卸任。
+
+据彭博社报道，外交官们正在考虑由亚美尼亚籍外交官莫夫谢斯·阿贝良（Мовсес Абелян）临时领导联合国。
+
+阿贝良目前担任联合国负责大会和会议管理事务的副秘书长。
+
+
+---
 ### 近十年哪些国家对哈直接投资居前？前十榜单公布
 
 *2026-12-16 14:43*
@@ -1168,7 +1436,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 （哈萨克国际通讯社讯）据哈萨克斯坦国家奥林匹克委员会新闻处消息，哈萨克斯坦高山滑雪运动员亚历山德拉·斯科罗霍多娃在意大利瓦尔普斯特里亚举行的国际雪联（FIS）高山滑雪赛事中夺得女子回转项目金牌。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/c68041fe-9479-4464-b3a6-46a1dddf36e0.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Скороходова</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/c68041fe-9479-4464-b3a6-46a1dddf36e0.avif"></div><p align="center"><em>Image 7: Скороходова</em></p>
 
 Фото: МОҚ
 
@@ -1214,6 +1482,204 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 
 ---
+### 独联体国家领导人非正式峰会将于21日在圣彼得堡举行
+
+*2026-12-21 08:30*
+
+中文
+
+* 分析
+
+08:30, 21 12月 2026
+
+（哈萨克国际通讯社讯）据塔斯社报道，俄罗斯总统弗拉基米尔·普京将于12月21日在圣彼得堡同独立国家联合体（独联体）成员国领导人举行传统的新年前夕会晤。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2025-09-29/a9a46370-f8ce-4e6a-9477-a522197a1c20.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: ТМД</em></p>
+
+Фото: Үкімет
+
+独联体国家领导人非正式峰会于每年12月下旬举行。普京表示，此类会晤为各国领导人在友好氛围中探讨当前合作状况及未来发展方向提供了机会。
+
+俄罗斯总统新闻秘书德米特里·佩斯科夫此前表示，此次会晤将为各国领导人讨论当前热点问题、开展双边会谈创造条件。按照惯例，峰会议程还将包括为与会嘉宾安排的文化活动。
+
+12月22日，欧亚经济联盟峰会也将在圣彼得堡举行。与会各方将围绕联盟当前运行情况、深化一体化合作的可能性以及共同市场发展等问题展开讨论。
+
+欧亚经济联盟现有哈萨克斯坦、亚美尼亚、白俄罗斯、吉尔吉斯斯坦和俄罗斯五个成员国，均为独联体成员国。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+### 亚美尼亚专家高度评价哈萨克斯坦政治经济发展成就
+
+*2026-12-18 11:31*
+
+11:31, 18 12月 2026
+
+（哈萨克国际通讯社讯）据哈通社驻埃里温记者报道，亚美尼亚首都埃里温日前举行圆桌会议，庆祝哈萨克斯坦独立35周年，并围绕哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫发表的题为《新历史阶段哈萨克斯坦的当前任务》的国情咨文展开讨论。
+
+此次活动由哈萨克斯坦驻亚美尼亚大使馆组织，亚美尼亚外交部代表、议会议员、知名政治学家和经济学家、企业家以及旅游领域专家出席了会议。
+
+会议由亚美尼亚知名政治学家格沃尔格·梅利基扬主持。他在分享访问哈萨克斯坦期间的美好回忆后，邀请哈萨克斯坦驻亚美尼亚临时代办阿里汗·艾哈迈托夫（Әлихан Ахметов）首先致辞。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/621fc37f-c2e7-4abe-a006-4d0a3394dc1f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Армения сарапшылары Қазақстанның саяси-экономикалық дамуын қарқынын жоғары бағалады</em></p>
+
+Фото: Әлихан Асқар/Kazinform
+
+艾哈迈托夫介绍了哈萨克斯坦独立以来取得的发展成就，以及当前正在推进的政治和经济改革。
+
+> “35年来，哈萨克斯坦逐步发展成为一个独立国家，不断巩固国家主权，为新的经济发展模式奠定了坚实基础，并在国际舞台上确立了自身地位。同期，我国国内生产总值增长了26倍。20世纪90年代初，我国国内生产总值约为120亿美元，到2025年已达到3060亿美元。过去7年，人均国内生产总值增长52%，超过1.5万美元。包括黄金外汇储备和国家基金资产在内的金融储备总额已超过1300亿美元。今年，经济继续保持较快增长势头，前9个月经济增速达到4.2%。”艾哈迈托夫说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/77c31143-1f89-46dd-9b40-3329f7adfe82.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Әлихан Ахметов</em></p>
+
+此外，他还介绍了托卡耶夫总统在《新历史阶段哈萨克斯坦的当前任务》国情咨文中提出的优先发展方向。
+
+> “国情咨文的核心思想是推动国家迈入新的发展阶段。因此，建设强大且具有竞争力的经济体系、发展现代化基础设施、推动科技进步以及提高民众福祉，成为国家发展的优先任务。总统特别强调，不能满足于已经取得的成就，而应推动整个经济体系实现高质量转型。为此，国情咨文专门就这一方向作出了重要部署。其中，国家元首宣布启动‘全民建设’计划，旨在将其打造成为现代哈萨克斯坦历史上规模最大的基础设施建设项目之一。该计划涵盖交通道路、机场、医疗和教育机构、工程基础设施以及体育和文化设施的建设与改造。为确保相关项目于2029年底前得到落实，计划从国家基金划拨约6.5万亿坚戈，约合145亿美元。”他说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/2b4f3242-035b-4dbc-8f51-14e02811fd03.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Армения сарапшылары Қазақстанның саяси-экономикалық дамуын қарқынын жоғары бағалады</em></p>
+
+亚美尼亚议会区域与欧亚一体化事务常设委员会主席特尔达特·萨尔基相在发言中表示，亚方愿进一步加强与哈萨克斯坦的合作。
+
+> “对于亚美尼亚而言，与哈萨克斯坦建立在友谊、相互尊重和建设性政治对话基础上的关系具有重要意义。近年来，两国合作获得了新的发展动力，高层对话、部门间合作以及议会间交流不断深化。以相互借鉴经验为目标的议会间交流对我们尤为重要。作为亚美尼亚国民议会亚哈友好小组负责人，我方愿在未来进一步深化与哈萨克斯坦的合作。”萨尔基相说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d944e399-fbc3-47dd-8bdb-91396bec5e1a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Трдат Саргсян</em></p>
+
+亚美尼亚外交部欧亚地区司司长卢西内·阿科比扬表示，亚方将积极推动两国领导人确定的各项重要任务得到落实。
+
+> “我谨代表亚美尼亚外交部门，祝贺哈萨克斯坦人民迎来独立35周年！独立以来，哈萨克斯坦不断巩固自身国际地位，在社会经济领域取得显著发展，成为地区和国际事务的重要参与者。对于亚美尼亚而言，哈萨克斯坦是中亚地区值得信赖的合作伙伴。两国关系建立在友谊、相互尊重和信任的基础之上。在此背景下，两国签署的《关于战略伙伴关系的宣言》发挥着重要作用。我们愿切实落实双方在高层达成的各项合作共识，尤其是进一步发展贸易关系。目前，双边贸易呈现积极增长态势，但我们深知，双方仍拥有更为广阔的合作潜力。因此，提高双边贸易额应成为优先任务之一。”阿科比扬说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/20cbffbf-e28c-496f-89ca-9617c0aad3c8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Лусине Акобян</em></p>
+
+数据显示，2025年，哈萨克斯坦与亚美尼亚双边贸易额达6930万美元，而2026年前9个月，这一数字已达到8150万美元。
+
+全球化与区域合作分析中心主席斯捷潘·格里戈良在发言中，对为深化两国合作作出贡献的哈萨克斯坦外交官表示感谢，并就哈萨克斯坦正在推进的政治改革及双边合作前景发表了看法。
+
+> “亚美尼亚与哈萨克斯坦的关系始终保持良好、稳定的发展态势。两国长期在国际组织框架内开展合作，如今也在积极推动多边合作。特别是，两国有意在‘特朗普国际和平与繁荣之路’（TRIPP）项目框架内开展合作。我们希望美方能够为这一倡议提供充分支持。我想强调的是，亚美尼亚与哈萨克斯坦不仅愿意巩固传统合作关系，也愿意围绕具有发展前景的新倡议开展合作。”格里戈良说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/6d03f78d-0801-473b-abba-2b051bfcc21d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Степан Григорян</em></p>
+
+亚美尼亚应用政策研究所（APRI Armenia）研究员谢尔盖·梅尔科尼扬则特别关注哈萨克斯坦在调解国际冲突方面发挥的作用。
+
+> “35年来，哈萨克斯坦已发展成为中亚地区最大的经济体，并成为推动区域一体化进程的重要力量。如今，哈萨克斯坦是连接中国与欧洲的重要过境运输枢纽。同时，哈萨克斯坦在调解国际冲突方面积累了丰富经验，这一点在亚美尼亚与阿塞拜疆关系问题上体现得尤为明显。在此背景下，哈萨克斯坦奉行的多方位外交政策具有借鉴意义，这一模式对许多国家而言仍具有重要的现实意义。”梅尔科尼扬说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/53c978c0-dcf5-4cfb-aa79-76df0f7773cf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Сергей Мелконян</em></p>
+
+亚美尼亚工商会副会长卡连·伊万诺夫高度评价了哈萨克斯坦为推动经济多元化和提升投资吸引力而实施的改革。
+
+> “在商务访问期间，我经常与哈萨克斯坦同行及不同政府部门的代表进行交流。哈萨克斯坦政府部门展现出的专业素养给我留下了深刻印象，我对此给予高度评价。我尤其关注托卡耶夫总统为推动国家治理体系现代化、实现经济多元化和提高投资吸引力而实施的改革。在全球地缘政治和经济格局经历复杂变化的背景下，建立在务实精神、相互尊重和建设性对话基础上的伙伴关系，无疑将变得更加重要。”伊万诺夫说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/2b8d52aa-7d0a-412a-bfce-0b257b83b9d1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Карен Иванов</em></p>
+
+埃里温国立大学东方学系突厥学教研室主任、教授亚历山大·萨法良回顾了两国文化交往的历史，并特别强调了哈萨克知识界杰出代表所作出的贡献。
+
+> “值此庆祝活动之际，我们不能不提到，亚美尼亚人民与哈萨克人民之间的文化和人文联系拥有上千年的历史，其渊源可追溯至钦察草原时代。目前，我们正与哈萨克斯坦同行开展合作，积极向欧洲介绍艾哈迈特·拜图尔森吾勒和马格詹·朱马巴耶夫的思想与作品。我相信，这些历史人物的人生经历及其留下的精神遗产，将引起西欧民众的兴趣。”萨法良说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/11ca15df-0ccc-46c1-a513-872deef974ee.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Александр Сафарян</em></p>
+
+亚美尼亚旅游联合会主席梅哈克·阿普列相则就进一步加强两国旅游领域合作提出了建议。
+
+> “我们的共同任务是进一步巩固两国之间友好而密切的关系。我相信大家都会认同，旅游是促进跨文化对话、加强民众之间联系的重要途径。通过相互访问，两国民众能够更加深入地了解彼此的文化与传统。因此，我们可以通过发展旅游业，为进一步巩固两国人民之间的友谊作出贡献。”阿普列相说。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/830e8ecc-2427-45d5-90fd-5809964ba0ab.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: Мехак Апресян</em></p>
+
+圆桌会议结束时，与会各方一致同意，今后将围绕深化双边合作的相关议题加强交流，并推动建立常态化联系机制。
+
+
+---
+### 全球媒体聚焦哈萨克斯坦：托卡耶夫总统访美及G20峰会倡议引发关注
+
+*2026-12-17 08:00*
+
+08:00, 17 12月 2026
+
+（哈萨克国际通讯社讯）本周，国际媒体广泛关注哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的美国之行及其在二十国集团（G20）峰会上提出的倡议。哈萨克斯坦的外交实践、国际合作以及战略发展潜力成为多家海外媒体报道的重点。哈通社记者对相关报道进行了梳理。
+
+欧洲新闻台（Euronews）：托卡耶夫在G20峰会前夕与美国企业探讨航天、人工智能及工业合作
+
+欧洲新闻台近日报道称，哈萨克斯坦正将加强科技产业发展置于优先位置。
+
+文章指出，在G20峰会前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与多家美国大型企业负责人举行了一系列会晤，重点讨论人工智能、数字基础设施、太空探索及工业合作等议题。
+
+此外，托卡耶夫总统还提议研究在阿斯塔纳Alem.ai国际人工智能中心设立OpenAI Lab实验室的可能性。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/848d8fee-d2a3-46c3-8c36-c5f225ccd2a4.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Kazakhstan to strengthen agricultural partnership with John Deere</em></p>
+
+Photo credit: Akorda
+
+在与约翰迪尔公司（John Deere）全球农业机械业务部门总裁迪安娜·科瓦尔（Деанна Ковар）举行会谈期间，双方讨论了在库斯塔奈开展农业机械生产及推进生产本地化等问题。根据2025年11月签署的战略协议，未来五年内计划生产至少3000台农业机械。
+
+托卡耶夫总统还与通用电气医疗集团（GE HealthCare）总裁菲利普·拉克利夫（Филип Рэклифф）讨论了医疗卫生领域合作。会晤期间，双方就实施医疗设备生产本地化联合项目交换了意见。
+
+《中亚时报》（The Times of Central Asia）：托卡耶夫在G20峰会上支持扩大美国企业在哈工业生产规模
+
+据《中亚时报》报道，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在迈阿密举行的G20峰会开幕式上发表讲话，介绍了哈萨克斯坦建设医院、学校及其他公共基础设施的相关计划。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/b7eb94c8-8baa-4b1c-86e5-ca6acbdc2a88.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: G20 саммитіне қатысушы делегация басшылары бірге суретке түсті</em></p>
+
+Фото: Ақорда
+
+文章指出，托卡耶夫总统分别会见了富兰克林邓普顿（Franklin Templeton）和通用电气医疗集团负责人，就吸引私人资本以及在哈萨克斯坦生产面向国内市场和出口市场的医疗设备等问题进行了讨论。
+
+据该媒体报道，为推进基础设施现代化建设，哈萨克斯坦计划在2029年前从国家基金拨出约6.5万亿坚戈（约合143亿美元）。
+
+欧亚新闻网（Eurasianet）：哈萨克斯坦与乌兹别克斯坦在G20峰会前夕达成新协议
+
+专注于政治和经济领域报道的欧亚新闻网刊文指出，亚美尼亚、阿塞拜疆、哈萨克斯坦和乌兹别克斯坦领导人充分利用在迈阿密的时间，在12月14日开幕、为期两天的G20峰会前夕，重点推动相关合作协议的达成。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/f68472c6-b279-441e-baaf-557a668a8bf4.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: флаги Казахстана, Узбекистана, Азербайджана, США</em></p>
+
+Коллаж: Kazinform
+
+文章作者指出，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫提前抵达迈阿密。12月13日，两国领导人分别与美国国务卿马尔科·鲁比奥及特朗普政府其他高级官员举行会晤。
+
+托卡耶夫总统与美国工商界代表举行的会谈促成了一系列合作协议，有望为其推动哈萨克斯坦数字化转型的相关计划提供助力。
+
+创新新闻网（Innovation News Network）：哈萨克斯坦成为《阿尔忒弥斯协定》第79个签署国
+
+英国科技与科研领域专业媒体创新新闻网报道称，在全球对月球探索的关注度不断提升的背景下，签署这一协定将进一步加强哈萨克斯坦与美国之间的合作。此前，美国国家航空航天局（NASA）与意大利宣布建立合作伙伴关系，共同研发用于月球基地的居住舱。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/ddfe19fc-9651-4eb8-9db7-0804f02b07ff.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Астана-Майами: Президент Токаев едет на G20 по личному приглашению Трампа</em></p>
+
+Фото: Akorda
+
+G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部长扎苏兰·马迪耶夫（Жаслан Мәдиев）在迈阿密海滩签署了《阿尔忒弥斯协定》。美国国家航空航天局局长贾里德·艾萨克曼（Джаред Айзекман）和美国负责南亚和中亚事务的助理国务卿保罗·卡普尔（Пол Капур）出席签署仪式。
+
+文章作者指出，美国国家航空航天局与哈萨克斯坦之间的合作已有30多年历史。未来，哈美两国将通过更加紧密的航天领域合作，进一步深化双边关系。
+
+《巴基斯坦与世界》（Pakistan in the World）：哈萨克斯坦亮相2026年G20峰会
+
+巴基斯坦政治类杂志《巴基斯坦与世界》发表长篇文章，介绍了托卡耶夫总统在G20峰会上提出的倡议及其在美国举行的一系列会谈。
+
+文章指出，尽管哈萨克斯坦并非G20成员国，但仍受邀出席此次峰会。这是哈萨克斯坦第三次参加G20领导人峰会。哈萨克斯坦参与这一进程，体现出中亚地区在全球经济合作中的参与度不断提升，尤其是在能源、关键矿产原材料、交通互联互通和贸易等领域。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/bc58e967-2deb-4fa1-ac2b-70fd2ea6d061.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Астана-Майами: Президент Токаев едет на G20 по личному приглашению Трампа</em></p>
+
+文章还介绍了哈萨克斯坦国内生产总值显著增长，以及独立以来吸引大量投资的情况。
+
+> “哈萨克斯坦的利益与美国担任G20轮值主席国期间所确定的优先方向相契合，包括促进经济增长、放宽监管、保障能源的可负担性与安全性，以及推动创新。此外，作为内陆国家，哈萨克斯坦的经验也将为贸易便利化和基础设施互联互通等议题的讨论提供更多参考。”文章写道。
+
+据该杂志报道，哈萨克斯坦支持构建开放、可预期的全球经济体系，推动供应链多元化，并扩大获取市场、投资、技术及基础设施资源的机会。
+
+《耶路撒冷邮报》（The Jerusalem Post）：中亚成为G20峰会关注焦点
+
+据《耶路撒冷邮报》报道，美国国务卿马尔科·鲁比奥为哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫举行了正式午宴，双方就加强哈美关系、推进两国共同优先事项等问题进行了讨论。
+
+文章指出，鲁比奥强调，为加强中亚地区互联互通、维护地区稳定、提升韧性并促进繁荣，有必要继续通过“C5+1”外交平台深化安全领域合作与互动。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+此前，哈通社曾就托卡耶夫总统出席G20峰会期间的重要活动进行专题报道。峰会首日，托卡耶夫总统重点阐述了哈萨克斯坦在国际贸易、投资、经济开放及互联互通等领域的立场；峰会第二天，总统出席了关于发展“特朗普国际和平与繁荣之路”（TRIPP）交通项目的联合宣言签署仪式，并就全球能源安全等议题发表讲话。峰会期间，托卡耶夫总统还与多国领导人举行双边会晤，就深化经贸合作、推进联合项目及拓展战略伙伴关系交换意见。
+
+更多详情，请阅读哈通社专题报道：
+
+* 聚焦贸易、投资与国际合作：托卡耶夫总统在G20峰会上谈了什么？
+
+* 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
+
+
+---
 ### 琼布拉克领跑全球山地度假胜地排名
 
 *2026-12-17 21:55*
@@ -1244,7 +1710,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1275,6 +1741,182 @@ Photo credit: Yuz.uz
 达娜 努尔巴克提 编译
 
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈萨克斯坦绿色电力发电量五年内实现翻番以上增长
+
+*2026-12-21 13:45*
+
+13:45, 21 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦能源部答复哈通社官方问询时提供的数据，2021年至2025年，哈萨克斯坦可再生能源发电量从42亿千瓦时增长至86亿千瓦时，增幅超过一倍。其中，风力发电站增幅最为显著，发电量增长逾两倍，达到此前的三倍以上。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/7cff4461-58a2-4905-8a55-3467ae160f94.avif"></div><p align="center"><em>Image 1: ВИЭ</em></p>
+
+Фото: Kazinform/ ИИ
+
+能源部公布的五年逐年数据显示：
+
+* 2021年： 可再生能源总发电量为42.2029亿千瓦时（其中风电17.7641亿千瓦时、光伏16.4109亿千瓦时、小型水电7.9974亿千瓦时、生物质发电304万千瓦时），总装机容量为2010.32兆瓦。
+
+* 2022年： 总发电量为51.1亿千瓦时（风电24.11亿千瓦时、光伏17.63亿千瓦时、小型水电9.34亿千瓦时、生物质发电198万千瓦时），总装机容量达2388兆瓦。
+
+* 2023年： 总发电量为66.755亿千瓦时（风电38.2499亿千瓦时、光伏18.5395亿千瓦时、小型水电9.9387亿千瓦时、生物质发电271万千瓦时），总装机容量达2868.6兆瓦。
+
+* 2024年： 总发电量为75.8133亿千瓦时（风电45.1302亿千瓦时、光伏18.8959亿千瓦时、小型水电11.7713亿千瓦时、生物质发电158万千瓦时），总装机容量达3032.12兆瓦。
+
+* 2025年： 总发电量达86.215亿千瓦时（风电53.802亿千瓦时、光伏20.426亿千瓦时、小型水电11.959亿千瓦时、生物质发电279万千瓦时），总装机容量达3537.02兆瓦。
+
+截至2026年10月，哈萨克斯坦全国共有172座可再生能源发电设施（单机或装机容量200千瓦以上）投入运营，总装机容量达3758.4兆瓦。具体包括：
+
+* 72座风力发电站，总装机容量2058.95兆瓦；
+
+* 52座太阳能发电站，总装机容量1375.21兆瓦；
+
+* 45座水力发电站，总装机容量322.5兆瓦；
+
+* 3座沼气发电站，总装机容量1.77兆瓦。
+
+> “可再生能源发电总量达到87亿千瓦时（其中风电55.128亿千瓦时、光伏21.178亿千瓦时、水电10.669亿千瓦时、生物质发电150万千瓦时），占全国总发电量的8.5%。”能源部在答复中指出。
+
+
+---
+### 阿拉木图跻身联合国城市数字化服务全球15强
+
+*2026-12-18 07:29*
+
+中文
+
+* 分析
+
+07:29, 18 12月 2026
+
+（哈萨克国际通讯社讯）在联合国城市数字化服务最新排名中，阿拉木图在全球194座城市中位列第12位，两年内排名提升15位。哈萨克斯坦科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）在其Telegram账号上发布了这一消息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Fc4348495-9fe8-4e19-9db1-fe6e7211bbd1.avif&q=75"></div><p align="center"><em>Image 6: Алматы</em></p>
+
+Фото: акимат Алматы
+
+据努尔别克介绍，2024年，阿拉木图在该榜单中位列第27位，2026年则升至第12位。该市的地方在线服务指数（LOSI）由0.8021升至0.9604（满分为1）。
+
+凭借这一成绩，阿拉木图与伦敦、东京、哥本哈根和上海并列第12位。
+
+联合国地方在线服务指数旨在评估各城市数字化政务服务的发展水平。评估内容涵盖在线服务的可及性、信息透明度、居民参与城市治理的渠道、数字基础设施以及居民使用电子服务的能力等。2026年评估涉及六大领域的101项指标。
+
+努尔别克指出，数字化转型的首要目标是提高居民生活质量。他还向人工智能与数字发展部、阿拉木图市政府以及为推动城市数字化服务发展作出贡献的专业人员表示祝贺。
+
+努尔别克表示，这一成绩表明，哈萨克斯坦在数字化领域开展的系统性工作得到了国际社会的认可。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+### 阿克套至埃里温直飞航线正式开通 每周执飞两班
+
+*2026-12-17 10:19*
+
+10:19, 17 12月 2026
+
+（哈萨克国际通讯社讯）据哈通社驻埃里温记者报道，12月16日，哈萨克斯坦阿克套至亚美尼亚首都埃里温直飞航线开通仪式在兹瓦尔特诺茨国际机场举行。
+
+此次新航线的开通恰逢哈萨克斯坦独立日。
+
+当天13时20分，由哈萨克斯坦飞狮航空（FlyArystan）执飞的首班航班从阿克套飞抵埃里温兹瓦尔特诺茨国际机场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F4c0552b3-e278-4697-ac73-cc739bc8759f.webp&q=75"></div><p align="center"><em>Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+Фото: Әлихан Асқар/Kazinform
+
+哈萨克斯坦外交官、航空公司代表及机场工作人员出席了首航迎接仪式，对首班航班的乘客和机组人员表示欢迎。
+
+仪式上，与会人士指出，新航线的开通将为进一步加强两国合作、深化旅游领域交流注入新的动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2Fe3dc154c-fd96-4c6e-a82f-ae1e95028624.webp&q=75"></div><p align="center"><em>Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+乘客们也对新航线的开通表示欢迎，认为这一航线为两国民众出行提供了更加便捷、经济的选择。
+
+> ——我们希望阿克套至埃里温的定期航班能够为两国公民出行提供更多便利，增进两国人民之间的相互了解，推动双边关系进一步发展。目前，阿拉木图至埃里温、阿斯塔纳至埃里温航线均已开通，阿克套至埃里温航线将进一步完善两国间的航空交通网络。——哈萨克斯坦驻亚美尼亚临时代办阿里汗·艾哈迈托夫（Әлихан Ахметов）表示。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F90f6af62-d95a-490a-874c-08161e5293ae.webp&q=75"></div><p align="center"><em>Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+值得一提的是，该航线由哈萨克斯坦驻亚美尼亚大使馆倡议开通，并获得了使馆的积极支持。
+
+据航空公司介绍，阿克套至埃里温航线计划每周执飞两班，分别于周三和周五运营，机票价格为2.7万坚戈起。
+
+
+---
+### 专家：哈萨克斯坦出席G20峰会印证了其对世界主要大国的重要性
+
+*2026-12-18 17:52*
+
+17:52, 18 12月 2026
+
+（哈萨克国际通讯社讯）俄罗斯科学院中国与现代亚洲研究所（ИКСА РАН）中亚研究中心主任亚历山德拉·佩尔米诺娃在接受哈通社驻莫斯科记者采访时表示，哈萨克斯坦受邀参加二十国集团（G20）峰会，彰显了其在欧亚一体化及全球经济中所发挥的作用得到了认可。
+
+据她介绍，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫出席G20峰会，不仅应被视为哈萨克斯坦与美国双边关系发展的一部分，还应被看作国际社会对哈萨克斯坦在欧亚地区所发挥作用的认可。
+
+佩尔米诺娃指出，哈萨克斯坦参与G20峰会的一个独特之处在于，该国是受俄罗斯、中国和美国这三个世界主要大国的邀请，才得以参与这一机制的。
+
+她表示，哈萨克斯坦于2013年应俄罗斯邀请首次参加G2​​0峰会。2016年，中国发出邀请。十年后，美国总统唐纳德·特朗普邀请哈萨克斯坦参加峰会。
+
+> - 世界主要大国——尽管它们对国际秩序的未来持有不同看法——均认可哈萨克斯坦参与全球经济进程相关讨论的重要性。这是一个意义重大的信号。-佩尔米诺娃说。
+
+专家指出，这些邀请的先后顺序表明哈萨克斯坦在欧亚一体化进程中占据稳定地位。哈萨克斯坦仍然是旨在加强中亚和欧亚大陆交通、经济和基础设施联系的重要参与者。
+
+哈萨克斯坦能为美国提供的远不止其国内市场
+
+专家在美国扩大中亚政策进程以及华盛顿与该地区国家经济互动发展的框架内审视了国家元首此次对美国的访问。
+
+她强调，2025年举行的“中亚-美国”峰会是这一进程中的一个重要阶段。峰会期间，哈萨克斯坦签署了29项协议，总价值约170亿美元。
+
+与此同时，亚历山德拉·佩尔米诺娃指出，公布的数字并不意味着等额的直接投资将流入哈萨克斯坦经济。协议中很大一部分涉及购买美国产品和设备。
+
+据她评估，这表明唐纳德·特朗普政府有意为美国生产商拓展市场。在此背景下，哈萨克斯坦被视为美国重要的经济伙伴。
+
+然而，哈萨克斯坦对外国企业的吸引力并非仅限于其国内市场的潜力。利用哈萨克斯坦作为进入邻国市场的门户也发挥着重要作用。
+
+> - 对于考虑实现生产本地化及寻求投资机会的外国制造商而言，能够进入周边国家市场至关重要。-她说。
+
+在这方面，哈萨克斯坦参与各类一体化集团——主要是欧亚经济联盟和独立国家联合体（独联体）——带来了额外的优势。这些框架为发展货物与服务贸易，以及建立产业合作提供了多种机遇。
+
+佩尔米诺娃认为，随着工业合作的不断深化，这些优势的重要性将日益凸显。如果美国企业持续对各类合作项目表现出兴趣，哈萨克斯坦将能够进一步拓展本地化生产及吸引投资的机遇。
+
+航天领域的合作与拜科努尔的潜力
+
+该专家还特别提到了总统与美国国家航空航天局（NASA）领导层进行的磋商，以及哈萨克斯坦加入《阿尔忒弥斯协定》（Artemis Accords）一事；这些讨论是在迈阿密与贾里德·艾萨克曼（Jared Isaacman）——一位与美国航天机构有合作关系的人士——会晤期间进行的。
+
+讨论中，伊萨克曼还回忆起2026年夏天对拜科努尔的访问。
+
+佩尔米诺娃表示，航天领域依然是哈萨克斯坦在国际舞台上保持重要地位的领域之一。与美国国家航空航天局建立联系并参与各项国际倡议，为在高科技领域开展合作创造了更多机遇。
+
+里海管道财团彰显了经济联系的稳固性
+
+俄罗斯专家强调了此次访美之行的另一个重要方面：托卡耶夫总统于12月11日发表的演讲，该演讲旨在纪念里海管道财团（Caspian Pipeline Consortium）成立30周年。
+
+里海管道财团各股东之间的协议于1996年签署。如今，哈萨克斯坦超过80%的石油均通过这一路线出口。这凸显了该财团对哈萨克斯坦经济的战略重要性。
+
+佩尔米诺娃表示，该财团的经验在当前的国际形势下尤为重要。它表明，经济上合理的项目——能够协调几个主要国家的利益——即使在政治局势高度紧张的时期也能保持其重要性。
+
+> - 那些具有重大经济意义、基础扎实，且能使多个主要大国利益趋于一致的项目，即便在政治冲突错综复杂的时期，依然能够保持旺盛的需求。-她说。
+
+对于地处欧亚大陆腹地的哈萨克斯坦而言，此类项目具有尤为重要的意义。它们不仅有助于维持与各伙伴国之间稳定的经济联系，还能确保多个国家在共同基础设施建设方面做出长期承诺。
+
+多元外交政策——善于契合各方伙伴利益
+
+专家还提到了哈萨克斯坦领导人在峰会前夕于美国媒体《国会山报》（The Hill）上发表的一篇文章。文中，托卡耶夫总统对美、俄、中三国之间的对话表达了积极的看法。
+
+佩尔米诺娃指出，这一立场切实反映了哈萨克斯坦的外交政策重点。哈萨克斯坦的经济发展在很大程度上取决于国际贸易状况，以及其与全球主要经济体之间关系的稳定性。
+
+因此，支持各大国之间的对话符合哈萨克斯坦的利益。此外，对美国的访问，以及在G20峰会期间所发表的讲话和进行的磋商，都体现了哈萨克斯坦致力于在多个领域开展合作的意愿。
+
+专家总结道，哈萨克斯坦的多方位政策并非仅仅局限于与各权力中心保持关系，更在于促进各方之间的共同经济利益。
+
+> - “多向”政策的潜力，不仅取决于在与各权力中心维持关系方面的技巧，还取决于在这些权力中心之间培育共同经济利益的能力。这绝非仅仅关乎观点或表态，而是事关真正的稳定。-她说。
+
+据她评估，哈萨克斯坦所涉及的此类共同利益越多，其国际重要性就越显著，进入新市场及与其他国家开展合作的机遇也就越广阔。
 
 
 ---
@@ -1336,43 +1978,361 @@ Photo credit: Yuz.uz
 
 
 ---
-### 阿特劳州前11个月工业总产值超15.4万亿坚戈
+### 体育摄影师：我很荣幸能见证奥运冠军的历史性时刻
 
-*2026-12-21 12:37*
+*2026-12-12 15:55*
 
-中文
+15:55, 12 12月 2026
 
-* 分析
+（哈萨克国际通讯社讯）哈萨克斯坦体育摄影师萨里·萨毕若夫是国内这一领域的领先者之一。他在亚运会、奥运会等大型国际赛事中，持续记录下我国运动员的历史性夺冠瞬间。在接受《哈通社》记者采访时，这位摄影师讲述了体育摄影的特点、巴黎奥运会叶尔多斯·斯梅托夫的决赛，以及该行业在国内的发展前景。
 
-12:37, 21 12月 2026
+- 萨里，你是怎么进入这一行的？从小就梦想成为体育摄影师吗？
 
-（哈萨克国际通讯社讯）据阿特劳州地区新闻服务中心消息，今年前11个月，阿特劳州工业总产值达15.43万亿坚戈，固定资产投资稳步增长，加工制造业与中小企业产值均实现两位数增幅。
+- 说实话，以前并没有那样的梦想。我刚买第一台相机时，还在纠结是买苹果手机还是买相机。最后选了相机，直到现在也一点不后悔。一开始我拍婚礼和各种活动。有一天朋友们说，“阿斯塔纳”篮球俱乐部比赛缺个摄影师，我就过去拍了。后来俄罗斯 VTB 联赛的人联系我，提出合作。他们的要求非常严格：比赛走势、明星球员、传球瞬间都得抓拍。为此我研究了 NBA 和欧洲摄影师的作品，试着去理解比赛的逻辑。就这样，一个机会为我打开了走进大体育世界的大门。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/099ceb77-372c-449c-8bd5-e1bd560288bf.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: заводы</em></p>
+- 你的第一次国际赛事经验是从哪项比赛开始的？
 
-Фото: Акимат Атырауской области
+- 2016 至 2017 年间，阿斯塔纳“可汗之帐”购物中心前举办 18 岁以下青少年三对三篮球赛。我主动给国际篮联（FIBA）写信，提出想去积累经验、一起合作。他们同意了，还说会支付报酬。那是我第一次参加国际赛事。在和外国同行共事的过程中，我摸清了国际联合会对照片的具体要求以及内部规矩。后来我入职国家奥委会（НОК），开始常态化参与全国锦标赛和大型国际比赛。我第一次大型海外出差是 2018 年在印尼雅加达举办的亚运会。当时我们大约 600 名运动员，只有两名摄影师——我和达尼亚尔。从早上六点忙到深夜，我在那里彻底明白了真正的体育摄影师应该是什么样的。
 
-采矿业筑牢基本盘 炼油与加工制造业提速
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Fe662162e-171d-49f5-998c-fda9ead8971d.webp&q=75"></div><p align="center"><em>Image 1: о</em></p>
 
-作为阿特劳州经济的支柱产业，采矿业前11个月实现产值14.3211万亿坚戈。自年初以来，全州共开采石油5400万吨、伴生石油气312亿立方米。
+Фото: Сали Сабировтың жеке архивінен
 
-炼油与加工制造业表现尤为突出。报告期内，阿特劳炼油厂共加工石油产品520.2万吨，同比增长4.9%。其中，车用汽油产量达181.89万吨，同比增长13.8%；柴油产量达188.29万吨，同比增长6.2%。全州加工制造业产值达8852亿坚戈，实物量指数达118.6%（同比增长18.6%）。
+- 你拍过不少运动项目。对你来说，最难拍和最美的是哪一项？
 
-目前，阿特劳州共有796家工业企业运营，其中包括22家大型企业、27家中型企业和747家小型企业。按行业划分，原油与天然气开采企业28家，加工制造企业537家。
+- 最难的是竞技体操和艺术体操，门道太多了。我第一次拍艺术体操时，甲方说我拍的照片 99% 都不行。因为体操运动员的手脚姿态、跳跃动作的最高点等都有严格的技术标准。后来我研究了德国和美国顶尖摄影师的作品以及比赛录像，才慢慢学会。
 
-投资方面，报告期内全州固定资产投资总额达1.6557万亿坚戈，同比增长2%，其中私人投资达1.146万亿坚戈。
+我自己最喜欢、也觉得最美的是击剑。击剑决赛充满了强烈的情绪张力。灯光只打在剑道上，周围一片漆黑，运动员穿着一身白衣。动作极快、极凌厉，要把刺击或反击的瞬间定格在画面里很难，但拍出好照片时的那种震撼感非常棒。
 
-阿特劳州创业与工业局局长达尼亚尔·奥伦巴萨罗夫表示，工业在全州经济中占据核心地位，加工制造业与炼油业均呈现良好增长势头。下一步，该州将重点扩大工业潜力、培育新企业并持续提升本土产品产量。
+- 体育摄影和婚礼、棚拍最大的区别是什么？
 
-中小企业产值居全国第三 贸易额超7.4万亿坚戈
+- 体育里没有重来的瞬间。哪怕晚了一秒、错过了关键动作，那就没了——它成了历史，没人会给你重演一遍。而且我们不仅和自己比，还和时间赛跑。现在社交媒体这么发达，看台上观众拿手机拍，哪怕画质很差也会立刻发出去。而专业摄影师在运动员夺冠的那一刻、在颁奖和奏国歌的时候，就得抓紧把高质量照片发回编辑部。
 
-中小企业已成为拉动阿特劳州经济增长的重要力量。目前，全州共注册中小企业主体逾6.1万家，其中活跃企业超过5.7万家，吸纳就业逾12.4万人，今年新增就业岗位150个。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F534a4d84-fa5a-417c-8ae4-a61e63ece9c6.webp&q=75"></div><p align="center"><em>Image 2: п</em></p>
 
-报告期内，全州中小企业产值突破3.165万亿坚戈，实物量指数达115.8%（同比增长15.8%），产值规模位居全国第三，仅次于阿拉木图市和阿斯塔纳市。中小企业产值占地区生产总值（GRP）的比重已达23.3%。
+- 国际赛场上，来自世界各地的摄影师既是同行也是竞争者。你和他们相处得怎么样？有没有特别难忘的经历？
 
-为支持企业发展，阿特劳州今年共拨付32亿坚戈国家扶持资金，通过多种机制资助了1800个项目。同时，当地正积极推进“阿特劳产品”计划，为食品加工等小型生产企业提供7%利率的优惠融资，并通过“区域商业”计划激发农村创业活力。
+- 赛场上肯定有竞争，但专业圈子里更多的是互相尊重和扶持。各国摄影师在自家选手登场时，都会互相让出好位置，轮流工作。
 
-达娜 努尔巴克提 编译
+最难忘的一次是在巴黎奥运会。柔道是日本的传统强项，日本来了很多实力极强的专业摄影师。叶勒多斯·斯梅托夫进决赛那天，我坐到自己的位置上，发现看不太清垫子。这时，原本坐在不同位置的三个日本摄影师走过来对我说：“兄弟，你的选手要打决赛了。这是最好的位置，你坐这儿，我们往后挪。”正是靠着这份让座与支持，我拍下了叶勒多斯历史性夺冠最精彩的一组画面。
+
+- 比赛时看到我国运动员拼搏，你会忍不住替他们加油、情绪激动吗？
+
+- 按国际规定，比赛期间严禁记者和摄影师大声加油助威。我们必须保持中立，去记录历史。如果你拍手或者欢呼出声，摄影主管马上就会来警告你。像叶勒多斯·斯梅托夫、米哈伊尔·沙伊多夫这样的运动员赢下来时，心里其实翻江倒海、激动得快要炸开。但一旦情绪失控，就可能漏掉关键镜头。所以只能把所有感情憋在心里，等到了新闻中心，才能长舒一口气，和同行们一起分享喜悦。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F07e79b20-0edd-4fca-bb34-e709b0c13814.webp&q=75"></div><p align="center"><em>Image 3: в</em></p>
+
+- 跟着运动员跑了这么多大赛，看到他们的幕后训练，你对运动员的看法改变了吗？
+
+- 彻底改变了。刚入行时，我还会像观众一样在旁边评头论足：“怎么不打这拳？”“怎么没赢？”后来我走进训练馆看他们的日常，甚至自己也去试了速滑、自行车、滑雪这些项目，才真切体会到职业运动员是拥有非凡力量的人。他们每天从早上六点练到晚上，流汗流血。像普通年轻人那样参加毕业舞会、和朋友逛街，对他们来说几乎没有。就算出国比赛，他们也不去逛城市，生活轨迹就在酒店和赛场之间。他们把整个人生都献给了体育，我对他们无比敬佩。
+
+- 我国体育摄影的发展水平如何？年轻人对这行感兴趣吗？
+
+- 遗憾的是，我们还没有专门培养体育摄影师的院校。很多人觉得“只要是摄影师，婚礼、影楼、体育都能拍”。其实每个细分领域都有自己的门道。再就是很多年轻人觉得拍婚礼来钱快，就去做婚礼摄影了。而体育摄影是新闻工作的一部分，需要付出巨大的辛苦、速度和耐力。
+
+不过，我现在也在带一个徒弟。是个非常有天赋的小伙子，跟着我一起去过亚运会、青奥会，正在积累经验。总的来说，要想让行业形成良性竞争，就得吸引更多年轻人进来。如果我们本土的专业摄影师多起来，国际体育联合会也会更多地向我们约稿，这也能让我们的国家在世界舞台上更有影响力。
+
+- 感谢你接受采访！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F7ac9d920-ae51-426f-bd8f-4b2ab3449010.webp&q=75"></div><p align="center"><em>Image 4: р</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F75b7f33d-7b9a-4ae3-8bc8-fccfcb9d0774.webp&q=45"></div><p align="center"><em>Image 5: а</em></p>
+
+
+---
+### 专访丨阿克尔克·阿斯勒别科娃：译员的专业境界是让交流双方感受不到自己的存在
+
+*2026-12-07 07:57*
+
+掌握汉语、英语、哈萨克语和俄语的青年语言学者、专业译员阿克尔克·阿斯勒别科娃（Ақерке Асылбекова），正是选择这一职业的年轻人之一。曾就读于中国知名高校的她，如今活跃于国际论坛和商务会晤，为推动哈中经贸关系发展贡献着自己的力量。
+
+在多种语言之间自如切换，将发言者的思想准确、自然地传递给听众，是她的专业特长之一。
+
+在接受哈通社记者专访时，阿克尔克·阿斯勒别科娃分享了影响其职业选择的家庭价值观、海外求学经历、同声传译的专业技巧，以及对人工智能时代译员角色和报效祖国等问题的思考。
+
+哈通社记者： 阿克尔克，您是如何进入翻译行业的？是什么促使您选择了这一职业？
+
+阿克尔克·阿斯勒别科娃： 本科阶段，我以优异成绩毕业于复旦大学，所学专业为汉语与商务。获得学士学位后，在父亲的引导下，我进入上海外国语大学学习汉语、俄语和英语专业翻译，并获得翻译硕士学位（MTI）。
+
+刚开始学习时，我发现自己此前掌握的汉语水平与专业译员的要求还有很大差距。此外，我们班除了我之外，还有三名学生。他们都是中国人，而且本科阶段学习的都是翻译和语言学相关专业。
+
+当然，骨子里那股不服输的劲儿不允许我轻言放弃。坚韧本就是我们血液中的一种品质！遇到困难时，我有时会独自躲在角落里哭一场，然后继续学习，直到深夜。
+
+通常，一个专门培养某一语种专业译员的班级只招收四至五名学生。无论是通过考试进入这样的班级，还是顺利完成每一学年的学业，都不是一件容易的事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-05%2F8f9616a5-2c77-4331-be6f-1dcea7730d5e.webp&q=75"></div><p align="center"><em>Image 1: Ақерке Асылбекова</em></p>
+
+Фото Ақерке Асылбекованың жеке архивінен
+
+哈通社记者： 您提到，父亲对您的职业选择产生了重要影响。他身上的哪些品质给予了您力量？一些在海外接受教育的年轻人会选择留在当地发展，您是否也曾有过这样的想法？
+
+阿克尔克·阿斯勒别科娃： 我想把这两个问题放在一起回答。可以说，选择这一职业，在很大程度上是因为我希望追随父亲的脚步。他是哈萨克斯坦获得独立、成为主权国家之初掌握汉语的专业人才之一，至今仍在涉华领域辛勤工作。
+
+从小，我们就看到父亲和他的同事们不计较个人时间，全身心投入工作，忠诚履行自己的职责。在这样的家庭环境中，我们从小便切身体会到了公民责任和爱国担当的真正内涵。
+
+或许正因如此，我和兄弟姐妹们都在完成学业后选择回国工作。
+
+童年的大部分时光在国外度过，与不同民族的孩子一起成长，在完成高等教育、成为一名专业人才后回到祖国，为国家发展尽一份绵薄之力。在我看来，这是忠于自己的初心，也是对父母的尊重。
+
+哈通社记者： 能否分享一些您在职业翻译生涯中印象深刻的有趣经历？
+
+阿克尔克·阿斯勒别科娃： 第一次以专业译员的身份走进同声传译间，恰逢我的生日。我把那次经历视为一份特别的生日礼物。
+
+在上海外国语大学高级翻译学院成立20周年之际，学校举办了一场以人工智能时代的翻译职业为主题的国际会议，并委托我代表学校承担同声传译工作。
+
+在此之前，我只在课堂上使用过同声传译设备。对当时的我而言，同传间就像一个与外界隔绝的小小空间。因此，这项任务既是一份意外的惊喜，也是一次巨大的考验。
+
+无论接受过多少专业训练、进行了多少次练习，真正走上工作岗位时，身边已不再有老师帮助你纠正错误。独自承担责任的感受是完全不同的。
+
+看着面前的麦克风，一边聆听同传间外发言者的讲话，一边紧跟其表达节奏，在不曲解原意的前提下，将每一句话清晰、坚定地传递出去，难免会让人感到紧张。
+
+这种紧张其实很正常，因为它体现了一个人对自身职责的责任感。
+
+另一次令我印象深刻的经历发生在2024年国际大学翻译学院联合会（CIUTI）年会上。
+
+当天，我和同事负责汉语至俄语的同声传译工作，会议同时还提供另外五种语言的翻译服务。突然，我们的耳机里同时传来了汉语和法语两个声道的声音。
+
+我们立即意识到设备出现了技术故障。但由于会议仍在进行，翻译工作不能中断。
+
+起初，我努力排除法语声道的干扰，继续根据汉语内容进行翻译。随后，我切换至英语声道，通过英语进行翻译，直至技术故障得到排除。
+
+在这样的情况下，最重要的是保持冷静，迅速找到解决办法。最好能够做到让正在收听翻译的听众完全察觉不到技术故障的存在。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-05%2Fb98ad1fb-13e5-407a-a6b3-a2ea49e95163.webp&q=75"></div><p align="center"><em>Image 2: Ақерке Асылбекова</em></p>
+
+哈通社记者： 熟练掌握多种语言，是否就足以成为一名专业译员？同声传译有哪些独特之处？
+
+阿克尔克·阿斯勒别科娃： 总体而言，要想达到较高的外语水平，在使用这一语言的人群中生活一段时间，对译员而言是最理想的学习方式。
+
+因为你始终生活在两种不同的文化环境中。久而久之，你所理解的将不仅仅是词语本身，还包括语调、停顿，甚至尴尬的沉默背后所蕴含的情绪。
+
+在翻译过程中，发言者当时的身体和情绪状态，以及会议场所的技术设备条件，也都十分重要。
+
+有时，当你听到发言者一句话的开头，而尚不清楚后半句内容时，大脑已经不由自主地开始预测这句话的结尾。能否在不偏离发言者核心思想的前提下，将内容流畅地传递给听众，并在必要时及时对译文作出调整，也取决于译员对相关议题的熟悉程度。
+
+译员的音色和沉稳传递信息的能力，会直接影响现场听众对所讨论议题的兴趣。有时，即便议题本身十分有趣，不恰当的表达方式也可能让听众感到乏味。
+
+因此，翻译行业流传着一句玩笑话：“任何人都不可能比自己的译员更聪明。”
+
+事实上，无论何种层级的谈判，译员的专业素养都会在相当程度上影响谈判成效。
+
+例如，2026年11月12日，俄罗斯总统弗拉基米尔·普京在克里姆林宫会见美国代表史蒂夫·威特科夫和贾里德·库什纳时，俄罗斯译员阿列克谢·萨德科夫的表现就值得关注。
+
+从社交媒体上流传的视频中，可以观察到这名译员在传递信息时如何运用语调和肢体语言。
+
+从专业角度来看，这类案例说明，译员不仅要准确传递语言本身的含义，还要准确传达发言者的语调和情感色彩。在这一过程中，既不能曲解发言者的原意，也不能掺杂个人观点。
+
+交替传译则有其自身的特点。在翻译过程中，你可以使用只有自己能够理解的特殊符号，将信息中的关键内容记录在纸上。
+
+由于译员就坐或站在发言者身旁，无论是自身表现出的自信，还是声音中流露出的紧张情绪，交流双方都能够清楚地感受到。
+
+在这种情况下，译员不仅需要传递语言信息，还需要帮助双方准确理解彼此的意思。因为翻译过程中出现的误解，可能影响谈判结果。
+
+从这一角度而言，曼彻斯特大学教授莫娜·贝克有关翻译伦理和叙事理论的著作，已经成为我经常翻阅的专业书籍。
+
+译员必须深入理解所翻译的议题，同时充分考虑交流双方的文化和语言特点。在参与哈萨克斯坦与中国各领域合作谈判的翻译工作时，我对此有着尤为深刻的体会。
+
+即使是拥有数十年从业经验的资深译员，也坦言有时仍无法对自己的工作完全满意。我非常理解这种感受。
+
+因为每次完成翻译工作后，你都会不由自主地回想会议中提到的重要观点，反复琢磨哪些词句还可以表达得更加准确。有时甚至会在心里责备自己。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-05%2Fb64e3222-6add-472a-b52d-5139d30b77bf.webp&q=75"></div><p align="center"><em>Image 3: Ақерке Асылбекова</em></p>
+
+哈通社记者： 当前，人工智能技术正在迅速发展。未来，人工智能能否取代专业译员？
+
+阿克尔克·阿斯勒别科娃： 在翻译过程中，尤其是同声传译过程中，人类大脑需要同时完成多项任务，包括接收信息、记忆信息、分析其含义，并在保留发言者情感色彩的同时，用另一种语言准确地表达出来。
+
+同声传译是一项在心理和生理层面都需要投入大量精力的工作。专业译员必须清晰地听取发言者的讲话，并在尽可能不落后于其表达节奏的情况下完成翻译。
+
+如今，人工智能系统逐年完善，并开始广泛应用于翻译领域。
+
+然而，在理解人的情绪、不同民族的语言特点、固定表达和言外之意，以及准确传达发言者真正想要表达的思想等方面，人工智能仍可能面临一定困难。
+
+曾指导我学习翻译技巧的上海外国语大学教授、我的老师李磊荣（俄文名维克托）经常教导我们：
+
+> 在翻译过程中，听众应当感觉自己正在与发言者直接交流。译员的专业水平，体现在能否让交流双方感受不到自己的存在，同时将发言者的思想准确、自然地传递给听众。翻译过程中出现过长的停顿，会让听众感到不知所措，打乱交流节奏，进而削弱其与发言者交流的体验。
+
+每个行业都有自己的佼佼者，而真正的专业水平是多年实践积累的结果。
+
+当然，要成为一名优秀的专业人才，必须具备持之以恒的精神。你需要阅读不同领域的学术文章，持续关注每日资讯，不断充实和更新自己的知识储备。
+
+哈通社记者： 作为一名曾在海外求学并积累专业经验的人才，您希望向哈萨克斯坦青年提出哪些建议？
+
+阿克尔克·阿斯勒别科娃： 今年，我们迎来哈萨克斯坦独立35周年。
+
+在国家元首哈斯穆-卓玛尔特·托卡耶夫的倡议下，哈萨克斯坦青年如今有机会学习符合新时代需求的专业，并在国内接受世界一流高校教育项目提供的优质教育。
+
+国家所创造的这些条件，并非每个国家都能够做到。正是得益于独立，我们才能自由地接受教育，并根据自身能力充分利用这些机会。
+
+一个国家能否实现发展、走向强大和富裕，不仅取决于人口数量，更取决于国民接受教育的质量。一个受过良好教育的社会，始终能够营造文明、世俗的社会环境。
+
+老一辈人带领国家走过了诸多艰难时期，在维护社会团结和国家认同的同时，将祖国建设至今天的模样。
+
+我希望，未来能够有越来越多心系国家、勇于承担责任、忠诚服务祖国的年轻人，接过老一辈人肩上的重担。
+
+哈通社记者： 阿克尔克，翻译是您的主要职业吗？目前您还从事哪些方面的工作？未来是否有进入国家机关工作的计划？
+
+阿克尔克·阿斯勒别科娃： 翻译工作与我目前从事的职业密切相关。
+
+目前，我在中国国际贸易促进委员会（CCPIT）驻阿斯塔纳机构工作，担任负责对外联络与业务发展的经理。
+
+在日常工作中，我主要负责协调哈萨克斯坦与中国工商界之间的联系。围绕推动两国经贸及投资合作，我们与相关政府机构保持着密切合作。
+
+当然，目前我也收到了一些进入国家机关工作的邀请，并会对这些机会予以考虑。
+
+不过，通过现阶段的工作，我能够为推动哈中双边关系发展作出切实贡献。我希望继续在这一领域积累和提升自己的专业经验。
+
+一个人的职业生涯不一定局限于某一个领域。未来，如果国家机关能够提供与我的专业知识和工作经验相匹配的岗位，我也愿意予以考虑。
+
+哈通社记者： 感谢您接受采访！
+
+
+---
+### 无人机时代、军事改革与军人安全：2026年哈萨克斯坦国防领域发展回顾
+
+*2026-12-21 13:12*
+
+今年，哈萨克斯坦武装力量继续开展无人机及机器人系统的测试工作。在卡拉干达州斯帕斯克训练中心靶场，国内企业研发的多款军事技术装备进行了展示，主要涉及物资运输、伤员撤离及军事支援等领域。
+
+测试期间，一套可由单名操作人员同时控制100架无人机的系统引起关注。该系统旨在推动无人机集群控制技术发展，完善军事任务执行方式。目前，有关方面也在研究将其用于反无人机专业人员培训的可能性。
+
+值得注意的是，上述研发成果并非均已正式列装。相关测试旨在评估装备性能，并确定后续技术改进方向。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-07-17/d7064248-d727-4768-bdfe-8eca61b0e4c9.webp"></div><p align="center"><em>Image 1: Қарулы күштерде дрондарға қарсы қорғаныс тәсілдері жетілдіріп жатыр</em></p>
+
+Фото: Қорғаныс министрлігі
+
+融合人工智能技术的系统也在军事演习中接受了测试。在“勇敢反击—2026”战略指挥参谋演习框架下举行的“开放天空—2026”联合演习中，防空部队与空军各单位开展了协同训练，重点检验应对无人机威胁及防空体系的运行能力。
+
+演习期间，还对融合人工智能技术的自动化指挥系统进行了测试。防空部队司令阿迪勒·苏别巴耶夫（Әділ Сүбебаев）上校介绍了演习成果。
+
+> “我们检验了各部队在空中态势快速变化情况下的协同作战能力，并开展了航空兵、防空部队和电子对抗力量之间的协同训练。各项预定任务均已完成。”他说。
+
+为吸引工程技术人员和信息技术专业人才参与军事技术研发，今年8月，哈萨克斯坦首次在阿克莫拉州阿曼德克训练场举办Shaiqas-2026全国军事工程锦标赛。
+
+来自强力部门、军事院校、高等院校、工程技术学校及国内企业的代表参加了比赛，围绕无人系统操控、机器人技术、网络安全及军事战术训练等项目展开角逐。
+
+军事运输航空力量也得到进一步加强。11月2日，哈萨克斯坦武装力量第二架空客A400M“阿特拉斯”重型军用运输机从西班牙抵达阿拉木图。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-11-02/0be94089-c047-4c82-a5a7-a4d9d55ebe7f.webp"></div><p align="center"><em>Image 2: Қазақстанға екінші Airbus A400M әскери-көлік ұшағы жеткізілді</em></p>
+
+除军事物资运输外，该型飞机还可用于紧急情况下的人员撤离、人道主义援助物资运输，并进一步提升哈萨克斯坦向海外维和任务区输送人员的能力。
+
+为掌握新型飞机的操作及维护技术，哈萨克斯坦飞行机组和工程技术人员已在西班牙塞维利亚空客培训中心接受专业培训。
+
+参与联合国维和行动是哈萨克斯坦国防领域国际合作的重要方向之一。2026年，相关工作持续推进，其中，哈萨克斯坦派驻戈兰高地的独立国家维和分队成为重点之一。
+
+今年5月29日，哈萨克斯坦首次庆祝国家维和人员日。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-06-10/5754c8e4-aaf9-4f20-bb68-a21de16a305a.webp"></div><p align="center"><em>Image 3: а</em></p>
+
+Фото: Досбол Атажан / Kazinform
+
+据国防部统计，自2014年以来，已有900多名哈萨克斯坦军人参与联合国各类维和任务。今年，共有154名哈萨克斯坦军人在联合国11项维和任务中的7项任务中履职。
+
+目前，哈萨克斯坦军事观察员和参谋军官在西撒哈拉、中非共和国、刚果民主共和国、黎巴嫩及南苏丹等国家和地区执行任务。此外，哈萨克斯坦还在戈兰高地部署了独立国家维和分队。
+
+今年5月，第三批国家维和分队正式开始执行任务，主要负责责任区态势监测、巡逻、安全保障，并在必要情况下协助联合国人员撤离。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-10-03/7b1721b3-0685-44fb-a42f-87a6ed32b4f5.webp"></div><p align="center"><em>Image 4: БҰҰ қазақстандық бітімгерлердің дайындығына жоғары баға берді</em></p>
+
+在四个月内，哈萨克斯坦维和人员共开展470项行动，包括巡逻、安全保障、应急演练以及与当地社区代表开展交流等。
+
+排除爆炸物及未爆弹药也是维和任务的重要组成部分。自执行任务以来，哈萨克斯坦工兵已清除350多件爆炸物及1800多发轻武器弹药。
+
+联合国对哈萨克斯坦维和分队的专业能力给予积极评价。在戈兰高地开展的评估检查中，联合国有关方面对维和人员的专业训练水平及紧急情况下的任务执行能力进行了评估，并对该分队的整体准备情况给予肯定。
+
+今年，哈萨克斯坦继续完善义务兵社会保障措施。其中，“Sarbaz 2.0”项目为完成义务兵役的公民提供高等教育助学金。今年以来，已有1745名军人获得这一机会。
+
+获得助学金的退役军人主要选择信息技术、林业、通信及信息安全等专业。其中，234人选择信息技术专业，136人选择林业专业，134人选择通信及通信技术专业，119人选择信息安全专业。
+
+助学金获得者根据服役期间形成的数字化综合评分进行选拔，评估内容包括军事训练成绩、军纪表现、特殊任务完成情况、心理素质及相关测试结果。
+
+与此同时，保障军人合法权益的相关法律制度也得到进一步完善。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-07-24/ff43c3c3-fabc-4fd3-9c10-d6004c1bb4b9.webp"></div><p align="center"><em>Image 5: Ақтөбеде бір ауылдан шыққан 13 сарбаз авиациялық мамандықтарды меңгеріп жатыр</em></p>
+
+5月21日，议会马吉利斯（下院）通过了旨在完善军人权益保障的相关法律。该法律规定建立高级军事职务候选人数字化评分机制，向参与紧急情况处置及反恐行动的军人发放三倍军人薪酬，并允许服役年限超过25年的军人根据个人意愿退役。
+
+军人医疗服务制度也作出相应调整。如果所属军事单位医疗机构缺乏必要的专业人员或医疗设备，军人可被转介至其登记所在地的医疗机构接受治疗。军事医疗机构提供的医疗服务由财政资金承担。此外，跳伞训练期间的医疗监督及安全要求也得到进一步明确。
+
+为改善军营生活条件，哈萨克斯坦还启动了Voenmart军营数字化购物服务试点项目。目前，该项目已在阿拉木图州、阿斯塔纳市的部分军事单位、格瓦尔杰伊斯克驻军训练中心及萨哈达特·努尔马甘别托夫军事学院实施。
+
+士兵可通过专用终端和平板电脑订购个人卫生用品、日常生活用品、面包及热食，相关商品将免费配送至军营。有关方面将根据试点项目实施效果，研究在其他军事单位推广这一服务的可能性。
+
+2026年，哈萨克斯坦进一步推进兵役管理相关公共服务改革。军人证件发放、兵役登记、个人信息更新及征兵程序正逐步实现数字化。
+
+国防部对兵役义务人员及应征人员登记管理规则作出修订，进一步明确军人证件发放及个人信息更新程序。
+
+当公民姓名、出生日期或出生地等信息发生变化时，相关数据将通过数字化系统传输，并向本人发送通知。必要的信息修正可根据公民提交的申请进行处理。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-10-20/91c9388a-962b-45f8-9465-970a80e558b1.webp"></div><p align="center"><em>Image 6: Әскерге кеткен сарбаздың несиесіне пайыз қосыла ма</em></p>
+
+Фото: Қаржы нарығын реттеу және дамыту агенттігі
+
+有关部门还就征兵程序开展了政策解释工作。收到征兵通知并不意味着公民将立即被送往军事单位。相关部门首先需要核实个人信息、组织体检，并确定其服役适格类别。
+
+符合延期服役条件的公民须提交相应证明材料。在国外接受全日制教育的公民也可通过电子政务门户网站eGov.kz提交相关证明及申请。
+
+2026年，曼格斯套州发生了一起重大军事训练事故。9月24日，14名军人在里海军事演习期间不幸遇难。此次事故再次引发社会对军事单位安全管理及指挥人员责任问题的关注。
+
+国家元首责成有关部门向遇难军人家属提供支持，全面查明事故原因，并采取措施防止类似事件再次发生。
+
+遇难军人被追授“英勇”（Айбын）勋章，部分幸存军人获颁“勇敢”（Ерлігі үшін）奖章。有关部门已就此次事故立案并展开刑事调查。
+
+随后，国防部领导层作出调整，并成立专门委员会，对国防部工作开展全面检查。与此同时，有关方面被要求在10天内制定专项军事改革方案。
+
+> “改革的首要任务是建设一支新型军队，将军人的生命与安全置于优先地位。”叶尔兰·卡林（Ерлан Қарин）表示。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-11-05/3033b8cb-9abe-4152-8d27-088a9d93ec8e.webp"></div><p align="center"><em>Image 7: Әскери билетті беру және әскери есепке алу үдерісі: елімізде қандай өзгерістер енгізіледі</em></p>
+
+在刑事调查过程中，调查人员对300多人进行了讯问，并开展了30多项司法鉴定及相关调查研究。
+
+包括海军总司令及其副手、军事单位指挥官和涉事艇艇长在内的8名公职人员，因涉嫌玩忽职守及违反船舶驾驶规定，经法院批准被羁押。
+
+为预防军队内部违法行为，国防部与总军事检察院还联合推出了“数字化预防”项目。
+
+军人可通过该系统举报暴力行为、非法收取钱财、心理压迫及其他违法行为。军事警察部门也开通了统一举报热线，进一步畅通军人反映问题的渠道。
+
+曼格斯套州军事训练事故发生后，哈萨克斯坦启动了对国防部工作的全面检查。
+
+9月26日，根据总统指令成立的专门委员会，对国防部下属机构及企业的运行情况、财务及物资技术保障体系、政府采购订单执行情况和军事基础设施状况进行了检查。
+
+年底，委员会公布了检查结果。此次检查共涉及122个单位及设施，登记立案63起刑事案件，23人被拘留。据通报，已发现的违法行为给国家造成了460亿坚戈的经济损失。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-09-27/14caf03f-d43e-4b85-95e2-c686a04d5a8c.webp"></div><p align="center"><em>Image 8: Президент сарбаздардың қазасынан кейін әскери басшылықты қатаң сынға алды</em></p>
+
+Фото: Ақорда
+
+托卡耶夫总统在谈及检查结果时指出，部分军事指挥官及武装力量领导人员对军队内部存在的问题缺乏应有的重视。
+
+> “必须清除军队中那些心怀不轨的军官和将领。”托卡耶夫总统强调。
+
+与此同时，总统指出，相关检查及责任追究工作不应演变为一场运动式行动。
+
+根据委员会检查结果，哈萨克斯坦计划进一步加强国防领域财务监督，完善相关法律制度，并推动国防领域政府采购订单管理数字化。其中，还将研究引入数字坚戈的可能性。
+
+2026年底，哈萨克斯坦启动综合性军事改革。改革方案涵盖武装力量组织架构、军事管理体系、部队训练、义务兵役制度及军人权益保障等多个方面。
+
+改革的重点方向之一，是推动义务兵役向两阶段模式过渡。
+
+根据规划，义务兵将在服役的前六个月于军事训练中心接受基础军事训练。除学习军事知识和加强体能训练外，士兵还可学习外语、掌握人工智能应用技能，并接受民用职业技能培训。
+
+在随后的六个月内，士兵将在军事单位服役，进一步提高军事训练水平。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-09-24/8e3828ec-0e7b-4b1e-add5-53c1ae12b75b.webp"></div><p align="center"><em>Image 9: Каспийде әскери теңізшілер әуе және суасты қатерлеріне қарсы жаттығу өткізді</em></p>
+
+新模式的部分内容此前已在“Sarbaz+”项目框架下进行测试。完整的两阶段兵役模式试点项目计划于2027年启动。
+
+加强军人权益保障也将成为此次改革的重要组成部分。目前，有关方面正在研究建立独立于军事单位指挥官的军事顾问制度，并设立专门负责普通军人权益保障事务的监察专员职位。
+
+此外，哈萨克斯坦计划建立统一的“Жас айбын”青少年军事爱国主义教育体系，将“Жас қыран”“Жас ұлан”和“Жас сарбаз”等不同阶段的教育项目纳入统一框架。
+
+该体系旨在从学龄阶段开始，培养青少年的急救技能、安全行为意识及应对紧急情况的能力。
+
+为进一步改善军人服役条件，改革方案还纳入了提高军人伙食及服装保障水平、修缮军营和军事训练设施等措施。
+
+国家元首还强调，应为新入伍士兵安排不少于六个月的军事训练课程。未来，可根据实际情况研究将训练期限缩短至五个月的可能性。
 
 
 ---
@@ -1412,602 +2372,116 @@ Photo credit: Yuz.uz
 
 
 ---
-### 哈萨克斯坦与阿塞拜疆探讨加强合作途径
+### 哈萨克斯坦食品价格涨幅持续放缓 11月同比上涨6.9%
 
-*2026-12-21 10:15*
-
-10:15, 21 12月 2026
-
-（哈萨克国际通讯社讯）据哈通社驻巴库记者报道，哈萨克斯坦驻阿塞拜疆大使阿里穆·巴耶勒日前会见了阿塞拜疆共和国外交部长杰伊洪·巴伊拉莫夫。
-
-会谈中，双方讨论了在两国元首政治意愿推动下已提升至同盟水平的哈阿合作热点问题。
-
-近年来，哈萨克斯坦与阿塞拜疆之间的政治对话快速发展，国家间联系日益密切。在此背景下，双方在多个合作领域重点推进具体项目与联合倡议。巩固双边关系的重要一步，是为2005年签署的同盟关系条约充实具体内容，进一步夯实合作的法律与机制基础。
-
-两国元首的互访也充分印证了双方关系的高水平。近年来，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7次访问阿塞拜疆，阿塞拜疆总统伊利哈姆·阿利耶夫6次访问哈萨克斯坦。此外，两国政府首脑、议长、外交部长及其他高级官员之间的交流也日益活跃。
-
-值得一提的是，会谈特别关注了经贸联系发展、交通物流与投资合作拓展，以及跨里海国际运输走廊潜力的提升。
-
-哈萨克斯坦与阿塞拜疆正共同发展跨里海国际运输走廊基础设施，并推进阿克套、库雷克和巴库港口的现代化改造。由此，该线路货运量实现了成倍增长。
-
-例如，2026年前10个月，跨里海国际运输走廊货运量达450万吨，较2025年同期（340万吨）增长33%。近六年来，该走廊货运量增长了五倍：2020年为80万吨，2025年已增至410万吨。
-
-此外，会谈还涉及深化能源领域伙伴关系。双方探讨了经由阿塞拜疆过境运输哈萨克斯坦石油和铀、扩大可再生能源领域合作、推进数字化以及实施联合基础设施项目的前景。
-
-值得一提的是，成为哈阿合作新里程碑的重要事件之一，是2026年10月15日跨越里海的首个基础设施项目——连接苏姆盖特与阿克套的光纤通信线路正式投入运营。同时，在里海海底铺设用于出口绿色能源的海底电缆项目也在筹备中。
-
-与此同时，两国在造船领域的合作也在不断深化。根据相关协议，哈萨克斯坦已向巴库造船厂订购两艘干货船，预计于2027年底前交付。新船将用于跨里海国际运输走廊的货物运输。此外，停运至2020年的库雷克—巴库—库雷克轮渡航线客运服务也将恢复。
-
-在投资合作方面，双方于2024年设立了初始资本为3亿美元的联合基金。目前，位于阿利亚特港和戈夫桑港的两座联合码头建设与扩建工作正在持续推进。
-
-会谈还指出，两国在文化人文及教育领域的联系不断加强，议会间合作日益活跃，社会组织与专家学界之间的交流也稳步发展。
-
-2023年和2024年先后举办的阿塞拜疆“哈萨克斯坦文化日”和哈萨克斯坦“阿塞拜疆文化日”，在巩固两国文化纽带方面发挥了重要作用。此外，阿斯塔纳以盖达尔·阿利耶夫命名街道、巴库以霍贾·艾哈迈德·亚萨维命名街道，也成为两国人民深厚友谊与精神亲近的生动写照。
-
-国际组织框架内的协作同样是此次会谈的议题之一。双方指出，哈萨克斯坦与阿塞拜疆在突厥国家组织、亚信会议（CICA）、联合国及其他国际机制中的立场高度一致，并强调了合力巩固地区安全、发展中亚、南高加索与欧洲之间交通互联互通的重要性。
-
-会谈结束时，阿塞拜疆外长杰伊洪·巴伊拉莫夫高度评价了哈阿关系现状，并表示愿继续同哈方同事穆合塔尔·特列吾别尔德开展建设性合作，进一步巩固两兄弟国家的传统友谊与同盟关系。
-
-
----
-### 2026年6月至7月西欧平均气温创历史新高
-
-*2026-08-10 14:45｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）据德国之声援引欧盟哥白尼气候变化服务局（Copernicus）数据报道，2026年6月至7月，西欧平均气温创有气象观测记录以来同期最高纪录。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007150535im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=800&quality=75"></div><p align="center"><em>Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
-
-Фото: People.com
-
-数据显示，这一时期西欧平均气温达到21.62摄氏度，较1991—2020年同期平均水平高出2.79摄氏度。
-
-哥白尼气候变化服务局指出，自春末以来，西欧持续受到高温天气影响。从5月开始，该地区已经经历4轮热浪，这对于西欧而言属于异常偏高水平。
-
-与此同时，东欧和斯堪的纳维亚地区今年夏季的气温则相对较低。
-
-值得注意的是，7月的异常高温并不仅出现在西欧。除极地地区外，全球海洋表面温度同样升至创纪录水平。
-
-报道指出，推动全球气温上升的因素之一，是发生在热带太平洋地区的厄尔尼诺现象。预计未来数月，厄尔尼诺现象还将进一步增强。
-
-数据显示，今年7月，在南纬60度至北纬60度之间的海域，平均海表温度达到20.96摄氏度，超过3年前同期创下的20.89摄氏度纪录。
-
-据此前报道，受持续高温天气影响，罗马尼亚已在全国范围内发布最高级别的红色高温预警。
-
-
----
-### 阿塞拜疆和格鲁吉亚将货运列车跨境通行时间缩短近一半
-
-*2026-08-04 09:31*
+*2026-12-21 11:08*
 
 中文
 
 * 分析
 
-09:31, 04 8月 2026
+11:08, 21 12月 2026
 
-（哈萨克国际通讯社讯） 阿塞拜疆和格鲁吉亚日前就优化铁路跨境运输流程达成一系列协议，预计可将货运列车通过两国边境的时间缩短近一半，并进一步提升中间走廊国际运输线路的物流效率。
+（哈萨克国际通讯社讯）据哈萨克斯坦政府新闻局消息，哈萨克斯坦食品通胀持续呈现放缓趋势。今年11月，食品价格同比涨幅降至6.9%，低于今年10月的7.6%和去年同期的13.4%。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-03/6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-21/67ce83ce-a54d-47c5-bb6b-60aee95989d0.avif"></div><p align="center"><em>Image 6: Қазақстанда азық-түлік инфляциясы 6,9%-ға дейін баяулады</em></p>
 
-Фото: Азертадж
+Фото: Kazinform/ЖИ
 
-据哈通社驻外记者报道，上述决定是在阿塞拜疆与格鲁吉亚铁路部门负责人及两国相关政府机构代表在边境博尤克-凯西克（Böyük-Kəsik）车站举行工作会议期间作出的。
+哈萨克斯坦政府副总理兼国家经济部部长赛热克·朱曼哈林（Серік Жұманғарин）日前主持召开会议，研究当前物价形势，并讨论新年假期前的价格稳定措施。
 
-根据协议，双方将在博尤克-凯西克—第比利斯—博尤克-凯西克区段实行电力机车全程牵引，无需在边境站拆解和重新编组列车。同时，双方还决定取消车辆重复技术检查。
+> “今年以来，食品价格同比涨幅由1月的12.9%逐步降至11月的6.9%。与此同时，具有社会重要意义的食品价格年初以来的累计涨幅较去年同期缩小至约三分之一，由去年的8.4%降至今年的2.5%。过去一周，此类食品价格指数上涨0.1%，列入清单的31种商品中，有19种商品价格下降或保持稳定。”政府新闻局在消息中指出。
 
-按照新的运行机制，列车技术检查仅在边境两侧各进行一次：自阿塞拜疆驶出的列车在博尤克-凯西克车站接受检查，返程列车则在第比利斯车站完成检查。目前，该运行模式已顺利完成测试。
+具体来看，面包、意大利面等面制品、牛肉、马肉、羊肉、肉馅、鸡蛋、凝乳和酸奶价格保持稳定。
 
-会议期间，双方还讨论了扩大铁路部门与海关机构之间数字化数据交换、筹备开通巴库—第比利斯方向新增旅客列车，以及进一步简化边境和海关通关手续等议题。
+食糖价格下降1.1%，葵花籽油下降0.4%，酸奶油和苹果均下降0.3%，黄油和牛奶均下降0.2%，面粉、鱼类和奶酪均下降0.1%。进入12月以来，价格上涨主要集中在部分蔬菜和荞麦米。
 
-双方表示，上述协议有望进一步提升国际货运效率，增强中间走廊的过境运输能力，并提高其作为欧亚大陆重要国际运输通道的竞争力。
+会议还研究了各地区的物价形势，重点关注12月初以来价格涨幅高于全国平均水平的卡拉干达州和东哈萨克斯坦州。
 
-此前有消息称，格鲁吉亚和土耳其已正式启用货运电子许可证系统。
+为稳定市场价格，各地正通过价格稳定基金开展食品供应和销售工作。与此同时，国家层面保障国内市场肉类产品供应的相关措施也在持续推进。
 
-此外，哈通社此前还曾报道，格鲁吉亚计划建设一条通往阿塞拜疆和亚美尼亚边境的高速公路。
+鉴于新年假期前食品消费需求通常有所增加，朱曼哈林要求各地方政府严格管控物价形势，持续开展价格监测，并及时处理不合理涨价行为。
+
+他还强调，应加强与商贸企业及地区批发供应商的协调合作，及时查明商品价格上涨的原因，并采取相应调控措施。
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
-### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
+### 阿斯塔纳和阿拉木图最新外币汇率公布
 
-*2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
-
-联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
-
-（哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007154540im_/https:/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=800&quality=75"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
-
-Фото: ООН/Э. Шнайдер
-
-据土耳其阿纳多卢通讯社报道，古特雷斯当天通过美国社交平台X发表声明，对以色列方面的相关行为表示谴责，并强调必须充分尊重叙利亚的主权和领土完整。
-
-古特雷斯表示，以色列违反1974年《部队脱离接触协议》的行为不可接受，并呼吁立即停止此类行动。
-
-他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
-
-此前有报道称，在巴沙尔·阿萨德政权倒台后，以色列军队违反1974年签署的《部队脱离接触协议》，并在叙利亚南部已被以色列控制的德拉省和库奈特拉省修建了10余处军事基地和设施。
-
-值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问，。
-
-Legacy multi-author rendering via news.Authors removed
-
-
----
-### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
-
-*2026-07-26 13:23｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007125345im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=800&quality=75"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
-
-Фото: служба новостей ООН
-
-古特雷斯在大马士革与叙利亚外交部长阿萨德·希巴尼共同举行的新闻发布会上表示，此次访问“意义重大”。他指出，自己曾担任联合国难民事务高级专员，之后又出任联合国秘书长，多年来一直与叙利亚人民保持密切联系。
-
-古特雷斯表示，自2011年叙利亚爆发针对民众的大规模镇压以来，直至阿萨德政权倒台前，他一直没有前往叙利亚。
-
-他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
-
-古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
-
-他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
-
-古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
-
-他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
-
-古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
-
-古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
-
-他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
-
-谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
-
-根据访问安排，古特雷斯还将分别会见叙利亚总统艾哈迈德·沙拉、叙利亚政府高级官员、联合国驻戈兰高地观察员部队代表，以及妇女组织和民间社会代表。
-
-此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
-
-
----
-### 美国对部分巴西商品加征25%关税 巴美贸易争端升级
-
-*2026-07-23 12:55*
+*2026-12-21 10:36*
 
 中文
 
 * 分析
 
-12:55, 23 7月 2026
+10:36, 21 12月 2026
 
-（哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
+（哈萨克国际通讯社讯）阿斯塔纳和阿拉木图两市货币兑换点公布了最新外币兑换汇率。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-18/617f92ac-7b31-4a91-98d8-0358bdd7d492.avif"></div><p align="center"><em>Image 7: Шетелдік валютаның бүгінгі бағамы қандай</em></p>
 
-Фото: Kazinform
+Фото: Kazinform \ ЖИ
 
-此次加征关税涉及农业机械、木材制品、乙醇、服装、鞋类以及部分工业产品。不过，对于美国市场较为重要的咖啡、牛肉和飞机零部件等商品，目前暂未被纳入加征关税范围。
+据Kurs.kz网站数据，目前，阿斯塔纳市各货币兑换点的外币兑换汇率如下：
 
-新关税措施可能对高度依赖美国市场的巴西企业造成较大影响。例如，巴西鞋类制造商预计，今年鞋类产品出口量可能下降7.1%。巴西重要制鞋中心弗兰卡市的部分企业表示，如果来自美国的订单减少，不排除采取裁员措施。
+* 美元：买入价460.00坚戈，卖出价467.00坚戈；
 
-美国方面表示，此次加征关税的决定与巴西电子支付系统、美国乙醇进入巴西市场以及非法采伐森林等问题有关。巴西政府则认为相关指控缺乏依据，并表示将继续通过谈判寻求解决方案。
+* 欧元：买入价491.00坚戈，卖出价501.00坚戈；
 
-为应对美国加征关税带来的影响，巴西政府宣布推出总额为36.6亿美元的优惠贷款支持计划，为受影响企业提供资金支持。相关资金将用于钢铁、铝、鞋类等出口导向型产业补充流动资金、扩大投资以及开拓新的海外市场。
+* 俄罗斯卢布：买入价5.25坚戈，卖出价5.45坚戈；
 
-与此同时，美国正在就巴西商品涉及强迫劳动问题展开单独调查。若调查结果认定相关问题存在，美国未来还可能对部分巴西商品额外加征12.5%的关税，使相关产品的综合关税税率最高升至37.5%。
+* 人民币：买入价68.35坚戈，卖出价72.15坚戈。
 
-分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
+阿拉木图市各货币兑换点的外币兑换汇率如下：
 
-木合塔尔 木拉提 编译
+* 美元：买入价463.54坚戈，卖出价465.48坚戈；
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+* 欧元：买入价494.79坚戈，卖出价499.08坚戈；
 
+* 俄罗斯卢布：买入价5.29坚戈，卖出价5.41坚戈；
 
----
-### 委内瑞拉发生3例汉坦病毒死亡病例
-
-*2026-07-22 14:44｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010023527im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp?w=800&quality=75"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
-
-Фото: Anadolu
-
-据委内瑞拉卫生部发布的声明，3名死者均被确诊感染汉坦病毒，但官方未公布其身份及年龄等信息。卫生部门表示，正在对事件具体情况进行深入调查，并将在调查结束后公布结果。
-
-此外，委内瑞拉西部巴里纳斯州近日还有两名医务人员死亡。目前，两起死亡病例的具体原因仍在调查中。
-
-委内瑞拉卫生部强调，巴里纳斯州两名医务人员死亡事件与安索阿特吉州已确认的汉坦病毒感染病例没有关联，属于两起独立事件。目前，没有证据表明该病毒在委内瑞拉存在人际传播。
-
-卫生部门指出，汉坦病毒主要通过接触受感染啮齿动物的尿液、粪便或唾液传播，尤其多见于农村和农业地区。
-
-Legacy multi-author rendering via news.Authors removed
-
-
----
-### 伊朗称美军在巴林和科威特的军事设施被摧毁
-
-*2026-07-21 08:52*
-
-中文
-
-* 分析
-
-08:52, 21 7月 2026
-
-（哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
-
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 伊朗称美军在巴林和科威特的军事设施被摧毁</em></p>
-
-Фото: Fars News
-
-据伊朗方面消息，伊朗伊斯兰革命卫队航空航天部队在“纳斯尔-2”行动第24阶段期间，使用导弹和无人机同时袭击了位于巴林境内的美军目标。
-
-伊朗方面声称，袭击摧毁了位于穆哈拉格市的美军雷达站，以及部署在里法的“爱国者”防空系统。
-
-此外，位于科威特境内的美军基础设施也遭到袭击。伊朗军方称，一座远程雷达站、一个通信中心、卫星通信系统以及一套反导雷达系统被摧毁。
-
-伊朗方面还表示，位于科威特阿里·萨利姆空军基地的一座用于停放美军MQ-9无人机的机库也被摧毁。
-
-截至消息发布时，美国、巴林和科威特官方尚未就伊朗方面的上述说法作出回应。
+* 人民币：买入价68.96坚戈，卖出价71.55坚戈。
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
-### 委内瑞拉地震死亡人数升至5208人
+### 研究：全球生育率首次跌破人口更替水平
 
-*2026-07-20 15:21｜达娜 努尔巴克提*
+*2026-08-31 08:33｜达娜 努尔巴克提*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260810141912im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-17/2a374dbc-db4f-412f-8fc8-20db9089dde8.webp?w=800&quality=75"></div>
+（哈萨克国际通讯社讯）一项最新研究显示，2026年全球生育率可能在有记录以来首次跌破维持人口自然更替所需的水平。
 
-（哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
-
-罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
-
-根据政府发布的最新灾情通报，已有190栋建筑完全倒塌，另有856栋建筑严重受损。搜救人员已救出6462人，另有39935人接受医疗救助。
-
-目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
-
-Legacy multi-author rendering via news.Authors removed
-
-
----
-### 美国连续第九晚对伊朗发动打击
-
-*2026-07-20 07:45｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007171016im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&quality=75"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
-
-Фото: CENTCOM
-
-美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
-
-声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
-
-Legacy multi-author rendering via news.Authors removed
-
-
----
-### 欧洲高温天气致逾1.2万人死亡
-
-*2026-07-17 09:55｜更新：2026-07-17 10:10｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010050804im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&quality=75"></div><p align="center"><em>аптап ыстық</em></p>
-
-Фото: Magnific
-
-据德国之声报道，法新社在分析比利时、德国、西班牙、卢森堡、荷兰、法国和瑞士等7国数据后得出上述结论。
-
-报告显示，在高温达到峰值的6月22日至28日期间，上述7国死亡人数较往年同期平均水平多出约1万人。此外，据英国气象局数据，6月18日至28日期间，英格兰和威尔士还记录到约2200例超额死亡。此次研究未纳入东欧国家。
-
-世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
-
-“许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
-
-6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
-
-研究显示，高温天气相关死亡者中，大多数为65岁以上老年人。持续高温可能引发中暑，并加重心血管系统和呼吸系统疾病。
-
-专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
-
-
----
-### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
-
-*2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
-
-据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
-
-根据科威特官方消息，该国防空系统成功拦截了4枚导弹和21架无人机。约旦军方则表示，已击落8枚飞向本国境内的伊朗导弹。
-
-截至目前，伊朗有关袭击已对美军基地造成损害的说法，尚未获得独立消息源的完全证实。
-
-分析人士指出，冲突范围的扩大正在加剧外界对霍尔木兹海峡能源运输安全的担忧。霍尔木兹海峡是全球最重要的石油运输通道之一，一旦局势进一步恶化，不仅将影响地区安全形势，也可能对国际原油市场和全球航运体系产生重要影响。
-
-受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
-
-截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
-
-
----
-### 哈萨克斯坦拟发展本土无人机生产技术
-
-*2026-12-20 10:23*
-
-中文
-
-* 分析
-
-10:23, 20 12月 2026
-
-（哈萨克国际通讯社讯）据哈萨克斯坦工业和建设部消息，哈萨克斯坦正在研究扩大本土无人机及反无人机系统生产规模的可能性，并计划引入本地企业参与、提高本地化生产水平。
-
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-19/6a55e719-ff4f-4970-bece-e6540d533cc9.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Kazakhstan sets sights on domestic drone production</em></p>
-
-Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
-
-日前，哈萨克斯坦副总理兼工业和建设部部长叶尔玛甘别特·布列克帕耶夫主持召开专题会议，与工业企业及有关国家机关代表共同探讨了该行业的发展前景。
-
-会议重点关注了深化产业协作、吸纳哈萨克斯坦本土商品生产者参与、保障信息安全以及充分利用国内现有技术潜力等问题。
-
-会议结束时，与会各方强调，有必要凝聚政府与企业合力，共同推进自主技术研发，以保障国家安全并巩固哈萨克斯坦的技术主权。
-
-值得一提的是，哈萨克斯坦此前已批准《2026—2029年无人机系统发展综合规划》，其中明确提出推进生产本地化、设立科研中心以及培养至少1000名专业人才等目标。
-
-达娜 努尔巴克提 编译
-
-
----
-### 托卡耶夫总统会见约旦国王阿卜杜拉二世
-
-*2026-12-06 22:12*
-
-22:12, 06 12月 2026
-
-（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
-
-托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
-
-国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F089f5019-4621-4af5-917f-805be6ef7fa0.webp&q=75"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
-
-Фото: Ақорда
-
-托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
-
-国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2Faa1cc1ba-5466-47b6-bdac-fda48d813338.webp&q=75"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-Фото: Акорда
-
-托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
-
-阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
-
-约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp&q=75"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
-
-此外，双方还就两国合作的一系列议题交换了意见。
-
-
----
-### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
-
-*2026-10-28 10:58*
-
-中文
-
-* 分析
-
-10:58, 28 10月 2026
-
-（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-27%2F542a732a-1a11-4887-9693-7b0fd99f517b.avif&q=75"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010040844im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-30/8257b06a-bbff-47c5-98c8-267278f5589f.webp?w=800&quality=75"></div><p align="center"><em>研究：全球生育率首次跌破人口更替水平</em></p>
 
 Фото: Kazinform
 
-出席会议的包括库鲁尔泰议员、政府成员、哈萨克斯坦人民理事会成员、中央及地方国家机关负责人、社会各界代表和劳动者代表。
+这一结论来自美国西北大学和宾夕法尼亚大学研究人员开展的《未知领域：世界萎缩的经济学》（Terra Incognita: The Economics of a Shrinking World）研究。
 
-这是哈萨克斯坦通过新宪法并据此组建单院制议会以来，总统首次向全国人民发表国情咨文。
+研究指出，截至2026年，全球生育率可能已经低于维持人口代际更替所需的水平。据研究人员所知，即使在此前的战争和疫情时期，也未曾出现过类似情况。
 
-此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
+在人口学中，衡量生育水平通常使用总和生育率，即假设当前各年龄段生育率保持不变，一名女性一生平均生育的子女数量。
 
-木合塔尔 木拉提 编译
+在发达国家，维持人口长期稳定所需的更替水平通常约为每名女性生育2.1个孩子。不过研究人员估计，从全球范围来看，由于婴儿死亡率以及新生儿性别比例等因素，更替水平约为2.2。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+研究人员指出，生育率下降已不再局限于高收入国家，中低收入国家的生育水平也明显下降，且这一趋势同样出现在收入和受教育程度较低的女性群体中。
 
+研究团队分析了1950年至2023年236个国家和地区的数据。结果显示，全球生育水平于1978年前后达到峰值，此后总体持续下降。目前，236个国家和地区中有219个生育率呈下降趋势，尚未出现明显放缓迹象。
 
----
-### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
+研究认为，住房成本、女性就业状况、避孕手段普及以及社会观念变化等传统因素，已不足以完全解释当前生育率下降趋势。研究人员认为，现代社会对于家庭规模和生活方式的观念变化也是重要原因之一。
 
-*2026-09-12 21:45*
+研究预测，如果当前人口趋势持续，全球人口可能在2056年前后达到约90亿人的峰值，此后逐步减少。
 
-21:45, 12 9月 2026
+这一预测与联合国此前预测存在明显差异。联合国预计，全球人口将在21世纪80年代中期达到约103亿人的峰值。
 
-（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在出席第十八届金砖国家峰会期间，会见了美国总统南亚和中亚事务特使塞尔吉奥·戈尔。
+研究人员指出，生育率持续下降可能对全球经济产生深远影响，包括加快人口老龄化、减少劳动力供给，并加重社会保障和养老体系压力。人口减少因此可能成为未来重要的经济和社会议题。
 
-会谈开始时，塞尔吉奥·戈尔向托卡耶夫转交了美国总统唐纳德·特朗普在哈萨克斯坦独立35周年前夕发来的贺信。
+研究以日本为例指出，1991年至2023年，日本国内生产总值年均增速仅约0.79%。
 
-托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
-
-Фото: Акорда
-
-托卡耶夫指出，哈美战略伙伴关系正保持积极发展势头，并强调进一步拓展和深化两国合作的重要性。
-
-> “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
-
-塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
-
-> “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
-
-会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
-
-托卡耶夫和塞尔吉奥·戈尔重申，将继续拓展多领域伙伴关系，为双方互利合作注入新动力。
-
-
----
-### 托卡耶夫总统会见塔吉克斯坦总统拉赫蒙
-
-*2026-07-29 21:38*
-
-中文
-
-* 分析
-
-21:38, 29 7月 2026
-
-（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-29%2Fe627e974-fef3-4790-8692-2b9799d386d3.webp&q=75"></div><p align="center"><em>Image 6: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
-
-Фото: Акорда
-
-托卡耶夫感谢拉赫蒙作为贵宾出席“未来运动会—2026”国际综合性体育赛事开幕式。
-
-会谈期间，两国元首高度评价当前哈塔关系发展水平，指出双边关系正本着战略伙伴关系和同盟关系精神稳步发展。
-
-双方强调保持经常性政治对话，以及两国政府和工商界积极开展交流的重要性。
-
-两国元首重点讨论了进一步扩大经贸关系、深化交通物流和能源领域合作，以及落实此前达成的高层协议等问题。
-
-双方还就地区和国际议程中的热点问题交换意见，并讨论了未来在多边框架下共同参与活动的日程安排。
-
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
-
----
-### 七大政党竞逐库鲁尔泰选举：聚焦经济、民生与改革，各自提出施政蓝图
-
-*2026-07-28 11:13｜更新：2026-07-28 11:20｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）随着8月23日哈萨克斯坦库鲁尔泰选举竞选活动全面展开，参选的七个政党陆续公布竞选纲领，勾勒出未来数年的施政愿景。尽管各党普遍将经济增长、社会保障、医疗卫生和国家治理列为重点议题，但在发展理念、政策重点和改革路径上各具特色，反映出不同政治力量对国家未来发展的不同思考。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125931im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-28%2Fe23f6b13-8891-4524-b35f-2b243cb7de85.webp&q=75"></div><p align="center"><em>құрылтай сайлау 2026</em></p>
-
-Фото: Kazinform
-
-“公正党”（Adilet）公布了面向2031年的竞选纲领，提出七大战略目标和十项重点任务，强调以可量化的发展成果取代政治口号。
-
-住房和社会保障是该党的核心议题之一。根据规划，该党希望将全国居民人均住房面积由目前的25平方米提高至30平方米，帮助约3万名居住在危旧住房中的居民改善居住条件，并完成37个长期停工的共有产权住宅项目。
-
-医疗卫生方面，该党提出将全国居民平均预期寿命提高至77岁以上，加快医疗体系向疾病预防转型，并将心血管疾病死亡率至少降低5%。
-
-基础设施现代化同样被列为重点任务。该党计划到2030年前，将95%的地方公路提升至国家标准，为97%的农村居民提供高速互联网服务，并投入13万亿坚戈用于升级8.6万公里公用基础设施管网，使设施老化率降至40%。
-
-数字化发展也是其竞选纲领的重要组成部分。该党提出，将为至少500万名哈萨克斯坦民众提供人工智能培训，并把人工智能课程纳入中小学及高校教育体系。同时，纲领还建议加强财政纪律，将国家基金资金主要用于经总统批准的大型基础设施建设项目。
-
-“光明道路”民主党（Aq Jol）将民主治理、市场改革和强化议会职能作为竞选重点。
-
-该党主张扩大库鲁尔泰监督权，包括赋予其开展议会调查和加强财政监督的权限，并提出由所有进入议会的政党组建联合政府。
-
-经济政策方面，该党倡导进一步推进市场自由化，扩大市场竞争，减少政府干预，降低工业生产原材料进口关税，并向真正需要帮助的群体提供精准社会援助。
-
-此外，该党还提出推进选举制度改革，加强反腐败建设，提高养老基金和医疗保险基金透明度，并进一步扶持本国制造业和高科技产业发展。
-
-“乡村党”（Auyl）的竞选纲领几乎全部围绕农业和农村发展展开。
-
-该党提出制定《粮食安全法》，全面修订农业和乡村发展相关法律，对《土地法典》进行改革，更公平地重新分配农业用地，并赋予农业劳动者特殊法律地位。
-
-金融支持方面，该党建议成立100%国有农业银行，改善农业融资环境。同时提出取消大部分农业生产税费，对农业企业公用事业支出给予补贴，扩大出口扶持政策，并通过农业合作社建立国家统一采购体系。
-
-改善农村生活质量也是该党重点内容，包括加强农村道路、天然气、高速互联网、医疗和教育基础设施建设，缩小城乡公共服务差距。
-
-此外，该党还建议提高长期农村居民养老金，扩大农村居民受教育机会，加强对农村残疾人群体的支持，并为低收入家庭提供食品援助。
-
-“巴伊塔克绿党”（Baytaq）将生态环境保护作为整个竞选纲领的核心。
-
-该党提出，应对大型工业企业开展独立环保审计，强制升级污染治理设施，在地方建立由居民、科学家和医疗专家共同参与的生态委员会，并进一步提高环境违法处罚力度。
-
-在能源与资源管理方面，该党支持扩大可再生能源应用，推广电动汽车，加强水资源管理，并推动里海、巴尔喀什湖和咸海等重要生态系统修复。
-
-除环保议题外，该党还倡导循环经济发展，提高社会福利和医疗投入，逐步实现高等教育免费，同时增加公共交通和城市绿地建设投入，推动城市可持续发展。
-
-全国社会民主党（NSDP）将缩小社会贫富差距、完善民主制度和扩大社会保障作为主要目标。
-
-经济方面，该党提出拆分垄断企业，对高收入群体实施累进税制，扩大劳动者权益保障，并逐步推行“四天工作制”，同时保持工资水平不变。
-
-反腐败也是该党的重点方向，包括实现公共服务和政府采购全面数字化，建立各级财政预算公开制度，要求政府官员公开财产，并加强举报人保护机制。
-
-与此同时，该党还主张进一步保障言论自由、集会自由和公平政治竞争，提升司法独立性，完善法治建设。
-
-在经济治理方面，该党支持国家加强对战略产业监管，将非法私有化资产重新收归国有，并提出将医疗卫生支出提高至国内生产总值（GDP）的5%以上，实现公立高等教育免费。
-
-此外，纲领还重点关注人工智能和数字权利发展，提出进一步改善残障人士社会融入，同时强调维护传统家庭价值观和哈萨克民族文化。
-
-哈萨克斯坦人民党（PPK）提出建设具有“斯堪的纳维亚社会主义”特色的发展模式，将左翼经济理念与完善社会保障体系相结合。
-
-该党围绕体面就业、劳动者权益、机会平等、全民医疗和教育、保障性住房以及创业扶持等十项重点任务制定竞选纲领。
-
-文化领域，该党提出进一步推广哈萨克语，保护民族文化遗产，支持文学、电影和艺术事业发展，增强国家凝聚力。
-
-此外，该党还主张加强法治建设，提升政府预算公开透明度，提高网络安全水平，并推动现代基础设施建设和区域协调发展，赋予地方政府更多财政自主权，同时扩大边境地区互联网覆盖。
-
-经济方面，该党提出提高居民工资中位数，创造更多稳定就业岗位，扶持本国产业发展，改善企业融资环境，完善数字基础设施，并建设本国人工智能技术和数据中心。
-
-外交方面，该党强调维护国家主权，同时依托跨里海国际运输走廊加强区域互联互通。
-
-Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责任社会”“高效政府”和“安全国家”。
-
-该党提出提高居民收入，扶持本国制造业，提升政府治理效率，加强公共安全建设。
-
-在社会政策方面，该党重点关注残障人士权益，希望借助数字技术和人工智能扩大其在教育、就业和公共服务领域的机会，并建立无障碍设施评估制度，为照护人员提供税收优惠，提高劳动安全标准，加大对重大工业事故责任企业的追责力度。
-
-该党认为，长期经济增长和社会稳定必须建立在完善的国家安全体系基础之上。因此，纲领提出进一步提升粮食自给能力，提高水资源利用效率，并建设更加稳定、可持续的能源体系，增强国家整体韧性。
-
-目前，哈萨克斯坦七个政党均已正式启动库鲁尔泰选举竞选活动，争夺代表机构145个席位。
-
-根据中央选举委员会公布的时间表，本届库鲁尔泰选举竞选活动已于7月23日18时01分正式开始，并将持续至投票日前夕。届时，各政党将围绕各自施政理念展开全面竞选，争取选民支持。
-
-
----
-### 国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
-
-*2026-07-25 09:07*
-
-中文
-
-* 分析
-
-09:07, 25 7月 2026
-
-（哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
-
-Фото: Kazinform
-
-据悉，论坛期间，两国元首还将举行会晤。
-
-木合塔尔 木拉提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+与此同时，人口增长放缓也可能带来一定积极影响，包括减轻基础设施、住房和环境压力，并使部分发展中国家能够将更多资源投入教育领域。

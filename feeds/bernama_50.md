@@ -174,7 +174,7 @@ RelatedNews Recommended
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe520ca8407f3f9fd2d93a9203276d7006b28fda59003f-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e520ca8407f3f9fd2d93a9203276d7006b28fda59003f-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
@@ -363,6 +363,34 @@ RelatedNews Recommended
 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
 標籤：安华返首相署商政局 · 陆兆福赛夫丁也在场、news malaysia
+
+
+---
+### 土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作
+
+*2026-12-21 12:21｜BERNAMA*
+
+土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F933dc5713f6a618a3db662a71f1f04cc640a925d0bdd3&q=75"></div>
+
+（吉隆坡21日马新社讯）当国阵总辞并撤回对团结政府的支持与对首相拿督斯里安华的信任，引发政坛震荡之际，土著团结党表明愿意支持安华的领导，以确保团结政府延续执政。
+
+土团党主席丹斯里慕尤丁指出，当前政局的发展，要求各方将国家稳定和人民福祉置于政党政治利益之上。
+
+他今日发文告说，土团党也随时准备与团结政府展开协商，善用信任与供应协议（CSA）机制，作为展开建设性和互相尊重合作的基础。
+
+“我相信，通过成熟的政治、开放的心态和共识，各方能够妥善处理所有分歧，以保障国家的稳定、繁荣和未来。”
+
+较早前，副首相兼国阵主席在一篇文告说，国阵的所有正副部长已决定，并与巫统党主席兼国阵主席达成一同辞官的共识。
+
+扎希透露，巫统一名最高理事告诉他，将受委为副首相以取代这名巫统兼国阵主席。
+
+RelatedNews Recommended
+
+逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+
+標籤：土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作、news malaysia
 
 
 ---

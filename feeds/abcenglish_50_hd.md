@@ -1,3 +1,23 @@
+### Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'
+
+*2026-12-21 15:25*
+
+The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.
+
+標籤：Royalty、Courts、Law, Crime and Justice
+
+
+---
+### Breaking: 'Chemical rapist' Philip Young jailed for campaign of abuse against wife
+
+*2026-12-21 14:53｜Bridget Rollason*
+
+British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.
+
+標籤：Courts、Sexual Offences
+
+
+---
 ### OpenAI shuts down experiment after agents stage wedding and create 'daughter'
 
 *2026-12-21 13:47*
@@ -225,23 +245,3 @@ WA treasurer Rita Saffioti paints an optimistic picture of the state's economy n
 The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.
 
 標籤：Anti Corruption Agencies、Local Government
-
-
----
-### Breaking: Frankie Valli, lead singer of The Four Seasons, dies aged 92
-
-*2026-12-21 04:39｜Tessa Flemming*
-
-The New Jersey singer was best known for hits such as Sherry, Can’t Take My Eyes Off You and December ’63 (Oh What a Night).
-
-標籤：Music、Arts, Culture and Entertainment、Community and Society
-
-
----
-### Island secures 200kg of potatoes for Christmas after supply ship stranded
-
-*2026-12-21 04:18｜Kelsey Reid*
-
-King Island's weekly shipment of groceries for its 1,600 residents has been delayed until after Christmas due to a mechanical issue on the vessel.
-
-標籤：Food Delivery Services、Transport Industry、Marine Transport Industry

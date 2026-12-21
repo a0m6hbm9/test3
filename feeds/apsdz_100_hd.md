@@ -10,11 +10,23 @@
 
 
 ---
+### 共和国总统签署2027年财政法
+
+*2026-12-20*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2f3da783cab52d78ccff032df9367563.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年十二月20日 周日 15:17
+
+阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生签署了2027年度财政法。该法案制定了一系列重要举措，旨在维护公民购买力和改善生活环境，支持生产性投资，并通过扩大对企业和项目发起人的税收与海关优惠政策来推动经济多元化。
+
+
+---
 ### 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F54c2f528e82c9181e4fbe1c6118d535e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/54c2f528e82c9181e4fbe1c6118d535e.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
 
@@ -28,7 +40,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -40,29 +52,15 @@
 
 
 ---
-### 共和国总统签署2027年财政法
+### 阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
 
-*2026-12-20*
+*2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f3da783cab52d78ccff032df9367563.webp&q=75"></div>
+阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
 
-2026年十二月20日 周日 15:17
+2026年十二月21日 周一 15:42
 
-阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生签署了2027年度财政法。该法案制定了一系列重要举措，旨在维护公民购买力和改善生活环境，支持生产性投资，并通过扩大对企业和项目发起人的税收与海关优惠政策来推动经济多元化。
-
-
----
-### 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
-
-*2026-12-20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
-
-共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
-
-2026年十二月20日 周日 19:02
-
-阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，根据其向公民作出的承诺，下令于2027年完成剩余53%的工资上调。
+阿尔及尔——据阿尔及利亚国防部（MDN）周一发布的一份新闻稿称，在开展高质量情报行动之后，阿尔及利亚于周日通过人民国民军（ANP）总参谋部军队安全部门，接收了6名中国公民；他们此前在马里北部被隶属于“伊斯兰国”组织的一个恐怖团伙绑架逾一年。
 
 
 ---
@@ -176,11 +174,25 @@
 
 
 ---
+### 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
+
+*2026-12-20*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=1200&ssl=1&quality=75"></div>
+
+共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
+
+2026年十二月20日 周日 19:02
+
+阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，根据其向公民作出的承诺，下令于2027年完成剩余53%的工资上调。
+
+
+---
 ### 共和国总统主持召开部长会议
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 16:26
 
@@ -192,25 +204,13 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1f014d3547719dec96523b01c8d80150.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/1f014d3547719dec96523b01c8d80150.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
 2026年十二月20日 周日 14:45
 
 阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生会见了美国负责近东事务的助理国务卿唐纳德·布洛姆先生及随行代表团。
-
-
----
-### 阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
-
-*2026-12-21*
-
-阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
-
-2026年十二月21日 周一 15:42
-
-阿尔及尔——据阿尔及利亚国防部（MDN）周一发布的一份新闻稿称，在开展高质量情报行动之后，阿尔及利亚于周日通过人民国民军（ANP）总参谋部军队安全部门，接收了6名中国公民；他们此前在马里北部被隶属于“伊斯兰国”组织的一个恐怖团伙绑架逾一年。
 
 
 ---
