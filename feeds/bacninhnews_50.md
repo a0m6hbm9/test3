@@ -502,7 +502,7 @@
 
 （北宁报网）北宁市人民委员会刚刚发布决定，批准修建连接嘉平机场至河内（途经北宁市路段）的道路投资项目，该路段从Km0+00至Km9+00，总投资额超过16.376万亿越盾。该项目预计将于2026年至2029年期间实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 该项目属于特级交通运输项目的A组，由北宁市二交通和农业项目管理委员会为投资方。
 

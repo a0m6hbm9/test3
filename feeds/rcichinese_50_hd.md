@@ -1,3 +1,97 @@
+### 卡尼蟬聯加拿大年度新聞人物
+
+*2026-12-21 22:33*
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
+
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。
+
+照片：(Adrian Wyld/The Canadian Press)
+
+總理卡尼連續第二年被加拿大通訊社評為“年度新聞人物”。
+
+加拿大通訊社每年都會向全國主要新聞機構的主編和新聞總監發放問卷，詢問他們認為誰是當年新聞界最具影響力的人物。
+
+今年初，卡尼在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上 發表的演講 令全球外交官員注目。加拿大在世界秩序演變中，突然擁有更大話語權。
+
+新聞網站 La Presse 新聞總監桑特爾（David Santerre）指出： 歷任加拿大總理有否擁有過如此大影響力、獲得如此歡迎、展現出如此強領導力，并在海外引發如此多的討論？只要一問，這次調查的答案就已呼之欲出！
+
+在一月份的演講中，卡尼呼吁中等強國團結起來，應對由大國挑起的現有世界秩序破裂。這些大國正將貿易作為針對小國的經濟杠桿。
+
+FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元首，他在國際上的影響力堪稱典范。
+
+面對美國總統特朗普這位貿易動蕩始作俑者提出的諸多要求，卡尼也拒絕屈服。
+
+雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
+
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。
+
+照片：The Canadian Press / Christopher Katsarov
+
+法語媒體 Le Devoir 主編邁爾斯（Brian Myles）表示： 不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。他是加拿大、魁北克乃至世界其他地區最受矚目的政治人物。
+
+九月向歐洲議會發表的演講中，卡尼呼吁加強與歐洲大陸的聯系，并表示 支持加拿大成為歐盟的第一個關聯成員國 。
+
+在國內方面，卡尼推動通過加快重大基礎設施項目建設的 Ｃ-39法案 ，在多倫多 舉辦了首屆投資峰會 ，并 發布了側重于促進企業投資和提高稅收競爭力的聯邦預算 。
+
+博勵治（Pierre Poilievre）領導的保守黨稱總理頻繁出訪海外，并未給身陷困境的加拿大人帶來切實成果，并認為自由黨本應能夠迅速達成協議，以結束特朗普的關稅。
+
+在左翼陣營，卡尼因廢除環保政策和 支持新建輸油管道 而面臨壓力。新民主黨甚至稱他是 披著自由黨外衣的保守黨人 。
+
+政治光譜的兩端都對卡尼政府發起攻擊，既批評其應對生活成本危機不力，也批評其在議會倉促通過法案。
+
+雖然如此，卡尼還是使出令人意外的策略，吸引多名議員倒戈加入自由黨，成功組建多數政府，還在之后幾場補選中獲勝，鞏固了眾議院的地位。
+
+他入選了《時代》（Time）雜志評選的 全球百大最具影響力人物 排行榜。
+
+歐洲央行行長拉加德（Christine Lagarde）在《時代》的報道中稱他為 金融界的喬治·克魯尼（George Clooney） ，贊揚他是首位將幾十年來我們所熟知的多邊主義破裂點概念化的人。
+
+政治雜志 Politico 將卡尼列入 塑造歐洲政治的28位最具影響力人物 之一。該雜志稱他為 榮譽歐洲人 ，指卡尼正樹立自己作為他所謂的 中等強國 捍衛者的聲譽。
+
+但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。
+
+照片：La Presse canadienne / Jeff McIntosh
+
+該雜志指出，這位長期倡導為應對氣候變化提供資金的卡尼，取消了加拿大的消費碳稅，并與艾伯塔省簽署協議，推動在西海岸建設一條新的輸油管道。
+
+今年秋天，卡尼還被媒體視為諾貝爾和平獎的潛在候選人。一度在一家博彩網站上短暫成為熱門人選，該網站估計他的獲獎幾率為14%。
+
+特別提名：樂隊 Angine de Poitrine
+
+除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。
+
+照片：Radio-Canada / Geneviève Lasalle
+
+電臺 CKRO Radio-Péninsule新聞總監迪蓋（Yvon Duguay）表示： 這支橫空出世的波點二人組憑借其服裝以及非凡的音樂，讓所有人都印象深刻。沒人知道未來等待他們的是什么，但對2026年來說，這無疑是屬于他們的一年。
+
+時事雜志 L'actualité 主編格勒尼埃（Éric Grenier）補充道： 他們在六個月內在世界各地的知名度已超越卡尼。而且他們不會引發語言爭端！
+
+其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
+
+La Presse canadienne, adaptation en chinois par Donna Chan.
+
+
+---
 ### 四大機場工人抗議加拿大機場私有化
 
 *2026-12-21 20:41*
@@ -40,7 +134,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -54,7 +148,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -94,7 +188,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -215,6 +309,8 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 ### 梁杰財今天舉殯
 
 *2026-12-18 17:03*
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffuneral-jiecai-liang-new-york.JPG&q=75"></div>
 
@@ -412,46 +508,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 
 ---
-### 紐約街頭槍殺醫療保險高層，被告被判監35年
-
-*2026-12-18 23:11*
-
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
-
-曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
-
-曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。
-
-照片：Associated Press / Seth Wenig
-
-因2024年12月在紐約曼哈頓街上把美國最大醫療保險公司的行政總裁槍殺，被告曼吉奧內（Luigi Mangione）今日被判監35年。
-
-聯邦法官加內特（Margaret Garnett）判刑時表示： 一個文明社會無法容忍——更不用說為之歡呼——一個人因為自己的工作或信仰而被陌生人槍殺。
-
-判刑前曼吉奧內發言，表示自己是在一種 扭曲的邏輯 的驅使下，殺死聯合健康保險（UnitedHealthCare）首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
-
-他在向受害者家屬道歉前說道： 認為我是英雄、而湯普森是惡棍的想法完全是錯誤的。
-
-死者遺孀亦向法庭陳情，含淚說道： 兇手殺死的不是一個象征。他殺死的是布萊恩。
-
-死者的兄弟馬克·湯普森（Mark Thompson）則表示： 兇手不是一個有缺陷的醫療系統的受害者。這是一起意識形態謀殺，是一個自戀、被寵壞的小子所為，他不知道該如何面對人生路上遇到的那一點點挫折。
-
-50歲的湯普森案發時時正站在紐約中城希爾頓酒店（New York Hilton Midtown）入口前，被戴著面具、手持裝有消音器手槍的曼吉奧內從背后向他連開三槍。曼吉奧內隨后徒步逃離現場。警方數天后 在賓夕法尼亞州一家麥當勞餐廳將他拘捕 。
-
-曼吉奧內稱案發前不久開始受慢性背痛的困擾，并對美國醫療系統產生了強烈的敵意。
-
-他決定除掉聯合健康保險的首席執行官，以此報復那些在他看來靠犧牲病人利益而攫取巨額利潤的美國大型醫療保險公司。他隨后對導致他人死亡的跟蹤騷擾指控表示認罪。
-
-意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
-
-曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
-
-Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
-
-
----
 ### 歡迎來到加拿大！
 
 *2025-08-17 00:33*
@@ -592,7 +648,9 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -2278,7 +2336,9 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -2690,7 +2750,9 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -3364,7 +3426,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -3442,7 +3506,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -3566,9 +3632,9 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -3742,53 +3808,43 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
-### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
+### 紐約街頭槍殺醫療保險高層，被告被判監35年
 
-*2026-12-16 15:29*
+*2026-12-18 23:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
-2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
-照片：Reuters / Shannon Stapleton
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。
 
-今年三月紐約拉瓜迪亞機場（LaGuardia Airport）發生的加航客機撞上正穿越跑道的消防車，導致機上兩名飛行員遇難的事故，兩名空中交通管制員因在事故當晚提前一小時離開塔臺而被解雇。
+照片：Associated Press / Seth Wenig
 
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
+因2024年12月在紐約曼哈頓街上把美國最大醫療保險公司的行政總裁槍殺，被告曼吉奧內（Luigi Mangione）今日被判監35年。
 
-今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
+聯邦法官加內特（Margaret Garnett）判刑時表示： 一個文明社會無法容忍——更不用說為之歡呼——一個人因為自己的工作或信仰而被陌生人槍殺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+判刑前曼吉奧內發言，表示自己是在一種 扭曲的邏輯 的驅使下，殺死聯合健康保險（UnitedHealthCare）首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
+他在向受害者家屬道歉前說道： 認為我是英雄、而湯普森是惡棍的想法完全是錯誤的。
 
-與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。
+死者遺孀亦向法庭陳情，含淚說道： 兇手殺死的不是一個象征。他殺死的是布萊恩。
 
-照片：Getty Images / AFP / TIMOTHY A. CLARY
+死者的兄弟馬克·湯普森（Mark Thompson）則表示： 兇手不是一個有缺陷的醫療系統的受害者。這是一起意識形態謀殺，是一個自戀、被寵壞的小子所為，他不知道該如何面對人生路上遇到的那一點點挫折。
 
-喪生的加拿大航空飛行員為來自魁北克的福雷斯特（Antoine Forest）和來自安大略的副駕駛岡瑟（Mackenzie Gunther）。
+50歲的湯普森案發時時正站在紐約中城希爾頓酒店（New York Hilton Midtown）入口前，被戴著面具、手持裝有消音器手槍的曼吉奧內從背后向他連開三槍。曼吉奧內隨后徒步逃離現場。警方數天后 在賓夕法尼亞州一家麥當勞餐廳將他拘捕 。
 
-美國交通部監察長辦公室周二在一份備忘錄中宣布了解雇決定，稱這兩名沒有被公開身份的管制員，在3月22日 未等到規定班次結束便提前離開了工作設施，在事故發生時不在現場 。
+曼吉奧內稱案發前不久開始受慢性背痛的困擾，并對美國醫療系統產生了強烈的敵意。
 
-備忘錄稱，針對考勤卡欺詐的整體調查，另有四名工作人員也被解雇。官方未說明這四人的工作地點。
+他決定除掉聯合健康保險的首席執行官，以此報復那些在他看來靠犧牲病人利益而攫取巨額利潤的美國大型醫療保險公司。他隨后對導致他人死亡的跟蹤騷擾指控表示認罪。
 
-美國交通部將于下月啟動對考勤卡政策的審計。
+意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
 
-這架從蒙特利爾起飛的加拿大航空CRJ900支線客機當時載有76人。事故造成39人被送往醫院，其中6人傷勢嚴重。
+曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
 
-美國國家運輸安全委員會（U.S. National Transportation Safety Board）仍在對相撞事故進行調查。除了塔臺人員配置問題外，也發現了其他幾個可能導致事故的因素。
-
-根據該委員會四月發布的初步報告顯示，與客機相撞的消防車上的消防員曾聽到空中交通管制員喊道 停下，停下，停下 ，但最初并不清楚警告是發給誰的。
-
-就在聽到 停下 的幾秒鐘前，一名管制員曾批準消防車穿越跑道，但消防車在相當于橫向交通停車標志的警示燈仍亮著時，便開始行駛。
-
-初步報告又指出，由于該消防車未安裝應答器，控制塔臺的地面監控系統無法可靠地確定其位置， 未能預測到 其與正在降落的客機之間 可能發生的沖突 ，也未發出聲音或視覺警報。
-
-根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
-
-The Associated Press, adaptation en chinois par Donna Chan.
+Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4494,7 +4550,9 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -4950,13 +5008,63 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 
 ---
+### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
+
+*2026-12-16 15:29*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/air-canada-laguardia.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
+
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。
+
+照片：Reuters / Shannon Stapleton
+
+今年三月紐約拉瓜迪亞機場（LaGuardia Airport）發生的加航客機撞上正穿越跑道的消防車，導致機上兩名飛行員遇難的事故，兩名空中交通管制員因在事故當晚提前一小時離開塔臺而被解雇。
+
+由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
+
+今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/camion-pompiers-accident-avion-air-canada-laguardia.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
+
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。
+
+照片：Getty Images / AFP / TIMOTHY A. CLARY
+
+喪生的加拿大航空飛行員為來自魁北克的福雷斯特（Antoine Forest）和來自安大略的副駕駛岡瑟（Mackenzie Gunther）。
+
+美國交通部監察長辦公室周二在一份備忘錄中宣布了解雇決定，稱這兩名沒有被公開身份的管制員，在3月22日 未等到規定班次結束便提前離開了工作設施，在事故發生時不在現場 。
+
+備忘錄稱，針對考勤卡欺詐的整體調查，另有四名工作人員也被解雇。官方未說明這四人的工作地點。
+
+美國交通部將于下月啟動對考勤卡政策的審計。
+
+這架從蒙特利爾起飛的加拿大航空CRJ900支線客機當時載有76人。事故造成39人被送往醫院，其中6人傷勢嚴重。
+
+美國國家運輸安全委員會（U.S. National Transportation Safety Board）仍在對相撞事故進行調查。除了塔臺人員配置問題外，也發現了其他幾個可能導致事故的因素。
+
+根據該委員會四月發布的初步報告顯示，與客機相撞的消防車上的消防員曾聽到空中交通管制員喊道 停下，停下，停下 ，但最初并不清楚警告是發給誰的。
+
+就在聽到 停下 的幾秒鐘前，一名管制員曾批準消防車穿越跑道，但消防車在相當于橫向交通停車標志的警示燈仍亮著時，便開始行駛。
+
+初步報告又指出，由于該消防車未安裝應答器，控制塔臺的地面監控系統無法可靠地確定其位置， 未能預測到 其與正在降落的客機之間 可能發生的沖突 ，也未發出聲音或視覺警報。
+
+根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
+
+The Associated Press, adaptation en chinois par Donna Chan.
+
+
+---
 ### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
 
 *2026-12-15 22:15*
 
 巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/assets/16x9/lula-carney-sheinbaum-reunion-g20-florida.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
 
 在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
 
@@ -4974,7 +5082,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/assets/16x9/mark-carney.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
 
 總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
 
@@ -5012,7 +5120,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-trump-statue-or.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
 
 在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
 
@@ -5040,7 +5148,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 *2026-12-15 18:42*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75"></div>
 
 韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
 
@@ -5054,7 +5162,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
 
 今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
 
@@ -5064,7 +5172,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
 
 Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
 
@@ -5084,7 +5192,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75"></div>
 
 加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
 
@@ -5101,48 +5209,6 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 舒梅克指出，經過數據分析篩選過后，最終鎖定了這批加拿大 最具奪牌機會 的領域。他解釋說，它們要么是久經考驗的 奪牌引擎 項目、要府是距離領獎臺僅一步之遙的項目，或是需要更多投入但極具潛力的項目（如越野滑雪）。
 
 Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
-
-
----
-### 11月加拿大房屋銷售較去年同期下降8.3%，平均房價亦下跌
-
-*2026-12-15 17:02*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一處建筑工地。</em></p>
-
-加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
-
-加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。
-
-照片：Radio-Canada / Édith Boisvert
-
-加拿大房地產協會（Canadian Real Estate Association, CREA）高級經濟學家卡思卡特（Shaun Cathcart）表示： 十月底加拿大央行加息的消息幾乎占據各大媒體頭條，因此11月銷量下降完全在意料之中。
-
-央行在十月底打破自2023年以來保持不變的基準貸款利率，首次上調至2.5%，并于 上周再次加息至2.75% 。
-
-卡思卡特指出，對買家而言，利率上升會令每月還貸負擔增加，自然是不受歡迎的信號： 首次購房者以及需要續簽按揭貸款的人……都會感到有些緊張。
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。不過，包括溫尼伯和哈利法克斯在內的少數地區銷量則小幅上升。
-
-衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
-
-與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
-
-與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。
-
-照片：Radio-Canada / Ivanoh Demers
-
-蒙特利爾房地產經紀人斯臺普爾頓（Sarah Stapleton）表示，這讓部分買家的找房過程變得稍加容易： 他們目前的處境更有利，可供選擇的房源也略微多了一些。
-
-不過她指出，首次購房者要真正入市依然不易。蒙特利爾的房價雖一向比加拿大其他大城市更能負擔，當地平均房價目前仍低于全國平均水平，但近年來已明顯上漲。
-
-斯臺普爾頓表示，近期一些買家選擇繼續在租房市場觀望，一邊攢首付，一邊等待時機；也有人依靠父母的資助才湊足購房資金。
-
-展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
-
-Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5234,7 +5300,9 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -5348,7 +5416,9 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -5430,7 +5500,9 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -5522,7 +5594,9 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -5612,9 +5686,9 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -5728,7 +5802,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -5824,7 +5900,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -6062,7 +6140,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+
+梁杰財的表弟胡繼明（Jimmy Wu）發言時嗚咽說：« 我多么希望我還是原來那個與我表哥一起擺攤，一起賣腸粉的小伙。 »
 
 
 ---
@@ -6146,4 +6226,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"

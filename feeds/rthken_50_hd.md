@@ -1,3 +1,23 @@
+### Wall Street bounces on renewed appetite for AI stocks
+
+*2026-12-22 06:44*
+
+added by RTHK
+
+Wall Street bounces on renewed appetite for AI stocks
+
+2026-12-22 HKT 06:44
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+
+Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
+
+Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December. "AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling," noted Susannah Streeter, chief investment strategist at Wealth Club. "With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in," she added. Alphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher. Claude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component. The Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28. Markets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending. "For stock pickers, there's good news," said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management. "This year the market has not rewarded fundamental strength, which is highly unusual," he said. "Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work." Despite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941. The Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test. Other economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### 'Xi asks SAR to devote efforts to Tai Po fire reforms'
 
 *2026-12-21 22:35*
@@ -8,7 +28,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -26,7 +46,7 @@ Falling TV screen injures worker in Kai Tak
 
 2026-12-21 HKT 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882369_1_20261221212111.jpg?w=1200&ssl=1&quality=75"></div>
 
 Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
 
@@ -44,7 +64,7 @@ Thailand finds 240 migrants on uninhabited islands
 
 2026-12-21 HKT 21:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882370_1_20261221212749.jpg?w=1200&ssl=1&quality=75"></div>
 
 Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
 
@@ -961,23 +981,3 @@ Evening News on TV32 - Dec 19
 - Chief Executive John Lee departs for Beijing tomorrow on a duty visit. - The Observatory issues the cold weather warning as monsoon winds approach from the north. - Family and officials pay tribute to Jacky Liang at a memorial in New York.
 
 Top stories for Saturday, Dec 19, 2026
-
-
----
-### US says Somali non-residents can be deported
-
-*2026-12-19 19:35*
-
-added by RTHK
-
-US says Somali non-residents can be deported
-
-2026-12-19 HKT 19:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882137_1_20261219111306.jpg&q=75"></div>
-
-People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
-
-The US State Department said Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences". "This determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society," Dylan Johnson, the assistant secretary of state for global public affairs, said in a statement. The White House said in a statement the determination affects "more than 4,440 Somali nationals who entered the country as refugees but failed to obtain lawful permanent resident status". The move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States. The Department of Homeland Security had previously revoked Temporary Protected Status (TPS) for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances. Friday's statement said Somalia posed a "persistent terrorist threat" to the United States. "Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations," it said, and that Somalia is a "destination for individuals attempting to join terrorist groups that threaten the national security of the United States". Johnson also said the move was meant to combat benefits fraud. Somali refugees "disproportionately" take federal welfare, and "significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia", he said in the statement. The administration has targeted the Somali community in a public assistance fraud case in Minnesota, home to about 80,000 Somalis, the largest in the country. The case involved the diversion of US$300 million in public grants intended to distribute free meals to children despite the meals never coming to pass. Nearly 100 people were charged in the scheme, including 85 "of Somali descent", according to federal prosecutors. As part of the crackdown, federal health officials announced a broad freeze of child care funding to Minnesota and across the country. In January, Immigration and Customs Enforcement (ICE) agents stepped up raids in the state. Ilhan Omar, a Democratic representative from Minnesota, is frequently targeted by the Trump administration and was the subject of a search by federal agents in October. President Donald Trump has frequently insulted Omar and broadly branded immigrants from the Horn of Africa nation as "low IQ people". (AFP)
-
-Edited by Edmond Fong

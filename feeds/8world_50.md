@@ -1,3 +1,91 @@
+### 美国国会通过出口管制法案 进一步限制中国获取先进晶片
+
+*2026-12-22 06:49｜8world*
+
+美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。法案将交由总统特朗普签署生效。法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+摘要：美国众议院21日以331票赞成、零票反对，通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
+
+参议院早前也一致通过法案，接下来将交由总统特朗普签署生效。
+
+法案将加强国会对先进晶片出口的监管、要求企业追踪晶片流向，并促盟友限制对华出售晶片制造设备；中国敦促美国勿将经贸问题政治化。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+
+美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
+
+众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。
+
+法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
+
+中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+
+---
+### 美股连续四个交易日上涨 大型科技股领涨
+
+*2026-12-22 06:47｜8world*
+
+摘要：美国华尔街股市连续4个交易日上涨。
+
+道指涨225点，报4万9800点；标普500指数涨48点，纳指涨129点。
+
+Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
+
+
+---
+### 西甲：毕尔巴鄂2比1击败贝迪斯
+
+*2026-12-22 06:43｜8world*
+
+摘要：西甲联赛：毕尔巴鄂以2比1击败贝迪斯。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+
+西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
+
+標籤：西班牙甲组足球联赛、La Liga
+
+
+---
+### 英超：切尔西0比2不敌十人埃斯顿维拉
+
+*2026-12-22 06:40｜8world*
+
+摘要：英超：切尔西0比2不敌十人作战的埃斯顿维拉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"></div>
+
+切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
+
+英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
+
+標籤：英格兰超级足球联赛、EPL
+
+
+---
 ### 二手车商挪用顾客款项认罪 30客户损失约116万元
 
 *2026-12-21 23:45｜8world*
@@ -352,50 +440,6 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 
 ---
-### 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
-*2026-12-21 21:54｜8world*
-
-摘要：莫哈末卡立诺丁获委任马来西亚副首相兼国防部长，政治生涯再攀高峰。
-
-他曾连续五届当选国会议员，2013年至2018年出任柔佛州务大臣。
-
-2018年国州选双双落败后，他继续担任巫统副主席，并于2022年重返国会和内阁。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
-
-综合马国政府网站和马国媒体南洋报业控股旗下的《LifePost爱生活》报道，卡立诺丁1958年11月30日出生于柔佛麻坡，今年68岁。1982年，他从马来亚大学法律系毕业，随后进入马国国家石油公司担任法律官员。
-
-1983年至1987年间，他先后担任联邦直辖区部长及社会福利部长的政治秘书，逐步累积政治经验。
-
-卡立诺丁于1990年首次当选国会议员，代表柔佛新山国会议席，并于1995年和1999年成功连任。
-
-2004年，他转战巴西古当国会议席，并在2008年大选中成功守土，连续五届当选国会议员。
-
-2004年至2013年间，他先后出任企业及合作社发展部长、高等教育部长等职务。
-
-2013年，卡立诺丁转战柔佛州议会，赢得柏迈斯州议席，并出任柔佛第15任州务大臣，领导州政府直至2018年。
-
-2018年全国大选，卡立诺丁同时竞选巴西古当国会议席和柏迈斯州议席，却双双落败。
-
-尽管在大选中失利，卡立诺丁并未就此淡出政坛。他于同年当选巫统副主席，并在2023年成功连任。
-
-2022年全国大选，他出征哥打丁宜国会议席，以8390张选票胜出。同年12月3日，他第二度出任高等教育部长。
-
-2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
-
-从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
-
-
----
 ### 商场室内垃圾桶装太阳能板引热议 管理层：属室内外两用设计
 
 *2026-12-21 22:10｜8world*
@@ -410,85 +454,23 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fdesign_untitled_31.png%3Fitok%3DlXPix3GM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=800&ssl=1&quality=75"></div>
 
 淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
 
 有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsmart_bin_at_outdoor_area_of_century_square.jpg%3Fitok%3Du0DIiv09&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=800&ssl=1&quality=75"></div>
 
 在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
 
 管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsensor_at_ceiling_to_track_restroom_visitor_numbers.jpg%3Fitok%3DUjuipV_G&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=800&ssl=1&quality=75"></div>
 
 商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
 
 標籤：淡滨尼世纪广场、century square、绿色科技、太阳能板、智能垃圾桶、星狮地产、Frasers Property Singapore
-
-
----
-### 韩国白菜丰收价格暴跌 数千农民上街抗议促政府稳定菜价
-
-*2026-12-21 22:34｜林妍叔*
-
-摘要：韩国白菜丰收遇需求下滑，11月初批发价同比跌逾四成，数千名农民上街抗议。
-
-农民指进口泡菜涌入进一步挤压本土市场；有农民以拖拉机碾碎白菜或在首尔堆放白菜表达不满。
-
-韩国政府正收购1万吨秋季白菜并补贴减少3万吨供应，若腌制季后价格仍低迷，将考虑增购冬季白菜。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国正值泡菜腌制季节，然而今年白菜大丰收，种植户陷入供过于求的困境，加上进口泡菜冲击本土市场，导致白菜价格暴跌。数以千计的农民因此上街抗议，要求政府采取措施稳定菜价。
-
-韩国中部的农民出动拖拉机，将田里的白菜碾碎，再翻埋进泥土里。也有农民将大批白菜堆放在首尔全国农业合作社总部外，宣泄对菜价暴跌的不满。
-
-在韩国最大的冬季白菜产区海南郡，良好的天气条件带来丰收。秋季白菜产量估计增加近两成，家庭腌制泡菜的需求却减少了近一成。韩国农业部门的数据显示，白菜批发价11月初同比下跌超过四成。
-
-这名种植白菜已有30年的农民说，去年每330平方米土地的收成能卖到120万韩元，今年收入却几乎减半。
-
-韩国白菜种植户协会指出，农民面对的困境不只是产量过剩的问题。
-
-协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
-
-標籤：泡菜、Kimchi、农民、白菜、价格暴跌
-
-
----
-### 乌称东部反攻再夺回100平方公里 行动至今收复约400平方公里
-
-*2026-12-21 22:16｜8world*
-
-摘要：乌克兰称东部反攻再夺回100平方公里土地，行动至今收复约400平方公里。
-
-乌军称在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军推进据点。
-
-反攻行动即将结束；乌方说接下来将迎来决定战争命运的顿巴斯争夺战。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
-
-乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
-
-《路透社》报道，乌克兰陆军第三军团指挥官比列茨基（Andrii Biletskyi）在社交媒体平台Telegram发文说，乌军在“维瓦尔第行动”（Vivaldi operation）的最后阶段，在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军原本计划用来进一步推进的据点，造成俄军重大人员损失。
-
-这项反攻行动在今年春末展开。比列茨基说，行动即将结束，乌军接下来将迎来决定整场战争命运的顿巴斯争夺战。
-
-俄罗斯在和平谈判中一直要求乌克兰从俄军尚未占领的顿巴斯地区撤军，但乌克兰表明，不会放弃目前控制的领土。
-
-芬兰一家冲突分析组织的数据显示，俄军今年首11个月控制的土地面积增加了562平方公里，增幅远低于去年的4232平方公里。
-
-乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -546,7 +528,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=800&ssl=1&quality=75"></div>
 
 全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 
@@ -586,7 +568,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=800&ssl=1&quality=65"></div>
 
 总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 
@@ -628,7 +610,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -784,6 +766,52 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 
 ---
+### 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+*2026-12-21 21:54｜8world*
+
+摘要：莫哈末卡立诺丁获委任马来西亚副首相兼国防部长，政治生涯再攀高峰。
+
+他曾连续五届当选国会议员，2013年至2018年出任柔佛州务大臣。
+
+2018年国州选双双落败后，他继续担任巫统副主席，并于2022年重返国会和内阁。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
+
+综合马国政府网站和马国媒体南洋报业控股旗下的《LifePost爱生活》报道，卡立诺丁1958年11月30日出生于柔佛麻坡，今年68岁。1982年，他从马来亚大学法律系毕业，随后进入马国国家石油公司担任法律官员。
+
+1983年至1987年间，他先后担任联邦直辖区部长及社会福利部长的政治秘书，逐步累积政治经验。
+
+卡立诺丁于1990年首次当选国会议员，代表柔佛新山国会议席，并于1995年和1999年成功连任。
+
+2004年，他转战巴西古当国会议席，并在2008年大选中成功守土，连续五届当选国会议员。
+
+2004年至2013年间，他先后出任企业及合作社发展部长、高等教育部长等职务。
+
+2013年，卡立诺丁转战柔佛州议会，赢得柏迈斯州议席，并出任柔佛第15任州务大臣，领导州政府直至2018年。
+
+2018年全国大选，卡立诺丁同时竞选巴西古当国会议席和柏迈斯州议席，却双双落败。
+
+尽管在大选中失利，卡立诺丁并未就此淡出政坛。他于同年当选巫统副主席，并在2023年成功连任。
+
+2022年全国大选，他出征哥打丁宜国会议席，以8390张选票胜出。同年12月3日，他第二度出任高等教育部长。
+
+2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
+
+从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
+
+
+---
 ### 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
 *2026-12-21 21:53｜8world*
@@ -798,7 +826,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 
@@ -830,7 +858,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
 马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
@@ -892,7 +920,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
 涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
@@ -906,19 +934,19 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 涉案教师面控后放声痛哭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=800&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 三教师不认罪不获保释
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75"></div>
 
 標籤：考卷、外泄、SPM、保释
 
@@ -938,7 +966,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -994,7 +1022,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"></div>
 
 马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
@@ -1030,7 +1058,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -1076,7 +1104,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -1088,7 +1116,7 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -1108,7 +1136,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -1135,6 +1163,68 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
+
+
+---
+### 韩国白菜丰收价格暴跌 数千农民上街抗议促政府稳定菜价
+
+*2026-12-21 22:34｜林妍叔*
+
+摘要：韩国白菜丰收遇需求下滑，11月初批发价同比跌逾四成，数千名农民上街抗议。
+
+农民指进口泡菜涌入进一步挤压本土市场；有农民以拖拉机碾碎白菜或在首尔堆放白菜表达不满。
+
+韩国政府正收购1万吨秋季白菜并补贴减少3万吨供应，若腌制季后价格仍低迷，将考虑增购冬季白菜。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国正值泡菜腌制季节，然而今年白菜大丰收，种植户陷入供过于求的困境，加上进口泡菜冲击本土市场，导致白菜价格暴跌。数以千计的农民因此上街抗议，要求政府采取措施稳定菜价。
+
+韩国中部的农民出动拖拉机，将田里的白菜碾碎，再翻埋进泥土里。也有农民将大批白菜堆放在首尔全国农业合作社总部外，宣泄对菜价暴跌的不满。
+
+在韩国最大的冬季白菜产区海南郡，良好的天气条件带来丰收。秋季白菜产量估计增加近两成，家庭腌制泡菜的需求却减少了近一成。韩国农业部门的数据显示，白菜批发价11月初同比下跌超过四成。
+
+这名种植白菜已有30年的农民说，去年每330平方米土地的收成能卖到120万韩元，今年收入却几乎减半。
+
+韩国白菜种植户协会指出，农民面对的困境不只是产量过剩的问题。
+
+协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
+
+標籤：泡菜、Kimchi、农民、白菜、价格暴跌
+
+
+---
+### 乌称东部反攻再夺回100平方公里 行动至今收复约400平方公里
+
+*2026-12-21 22:16｜8world*
+
+摘要：乌克兰称东部反攻再夺回100平方公里土地，行动至今收复约400平方公里。
+
+乌军称在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军推进据点。
+
+反攻行动即将结束；乌方说接下来将迎来决定战争命运的顿巴斯争夺战。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+
+乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
+
+《路透社》报道，乌克兰陆军第三军团指挥官比列茨基（Andrii Biletskyi）在社交媒体平台Telegram发文说，乌军在“维瓦尔第行动”（Vivaldi operation）的最后阶段，在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军原本计划用来进一步推进的据点，造成俄军重大人员损失。
+
+这项反攻行动在今年春末展开。比列茨基说，行动即将结束，乌军接下来将迎来决定整场战争命运的顿巴斯争夺战。
+
+俄罗斯在和平谈判中一直要求乌克兰从俄军尚未占领的顿巴斯地区撤军，但乌克兰表明，不会放弃目前控制的领土。
+
+芬兰一家冲突分析组织的数据显示，俄军今年首11个月控制的土地面积增加了562平方公里，增幅远低于去年的4232平方公里。
+
+乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -1811,109 +1901,3 @@ artificial intelligence
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
 
 標籤：加护病房、女童、formula milk、配方奶粉
-
-
----
-### 哈尔滨濒死病猪遭非法屠宰销售 中国四部门约谈市政府负责人
-
-*2026-12-19 16:10｜8world*
-
-摘要：哈尔滨发生濒死病猪被非法屠宰销售事件，国务院食安办等4部门约谈市政府主要负责人，要求彻查并严惩。
-
-媒体揭露猪贩低价收购病猪、换假耳标后送正规屠宰企业；部分猪肉流入当地市场，并销往吉林、山东等地。
-
-哈尔滨已成立联合调查组，控制相关责任人、查封涉事场所；国务院食安办将跟进整改落实。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
-
-《凤凰网》报道，参与约谈的部门还包括公安部、农业农村部和国家市场监督管理总局。
-
-有关部门要求哈尔滨市政府切实履行监管责任，彻查事件的来龙去脉，及时回应公众关切，并依法严肃追究所有涉事人员的责任。
-
-当局也要求哈尔滨市政府深入调查问题根源，堵塞监管漏洞，确保肉类产品的质量和安全。
-
-国务院食品安全委员会办公室将联合相关部门，全程跟进哈尔滨市政府落实整改措施的情况。
-
-中国媒体《澎湃新闻》这个月11日揭露，哈尔滨有猪贩低价收购濒死病猪，为它们换上未经登记的假耳标，再送往当地两家正规屠宰企业宰杀。部分猪肉混入正常猪肉后流入当地市场，还有部分肉类产品销往吉林和山东等地。
-
-事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
-
-標籤：哈尔滨、非法屠宰、food safety、猪肉
-
-
----
-### 中国时隔11年再现中东呼吸综合征病例 三人确诊一人死亡
-
-*2026-12-18 23:02｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
-
-乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-標籤：中东呼吸综合征、MERS、新疆、死亡
-
-
----
-### 马国国阵退出团结政府 令吉兑美元跌至逾一年新低
-
-*2026-12-21 11:02｜8world*
-
-摘要：马来西亚国阵宣布对首相安华失去信任，将退出团结政府。
-
-令吉21日上午跌至1美元兑4.194令吉，为2025年11月以来最低。
-
-国阵退出后，安华在国会仅握微弱多数；他曾称不排除提前大选。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
-
-马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
-
-路透社报道，受近几周美元走强影响，令吉持续承压。随着团结政府出现裂痕，令吉今天（21日）上午进一步走软，跌至1美元兑4.194令吉，为2025年11月以来的最低水平。
-
-国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
-
-马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
-
-
----
-### 华尔街股市连续三个交易日上扬 三股指涨幅逾1%
-
-*2026-12-19 06:39｜8world*
-
-摘要：华尔街三大股指连续第三个交易日上扬，涨幅均逾1%。
-
-道指涨1.23%，标普500指数升1.46%，纳指涨1.92%。
-
-美光科技警告晶片需求或受出口管制、中国需求疲弱等影响，股价跌6.2%，拖累半导体类股涨幅。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
-
-美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
-
-道琼斯工商指数涨601点或1.23%，报将近4万9575点；标准与普尔500指数升高105点或1.46%，报大约7301点。反映科技股走势的纳斯达克指数也涨468点或1.92%，闭市报2万4888点。
-
-美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
-
-这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
-
-標籤：华尔街股市

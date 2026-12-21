@@ -30,11 +30,11 @@ A 999 call from the Andrew Mountbatten-Windsor's security captures the moment th
 
 
 ---
-### Two rides shut down by inspectors day before Glasgow carnival accident
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
-*2026-12-21 17:15*
+*2026-12-21 22:52*
 
-The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
+Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 
 
 ---
@@ -56,7 +56,7 @@ The University Council says furthers concerns have been raised regarding Lord Ch
 ---
 ### Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
 
-*2026-12-21 19:58*
+*2026-12-21 22:44*
 
 Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 
@@ -78,11 +78,11 @@ Manchester City's appeal hearing against an independent commission's verdict tha
 
 
 ---
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+### Two rides shut down by inspectors day before Glasgow carnival accident
 
-*2026-12-21 22:31*
+*2026-12-21 17:15*
 
-Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
 
 
 ---
@@ -216,7 +216,7 @@ Two 16-year-old boys have been arrested on suspicion of causing death by dangero
 ---
 ### OpenAI shuts down AI model after it created virtual world for 'wedding'
 
-*2026-12-21 14:53*
+*2026-12-21 22:46*
 
 The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 

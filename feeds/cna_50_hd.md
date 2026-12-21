@@ -1,14 +1,100 @@
+### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
+
+*2026-12-22 06:39｜更新：2026-12-22 06:50*
+
+美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
+
+（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
+
+彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
+
+公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
+
+美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
+
+301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
+
+美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國、白宮
+
+
+---
+### AI交易情緒回升　美國股市多收漲
+
+*2026-12-22 06:24｜陳彥鈞*
+
+（中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
+
+道瓊工業指數上漲225.20點或0.45%，收49799.83點。
+
+標準普爾500指數上揚47.83點或0.66%，收7349.16點。
+
+那斯達克指數攀升129.10點或0.52%，收25017.28點。
+
+費城半導體指數下跌68.80點或0.67%，收10125.62點。（編譯：）1151222
+
+Anthropic納入那指100首日 早盤股價大跌11%
+
+Anthropic納入那指100成分股 首日交易股價面臨考驗
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費城半導體指數、那斯達克指數、華爾街股市、美國國會、道瓊工業指數、人工智慧
+
+
+---
 ### 美眾院通過晶片出口管制法案　將交由川普簽署
 
-*2026-12-22 05:56｜楊惟敬*
+*2026-12-22 05:56｜更新：2026-12-22 06:36｜楊惟敬*
 
 美眾院通過晶片出口管制法案 將交由川普簽署
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_01446623248494_202603030003000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
 
 路透社報導，法案接下來會送交美國總統川普（Donald Trump）簽署。
 
 法案將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。（編譯：）1151222
+
+美參院通過強化科技出口管制法案 擬收緊對中晶片與設備出口
+
+輝達晶片走私風波擴大 Megaspeed印尼分支遭美列黑名單
+
+輝達擬推海外分潤新制「只租不賣」防晶片走私中國
+
+輝達醜聞壯大美國會對中鷹派聲勢 考驗川普休戰路線
 
 黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
 
@@ -62,9 +148,11 @@
 ---
 ### 安理會選出聯合國代理秘書長　待聯大會議批准
 
-*2026-12-22 05:34｜楊惟敬*
+*2026-12-22 05:34｜更新：2026-12-22 06:52｜楊惟敬*
 
 安理會選出聯合國代理秘書長 待聯大會議批准
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_788423099734_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
 
 （中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
 
@@ -73,6 +161,10 @@
 聯合國官網資訊指出，秘書長由聯合國大會（UN General Assembly）根據安全理事會（Security Council）的推薦任命，任期為5年並可連任。
 
 法新社報導，波拉德的任期從2027年1月1日到2月28日。不過她必須經過聯合國大會批准才能接替古特瑞斯。（編譯：）1151222
+
+聯合國秘書長人選陷僵局 安理會依然無共識
+
+大國僵局難解 聯合國秘書長恐80多年來首次無人接任
 
 ---
 
@@ -96,7 +188,9 @@
 ---
 ### Anthropic修訂Claude章程　以防範AI代理遭濫用
 
-*2026-12-22 04:49｜陳彥鈞*
+*2026-12-22 04:49｜更新：2026-12-22 06:42｜陳彥鈞*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_513824368482_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 （中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
 
@@ -136,7 +230,9 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 ---
 ### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
 
-*2026-12-22 04:43｜楊惟敬*
+*2026-12-22 04:43｜更新：2026-12-22 06:39｜楊惟敬*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1499_wmky_60275920635675_202305300083000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
 （中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。
 
@@ -207,40 +303,6 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：艾森科特、美國、伊朗、以色列、彭博、川普、加薩走廊
-
-
----
-### 早稻田大學生涉買大麻菸油　台灣留學生獲不起訴
-
-*2026-12-22 02:43｜楊惟敬*
-
-早稻田大學生涉買大麻菸油 台灣留學生獲不起訴
-
-（中央社東京22日綜合外電報導）日本早稻田大學3名大學生因為疑似共謀購買30瓶大麻菸油，而在本月初傳出被東京警方逮捕，被捕的其中一人為台灣留學生。東京檢方21日決定不起訴這名台灣學生。
-
-日本東京都警視廳本月2日指出，這3名男大生今年5月涉嫌購買30瓶大麻菸油，已被依涉嫌觸犯「麻藥特例法」逮捕。被捕的人其中一人為台灣21歲張姓學生。
-
-日本TBS電視台報導，關於這名張姓學生，東京地方檢察廳21日說明，「經審慎檢視相關證據後，決定不予起訴」。
-
-另一方面，東京地方檢察廳已經依涉嫌違反「麻藥特例法」起訴在這起事件中被捕的另一名20歲男大生，並將當時年僅19歲的涉案男大生移送家事法院。（編譯：）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東京都警視廳、早稻田大學
 
 
 ---
@@ -620,19 +682,19 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 
 ---
-### IKEA稱合作夥伴遭駭客網攻　顧客資料外洩
+### 早稻田大學生涉買大麻菸油　台灣留學生獲不起訴
 
-*2026-12-21 21:52｜更新：2026-12-21 22:16｜洪啓原*
+*2026-12-22 02:43｜楊惟敬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F2000x1500_wmky_83305647866828_201811200014000000.jpg&q=75"></div><p align="center"><em>家具品牌宜家家居（IKEA）。（中央社檔案照片）</em></p>
+早稻田大學生涉買大麻菸油 台灣留學生獲不起訴
 
-（中央社斯德哥爾摩21日綜合外電報導）全球最大家具品牌宜家家居（IKEA）今天表示，一名第三方合作夥伴遭駭客網攻，導致留言評論IKEA產品的顧客資料外洩。
+（中央社東京22日綜合外電報導）日本早稻田大學3名大學生因為疑似共謀購買30瓶大麻菸油，而在本月初傳出被東京警方逮捕，被捕的其中一人為台灣留學生。東京檢方21日決定不起訴這名台灣學生。
 
-法新社報導，IKEA母公司Ingka集團發表聲明說：「我們近日獲悉一樁涉及第三方服務供應商的資安事件，該商家代表IKEA管理顧客評分與評論。」Ingka集團握有IKEA絕大多數加盟店的經營權。
+日本東京都警視廳本月2日指出，這3名男大生今年5月涉嫌購買30瓶大麻菸油，已被依涉嫌觸犯「麻藥特例法」逮捕。被捕的人其中一人為台灣21歲張姓學生。
 
-Ingka集團補充說：「我們現在可以證實，我們經歷一起源自第三方供應商Yotpo的資料外洩事件。」集團發言人強調，這起事件的影響範圍仍在調查中，目前要斷定有多少人可能受影響仍為時過早。
+日本TBS電視台報導，關於這名張姓學生，東京地方檢察廳21日說明，「經審慎檢視相關證據後，決定不予起訴」。
 
-IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在網路留言評論的顧客姓名或暱稱，以及他們的電郵地址。（編譯： 洪啓原 ）1151221
+另一方面，東京地方檢察廳已經依涉嫌違反「麻藥特例法」起訴在這起事件中被捕的另一名20歲男大生，並將當時年僅19歲的涉案男大生移送家事法院。（編譯：）1151222
 
 ---
 
@@ -640,7 +702,7 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -650,7 +712,7 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：斯德哥爾摩
+標籤：東京都警視廳、早稻田大學
 
 
 ---
@@ -778,11 +840,61 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 
 ---
+### 新加坡擴大Megaspeed調查　再納3家公司
+
+*2026-12-21 22:42｜楊昭彥*
+
+（中央社新加坡21日綜合外電報導）新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。
+
+路透社報導，新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，已找到對Megaspeed採取進一步行動的法律依據。Megaspeed涉嫌違反美國出口管制規定，將輝達（Nvidia）晶片走私至中國。
+
+尚穆根接受亞洲新聞台（Channel NewsAsia）訪問時說，總檢察署（AGC）調查了Megaspeed是否涉及其他公司的不實申報行為，且這些公司被控轉運受管制的人工智慧（AI）晶片。
+
+尚穆根表示，可能在數日內宣布對Megaspeed採取進一步行動。
+
+依據新加坡財政部的聲明，另外3家被調查的公司為Monster Investment、Aurica及Luxuriate Your Life。
+
+「聯合早報」報導，財政部聲明並提到，諮詢公司nTan Corporate Advisory總裁陳運瓊（Nicky Tan Ng Kuang）已獲委任為調查官，他將根據公司法，調查Megaspeed及另外3家公司，之後政府將審視他的調查報告，在必要時採取適當的後續行動。
+
+路透社指出，Monster Investment的唯一董事是Megaspeed執行長兼董事長陳勇邦（Tan Yong Pong，音譯）。企業登記資料顯示，他也是Megaspeed母公司Swiftdata的唯一股東。
+
+Aurica則於本月18日與另外12家新加坡公司一同被列入美國貿易黑名單。企業登記資料顯示，Aurica是Aperia集團（Aperia Group）的最大股東。
+
+警方7月指控，Aperia的高階主管共謀於2023年11月至2025年2月間，向戴爾（Dell）、美超微（Super Micro Computer）及華碩謊稱，Aperia旗下一家子公司將是其採購伺服器的終端使用者。
+
+至於Luxuriate Your Life，新加坡警方7月曾以兩項涉及伺服器採購的虛假陳述詐欺罪名，起訴這家公司。
+
+警方表示，掌控Luxuriate Your Life的人叫做李明（Li Ming，音譯）。警方另於2025年2月以涉及伺服器採購的虛假陳述詐欺罪名起訴他。根據法院文件，李明被控謊稱Luxuriate Your Life將是某些伺服器的終端使用者。
+
+兩名知情人士透露，李明曾與Megaspeed前高階主管黃樂（Alice Huang）密切合作。美國官員懷疑黃樂與中國情報單位有關，而黃樂與輝達執行長黃仁勳的婚外情，曾導致黃仁勳短暫離職。
+
+Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆路透社的置評請求。（編譯： 楊昭彥 ）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Megaspeed、尚穆根、人工智慧、輝達、新加坡、黃仁勳
+
+
+---
 ### 卓瑪次仁：達賴喇嘛轉世傳承不應由中共政治任命
 
 *2026-12-21 13:11｜更新：2026-12-21 20:01｜呂佳蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1266x900_wmky_0_C20261221000036.jpg&q=75"></div><p align="center"><em>西藏台灣人權連線、台灣國會西藏連線21日在台北舉辦研討會，圖伯特流亡議會議長卓瑪次仁（圖）致詞表示，達賴喇嘛尊者帶來的啟發，是他以慈悲與祝福，終其一生傳遞和平、非暴力的精神，這個精神不只是帶給圖伯特，也帶給台灣，希望每個人都可以實踐自己的認同與信仰，帶著希望與尊嚴生活。中央社記者張皓安攝 115年12月21日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1266x900_wmky_0_C20261221000036.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>西藏台灣人權連線、台灣國會西藏連線21日在台北舉辦研討會，圖伯特流亡議會議長卓瑪次仁（圖）致詞表示，達賴喇嘛尊者帶來的啟發，是他以慈悲與祝福，終其一生傳遞和平、非暴力的精神，這個精神不只是帶給圖伯特，也帶給台灣，希望每個人都可以實踐自己的認同與信仰，帶著希望與尊嚴生活。中央社記者張皓安攝 115年12月21日</em></p>
 
 （中央社記者 呂佳蓉 台北21日電）圖伯特流亡議會議長卓瑪次仁今天表示，達賴喇嘛的轉世傳承是圖伯特宗教傳統與精神正當性的問題，不可以交由中共政治任命。她並指出，中共主張掌控下一世達賴喇嘛的認定，是對圖伯特宗教事務的侵犯。
 
@@ -1144,44 +1256,6 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 
 
 ---
-### 公共鋼琴彈奏須授權？智慧局將邀台鐵、集管團體討論
-
-*2026-12-21 22:22｜更新：2026-12-21 22:40｜曾筠庭*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261029%2F2000x1333_wmky_08412842198808_202610250103000000.jpg&q=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
-
-（中央社記者 曾筠庭 台北21日電）台南車站公共鋼琴設置公共鋼琴供旅客自由彈奏，但近日音樂著作權集管團體提醒，涉及公開演出須取得授權。經濟部智慧財產局今天表示，公共場所演奏他人音樂原則上涉及公開演出，但符合著作權法第55條規定仍有主張合理使用的空間，後續將邀集集管團體及台鐵討論，兼顧音樂利用與創作者權益。
-
-台南車站公共鋼琴爆紅，吸引許多民眾即興演奏，不少精采表演片段在網路上流傳，不過，近日中華音樂著作權協會發函至台鐵提醒，涉及公開演出須取得授權，引發外界討論。
-
-智慧局今天發布說明指出，依著作權法規定，在公共場所現場演奏他人音樂，除著作財產權保護期間已屆滿、屬於公共財而可自由利用外，原則上會涉及對他人音樂著作（曲）的「公開演出」行為。
-
-智慧局表示，若屬非營利目的，未對觀眾或聽眾直接或間接收取任何費用，也未對表演人支付報酬，且為非經常性的特定活動，在符合著作權法第55條要件下，仍有主張「合理使用」的空間，但「公共空間設置公共鋼琴供民眾演奏」，與先前「公共空間提供卡拉OK」的案例是否相同，以及設置公共鋼琴供民眾演奏是否屬於非經常性的特定活動，仍有進一步了解及釐清的必要。
-
-智慧局表示，後續將蒐集國外音樂著作權集管團體的實務作法，並邀請國內音樂著作權集管團體及台鐵共同討論，期盼兼顧音樂利用與創作者權益。
-
-著作權法第55條規定，「非以營利為目的，未對觀眾或聽眾直接或間接收取任何費用，且未對表演人支付報酬者，得於活動中公開口述、公開播送、公開上映或公開演出他人已公開發表之著作」。（編輯：楊凱翔）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：公共鋼琴、經濟部智慧財產局、台鐵、台南車站、著作權法
-
-
----
 ### 廣達伺服器事業交棒　研發出身趙茂贊明年1/5接任
 
 *2026-12-21 23:31｜吳家豪*
@@ -1243,6 +1317,44 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鴻海
+
+
+---
+### 公共鋼琴彈奏須授權？智慧局將邀台鐵、集管團體討論
+
+*2026-12-21 22:22｜更新：2026-12-21 22:40｜曾筠庭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261029%2F2000x1333_wmky_08412842198808_202610250103000000.jpg&q=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
+
+（中央社記者 曾筠庭 台北21日電）台南車站公共鋼琴設置公共鋼琴供旅客自由彈奏，但近日音樂著作權集管團體提醒，涉及公開演出須取得授權。經濟部智慧財產局今天表示，公共場所演奏他人音樂原則上涉及公開演出，但符合著作權法第55條規定仍有主張合理使用的空間，後續將邀集集管團體及台鐵討論，兼顧音樂利用與創作者權益。
+
+台南車站公共鋼琴爆紅，吸引許多民眾即興演奏，不少精采表演片段在網路上流傳，不過，近日中華音樂著作權協會發函至台鐵提醒，涉及公開演出須取得授權，引發外界討論。
+
+智慧局今天發布說明指出，依著作權法規定，在公共場所現場演奏他人音樂，除著作財產權保護期間已屆滿、屬於公共財而可自由利用外，原則上會涉及對他人音樂著作（曲）的「公開演出」行為。
+
+智慧局表示，若屬非營利目的，未對觀眾或聽眾直接或間接收取任何費用，也未對表演人支付報酬，且為非經常性的特定活動，在符合著作權法第55條要件下，仍有主張「合理使用」的空間，但「公共空間設置公共鋼琴供民眾演奏」，與先前「公共空間提供卡拉OK」的案例是否相同，以及設置公共鋼琴供民眾演奏是否屬於非經常性的特定活動，仍有進一步了解及釐清的必要。
+
+智慧局表示，後續將蒐集國外音樂著作權集管團體的實務作法，並邀請國內音樂著作權集管團體及台鐵共同討論，期盼兼顧音樂利用與創作者權益。
+
+著作權法第55條規定，「非以營利為目的，未對觀眾或聽眾直接或間接收取任何費用，且未對表演人支付報酬者，得於活動中公開口述、公開播送、公開上映或公開演出他人已公開發表之著作」。（編輯：楊凱翔）1151221
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：公共鋼琴、經濟部智慧財產局、台鐵、台南車站、著作權法
 
 
 ---
@@ -1397,40 +1509,6 @@ IKEA在週末一份聲明中指出，外洩資料包含2024年或更早之前在
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：藥華藥、林國鐘
-
-
----
-### 日本清水建設入股達欣工15%　攜手拓展工程承攬
-
-*2026-12-21 19:21｜何秀玲*
-
-（中央社記者 何秀玲 台北21日電）達欣工宣布，日本清水建設近日取得公司已發行股份15%，成為策略投資人。雙方將結合達欣工半導體廠房施工能力，以及清水建設服務跨國企業的能力與技術、品質及安全管理經驗，擴大業務承攬機會。
-
-達欣工今天發布重大訊息指出，清水建設未來將尊重達欣工自主經營，雙方將透過共同提案、聯合承攬及相互引介客戶等方式，結合各自優勢，拓展業務。
-
-達欣工表示，清水建設成立逾200年，雙方具有共同理念及目標，此次入股旨在推動策略合作。清水建設的加入，可望強化達欣工施工安全、品質、技術及專業能力。
-
-根據公告，清水建設成立於1804年，在東京證券交易所上市，主要業務涵蓋營造工程承攬及不動產開發。截至2026年3月的會計年度，營業收入為2兆578億日圓；截至今年3月，員工人數為2萬2278人。
-
-達欣工日前另公告，副董事長王人治辭任董事，公司於12月18日接獲辭任書，當日起生效。王人治原任期自今年6月9日至2029年6月8日，公司未在公告中說明具體辭任原因。
-
-達欣工此次公告未揭露清水建設取得股權的交易金額、每股價格及出讓對象，未說明董事席次安排。（編輯：黃國倫）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 
 ---
@@ -1746,23 +1824,31 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 
 ---
-### 東協財經／日月光投控馬國子公司　取得5.3億元廠務工程
+### 微軟執行長示警AI助長網攻　籲開發低成本資安防護工具
 
-*2026-12-21 17:39*
+*2026-12-21 15:52｜施施*
 
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+（中央社華盛頓州雷孟20日綜合外電報導）微軟（Microsoft）執行長納德拉（Satya Nadella）警告，人工智慧（AI）技術進步，正讓網路攻擊變得更快速、容易，呼籲業界讓資安防禦人員提早且以較低成本取得先進AI工具，以因應日益嚴峻的威脅。
 
-（中央社台北21日電）日月光投控今天宣布，子公司Siliconware Precision Malaysia Sdn. Bhd.取得廠務工程合約，總金額為新台幣5億3018萬6848元，合約期至2027年8月31日。
+路透社報導，隨著自主程度日益提高的AI模型可能在有限人為監督下發動更精密的網路攻擊，各界憂慮也隨之升高。納德拉今天在社群平台X發文指出，AI模型愈來愈擅長找出資安漏洞，讓攻擊者能在漏洞修補前更快加以利用。
 
-日月光半導體（ASE）成立於1984年，總部位於台灣高雄，是全球第一大半導體封裝與測試服務供應商。公司專注於提供系統級封裝（SiP）、異質整合（HI）、晶圓探測與最終測試等完整解決方案，並透過旗下環旭電子（USI）提供電子製造服務（EMS），支援全球客戶的多元需求。
+納德拉說，「發動網路攻擊的門檻已經降低。如今，只要向AI代理程式傳送一則簡單訊息，就能啟動持續發動攻擊的駭客，其攻擊能力過去只有國家級組織才具備。這使整個系統變得極為脆弱。」
 
-日月光的主要商品與服務涵蓋半導體封裝、測試、EMS 三大領域，並以先進封裝技術（SiP、Fan-Out、2.5D/3D IC、異質整合）與智慧製造平台 作為核心競爭力，服務範圍橫跨 半導體、通訊、車用電子、人工智慧、消費性電子 等產業。1151221
+納德拉也警告，AI技術進步可能迫使企業投入更多資安經費，以維持現有的防護水準。他表示，「若放任這種情況發展，AI能力每次提升，就會增加其他各方的防禦支出，形同讓全球經濟永久承擔額外成本。」
+
+他呼籲AI開發商讓資安防禦人員提早取得先進工具，同時限制惡意行為者使用這些工具，並開發結合頂尖AI模型的資安系統，以降低防護成本。
+
+納德拉表示，「其他產業應該要能將AI當成工具使用，而不必為了防範AI淪為武器，付出愈來愈高、形同稅負的防護成本」。他認為，應打造不受單一模型系列限制的系統，能靈活搭配不同模型，以最低成本提供最佳防禦。
+
+荷蘭資料保護局（Dutch Data Protection Authority）上週警告，AI輔助網路攻擊有增加趨勢。該機構單週就接獲逾500起資料外洩通報，相較之下，2025年全年通報數量為2500起。（編譯： 施施 ）1151221
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1772,7 +1858,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：日月光投控
+標籤：人工智慧、網路攻擊、微軟、納德拉
 
 
 ---
@@ -1780,7 +1866,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-21 10:22｜更新：2026-12-21 11:16｜施施*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F960x640_wmkn_126666034220_0.jpg&q=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/960x640_wmkn_126666034220_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
 
 （中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。
 
@@ -1819,44 +1905,6 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、OpenAI
-
-
----
-### 微軟執行長示警AI助長網攻　籲開發低成本資安防護工具
-
-*2026-12-21 15:52｜施施*
-
-（中央社華盛頓州雷孟20日綜合外電報導）微軟（Microsoft）執行長納德拉（Satya Nadella）警告，人工智慧（AI）技術進步，正讓網路攻擊變得更快速、容易，呼籲業界讓資安防禦人員提早且以較低成本取得先進AI工具，以因應日益嚴峻的威脅。
-
-路透社報導，隨著自主程度日益提高的AI模型可能在有限人為監督下發動更精密的網路攻擊，各界憂慮也隨之升高。納德拉今天在社群平台X發文指出，AI模型愈來愈擅長找出資安漏洞，讓攻擊者能在漏洞修補前更快加以利用。
-
-納德拉說，「發動網路攻擊的門檻已經降低。如今，只要向AI代理程式傳送一則簡單訊息，就能啟動持續發動攻擊的駭客，其攻擊能力過去只有國家級組織才具備。這使整個系統變得極為脆弱。」
-
-納德拉也警告，AI技術進步可能迫使企業投入更多資安經費，以維持現有的防護水準。他表示，「若放任這種情況發展，AI能力每次提升，就會增加其他各方的防禦支出，形同讓全球經濟永久承擔額外成本。」
-
-他呼籲AI開發商讓資安防禦人員提早取得先進工具，同時限制惡意行為者使用這些工具，並開發結合頂尖AI模型的資安系統，以降低防護成本。
-
-納德拉表示，「其他產業應該要能將AI當成工具使用，而不必為了防範AI淪為武器，付出愈來愈高、形同稅負的防護成本」。他認為，應打造不受單一模型系列限制的系統，能靈活搭配不同模型，以最低成本提供最佳防禦。
-
-荷蘭資料保護局（Dutch Data Protection Authority）上週警告，AI輔助網路攻擊有增加趨勢。該機構單週就接獲逾500起資料外洩通報，相較之下，2025年全年通報數量為2500起。（編譯： 施施 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、網路攻擊、微軟、納德拉
 
 
 ---

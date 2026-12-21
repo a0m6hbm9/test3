@@ -1,3 +1,23 @@
+### Wall Street bounces on renewed appetite for AI stocks
+
+*2026-12-22 06:44*
+
+added by RTHK
+
+Wall Street bounces on renewed appetite for AI stocks
+
+2026-12-22 HKT 06:44
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+
+Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
+
+Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December. "AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling," noted Susannah Streeter, chief investment strategist at Wealth Club. "With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in," she added. Alphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher. Claude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component. The Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28. Markets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending. "For stock pickers, there's good news," said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management. "This year the market has not rewarded fundamental strength, which is highly unusual," he said. "Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work." Despite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941. The Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test. Other economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### 'Xi asks SAR to devote efforts to Tai Po fire reforms'
 
 *2026-12-21 22:35*
@@ -8,7 +28,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -26,7 +46,7 @@ Falling TV screen injures worker in Kai Tak
 
 2026-12-21 HKT 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882369_1_20261221212111.jpg?w=1200&ssl=1&quality=75"></div>
 
 Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
 
@@ -44,7 +64,7 @@ Thailand finds 240 migrants on uninhabited islands
 
 2026-12-21 HKT 21:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882370_1_20261221212749.jpg?w=1200&ssl=1&quality=75"></div>
 
 Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
 
@@ -1965,23 +1985,3 @@ The Republican-controlled US Congress on Thursday quickly overrode President Don
 Last updated: 2026-12-18 HKT 06:23
 
 Edited by Cecil Wong
-
-
----
-### ECB raises interest rates, more hikes possible
-
-*2026-12-17 22:34*
-
-added by RTHK
-
-ECB raises interest rates, more hikes possible
-
-2026-12-17 HKT 22:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881949_1_20261217220534.jpg&q=75"></div>
-
-Christine Lagarde will step down as ECB president in February. Photo: Reuters
-
-The European Central Bank (ECB) raised interest rates on Thursday to combat an energy price-induced inflation surge and kept the door open to further tightening with a warning that price growth could turn out to be higher, even if risks were more balanced. Inflation shot to 4 percent this autumn, twice the ECB's target, and continuing conflict in the Middle East is fuelling worries among policymakers that workers will demand more pay in compensation, creating a hard-to-break wage-price spiral. Thursday's widely telegraphed and fully priced in 25-basis-point move takes the benchmark deposit rate to 2.75 percent, a level seen high enough to at least mildly restrict economic growth and cool price pressures. "While the risks to the inflation outlook are still to the upside, they have become more balanced," the ECB said in a statement. "The risks to the growth outlook are still to the downside, particularly in the near term." The rate hike came as the ECB lifted its inflation projection for next year to 3.1 percent from 2.5 percent, indicating that any return to its 2 percent target has been pushed into 2028 from late 2027. The projections show the ECB at target in 2029, however, reducing the urgency for any follow-up move and reinforcing market bets that Pablo Hernández de Cos, who takes over from Christine Lagarde as ECB president on February 8, will preside over the next "live" meeting. "The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term," the ECB added. While Thursday's rate hike was fully expected, there is little consensus on the next move, as opposing forces will tug at prices in the coming months. Inflation is still likely to rise on expensive energy, while a weakening euro, low gas storage levels, and crucial wage negotiations at the start of 2027 also present upside risks. Growth is slowing, however, and energy prices have moderated from recent highs. The labour market also continues to soften, tempering some price pressures. That is why financial investors and roughly half of ECB watchers see one more hike, in March or later, before a lengthy pause, while the other half see this third move as the last in the current cycle. Lagarde is unlikely to settle the debate as she will want to avoid sending any signal in her last six weeks that would tie the hands of her successor. The key clue in Lagarde's post-decision press conference will be whether she repeats her October assessment that the "direction of travel is clear" – a hint that more rate hikes are likely. That would be a hawkish surprise that would suggest policymakers are leaning towards tightening policy further. The absence of that language would still not mean the ECB is done, however, especially since crucial wage deals, that will fundamentally shape the price outlook, remain outstanding. While most wage negotiations are just starting, surveys point to muted pay pressures and a crucial agreement between German trade union IG Metall and employers, a benchmark for industry, was unexpectedly benign. Still, workers are losing purchasing power to high inflation and policymakers fully expect them to demand compensation, potentially putting upward pressure on inflation. On the flip side, economic growth, which held up unexpectedly well this year, is now losing some of its momentum, weighed down by a deepening downturn in France and weakening private-sector growth in Germany. And while oil prices are still high, they have tumbled from recent peaks. Brent crude is now trading at US$87 per barrel, far below the US$117 level recorded in late October and also below its value at the cutoff date for the ECB's new projections, creating some downward risk for inflation. (Reuters)
-
-Edited by Edmond Fong

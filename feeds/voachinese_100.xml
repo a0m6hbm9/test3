@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-21T22:23:23+00:00</updated>
+  <updated>2026-12-21T22:50:07+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -11,13 +11,70 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
   <entry>
+    <id>https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html</id>
+    <title>国会两院通过加强限制向中国出售先进芯片的法案</title>
+    <updated>2026-12-21T22:50:07+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/b4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美国国会大厦(2026年12月21日)</em>
+</p>
+<p>美国众议院星期一(12月21日)傍晚以331票对0票通过了通过了《出口管制现代化法案》(Export Controls Modernization Act)，这部部跨党派法案旨在加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。在此之前，参议院星期日凌晨无异议通过了这部法案。该法案接下来被送交唐纳德·特朗普(Donald Trump)总统签署。 这部法案包含了《人工智能监管法案》(AI OVERWATCH Act)、《芯片安全法案》(Chip Security Act)、《远程访问安全法案》(Remote Access Security Act)、简称《MATCH法案》的《硬件技术管制多边协调法案》(Multilateral Alignment of Technology Controls on Hardware Act)以及简称《BLADE法案》的《阻止大规模敌对性蒸馏行动法案》(Blocking Large-scale Adversarial Distillation Efforts Act)等多项法案的条款。
+</p>
+<p>“今晚，美国人民向全世界传递了一个明确的信号：美国将赢得我们此生最重要的科技竞赛，”众议院外交委员会主席、共和党众议员布莱恩·马斯特(Brian Mast)在法案通过后发表声明说。“我们不会允许中国窃取、走私或获取我们最尖端的技术，这些技术由美国卓越的企业所打造，其水平超越世界任何地方。” 这些条款的关键内容是：
+</p>
+<p>《人工智能监管法案》阻止中国获取像英伟达(Nvidia) Blackwell这样的先进芯片，并给予国会监督先进芯片出口许可证的权利，并以法律形式确立向受武器禁运国家输出英伟达H200级AI芯片所必须接受的安全条件和国会审议；
+</p>
+<p>《远程访问安全法案》把行政当局对AI芯片远程访问权限的限制措施以法律形式予以明确并强化；
+</p>
+<p>《芯片安全法案》要求必须确保美国先进AI芯片不会被走私到中国；
+</p>
+<p>《MATCH法案》停止向中国出售关键芯片制造设备，并推动盟友采取相应的管制措施，如果盟友未能在150天内与美国一致的出口管制措施，美国行政当局将针对使用美国技术的芯片制造设备--无论产自美国还是盟国--实施一致的出口管制；
+</p>
+<p>《BLADE法案》点名并斥责窃取美国AI模型的外国行为体并给予美国总统实施制裁的权力。
+</p>
+<p>马斯特提到，该法案加大了对违反出口管制法律的惩罚力度。
+</p>
+<p>该法案将违反《出口管制改革法案》(Export Control Reform Act)所涉民事罚款的额度提高一倍，即从交易金额的两倍增至四倍。该法案还将违反《出口管制改革法案》的诉讼时效从五年延长至十年，以使其与《国际紧急经济权力法》(IEEPA)保持一致，并使美国商务部能够对更多案件提起诉讼。
+</p>
+<p>这是众议员们赶在圣诞节即将到来而本届国会任期将于明年1月3日中午结束之际抓紧最后时间通过的关键法案之一。 在此之前，参议院星期日凌晨无异议通过了这部法案。 在参议院通过法案后，共和党参议员皮特·里克斯(Pete Ricketts)在X平台发帖说：“我们通过了一项得到两党支持的方案，将保护我们的技术，加强我们的出口管制，并追究不良行为者的责任。”
+</p>
+<p>在通过这部法案之前，发生了一起涉及美国科技公司英伟达及其首席执行官黄仁勋(Jensen Huang)的丑闻，同时有报道称，美国虽有限制措施但英伟达先进芯片仍流入中国。 参议院少数党领袖查克·舒默(Chuck Schumer)说，该法案旨在针对英伟达。这位参议院民主党领袖星期日说：“众议院星期一通过这部法案时，将树立起一个巨大的停止标志，告诉黄仁勋和英伟达：停止把你们的利润置于美国安全之上。”
+</p>
+<p>“共产主义中国购买、走私、窃取和抄袭我们的尖端技术的做法对美国国家安全和长期技术优势构成直接威胁，” 《芯片安全法案》的发起人--共和党参议员汤姆·科顿(Tom Cotton)星期日在X平台写道。
+</p>
+<p>“共和党人与民主党人都同意，我们还有更多的工作要做，”民主党参议员伊丽莎白·沃伦(Elizabeth Warren)在参议院银行委员会的声明中说。沃伦与共和党参议员吉姆·班克斯(Jim Banks)帮助起草了有关出口许可证的条款。 中国外交部星期一表示，反对把经贸问题政治化并称将保护中国企业的利益。外交部发言人郭嘉昆在北京举行的例行记者会上说：“中方将采取坚决措施，坚定维护自身主权安全发展利益，保护中国企业正当权益。” 在上星期四的一次听证会上，参议员们就行政当局如何执行现有的限制措施质询了商务部长霍华德·卢特尼克(Howard Lutnick)。卢特尼克对参议员们说，商务部正在确立一项要求，以追踪销往海外的芯片。
+</p>
+<p>本月早些时候，联邦检察官解封了一份取代前项起诉书的最新起诉书，指称三名男子串谋将装有英伟达高端芯片的服务器运往中国，违反了美国的出口规定。
+</p>
+<p>荷兰首相罗布·耶腾(Rob Jetten)对唐纳德·特朗普(Donald Trump)总统说，这是一部“非常糟糕的法案”。该法案有可能影响荷兰的设备制造商阿斯麦(ASML)。
+</p>
+<p>在日本，设备制造商爱德万测试(Advantest)、东京威力科创(Tokyo Electron)和尼康(Nikon)对路透社说，他们正在关注这项议案。
+</p>
+<p>英伟达是一家美国半导体龙头企业，其先进芯片驱动着世界各地的超级智能(通常称人工智能或AI)系统和数据中心。华盛顿已经对向中国出口某些高性能芯片实施了限制，并表示这是出于国家安全关切，并担心该技术有可能加强北京的军事能力。
+</p>
+<p>2025年12月，特朗普总统宣布，英伟达可向已获批准的中国买家出售其H200处理器，但必须将其销售额的25%缴纳给美国政府。英伟达最先进的Blackwell芯片仍被禁止向中国销售。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html"/>
+    <summary>美国众议院星期一(12月21日)傍晚以331票对0票通过了通过了《出口管制现代化法案》(Export Controls Modernization Act)，这部部跨党派法案旨在加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。在此之前，参议院星期日凌晨无异议通过了这部法案。该法案接下来被送交唐纳德·特朗普(Donald Trump)总统签署。</summary>
+    <category term="国会报道"/>
+    <category term="科技"/>
+    <category term="美中关系"/>
+    <category term="编辑推荐"/>
+    <category term="美中经贸"/>
+    <category term="每日要闻"/>
+    <published>2026-12-21T22:50:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.voachinese.com/a/chinese-graduate-student-sentenced-for-receiving-child-sexual-abuse-material-20261221/8238563.html</id>
     <title>新奥尔良一中国籍研究生因接收儿童色情材料被判超过10年监禁</title>
     <updated>2026-12-21T21:22:11+00:00</updated>
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/c1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em>
 </p>
@@ -27,7 +84,7 @@
 </p>
 <p>当局没有公布他就读的学校，只提到他是居住在路易斯安那州新奥尔良市的中国籍研究生，自2021年起持有学术类签证。根据校报《杜兰喧嚣报》(The Tulane Hullabaloo)等当地媒体报道，田佳鑫是杜兰大学(Tulane University)的研究生。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em>
 </p>
@@ -58,7 +115,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/e70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em>
 </p>
@@ -102,7 +159,7 @@
     <author>
       <name>美国之音</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcdc20137-1e83-48e7-c89a-08decd2a5d35_w250_r1_s.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/gdb.voanews.com/cdc20137-1e83-48e7-c89a-08decd2a5d35_w250_r1_s.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料照片：美国国务院大楼位于华盛顿西北区23街的入口。(2026年6月17日)</em>
 </p>
@@ -1120,42 +1177,6 @@
     <published>2026-12-18T17:12:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/president-trump-to-host-south-korea-s-lee-for-security-trade-talks--20261218/8237591.html</id>
-    <title>特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈</title>
-    <updated>2026-12-18T16:51:08+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg&q=75"/>
-</p>
-<p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em>
-</p>
-<p>美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。
-</p>
-<p>韩国总统府表示，双方领导人将在特朗普位于棕榈滩的海湖庄园(Mar-a-Lago)讨论经济与安全合作。会晤定于美东时间下午4点进行。
-</p>
-<p>星期六，当被问及是否会与李在明会面时，特朗普在白宫对记者表示：“我会见他。我很喜欢他，我们之间的关系很好。”
-</p>
-<p>一位韩国高级官员向路透社表示，韩国正寻求加快潜艇项目的谈判进程。这位官员说：“我们需要加快进度，因为此前已经出现了相当严重的延误。”
-</p>
-<p>这名官员表示，美韩领导人还可能讨论特朗普能否与朝鲜领导人金正恩重启对话。
-</p>
-<p>“谈到对话，总统并不将其视为一种让步，”美国国务院发言人汤米·皮戈特(Tommy Pigott)星期四对美国之音(VOA)表示。“总统认为对话是达成目标的必要手段。我们在世界各地都能看到他采取这种方式，而且我们与韩国之间也保持着良好的沟通。”
-</p>
-<p>这将是自2025年6月李在明就职以来的第四次美韩双边峰会。
-</p>
-<p>美国在1949年与韩国建立外交关系。1953年，在朝鲜战争停战协定使战争平息后，两国签署了共同防御条约。美军至今仍驻扎在韩国，以协助遏制朝鲜的侵略行为。
-</p>
-<p>一项双边自由贸易协定于2012年生效；此外，2025年达成的一项协议还包含韩国向美国造船业投入1500亿美元的承诺。本星期，韩国三星电子宣布计划在德克萨斯州泰勒市(Taylor)再建三座芯片厂，使其在该州的计划投资总额高达1330亿美元。其在泰勒市的首座工厂目前已投入运营，目标是在2027年实现大规模生产。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/president-trump-to-host-south-korea-s-lee-for-security-trade-talks--20261218/8237591.html"/>
-    <summary>美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。</summary>
-    <category term="印太"/>
-    <category term="美国"/>
-    <category term="每日要闻"/>
-    <published>2026-12-18T16:51:08+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237554.html</id>
     <title>美国官员对VOA表示：中方不准确引述特朗普总统有关台湾的言论</title>
     <updated>2026-12-18T15:57:23+00:00</updated>
@@ -1420,6 +1441,42 @@
     <summary>今天的重点新闻内容包括：1)克里米亚地区领导人说，乌克兰再次对俄罗斯与克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时 2)特朗普在国会推翻了他对一项要求公开更多有关爱泼斯坦记录法案的否决之后说，自己“没什么可隐瞒的” 3)日本通过了国家安全保障战略三文件的修订，并延续过去称中国为前所未有最大战略挑战的说法 4)美国国务院说，特朗普政府正在推进一项安全保障框架，由欧洲在保障乌克兰安全方面发挥主导作用。</summary>
     <category term="美国之音中文广播"/>
     <published>2026-12-19T07:00:04+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.voachinese.com/a/president-trump-to-host-south-korea-s-lee-for-security-trade-talks--20261218/8237591.html</id>
+    <title>特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈</title>
+    <updated>2026-12-18T16:51:08+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg&q=75"/>
+</p>
+<p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em>
+</p>
+<p>美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。
+</p>
+<p>韩国总统府表示，双方领导人将在特朗普位于棕榈滩的海湖庄园(Mar-a-Lago)讨论经济与安全合作。会晤定于美东时间下午4点进行。
+</p>
+<p>星期六，当被问及是否会与李在明会面时，特朗普在白宫对记者表示：“我会见他。我很喜欢他，我们之间的关系很好。”
+</p>
+<p>一位韩国高级官员向路透社表示，韩国正寻求加快潜艇项目的谈判进程。这位官员说：“我们需要加快进度，因为此前已经出现了相当严重的延误。”
+</p>
+<p>这名官员表示，美韩领导人还可能讨论特朗普能否与朝鲜领导人金正恩重启对话。
+</p>
+<p>“谈到对话，总统并不将其视为一种让步，”美国国务院发言人汤米·皮戈特(Tommy Pigott)星期四对美国之音(VOA)表示。“总统认为对话是达成目标的必要手段。我们在世界各地都能看到他采取这种方式，而且我们与韩国之间也保持着良好的沟通。”
+</p>
+<p>这将是自2025年6月李在明就职以来的第四次美韩双边峰会。
+</p>
+<p>美国在1949年与韩国建立外交关系。1953年，在朝鲜战争停战协定使战争平息后，两国签署了共同防御条约。美军至今仍驻扎在韩国，以协助遏制朝鲜的侵略行为。
+</p>
+<p>一项双边自由贸易协定于2012年生效；此外，2025年达成的一项协议还包含韩国向美国造船业投入1500亿美元的承诺。本星期，韩国三星电子宣布计划在德克萨斯州泰勒市(Taylor)再建三座芯片厂，使其在该州的计划投资总额高达1330亿美元。其在泰勒市的首座工厂目前已投入运营，目标是在2027年实现大规模生产。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/president-trump-to-host-south-korea-s-lee-for-security-trade-talks--20261218/8237591.html"/>
+    <summary>美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。</summary>
+    <category term="印太"/>
+    <category term="美国"/>
+    <category term="每日要闻"/>
+    <published>2026-12-18T16:51:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.voachinese.com/a/taiwan-receives-3-more-delayed-us-fighter-jets-20261218/8237541.html</id>
@@ -5205,45 +5262,5 @@
     <category term="美中经贸"/>
     <category term="每日要闻"/>
     <published>2026-12-08T21:59:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html</id>
-    <title>卡塔尔称其天然气运输船在霍尔木兹海峡遇袭是“敌对行为”</title>
-    <updated>2026-12-08T19:57:35+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc2c5aa2b-e65e-4627-0fe4-08df3f223b28_w250_r1_s.jpg&q=75"/>
-</p>
-<p align="center"><em>从阿曼穆桑达姆港望去，霍尔木兹海峡中一艘船只冒出滚滚浓烟。(2026年12月2日)</em>
-</p>
-<p>卡塔尔谴责该国一艘天然气运输船在霍尔木兹海峡遭袭，称这是一起“敌对行为”。这是星期一该水道发生的第二起海上事件。
-</p>
-<p>英国海上贸易行动办公室(UKMTO)星期一报告说，两艘油气运输船分别在霍尔木兹海峡及附近水域遇袭，均被不明抛射物击中。
-</p>
-<p>其中一艘船在驶出海峡途中，于阿曼海塞卜(Khasab)东北约九海里处被击中。英国海上贸易行动办公室说，船上发生火灾，截至星期一晚间发布通报时，火势尚未扑灭。第二起针对运输船的袭击发生在海峡“内部”。该机构表示，两艘船上的所有船员均安全。
-</p>
-<p>卡塔尔外交部在一份声明中指责伊朗袭击了“乌姆萨拉勒”号(Umm Slal)。这艘船隶属卡塔尔天然气运输公司(Nakilat)。声明说，这次袭击“构成事态的严重升级，反映出一种鲁莽且不负责任的做法，有悖于睦邻原则”。
-</p>
-<p>卡塔尔政府还表示，这次袭击危及缓和紧张局势和维护地区稳定的努力。
-</p>
-<p>卡塔尔外交部补充说：“卡塔尔国重申，根据国际法和《联合国宪章》，卡塔尔保留采取一切必要措施保护自身安全、利益和国家能力的权利。”
-</p>
-<p>美国财政部长斯科特·贝森特(Scott Bessent)称，伊朗袭击海上船只是“走投无路的迹象”。
-</p>
-<p>他星期二对记者说：“对卡塔尔运输船的袭击恰恰表明，伊朗人目无法纪。他们现在什么也看不见。我们摧毁了他们的雷达，摧毁了他们的能力，所以他们每天晚上就发射一批无人机和导弹，偶尔会击中什么东西。”
-</p>
-<p>伊朗警告船只不要使用其所谓的“未经授权的航线”，并表示无法保证这些船只安全通行。
-</p>
-<p>伊朗军方声称，许多未经德黑兰许可驶经这些水域的船只触及了水雷。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/qatar-says-hormuz-attack-on-its-gas-tanker-a-hostile-act-20261208/8232582.html"/>
-    <summary>卡塔尔谴责该国一艘天然气运输船在霍尔木兹海峡遭袭，称这是一起“敌对行为”。这是星期一该水道发生的第二起海上事件。</summary>
-    <category term="美国"/>
-    <category term="经济·金融·贸易"/>
-    <category term="中东"/>
-    <category term="军事"/>
-    <category term="每日要闻"/>
-    <published>2026-12-08T19:57:35+00:00</published>
   </entry>
 </feed>

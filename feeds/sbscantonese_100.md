@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 22 日)
+
+*2026-12-22 09:32*
+
+2026 年 12 月 22 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 21 日)
 
 *2026-12-21 18:30*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 09:46*
 
 美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 09:30*
-
-2026 年 12 月 10 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

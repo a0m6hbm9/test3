@@ -1,3 +1,13 @@
+### Christmas Day to bring humid, stormy weather to Top End, BOM says
+
+*2026-12-21 22:36｜Roxanne Fitzgerald*
+
+The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.
+
+標籤：Weather Forecasts、Rain、Weather
+
+
+---
 ### The sand pile central to ending China's rare earths monopoly
 
 *2026-12-21 21:59｜Joanna Prendergast and Chris Lewis*
@@ -72,7 +82,7 @@ In the grips of an economic crisis, shopkeepers are pushed to their knees as the
 
 *2026-12-21 20:33｜Jack Colantuono*
 
-A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.
+A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.
 
 標籤：Bushfires、Property Prices
 
@@ -235,13 +245,3 @@ Iranians hoping to see family members in Australia have been unable to secure vi
 From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?
 
 標籤：Data Privacy、Cyber Security
-
-
----
-### The tiny part of Russia becoming a rising military threat for Europe
-
-*2026-12-21 18:49｜Bridget Rollason*
-
-A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
-
-標籤：World Politics、Defence and National Security、Unrest, Conflict and War

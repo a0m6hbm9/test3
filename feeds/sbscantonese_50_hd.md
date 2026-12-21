@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 22 日)
+
+*2026-12-22 09:32*
+
+2026 年 12 月 22 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 21 日)
 
 *2026-12-21 18:30*
@@ -387,11 +395,3 @@ Shika Raju became the first Fiji born person to climb to the top of Mount Everes
 *2026-12-16 07:00*
 
 Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. - 學習日常實用英語，掌握到商店退貨時常用的表達方式，包括如何解釋貨品不適合自己，以及如何查詢退款、換貨或換取購物額。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbslearnenglish
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 15 日)
-
-*2026-12-15 18:58*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

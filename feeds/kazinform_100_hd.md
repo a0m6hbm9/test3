@@ -3638,17 +3638,25 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
 
-*2026-07-25 09:07｜更新：2026-07-25 09:11｜木合塔尔 木拉提*
+*2026-07-25 09:07*
 
-国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
+中文
+
+* 分析
+
+09:07, 25 7月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010033045im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=1200&quality=75"></div><p align="center"><em>Ақорда</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
 
 Фото: Kazinform
 
-Legacy multi-author rendering via news.Authors removed
+据悉，论坛期间，两国元首还将举行会晤。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---

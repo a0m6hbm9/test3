@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T22:31:20+00:00</updated>
+  <updated>2026-12-21T22:52:24+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,14 @@
     <published>2026-12-21T17:55:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
-    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
-    <updated>2026-12-21T17:15:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
+    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
+    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
+    <updated>2026-12-21T22:52:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
-    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
-    <published>2026-12-21T17:15:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
+    <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
+    <published>2026-12-21T22:52:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
@@ -83,12 +83,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo</id>
     <title>Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace</title>
-    <updated>2026-12-21T19:58:49+00:00</updated>
+    <updated>2026-12-21T22:44:35+00:00</updated>
     <content type="html"><![CDATA[<p>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"/>
     <summary>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.</summary>
-    <published>2026-12-21T19:58:49+00:00</published>
+    <published>2026-12-21T22:44:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
@@ -111,14 +111,14 @@
     <published>2026-12-21T21:09:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
-    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
-    <updated>2026-12-21T22:31:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
+    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
+    <updated>2026-12-21T17:15:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
-    <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
-    <published>2026-12-21T22:31:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
+    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
+    <published>2026-12-21T17:15:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
@@ -283,12 +283,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
     <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
-    <updated>2026-12-21T14:53:39+00:00</updated>
+    <updated>2026-12-21T22:46:57+00:00</updated>
     <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
     <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
-    <published>2026-12-21T14:53:39+00:00</published>
+    <published>2026-12-21T22:46:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5evvjwm0l7no</id>

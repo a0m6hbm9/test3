@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T21:59:37+00:00</updated>
+  <updated>2026-12-21T22:36:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954</id>
+    <title>Christmas Day to bring humid, stormy weather to Top End, BOM says</title>
+    <updated>2026-12-21T22:36:38+00:00</updated>
+    <author>
+      <name>Roxanne Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954"/>
+    <summary>The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.</summary>
+    <category term="Weather Forecasts"/>
+    <category term="Rain"/>
+    <category term="Weather"/>
+    <published>2026-12-21T22:36:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768</id>
     <title>The sand pile central to ending China's rare earths monopoly</title>
@@ -115,10 +131,10 @@
     <author>
       <name>Jack Colantuono</name>
     </author>
-    <content type="html"><![CDATA[<p>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.
+    <content type="html"><![CDATA[<p>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/train-carriage-home-after-black-summer-bushfires/107446868"/>
-    <summary>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.</summary>
+    <summary>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.</summary>
     <category term="Bushfires"/>
     <category term="Property Prices"/>
     <published>2026-12-21T20:33:13+00:00</published>
@@ -360,21 +376,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Data Privacy"/>
     <category term="Cyber Security"/>
     <published>2026-12-21T18:51:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650</id>
-    <title>The tiny part of Russia becoming a rising military threat for Europe</title>
-    <updated>2026-12-21T18:49:50+00:00</updated>
-    <author>
-      <name>Bridget Rollason</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650"/>
-    <summary>A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.</summary>
-    <category term="World Politics"/>
-    <category term="Defence and National Security"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-21T18:49:50+00:00</published>
   </entry>
 </feed>
