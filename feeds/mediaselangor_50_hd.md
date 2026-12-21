@@ -1,3 +1,199 @@
+### 巫统国阵撤回对安华支持 国阵部长副部长一致辞职
+
+*2026-12-21 01:50｜雪兰莪媒体团队*
+
+阿末扎希宣布巫统与国阵不再支持团结政府，对首相安华失去信任，国阵部长及副部长一致辞职，指安华委任新副首相之举违反团结政府协议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fac9729429ab84c9fb83d0a991a34f74d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F08%2F8143cb6bb75f18e3391957eacc454d59.jpg&q=75"></div>
+
+国阵兼巫统主席拿督斯里阿末扎希宣布，巫统与国阵不再支持团结政府，并对首相失去信任。所有来自国阵的部长及副部长也一致同意辞职。
+
+他指出，这项重大决定是根据巫统最高理事会的授权，以及国阵成员党主席达成的共识作出的。
+
+也是副首相的阿末扎希今早在脸书发文披露，巫统一名最高领导人接获首相拿督斯里安华的来电。安华告知对方，他将行使首相特权，向国家元首建议委任该名领袖出任副首相，以取代阿末扎希。
+
+他透露，该名领袖也获告知，宣誓就职仪式已定于本月22日举行。
+
+阿末扎希批评安华此举极不负责任，明显违反国阵与希盟于2022年11月21日签署的《团结政府成立协议》第5及第9条文。他指出，有关条文规定，内阁职位的委任必须获得各相关政党最高领导层的同意。
+
+他强调，安华此举意在分化巫统最高领导层，破坏党内团结，尤其是在柔佛、森美兰及马六甲三州选举中，人民给予巫统强大委托之后。
+
+阿末扎希认为，这显然证明人民选择了巫统、国阵及其他战略伙伴，同时拒绝安华及希盟的领导。
+
+此外，针对安华此前大肆宣扬的戳穿屋顶指控，阿末扎希直言，那是恶意制造的叙事，目的只是转移人民视线，掩盖巫统一贯主张尽快解散国会、重新寻求人民委托的立场。
+
+阿末扎希：首相此举被视为企图分化巫统最高领导层，破坏党内团结。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Fe53f6983dfc7fc9315e6f7f4b981cc29.png&q=75"></div><p align="center"><em>巫统留守团结政府 阿末扎希否认策反</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F21766e239ddd9aa66dca1c1cd29afcf2.jpg&q=75"></div><p align="center"><em>砂盟29席不战而胜展现团结 扎希邀印裔领袖成直属党员</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7a8b9ae5615f7c7e33369b47aa77060c.jpg&q=75"></div><p align="center"><em>国阵无意仓促举行其他州选举 扎希：交由各州领袖评估时机</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F113111a7d6534d97b96e939e05338661.png&q=75"></div><p align="center"><em>扎希：国阵将派PPP候选人上阵大选</em></p>
+
+標籤：安华、阿末扎希、巫统、国阵
+
+
+---
+### 直落坡排水溢流致水灾 MPKL监测11地点6屋进水
+
+*2026-12-21 01:39｜雪兰莪媒体团队*
+
+直落坡、昔江港及哥本路新园一带因排水系统溢流发生水灾，瓜拉冷岳市议会快速反应小组监测11个地点，协助受困男子脱困，6间房屋进水。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6ee3b5fef161f43de43986d6a6c99d19.jpg&q=75"></div><p align="center"><em>直落坡排水溢流致水灾 MPKL监测11地点6屋进水</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffb68593c1e56a2f4085cca0f95e5d6c0.jpg&q=75"></div>
+
+（莎阿南21日讯）直落坡（Teluk Panglima Garang）、昔江港及哥本路新园（Kebun Baharu）一带昨日因排水系统溢流发生水灾，瓜拉冷岳市议会（MPKL）调动 快速行动队（ Skuad Pantas ） 随即加强巡视，对11个受影响地点展开监测。
+
+这项行动由市议会联同马来西亚民防部队（APM）、消防及拯救局（JBPM）等相关机构展开，以实时掌握灾情，确保当地居民的安全。
+
+瓜拉冷岳市议会在脸书发布文告指出，当局共派出1名官员及5名成员，并调动2辆行动车辆及相关支援设备，执行此次监测任务。
+
+监测范围包括英雄花园（Taman Pahlawan）、再也乌达玛花园（Taman Jaya Utama）、瓦甲路（Jalan Waja）、鹰路（Jalan Garuda）、Jalan Nuri、伊兰柏达纳花园（Taman Iram Perdana）及柏威拉花园（Taman Perwira）。
+
+其他巡视地点包括哥文路新村9英里国油油站一带、哥本路新园（Kebun Baharu）、柏惹拔路（Jalan Perepat），以及拿督合马花园（Taman Dato' Hormat）的住宅区和夜市场地。
+
+市议会表示，排水系统溢流导致多条道路及住宅区积水，其中英雄路19路及21路（Jalan Pahlawan 19 dan 21）共有6间房屋进水。
+
+行动期间，快速反应小组也协助一名连人带车受困于哥文路新村9英里国油油站附近积水区的成年男子脱困。
+
+文告指出，县灾害管理委员会（JPBD）已于昨晚10时30分宣布，在哥文路新村9英里民众会堂开设临时疏散中心（PPS）。
+
+最后阶段的监测显示，伊兰柏达纳花园、柏威拉花园、英雄花园及再也乌达玛花园的水位已开始下降，行动于午夜12时结束。
+
+瓜拉冷岳市议会强调，将持续做好防灾准备，保障当地居民的安全与福祉。
+
+当局也促请公众时刻保持警惕，避免驶入积水路段，并遵守执法单位的指示。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b1af29b594479e795161f68a5ee0795.jpg&q=75"></div><p align="center"><em>高渊昨豪雨成灾比以往严重 法丽娜与相关机构查明导因</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff0bad68c3bff1d424e23f0422bb0ec49.jpg&q=75"></div><p align="center"><em>雪州救援单位严阵以待 随时应对水灾及大涨潮</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbe4f93bf13ab683b568a9fb0c68d6b65.jpg&q=75"></div><p align="center"><em>治水防灾双管齐下 MBPJ开发灾害监测仪表板</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75"></div><p align="center"><em>水灾治理不能全赖NADMA 阿末扎希促州政府加强协调</em></p>
+
+標籤：水灾、直落坡
+
+
+---
+### 割礼前先来场喷水派对！ 50童欢乐度假期
+
+*2026-12-21 01:30｜Amni Harith Badrul Hisyam*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F85c1740f17d6e7828365897c81ccd2b6.jpg&q=75"></div><p align="center"><em>割礼前先来场喷水派对！ 50童欢乐度假期</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa0b6c03a2c88c9d51d14f6f297564a66.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F129daba89f9bb63f740c38ce8c2d0a4a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3ae37c9515d62fd613e529074cb646b0.jpg&q=75"></div>
+
+（莎阿南21日讯）配合学校假期，50名儿童都昨日齐聚梳邦柏斯达丽清真寺（Masjid Subang Bestari），参与大型集体割礼活动，在热闹气氛中完成割礼仪式。
+
+参与活动的儿童在接受割礼前，先享用早餐，再参与由消拯员安排的喷水活动，借此缓解紧张情绪。
+
+哥打白沙罗州议员莫哈末依祖安表示，这项活动由莎阿南市政厅（MBSA）第18区居民代表理事会（MPP），联合梳邦柏斯达丽清真寺举办，也是当地经常举行的社区活动之一。
+
+“这是哥打白沙罗地区经常举办的活动之一，今天预计有约50名儿童接受割礼。”
+
+他接受《雪兰莪媒体》访问时，也感谢消拯队伍积极参与及协助活动顺利进行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb8ed7ebb1ea1ad5d3d3342043ef57d62.jpg&q=75"></div>
+
+依祖安进一步指出，举办类似活动也有助于强化清真寺作为社区中心的角色，通过各类社区活动促进居民之间的联系。
+
+他希望，儿童在清真寺参与集体割礼的经历，能够成为他们长大后值得回忆的美好记忆。
+
+配合学校假期，雪州多个地区的清真寺、祈祷室及地方政府也陆续举办集体割礼活动，让儿童以不同方式度过假期。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2a6ca9f6e45d146b34f0380e07a9bac8.jpg&q=75"></div><p align="center"><em>NPE逆向车道即日起关闭 直至明年1月4日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F8692fcade581f49e9ddec9f0863dcfc9.webp&q=75"></div><p align="center"><em>国庆学校假期车流料破15万 WCE促提前规划避高峰</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fde195f08ed9528fb32e1b42c77d2f6b3.png&q=75"></div><p align="center"><em>国庆及学校假期高峰期 PLUS大道车流料达220万辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F529fa1cf88200d4bb3f82c31cb788a86.jpg&q=75"></div><p align="center"><em>学校假期去哪玩？雪州推体验式亲子游 周末也能随时出发</em></p>
+
+標籤：学校假期、割礼、哥打白沙罗州议员
+
+
+---
+### 沙登医院车位严重不足 病患兜圈1小时才能入院
+
+*2026-12-21 01:22｜Ufairah Tarmidzi*
+
+沙登苏丹依德里斯沙医院停车位严重不足，病患及民众需兜圈半小时至1小时才能找到车位，周边车龙绵延逾1公里，违例停车成无奈之举。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Faf6ea56b0af2fcb7a12ad1235e2bd54b.jpg&q=75"></div><p align="center"><em>沙登医院车位严重不足 病患兜圈1小时才能入院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcaffaa9a079dad4cd19d8fc08e459bf9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2203ff5cbb58ff27dfcf1b9f0ae1ccd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45e987d55c7a76c999ccb29ac761a5ee.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8735225fe5770ce429ded6a83c0eebd7.jpg&q=75"></div>
+
+（莎阿南21日讯）沙登苏丹依德里斯沙医院（HSIS）停车位严重不足，病患及民众经常被迫花上半小时至1小时兜圈寻找车位，才能顺利进入医院。
+
+《雪兰莪媒体》实地观察发现，医院周边道路两侧停满车辆，车龙绵延超过1公里，连弯道也不例外。这种情况相信与院内车位不足，以及雪州沙登农业博览馆（MAEPS）停车场自2021年起停用有关。
+
+为了不错过复诊预约或探病时间，部分病患及民众即使明知违例停车可能遭到执法对付，仍不得不将车辆停在禁停区。
+
+33岁的民众莫哈末哈菲祖丁指出，现有停车设施根本无法应付庞大的车流量，尤其是大批病患前来接受专科治疗时，车位更显不足。
+
+他说，医院心脏中心虽然设有9层停车场，但只有第3和第4层开放给民众使用，有时同样一位难求。
+
+他表示，寻找车位有时就得花上30分钟至1小时。医院附近虽有收费停车场，但费用偏高，而到医院办理手续或看诊往往耗时较长，停车费也因此成为负担。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8ef578c11770081765e3e7165726d4e3.jpg&q=75"></div>
+
+他补充，这种情况对长者而言尤其煎熬，无论日晒雨淋，他们都得从院外停车处步行一大段路，才能进入医院。
+
+另一名42岁的民众伊赞也面对同样的困境。她指出，工作日的车位尤其难找，即使找到，停车处也往往距离医院大楼较远。
+
+自11月23日起陪同丈夫到医院接受治疗的她说，民众必须一大早出门，才有机会找到车位。她曾在一个周一花了超过1小时，才找到停车位置。
+
+她也表示，自从医院心脏中心停车场发生汽车失控撞破设施的事故后，她便不敢再将车停在那里。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe363d6f0a8a108b5a3a60d21e1d6d68b.jpg&q=75"></div>
+
+她希望有关方面增加停车设施，尤其是在医院范围内增设车位，让病患及民众更方便地就医和处理事务，减轻寻找车位带来的负担。
+
+60岁的民众玛莉亚则认为，医院周边交通拥堵，也与车辆停在弯道，以及小贩在巴士站和救护车通道摆摊有关。
+
+她指出，这些情况不仅妨碍交通，也带来卫生隐忧，尤其是部分据称缺乏适当排水设施的摊位。
+
+她坦言，执法单位，尤其是警方，确实有展开巡逻，并对违例停放的车辆采取行动，包括开出罚单。
+
+她也提到，当地过去的交通状况更为糟糕，甚至有人双重停车，导致道路狭窄得仅容一辆车通行。
+
+事实上，苏丹依德里斯沙医院停车位不足已是长期问题。政府提供的补贴医疗服务吸引大量病患及家属到访，类似的停车困境也困扰着其他公共医疗机构。
+
+目前，医院正前方的收费停车场首2小时收费5令吉50仙，之后每2小时收费2令吉20仙。
+
+早上6时前离场的车辆，一律收取7令吉70仙的固定费用；若停车超过24小时，则需缴付20令吉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F1b0df0fd53707e6d10f19ca12c3924a0.png&q=75"></div><p align="center"><em>沙登医院密集手术刷新记录 17小时治76心脏病患</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F86f3a00d000f4367ffd4a9f76be6cb36.jpg&q=75"></div><p align="center"><em>雪邦市会加强路跑活动管制 严控交通与停车安排</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F1cfd1bfd60efc77f5081bd92aa74f74c.jpg&q=75"></div><p align="center"><em>取缔占用停车位无牌小贩 雪邦市会开5违规通知单</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F2461a34b155f47d83215d41b96b748a3.webp&q=75"></div><p align="center"><em>停车难题要解决了！ 梳邦3宗教场所将迎新停车场</em></p>
+
+標籤：沙登医院、停车位、病患
+
+
+---
 ### 风疹潜伏期长达3周 医生提醒无症状者也可能传播
 
 *2026-12-21 01:00｜Anna Farina Abdul Rauf*
@@ -470,10 +666,6 @@ NSRC今年拦截876万 已归还1502万给网诈受害者
 
 至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
 
-益山慈悯市集今4地开卖 一只肉鸡10令吉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F167c6fdb012858797cac65a33df4fd0e.jpg&q=75"></div>
-
 益山慈悯市集今移师4地点 附近居民切勿错过
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
@@ -485,6 +677,10 @@ NSRC今年拦截876万 已归还1502万给网诈受害者
 益山慈悯市集今早5地促销 附近居民切勿错过
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdbb5cf483b61d21a89aefacd91265844.png&q=75"></div>
+
+雪州4地点今日大平卖 12种超值商品待采购
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75"></div>
 
 標籤：益山慈悯市集
 
@@ -701,54 +897,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5cfca30606f58174d614b2147daba662.jpg&q=75"></div>
 
 標籤：日本、大雪、警报、关闭
-
-
----
-### 环境舒适设施齐全 Aneka Walk成家庭休闲好去处
-
-*2026-12-20 07:48｜Nurdini Rosliza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe115a3809ac4a4b8a996669ca31b423f.jpg&q=75"></div><p align="center"><em>环境舒适设施齐全 Aneka Walk成家庭休闲好去处</em></p>
-
-（莎阿南19日讯）凭借舒适的休闲环境、适合家庭的设施及多样化的餐饮选择， 莎阿南Aneka Walk 逐渐成为民众休闲放松的新去处，也吸引不少外地访客前来体验。
-
-Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜力，有望吸引更多民众到访，尤其是在周末及夜间时段。
-
-他接受《雪兰莪媒体》访问时说，Aneka Walk不仅设有有盖空间及停车设施，也提供轮滑等休闲活动场地，为访客带来不同的休闲体验。
-
-“这里很有吸引力，整体环境就像一座休闲公园。不少访客都对这里有可以放松的空间感到惊喜，不仅莎阿南居民，甚至有外地民众专程前来。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc57593ebae6a9a5856b166c4c957e10a.jpg&q=75"></div>
-
-另一方面，Chipso Creme营运经理艾菲指出，相较于其他地点，Aneka Walk的营运成本较低，加上雪州发展机构（PKNS）管理完善，为商家提供良好的营运条件。
-
-他说，访客反应也相当理想，尤其在周边举办活动期间，人潮更为踊跃。
-
-“目前，我对这里提供的设施感到满意，包括保安措施，因为现场有保安人员驻守，场地也获得妥善维护。
-
-“我希望未来能进一步加强Aneka Walk的宣传，吸引更多访客前来。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e12cebc39f6b55db3bd868adce73e3c.jpg&q=75"></div>
-
-访客阿德里则认为，Aneka Walk地理位置优越，毗邻PKNS大厦及莎阿南SACC购物中心，方便民众在购物或处理日常事务后顺道到访。
-
-他说，近期也有多家新咖啡摊位进驻，进一步丰富当地的餐饮选择，吸引咖啡爱好者。
-
-“这里环境舒适，咖啡选择多，整体氛围也很好，即使想在这里处理工作也很适合，可以一边休息，一边享受周围环境。”
-
-另一名访客艾玛丽娜则指出，宽敞的空间及适合家庭的设施，让Aneka Walk成为父母带孩子休闲的好去处。
-
-“即使天气炎热，这里的环境依然舒适，因为设有大型风扇。孩子们也有足够空间活动，家长容易看顾他们，而且现场设有不少座位，方便大家休息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5b6157842722a384ad2c7d0ced9a09dd.jpg&q=75"></div><p align="center"><em>莎阿南Aneka Walk步行街：吸引游客 打造创业者生态系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F477acb2b4a06efd2f9fd47912b1b10e4.jpg&q=75"></div><p align="center"><em>Aneka Walk预计2月启用 打造莎阿南市中心新地标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F05205e6b29c77e6fcf8e4e735151d68e.webp&q=75"></div><p align="center"><em>融合AI与沉浸式体验 “Aneka Walk”休闲走廊年内启用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff89688bcb09a677e7e3d204474e6bdb6.png&q=75"></div><p align="center"><em>购屋者苦等26年 莎阿南U5组屋计划仍未获准证</em></p>
-
-標籤：Aneka Walk、莎阿南
 
 
 ---
@@ -1028,77 +1176,51 @@ Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜�
 
 
 ---
-### 高渊昨豪雨成灾比以往严重 法丽娜与相关机构查明导因
+### 环境舒适设施齐全 Aneka Walk成家庭休闲好去处
 
-*2026-12-20 04:52｜马新社*
+*2026-12-20 07:48｜Nurdini Rosliza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b1af29b594479e795161f68a5ee0795.jpg&q=75"></div><p align="center"><em>高渊昨豪雨成灾比以往严重 法丽娜与相关机构查明导因</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe115a3809ac4a4b8a996669ca31b423f.jpg&q=75"></div><p align="center"><em>环境舒适设施齐全 Aneka Walk成家庭休闲好去处</em></p>
 
-（高渊20日讯）教育部长兼高渊国会议员拿督斯里法丽娜说，随着昨午一场豪雨导致高渊多个地区发生水灾，她将联同相关机构深入调查水灾肇因，尤其是首次遭遇水灾的地区。
+（莎阿南19日讯）凭借舒适的休闲环境、适合家庭的设施及多样化的餐饮选择， 莎阿南Aneka Walk 逐渐成为民众休闲放松的新去处，也吸引不少外地访客前来体验。
 
-她今天在面子书专页发文指出，这次灾情比以往严重，因为一些过去从未发生水灾的地区也受灾。
+Eight Bytes Coffee & Roastery业者菲特里指出，Aneka Walk具备发展潜力，有望吸引更多民众到访，尤其是在周末及夜间时段。
 
-“高渊昨天下午约4时开始下起豪雨，持续至晚上7时。在这3个小时内，水位急剧上涨，以致积水涌入多户民宅。
+他接受《雪兰莪媒体》访问时说，Aneka Walk不仅设有有盖空间及停车设施，也提供轮滑等休闲活动场地，为访客带来不同的休闲体验。
 
-“甘榜双溪吉舌是我昨晚与高渊国会选区人民服务中心团队走访的地区之一，以实地了解灾情并慰问受灾家庭。”
+“这里很有吸引力，整体环境就像一座休闲公园。不少访客都对这里有可以放松的空间感到惊喜，不仅莎阿南居民，甚至有外地民众专程前来。”
 
-她说，在等待社会福利局和相关机构提供援助期间，她的团队已派发热食、热饮、矿泉水、饼干和被子等物资，以满足灾民的初步需求。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc57593ebae6a9a5856b166c4c957e10a.jpg&q=75"></div>
 
-法丽娜说，在援助受灾家庭之余，也必须寻求长远解决方案，以降低水灾复发的风险。
+另一方面，Chipso Creme营运经理艾菲指出，相较于其他地点，Aneka Walk的营运成本较低，加上雪州发展机构（PKNS）管理完善，为商家提供良好的营运条件。
 
-根据社会福利局InfoBencana网站的统计资料，位于高渊双溪吉舌乡村社区管理委员会（MPKK）礼堂的临时疏散中心，所安置的灾民人数已从昨晚的12人增至今早的108人。
+他说，访客反应也相当理想，尤其在周边举办活动期间，人潮更为踊跃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Ff1e816aca22021441e964f9b111fd4f1.jpg&q=75"></div><p align="center"><em>重新安排明年开学日期 法丽娜促家长提早规划</em></p>
+“目前，我对这里提供的设施感到满意，包括保安措施，因为现场有保安人员驻守，场地也获得妥善维护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa09bf418a979dc3158935c379823f11d.webp&q=75"></div><p align="center"><em>SPM重考不影响开学 法丽娜：如期1月4日开课</em></p>
+“我希望未来能进一步加强Aneka Walk的宣传，吸引更多访客前来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F79b5fde84de4e1aa3c418a6d75d6607b.jpg&q=75"></div><p align="center"><em>教部推全面改进措施 考试管理人员限任最长5年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e12cebc39f6b55db3bd868adce73e3c.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F050b6456c248823bbe0da6c71800ec8d.jpg&q=75"></div><p align="center"><em>教长亲赴学校为SPM考生打气 助学生重拾考试信心</em></p>
+访客阿德里则认为，Aneka Walk地理位置优越，毗邻PKNS大厦及莎阿南SACC购物中心，方便民众在购物或处理日常事务后顺道到访。
 
-標籤：法丽娜、水灾、高渊
+他说，近期也有多家新咖啡摊位进驻，进一步丰富当地的餐饮选择，吸引咖啡爱好者。
 
+“这里环境舒适，咖啡选择多，整体氛围也很好，即使想在这里处理工作也很适合，可以一边休息，一边享受周围环境。”
 
----
-### 印度拟限未成年使用社媒及网游 加强保护18岁以下用户
+另一名访客艾玛丽娜则指出，宽敞的空间及适合家庭的设施，让Aneka Walk成为父母带孩子休闲的好去处。
 
-*2026-12-20 04:28｜雪兰莪媒体团队*
+“即使天气炎热，这里的环境依然舒适，因为设有大型风扇。孩子们也有足够空间活动，家长容易看顾他们，而且现场设有不少座位，方便大家休息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4ee25129f0d3ea075b38f720a60d569b.jpg&q=75"></div><p align="center"><em>印度拟限未成年使用社媒及网游 加强保护18岁以下用户</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5b6157842722a384ad2c7d0ced9a09dd.jpg&q=75"></div><p align="center"><em>莎阿南Aneka Walk步行街：吸引游客 打造创业者生态系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F89154618d047a0bc7c7243f6fd127bcc.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F477acb2b4a06efd2f9fd47912b1b10e4.jpg&q=75"></div><p align="center"><em>Aneka Walk预计2月启用 打造莎阿南市中心新地标</em></p>
 
-（伊斯坦布尔20日讯）印度提出限制儿童使用社交媒体及网络游戏平台的建议，以保护18岁以下未成年用户免受有害内容、网络虐待及容易导致成瘾的功能影响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F05205e6b29c77e6fcf8e4e735151d68e.webp&q=75"></div><p align="center"><em>融合AI与沉浸式体验 “Aneka Walk”休闲走廊年内启用</em></p>
 
-据土耳其阿纳多卢通讯社报道，印度国家儿童权利保护委员会（NCPCR）周五发布指南草案，征求公众意见，涵盖印度境内提供的社交媒体、网络游戏、即时通讯、视频分享、人工智能（AI）及教育平台服务。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ff89688bcb09a677e7e3d204474e6bdb6.png&q=75"></div><p align="center"><em>购屋者苦等26年 莎阿南U5组屋计划仍未获准证</em></p>
 
-根据草案，当局针对13至15岁及16至17岁未成年用户制定不同的安全要求，至于13岁以下儿童，若要使用允许该年龄层注册的平台，则必须获得父母同意。
-
-草案规定，平台必须采用多种年龄验证方式，并将未成年用户的账户预设为私人账户，同时阻止陌生成年人主动联系他们。
-
-此外，自动播放、无限滚动及演算法推荐内容等功能，将预设为关闭状态，而通知功能则须在晚上10时至翌日早上7时，以及上课期间保持静音。
-
-在人工智能方面，13至15岁用户的AI聊天机器人功能将被关闭，16至17岁用户则须在特定安全限制下才能使用。
-
-草案也建议禁止针对儿童投放个人化广告，以及出售他们的个人资料，同时禁止16岁以下用户在游戏中使用付费随机奖励机制。
-
-平台还须主动采取措施，侦测及举报儿童性虐待材料，包括利用人工智能生成的相关内容。
-
-对于涉及私密影像或经过数码技术篡改影像的投诉，平台必须在两小时内采取行动。
-
-此外，科技公司须每年进行儿童安全评估，并公布合规报告。
-
-当局将接受公众意见至2027年1月20日，相关指导方针预计在最终敲定后分两个阶段落实，分别在3个月及6个月内实施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F0e0be2b12b19517f813d34cca7574be6.png&q=75"></div><p align="center"><em>印度爆发立百病毒疫情 多州加强戒备</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd12baa753fdeebc0412bbf0c94fc337f.png&q=75"></div><p align="center"><em>马泰边界可疑入境活动攀升 印度公民明年起须申请签证入境</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2Fe9f6fd27f4bf195294b5ea50ac756350.jpg&q=75"></div><p align="center"><em>印度疑爆假酒夺命事件 死亡人数增至37人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F88bfa104a3d9f57142d099631e795524.jpg&q=75"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
-
-標籤：印度、未成年、社交媒体、网络游戏
+標籤：Aneka Walk、莎阿南
 
 
 ---
@@ -1617,84 +1739,6 @@ Nine整合了多项雪州政府服务，包括电子钱包功能，并于10月15
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F10%2Fbdef447a35fe2e260f9c1587c1b581f9.jpg&q=75"></div><p align="center"><em>梳邦再也SS15商区展开试点计划 推动微型交通绿色便捷出行</em></p>
 
 標籤：双威镇、微型交通、学生、黄美诗
-
-
----
-### 雪州救援单位严阵以待 随时应对水灾及大涨潮
-
-*2026-12-20 01:22｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff0bad68c3bff1d424e23f0422bb0ec49.jpg&q=75"></div><p align="center"><em>雪州救援单位严阵以待 随时应对水灾及大涨潮</em></p>
-
-（莎阿南20日讯）雪兰莪州天灾管理事务行政议员纳兹旺指出，州内各相关单位及救援设备全面进入戒备状态，随时准备调动展开救援行动。
-
-他说，当局目前重点关注州内所有水灾热点地区，确保一旦发生水灾，相关单位能够迅速应对，及时展开救援工作。
-
-“我们正密切关注大马气象局昨日发布的报告，所有单位已做好准备，若豪雨持续，将立即调动展开行动，同时也为预计于12月24日至27日出现的大涨潮现象做好应对准备。”
-
-此前，雪州妇女及福利行政议员谢安宝于11月5日指出，雪州行政会议已议决，若豪雨持续降下两小时，所有相关机构必须进入戒备状态，并确保救援资产随时可供调动。
-
-她说，这项决定旨在加强标准作业程序（SOP），让当局能够更早采取行动，及时提供援助及展开救援工作。
-
-雪州加强水灾高风险区监测 纳兹旺促机构全面戒备
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F82e9e5a9f463f9d516b636371df8368f.jpg&q=75"></div>
-
-雪州全力支持运动员备战东运会 纳兹旺：提供备战支援
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F8ac836e69ee1d02907847669a51ca3d4.jpg&q=75"></div>
-
-雪州复查已批发展项目 确保工地落实防洪措施
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb12986129196b0225beca6585fbd8606.jpg&q=75"></div>
-
-明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F08%2F7a9c0661d9b6b844664d59fa6044f136.jpg&q=75"></div>
-
-標籤：雪州、水灾、救援、戒备、纳兹旺
-
-
----
-### 雪州强制发展项目设蓄水池 小型地段可整合处理
-
-*2026-12-20 01:00｜Norrasyidah Arshad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F819b9318deedc1c8737c4acbee17db75.png&q=75"></div><p align="center"><em>雪州强制发展项目设蓄水池 小型地段可整合处理</em></p>
-
-（莎阿南20日讯）雪兰莪州政府计划将空间不足以兴建蓄水池的小型新发展项目，与其他发展项目整合，以共同设置蓄水系统，确保雨水排放顺畅。
-
-雪州地方政府、旅游及新村行政议员拿督 黄瑞林指出，这是州政府加强水流管理的措施之一，旨在降低未来发生水灾的风险。
-
-他接受《雪兰莪媒体》访问时说，州政府将强制所有发展项目设置各自的蓄水池，但对于面积少于5英亩的地段，包括私人土地及零散地段，可能面对空间不足的问题。
-
-“因此，我们可能会将有关地段与其他发展项目整合，以便设置蓄水系统，确保豪雨期间水流能够更顺畅地排出。”
-
-黄瑞林指出，州政府也已指示各地方政府监督发展项目内的蓄水池，确保有关设施运作良好，并具备足够容量。
-
-他说，持续监督有助相关单位及时进行维修保养，确保蓄水池在豪雨期间发挥应有功能。
-
-本月初，雪州基础建设行政议员依兹汉曾指出，所有 发展商必须 为每项新发展计划兴建蓄水池，以提升排水系统效率，降低水灾风险。
-
-他说，这项措施旨在解决排水系统不足的问题，因为排水系统缺陷是造成突发水灾的原因之一。
-
-上个月，雪州大臣阿米鲁丁也表示，凡是没有设置蓄水池的发展项目，包括公共基础设施工程，都将被勒令停工，相关规划准证也可能遭撤销。
-
-他同时指示地方政府调查及盘点所有发展项目，确保发展商持续遵守防洪缓解措施的相关条件。
-
-阿米鲁丁强调，当局将拆除特定建筑结构，并充公被鉴定为造成水灾的土地，以防止水灾重演。
-
-他说，相关行动最早将于明年3月展开，并提醒有关方面在提出任何反对意见前，必须先了解落实这些措施的必要性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fe9902f8759fd5a0bb4ad9c0eb2826b62.jpg&q=75"></div><p align="center"><em>今年成功吸引900万游客 雪州旅游年明年延长</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0be5952a2ba09e27e8c3d3cef1b8a845.jpg&q=75"></div><p align="center"><em>黄瑞林：拟引入新技术防洪 强化甘榜斯里圣淘沙防潮堤耐力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F06%2F8eb77c98749473b21a75ad32ebac692f.jpg&q=75"></div><p align="center"><em>雪州住宿永续费提早达标 11个月创3000万收入</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
-
-標籤：黄瑞林、蓄水池
 
 
 ---

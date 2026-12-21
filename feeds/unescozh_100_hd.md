@@ -1852,65 +1852,13 @@ UNESCO Office in Beijing
 ---
 ### 图书馆的延伸
 
-*2026-04-26 22:15*
-
-联合国教科文组织《信使》
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: Home</em></p>
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: Home</em></p>
-
-快速链接
-
-联合国教科文组织《信使》
-
-* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
-
-* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
-
-* Global Priorities * Gender Equality * Priority Africa
-
-* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
-
-* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
-
-* UNESCO in the World * Member States * Field Offices * Networks
-
-* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
-
-* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
-
-* Latest activities * News * Credentials * Calls
-
-* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
-
-* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
-
-* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
-
-All UNESCO websites
-
-中文
-
-* 订阅教科文组织《信使》杂志
-
-Search
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fbanner_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3Dls820m2C&q=75"></div><p align="center"><em>Image 4: bibliothèque Ahmed Mahmoud, à Chinguetti en Mauritanie</em></p>
-
-© Camille MOIRENC / hemis.fr
-
-故事
-
-图片：hemis.fr图片社
-
-26 April 2026
+*2026-04-26 22:21*
 
 文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
 
 在墨西哥城，巴斯孔塞洛斯图书馆（Vasconcelos Library）宛如一座由光影筑成的艺术品拔地而起。玻璃幕墙、钢架线条、裸露的混凝土——处处流露着通透之美。馆内，悬空走廊在空间中蜿蜒延伸。书架层层叠起，相互交错，循环往复，令人目眩神迷。
 
-此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（_The Library of Babel_）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
+此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（ The Library of Babel ）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
 
 这种对包罗万象的追求，可以追溯到遥远的古代。建立于公元前3世纪的亚历山大图书馆，是人类历史上首次对“普遍知识”理想的追求。虽一度毁于火灾与战乱，但在联合国教科文组织协调的全球共同努力下，这座图书馆于2002年重获新生。
 
@@ -1920,79 +1868,13 @@ Search
 
 这里或许是我们最后能够“迷失”自我的地方之一，而“迷失”，恰是为了更好地找回自我。意大利作家翁贝托·埃科（Umberto Eco）曾说道：“图书馆的根本使命，是引领读者发现那些他们从未察觉其存在却对自身至关重要的书籍。”
 
-* The Vasconcelos Library in Mexico City, inaugurated in 2006, is named after the 20th-century Mexican author José Vasconcelos. The building is defined by a vast open space where a network of walkways connects bookshelves that appear to float across seven levels. © Alamy / hemis.fr * Close to the site of the ancient library – a great intellectual centre of Antiquity – the new Library of Alexandria was built in 2002 with the support of UNESCO. The building, shaped like a solar disc, is engraved with the scripts of 120 different languages. © Alamy / hemis.fr
+<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?itok=Sjt33foP&width=289&height=192"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_02.jpg.webp%3Fitok%3D-85tQbps&q=75"></div><p align="center"><em>Image 5: bibliothèque Vasconcelos à Mexico</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?itok=CdnvJwRp&width=289&height=192"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_03.jpg.webp%3Fitok%3DJq_6DcP8&q=75"></div><p align="center"><em>Image 6: Bibliothèque d’Alexandrie</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?itok=tbUmeS7w&width=289&height=192"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
 
-1/2
-
-Previous _chevron\_left_ Next _chevron\_right_
-
-* Inaugurated in 1997, the Malmö City Library in Sweden is distinguished by its contemporary extension and its striking glass facade. Known as the “Calendar of light”, this structure overlooks the surrounding park, inviting visitors to contemplate the rhythm of the seasons. © Walter BIBIKOW / hemis.fr * Left: A gem of Baroque architecture, the Biblioteka Joanina Library in Coimbra (Portugal) is home to a colony of bats that protects the woodwork and books by eating insects. Every evening, the reading tables are covered to protect them from the bats' nocturnal activity. Right: The Byeolmadang Library, located in a shopping mall in Seoul’s Gangnam business district (Republic of Korea), is a bustling hub. In this shared space, library-goers and shoppers cross paths every day. © Philippe RENAULT & © Camille MOIRENC / hemis.fr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_04.jpg.webp%3Fitok%3DL-pubpqH&q=75"></div><p align="center"><em>Image 7: La bibliothèque municipale de Malmö, en Suède</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_05.jpg.webp%3Fitok%3DSnG3ce_Y&q=75"></div><p align="center"><em>Image 8: Portugal, Coimbra, l'université, la bibliothèque Joanina La bibliothèque Byeolmadang,</em></p>
-
-* The Qatar National Library in Doha is defined by its vast, light-filled interior. It features creative spaces dedicated to photography, 3D printing, and a music studio, as well as a laboratory for the preservation of ancient manuscripts and documents. © Jon Arnold Images / hemis.fr * Established in 1837 by Portuguese immigrants, the Royal Portuguese Cabinet of Reading in Rio de Janeiro (Brazil) holds the largest collection of Portuguese-language works outside Portugal. Its main room is striking for its carved woodwork, coffered ceiling, glass dome, and shelves of ancient volumes. © Marc Dozier / hemis.fr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_06.jpg.webp%3Fitok%3DKzm0ro0b&q=75"></div><p align="center"><em>Image 9: Qatar, Doha, bibliothèque nationale du Qatar</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_07.jpg.webp%3Fitok%3DaeWs4-uh&q=75"></div><p align="center"><em>Image 10: Brésil, région du Sudeste, Rio de Janeiro</em></p>
-
-* A treasure of medieval art created in the 9th century, the Book of Kells is preserved in the library of Trinity College Dublin (Ireland), where visitors can admire the richness and meticulous detail of its illuminations. © Philippe Renault / hemis.fr * Inaugurated in 2017 in Tianjin, about a hundred kilometres southeast of Beijing (China), this library is striking for its bold architecture. Nicknamed “The Eye”, it houses a collection of 300,000 volumes. © Alamy / hemis.fr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_08.jpg.webp%3Fitok%3D4u5-Z_p8&q=75"></div><p align="center"><em>Image 11: Irlande, Dublin, Trinity College,</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsplit_mobile%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_09.jpg.webp%3Fitok%3DQqydGt42&q=75"></div><p align="center"><em>Image 12: Chine, Tianjin, la bibliothèque Tianjin Binhai,</em></p>
-
-影像中的世界
-
-印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-以孩童之视角审视流亡现象 28 January 2026
-
-重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
-
-走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-观点 联合国教科文组织：一个大家庭 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 13: 联合国教科文组织：一个大家庭</em></p>
-
-观点 保护脑力，不容他人觊觎 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 14: 保护脑力，不容他人觊觎</em></p>
-
-观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 15: 的里雅斯特：理论物理正开拓新领域</em></p>
-
-观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 16: 打破沉默的记者：迈·阿尔-阿尼</em></p>
-
-故事 印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 17: 印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
-
-故事 以孩童之视角审视流亡现象 28 January 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 18: 以孩童之视角审视流亡现象</em></p>
-
-故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 19: 走进艺术家韩枫的内心世界，看四季流转</em></p>
-
-故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 20: 埃尔奥拉，沙特的沙漠明珠</em></p>
-
-We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
-
-Decline 接受
+<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2024-12/COU_1_25_ZOOM_OPENING_WEBSITE.jpg.webp?itok=D0ULLSwj&width=289&height=192"></div><p align="center"><em>杰西·马洛——意想不到的事即将呈现</em></p>
 
 
 ---
@@ -2294,39 +2176,7 @@ Decline 接受
 ---
 ### 中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切
 
-*2026-03-09 12:49*
-
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
-
-自2月28日敌对行动爆发以来，多处具有重要文化意义的遗址据报受到影响并遭到破坏，其中包括列入教科文组织《世界遗产名录》的古列斯坦宫（伊朗）、特拉维夫白城（以色列）和提尔城（黎巴嫩）。同时，局势持续升级，已在该地区造成巨大的人道主义苦难、大规模流离失所和大量人员伤亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2025-11%2FUNESCO%2520Statement.png.webp%3Fitok%3DmdKZSB3R&q=75"></div><p align="center"><em>Image 22: UNESCO statement visual</em></p>
-
-UNESCO
-
-9 March 2026
-
-Last update:2 July 2026
+*2026-03-09 13:07*
 
 自2月28日敌对行动爆发以来，多处具有重要文化意义的遗址据报受到影响并遭到破坏，其中包括列入教科文组织《世界遗产名录》的古列斯坦宫（伊朗）、特拉维夫白城（以色列）、提尔城（黎巴嫩）。同时，局势的持续升级已在该地区造成巨大的人道主义苦难、大规模流离失所和大量人员伤亡。
 
@@ -2342,27 +2192,19 @@ Last update:2 July 2026
 
 根据其职责和联合国安全理事会第1738号（2006年）、第2222号（2015年）、第2601号（2021年）决议，教科文组织进一步重申各方保护学校、学生、教育人员，及记者、媒体专业人员和相关人员的义务。
 
-Copied to clipboard
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/1_3.jpg.webp?itok=S7vIru0g&width=289&height=192"></div><p align="center"><em>1/3科研人员无缘量子研究设施，制约量子潜能释放</em></p>
 
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?itok=OiK6x62n&width=289&height=192"></div><p align="center"><em>HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/Sudanese%20journalists%20reporting%20from%20several%20regions%20across%20Sudan..jpg.webp?itok=jDSLQlC5&width=289&height=192"></div><p align="center"><em>2026年度教科文组织－吉列尔莫·卡诺世界新闻自由奖 授予苏丹记者联合会</em></p>
 
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/shutterstock_2693358703.jpg.webp?itok=HZO2fChk&width=289&height=192"></div><p align="center"><em>2026年国际爵士日：芝加哥举办全明星全球音乐会，庆祝15周年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/image001.jpg.webp?itok=nhVsTCNC&width=289&height=192"></div><p align="center"><em>从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化</em></p>
 
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/cqphoto0402.JPG?itok=V7bvyRDT&width=289&height=192"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-Decline 接受
+標籤：信息与传播
 
 
 ---
@@ -2478,67 +2320,43 @@ Decline 接受
 ---
 ### 中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切
 
-*2026-03-03 17:10*
+*2026-03-04 10:52*
 
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 1: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 2: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
+中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切
 
 联合国教科文组织对文化遗产地的保护状况表示关切。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_medium_desktop%2Farticle%2F2026-03%2FUNESCO%2520Statement_CH.png.webp%3Fitok%3D6w0kyjHM&q=75"></div><p align="center"><em>Image 22: UNESCO statement visual_CH</em></p>
-
-UNESCO
-
-3 March 2026
-
-Last update:2 July 2026
 
 据报道，在3月2日（星期一）阿拉格广场遭空袭后，位于伊朗首都德黑兰的联合国教科文组织世界遗产地“古列斯坦宫”受到爆炸冲击波及碎片波及而受损。
 
 教科文组织正持续密切关注该国及整个地区文化遗产的状况，以确保它们得到有效保护。为此，本组织已向有关各方通报《世界遗产名录》所列遗产地以及具有国家级重要意义遗址的地理坐标，以避免任何潜在损害。
 
-教科文组织重申，文化财产受国际法保护，尤其是《关于武装冲突情况下保护文化财产的海牙公约》（1954年）及其强化保护机制，以及《保护世界文化和自然遗产公约》（1972年）。
+教科文组织重申，文化财产受国际法保护，尤其是及其强化保护机制，以及保护世界文化和自然遗产公约1972年）。
 
-Copied to clipboard
+《关于武装冲突情况下保护文化财产的海牙公约》（1954年）
 
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+Respond to Crises (Emergency, Post Conflict…)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+Country page: 伊朗（伊斯兰共和国）
 
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+Region: Asia and the Pacific
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
 
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/COU_4_25_GA_CHINE_WEB.jpg.webp?itok=p-8UTfHR&width=289&height=192"></div><p align="center"><em>中国：复建永定门，与世界遗产价值的阐释</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/COU_4_25_GA_GUATEMALA_WEB.jpg.webp?itok=6taoJ_Na&width=289&height=192"></div><p align="center"><em>幸免湮没的危地马拉玛雅古城</em></p>
 
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/COU_4_25_GA_VARSOVIE_WEB.jpg.webp?itok=riExgFZZ&width=289&height=192"></div><p align="center"><em>华沙：两者兼顾，齐头并进</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-02/glacierjournalism_0_3.jpg.webp?itok=6AsANp57&width=289&height=192"></div>
 
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+Special session on Glaciers for journalists
 
-Decline 接受
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.un-glaciers.org/sites/default/files/styles/small_fixed/article/2025-02/glacierjournalism_0_3.jpg.webp?itok=KmpWw3aD&width=289&height=192"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/shutterstock_2663673341.jpg.webp?itok=gG8HW5W6&width=289&height=192"></div>
+
+新闻稿：联合国教科文组织与世界气象组织正式启动2025“国际冰川保护年”
 
 
 ---
@@ -2784,39 +2602,7 @@ Region: Europe and North America
 ---
 ### 教科文组织项目助当地社区，守护干城章嘉峰生物多样性
 
-*2026-01-05 18:15*
-
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div><p align="center"><em>Image 5: 主页</em></p>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div><p align="center"><em>Image 6: 主页</em></p>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fbanner_mobile%2Farticle%2F2025-12%2FMAN04741.JPG%3Fitok%3DuH0xxZci&q=75"></div><p align="center"><em>Image 26: story_nepal_indigenous</em></p>
-
-© UNESCO
-
-故事
-
-在喜马拉雅山脉腹地，一项联合国教科文组织项目正在为当地社区提供所需工具，以守护干城章嘉峰保护区丰富的生物多样性，并推动保护区获得更广泛的全球认可。
-
-5 January 2026
-
-Last update:6 January 2026
+*2026-01-06 12:29*
 
 几个世纪以来，尼泊尔境内雄伟的干城章嘉峰周边森林孕育着令人惊叹的生物多样性，涵盖雪豹和小熊猫等珍稀物种。当地社区利用世代相传的土著知识——如植树和火灾管理技术——帮助维系着这一微妙平衡。
 
@@ -2828,35 +2614,13 @@ Last update:6 January 2026
 
 我们因自然而存在。如果没有自然，就没有我们。我们所有人都必须保护自然，我也将为此全力以赴。
 
-塔普勒琼县帕克塔隆第6区居民夏尔巴（Chheten Sherpa）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FDSC_8985.JPG%3Fitok%3D7h0covwn&q=75"></div><p align="center"><em>Image 27: txt-media_story_nepal</em></p>
-
 在具体实践层面，该项目通过赋予当地社区主导权，让他们在弥补生物多样性记录关键知识空白的工作中发挥核心作用。为此，项目培训社区居民使用全球定位系统和70台野外监测相机等现代科学工具，对物种进行监测，并编制调查成果清单。对林布而言，这次培训改变了他的人生：
 
 过去如果有人报告该区域有野生动物出现，我们很难相信。但现在，相机提供了证据，帮助我们核实信息的真实性。
 
-林布
-
-Thumbnail _play\_arrow_
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fparagraph_full_mobile%2Farticle%2Fmedias%2Fimage%2Fvideo_thumbnail%2F2026%2F01%2Fmangroves%2520%25285%2529.png.webp%3Fitok%3DAKSbPB9u&q=75"></div><p align="center"><em>Image 28: thumbnail</em></p>
-
 除培训外，项目还通过重构地方管理体系，在治理层面推动变革，使其更加高效、透明、公平。该方法的核心是一种包容性治理模式，将妇女、母亲群体和边缘化社区积极纳入领导与决策角色。
 
 这种综合性方法不仅加强了保护成效和生物多样性记录工作，还为干城章嘉峰保护区赢得更广泛的全球认可奠定基础。
-
-* © UNESCO * © UNESCO * © UNESCO
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04883.JPG%3Fitok%3D6CnbtSl1&q=75"></div><p align="center"><em>Image 29: txt-media_story_nepal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04682.jpg.webp%3Fitok%3Dw8IKlh-1&q=75"></div><p align="center"><em>Image 30: txt-media_story_nepal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2025-12%2FMAN04661.JPG%3Fitok%3DxxlP5Xby&q=75"></div><p align="center"><em>Image 31: txt-media_story_nepal</em></p>
-
-1/3
-
-Previous _chevron\_left_ Next _chevron\_right_
 
 项目为该区域纳入世界自然保护联盟（IUCN）绿色名录所需的严格标准进行了试点，同时与教科文组织“人与生物圈计划”（MAB）框架保持一致——从而助力其未来被指定为“教科文组织生物圈保护区”。
 
@@ -2864,43 +2628,21 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 世世代代的人们为我们守护了干城章嘉。如今，延续这项事业是我们这一代人的责任。
 
-夏尔巴（Mingma Phuji Sherpa），塔普勒琼县帕克塔隆学生
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-IDEE-WEB.jpg.webp?itok=m92Mr0gr&width=289&height=192"></div><p align="center"><em>欢迎步入第二次量子革命时代</em></p>
 
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-ORA-WEB.jpg.webp?itok=2SruvW__&width=289&height=192"></div><p align="center"><em>奥拉·马雷克-马丁内斯：“我们的知识长期以来一直被当作民间传说”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 32: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-SAMI-WEB.jpg.webp?itok=LY5PZHwd&width=289&height=192"></div><p align="center"><em>萨米人：不可或缺的气候变化守护者</em></p>
 
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-NAMIBIE-WEB.jpg.webp?itok=Wmo0wi-T&width=289&height=192"></div><p align="center"><em>卡拉哈里的神秘苍穹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 33: 非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/shutterstock_1158133369.jpg.webp?itok=oOYwPbhp&width=289&height=192"></div><p align="center"><em>教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统</em></p>
 
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg.webp?itok=J1ECWLaq&width=289&height=192"></div><p align="center"><em>教师非代码可及</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 34: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Jackline%20Ossman.jpg.webp?itok=QyOY7YUQ&width=289&height=192"></div><p align="center"><em>教科文组织培训追踪员助力土著知识保护</em></p>
 
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 35: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 36: 在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-故事 教育领导层中的性别差距有多大？ 12 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 37: 教育领导层中的性别差距有多大？</em></p>
-
-故事 信息就是生命线：支持灾区记者 15 October 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 38: 信息就是生命线：支持灾区记者</em></p>
-
-故事 守护国家记忆之声 31 August 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 39: 守护国家记忆之声</em></p>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-Decline 接受
+<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/SEAFLOWER%20JPG%20ALTA-028.jpg.webp?itok=wxQajnvq&width=289&height=192"></div><p align="center"><em>教科文组织助力哥伦比亚社区重建生态和生计系统</em></p>
 
 
 ---

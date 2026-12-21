@@ -230,27 +230,29 @@ Terdahulu, Perdana Menteri, Datuk Seri Anwar Ibrahim dilaporkan berkata, isu das
 
 
 ---
-### Pan Gon bangga aksi anak buah jinakkan The Cats
+### Projek Lencongan Sungai Sarawak bernilai RM2.4 bilion dijangka bermula 2027
 
-*2026-12-20 11:36｜Shafik Ahmad*
+*2026-12-20 13:39｜Ahmad Burhanuddin*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
 
-KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
+KUCHING, 20 Dis: Projek Lencongan Sungai Sarawak (Sungai Sarawak Bypass) bernilai RM2.4 bilion dijangka mula dilaksanakan pada 2027 bagi mengurangkan risiko banjir di Batu Kawa dan kawasan sekitar Bandar raya Kuching.
 
-Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
+Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, projek berkenaan membabitkan pembinaan saluran lencongan sepanjang enam kilometer dari Batu Kawa bagi mengalihkan aliran air Sungai Sarawak terus ke Laut China Selatan.
 
-“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
+Menurutnya, projek itu pada asalnya dijadualkan bermula tahun ini, namun proses pemilihan perunding teknikal terbaik perlu diselesaikan terlebih dahulu bagi memastikan pelaksanaannya berjalan lancar.
 
-“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
+“Projek itu sepatutnya bermula tahun ini, namun mereka perlu memilih perunding teknikal yang terbaik. Oleh itu, projek berkenaan akan bermula tahun depan,” katanya.
 
-Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
+Beliau berkata demikian ketika ditemui media selepas menghadiri Kejohanan Bola Tampar Piala Datuk Amar Prof. Dr. Sim Kui Hian 2026 di Sekolah Menengah Chung Hua No. 1, di sini, hari ini.
 
-“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
+Mengulas lanjut, Dr Sim berkata, berdasarkan maklumat daripada Jabatan Pengairan dan Saliran (JPS), saluran lencongan itu dijangka mampu mengalihkan kira-kira 60 peratus aliran air Sungai Sarawak yang sebelum ini melalui bandar raya Kuching.
 
-“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
+“Sebanyak 60 peratus aliran air Sungai Sarawak tidak lagi melalui Kuching, sebaliknya akan dilencongkan terus ke Laut China Selatan. Ini bukan sahaja dapat mengurangkan banjir di Batu Kawa, malah di seluruh Kuching,” ujarnya.
 
-Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
+Dalam pada itu, beliau merakamkan penghargaan kepada Timbalan Perdana Menteri, Datuk Amar Fadillah Yusof atas usaha mendapatkan peruntukan bagi merealisasikan projek berkenaan.
+
+Beliau turut menegaskan bahawa usaha menangani masalah banjir melalui pelaksanaan projek tebatan banjir memerlukan kerjasama erat antara Kerajaan Persekutuan dengan Kerajaan Sarawak.-TVS
 
 
 ---
@@ -353,6 +355,30 @@ Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Li
 另一方面，叶耀星承诺将继续支持该园的发展，并鼓励园方向他提呈活动计划，以申请拨款，作为举办儿童活动、添购教学器材及改善儿童福利的用途。
 
 至于园内设施维修及提升教学设备方面的需求，他也表示将尽力提供协助。
+
+
+---
+### Pan Gon bangga aksi anak buah jinakkan The Cats
+
+*2026-12-20 11:36｜Shafik Ahmad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-2026-12-20T193141.237.png&q=75"></div>
+
+KUCHING, 20 Dis: Ketua jurulatih Selangor FC, Kim Pan Gon mengakui pihaknya bernasib baik dalam menyempurnakan peluang ketika menundukkan Kuching City FC 2-0 dalam aksi Liga Super di Stadium Taha Ariffin malam ini.
+
+Meskipun berdepan tekanan tuan rumah, pengendali dari Korea Selatan tetap berbangga dengan mutu persembahan yang dipamerkan seluruh skuadnya.
+
+“Saya sangat bangga dengan mereka kerana memberikan aksi terbaik, berjuang mendapatkan kemenangan dalam perlawanan ini.
+
+“Kami bernasib baik memanfaatkan peluang menjaringkan gol bagi memastikan tiga mata milik kami,” katanya pada sidang media selepas perlawanan.
+
+Pan Gon turut mendedahkan benteng pertahanan berjaya mengekang asakan Kuching City walaupun tidak banyak perubahan dilakukan berbanding aksi sebelum ini.
+
+“Jika dilihat semula tidak banyak perubahan yang dilakukan, terutama dalam masa pertama dan kedua.
+
+“Kita berjaya memantapkan benteng pertahanan dalam perlawanan ini untuk tidak dibolosi tuan rumah,” katanya.
+
+Kemenangan itu sekali gus meneruskan momentum Selangor untuk berada di puncak Liga Super dengan 28 mata hasil dari sembilan kemenangan dan sekali seri selepas mengharungi 10 perlawanan. – TVS
 
 
 ---

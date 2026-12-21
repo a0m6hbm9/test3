@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T00:58:53+00:00</updated>
+  <updated>2026-12-21T01:27:32+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,47 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436</id>
+    <title>Alleged mistreatment of Tasmanian racing animals referred for investigation</title>
+    <updated>2026-12-21T01:27:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436"/>
+    <summary>Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.</summary>
+    <category term="Horse Racing"/>
+    <category term="Harness Racing"/>
+    <category term="Greyhound Racing"/>
+    <published>2026-12-21T01:27:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636</id>
+    <title>Roosters captain Tedesco signs contract extension</title>
+    <updated>2026-12-21T01:13:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636"/>
+    <summary>Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.</summary>
+    <category term="NRL"/>
+    <category term="Sport"/>
+    <category term="Rugby League"/>
+    <published>2026-12-21T01:13:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-21/taiwanese-lychees-could-extend-harvest-season/107506658</id>
+    <title>Taiwanese lychees could extend summer harvest</title>
+    <updated>2026-12-21T01:02:41+00:00</updated>
+    <author>
+      <name>Jessica D'Souza</name>
+    </author>
+    <content type="html"><![CDATA[<p>Growers say the lychees are easier to open and can extend the season for the fruit.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-21/taiwanese-lychees-could-extend-harvest-season/107506658"/>
+    <summary>Growers say the lychees are easier to open and can extend the season for the fruit.</summary>
+    <category term="Agriculture"/>
+    <category term="Fruit Growing"/>
+    <published>2026-12-21T01:02:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336</id>
     <title>Russia behind Serbia's deadly factory blasts, US intelligence finds</title>
@@ -24,12 +65,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470</id>
-    <title>Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences</title>
+    <title>Underworld figure Mick Gatto charged with fraud, weapons offences</title>
     <updated>2026-12-21T00:23:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Police have laid fraud and weapons charges against the high profile Melbourne figure.
+    <content type="html"><![CDATA[<p>Victoria Police has charged self-described construction industry "mediator and arbitrator" Mick Gatto and his wife Cheryl with a series of offences.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470"/>
-    <summary>Police have laid fraud and weapons charges against the high profile Melbourne figure.</summary>
+    <summary>Victoria Police has charged self-described construction industry "mediator and arbitrator" Mick Gatto and his wife Cheryl with a series of offences.</summary>
     <category term="Crime"/>
     <published>2026-12-21T00:23:47+00:00</published>
   </entry>
@@ -172,10 +213,10 @@
     <id>https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738</id>
     <title>Live: Rally against promised axing of Treaty as Victorian parliament returns</title>
     <updated>2026-12-20T21:51:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
+    <content type="html"><![CDATA[<p>Thousands have rallied in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738"/>
-    <summary>Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.</summary>
+    <summary>Thousands have rallied in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.</summary>
     <category term="Protests and Demonstrations"/>
     <category term="State and Territory Parliament"/>
     <category term="Indigenous Australians"/>
@@ -334,51 +375,5 @@
     <category term="Athletics"/>
     <category term="Sport"/>
     <published>2026-12-20T20:15:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310</id>
-    <title>Live: ASX higher as Wall Street rally rolls on</title>
-    <updated>2026-12-20T20:06:25+00:00</updated>
-    <author>
-      <name>Stephen Letts</name>
-    </author>
-    <content type="html"><![CDATA[<p>The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"/>
-    <summary>The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
-    <category term="Stock Market"/>
-    <category term="Financial Markets"/>
-    <category term="Currency"/>
-    <category term="Cryptocurrency"/>
-    <category term="Economy"/>
-    <category term="Company News"/>
-    <published>2026-12-20T20:06:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060</id>
-    <title>Insurance quote of $25,000 for fire-resilient home shocks couple</title>
-    <updated>2026-12-20T20:03:37+00:00</updated>
-    <author>
-      <name>Rochelle Hotchkin</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060"/>
-    <summary>Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.</summary>
-    <category term="Insurance"/>
-    <category term="Housing Policy"/>
-    <published>2026-12-20T20:03:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498</id>
-    <title>New Israeli prime minister condemns violent pro-Netanyahu protests</title>
-    <updated>2026-12-20T20:01:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498"/>
-    <summary>Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.</summary>
-    <category term="Protests and Demonstrations"/>
-    <category term="World Politics"/>
-    <published>2026-12-20T20:01:47+00:00</published>
   </entry>
 </feed>

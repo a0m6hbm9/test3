@@ -1,3 +1,41 @@
+### 善友週末愉快❤️
+
+*2026-12-21 01:12｜Cofacts 真的假的（社群查核資料）*
+
+善友週末愉快❤️
+
+很珍惜與每一位善友相遇的緣分，也希望未來還有機會與您一起參與公益、傳遞溫暖❤️ 歡迎您有空時再加入我們的新社群
+
+📱捐贈社群👇
+
+
+---
+### https://www.facebook.com/share/v/1FES32rmoE/
+
+*2026-12-21 01:00｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1FES32rmoE/
+
+
+---
+### 花蓮從1月1號開始最新的政策，65歲以上
+
+*2026-12-21 00:56｜Cofacts 真的假的（社群查核資料）*
+
+花蓮從1月1號開始最新的政策，65歲以上：
+
+1、計程車費每個月2000
+
+2、敬老金$3000以上
+
+3、出去旅遊每年補助1天1000元第二天就補助$2000，四天三夜總共補助$3000元。
+
+4、每人普發2萬元（最遲明年5月發完）。
+
+6、每月免費購物金1000元
+
+
+---
 ### https://youtu.be/rZMu2qad4sU?si=NPuqfzQRlqaRhsKt
 
 *2026-12-21 00:40｜Cofacts 真的假的（社群查核資料）*
@@ -1765,27 +1803,3 @@ https://www.threads.com/share/HdNsST0Dh
 *2026-12-19 22:14｜Cofacts 真的假的（社群查核資料）*
 
 https://fb.watch/LCEyiEmz0n/?fs=e
-
-
----
-### https://share.google/Uh7aZfBO5SEZUg5JQ
-
-*2026-12-19 22:13｜Cofacts 真的假的（社群查核資料）*
-
-https://share.google/Uh7aZfBO5SEZUg5JQ
-
-
----
-### https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…
-
-*2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
-
-https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
-
-
----
-### https://www.threads.com/share/EKcs-AiVo
-
-*2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/EKcs-AiVo

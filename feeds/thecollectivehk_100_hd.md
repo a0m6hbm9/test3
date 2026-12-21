@@ -1,38 +1,24 @@
 ### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
 
-*2026-12-21 08:28*
+*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
 
 寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
 
-寒冷天氣警告由周六（19日）生效至今，強烈季候風信號、霜凍警告現正生效，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07881-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
 
 運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07890-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
 十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08020-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07904-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+---
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07845-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1024x658.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="http://web.archive.org/web/20261221010321im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_0087-1024x754.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9777-1024x701.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9725-1024x672.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+標籤：天氣
 
 
 ---
@@ -182,15 +168,15 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/11/choikwong-766x1024.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchoikwong.jpeg&q=75"></div>
 
 祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
 
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg&q=75"></div>
 
 雙方同意案情顯示鄺港傑在案發前購買該鎚仔、索帶、膠箱、手套等，其中膠箱最終被鄺球及鄺港傑用以搬運蔡天鳳的屍體。鄺港傑作供時解釋鎚仔、索帶、繩索等是打算用以協助父親在龍尾村新居架設圍欄，多次強調自己在案發當日跟從鄺球指示行事；又曾形容自己與蔡天鳳情同兄妹。
 
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM-1024x558.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-21-at-1.02.04-PM.jpeg&q=75"></div>
 
 官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
 

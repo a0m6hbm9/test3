@@ -1,3 +1,33 @@
+### Alleged mistreatment of Tasmanian racing animals referred for investigation
+
+*2026-12-21 01:27*
+
+Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.
+
+標籤：Horse Racing、Harness Racing、Greyhound Racing
+
+
+---
+### Roosters captain Tedesco signs contract extension
+
+*2026-12-21 01:13*
+
+Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.
+
+標籤：NRL、Sport、Rugby League
+
+
+---
+### Taiwanese lychees could extend summer harvest
+
+*2026-12-21 01:02｜Jessica D'Souza*
+
+Growers say the lychees are easier to open and can extend the season for the fruit.
+
+標籤：Agriculture、Fruit Growing
+
+
+---
 ### Russia behind Serbia's deadly factory blasts, US intelligence finds
 
 *2026-12-21 00:58*
@@ -8,11 +38,11 @@ A US intelligence assessment points to Russia’s military intelligence service 
 
 
 ---
-### Breaking: Underworld figure Mick Gatto charged with fraud, weapons offences
+### Underworld figure Mick Gatto charged with fraud, weapons offences
 
 *2026-12-21 00:23*
 
-Police have laid fraud and weapons charges against the high profile Melbourne figure.
+Victoria Police has charged self-described construction industry "mediator and arbitrator" Mick Gatto and his wife Cheryl with a series of offences.
 
 標籤：Crime
 
@@ -112,7 +142,7 @@ More than 30 flights through major Australian cities are cancelled as hundreds o
 
 *2026-12-20 21:51*
 
-Thousands are rallying in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
+Thousands have rallied in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.
 
 標籤：Protests and Demonstrations、State and Territory Parliament、Indigenous Australians
 
@@ -215,33 +245,3 @@ Growing flocks of pest birds are costing SA's farmers and the economy millions o
 Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.
 
 標籤：Athletics、Sport
-
-
----
-### Live: ASX higher as Wall Street rally rolls on
-
-*2026-12-20 20:06｜Stephen Letts*
-
-The ASX has opened higher after Wall Street's strong rebound extended into a third session. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-
-標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
-
-
----
-### Insurance quote of $25,000 for fire-resilient home shocks couple
-
-*2026-12-20 20:03｜Rochelle Hotchkin*
-
-Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.
-
-標籤：Insurance、Housing Policy
-
-
----
-### New Israeli prime minister condemns violent pro-Netanyahu protests
-
-*2026-12-20 20:01*
-
-Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
-
-標籤：Protests and Demonstrations、World Politics

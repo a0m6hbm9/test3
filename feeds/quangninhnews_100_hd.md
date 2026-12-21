@@ -1,112 +1,68 @@
-### 争河三码头项目开工
+### 印度Bharat Hello队夺得2026年下龙国际帆船赛冠军
 
-*2026-12-19 09:24｜新闻 - 广宁报纸*
+*2026-12-21 08:50｜新闻 - 广宁报纸*
 
-（本报讯）12月18日上午，由Hateco集团股份公司和北前锋工业园区股份公司组成的投资联合体在越南广宁市连和坊举行争河三码头项目开工仪式，并同步启动北前锋工业园区港口系统建设。这两个项目对完善港口和物流基础设施具有重要意义，将为广安沿海经济区发展注入新动力。
+（本报讯）12月19日，2026年下龙国际帆船赛（Halong Sailing Festival 2026）进入第三个比赛日，各支船队在下龙湾展开激烈角逐。冠军归属直到最后一轮才见分晓，夺冠热门之一的印度Bharat Hello队凭借出色表现后来居上，一举夺冠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZir8uevnQyelDfLiR4yNsZpLKJ1UwZ51YRLbo8t0Pu2gw%2F1812-bam-nut-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-bam-nut-11zon.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews%2F33.jpg.avif&q=75"></div><p align="center"><em>33.jpg</em></p>
 
-与会代表共同按下项目开工启动按钮。
+12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
 
-争河三码头项目总投资约3.8228万亿越南盾，折合近1.5亿美元，规划总面积约124.65公顷。项目规划建设6个泊位，最大可接靠5万吨级船舶，设计年货物吞吐能力约为1200万吨。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12%2F32.jpg.avif&q=75"></div><p align="center"><em>32.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZgyoo36ctnI_1bIIcLhvlaDFbLkUlqJWtnwglOm5CXwFA%2F1812-a-anh-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-a-anh-11zon.jpg</em></p>
+良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
 
-广宁市人民委员会副主席、广宁经济区管理委员会主任黎文映在开工仪式上致辞。
+凭借在最后一个比赛日的出色表现，Bharat Hello队反超马来西亚UMT帆船队（UMT Sailing Team），跃居总成绩榜首。根据赛事组委会公布的最终排名，经过9轮角逐，印度Bharat Hello队以15分夺得总冠军，马来西亚UMT帆船队以19分获得亚军。
 
-项目分三期建设，预计分别于2028年第一季度、2030年第一季度和2035年第一季度建成并投入运营。项目将直接服务于南前锋、北前锋和沥斋码头工业园区，满足各工业园区乃至整个广安沿海经济区的货物进出口需求。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s%2F31.jpg.avif&q=75"></div><p align="center"><em>31.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZi1feESy27H4DdFZgaRUT-sEyvaJdWS9TSfeM0ZZjM8hA%2F1812-dai-bieu-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-dai-bieu-11zon.jpg</em></p>
+各支帆船队在下龙湾海面上首尾相接，加速竞逐。
 
-代表们参加开工仪式
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH%2F5999.jpg.avif&q=75"></div><p align="center"><em>5999.jpg</em></p>
 
-与争河三码头项目同步推进的北前锋工业园区港口系统将建设综合性码头和集装箱码头，码头岸线总长约1.5公里，最大可接靠5万吨级船舶。
+组委会为在最后一个比赛日（12月19日）表现出色的船队颁奖。
 
-两个项目全面投入运营后，将形成相互衔接的基础设施体系，实现工业生产、港口运输与货物供应链的紧密衔接，并加强与海防市沥县港区的联通，助力降低物流成本、提升企业竞争力，吸引更多二级投资者入驻，创造更多就业岗位，并为地方财政提供稳定、可持续的收入来源。
+在参赛的3支越南船队中，VietYacht Club队成绩最好，以66分位列第八。巡洲队和VPS队同积73分，并列第九。Seanata RU队以80分位列第十一。本届赛事为越南选手积累比赛经验、提升帆船运动技能、加强与国际船队交流提供了良好机会。
 
-標籤：争河
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG%2F58.jpg.avif&q=75"></div><p align="center"><em>58.jpg</em></p>
 
+组委会向印度Bharat Hello队颁发总冠军奖杯。该队经过9轮比赛，以15分的成绩夺得冠军。
 
----
-### 越南广宁邮轮港和机场再获2026年世界旅游大奖殊荣
+本届下龙国际帆船赛于12月16日至19日举行，由巡洲游艇码头与Seanata联合主办，共有来自7个国家和地区的11支船队、47名选手参赛。经过3天、9轮激烈角逐，各支船队在世界遗产海域展开精彩对决，为下龙市旅游业和海上体育活动增添了新的亮点。
 
-*2026-12-18 15:50｜新闻 - 广宁报纸*
-
-（本报讯）在2026年世界旅游大奖（World Travel Awards）亚洲地区评选中，广宁市的下龙国际客运港和云屯国际机场双双再获殊荣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfj2uWQjdBnwYLirSg7ZSkVtFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75"></div><p align="center"><em>img.jpg</em></p>
-
-下龙国际客运港配套设施完善，为广宁接待更多大型邮轮创造了有利条件。
-
-继2020年、2021年和2022年之后，下龙国际客运港第四次获评“亚洲领先邮轮港”。云屯国际机场则连续七年（2020年至2026年）蝉联“亚洲领先区域性机场”称号。在本届评选中，越南还获评“世界领先遗产旅游目的地”。在越南的世界遗产名录中，广宁市的下龙湾和安子山位列其中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXby24QeN-uCwF_jkSssikCamkVuGle2Tho4goFsmXihkPuQkzdBWHTTqec20Zz9pOrNh8MvyqIAYfI-rUbSXB0sLc_UJs8CDPfb7P0KGLz9q%2Fha-tang-hien-dai-tai-cang-hang-khong-quoc-te-van-don.jpg.avif&q=75"></div><p align="center"><em>ha-tang-hien-dai-tai-cang-hang-khong-quoc-te-van-don.jpg</em></p>
-
-云屯国际机场设施现代、绿化优美、环境整洁，整体面貌文明有序，为旅客营造了舒适、友好的出行体验。
-
-在2026年世界旅游大奖中斩获的各项殊荣，进一步彰显了广宁市在国际旅游版图上的基础设施品质与旅游联通能力。
-
-\#World Travel Awards
-
-標籤：World Travel Awards、世界旅游大奖
+標籤：国际帆船赛
 
 
 ---
-### 广宁市委书记会见捷克共和国卡罗维发利州州长
+### 2000名选手参加2026年茶古半程马拉松赛
 
-*2026-12-18 15:49｜新闻 - 广宁报纸*
+*2026-12-21 08:50｜新闻 - 广宁报纸*
 
-（本报讯）12月17日，结束在德国的工作行程后，由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的代表团开始对捷克共和国进行工作访问。访捷首日，管明强同卡罗维发利州州长举行会谈，并对当地部分生产企业进行了实地考察。
+（本报讯）12月19日，以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛在越南 广宁市芒街一坊茶古国家旅游区沙尾边境宣传信息群举行，吸引了来自越南多个省市的2000名选手参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWjuAbB0aaN4a3IK04803SaQfVEEjh2M-07ZgMwNct2KwxJZel5FYmZ05cw-ilQOyw%2Fquang-canh-tai-sec.jpg.avif&q=75"></div><p align="center"><em>quang-canh-tai-sec.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZuxu_urpiyUBpaZs1gBDwb01j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMc-TQhRKQWV1rp8HVsecbDrHyHyJG7NkU3BmnVFm6HfHmWmOIfyuPyZe4fIri0XJv8%2F1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg.avif&q=75"></div><p align="center"><em>1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg</em></p>
 
-管明强对卡罗维发利州领导的热情友好接待表示感谢。他指出，广宁市与卡罗维发利州在经济社会发展方向上有许多共同之处，这为双方深化务实合作、提升合作成效创造了有利条件。双方可重点加强在高新技术产业、汽车制造、人工智能、精密机械等领域的合作，同时拓展旅游和电影领域的合作。管明强表示，广宁市愿为卡罗维发利州赴下龙大学学习的青年学生提供奖学金，以此促进文化交流，增进两地青年之间的相互了解，密切彼此联系。他还建议卡罗维发利州研究在广宁市设立办事处，推介该州的水晶制品、文化和旅游资源。此前，管明强一行走访考察了位于卡罗维发利州的Moser水晶制品厂。
+以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛吸引了来自越南多个省市的2000名选手参赛。
 
-標籤：捷克
+本届赛事由芒街一坊人民委员会联合有关单位举办，设5公里、10公里和21.1公里三个比赛项目。茶古滨海赛道地势平坦，沿途自然风光优美，让选手们在比赛之余尽享海滨跑步的乐趣。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZviUGH8n0VETsLpjQovIH-r1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMdVhOltEgNrr4L8TdFxR-hz59-BFexk3-amTUUkvvOq92U5AzPYAkAlQ5WePgeZfE4%2F1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg.avif&q=75"></div><p align="center"><em>1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg</em></p>
 
----
-### 广宁市在每年11月23日和11月24日对部分名胜古迹、文化设施及博物馆实行免门票政策
+选手们在茶古滨海赛道上参加5公里、10公里和21.1公里三个项目的角逐。赛事组织、现场助威和安全保障工作均得到周密安排。
 
-*2026-12-18 15:49｜新闻 - 广宁报纸*
+本届赛事旨在向市内外游客进一步推广芒街—茶古的风土人情和独特自然风光。经过4个多小时的赛事活动，组委会为各个项目、各年龄组的优胜选手颁发了奖项。
 
-（本报讯）根据广宁市人民议会刚刚通过的决议，广宁市将在每年两个特殊日子，即11月23日越南文化遗产日和11月24日越南文化日，对部分名胜古迹、文化设施及博物馆实行免门票政策。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZvmkcVVOU6yEKyBAcgKOSip1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMe_jBZy8jNDq-WJ5NGRe-O17BcGJc5ppHsQAxeEgC5GjAzu582wgkxbjdXbEBcLx-4%2F1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg.avif&q=75"></div><p align="center"><em>1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU%2F2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif&q=75"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
+组委会为女子21.1公里项目的前三名选手颁奖。
 
-该政策适用于国内外游客，涵盖由地方管理的多个景点，包括下龙湾、拜子龙湾、广宁博物馆以及沙尾边境宣传信息建筑群。其中，安子名胜遗迹区将继续实行免费参观政策，直至2028年底。该决议自2026年12月18日起生效，旨在为游客提供更多接触和体验文化遗产及历史价值的机会，同时传播热爱文化遗产的理念，提高社区保护和传承文化遗产的意识。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY%2F1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif&q=75"></div><p align="center"><em>1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg</em></p>
 
-標籤：下龙湾
+组委会为21.1公里项目的前三名选手颁奖。
 
+本届赛事的成功举办，有助于推动跑步运动普及和群众体育发展，也丰富了当地的体育旅游活动和产品，进一步提升了茶古乃至整个芒街的旅游吸引力。
 
----
-### 越南广宁市下龙湾首届国际帆船赛将于12月17日开赛
-
-*2026-12-17 21:52｜新闻 - 广宁报纸*
-
-（本报讯）12月16日下午，2026年下龙国际帆船赛（Halong Sailing Festival 2026）组委会在巡洲坊举行新闻发布会，通报赛事相关信息。这是下龙湾世界遗产水域首次举办国际帆船赛事。
-
-以“加速、突破、超越极限”为主题的2026年下龙国际帆船赛（Halong Sailing Festival 2026）由巡洲马丽娜港（Tuần Châu Marina）与Seanata帆船与技术服务股份公司联合主办，于12月16日至19日举行。
-
-本届赛事吸引了来自越南、新加坡、中国香港、俄罗斯、印度、中国台湾和马来西亚等7个国家和地区的11支队伍、47名选手参赛。其中，越南派出3支参赛队伍（包括巡洲代表队），其余8支队伍来自其他国家和地区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQfNGf6DcWNkorWdo94ozzx9tVsD02VY0glJqZBvlpEH%2F000.jpg.avif&q=75"></div><p align="center"><em>000.jpg</em></p>
-
-2026年下龙国际帆船赛新闻发布会吸引了众多新闻媒体的关注。
-
-发布会上，组委会介绍了赛事规模、竞赛规则及各项活动安排，并介绍了巡洲举办海上体育赛事所具备的自然景观、基础设施和交通条件等优势。根据赛程安排，12月16日为参赛队伍报到、训练及欢迎交流活动日。12月17日至19日为正式比赛日，各赛段比赛均于每日9时至12时举行。19日比赛结束后，将举行闭幕式和庆祝晚宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4%2F6000.jpg.avif&q=75"></div><p align="center"><em>6000.jpg</em></p>
-
-媒体代表就赛事筹备和组织工作向组委会提问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXeld5DAx8egZgBJSOS8dxNqhy8eiXodaTNfr_opTx65Q%2F999.jpg.avif&q=75"></div><p align="center"><em>999.jpg</em></p>
-
-12月16日清晨，各参赛队伍便开始在下龙湾进行训练，熟悉比赛水域及相关竞赛条件。
-
-据组委会介绍，未来计划每年举办下龙国际帆船赛，并逐步增加参赛队伍数量，力争于2028年至2029年将下龙打造成为亚洲帆船系列赛事的举办地之一，并争取于2030年承办世界帆船锦标赛。本届赛事也为广宁发挥世界遗产资源优势、开发独具特色的海上体育旅游产品创造了契机，有助于逐步提升下龙在国际帆船运动领域的影响力。
-
-標籤：帆船赛
+標籤：马拉松
 
 
 ---
@@ -224,6 +180,152 @@ Halong Sailing Festival 2026
 
 
 ---
+### 2026年广宁市陆魂油茶花节在陆魂乡拉开帷幕
+
+*2026-12-21 08:51｜新闻 - 广宁报纸*
+
+（本报讯）12月19日，2026年广宁市陆魂油茶花节在陆魂乡正式拉开帷幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A%2F1.jpg.avif&q=75"></div><p align="center"><em>1.jpg</em></p>
+
+2026年广宁市陆魂油茶花节
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
+
+开幕式活动中的天琴弹唱表演节目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
+
+各村屯参加“新米饭美食大赛”，展示当地传统美食和独具特色的饮食文化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
+
+运动员们在2026年广宁市少数民族体育比赛中展开角逐。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0%2F5.jpg.avif&q=75"></div><p align="center"><em>5.jpg</em></p>
+
+游客在陆魂乡游览，欣赏洁白的油茶花。
+
+2026年陆魂油茶花节活动丰富多彩。开幕式上，一场深深植根于当地各民族文化特色的文艺演出精彩上演，众多当地艺人和演员参与其中。节日期间，还举办了丰富多样的体验活动和地方特色产品展示活动。体育赛事同样精彩纷呈，其中最引人注目的是2026年广宁市少数民族传统体育比赛，设有抛绣球、推棍、弩射、拔河和山地越野跑等5个比赛项目。此外，2026年广宁市少数民族女子足球锦标赛（公开赛）以及各类民间游戏也为节日增添了浓厚的交流互动和团结友好氛围。
+
+標籤：油茶花节
+
+
+---
+### 越中双方就共同推进芒街—东兴智慧国际口岸建设举行会谈
+
+*2026-12-21 08:51｜新闻 - 广宁报纸*
+
+（本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou%2F1.jpg.avif&q=75"></div><p align="center"><em>1.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
+
+会谈中，广宁市边防部队代表建议双方就自助通道查验机制达成一致，并依据有关法律规定，结合生物识别数据和电子身份信息，明确外国人出入境条件。广宁方面还建议双方通过热线电话、往来公函和会谈等渠道，定期或根据需要随时互通信息，内容包括智慧口岸建设进展、打击犯罪和追捕犯罪嫌疑人、经口岸接收和移交人员，以及出入境和进出口政策等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou%2F6.jpg.avif&q=75"></div><p align="center"><em>6.jpg</em></p>
+
+会谈结束后，双方代表合影留念。
+
+广宁方面还请中方进一步介绍东兴智慧口岸建设进展及现行口岸查验流程，以便双方加强工作衔接，为民众和企业提供更多便利。
+
+標籤：芒街—东兴
+
+
+---
+### 广宁拓展对捷合作
+
+*2026-12-21 08:50｜新闻 - 广宁报纸*
+
+(本报讯）12月18日下午，捷克政府办公厅主任图恩德·巴尔塔（Tünde Bartha）在捷克政府总部会见了正在捷克访问的由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的广宁市工作代表团。越南驻捷克特命全权大使杨怀南参加了会见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT%2F3-1637-11zon.jpg.avif&q=75"></div><p align="center"><em>3-1637-11zon.jpg</em></p>
+
+捷克政府办公厅主任图恩德·巴尔塔会见越共中央委员、广宁市委书记、市国会代表团团长管明强一行。
+
+会见中，巴尔塔表示，在两国几代领导人和人民的悉心培育下，捷越传统友好关系在相互信任、紧密联系和彼此支持的基础上不断发展。她高度评价旅捷越南人作出的积极贡献，肯定他们在增进两国友谊、促进双边合作方面发挥的重要桥梁作用。
+
+管明强在会见中介绍了广宁市在海港、口岸经济、物流、工业和旅游等领域的发展潜力与优势，并介绍了下龙湾和安子—永严—昆山、劫泊遗迹与名胜群这两处世界遗产的突出价值。他表示，这些优势为广宁拓展同捷克各地及企业的合作奠定了良好基础，尤其有利于双方在各有所长、优势互补的领域开展合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRGkOiU2-R0zpxZnqKfCyp6ohGDsWFnyJv4nukVs9xRcLKJ1UwZ51YRLbo8t0Pu2gw%2Ftiep-xa-giao-11zon.jpg.avif&q=75"></div><p align="center"><em>tiep-xa-giao-11zon.jpg</em></p>
+
+捷克政府办公厅主任巴尔塔与广宁市委书记管明强及广宁市工作代表团成员合影留念。
+
+管明强诚挚邀请巴尔塔到广宁访问，就广宁市与捷方合作伙伴的合作机遇作进一步交流，推动双方将合作意向落到实处。越共中央委员、广宁市委书记、市国会代表团团长管明强率团走访越南驻捷克大使馆，并与使馆方面举行工作会谈。
+
+標籤：捷克
+
+
+---
+### 争河三码头项目开工
+
+*2026-12-19 09:24｜新闻 - 广宁报纸*
+
+（本报讯）12月18日上午，由Hateco集团股份公司和北前锋工业园区股份公司组成的投资联合体在越南广宁市连和坊举行争河三码头项目开工仪式，并同步启动北前锋工业园区港口系统建设。这两个项目对完善港口和物流基础设施具有重要意义，将为广安沿海经济区发展注入新动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZir8uevnQyelDfLiR4yNsZpLKJ1UwZ51YRLbo8t0Pu2gw%2F1812-bam-nut-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-bam-nut-11zon.jpg</em></p>
+
+与会代表共同按下项目开工启动按钮。
+
+争河三码头项目总投资约3.8228万亿越南盾，折合近1.5亿美元，规划总面积约124.65公顷。项目规划建设6个泊位，最大可接靠5万吨级船舶，设计年货物吞吐能力约为1200万吨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZgyoo36ctnI_1bIIcLhvlaDFbLkUlqJWtnwglOm5CXwFA%2F1812-a-anh-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-a-anh-11zon.jpg</em></p>
+
+广宁市人民委员会副主席、广宁经济区管理委员会主任黎文映在开工仪式上致辞。
+
+项目分三期建设，预计分别于2028年第一季度、2030年第一季度和2035年第一季度建成并投入运营。项目将直接服务于南前锋、北前锋和沥斋码头工业园区，满足各工业园区乃至整个广安沿海经济区的货物进出口需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZi1feESy27H4DdFZgaRUT-sEyvaJdWS9TSfeM0ZZjM8hA%2F1812-dai-bieu-11zon.jpg.avif&q=75"></div><p align="center"><em>1812-dai-bieu-11zon.jpg</em></p>
+
+代表们参加开工仪式
+
+与争河三码头项目同步推进的北前锋工业园区港口系统将建设综合性码头和集装箱码头，码头岸线总长约1.5公里，最大可接靠5万吨级船舶。
+
+两个项目全面投入运营后，将形成相互衔接的基础设施体系，实现工业生产、港口运输与货物供应链的紧密衔接，并加强与海防市沥县港区的联通，助力降低物流成本、提升企业竞争力，吸引更多二级投资者入驻，创造更多就业岗位，并为地方财政提供稳定、可持续的收入来源。
+
+標籤：争河
+
+
+---
+### 越南广宁邮轮港和机场再获2026年世界旅游大奖殊荣
+
+*2026-12-18 15:50｜新闻 - 广宁报纸*
+
+（本报讯）在2026年世界旅游大奖（World Travel Awards）亚洲地区评选中，广宁市的下龙国际客运港和云屯国际机场双双再获殊荣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfj2uWQjdBnwYLirSg7ZSkVtFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75"></div><p align="center"><em>img.jpg</em></p>
+
+下龙国际客运港配套设施完善，为广宁接待更多大型邮轮创造了有利条件。
+
+继2020年、2021年和2022年之后，下龙国际客运港第四次获评“亚洲领先邮轮港”。云屯国际机场则连续七年（2020年至2026年）蝉联“亚洲领先区域性机场”称号。在本届评选中，越南还获评“世界领先遗产旅游目的地”。在越南的世界遗产名录中，广宁市的下龙湾和安子山位列其中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXby24QeN-uCwF_jkSssikCamkVuGle2Tho4goFsmXihkPuQkzdBWHTTqec20Zz9pOrNh8MvyqIAYfI-rUbSXB0sLc_UJs8CDPfb7P0KGLz9q%2Fha-tang-hien-dai-tai-cang-hang-khong-quoc-te-van-don.jpg.avif&q=75"></div><p align="center"><em>ha-tang-hien-dai-tai-cang-hang-khong-quoc-te-van-don.jpg</em></p>
+
+云屯国际机场设施现代、绿化优美、环境整洁，整体面貌文明有序，为旅客营造了舒适、友好的出行体验。
+
+在2026年世界旅游大奖中斩获的各项殊荣，进一步彰显了广宁市在国际旅游版图上的基础设施品质与旅游联通能力。
+
+\#World Travel Awards
+
+標籤：World Travel Awards、世界旅游大奖
+
+
+---
+### 广宁市委书记会见捷克共和国卡罗维发利州州长
+
+*2026-12-18 15:49｜新闻 - 广宁报纸*
+
+（本报讯）12月17日，结束在德国的工作行程后，由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的代表团开始对捷克共和国进行工作访问。访捷首日，管明强同卡罗维发利州州长举行会谈，并对当地部分生产企业进行了实地考察。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWjuAbB0aaN4a3IK04803SaQfVEEjh2M-07ZgMwNct2KwxJZel5FYmZ05cw-ilQOyw%2Fquang-canh-tai-sec.jpg.avif&q=75"></div><p align="center"><em>quang-canh-tai-sec.jpg</em></p>
+
+管明强对卡罗维发利州领导的热情友好接待表示感谢。他指出，广宁市与卡罗维发利州在经济社会发展方向上有许多共同之处，这为双方深化务实合作、提升合作成效创造了有利条件。双方可重点加强在高新技术产业、汽车制造、人工智能、精密机械等领域的合作，同时拓展旅游和电影领域的合作。管明强表示，广宁市愿为卡罗维发利州赴下龙大学学习的青年学生提供奖学金，以此促进文化交流，增进两地青年之间的相互了解，密切彼此联系。他还建议卡罗维发利州研究在广宁市设立办事处，推介该州的水晶制品、文化和旅游资源。此前，管明强一行走访考察了位于卡罗维发利州的Moser水晶制品厂。
+
+標籤：捷克
+
+
+---
 ### 广宁市代表团与越南驻俄罗斯大使馆举行工作会谈
 
 *2026-12-17 21:51｜新闻 - 广宁报纸*
@@ -243,54 +345,6 @@ Halong Sailing Festival 2026
 广宁市工作代表团代表对邓明魁大使及大使馆在代表团赴莫斯科开展工作期间给予的关心和支持表示感谢。通过在2026年国际会奖旅游大会（MICE）期间与各合作伙伴的会见和交流，代表团希望进一步加强与俄罗斯各地方及旅行社、旅游企业的对接；建议大使馆协助向俄罗斯市场推介广宁的旅游目的地和旅游产品，同时为双方企业深入了解游客需求、设计符合市场需求的旅游线路以及吸引更多俄罗斯游客赴广宁旅游创造有利条件。
 
 標籤：莫斯科
-
-
----
-### 广宁市代表团考察德国西门子交通公司新一代高铁技术
-
-*2026-12-17 21:50｜新闻 - 广宁报纸*
-
-(本报讯）继续在德国开展工作访问期间，12月16日，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在克雷费尔德市与西门子交通公司（Siemens Mobility）代表举行会谈，了解高速列车制造技术，并就双方在越南高速铁路建设领域的合作前景交换意见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmfbZU25mRzDZhANwfEnVuKS%2Fbt.jpg.avif&q=75"></div><p align="center"><em>bt.jpg</em></p>
-
-越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团听取西门子交通公司代表关于法兰克福中央火车站（Frankfurt Hauptbahnhof）的介绍。
-
-西门子交通公司代表对广宁市2026年经济社会发展取得的成就表示祝贺，并介绍了公司历代高速列车的研发历程，以及在多个国家实施铁路项目的经验。据介绍，该公司已向全球客户交付1000多列高速列车，这些列车每日运行总里程约为100万公里。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmc96TQuNc4xCDg7yxWC2B5e%2Fbt-1896.jpg.avif&q=75"></div><p align="center"><em>bt-1896.jpg</em></p>
-
-越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团实地考察法兰克福中央火车站（Frankfurt Hauptbahnhof）。
-
-会谈中，越共中央委员、广宁市委书记、市国会代表团团长管明强对西门子交通公司的接待表示感谢，并介绍了河内-广宁高速铁路项目的最新进展。
-
-管明强强调，越南高速铁路和城市轨道交通发展潜力巨大。他表示，河内至广宁高铁项目如能按期保质建成，并将建设成本控制在合理范围内，将为西门子交通公司展示技术实力、赢得信任、在越南市场拓展合作机会奠定重要基础。
-
-標籤：德国
-
-
----
-### 越中双方在北仑河口开展联合巡逻
-
-*2026-12-16 21:12｜新闻 - 广宁报纸*
-
-（本报讯）12月15日，越南广宁市边防部队同文边防哨所与中国防城边防部队会晤会谈站在北仑河开展联合巡逻执法活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s%2Fa1.jpg.avif&q=75"></div><p align="center"><em>a1.jpg</em></p>
-
-双方巡逻人员在北仑河口水域开展检查。
-
-在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews%2Fa3.jpg.avif&q=75"></div><p align="center"><em>a3.jpg</em></p>
-
-巡逻人员在1377号界碑处进行检查。
-
-巡逻期间，双方还联合面向两国边境地区群众开展普法宣传教育活动，进一步加深边民对《中越陆地边界管理制度协定》以及两国关于北仑河口自由通航区船舶航行的相关协定等内容的了解，增强边民的法律意识。
-
-通过此次联合巡逻，进一步加强了两国边防力量在边境管控、打击犯罪等方面的协调配合，共同妥善处置各类突发情况，维护边境地区安全与秩序，为维护边境地区社会治安稳定、保障两国边民安居乐业和经济社会发展、共同建设和平、友好、合作与发展的边界作出了积极贡献。
-
-標籤：巡逻
 
 
 ---
@@ -344,29 +398,25 @@ Halong Sailing Festival 2026
 
 
 ---
-### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
+### 广宁市代表团考察德国西门子交通公司新一代高铁技术
 
-*2026-12-16 15:04｜新闻 - 广宁报纸*
+*2026-12-17 21:50｜新闻 - 广宁报纸*
 
-(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
+(本报讯）继续在德国开展工作访问期间，12月16日，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在克雷费尔德市与西门子交通公司（Siemens Mobility）代表举行会谈，了解高速列车制造技术，并就双方在越南高速铁路建设领域的合作前景交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy%2Fchia-se.jpg.avif&q=75"></div><p align="center"><em>chia-se.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmfbZU25mRzDZhANwfEnVuKS%2Fbt.jpg.avif&q=75"></div><p align="center"><em>bt.jpg</em></p>
 
-广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团听取西门子交通公司代表关于法兰克福中央火车站（Frankfurt Hauptbahnhof）的介绍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
+西门子交通公司代表对广宁市2026年经济社会发展取得的成就表示祝贺，并介绍了公司历代高速列车的研发历程，以及在多个国家实施铁路项目的经验。据介绍，该公司已向全球客户交付1000多列高速列车，这些列车每日运行总里程约为100万公里。
 
-越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmc96TQuNc4xCDg7yxWC2B5e%2Fbt-1896.jpg.avif&q=75"></div><p align="center"><em>bt-1896.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7%2Fgd-so.jpg.avif&q=75"></div><p align="center"><em>gd-so.jpg</em></p>
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团实地考察法兰克福中央火车站（Frankfurt Hauptbahnhof）。
 
-法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
+会谈中，越共中央委员、广宁市委书记、市国会代表团团长管明强对西门子交通公司的接待表示感谢，并介绍了河内-广宁高速铁路项目的最新进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
-
-越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
-
-会谈中，管明强强调，交通基础设施对经济社会发展和加强区域互联互通具有重要作用，并指出广宁与法兰克福在多个方面具有相似之处。广宁拥有公路、航空、海运及国际口岸等多种交通连接优势。 基于此，管明强建议法兰克福分享城市交通管理和运营方面的经验，特别是在利用数据开展规划、需求预测以及公共交通系统运营组织等方面的经验；同时，就投资资源筹集机制、各级政府职责划分，以及交通规划与城市建设规划之间的衔接等问题进行交流。此次交流所分享的经验将为广宁研究发展公共交通、提升城市管理能力，以及建设符合广宁实际情况的智慧城市和绿色城市提供参考。
+管明强强调，越南高速铁路和城市轨道交通发展潜力巨大。他表示，河内至广宁高铁项目如能按期保质建成，并将建设成本控制在合理范围内，将为西门子交通公司展示技术实力、赢得信任、在越南市场拓展合作机会奠定重要基础。
 
 標籤：德国
 
@@ -457,6 +507,20 @@ Halong Sailing Festival 2026
 在实施进口车辆免收费的4个区域，日均车辆通行量增长16.3%，进出口额增长28%，海关环节财政收入增长63.7%。然而，出口业务仍面临较大压力。基于这一实际，广宁市提议对出口货物运输车辆同样实行每车次“零收费”政策。据测算，此举可能导致年均规费收入减少约1870亿越南盾，相当于假设方案下总收入的56%。为破解这一难题，市人民委员会提议将收费单位的留成比例从年度收费总额的25%提高至40%。切实降低企业成本，同时保障口岸运营资源，将有助于广宁提升竞争力、吸引货源，充分发挥口岸在发展边贸经济中的优势。
 
 標籤：进口货运车零收费
+
+
+---
+### 广宁市在每年11月23日和11月24日对部分名胜古迹、文化设施及博物馆实行免门票政策
+
+*2026-12-18 15:49｜新闻 - 广宁报纸*
+
+（本报讯）根据广宁市人民议会刚刚通过的决议，广宁市将在每年两个特殊日子，即11月23日越南文化遗产日和11月24日越南文化日，对部分名胜古迹、文化设施及博物馆实行免门票政策。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU%2F2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif&q=75"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
+
+该政策适用于国内外游客，涵盖由地方管理的多个景点，包括下龙湾、拜子龙湾、广宁博物馆以及沙尾边境宣传信息建筑群。其中，安子名胜遗迹区将继续实行免费参观政策，直至2028年底。该决议自2026年12月18日起生效，旨在为游客提供更多接触和体验文化遗产及历史价值的机会，同时传播热爱文化遗产的理念，提高社区保护和传承文化遗产的意识。
+
+標籤：下龙湾
 
 
 ---
@@ -598,59 +662,27 @@ Halong Sailing Festival 2026
 
 
 ---
-### 越南广宁博物馆迎来2026年第100万名游客
+### 越中双方在北仑河口开展联合巡逻
 
-*2026-12-11 14:34｜新闻 - 广宁报纸*
+*2026-12-16 21:12｜新闻 - 广宁报纸*
 
-（本报讯）12月10日下午，广宁博物馆迎来2026年第100万名游客，标志着博物馆游客接待量实现显著增长，对国内外游客的吸引力日益增强。
+（本报讯）12月15日，越南广宁市边防部队同文边防哨所与中国防城边防部队会晤会谈站在北仑河开展联合巡逻执法活动。
 
-广宁博物馆2026年第100万名游客是老挝人民民主共和国琅勃拉邦省人民检察院检察长Khampasong Dithyavong。值此之际，广宁市文化体育和旅游厅领导代表向这位特别的游客赠送鲜花和纪念品，表示热烈欢迎。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s%2Fa1.jpg.avif&q=75"></div><p align="center"><em>a1.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw%2Fimg-9362-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
+双方巡逻人员在北仑河口水域开展检查。
 
-广宁市文化体育和旅游厅领导向广宁博物馆2026年第100万名游客Khampasong Dithyavong赠送纪念品。
+在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP%2F1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif&q=75"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews%2Fa3.jpg.avif&q=75"></div><p align="center"><em>a3.jpg</em></p>
 
-广宁博物馆—图书馆馆长杜决进向游客赠送纪念品。
+巡逻人员在1377号界碑处进行检查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw%2Fimg-9424-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
+巡逻期间，双方还联合面向两国边境地区群众开展普法宣传教育活动，进一步加深边民对《中越陆地边界管理制度协定》以及两国关于北仑河口自由通航区船舶航行的相关协定等内容的了解，增强边民的法律意识。
 
-旅游团参观煤炭行业展区，了解露天采煤和井下采煤模型。
+通过此次联合巡逻，进一步加强了两国边防力量在边境管控、打击犯罪等方面的协调配合，共同妥善处置各类突发情况，维护边境地区安全与秩序，为维护边境地区社会治安稳定、保障两国边民安居乐业和经济社会发展、共同建设和平、友好、合作与发展的边界作出了积极贡献。
 
-广宁市博物馆—图书馆是广宁重要的公共文化设施，被越南文化体育和旅游部评定为一级博物馆。2026年，广宁博物馆接收了由各组织和个人捐赠的近300件珍贵实物和历史照片，并联合举办了11场专题陈列和展览。参观门票收入预计超过305亿越南盾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw%2Fimg-9443-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
-
-旅游团参观广宁各民族文化展区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw%2Fimg-9446-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
-
-旅游团参观“胡志明主席与广宁”专题展区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore%2F939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif&q=75"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
-
-广宁博物馆讲解员向2026年越南小姐大赛的佳丽们介绍馆内各展区。
-
-標籤：博物馆
-
-
----
-### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
-
-*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
-
-（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw%2Fimg-9052-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
-
-会上，世界最美海湾协会、下龙湾—安子山世界自然遗产管理委员会以及有关部门和单位代表就加强下龙湾世界遗产的管理与保护、进一步发挥其遗产价值等内容进行了交流，并就双方今后的合作方向展开讨论。
-
-2027年协会成立30周年庆祝活动的筹备工作是此次会谈的重点。双方重点围绕活动规模、系列活动安排及组织协调机制等内容进行了讨论，并就相关事项达成共识，以确保各项筹备工作有序协调、按计划推进。
-
-1997年，下龙湾参与发起成立世界最美海湾协会，成为协会创始成员之一。该协会秉持联合国教科文组织的宗旨，致力于构建全球合作网络，推动各成员海湾携手开展保护工作，持续弘扬和发挥海湾的价值。目前，协会拥有来自25个国家和地区的42个海湾成员。
-
-標籤：世界最美海湾协会
+標籤：巡逻
 
 
 ---
@@ -699,72 +731,6 @@ Halong Sailing Festival 2026
 会谈结束后，越南第八区域海关将继续与南宁海关协调落实各项共识，重点推进芒街—东兴智慧口岸建设合作，进一步提升监管效能，为货物进出口提供便利，更好发挥芒街口岸在越中贸易往来中的纽带作用。
 
 標籤：合作
-
-
----
-### 越南端午节这一天
-
-*2026-12-09 10:23｜更新：2026-12-09 10:23｜新闻 - 广宁报纸*
-
-端午节具有多层源流，曾存在于东亚地区的许多国家。在越南，这一节日被吸收并以独特的方式进行了演变，与季节时令、气候、物产及家庭生活紧密相连。正是这一过程，造就了一个极其“越南特色”、质朴却蕴含丰富文化内涵的端午节。
-
-Vào sáng sớm ngày mùng 5 tháng 5 âm lịch, trong dịp Tết Đoan Ngọ, người Việt múc một thìa rượu nếp, bày biện hoa quả theo mùa, rồi ra ngoài hái vài nắm lá thuốc. Những hành động tưởng chừng như bình thường ấy lại chính là cách mà Tết Đoan Ngọ ở Việt Nam được lưu truyền cho đến ngày nay. Ngày lễ có nguồn gốc từ Trung Quốc này, sau khi trải qua quá trình bản địa hóa ở Việt Nam, đã từ lâu hòa nhập vào nhịp sống nông nghiệp và sinh hoạt gia đình.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEN63-b6An15LOZEq4qerPz%2Fimg5175.jpg.avif&q=75"></div><p align="center"><em>img5175.jpg</em></p>
-
-与时令节律相伴的节日 Một ngày Tết gắn với nhịp mùa
-
-端午节在农历五月初五举行，正是夏季酷暑开始之时。对农耕居民而言，此时瓜果陆续成熟，田野进入旺长期，病虫害也伺机滋生，因此越南人戏称它为“杀虫节”。天刚破晓，许多家庭便要吃糯米酒酿、水果、碱粽、角粽等，民间相信这些食物有助于“消灭体内寄生虫”，趁天气转热之际预防疾病。
-
-Đoan Ngọ diễn ra vào thời điểm bắt đầu những ngày nắng nóng gay gắt của mùa hè. Với cư dân nông nghiệp, đây cũng là thời điểm cây trái vào mùa, đồng ruộng bước vào giai đoạn sinh trưởng mạnh và sâu bệnh có nguy cơ phát triển. Bởi vậy, người Việt gọi vui đây là Tết “giết sâu bọ”. Ngay từ sáng sớm, nhiều gia đình ăn cơm rượu nếp, hoa quả, bánh tro, bánh ú... với quan niệm dân gian rằng những món ăn này giúp “diệt sâu bọ” trong cơ thể, phòng bệnh khi thời tiết chuyển sang giai đoạn nóng bức.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAEdRBjRCpsx_AGzj-ULq7Q3RShRlNXImMLX97sFRE4rduxi88HGzp0mhAaj6er6M%2Fvn-11134259-7r98o-lwwo79umgcm36e.jpg.avif&q=75"></div><p align="center"><em>vn-11134259-7r98o-lwwo79umgcm36e.jpg</em></p>
-
-糯米酒酿 ﻿Cơm rượu nếp
-
-过去，越南不少乡村曾盛行端午节当天“拷问果树”的习俗——孩童或家人手持木棍或小刀，轻轻敲砍树干，问它今年为何结果少、来年能否丰产；另有一人待在树上替树作答，承诺来年必定硕果累累。
-
-Ngày xưa, tục “khảo cây” từng tồn tại ở nhiều vùng quê của Việt Nam, trẻ nhỏ hoặc người trong gia đình cầm que hoặc dao nhỏ chặt nhẹ vào thân cây, hỏi cây năm nay vì sao ít quả, mùa sau có cho nhiều quả không. Một người đứng trên cây trả lời, hứa hẹn mùa tới cây sẽ sai quả.
-
-越南人的“夏日祭盘” “Mâm lễ mùa hè” của người Việt
-
-越南端午节最别致之处在于美食，不少家庭的祭盘上，糯米酒酿必不可少。糯米蒸熟后发酵，化作软糯香甜、略带酒香的米粒。越南人并不把它蒸馏成酒，而是在五月初五清晨一勺勺舀食。这口端午酒酿，早已成为家庭记忆的一部分。
-
-Một trong những nét đặc sắc nhất của Tết Đoan Ngọ Việt Nam nằm ở các món ăn. Mâm lễ của nhiều gia đình không thể thiếu món cơm rượu nếp. Gạo nếp được đồ chín, để lên men, tạo thành những hạt cơm mềm, thơm, có vị ngọt và chút nồng của men rượu. Người Việt không chưng cất thành rượu màăn từng thìa cơm rượu vào buổi sáng mùng 5 tháng 5. Và cơm rượu Tết Đoan ngon từ lâu đã trở thành một phần ký ức gia đình.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGRlyH1zbprVOAFkzxkXy93nvsF3Dy3ILPOS482KqjlDA%2Fphoto-1782027694378.png.avif&q=75"></div><p align="center"><em>photo-1782027694378.png</em></p>
-
-多所学校为学生组织端午节体验活动。 ﻿Nhiều trường học tổ chức cho học sinh trải nghiệm Tết Đoan ngọ.
-
-与酒酿一同登场的，还有夏季物产的一场“盛宴”：李子、桃子、荔枝、菠萝、莲雾、菠萝蜜等。各种时令水果被摆上祭盘，随后成为全家人共享的美味。
-
-Cùng với cơm rượu là một “bữa tiệc” của sản vật mùa hè: mận, đào, vải, dứa, roi, mít... Những loại quả đang vào mùa được đưa lên mâm lễ rồi trở thành món ăn mà cả gia đình cùng thưởng thức.
-
-越南北部通常备有酒酿、碱粽和水果，中部还会添上小米甜羹、鸭肉和角粽，南部祭盘上则有肉粽、糖水汤圆，西部许多地方更少不了白斩鸭、烤鸭、腐乳炖鸭等鸭肉菜肴。
-
-Miền Bắc thường có rượu nếp, bánh tro và hoa quả. Miền Trung có thêm chè kê, thịt vịt, bánh ú. Ở Nam Bộ, mâm lễ có thể xuất hiện bánh ú bá trạng, chè trôi nước, nhiều nơi ở miền Tây có các món vịt như vịt luộc, vịt quay, vịt nấu chao.
-
-值得一提的是，越南中部和北部部分地区吃鸭肉的习俗，还与一个非常有趣的节日——“岳父节”有关。女婿们会挑选一对肥鸭送给岳父岳母。这一习俗既源于民间认为鸭肉性凉、宜在吃了诸多“热”食之后食用，也寄托着女婿对岳父岳母的感念与敬重。
-
-Đặc biệt, tục ăn thịt vịt ở một số địa phương miền Trung và miền Bắc còn gắn với một phong tục rất thú vị: “Tết bố vợ”. Những người con rể chọn đôi vịt béo mang biếu bố mẹ vợ. Tập tục này vừa liên quan đến quan niệm dân gian về tính mát của thịt vịt sau khi đã ăn nhiều món “nóng” trong ngày, vừa hàm chứa lòng biết ơn và sự kính trọng của con rể đối với bố mẹ vợ.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF6oup0klQGAJNlosaBmilC%2F7.jpg.avif&q=75"></div><p align="center"><em>7.jpg</em></p>
-
-年轻人体验“黎朝升龙宫廷端午节”主题活动。 ﻿ Các bạn trẻ thích thú khám phá chủ đề “Tết Đoan ngọ trong cung đình Thăng Long thời Lê”.
-
-越南人的端午节，另有与药草相关的一套独特习俗。有些地方的人会在五月初五当天（尤其午时）采摘树叶晒干备用；越南中部的格都族也在这一天采摘各种树叶，称为“初五叶”，用来煮水饮用。
-
-Tết Đoan Ngọ của người Việt còn đặc biệt ở hệ thống phong tục liên quan đến cây thuốc. Ở một số nơi, người dân có tục hái lá vào đúng ngày mùng 5 tháng 5, nhất là vào giờ Ngọ, đem phơi khô để dùng dần. Người Cơ Tu ở miền Trung cũng có tập tục hái các loại lá trong ngày này, gọi là “lá mùng Năm”, sử dụng làm nước uống.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHE3DYg4wEbWNyNamYDEfuG%2F5.jpg.avif&q=75"></div><p align="center"><em>5.jpg</em></p>
-
-端午节当天，胡志明市的小商贩售卖各式糕点。 ﻿Tiểu thương bán các loại bánh trong ngày Tết Đoan ngọ tại TP Hồ Chí Minh.
-
-如今，越南的端午节通过餐桌上的食物、物产和家庭风俗得以传承。在一碗糯米酒酿、头茬李子、一个碱粽或孝敬岳父岳母的一对鸭子中，蕴含着关于夏日、劳动与民间知识的故事，而最重要的是，它展现了越南人如何通过看似再平常不过的习俗维系亲情，为越南文化增添了一抹温暖而持久的底色。
-
-Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua mâm cơm, sản vật và phong tục gia đình. Trong bát cơm rượu nếp, quả mận đầu mùa, chiếc bánh tro hay đôi vịt biếu bố mẹ vợ có cả câu chuyện về mùa hè, về lao động, về tri thức dân gian và trên hết là cách người Việt gìn giữ tình thân qua những phong tục tưởng như rất đỗi bình thường, đã tô thêm cho văn hóa Việt Nam một sắc màu ấm áp và bền lâu.
-
-標籤：越南端午节
 
 
 ---
@@ -1107,6 +1073,34 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 临近凌晨5时，满载海产品的车辆陆续发动，驶离港口，赶在城市迎来新一天之前，将鲜活水产送往各地民生市场和餐饮店。
 
 標籤：海鲜批发市场
+
+
+---
+### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
+
+*2026-12-16 15:04｜新闻 - 广宁报纸*
+
+(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy%2Fchia-se.jpg.avif&q=75"></div><p align="center"><em>chia-se.jpg</em></p>
+
+广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
+
+越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7%2Fgd-so.jpg.avif&q=75"></div><p align="center"><em>gd-so.jpg</em></p>
+
+法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
+
+越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
+
+会谈中，管明强强调，交通基础设施对经济社会发展和加强区域互联互通具有重要作用，并指出广宁与法兰克福在多个方面具有相似之处。广宁拥有公路、航空、海运及国际口岸等多种交通连接优势。 基于此，管明强建议法兰克福分享城市交通管理和运营方面的经验，特别是在利用数据开展规划、需求预测以及公共交通系统运营组织等方面的经验；同时，就投资资源筹集机制、各级政府职责划分，以及交通规划与城市建设规划之间的衔接等问题进行交流。此次交流所分享的经验将为广宁研究发展公共交通、提升城市管理能力，以及建设符合广宁实际情况的智慧城市和绿色城市提供参考。
+
+標籤：德国
 
 
 ---
@@ -1680,20 +1674,6 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
-### 推动越南广宁市与韩国清州市深化合作
-
-*2026-11-03 21:21｜新闻 - 广宁报纸*
-
-（本报讯）11月2日，在赴韩国访问和工作期间，由越南广宁市人民委员会副主席黎文映率领的广宁 市代表团访问韩国清州市（Cheongju），并与清州市政府举行工作会谈，就推动双方在经济、工业、旅游、文化、城市发展和环境等领域的合作交换意见。清州市市长李长燮会见并与代表团举行工作会谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXem5zJBdqQKojCmhPqQzbZVTmIPsf0jjEo-5ZLrrTGJm%2Fduc.jpg.avif&q=75"></div><p align="center"><em>duc.jpg</em></p>
-
-在旅游和文化领域，两地就保护和弘扬特色文化遗产的经验进行了交流，包括清州市的直指（Jikji）遗产和广宁下龙湾世界自然遗产；并探讨了加强宣传推广、推动清州国际工艺双年展和下龙狂欢节（Carnaval) 等年度文化旅游活动交流合作的机会。双方还关注分享城市更新、文化空间、生态空间及滨水空间建设等方面的经验，致力于打造绿色、文明、现代、可持续发展的城市。广宁市愿为清州及韩国企业赴当地考察、寻找投资和商业机会创造便利条件。
-
-標籤：韩国
-
-
----
 ### 越南广宁市经济增长创历史新高
 
 *2026-12-10 11:04｜新闻 - 广宁报纸*
@@ -2186,6 +2166,44 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 
 ---
+### 越南广宁博物馆迎来2026年第100万名游客
+
+*2026-12-11 14:34｜新闻 - 广宁报纸*
+
+（本报讯）12月10日下午，广宁博物馆迎来2026年第100万名游客，标志着博物馆游客接待量实现显著增长，对国内外游客的吸引力日益增强。
+
+广宁博物馆2026年第100万名游客是老挝人民民主共和国琅勃拉邦省人民检察院检察长Khampasong Dithyavong。值此之际，广宁市文化体育和旅游厅领导代表向这位特别的游客赠送鲜花和纪念品，表示热烈欢迎。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw%2Fimg-9362-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
+
+广宁市文化体育和旅游厅领导向广宁博物馆2026年第100万名游客Khampasong Dithyavong赠送纪念品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP%2F1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif&q=75"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
+
+广宁博物馆—图书馆馆长杜决进向游客赠送纪念品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw%2Fimg-9424-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
+
+旅游团参观煤炭行业展区，了解露天采煤和井下采煤模型。
+
+广宁市博物馆—图书馆是广宁重要的公共文化设施，被越南文化体育和旅游部评定为一级博物馆。2026年，广宁博物馆接收了由各组织和个人捐赠的近300件珍贵实物和历史照片，并联合举办了11场专题陈列和展览。参观门票收入预计超过305亿越南盾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw%2Fimg-9443-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
+
+旅游团参观广宁各民族文化展区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw%2Fimg-9446-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
+
+旅游团参观“胡志明主席与广宁”专题展区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore%2F939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif&q=75"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
+
+广宁博物馆讲解员向2026年越南小姐大赛的佳丽们介绍馆内各展区。
+
+標籤：博物馆
+
+
+---
 ### 越南广宁着力开发高端滨海和海岛旅游产品
 
 *2026-12-09 10:26｜新闻 - 广宁报纸*
@@ -2628,35 +2646,51 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 
 ---
-### 广宁丰富旅游产品，吸引韩国高端游客
+### 越南广宁市下龙湾首届国际帆船赛将于12月17日开赛
 
-*2026-11-20 07:56｜新闻 - 广宁报纸*
+*2026-12-17 21:52｜新闻 - 广宁报纸*
 
-（本报讯）依托丰富的遗产资源、完善的度假设施和多样化的旅游产品，越南广宁正加大旅游推广力度，推动企业对接，拓展与韩国合作伙伴的合作。这是广宁进一步挖掘潜力国际客源市场、吸引消费能力强且对服务品质要求较高的游客的重要举措。
+（本报讯）12月16日下午，2026年下龙国际帆船赛（Halong Sailing Festival 2026）组委会在巡洲坊举行新闻发布会，通报赛事相关信息。这是下龙湾世界遗产水域首次举办国际帆船赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXb15gzKCkVxFmK80SQHU1jhm7DRDRGrNjO_mlbQRKSir%2Fdsc07359.jpg.avif&q=75"></div><p align="center"><em>dsc07359.jpg</em></p>
+以“加速、突破、超越极限”为主题的2026年下龙国际帆船赛（Halong Sailing Festival 2026）由巡洲马丽娜港（Tuần Châu Marina）与Seanata帆船与技术服务股份公司联合主办，于12月16日至19日举行。
 
-韩国游客在东潮Silk Path高尔夫球场体验高尔夫服务。
+本届赛事吸引了来自越南、新加坡、中国香港、俄罗斯、印度、中国台湾和马来西亚等7个国家和地区的11支队伍、47名选手参赛。其中，越南派出3支参赛队伍（包括巡洲代表队），其余8支队伍来自其他国家和地区。
 
-韩国是广宁旅游业重点国际客源市场之一。下龙湾、安子山等旅游胜地，以及高端度假设施、高尔夫球场、康养服务和当地文化体验项目，构成了广宁吸引韩国游客的独特优势。2021年至2025年，广宁累计接待韩国过夜游客约54.22万人次。2026年年初至今，接待韩国游客已超过11万人次。 这些数据表明，韩国客源市场仍有较大拓展空间，同时也要求广宁继续创新旅游推广方式，开发更符合游客需求的旅游产品。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQfNGf6DcWNkorWdo94ozzx9tVsD02VY0glJqZBvlpEH%2F000.jpg.avif&q=75"></div><p align="center"><em>000.jpg</em></p>
 
-在国际合作方面，广宁注重加强与韩国各地方的联系，其中包括江原道。作为东亚跨区域旅游联盟（EATOF）成员，广宁与江原道(Gangwon)加强旅游管理经验交流，推动旅游业可持续发展，共同开发跨区域旅游产品，协同开展旅游目的地宣传推广。
+2026年下龙国际帆船赛新闻发布会吸引了众多新闻媒体的关注。
 
-越南广宁与韩方的交流合作也在向更多领域拓展。2026年10月，广宁报暨广播电视台与江原广播电视台举行工作交流，就多平台内容制作、技术应用等方面分享经验，并探讨加强两地文化旅游宣传推广。2026年11月初，广宁市领导在赴韩国访问期间，继续与韩方合作伙伴就合作保护和弘扬直指遗产与下龙湾的价值进行交流，并研究对接、推广清州（Cheongju）国际工艺美术展和下龙狂欢节（Carnaval）等代表性文化旅游活动。
+发布会上，组委会介绍了赛事规模、竞赛规则及各项活动安排，并介绍了巡洲举办海上体育赛事所具备的自然景观、基础设施和交通条件等优势。根据赛程安排，12月16日为参赛队伍报到、训练及欢迎交流活动日。12月17日至19日为正式比赛日，各赛段比赛均于每日9时至12时举行。19日比赛结束后，将举行闭幕式和庆祝晚宴。
 
-越南驻韩国大使馆商务参赞范克宣高度评价广宁在旅游推广方面所作的努力，同时建议广宁积极参加韩国大型旅游展会，研究开通连接首尔 (Seoul)、釜山 (Busan) 的包机航线，并通过网络意见领袖（KOL）和旅游博主加强数字传播。此外，还应为韩国企业赴广宁考察、参与当地旅游业投资创造便利条件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4%2F6000.jpg.avif&q=75"></div><p align="center"><em>6000.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXaN0K03YTMx8rRBisCvigUqGEOxXc-WIPsxQR9KFF6m1%2F45a.jpg.avif&q=75"></div><p align="center"><em>45a.jpg</em></p>
+媒体代表就赛事筹备和组织工作向组委会提问。
 
-光亨Hilton Yoko Onsen温泉度假村深受韩国游客喜爱。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXeld5DAx8egZgBJSOS8dxNqhy8eiXodaTNfr_opTx65Q%2F999.jpg.avif&q=75"></div><p align="center"><em>999.jpg</em></p>
 
-在加强宣传推广的同时，开发符合韩国游客偏好的旅游产品，被视为保持目的地吸引力、提高游客重游意愿的重要举措。目前，广宁正重点推介串联下龙湾、安子山和拜子龙湾的遗产旅游线路，以及五星级游轮体验、海岛度假、高尔夫旅游和康养旅游等产品。
+12月16日清晨，各参赛队伍便开始在下龙湾进行训练，熟悉比赛水域及相关竞赛条件。
 
-Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设施方面的优势，韩国游客对旅游目的地也有一些具体要求。其中，当地传统美食、汇集众多品牌的购物中心，以及适合不同年龄段游客的休闲娱乐场所都备受关注。此外，航空交通连接能力也是拓展韩国客源市场的重要条件之一。云屯国际机场在发展包机业务方面具有优势，可为韩国游客提供更加便捷的出行选择。研究制定合理的包机票价，并结合旅游产品和服务推出优惠措施，将有助于提升广宁旅游目的地的竞争力。
+据组委会介绍，未来计划每年举办下龙国际帆船赛，并逐步增加参赛队伍数量，力争于2028年至2029年将下龙打造成为亚洲帆船系列赛事的举办地之一，并争取于2030年承办世界帆船锦标赛。本届赛事也为广宁发挥世界遗产资源优势、开发独具特色的海上体育旅游产品创造了契机，有助于逐步提升下龙在国际帆船运动领域的影响力。
 
-围绕这一方向，广宁正进一步加强旅游主管与旅行社、住宿企业、交通运输企业及各类服务商之间的协作，在韩国主要客源地持续开展有针对性的旅游推介活动。同时，广宁正加大数字平台宣传力度，充分发挥企业和韩国当地分销合作伙伴在市场推广中的作用。
+標籤：帆船赛
 
-標籤：韩国
+
+---
+### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
+
+*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
+
+（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw%2Fimg-9052-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
+
+会上，世界最美海湾协会、下龙湾—安子山世界自然遗产管理委员会以及有关部门和单位代表就加强下龙湾世界遗产的管理与保护、进一步发挥其遗产价值等内容进行了交流，并就双方今后的合作方向展开讨论。
+
+2027年协会成立30周年庆祝活动的筹备工作是此次会谈的重点。双方重点围绕活动规模、系列活动安排及组织协调机制等内容进行了讨论，并就相关事项达成共识，以确保各项筹备工作有序协调、按计划推进。
+
+1997年，下龙湾参与发起成立世界最美海湾协会，成为协会创始成员之一。该协会秉持联合国教科文组织的宗旨，致力于构建全球合作网络，推动各成员海湾携手开展保护工作，持续弘扬和发挥海湾的价值。目前，协会拥有来自25个国家和地区的42个海湾成员。
+
+標籤：世界最美海湾协会
 
 
 ---
@@ -2722,9 +2756,9 @@ Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设�
 
 近日，在中国台湾举办的第13届高雄国际发明暨设计展上，来自广宁市下龙重点高中的阮俊秀（高二英语1班）、邓原光（高二信息技术班）以及鸿基高中的范登英（12A7班）组成的学生团队，凭借发明项目“青蟹自动化养殖系统”荣获金奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZxP5cyPNAoHlavqdK7sbYP%2F31.jpg.avif&q=75"></div>
 
-“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
+印度Bharat Hello队夺得2026年下龙国际帆船赛冠军
 
 標籤：高雄国际发明暨设计展
 
@@ -2775,53 +2809,3 @@ Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设�
 12月8日晚，众多僧尼和佛教信众在花烟寺参加供灯仪式，绕行慧光宝塔，并参与大典框架内的其他纪念活动。此次活动为保护、弘扬和宣传“安子—永严—昆山、劫泊遗迹与名胜群”世界文化遗产的突出普遍价值作出了积极贡献，进一步彰显了这一越南独具特色的文化与心灵旅游目的地的魅力。
 
 標籤：陈仁宗
-
-
----
-### “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
-
-*2026-12-08 15:11｜新闻 - 广宁报纸*
-
-（本报讯）12月6日凌晨，“山巅铜寺迎日出”活动在安子山历史遗迹及风景名胜区铜寺山巅举行。本次活动由安子坊人民委员会、越南佛教教会广宁市分会、下龙湾—安子山世界遗产管理委员会与松林发展股份公司联合举办，旨在庆祝11月24日“越南文化日”，并迎接陈仁宗佛皇涅槃718周年（1308—2026年）纪念活动。
-
-活动以“为安子圣山自豪，为越南锦绣山河自豪”为主题，吸引了1.4万余名代表、僧尼、佛教信众、当地民众及游客齐聚海拔1068米的安子山顶铜寺，共同迎接圣山日出。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBSR7UkJVzghdUcuBV-ZBqy-OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DZ9eWEl7MKtOzOAeFBOpW7h5mofKdYItw94C8F_8jc17KI0-vaXPMJpyyk3sUEm6_A%2F1796517904695-2088294943275380667-4393741527670148537-3a25e08756fa6b79d884d70e68c963b6-11zon.jpg.avif&q=75"></div><p align="center"><em>1796517904695-2088294943275380667-4393741527670148537-3a25e08756fa6b79d884d70e68c963b6-11zon.jpg</em></p>
-
-1.4万余名代表、僧尼、佛教信众、当地民众及游客齐聚海拔1068米的安子山顶铜寺，共同迎接圣山日出。
-
-在云海缭绕、晨曦初照的静谧圣山之巅，全体代表与民众肃立缅怀，聆听越南佛教教会广宁市分会代表讲述陈仁宗佛皇的生平功业与入世思想，并深入了解安子山竹林禅派的独特价值。随后，现场庄严举行了向国旗敬礼、齐唱国歌以及祈愿国泰民安等仪式。
-
-本次活动的一大亮点是越南纪录的公布与颁证仪式。当天，共有14068人在安子山顶铜寺共同向国旗敬礼并齐唱国歌，创下了越南同类活动参与人数最多的纪录。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBQa0Yjc1mRrF7QMhqBsgzTSOtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DY4Evg49SQi5Nvh8fQW03uL-tAHmGI1zGR8EEmEVX0cX4PVNg1M3STijv9cen4v_qM%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75"></div><p align="center"><em>1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg</em></p>
-
-越南纪录组织代表向活动组委会颁发了“安子山顶铜寺向国旗敬礼、齐唱国歌活动参与人数最多”的越南纪录证书。
-
-庄重的仪式结束后，歌手胡琼香与广宁艺术家们共同献上了精彩纷呈的文艺演出，以时而豪迈激昂、时而深沉悠扬的旋律，深情礼赞家乡与祖国，弘扬安子山竹林禅派的独特文化价值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBROmcC2OtGFxGxTcJej2FkKOtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DZu4olCS2yKJktDaDx3WFbaiSNvrOztkQkpufLjlE2rnxM-9zr5ZER9Enj4a2Tbjk4%2F1796517904681-2088294943275380667-4393741527670148537-c4e20f1e911dd6afd2ae013365a3577a-11zon.jpg.avif&q=75"></div><p align="center"><em>1796517904681-2088294943275380667-4393741527670148537-c4e20f1e911dd6afd2ae013365a3577a-11zon.jpg</em></p>
-
-胡琼香歌手......
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTrUMHEu-NxnxcF1bpmHur8OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DYe42fEWDtGr3cYgK7ugN2dL97DXy6_asmqrxT9GJ7Yy-XoZyqzdsodaAQtlVaG7eU%2F1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg.avif&q=75"></div><p align="center"><em>1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg</em></p>
-
-与广宁艺术家们共同献上了精彩纷呈的文艺演出
-
-在“安子山—永严—昆山、劫泊遗迹与风景名胜群”被联合国教科文组织列入《世界遗产名录》后，当地正着力推动文化与宗教活动的形式创新和规模升级，进一步弘扬这一世界文化遗产的时代价值，并推出更多特色文旅产品，吸引更多国内外游客到访安子山，助力实现2026年接待游客突破230万人次的目标。
-
-標籤：安子
-
-
----
-### 卧云文化遗产周将于12月8日至19日举行
-
-*2026-12-08 15:09｜新闻 - 广宁报纸*
-
-12月8日至19日，2026年卧云文化遗产周将在卧云庵、卧云寺举行，期间将推出一系列纪念、文化与艺术活动，助力推介和弘扬遗产价值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE49EXtipKgaM3mms4ooL3yEfgoPe_Oszjjrkx7VvOYxLerDztNwHHw697obKnZfIeqCqXtVu9_4j-bTgSNcvJtxSno6bXJ3o-FNf3guHc3mQ%2F907373640-1456958436570199-6867039732238275603-n-20261208.jpg.avif&q=75"></div><p align="center"><em>907373640-1456958436570199-6867039732238275603-n-20261208.jpg</em></p>
-
-活动将以12月8日举行的开幕式及纪念佛皇陈仁宗涅槃718周年大典拉开帷幕。其中，最大亮点是“卧云圣夜”花灯活动，预计将从今年起列为年度常态化活动。目前，各项筹备工作正积极推进，确保仪式庄严、周密。12月8日0时至11时，民众及游客可免费乘坐缆车前往遗迹区。预计今年卧云文化遗产周将接待僧尼、信众、民众及游客约1.5万人次。
-
-標籤：2026年卧云文化遗产周

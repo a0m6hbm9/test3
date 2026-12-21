@@ -1,3 +1,29 @@
+### 台南殺警案二審逃死　國民黨12/23上街「守夜」、12/24台南高分院前默哀 - 政治
+
+*2026-12-21 09:17｜華視新聞網*
+
+台南殺警案二審逃死 國民黨12/23上街「守夜」、12/24台南高分院前默哀
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/85/3b/4d/9c853b4d825a240bbc1082d6747edf55.webp"></div><p align="center"><em>圖/翻攝蔡宗豪臉書</em></p>
+
+台南殺警案的兇嫌林信吾，日前二審由死刑改判無期徒刑，引發各界關注。國民黨發言人、台南市議員蔡宗豪今（21）日表示，四年過去，2名殉職員警再也回不了家，2個破碎家庭卻還在等待司法給他們一個交代。而即將又到家人團聚的平安夜，對家屬而言，餐桌前永遠少一個人，再多的歲月也無法填補失去至親的傷痛。對此，他宣布國民黨立法院黨團將於23日晚間上街頭表達不滿；24日上午，他則會在台南高分院及高分檢前發起默哀活動。
+
+蔡宗豪指出，警察冒著生命危險守護人民，當警察因公殉職，國家又該如何守護他們的家人？司法保障被告的人權，又怎能忽視被害者的人權及家屬所承受的傷痛？蔡宗豪也提出三大訴求：支持檢方上訴、檢討外役監及假釋制度、強化警察執勤安全。
+
+蔡宗豪表示，國民黨立法院黨團將於12月23日晚間7時，在台北市愛國西路與博愛路口舉辦「正義守夜」活動；12月24日平安夜上午11時，他也將在台南高分院及高分檢前發起默哀55秒行動，追悼殉職員警凃明誠與曹瑞傑。邀請關心此案的民眾參與台北、台南兩場活動，以和平、理性、合法的方式表達對殉職員警的追思及對司法制度的關切。
+
+蔡宗豪喊話，無法親赴現場的民眾，也可以透過社群平台表達追思與聲援。55秒的默哀終究會結束，但兩個家庭失去至親的傷痛，卻可能伴隨他們一輩子。再多的追思也換不回兩條寶貴的生命，國家有責任正視判決引發的爭議、補上制度的漏洞，讓第一線員警獲得應有的保障，讓殉職員警家屬不必獨自承受悲劇留下的傷痛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611083098783.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610283094789.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610103088345.jpg&q=1"></div>
+
+標籤：抗議、國民黨、台南、台北、判決、林信吾
+
+
+---
 ### 高雄槍擊！知名角頭「細漢達達」遭開5槍傷重亡 - 社會
 
 *2026-12-21 09:05｜華視新聞網*
@@ -66,7 +92,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=75"></div>
 
 標籤：下雪、合歡山、玉山、冰霰
 
@@ -88,7 +114,7 @@
 
 現任民進黨立委沈伯洋，早在2023年直播節目上透漏，中國多年前曾有一份統戰名單被外洩，上面就寫著吳克群的名字，這回吳克群又在武漢機場下跪引發討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114060.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114056.jpg&q=1"></div>
 
@@ -140,185 +166,13 @@ Wawrinka瑞士辦告別賽 網壇大咖現身戰雙打
 
 台南市長黃偉哲和立委王定宇也化身熱情粉絲，到場欣賞演出。台南市長黃偉哲說：「耶誕跨年演唱會，中間的一個快閃，所以非常謝謝他臨時加場，可能是他最後一次出國來台灣，可能都留在荷蘭(陪家人)，大家把握這個機會，來珍惜我們的好朋友馬丁。」這一次的演出讓台南車站大廳，瞬間變身成音樂舞台，不管是台南市民，還是路過的旅客，都能感受到耶誕節前夕的溫馨氛圍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094494.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094494.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610223092949.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203113999.jpg&q=75"></div>
 
 標籤：鋼琴、陳俊豪、快閃、美聲、台南車站、馬丁快
-
-
----
-### 美參院通過3項晶片出口管制法案　眾院今表決 - 國際
-
-*2026-12-21 08:55｜華視新聞網*
-
-美參院通過3項晶片出口管制法案 眾院今表決
-
-輝達（NVIDIA）執行長黃仁勳涉及的婚外情及晶片走私疑雲持續發酵，美國聯邦參議院20日通過3項強化晶片出口管制的法案，預計21日交由眾議院表決。
-
-此次國會推動加強出口管制，源於黃仁勳婚外情醜聞衍生的共諜疑雲，以及輝達先進晶片可能透過第3方轉運至中國的疑慮。法新社報導，這3項法案仍須獲得眾議院批准，由於部分美國盟友也可能受到新限制措施波及，相關立法已引起外交層面的疑慮。另外，新法案若順利過關，也恐使美中貿易關係再度緊張。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
-
-美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
-
-期中選舉開新局 外交部：美國會台灣連線少75位成員
-
-美期中選舉民主黨若勝出 川普外交政策可能出現4大轉變
-
-美國防授權法案卡關 恐65年來首次無法通過
-
-美擴大先進半導體出口管制 新加坡重申不容企業規避他國法律
-
-歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
-
-輝達晶片走私風波 中國取得管道及國產技術進展受關注
-
-美國會迎新局 民主黨非裔新議員人數創30多年最多
-
-真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂
-
-緩解天然氣短缺 伊朗宣布22日政府機關停擺一天
-
-俄軍數度襲擊！ 扎波羅熱官員稱至少5死10傷
-
-標籤：美國、表決、參議院、晶片、眾議院、出口管制
-
-
----
-### 俄軍數度襲擊！　扎波羅熱官員稱至少5死10傷 - 國際
-
-*2026-12-21 08:55｜華視新聞網*
-
-俄軍數度襲擊！ 扎波羅熱官員稱至少5死10傷
-
-烏克蘭東部城市扎波羅熱20日被俄羅斯襲擊，至少5人死亡、10人受傷。
-
-地區州長表示，過去一週是扎波羅熱近年來最困難的一週之一，俄羅斯加大力度攻擊，包括橋梁、交通設施、住宅大樓、幼兒園、教堂跟能源基礎設施都遭到襲擊，且在一天內對整個州,發動755次攻擊。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-中國大學推出「官方翻牆」 實名看Google學術、維基
-
-俄發展自有衛星網 普丁讚馬斯克「確實是天才」
-
-被指對俄羅斯運柴油助緩油荒 南韓：未列出口管制
-
-歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
-
-緩解天然氣短缺 伊朗宣布22日政府機關停擺一天
-
-雷射擊落俄噴射無人機 烏稱全球實戰首例！
-
-烏「無人武器部隊」立大功！ 重創俄10月4成戰力
-
-美國防授權法案卡關 恐65年來首次無法通過
-
-俄無人機空襲基輔住宅大樓 至少1死3傷14失蹤
-
-真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂
-
-美參院通過晶片出口管制法案 眾院料於21日表決
-
-逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105887.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611223104150.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096112.jpg&q=1"></div>
-
-標籤：烏克蘭、俄羅斯、烏俄戰爭、俄烏戰爭
-
-
----
-### 今北部.宜蘭整日冷　中部以北.宜花低溫12度 - 氣象
-
-*2026-12-21 08:50｜華視新聞網*
-
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
-
-今(21)日大陸冷氣團影響，北部、東北部及東部天氣偏冷，其他地區早晚亦冷；大台北及台灣東北部地區有局部短暫雨，桃園、東部、東南部地區及恆春半島有零星短暫雨，其他地區及澎湖、金門、馬祖為多雲。明(22)日起大陸冷氣團逐漸減弱，各地清晨天氣仍偏冷，白天起氣溫回升；基隆北海岸、東半部地區及恆春半島有局部短暫雨，大台北地區及南部山區亦有零星短暫雨，其他地區及澎湖、金門、馬祖為多雲。今日東半部沿海(含蘭嶼、綠島)有長浪發生的機率，請注意。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-今北東降雨機率仍高！各地白天舒適早晚稍涼
-
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
-
-今北東降雨機率仍高! 各地白天舒適早晚稍涼
-
-全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
-
-入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
-
-冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
-
-今白天雲量增各地有雨 越晚越冷低溫探15度
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114050.jpg&q=1"></div>
-
-逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114052.jpg&q=75"></div>
-
-美國防授權法案卡關 恐65年來首次無法通過
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
-
-新北歡樂耶誕城湧人潮 平安晚會百人唱詩班報佳音
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
-### 美國防授權法案卡關　恐65年來首次無法通過 - 國際
-
-*2026-12-21 08:50｜華視新聞網*
-
-美國防授權法案卡關 恐65年來首次無法通過
-
-美國共和黨領袖試圖趕在民主黨明年1月3日接掌國會前，通過明年度的國防授權法案，不過遭到聯邦參議院擋下。
-
-贊成票只有56張，距離通過的60票門檻還差4票，目前不確定年底前是否再次表決。眾議院也在民主黨與保守派共和黨人反對下，難以讓法案過關。這次國防授權法案涉及金額達到1.15兆美元、約新台幣38兆元！
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
-
-歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
-
-帕蘭泰爾執行長：日本可在專守防衛AI取得優勢 有意供應自衛隊
-
-美國防產業「去中化」 無人機改採美.台.韓零件
-
-遭美參議員點名「台灣防衛最大阻礙」 國民黨：合理國會監督
-
-雷根國防論壇聚焦保台 美議員憂國民黨成阻礙
-
-首批2架F-16V BLK70戰機抵台 賴清德：強化國防提高犯台代價
-
-日本國防相關預算 擬納入糧食、能源、太空
-
-美資安公司：中國駭客假冒日本防相小泉發送釣魚郵件
-
-逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
-
-6架F-16V現身德州將返台 首架「雙座機」在列
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113563.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111500.jpg&q=75"></div>
-
-標籤：美國、法案、國防、卡關
 
 
 ---
@@ -400,7 +254,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611223103966.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103883.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103877.jpg&q=75"></div>
 
@@ -510,7 +364,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 國民黨主席鄭麗文說：「有結論嗎，主席。」面對鏡頭，同樣不發一語，但或許要說的，想說的，鄭麗文都已經寫在長文裡！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113726.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113726.jpg&q=75"></div>
 
 標籤：盧秀燕、鄭麗文、密會
 
@@ -536,7 +390,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 今年因為暖冬影響，落羽松轉黃的速度也慢了下來，儘管即將進入12月下旬，氣溫還是相當溫暖，如果想要欣賞，更具有秋冬氛圍的橘紅落羽松，可能還要再等等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113988.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
 
@@ -582,7 +436,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -630,7 +484,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=75"></div>
 
@@ -668,51 +522,89 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 
 ---
-### 逢真主黨抗議結束之際　黎巴嫩首都槍擊1死 - 國際
+### 美參院通過3項晶片出口管制法案　眾院今表決 - 國際
 
-*2026-12-21 08:50｜華視新聞網*
+*2026-12-21 08:55｜華視新聞網*
+
+美參院通過3項晶片出口管制法案 眾院今表決
+
+輝達（NVIDIA）執行長黃仁勳涉及的婚外情及晶片走私疑雲持續發酵，美國聯邦參議院20日通過3項強化晶片出口管制的法案，預計21日交由眾議院表決。
+
+此次國會推動加強出口管制，源於黃仁勳婚外情醜聞衍生的共諜疑雲，以及輝達先進晶片可能透過第3方轉運至中國的疑慮。法新社報導，這3項法案仍須獲得眾議院批准，由於部分美國盟友也可能受到新限制措施波及，相關立法已引起外交層面的疑慮。另外，新法案若順利過關，也恐使美中貿易關係再度緊張。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
 逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
 
-路透社報導，黎巴嫩20日發生一起槍擊事件，造成1人死亡、多人受傷。
+美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
 
-黎巴嫩總理辦公室發聲明表示，任何被證實參與的人,都將受到最嚴厲的懲罰。不久前，真主黨才組織大規模抗議，反對黎巴嫩政府禁止真主黨進行軍事活動，真主黨領導人也曾表示，抗議活動沒有任何限制。目前黎巴嫩軍隊已逮捕槍手，不過兇嫌的動機與身分，有待調查。
+期中選舉開新局 外交部：美國會台灣連線少75位成員
+
+美期中選舉民主黨若勝出 川普外交政策可能出現4大轉變
+
+美國防授權法案卡關 恐65年來首次無法通過
+
+美擴大先進半導體出口管制 新加坡重申不容企業規避他國法律
+
+歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
+
+輝達晶片走私風波 中國取得管道及國產技術進展受關注
+
+美國會迎新局 民主黨非裔新議員人數創30多年最多
+
+真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂
+
+緩解天然氣短缺 伊朗宣布22日政府機關停擺一天
+
+俄軍數度襲擊！ 扎波羅熱官員稱至少5死10傷
+
+標籤：美國、表決、參議院、晶片、眾議院、出口管制
+
+
+---
+### 俄軍數度襲擊！　扎波羅熱官員稱至少5死10傷 - 國際
+
+*2026-12-21 08:55｜華視新聞網*
+
+俄軍數度襲擊！ 扎波羅熱官員稱至少5死10傷
+
+烏克蘭東部城市扎波羅熱20日被俄羅斯襲擊，至少5人死亡、10人受傷。
+
+地區州長表示，過去一週是扎波羅熱近年來最困難的一週之一，俄羅斯加大力度攻擊，包括橋梁、交通設施、住宅大樓、幼兒園、教堂跟能源基礎設施都遭到襲擊，且在一天內對整個州,發動755次攻擊。
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
 中國大學推出「官方翻牆」 實名看Google學術、維基
 
-美國防授權法案參院受阻 恐65年來首度無法過關
+俄發展自有衛星網 普丁讚馬斯克「確實是天才」
+
+被指對俄羅斯運柴油助緩油荒 南韓：未列出口管制
 
 歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
 
-日媒：日方曾請求美國 安排高市早苗G20座位靠近習近平
-
-川普稱選舉舞弊與外國介選報告準時提交 會適時解密
-
-美參院通過晶片出口管制法案 眾院料於21日表決
-
-伊朗首都西部驚傳汽車爆炸 媒體形容為暗殺行動
-
 緩解天然氣短缺 伊朗宣布22日政府機關停擺一天
 
-路透：美保守派青年多支持再加強打擊移民 川普有後盾
+雷射擊落俄噴射無人機 烏稱全球實戰首例！
 
-2027年中國經濟成長 中國社科院副院長估4.5%至4.6%
+烏「無人武器部隊」立大功！ 重創俄10月4成戰力
+
+美國防授權法案卡關 恐65年來首次無法通過
+
+俄無人機空襲基輔住宅大樓 至少1死3傷14失蹤
 
 真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
+美參院通過晶片出口管制法案 眾院料於21日表決
 
-新北歡樂耶誕城湧人潮 平安晚會百人唱詩班報佳音
+逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105887.jpg&q=75"></div>
 
-田馥甄帶近7萬人音樂旅行 笑喊菜鳥領隊開團業績亮眼
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611223104150.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114024.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096112.jpg&q=75"></div>
 
-標籤：槍擊、黎巴嫩、真主黨
+標籤：烏克蘭、俄羅斯、烏俄戰爭、俄烏戰爭
 
 
 ---
@@ -736,7 +628,7 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
@@ -749,6 +641,50 @@ F-16V接連抵台！ 美通過「豪豬法案」縮減軍購審查期
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203113950.jpg&q=75"></div>
 
 標籤：公益、國票證券
+
+
+---
+### 今北部.宜蘭整日冷　中部以北.宜花低溫12度 - 氣象
+
+*2026-12-21 08:50｜華視新聞網*
+
+今北部.宜蘭整日冷 中部以北.宜花低溫12度
+
+今(21)日大陸冷氣團影響，北部、東北部及東部天氣偏冷，其他地區早晚亦冷；大台北及台灣東北部地區有局部短暫雨，桃園、東部、東南部地區及恆春半島有零星短暫雨，其他地區及澎湖、金門、馬祖為多雲。明(22)日起大陸冷氣團逐漸減弱，各地清晨天氣仍偏冷，白天起氣溫回升；基隆北海岸、東半部地區及恆春半島有局部短暫雨，大台北地區及南部山區亦有零星短暫雨，其他地區及澎湖、金門、馬祖為多雲。今日東半部沿海(含蘭嶼、綠島)有長浪發生的機率，請注意。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
+
+今晨鋒面通過 中部以北大雨特報 午後雨緩
+
+今北東降雨機率仍高！各地白天舒適早晚稍涼
+
+冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
+
+今北東降雨機率仍高! 各地白天舒適早晚稍涼
+
+全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
+
+入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
+
+冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
+
+今白天雲量增各地有雨 越晚越冷低溫探15度
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114050.jpg&q=75"></div>
+
+逢真主黨抗議結束之際 黎巴嫩首都槍擊1死
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114052.jpg&q=75"></div>
+
+美國防授權法案卡關 恐65年來首次無法通過
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114033.jpg&q=75"></div>
+
+新北歡樂耶誕城湧人潮 平安晚會百人唱詩班報佳音
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -834,7 +770,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -967,52 +903,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612203114031.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下 - 氣象
-
-*2026-12-20 18:40｜華視新聞網*
-
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
-
-今(20)日清晨鋒面通過及大陸冷氣團南下，各地氣溫明顯下降，中部以北及東北部清晨氣溫僅13到15度，白天高溫約15到19度，到了晚上只剩下12到14度，至於南部及花東清晨氣溫約16到21度，白天高溫約20至23度，到了晚上會降到15到18度，請留意溫度變化，增添衣物注意保暖；降雨方面，鋒面通過，北部、東半部地區、恆春半島及中南部山區有局部短暫雨，白天後開始鋒面遠離，中南部平地轉為局部短暫雨後多雲，愈晚降雨愈少，以迎風面降雨為主。
-
-離島天氣：澎湖陰天，16至19度；金門晴時多雲，11至16度；馬祖晴時多雲，9至10度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
-
-今北東降雨機率仍高！各地白天舒適早晚稍涼
-
-今白天雲量增各地有雨 越晚越冷低溫探15度
-
-冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
-
-入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
-
-今各地降雨機率增 基隆北海岸.宜蘭局部大雨
-
-全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
-
-今北東降雨機率仍高! 各地白天舒適早晚稍涼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113993.jpg&q=75"></div>
-
-陣風達10級！ 台南南島文化節帳篷遭吹翻緊急停辦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113992.jpg&q=75"></div>
-
-強風夜襲宜蘭多處災情！ 鷹架.帳篷.遮雨棚坍塌
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113990.jpg&q=75"></div>
-
-工人爬6樓高鷹架疑沒綁安全繩 雲縣府：最高罰30萬
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---
