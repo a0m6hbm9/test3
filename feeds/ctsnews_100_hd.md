@@ -18,9 +18,9 @@
 
 中國旅客說：「特別期待，想透過這次第一次首發，感受一下沿途的這些風光，貝加爾湖的風光。」中國官媒報導，這列車去程為V3，回程則為V4，如今睽違6年後復駛，除了加強中蒙俄3個國家經貿往來，也積極搶攻國際觀光市場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=1"></div>
 
 標籤：蒙古、中國、俄羅斯、列車、復駛
 
@@ -62,7 +62,7 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 烏克蘭指揮官：再收復烏東前線100平方公里土地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=1"></div>
 
 打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
 
@@ -94,7 +94,7 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=1"></div>
 
 標籤：台灣、偷渡、中國、海巡艦隊
 
@@ -140,9 +140,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 消費者說：「基本上我都喜歡，港點我都喜歡，(最喜歡)，腐皮捲，蝦仁粉腸啊，還有大巨蛋沙包那個，那個都不錯。」說到港片裡的代表，怎麼能少了這一味，淋上甜豉油的，鮮蝦蒸腸粉，口味帶有微甜鹹香，鄰近台北大巨蛋的，港式茶樓點心品牌，高人氣的還有這一顆，包滿金黃色鹹蛋黃內餡，做成棒球外型的流沙包，多達20幾種道道招牌，從熱粥麵食到甜點，要還原最道地的港式風味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -168,7 +168,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -194,7 +194,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -248,9 +248,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 台北市議員(國)楊植斗說：「所以我這邊也都沒有預設立場，就是尊重市長的用人職權，而且我會好好的來履行監督的責任，也希望這些首長可以好好為市民來服務。」藍營議員幫忙出面緩頰，北市府新官25日就要走馬上任，新的府會關係會如何，有待後續關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb9%2Faf%2F72%2F64%2Fb9af7264b0716935a08db7bf32a3f7e8.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb9%2Faf%2F72%2F64%2Fb9af7264b0716935a08db7bf32a3f7e8.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
 
@@ -278,7 +278,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
 
 標籤：台鐵、台北車站、大廳、北車、移工、黑白格
 
@@ -342,7 +342,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
 
@@ -356,7 +356,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114130.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114130.jpg&q=75"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -406,7 +406,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F32%2F3b%2Fb9%2Fbf323bb91c6244a8e6fc5a8cca457c4c.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bf/32/3b/b9/bf323bb91c6244a8e6fc5a8cca457c4c.webp"></div>
 
 台南市開放大型重型機車停放路邊機車格 盼提升停車效率
 
@@ -504,11 +504,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 共和黨明星誰「角逐白宮」？ 范斯被噓.盧比歐民調漲
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=1"></div>
 
 屏東裝置藝術現「兩支雞腿」 28年老地標解密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
 
 冬至前夕！ 彰化麻糬老店買氣旺 客等半小時才排到
 
@@ -540,7 +540,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -598,7 +598,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -728,7 +728,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

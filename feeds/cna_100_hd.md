@@ -1,3 +1,43 @@
+### Anthropic修訂Claude章程　以防範AI代理遭濫用
+
+*2026-12-22 04:49｜陳彥鈞*
+
+（中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
+
+路透社報導，這份經修訂且名為Claude章程（Claude's Constitution）之文件，詳述Claude與其他AI系統合作時的指引，包括標記可疑指令、通報不當行為，以及在可能造成危害行動前尋求人類確認。
+
+這項更新規定，Claude即使未被要求，也要通報自身或其他AI系統未授權行為，以強化防止機器脫離人類控制行事的防護措施。
+
+這些指引要求Claude不要盲目遵從其他AI系統轉交的命令，尤其是涉及可能有害行動或聲稱已獲得人類批准之命令。
+
+防護措施還指示Claude，要抵抗其他AI系統施壓去違反相關規則。
+
+Anthropic指出，當Claude無法安全完成任務時，應該願意停止作業，而不是繞過限制來達成預期結果。
+
+彭博（Bloomberg News）報導，Anthropic今天還推出兩款新AI模型，分別為Claude Opus 5.6與Claude Sonnet 5.6，目標是在不增加使用成本的情況下提升處理複雜商業任務之能力。
+
+Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力更強、對企業客戶更具吸引力的模型。（編譯： 陳彥鈞 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Claude、AI人工智慧、Anthropic、人工智慧、彭博、OpenAI
+
+
+---
 ### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
 
 *2026-12-22 04:43｜楊惟敬*
@@ -1526,6 +1566,8 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 彭博（Bloomberg News）則報導，Anthropic早盤股價大跌11%，恐創首次公開募股（IPO）以來最差單日表現。（編譯：）1151221
 
+黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
+
 金融時報：Anthropic資料中心工地部分坍塌
 
 ---
@@ -2147,52 +2189,6 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國立清華大學
-
-
----
-### 川普擴大AI監管合作　亞馬遜、微軟將簽署白宮協議
-
-*2026-12-17 09:40｜更新：2026-12-17 09:50｜徐睿承*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251031%2F1755x1275_wmky_324751186076_0.jpg&q=75"></div><p align="center"><em>亞馬遜公司標誌。（中央社檔案照片）</em></p>
-
-（中央社華盛頓16日綜合外電報導）美國總統川普今天指出，他已同意讓亞馬遜（Amazon）與微軟（Microsoft）加入「白宮超級智慧協議」（White House Accord on Super Intelligence）。這項協議由川普今年9月與多家科技大廠共同簽署。
-
-綜合路透社和安納杜魯新聞社（Anadolu Agency）報導，川普在自家社群平台「真實社群」（Truth Social）發文表示：「經過審慎考量，我很自豪地宣布，我已同意讓兩家優秀的美國科技公司－亞馬遜和微軟簽署白宮協議，並向美國人民作出與其他簽署企業在白宮與我共同作出的相同承諾。」
-
-川普形容這項協議「取得壓倒性成功」，表示Anthropic、谷歌（Google）、Meta、輝達（NVIDIA）、OpenAI及SpaceXSI，正迅速且有效率地履行承諾，以保障所有美國人民利益、改善他們的生活，並與川普政府的「超級智慧工作小組」（Super Intelligence Force）合作。
-
-這項協議不具法律約束力，但川普形容具有「道德約束力」。
-
-川普表示：「超級智慧工作小組與超級智慧企業，以及與消費者、公共利益團體、關鍵基礎設施業者和宗教組織之間這項極為重要的協調合作，正確保美國持續在超級智慧領域引領全球。許多人認為，超級智慧的影響力甚至超越工業革命及網際網路，同時也確保美國人民的安全。」
-
-亞馬遜全球事務暨法務長札波斯基（David Zapolsky）表示，亞馬遜支持這項協議，因為它著重健全的內部管控、獨立評估及監督，這些要求與亞馬遜現有的工作方式一致。
-
-這項協議要求企業建立四個層級的管控措施，其中包括與外部稽核或評估機構合作，獨立評估企業的AI管控及監測系統是否依照預期運作。
-
-這項協議也要求企業在AI模型訓練及部署期間，建立內部管控機制，監測模型能力及價值觀一致性，特別是網路安全、生物安全及化學威脅等領域，以確保模型「不會以非預期方式駭入或存取技術系統」。
-
-路透社/益普索（Reuters/Ipsos）9月17日至20日進行的全美民調顯示，約73%受訪者擔心AI企業尚未充分防範AI對社會造成重大危害；另有55%受訪者認為，放慢AI發展速度是好事。
-
-川普9月簽署一項行政命令，要求聯邦政府各機關改採相關制度。川普表示，這項調整將更準確反映這項快速發展技術的潛力。（編譯： 徐睿承 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：微軟、亞馬遜、谷歌、川普、AI
 
 
 ---

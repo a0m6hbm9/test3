@@ -1135,27 +1135,3 @@ Podcast主持人冯恩（Theo Von）追问详情时，这名肯塔基州联邦�
 塞尔维亚内政部上周表示，救援人员已从爆炸现场瓦砾堆中救出约48人，将持续搜索遭摧毁的民宅和工厂残骸。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美国可能入侵推翻政权？古巴总统：侵略者将面临人间炼狱
-
-*2026-12-19 20:35｜更新：2026-12-19 21:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92572974.jpg%3Fver%3D06cb2186&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那19日电） 古巴总统狄亚士－卡奈（Miguel Diaz-Canel）今天表示，他不希望与美国发生任何军事冲突，但警告，任何人若攻击古巴，都将面临「人间炼狱」。
-
-狄亚士－卡奈在古巴国会会期最后一天向议员发表上述谈话。就在前一天，美国总统川普（Donald Trump）预测，古巴未来两年将发生「非常重大且正面的事」。
-
-川普昨天在佛罗里达州接受记者询问，提及推翻古巴领导阶层的可能性时说：「也可能更快发生。」
-
-狄亚士－卡奈强调，「古巴不希望与美国对抗」，而且仍「真诚愿意透过严肃且负责任的对话，寻求化解双方部分歧见的办法」。
-
-不过，他强调，古巴已加强准备，因应美国可能发动的攻击，并已做好「战场」整备，要让这里「成为任何侵略者的人间炼狱」。
-
-美国有线电视新闻网（CNN）先前报导，根据消息人士说法，美国战争部长赫格塞斯（Pete Hegseth）的幕僚长布里亚（Ricky Buria）本周主持一场会议，讨论对古巴采取军事行动相关事宜，与会者包括美军南方司令部（US Southern Command）司令杜诺文（Frank Donovan）和美国联合特种作战司令部（Joint Special Operations Command）司令布拉加（Jonathan Braga）。
-
-美国于今年初推翻委内瑞拉总统马杜洛（Nicolas Maduro）后，加强对古巴施压。马杜洛是古巴的重要盟友。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

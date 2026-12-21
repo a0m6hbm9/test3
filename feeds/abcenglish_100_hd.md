@@ -1,3 +1,23 @@
+### Green run-out 'changed the momentum' leading to famous NZ win
+
+*2026-12-21 21:10｜Michael Doyle*
+
+The costly run-out of Cameron Green during Australia's failed run chase in Adelaide "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.
+
+標籤：Sport
+
+
+---
+### Actor Lance Henriksen, star of Millennium and Aliens, dies at 86
+
+*2026-12-21 20:58*
+
+The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
+
+標籤：Arts, Culture and Entertainment、Movies
+
+
+---
 ### Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path
 
 *2026-12-21 20:49｜Matt Garrick*
@@ -122,7 +142,7 @@ A 24-year-old woman was arrested after the one-year-old boy died from injuries s
 
 *2026-12-21 19:30｜Lia Harris*
 
-It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.
+It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.
 
 標籤：Missing Person、Courts
 
@@ -225,23 +245,3 @@ For riders, rodeos are the heart of the outback, a way of life. This is what mak
 Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.
 
 標籤：Weather Warnings、Heatwaves、Bushfires、Fires、Emergency Services
-
-
----
-### Melbourne and Geelong forecast to hit top of 41 degrees
-
-*2026-12-21 18:09｜Alex Sinnott*
-
-Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.
-
-標籤：Heatwaves
-
-
----
-### China vows 'resolute measures' if US tightens AI chip export laws
-
-*2026-12-21 18:01*
-
-The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.
-
-標籤：World Politics、Trade、Security Intelligence、Computer Science

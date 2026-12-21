@@ -40,35 +40,17 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 ---
 ### 資料外洩｜限 48 小時內通報　最高罰 800 萬　政府部門違規可照罰錢　邵家輝指罰款過高
 
-*2026-12-21 18:13*
+*2026-12-21 18:13｜更新：2026-12-21 18:15｜集誌社記者*
 
 近月超過 40 間機構爆出大型資料外洩事故，政府擬修例訂立 48 小時強制通報機制、不通報最高可處 800 萬元罰款等。立法會政制事務委員會今午（21日）討論修訂，多名議員關注罰款金額與 48 小時限期。政制與內地事務局局長謝小華指，新修訂涵蓋政府部門在內的所有機構，強調 800 萬屬罰則上限，實際情況，要視乎外洩規模、資料具體程度等。
-
-最長四個月後才通報 有機構不通報
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-43-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
 委員會今就修訂《個人資料(私隱)條例》討論，局方提交文件揭今年 10 月至 11 月，私隱專員公署接獲 128 宗資料外洩通報，佔全年 345 宗的 37%。私隱專員鍾麗玲指，現時通報屬自願性質，出現機構在外洩事件發生後幾日，甚至最長四個月後才通報，有機構因影響聲譽而不通報，因此政府擬設立強制性個人資料外洩通報機制。
 
 新修例同時擬引入行政罰款制度，違反強制性通報要求最高可罰款 800 萬，或機構上一年財政年度本地年營業額高於 8000 萬，最高罰款為營業額10%；而違保障資料原則同樣可罰800 萬。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-10-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-新例將涵蓋政府部門
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-25-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
 近日多個部門、機構通報資料外洩，包括康文署、醫務衞生局、水務署、環保署，先後於上月底、本月初通報旗下服務出現資料外洩，料至少影響十萬人。經民聯梁美芬關注如何處罰政府部門，以及再加重大型機構罰則。
 
-部門被罰款後會撥入公共收入
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-24-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
 謝小華接受質詢時表明，新例將涵蓋政府部門、公營機構、私人企業。她指 800 萬是懲罰沒通報機構，她強調通報機制原意是並非要懲罰，而是希望機構投放適當資源保障資料，罰款視乎外洩資料性質、洩漏嚴重程度、數量規模等，屆時會有指引。政制及內地事務局首席助理秘書長戚瑜暉補充指，部門被罰款後會撥入公共收入，如涉惡意或魯莽、蓄意洩漏資料，新例亦不排除負上刑事責任。
-
-邵家輝指罰款過高
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 早前稱市民只要不配合不協作，騙徒「咩都做唔到」的邵家輝，今關注 48 小時需通報的可行性，以及罰款過高。
 
@@ -76,31 +58,43 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 謝小華指，如機構有合理懷疑資料外洩後已可即時通報，用意是盡快讓受影響市民知道，以及保障市民私隱。她冀明年上半年提交修例草案，但有部分修例仍需時研究；如涉及境外第三方管理機構，涉及域外司法管轄等「非常複雜法律問題」，現階段暫未考慮。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-07-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
 
 ---
-### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
+### 寒冷天氣｜大帽山 -0.5度　運輸署一度「封山」　冷鋒下市民紅磡游早水
 
-*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
+*2026-12-21 08:28*
 
 寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
 
 寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07881-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
 運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07890-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08020-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
 天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
 
----
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07904-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07845-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221010321im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1024x658.jpeg"></div><p align="center"><em>Image 6</em></p>
 
-標籤：天氣
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_0087-1024x754.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9777-1024x701.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9725-1024x672.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
@@ -114,7 +108,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯
 
@@ -196,47 +190,33 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 ---
 ### 精準騙案．豐澤｜苦主失逾八萬元　親述騙徒五部曲　稱退款要求「資金認證」引過數
 
-*2026-12-17 16:23*
+*2026-12-17 16:23｜更新：2026-12-18 08:48｜集誌社記者*
 
 香港資訊保安節節敗退，市民個人資料失守，《集誌社》早前報道豐澤電器資料外洩，有騙徒致電客戶企圖「精準行騙」後，有苦主向《集誌社》憶述，本周接到騙徒來電，稱貨品出問題要退換，再轉到「銀聯」客服，聲稱透過 AI 理賠。苦主先用轉數快收到首筆 69 元賠償，再入資料做「資金認證」時，要用自己戶口「假過數」，最終變「真入錢」，損失逾八萬元。
 
-說出單據號碼 指耳機出問題回收理賠
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2079-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 苦主希望公眾了解騙徒行騙的手法，向《集誌社》憶述，自己在周二（16日）接到一個 9 字頭來電，自稱是豐澤客戶服務員，說出了苦主的單據號碼、買了耳機。「客服」稱廠方指產品有問題要回收，跟苦主約好回收時間，再表示「賠償部」稍後會聯絡，並付以「賠償部」 whatsapp 號碼。
 
-_自稱「銀聯」的客服聯絡苦主，稱協助辦理退款。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/1a0c4420-f045-41e6-9c25-c861a9832735-2-693x1024.jpg"></div><p align="center"><em>Image 2</em></p>
+自稱「銀聯」的客服聯絡苦主，稱協助辦理退款。
 
 「客服」稱 AI 助理賠 不用入戶口號碼
 
 苦主表示，「賠償部」 whatsapp 頭像，是銀聯 unionpay 並有藍剔，其後有自稱「銀聯客服」致電，叫苦主 click 入連結，稱內有 AI 協助理賠，「話因為要比較 independent，我教你輸入指令，指示 AI 退款，唔需要輸入任何 password 、銀行戶口」。
 
-_苦主先收到 69 元「零頭」的退款，騙徒「客服」再進入第二步，要求提供銀行戶口結餘資料，做「資金認證」。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4605-936x1024.jpeg"></div><p align="center"><em>Image 3</em></p>
+苦主先收到 69 元「零頭」的退款，騙徒「客服」再進入第二步，要求提供銀行戶口結餘資料，做「資金認證」。
 
 苦主開了電腦，「客服」在電話引導退款。苦主的耳機售價 2069 元，「客服」表示要分兩次退款，先退 69 元「零頭」，苦主提供了轉數快電話號碼，「入咗我戶口，我見到，我問點解唔係銀聯個 heading 退畀我，係個人名？佢話個尾數係咁樣退，之後嗰二千蚊，你就會見到銀聯。」苦主說：「當時佢講到豐澤個單 no，我就冇一個警戒心。」。
 
-_「客服」叫苦主輸入擁有的戶口及結餘，但無須輸入戶口號碼及密碼等。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4606-719x1024.jpeg"></div><p align="center"><em>Image 4</em></p>
+「客服」叫苦主輸入擁有的戶口及結餘，但無須輸入戶口號碼及密碼等。
 
 苦主收了 69 元退款後，「客服」說要再做「資金認證」，「認證吓就叫你過錢」，「客服」叫苦主輸入戶口結餘數目入網頁，「我初頭求奇輸入，話有滙豐，求奇一個 balance，亂打，佢彈出嚟話錯，唔成功。個『客服』話可能未入齊其他戶口，叫諗晒其他戶口，打晒落去，齊晒先可能認證成功。打晒啲戶口同結餘，係唔需要講戶口冧巴，話呢個叫做『資金認證』」。
 
-_「客服」叫苦主做「資金認證」，存款入假的「虛擬戶口」，以取得「支付失敗」的截圖作憑證。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4602-727x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+「客服」叫苦主做「資金認證」，存款入假的「虛擬戶口」，以取得「支付失敗」的截圖作憑證。
 
 苦主通過「資金認證」後，「客服」再表示，會有些虛擬戶口，會在 AI 彈出，叫苦主用自己戶口「假過數」做認證，「佢話呢啲戶口係假嘅，叫你輸入嗰啲銀碼都係假嘅，你最後會有個介面彈出嚟話重『支付失敗』，佢話做兩次就可，再由 AI 係你堆戶口度睇吓揀邊間銀行（入退款），你等個 AI 指示啦」。
 
 苦主第一次打了支付寶的結餘資料，網頁彈出一堆內地人名及類似支付寶數碼，「佢講到明係虛擬，係假戶口，我即刻問過客服，其實係咪做緊犯法嘢，佢話冇，話呢個係資金認證其中一個步驟，話我冇做過所以唔知。佢話跟住 AI 認證咁做，最後係會『支付失敗』，咁我做完個 Alipay 認證，最後係「支付失敗」。
 
-_苦主以花旗銀行戶口過數出現error，「客服」表示不是 failure，要求再用其他戶口一試。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4604-730x1024.jpeg"></div><p align="center"><em>Image 6</em></p>
+苦主以花旗銀行戶口過數出現error，「客服」表示不是 failure，要求再用其他戶口一試。
 
 「客服」表示，再做第二次就可退款，方法是在自己多個戶口中，選一間銀行就可。這次網頁彈出了自己擁有戶口的其中兩間銀行，是渣打和花旗銀行，「AI 彈出話認證唔成功」。苦主回想，不幸中之大幸，是其中一個戶口是渣打，「渣打係我一㩒 transfer 佢即刻 block」，但「客服」說由於被 block ，見不到「失敗」的字眼，所以不能當是一個認證。
 
@@ -244,17 +224,9 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 苦主當時已想放棄，「好想 cut 線」。「客服」叫最後再試滙豐銀行的戶口，「我跟佢資料輸入，佢話再出現「失敗」介面就冇問題，點知滙豐呢個就過數成功」，「佢成個玩法係令你覺得一路只會出現 error, error， 因為呢堆係虛擬戶口，令到你過錢動作已好似已麻木咗，因為佢由 alipay 開始玩起，叫你過廿蚊，佢講到明係過去虛擬戶口，講到明會失敗，叫你截圖失敗個畫面畀佢睇」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2073-768x1024-1.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-苦主：過數成功，客服就即刻 cut 線
-
 「過數成功，客服就即刻 cut 線」，最初聯絡苦主表示要收機的電話也再打不通，「兩個電話同一時間消失」。
 
-_豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/355fc8a6-be0f-4153-bca1-51a40f91ed94-471x1024.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-豐澤叫「小心啲」
+豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。
 
 苦主其後有問豐澤，有沒有記錄顯示，自己的單據已洩漏了給騙徒，豐澤說沒有。「豐澤冇話點樣幫我，剩係叫我小心啲，唔好提供密碼同戶口，其實全程冇叫我提供密碼同戶口（號碼）只不過我跟咗佢方法畀佢呃咗」。
 
@@ -262,19 +234,13 @@ _豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
 
 「佢哋話『知』，同埋都重視呢啲嘢，啲官方說話囉」。職員又對苦主說，如公司有產品要回收，正常是用電郵溝通，並表示正常會「原路退款」，「即係你用咩方法畀錢，就用返退嗰個方法退錢畀你，豐澤就咁樣回應」。
 
-豐澤：已知會私隱署
-
 豐澤回覆《集誌社》指，已知悉有可疑人士冒充職員或客服聯絡顧客，就事件已知會個人資料私隱專員公署，並繼續配合機構跟進。 豐澤又指，十分關注有關情況，並正調查事件，並已加強系統保安及相關防護措施。
 
-私隱署：大機構洩資料 損失最多逾 150 萬元
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804-1024x731.jpeg"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=800&quality=75"></div>
 
 個人資料私隱專員公署早前回覆，指截至 12 月11 日，就大型機構資料外洩事故接獲 94 宗查詢及119 宗投訴，當中 46 宗查詢及 68 投訴發生在 11 月1 日至 12 月11 日期間。涉及損失金額由約港幣數千元至超過 150 萬元不等。
 
 公署初步資料顯示，涉及網絡攻擊資料外洩事故常見成因包括：應用程式界面（API）功能及／或金鑰管理不當；第三方服務供應商的系統或API 漏洞；網絡釣魚攻擊；存取控制措施不足；未修補的保安漏洞；密碼強度不足；及認證與授權機制欠妥。
-
-相關報道：
 
 資料外洩｜豐澤網購客戶資料失守 直擊騙徒如何「精準行騙」
 
@@ -282,4 +248,6 @@ _豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：精準騙案

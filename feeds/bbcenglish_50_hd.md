@@ -24,7 +24,7 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 ---
 ### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 18:17*
+*2026-12-21 21:13*
 
 Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
@@ -246,19 +246,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Man City appeal hearing concludes with outcome expected in January
+
+*2026-12-21 21:09*
+
+Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+
+
+---
 ### Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan
 
 *2026-12-21 14:14*
 
 Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
-
-
----
-### England assistant Barry on Ipswich job shortlist
-
-*2026-12-21 12:35*
-
-England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
 
 
 ---
@@ -278,11 +278,11 @@ Gus Atkinson says England's win in the first Test against South Africa is "huge"
 
 
 ---
-### Burnley under transfer embargo for late accounts
+### England assistant Barry on Ipswich job shortlist
 
-*2026-12-21 19:03*
+*2026-12-21 12:35*
 
-Burnley are placed under a transfer embargo for filing their annual accounts late.
+England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
 
 
 ---

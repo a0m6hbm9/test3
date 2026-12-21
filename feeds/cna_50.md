@@ -1,3 +1,43 @@
+### Anthropic修訂Claude章程　以防範AI代理遭濫用
+
+*2026-12-22 04:49｜陳彥鈞*
+
+（中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
+
+路透社報導，這份經修訂且名為Claude章程（Claude's Constitution）之文件，詳述Claude與其他AI系統合作時的指引，包括標記可疑指令、通報不當行為，以及在可能造成危害行動前尋求人類確認。
+
+這項更新規定，Claude即使未被要求，也要通報自身或其他AI系統未授權行為，以強化防止機器脫離人類控制行事的防護措施。
+
+這些指引要求Claude不要盲目遵從其他AI系統轉交的命令，尤其是涉及可能有害行動或聲稱已獲得人類批准之命令。
+
+防護措施還指示Claude，要抵抗其他AI系統施壓去違反相關規則。
+
+Anthropic指出，當Claude無法安全完成任務時，應該願意停止作業，而不是繞過限制來達成預期結果。
+
+彭博（Bloomberg News）報導，Anthropic今天還推出兩款新AI模型，分別為Claude Opus 5.6與Claude Sonnet 5.6，目標是在不增加使用成本的情況下提升處理複雜商業任務之能力。
+
+Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力更強、對企業客戶更具吸引力的模型。（編譯： 陳彥鈞 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Claude、AI人工智慧、Anthropic、人工智慧、彭博、OpenAI
+
+
+---
 ### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
 
 *2026-12-22 04:43｜楊惟敬*
@@ -1526,6 +1566,8 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 彭博（Bloomberg News）則報導，Anthropic早盤股價大跌11%，恐創首次公開募股（IPO）以來最差單日表現。（編譯：）1151221
 
+黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
+
 金融時報：Anthropic資料中心工地部分坍塌
 
 ---
@@ -1943,59 +1985,3 @@ OpenAI於16日表示，已證明數學難題「畢爾猜想」（Beal conjecture
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧
-
-
----
-### 美國限制下求出路　彭博點名中國科技業4大突圍
-
-*2026-12-17 22:12*
-
-（中央社北京17日綜合外電報導）隨著美國準備對中國加強科技出口限制，中國企業能取得的晶片製造設備和產品與輝達（Nvidia）最先進人工智慧（AI）晶片的效能差距日益擴大，北京要求中企探索創新變得更迫切。
-
-彭博（Bloomberg News）報導，由於中國科技業頂尖大廠如華為和其主要晶片代工廠中芯國際等，無法取得荷商ASML（艾司摩爾）領先晶片製造設備業界的極紫外光（EUV）曝光機，因此不得不發揮創意突圍。
-
-以下是今年已浮現的中國半導體產業未來發展「走自己的路」4個代表性例子：
-
-華為多年來因遭到美國制裁，導致無法委託台積電生產先進晶片，於是在今年5月發表新的晶片設計概念「韜（τ）定律」，聲稱數十年來不斷縮小電晶體尺寸的發展方向正逼近物理極限，而其新原則將提升晶片效能的方式，從著重在縮小電晶體尺寸，轉向提高訊號傳輸速度。
-
-韜定律將晶片架構由二度空間轉向多層堆疊，利用所謂「邏輯折疊」技術，將創造出的多層結構透過高速垂直通管道互通，在頻寬獲得大幅提高下，讓單顆晶片能容納更多電晶體。
-
-華為的旗艦智慧手機晶片目前已由中芯國際採用「邏輯折疊」技術生產，華為的昇騰AI加速器也將採用這項技術來提升效能。華為預估，最晚在2031年，「邏輯折疊」晶片效能可媲美台積電的1.4奈米晶片。
-
-長鑫存儲10月發表其所謂4F²單元布局（cell layout），意味在1顆記憶體晶片上單個電晶體所占面積比現有DRAM（動態隨機存取記憶體）採用的6F²架構要小。DRAM是AI晶片所需的高頻寬記憶體（HBM）基本組成元件。
-
-4F²理論上可讓記憶體製造商在同1顆裸晶粒內塞入更多記憶單元，從而改善生產效率和成本。長鑫存儲在無EUV曝光機可用之下，轉為大力投資這種新架構來提高記憶體密度。
-
-這將讓長鑫存儲有潛力比較大競爭對手韓國的三星（Samsung）和SK海力士（SK Hynix）更早將電晶體塞入更小面積內。長鑫存儲總裁10月在1場會議上表示，其今年就會推出採用4F²架構的伺服器記憶體。
-
-長江存儲研發出名為「晶棧」的NAND快閃記憶體3D堆疊技術，先將記憶體和其周邊邏輯電路分製在不同晶圓上，再將這兩片晶圓接合。這讓長江存儲即使無法採用最進步的曝光機，也能利用增加堆疊層來推出日益先進的NAND產品。
-
-Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018年推出時，長江存儲的國際對手認為這種變通方式是成本高且難操作的落後技術；但幾年之後在AI熱潮下，記憶體市場需要更快、更複雜的產品，這種架構的靈活性證明有其優勢。
-
-三星去年便向長江存儲取得「晶棧」使用授權。長江存儲另向德國法院控告美國公司美光（Micron）侵犯其專利，也獲得法院判處禁制令。
-
-●近記憶體運算（Near-Memory Computing，NMC）
-
-中國新創公司東方算芯發展新的晶片製造途徑，讓AI加速器不採用傳統將HBM環繞運算裸晶粒的方式，而是將客製化記憶體堆疊在處理器裸晶粒上方，稱為近記憶體架構。
-
-這種架購可縮短資料傳輸的距離，同時提高內部記憶體頻寬，且量產所需的製造設備也已相對成熟。
-
-東方算芯首批近記憶體架構AI晶片已出貨，他們並正在開發用於訓練AI模型的新一代加速器。（編譯：張正芊）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：長鑫存儲、人工智慧、華為、長江存儲、輝達、彭博、中芯國際、ASML

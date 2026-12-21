@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T19:58:49+00:00</updated>
+  <updated>2026-12-21T21:13:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
     <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T18:17:47+00:00</updated>
+    <updated>2026-12-21T21:13:41+00:00</updated>
     <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
     <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T18:17:47+00:00</published>
+    <published>2026-12-21T21:13:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>
@@ -321,6 +321,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
+    <title>Man City appeal hearing concludes with outcome expected in January</title>
+    <updated>2026-12-21T21:09:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
+    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
+    <published>2026-12-21T21:09:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo</id>
     <title>Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan</title>
     <updated>2026-12-21T14:14:15+00:00</updated>
@@ -329,16 +339,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo"/>
     <summary>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy</summary>
     <published>2026-12-21T14:14:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo</id>
-    <title>England assistant Barry on Ipswich job shortlist</title>
-    <updated>2026-12-21T12:35:27+00:00</updated>
-    <content type="html"><![CDATA[<p>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
-    <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
-    <published>2026-12-21T12:35:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
@@ -361,14 +361,14 @@
     <published>2026-12-21T12:00:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do</id>
-    <title>Burnley under transfer embargo for late accounts</title>
-    <updated>2026-12-21T19:03:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Burnley are placed under a transfer embargo for filing their annual accounts late.
+    <id>https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo</id>
+    <title>England assistant Barry on Ipswich job shortlist</title>
+    <updated>2026-12-21T12:35:27+00:00</updated>
+    <content type="html"><![CDATA[<p>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do"/>
-    <summary>Burnley are placed under a transfer embargo for filing their annual accounts late.</summary>
-    <published>2026-12-21T19:03:41+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo"/>
+    <summary>England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.</summary>
+    <published>2026-12-21T12:35:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>

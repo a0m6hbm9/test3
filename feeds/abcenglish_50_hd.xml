@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T20:49:55+00:00</updated>
+  <updated>2026-12-21T21:10:28+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536</id>
+    <title>Green run-out 'changed the momentum' leading to famous NZ win</title>
+    <updated>2026-12-21T21:10:28+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>The costly run-out of Cameron Green during Australia's failed run chase in Adelaide  "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536"/>
+    <summary>The costly run-out of Cameron Green during Australia's failed run chase in Adelaide  "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.</summary>
+    <category term="Sport"/>
+    <published>2026-12-21T21:10:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494</id>
+    <title>Actor Lance Henriksen, star of Millennium and Aliens, dies at 86</title>
+    <updated>2026-12-21T20:58:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"/>
+    <summary>The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.</summary>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Movies"/>
+    <published>2026-12-21T20:58:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846</id>
     <title>Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path</title>
@@ -194,10 +220,10 @@ Follow the day's financial news and insights from our specialist business report
     <author>
       <name>Lia Harris</name>
     </author>
-    <content type="html"><![CDATA[<p>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.
+    <content type="html"><![CDATA[<p>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842"/>
-    <summary>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings, writes Lia Harris.</summary>
+    <summary>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.</summary>
     <category term="Missing Person"/>
     <category term="Courts"/>
     <published>2026-12-21T19:30:10+00:00</published>
@@ -361,33 +387,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Fires"/>
     <category term="Emergency Services"/>
     <published>2026-12-21T18:13:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490</id>
-    <title>Melbourne and Geelong forecast to hit top of 41 degrees</title>
-    <updated>2026-12-21T18:09:03+00:00</updated>
-    <author>
-      <name>Alex Sinnott</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490"/>
-    <summary>Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.</summary>
-    <category term="Heatwaves"/>
-    <published>2026-12-21T18:09:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340</id>
-    <title>China vows 'resolute measures' if US tightens AI chip export laws</title>
-    <updated>2026-12-21T18:01:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"/>
-    <summary>The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.</summary>
-    <category term="World Politics"/>
-    <category term="Trade"/>
-    <category term="Security Intelligence"/>
-    <category term="Computer Science"/>
-    <published>2026-12-21T18:01:45+00:00</published>
   </entry>
 </feed>
