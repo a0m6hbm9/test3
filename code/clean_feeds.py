@@ -39,6 +39,8 @@ from feed_clean import (  # noqa: E402
     md_url_encode,
     real_src,
     repair_malformed_url,
+    strip_legacy_photon,
+    strip_legacy_photon_in_html,
     unescape_feed_xml,
     unescape_text_deep,
 )
@@ -169,7 +171,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
             if _hm:
                 # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img＋圖說同行；舊分行圖說另外原樣保留）
                 _orig_line = line
-                _src_raw = _hm.group(1).strip()
+                _src_raw = strip_legacy_photon(_hm.group(1).strip())
                 _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
                 if _alt == "圖片":
                     _alt = ""
@@ -213,7 +215,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                         _alt = ""
                     elif _alt:
                         _kept_alt_key = _alt.casefold()
-                    _enc = md_url_encode(repair_malformed_url(m.group(2).strip()))
+                    _md_src = strip_legacy_photon(m.group(2).strip())
+                    _enc = md_url_encode(repair_malformed_url(_md_src))
                     if _alt:
                         # 舊 ![alt](url) 遷移做 HTML＋可見圖說（一行），同 build_markdown 新格式一致。
                         # 可見 <em> 圖說會顯示 alt 內容，img 上不再重複 alt。
@@ -222,12 +225,12 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                     else:
                         # 舊 ![](url) 無 alt 遷移做置中 HTML div（同 build_markdown 新格式一致）
                         line = '<div align="center"><img src="' + _enc + '"></div>'
-                    src = real_src(m.group(2))
-                    ident = img_identity(m.group(2))
+                    src = real_src(_md_src)
+                    ident = img_identity(_md_src)
                     if ident in seen_img_ids:
                         continue
                     seen_img_ids.add(ident)
-                    verdict = classify(slug, "img", m.group(2)) if src else "keep"
+                    verdict = classify(slug, "img", _md_src) if src else "keep"
                     if src and (verdict == "junk" or src in drop_srcs):
                         continue
                     if verdict == "ad":
@@ -534,6 +537,8 @@ def _clean_rss(slug, path):
 
     raw = _clean_item_titles(_drop_bad_items(raw), slug)
     raw = (CONTENT_RE if "<content:encoded>" in raw else ATOM_CONTENT_RE).sub(_grab, raw)
+    # 舊 Photon 直連（i3.wp.com，已停用）還原做原圖 URL
+    items_html = [strip_legacy_photon_in_html(h) for h in items_html]
     pseudo_items = [{"content_html": h} for h in items_html]
     drop_srcs = crossdup_srcs(slug, pseudo_items)
     drop_texts = crossdup_texts(slug, pseudo_items)

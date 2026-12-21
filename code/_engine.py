@@ -1126,7 +1126,7 @@ def _merge_hd_fallback(hd_html, sd_html):
     for hd_img, sd_img in zip(hd_imgs, sd_imgs):
         hd_src = hd_img.get("src") or ""
         sd_src = sd_img.get("src") or ""
-        if hd_src != sd_src and not any(m in hd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")) and any(m in sd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")):
+        if hd_src != sd_src and not any(m in hd_src for m in ("wsrv.nl", "weserv")) and any(m in sd_src for m in ("wsrv.nl", "weserv")):
             hd_img["src"] = sd_src
     return _soup_html(hd_soup)
 

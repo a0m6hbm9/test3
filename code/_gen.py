@@ -2150,7 +2150,7 @@ def make_docstring(cfg):
         how = "經 WordPress REST API（wp-json wp/v2/posts）取得最新文章連結＋日期，再逐篇抓文章頁（og:title／h1／完整內文）"
     else:
         how = f"抓取 RSS/ATOM feed：{cfg['feed_url']}"
-    fulltext = "完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）"
+    fulltext = "完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 DDG 直連（duckduckgo.com/iu）"
     doc = (
         f"{cfg['source']} 轉載產生器\n\n"
         f"資料來源：{how}\n"
@@ -2188,8 +2188,7 @@ def make_docstring(cfg):
         "    · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，\n"
         "      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；\n"
         "      wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試\n"
-        "      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試\n"
-        "      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）\n\n"
+        "      DDG 直連（duckduckgo.com/iu/?u=）\n\n"
         "生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌\n\n"
         "離開代碼：0 成功；2 無任何文章；130 使用者中斷（SIGINT／SIGTERM）"
     )

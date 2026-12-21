@@ -6,7 +6,7 @@
 官方網站：https://www.factchecklab.org/
 授權條款：CC BY-ND 4.0
 轉載條件：禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。
-內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）
+內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 DDG 直連（duckduckgo.com/iu）
 
 用法：
     python3 factchecklab.py
@@ -39,8 +39,7 @@ HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
     · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，
       HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；
       wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試
-      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試
-      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
+      DDG 直連（duckduckgo.com/iu/?u=）
 
 生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌
 

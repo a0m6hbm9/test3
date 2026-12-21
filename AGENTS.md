@@ -82,8 +82,9 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   （簽名覆蓋成段 transform 字串），所以嗰度 wsrv fallback 去原簽名 URL 係刻意嘅。
 - 圖片經 `rss_imageopt.py`：wsrv.nl `w=800,webp`、唔裁剪、等比例縮放，
   質素由 75 每次 −5 降到 1，確保 ≤100 KB；保留 `trim=1`（剔純黑／純白邊框）；
-  拎唔到時依次 fallback 去 wsrv+DDG、再 wsrv+i3.wp.com
-  （`candidate_wsrv_bases`）。有啲 feed 係刻意純文字
+  拎唔到時 fallback 去 DDG 圖片代理直連（`https://duckduckgo.com/iu/?u=` 直接包原圖 URL）；舊
+  `wsrv+i3.wp.com`／Photon（`i3.wp.com`）直連已移除（wsrv.nl 回 HTTP 400
+  `Domain or TLD blocked by policy`）。有啲 feed 係刻意純文字
   （`CONFIGS` 入面嘅 `no_images`：RFA、NHK）——「修正」篇數偏少或者冇圖之前，
   先睇 README 嘅注意事項一節。
 - 雙版本 feeds：現行 `feeds/<slug>.xml/.md` 係「省流」版
@@ -518,3 +519,24 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   `plaintext_html`（屬性要引號轉義）。`clean_feeds` MD 遷移同步。
 - 全量遷移後 XML CDATA 內實體 0、MD 實體 0；XML 屬性值（`<link href>`／
   `<category term>`）嘅 `&amp;` 係 XML 規格必需，唔好當 bug。
+
+## 移除 Photon（i3.wp.com）＋DDG 域名改 duckduckgo.com（2026-12-21）
+
+- 用戶實證：`wsrv.nl/?...&url=https%3A%2F%2Fi3.wp.com%2F...` 回 HTTP 400
+  `{"status":"error","code":400,"message":"Domain or TLD blocked by policy"}`；
+  `wsrv+i3.wp.com` 同 Photon（`i3.wp.com`）直連已全面移除，唔再接受。
+  `rss_imageopt.py` 只保留 wsrv 直連 → DDG 直連兩級；`photon_direct_base`、
+  `WP_PROXY_HOST`、`base_label` 嘅 `i3.wp.com-direct`、`optimize_image_quality`
+  尾段 Photon 區塊同 `PhotonFallbackTests` 全部刪走；`docs`／`_gen.py` 說明文字
+  同步改，82 個生成腳本已 regen（只改 docstring）。
+- DDG 圖片代理前綴改做 `https://duckduckgo.com/iu/?u=`（唔再用
+  `external-content.duckduckgo.com/iu/`）；favicon 用嘅 `ip3` CDN 唔受影響。
+- `feed_clean.strip_legacy_photon`／`strip_legacy_photon_in_html`：舊 feed 入面
+  殘留嘅 `https://i3.wp.com/<host>/<path>` 還原做 `https://<host>/<path>`（丟走
+  Photon query、保留簽名 path），`real_src` 同 `clean_feeds.py` MD/XML 遷移共用；
+  rnzchinese `_hd.md` 兩條舊 URL 已遷移，現時 feeds/ 0 個 `i3.wp.com`。
+- `_engine.py` HD fallback 嘅 CDN 標記只認 `wsrv.nl`／`weserv`（唔再認 i3.wp.com）。
+- 回歸測試 236 個（新增 `LegacyPhotonMigrationTests` 4 個）；`validate_feeds`
+  328 XML／18032 篇 ALL OK；本地跑 82 個腳本 77 成功、5 個源級 exit 2
+  （belta／ctsnews／rnzchinese／rtinews／tvbrics，保留舊檔）；mygopen 煙霧跑
+  exit 0、7 張圖全成功、log 0 次 i3.wp.com／wsrv 400。

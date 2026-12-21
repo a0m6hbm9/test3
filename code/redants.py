@@ -6,7 +6,7 @@
 官方網站：https://www.redants.sg/
 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
 轉載條件：紅螞蟻由新加坡政府資助之新報業媒體信託出版；須註明出處 紅螞蟻並附原文連結，僅作資訊傳遞。
-內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）
+內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 DDG 直連（duckduckgo.com/iu）
 
 用法：
     python3 redants.py
@@ -38,8 +38,7 @@ HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
     · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，
       HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；
       wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試
-      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試
-      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
+      DDG 直連（duckduckgo.com/iu/?u=）
 
 生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌
 

@@ -57,6 +57,36 @@ class AtomicWriteTests(unittest.TestCase):
             self.assertEqual([f for f in os.listdir(d) if ".tmp" in f], [])
 
 
+class LegacyPhotonMigrationTests(unittest.TestCase):
+    """舊 i3.wp.com（Photon）直連已停用（wsrv 400），遷移時還原原圖 URL。"""
+
+    LEGACY = ("https://i3.wp.com/media.rnztools.nz/rnz/image/upload/"
+              "s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792"
+              "?w=1200&ssl=1&quality=75")
+    ORIGINAL = ("https://media.rnztools.nz/rnz/image/upload/"
+                "s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792")
+
+    def test_strip_legacy_photon(self):
+        from feed_clean import strip_legacy_photon
+        self.assertEqual(strip_legacy_photon(self.LEGACY), self.ORIGINAL)
+        self.assertEqual(strip_legacy_photon(self.ORIGINAL), self.ORIGINAL)
+        wsrv = "https://wsrv.nl/?n=-1&we&w=800&url=https%3A%2F%2Fi3.wp.com%2Fmedia.rnztools.nz%2Fx.jpg&q=75"
+        self.assertEqual(strip_legacy_photon(wsrv), wsrv)
+        self.assertEqual(strip_legacy_photon(""), "")
+
+    def test_strip_legacy_photon_in_html(self):
+        from feed_clean import strip_legacy_photon_in_html
+        html = '<p>x</p><img src="' + self.LEGACY + '" alt="a">'
+        out = strip_legacy_photon_in_html(html)
+        self.assertNotIn("i3.wp.com", out)
+        self.assertIn('src="' + self.ORIGINAL + '"', out)
+        self.assertEqual(strip_legacy_photon_in_html("<p>無圖</p>"), "<p>無圖</p>")
+
+    def test_real_src_unwraps_legacy_photon(self):
+        from feed_clean import real_src
+        self.assertEqual(real_src(self.LEGACY), self.ORIGINAL)
+
+
 class DedupImageTests(unittest.TestCase):
     def test_same_image_variants_deduped_within_article(self):
         html = ('<p>序文</p><img src="https://e.com/a.jpg?w=600">'
@@ -1296,10 +1326,10 @@ class ModifyImageUrlTests(unittest.TestCase):
             self.assertIn(f"we&w={w}", out)
             self.assertIn("q=75", out)
 
-    def test_photon_quality_param_preserves_ssl_w(self):
+    def test_quality_param_preserves_ssl_w(self):
         import rss_imageopt
         out = rss_imageopt.modify_image_url(
-            "https://i3.wp.com/e.com/a.jpg?w=1200&ssl=1", 75, q_param="quality")
+            "https://img.example.com/a.jpg?w=1200&ssl=1", 75, q_param="quality")
         self.assertIn("quality=75", out)
         self.assertIn("w=1200", out)
         self.assertIn("ssl=1", out)
@@ -1404,7 +1434,7 @@ class EmptyUserAgentsGuardTests(unittest.TestCase):
 
         class FakeC:
             async def head(self, url, timeout=None, follow_redirects=None, headers=None):
-                if "wsrv.nl" in url or "i3.wp.com" in url or "duckduckgo" in url:
+                if "wsrv.nl" in url or "duckduckgo" in url:
                     return Resp(404)
                 raise RuntimeError("origin down")
 

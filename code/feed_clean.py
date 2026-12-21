@@ -38,7 +38,7 @@ def repair_malformed_url(url):
     實測兩類：雙 scheme 黐連（``https://akp.gov.khhttps://cloud...``，來源站
     自己啲 HTML 已經壞咗）、scheme 同 port 對調（``http://host:443/...``）。
     只喺 host 之後直黐第二個 scheme 先當畸形，正常 path 含 ``https://``
-    （如 i3.wp.com 包裝）唔會誤傷。
+    （如 wsrv.nl 嘅 url= 參數）唔會誤傷。
     """
     u = (url or "").strip()
     for _ in range(2):
@@ -58,9 +58,38 @@ def repair_malformed_url(url):
     return u
 
 
+_LEGACY_PHOTON_RE = re.compile(r"^https?://i3\.wp\.com/([^/?#]+)(/[^?#]*)?(?:\?[^#]*)?(?:#.*)?$", re.I)
+
+
+def strip_legacy_photon(url):
+    """還原舊 Photon 直連（``i3.wp.com/<host>/<path>``）做原始圖片 URL。
+
+    wsrv.nl 政策封 i3.wp.com（HTTP 400 Domain or TLD blocked by policy），
+    新輸出已完全唔再產生呢類 URL；舊 feed 遷移時還原做
+    ``https://<host>/<path>``，丟走 Photon 自己嘅 query（w／ssl／quality），
+    原始簽名 path 保持不變。
+    """
+    u = (url or "").strip()
+    m = _LEGACY_PHOTON_RE.match(u)
+    if not m:
+        return u
+    return "https://" + m.group(1) + (m.group(2) or "")
+
+
+def strip_legacy_photon_in_html(text):
+    """HTML 內所有舊 Photon 直連圖片 src 還原（用於遷移既有 feed 內容）。"""
+    if not text or "i3.wp.com" not in text:
+        return text
+
+    def _repl(match):
+        return match.group(1) + strip_legacy_photon(html_mod.unescape(match.group(2))) + match.group(3)
+
+    return _SRC_ATTR_RE.sub(_repl, text)
+
+
 def real_src(src):
     """由 wsrv.nl 代理網址抽返真正原圖網址，方便做樣板比對。"""
-    src = html_mod.unescape(src or "").strip()
+    src = strip_legacy_photon(html_mod.unescape(src or "").strip())
     if _is_wsrv(src):
         try:
             qs = parse_qs(urlparse(src).query)
