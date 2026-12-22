@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-22T11:02:00+11:00</updated>
+  <updated>2026-12-22T12:17:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-most-popular-baby-names-2025-trends/ba296debc</id>
+    <title>澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升</title>
+    <updated>2026-12-22T12:17:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲最新嬰兒名字研究報告顯示，隨著澳洲文化日趨多元，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字則逐漸退出流行榜。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-most-popular-baby-names-2025-trends/ba296debc"/>
+    <summary><![CDATA[澳洲最新嬰兒名字研究報告顯示，隨著澳洲文化日趨多元，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字則逐漸退出流行榜。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-22T12:17:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261222/xy4drsnu0</id>
     <title>SBS廣東話新聞（2026 年 12 月 22 日）</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-10122026/1f2ojblqt"/>
     <summary><![CDATA[2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-10T10:56:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh</id>
-    <title>【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來</title>
-    <updated>2026-12-10T10:10:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh"/>
-    <summary><![CDATA[澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-10T10:10:00+11:00</published>
   </entry>
 </feed>

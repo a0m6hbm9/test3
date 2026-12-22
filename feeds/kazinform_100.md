@@ -306,8 +306,6 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈国各地基础设施建设持续推进 多个重点项目投入使用
@@ -499,6 +497,8 @@ Photo credit: Unsplash.com
 > - 如果您在旅行期间或回国后出现发热、咳嗽或呼吸困难等症状，请及时就医，并告知医护人员您曾到访过的国家。-委员会说。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -3502,7 +3502,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 Фото: Акорда
 
@@ -3510,13 +3510,13 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 > “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
 
 > “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
 
@@ -3646,7 +3646,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
 
 Фото: Kazinform
 
@@ -3672,7 +3672,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 此外，哈萨克斯坦外长特别强调了进一步完善上合组织，并使其机构适应现代挑战和威胁的必要性。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/fa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Ffa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp&q=75"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
 
 Фото: ҚР СІМ
 
@@ -3686,7 +3686,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 根据会议结果，旨在提高上合组织效力的关键文件草案获得批准，其中包括为纪念上合组织成立25周年而制定的《比什凯克宣言》。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp&q=75"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
 
 会议框架下，上合组织成员国外交部长集体会见吉尔吉斯斯坦总统萨德尔·扎帕罗夫。
 

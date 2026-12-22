@@ -1,83 +1,3 @@
-### 越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁
-
-*2026-12-21 19:45｜更新：2026-12-21 19:49｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnbDE2RPww98LQVdqwmDYPnrn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_tct-vhn.jpg.webp&q=75"></div>
-
-越通社河内 ——12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。 陈锦秀表示珍视并高度评价王沪宁在不同岗位上一直关心、支持推动越中两党、两国关系发展，祝贺中国共产党第二十届中央委员会第五次全体会议成功举办。 王沪宁祝贺并高度评价越南近年来取得的新成就，特别是在整党建党和精简机构工作中取得的进展，同时分享了中国近期情况，特别是二十届五中全会关于推动全面从严治党的新点。 陈锦秀表示，2026年是越南落实越共十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越共中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。 陈锦秀还分享了近年来整党建党、自我革新工作的重要成果和突破性措施以及越共十四大及二中、三中、四中全会重点内容，希望双方加强在走向社会主义建设过程中的理论和实践交流。 王沪宁建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来切实利益。（完）
-
-標籤：越共中央书记处常务书记陈锦秀、越中、中国全国政协主席王沪宁、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
-
-*2026-12-21 18:54｜更新：2026-12-21 18:58｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnYLstU7QWiwtBZBkkoyFj7n5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_tctu.jpg.webp&q=75"></div>
-
-越通社河内 ——12月21日，在胡志明国家政治学院，越共中央政治局委员、中央书记处常务书记陈锦秀在第十四届中央委员会候补委员知识更新培训班上，就“在新发展纪元建设全面廉洁坚强、‘是道德、是文明’的党，承担领导、执政使命”专题进行交流。 陈锦秀高度评价学员精心、认真和负责任的准备精神，建议学员直接进入实践问题以及地方、机关、单位的困难障碍。 参加讨论时，来自各地方、单位的学员贡献了许多深刻意见，紧密联系实际。 培训班上，陈锦秀就党建工作一些基本内容进行交流，包括政治、思想建设、道德建设和组织干部建设。 陈锦秀强调，全党 和整个政治体系正集中、有效落实越共十四大决议和中央政治局各项战略决议。 在越共十四届四中全会上，中央同时颁布了3项关于党建的决议。这不是3项单独决议，而是“统一整体中三个有机联系部分”。 陈锦秀指出，越南也在开展“社会主义乡、坊”模式试点建设。这不只是发展经济、旅游或建设农村的单纯模式，而是面向建设具有社会主义特征的综合发展模式。 分析国际背景，陈锦秀指出，今后党建工作需集中三大突破性措施，包括提高自我革新、自我完善能力，以增强党的领导、执政效力和效率，巩固和增强人民信任；按新模式有效开展政治体系组织机构活动，满足新纪元国家发展要求任务；加强纪律规矩、推进分级分权、严密有效控制权力。 专题结束时，陈锦秀指出，建设全面廉洁坚强、“是道德、是文明”的党，实质是提高党的领导能力、执政能力和战斗力。这是具有战略、关键、根本、核心、长期性的问题，同时也是重要、紧迫任务，关系党存亡、制度生死、国家发展和人民幸福，因此必须以全党和整个政治体系的努力和决心经常、连续、同步、严密、有效开展。 在6天内，第十四届中央委员会候补委员知识更新培训班学员研究由中央政治局委员、中央书记处书记直接讲授的13个专题。（完）
-
-標籤：越共中央书记处常务书记陈锦秀、第十四届中央委员会、候补委员、党建、HNTW 4
-
-
----
-### 苏林总书记、国家主席：在人民心中传播民兵自卫队“方星”战士形象
-
-*2026-12-21 18:21｜更新：2026-12-21 18:28｜Vietnam+ (VietnamPlus)*
-
-越通社河内 ——值此越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，越共中央军委、国防部在河内举行一等军功勋章授勋仪式暨民兵自卫队先进典型见面会。 越共中央总书记、国家主席、中央军委书记苏林出席仪式并发言。 1935年3月28日，党的第一次全国代表大会作出关于“自卫队”的决议。经过90年建设、战斗和成长，民兵自卫队在质量、数量和编制装备方面全面发展，综合素质不断提高，满足新时期任务要求。 仪式上，各先进典型分享了实践经验，牢牢掌握当地和居民情况，及时处理突发情况，保护居民区平安；在防灾减灾、搜救中走在前列；积极开展群众工作，支持优抚对象、困难户；严守纪律，将决胜竞赛运动传播到每个单位。 苏林总书记、国家主席在仪式上对自卫民兵队的战绩给予充分肯定，并向他们颁发了一等军功勋章，表彰其在巩固全民国防防线、建设社会主义和保卫祖国中的突出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaRy4nTZGj_8U_m28ld_q3GEW6Zatb4olO6xM77-W548u%2Fvnanet_quan-uy-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_quan-uy-1.jpg</em></p>
-
-越共中央总书记、国家主席、中央军委书记苏林与各位代表合影。图自越通社
-
-苏林总书记、国家主席强调，世界形势正快速、复杂、难以预测地变化。建设和保卫祖国、建设革命化、正规化、精锐化、现代化人民军队和强大、现代的全民国防防线与人民安全防线相结合，特别是新形势下牢固“民心防线”的任务，正对民兵自卫队提出越来越高要求。 苏林总书记、国家主席建议民兵自卫队集中深入贯彻党关于军事、国防的主张路线，建设政治立场坚定、对祖国、党和国家及人民绝对忠诚的民兵自卫队，无愧于基层“祖国铁墙”。按照“强大、覆盖”方针集中建设民兵自卫队。 苏林总书记、国家主席要求提高国防工作、国防和安全知识教育工作效率；重视干部培训，提升乡级军事党支部和民兵自卫队活动效果，满足新时期任务要求。 苏林总书记、国家主席表示，今后国家快速、可持续发展事业非常需要全民族大团结力量，希望民兵自卫队伍继续修养、锻炼，成为基层各领域先锋战士；同全党、全民、全军成功建设和平、独立、富强、繁荣、文明、幸福的越南，牢牢保卫社会主义越南祖国。 苏林总书记、国家主席建议中央军委、国防部、中央机关、各地方党委和政府继续关心，使民兵自卫队圆满完成各项任务作出更多贡献。（完）
-
-標籤：越南人民军、建军、全民国防日、越共中央军委、国防部、军功勋章、授勋仪式、民兵自卫队、先进典型、新纪元
-
-
----
-### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
-
-*2026-12-21 22:14｜更新：2026-12-21 22:16｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnZFuCabHV26rqWV5NQRb4fG-d3jYEpoMrDVYbeoILNrWQ%2Fvnanet_tl-receives-camdpm.jpg.webp&q=75"></div>
-
-越通社河内 ——12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。 苏林总书记、国家主席表示，越柬睦邻友好、传统友谊、全面合作、长期稳定关系拥有坚实的政治基础，历经多代培育，其中两党关系对两国各领域全面合作发挥战略导向作用。 苏林总书记、国家主席高度评价近期双边关系积极发展步伐，强调需不断巩固两国政治互信，强化行动，将现有各项承诺和协议落到实处，其中确定连接两个经济体是重点，推动贸易、投资与双方潜力相称；相信健全、完善两国政府合作机制将为推动两国合作增添动力。 苏林总书记、国家主席建议双方关心为越南企业在柬投资、扩大生产活动创造更多便利，为尽早实现双边贸易额达200亿美元目标作出贡献。他还建议双方推动教育培训和旅游领域合作，强调越南愿为柬埔寨民众赴越就医创造便利，同时希望柬方继续关心为在柬越裔创造便利。 涅沙文热烈祝贺越南近年来在以苏林总书记、国家主席为首的越南共产党领导下取得的重要、全面成就，高度评价越南行政机构改革努力和成果。涅沙文表示，相信越南将实现既定战略目标，其中包括“两位数增长”和到2045年成为高收入发达国家。 涅沙文真诚感谢越南党、国家和人民多年来给予柬埔寨的巨大帮助，为柬埔寨国家今天拥有和平、稳定和发展创造条件，特别高度评价越南公安部在打击犯罪，特别是毒品犯罪领域的合作。 双方领导人强调将配合办好“2027年越柬友好年”活动，纪念两国建交60周年（1967年6月24日—2027年6月24日），从而为教育今世后代、传播两国民族传统团结友谊作出贡献。（完）
-
-標籤：苏林总书记、国家主席、柬埔寨王国副首相、涅沙文、越柬、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越柬协调维护边境安全
-
-*2026-12-21 21:46｜更新：2026-12-21 21:57｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hCxenZLe2935f8bpF7dPzQ6J72_y084rOFFnpE54nJsOXdolvwNpvvzaXKRLs5_Es%2Fvnanet_mps-with-cambodia.jpg.webp&q=75"></div>
-
-越通社河内——12月21日，越共中央政治局委员、越南公安部部长梁三光大将在河内与柬埔寨王国政府副首相、国家禁毒委主席奈萨文举行会谈。 会谈中，梁三光祝贺柬埔寨2026年取得的成就，特别是2026年9月成功举办打击网络诈骗国际会议、11月成功举办第20届法语国家组织峰会；同时高度评价柬埔寨有关部门在打击跨国犯罪，尤其是网络诈骗和毒品犯罪方面付出的努力。 奈萨文副首相强调，越南公安部与柬埔寨执法机构之间的关系乃至两国关系日益发展，同时建议双方明确2027年合作方向和重点任务，聚焦维护边境地区安全秩序和打击跨国犯罪，尤其是毒品犯罪和网络诈骗。 双方一致任务，在国际和地区形势复杂多变的背景下，越柬关系持续走深走实，其中安全合作继续发挥支柱作用。越南公安部与柬埔寨执法机构密切配合，切实保障边境地区安全与秩序，为双方经贸与投资合作、交通基础设施建设及人文交流创造了有利条件。 越南公安部与柬埔寨内政部有效发挥打击跨国犯罪联合工作组作用，成功破获多起大案要案，抓获数百名犯罪嫌疑人，解救数千名网络诈骗受害者。此外，双方签署了越南公安部与柬埔寨国家信息技术中心安全合作谅解备忘录。在禁毒工作方面，双方协同开展边境地区打击犯罪专项行动，并推进援建柴桢省国家戒毒康复中心项目合作。 在执法领域，双方一致同意加强协调，及时交换可能影响两国重大活动，特别是2027年在越南举行的亚太经合组织（APEC）领导人会议的安保工作的恐怖分子和跨国犯罪分子情报；协同落实网络安全合作谅解备忘录，并尽早成立越柬打击网络有害虚假信息联合工作组。 值此机会，梁三光部长建议奈萨文副首相继续为越南公安部与柬埔寨内政部联合工作组及越南公安部驻柬常驻工作组高效运作创造条件，推动柬方尽早完成《联合国打击网络犯罪公约》（《河内公约》）的批准程序。（完）
-
-標籤：越柬、边境安全、越南公安部部长梁三光大将、ANPTT
-
-
----
-### 促进越柬科技和数字化转型合作
-
-*2026-12-02 15:28｜更新：2026-12-02 16:49｜Vietnam+ (VietnamPlus)*
-
-越通社金边——12月1日，越南驻柬埔寨大使馆在首都金边举办了“越柬科技和数字化转型合作前景”研讨会。 越通社驻金边记者报道，阮明羽大使在会上介绍了越南在越共中央政治局第57-NQ/TW号决议中的重大方向，其中设定到2030年数字经济规模至少占国内生产总值（GDP）的30%的目标，同时高度评价柬埔寨在数字经济发展、数字政府和创新方面的成就。 越柬两国经济关系继续积极发展，2025年双边贸易额达113.3亿美元，2026年前10个月达约104亿美元，同比增长9.3%，力争实现200亿美元目标。越南目前在柬埔寨有223个投资项目，注册资金总额近34亿美元。这是扩大新领域合作的有利基础。 研讨会上，阮明羽大使建议按照“国家—学校—企业三方”合作模式加强对接，分享政策制定经验、完善体制，推动实施可行、有牵头单位、路线图和具体成果的合作项目。越南驻柬埔寨大使馆将继续发挥桥梁作用，与两国企业同行并支持两国企业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D20VspYL227G4HeP1zp0s-TFEp1MeGiDvXv3zR7fYK2Yy%2Fvnanet-cambodia7.jpg.avif&q=75"></div><p align="center"><em>vnanet-cambodia7.jpg</em></p>
-
-双方代表合影。图自越通社
-
-柬埔寨邮电部国务秘书高索提（Keo Sothie）表示，数字化转型是柬埔寨实现2030年愿景的重要动力。越南军队电信工业集团（Viettel）旗下柬埔寨电信公司（Metfone）是柬埔寨率先部署5G的三大运营商之一，是两国合作效果的明证。他高度评价越南大使馆的倡议，并希望将两国数字合作拓展至新领域。 柬埔寨邮电部国务秘书高索提在研讨会间隙接受越通社记者采访时表示，当前柬埔寨正集中推动人工智能、网络安全和政府活动中的数字化转型，致力于在柬埔寨建设数字政府。本着这一方向，柬埔寨始终开放并愿加强与各伙伴、有关各方特别是越南企业的合作。 目前，在柬埔寨，Viettel通过Metfone品牌是最大的电信运营商之一。当柬埔寨于2026年1月1日正式部署5G网络时，Viettel是参与部署该服务的三大运营商之一。此外，柬埔寨也愿在数字技术产业、AI、网络安全、云计算和其他先进技术领域的多个方面扩大与越南其他企业和投资者的合作。 高索提认为，越南目前拥有多家领先科技企业，在数字化转型领域具备显著能力和经验。因此，柬埔寨期待继续按照上述方向和优先事项，与越南科技企业界建立密切合作关系。他还认为，双方在技术和数字化转型领域仍有很大潜力和合作机会。（完）
-
-標籤：越柬、科技、数字化转型、阮明羽大使、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
 ### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
 *2026-12-21 19:29｜更新：2026-12-21 19:47｜Vietnam+ (VietnamPlus)*
@@ -106,6 +26,88 @@
 
 
 ---
+### 越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁
+
+*2026-12-21 19:45｜更新：2026-12-21 19:49｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnbDE2RPww98LQVdqwmDYPnrn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_tct-vhn.jpg.webp&q=75"></div>
+
+越通社河内 ——12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。 陈锦秀表示珍视并高度评价王沪宁在不同岗位上一直关心、支持推动越中两党、两国关系发展，祝贺中国共产党第二十届中央委员会第五次全体会议成功举办。 王沪宁祝贺并高度评价越南近年来取得的新成就，特别是在整党建党和精简机构工作中取得的进展，同时分享了中国近期情况，特别是二十届五中全会关于推动全面从严治党的新点。 陈锦秀表示，2026年是越南落实越共十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越共中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。 陈锦秀还分享了近年来整党建党、自我革新工作的重要成果和突破性措施以及越共十四大及二中、三中、四中全会重点内容，希望双方加强在走向社会主义建设过程中的理论和实践交流。 王沪宁建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来切实利益。（完）
+
+標籤：越共中央书记处常务书记陈锦秀、越中、中国全国政协主席王沪宁、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越南人民军：为独立、和平与发展而战的军队
+
+*2026-12-22 08:00｜Vietnam+ (VietnamPlus)*
+
+越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
+
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
+
+標籤：越南人民军、越南宣传解放军、奠边府胜利、胡志明、联合国维和、越南海军、长山导弹、越南国防
+
+
+---
+### 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+*2026-12-20 17:16｜更新：2026-12-20 21:31｜Vietnam+ (VietnamPlus)*
+
+越通社河内——据越通社记者从柬埔寨干丹省发回的报道，12月20日，越南军队电信工业集团）（Viettel）旗下柬埔寨电信公司（Metfone）在干丹省大金欧市（Ta Khmau）Prek Ho Lix 1动工建设大金欧数据中心。 大金欧数据中心总投资额超过6000万美元，占地面积1万平方米，总建筑面积3000平方米。该项目信息技术基础设施电力容量达7.5兆瓦（MW），设计规模750个机柜，达到Uptime Tier III及以上国际标准，预计于2028年第一季度投入运营。 该项目提供三大核心服务：服务器托管、云计算以及信息技术设备与基础设施解决方案，以满足柬埔寨各类企业和组织在数据存储、处理及数字化转型方面的需求。 该项目不仅服务于业务拓展目标，还有望助力提升柬埔寨数字基础设施能力，为当地企业接触现代技术创造条件，并促进越柬两国数字经济合作。 投资建设数据中心有助于Metfone充分发挥在电信基础设施、客户网络和对当地市场深入了解方面的优势，结合Viettel集团的技术实力，进一步拓展数字服务生态系统。这也是将Viettel在越南国内建设和发展技术基础设施的经验推向国际市场的具体举措。 柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金（Kun Kim）在活动现场接受越通社记者采访时，高度评价Metfone 为柬埔寨发展作出的贡献。他表示，Metfone已成为值得信赖的合作伙伴以及柬埔寨人民的同行挚友。该企业业务覆盖柬埔寨全国所有省市，率先将电信光缆基础设施铺设至众多地区，提供广泛的网络连接服务，为缩小城乡差距、便利偏远地区民众通信和获取信息作出了积极贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D26QZLV1oJ6e3RV7auHSSKQ2RO3Jgw5WZUq_RgrG5iLco%2Fvnanet_metfone-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_metfone-1.jpg</em></p>
+
+柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金。图自越通社
+
+官金强调，尽管在运营过程中面临不少困难，Metfone仍坚持不懈地努力完成自身使命。目前，该企业正继续筹备建设更多新中心，以扩大基础设施能力、增强存储实力并完善数据系统。除生产经营外，Metfone还积极参与公益惠民项目，帮助柬埔寨民众及干部公务员队伍，并与各地活动同行。 Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数据中心基础设施，将柬埔寨政府的发展导向落到实处。大金欧数据中心将用于存储Metfone、柬埔寨企业及民众的数据库，从而有助于保障信息安全、推动国家数字化转型进程，并提升当地政府和企业界的管理与发展能力。 高孟德透露，建设数据中心是Metfone推进数字化转型战略、实现从电信企业向科技企业转型的核心内容之一。今后，公司将继续开发数字产品和服务，重点聚焦教育、医疗、交通、能源、经济、金融、科技及创新创意等领域。 柬埔寨是Viettel集团于2006年启动海外投资战略时选择的首个市场。历经20年运营，Metfone已跃居柬埔寨领先电信运营商，拥有超过1000万移动用户，占据超过45%的移动通信市场份额和超过60%的固定宽带互联网市场份额。目前，该企业拥有超过6000座基站和近4万公里光缆网络，覆盖柬埔寨绝大部分地区。（完）
+
+標籤：越南军队电信集团、柬埔寨、数据中心、Nghị quyết 57、NQ 57
+
+
+---
+### 越老柬三国军队民防联合演习在河内举行
+
+*2026-10-14 14:30｜更新：2026-10-14 14:43｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1fS_wSnf-ZKWXHyD3mQ6rj%2F1-1.jpg.webp&q=75"></div>
+
+越通社河内——根据越南、老挝和柬埔寨三国国防部长在2019年部长级会议上达成的协议，以及越南与老挝、越南与柬埔寨国防部2026年防务合作计划，10月14日上午，越南国防部在河内市工兵兵种249旅举行2026年越老柬三国军队民防联合演习。 本次演习以“三国军队民防力量协同应对和处置超强台风灾害”为主题，旨在提高越老柬三国军队在灾害救援行动中的组织指挥和协同配合能力。演习有助于加强民事防护领域的国际合作，巩固和发展三国军队之间的传统友谊、团结关系和全面合作，维护政治安全，建设和平、友好、合作与发展的地区环境。 越南人民军参演单位包括工兵兵种、化学兵种、通信兵种、防空—空军军种、后勤技术总局军医局和边防部队；老挝人民军和柬埔寨皇家军队也直接参与了各项演练科目。 潘文江大将在开幕式上发言强调，气候变化、自然灾害、疫情和环境灾难是共同的非传统安全挑战。他强调，这次联合演习是优良传统的延续，是生动证明，肯定了三国军队关于随时协同处理地区非传统安全问题、保护各国人民生命、财产和平安生活的坚定承诺。 潘文江大将建议，通过演习，各国军队组织总结经验，提出提高组织指挥能力和实践应对各种情况能力的经验教训和解决方案；继续研究、补充、完善符合各国军队任务要求的应对方案和计划。 参演部队将进一步增进团结，并以此次演习为契机，加深对三国文化和人民的了解，进一步增进三国军队和人民之间的友谊。 演习分为两个主要阶段。第一阶段：组织准备应对超强台风灾害，包括两个训练课目：一是建立联合指挥部；二是下达任务并组织协同。第二阶段：实施超强台风灾害应对行动，包括三个训练课目：一是紧急救援洪涝灾区群众并部署野战医院；二是开展建筑物坍塌事故救援；三是应对危险化学品泄漏、扩散事故。 作为东道主，越南与老挝和柬埔寨密切配合，组织了一场严肃、务实、安全的演习，达到了既定目的和要求。本着团结、责任和相互信任的精神，三国军队继续提高能力，在应对事故、自然灾害和灾难中有效协同，同时加深越老柬友谊。（完）
+
+標籤：越老柬三国、军队、民防联合演习、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 实施2026年《首都法》：文化、体育、旅游及文化产业发展相关决议实施成效
+
+*2026-12-22 07:30｜Vietnam+ (VietnamPlus)*
+
+为落实《2026年首都法》，河内市人民议会出台了一系列关于文化、体育、旅游及文化产业发展的政策。这些决议着重于保护和弘扬文化价值与遗产的机制；调动社会资源；发展文化体育机构；规范广告宣传；以及发展夜间经济。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：首都法、实施成效、文化产业、夜间经济
+
+
+---
+### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
+
+*2026-12-21 22:14｜更新：2026-12-21 22:16｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnZFuCabHV26rqWV5NQRb4fG-d3jYEpoMrDVYbeoILNrWQ%2Fvnanet_tl-receives-camdpm.jpg.webp&q=75"></div>
+
+越通社河内 ——12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。 苏林总书记、国家主席表示，越柬睦邻友好、传统友谊、全面合作、长期稳定关系拥有坚实的政治基础，历经多代培育，其中两党关系对两国各领域全面合作发挥战略导向作用。 苏林总书记、国家主席高度评价近期双边关系积极发展步伐，强调需不断巩固两国政治互信，强化行动，将现有各项承诺和协议落到实处，其中确定连接两个经济体是重点，推动贸易、投资与双方潜力相称；相信健全、完善两国政府合作机制将为推动两国合作增添动力。 苏林总书记、国家主席建议双方关心为越南企业在柬投资、扩大生产活动创造更多便利，为尽早实现双边贸易额达200亿美元目标作出贡献。他还建议双方推动教育培训和旅游领域合作，强调越南愿为柬埔寨民众赴越就医创造便利，同时希望柬方继续关心为在柬越裔创造便利。 涅沙文热烈祝贺越南近年来在以苏林总书记、国家主席为首的越南共产党领导下取得的重要、全面成就，高度评价越南行政机构改革努力和成果。涅沙文表示，相信越南将实现既定战略目标，其中包括“两位数增长”和到2045年成为高收入发达国家。 涅沙文真诚感谢越南党、国家和人民多年来给予柬埔寨的巨大帮助，为柬埔寨国家今天拥有和平、稳定和发展创造条件，特别高度评价越南公安部在打击犯罪，特别是毒品犯罪领域的合作。 双方领导人强调将配合办好“2027年越柬友好年”活动，纪念两国建交60周年（1967年6月24日—2027年6月24日），从而为教育今世后代、传播两国民族传统团结友谊作出贡献。（完）
+
+標籤：苏林总书记、国家主席、柬埔寨王国副首相、涅沙文、越柬、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 太原省旅游业发展的新动力
 
 *2026-12-22 05:00｜Vietnam+ (VietnamPlus)*
@@ -122,7 +124,7 @@
 
 2026年旅游季，太原省以“山中湖泊，云间茶香”为主题，突出当地两大特色资源。据此，该省着力打造串联茶区体验、湖泊和山林探索、当地文化体验以及社区住宿等活动的旅游产品。这种组织方式有助于延长游客停留时间，提高消费水平，增加旅游活动的经济价值。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc7QyQmnuEc1jIIj4KfjxnvnKvYGHOeLlFMPpWQvVNPHV/ho-ba-be.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ho-ba-be.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc7QyQmnuEc1jIIj4KfjxnvnKvYGHOeLlFMPpWQvVNPHV%2Fho-ba-be.jpg.avif&q=75"></div><p align="center"><em>ho-ba-be.jpg</em></p>
 
 太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。图片：Vietnam+
 
@@ -138,7 +140,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 在三海湖地区，许多居民家庭已投资发展社区旅游，将住宿服务与传统文化体验活动相结合。三海Farmstay民宿经营者邓文雄表示，天曲演唱、弹奏天琴、了解岱依族人的生活以及品尝当地美食等活动受到游客的欢迎。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc9849PwelmGL3A0G0xSt6U3UnG2LLvLhJOXXrOARr53K2NhsFN6IGQzDeVd6LA2e-TM-TI2wPC6q4um1UVmirqRB4nYBe2VcmYbb0AVqsVrw/vnanet_potal-dac-sac-le-hoi-long-tong-ba-be-8608701.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-dac-sac-le-hoi-long-tong-ba-be-8608701.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc9849PwelmGL3A0G0xSt6U3UnG2LLvLhJOXXrOARr53K2NhsFN6IGQzDeVd6LA2e-TM-TI2wPC6q4um1UVmirqRB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-dac-sac-le-hoi-long-tong-ba-be-8608701.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-dac-sac-le-hoi-long-tong-ba-be-8608701.jpg</em></p>
 
 三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。图片：越通社
 
@@ -162,7 +164,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 山西下乡人民委员会主席阮氏情表示，经过两个月的建设实施，乡人民委员会已完成拉赫湖—容溪生态旅游景点首批基础设施项目的投资建设，并正式向当地民众和游客推介。绝大部分项目均依靠社会化筹资建成，凝聚了山西下乡党委、政府及各族群众团结一心、攻坚克难的精神。全乡各机关单位分工负责，每个党支部承建一项工程，广大干部、党员、战士、教师、民间艺人及普通群众齐心协力、共同参与，携手打造出拉赫湖如今秀美崭新的面貌。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ/vnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif&q=75"></div><p align="center"><em>vnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg</em></p>
 
 保护和弘扬加东人传统文化特色。图自越通社
 
@@ -174,7 +176,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 拉赫湖的水源发源于海拔逾1000米的阿丁山峰顶，流经风景名胜丝绸瀑布（Thác Lụa），汇聚形成蜿蜒穿行于岩石缝隙与苍翠原始森林浓荫之下的容溪。据加东族长老介绍，“拉赫”意为“山体滑坡”，因为过去该湖泊区域曾发生过多次大规模山体滑坡，进而造就了如今这片天然湖泊，以及历经数百万年大自然鬼斧神工雕琢而成的五彩石滩。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ/vnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ%2Fvnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif&q=75"></div><p align="center"><em>vnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg</em></p>
 
 一年四季，拉赫湖—容溪各具独特韵味。图自越通社
 
@@ -192,7 +194,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 从一部诞生于80多年前的儿童文学作品，“蟋蟀”如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》、《夏洛克·福尔摩斯》或《花木兰》等经典IP的模式。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2T-yglRhkQK7BQuXDaFTKJoExo93zVryLKMlcxC5ZBGV6BcMLlWwH4G-nZhw3oD4MBrYQN7L-xAZIXi5_F9kCz2hdDypwv6UtsjKpewt7GuJZ0wzHC9I_AVR67nZMLqtE/vnanet_tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2T-yglRhkQK7BQuXDaFTKJoExo93zVryLKMlcxC5ZBGV6BcMLlWwH4G-nZhw3oD4MBrYQN7L-xAZIXi5_F9kCz2hdDypwv6UtsjKpewt7GuJZ0wzHC9I_AVR67nZMLqtE%2Fvnanet_tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp&q=75"></div>
 
 越通社河内——从一部诞生于80多年前的儿童文学作品，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《夏洛克·福尔摩斯》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
 
@@ -218,7 +220,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-A1PiaIn2hI/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-A1PiaIn2hI%2Fhqdefault.jpg&q=75"></div>
 
 陈锦秀表示，2026年是越南落实越共十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越共中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。
 
@@ -294,22 +296,6 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 
 ---
-### 推动文化产业和旅游业发展的数字平台和创新举措
-
-*2026-12-21 08:00｜Vietnam+ (VietnamPlus)*
-
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：数字化转型、旅游
-
-
----
 ### APEC 2027——越南搭建桥梁，共创亚太合作未来
 
 *2026-12-21 06:00｜Vietnam+ (VietnamPlus)*
@@ -346,11 +332,23 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 
 ---
+### 越柬协调维护边境安全
+
+*2026-12-21 21:46｜更新：2026-12-21 21:57｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hCxenZLe2935f8bpF7dPzQ6J72_y084rOFFnpE54nJsOXdolvwNpvvzaXKRLs5_Es%2Fvnanet_mps-with-cambodia.jpg.webp&q=75"></div>
+
+越通社河内——12月21日，越共中央政治局委员、越南公安部部长梁三光大将在河内与柬埔寨王国政府副首相、国家禁毒委主席奈萨文举行会谈。 会谈中，梁三光祝贺柬埔寨2026年取得的成就，特别是2026年9月成功举办打击网络诈骗国际会议、11月成功举办第20届法语国家组织峰会；同时高度评价柬埔寨有关部门在打击跨国犯罪，尤其是网络诈骗和毒品犯罪方面付出的努力。 奈萨文副首相强调，越南公安部与柬埔寨执法机构之间的关系乃至两国关系日益发展，同时建议双方明确2027年合作方向和重点任务，聚焦维护边境地区安全秩序和打击跨国犯罪，尤其是毒品犯罪和网络诈骗。 双方一致任务，在国际和地区形势复杂多变的背景下，越柬关系持续走深走实，其中安全合作继续发挥支柱作用。越南公安部与柬埔寨执法机构密切配合，切实保障边境地区安全与秩序，为双方经贸与投资合作、交通基础设施建设及人文交流创造了有利条件。 越南公安部与柬埔寨内政部有效发挥打击跨国犯罪联合工作组作用，成功破获多起大案要案，抓获数百名犯罪嫌疑人，解救数千名网络诈骗受害者。此外，双方签署了越南公安部与柬埔寨国家信息技术中心安全合作谅解备忘录。在禁毒工作方面，双方协同开展边境地区打击犯罪专项行动，并推进援建柴桢省国家戒毒康复中心项目合作。 在执法领域，双方一致同意加强协调，及时交换可能影响两国重大活动，特别是2027年在越南举行的亚太经合组织（APEC）领导人会议的安保工作的恐怖分子和跨国犯罪分子情报；协同落实网络安全合作谅解备忘录，并尽早成立越柬打击网络有害虚假信息联合工作组。 值此机会，梁三光部长建议奈萨文副首相继续为越南公安部与柬埔寨内政部联合工作组及越南公安部驻柬常驻工作组高效运作创造条件，推动柬方尽早完成《联合国打击网络犯罪公约》（《河内公约》）的批准程序。（完）
+
+標籤：越柬、边境安全、越南公安部部长梁三光大将、ANPTT
+
+
+---
 ### 越南外交部长黎怀忠高度评价联合国驻越协调员为推动越南与联合国关系所作努力
 
 *2026-12-21 21:36｜更新：2026-12-21 22:27｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gE9OoQdcMgb5odxd19zXsooXBcGclguDNzam-04wfvJw/px0a1634-1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gE9OoQdcMgb5odxd19zXsooXBcGclguDNzam-04wfvJw%2Fpx0a1634-1.jpg.webp&q=75"></div>
 
 越通社河内——12月21日，越南外交部长黎怀忠在河内会见了前来辞行拜会的联合国驻越协调员宝琳·塔梅西斯（Pauline Tamesis）。 会见中，黎怀忠祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她在4年多来协调联合国各机构在越活动、推动联合国与越南各部委合作方面作出的积极贡献。 黎怀忠强调，越南珍视联合国在战后国家重建以及革新开放、经济社会发展和融入国际社会进程中给予的宝贵陪伴与支持。越南一贯重视联合国在维护世界和平与安全、促进全球合作与发展等目标中的作用。越南与联合国关系已迈入新的发展阶段，越南将继续作为联合国事务中积极且负责任的成员，愿为应对全球性挑战的共同努力作出贡献。 黎怀忠建议联合国继续通过政策咨询、知识与经验分享以及资源对接等方式，支持越南国家发展事业，特别是在优先领域。
 
@@ -364,7 +362,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-21 21:27｜更新：2026-12-21 21:47｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8htpSc9uobjINqg5vgkIkln/base64.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8htpSc9uobjINqg5vgkIkln%2Fbase64.png.webp&q=75"></div>
 
 越通社河内——12月21日，越南政府常务副总理范家足会见了前来越南进行工作访问的柬埔寨副首相兼国家禁毒委主席奈萨文（Neth Savoeun）。 范家足副总理祝贺柬埔寨2026年在内政外交方面取得的重要成就，特别是保持政治社会稳定、实现经济增长、成功举办第20届法语国家组织峰会和打击网络诈骗国际会议。他相信柬埔寨将胜利实施“五角战略”第一期，朝着2030年成为中高收入国家、2050年成为高收入国家的目标迈进。 谈及越柬关系，范家足表示，两国各领域合作日益走深走实。国防安全合作继续发挥重要支柱作用，经济与基础设施互联互通受到双方领导人的高度重视。2026年前11个月，双边贸易额达114亿美元，同比增长9.7%。此外，双方在科技、教育、文化、旅游、人文交流和地方等领域的合作持续加强。
 
@@ -378,7 +376,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-21 19:06｜更新：2026-12-21 21:28｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8glh9ZceJ6OycCjtED65nAsRkPv3zsKCfzVX-f79dV63SMjxRgjeFypYGwBa-n8ec0QvPFoF_zB5DotI4RtNhuKvCPADgUKv5-fpA3acO6yKWZwmEGhYsLXEgQNi6Yo_EnINQzOpl6egLquxN0vThjFrkxlOLdXYo8mQOr9cK57FA/vnanet_potal-thanh-pho-ho-chi-minh-trao-hoc-bong-du-an-bao-tro-cho-tre-mo-coi-va-thanh-thieu-nien-kho-khan-9234451.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8glh9ZceJ6OycCjtED65nAsRkPv3zsKCfzVX-f79dV63SMjxRgjeFypYGwBa-n8ec0QvPFoF_zB5DotI4RtNhuKvCPADgUKv5-fpA3acO6yKWZwmEGhYsLXEgQNi6Yo_EnINQzOpl6egLquxN0vThjFrkxlOLdXYo8mQOr9cK57FA%2Fvnanet_potal-thanh-pho-ho-chi-minh-trao-hoc-bong-du-an-bao-tro-cho-tre-mo-coi-va-thanh-thieu-nien-kho-khan-9234451.jpg.webp&q=75"></div>
 
 越通社胡志明市——12月20日，胡志明市残疾人和孤儿保护协会与英国克里斯蒂娜·诺布尔儿童基金会（CNCF）联合举行奖学金发放仪式暨2026—2029年残疾人和困难家庭孤儿、青少年资助项目管理委员会亮相仪式。 该项目于2026年10月获胡志明市人民委员会批准，将持续至2029年5月，通过发放月度生活补助、提供从中学至大学的学费资助以及开展营养与健康关怀等方式，帮扶约250名儿童和青少年。 胡志明市残疾人和孤儿保护协会主席阮氏碧玉表示，多年来，协会开展了捐赠轮椅、健康体检、职业培训等活动，并每年发放近1000份奖学金，总经费超过20亿越盾。奖学金不仅为孩子们提供物质支持，也给予他们精神鼓励，帮助他们增强自信心，努力学习、锻炼成长，树立积极进取的人生志向。 CNCF社区筹款部负责人皮尔斯·伯特威斯尔（Piers Birtwistle）对项目正式启动感到高兴，相信基金会与协会的合作将帮助受助青少年成长为自信、独立的人，今后也能帮助其他有相似经历的人。 此次获得奖学金的胡志明市工业大学学生黄张日表示，奖学金不仅帮助他分担了学习费用，更是克服困难的精神动力。他承诺将努力学习、刻苦锻炼，为在社区中传播仁爱贡献一份力量。（完）
 
@@ -702,20 +700,6 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 
 ---
-### 得乐省借力体验式旅游擦亮咖啡品牌
-
-*2026-12-18 08:00｜Vietnam+ (VietnamPlus)*
-
-得乐省咖啡种植面积超过21.7万公顷，年产量超过58万吨。依托规模化咖啡种植优势，该省正积极发展农业体验旅游。每年11月至12月的咖啡采收旺季，果实成熟饱满的咖啡园吸引众多游客前来体验。游客不仅可以亲身了解咖啡种植、管护和采收全过程，还能深入感受当地咖啡文化，进一步彰显特色农产品品质，展现西原地区独特的文化魅力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
-標籤：咖啡、合作社
-
-
----
 ### 2027年起，每年11月23日和24日下龙湾将免门票
 
 *2026-12-21 16:30｜更新：2026-12-21 16:33｜Vietnam+ (VietnamPlus)*
@@ -770,7 +754,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-21 16:50｜更新：2026-12-21 16:55｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9/untitled.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9%2Funtitled.png.webp&q=75"></div>
 
 越通社河内——12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。 造访河内总教区总主教时，潘文江代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。 潘文江强调，越南军队和公安力量将继续与各部门紧密协同和高效配合，履行维护祖国和平安全的任务，使全体人民不论信仰何种宗教都能在和平、温饱、自由与幸福中生活。 武文天对近年来越南在政治、经济、社会、文化、外交及国防安全等领域取得的全面成就感到高兴。他强调，越南天主教同胞始终遵循总主教和越南主教理事会的指引，在民族大家庭中践行福音精神，努力成为好公民、好教友，积极投身于服务社会和环境保护事业。 随后，在走访越南北部福音教会时，潘文江向越南北部福音教会会长阮友莫牧师及各位牧师致以健康、幸福和平安的圣诞祝福。 潘文江重申，党和国家领导人始终尊重人民的信仰和宗教生活；希望越南北部福音教会、会长牧师及各位牧师继续关怀信徒的信仰生活，引导信徒向善行善、与民族同行，进一步弘扬“敬主爱国”、“益于道法、利于人世”的优良传统。 谈及维护边境和海洋岛屿主权，保障人民生活稳定的任务时，潘文江表示，武装力量正在配合实施多项民生和基层医疗保障计划，其中包括在边境地区建设卫生院系统，服务于多个山区的联合医院。包括福音教信徒在内的各民族同胞对党和国家路线方针政策的高度共识与信任是国家不断发展的重要基础。 阮友莫表示，得益于党和国家的宗教政策以及各级政府的大力支持，越南北部福音教会的神职人员和信徒非常安心地开展宗教活动，并积极参与各项爱国竞赛运动，与社区携手同行。（完）
 
@@ -784,7 +768,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 越通社河内——值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。 会见中，越南佛教教会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝教会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了教会的工作情况以及僧尼、佛教信众的心声。 越共中央总书记、国家主席苏林在会见中发表讲话，祝贺越南佛教教会在成立45周年之际成功举办代表大会；他强调，回顾教会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。 越共中央总书记、国家主席苏林高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ/vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg</em></p>
 
 越共中央总书记、国家主席苏林高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献。图自越通社
 
@@ -798,7 +782,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-21 14:30｜更新：2026-12-21 14:43｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0MMSP76yXi763GzARVAqaQFjgIehhbA1yXk1mfgJqEJk71VeHiM6fzw_s-38m4TbbL6E_3sU_NsBp5HHgVaYF9aZJOlI-mux3pqhXV32fIx6GcVGQSHiicp4TxH7Te-fI/vnanet_potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0MMSP76yXi763GzARVAqaQFjgIehhbA1yXk1mfgJqEJk71VeHiM6fzw_s-38m4TbbL6E_3sU_NsBp5HHgVaYF9aZJOlI-mux3pqhXV32fIx6GcVGQSHiicp4TxH7Te-fI%2Fvnanet_potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431.jpg.webp&q=75"></div>
 
 越通社河内——2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。 越共中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70-NQ/TW号决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，政治局于2026年3月20日继续发布第14-KL/TW号结论，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。 在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36/NQ-CP号决议为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55/NQ-CP号决议进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22/CĐ-TTg号电文强调严防供应断链；2026年3月4日颁布的第385/QĐ-TTg号决定成立了国家能源安全保障工作组，建立了跨部门协调机制。 在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482/QĐ-TTg号决定，对相关税率作出临时规定；3月27日，又颁布第483/QĐ-TTg号决定，向工贸部追加2026年财政预算支出8万亿越盾，用于垫付成品油价格平抑基金。 面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过第19/2026/QH16号决议，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。 紧扣中央指示，工贸部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。 越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。 据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿越盾。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。 在企业层面，越南国家工业与能源集团保持榕桔和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。 在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕桔炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕桔生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。 越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。 经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。（完）
 
@@ -810,7 +794,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -822,7 +806,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -834,8 +818,20 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
+
+
+---
+### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
+
+*2026-12-03 11:31｜更新：2026-12-03 12:25｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYKxeTGK4fIiJQ6jP0FUTuQ%2Ffifa.png.webp&q=75"></div>
+
+越通社河内——国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。 当地时间12月1日，国际足联主席吉安尼·因凡蒂诺在国际足联竞赛委员会会议召开前夕，会见了越南足球协会（VFF）主席陈国俊。陈国俊此次以该委员会委员的身份出席相关会议。 吉安尼·因凡蒂诺强调了越南足球发展前景。他在个人社交媒体主页上表示，2026年8月的越南之行让他切身感受到了越南民众对足球的热爱，以及越南在发展这项运动上的巨大潜力与坚定决心。 这一议题的核心重点在于推动青少年足球人才培养体系的建设。国际足联（FIFA）主席高度评价越南青少年足球训练中心与PVF足球俱乐部的硬件设施，并表示，国际足联同意研究制定在越南南部地区投资建设一座青少年足球学院的方案。若该项目得以实施，将有助于进一步拓展人才培养网络，为发掘和培养后备人才创造条件，同时提升各级国家队的球员输送质量。 国际足联领导强调，越南政府与越南足球协会（VFF）在发展方向上的协同一致与高度统一，是推动足球事业发展的重要基石。他还对越南足协主席陈国俊为越南足球作出的贡献表示感谢，并重申国际足联将继续给予全面支持，在足球发展进程中与越南足协保持密切协作。（完）
+
+標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72

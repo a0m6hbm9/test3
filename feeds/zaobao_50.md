@@ -356,11 +356,147 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
+### 日本派舰机跟监返航驶经宫古岛海域辽宁舰编队
+
+*2026-12-22 09:19｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
+
+中国海军辽宁舰编队星期一（12月21日）完成历时两个多月的远海实战化训练，返回青岛母港。日本军方派出军机和军舰跟监返航驶经宫古岛海域的辽宁舰编队。
+
+据日本共同社报道，日本防卫省统合幕僚监部星期一发布消息称，中国海军航母辽宁舰上星期六（12月19日）经冲绳本岛和宫古岛之间海域北上驶向东海。
+
+防卫省10月曾表示，辽宁舰经相同海域南下驶入太平洋，之后驶往了南中国海。
+
+日本军方称，上星期五（12月18日）晚11时左右，在宫古岛以东约150公里海域发现辽宁舰行踪，该舰此后向北航行。10月与辽宁舰一同行动的导弹驱逐舰等共三艘舰船也在12月18日至19日陆续驶往东海。
+
+日本海上自卫队的护卫舰和巡逻机实施了监视。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2&q=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d&q=75"></div><p align="center"><em>辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
+
+据人民日报客户端报道，中国首艘航母辽宁舰编队在两个多月里，全程不靠港连轴转，先后在南中国海、苏禄海、苏拉威西海、西太平洋等海域开展训练，完成30项既定演练科目，创造长周期海上部署纪录。
+
+报道称，演练科目包括制空防空、对海突击、联合火力打击、空海体系对抗及远海综合救援等。训练期间，外方舰机频繁抵近侦察、跟踪监视，辽宁舰编队全程保持高度戒备，并迅速组织舰载机战斗起飞，应对外方舰机的危险行径。报道未说明外方舰机来自哪些国家。
+
+中国海军10月14日宣布，组织辽宁舰编队赴西太平洋相关海域开展训练。辽宁舰上一次前往西太平洋开展训练是在今年5月19日。辽宁舰编队随后于6月22日返回青岛母港，结束历时40余天的远海训练。
+
+標籤：辽宁号航母、解放军
+
+
+---
+### 中国黑客被指劫持美媒爆料专线 冒充记者套取机密文件
+
+*2026-12-22 09:14｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d1aaeb9ae8183d857148854c316d3ec76960dbf4e8b809cb26e8efd9af9f9d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>调查新闻机构Hewa Network发布报告称，疑似与中国政府有关联的黑客暗中接管美国媒体《截击》的保密爆料专线，冒充记者试图获取美国政府的敏感文件。图为网络黑客示意图。 （路透社）</em></p>
+
+中国黑客被指暗中接管美国调查新闻媒体《截击》（The Intercept）的保密爆料专线，并冒充记者，试图获取美国政府的敏感文件。
+
+据彭博社报道，调查新闻机构Hewa Network星期一（12月21日）发布报告称，多项数字取证结果指向中国，包括涉事设备的系统语言设为中文、时区设为中国时区，以及涉事人员使用中国的云端基础设施。
+
+Hewa认为，这很可能是一起有针对性的情报搜集行动，而非旨在勒索钱财。
+
+Hewa还说：“这次行动所采用的手法、涉及范围及目标的选择，强烈显示行动由与中国政府有关联的人员实施。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24&q=75"></div><p align="center"><em>美传中国黑客用AI攻入情报与执法机构系统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00d7cb9c13cf9557a99e902d69a9869abdd0d7ac3152994b9cede4614049dd27&q=75"></div><p align="center"><em>中国主要AI企业削弱新模型网络攻击能力</em></p>
+
+Hewa是一家新成立的调查新闻机构，由曾在英国《卫报》、半岛电视台和人权观察组织调查团队任职的记者和技术人员创办。
+
+据Hewa调查，《截击》通过加密即时通信平台Signal运营爆料专线，相关用户名可能因长期闲置而被停用。黑客今年2月前后重新注册这一用户名，得以冒充《截击》记者，与试图向该媒体爆料的人士交流。
+
+《截击》今年6月发现这一用户名已被第三方接管，随后将其从官网列有记者联系方式的页面上移除。
+
+Hewa调查团队今年夏季获悉此事后，假扮美国情报机构的吹哨人，通过上述账号与对方取得联系，声称愿意泄露情报文件。在长达数周的交流中，调查团队发现，对方的活动时间与中国正常办公时间吻合。
+
+调查团队随后向对方发送一些伪造文件，并提议在英国伦敦一处公共场所，以双方不直接碰面的方式，交接一个据称存有机密资料的加密硬盘。
+
+调查人员事先在硬盘上暗装全球定位系统（GPS）追踪器，并在交接地点架设隐藏式摄像机。一名男子随后从伦敦海德公园的灌木丛中取走硬盘，辗转约三个小时后抵达伦敦东部一处住宅。Hewa怀疑，这处住宅是一个秘密行动据点。
+
+调查团队随后在自行搭建的网站上发布一篇虚构的新闻报道，附上取走硬盘男子的照片，并佯装担忧，将报道链接发送给对方。
+
+调查团队借此收集访问该网页的设备信息，发现其中一款智能手机几乎只在中国大陆销售。
+
+调查人员收集的部分互联网协议（IP）地址，也与一些云端服务有关。研究人员称，与中国政府有关联的黑客组织过去也曾使用这些服务，包括被多家网络威胁情报公司指为中国国家安全部承包商的RedHotel。
+
+《截击》是一家专注于国家安全、监控和政治课题的美国非营利新闻媒体，在美国国家安全局前雇员斯诺登泄密事件后，于2014年创立。
+
+《截击》首席运营官马卡拉（Miroslav Macala）说，调查结果反映出调查新闻机构面临的复杂威胁，并称公司已采取新的防护措施，防范此类攻击。
+
+这并非与中国政府有关联的黑客首次被指将新闻工作者列为攻击目标。加拿大多伦多大学公民实验室今年4月公布与国际调查记者同盟合作开展的调查结果，指两个与中国政府有关联的团伙针对记者和民间组织展开网络攻击，并冒充相关人士。
+
+標籤：黑客、黑客组织、中国、美国、媒体、记者
+
+
+---
+### 中国向美国输出2023年来首批镓金属
+
+*2026-12-22 08:50｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f04971d1128bd959689975377c46a70c7d8214e304259e4e989a25a3d46db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方数据显示，中国向美国输出2023年来首批镓金属。图为法国巴黎物理与材料研究实验室展示的一份镓样品，摄于2025年6月。 （路透社档案照）</em></p>
+
+官方数据显示，中国向美国输出2023年来首批镓金属。
+
+路透社引述中国海关总署星期天（12月20日）发布的数据报道，中国今年11月向美出口505公斤战略金属镓，为2023年6月实施出口管制以来的首次。中国11月镓出口总量较10月激增783%，达7.509公吨，创2025年12月以来单月新高。
+
+中国是全球最主要的镓供应国。镓广泛应用于半导体、电信及国防等领域。路透社本月初报道，在美国总统特朗普与中国国家主席习近平11月在深圳举行会谈前后，北京批准了首批对美镓出口。
+
+北京在2023年8月对部分种类的镓实施出口管制，并在2024年12月宣布实质禁止向美出口镓，以回应华府对输华先进晶片实施出口管制。
+
+不过，中国商务部去年11月9日宣布，暂停实施对美出口镓、锗、锑及超硬材料等相关两用物项的限制措施，今年11月24日将暂停期限延长至明年1月27日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83845eabd918e0e3072ff7769f1782ab781f8e20d328bd83257d26fe3642fcba&q=75"></div><p align="center"><em>路透：中国批准2023年以来首批镓出口美国</em></p>
+
+另据日本共同社报道，中国11月输美稀土磁体量较10月增加20.3%，达678吨，为去年1月以来的高位，较去年同月增长16.6%。
+
+標籤：中美贸易、稀土
+
+
+---
+### 上海市委要求释放从严治党“越往后越严”信号
+
+*2026-12-22 08:43｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F844618087f5723c30a348df37432fab754f0d413553f0837dff9670052d0fab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共上海市委十二届十次全会星期一（12月21日）在上海世博中心举行。全会要求在全面从严治党上走在前列，释放“越往后越严的信号”，并强调领导干部特别是“一把手”要以身作则。 （“上海发布”微信公众号）</em></p>
+
+中共上海市委全会审议通过贯彻落实中共二十届五中全会精神的决定，要求在全面从严治党上走在前列，释放“越往后越严的信号”，并强调领导干部特别是“一把手”要以身作则。
+
+据“上海发布”微信公众号消息，中共上海市委十二届十次全会星期一（12月21日）举行，审议通过《中共上海市委关于深入学习贯彻党的二十届五中全会精神持之以恒推进全面从严治党的决定》，以及关于召开上海市第十三次党代会的决议。
+
+中共政治局委员、上海市委书记张国清代表市委常委会作工作报告，并就上述决定讨论稿和决议草案作说明。上海市委副书记、市长朱忠明出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe56e581f469e929ac4bea24e10f8c3b0cd1f6fb486a97307105a516fdfdb1281&q=75"></div><p align="center"><em>中共政治局委员、上海市委书记张国清（中）星期一（12月21日）出席上海市委十二届十次全会。左为静安区委书记钟晓咏，右为青浦区委书记王平。（“上海发布”微信公众号）</em></p>
+
+全会要求，牢记中共总书记习近平的嘱托，把“不辱门楣”“走在前列”铭记在心，提高政治站位、保持头脑清醒，树立更高标准、彰显严的基调，不断提高党建质量和水平，将全面从严治党向纵深推进。
+
+上海是中共诞生地。全会要求，以彻底的自我革命精神，在持之以恒推进全面从严治党上走在前列，“奋力创造无愧于党的诞生地的党建新业绩”，并在贯彻落实中共中央决策部署上“走在前、作表率”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc365cb99b728faa656d161cb740376a70044aec6ed2da0e0ec80895458b01a0b&q=75"></div><p align="center"><em>中共发布全面从严治党《决定》 严查“一把手”用权与新型腐败</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F468ae31ceec0ecf1cc6ed2a474d48d4c6fcecc0df41eee3d1136f47aef7d0dcd&q=75"></div><p align="center"><em>解码中华：张国清往返上海中南海</em></p>
+
+全会提出，要以更严措施贯彻执行民主集中制，以更大力度正风肃纪，以更严要求一体推进“不敢腐不能腐不想腐”，以更实举措推进制度治党，以更大合力推进监督体系贯通。
+
+全会强调，要坚持问题导向，勇于刀刃向内，释放“越往后越严的信号”。必须扛起政治责任，扭住管党治党责任制“牛鼻子”，推动领导干部特别是“一把手”在履行管党治党责任上作示范，营造风清气正的政治生态。
+
+今年10月29日闭幕的中共二十届五中全会，审议通过《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，就加强干部队伍建设、规范权力运行、深化反腐败斗争和健全党内监督体系等作出部署。
+
+这份决定特别强调规范“一把手”履职用权，要求党委（党组）书记认真听取不同意见，正确对待少数人意见，不搞“一言堂”和“家长制”，不得层层要求维护“一把手”个人权威，不得擅自决定应由集体研究的事项。
+
+上海市委全会也要求，高标准、高质量做好中共二十一大代表选举和上海市第十三次党代会筹备工作。
+
+標籤：上海、中共、中共反腐、中国政治
+
+
+---
 ### 欧盟就中国对乳制品征收反补贴税向世贸组织申诉
 
 *2026-12-22 08:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f677bd277557bd7e8edb2b8115d5616f42304864e5d86153818560c967cd25?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉。图为11月10日，西班牙南部安达卢西亚地区一名奶羊养殖户在自家牧场与羊群合影。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f677bd277557bd7e8edb2b8115d5616f42304864e5d86153818560c967cd25%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉。图为11月10日，西班牙南部安达卢西亚地区一名奶羊养殖户在自家牧场与羊群合影。 （法新社）</em></p>
 
 欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉，指中方措施缺乏依据，带有报复性质，且违反国际贸易规则。
 
@@ -372,7 +508,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 他说，中国的措施“毫无依据，带有报复性质，且违反世贸组织规则”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb71c608bb311381086e18665290fa2602a18f3767e97cca40c975384444fd7?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大幅调降对欧洲乳制品反补贴税率</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb71c608bb311381086e18665290fa2602a18f3767e97cca40c975384444fd7&q=75"></div><p align="center"><em>中国大幅调降对欧洲乳制品反补贴税率</em></p>
 
 根据世贸组织争端解决机制，中欧双方接下来有60天时间通过磋商寻求双方都能接受的解决方案。若磋商未果，欧盟可要求世贸组织成立专家组审理此案。
 
@@ -402,6 +538,8 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-22 07:53｜联合早报*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F271861400303d554af29d51070ad2672febc29349f3a91245260f4f710c841d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。图为姜德果出庭聆听判决。 （取自央视新闻客户端）</em></p>
+
 中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。
 
 据新华社报道，山东省滨州市中级人民法院当天一审公开宣判姜德果受贿、利用影响力受贿案，对被告姜德果以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产，以利用影响力受贿罪判处有期徒刑五年，并处罚金人民币30万元（5万8000新元），决定执行无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对姜德果犯罪所得及孳息依法予以追缴，上缴国库。
@@ -412,9 +550,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 法院认为，姜德果的行为构成受贿罪、利用影响力受贿罪。姜德果受贿数额特别巨大，并使国家和人民利益遭受特别重大损失；利用影响力受贿数额巨大，均应依法惩处。鉴于姜德果受贿犯罪有未遂情节，到案后如实供述罪行，主动交代办案机关尚未掌握的部分受贿和利用影响力受贿事实，认罪悔罪，积极退赃，犯罪所得及孳息已全部追缴，具有法定、酌定从宽处罚情节，依法可对姜德果从轻处罚。法庭遂作出上述判决。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f7514cbad6c5e65ddba2ede8d293bc1fb76e3a2fca028953ebf120d68f00249?w=800&ssl=1&quality=75"></div><p align="center"><em>留存有严重政治问题资料 姜德果被提起公诉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f7514cbad6c5e65ddba2ede8d293bc1fb76e3a2fca028953ebf120d68f00249&q=75"></div><p align="center"><em>留存有严重政治问题资料 姜德果被提起公诉</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d913c8a0f7aedb9db8cb4633314d0cc2abdbee4ad4b1ed0660747411ed00f6d?w=800&ssl=1&quality=1"></div><p align="center"><em>中国河北省政协原副主席姜德果被查 成今年第44虎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d913c8a0f7aedb9db8cb4633314d0cc2abdbee4ad4b1ed0660747411ed00f6d&q=75"></div><p align="center"><em>中国河北省政协原副主席姜德果被查 成今年第44虎</em></p>
 
 公开资料显示，今年68岁的姜德果来自河北阜城，曾在家乡河北任职多年，是2012年中共十八大后首任唐山市委书记，后官至河北副省长。他2017年初退居二线转岗河北省政协副主席，一年后退休。
 
@@ -432,7 +570,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 庄慧良：台湾近半世纪最热经济增长为何多数人无感？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）
 
@@ -444,8 +582,6 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 何立峰：中日加强经贸合作符合双方利益 但需良好政治基础
 
-河北前副省长姜德果涉受贿等罪名被判无期徒刑
-
 標籤：台湾、经济、新台币、中国早点、台湾经济
 
 
@@ -454,7 +590,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 23:49｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d14ef033d1f59649e0955247e461f93e8348bb85ab7a96e6de08b909069f8d5?w=800&ssl=1&quality=75"></div><p align="center"><em>中日关系持续紧张，中国副总理何立峰（右三）星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础。 （中国中央电视台视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d14ef033d1f59649e0955247e461f93e8348bb85ab7a96e6de08b909069f8d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中日关系持续紧张，中国副总理何立峰（右三）星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础。 （中国中央电视台视频截图）</em></p>
 
 中日关系持续紧张，中国副总理何立峰星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础，希望关西经济界继续发扬以民促官、以经促政传统。
 
@@ -548,109 +684,121 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
-### 下午察：上海清退不合规网约车的现实考验
+### 澳洲警告第二波网络攻击或将来袭
 
-*2026-12-21 21:38｜察客*
+*2026-12-22 09:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c54914e56368b5badbc8c49f153ed63811ec164edfc590a070f1eb86563716e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
 
-上海时隔31年出台的新版《上海市出租汽车条例》12月20日起实施。图为上海虹桥机场的一处网约车上客点。 （互联网）
+澳大利亚内政部长伯克警告，犯罪团伙可能利用近期网络攻击中窃取的资料发动第二波攻击，并借助人工智能（AI）骗取民众信任，呼吁民众提高警惕。
 
-最近几天，上海人能不能顺利打到车，成了中国网络上的热门话题。
+法新社报道，伯克星期二（12月22日）接受澳大利亚广播公司（ABC）访问时说：“目前这波网络攻击为下一波攻击创造了条件。”
 
-一名网民星期天（12月20日）在社媒晒出召车平台截图，称6公里的路程，在追加至豪华车型、车费预估已达195元（人民币，下同，37.8新元）后，仍然叫不到车，最后只能冒雨骑共享单车。也有乘客向媒体反映，通过多平台同时叫车，等候时间仍长达近一小时。
+他说，过去由人执行的诈骗手段，如今可借助非常逼真的AI合成语音实施。犯罪团伙可能在夏季期间冒充技术支援人员，在几周内多次致电受害者，逐步建立信任，再发送一些资料，让受害者以为必须立即上传。
 
-这波“打车难”现象，恰逢上海启动新一轮出租车行业整顿。
+他说：“最严重的资料外泄就发生在这一刻。”
 
-习近平：充分肯定岑浩辉工作 要保持澳门长期繁荣稳定
+他警告，澳洲民众接到电话时，与他们交谈的可能是犯罪团伙用来发动新一轮网络攻击的AI机器人。
 
-亲绿总监街头猎巫抓“间谍” 台湾奥美：不代表公司立场
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499&q=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
 
-標籤：下午察、上海、私召车、德士
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
+澳洲总理阿尔巴尼斯星期二告诉记者，网络攻击的速度越来越快，手法越来越复杂，持续性也越来越强。
 
----
-### 习近平：充分肯定岑浩辉工作 要保持澳门长期繁荣稳定
+他说：“澳大利亚和世界其他地方一样，正面对前所未有的一波网络安全事件。”
 
-*2026-12-21 19:11｜联合早报*
+阿尔巴尼斯定于当天主持紧急会议，与各州和领地领导人商讨如何应对接连发生的网络犯罪事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F783318c03d52047c1359d3f501035e98a97475828d84937653904ad618622457%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平（中）在北京中南海瀛台听取澳门特首岑浩辉述职时说，中央对岑浩辉和澳门特区政府的工作是充分肯定的；特区政府要保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效。 （中国中央电视台视频截图）</em></p>
+根据澳洲网络安全公司IronSights汇整的名单，澳洲12月已有超过90家机构遭遇网络安全事件，包括澳洲国民银行、生育诊所Monash IVF和五金连锁店Bunnings。
 
-中国国家主席习近平在北京中南海瀛台听取澳门特首岑浩辉述职时说，中央对岑浩辉和澳门特区政府的工作是充分肯定的；特区政府要保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效。
+澳洲最大连锁超市伍尔沃斯（Woolworths）的网上服务因黑客攻击中断，估计损失超过1亿美元，网上购物服务要到明年才能恢复。
 
-据新华社报道，习近平星期一（12月21日）在中南海瀛台会见到北京述职的澳门特别行政区行政长官岑浩辉，听取他对澳门当前形势和特别行政区政府工作情况的汇报。
+另据法新社报道，法国最大消费电子产品零售商Fnac Darty星期一（21日）说，集团遭网络攻击，顾客个人资料可能外泄。
 
-习近平说，一年来，岑浩辉带领特别行政区政府，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，稳步推进公共行政改革，着力促进经济适度多元发展，各项事业持续进步。“中央对岑浩辉行政长官和特别行政区政府的工作是充分肯定的。”
+集团在发给顾客的电邮中说，黑客利用一个应用程序的漏洞，从数据库窃取部分资料，可能外泄的资料包括顾客姓名、电邮地址和邮寄地址。
 
-习近平指出，澳门特区政府要坚持“爱国者治澳”原则，更好统筹发展和安全，保持澳门长期繁荣稳定，推动经济适度多元发展取得更大成效，深入推进横琴粤澳深度合作区建设，为以中国式现代化全面推进中华民族伟大复兴作出新贡献。
+集团告诉法新社，顾客的银行资料、订单记录和密码均未受影响，但没有透露可能受影响的人数。
 
-中共政治局常委李强、蔡奇、丁薛祥，中央书记处书记李干杰、陈文清，以及中共中央港澳工作办公室主任夏宝龙等参加会见。
+路透社报道，正值民众准备在圣诞节期间出行之际，西班牙交通与道路安全部门星期一说，部分服务因网络攻击受阻，影响可能持续数天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F240f8e5677d8be673e77d6be74a8d1d19feed2ceacfad563e8edbb6a11f4292a&q=75"></div><p align="center"><em>戴庆成：香港特首年底述职的看点</em></p>
+当局没有说明哪些服务受到影响，仅表示服务将逐步恢复。
 
-標籤：中国政治、习近平、澳门、中国
+西班牙数据保护机构说，今年已接获超过8853起个人资料外泄通报，去年为2735起。单是11月，通报数量就激增至1767起。
 
+这个机构在声明中说，网络威胁日益复杂，部分原因是有人恶意使用AI。
 
----
-### 习近平：充分肯定李家超工作 港府要保持香港大局稳定
+近几个月来，欧洲企业和公共服务机构接连遭遇借助AI发动的网络攻击，导致业务运作受阻，敏感资料外泄，波及医疗、交通和能源等领域。
 
-*2026-12-21 19:00｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6dee736955e2168aee9b54f2d4cddfda45cebddd22a875398bea789010a0ae09%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家主席习近平（中）在北京中南海瀛台听取香港特首李家超述职时说，中央对李家超和港府的工作是充分肯定的；香港明年将迎来回归30周年，港府要更好统筹发展和安全，保持香港大局稳定。 （中国中央电视台视频截图）</em></p>
-
-中国国家主席习近平在北京中南海瀛台听取香港特首李家超述职时说，中央对李家超和港府的工作是充分肯定的；香港明年将迎来回归30周年，港府要更好统筹发展和安全，保持香港大局稳定。
-
-综合新华社和香港无线新闻报道，习近平星期一（12月21日）下午在中南海瀛台会见到北京述职的香港特别行政区行政长官李家超，听取他对香港当前形势和特别行政区政府工作情况的汇报。
-
-习近平称，一年来，李家超带领特别行政区政府，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，提升依法治理效能，编制发布首个五年发展规划，着力破解经济民生难题，不断增强香港国际竞争力，香港由治及兴的良好局面进一步巩固。
-
-习近平对李家超说：“中央对你和特别行政区政府的工作是充分肯定的。”
-
-习近平同时提到，2027年香港将迎来“回归祖国30周年”。他告诉李家超：“你和特别行政区政府还要坚持爱国者治港的原则，更好统筹发展和安全，保持香港大局稳定，落实好《五年发展规划》，巩固提升传统优势，增强发展新动能，为以中国式现代化全面推进中华民族伟大复兴做出新贡献。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F240f8e5677d8be673e77d6be74a8d1d19feed2ceacfad563e8edbb6a11f4292a&q=75"></div><p align="center"><em>戴庆成：香港特首年底述职的看点</em></p>
-
-李家超在述职中称：“衷心感谢习主席和中央政府一年来对香港的关怀和支持。”
-
-他说：“过去一年我带领特区管治团队，坚定不移贯彻一国两制方针，坚定和完善行政主导，落实爱国者治港原则，坚定维护国家安全，全力拼经济、谋发展、促改革、惠民生，推动香港从由乱到治走向由治及兴，稳步向前迈进。今年9月，特区政府制订并公布第一个《五年规划》，主动对接国家‘十五五’（2026年至2030年）规划，更好融入及服务国家发展大局，把发展机遇转化为具体部署，确保一张蓝图绘到底。”
-
-中共政治局常委李强、蔡奇、丁薛祥，中央书记处书记李干杰、陈文清，以及中共中央港澳工作办公室主任夏宝龙等参加会见。
-
-標籤：习近平、李家超、中国、香港、中国政治
+標籤：网络攻击、人工智能、AI、网络袭击、澳大利亚、法国、西班牙
 
 
 ---
-### 易炼红被双开：贪婪无度肆意敛财 私阅严重政治问题书籍
+### 特朗普宣布对进口无烟煤征收100%关税
 
-*2026-12-21 18:20｜联合早报*
+*2026-12-22 09:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb310d6c36e6297a8561e823b956c0c75a0d075ba19f3a4c90fd09d83fa995b52%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾担任过中共江西省委书记、浙江省委书记的易炼红官宣落马逾10个月后，中国官方通报开除这名67岁正部级高官的中共党籍和公职，指他“贪婪无度，肆意敛财”，私自阅看有严重政治问题的书籍。 （取自中国政府网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc86ee7a50a70b2335dcad1ada0849a870bdecca71669ad516b1aec052173a976%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤的数量及相关情况已威胁美国国家安全。 （法新社）</em></p>
 
-曾担任过中共江西省委书记、浙江省委书记的易炼红官宣落马逾10个月后，中国官方通报开除这名67岁正部级高官的中共党籍和公职，指他“贪婪无度，肆意敛财”，家风不正，对家人纵容放任、失管失教，私自阅看有严重政治问题的书籍，助长统计造假问题等。
+美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，但与美国达成贸易协议的部分发达经济体可享有较低税率。
 
-中纪委官网星期一（12月21日）晚通报，经中共中央批准，中央纪委国家监委对第二十届中央委员、十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法问题进行了立案审查调查。
+综合法新社和新华社报道，特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤（Anthracite coal）的数量及相关情况已威胁美国国家安全。
 
-通报称，经查，易炼红丧失理想信念，背弃初心使命，私自阅看有严重政治问题的书籍，对抗组织审查；违反中共中央八项规定精神，违规决定举办节庆活动，接受可能影响公正执行公务的宴请；不按规定报告个人有关事项，在组织函询时不如实说明问题，在干部选拔任用等工作中违规为他人谋取利益。
+公告指出：“美国拥有丰富的优质无烟煤资源，但以不公平低价进口的外国无烟煤，过去几年显著增加，并持续侵占美国市场。”
 
-易炼红还被指违规收受礼品、礼金；脱离实际定指标，助长统计造假问题，造成不良影响，违规干预和插手司法活动。
+新关税将于明年1月11日生效。英国的关税税率上限为10%，欧盟成员国、日本、韩国、台湾、瑞士及列支敦士登的税率上限则为15%。
 
-通报也称，易炼红家风不正，对家人纵容放任、失管失教；用权任性，贪婪无度，肆意敛财，利用职务便利为他人在获取政府财政资金扶持、工程项目承揽、房地产项目规划调整等方面谋利，并非法收受巨额财物。
+美国本身也是无烟煤出口国。美国商务部今年6月依据1962年《贸易扩展法》第232条启动国家安全调查，认定进口无烟煤威胁美国关键产业所需的国内生产能力，尤其是钢铁制造业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa92af56930c627c1bdd56d12180b59d52932bd54bafd5eab2f6fc2e682f78535&q=75"></div><p align="center"><em>三名省级党委书记20天内接连落马 中共“打虎”不停</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a32fbd813f1566a2245865d8b41510e6669a64c64c5a82d9c7dc085fcce1f13&q=75"></div><p align="center"><em>美法院下令60天内更新系统 向小进口商退还非法征收关税</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc935c4fca87e9d5f090aff676b3985eba395b8422a3a71f9653246def5f07291&q=75"></div><p align="center"><em>杨丹旭：易炼红落马和超常规反腐节奏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2092ff3e197532654a1eb8ce78b2d0e572940e3c5e3ffa0239572c8513a0661c&q=75"></div><p align="center"><em>美印修订互惠贸易协定 印尼关税或降至18％</em></p>
 
-通报指易炼红严重违反中共政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，构成严重职务违法并涉嫌受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。
+商务部也指控向美国出口无烟煤的国家存在不公平的贸易和劳工行为。
 
-通报称，依据有关规定，经中共中央纪委常委会会议研究并报中央政治局会议审议，决定给予易炼红开除党籍处分；由国家监委给予他开除公职处分；终止他的中共二十大代表资格；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。给予他开除党籍的处分，待召开中央委员会全体会议时予以追认。
+美国商务部援引的贸易数据显示，秘鲁去年占美国无烟煤进口量超过62%。世界银行数据显示，美国去年进口价值约4260万美元（约5541万新元）的无烟煤，主要来自秘鲁，其他来源包括英国、中国及加拿大。
 
-1959年出生的易炼红是湖南涟源人，做过知青，当过大学教师，从政后曾长期在湖南耕耘，2004年出任中共岳阳市委书记，2011年升任湖南省委常委，出任湖南省委秘书长，成为时任湖南省委书记周强的大秘，2013年成为长沙市委书记。
+白宫说，新关税措施有助于确保美国无烟煤生产具备商业可行性，这对于满足美国经济及国家安全需求至关重要。
 
-易炼红在2017年进入跨省跃升快车道，先是出任辽宁省委常委、沈阳市委书记，之后兼任辽宁省委副书记；2018年他再度南下，出任江西省委副书记、省长，2021年担任江西省委书记。2022年中共二十大后，易炼红接替晋升为中共政治局委员、出任重庆市委书记的袁家军，主政被誉为“民营经济高地”的浙江。
+特朗普已指示美国商务部长及贸易代表与外国贸易伙伴展开或继续谈判，以解决进口量问题，并可能根据谈判结果调整关税。
 
-不过，他在浙江的时间并不长，2024年11月，年满65岁不久的易炼红便从实权岗位退下，到全国人大担任财政经济委员会副主任委员，直至今年2月10日官宣被查。
+无烟煤又称硬煤，碳含量高，能量密度居各类煤炭之首，也是钢铁制造业的重要原料。
 
-標籤：中国政治、中共反腐、中国政坛人事、中国、中共
+標籤：美国、煤炭、关税
+
+
+---
+### Anthropic推出Claude 5.6 加强安全防护
+
+*2026-12-22 08:24｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19a4590c96ff21f88519bb336484a1d74f78979e35385f8c3ce654a62a15a0fe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Anthropic说，新推出的Sonnet 5.6已成为Claude免费版的默认模型，每个词元的收费仅为Opus 5.6的一半。 （王彦燕摄）</em></p>
+
+美国人工智能（AI）巨头Anthropic推出两款Claude 5.6模型，在加强安全防护的同时，提升编程和处理专业工作的能力，收费维持不变。
+
+路透社报道，Anthropic星期一（12月21日）推出的两款新模型分别是Claude Opus 5.6和Claude Sonnet 5.6。
+
+随着AI安全问题日益受到关注，AI开发商正竞相向企业推销功能强大的工具。Anthropic在升级模型的同时，也收紧安全防护措施。
+
+Anthropic说，新的防护措施旨在防止模型在密码分析等领域遭到滥用。针对Opus 5.6的防护措施也涵盖先进AI技术的研发。
+
+公司说，一些无害的请求在初期也可能遭到拦截，但公司计划逐步放宽限制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59cc49b6192c157388f96dfadfec5c4b74a31643ea0daeb0634a8408f59250c2&q=75"></div><p align="center"><em>Anthropic英国员工2025年人均薪酬达120万英镑</em></p>
+
+Anthropic说，Opus 5.6在商业工作流程测试中的得分是上一代模型的两倍多，在编程、法律和医疗保健领域的评测中也名列榜首。
+
+Sonnet 5.6每个词元（token）的收费仅为Opus 5.6的一半，编程能力则超越竞争对手OpenAI的GPT-6.3 Astra。Sonnet 5.6也成为Claude免费版的默认模型。
+
+Opus 5.6每输入100万个词元收费4美元，每输出100万个词元收费20美元。Sonnet 5.6的收费则分别为2美元和10美元。
+
+Anthropic也推出Claude 3D Builds功能，可根据用户的描述生成三维模型，并将模型传送至3D打印机打印。
+
+Anthropic星期一较早时也修订了《Claude宪章》，以防范自主性日益增强的AI代理（agent）遭到滥用。
+
+標籤：Anthropic、人工智能、AI
 
 
 ---
@@ -658,7 +806,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-22 08:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184eaad700c5b893912f2f8c1aedc5558981be47fa35146b94e72b3a9ee6c2d5?w=800&ssl=1&quality=75"></div><p align="center"><em>艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F184eaad700c5b893912f2f8c1aedc5558981be47fa35146b94e72b3a9ee6c2d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。 （路透社）</em></p>
 
 以色列新任总理艾森科特星期二将首次与美国总统特朗普举行会谈，伊朗问题将是首要议题。艾森科特希望借此行展现与前任总理内坦亚胡不同的执政风格，表明自己是美国值得信赖且愿意合作的盟友。
 
@@ -670,9 +818,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=800&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
 
@@ -694,7 +842,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-22 07:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d27d7aa3185a21e3046ffc401e52bc089885f8b3dbb68563a7a28ca991ddd82d?w=800&ssl=1&quality=75"></div><p align="center"><em>鲁比奥在美国中期选举前夕告诫幕僚，避免参与可能引起利益冲突质疑的交易。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd27d7aa3185a21e3046ffc401e52bc089885f8b3dbb68563a7a28ca991ddd82d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>鲁比奥在美国中期选举前夕告诫幕僚，避免参与可能引起利益冲突质疑的交易。 （路透社档案照片）</em></p>
 
 白宫曾出面协助一家与美国总统特朗普家族有商业联系的阿联酋企业，争取委内瑞拉一个大型金矿项目的多数股权。美国国务卿鲁比奥担心此举引发利益冲突的质疑，要求政府停止介入，交易随后陷入停顿。
 
@@ -706,9 +854,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 Gold Reserve本月在美国得克萨斯州一家法院起诉IRH等公司，指IRH非法取得金矿项目权益，白宫也不当介入，为IRH提供协助。Gold Reserve要求赔偿至少12亿美元（约15.6亿新元）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/701621d7d03415f51b670f69a3c97920a6c90d3f3818b600212a2f58c7c84c98?w=800&ssl=1&quality=75"></div><p align="center"><em>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F701621d7d03415f51b670f69a3c97920a6c90d3f3818b600212a2f58c7c84c98&q=75"></div><p align="center"><em>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47dc7f014cf8b58fc29de582c26e381248944dd33ebb52c4656c5c65e9c9779a?w=800&ssl=1&quality=75"></div><p align="center"><em>加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F47dc7f014cf8b58fc29de582c26e381248944dd33ebb52c4656c5c65e9c9779a&q=75"></div><p align="center"><em>加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元</em></p>
 
 Gold Reserve也指IRH要求它支付12亿美元，换取项目20%的股权。
 
@@ -732,7 +880,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-22 07:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae?w=800&ssl=1&quality=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
 
 全球首富马斯克及旗下太空探索技术公司（SpaceX）星期一开始向920万名美国儿童的投资账户发放总值约28亿美元的股票，兑现一项总值可能超过200亿美元的捐赠承诺。
 
@@ -762,7 +910,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-22 07:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db542b269df93b4741da3aa6e5bd0033ee077ce824386265ff6ad970bbd2d34f?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋在年终信中说，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb542b269df93b4741da3aa6e5bd0033ee077ce824386265ff6ad970bbd2d34f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黄仁勋在年终信中说，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制。 （法新社）</em></p>
 
 美国晶片巨头英伟达首席执行长黄仁勋就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工的信任，并提振员工士气。
 
@@ -774,9 +922,9 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 黄仁勋也透露，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制，并由新的主管负责合规、安全和情报工作。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13d4341e617dd9f8fe52e846db7a8456f53e224acd1477771ea41904bc4161af?w=800&ssl=1&quality=75"></div><p align="center"><em>黄仁勋260次称不知或不记得 法律顾问却赞他记忆力惊人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13d4341e617dd9f8fe52e846db7a8456f53e224acd1477771ea41904bc4161af&q=75"></div><p align="center"><em>黄仁勋260次称不知或不记得 法律顾问却赞他记忆力惊人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7734c57315984e7292fcdd799dfee8d0118749f789d50bc3f6a6034d99696e1d?w=800&ssl=1&quality=75"></div><p align="center"><em>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7734c57315984e7292fcdd799dfee8d0118749f789d50bc3f6a6034d99696e1d&q=75"></div><p align="center"><em>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</em></p>
 
 黄仁勋在信中回顾英伟达今年取得的成果，包括推出人工智能（AI）个人电脑、新款AI晶片Vera Rubin，以及用于机器人和自动驾驶汽车的AI模型。
 
@@ -794,7 +942,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-22 07:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
 
 美国国会一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。中国誓言采取坚决措施，维护国家利益及中国企业的合法权益。
 
@@ -808,7 +956,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=800&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a&q=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
 
 第一项法案赋予国会更大的权力，监督商务部有关先进晶片出口的决定；第二项要求建立晶片位置验证机制，以打击走私活动，并规定获准出口晶片的企业须通报疑似违规转运事件。
 
@@ -836,7 +984,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-21 23:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836?w=800&ssl=1&quality=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
 
 格陵兰自治政府总理尼尔森透露，今年初美国总统 特朗普 下令对 委内瑞拉 采取军事行动、抓捕时任总统马杜罗后，他一度担心自己也会遭遇同样的命运。
 
@@ -848,9 +996,9 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 自2019年以来，特朗普一直以国家安全为由，主张美国应购买或取得地理位置具有战略意义、矿产资源丰富的格陵兰岛。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35?w=800&ssl=1&quality=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35&q=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
 马杜罗被捕数天后，特朗普告诉记者：“无论格陵兰人愿不愿意，我们都会采取行动。因为如果我们不这么做，俄罗斯或中国就会接管格陵兰，而我们不会让俄罗斯或中国成为我们的邻居。”
 
@@ -872,7 +1020,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-21 23:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2?w=800&ssl=1&quality=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
 
 德国 央行星期一（12月21日）指出， 中国 在全球市场的竞争已成为制约德国经济增长的因素，凸显德国传统出口导向型工业面临的困境。
 
@@ -884,9 +1032,9 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 中国竞争对德国工业的影响不仅限于销售增长放缓，也使德国企业更可能放弃部分现有市场，或不再尝试开拓新市场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511?w=800&ssl=1&quality=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511&q=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618?w=800&ssl=1&quality=70"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618&q=65"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
 
 报告指出，上述因素占德国因中国竞争而蒙受的出口损失一半以上。
 
@@ -910,107 +1058,89 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 
 ---
-### 内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥
+### 天然煤矿脱售印尼基础设施业务6.7%股权
 
-*2026-12-21 23:12｜联合早报*
+*2026-12-22 09:04｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb54485c726851f30712078fdc1078e0300a0e4aca3f3b897b0333e014f3f1ac?w=800&ssl=1&quality=75"></div><p align="center"><em>12月21日，以色列前总理内坦亚胡在耶路撒冷向以色列议会讲话。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41f4f5f0a0053d94632c3d24a15aa82d5fe25d596d84b0350f53fd9a45e2d60a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天然煤矿早前宣布，将旗下位于印度尼西亚南苏门答腊的综合运输道路及码头基础设施出租给第三方使用。 （天然煤矿提供）</em></p>
 
-以色列 前总理 内坦亚胡 星期一（12月21日）声称，他曾下令对伊朗发动大规模袭击，但计划被继任者 艾森科特 取消。艾森科特领导的政党随即驳斥这一说法，指内坦亚胡撒谎。
+天然煤矿集团（Geo Energy）子公司与瑞士私人大宗商品投资公司Resource Invest AG（简称ResInvest）签署协议，后者以1亿零50万美元（约1亿3074万新元）收购集团旗下印尼PT Marga Bara Jaya（简称MBJ）6.7%的股权。
 
-法新社报道，内坦亚胡在国会告诉记者：“我们今天本应已完成对伊朗的大规模打击，进一步削弱伊朗，重创其大规模杀伤性武器制造计划，并加速伊朗政权垮台。”
+天然煤矿星期二（12月22日）开市前宣布，这次交易对应估值为15亿美元，涉及MBJ的综合基础设施，是集团旗下煤矿、基础设施及物流资产组合的一部分。
 
-内坦亚胡是以色列执政时间最长的总理，过去30年来数度执政。他近几个月来一直主张再次打击伊朗。
+MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南苏门答腊的一条全长92公里的运输道路及综合码头设施，目标是每年处理多达5000万吨的货运量。
 
-内坦亚胡本月10日在大选后的国会表决中失去总理职位，由艾森科特接任。他说，自己十多天前已下令尽快对伊朗发动大规模袭击。
+集团不久前宣布，将上述综合运输道路及码头基础设施出租给第三方使用，预计在七年内可为公司带来约3亿3000万美元（约4亿2700万新元）的总营收。
 
-他说：“但从作出决定到原定发动袭击之间，政府换届了。”他指责艾森科特和与他长期不和的新任国防部长利伯曼行事仓促。
+在满负荷运营状态下，MBJ预计每年可带来约5亿美元的额外收入，并为集团贡献超过2亿5000万美元的年度息税折摊前盈利（EBITDA）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77652bd083b26426951f0ef89c8c98f4601ffddf011f029f7ba6c60ad258242e&q=75"></div><p align="center"><em>天然煤矿等三股月底纳入iEdge Singapore Next 50</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=800&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096&q=75"></div><p align="center"><em>天然煤矿集团签第三方基建使用协议 预计可创收约4亿2700万元</em></p>
 
-艾森科特领导的正直党迅速否认内坦亚胡的说法，并称：“反对党领袖撒谎和散布虚假信息，就像呼吸一样自然。”
+天然煤矿指出，ResInvest收购将加快公司转型为多元化、垂直整合的能源与基础设施集团，进一步拓展稳定的经常性收入来源及长期增长潜力。
 
-“与这些严重指控相反，所有国家安全机构负责人都可以证实，没有任何军事打击准备工作被取消，艾森科特总理也没有叫停任何袭击行动。”
+天然煤矿在星期一（21日）申请暂停交易，最后股价持平于0.475元，公司已申请恢复交易。
 
-正直党指责内坦亚胡“利用国家安全谋取个人利益。这种危险的做法在过去20年间已成为他的执政方式”。
-
-利伯曼则说，他也向美国官员核实过，确认并没有正在推进的袭击计划。
-
-自1979年伊朗革命以来，伊朗一直是以色列和美国的死敌。内坦亚胡曾誓言推翻伊朗政权。
-
-艾森科特则认为，这一目标并不现实，主张将重心放在阻碍伊朗备受争议的核计划取得进展。
-
-標籤：以色列、伊朗、中东冲突、内坦亚胡、艾森科特
+標籤：天然煤矿
 
 
 ---
-### 以军袭击加沙致六人死亡 联合国援助中心遭炮击
+### 星期二可关注股票
 
-*2026-12-21 23:08｜联合早报*
+*2026-12-22 08:47｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f902de54f46abd0708b2041e4e0e2241bbefa6414a8f7d2e7968cb873b6e93d?w=800&ssl=1&quality=75"></div><p align="center"><em>12月21日，加沙城一处收容流离失所巴勒斯坦人的联合国近东救济工程处建筑遭以色列袭击。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4afe848bb03bd4c705566dbd5cf70f53fc3f55519e2c1b46908fea5ba16320a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-加沙 当局星期一（12月21日）说， 以色列 军队炮击加沙一处收容流离失所者的联合国援助中心，造成包括一名儿童在内的三人死亡，另有三名男子在另一起空袭中丧命。
+圣诞佳节临近，市场交投静淡，美国大型科技股上涨带动三大股指在星期一（12月21日）集体走高。
 
-路透社报道，加沙民防部门说，救援人员从联合国近东巴勒斯坦难民救济和工程处（UNRWA）的一座仓库中寻获一男一女及一名儿童的遗体。这座设施在遭以军炮击时，收容着流离失所的巴勒斯坦人。
+纳斯达克综合指数上涨0.52%，报25017.28点；道琼斯工业指数涨0.45%，报49799.83点。标普500指数升0.66%至7349.16点，创下自2025年4月以来的最佳四日连涨表现。
 
-近东救济工程处证实，位于加沙城东部的一处援助物资分发中心遭炮击。
+谷歌母公司Alphabet领涨“七巨头”（Magnificent Seven）科技股，公司股价上涨2.7%，主要受谷歌最新推出的Gemini Helium获得正面评价所提振。
 
-近东救济工程处最初称，遭炮击的是位于图法赫（Tuffah）街区的一处中心，但随后表示，经实地进一步核查，确认被击中的是另一栋建筑。
+Meta和亚马逊（Amazon）分别上涨约1.4%和2%，苹果则上涨约1%。英伟达股价一度上涨3.3%，但收盘时涨幅收窄至仅0.2%。
 
-近东救济工程处发言人说：“这处设施目前已停止运作，没有工作人员驻守。我们没有接到工程处工作人员在这起事件中伤亡的报告。”
+美光科技（Micron Technology）下跌0.8%，超微半导体（AMD）股价下滑1.5%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=800&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+Anthropic股价下跌4.2%，写下自12月7日以来最大单日跌幅。Anthropic首次纳入纳斯达克100指数交易，但随着“被动买入”效应逐渐消退，股价回落。上星期五（18日），公司股价飙升13%，市值一度突破2万亿美元。
 
-以色列军方说，正在调查有关通报，并称此前在加沙城造成三名男子死亡的空袭，目标是一名武装分子。
+共有五家公司获纳入纳斯达克100指数，包括Anthropic；另有五家公司被剔除，其中包括CoreWeave。
 
-以色列总理 艾森科特 定于星期二（22日）在美国佛罗里达州会见美国总统特朗普。
+追踪半导体股的交易所挂牌基金（ETF）下跌0.8%，基金上星期创下自5月以来最大单周涨幅。Astera Labs和Tower Semiconductor股价下跌，拖累基金表现。
 
-自艾森科特上任以来，加沙已有超过40名巴勒斯坦人死亡，其中包括至少六名儿童和三名妇女。以色列军方称，袭击针对的是武装分子，并指死者中至少有20人是哈马斯成员。
+分析师指出，投资者关注这波涨势能否延续至假期周，而星期三（23日）公布的美国11月个人消费支出（PCE）物价指数是市场关注的主要经济数据。
 
-標籤：哈马斯、加沙、以色列、联合国、难民、巴勒斯坦、特朗普、空袭
+受美国科技股的乐观情绪提振，亚洲股市在星期一普遍走高。新加坡海峡时报指数获得银行股护航，劲扬68.96点或1.47%， 收报4774.39点 。
 
+1. 英利英国房地产信托（Elite UK REIT）开市前宣布，已将位于英格兰西北部大曼彻斯特郡威根（Wigan）的资产Griffin House，以640万英镑（约1064万新元）脱售给无关联第三方买家。脱售价格比当初的收购价高出13.4%。
 
----
-### 应对地缘政治紧张 日本拟加快增建地下避难设施
+Griffin House目前由英国就业及养老金部（Department for Work and Pensions）承租，租约在2029年6月23日到期。
 
-*2026-12-21 22:08｜符祝慧*
+这项脱售预计不会对信托截至今年12月31日财年的净资产值产生重大影响。英利英国房地产信托股价星期二上涨1.89%，闭市报0.27英镑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad6c5f23b268927c2af60e62e6c5c56eda3ac2744e07d5151008585eae112e92?w=800&ssl=1&quality=50"></div><p align="center"><em>日本政府将为民企提供政和技术支援，以推动它们建设防空壕。图为可供个人在盖房子时订做的地下防护设施。 （互联网照片）</em></p>
+2. 天然煤矿（Geo Energy Resources）子公司Geo Coal International与瑞士私人大宗商品投资公司Resource Invest（ResInvest）在上星期五签署正式协议，后者以1亿零50万美元（约1亿3074万新元）收购集团旗下印尼PT Marga Bara Jaya（MBJ）6.7%的股权。
 
-日本 地缘政治局势日趋紧张，政府拟加快增建地下避难设施。自民党提出应扩大利用地铁站和地下商业设施等空间，作为紧急避难场所，并通过税务优惠、财政补贴等措施，动员民间企业参与。
+此次交易对应估值为15亿美元，涉及MBJ的综合基础设施，是天然煤矿旗下煤矿、基础设施及物流资产组合的一部分。
 
-据报道，自民党的“防空避难设施及地下空间利用促进议员联盟” ，已拟定扩建地下防空设施的草案，准备在明年1月提交国会。
+MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南苏门答腊的一条全长92公里的运输道路，以及综合码头设施，目标是每年处理多达5000万吨的货运量。
 
-草案显示，截至2026年4月，日本指定的避难场所有6万处，其中约九成设在地面，即学校、市政府办公楼等公共设施。虽然地面及地下设施的人口总覆盖率超过150%，但被认为更安全的地下设施占比仅为7%。
+天然煤矿在星期一申请暂停交易，最后股价持平于0.475元，公司已申请恢复交易。
 
-草案提出在内阁设立“疏散设施整备推进本部”，统筹地下避难设施的建设工作。法案将要求建筑商在设计阶段，利用地下空间作为供民众暂住约两周的“特定临时避难设施”。
+3. 房地产与医疗保健集团 华联企业 （OUE Limited）开市前宣布，全资子公司OUEH参与公开招标，并支付1410万人民币（约274万新元）的保证金，计划向深圳市招商创业有限公司收购招商力宝医院管理（深圳）有限公司50%股权，以及招商力宝医院拖欠深圳市招商创业的5090万人民币股东贷款。
 
-此外，草案也提出为地下避难设施赋予“双重用途”，既可应对武力攻击，也能在发生大规模灾害时充当疏散场所。当局还计划制作线上地图，让民众在紧急情况也能迅速查找附近可供避难的设施。
+与此同时，OUEH也计划向Golden Pinnacle收购它持有的乐活置业国际有限公司50%股权，以及乐活置业拖欠Golden Pinnacle的1500万人民币股东贷款。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb86cafb2783956ade3aa3467af7365e6a8c31f5d4f40de443db5ca746b7d6b?w=800&ssl=1&quality=75"></div><p align="center"><em>日媒：日本请求美国安排高市早苗G20峰会座位靠近习近平</em></p>
+在中国北京产权交易所确认OUEH是出售权益的受让方后，公司将与卖方签订产权交易合同。拟收购出售权益的总价约为1亿4140万人民币，具体金额须遵循即将签订的交易协议条款，公司将以人民币支付款项。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=800&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+由于卖方都是国有企业，有关出售权益将通过中国北京产权交易所的公开招标程序进行转让。
 
-为了推动民间企业建设防空壕，草案提出为民企提供政和技术支援，包括减免土地房屋税，并对可用作避难设施的新建筑放宽容积率限制。此外，政府也将推动企业研发有效利用地下空间的相关技术和标准模型。
+华联企业股价星期二收报0.88元，无变动。
 
-《日本经济新闻》报道指出，对“台湾有事”的担忧，正加快日本扩建防空设施的步伐。
+更多新加坡股市信息，请 点击这里 前往。
 
-在 高市早苗 上台前，前首相石破茂就曾依据美方“中国2027年将具备入侵台湾能力”的预测，将冲绳与那国岛的防空避难设施建设列为重点；与那国岛距离台湾仅约110公里。 目前，与那国町新建的综合办公楼内已设有地下避难所。这个空间平时用作停车场和会议室，内部配备浴室、厨房和洗衣设施。与此同时，日本也在与那国岛、宫古岛和石垣岛扩大自卫队基地建设。
-
-东京的地下商店街密布，被认为有潜力改造为避难场所。自民党的报告指出，在政府部门集中的东京都千代田区和港区，避难设施对当地人口的覆盖率仅约三至四成。如果白天市中心发生紧急事态，可能出现避难设施不足的情况。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aacd4f522633d2ef48c0ebefc28b197005d2db6a6409d500e1c539e100146bae?w=800&ssl=1&quality=75"></div><p align="center"><em>日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）</em></p>
-
-东京目前也在响应政府号召，全面加快建设可应对弹道导弹袭击的地下避难设施。
-
-据报道，东京最深的地铁线路大江户线很可能被改造为避难隧道。它的其中一个地铁站“麻布十番”已公开计划，要把面积1400平方米的空间打造为防空壕，平时作为仓库使用，紧急时则会转变为供市民安全避难的设施。
-
-標籤：日本、军事、台海局势、冲绳、自民党
+標籤：可关注股票、海峡时报指数、新加坡股市、美股、亚洲股市
 
 
 ---
@@ -1348,98 +1478,6 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 
 ---
-### 新元企业支票明年起停用 过去一年支票交易量锐减逾五成
-
-*2026-12-21 18:56｜李涛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6488179cd1b74d72f6f50f9be2002920107a9d5fb576ee1c9d78c373433eb607%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从明年1月1日起，本地银行将停止处理新元企业支票。银行已从今年1月1日起，停止发行新的新元企业支票簿。 （示意图／Unsplash）</em></p>
-
-企业支票即将正式走入历史，本地新元支票的使用量也进一步大幅减少。截至今年9月底的12个月内，所有新元支票交易量锐减约53%。
-
-受访企业指出，转用 电子支付 不仅能提高营运效率，也有助于降低付款风险，让资金往来更容易追踪。
-
-从明年1月1日起，本地银行将停止处理新元企业支票（SGD corporate cheques）。银行已从今年1月1日起，停止发行新的新元企业支票簿。
-
-新加坡银行公会（ABS）常务主任洪爱雯近期接受《联合早报》访问时指出，随着电子支付方式日益普及，以及停用企业支票的最后期限临近，企业和个人客户使用支票的情况持续减少，企业转向数码支付的步伐也进一步加快。
-
-其中，通过快速和安全的转账（FAST）及PayNow体系进行的交易量，同期分别增长约26%和25%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc970c51226fb4b9a69620fd5d0f794dc3964310f51c3e32b2d21d96ebce74c9&q=75"></div><p align="center"><em>告别企业支票 数码支付如何接轨未来</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe178c41ce34c90ef154af7ea3cf02536f472b488dbc3505882b4f587f82a4f29&q=75"></div><p align="center"><em>七家银行推出两项电子付款新方案 取代企业支票</em></p>
-
-洪爱雯指出，随着FAST、企业版PayNow（PayNow Corporate）和财路（GIRO）等电子支付方式的普及，以及企业支票逐步淘汰，企业转向数码支付的步伐不断加快。
-
-她说：“随着更多企业在明年1月1日的最后期限前，完成付款和收款流程的转型，预计这一趋势将持续。”
-
-银行公会呼吁仍依赖企业支票的业者，尽早完成转型计划，并与往来银行合作，采用合适的电子支付方式；手上仍持有企业支票的收款人，也应尽早提交支票清算，预留足够的处理时间。
-
-房地产是过去一个较为依赖支票进行交易的行业，但目前也逐步转向电子支付。
-
-本地大型发展商 城市发展 （CDL）受询时透露，今年首11个月通过支票进行的付款，仅占所有付款的4%。公司近年来逐步采用电子支付来应付各项业务开支，包括向承包商和供应商付款。
-
-在销售方面，城市发展2018年推出荟锦嘉园（The Tapestry）项目时，开始让买家通过FAST付款。自去年10月起，买家也可通过电子延期付款加强版（EDP+）支付订购费及分期付款。在今年10月推出的琉森嘉园（Lucerne Grand）项目中，约半数买家以电子方式支付订购费。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F767039e61ef78349edf80c8fa546564d86a5eb4113c934df356a043e8d43a726&q=75"></div><p align="center"><em>即将于明年1月开售的新执行共管公寓丰木嘉园（Wynwood Grand），买家也可以用电子方式付款。（城市发展提供）</em></p>
-
-新加坡金融管理局 和银行公会是在去年7月推出电子延期付款（Electronic Deferred Payment，简称EDP）和EDP+两项支付方式。使用EDP时，款项只有在收款人提出付款要求时，才从付款人的银行户头扣除；EDP+则在签发时立即扣款，可提供更大的付款保障。
-
-城市发展发言人说：“使用EDP+可降低付款违约的风险，例如支票跳票，也减少向律师或买家跟进补付款项所涉及的行政工作。”
-
-电子支付也能记录付款参考资料，让财务部门更容易核对银行账目，减少人工查找来源不明款项的工作。购房者则可通过银行平台追踪付款状态。
-
-不过，发言人指出，房地产交易金额大小不一，部分交易涉及的款项更是相当庞大，而不同银行及电子支付方式设有不同的单笔或每日转账限额，因此购房者须根据自身情况，选择合适的付款方式。
-
-经营汽车业务的嘉利（Jackspeed）总裁叶建平接受《联合早报》访问时说，与公司有业务往来的汽车经销商和顾客，如今已全面转用电子支付。
-
-他说：“支票逐步淘汰，加上电子支付方式的日益普及，让款项可即时存入，也可远程支付。”
-
-此外，会计平台与汽车经销商的营运系统整合后，也能减少纸本作业，让账目实时更新，并将分期付款购车协议及付款流程数码化，进一步提高生产力。
-
-叶建平说，以往偶尔会出现交易方说已寄出支票，但实际上可能没有寄出，或支票在邮寄途中不见掉的情况。采用电子支付后，公司能更及时地追踪付款情况。
-
-我国当局原定在去年底淘汰企业支票，但为了让企业有更多时间适应新的电子支付方案， 将最后期限延长一年至今年底 。
-
-值得注意的是，明年起停用的仅是新元企业支票。个人新元支票、银行本票和美元支票将继续保留，企业也仍可接收个人开出的新元支票。
-
-標籤：新加坡银行公会、电子支付、企业、数码支付
-
-
----
-### 全球稻米供应紧张 美国稻米期货价格创18年新高
-
-*2026-12-21 18:51｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83e77aa8a6a07220b9529a74f3e4c7e19ecfa52a8033d2a4b107ed40d236dc1a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>作为全球主要粮食之一，稻米价格持续上涨可能推高各国的食品开支，尤其是以大米为主粮的亚洲和非洲发展中经济体。 （路透社）</em></p>
-
-受极端天气影响，全球主要 稻米 生产国供应趋紧，美国稻米期货价格攀升至18年来的最高水平，引发市场对食品通胀进一步加剧的担忧。
-
-彭博社报道，芝加哥稻米期货价格星期一（12月21日）一度升至每100磅19.885美元，为2008年9月以来最高水平，较今年初上涨超过一倍。在全球主要稻米产区亚洲，泰国基准大米出口价格过去一年也上涨超过30%。
-
-国际谷物理事会预计，全球稻米产量本产季将出现11年来首次下降。这与玉米、小麦等其他主要谷物的价格走势形成鲜明对比，玉米、小麦等因供应前景改善，价格近几周明显下跌。
-
-惠誉解决方案旗下BMI农业商业分析师阿利亚（Alyiah Seow）指出，稻米价格上涨，主要是由于市场对生产前景转弱，以及 厄尔尼诺现象 持续影响全球供应的担忧。 极端天气 已导致南亚和东南亚多个地区稻米减产。
-
-全球最大稻米出口国印度因季风降雨不足，稻米产量受到影响。美国作为全球第六大稻米出口国，农民大幅削减种植面积，美国农业部预计稻米产量将降至30多年来的最低水平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eca409a65fb8226c8b3247fa6acf70ac9df655f4976d2a7ea5d7ec549489ac5&q=75"></div><p align="center"><em>超级厄尔尼诺恐扰乱全球气候 高粮食库存有望缓冲供应冲击</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5563fb37c25d91276b2d3419960f6234777f6454174c86e7eefdcb739f25fa3c&q=55"></div><p align="center"><em>厄尔尼诺威胁泰国稻米产量 推高全球米价</em></p>
-
-市场也担忧印度可能再度限制稻米出口，进一步推高国际米价。
-
-印度以谷物为原料的乙醇生产商正游说政府禁止碎米出口，以避免国内供应短缺。若政府不实施出口禁令，行业协会希望当局对碎米征收30%的出口关税。
-
-碎米是稻谷碾磨过程中产生的破碎米粒，可用于食品、动物饲料及乙醇生产。
-
-除了极端天气，中东战事扰乱贸易流动，导致亚洲农民面临化肥和柴油成本高企的问题。因利润空间受到挤压，部分农民已缩减种植面积。如果成本压力持续，未来种植面积可能进一步减少。
-
-作为全球主要粮食之一，稻米价格持续上涨可能推高各国的食品开支，尤其是以大米为主粮的亚洲和非洲发展中经济体。
-
-標籤：稻米、粮食
-
-
----
 ### 安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难
 
 *2026-12-22 00:02｜萧郡瑜*
@@ -1456,7 +1494,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 马国政治学者潘永强在脸书贴文指出， 安华委任莫哈末卡立出任副首相 ，可能在巫统高层制造内部分化。“如果阿末扎希无法获得大多数巫统最高理事支持，可能须为宣布退出政府的决定负责，甚至被迫辞去党主席职务。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 

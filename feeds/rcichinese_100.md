@@ -2,7 +2,7 @@
 
 *2026-12-21 22:33*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
@@ -26,7 +26,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
 總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
@@ -56,7 +56,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
 
 艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -72,7 +72,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
 
 出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
 
@@ -94,7 +94,7 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 *2026-12-21 20:41*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
 聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
 
@@ -112,7 +112,7 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
 
@@ -132,7 +132,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -146,7 +146,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -186,7 +186,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -3764,7 +3764,7 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -4906,7 +4906,7 @@ The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Don
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75"></div><p align="center"><em>黃仁勛。</em></p>
 
 《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
@@ -4958,7 +4958,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 *2026-12-16 15:29*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/air-canada-laguardia.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
 
 2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
 
@@ -4972,7 +4972,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/camion-pompiers-accident-avion-air-canada-laguardia.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
 
 與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
 

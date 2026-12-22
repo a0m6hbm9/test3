@@ -1,3 +1,11 @@
+### 澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升
+
+*2026-12-22 12:17*
+
+澳洲最新嬰兒名字研究報告顯示，隨著澳洲文化日趨多元，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字則逐漸退出流行榜。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 22 日）
 
 *2026-12-22 11:02*
@@ -387,11 +395,3 @@ Shika Raju became the first Fiji born person to climb to the top of Mount Everes
 *2026-12-16 10:53*
 
 2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲房地產市場一年蒸發約5,000億元
-
-*2026-12-16 10:02*
-
-房地產研究機構 Cotality 最新數據顯示，澳洲房地產市場過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast #sbscantonese #cantonese

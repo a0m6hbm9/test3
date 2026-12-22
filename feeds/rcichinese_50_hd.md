@@ -2,7 +2,7 @@
 
 *2026-12-21 22:33*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
@@ -26,7 +26,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
 總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
@@ -56,7 +56,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
 
 艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -72,7 +72,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
 
 出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
 
@@ -94,7 +94,7 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 *2026-12-21 20:41*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-tele/16x9/privatisation-aeroports-gouvernement-manifestations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
 聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
 
@@ -112,7 +112,7 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/aeroport-pearson-accident-mardi.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
 蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
 
@@ -132,7 +132,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -146,7 +146,7 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -186,7 +186,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -380,8 +380,6 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -497,8 +495,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -641,8 +637,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -955,8 +949,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -2326,8 +2318,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2738,8 +2728,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 以哈戰事
@@ -3126,8 +3114,6 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3228,8 +3214,6 @@ Le navire Concience (Photo d'archives)
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3315,8 +3299,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -3406,8 +3388,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3483,8 +3463,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -3607,8 +3585,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -3788,7 +3764,7 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -4524,8 +4500,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
@@ -4932,7 +4906,7 @@ The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Don
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75"></div><p align="center"><em>黃仁勛。</em></p>
 
 《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
@@ -4984,7 +4958,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 *2026-12-16 15:29*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/air-canada-laguardia.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
 
 2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
 
@@ -4998,7 +4972,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/camion-pompiers-accident-avion-air-canada-laguardia.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
 
 與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
 
@@ -5272,8 +5246,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5386,8 +5358,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5467,8 +5437,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -5560,8 +5528,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5649,8 +5615,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -5764,8 +5728,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5859,8 +5821,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 
 ---
@@ -6098,8 +6058,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6181,5 +6139,3 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。 照片：Radio-Canada / CBC / Eurovision
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>

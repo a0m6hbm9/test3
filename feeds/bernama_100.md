@@ -1,8 +1,8 @@
-### 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替
+### 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
-*2026-12-21 18:16｜BERNAMA*
+*2026-12-22 09:05｜BERNAMA*
 
-安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替
+安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7&q=75"></div>
 
@@ -26,7 +26,7 @@ RelatedNews Recommended
 
 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
-標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替、news malaysia
+標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
 
 
 ---
@@ -236,11 +236,11 @@ RelatedNews Recommended
 
 
 ---
-### 尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满
+### 尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
 
-*2026-12-21 17:11｜BERNAMA*
+*2026-12-22 09:05｜BERNAMA*
 
-尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满
+尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe648c38bd36f05c4843b0d6f01a4c775610e6496c4212&q=75"></div>
 
@@ -264,7 +264,7 @@ RelatedNews Recommended
 
 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
-標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满、news malaysia
+標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T00:16:47.065000+00:00</updated>
+  <updated>2026-12-22T00:50:10.378000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/33zcs9btxlubv</id>
+    <title>http://www.youtube.com/watch?v=EE3qLa26nyM</title>
+    <updated>2026-12-22T00:50:10.378000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>http://www.youtube.com/watch?v=EE3qLa26nyM
+</p>]]></content>
+    <link href="https://cofacts.tw/article/33zcs9btxlubv"/>
+    <summary>http://www.youtube.com/watch?v=EE3qLa26nyM</summary>
+    <published>2026-12-22T00:50:10.378000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/nttzgck7dkmf</id>
+    <title>https://www.facebook.com/share/v/1AL3q4TouB/</title>
+    <updated>2026-12-22T00:23:27.307000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1AL3q4TouB/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/nttzgck7dkmf"/>
+    <summary>https://www.facebook.com/share/v/1AL3q4TouB/</summary>
+    <published>2026-12-22T00:23:27.307000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/bs0ecgq8pp3j</id>
     <title>https://www.facebook.com/share/r/1ENrYf4XgY/</title>
@@ -3048,18 +3074,5 @@
     <link href="https://cofacts.tw/article/15148ssu0inbt"/>
     <summary>弟兄姊妹們平安！請大家留意低溫，彼此關心、彼此照顧！近日冷氣團南下，氣溫將明顯下降，尤其夜間及清晨會更加寒冷。請弟兄姊妹們務必做好保暖工作，特別是年長的弟兄姊妹及身體較弱的聖徒，更要多加留意。</summary>
     <published>2026-12-20T13:21:42.572000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2z0ds3dj5ytyr</id>
-    <title>https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6</title>
-    <updated>2026-12-20T13:14:58.543000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2z0ds3dj5ytyr"/>
-    <summary>https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6</summary>
-    <published>2026-12-20T13:14:58.543000+00:00</published>
   </entry>
 </feed>

@@ -94,6 +94,22 @@ Jens-Frederik Nielsen says a plan was put in place after the US capture of Venez
 
 
 ---
+### Seven of the biggest scientific discoveries this year - and an exclusive reveal
+
+*2026-12-22 01:03*
+
+From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+
+
+---
+### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
+
+*2026-12-22 00:41*
+
+BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+
+
+---
 ### Ukrainians in 'tormented city' see life upended by Russian strikes
 
 *2026-12-21 18:35*
@@ -102,27 +118,11 @@ Zaporizhzhia is closer to the front line than any other major Ukrainian city, an
 
 
 ---
-### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
+### Why I'm choosing to spend Christmas alone
 
-*2026-12-21 10:11*
+*2026-12-22 00:50*
 
-There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
-
-
----
-### Alzheimer's jab trial shows early signs of promise - but experts are cautious
-
-*2026-12-21 14:44*
-
-The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
-
-
----
-### Are you using your dehumidifier wrong? Three expert tips to get the most out of them
-
-*2026-12-21 11:45*
-
-More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
+From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
 
 
 ---
@@ -134,11 +134,11 @@ The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 9
 
 
 ---
-### Cocaine addiction recovery like 'wakening from the dead'
+### 'They could end up being your boss': The risks and rewards of workplace romances
 
-*2026-12-21 00:00*
+*2026-12-22 00:01*
 
-Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.
+Many relationships start at work, despite there being a host of emotional and professional risks.
 
 
 ---
@@ -150,11 +150,19 @@ The peak of the last meteor shower of the year is set to light up the night sky 
 
 
 ---
-### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+### Rain and wind forecast ahead of mild Christmas Day
 
-*2026-12-19 15:32*
+*2026-12-22 00:56*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
+
+
+---
+### New York City parents get a free night off just before the holidays
+
+*2026-12-22 00:48*
+
+New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.
 
 
 ---
@@ -166,11 +174,19 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
 
-*2026-12-15 15:14*
+*2026-12-21 10:11*
 
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+
+
+---
+### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+
+*2026-12-19 15:32*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
@@ -270,11 +286,11 @@ Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premi
 
 
 ---
-### 'People expected us to get smashed' - Atkinson on 'huge' win
+### 'She's world-class' - Greaves' stock continues to rise
 
-*2026-12-21 12:00*
+*2026-12-21 15:59*
 
-Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
+Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 
 
 ---
@@ -286,8 +302,8 @@ After every round of Premier League matches this season, Troy Deeney gives us hi
 
 
 ---
-### 'She's world-class' - Greaves' stock continues to rise
+### 'People expected us to get smashed' - Atkinson on 'huge' win
 
-*2026-12-21 15:59*
+*2026-12-21 12:00*
 
-Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.

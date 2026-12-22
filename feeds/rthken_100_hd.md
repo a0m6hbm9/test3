@@ -1,3 +1,27 @@
+### SpaceX targets first double catch after rocket launch
+
+*2026-12-22 09:08*
+
+added by RTHK
+
+SpaceX targets first double catch after rocket launch
+
+2026-12-22 HKT 09:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+
+The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+
+Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
+
+SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 metres tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 5am on Tuesday morning Hong Kong time. Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. SpaceX successfully caught the rocket upper stage for the first time during last month's Flight 15, but the booster catch was aborted because of a fuel issue. It splashed down in the Gulf of Mexico instead. Successfully returning both stages would represent a momentous step towards fully reusable orbital rockets, which is expected to significantly lower costs of each launch. SpaceX has been seeking to rapidly improve Starship since its maiden launch in 2023. The rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centres. A version of Starship is also set to be used by NASA for its much-delayed Artemis moon missions, while Musk ultimately intends for the rocket to be used to one day colonise Mars. There is still work to be done for the project, which is significantly delayed. SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)
+
+Edited by Altis Wong
+
+
+---
 ### OpenAI offers select firms access to powerful AI model
 
 *2026-12-22 08:14*
@@ -8,7 +32,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -30,7 +54,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -52,7 +76,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -72,7 +96,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -92,7 +116,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -112,7 +136,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -132,7 +156,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -154,7 +178,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -174,7 +198,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -184,17 +208,17 @@ Edited by Cecil Wong
 
 
 ---
-### US lawmakers approves chips export-control legislation
+### US lawmakers approve chips export-control legislation
 
 *2026-12-22 07:00*
 
 added by RTHK
 
-US lawmakers approves chips export-control legislation
+US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -214,7 +238,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -234,7 +258,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -376,13 +400,13 @@ Edited by Tony Sabine
 
 
 ---
-### Man arrested over alleged jewellery shop knife robbery
+### Man arrested over jewellery shop knife robbery
 
 *2026-12-21 16:23*
 
 added by RTHK
 
-Man arrested over alleged jewellery shop knife robbery
+Man arrested over jewellery shop knife robbery
 
 2026-12-21 HKT 16:23
 
@@ -390,7 +414,7 @@ Man arrested over alleged jewellery shop knife robbery
 
 Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
 
-A man has been arrested in connection with the suspected robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
+A man has been arrested on suspicion of involvement in the robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
 
 Edited by Tony Sabine
 
@@ -547,6 +571,8 @@ Doctor warns of rising flu threat in cold weather
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
 
 Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
+
+Dr Lam Wing-wo speaks to Wallis Wang
 
 A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
 
@@ -1961,25 +1987,5 @@ added by RTHK
 The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
 
 The last two giant pandas in France departed for China on Thursday, marking the first time there have been none on French soil since 2012, with a new pair not due to arrive until January. Around a dozen devoted fans of the pandas arrived at the ZooParc de Beauval in Saint-Aignan overnight to watch the twins, Yuan Dudu and Huan Lili, who were born there in 2021, loaded into crates marked with the message "have a safe trip". "We're very sad; it really hits us hard, but we had to say goodbye," said 77-year-old fan Michel Julien, who was wearing a bucket hat featuring a panda. The pandas were put onto a specialised truck that left the zoo at 5.40 am local time under police escort. They took off from Paris-Charles de Gaulle Airport aboard an Air China plane shortly after 2 pm heading to the Chengdu Research Base of Giant Panda Breeding in southwestern China. Nearly 180 kilogrammes of bamboo and supplies of water were provided for their journey. The animals are accompanied by French and Chinese keepers. Rodolphe Delord, director of the Beauval zoo, described the moment as "the end of a chapter". He also voiced his "great pride" that the two females were born in France – a milestone that has sparked significant public enthusiasm ever since. "We knew from the moment they were born that they would eventually return" to China, he added. Their departure was planned as part of a French-Chinese cooperation programme for the conservation of the species. Chen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins. He described the cooperation on giant panda conservation as "a vivid illustration of the friendship between China and France." The twins, who underwent medical checks with their keepers in preparation for the journey, are the latest offspring of the pair of giant pandas that arrived at Beauval in 2012 and departed in late 2025. Their older brother Yuan Meng, the first panda born in France, in 2017, had already returned to China in 2023. "It's going to feel strange to see the panda enclosure empty," remarked their keeper, Delphine Pouvreau. "But we know it's only temporary." In early December, Beauval announced a new pair would arrive from China in January: a four-year-old male, Ziyu, and a three-year-old female, Xingyun. They are expected to be introduced to the public in early February and will be in France for 10 years. (AFP/Xinhua)
-
-Edited by Cecil Wong
-
-
----
-### US population growth slows as immigration slumps
-
-*2026-12-18 08:13*
-
-added by RTHK
-
-US population growth slows as immigration slumps
-
-2026-12-18 HKT 08:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881968_1_20261218081301.jpg&q=75"></div>
-
-The decline in population growth in the US comes amid the Trump administration's immigration crackdown. File photo: AFP
-
-More people departed the United States than came to the country for the first time in decades, while overall population growth has slowed to a crawl, the US Census Bureau said on Thursday. The major shift in immigration figures came after US President Donald Trump's administration launched a sweeping crackdown on migration involving raids, arrests and the deportations of hundreds of thousands of people. The US population still increased by more than 500,000 people – or 0.15 percent – between July 2025 and July 2026, but that rate was down from a 0.52 percent increase the previous year, according to US Census Bureau data. "For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it," the bureau said in a statement. "Without international migration contributing to growth, natural increase (when births outnumber deaths) stood as the sole driver of US population gain over the past year," it said. Net immigration peaked at 2.7 million people in 2024, the last year of Democrat Joe Biden's presidency, before falling to a net gain of 1.3 million in 2025, the first year of Trump's second term. The White House Rapid Response account made multiple posts on X on Thursday highlighting the decline in immigration, but did not directly attribute the shift to Trump's policies. The Census Bureau also noted that 17 states and the District of Columbia lost population in 2026 – up from just five states the previous year – the highest number since 1945. "Declining international migration contributed to state population losses or slower growth," the bureau said. "Twenty-six states experienced net losses in international migrants in 2026 – something that had not occurred since 2018, when Nevada's net international migration was -679," it added. (AFP)
 
 Edited by Cecil Wong

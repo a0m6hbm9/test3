@@ -6,29 +6,29 @@
 
 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a00.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT%2F261221a00.jpg.avif&q=75"></div><p align="center"><em>261221a00.jpg</em></p>
 
 越中两国领导人观看音乐会。（图片来源：越通社）
 
 本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_/003a.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>003a.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_%2F003a.jpg.avif&q=75"></div><p align="center"><em>003a.jpg</em></p>
 
 《升龙之流》节目演奏。（耀玉 摄）
 
 来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq/261221a03.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a03.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq%2F261221a03.jpg.avif&q=75"></div><p align="center"><em>261221a03.jpg</em></p>
 
 月琴协奏曲《故乡的情怀》。（耀玉 摄）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q/261221a04.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a04.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q%2F261221a04.jpg.avif&q=75"></div><p align="center"><em>261221a04.jpg</em></p>
 
 二胡协奏曲《红梅随想曲》。（耀玉 摄）
 
 传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz/261221a05.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a05.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz%2F261221a05.jpg.avif&q=75"></div><p align="center"><em>261221a05.jpg</em></p>
 
 越南艺术家范庆玉演唱《河内人》歌曲。（耀玉 摄）
 
@@ -42,7 +42,7 @@
 
 *2026-12-21 23:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug/cam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug%2Fcam.jpg.webp&q=75"></div>
 
 据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
 
@@ -66,7 +66,7 @@
 
 *2026-12-21 22:20｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpJtF4q7mADpE4sLQtNBHVwV9uKiSzjovbjHJE8tGSVuA/vnanet-mps-with-cambodia.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpJtF4q7mADpE4sLQtNBHVwV9uKiSzjovbjHJE8tGSVuA%2Fvnanet-mps-with-cambodia.jpg.webp&q=75"></div>
 
 据越通社报道，12月21日，越共中央政治局委员、越南公安部部长梁三光大将在河内与柬埔寨王国政府副首相、国家禁毒委主席奈萨文举行会谈。
 
@@ -92,37 +92,37 @@
 
 值此越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，越共中央军委、国防部在河内举行一级军功勋章授勋仪式暨民兵自卫队先进典型见面会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU2w4h1IF7c1ZDVIAyAaqEw/tbt.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU2w4h1IF7c1ZDVIAyAaqEw%2Ftbt.jpg.avif&q=75"></div><p align="center"><em>tbt.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林向民兵自卫队授予一级军功勋章授勋仪式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVwzJC0SFupIWTlKZc19Lpc/tbt3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVwzJC0SFupIWTlKZc19Lpc%2Ftbt3.jpg.avif&q=75"></div><p align="center"><em>tbt3.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林亲切慰问中央军委领导。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW-IUK3Nt1rIas9LWyLqKNk/tbt4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW-IUK3Nt1rIas9LWyLqKNk%2Ftbt4.jpg.avif&q=75"></div><p align="center"><em>tbt4.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林前来出席活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW8vUIHhmI4G7gt8Yd-n1G9/tbt5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW8vUIHhmI4G7gt8Yd-n1G9%2Ftbt5.jpg.avif&q=75"></div><p align="center"><em>tbt5.jpg</em></p>
 
 与会代表在仪式上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtpbi8afiT-H3-LS4WFisU/tbt6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtpbi8afiT-H3-LS4WFisU%2Ftbt6.jpg.avif&q=75"></div><p align="center"><em>tbt6.jpg</em></p>
 
 越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在仪式上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXEzTx8ehqAnhTEpzMykjjx/tbt7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXEzTx8ehqAnhTEpzMykjjx%2Ftbt7.jpg.avif&q=75"></div><p align="center"><em>tbt7.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW/tbt8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV9whB8SZEP2U_1hTSBYgxW%2Ftbt8.jpg.avif&q=75"></div><p align="center"><em>tbt8.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林在活动上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXhSz_-sITm0CTJIuJoDqcT/tbt9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt9.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXhSz_-sITm0CTJIuJoDqcT%2Ftbt9.jpg.avif&q=75"></div><p align="center"><em>tbt9.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林亲切问候代表们。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXqnWrD6rd1l9TJa--0gq1m/tbt10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>tbt10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXqnWrD6rd1l9TJa--0gq1m%2Ftbt10.jpg.avif&q=75"></div><p align="center"><em>tbt10.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林与各位代表合影。
 
@@ -144,7 +144,7 @@
 
 黎明兴总理认为，今后工贸行业任务不仅是扩大生产规模、拓展市场、增加进出口额或保障充足能源供应，最重要的是必须迈出坚实步伐，在能源、生产链和市场三方面实现经济自主能力的实质转变。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWQW83rO1J6FebYESxD35NE/quangcanh.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>quangcanh.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWQW83rO1J6FebYESxD35NE%2Fquangcanh.jpg.avif&q=75"></div><p align="center"><em>quangcanh.jpg</em></p>
 
 在此基础上，黎明兴总理要求工贸行业加强内部团结统一，从政策制定环节主动预防腐败、消极和利益集团；集中完善与组织实施同步的体制，同时根本革新行业治理和调控思维，以实质结果作为评估尺度。
 
@@ -360,7 +360,7 @@
 
 当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q/potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q%2Fpotal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif&q=75"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
 
 位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。（图片来源：越通社）
 
@@ -1506,15 +1506,13 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 21:11｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1618.66点和238.68点。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiax_STmPRwAA9OBQnwWGgUbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
 
-2026年12月04日星期五 09:08
+2026年12月21日星期一 21:11
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月21日越南证券市场数据一览 【图表新闻】
 
-2026年12月4日上午，越南国家银行所公布的越盾对美元的中心汇率为25700。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1618.66点和238.68点。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 
@@ -2106,13 +2104,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 08:46｜更新：2026-12-21 08:52｜Nhan Dan Online*
 
+文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhRqL2x1Vru1UY3IsbAas3u0ZqpISYmLExW11ANiCKdTg%2Fle-hoi-van-hoa.jpg.webp&q=75"></div>
 
-2026年12月21日星期一 08:46
+2026年12月12日星期六 08:08
 
-推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
+2026年前11个月，越南对外投资资金达34.6亿美元【图表新闻】
 
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
 
 標籤：越南、文化、旅游、数字平台、'越南、数字平台'
 
@@ -2144,11 +2144,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg%2Fhai-cot-liet-si.png.webp&q=75"></div>
 
-2026年12月21日星期一 08:46
+2026年12月12日星期六 08:08
 
-推动文化产业和旅游业发展的数字平台和创新举措【图表新闻】
+2026年前11个月，越南对外投资资金达34.6亿美元【图表新闻】
 
-文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
+2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
 
 標籤：500个昼夜、烈士遗骸、'500个昼夜、烈士遗骸'
 

@@ -1,3 +1,19 @@
+### http://www.youtube.com/watch?v=EE3qLa26nyM
+
+*2026-12-22 00:50｜Cofacts 真的假的（社群查核資料）*
+
+http://www.youtube.com/watch?v=EE3qLa26nyM
+
+
+---
+### https://www.facebook.com/share/v/1AL3q4TouB/
+
+*2026-12-22 00:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AL3q4TouB/
+
+
+---
 ### https://www.facebook.com/share/r/1ENrYf4XgY/
 
 *2026-12-22 00:16｜Cofacts 真的假的（社群查核資料）*
@@ -2565,11 +2581,3 @@ https://www.facebook.com/share/v/1EB3ztSLMz/
 ❤️ 特別關懷： 有高血壓、心血管疾病或年長的弟兄姊妹，請特別注意身體變化，若有不適應儘速就醫。適度活動： 在家可以適度走動，避免長時間不活動，但清晨不要太早外出運動。也請弟兄姊妹彼此問候，特別關心獨居及年長的聖徒，讓我們在寒冷的天氣中，仍然活出基督身體彼此相顧、彼此扶持的愛。
 
 願主保守每一位弟兄姊妹，出入平安，身體健康！請弟兄姐妹們互相提醒，也請多多保重！
-
-
----
-### https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6
-
-*2026-12-20 13:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6

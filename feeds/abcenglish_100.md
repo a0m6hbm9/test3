@@ -1,3 +1,63 @@
+### Emergency services responding to workplace incident in Adelaide parklands
+
+*2026-12-22 01:18*
+
+SafeWork SA says it was notified of the incident on East Terrace about 10am.
+
+標籤：Workplace Accidents and Incidents、Police、Ambulance Service
+
+
+---
+### Four arrested after police chase through Canberra's north ends in flames
+
+*2026-12-22 01:15｜Madeleine Rojahn*
+
+Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
+
+標籤：Police
+
+
+---
+### Technology glitch at a major Melbourne health service leaves patients without follow-ups
+
+*2026-12-22 01:13｜Antonia O'Flaherty*
+
+Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.
+
+標籤：Public Health
+
+
+---
+### Handpainted Christmas whales take over coastal town for summer
+
+*2026-12-22 00:58｜Toby Hemmings*
+
+Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.
+
+標籤：Christmas、Community Organisations、Woodworking、Charities
+
+
+---
+### Pakistan investigation links India and Afghanistan to mining camp attack
+
+*2026-12-22 00:51*
+
+A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.
+
+標籤：Terrorism、Unrest, Conflict and War
+
+
+---
+### Choppers tackling bushfire blazes return to Canberra
+
+*2026-12-22 00:43｜Annabel Whitehouse*
+
+A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT, ready to battle blazes this bushfire season.
+
+標籤：Bushfires、Fires、Air Transport Industry、Disaster and Emergency Response
+
+
+---
 ### Murphy and Konstas called into Aussie Test squad after injuries
 
 *2026-12-21 23:36｜Michael Doyle*
@@ -34,7 +94,7 @@ The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas
 
 As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.
 
-標籤：Mining and Metals Industry、Industry、Electric Vehicles、Defence Industry
+標籤：Mining and Metals Industry
 
 
 ---
@@ -48,11 +108,11 @@ The Security Council unanimously recommended Catherine Pollard, the first woman 
 
 
 ---
-### Greenland's government prepared for US to capture its prime minister
+### Greenland's government prepared in case the US captured its prime minister
 
 *2026-12-21 21:34*
 
-Greenland's prime minister says he feared the US would capture him this year in a way similar way it did Venezuelan leader Nicolás Maduro.
+Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.
 
 標籤：World Politics
 
@@ -185,63 +245,3 @@ Despite dozens of calls to aged care facilities across more than 120 kilometres,
 Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.
 
 標籤：Cricket、Sport
-
-
----
-### Woman charged with murder after son dies from head injury
-
-*2026-12-21 19:31*
-
-A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.
-
-標籤：Crime
-
-
----
-### How account of William Tyrrell's 'best friend' helped dismiss foster mum theory
-
-*2026-12-21 19:30｜Lia Harris*
-
-It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.
-
-標籤：Missing Person、Courts
-
-
----
-### Dark side of Christmas is a 78 per cent spike in domestic violence
-
-*2026-12-21 19:29｜Giselle Wakatama*
-
-Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.
-
-標籤：Domestic Violence、Community Organisations、Christmas
-
-
----
-### Live: Thousands without power as most of SA face fire ban
-
-*2026-12-21 19:11｜Matthew Ward Agius and George Yankovich*
-
-Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
-
-標籤：Weather Warnings、Emergency Services、Heatwaves、Public Emergencies
-
-
----
-### Fifty-one dogs rescued from 'abhorrent' conditions
-
-*2026-12-21 19:02*
-
-The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.
-
-標籤：Animal Cruelty
-
-
----
-### Catastrophic fire warnings as heatwave sweeps across south-east Australia
-
-*2026-12-21 18:57｜Rudi Maxwell*
-
-The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.
-
-標籤：Weather、Weather Forecasts、Extreme Weather Events、Heatwaves

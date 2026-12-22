@@ -1,3 +1,19 @@
+### http://www.youtube.com/watch?v=EE3qLa26nyM
+
+*2026-12-22 00:50｜Cofacts 真的假的（社群查核資料）*
+
+http://www.youtube.com/watch?v=EE3qLa26nyM
+
+
+---
+### https://www.facebook.com/share/v/1AL3q4TouB/
+
+*2026-12-22 00:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AL3q4TouB/
+
+
+---
 ### https://www.facebook.com/share/r/1ENrYf4XgY/
 
 *2026-12-22 00:16｜Cofacts 真的假的（社群查核資料）*
@@ -1195,57 +1211,3 @@ Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，�
 *2026-12-21 07:58｜Cofacts 真的假的（社群查核資料）*
 
 只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
-
-
----
-### 13:08
-
-*2026-12-21 07:42｜Cofacts 真的假的（社群查核資料）*
-
-shinlii 16小時
-
-| SEVENTEEN SOS (Prod. Marshme... >
-
-=X
-
-【國泰世華被駭客入侵!】
-
-早上收到相關簡訊
-
-沒有很認真去看,晚上看新聞才發現
-
-國泰世華被駭客入侵了
-
-如果今天有收到
-
-趕快打開自己的APP看看帳戶的金額!
-
-\回覆「駭客」我把相關新聞給你/
-
-今天上午 9:36
-
-【國泰世華智能助理】身份驗證
-
-動態密碼
-
-可
-
-查詢銀行相關業務,請於2分
-
-鐘內完成身份驗證程序。請勿
-
-提供他人以防詐騙。
-
-趕快去看看 06
-
-☑
-
-
----
-### 這是客服的LINE
-
-*2026-12-21 07:21｜Cofacts 真的假的（社群查核資料）*
-
-這是客服的LINE:
-
-👉https://line.jcho.cc/

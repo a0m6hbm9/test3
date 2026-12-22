@@ -1,44 +1,32 @@
-### 高物價加觀念轉變　越南生育率跌至1.9創65年新低
+### 馬斯克與SpaceX贈股　920萬美國兒童喜收耶誕大禮
 
-*2026-12-22 07:58｜更新：2026-12-22 08:11｜曾婷瑄*
+*2026-12-22 09:02｜更新：2026-12-22 09:08｜劉文瑜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/900x1200_wmky_0_C20261222000001.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>2026年越南的生育率降至每名婦女平均生育約1.9個孩子，創下自1961年有紀錄以來的最低水準。越南社會正快速發展，除了育兒成本上漲外，年輕女性對於成家立業的想法也正在轉變。中央社記者曾婷瑄河內攝 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_974540848515_0.jpg&q=75"></div><p align="center"><em>SpaceX創辦人馬斯克（左）與美國總統川普（右）。（路透社）</em></p>
 
-（中央社記者 曾婷瑄 河內22日專電）越南人口紅利優勢正面臨嚴峻考驗。越南衛生部公布，受生活成本高漲與女性觀念轉變影響，今年該國總生育率降至1.9，創1961年有紀錄以來新低。專家指出，生育率下降恐帶來未來勞動力短缺、人口老化及社會安全問題的隱憂。
+（中央社棕櫚灘21日綜合外電報導）美國總統川普表示，億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已於今天撥入為美國兒童設立且已啟用的「川普帳戶」（Trump Accounts）。
 
-生育率下降是許多國家共同面臨的挑戰，連過去數十年以人口紅利作為產業優勢基礎的越南，也面臨生育率降至65年來最低水準的窘況。
+法新社報導，自該計畫於今年稍早啟動以來，所有已啟用的政府支持型投資帳戶都收到2股SpaceX股票。
 
-越南新聞網（VietNam Net）18日報導，2026年，越南的總生育率（女性一生平均生育數）降至1.9個孩子，創下自1961年有紀錄以來的最低水準。
+SpaceX 11月宣布，將捐贈1股股票給每個帳戶，全球首富馬斯克也加碼捐贈相同數量的股票，也就是每個帳戶再獲贈1股。
 
-17日，在紀念「越南人口日」65週年的儀式上，越南衛生部下屬的人口管理局宣布，今年總生育率（TFR）為1.9，未達到年度目標的1.96。
+川普在佛羅里達州棕櫚灘（Palm Beach）海湖俱樂部（Mar-a-Lago）出席活動時說：「我們鼓勵每位家長今天就為孩子申領川普帳戶，動作要快。」
 
-這是越南的生育率連續第6年低於每位女性生育2.1名子女的「人口替代水準」（Replacement level）。
+川普還說，他想「感謝一位非常了不起的人，在我看來，馬斯克是一位偉大人物，感謝他和SpaceX向所有已啟用的川普帳戶各捐出2股公司股票，這可是數十億美元。」
 
-國際上一般將人口替代水準的總生育率訂為2.1，以維持世代間人口總數不增不減，因理論上這2名子女將在下一代取代其父母；而額外的0.1則是用來抵銷早夭、性別比例失衡及其他生物學因素，以維持人口規模的穩定。
+SpaceX股價今天收在每股151.77美元。
 
-越南衛生部指出，該國生育率在過去50年急劇下降，從1975年每名婦女生育約5.25個孩子降至如今的1.87個。
+路透社報導，馬斯克與SpaceX今天開始將價值約28億美元（約新台幣925億元）的股票，存入全美920萬名兒童的投資帳戶中。
 
-為鼓勵生育，越南全國各地多個地方政府通過決議，採取了不同的獎勵措施。
+川普帳戶是為未滿18歲者設立的稅務優惠投資帳戶，目的在於協助兒童累積儲蓄，約有7000萬名美國孩童符合資格。
 
-前胡志明市市委書記阮善仁（Nguyen Thien Nhan）向越南媒體表示，若生育率持續低迷，20至25年後勞動力規模恐將縮減，對經濟成長造成負面影響。
+「紐約時報」指出，假如所有符合資格帳戶均獲認領，這項計畫總規模上看逾200億美元（約新台幣6600億元）。白宮和SpaceX目前尚未正式公布確切金額。
 
-35年後，越南總人口數可能開始下滑，導致對住房、學校、交通基礎設施及醫院的需求減少，既有的投資建設恐面臨利用率不足的問題。
+白宮數據顯示，這項計畫啟動數月以來，超過7000萬個帳戶大多尚未啟用。有些家長不清楚這項計畫，有些則擔心因此失去政府福利，或無意認領以川普命名的帳戶。
 
-他表示：「勞動力縮減加上人口老化加速，將導致社會保險基金出現財務失衡，威脅老年人的福祉，並增加社會安全危機的風險。」
+科技巨頭戴爾（Michael Dell）夫婦先前承諾捐出數十億美元，響應川普帳戶計畫，讓全美2500萬名兒童每人獲得250美元（約新台幣8260元）。戴爾上月底表示，他們資助的帳戶中，有超過90%尚未被認領。
 
-阮善仁認為，僅靠財政援助無法扭轉生育率下降的趨勢，還應探究高昂生活成本、長時間的工作、公立學校與幼兒園短缺、家庭和工作場所中的性別不平等、對經濟停滯和就業不安全感的擔憂、結婚和生育年齡推遲等。
-
-35歲的阿芳（Phương）有兩個孩子，他告訴中央社，身邊像他這樣的友人越來越少，「就像台灣等發達國家一樣，越南女性也開始想更專注於自己的事業、職涯，不僅結婚晚，也不會急著生小孩」。在他看來，這是邁入現代化國家無法避免的趨勢。
-
-20多歲的秋河（Thu Hà）則認為這是經濟與觀念共同造成的。他說：「賺的錢自己已經不太夠花了，我想讓自己過得更好。以前越南女性都想著要為家庭犧牲，現在新世代的女性，可能會選擇更照顧自己，等到更有能力再生孩子。」
-
-生育率下降的趨勢從主要都會區蔓延至各地，公眾對婚姻與生育的觀念、態度要轉變需要時間。
-
-越南人口管理局副局長范武黃（Pham Vu Hoang）坦言，要鼓勵生育率並恢復至「替代水準」面臨相當大的挑戰。
-
-他指出，政府目前也尚未把就業、住房、教育、托育及社會福利等鼓勵生育的相關政策，與整體人口發展目標進行整合。
-
-因此范武黃坦言，越南2027年將生育率提升至「每位婦女平均生育1.97名子女」的目標，極具挑戰。（編輯：田瑞華）1151222
+馬斯克表示，隨著更多家長為子女啟用帳戶，SpaceX與他個人每月將持續分批發放股票。（編譯： 劉文瑜 ）1151222
 
 ---
 
@@ -56,13 +44,257 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：越南衛生部、越南
+標籤：馬斯克、海湖俱樂部、股票、川普、太空探索科技公司
+
+
+---
+### 台股開盤跌296.55點
+
+*2026-12-22 09:05*
+
+（中央社台北22日電）台北股市今天開盤跌296.55點，加權股價指數為39224.14點，成交金額新台幣115.69億元。1151222
+
+費半跌0.67% 投顧：台股聚焦量能與美通膨數據
+
+台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：加權股價指數、台北股市、開盤
+
+
+---
+### 新台幣開盤貶0.8分　為33.04元
+
+*2026-12-22 09:05*
+
+（中央社台北22日電）台北外匯市場新台幣兌美元匯率今天以33.04元開盤，貶0.8分。
+
+新台幣兌美元開盤交易區間為33.04元至33.055元。1151222
+
+熱錢回流股匯雙漲 新台幣連2升收33.032元
+
+新台幣午盤升4.8分 暫收33.057元
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、貶值、美元、新台幣匯率、開盤、台北外匯市場
+
+
+---
+### SpaceX星艦發射成功挑戰完整回收　助推器已順利返回
+
+*2026-12-22 08:42｜更新：2026-12-22 08:55｜屈享平*
+
+（中央社德州21日綜合外電報導）美國太空探索科技公司（SpaceX）星艦今天在德州發射成功，星艦這次試飛將首度挑戰完整回收上下兩節火箭，下節助推器目前已順利返回發射塔，上節太空船預計一天內回歸。
+
+綜合路透社與法新社報導，SpaceX今天在德州進行星艦（Starship）第16次試飛，力拚完整回收火箭上下兩節，也就是下節的超重型助推器與上節的太空船。目前下節助推器已順利返回，不到一天內，上節的太空船也將回歸同一發射塔。
+
+馬斯克（Elon Musk）旗下的SpaceX直播畫面顯示，這款高124公尺、全球最大的火箭，美東時間21日下午3時（台灣時間22日上午5時）過後，自德州海岸的星際基地（Starbase）直奔幾近無雲的晴朗天空。
+
+火箭升空後，上下兩節約在3分鐘分離，下節的助推器自行翻轉並緩緩降回發射塔，由伸出的機械「筷子臂」夾住。上節的太空船持續奔向軌道，預計繞行地球數圈並部署24顆星鏈（Starlink）衛星後，明天下午穿越炙熱的大氣層，嘗試自行返回發射塔。
+
+SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但下節助推器因燃料問題中止回收，改為濺落墨西哥灣（Gulf of Mexico）。
+
+目前就單一任務而言，不論是整艘星艦，或是整個垂直發射的軌道火箭系統，過去從未完成整體回收。
+
+若兩節火箭皆成功回收，將代表可重複使用軌道火箭的重大里程碑，預期可大幅降低每次發射成本，鞏固SpaceX在民間太空發射領域的主導地位。
+
+馬斯克將從助推器到太空船皆可完全回收的星艦，形容為「火箭技術的聖杯」，它可望為如飛機航班般的火箭發射鋪路。
+
+星艦是全球推力最強的火箭，其構想中的快速發射與回收能力，正是馬斯克發展星鏈衛星網路，以及未來建置軌道人工智慧（AI）資料處理中心星群計畫的核心。
+
+馬斯克曾表示，預期在2027年上半年達成每週發射1次星艦的節奏；SpaceX最快可望於明年2月起，自佛羅里達州的新發射台執行星艦任務。（編譯： 屈享平 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、星艦、德州、馬斯克、太空探索科技公司、SpaceX
+
+
+---
+### 巴西夏至：聖嬰加劇極端氣候　暖化威脅貧民性命
+
+*2026-12-22 08:37｜更新：2026-12-22 08:43｜唐雅陵*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_12286335835447_0.jpg&q=75"></div><p align="center"><em>氣候變遷示意圖。（圖取自Pixabay圖庫）</em></p>
+
+（中央社記者 唐雅陵 聖保羅21日專電）南半球的巴西今天迎來夏至，正式進入夏季。受到強烈聖嬰現象影響，恐面臨異常高溫、乾旱與暴雨交錯的極端天氣。最新研究指出，人為氣候變遷在2000年至2018年間造成約7萬5800名巴西低收入民眾死於高溫，凸顯暖化對弱勢人口的衝擊。
+
+巴西通訊社（Agência Brasil）報導，每年12月夏至期間，南半球朝向太陽傾斜的程度達到最大，因此出現全年最長的白晝與最短的黑夜。距離赤道愈遠，日照時間的季節差異也愈明顯。
+
+不過，夏至帶來的日照增加只是季節變化的自然現象，今年巴西面臨的氣候挑戰還受到聖嬰現象（El Niño）及全球暖化的雙重影響。
+
+巴西國家氣象研究所（Inmet）氣象專家杜華德（Melquizedek Duarte）指出，強烈聖嬰現象將使巴西北部及東北部氣溫較平均高出攝氏1.5至2度，中西部與東南部也將出現異常高溫。
+
+降雨則呈現南北差異，北部及東北部可能更加乾燥，南部、中西部及東南部降雨增加，聖保羅、里約熱內盧等地須防範降雨異常。聖嬰現象預計2027年1月開始減弱，但影響可能持續至5月。
+
+阿拉戈斯聯邦大學氣象學家巴波薩（Humberto Barbosa）指出，聖嬰現象與北大西洋海水升溫共同改變大氣環流，使亞馬遜北部空氣更加乾燥，加劇乾旱風險。
+
+國際醫學期刊「刺胳針星球健康」（The Lancet Planetary Health）11月刊登研究指出，2000年至2018年間，巴西低收入人口約有14萬6100人死於高溫相關原因，其中約7萬5800人、占51%的死亡可歸因於人為氣候變遷，相當於平均每天約11人。
+
+研究團隊分析巴西約1億3200名低收入人口資料，結合死亡紀錄與氣候模型，估算人類活動造成的額外高溫死亡。
+
+研究進一步推估，同期巴西全體人口約有110萬人死於高溫相關原因，其中約49萬700人、約占44%，與人為氣候變遷有關。
+
+研究人員呼籲，政府應加強高溫調適措施，優先保護弱勢人口，同時加速減少溫室氣體排放。
+
+當巴西迎來一年中日照最長的一天，從亞馬遜乾旱、南部暴雨，到低收入人口承受的高溫死亡風險，極端氣候已不只是季節變化，更成為攸關社會公平與公共衛生的重大挑戰。（編輯：田瑞華）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：夏至、極端氣候、暖化、亞馬遜、巴西
+
+
+---
+### 澳洲網攻恐有第二波　內政部長示警AI語音詐騙
+
+*2026-12-22 08:26｜更新：2026-12-22 08:32｜蔡佳敏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1280x985_wmkn_794022233401_0.jpg&q=75"></div><p align="center"><em>網路駭客示意圖。（圖取自Pixabay圖庫）</em></p>
+
+（中央社雪梨22日綜合外電報導）澳洲內政部長柏克（Tony Burke）警告，澳洲近幾週接連遭遇網路攻擊，接下來可能還有第二波攻勢，犯罪集團將利用人工智慧（AI）語音行騙，呼籲民眾提高警覺。
+
+法新社和澳洲Ticker News報導，網路犯罪分子近來的攻擊行動，造成銀行服務中斷、機密資料遭竊，政府機關遭入侵，澳洲最大連鎖超市伍爾沃斯（Woolworths）的線上服務同樣遭駭客破壞而中斷，預估損失已超過1億美元。
+
+柏克主管的內政部20日也表示，正在調查一起「網路事件」，但這起事件造成的服務中斷有限。
+
+根據澳洲網路安全公司IronSights彙整的名單，12月已有超過90個澳洲組織遭遇網路事件。
+
+總理艾班尼斯（Anthony Albanese）今天將主持緊急會議，與澳洲各州及領地首長討論這波網路犯罪攻勢。
+
+柏克在會前告訴澳洲廣播公司（ABC）：「犯罪集團目前在世界各地竊取資料，隨之而來的後果之一，就是他們可能利用這些資料行騙。」
+
+他說：「過去發動下一階段網路攻擊時，通常需要真人出面，如今則可利用幾可亂真的人工智慧（AI）語音。」
+
+他說：「他們會在（澳洲）夏季期間假冒技術支援人員，在幾週內陸續打幾通電話，建立信任，接著傳送某些內容，讓對方以為必須立即上傳。最嚴重的資料外洩，就在那一刻發生。」
+
+他警告，澳洲民眾可能會接到電話，以為正在與真人交談，實際上對方卻是由企圖發動新一波網路攻擊的犯罪集團操控的AI機器人。
+
+柏克與澳洲通訊局（ASD）呼籲民眾採取具體防護措施，包括為所有帳戶啟用多因素驗證、設定不同的密碼，以及立即更新系統。他們也提醒，留意以近期重大資安事件為由進行的後續詐騙，並務必透過官方管道查證任何訊息或來電。
+
+營運受重創的伍爾沃斯也警告，網路購物服務要到2027年才會恢復。官員已呼籲澳洲民眾不要恐慌搶購。
+
+對企圖勒索贖金的境外駭客而言，澳洲是有利可圖的目標，過去也曾被批評在資料保護方面過於鬆散。
+
+不過，網路安全專家表示，澳洲並非遭到特別鎖定，多數國家也面臨類似的威脅。（編譯： 蔡佳敏 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏克、人工智慧、伍爾沃斯、澳洲廣播公司、澳洲、艾班尼斯
+
+
+---
+### 首屆綠色證券認證結果揭曉　44家上市櫃公司獲證
+
+*2026-12-22 08:14｜曾仁凱*
+
+（中央社記者 曾仁凱 台北22日電）台灣證券交易所公布，首屆綠色證券認證審議結果，包含25家上市公司、19家上櫃公司，合計44家上市櫃公司獲得認證，其中26家獲頒一級綠色證券標章，18家獲頒二級綠色證券標章。
+
+26家獲頒一級綠色證券標章的上市櫃公司包括聯電、仁寶、華碩、友達、盛達、碩禾、聚恆-創、新盛力、新門、茂迪、倉和、進能服、崑鼎、明係、雲豹能源、衛司特、兆聯實業、富威電力、熙特爾-創、東方風能、元太、麗升能源、惠普、億豐、台境、巨大。
+
+其他知名上市櫃企業包括台積電、南亞科、穩懋、和泰車、夏都、台灣高鐵、昇陽半導體、世界先進等，此次獲得二級綠色證券標章。
+
+為鼓勵企業投入綠色經濟活動，證交所與櫃買中心配合金管會「綠色及轉型金融行動方案」，以世界交易所聯合會發布的「綠色股權原則」為架構，並考量台灣產業特性，共同建立綠色證券認證制度。
+
+證交所指出，此次認證是依據公司年報、永續報告書、ESG數位平台等公開資訊，評估企業最近1年度綠色收入占營業收入比率，並審酌化石燃料收入占比、對環境及社會保障有無重大危害等情形。綠色收入占比超過50%且符合各項認證條件者，依其深綠色及淺綠色收入占比，分別授予一級或二級綠色證券標章。
+
+為擴大認證效益，取得標章的上市櫃公司可於2026年ESG評鑑獲額外加分，綠色證券相關指標並將自2027年起納入永續金融評鑑，引導金融機構於投資、授信、承銷等業務時，參採綠色證券認證結果。
+
+另為提升台灣綠色證券認證的辨識度，證交所與櫃買中心也共同發布綠色證券標章。標章以台灣特有的保育類野生動物「臺灣藍鵲」為設計意象，將藍鵲的羽翼與尾羽化為綠葉與藍色水滴，圖案下方的山稜線則與向上攀升的指數走勢線相結合，展現台灣多山的地貌，也象徵企業透過永續經營帶動自身成長，促進資本市場穩健發展。
+
+證交所表示，綠色證券認證以國內外永續經濟活動分類標準為基礎，經由公開透明的評估與揭露機制，彰顯企業投入綠色經濟活動成果，提升企業於資本市場能見度，亦有助於投資人將企業綠色收入納入投資決策考量。（編輯：張均懋）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：櫃買中心、台灣證券交易所
 
 
 ---
 ### 今晨新竹關西8.6度　吳德榮：24日前回溫耶誕節再轉冷
 
-*2026-12-22 08:09｜張雄風*
+*2026-12-22 08:09｜更新：2026-12-22 08:26｜張雄風*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1606_wmky_89533766538311_202612210132000000.jpg&q=75"></div><p align="center"><em>低溫來襲，高雄民眾穿起保暖衣物、戴毛帽。（中央社檔案照片）</em></p>
 
 （中央社記者 張雄風 台北22日電）根據氣象署資料，今天清晨以新竹關西8.6度最冷。氣象專家吳德榮表示，24日前逐漸回溫，下波冷空氣25日耶誕節南下，有機會刷新今年入冬以來低溫紀錄。
 
@@ -93,258 +325,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：新竹縣關西鎮、中央氣象署、輻射冷卻、吳德榮、鋒面、低溫特報、台北氣象站、大陸冷氣團
-
-
----
-### 費半跌0.67%　投顧：台股聚焦量能與美通膨數據
-
-*2026-12-22 07:58｜更新：2026-12-22 08:04｜何秀玲*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1631_wmky_35203679852575_202612140006000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>投顧表示，台股站回月線後，反彈能否延續，須觀察成交量與買盤續航力。圖為行人經過台北市中正區一處證券營業所即時行情電子螢幕。（中央社檔案照片）</em></p>
-
-（中央社記者 何秀玲 台北22日電）美股21日主要指數多數收高，但費城半導體指數下跌0.67%；台指期夜盤跌12點，收39880點，台積電ADR上漲0.84%。投顧表示，台股站回月線後，反彈能否延續，須觀察成交量與買盤續航力，市場接續關注本週公布美國通膨數據（PCE）。
-
-美股21日表現，人工智慧（AI）市場情緒在近期波動後有所回升，投資人對美國國會限制晶片出口的舉措不以為意，部分AI類股領漲，帶動華爾街主要指數大多收高。
-
-道瓊工業指數上漲225.20點或0.45%，收49799.83點，標準普爾500指數上漲47.83點或0.66%，收7349.16點；那斯達克指數上漲129.10點或0.52%，收25017.28點，費城半導體指數下跌68.80點或0.67%，收10125.62點。
-
-另外，美國眾議院21日通過晶片出口管制法案，將送交總統川普簽署。法案內容涉及強化先進晶片出口監督、要求企業追蹤晶片流向，以及收緊對中國的晶片製造設備出口限制。
-
-台股21日開高走高，終場上漲1083.31點，收39520.69點，站回月線，成交值新台幣7249.96億元。據台灣證券交易所統計，三大法人合計買超602.88億元，外資及陸資（不含外資自營商）買超472.15億元，連續第2個交易日買超；投信和自營商分別買超32.91億元及97.82億元。
-
-凱基投顧表示，台股21日重啟漲勢，成交量雖下滑，但紅K棒吞噬上週五黑K棒，並站回月線；指數守住上週五大量成交時的低點，顯示籌碼換手順利，加上月線向上，有助於挑戰40000點關卡及年線壓力。
-
-本週重要經濟數據方面，美國將於美東時間23日公布11月PCE物價指數，通膨變化及其對利率預期的影響受到關注。（編輯：張均懋）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費城半導體指數、台積電、台股
-
-
----
-### 美國通過出口管制法案 歐盟表示遺憾並促對話
-
-*2026-12-22 07:42｜吳柏緯*
-
-（中央社記者 吳柏緯 布魯塞爾21日專電）美國國會今天表決通過「硬體技術管制多邊協調法案」（MATCH Act），歐盟對此表示遺憾，並強調反對法案中任何可能損害歐盟及成員國利益的措施，呼籲美國應基於尊重進行對話。
-
-美國國會通過多個攸關晶片出口管制的法案，其中包含敦促美國盟友對中國實施更多晶片製造設備出口限制的「硬體技術管制多邊協調法案」。
-
-對於美國通過這項法案，歐盟執委會與歐盟理事會於晚間發布新聞稿表達遺憾。
-
-歐盟強調，歐盟與美國在貿易及安全領域皆為堅實的夥伴，歐盟也認同確保經濟安全與防止技術外流的政策目標。然而，具有域外管轄效力的出口管制措施違背了這項原則，不應被視為關係密切夥伴之間的適當做法。
-
-歐盟重申，出口管制的多邊合作才是應對敏感技術不當擴散風險最合適且最有效的方式，同時也能為彼此的產業維護公平的全球競爭環境。
-
-歐盟強調，目前歐盟正在執行的出口管制架構是有效的，特別是「歐盟軍民兩用品出口管制法規」，各成員國皆有義務與責任在國內落實相關規定。在這個法規架構下，各成員國會就出口管制與國家安全事務自主做出決定。
-
-歐盟呼籲，在「硬體技術管制多邊協調法案」正式生效前，歐美雙方仍有時間溝通。美國應本著堅實的跨大西洋夥伴關係精神，以及對彼此監管自主權的相互尊重展開對話。同時，歐盟將持續反對這項法案中任何可能損害歐盟及其成員國利益的相關措施。（編輯：韋樞）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國會、歐盟理事會、歐盟執委會、中國
-
-
----
-### 早安世界》美眾院通過晶片出口管制法案　擬收緊對中晶片與設備出口
-
-*2026-12-22 07:24｜更新：2026-12-22 07:32*
-
-美國國會議員要求嚴格限制中國取得敏感科技的壓力升高之際，眾議院21日表決通過晶片出口管制法案，內容包括賦予國會監督先進晶片出口的權力、要求企業追蹤晶片流向以打擊走私，並要求美國盟友進一步限制對中國銷售晶片製造設備。
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20230801/2000x1502_wmkn_63703964697448_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國眾議院21日通過晶片出口管制法案。（圖取自Unsplash圖庫）</em></p>
-
-輝達及執行長黃仁勳捲入醜聞、美國國會議員要求嚴格限制中國取得敏感科技的壓力升高之際， 參議院 20日通過出口管制法案。「華爾街日報」報導，輝達原本在東南亞市場業績平平，轉而向 替中國提供遠程算力 的客戶銷售晶片後，變得獲利豐厚，而這些客戶與中國的關聯幾乎不加掩飾。眾議院21日表決通過晶片出口管制法案，內容包括賦予國會監督先進晶片出口的權力、要求企業追蹤晶片流向以打擊走私，並要求美國盟友進一步限制對中國銷售晶片製造設備。法案接下來會送交美國總統川普簽署。（ 看完整報導 ）
-
-副總統蕭美琴9月出訪義大利，幕後推手之一、歐洲議會議員戈齊接受中央社專訪表示，邀請蕭副總統是正確的事，可提升與台灣、民主國家之間的連結，「未來必要時也會持續促進此種合作」。戈齊表示，台灣是重要民主、 理念相近夥伴 ，在歐盟印太戰略中扮演關鍵角色，期望雙邊發展更廣泛的科技夥伴關係，雙方在半導體、人工智慧、數位創新等皆具共同利益。（ 看完整報導 ）
-
-台股21日延續反彈走勢，開高走高，終場收在39520.69點，收復月線，連續第4個交易日收紅。其中，資安概念股及生醫製藥族群表現強勁。專家分析，年底外資放假、賣壓減輕，加上美國新國會、新州政府明年1月陸續換屆，年底前消息面干擾較少，有利內資主導盤勢，推升台股反彈。不過， 台股11月 劇烈震盪，單月下挫4092.28點，當月全體證券商稅後純益較10月大幅縮水81.36%。（ 看完整報導 ）
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加入好友</em></p>
-
-受惠於AI紅利，台灣今年經濟成長率可望創近半世紀新高。不過，中央銀行提醒，AI發展仍面臨中長期5大不確定性，包括產業快速擴張衍生的現金流壓力與債務融資風險、美國高利率可能拖慢產業擴張，以及隨著美中科技角力持續，若中國進一步擴大在非美市場市占率，將排擠對台訂單。央行指出，對於台灣AI供應鏈而言，中長期剛性需求仍在，但營運成本與競爭挑戰等不確定性升高，必須審慎關注。（ 看完整報導 ）
-
-資安專家示警，一些原先用於協助網路安全人員測試與防護自身系統的AI驅動工具，正被駭客用來針對全球各類機構進行網路攻擊。 微軟執行長納德拉 呼籲，業界應讓資安防禦人員提早且以較低成本取得先進AI工具，以因應日益嚴峻的威脅。此外，旅遊訂房平台 Booking.com 揭露，未經授權的第三方可能已存取外部供應商持有的敏感身分驗證資料，包括護照影像、政府核發的身分證件及自拍照。歐洲高速鐵路營運商 歐洲之星 也表示，一家供應商使用的應用程式17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。（ 看完整報導 ）
-
-多名民選地方公職當選人遭羈押禁見，能否如期宣誓就職引關注。內政部表示，依法宣誓應公開為之，法院尚未解除禁見前，當選人無法於看守所內宣誓就職。地方民意代表可以由所屬議會最遲於該屆議會第2次定期會畢會前另定日期宣誓，屆期未宣誓視同缺額。羈押中的彰化縣議會議長謝典霖連任縣議員，日前聲請 戒護赴議會宣誓 就職遭地院駁回，團隊提起抗告，台中高分院21日裁定駁回，恐無望連任議長。（ 看完整報導 ）
-
-明德外役監逃犯林信吾2022年8月殺警奪槍，造成2名警員殉職，一審判死， 二審 改判無期徒刑，台南高分檢認為判決有違背法令之處，21日提起 第三審上訴 。 警政署長 也與家屬會面，承諾協助爭取司法救濟。 國民黨立法院黨團 號召民眾上街，23日將舉辦守夜活動； 民進黨立法院黨團 則表示，尊重司法獨立審判，但不代表司法獨立審判結果，社會不能去檢討。 行政院長卓榮泰 表示支持法務部，總統府則指出，司法在維護獨立的同時，也應回應社會對公平正義的期待。（ 看完整報導 ）
-
-世界衛生組織公布中國新疆MERS疫情最新調查結果，3名個案於發病前14天內均無國外旅遊史，為中國自2015年以來首度報告MERS病例，感染來源仍待釐清。疾管署21日再度呼籲，民眾赴中國新疆或中東等流行地區應落實防護措施，避免接觸駱駝及其分泌物，也不要食用駱駝等動物生肉或生飲動物奶，以降低感染風險；返國後若出現發燒或急性呼吸道症狀，應主動通報、儘速就醫。（ 看完整報導 ）
-
-台灣特有珊瑚有開發新藥潛力，國衛院與海生館等跨單位研究發現全球首個海洋天然物衍生的STING蛋白降解劑，並進一步開發具專利保護、可口服的小分子藥物。動物實驗證實，可抑制發炎、改善急性結腸炎，有望拚技轉落地成「護國神珊」。海生館指出，這類珊瑚僅台灣南部特定區域可養殖，未來新藥開發成功，台灣將獲得絕對生產權。研究成果已發表期刊，正朝新藥開發及產業轉譯邁進。（ 看完整報導 ）
-
-AI算力競逐白熱化，大國博弈改寫全球秩序。從爭科技、拚能源到搶太空，2026年國際局勢震盪，台灣也在產業浪潮與政經變局中寫下重要篇章。中央社出版「2027世界年鑑」，分為重大新聞、國內、兩岸與國際四大篇，集結全球駐地記者與資深編輯團隊，彙整年度重要事件，並透過海外記者專題報導深入剖析重大議題，提供讀者查考國內外情勢、掌握世界趨勢的重要參考。（ 看完整報導 ）
-
-從代理日本化學產品業務，到創辦千億崇越集團；從深耕半導體產業，到跨足大健康、水產及餐飲產業，再被延攬入閣，成為引領國家產業政策的經濟部長。崇越集團創辦人郭智輝將這段充滿傳奇的歷程，淬鍊成首部著作「郭智輝的40堂管理課」，為台灣的未來提出解方。郭智輝指出，文字或許改變不了世界，卻能啟發思考、促成行動；當眾人行動匯聚，就可能改變企業、產業，甚至國家的未來。（ 看完整報導 ）
-
-以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-
----
-### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
-
-*2026-12-22 06:39｜更新：2026-12-22 06:50*
-
-美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
-
-（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
-
-彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
-
-公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
-
-美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
-
-301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
-
-美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國、白宮
-
-
----
-### AI交易情緒回升　美國股市多收漲
-
-*2026-12-22 06:24｜更新：2026-12-22 06:56｜陳彥鈞*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
-
-（中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
-
-道瓊工業指數上漲225.20點或0.45%，收49799.83點。
-
-標準普爾500指數上揚47.83點或0.66%，收7349.16點。
-
-那斯達克指數攀升129.10點或0.52%，收25017.28點。
-
-費城半導體指數下跌68.80點或0.67%，收10125.62點。（編譯：）1151222
-
-Anthropic納入那指100首日 早盤股價大跌11%
-
-Anthropic納入那指100成分股 首日交易股價面臨考驗
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：費城半導體指數、那斯達克指數、華爾街股市、美國國會、道瓊工業指數、人工智慧
-
-
----
-### 美眾院通過晶片出口管制法案　將交由川普簽署
-
-*2026-12-22 05:56｜更新：2026-12-22 07:53｜楊惟敬*
-
-美眾院通過晶片出口管制法案 將交由川普簽署
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_01446623248494_202603030003000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
-
-（中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
-
-路透社報導，法案接下來會送交美國總統川普（Donald Trump）簽署。
-
-法案將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。（編譯：）1151222
-
-美國通過出口管制法案 歐盟表示遺憾並促對話
-
-美參院通過強化科技出口管制法案 擬收緊對中晶片與設備出口
-
-輝達晶片走私風波擴大 Megaspeed印尼分支遭美列黑名單
-
-輝達擬推海外分潤新制「只租不賣」防晶片走私中國
-
-輝達醜聞壯大美國會對中鷹派聲勢 考驗川普休戰路線
-
-黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
-
-路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：輝達、黃仁勳、美國眾議院、川普、中國
 
 
 ---
@@ -724,13 +704,159 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 
 ---
+### 高物價加觀念轉變　越南生育率跌至1.9創65年新低
+
+*2026-12-22 07:58｜更新：2026-12-22 08:11｜曾婷瑄*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F900x1200_wmky_0_C20261222000001.jpg&q=75"></div><p align="center"><em>2026年越南的生育率降至每名婦女平均生育約1.9個孩子，創下自1961年有紀錄以來的最低水準。越南社會正快速發展，除了育兒成本上漲外，年輕女性對於成家立業的想法也正在轉變。中央社記者曾婷瑄河內攝 115年12月22日</em></p>
+
+（中央社記者 曾婷瑄 河內22日專電）越南人口紅利優勢正面臨嚴峻考驗。越南衛生部公布，受生活成本高漲與女性觀念轉變影響，今年該國總生育率降至1.9，創1961年有紀錄以來新低。專家指出，生育率下降恐帶來未來勞動力短缺、人口老化及社會安全問題的隱憂。
+
+生育率下降是許多國家共同面臨的挑戰，連過去數十年以人口紅利作為產業優勢基礎的越南，也面臨生育率降至65年來最低水準的窘況。
+
+越南新聞網（VietNam Net）18日報導，2026年，越南的總生育率（女性一生平均生育數）降至1.9個孩子，創下自1961年有紀錄以來的最低水準。
+
+17日，在紀念「越南人口日」65週年的儀式上，越南衛生部下屬的人口管理局宣布，今年總生育率（TFR）為1.9，未達到年度目標的1.96。
+
+這是越南的生育率連續第6年低於每位女性生育2.1名子女的「人口替代水準」（Replacement level）。
+
+國際上一般將人口替代水準的總生育率訂為2.1，以維持世代間人口總數不增不減，因理論上這2名子女將在下一代取代其父母；而額外的0.1則是用來抵銷早夭、性別比例失衡及其他生物學因素，以維持人口規模的穩定。
+
+越南衛生部指出，該國生育率在過去50年急劇下降，從1975年每名婦女生育約5.25個孩子降至如今的1.87個。
+
+為鼓勵生育，越南全國各地多個地方政府通過決議，採取了不同的獎勵措施。
+
+前胡志明市市委書記阮善仁（Nguyen Thien Nhan）向越南媒體表示，若生育率持續低迷，20至25年後勞動力規模恐將縮減，對經濟成長造成負面影響。
+
+35年後，越南總人口數可能開始下滑，導致對住房、學校、交通基礎設施及醫院的需求減少，既有的投資建設恐面臨利用率不足的問題。
+
+他表示：「勞動力縮減加上人口老化加速，將導致社會保險基金出現財務失衡，威脅老年人的福祉，並增加社會安全危機的風險。」
+
+阮善仁認為，僅靠財政援助無法扭轉生育率下降的趨勢，還應探究高昂生活成本、長時間的工作、公立學校與幼兒園短缺、家庭和工作場所中的性別不平等、對經濟停滯和就業不安全感的擔憂、結婚和生育年齡推遲等。
+
+35歲的阿芳（Phương）有兩個孩子，他告訴中央社，身邊像他這樣的友人越來越少，「就像台灣等發達國家一樣，越南女性也開始想更專注於自己的事業、職涯，不僅結婚晚，也不會急著生小孩」。在他看來，這是邁入現代化國家無法避免的趨勢。
+
+20多歲的秋河（Thu Hà）則認為這是經濟與觀念共同造成的。他說：「賺的錢自己已經不太夠花了，我想讓自己過得更好。以前越南女性都想著要為家庭犧牲，現在新世代的女性，可能會選擇更照顧自己，等到更有能力再生孩子。」
+
+生育率下降的趨勢從主要都會區蔓延至各地，公眾對婚姻與生育的觀念、態度要轉變需要時間。
+
+越南人口管理局副局長范武黃（Pham Vu Hoang）坦言，要鼓勵生育率並恢復至「替代水準」面臨相當大的挑戰。
+
+他指出，政府目前也尚未把就業、住房、教育、托育及社會福利等鼓勵生育的相關政策，與整體人口發展目標進行整合。
+
+因此范武黃坦言，越南2027年將生育率提升至「每位婦女平均生育1.97名子女」的目標，極具挑戰。（編輯：田瑞華）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：越南衛生部、越南
+
+
+---
+### 美國通過出口管制法案 歐盟表示遺憾並促對話
+
+*2026-12-22 07:42｜吳柏緯*
+
+（中央社記者 吳柏緯 布魯塞爾21日專電）美國國會今天表決通過「硬體技術管制多邊協調法案」（MATCH Act），歐盟對此表示遺憾，並強調反對法案中任何可能損害歐盟及成員國利益的措施，呼籲美國應基於尊重進行對話。
+
+美國國會通過多個攸關晶片出口管制的法案，其中包含敦促美國盟友對中國實施更多晶片製造設備出口限制的「硬體技術管制多邊協調法案」。
+
+對於美國通過這項法案，歐盟執委會與歐盟理事會於晚間發布新聞稿表達遺憾。
+
+歐盟強調，歐盟與美國在貿易及安全領域皆為堅實的夥伴，歐盟也認同確保經濟安全與防止技術外流的政策目標。然而，具有域外管轄效力的出口管制措施違背了這項原則，不應被視為關係密切夥伴之間的適當做法。
+
+歐盟重申，出口管制的多邊合作才是應對敏感技術不當擴散風險最合適且最有效的方式，同時也能為彼此的產業維護公平的全球競爭環境。
+
+歐盟強調，目前歐盟正在執行的出口管制架構是有效的，特別是「歐盟軍民兩用品出口管制法規」，各成員國皆有義務與責任在國內落實相關規定。在這個法規架構下，各成員國會就出口管制與國家安全事務自主做出決定。
+
+歐盟呼籲，在「硬體技術管制多邊協調法案」正式生效前，歐美雙方仍有時間溝通。美國應本著堅實的跨大西洋夥伴關係精神，以及對彼此監管自主權的相互尊重展開對話。同時，歐盟將持續反對這項法案中任何可能損害歐盟及其成員國利益的相關措施。（編輯：韋樞）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、歐盟理事會、歐盟執委會、中國
+
+
+---
+### 美眾院通過晶片出口管制法案　將交由川普簽署
+
+*2026-12-22 05:56｜更新：2026-12-22 07:53｜楊惟敬*
+
+美眾院通過晶片出口管制法案 將交由川普簽署
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmky_01446623248494_202603030003000000.jpg&q=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
+
+（中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
+
+路透社報導，法案接下來會送交美國總統川普（Donald Trump）簽署。
+
+法案將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。（編譯：）1151222
+
+美國通過出口管制法案 歐盟表示遺憾並促對話
+
+美參院通過強化科技出口管制法案 擬收緊對中晶片與設備出口
+
+輝達晶片走私風波擴大 Megaspeed印尼分支遭美列黑名單
+
+輝達擬推海外分潤新制「只租不賣」防晶片走私中國
+
+輝達醜聞壯大美國會對中鷹派聲勢 考驗川普休戰路線
+
+黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
+
+路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：輝達、黃仁勳、美國眾議院、川普、中國
+
+
+---
 ### 安理會選出聯合國代理秘書長　待聯大會議批准
 
 *2026-12-22 05:34｜更新：2026-12-22 06:52｜楊惟敬*
 
 安理會選出聯合國代理秘書長 待聯大會議批准
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_788423099734_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_788423099734_0.jpg&q=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
 
 （中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
 
@@ -766,7 +892,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 ---
 ### 黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先
 
-*2026-12-22 04:43｜更新：2026-12-22 07:00｜楊惟敬*
+*2026-12-22 04:43｜更新：2026-12-22 08:29｜楊惟敬*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1499_wmky_60275920635675_202305300083000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
@@ -801,166 +927,6 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、晶片、輝達
-
-
----
-### 以色列新總理將會晤川普　預告主要商討議題為伊朗
-
-*2026-12-22 03:19｜更新：2026-12-22 06:54｜陳彥鈞*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_266315357321_0.jpg&q=75"></div><p align="center"><em>以色列新任總理艾森科特。（路透社）</em></p>
-
-（中央社耶路撒冷21日綜合外電報導）以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。
-
-法新社報導，艾森科特昨天先在以色列內閣會議預告，他跟川普的會晤將「非常簡短且聚焦重點」。
-
-艾森科特表示：「在充滿風險卻也蘊藏機遇之時期，我們將以負責任態度，推進以色列的國家及安全利益。」
-
-彭博（Bloomberg News）報導，艾森科特今天還說，「議程上的主要議題是伊朗」。
-
-艾森科特強調：「我們將竭盡所能阻止伊朗獲得核武器與非常規武器，不會有任何妥協。」
-
-他也提到，以色列和美國取得了重大軍事成果，且對伊朗實施制裁，但德黑蘭依然擁有濃縮鈾、飛彈及部署代理人勢力的能力，就此問題而言，「還必須採取許多舉措」。
-
-以色列總理辦公室一位官員透露，艾森科特和川普同樣會討論加薩走廊（Gaza Strip）的未來前景。（編譯： 陳彥鈞 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、美國、伊朗、以色列、彭博、川普、加薩走廊
-
-
----
-### 早稻田大學生涉買大麻菸油　台灣留學生獲不起訴
-
-*2026-12-22 02:43｜楊惟敬*
-
-早稻田大學生涉買大麻菸油 台灣留學生獲不起訴
-
-（中央社東京22日綜合外電報導）日本早稻田大學3名大學生因為疑似共謀購買30瓶大麻菸油，而在本月初傳出被東京警方逮捕，被捕的其中一人為台灣留學生。東京檢方21日決定不起訴這名台灣學生。
-
-日本東京都警視廳本月2日指出，這3名男大生今年5月涉嫌購買30瓶大麻菸油，已被依涉嫌觸犯「麻藥特例法」逮捕。被捕的人其中一人為台灣21歲張姓學生。
-
-日本TBS電視台報導，關於這名張姓學生，東京地方檢察廳21日說明，「經審慎檢視相關證據後，決定不予起訴」。
-
-另一方面，東京地方檢察廳已經依涉嫌違反「麻藥特例法」起訴在這起事件中被捕的另一名20歲男大生，並將當時年僅19歲的涉案男大生移送家事法院。（編譯：）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東京都警視廳、早稻田大學
-
-
----
-### 歐盟與英國再延電動車關稅　盼減輕車廠負擔
-
-*2026-12-22 01:49｜楊惟敬*
-
-（中央社布魯塞爾21日綜合外電報導）歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。
-
-法新社報導，歐盟與英國今天宣布談妥此事。這項協議能避開原定明年1月生效、脫歐後實施的10%關稅。原定下月生效的這項關稅，令英國及歐盟27個會員國的車廠深感不滿。
-
-這項關稅是脫歐（Brexit）談判期間達成的協議之一，原定鎖定電池未達英國或歐盟當地製造門檻的車輛課稅，目的是鼓勵車廠在當地生產。
-
-儘管雙方已在2023年同意延後實施3年，車廠仍抱怨當地製造的車用電池至今尚未達成標準，因此一旦開徵關稅，將衍生龐大成本。
-
-英國貿易大臣雷諾茲（Jonathan Reynolds）表示，「這項協議為製造商及其供應鏈提供亟需的穩定性。」
-
-根據歐洲聯盟執行委員會（簡稱歐盟執委會）提出的替代方案，供應商聲明的有效期限將延長2年，實際上等同提供2年的關稅豁免。
-
-此外，在2029年底前，車廠可把符合當地原產標準、但最終銷往其他市場的電池，則能抵銷英國與歐盟之間貿易車輛未達標準的電池。
-
-歐洲汽車製造商協會（ACEA）樂見達成這項協議，認為這是「令人欣慰的紓困措施」；英國的汽車製造商和貿易商協會（SMMT）也表示，「雙方業界長期尋求的這項協議得來不易，讓英國與歐盟兩地的製造商能暫時喘息，免於承擔總額18億歐元的關稅」。
-
-彭博報導，這是歐盟與英國第2度延後課徵這項關稅。
-
-英國與歐盟在發展本土電池產業均舉步維艱。瑞典車用電池製造公司Northvolt與英國車用電池新創公司Britishvolt等企業的相關努力均以失敗告終。全球電池製造和精煉加工仍由中國主導。（編譯： 楊惟敬 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：歐盟、英國、脫歐
-
-
----
-### 路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額
-
-*2026-12-21 23:21｜更新：2026-12-22 07:11｜張正芊*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260928/800x600_wmky_914032072751_0.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>圖為輝達企業標誌。（中央社檔案照片）</em></p>
-
-（中央社紐約21日綜合外電報導）根據路透社記者所見，美國人工智慧（AI）晶片大廠輝達（Nvidia）面臨2名積極主義派股東各提出1份股東提案，要求強化董事會問責及公司遊說透明度，令輝達董事面臨更大壓力。
-
-輝達董事對於公司執行長黃仁勳及與中國有關的國家安全疑慮所進行的監督，正受到外界檢視。根據路透社18日見過的一封信，輝達董事會之所以恢復黃仁勳職位，是在權衡國安疑慮、其他執行長人選、對公司業務及與供應商和合作夥伴關係的可能衝擊後，認定他最適合來領導公司。
-
-其中由輝達個人股東切維登（John Chevedden）本月8日提出的股東提案，要求修改公司章程及內部規章，讓罷免董事的門檻降低，包括無須具備特定事由即可罷免，或是所需的股東同意門檻從已發行有表決權股份的2/3降至簡單多數。
-
-切維登雖僅持有650股輝達股票，但多次提出股東提案，並經常獲得大型基金公司股東支持。美國企業為避免董事在隔年股東投票時遭到反對，通常會對獲得30%以上比例支持的股東提案加以回應。
-
-切維登接受電話訪問時表示，他希望輝達董事會將他的構想納為自身提案，並盡快對此進行具約束力的表決。他說，如果這些措施在明年是以股東決議的形式出現，而非董事會提案，會「令人難堪」。
-
-另份股東提案則是由總部在美國波士頓、專注於永續投資的澤文資產管理公司（Zevin Asset Management）提出，要求輝達揭露其遊說支出的金額。
-
-澤文表示，根據美國哥倫比亞廣播公司新聞網（CBS News）的一則報導，有個晶片產業團體針對賣晶片到中國一事，投入了1050萬美元（約新台幣3億4700萬元）進行遊說，因此他們希望要求輝達對於其在州及聯邦層級的遊說支出提供更多細節。
-
-澤文的永續投資部主任皮尼亞（Marcela Pinilla）透過電子郵件表示，他們要求的資訊有助投資人理解輝達的策略，「輝達究竟是遊說放寬對中國銷售晶片的限制，還是收緊限制？股東不應只能靠猜測」。（編譯：張正芊）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、AI晶片、哥倫比亞廣播公司新聞網、輝達、董事會、黃仁勳、中國
 
 
 ---
@@ -1330,11 +1296,49 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 
 ---
+### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
+
+*2026-12-22 06:39｜更新：2026-12-22 06:50*
+
+美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_29593385812490_0.jpg&q=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
+
+（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
+
+彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
+
+公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
+
+美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
+
+301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
+
+美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國、白宮
+
+
+---
 ### 市場關注中東航運持續遇襲　國際油價小升
 
 *2026-12-22 05:44｜更新：2026-12-22 06:56｜陳彥鈞*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250503/1280x720_wmkn_866334539523_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250503%2F1280x720_wmkn_866334539523_0.jpg&q=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。
 
@@ -1428,7 +1432,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 *2026-12-21 22:22｜更新：2026-12-21 22:40｜曾筠庭*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261029/2000x1333_wmky_08412842198808_202610250103000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261029%2F2000x1333_wmky_08412842198808_202610250103000000.jpg&q=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
 
 （中央社記者 曾筠庭 台北21日電）台南車站公共鋼琴設置公共鋼琴供旅客自由彈奏，但近日音樂著作權集管團體提醒，涉及公開演出須取得授權。經濟部智慧財產局今天表示，公共場所演奏他人音樂原則上涉及公開演出，但符合著作權法第55條規定仍有主張合理使用的空間，後續將邀集集管團體及台鐵討論，兼顧音樂利用與創作者權益。
 
@@ -1578,23 +1582,25 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 
 ---
-### 藥華藥取得抗體全球授權　拓展實體腫瘤研發
+### 費半跌0.67%　投顧：台股聚焦量能與美通膨數據
 
-*2026-12-21 19:28｜更新：2026-12-21 21:26｜何秀玲*
+*2026-12-22 07:58｜更新：2026-12-22 08:04｜何秀玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x800_wmky_43756616204_202607160106000000.jpg&q=75"></div><p align="center"><em>圖為藥華藥公司。 （中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1631_wmky_35203679852575_202612140006000000.jpg&q=75"></div><p align="center"><em>投顧表示，台股站回月線後，反彈能否延續，須觀察成交量與買盤續航力。圖為行人經過台北市中正區一處證券營業所即時行情電子螢幕。（中央社檔案照片）</em></p>
 
-（中央社記者 何秀玲 台北21日電）藥華藥宣布與百奧賽圖（北京）醫藥科技簽訂授權合約，取得一項全人源奈米抗體全球研發、生產及銷售專屬授權，規劃結合藥華藥現有藥物，拓展實體腫瘤研發布局。
+（中央社記者 何秀玲 台北22日電）美股21日主要指數多數收高，但費城半導體指數下跌0.67%；台指期夜盤跌12點，收39880點，台積電ADR上漲0.84%。投顧表示，台股站回月線後，反彈能否延續，須觀察成交量與買盤續航力，市場接續關注本週公布美國通膨數據（PCE）。
 
-藥華藥今天發布新聞稿指出，取得授權後，將展開相關臨床前研究及臨床試驗規劃；依據合約，藥華藥將支付百奧賽圖簽約金、後續研發、監管及商業化里程碑金，以及產品上市後按淨銷售額比例計算的權利金。依雙方約定，合約授權條件不公開，相關金額將於後續財報依規定認列及揭露。
+美股21日表現，人工智慧（AI）市場情緒在近期波動後有所回升，投資人對美國國會限制晶片出口的舉措不以為意，部分AI類股領漲，帶動華爾街主要指數大多收高。
 
-藥華藥表示，百奧賽圖為生物技術公司，專注於抗體相關治療藥物的發現與開發，以自主研發的基因編輯技術建立抗體及實驗模型資源。
+道瓊工業指數上漲225.20點或0.45%，收49799.83點，標準普爾500指數上漲47.83點或0.66%，收7349.16點；那斯達克指數上漲129.10點或0.52%，收25017.28點，費城半導體指數下跌68.80點或0.67%，收10125.62點。
 
-藥華藥指出，經研發團隊進行盡職調查、確認關鍵實驗數據，並評估科學價值及未來開發潛力後，決定取得此項抗體的全球專屬授權。
+另外，美國眾議院21日通過晶片出口管制法案，將送交總統川普簽署。法案內容涉及強化先進晶片出口監督、要求企業追蹤晶片流向，以及收緊對中國的晶片製造設備出口限制。
 
-藥華藥評估，此抗體具備與現有藥物聯合應用於多種癌症治療的開發潛力，有機會在短期內推進至第1期臨床試驗，但藥華藥未公布具體時程。
+台股21日開高走高，終場上漲1083.31點，收39520.69點，站回月線，成交值新台幣7249.96億元。據台灣證券交易所統計，三大法人合計買超602.88億元，外資及陸資（不含外資自營商）買超472.15億元，連續第2個交易日買超；投信和自營商分別買超32.91億元及97.82億元。
 
-藥華藥執行長林國鐘表示，透過引進授權取得早期且具創新機制的分子，再結合自身研發能量，可加速新藥開發；此次與百奧賽圖合作，也將拓展藥華藥在實體腫瘤領域的研發布局，為長期營運成長奠定基礎。（編輯：張良知）1151221
+凱基投顧表示，台股21日重啟漲勢，成交量雖下滑，但紅K棒吞噬上週五黑K棒，並站回月線；指數守住上週五大量成交時的低點，顯示籌碼換手順利，加上月線向上，有助於挑戰40000點關卡及年線壓力。
+
+本週重要經濟數據方面，美國將於美東時間23日公布11月PCE物價指數，通膨變化及其對利率預期的影響受到關注。（編輯：張均懋）1151222
 
 ---
 
@@ -1602,7 +1608,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1612,7 +1618,47 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：藥華藥、林國鐘
+標籤：台股
+
+
+---
+### AI交易情緒回升　美國股市多收漲
+
+*2026-12-22 06:24｜更新：2026-12-22 06:56｜陳彥鈞*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+
+（中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
+
+道瓊工業指數上漲225.20點或0.45%，收49799.83點。
+
+標準普爾500指數上揚47.83點或0.66%，收7349.16點。
+
+那斯達克指數攀升129.10點或0.52%，收25017.28點。
+
+費城半導體指數下跌68.80點或0.67%，收10125.62點。（編譯：）1151222
+
+Anthropic納入那指100首日 早盤股價大跌11%
+
+Anthropic納入那指100成分股 首日交易股價面臨考驗
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費城半導體指數、那斯達克指數、華爾街股市、美國國會、道瓊工業指數、人工智慧
 
 
 ---
@@ -1662,7 +1708,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 彭博（Bloomberg News）則報導，Anthropic早盤股價大跌11%，恐創首次公開募股（IPO）以來最差單日表現。（編譯：）1151221
 
-金融時報：Anthropic資料中心工地部分坍塌
+Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 ---
 
@@ -1794,93 +1840,11 @@ Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲
 
 
 ---
-### 台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成
-
-*2026-12-21 18:42｜更新：2026-12-21 21:46｜曾仁凱*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x785_wmky_019939276723_202611250100000000.jpg&q=75"></div><p align="center"><em>圖為台北股市。 （中央社檔案照片）</em></p>
-
-（中央社記者 曾仁凱 台北21日電）台股11月劇烈震盪，最低殺落35442.41點，11月底集中市場指數以41119.55點作收，單月下挫4092.28點。根據台灣證券交易所統計，11月全體證券商稅後純益新台幣14.02億元，較10月大幅縮水81.36%。
-
-證交所進一步說明，11月包含集中及櫃買市場總成交值約23.998兆元，較10月增加3.87%；但11月複委託外國有價證券成交金額較10月減少，證券商經紀手續費衰退，全體證券商11月經紀業務獲利161.18億元，月減10.36%。
-
-隨台股回檔，11月券商自營出售證券損失較多，11月全體證券商自營業務淨損81.48億元，比起10月虧損44.7億元，虧損擴大；另外，11月全體證券商承銷業務虧損35.94億元，較10月虧損19.08億元擴大。
-
-不過今年上半年台股量價齊揚，全體證券商累計今年前11月稅後淨利2101.76億元，仍較去年同期大幅成長116.14%。
-
-證交所說明，今年前11月全體證券商經紀業務獲利1965.59億元，年增121.8%；自營業務獲利570.3億元，年增151.2%；承銷業務獲利133.14億元，年增37.75%。（編輯：張良知）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：證券商、台股、台灣證券交易所
-
-
----
-### 上緯：CCL上游關鍵材料明年量產　續布局新領域
-
-*2026-12-21 18:32｜更新：2026-12-21 23:36｜潘智義*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmky_543927418085_202605120184000000.jpg&q=75"></div><p align="center"><em>上緯控股召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產。（中央社檔案照片）</em></p>
-
-（中央社記者 潘智義 台北21日電）上緯控股今天召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產，期望由材料供應角色進一步切入高階電子產業鏈。
-
-針對高階電子材料，上緯控股表示，瞄準AI伺服器、高速網通、車用電子及消費性電子對高頻高速傳輸的需求，將既有樹脂與材料研發能力延伸至銅箔基板（CCL）上游關鍵材料，布局雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑。
-
-除內部研發外，策略併購也將成為轉型的重要推進方式。上緯控股將持續評估半導體、電子材料及複合材料領域的投資機會，優先選擇可即時貢獻每股盈餘（EPS）、毛利率優於公司平均水準標的，並以2027年完成一項併購案為方向。
-
-上緯控股說明，循環經濟是將材料創新轉化為產業解決方案的重要方向，具英國Sofia風場商轉實績的可回收葉片技術，持續拓展風電循環材料應用；另一方面，上緯綠金能與工研院共同發表零廢棄銅箔基板運用可回收葉片技術，目標實現95%全材料分離回收；從風電葉片到電子基板，盼將循環材料技術擴展至不同產業。
-
-上緯AI機器人則採取較長期自主研發策略，聚焦「台灣土狗」非紅四足機器人，預計2027年第3季推出樣機，並以2028年全機軟硬體自主化及規模量產為目標。
-
-在無人機與航太複合材料領域，上緯控股結合複材基礎與飛控系統研發，推動自研整合飛控模組（AIO）及自動化產線建置，規劃2027年研發經費倍增，以回應全球對非紅供應鏈及高資安產品的需求。
-
-上緯統計，前3季營業淨損新台幣1.43億元，較去年同期收斂33.9%；加計營業外淨利益2.51億元後，稅前淨利達1.07億元，較去年同期轉虧為盈，不過歸屬母公司業主淨損為0.84億元，每股虧損0.91元，主因部分客戶拉擠板材出貨遞延及中國出口管制，秉持會計穩健原則，於第3季提列存貨跌價損失。
-
-上緯指出，受惠高附加價值產品比重拉升，2026年前3季累計合併營收達新台幣10.23億元，年增35.9%；營業毛利率從去年同期的12%顯著躍升5.1個百分點至17.1%。
-
-上緯說明，前3季歸屬母公司業主淨損，除提列存貨跌價損失之外，因公司正處於新產業布局的轉型階段，投入較多前期研發與營運費用，且認列前一年度未分配盈餘加徵營利事業所得稅，前3季所得稅費用約2億元。
-
-展望2027年，上緯控股表示，將以「投資控股加新產業推進」為雙引擎，逐步由傳統材料事業拓展至高階電子材料、循環經濟、無人機與航太複合材料及AI機器人等新領域。（編輯：黃國倫）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：上緯控股、銅箔基板、工研院
-
-
----
 ### Anthropic修訂Claude章程　以防範AI代理遭濫用
 
 *2026-12-22 04:49｜更新：2026-12-22 06:42｜陳彥鈞*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_513824368482_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_513824368482_0.jpg&q=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 （中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
 
@@ -1999,3 +1963,43 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、OpenAI
+
+
+---
+### 路透：摩根大通拚明年7月導入後量子加密技術　因應AI威脅
+
+*2026-12-18 15:50｜施施*
+
+（中央社紐約18日綜合外電報導）兩名消息人士透露，摩根大通（JPMorgan Chase）執行長戴蒙（Jamie Dimon）近日告訴多家銀行執行長，隨著AI發展，現有加密技術面臨的安全威脅也日益增加，摩根大通正加緊準備，目標是在明年年中前開始導入後量子加密技術。
+
+路透社報導，美國國家安全局（NSA）及美國科技業者聯盟本月發出緊急警告後，銀行業面臨更大壓力，必須汰換已使用數十年的舊式加密技術。這些技術目前廣泛用於保護網路銀行交易、通訊軟體訊息，以及軟體更新時的資料傳輸。
+
+量子運算技術目前仍處於起步階段，但AI模型的進展正加速其發展，也讓外界憂心，量子運算可能更快破解傳統電腦至今仍無法破解的傳統加密技術。
+
+消息人士表示，戴蒙本月稍早在一場銀行執行長會議中表示，摩根大通正全力推動後量子加密技術（post-quantum encryption），目標是在明年7月1日前展開部署。銀行並未預期屆時所有相關工作都能完成，但部分領域將開始採用新的加密技術。
+
+分析師指出，銀行改採後量子加密技術，是一項龐大工程，除了自身系統，提供或管理相關服務的供應商系統也必須做好準備。
+
+銀行必須先盤點現有加密技術的使用範圍，與技術供應商協調，並在導入新技術前進行測試。消息人士表示，戴蒙在會議中提到，摩根大通正與供應商合作，確保對方及時做好準備。他並指出，戴蒙的表態已促使業界朝相同期限努力。
+
+美銀證券（Bank of America Securities）分析師本週發布報告指出，國安局的警告已加速銀行業轉向後量子密碼技術的腳步，各銀行正重新評估原本大多訂在2030年或更晚的轉換時程。
+
+美銀分析師寫道，「對銀行而言，這項挑戰涉及更換或升級加密技術，以保護儲存在內部系統的資訊，以及在銀行、客戶與第三方服務供應商之間傳輸的資訊」，這項工程將同時涉及軟硬體，因為加密技術遍布銀行基礎設施，包括伺服器、客戶使用的裝置及員工筆記型電腦。（編譯： 施施 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國家安全局、量子運算、人工智慧、戴蒙、摩根大通

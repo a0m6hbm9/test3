@@ -1,3 +1,11 @@
+### 澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升
+
+*2026-12-22 12:17*
+
+澳洲最新嬰兒名字研究報告顯示，隨著澳洲文化日趨多元，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字則逐漸退出流行榜。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 22 日）
 
 *2026-12-22 11:02*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 10:56*
 
 2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
-
-*2026-12-10 10:10*
-
-澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。 #sbsaudiopodcast #sbscantonese #cantonese

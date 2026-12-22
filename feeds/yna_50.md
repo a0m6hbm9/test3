@@ -1,3 +1,57 @@
+### 朝鲜劳动党九届三中全会实施党政军高层人事调整
+
+*2026-12-22 10:23｜朴慧润*
+
+韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人民会议常任委员会委员长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F04%2FPCM20261222000004990_P4.jpg&q=75"></div>
+
+资料图片：朱昌日（左）和郑京择 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+据悉，最高人民会议常任委员会委员长被视为朝鲜国家机构权力序列中的第二号职位。最高人民会议是朝鲜宪法规定的最高级别主权机构，具有立法权，以及对政府和司法机构等国家机关的组织权。中央军委副委员长朴正天被任命为书记兼军政指导部长。
+
+朱昌日和朴正天还被任命为劳动党政治局常务委员，由此包括国务委员会委员长金正恩、内阁总理朴泰城、党中央委员会书记赵甬元在内，政治局常务委员会形成五人机制。
+
+此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
+
+资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+
+
+---
+### 韩又有多所高校学生会通过决议谴责最高院长被弹劾
+
+*2026-12-22 09:44｜朴慧润*
+
+韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大弹劾案引发的争议持续发酵，继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会连夜通过决议，谴责曹喜大弹劾案。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F05%2FPCM20261222000005990_P4.jpg&q=75"></div>
+
+资料图片：各大高校举行学生大会，就“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
+
+延世大学学生会当天凌晨0时40分许宣布召开学生大会，就“关于谴责国会弹劾最高院院长的决议案”进行投票。2780名学生参加投票，其中2714人（97.6%）投赞成票，由此决议案获得通过。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_06_i_P4.jpg&q=75"></div>
+
+12月22日下午，中央大学举行学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
+
+中央大学学生会于前一天晚上11时10分许就“关于谴责国会弹劾大法院院长曹喜大的决议案”进行投票，参加投票的2803人中2521人（89.9%）表示支持。釜山大学学生会也于当天凌晨1时10分许进行投票，参加投票的3529人中，3487人（98.8%）就谴责弹劾案表示支持。
+
+此外，西江大学、首尔大学、梨花女子大学学生会将于当天下午分别举行学生大会，就曹喜大弹劾案进行讨论，并确定立场。全南大学和POSTECH（浦项工大），以及全北大学和庆北大学分别将于23日和28日举行学生大会，就大法院院长弹劾案相关事宜进行讨论。
+
+在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时未走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_02_i_P4.jpg&q=75"></div>
+
+12月22日下午，延世大学学生会召开学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+
+
+---
 ### 朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 *2026-12-22 09:19｜刘羽安*
@@ -10,7 +64,7 @@
 
 金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201320004200_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201320004200_P4.jpg&q=75"></div>
 
 朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -20,9 +74,9 @@
 
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -32,9 +86,9 @@
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -44,9 +98,9 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -76,9 +130,9 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 2026年12月16日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 2026年12月22日韩国主要报纸头条新闻
 
@@ -132,7 +186,7 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -150,9 +204,9 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -178,9 +232,9 @@ lizhengyun@yna.co.kr
 
 上海市副市长卢山一行访问首尔 共商两地合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -200,9 +254,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 韩执政党最高委员崔民熙被中止党员权利两年
 
@@ -222,7 +276,7 @@ lizhengyun@yna.co.kr
 
 当天稍早前， 曹喜大的代理人团向宪院提交答辩状 ，主张弹劾违宪、无效，且国会滥权发起弹劾，并请求宪院驳回弹劾申诉。代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力，并主张有必要中止曹喜大停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -246,7 +300,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -274,7 +328,7 @@ lizhengyun@yna.co.kr
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -298,7 +352,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -322,7 +376,9 @@ lizhengyun@yna.co.kr
 
 韩多所高校学生会拟开会讨论最高院长遭弹劾事态
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 韩最高院长提交答辩状请求宪院驳回弹劾申诉
 
@@ -344,7 +400,7 @@ lizhengyun@yna.co.kr
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
 
 ---
@@ -354,9 +410,9 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -366,9 +422,9 @@ KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
 KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 
 ---
@@ -378,9 +434,9 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 15：30外汇汇率:1美元=1332.4韩元
 
@@ -406,9 +462,9 @@ LE SSERAFIM《HOT》Spotify播放量破2亿
 
 LE SSERAFIM《Smart》MV播放量破2亿次
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
 
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
 LE SSERAFIM第二轮世巡圆满落幕
 
@@ -436,8 +492,6 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
-
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 
@@ -459,8 +513,6 @@ LE SSERAFIM第二轮世巡圆满落幕
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
 
 ---
@@ -502,6 +554,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -521,6 +577,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 金民锡强调，近两年来，解决司法机关违法、违宪问题的呼声持续不断，其中包括弹劾大法院长，但国会其间始终保持了克制。国会认为，若继续对有关情况放任不管，将无法挽救民主秩序与司法部门的未来，而且这也是一种渎职行为，故作出弹劾决定。
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -589,6 +649,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -676,6 +740,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
 
@@ -701,6 +769,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -942,6 +1014,10 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲62.46
@@ -972,7 +1048,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -990,7 +1066,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 
 ---
@@ -1016,44 +1092,8 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
 15：30外汇汇率：1美元=1338.1韩元
-
-
----
-### 韩政府决定为首个对美投资项目追加汇款76亿美元
-
-*2026-12-18 14:59｜尹洪京*
-
-韩联社世宗12月18日电 韩国政府决定为首个对美战略投资项目——得克萨斯州恩西纳尔燃气联合循环电站建设项目‌追加汇款‌76亿美元，缴款截止日期为美国东部时间本月22日。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
-
-韩国财政经济部和韩美战略投资公社18日召开韩美战略投资运营委员会第九次会议，并审议通过了包括上述内容的投资款拨付议案，以回应美国商务部10月15日提出的出资要求。若第二轮汇款完成，加上9月底首轮汇出的24亿美元，韩国对该项目的累计出资额将达到100亿美元，约占项目总投资额的45%。
-
-运营委员会认为该项目正顺利推进，并已确认韩企参与其中。截至目前，变压器等部分设备已向韩国企业发出采购订单。政府计划通过多种协商渠道，积极支持更多韩国企业参与该项目。政府和公社方面将继续与美方开展定期协商，持续关注投资款拨付情况及项目推进进度。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121705820001300_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-当地时间12月16日，在美国华盛顿，韩国产业通商部长官金正官（右）会见美国商务部长霍华德·卢特尼克。 韩联社/产业通商部供图（图片严禁转载复制）
-
-值得关注的是，政府在韩美首脑会谈即将举行之际作出上述决定。在此之前，产业通商部长官金正官15日至17日访美，并同美国商务部长霍华德·卢特尼克会面。（完）
-
-
----
-### 韩企圃美多冷冻紫菜包饭在华热销
-
-*2026-12-18 14:49｜张黎莉*
-
-韩联社首尔12月18日电 韩国食品企业圃美多18日表示，自在中国推出冷冻紫菜包饭产品之后，两年来的累计销量超过170万袋，按整条计算超过580万条。
-
-圃美多自2024年9月起在中国山姆开始销售韩式金枪鱼紫菜包饭。该产品最初在韩国生产后出口至中国，但自去年12月起转为本土产销，售价也随之下调。圃美多还对原有的金枪鱼紫菜包饭进行了改版升级，并推出了新品炸猪排紫菜包饭。
-
-据圃美多介绍，在产品改版升级之后至去年底，金枪鱼紫菜包饭的日均销量（按袋装计算）同比约增加134%。炸猪排紫菜包饭则通过京东、天猫和抖音等线上平台，以及物美、比优特等线下超市销售。
-
-圃美多近期在中国市场推出鸡肉拌饭之后，计划扩大除紫菜包饭之外的大米加工食品产品线。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002100881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-资料图片：中国山姆会员商店货架上的圃美多紫菜包饭 圃美多供图（图片严禁转载复制）
-
-zhanglili456@yna.co.kr

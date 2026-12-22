@@ -98,7 +98,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/59/f6ed5ab140a9bd60832cfea3430b/20240524182662914100-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
 
 杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
 
@@ -144,13 +144,13 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
 Published 21 December 2026 4:02 pm
 
-Updated 18 hrs ago, 5:27 pm
+Updated 19 hrs ago, 5:27 pm
 
 聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
 
@@ -214,7 +214,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/news/public/william_tyrrell.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
 
 此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
 
@@ -228,7 +228,7 @@ Published 21 December 2026 3:57 pm
 
 她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/images/1/7/17Apr_WilliamTyrrell_800x600.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
 
 沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
 
@@ -266,7 +266,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理外訪行程或與新州州選於同一個月進行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/5d/c3/1e9e632140f99ae2e001aadcbcf9/anthony-albanese-eu-trade-deal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F5d%2Fc3%2F1e9e632140f99ae2e001aadcbcf9%2Fanthony-albanese-eu-trade-deal.jpg&q=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
 
 Albanese revealed his plans at the G20 summit in Florida. Source: AAP / Lukas Coch
 
@@ -310,7 +310,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=65"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -332,7 +332,7 @@ Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機
 
 以墨西哥城居首，機票價格按年跌 27%；其次是新西蘭漢密爾頓下跌 23%、加拿大滿地可跌 19%、日本沖繩按年跌 16%，以及奧地利維也納下跌 14%。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -386,7 +386,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -408,7 +408,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -450,7 +450,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -496,7 +496,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div><p align="center"><em>Untitled.jpg</em></p>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -534,48 +534,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### Head連續五場Test賽事取得過百分 南澳州長倡以其名字命名球場看台
-
-*2026-12-20 13:58*
-
-澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中，取得過百分，成為球壇焦點。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/c4/43/bca3a82d4113a76ec2c722e5b18a/20261219130121066268-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
-
-澳洲板球球員 Travis Head 星期六 (12 月 19 日) 在阿德雷德舉行，澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
-
-Published 20 December 2026 1:58 pm
-
-Updated 1 day ago, 9:08 am
-
-Presented by Aaron Wan
-
-這名球員在對新西蘭第二場 Test 賽事第 3 天，締造歷史性紀錄。在阿德雷德橢圓球場取得 151 分後出局。
-
-這名 32 歲球員，成為近 150 年板球歷史上，第二位能夠在同一球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/2b/7e/2b7b2fc24382b5e992478c424558/20251029150898542694-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
-
-Kane Williamson 是新西蘭近代最出色的板球擊球手之一。曾在新西蘭 Hamilton 球場締造與 Travis Head 相同紀錄。兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
-
-Travis Head 表示，這個球場的場地條件適合他的打法。他亦深深感受到球迷對澳洲隊的支持。
-
-南澳州長馬馬思諾 (Peter Malinauskas) 提出，可考慮將阿德雷德橢圓球場 Riverbank 看台，以 Travis Head 名字重新命名，表揚他的傑出成就。
-
-馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為 Travis Head 能夠在連續 5 場 Test 賽事，取得過百分，這項非凡成就，足以令他成為看台命名的人選。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26 14:09*
@@ -584,7 +542,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
 
 31 December 2024 11:23 am
 
@@ -1112,13 +1070,55 @@ Share this with family and friends
 
 
 ---
+### Head連續五場Test賽事取得過百分 南澳州長倡以其名字命名球場看台
+
+*2026-12-20 13:58*
+
+澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中，取得過百分，成為球壇焦點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc4%2F43%2Fbca3a82d4113a76ec2c722e5b18a%2F20261219130121066268-original.jpg&q=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
+
+澳洲板球球員 Travis Head 星期六 (12 月 19 日) 在阿德雷德舉行，澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
+
+Published 20 December 2026 1:58 pm
+
+Updated 1 day ago, 9:08 am
+
+Presented by Aaron Wan
+
+這名球員在對新西蘭第二場 Test 賽事第 3 天，締造歷史性紀錄。在阿德雷德橢圓球場取得 151 分後出局。
+
+這名 32 歲球員，成為近 150 年板球歷史上，第二位能夠在同一球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2b%2F7e%2F2b7b2fc24382b5e992478c424558%2F20251029150898542694-original.jpg&q=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
+
+Kane Williamson 是新西蘭近代最出色的板球擊球手之一。曾在新西蘭 Hamilton 球場締造與 Travis Head 相同紀錄。兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
+
+Travis Head 表示，這個球場的場地條件適合他的打法。他亦深深感受到球迷對澳洲隊的支持。
+
+南澳州長馬馬思諾 (Peter Malinauskas) 提出，可考慮將阿德雷德橢圓球場 Riverbank 看台，以 Travis Head 名字重新命名，表揚他的傑出成就。
+
+馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為 Travis Head 能夠在連續 5 場 Test 賽事，取得過百分，這項非凡成就，足以令他成為看台命名的人選。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 網絡攻擊風波蔓延 內政部及再有超市零售商相繼受襲
 
 *2026-12-20 13:32*
 
 澳洲網絡攻擊浪潮持續擴大，政府部門及大型零售企業接連成為目標。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/08/63/35cff9f34a71a47e57973a17f6b1/20250408118558981904-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F08%2F63%2F35cff9f34a71a47e57973a17f6b1%2F20250408118558981904-original.jpg&q=75"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
 
 再有數家大型超市及百貨公司，相繼宣布受到網絡攻擊。其中 Aldi 成為最新一家。 Source: AAP / LUKAS COCH
 
@@ -1158,7 +1158,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。短短 24 小時，至少 11 人在車禍中喪生。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/98/4e/18662b574847b839cd63b7ce72f3/20261205157434314960-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F98%2F4e%2F18662b574847b839cd63b7ce72f3%2F20261205157434314960-original.jpg&q=75"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
 
 聖誕及新年假期是交通事故發生的高峰期，警方呼籲市民小心駕駛，否則將面對重罰。 Source: AAP / 9News
 

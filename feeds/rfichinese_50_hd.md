@@ -232,6 +232,28 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 
 ---
+### AI市场情绪波动后回升　美国股市多收涨
+
+*2026-12-21 23:01｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约21日电） 人工智慧（AI）市场情绪近来经历波动后有所回升，市场对于美国国会计划限制晶片出口也不以为意，在部分AI类股领涨下，华尔街股市主要指数今天收盘大多收涨。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+道琼工业指数上涨225.20点或0.45%，收49799.83点。
+
+标准普尔500指数上扬47.83点或0.66%，收7349.16点。
+
+那斯达克指数攀升129.10点或0.52%，收25017.28点。
+
+费城半导体指数下跌68.80点或0.67%，收10125.62点。
+
+
+---
 ### 开发本土电池路遥遥 英欧同意再延电动车税
 
 *2026-12-21 19:32｜RFI - 法国国际广播电台*
@@ -337,28 +359,6 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 各国政府对后一项规则应涵盖哪些国家意见不一。法国主张采取较严格定义，仅纳入欧盟、英国和瑞士；其他国家则希望包含韩国、日本等重要贸易伙伴。
 
 至于排气排放量规定，义大利带头推动，应将完全使用某些生质燃料运行的汽车视为零排放车辆，此举也使相关检讨更难达成协议；环保团体则强烈反对这项主张。
-
-
----
-### IKEA称供应服务商遭网攻　顾客资料外泄
-
-*2026-12-21 14:01｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-IKEA称供应服务商遭网攻 顾客资料外泄
-
-（法新社斯德哥尔摩21日电） 全球最大家具品牌宜家家居（IKEA）今天表示，一名第三方合作伙伴遭骇客网攻，导致留言评论IKEA产品的顾客资料外泄。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-IKEA母公司Ingka集团发表声明说：「我们近日获悉一桩资安事件，对象是代表IKEA管理顾客评分与评论的一家第三方服务供应商。」
-
-Ingka集团补充说：「我们现在可以证实，我们经历一起源自第三方供应商Yotpo的资料外泄事件。」集团发言人强调，这起资料外泄事件的影响范围仍在调查中，目前要断定有多少人可能受影响还为时过早。
-
-IKEA在周末一份声明中指出，外泄资料包含在2024年或更早之前在网路留下评论的顾客姓名或昵称，以及他们的电邮地址。
 
 
 ---
@@ -686,6 +686,34 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 
 ---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月22日第一次播音 北京时间6点至7点
+
+*2026-12-21 23:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+
+第一次播音 06:00 - 07:00（北京时间）
+
+法广2026年12月22日第一次播音 北京时间6点至7点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 RFI
+
+法广2026年12月19日第一次播音北京时间6点至7点
+
+法广2026年12月18日第一次播音北京时间6点至7点
+
+法广2026年12月17日第一次播音北京时间6点至7点
+
+法广2026年12月16日第一次播音北京时间6点至7点
+
+法广2026年12月15日第一次播音北京时间6点至7点
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
 ### 法国世界报 - 《沙丘3》触中国政治红线？北京容忍门槛越来越低
 
 *2026-12-21 21:00｜林兰*
@@ -841,34 +869,6 @@ RFI Pierre RENE-WORMS/FMM
 法广2026年12月15日第二次播音 北京时间19至20点
 
 標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月21日第一次播音北京时间6点至7点
-
-*2026-12-20 23:11｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
-
-第一次播音 06:00 - 07:00（北京时间）
-
-法广2026年12月21日第一次播音北京时间6点至7点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75"></div><p align="center"><em>Podcast</em></p>
-
-Podcast © FMM
-
-法广2026年12月19日第一次播音北京时间6点至7点
-
-法广2026年12月18日第一次播音北京时间6点至7点
-
-法广2026年12月17日第一次播音北京时间6点至7点
-
-法广2026年12月16日第一次播音北京时间6点至7点
-
-法广2026年12月15日第一次播音北京时间6点至7点
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
 
 
 ---

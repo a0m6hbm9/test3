@@ -1,3 +1,27 @@
+### SpaceX targets first double catch after rocket launch
+
+*2026-12-22 09:08*
+
+added by RTHK
+
+SpaceX targets first double catch after rocket launch
+
+2026-12-22 HKT 09:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+
+The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+
+Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
+
+SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 metres tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 5am on Tuesday morning Hong Kong time. Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. SpaceX successfully caught the rocket upper stage for the first time during last month's Flight 15, but the booster catch was aborted because of a fuel issue. It splashed down in the Gulf of Mexico instead. Successfully returning both stages would represent a momentous step towards fully reusable orbital rockets, which is expected to significantly lower costs of each launch. SpaceX has been seeking to rapidly improve Starship since its maiden launch in 2023. The rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centres. A version of Starship is also set to be used by NASA for its much-delayed Artemis moon missions, while Musk ultimately intends for the rocket to be used to one day colonise Mars. There is still work to be done for the project, which is significantly delayed. SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)
+
+Edited by Altis Wong
+
+
+---
 ### OpenAI offers select firms access to powerful AI model
 
 *2026-12-22 08:14*
@@ -8,7 +32,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -30,7 +54,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -52,7 +76,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -72,7 +96,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -92,7 +116,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -112,7 +136,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -132,7 +156,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -154,7 +178,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -174,7 +198,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -184,17 +208,17 @@ Edited by Cecil Wong
 
 
 ---
-### US lawmakers approves chips export-control legislation
+### US lawmakers approve chips export-control legislation
 
 *2026-12-22 07:00*
 
 added by RTHK
 
-US lawmakers approves chips export-control legislation
+US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -214,7 +238,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -234,7 +258,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -376,13 +400,13 @@ Edited by Tony Sabine
 
 
 ---
-### Man arrested over alleged jewellery shop knife robbery
+### Man arrested over jewellery shop knife robbery
 
 *2026-12-21 16:23*
 
 added by RTHK
 
-Man arrested over alleged jewellery shop knife robbery
+Man arrested over jewellery shop knife robbery
 
 2026-12-21 HKT 16:23
 
@@ -390,7 +414,7 @@ Man arrested over alleged jewellery shop knife robbery
 
 Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
 
-A man has been arrested in connection with the suspected robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
+A man has been arrested on suspicion of involvement in the robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
 
 Edited by Tony Sabine
 
@@ -547,6 +571,8 @@ Doctor warns of rising flu threat in cold weather
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
 
 Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
+
+Dr Lam Wing-wo speaks to Wallis Wang
 
 A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
 
@@ -969,21 +995,5 @@ More cyberattacks ahead, HKPC warns
 2026-12-20 HKT 13:22
 
 Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday. Speaking on Commercial Radio, the HKPC's Executive Director Edmond Lai said he foresees a continued upward trend and warned of increased risks over the upcoming Christmas and New Year holiday season. He urged companies to exercise utmost precaution and put holiday response rosters in place. "If something does happen, who is responsible during the holiday? That person has to make sure they are monitoring their communications devices at all times and can respond immediately," Lai said. Lai stressed the need for human oversight when deploying artificial intelligence. "We really emphasise one thing — when businesses use AI, humans must be involved, especially when making important decisions," Lai stressed. The council rolled out internal AI training this year through its "AI 100" programme, where every staff member receives training guided by an AI specialist to solve real workplace problems and develop solutions usable across departments. Lai said the council plans to introduce "AI 100+" next year to incorporate AI agents. "We will have a new AI 100+ programme next year that brings in AI agents. The risks are greater because they can execute tasks for you, so you need proper controls in place yet you really do need them to further boost productivity and even transform your operating model. It brings both risks and opportunities, so we want to try it ourselves first." Lai added that organisations would increasingly need versatile, cross-disciplinary talent. "Our surveys show the talent businesses will need most in the future are multi-skilled people who understand both these technologies and industry knowledge, so we are helping them build those skills," Lai said. Also speaking on the radio programme, Cola Lam, General Manager of the Digital Trust and AI Transformation Division at the HKPC, stressed the importance of foundational AI literacy and understanding AI risks, rather than focusing only on specific tools and chasing the latest model. Last month, the government rolled out 18 measures to address cybersecurity risks including free, one-time AI-powered security scans for high-risk systems operated by small and medium-sized enterprises and NGOs. Lam urged eligible organisations to apply as soon as possible and said a report detailing risk levels would be provided following the initial scan. Organisations would then be given three to four months to implement remediation measures before a follow-up scan is conducted.
-
-Edited by Tony Sabine
-
-
----
-### New harbour experience lined up for festivals: FS
-
-*2026-12-20 12:45*
-
-added by RTHK
-
-New harbour experience lined up for festivals: FS
-
-2026-12-20 HKT 12:45
-
-Financial Secretary Paul Chan on Sunday said the drone show at the Hung Hom habourfront on December 30 would deploy as many as 5,000 drones for the first time. The show, which has been regularised since this year, would also feature pyrotechnic elements on New Year’s Day to enrich its visual effects, he said. Writing in his weekly blog, Chan said festive decorations had been put up along both sides of Victoria Harbour as Christmas and New Year approach. He said new experiences would be introduced to the harbourfront this year, including a Christmas market at the Central harbourfront event space. Refreshment stalls would also be set up at the Central and Tsim Sha Tsui harbourfronts, offering noodles, snacks and coffee, he said. Chan said the government had been working with different sectors to connect the city's harbourfront promenades. “The latest progress in harbourfront enhancement has now reached Kowloon West,” he said. “A pedestrian link connecting the West Kowloon Cultural District and Tai Kok Tsui will open on December 28. “This nearly one-kilometre-long link – a walk of about 15 minutes – will make travel between the two waterfront areas more convenient and provide the public with more options for recreation and running.” Chan said the government aims to develop the city’s harbourfront promenades into landmarks that the public can enjoy and share good memories.
 
 Edited by Tony Sabine

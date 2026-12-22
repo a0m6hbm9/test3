@@ -154,7 +154,7 @@ Berita lanjut menyusul. – TVS.
 
 *2026-12-21 12:18｜Nur Suhaida Muliyono*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
 
 KUCHING, 21 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg dijangka mengeluarkan kenyataan rasmi bagi pihak Gabungan Parti Sarawak (GPS) dalam masa terdekat berhubung perkembangan politik semasa di peringkat Persekutuan.
 
@@ -182,11 +182,33 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 
 
 ---
+### GPS kekal sokong Kerajaan Perpaduan hingga tamat penggal Parlimen
+
+*2026-12-21 09:00｜Farah Elisabeth*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+
+KUCHING, 21 Dis: Gabungan Parti Sarawak (GPS) kekal komited menyokong Kerajaan Perpaduan sehingga tamat penggal Parlimen semasa meskipun Barisan Nasional (BN) memutuskan untuk menarik diri daripada kerajaan itu.
+
+Ketua Wanita GPS, Dato Sri Fatimah Abdullah berkata, kestabilan politik perlu terus menjadi keutamaan bersama bagi memastikan kesinambungan pentadbiran, pembangunan negara serta kesejahteraan rakyat.
+
+“Walaupun keputusan BN merupakan perkembangan politik yang penting, keutamaan segera adalah memastikan kesinambungan pentadbiran, pembangunan negara dan kesejahteraan rakyat.
+
+“GPS kekal komited menyokong Kerajaan Perpaduan sehingga tamat penggal Parlimen semasa. Komitmen kami didorong hasrat untuk melihat Malaysia kekal sebagai sebuah negara yang stabil dari segi politik, aman dan progresif,” katanya dalam kenyataan media.
+
+Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN dan Pakatan Harapan (PH), selain tidak berhasrat mencampuri hal ehwal dalaman parti lain.
+
+“Bagi GPS, keutamaan kami kekal jelas, iaitu melindungi kepentingan Sarawak sambil menyumbang secara konstruktif kepada kestabilan dan pembangunan negara.
+
+“Rakyat mengharapkan pemimpin politik memberikan kepimpinan yang bertanggungjawab, kestabilan serta tadbir urus yang baik. Perbezaan politik tidak seharusnya mengalihkan perhatian kami daripada tanggungjawab bersama untuk berkhidmat kepada rakyat dan memajukan negara,” ujarnya.-TVS
+
+
+---
 ### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
 
 *2026-12-21 04:31｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
 
 （吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
 
@@ -203,30 +225,6 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
 
 他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
-
-
----
-### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
-
-*2026-12-21 01:39｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/airborneo-klia.jpg-e1784538065437.jpeg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
-
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
-
-Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
-
-“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
-
-AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
-
-Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
-
-Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
-
-Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/56a03997fda21e2684abdf79285e4e66.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a03997fda21e2684abdf79285e4e66.webp&q=75"></div>
 
 共和国总统主持召开专门打击跨境走私的工作会议
 
@@ -72,7 +72,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bca678d67c9ba8b656dc2fdcac22e5ba.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbca678d67c9ba8b656dc2fdcac22e5ba.webp&q=75"></div>
 
 便利进出国家领土的措施延长至2027年底
 
@@ -100,7 +100,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c5d364f9de0bd6164c12f22be68c1d78.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
 
 阿塔夫会见中华人民共和国驻阿尔及利亚大使
 
@@ -356,7 +356,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/67757c3028fbab13e320dfd1b2e3bfc6.webp?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F67757c3028fbab13e320dfd1b2e3bfc6.webp&q=30"></div>
 
 贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
 
@@ -370,7 +370,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/416d67269eaf0550058cc9bb0115403b.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F416d67269eaf0550058cc9bb0115403b.webp&q=75"></div>
 
 专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
 
@@ -384,7 +384,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/cfcf014bf1fe69d8fe8c1f15538ebfc1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcfcf014bf1fe69d8fe8c1f15538ebfc1.webp&q=75"></div>
 
 克里库强调将青年和微型企业纳入循环经济的重要性
 
@@ -398,7 +398,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/26e0c8505299cc76a9adc42e2ff13963.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F26e0c8505299cc76a9adc42e2ff13963.webp&q=75"></div>
 
 共和国总统关于上调工资和养老金的决定获广泛欢迎
 

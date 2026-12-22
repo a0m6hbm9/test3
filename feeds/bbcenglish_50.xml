@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T00:08:36+00:00</updated>
+  <updated>2026-12-22T01:03:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,6 +131,26 @@
     <published>2026-12-21T16:47:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
+    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
+    <updated>2026-12-22T01:03:42+00:00</updated>
+    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
+    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
+    <published>2026-12-22T01:03:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
+    <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
+    <updated>2026-12-22T00:41:08+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
+    <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
+    <published>2026-12-22T00:41:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
     <title>Ukrainians in 'tormented city' see life upended by Russian strikes</title>
     <updated>2026-12-21T18:35:49+00:00</updated>
@@ -141,34 +161,14 @@
     <published>2026-12-21T18:35:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
-    <title>Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals</title>
-    <updated>2026-12-21T10:11:38+00:00</updated>
-    <content type="html"><![CDATA[<p>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+    <id>https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo</id>
+    <title>Why I'm choosing to spend Christmas alone</title>
+    <updated>2026-12-22T00:50:11+00:00</updated>
+    <content type="html"><![CDATA[<p>From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c804wxv7nl65o"/>
-    <summary>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.</summary>
-    <published>2026-12-21T10:11:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crjww3pj4pzyo</id>
-    <title>Alzheimer's jab trial shows early signs of promise - but experts are cautious</title>
-    <updated>2026-12-21T14:44:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crjww3pj4pzyo"/>
-    <summary>The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.</summary>
-    <published>2026-12-21T14:44:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo</id>
-    <title>Are you using your dehumidifier wrong? Three expert tips to get the most out of them</title>
-    <updated>2026-12-21T11:45:35+00:00</updated>
-    <content type="html"><![CDATA[<p>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo"/>
-    <summary>More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.</summary>
-    <published>2026-12-21T11:45:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo"/>
+    <summary>From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.</summary>
+    <published>2026-12-22T00:50:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
@@ -181,14 +181,14 @@
     <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9300d9gdjqo</id>
-    <title>Cocaine addiction recovery like 'wakening from the dead'</title>
-    <updated>2026-12-21T00:00:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.
+    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
+    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
+    <updated>2026-12-22T00:01:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9300d9gdjqo"/>
-    <summary>Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.</summary>
-    <published>2026-12-21T00:00:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
+    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
+    <published>2026-12-22T00:01:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c6742x7npkywo</id>
@@ -201,14 +201,24 @@
     <published>2026-12-21T15:00:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
-    <updated>2026-12-19T15:32:24+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+    <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>
+    <title>Rain and wind forecast ahead of mild Christmas Day</title>
+    <updated>2026-12-22T00:56:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-19T15:32:24+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro"/>
+    <summary>The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.</summary>
+    <published>2026-12-22T00:56:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro</id>
+    <title>New York City parents get a free night off just before the holidays</title>
+    <updated>2026-12-22T00:48:32+00:00</updated>
+    <content type="html"><![CDATA[<p>New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro"/>
+    <summary>New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.</summary>
+    <published>2026-12-22T00:48:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
@@ -221,14 +231,24 @@
     <published>2026-12-21T00:43:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
-    <title>Meet the supermarket bargain hunters doing Christmas dinner for under £20</title>
-    <updated>2026-12-15T15:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+    <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
+    <title>Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals</title>
+    <updated>2026-12-21T10:11:38+00:00</updated>
+    <content type="html"><![CDATA[<p>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
-    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
-    <published>2026-12-15T15:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c804wxv7nl65o"/>
+    <summary>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.</summary>
+    <published>2026-12-21T10:11:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
+    <updated>2026-12-19T15:32:24+00:00</updated>
+    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
+    <published>2026-12-19T15:32:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr1ew4y994ylo</id>
@@ -351,14 +371,14 @@
     <published>2026-12-21T22:52:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
-    <title>'People expected us to get smashed' - Atkinson on 'huge' win</title>
-    <updated>2026-12-21T12:00:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>'She's world-class' - Greaves' stock continues to rise</title>
+    <updated>2026-12-21T15:59:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
-    <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
-    <published>2026-12-21T12:00:06+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
+    <published>2026-12-21T15:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/ck988582qyngo</id>
@@ -371,13 +391,13 @@
     <published>2026-12-21T23:59:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>'She's world-class' - Greaves' stock continues to rise</title>
-    <updated>2026-12-21T15:59:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
+    <title>'People expected us to get smashed' - Atkinson on 'huge' win</title>
+    <updated>2026-12-21T12:00:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
-    <published>2026-12-21T15:59:04+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
+    <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
+    <published>2026-12-21T12:00:06+00:00</published>
   </entry>
 </feed>

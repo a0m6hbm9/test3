@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T23:36:35+00:00</updated>
+  <updated>2026-12-22T01:18:57+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,93 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232</id>
+    <title>Emergency services responding to workplace incident in Adelaide parklands</title>
+    <updated>2026-12-22T01:18:57+00:00</updated>
+    <content type="html"><![CDATA[<p>SafeWork SA says it was notified of the incident on East Terrace about 10am.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232"/>
+    <summary>SafeWork SA says it was notified of the incident on East Terrace about 10am.</summary>
+    <category term="Workplace Accidents and Incidents"/>
+    <category term="Police"/>
+    <category term="Ambulance Service"/>
+    <published>2026-12-22T01:18:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890</id>
+    <title>Four arrested after police chase through Canberra's north ends in flames</title>
+    <updated>2026-12-22T01:15:35+00:00</updated>
+    <author>
+      <name>Madeleine Rojahn</name>
+    </author>
+    <content type="html"><![CDATA[<p>Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890"/>
+    <summary>Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.</summary>
+    <category term="Police"/>
+    <published>2026-12-22T01:15:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/western-health-blunder-leaves-patients-without-follow-ups/107524464</id>
+    <title>Technology glitch at a major Melbourne health service leaves patients without follow-ups</title>
+    <updated>2026-12-22T01:13:43+00:00</updated>
+    <author>
+      <name>Antonia O'Flaherty</name>
+    </author>
+    <content type="html"><![CDATA[<p>Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/western-health-blunder-leaves-patients-without-follow-ups/107524464"/>
+    <summary>Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.</summary>
+    <category term="Public Health"/>
+    <published>2026-12-22T01:13:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/christmas-whales-take-over-narooma/107441730</id>
+    <title>Handpainted Christmas whales take over coastal town for summer</title>
+    <updated>2026-12-22T00:58:24+00:00</updated>
+    <author>
+      <name>Toby Hemmings</name>
+    </author>
+    <content type="html"><![CDATA[<p>Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/christmas-whales-take-over-narooma/107441730"/>
+    <summary>Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.</summary>
+    <category term="Christmas"/>
+    <category term="Community Organisations"/>
+    <category term="Woodworking"/>
+    <category term="Charities"/>
+    <published>2026-12-22T00:58:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212</id>
+    <title>Pakistan investigation links India and Afghanistan to mining camp attack</title>
+    <updated>2026-12-22T00:51:01+00:00</updated>
+    <content type="html"><![CDATA[<p>A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212"/>
+    <summary>A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.</summary>
+    <category term="Terrorism"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-22T00:51:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452</id>
+    <title>Choppers tackling bushfire blazes return to Canberra</title>
+    <updated>2026-12-22T00:43:44+00:00</updated>
+    <author>
+      <name>Annabel Whitehouse</name>
+    </author>
+    <content type="html"><![CDATA[<p>A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT,  ready to battle blazes this bushfire season.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452"/>
+    <summary>A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT,  ready to battle blazes this bushfire season.</summary>
+    <category term="Bushfires"/>
+    <category term="Fires"/>
+    <category term="Air Transport Industry"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-22T00:43:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020</id>
     <title>Murphy and Konstas called into Aussie Test squad after injuries</title>
@@ -70,9 +157,6 @@
     <link href="https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768"/>
     <summary>As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.</summary>
     <category term="Mining and Metals Industry"/>
-    <category term="Industry"/>
-    <category term="Electric Vehicles"/>
-    <category term="Defence Industry"/>
     <published>2026-12-21T21:59:37+00:00</published>
   </entry>
   <entry>
@@ -88,12 +172,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/greenland-prepared-for-us-to-capture-its-prime-minister/107526626</id>
-    <title>Greenland's government prepared for US to capture its prime minister</title>
+    <title>Greenland's government prepared in case the US captured its prime minister</title>
     <updated>2026-12-21T21:34:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Greenland's prime minister says he feared the US would capture him this year in a way similar way it did Venezuelan leader Nicolás Maduro.
+    <content type="html"><![CDATA[<p>Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/greenland-prepared-for-us-to-capture-its-prime-minister/107526626"/>
-    <summary>Greenland's prime minister says he feared the US would capture him this year in a way similar way it did Venezuelan leader Nicolás Maduro.</summary>
+    <summary>Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.</summary>
     <category term="World Politics"/>
     <published>2026-12-21T21:34:34+00:00</published>
   </entry>
@@ -288,92 +372,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-21T19:37:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/infant-dies-seven-hills-woman-charged/107526380</id>
-    <title>Woman charged with murder after son dies from head injury</title>
-    <updated>2026-12-21T19:31:43+00:00</updated>
-    <content type="html"><![CDATA[<p>A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/infant-dies-seven-hills-woman-charged/107526380"/>
-    <summary>A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.</summary>
-    <category term="Crime"/>
-    <published>2026-12-21T19:31:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842</id>
-    <title>How account of William Tyrrell's 'best friend' helped dismiss foster mum theory</title>
-    <updated>2026-12-21T19:30:10+00:00</updated>
-    <author>
-      <name>Lia Harris</name>
-    </author>
-    <content type="html"><![CDATA[<p>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/coroner-dispels-nsw-police-beliefs-how-william-tyrrell-vanished/107524842"/>
-    <summary>It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.</summary>
-    <category term="Missing Person"/>
-    <category term="Courts"/>
-    <published>2026-12-21T19:30:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/christmas-domestic-violence-spike/107522868</id>
-    <title>Dark side of Christmas is a 78 per cent spike in domestic violence</title>
-    <updated>2026-12-21T19:29:45+00:00</updated>
-    <author>
-      <name>Giselle Wakatama</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/christmas-domestic-violence-spike/107522868"/>
-    <summary>Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.</summary>
-    <category term="Domestic Violence"/>
-    <category term="Community Organisations"/>
-    <category term="Christmas"/>
-    <published>2026-12-21T19:29:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274</id>
-    <title>Live: Thousands without power as most of SA face fire ban</title>
-    <updated>2026-12-21T19:11:01+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius and George Yankovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274"/>
-    <summary>Catastrophic fire danger warnings and total fire bans have been declared for South Australia today, with high temperatures, gusty winds and storms forecast across the state.</summary>
-    <category term="Weather Warnings"/>
-    <category term="Emergency Services"/>
-    <category term="Heatwaves"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-21T19:11:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/rspca-dog-rescue/107525730</id>
-    <title>Fifty-one dogs rescued from 'abhorrent' conditions</title>
-    <updated>2026-12-21T19:02:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/rspca-dog-rescue/107525730"/>
-    <summary>The RSPCA says many of the dogs are in "extremely poor physical condition" after being rescued from a property west of Melbourne.</summary>
-    <category term="Animal Cruelty"/>
-    <published>2026-12-21T19:02:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070</id>
-    <title>Catastrophic fire warnings as heatwave sweeps across south-east Australia</title>
-    <updated>2026-12-21T18:57:15+00:00</updated>
-    <author>
-      <name>Rudi Maxwell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"/>
-    <summary>The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.</summary>
-    <category term="Weather"/>
-    <category term="Weather Forecasts"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Heatwaves"/>
-    <published>2026-12-21T18:57:15+00:00</published>
   </entry>
 </feed>
