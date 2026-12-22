@@ -74,7 +74,7 @@
 
 (北宁报网）12月21日上午，越南政府总理黎明兴在政府驻地会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴会见中国全国政协主席王沪宁。
 
@@ -114,7 +114,7 @@
 
 (北宁报网）据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
@@ -942,7 +942,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 越南的另外两个入选目的地也各具优势。林同省大叻以凉爽的天气、松林环绕的山丘、追云体验以及亲近自然的度假方式吸引游客。安江省富国从11月至次年4月进入旱季，非常适合海滨度假、乘游艇观赏日落以及享用海边晚餐等活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
 
@@ -1602,7 +1602,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
 標籤：进出口总额突破1万亿美元大关 越南巩固贸易地位
 
@@ -1670,7 +1670,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 

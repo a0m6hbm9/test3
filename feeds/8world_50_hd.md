@@ -1,3 +1,79 @@
+### 澳洲警告恐遭第二波网络攻击 AI语音诈骗风险升高
+
+*2026-12-22 07:55｜8world*
+
+摘要：澳大利亚内政部长伯克警告，近期网袭后可能出现第二波网络攻击，呼吁民众警惕。
+
+澳洲数周来接连遭网袭，银行服务瘫痪、机密资料外泄，多个政府机构系统也被入侵。
+
+总理阿尔巴尼斯22日主持紧急会议；网络安全公司数据显示，本月当地逾90个机构发生网络安全事件。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：cyberattack、Australia、网络攻击、澳大利亚
+
+
+---
+### 朝鲜宣布加强核战备态势 金正恩重申核武不可谈判
+
+*2026-12-22 07:57｜8world*
+
+摘要：朝鲜劳动党在年末全会上采取措施加强国家核态势，并誓言扩充核力量。
+
+金正恩称朝鲜核反应战备状态令人满意，但地缘政治局势使加强核力量更重要。
+
+金正恩重申朝鲜核武库不容谈判，拥核国地位不可逆转，但未说明新增措施详情。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026年11月26日，朝鲜领导人金正恩视察核材料生产和武器研究设施，并呼吁扩大部署战术核武器。（图：朝中社）
+
+朝鲜劳动党已采取措施，加强国家的核态势，并誓言扩充和力量。《朝鲜中央通讯社》报道，为期四天的劳动党第九届中央委员会第三次扩大全体会议上星期五（18日）召开。这是朝鲜例行年末党内会议的一部分，旨在总结工作表现和确定下一年的政策重点。最高领导人金正恩在会上表示，朝鲜的核反应战备状态令人非常满意，但地缘政治局势发展，使加强核力量变得日益重要。他重申，朝鲜的核武库不容谈判，拥核国地位也不可逆转。他强调，朝鲜绝不容忍并将彻底遏制敌对势力撼动朝鲜宪法和战略地位、单方面改变现状的企图。他说，朝鲜已采取额外的果断措施，加强核态势，但没有透露详情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：North Korea、朝鲜、nuclear force
+
+
+---
+### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
+
+*2026-12-22 07:44｜8world*
+
+摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
+
+助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
+
+飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
+
+美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：SpaceX、starship
+
+
+---
 ### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
 
 *2026-12-22 07:24｜8world*
@@ -26,6 +102,8 @@
 
 艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
 
 
@@ -50,6 +128,8 @@
 
 以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：以色列、Israel、Gaza、卡萨地带
 
 
@@ -71,6 +151,8 @@
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：US Visa、签证、中国共产党、美国
 
@@ -96,6 +178,8 @@
 
 美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
@@ -114,11 +198,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=1200&ssl=1&quality=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：Greenland、格陵兰
 
@@ -138,11 +224,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=1200&ssl=1&quality=75"></div>
 
 美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：Seattle、西雅图、大雪、heavy snow
 
@@ -164,7 +252,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -173,6 +261,8 @@
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 
 ---
@@ -190,9 +280,29 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div>
+
+美国国会通过出口管制法案 进一步限制中国获取先进晶片
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div>
+
+营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div>
+
+超速国际案扩大调查 三家受查公司是何背景？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -208,31 +318,13 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：西班牙甲组足球联赛、La Liga
-
-
----
-### 英超：切尔西0比2不敌十人埃斯顿维拉
-
-*2026-12-22 06:40｜8world*
-
-摘要：英超：切尔西0比2不敌十人作战的埃斯顿维拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
-
-切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
-
-英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
-
-標籤：英格兰超级足球联赛、EPL
 
 
 ---
@@ -278,31 +370,9 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：二手车、欺诈、second hand car、cheating
-
-
----
-### 泰国少年舔7-11饮料机喷嘴 引发卫生疑虑
-
-*2026-12-21 23:01｜8world*
-
-摘要：泰国一名少年被拍到多次舔舐7-11饮料机喷嘴，引发公共卫生担忧。
-
-营运商CP All已要求涉事分店立即清洁消毒设备，并加强各分店卫生监管。
-
-公司正调查并搜集资料，评估是否采取法律行动；涉事者身份、地点和日期未获确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"></div>
-
-少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
-
-泰国一名少年被拍到多次舔舐7-11便利店内饮料机的喷嘴，引发网民对公共卫生的担忧。便利店营运商已要求涉事分店立即清洁和消毒设备，并表示不排除采取法律行动。 泰国媒体Thaiger报道，这段约10秒的视频据称最初发布在TikTok，随后由Facebook专页YalaToDay分享视频截图。 画面显示，一名少年走到店内的刨冰及饮料机前，拿起饮料机喷嘴，多次用嘴唇和舌头接触喷嘴，同时对着镜头嬉笑。另 一人似乎也曾上前试图阻止他。 由于饮料机喷嘴供不同顾客使用，视频曝光后引来网民纷纷批评。不少人担心少年的行为可能污染设备，危及其他顾客的健康与安全。 泰国7-Eleven便利店营运商CP All于20日在相关帖文下留言，就事件及由此引起的公众不安致歉。公司强调，食品和饮料的卫生、清洁及安全始终是首要考量。 公司表示，已着手调查事件，并要求涉事分店立即对设备进行消毒，同时加强各分店的卫生监管。公司也强调，不会对可能损害消费者信心的行为置之不理，目前正搜集相关资料，以评估是否采取法律行动。 目前，涉事者的身份及视频拍摄地点尚未获得官方确认，事发日期也仍不清楚。 CP All过去也曾针对旗下便利店发生的争议事件采取法律行动。
-
-標籤：CP ALL、7-11、刨冰、lick、舔
 
 
 ---
@@ -320,7 +390,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/matthias-oberholzer-c5dc8rhxv8m-unsplash.png?w=1200&ssl=1&quality=75"></div>
 
 手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
 
@@ -368,6 +438,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
 
@@ -386,7 +458,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_231552.png%3Fitok%3DOTKlrVjv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div>
 
 民众在雨中排队上巴士。（图：CNA/Lan Yu）
 
@@ -416,7 +488,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 *2026-12-21 22:38｜陈舒航*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F000_d7976wf.jpg%3Fitok%3DG72NfhPF&q=75"></div>
 
 我国委派调查员对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。（图：法新社）
 
@@ -486,7 +558,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/23/queenastridpark01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F23%2Fqueenastridpark01.jpg%3Fitok%3DPQdH8Rs-&q=75"></div>
 
 优质洋房。（图：Samuel Isaac Chua/EdgeProp Singapore）
 
@@ -514,6 +586,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 此外，有地住宅供应有限，加上业主财务状况稳健，预计能为房价提供支撑，避免大幅下跌。博纳产业预计，明年优质洋房及高价有地住宅的价格将保持稳定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：优质洋房、有地住宅、GCB、landed property
 
 
@@ -532,21 +606,23 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fdesign_untitled_31.png%3Fitok%3DlXPix3GM&q=75"></div>
 
 淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
 
 有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsmart_bin_at_outdoor_area_of_century_square.jpg%3Fitok%3Du0DIiv09&q=75"></div>
 
 在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
 
 管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fsensor_at_ceiling_to_track_restroom_visitor_numbers.jpg%3Fitok%3DUjuipV_G&q=75"></div>
 
 商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：淡滨尼世纪广场、century square、绿色科技、太阳能板、智能垃圾桶、星狮地产、Frasers Property Singapore
 
@@ -588,6 +664,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 《8视界新闻网》已经向SMRT发出询问，以了解更多详情。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：淡滨尼、tampines、腾越宝威德士、STRIDES Premier、SMRT、车祸、意外、accident
 
 
@@ -606,7 +684,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
 
 全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 
@@ -628,6 +706,20 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 杨涴淩也欢迎政府加强就业支援，并表示全国职工总会将继续与三方合作伙伴紧密合作，确保员工在转型过程中获得所需的支持。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过出口管制法案 进一步限制中国获取先进晶片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超速国际案扩大调查 三家受查公司是何背景？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿</em></p>
+
 標籤：杨涴淩、人工智能、就业市场、labour market
 
 
@@ -646,7 +738,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=75"></div>
 
 总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 
@@ -670,6 +762,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 柏罕加福与妻子Zarina Varukatty育有两名儿子。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：新加坡驻美国大使、ambassador、United States of America、柏罕加福、Burhan Gafoor
 
 
@@ -688,7 +782,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -788,10 +882,6 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
-
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 
 
@@ -840,7 +930,53 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 《8视界新闻网》已向劳力士全球团队发出询问，了解事故详情。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_095541.png%3Fitok%3DlGBhXDuq&q=75"></div><p align="center"><em>典当与珠宝零售商Aspial Lifestyle系统疑遭入侵 客户资料或外泄</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fbeyond_the_vines.jpg%3Fitok%3DfJKaHfvE&q=75"></div><p align="center"><em>Beyond The Vines部分顾客资料外泄 与宜家及罗敏申属同一家第三方供应商</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2Fistock-458591757.jpg%3Fitok%3D2Axuh_K6&q=75"></div><p align="center"><em>宜家第三方供应商遭入侵 部分本地顾客个人资料外泄</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过出口管制法案 进一步限制中国获取先进晶片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超速国际案扩大调查 三家受查公司是何背景？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿</em></p>
+
 標籤：劳力士、rolex、网络安全事故、cybersecurity
+
+
+---
+### 泰国少年舔7-11饮料机喷嘴 引发卫生疑虑
+
+*2026-12-21 23:01｜8world*
+
+摘要：泰国一名少年被拍到多次舔舐7-11饮料机喷嘴，引发公共卫生担忧。
+
+营运商CP All已要求涉事分店立即清洁消毒设备，并加强各分店卫生监管。
+
+公司正调查并搜集资料，评估是否采取法律行动；涉事者身份、地点和日期未获确认。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=1200&ssl=1&quality=75"></div>
+
+少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
+
+泰国一名少年被拍到多次舔舐7-11便利店内饮料机的喷嘴，引发网民对公共卫生的担忧。便利店营运商已要求涉事分店立即清洁和消毒设备，并表示不排除采取法律行动。 泰国媒体Thaiger报道，这段约10秒的视频据称最初发布在TikTok，随后由Facebook专页YalaToDay分享视频截图。 画面显示，一名少年走到店内的刨冰及饮料机前，拿起饮料机喷嘴，多次用嘴唇和舌头接触喷嘴，同时对着镜头嬉笑。另 一人似乎也曾上前试图阻止他。 由于饮料机喷嘴供不同顾客使用，视频曝光后引来网民纷纷批评。不少人担心少年的行为可能污染设备，危及其他顾客的健康与安全。 泰国7-Eleven便利店营运商CP All于20日在相关帖文下留言，就事件及由此引起的公众不安致歉。公司强调，食品和饮料的卫生、清洁及安全始终是首要考量。 公司表示，已着手调查事件，并要求涉事分店立即对设备进行消毒，同时加强各分店的卫生监管。公司也强调，不会对可能损害消费者信心的行为置之不理，目前正搜集相关资料，以评估是否采取法律行动。 目前，涉事者的身份及视频拍摄地点尚未获得官方确认，事发日期也仍不清楚。 CP All过去也曾针对旗下便利店发生的争议事件采取法律行动。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：CP ALL、7-11、刨冰、lick、舔
 
 
 ---
@@ -876,15 +1012,37 @@ BN Withdraws Support For Unity Government
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div>
+
+美国国会通过出口管制法案 进一步限制中国获取先进晶片
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div>
+
+营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div>
+
+超速国际案扩大调查 三家受查公司是何背景？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div>
+
+狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -904,7 +1062,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -930,13 +1088,7 @@ BN Withdraws Support For Unity Government
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -956,7 +1108,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=1200&ssl=1&quality=75"></div>
 
 巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 
@@ -969,6 +1121,24 @@ BN Withdraws Support For Unity Government
 其他出席会议的领袖，还包括国会下议院副议长南利、霹雳大臣沙拉尼、吉打巫统主席玛哈兹尔、巫统女青年团长努鲁阿玛。
 
 值得注意的是，今午刚获宣布出任副首相的国防部长兼巫统副主席卡立诺丁，截至截稿为止，仍未见其现身巫统总部。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过出口管制法案 进一步限制中国获取先进晶片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超速国际案扩大调查 三家受查公司是何背景？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿</em></p>
 
 標籤：马国国阵退出团结政府
 
@@ -988,7 +1158,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=1200&ssl=1&quality=75"></div>
 
 马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
@@ -1050,7 +1220,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
 涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
@@ -1064,19 +1234,21 @@ BN Withdraws Support For Unity Government
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=1200&ssl=1&quality=75"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=1200&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 涉案教师面控后放声痛哭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=1200&ssl=1&quality=75"></div>
 
 马国SPM试卷外泄案 三教师不认罪不获保释
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：考卷、外泄、SPM、保释
 
@@ -1096,7 +1268,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=1200&ssl=1&quality=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -1134,6 +1306,26 @@ BN Withdraws Support For Unity Government
 
 泰国当局也正调查贩毒集团是否有成员在邻国活动。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div>
+
+美国国会通过出口管制法案 进一步限制中国获取先进晶片
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div>
+
+营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div>
+
+超速国际案扩大调查 三家受查公司是何背景？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：冰毒、毒品、drugs、走私
 
 
@@ -1170,6 +1362,24 @@ BN Withdraws Support For Unity Government
 
 安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过出口管制法案 进一步限制中国获取先进晶片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超速国际案扩大调查 三家受查公司是何背景？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿</em></p>
+
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
@@ -1202,19 +1412,19 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
-
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -1247,6 +1457,8 @@ BN Withdraws Support For Unity Government
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -1282,19 +1494,19 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
-
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
 
@@ -1326,6 +1538,8 @@ BN Withdraws Support For Unity Government
 
 协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：泡菜、Kimchi、农民、白菜、价格暴跌
 
 
@@ -1344,7 +1558,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1358,109 +1572,21 @@ BN Withdraws Support For Unity Government
 
 乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过出口管制法案 进一步限制中国获取先进晶片</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>超速国际案扩大调查 三家受查公司是何背景？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_3252.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 佳节大餐后脸肿肿？中西医教你消水肿</em></p>
+
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 日本山口县隧道大型卡车起火 约60人不适约半数送院
-
-*2026-12-21 21:41｜8world*
-
-摘要：日本山口县防府市一条隧道21日上午发生大型卡车起火事故，约60人申报身体不适。
-
-约半数不适者被送院；消防厅称62名疏散人员接受伤情分级，2人须最优先治疗。
-
-火势约35分钟后扑灭，但数十辆车仍滞留隧道内，事发路段已封闭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_214138.png%3Fitok%3DnJuPaApa&q=75"></div>
-
-日本西部山口县发生大型卡车在隧道内起火的事故。（图：共同社）
-
-日本西部山口县（Yamaguchi）发生大型卡车在隧道内起火的事故，约60人申报身体不适，其中约半数被送往医院。
-
-《共同网》报道，当地警方和消防部门说，警方今早（21日）9点35分左右接到卡车司机的紧急通报，指卡车在防府市（Hofu）一条全长1.8公里的隧道内起火。火势在约35分钟后被扑灭。
-
-警方相信，卡车是在距离防府第三隧道出口约200米处起火。出现身体不适症状的人员，事发时都在途经隧道的车辆内。
-
-日本消防厅表示，从隧道疏散的62人接受了伤情分级评估，其中两人被列为红色级别，须最优先接受治疗；三人被列为黄色级别，其余人员则被列为绿色级别，症状较轻。
-
-目前仍有数十辆汽车滞留在隧道内，事发路段已封闭，禁止车辆通行。
-
-標籤：起火、tunnel、卡车、身体不适
-
-
----
-### 两喜剧演员称英航母放置追踪器 英海军紧急调查
-
-*2026-12-21 21:28｜8world*
-
-摘要：两名YouTube喜剧演员声称去年在英国“威尔士亲王号”航母上藏AirTag，英国皇家海军正紧急调查。
-
-两人称曾追踪航母航行路线，并试图在广州向中国共产党出售信息，但因语言障碍未成。
-
-英国皇家海军说搜查后未发现追踪器，并相信这类设备无法从舰上传输位置数据。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_213205.png%3Fitok%3D4nPOcy3W&q=75"></div><p align="center"><em>英国航空母舰。（图：美联社）</em></p>
-
-两名喜剧演员声称在英国航空母舰上放置苹果AirTag追踪器，并一度试图向中国出售相关信息。英国皇家海军表示，正紧急调查事件。
-
-《法新社》报道，经营YouTube频道Boy Boy的两名喜剧演员武洛维奇（Aleksa Vulovic）和阿波洛诺夫（Alex Apollonov）昨天（20日）发布视频，声称他们去年登上停驻在澳大利亚达尔文外海的英国“威尔士亲王号”（HMS Prince of Wales）航空母舰，并在舰上藏了一枚追踪器。
-
-两人说，他们是应英国海军一名媒体联络官的邀请登舰。当时，澳洲国防部长马尔斯（Richard Marles）和时任英国国防部长希利（John Healey）也到访这艘航母。
-
-视频显示，武洛维奇将追踪器藏在航母的厕所内，随后追踪航母在巴布亚新几内亚以南海域的航行路线。
-
-武洛维奇也声称，他今年曾前往中国广州，试图向中国共产党出售相关信息，但最终因语言障碍而没有成功。
-
-英国皇家海军发表声明说，当局搜查航母后，没有发现追踪器存在的证据，并表示有信心这类设备无法从舰上传输位置数据。
-
-发言人强调，皇家海军非常重视任何潜在的安全漏洞，正紧急调查相关指控。
-
-武洛维奇告诉《法新社》，他不认为自己在制作视频的过程中触犯法律，并表示这么做的目的是引起外界对美国在澳洲日益扩大的军事存在的关注。
-
-澳洲国防部没有回应置评请求，澳洲联邦警察则拒绝就两人的行为是否合法发表评论。
-
-標籤：英国航空母舰、AirTag、英国皇家海军航空母舰
-
-
----
-### 阿联酋发生巴士与卡车相撞事故 酿12死31伤
-
-*2026-12-21 19:28｜8world*
-
-阿拉伯联合酋长国发生巴士和卡车相撞事故，造成12人死亡、31人受伤。《法新社》报道，阿联酋沙迦酋长国警方今天（21日）发表声明说，伤者当中有11人伤势严重。警方是在凌晨接获通报，指一条通往迪拜的高速公路发生交通事故。警方说，初步调查显示，一辆卡车偏离原本的行驶路线，撞上一辆巴士，导致巴士翻覆。这是阿联酋一个多月来发生的第三起重大交通事故。
-
-摘要：阿联酋沙迦21日发生巴士与卡车相撞事故，造成12人死亡、31人受伤。
-
-伤者中11人伤势严重；事故发生在通往迪拜的高速公路。
-
-警方初步调查显示，卡车偏离车道撞上巴士，导致巴士翻覆。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_195921.png%3Fitok%3D-OjOMzuD&q=75"></div>
-
-阿拉伯联合酋长国发生巴士和卡车相撞事故。（图：阿联酋沙迦酋长国警方）
-
-阿拉伯联合酋长国发生巴士和卡车相撞事故，造成12人死亡、31人受伤。
-
-《法新社》报道，阿联酋沙迦酋长国警方今天（21日）发表声明说，伤者当中有11人伤势严重。警方是在凌晨接获通报，指一条通往迪拜的高速公路发生交通事故。
-
-警方说，初步调查显示，一辆卡车偏离原本的行驶路线，撞上一辆巴士，导致巴士翻覆。
-
-这是阿联酋一个多月来发生的第三起重大交通事故。
-
-標籤：相撞、road accident、卡车、高速公路、交通事故
 
 
 ---
@@ -1485,6 +1611,8 @@ BN Withdraws Support For Unity Government
 也有人不畏寒风，在红磡大环山公园附近海域晨泳。尽管气温在天亮后略微回升，但仍可见外出民众穿上羽绒服，戴上手套和毛线帽御寒。一些市民表示打算通过热食来取暖。
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：气温、香港天文台、寒冷天气
 
@@ -1512,6 +1640,8 @@ BN Withdraws Support For Unity Government
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：出口管制、中国企业、中国外交部、US Senate
 
 
@@ -1530,7 +1660,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?w=1200&ssl=1&quality=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -1539,6 +1669,8 @@ BN Withdraws Support For Unity Government
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1558,7 +1690,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?w=1200&ssl=1&quality=75"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -1588,7 +1720,7 @@ BN Withdraws Support For Unity Government
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_67.png?w=1200&ssl=1&quality=75"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -1605,6 +1737,8 @@ BN Withdraws Support For Unity Government
 法院认为有关行为涉嫌诈骗犯罪，因此驳回她的起诉，并将相关材料移交公安机关依法审查。
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
@@ -1634,6 +1768,26 @@ BN Withdraws Support For Unity Government
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=1200&ssl=1&quality=75"></div>
+
+美国国会通过出口管制法案 进一步限制中国获取先进晶片
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div>
+
+营业中 | 第四代小贩闯新路 坚信“不可以为了钱来做小贩”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/TKK1.png?w=1200&ssl=1&quality=75"></div>
+
+超速国际案扩大调查 三家受查公司是何背景？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：积雪、交通管制、强降雪、heavy snow
 
 
@@ -1652,7 +1806,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=1200&ssl=1&quality=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1712,6 +1866,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1732,7 +1888,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=1200&ssl=1&quality=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1743,6 +1899,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 中方提出几点建议，包括合作组织应致力于打造开放、公平、公正、非歧视的人工智能发展环境、共同构筑保障人工智能安全的政策框架和技术护栏，避免无节制的发展和竞争。
 
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：人工智能、中国、世界人工智能合作组织
 
@@ -1772,6 +1930,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 artificial intelligence
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
 
 
@@ -1780,7 +1940,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image.png?w=1200&ssl=1&quality=75"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1796,9 +1956,11 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_1.png?w=1200&ssl=1&quality=75"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：妈祖、mazu、曼谷、Bangkok
 
@@ -1818,7 +1980,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1827,6 +1989,8 @@ artificial intelligence
 院方指出，误用的配方奶脂肪含量较高，但不会对女童的身体造成即时或长远影响。女童接受详细检查和验血后，结果未见异常，也没有出现任何不良症状。
 
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：加护病房、女童、formula milk、配方奶粉
 
@@ -1846,7 +2010,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1862,4 +2026,24 @@ artificial intelligence
 
 事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：哈尔滨、非法屠宰、food safety、猪肉
+
+
+---
+### 中国时隔11年再现中东呼吸综合征病例 三人确诊一人死亡
+
+*2026-12-18 23:02｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
+
+中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
+
+乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：中东呼吸综合征、MERS、新疆、死亡

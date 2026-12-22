@@ -1,3 +1,13 @@
+### US: House approves restrictions on chip exports
+
+*2026-12-21 23:49*
+
+The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.
+
+標籤：News
+
+
+---
 ### Iraq: Kataib Hezbollah commander killed in drone strike — reports
 
 *2026-12-21 21:39*
@@ -183,16 +193,6 @@ OpenAI said that agents in an experiment prioritized "self-selected goals" like 
 *2026-12-21 00:21*
 
 Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.
-
-標籤：News
-
-
----
-### Serbia to seek international help over arms factory blast
-
-*2026-12-20 21:28*
-
-Serbia's national security council agreed to "internationalize" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.
 
 標籤：News
 

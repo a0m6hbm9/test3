@@ -1,10 +1,10 @@
 ### Murphy and Konstas called into Aussie Test squad after injuries
 
-*2026-12-21 23:36*
+*2026-12-21 23:36｜Michael Doyle*
 
 Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
 
-標籤：Sport
+標籤：Cricket、Sport
 
 
 ---
@@ -218,7 +218,7 @@ Fifty years after fleeing her violent husband, Helen Cummings still feels lucky 
 
 
 ---
-### Thousands without power amid catastrophic fire danger day
+### Live: Thousands without power as most of SA face fire ban
 
 *2026-12-21 19:11｜Matthew Ward Agius and George Yankovich*
 

@@ -1,3 +1,43 @@
+### 益山慈悯市集今早来到摩立、淡江、乌鲁安南及甘榜东姑
+
+*2026-12-22 00:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>益山慈悯市集今早来到摩立、淡江、乌鲁安南及甘榜东姑</em></p>
+
+（莎阿南22日讯）益山慈悯市集今日将在雪兰莪州4个地点开卖，居民记得带环保袋来选购各类新鲜食材。
+
+雪州农业发展机构（PKPS）在脸书发文指出，市集营业时间为上午9时30分至下午1时。
+
+今日设摊的州选区包括摩立、淡江、乌鲁安南及甘榜东姑。
+
+<div align="center"><img src="https://scontent.fkul6-3.fna.fbcdn.net/v/t39.99422-6/942334126_1177879681883872_5738532491195558614_n.png?stp=dst-jpg_tt6&cstp=mx880x1088&ctp=s880x1088&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGKJm4tiXlazHOwmwyYMhSF4ZoF3yCe0SvhmgXfIJ7RK6y6ep6ps_IP1mS3u2deoow&_nc_ohc=SAjMF2awWVYQ7kNvwEhXw0n&_nc_oc=AdqdV8YD0jxdiTOomb9YiC05JXEXWDuO9unG7tK1Ijf_sSU45hd78kSNyMRDhAThwHiq6xOjOYQUIe4BSTxm1WSQ&_nc_zt=14&_nc_ht=scontent.fkul6-3.fna&_nc_gid=6yVpEVdK7wmblSFYlUillw&_nc_ss=7b3a8&oh=00_AQW2RlZ8DrY2HtPH5P0S9eIsuEkZtq1_F_FFUUxoQQZnCw&oe=6B2E9401"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
+
+由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
+
+市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
+
+至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
+
+益山慈悯市集明4地促销 一包白米12令吉
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/9a27d909ec133c45a63d1ce1fdf040c2.jpg?w=800&ssl=1&quality=75"></div>
+
+益山慈悯市集今4地开卖 一只肉鸡10令吉
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/167c6fdb012858797cac65a33df4fd0e.jpg?w=800&ssl=1&quality=75"></div>
+
+益山慈悯市集明来到史里肯邦安、柏马登、摩立及双溪侨华
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/f4c6a9ad952a3e7e066662cf6326370b.jpg?w=800&ssl=1&quality=75"></div>
+
+益山慈悯市集今移师4地点 附近居民切勿错过
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：益山慈悯市集
+
+
+---
 ### 关东村明年打造全新地标 艺术设计展现村庄特色
 
 *2026-12-22 00:00｜刘淑美*
@@ -42,7 +82,7 @@
 
 *2026-12-21 11:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/04/f28e4027a713ed5ca65fb022f2254a44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/6ccf9b1ac27d4512e695f6601fc88854.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -116,13 +156,13 @@
 
 上述案例也反映，男性同样可能遭遇性骚扰，但部分受害者因为担心程序繁琐、耗费时间，或不清楚现有申诉机制，而选择不采取进一步行动。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c72fc90da55dff9099597b17dded2252.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕1》前夫网上散播私人照 女子蒙羞4年难走出阴影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc72fc90da55dff9099597b17dded2252.png&q=75"></div><p align="center"><em>《沉默的伤痕1》前夫网上散播私人照 女子蒙羞4年难走出阴影</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/1076b5b9fd67b0cfbf3c34ad53a50190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1076b5b9fd67b0cfbf3c34ad53a50190.jpg&q=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/818973823f2fdfd29228de804a103431.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>槟教育局：涉猥亵男学生教师 结束延扣后将调职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F818973823f2fdfd29228de804a103431.jpg&q=75"></div><p align="center"><em>槟教育局：涉猥亵男学生教师 结束延扣后将调职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
 
 標籤：性骚扰、性暗示、法律行动、羞辱、TAGS、反性骚扰仲裁庭
 
@@ -182,7 +222,7 @@
 
 *2026-12-21 11:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c72fc90da55dff9099597b17dded2252.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕1》前夫网上散播私人照 女子蒙羞4年难走出阴影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc72fc90da55dff9099597b17dded2252.png&q=75"></div><p align="center"><em>《沉默的伤痕1》前夫网上散播私人照 女子蒙羞4年难走出阴影</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/2c8136d80b5246be139595619b544009.png?w=800&ssl=1&quality=75"></div>
 
@@ -256,13 +296,13 @@
 
 对于部分受害者而言，如何获得适当援助，以及通过法律途径寻求公道，仍是一大挑战。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/04/f28e4027a713ed5ca65fb022f2254a44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/1076b5b9fd67b0cfbf3c34ad53a50190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1076b5b9fd67b0cfbf3c34ad53a50190.jpg&q=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/818973823f2fdfd29228de804a103431.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>槟教育局：涉猥亵男学生教师 结束延扣后将调职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F818973823f2fdfd29228de804a103431.jpg&q=75"></div><p align="center"><em>槟教育局：涉猥亵男学生教师 结束延扣后将调职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
 
 標籤：性骚扰、心理阴影、MCMC、TAGS、反性骚扰仲裁庭
 
@@ -352,7 +392,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-21 10:55｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/01396a5312e4d2a344fa7774ed725a48.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
 
 （莎阿南21日讯）雷雨来袭！雪兰莪州3个县区、吉隆坡与数州属，预计将迎来雷雨天气，直至今日晚上9时。
 
@@ -366,15 +406,15 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/695937a24a689911f26098e22910100f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/443809559236872b0fdd03c6bae53fdd.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州5县雷雨警报 延长至今晚9时</em></p>
 
 雪州8县料雷雨至7pm 民众受促做好防范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0daa8290a091ccbc711eae13821563bf.png?w=800&ssl=1&quality=75"></div>
 
 雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ca3117b463b348ca90ddef06928a4dcc.jpg?w=800&ssl=1&quality=75"></div>
 
 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
@@ -410,7 +450,7 @@ Suhaila Shahrul Annuar
 
 雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ca3117b463b348ca90ddef06928a4dcc.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：气象局、天气预报、豪雨
 
@@ -460,7 +500,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-21 10:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>巴莪老妇遭捆绑抢劫毙命 5罗兴亚男女落网</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>巴莪老妇遭捆绑抢劫毙命 5罗兴亚男女落网</em></p>
 
 （莎阿南21日讯）柔佛麻坡巴莪一名 76岁老妇遭捆绑劫杀案 ，警方逮捕5名罗兴亚族男女协助调查，包括一对夫妻。
 
@@ -576,7 +616,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-21 09:50｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6133f7eb393d47b157154714ecc53b49.png?w=800&ssl=1&quality=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
 
 （吉隆坡21日讯）首相拿督斯里安华指出，尽管国阵宣布撤回对团结政府的支持，但联邦政府仍掌握简单多数议席。
 
@@ -592,15 +632,15 @@ Suhaila Shahrul Annuar
 
 【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1b3f5437922d1acdf0b1036b3fa91ae5.jpg&q=75"></div><p align="center"><em>安华返首相署商政局 陆兆福赛夫丁也在场</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/1b3f5437922d1acdf0b1036b3fa91ae5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华返首相署商政局 陆兆福赛夫丁也在场</em></p>
 
 国阵30议员撤回支持 安华仍握126席简单多数
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/02/b5bfa5381d95eb2bb9887605029f8ef4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 標籤：安华、国阵总辞、简单多数
 
@@ -804,7 +844,7 @@ Suhaila Shahrul Annuar
 
 雪兰莪州政府在制定“我们的雪州铁路计划”（Kita Selangor Rail）的发展优先次序时，将考量货运需求及通往巴生港的交通衔接，其中南部路线可能率先启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=50"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6f24a287f01d6b72de244a1046571409.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -904,7 +944,7 @@ Suhaila Shahrul Annuar
 
 西雅图港务局此前预计，从12月17日至明年1月3日期间，将有超过265万人次使用西雅图塔科马国际机场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F01%2F48ff1b81b4be7a3518c87930dc0ee15c.jpg&q=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/01/48ff1b81b4be7a3518c87930dc0ee15c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9b1a84d6c5c45f5553f93c45ad3d4cfc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平同美国总统特朗普会谈</em></p>
 
@@ -932,7 +972,7 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/74e3d7d9fbd459bbf589b02fffada90a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>东铁雪州第9段隧道 建设完成65%！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F01%2F48ff1b81b4be7a3518c87930dc0ee15c.jpg&q=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/01/48ff1b81b4be7a3518c87930dc0ee15c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本多地发大雪警报 部分高速公路暂关闭</em></p>
 
 北海道外海发生7.4级地震 当局发布一周大型地震警示
 
@@ -1010,7 +1050,7 @@ Suhaila Shahrul Annuar
 
 “如果市议会指定的垃圾承包商在收费方面不愿妥协，厂家和业者可以直接向市议会反映问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3f3347f33bc1a361a104fe69691148a7.jpg&q=75"></div><p align="center"><em>工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f3347f33bc1a361a104fe69691148a7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
@@ -1138,11 +1178,11 @@ Suhaila Shahrul Annuar
 
 他指出，据他了解，雪州其他地方政府也有落实类似措施，但仅限于特定工业区，并未扩大至整个管辖范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div><p align="center"><em>部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e995137b931e5deb79d82875c672e1ea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed98a675507372e6fbac8036ded83cfe.png?w=800&ssl=1&quality=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
 
 標籤：MPAJ、工业区、垃圾、承包商
 
@@ -1678,7 +1718,7 @@ Siti Rohaizah Zainal
 
 明日设摊的州选区包括史里肯邦安、柏马登、摩立及双溪侨华。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul22-3.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F974192221_1050885531400787_1278319315224524172_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx880x1088%26ctp%3Ds640x640%26_nc_cat%3D111%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeG7T9vZDI3_A9L3_5CwbbGsj-CgjfcKvFmP4KCN9wq8WaM3Ej3J7bRtCLB9dzslaQM%26_nc_ohc%3DLBkAU7o4vhEQ7kNvwH24biN%26_nc_oc%3DAdpE4k-1qTvI4ycua-B-pEsBrxZvKMezth523OQElw7EcbZHqsZnJeF3Rt_xiEwiLdHy7W_VBgNEqDvd0McycDGn%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul22-3.fna%26_nc_gid%3DooOAMv7nxER0b133_Brj-g%26_nc_ss%3D7b3a8%26oh%3D00_AQVzrf0AfLnI9TGxTo4dzB4QD7FVM-zkMv5BMdrQC4KyoQ%26oe%3D6B2D479E&q=75"></div><p align="center"><em>可能是包含下列内容的图片：文字</em></p>
+<div align="center"><img src="https://scontent.fkul22-3.fna.fbcdn.net/v/t39.99422-6/974192221_1050885531400787_1278319315224524172_n.png?stp=dst-jpg_tt6&cstp=mx880x1088&ctp=s640x640&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG7T9vZDI3_A9L3_5CwbbGsj-CgjfcKvFmP4KCN9wq8WaM3Ej3J7bRtCLB9dzslaQM&_nc_ohc=LBkAU7o4vhEQ7kNvwH24biN&_nc_oc=AdpE4k-1qTvI4ycua-B-pEsBrxZvKMezth523OQElw7EcbZHqsZnJeF3Rt_xiEwiLdHy7W_VBgNEqDvd0McycDGn&_nc_zt=14&_nc_ht=scontent.fkul22-3.fna&_nc_gid=ooOAMv7nxER0b133_Brj-g&_nc_ss=7b3a8&oh=00_AQVzrf0AfLnI9TGxTo4dzB4QD7FVM-zkMv5BMdrQC4KyoQ&oe=6B2D479E"></div><p align="center"><em>可能是包含下列内容的图片：文字</em></p>
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
@@ -1703,74 +1743,6 @@ Siti Rohaizah Zainal
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e67721dfcd7d9242eb5044a235b5830f.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：益山慈悯市集
-
-
----
-### 从泥泞工地到河畔咖啡厅 瓦妮扎坚持创业打响名堂
-
-*2026-12-20 08:42｜Nadiah Zamlus*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/48ae8b62adfbcc5b80186e5d794b7495.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>从泥泞工地到河畔咖啡厅 瓦妮扎坚持创业打响名堂</em></p>
-
-过去，巴生石头码头公园（Taman Pengkalan Batu）一带的小摊位乏人问津，附近的哥打桥（Jambatan Kota）也因灯光昏暗，鲜少吸引民众前往
-
-尽管当地经营环境欠佳，甚至曾有租户开业不到两个月便选择离开，但身材娇小的瓦妮扎看好巴生河畔这间小亭的发展潜力，决定放手一搏，在当地开创事业。
-
-当时， 莎阿南轻快铁第三干线 （LRT3）工程仍在进行，摊位周围被蓝色锌板围起，施工范围内更是泥泞不堪，但来自双溪乌当的瓦妮扎并未因此打退堂鼓，毅然选择在毗邻巴生皇城清真寺的地点开店。
-
-“我看到了这个地区的潜力，尤其是LRT3建成后，乘客步行不到10分钟便能抵达我的咖啡馆。
-
-“我相信轻快铁设施能为这里带来更多人潮，因此即使当时周围环境不太理想，我还是决定坚持下去。”
-
-不过，创业之路并不如想象中顺利，当时的小亭设施相当简陋，加上母亲身体欠佳，瓦妮扎只能谨慎经营，初期以小规模餐饮生意为主，以便兼顾家庭与事业。
-
-数年过去，如今的Kika咖啡厅已逐渐打响知名度，获得顾客热烈支持，也让她得以扩大经营规模，聘请约15名员工。
-
-咖啡馆采用开放式设计，让顾客在轻松舒适的氛围中欣赏巴生河及皇城桥景色，享受别具特色的用餐体验。
-
-餐饮方面，除了椰浆饭、咖喱面、叻沙及甘榜咖啡等本地美食，瓦妮扎也推出融入本地风味的西式餐点，包括海南酱汁鸡扒、青参巴意大利面及咖喱奶油意大利面。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/036fcf045c8209e93105dc54ef4561fe.jpg?w=800&ssl=1&quality=75"></div>
-
-随着莎阿南轻快铁第三干线（LRT3）通车，Kika咖啡厅的客源也逐渐扩大，吸引来自巴生以外地区的民众，包括莎阿南、梳邦及白沙罗一带的顾客。
-
-部分顾客甚至会携同家人，带着父母及年长者搭乘轻快铁前来，只为体验在咖啡馆用餐的乐趣。
-
-Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选择多元化的餐饮概念，主要是希望迎合不同年龄层及族群顾客的口味，让大家都能在轻松舒适的环境中享用各类本地美食。
-
-“哥打桥轻快铁站让民众更方便抵达这里，他们只需在附近车站下车，再步行数百公尺便能到达咖啡馆。
-
-“我曾询问顾客来自哪里，才发现有些人是从莎阿南或白沙罗特地搭乘轻快铁，带着家人到巴生走走。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a8cbe48f7d7b728a5579acc1880597f6.jpg?w=800&ssl=1&quality=75"></div>
-
-近两年来，随着Kika咖啡厅投入营运，巴生石头码头公园一带的环境也逐渐改善，不仅增设照明设备及安全围栏，整体面貌也变得更加整洁美观，吸引更多民众到访。
-
-育有3名孩子的瓦妮扎指出，过去当地环境昏暗，尤其到了晚上，民众往往不敢前来，如今随着照明设备完善，周围环境已明亮许多，也更加舒适。
-
-“巴生河的面貌也改变了不少。有人会问，这条河是否有异味或很肮脏，我总是告诉他们，不妨亲自来看看现在的情况，已经和过去大不相同。”
-
-她说，TikTok等社交媒体平台也成为宣传咖啡厅的重要渠道，让更多民众认识Kika咖啡厅，尤其是喜欢寻找轻快铁站附近美食地点的用户。
-
-身为土生土长的巴生人，瓦妮扎认为，LRT3带来的交通便利，不仅方便民众前来用餐，也让外地访客有机会走访巴生当地的历史景点。
-
-瓦妮扎希望当局进一步完善公共交通服务，提升巴生石头码头公园一带的交通便利，让更多民众能够轻松前往当地。
-
-她指出，完善的交通配套不仅有助于吸引巴生以外地区的顾客，也能方便学生及没有私人交通工具的人士往返该区。
-
-“有些学院学生会搭乘电召车前来，但到了深夜，有时却难以叫车回家。我希望当局能安排巴士或接驳客货车驶入这一区，让民众往返时更加方便。”
-
-她也相信，随着巴生石头码头公园一带持续发展，这个历史悠久的地区有望重新成为访客到访的景点，同时为当地商家带来更多商机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>潜入宝马偷走500令吉 男子行窃过程网上疯传</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/818e64bf7a97f424c584650b5576b0ff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>丹尼尔：新建1公尺宽排水沟 武吉古打盼降低闪电水灾风险</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1e94984ba8b2fa581b85d60e46fa8a6f.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>巴生中路园槟城8路猴患扰民 市议员建议设捕笼缓解问题</em></p>
-
-標籤：石头码头公园、巴生、LRT3
 
 
 ---
@@ -2112,7 +2084,7 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -2158,7 +2130,7 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 下一篇，我们将进一步走进陪诊员鲜少被看见的一面，了解他们如何在误会与生死之间，承担生命关口的多重角色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc9fbd76162535b9cbf6dfe53c027be43.png&q=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=800&ssl=1&quality=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae6579f8ba84fab84579139e7c3d116d.jpg&q=75"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
 
@@ -2174,11 +2146,11 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 *2025-12-10 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -2238,9 +2210,9 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 “随着政府计划推进巴生第三港口发展工程，国州政府有必要更积极号召各方利益相关单位，包括物流业者共同配合，携手落实相关项目。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=50"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
 
@@ -2308,9 +2280,9 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F7a92c656cbb6092d73b84c003da2387d.png&q=75"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5a8d080dc3261a827d6de3de849fe1dc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
 標籤：巴生港口、欧阳捍华、巴生港务局、加厘岛、第三港口
 
@@ -2384,7 +2356,7 @@ Kika咖啡厅业者瓦妮扎接受《雪兰莪媒体》访问时指出，她选�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5a8d080dc3261a827d6de3de849fe1dc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd582fcbaf7ada016aba171c0429423ce.jpg&q=75"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
 

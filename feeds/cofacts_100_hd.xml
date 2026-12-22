@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-21T23:35:05.325000+00:00</updated>
+  <updated>2026-12-22T00:16:47.065000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/bs0ecgq8pp3j</id>
+    <title>https://www.facebook.com/share/r/1ENrYf4XgY/</title>
+    <updated>2026-12-22T00:16:47.065000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1ENrYf4XgY/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/bs0ecgq8pp3j"/>
+    <summary>https://www.facebook.com/share/r/1ENrYf4XgY/</summary>
+    <published>2026-12-22T00:16:47.065000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/ezkw5jgk1wtn</id>
     <title>游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://…</title>
@@ -3048,18 +3061,5 @@
     <link href="https://cofacts.tw/article/2z0ds3dj5ytyr"/>
     <summary>https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6</summary>
     <published>2026-12-20T13:14:58.543000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1bunz0qti6l1s</id>
-    <title>不好意思，剛會錯意，麻煩請查這訊息，感謝</title>
-    <updated>2026-12-20T13:13:56.368000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>不好意思，剛會錯意，麻煩請查這訊息，感謝
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1bunz0qti6l1s"/>
-    <summary>不好意思，剛會錯意，麻煩請查這訊息，感謝</summary>
-    <published>2026-12-20T13:13:56.368000+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-21T23:15:30+00:00</updated>
+  <updated>2026-12-22T00:08:36+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,14 @@
     <published>2026-12-21T17:07:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
-    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T21:13:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+    <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
+    <title>Routine baby checks carried out by less qualified staff in parts of England, analysis finds</title>
+    <updated>2026-12-22T00:08:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
-    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T21:13:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>
-    <title>Listen: Andrew heard in background of 'hostile threat' 999 call</title>
-    <updated>2026-12-21T17:55:02+00:00</updated>
-    <content type="html"><![CDATA[<p>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo"/>
-    <summary>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.</summary>
-    <published>2026-12-21T17:55:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
+    <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
+    <published>2026-12-22T00:08:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
@@ -59,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
     <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
     <published>2026-12-21T22:52:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
+    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
+    <updated>2026-12-21T21:13:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
+    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
+    <published>2026-12-21T21:13:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
@@ -241,6 +241,16 @@
     <published>2026-12-21T00:36:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>
+    <title>Listen: Andrew heard in background of 'hostile threat' 999 call</title>
+    <updated>2026-12-21T17:55:02+00:00</updated>
+    <content type="html"><![CDATA[<p>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo"/>
+    <summary>A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.</summary>
+    <published>2026-12-21T17:55:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
     <title>Hormuz ship attacks reach new weekly record</title>
     <updated>2026-12-21T14:02:10+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"/>
     <summary>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.</summary>
     <published>2026-12-21T14:02:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy88x125nz7o</id>
-    <title>Tina Daheley named as new BBC Breakfast host</title>
-    <updated>2026-12-21T11:00:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy88x125nz7o"/>
-    <summary>The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.</summary>
-    <published>2026-12-21T11:00:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
@@ -321,6 +321,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo</id>
+    <title>One rushed and one overturned - Aston Villa's red card chaos</title>
+    <updated>2026-12-22T00:06:14+00:00</updated>
+    <content type="html"><![CDATA[<p>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo"/>
+    <summary>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?</summary>
+    <published>2026-12-22T00:06:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
     <title>Self, 17, wins thriller but Aspinall out of Worlds</title>
     <updated>2026-12-21T23:15:30+00:00</updated>
@@ -341,16 +351,6 @@
     <published>2026-12-21T22:52:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo</id>
-    <title>Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan</title>
-    <updated>2026-12-21T14:14:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo"/>
-    <summary>Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy</summary>
-    <published>2026-12-21T14:14:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
     <title>'People expected us to get smashed' - Atkinson on 'huge' win</title>
     <updated>2026-12-21T12:00:06+00:00</updated>
@@ -359,6 +359,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
     <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
     <published>2026-12-21T12:00:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/ck988582qyngo</id>
+    <title>Who has made Troy's Premier League team of the week?</title>
+    <updated>2026-12-21T23:59:48+00:00</updated>
+    <content type="html"><![CDATA[<p>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ck988582qyngo"/>
+    <summary>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?</summary>
+    <published>2026-12-21T23:59:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>

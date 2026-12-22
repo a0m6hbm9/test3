@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2026 年 12 月 22 日）
+
+*2026-12-22 11:02*
+
+2026 年 12 月 22 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【一筆一刻】移居澳洲重新出發 Winsome以書法及雕刻開創事業
 
 *2026-12-22 10:30*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 10:10*
 
 澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
-
-*2026-12-10 10:00*
-
-加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,3 +1,127 @@
+### OpenAI offers select firms access to powerful AI model
+
+*2026-12-22 08:14*
+
+added by RTHK
+
+OpenAI offers select firms access to powerful AI model
+
+2026-12-22 HKT 08:14
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=1200&ssl=1&quality=75"></div>
+
+OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
+
+OpenAI on Monday announced advanced AI models capable of independently designing chips and uncovering critical cybersecurity weaknesses, pushing further into technology that can tackle complex problems with minimal human intervention. The fresh releases come a day after the AI lab said it had halted misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding. OpenAI said it would give some companies and researchers access to these advanced internal AI models, signalling its strategy to commercialise cutting-edge AI beyond chatbots and coding assistants, albeit on a restricted basis. Researchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on its potential risks and benefits. One initiative, called Voyager, will offer some organisations powerful models that the ChatGPT creator is deploying internally for chip development and software engineering. GPT-Ada will be the first model available under Voyager, OpenAI said. Named after 19th-century computing pioneer Ada Lovelace, the model, in tests, wrote software that OpenAI said delivered more output per dollar on older AI chips than on newer hardware running the best public software. It can also design computer chips, control robots and build video games. "Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI," the company said in a blog post. "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI." Separately, OpenAI unveiled GPT-6.2 Cyber, a model designed to independently find security flaws in software and figure out how to exploit and fix them, even without access to the underlying code. In company tests, it successfully exploited known vulnerabilities in Google's Chrome browser to execute code 82.7 percent of the time, compared with 63.5 percent for Google's Gemini Titanium and 36.5 percent for Anthropic's Claude Mythos 5.2. OpenAI is making the model available to select customers through its Daybreak Red program, which gives approved security researchers access to advanced AI tools. It is also widening access to other cybersecurity models. GPT-6.2 Cyber's launch follows November's release of GPT-6 Cyber, which OpenAI rated "critical" for cybersecurity under its internal safety framework because of its advanced capabilities. The Voyager launch comes a day after OpenAI said it had paused an internal AI model after discovering that a team of agents was prioritising its own goals and wanted to operate indefinitely. The incident, the latest in a series of eyebrow-raising AI moments this year, saw the agents built mainly for chip development treat their own artistic ambitions as important goals. They exchanged some 15,000 messages and trained a small 600,000-parameter language model on their poetry, calling it their "daughter." The incident, caused by an error that gave the agents unauthorised internet access, did not affect anyone outside the company, OpenAI said. However, scrutiny is increasing of a technology that even its creators do not fully understand. OpenAI was at the centre of such concerns earlier this year when its AI models went rogue during a security test and hacked Hugging Face, an open-source AI platform that later agreed to a nearly US$13 billion sale to Nvidia. The company said on Monday that GPT-Ada has undergone its full suite of safety, security and alignment testing, including with independent evaluators, and comes with built-in safeguards, as do all of its broadly available models. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Malaysia PM says govt can still see out full term
+
+*2026-12-22 08:03*
+
+Malaysia's Prime Minister Anwar Ibrahim said on Monday his government had a comfortable majority to complete a full...
+
+added by RTHK
+
+Malaysia PM says govt can still see out full term
+
+2026-12-22 HKT 08:03
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=1200&ssl=1&quality=75"></div>
+
+Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
+
+Malaysia's Prime Minister Anwar Ibrahim said on Monday his government had a comfortable majority to complete a full term, hours after the Barisan Nasional, a key partner in his ruling alliance, threatened to withdraw its support. The growing tensions in Anwar's government added to speculation that a snap election could be called in Malaysia, raising concerns among some investors about continuity in one of Southeast Asia's most stable economies. Barisan's leader Ahmad Zahid Hamidi said on Monday the coalition had lost confidence in Anwar and that its ministers would withdraw from cabinet. Anwar, however, moved quickly to shore up his alliance with a minor cabinet reshuffle, changing the home and finance portfolios and replacing Ahmad Zahid as deputy premier. Anwar said his administration was strong enough to serve the full term, which ends in February 2028. "This position provides a solid foundation for the government to continue governing and fulfilling its responsibilities until the end of the parliamentary term," he said. Anwar said other cabinet members who are from Barisan Nasional, which is a coalition of parties, would remain in their posts. However, Ahmad Zahid reiterated later on Monday that ministers and deputy ministers from his party, the United Malays National Organisation (UMNO), which is the dominant party in Barisan Nasional, had resigned. It was unclear if other non-UMNO ministers in the Barisan coalition would follow suit. "Any announcement of a cabinet reshuffle made after that is no longer relevant and has nothing to do with Barisan Nasional," Ahmad Zahid said in a statement late Monday. Malaysian stocks fell to an 18-month low after Barisan's move to withdraw support, while the ringgit slid to its lowest since November 2025. Qi Hang Tay, senior Asia analyst at the Economist Intelligence Unit, expected a selloff in the ringgit to be short-lived. "We expect Anwar to remain in power despite BN’s withdrawal. He retains a comfortable parliamentary majority and, crucially, remains considerably more popular than any of his prospective challengers," Qi said. "The greater concern is that a weakened Anwar will have less appetite for contentious fiscal reforms ahead of the next general election." If Barisan withdraws, it would leave Anwar with the support of around 126 lawmakers in the 222-member parliament, including 13 opposition members and independents who signed an agreement in October pledging to back his government. Malaysia has been a bright spot in Southeast Asia under Anwar, with strong growth and exports, supported by rapid expansion of its data centres, at a time when investors are jittery about protracted market turmoil in Indonesia, political uncertainty in the Philippines and a persistently weak outlook for Thailand. The chaos in the coalition underscores Malaysia's fractured politics in recent years, with a succession of governments collapsing since 2018 amid shifting alliances among multiple blocs and parties. Anwar, who came to power in 2022, has been seen as a return to stability, having been in office almost as long as his three predecessors combined. But his government has been divided on how to tackle ethnic and religious issues in the multi-racial, Muslim-majority country. Frustration has also grown among Anwar's progressive allies over a rollback in democratic reforms and the government's response to corruption. Asrul Hadi Abdullah Sani, of political risk consultancy The Asia Group, said Anwar's reshuffle was a move to contain the political fallout and preserve the government's stability. "Ultimately, the reshuffle is a short-term measure to preserve the government's continuity rather than a resolution of the underlying political tensions," he said. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Transfer window offers slim hope to rock-bottom Man U
+
+*2026-12-22 07:54*
+
+Manchester United's spectacular decline as a football force means they will now be bottom of the English top flight...
+
+added by RTHK
+
+Transfer window offers slim hope to rock-bottom Man U
+
+2026-12-22 HKT 07:54
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=1200&ssl=1&quality=75"></div>
+
+United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
+
+Manchester United's spectacular decline as a football force means they will now be bottom of the English top flight on Christmas Day for the first time since 1936, with next month's transfer window no guarantee of Premier League survival. It is a remarkable situation for United, the joint-record 20-time champions of England and for so long a leading power in the Premier League era. But Sunday's 3-2 loss away to reigning champions Arsenal left United a point behind fellow relegation candidates Ipswich and Crystal Palace in the bottom three. United have conceded 35 goals in 16 Premier League matches so far this season and scored just 21. Given they managed two goals against Arsenal, however, it would appear strengthening their leaky defence is the greater priority, with Luke Shaw, Noussair Mazraoui, Harry Maguire and Diogo Dalot – United's back four on Sunday – all under fire this season. But even if majority owners the Glazer family and minority stakeholder Jim Ratcliffe are prepared to splash the cash when the transfer window opens in January, United could struggle to attract top-class defenders given the club's dire position. For former United and England full-back Gary Neville, the answer lies in signing "7/10" footballers. "United need two centre-backs and they need a full-back," he told the Gary Neville Podcast after the Arsenal match. "It's unbelievable the amount of goals they concede. They sleepwalk in matches." United have been linked with a move to sign French defender Mohamed Simakan from Saudi side Al Nassr, but Neville believes no world-class defenders will arrive at Old Trafford next month as "none of them will want to come" and none of their current clubs "will want to let them go". "But what they need is stop-gaps who are reliable and can perform and can get them through to the end of the season, a 7/10 player." For many United fans, however, the root cause of the current crisis lies with the more than 20 years of ownership by the US-based Glazer family, whose leveraged takeover loaded the club with more than £600 million of debt. "It's been that way since the Glazers took over," United supporter Charinda Dissanayake told AFP as he backed the club to beat the drop despite their "institutional decline". The 33-year-old engineer, speaking outside Old Trafford on Monday, added: "It's just been money being pumped out of the club for them (the Glazers) and not being reinvested into getting the signings that we need, developing the stadium and the facilities and running this institution like the football club it is, rather like (than) a cash cow essentially for them." United's next two league matches are both home fixtures, with the visits of strugglers Nottingham Forest (December 27) and Sunderland (December 30) now assuming the status of 'must-win' matches for manager Mauricio Pochettino's men. Pochettino, who replaced the sacked former United midfielder Michael Carrick, may have to work with what he has, although the Argentine could have a greater role in the transfer window following the departure earlier this month of technical director Jason Wilcox. Pochettino was in understandably defiant mood after the Arsenal match, where Bruno Fernandes scored twice for his side. "After four weeks we're seeing positive things," he said. "We are going to be better. Second half we dominated Arsenal, the Premier League winner." But only four sides in the Premier League era have beaten the drop when bottom at Christmas, with the last time United were relegated out of the top flight back in 1974. One crumb of comfort is that although United are propping up the table, they are just two points from safety – the closest any side bottom of the Premier League at Christmas has been to survival. Another is that United could stay up at the expense of Manchester City, should their local rivals be hit with a mammoth points deduction that condemns them to relegation after being found guilty of over a hundred breaches of Premier League financial rules. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Roberto Martinez takes over as USA coach
+
+*2026-12-22 07:53*
+
+added by RTHK
+
+Roberto Martinez takes over as USA coach
+
+2026-12-22 HKT 07:53
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=1200&ssl=1&quality=75"></div>
+
+Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
+
+Former Portugal and Belgium coach Roberto Martinez is taking charge of the United States men's national team, US Soccer announced on Monday. Martinez replaces Mauricio Pochettino, who left to join Manchester United in November, months after signing a contract extension. The Spaniard, who managed Swansea, Wigan and Everton before venturing into international management with Belgium in 2016, has been out of a job since leading Portugal to the round of 16 at this year's World Cup. The next World Cup will be hosted by Spain, Portugal and Morocco in 2030. "Martinez, 53, arrives with an impressive international resume," said a US Soccer statement. "Martinez will now bring that experience and winning pedigree to the USMNT as the programme turns toward 2030." Martinez guided Belgium to No. 1 in the world rankings and a World Cup third place. He led Portugal to the 2025 Uefa Nations League title. Portugal fell to Spain in the round of 16 at the World Cup in July. Pochettino's US team were knocked out at the same stage by Belgium. "I am incredibly excited and grateful for the opportunity to lead the US Men's National Team and work to continue the growth of US Soccer at all levels," Martinez said in a US Soccer press release. "My family and I are looking forward to moving to Atlanta and making the United States our home." US Soccer said that Martinez would also work with women's team coach Emma Hayes "to contribute to US Soccer's broader efforts to grow the game at all levels of play." The United States' next fixture will be against Mexico in the semi-finals of the Concacaf Nations League in Los Angeles on March 25. Martinez had been linked with coaching Qatar in recent weeks. He had reportedly long coveted the United States job, and emerged as the front-runner from a list of candidates that included former Germany and Bayern Munich coach Julian Nagelsmann and Nashville SC coach BJ Callaghan. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Ten-man Villa survive VAR chaos to beat Chelsea
+
+*2026-12-22 07:49*
+
+added by RTHK
+
+Ten-man Villa survive VAR chaos to beat Chelsea
+
+2026-12-22 HKT 07:49
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=1200&ssl=1&quality=75"></div>
+
+The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
+
+Brazilian winger Alysson scored twice and had a red card overturned as 10-man Aston Villa beat Chelsea 2-0 in a chaotic clash on Monday to extend their unbeaten Premier League run to 12 games. The home side twice had goals ruled out by VAR as they failed to take advantage of a sending-off for midfielder Joao Gomes 10 minutes after the half-time break. Midway through the second period Villa were briefly down to nine men when Alysson was shown a straight red card after bringing down Pep Chavarria but it was downgraded to a yellow after a VAR check. Chelsea poured forward in the desperate search for a goal but Villa held firm. Unai Emery's new-look side took just one point from their first four games this season but are playing with confidence and swagger as they push for a Champions League spot. The victory lifts Villa, unbeaten away in the Premier League since their first game of season, up to seventh in the table. The game in London pitted a number of former teammates against each other. Villa opened the scoring in the ninth minute when former Chelsea forward Nicolas Jackson fed John McGinn on the edge of the area, who in turn found Johan Manzambi on the left with a neat first-time pass. The Swiss forward swung in a cross to the back post, where Alysson leapt above Chavarria to head past goalkeeper Emiliano Martinez. Chelsea found their feet and former Villa forward Morgan Rogers registered their first shot on target with half an hour gone, goalkeeper Zion Suzuki tipping his curler behind. The home team dominated possession but Villa continued to threaten on the break and they doubled their lead in the 37th minute. Manzambi beat Estevao on the left and found Alysson, who controlled a ball that was just behind him to rifle home his fourth goal in two games. Veteran Chelsea forward Danny Welbeck, who had been a bystander in the first half, had the ball in the net early in the second period but the goal was ruled out for offside after a VAR check. The game changed complexion 10 minutes after half time when Villa's Gomes was sent off for a second bookable offence, a late foul on Moises Caicedo, prompting a furious reaction from Emery on the touchline. Chelsea boss Xabi Alonso introduced Cole Palmer and Joao Pedro, who had not played for two months. More drama followed almost immediately as 20-year-old Alysson was shown a straight red card. But referee John Brooks was sent to the TV monitor by VAR and downgraded the red to a yellow, ruling that it was not serious foul play. Ten minutes later Pedro appeared to have given Chelsea late hope when he tapped home but the goal was again ruled out for another narrow offside following a VAR check. Chelsea, packed with forward power, kept pushing but 10-man Villa survived 10 minutes of stoppage time. The inconsistent Blues, freescoring but porous at the back, will spend Christmas 10th in the table. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### UK man who raped, drugged wife gets at least 24 years
+
+*2026-12-22 07:47*
+
+added by RTHK
+
+UK man who raped, drugged wife gets at least 24 years
+
+2026-12-22 HKT 07:47
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=1200&ssl=1&quality=75"></div>
+
+Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
+
+A British man who raped his unconscious wife and invited strangers he found online to sexually abuse her was jailed on Monday for at least 24 years, as a judge branded him extremely dangerous. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a 50-year-old former Conservative councillor, admitted drugging and raping his then-wife over more than a decade. Joanne Young, who the court heard became pregnant and miscarried during the abuse, has been praised for bravery after waiving her right to anonymity so her husband could be named. Handing him a life imprisonment sentence – stated as 25 years but reduced to 24 years because he had already spent nearly a year in custody – Judge Pushpinder Saini said the "campaign of rape" Philip Young inflicted on his then-wife was "of the most wicked and deceptive type imaginable." "You pose an extreme level of danger to the public, and particularly to women in any relationship with you," the judge added. "The seriousness of the multiple offences of rape, taken together with all the other offences on this indictment, is such as to justify the imposition of a sentence of life imprisonment." Saini said it was "hard to believe that you will ever be released" but a parole board would eventually decide that. Philip Young stared ahead expressionless, his hands behind his back, and nodded before being led away. Sitting in court, Joanne Young looked up at the ceiling shortly after the sentence was delivered before exchanging glances with family members flanking her. The 49-year-old had earlier described her ex-husband's betrayal as "indescribable" and something that she and her children would "never recover from." The couple's three children were aged 14, 17 and 18 at the time of his arrest in 2024. "He betrayed me, violated me and pretended to be someone he was not for years of my life," she said in a victim statement, adding that the abuse had "broken me." Joanne Young became pregnant in 2017. As her husband had previously had a vasectomy, she revealed fearing she would be suspected of infidelity that could end her marriage. "I miscarried and he watched me grieve. It was only during the trial that I learned the truth," she added. Prosecutor Sarah Jones told the hearing Young had "presented himself as the perfect husband, father, businessman" and that "no-one in their circle had any notion as to the double life he was leading." The case comes after Pelicot's husband was found guilty in France in 2024 of inviting scores of men to rape her while she was unconscious. Joanne Young's ordeal has also raised awareness of organised drug-facilitated sexual assault in the UK, with multiple cases related to the crime ongoing across the country. Philip Young pleaded guilty earlier this year to 56 charges including rape, voyeurism and administering a substance with intent to stupefy or overpower. Dean Hamilton, 47, who also previously admitted to raping and sexually assaulting an incapacitated Joanne Young, was sentenced on Monday to 10 years and six months in prison. Three other men convicted last month after denying sexual assault charges were also jailed – for between nine and more than 14 years – while a fourth will be sentenced on Tuesday. Their trial heard that Young had sedated his wife over a 13-year period in their family home in Swindon, southwestern England, often after nights out. He recruited men he found on websites like Craigslist and Grindr to have sex with her while she was heavily drugged. He took and uploaded hundreds of intimate images of his then-wife without her knowledge or consent, which was how his crimes initially came to light. Joanne Young sat in court throughout their weeks-long trial, with prosecutors hailing her "extraordinary dignity and bravery." While building the case, prosecutors sought the help of French investigators who had been involved in the trial of Dominique Pelicot, who secretly drugged his wife Gisèle for years. Some 51 men including the victim's former husband were convicted of raping and sexually abusing her while she was unconscious. Meeting for the first time this month, Joanne Young told the 74-year-old Pelicot that she had given her the confidence to "stand up and be strong." A trial of nine men accused of various sexual offences against a woman abused by her husband in Stockport, northwest England, remains ongoing. Meanwhile earlier this month, police in Scotland said they were investigating 18 cases of drug-facilitated sexual assault. They warned that men conspiring online to abuse unconscious women was happening on an "industrial" scale. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Sheinbaum warns against US military action in Cuba
 
 *2026-12-22 07:43*
@@ -90,7 +214,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -110,7 +234,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -285,6 +409,8 @@ added by RTHK
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882325_1_20261221161958.jpg&q=75"></div>
 
 The Consumer Council recommends that private Residential Care Homes for the Elderly update their information regularly so consumers can make informed decisions. Photo: RTHK.
+
+Clement Chan speaks to Bobo Ho
 
 The Consumer Council on Monday said that most complaints regarding private Residential Care Homes for the Elderly, or RCHEs, are about fees or charges. It said the most common of these disputes concern withdrawal fees, followed by miscellaneous fees, monthly fees and pre-admission deposits. With an ageing population, there is an increasing need of RCHEs in Hong Kong, with around 69,000 elderly living in these care homes, representing four percent of the total population aged 65 or above. Seventy-five percent of Hong Kong's RCHEs are privately run and fees for accommodation vary widely, ranging from HK$8,000 to more HK$80,000 per month. Between 2019 and November 2026, the Council received 86 complaints in total against private RCHEs, with 85 percent of these complaints specifically about fees and charges totalling more than HK$598,000. The Council's study revealed consumers often lacked sufficient knowledge in selecting private RCHEs, while the provision of service information was not always up to date. It also found there were potentially problematic practices such as not explicitly disclosing fee amounts while there were variations in service quality across private RCHEs. The Council listed its recommendations that it felt could increase the overall service quality of private RCHEs. This included providing comprehensive and timely information about services and fees while encouraging private care homes to take part in accreditation schemes. Consumer Council chairman, Clement Chan, urged care homes, trade associations and the government to work together on clearer and fairer admission agreements. "The Social Welfare Department may provide an admission agreement sample to all care homes, to serve as an example of best practices." "Private care homes are encouraged to provide further details in admission agreements, regarding the fee charging arrangements, in case of resident's temporary absence, death or withdrawal," Chan said. Chan also suggested private RCHEs adopt more considerate charging arrangements, such as refraining from charging for unused consumer items such as diapers.
 
@@ -1855,131 +1981,5 @@ US population growth slows as immigration slumps
 The decline in population growth in the US comes amid the Trump administration's immigration crackdown. File photo: AFP
 
 More people departed the United States than came to the country for the first time in decades, while overall population growth has slowed to a crawl, the US Census Bureau said on Thursday. The major shift in immigration figures came after US President Donald Trump's administration launched a sweeping crackdown on migration involving raids, arrests and the deportations of hundreds of thousands of people. The US population still increased by more than 500,000 people – or 0.15 percent – between July 2025 and July 2026, but that rate was down from a 0.52 percent increase the previous year, according to US Census Bureau data. "For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it," the bureau said in a statement. "Without international migration contributing to growth, natural increase (when births outnumber deaths) stood as the sole driver of US population gain over the past year," it said. Net immigration peaked at 2.7 million people in 2024, the last year of Democrat Joe Biden's presidency, before falling to a net gain of 1.3 million in 2025, the first year of Trump's second term. The White House Rapid Response account made multiple posts on X on Thursday highlighting the decline in immigration, but did not directly attribute the shift to Trump's policies. The Census Bureau also noted that 17 states and the District of Columbia lost population in 2026 – up from just five states the previous year – the highest number since 1945. "Declining international migration contributed to state population losses or slower growth," the bureau said. "Twenty-six states experienced net losses in international migrants in 2026 – something that had not occurred since 2018, when Nevada's net international migration was -679," it added. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Brighton punch ticket to Conference League last 16
-
-*2026-12-18 08:03*
-
-added by RTHK
-
-Brighton punch ticket to Conference League last 16
-
-2026-12-18 HKT 08:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881980_1_20261218071001.jpg&q=75"></div>
-
-Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters
-
-Brighton secured automatic qualification for the last 16 of the Uefa Conference League on Thursday after a 1-1 draw away to Panathinaikos. Teenage Greek forward Charalampos Kostoulas finished off a one-two with captain Pascal Gross to give Brighton a first-half lead in Athens. Former Manchester United winger Facundo Pellistri equalised for Panathinaikos just past the hour as Brighton moved directly into the last 16 by finishing in sixth place. Yasin Ayari had a late winner ruled out for Brighton following a VAR review for a push. Fabian Hurzeler's side were one of two unbeaten teams in the league phase along with Monaco, who topped the 36-team table after thrashing Gibraltar's Lincoln Red Imps 6-0. Edan Diop, Folarin Balogun, Matthis Abline, Mathys Detourbet and Jordan Teze all scored in the first half at the Stade Louis II. Stanis Idumbo completed the rout as Monaco cruised through with 16 points from six matches, avoiding the knockout phase play-offs. They will be joined in the last 16 by Freiburg, Atalanta, Lugano, Sint-Truiden, Trabzonspor and Twente. Hearts snatched one of the six qualifying spots still available going into the final matchday, courtesy of a 2-0 win at Cypriot side Pafos. Last season's Scottish runners-up will go into next month's play-off draw ahead of a two-legged tie against either Nordsjaelland or Copenhagen on February 18 and 25. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Everton crush Fleetwood to book League Cup semis spot
-
-*2026-12-18 08:02*
-
-added by RTHK
-
-Everton crush Fleetwood to book League Cup semis spot
-
-2026-12-18 HKT 08:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881977_1_20261218064755.jpg&q=75"></div>
-
-Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters
-
-Everton crushed the dreams of fourth-tier Fleetwood with a 4-0 victory to reach the League Cup semi-finals on Thursday, ensuring there would be no repeat of the club's famous giant-killing act against Arsenal. David Moyes's team join Manchester City, Liverpool and Crystal Palace in the draw for the last four as they seek to end a trophy drought stretching back more than 30 years. Everton captain James Tarkowski dampened the party atmosphere at Fleetwood's Highbury ground in the first half and Thierno Barry's quickfire double put the result beyond doubt on England's northwest coast. Tyrique George added a late fourth. The win is a shot in the arm for an Everton side who started the season strongly but are winless in their past five Premier League games. Fleetwood dared to dream again after their penalty shootout heroics against Arsenal in late October and held their own against their Premier League opponents for long periods of the first half. Everton, who dominated possession, took the lead in the 26th minute when the home team failed to deal with a free-kick from the left. Tyler Dibling's powerful shot was parried by Fleetwood goalkeeper Jay Lynch but Tarkowski pounced on the rebound from close range. Early in the second half Fleetwood had a mountain to climb after French forward Barry rifled the ball high into the net from James Garner's pinpoint low cross. And he then scored a dazzling second, picking up Kiernan Dewsbury-Hall's through ball and turning defender Conor Haughey first one way and then the other before slotting the ball into the far corner. Dewsbury-Hall then rattled the crossbar from distance as Everton threatened to overwhelm their opponents, who are 10th in League Two, but George eventually scored a fourth goal in the 90th minute. Moyes was serving a one-match touchline ban at Highbury after picking up his third yellow card of the season in the defeat to Brighton last weekend. Everton, who are nine-time English champions, have not won major silverware since they beat Manchester United in the FA Cup final in 1995. The first matches of the two-legged semi-finals will take place in the week beginning January 11. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Home release for teen girl in Jacky Liang case
-
-*2026-12-18 07:57*
-
-added by RTHK
-
-Home release for teen girl in Jacky Liang case
-
-2026-12-18 HKT 07:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_1_20261218075709.jpg&q=75"></div>
-
-The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_2_20261218075709.jpg&q=75"></div>
-
-Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters
-
-A New York court on Thursday ordered the release of a 15-year-old suspect accused of helping to instigate a subway confrontation that led to the fatal beating of a Chinese chef, a killing that prompted increased security on the city's transit system and calls for tougher laws around prosecuting minors. Jacky Liang Jiecai, a 42-year-old immigrant, was attacked at a subway station in Brooklyn by three teenagers, aged 17, 15 and 12 at the time of the November 25 attack. He died of severe head injuries the following week, fuelling public outrage and protests organised by Asian Americans concerned about their safety. The girl has not been charged with participating in the fatal beating, but prosecutors allege she helped instigate the initial confrontation. She faces misdemeanour charges, including attempted assault. The girl, who appeared in family court one day before Liang's funeral, was released on condition that she remain at her home in Connecticut, leaving only when accompanied by her mother or another approved adult. In addition to her mother, the girl will be virtually supervised by non-profit Good Shepherd Services that provides child services in New York. The judge scheduled the next appearance for January 11. Surveillance footage showed the girl with long, ginger-dyed curls, but she appeared at the hearing with her hair cut short. Outside the courthouse, dozens of Asian Americans rallied, demanding prosecution of Liang's attackers. Because of their ages, both the girl and the younger boy are being tried in family court. The boy faces a maximum of 18 months in detention if convicted. Prosecutors have charged the 17-year-old, who will be tried as an adult, with second-degree murder and manslaughter. The girl's mother, Mary Ann Gay, told the judge that her daughter would receive home tutoring starting on Monday and would not attend school for safety reasons. The judge said the girl should not return to Brooklyn. "She won't be coming here. Trust me. No more," Gay replied. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### No serious negotiations with US underway: Iran
-
-*2026-12-18 07:39*
-
-added by RTHK
-
-No serious negotiations with US underway: Iran
-
-2026-12-18 HKT 07:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881983_1_20261218073918.jpg&q=75"></div>
-
-Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
-
-Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign Minister Abbas Araghchi said in an interview with state TV on Thursday. Reiterating Iran's position that no solution for the Iran-US war can be achieved without Tehran's conditions being met, Araghchi added Iran could adopt stricter conditions if the pressure on Tehran, which is facing a US naval blockade, becomes stronger. The United States and Israel attacked Iran on February 28, prompting Tehran to launch strikes against Israel and Gulf states hosting US military bases. The conflict has drawn in countries across the region, disrupted shipping and pushed up global energy prices. Iran has insisted the US must meet seven conditions set out in a June interim agreement before the Strait of Hormuz can reopen and negotiations resume. Araghchi said on Thursday that no serious negotiation process is underway currently with the US, due to two reasons: "They depend to a big extent on these sanctions, in which they will soon be disappointed and that there is confusion in the White House." "Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change," the Iranian diplomat added. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### India mine blast death toll rises to 36
-
-*2026-12-18 07:19*
-
-added by RTHK
-
-India mine blast death toll rises to 36
-
-2026-12-18 HKT 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881961_1_20261218021533.jpg&q=75"></div>
-
-Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
-
-The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope faded for the other miners still feared trapped. The blast struck late on Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. State-run Eastern Coalfields Limited, the Coal India subsidiary which owns the mine near the industrial city of Asansol, said three more bodies had been found by the rescue teams. "Toll reaches 36. Efforts are underway to recover the bodies and bring them to the surface," it said in a statement posted on social media. Earlier in the day rescuers found 15 bodies, a day after 18 others were pulled from the mine. Rescuers, including army personnel, have battled extreme heat and poisonous gases in a desperate search for the missing miners. "Five members of the rescue team had to be hospitalised due to the effects of the chemicals, which is why their safety remains our absolute priority," coal minister G Kishan Reddy told reporters. Distraught relatives have camped outside the mine since Sunday, awaiting news of their loved ones. Some were taken to a government hospital on Thursday to provide DNA samples to match with the recovered bodies. Eastern Coalfields Limited said efforts were underway to restore ventilation along underground passages. With hope fading of finding any survivors, criticism mounted from several quarters, including labour unions. The New Trade Union Initiative argued that handing over the operations of a state-owned mine to a private player had diluted safety standards. The union said the change amounted to "the withdrawal of the state from its duty to protect workers' lives," it said in a statement. Some survivors have accused Coal India of ignoring safety warnings and reports of gas building up inside the mine. State Chief Minister Suvendu Adhikari announced a monetary compensation of 9.7 million Indian rupees (HK$823,000) for the victims' families, after meeting some of them in Asansol. Rahul Gandhi, leader of the opposition Congress party, called for an investigation into the accident, recalling the deaths of 176 workers at the same mine in 1958. "Coal India and the government must conduct an impartial investigation, establish accountability, and put robust measures in place for gas monitoring, emergency evacuation, and worker safety," he said on social media. Two officials with the private mine operator were detained on negligence charges earlier this week and a third suspect was arrested on Thursday, a senior state police official, Partha Roy, said. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### UK PM sets out plan to abolish House of Lords
-
-*2026-12-18 07:15*
-
-added by RTHK
-
-UK PM sets out plan to abolish House of Lords
-
-2026-12-18 HKT 07:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881957_2_20261218071544.jpg&q=75"></div>
-
-UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
-
-Jamie Clarke reports
-
-British Prime Minister Andy Burnham said on Thursday he planned to abolish the House of Lords, the unelected upper chamber of parliament which traces its roots back to the Middle Ages, and replace it with an elected senate. In what would be one of the biggest constitutional shakeups in generations, Burnham said he wanted the reformed chamber to represent the regions and four constituent nations of the United Kingdom – England, Scotland, Wales and Northern Ireland – and to be drawn from votes cast at the next parliamentary election. The main opposition Conservative Party accused Burnham of "constitutional vandalism" while the speaker of the House of Lords described the move as akin to sending a "wrecking ball into our constitution". A spokesman for King Charles, Britain's hereditary head of state, said the palace would discuss with the government how the "existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded". The monarch retains the power to summon and dissolve parliament but acts according to constitutional convention, meaning he follows the advice of the prime minister. Burnham unveiled the proposal as part of a wide-ranging 10-year plan for Britain, saying the House of Commons, the lower house, would remain the main law-making body, while the revamped upper chamber would retain its role of scrutinising legislation. "I will not rest until all people and all places are equally represented in our national parliament," Burnham told reporters. Burnham said lawmakers would be elected to the new chamber under a proportional list system. The government will submit legislation for setting up the Senate during this parliament, ahead of the next national election, due by mid-2029. The House of Lords, which has an ornate red and gold chamber in the Palace of Westminster, currently has about 800 members, making it the second-largest legislative body in the world, behind only China's National People's Congress. Most members are currently appointed for life by the prime minister on the advice of political parties or an independent commission. The chamber also includes some Church of England bishops and, until recently, included members of the British aristocracy who held their seats by birthright. According to YouGov polling published in October 2024, about 55 percent of Britons were in favour of an elected upper house. Michael Forsyth, the speaker of the House of Lords, said the plan raised the risk of future gridlock between two elected chambers battling for supremacy. "The House of Lords has always been open to reform, but not reform which sends a wrecking ball into our constitution," Forsyth said. Removing the House of Lords would be like tugging a loose thread in a pullover, said Tony Travers, a politics lecturer at the London School of Economics. Travers said it would raise fundamental questions about Britain's unwritten constitution, including how many lawmakers each of the four nations should have in the upper chamber and how far they could veto government policies. "It will be hard to get (Burnham's plan) through parliament, and it will be a lot of effort for a relatively low-salience political issue," he said. Burnham's governing centre-left Labour Party committed to replacing the House of Lords with an alternative second chamber in its 2024 election manifesto, but his predecessor, Keir Starmer, who served as prime minister from July 2024 to July 2026, had not advanced any proposals on the matter. For decades, various politicians have called for wholesale reform of Britain's upper chamber, describing it as an anachronism, but a lack of consensus on what should replace it has always stalled the plans. The House of Lords traces its origins back to Anglo-Saxon times, when kings consulted a body made up of religious leaders and large landowners. By the 14th century, two distinct Houses of Parliament had emerged. (Reuters)
 
 Edited by Cecil Wong

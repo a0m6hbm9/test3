@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/r/1ENrYf4XgY/
+
+*2026-12-22 00:16｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1ENrYf4XgY/
+
+
+---
 ### 游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://…
 
 *2026-12-21 23:35｜Cofacts 真的假的（社群查核資料）*
@@ -2565,11 +2573,3 @@ https://www.facebook.com/share/v/1EB3ztSLMz/
 *2026-12-20 13:14｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/MTaCY1EpTEI?si=ikA_CG7NrzHObZV6
-
-
----
-### 不好意思，剛會錯意，麻煩請查這訊息，感謝
-
-*2026-12-20 13:13｜Cofacts 真的假的（社群查核資料）*
-
-不好意思，剛會錯意，麻煩請查這訊息，感謝

@@ -1,3 +1,89 @@
+### 朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+
+*2026-12-22 09:19｜刘羽安*
+
+韩联社首尔12月22日电 朝鲜国务委员会委员长金正恩在劳动党九届三中全会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图，明确表达谋求拥核国家地位获得认可的意图。
+
+据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”，阐述上述立场。金正恩表示，将自卫国防力量提升至世界最强水平，是朝鲜党和政府始终不变的首要重大任务。当前的地缘政治因素进一步凸显了加强核态势的战略意义及其必要性，并为包括核武在内的军事力量建设注入了加速度。
+
+金正恩称，朝鲜的军事力量又实现了一年的发展，接近了我们的最终目标值，这次通过党的决议，进一步采取了加强国家核态势的关键措施。他强调，朝鲜党和政府将坚持并切实贯彻落实无条件而向上向善的核武力强化路线。
+
+金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201320004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+对于经济工作，金正恩表示，要根据现阶段战略，保持稳定巩固化、循序渐进的高质量发展趋势，并要求明年在更加广泛的领域大力开展建设攻坚战。
+
+本次会议还进行了人事调整。劳动党中央委员会书记朱昌日被任命为最高人民会议常任委员会委员长，该职务被视为朝鲜国家机构权力序列中的第二号职位。此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。
+
+全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
+
+
+---
+### 股市开盘:KOSPI▼28.71
+
+*2026-12-22 09:02｜中文新闻组*
+
+KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+
+韩总统府对最高院长遭弹劾引发舆情表示严重关切
+
+
+---
+### 股市开盘:KOSDAQ▲0.37
+
+*2026-12-22 09:01｜中文新闻组*
+
+KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+
+韩总统府对最高院长遭弹劾引发舆情表示严重关切
+
+
+---
+### 2026年12月22日韩国主要报纸头条新闻
+
+*2026-12-22 08:57｜尹洪京*
+
+《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口《中央日报》李在明支持率创新低 执政阵营仍不改施政基调《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人《韩民族日报...
+
+《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口
+
+《中央日报》李在明支持率创新低 执政阵营仍不改施政基调
+
+《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人
+
+《韩民族日报》AI产业隐形剥削：弱势劳动者付出血汗代价
+
+《京乡新闻》专家：应以长远视角管控韩美关系应对特朗普“账单外交”
+
+《每日经济》韩国宏观经济增长成果未能充分惠及民生
+
+2026年12月21日韩国主要报纸头条新闻
+
+2026年12月18日韩国主要报纸头条新闻
+
+2026年12月17日韩国主要报纸头条新闻
+
+2026年12月16日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
+
+韩总统府对最高院长遭弹劾引发舆情表示严重关切
+
+2026年12月22日韩国主要报纸头条新闻
+
+
+---
 ### 2026年12月22日韩国历史上的今天
 
 *2026-12-22｜尹洪京*
@@ -378,78 +464,6 @@ LE SSERAFIM第二轮世巡圆满落幕
 
 
 ---
-### 腾讯音乐收购YG娱乐4.3%股份
-
-*2026-12-21 14:16｜尹洪京*
-
-韩联社首尔12月21日电 经纪公司YG娱乐21日表示，中国腾讯音乐娱乐集团（TME）旗下“腾讯音乐娱乐香港有限公司”日前收购公司股份，进一步加强双边合作关系。
-
-据YG娱乐18日发布的公示，腾讯音乐娱乐香港有限公司于本月11日收购腾讯移动（Tencent Mobility）所持YG娱乐全部股份80.3658万股，持股比例为4.3%。
-
-YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此次股东变更有望进一步深化双边合作体系。双方今年以港澳台等地为主围绕YG娱乐旗下艺人的演唱会及IP周边产品流通开展了合作。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001500881_01_i_P4.jpg&q=75"></div>
-
-资料图片：YG娱乐标志 YG娱乐供图（图片严禁转载复制）
-
-SM与腾讯音乐成立合资公司 将推出中国本土组合
-
-韩中日音乐平台下月携手推出全球K-POP榜单
-
-BIGBANG世巡台北站演出吸引约10万观众捧场
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
-
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
-
-
----
-### 韩法官代表开会讨论对最高院院长弹劾案立场
-
-*2026-12-21 11:13｜尹洪京*
-
-韩联社首尔12月21日电 韩国各级法院法官代表21日召开临时会议，讨论对国会通过大法院（最高法院）院长曹喜大弹劾案的立场。
-
-会议当天上午10时在京畿道高阳市的司法研修院开始，全体130名成员中有90人以线上线下方式出席。会议议题为“就国会通过大法院院长弹劾案发表意见”等，会议召集申请中列明的会议目的和理由是“对弹劾案表示遗憾”。
-
-若议案获得通过，法官代表会议议长将亲自宣读决议文。此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。法官代表们此次是否会进一步‌提高表态力度‌，备受关注。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221000800881_01_i_P4.jpg&q=75"></div>
-
-12月21日，在京畿道高阳市的司法研修院，各级法院法官代表召开临时会议。图为法官走入会场。 韩联社
-
-韩多所高校学生会拟开会讨论最高院长遭弹劾事态
-
-首尔中央地方法院法官集体反对弹劾最高院院长
-
-韩国法官代表发表联合声明反对弹劾最高法院院长
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
-
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
-
-韩法官代表开会讨论对最高院院长弹劾案立场
-
-
----
-### 韩国冻结明年一季度电价
-
-*2026-12-21 10:58｜朴慧润*
-
-韩联社世宗12月21日电 韩国电力公社（韩电）21日决定，将明年第一季度燃料费调整单价冻结在现行水平，由此明年第一季度电价也将维持不变。
-
-韩国电价由基本电费、电度电费、气候环境费和燃料费调整费组成。其中，燃料费调整费根据燃料费调整单价而定。韩电通常综合考虑有烟煤、液化天然气（LNG）等燃料费近三个月的变动情况，在每千瓦时（kWh）±5韩元（约合人民币0.03元）的范围内决定燃料费调整单价，目前适用上限“+5韩元”。
-
-这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
-
-韩总统府对最高院长遭弹劾引发舆情表示严重关切
-
-
----
 ### 民调：李在明施政好评率首次跌破30%
 
 *2026-12-21 10:08｜边龙珠*
@@ -467,8 +481,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div><p align="center"><em>韩总统府对最高院长遭弹劾引发舆情表示严重关切</em></p>
 
 
 ---
@@ -547,6 +559,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 韩情报机构首长被提名人回应在华任职经历争议
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -690,6 +708,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 韩外交部：日本安全政策应遵守和平宪法
@@ -707,6 +731,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -733,6 +763,12 @@ zhanglili456@yna.co.kr
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -854,6 +890,12 @@ lizhengyun@yna.co.kr
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 金正恩出席朝鲜劳动党九届三中全会部署发展方针
@@ -874,6 +916,12 @@ lizhengyun@yna.co.kr
 
 鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 朝鲜“我故乡”女足队下月赴美参加FIFA女足冠军杯
@@ -882,7 +930,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月18日电 朝鲜职业女子足球队“我故乡”俱乐部将于下月赴美国参加2027年国际足联女子冠军杯。在朝美重启对话可能性犹存的情况下，美方是否会批准朝鲜女足队入境备受关注。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/02/PYH2026060203950004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F02%2FPYH2026060203950004200_P4.jpg&q=75"></div>
 
 资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）
 
@@ -892,11 +940,17 @@ lizhengyun@yna.co.kr
 
 外界普遍认为，鉴于伊朗国足球员今年6月至7月获签参加美加墨世界杯，美方拒绝朝鲜“我故乡”女足队入境的可能性不大。朝鲜女足队上一次访美还是在2003年9月至10月举行的第四届国际足联女足世界杯期间。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/24/PYH2026052410260004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F24%2FPYH2026052410260004200_P4.jpg&q=75"></div>
 
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -916,6 +970,26 @@ lizhengyun@yna.co.kr
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
+
+---
+### 韩国冻结明年一季度电价
+
+*2026-12-21 10:58｜朴慧润*
+
+韩联社世宗12月21日电 韩国电力公社（韩电）21日决定，将明年第一季度燃料费调整单价冻结在现行水平，由此明年第一季度电价也将维持不变。
+
+韩国电价由基本电费、电度电费、气候环境费和燃料费调整费组成。其中，燃料费调整费根据燃料费调整单价而定。韩电通常综合考虑有烟煤、液化天然气（LNG）等燃料费近三个月的变动情况，在每千瓦时（kWh）±5韩元（约合人民币0.03元）的范围内决定燃料费调整单价，目前适用上限“+5韩元”。
+
+这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲62.46
@@ -924,6 +998,12 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲9.97
@@ -931,6 +1011,12 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 *2026-12-21 09:02｜中文新闻组*
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -964,7 +1050,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 
 ---
@@ -974,6 +1060,12 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲3.46
@@ -982,6 +1074,12 @@ KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
 KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 15：30外汇汇率：1美元=1338.1韩元
@@ -989,6 +1087,12 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 *2026-12-18 15:30｜中文新闻组*
 
 韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 15：30外汇汇率：1美元=1338.1韩元
 
@@ -1000,13 +1104,13 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 韩联社世宗12月18日电 韩国政府决定为首个对美战略投资项目——得克萨斯州恩西纳尔燃气联合循环电站建设项目‌追加汇款‌76亿美元，缴款截止日期为美国东部时间本月22日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F12%2F21%2FPCM20261012000021990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 韩国财政经济部和韩美战略投资公社18日召开韩美战略投资运营委员会第九次会议，并审议通过了包括上述内容的投资款拨付议案，以回应美国商务部10月15日提出的出资要求。若第二轮汇款完成，加上9月底首轮汇出的24亿美元，韩国对该项目的累计出资额将达到100亿美元，约占项目总投资额的45%。
 
 运营委员会认为该项目正顺利推进，并已确认韩企参与其中。截至目前，变压器等部分设备已向韩国企业发出采购订单。政府计划通过多种协商渠道，积极支持更多韩国企业参与该项目。政府和公社方面将继续与美方开展定期协商，持续关注投资款拨付情况及项目推进进度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121705820001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121705820001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月16日，在美国华盛顿，韩国产业通商部长官金正官（右）会见美国商务部长霍华德·卢特尼克。 韩联社/产业通商部供图（图片严禁转载复制）
 
@@ -1026,11 +1130,17 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 圃美多近期在中国市场推出鸡肉拌饭之后，计划扩大除紫菜包饭之外的大米加工食品产品线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002100881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：中国山姆会员商店货架上的圃美多紫菜包饭 圃美多供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1040,6 +1150,12 @@ zhanglili456@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲4.10
@@ -1047,6 +1163,12 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 *2026-12-18 09:01｜中文新闻组*
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1056,7 +1178,7 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 韩联社首尔12月17日电 韩国国土交通部（国土部）17日发布“自动驾驶人工智能技术测试及商用化路线图”。根据路线图，韩国计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试，力争缩小与中美等自动驾驶技术领先国家之间的差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113010330005400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113010330005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：行驶在光州的自动驾驶汽车 韩联社
 
@@ -1068,11 +1190,17 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 国土部表示，计划通过大规模测试，争取到2029年实现自动驾驶汽车累计行驶里程超过5亿公里，以加快追赶自动驾驶技术领先国家的步伐。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003300881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003300881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 现代汽车·起亚12月17日表示，在光州未来汽车移动出行振兴院，与国土部等签署推动自动驾驶汽车测试和商用化的合作协议。 现代汽车·起亚供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1086,7 +1214,7 @@ zhanglili456@yna.co.kr
 
 乙酸乙酯是核心工业溶剂，广泛应用于涂料、胶粘剂、人造革等产品的生产加工。应韩国酒精产业公司申请，贸易委员会于今年8月启动反倾销调查，调查对象包括泰兴金江化学工业有限公司、江苏索普化工股份有限公司等3家中国供应商。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F06%2F14%2FPCM20260106000114990_P4.jpg&q=75"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/01/06/14/PCM20260106000114990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -1096,19 +1224,33 @@ lizhengyun@yna.co.kr
 
 
 ---
-### 股市收盘:KOSPI▲113.97
+### 韩法官代表开会讨论对最高院院长弹劾案立场
 
-*2026-12-17 15:33｜中文新闻组*
+*2026-12-21 11:13｜尹洪京*
 
-KOSPI收盘报5153.66点，较前一交易日上升113.97点。
+韩联社首尔12月21日电 韩国各级法院法官代表21日召开临时会议，讨论对国会通过大法院（最高法院）院长曹喜大弹劾案的立场。
 
+会议当天上午10时在京畿道高阳市的司法研修院开始，全体130名成员中有90人以线上线下方式出席。会议议题为“就国会通过大法院院长弹劾案发表意见”等，会议召集申请中列明的会议目的和理由是“对弹劾案表示遗憾”。
 
----
-### 股市收盘:KOSDAQ▲10.94
+若议案获得通过，法官代表会议议长将亲自宣读决议文。此前，法官代表们曾在上月30日举行的例会上发表联合声明，强烈谴责执政阵营推动弹劾大法院院长。法官代表们此次是否会进一步‌提高表态力度‌，备受关注。（完）
 
-*2026-12-17 15:33｜中文新闻组*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221000800881_01_i_P4.jpg&q=75"></div>
 
-KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
+12月21日，在京畿道高阳市的司法研修院，各级法院法官代表召开临时会议。图为法官走入会场。 韩联社
+
+韩多所高校学生会拟开会讨论最高院长遭弹劾事态
+
+首尔中央地方法院法官集体反对弹劾最高院院长
+
+韩国法官代表发表联合声明反对弹劾最高法院院长
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
+韩法官代表开会讨论对最高院院长弹劾案立场
 
 
 ---
@@ -1152,7 +1294,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 另外，全国法官代表会议当天上午将在京畿道高阳市的司法研修院召开临时会议，以“就国会通过大法院长弹劾案表态”为议题进行讨论。执政党共同民主党曾将弹劾曹喜大列为党内统一立场之后，全国法官代表会议上月30日在定期会议上表示反对。预计此次临时会议也将通过措辞较为强硬的共同立场声明，对曹喜大弹劾案表示坚决反对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023620001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023620001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访</em></p>
 
 首尔中央地方法院法官集体反对弹劾最高院院长
 
@@ -1163,6 +1305,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 韩多所高校学生会拟开会讨论最高院长遭弹劾事态
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1202,6 +1350,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 2024年 韩国第三颗军事侦察卫星在美国加利福尼亚州范登堡太空军基地发射升空。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 韩多所高校学生会拟开会讨论最高院长遭弹劾事态
@@ -1214,11 +1368,17 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 本月18日，高丽大学召开学生大会，谴责国会弹劾大法院院长，之后各大院校学生们纷纷采取集体行动。延世大学和中央大学分别将于22日和21日召开学生大会；梨花女大和汉阳大学也已达到召开学生大会的条件；西江大学、庆熙大学、成均馆大学、东国大学等高校正在征集签名，以达到召开要求。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F01%2F06%2FPCM20261001000006990_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔大学冠岳校区正门 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/01/06/PCM20261001000006990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔大学冠岳校区正门 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801950000401_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，高丽大学召开学生大会，谴责国会弹劾大法院长曹喜大。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1263,6 +1423,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 2015年 韩国与中国、越南、澳大利亚自由贸易协定（FTA）正式生效，首次降税同时启动。
 
 2016年 韩国空军战术航控大队下属空军地面联合作战学校获得“国际公认的联合终端攻击控制员（JTAC）课程”认证。由此，韩国成为全球第17个获得航空火力支援国际认证的国家。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1316,7 +1482,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 大韩贸易投资振兴公社（KOTRA）18日发布一份报告，介绍对2015年至2025年中国自韩国进口结构变化的分析结果。据报告，近10年来，中国自韩国进口额从2015年的1703.5亿美元增至2025年的1833.9亿美元，增长7.7%，其中半导体进口额大增60.4%。这显示中国自韩进口重点正转向高新技术产业所需的核心材料和零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002700881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002700881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 ▲韩政府决定为首个对美投资项目追加汇款76亿美元
 
@@ -1329,6 +1495,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 ▲韩去年一般政府债务超7万亿元 占GDP比重创新高
 
 据韩国企划预算处18日发布的《2025会计年度一般政府债务和公共部门债务统计》报告，韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1359,6 +1531,12 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 2026年12月14日韩国主要报纸头条新闻
 
 2026年12月11日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 2026年12月18日韩国主要报纸头条新闻
 
@@ -1414,29 +1592,39 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
-### 2026年12月17日韩联社要闻简报
+### 腾讯音乐收购YG娱乐4.3%股份
 
-*2026-12-17 17:00｜全寅庆*
+*2026-12-21 14:16｜尹洪京*
 
-▲韩美防长商定推动战权移交取得进展据韩国国防部16日消息，韩国国防部长官姜信哲和美国战争部（国防部）部长赫格塞思前一日在华盛顿举行会谈，并商定借明年初举行的第58次韩美安保会议之机...
+韩联社首尔12月21日电 经纪公司YG娱乐21日表示，中国腾讯音乐娱乐集团（TME）旗下“腾讯音乐娱乐香港有限公司”日前收购公司股份，进一步加强双边合作关系。
 
-据韩国国防部16日消息，韩国国防部长官姜信哲和美国战争部（国防部）部长赫格塞思前一日在华盛顿举行会谈，并商定借明年初举行的第58次韩美安保会议之机积极推动同盟现代化议题取得进展，包括公布战时作战指挥权移交目标年份等。
+据YG娱乐18日发布的公示，腾讯音乐娱乐香港有限公司于本月11日收购腾讯移动（Tencent Mobility）所持YG娱乐全部股份80.3658万股，持股比例为4.3%。
 
-▲韩新任外长：望韩美元首会谈加快安全领域协商
+YG娱乐方面表示，公司与TME在投资初期就建立了深度互信，此次股东变更有望进一步深化双边合作体系。双方今年以港澳台等地为主围绕YG娱乐旗下艺人的演唱会及IP周边产品流通开展了合作。（完）
 
-韩国新任外交部长官任雄淳17日在机场启程赴美前表示，即将举行的韩美元首会谈将重点讨论“联合情况说明”相关安全协商等议题。外交部将争取通过此次会谈推动安全领域磋商加快进行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001500881_01_i_P4.jpg&q=75"></div>
 
-韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。17日，他将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。
+资料图片：YG娱乐标志 YG娱乐供图（图片严禁转载复制）
 
-▲韩两大航司完成整合以“大韩航空”之名全新启航
+SM与腾讯音乐成立合资公司 将推出中国本土组合
 
-韩国大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。韩亚航空于前一天结束最后一次执飞，沿用38年的航司名称正式退出历史舞台。
+韩中日音乐平台下月携手推出全球K-POP榜单
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+BIGBANG世巡台北站演出吸引约10万观众捧场
 
-当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1482,6 +1670,12 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1510,6 +1704,12 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### Stray Kids发布新数字专辑
@@ -1532,6 +1732,12 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
@@ -1550,6 +1756,12 @@ Stray Kids釜山游宣传视频播放量破千万
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
 
@@ -1567,6 +1779,12 @@ zhanglili456@yna.co.kr
 BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1587,6 +1805,12 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1634,6 +1858,12 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
 
 
@@ -1658,6 +1888,12 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 NewJeans《Super Shy》Spotify播放量破9亿
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 NewJeans《Ditto》Spotify播放量破10亿
 
 
@@ -1678,6 +1914,12 @@ IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载�
 
 IU发行新单曲辑《Unknown Planet》
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 
 ---
 ### 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
@@ -1695,6 +1937,12 @@ IU发行新单曲辑《Unknown Planet》
 《可能的爱》海报 奈飞供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---
@@ -1714,6 +1962,12 @@ zhanglili456@yna.co.kr
 
 防弹少年团成为2026年Melon音乐奖六冠王
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
+
 BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 
@@ -1731,6 +1985,12 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001600881_01_i_P4.jpg&q=75"></div><p align="center"><em>威神V SM娱乐（图片严禁转载复制）</em></p>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201930088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202720088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122202470088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>延大学生谴责国会弹劾最高院长</em></p>
 
 
 ---

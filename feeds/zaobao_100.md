@@ -356,13 +356,83 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
+### 欧盟就中国对乳制品征收反补贴税向世贸组织申诉
+
+*2026-12-22 08:23｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f677bd277557bd7e8edb2b8115d5616f42304864e5d86153818560c967cd25?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉。图为11月10日，西班牙南部安达卢西亚地区一名奶羊养殖户在自家牧场与羊群合影。 （法新社）</em></p>
+
+欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉，指中方措施缺乏依据，带有报复性质，且违反国际贸易规则。
+
+综合法新社报道和欧盟委员会官网消息，欧委会星期一（12月21日）宣布，已就中国今年2月实施的乳制品反补贴措施，向世贸组织提出磋商请求，启动争端解决程序。
+
+欧委会在声明中说，欧盟坚信中方征收的反补贴税违反世贸组织规则，尤其是《补贴与反补贴措施协定》。
+
+欧盟农业委员汉森（Christophe Hansen）说：“我们今天采取行动，是要重申国际社会共同商定的规则至关重要，不能被单方面无视或滥用。”
+
+他说，中国的措施“毫无依据，带有报复性质，且违反世贸组织规则”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb71c608bb311381086e18665290fa2602a18f3767e97cca40c975384444fd7?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大幅调降对欧洲乳制品反补贴税率</em></p>
+
+根据世贸组织争端解决机制，中欧双方接下来有60天时间通过磋商寻求双方都能接受的解决方案。若磋商未果，欧盟可要求世贸组织成立专家组审理此案。
+
+中国商务部今年2月12日公布反补贴调查终裁结果，认定原产于欧盟的相关进口乳制品存在补贴，中国国内相关乳制品产业受到实质损害，且补贴与实质损害之间存在因果关系。
+
+中国自2月13日起，对上述产品征收7.4%至11.7%的反补贴税，为期五年。最终税率显著低于去年12月初裁时确定的21.9%至42.7%的临时反补贴税保证金比率。
+
+受影响的产品包括鲜乳酪、加工乳酪、蓝纹乳酪，以及脂肪含量超过10%的部分乳及稀奶油等。
+
+中欧近年来围绕电动车补贴问题爆发贸易摩擦，双方相继对电动车、白兰地、猪肉和乳制品等商品采取贸易救济措施。
+
+在欧盟对中国电动车加征临时反补贴税后，中国商务部于2024年8月宣布，对原产于欧盟的部分进口乳制品展开反补贴调查。
+
+欧盟同年9月已就中方启动调查的决定向世贸组织提出磋商请求。这次申诉则涵盖中方最终实施的反补贴措施，以及包括立案在内的多个调查环节。
+
+欧盟此次提起申诉之际，中欧之间的贸易休战仍相当脆弱。双方今年10月经磋商，就限制中国混合动力汽车输欧数量达成协议，暂时缓解了外界对中欧爆发全面贸易冲突的担忧。
+
+不过，随着来自中国的进口商品持续增加，欧盟的担忧也与日俱增。欧盟统计局数据显示，去年欧盟对华货物贸易逆差达3598亿欧元（5008亿新元），平均每天近10亿欧元。
+
+欧洲不少政商界人士指责中国采取不公平贸易手段，包括低价倾销、操纵汇率，以及向企业提供巨额补贴。
+
+標籤：中国、欧盟、关税、中欧关系、世界贸易组织
+
+
+---
+### 河北前副省长姜德果被判无期徒刑
+
+*2026-12-22 07:53｜联合早报*
+
+中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。
+
+据新华社报道，山东省滨州市中级人民法院当天一审公开宣判姜德果受贿、利用影响力受贿案，对被告姜德果以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产，以利用影响力受贿罪判处有期徒刑五年，并处罚金人民币30万元（5万8000新元），决定执行无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对姜德果犯罪所得及孳息依法予以追缴，上缴国库。
+
+姜德果被指从2004年至2025年利用担任中共河北省邢台市委副书记、代市长、市长、市委书记，石家庄市委副书记、市长，河北省政府党组成员、副省长、唐山市委书记，河北省政府党组成员、副省长，河北省政协党组成员、副主席，河北省政协党组成员等职务上的便利，为他人在解决企业用地、协调案件处理、职务提拔调整等方面提供帮助，非法收受财物共计折合人民币1.62亿余元。
+
+姜德果退休后，也被指从2020年至2025年利用原担任河北省政府党组成员、副省长，河北省政协党组成员、副主席职权或者地位形成的便利条件，通过其他国家工作人员职务上的行为，为他人在引进投资、案件处理、承揽工程等方面谋取不正当利益，非法收受财物共计人民币235万余元。
+
+法院认为，姜德果的行为构成受贿罪、利用影响力受贿罪。姜德果受贿数额特别巨大，并使国家和人民利益遭受特别重大损失；利用影响力受贿数额巨大，均应依法惩处。鉴于姜德果受贿犯罪有未遂情节，到案后如实供述罪行，主动交代办案机关尚未掌握的部分受贿和利用影响力受贿事实，认罪悔罪，积极退赃，犯罪所得及孳息已全部追缴，具有法定、酌定从宽处罚情节，依法可对姜德果从轻处罚。法庭遂作出上述判决。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f7514cbad6c5e65ddba2ede8d293bc1fb76e3a2fca028953ebf120d68f00249?w=800&ssl=1&quality=75"></div><p align="center"><em>留存有严重政治问题资料 姜德果被提起公诉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d913c8a0f7aedb9db8cb4633314d0cc2abdbee4ad4b1ed0660747411ed00f6d?w=800&ssl=1&quality=1"></div><p align="center"><em>中国河北省政协原副主席姜德果被查 成今年第44虎</em></p>
+
+公开资料显示，今年68岁的姜德果来自河北阜城，曾在家乡河北任职多年，是2012年中共十八大后首任唐山市委书记，后官至河北副省长。他2017年初退居二线转岗河北省政协副主席，一年后退休。
+
+姜德果去年9月官宣被查。中国官方今年3月通报，姜德果严重违纪违法被开除党籍，并指他私自收听、留存有严重政治问题的音频资料，对抗组织审查。
+
+滨州市中级人民法院于2026年9月17日公开开庭审理了此案，姜德果当庭表示认罪悔罪。
+
+標籤：中共反腐
+
+
+---
 ### 庄慧良：台湾近半世纪最热经济增长为何多数人无感？
 
 *2026-12-22 05:00｜庄慧良*
 
 庄慧良：台湾近半世纪最热经济增长为何多数人无感？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43?w=800&ssl=1&quality=75"></div>
 
 受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）
 
@@ -374,6 +444,8 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 何立峰：中日加强经贸合作符合双方利益 但需良好政治基础
 
+河北前副省长姜德果涉受贿等罪名被判无期徒刑
+
 標籤：台湾、经济、新台币、中国早点、台湾经济
 
 
@@ -382,7 +454,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 23:49｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d14ef033d1f59649e0955247e461f93e8348bb85ab7a96e6de08b909069f8d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中日关系持续紧张，中国副总理何立峰（右三）星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础。 （中国中央电视台视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d14ef033d1f59649e0955247e461f93e8348bb85ab7a96e6de08b909069f8d5?w=800&ssl=1&quality=75"></div><p align="center"><em>中日关系持续紧张，中国副总理何立峰（右三）星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础。 （中国中央电视台视频截图）</em></p>
 
 中日关系持续紧张，中国副总理何立峰星期一（12月21日）会见日本关西经济界访华团时说，中日两国加强经贸合作符合双方共同利益，但需良好政治基础，希望关西经济界继续发扬以民促官、以经促政传统。
 
@@ -582,59 +654,77 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
-### 台南杀警案嫌犯改判无期 检方提上诉
+### 以色列新总理将首晤特朗普 伊朗问题成首要议题
 
-*2026-12-21 18:11｜联合早报*
+*2026-12-22 08:21｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60747db33f0bd78526107e41d348b7e1843e3e3c55069d693bb0ab43af0c189f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。图为林信吾落网画面。 （自由时报档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184eaad700c5b893912f2f8c1aedc5558981be47fa35146b94e72b3a9ee6c2d5?w=800&ssl=1&quality=75"></div><p align="center"><em>艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。 （路透社）</em></p>
 
-一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。
+以色列新任总理艾森科特星期二将首次与美国总统特朗普举行会谈，伊朗问题将是首要议题。艾森科特希望借此行展现与前任总理内坦亚胡不同的执政风格，表明自己是美国值得信赖且愿意合作的盟友。
 
-这起杀警案发生在2022年8月22日，两名警员在台南追查机车失窃案时，被林信吾攻击，导致两人分别身中17刀、38刀，失血严重死亡。
+综合法新社和彭博社报道，艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。
 
-警方隔天在新竹逮捕林信吾，他在落网前一周从台南的明德外役监越狱。林信吾早前因强盗、窃盗等案，被判有期徒刑七年10月，2028年才能出狱。
+一名白宫官员星期一告诉法新社，特朗普期待听取艾森科特亲自阐述如何加强以色列安全、促进区域稳定，以及进一步巩固美以两国的伙伴关系。
 
-综合公视新闻网、台湾《联合报》《自由时报》等报道，台湾高等法院台南分院上星期五二审时，以林信吾案发前大量饮酒，对冲动控制能力具影响，因此审酌疾病与本案有高度关联性，纵然犯最严重情节犯罪，仍不得对他处死，因此改判无期徒刑。
+这名官员透露，两国领导人预计将讨论如何阻止伊朗取得核武器、推进特朗普提出的加沙20点和平计划、维护约旦河西岸稳定，以及拓展以色列与周边国家实现和平的机会。
 
-台南高分检星期一在声明中说，坚持应判死刑，已在当天上午上诉三审。
+美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc1863aff9b4add6dce1ae7d732b26aa84f599f8fb99c893f2c30fc5edb314d7&q=75"></div><p align="center"><em>台南杀警案嫌凶落网 一周前越狱</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-二审结果出炉后，内政部长刘世芳星期一在立法院受访时说，强烈支持检方上诉，并期盼此案能获得更公平的审判。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=800&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
-事发时担任内政部长的民主进步党秘书长徐国勇则说，对判决理由深感遗憾、不满及疑虑，认为判决不为社会多数民意所认同，呼吁检察官尽速提起上诉，要求法院撤销原判决发回更审。
+曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
 
-总统府秘书长潘孟安也说，无法接受判决结果，并公开承诺将建议总统赖清德执行死刑。
+美以约10个月前对伊朗发动战争。艾森科特与内坦亚胡对于如何处理伊朗战事，包括是否恢复军事打击，存在分歧。
 
-標籤：台南、警察
+面对内坦亚胡的抨击，艾森科特已明确表明，将继续在加沙展开军事行动，直至瓦解哈马斯，但同时也会推进特朗普去年10月提出的加沙和平计划。
+
+艾森科特星期一与特朗普主导成立的和平委员会举行会谈。委员会随后发表声明说，哈马斯拥有一个真正但有时限的机会放下武器。
+
+艾森科特警告，若哈马斯拒绝解除武装，以色列将动用武力来实现这一目标。
+
+尽管内坦亚胡政府去年10月接受加沙停火协议，促成剩余人质获释，但以军仍持续在加沙展开军事行动。加沙当局称，以军星期一的袭击造成八名巴勒斯坦人死亡。
+
+標籤：美国、以色列、艾森科特、特朗普
 
 
 ---
-### 台湾新购首架F16V双座战机飞抵台东基地
+### 白宫助阿联酋企业争金矿 鲁比奥喊停
 
-*2026-12-21 17:28｜联合早报*
+*2026-12-22 07:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62841388f8f3a627a301588d9e728bd2f6e158a2d72eae8d45ab57acbeacd91c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。 （民进党立委王定宇脸书视频截屏）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d27d7aa3185a21e3046ffc401e52bc089885f8b3dbb68563a7a28ca991ddd82d?w=800&ssl=1&quality=75"></div><p align="center"><em>鲁比奥在美国中期选举前夕告诫幕僚，避免参与可能引起利益冲突质疑的交易。 （路透社档案照片）</em></p>
 
-台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。迄今为止，美国已向台湾空军交付11架战机。
+白宫曾出面协助一家与美国总统特朗普家族有商业联系的阿联酋企业，争取委内瑞拉一个大型金矿项目的多数股权。美国国务卿鲁比奥担心此举引发利益冲突的质疑，要求政府停止介入，交易随后陷入停顿。
 
-综合台湾《联合报》《自由时报》报道，台湾空军向美国采购的66架F16V战机，第三批六架战机星期一全数交付。
+路透社星期一（12月21日）独家引述六名知情人士报道，白宫今年夏天要求时任白宫幕僚长怀尔斯的办公室出面，推动总部设在美国的金矿公司Gold Reserve接受一项协议，让阿联酋国际资源控股公司（IRH）取得Siembra Minera金矿项目的多数股权。
 
-这一批首三架战机上星期五（12月18日）顺利飞抵台东志航基地，包括首架双座战机在内的剩余战机，原定上星期六（12月19日）抵台，但因气候不佳折返关岛，星期一中午顺利抵达台东志航基地。
+这是委内瑞拉规模最大的未开发采矿项目之一。
 
-两架单座战机星期一上午先飞抵台东基地，然后双座战机才降落，令人在场守候等待见证这些战机抵台的军事迷兴奋不已。
+两名知情人士说，负责美国对委内瑞拉政策的鲁比奥9月17日在白宫一场闭门会议上指出，政府应停止干预这个项目，因为此举可能让人觉得政府有意让一家与特朗普家族有联系的企业获益。
 
-双座战机不只载教官，后座可由武器系统官（WSO）协助处理感测器、资料链、标定荚舱与对地／反舰武器参数，减轻前座在复杂战场上的负荷。在新航电架构下，前后座可同步操作相关系统。
+Gold Reserve本月在美国得克萨斯州一家法院起诉IRH等公司，指IRH非法取得金矿项目权益，白宫也不当介入，为IRH提供协助。Gold Reserve要求赔偿至少12亿美元（约15.6亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F949e66cdb645fe2b4262a68d3a3d10c4568e62f58dc9fb03b83ed6adb2f47817&q=75"></div><p align="center"><em>第三批首三架F16V战机抵台</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/701621d7d03415f51b670f69a3c97920a6c90d3f3818b600212a2f58c7c84c98?w=800&ssl=1&quality=75"></div><p align="center"><em>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</em></p>
 
-另据台湾民视新闻网报道，台湾空军透过凤翔专案斥资逾2472亿元新台币（97亿新元）向美国采购66架F16V战机，其中前两批五架战机已抵台。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47dc7f014cf8b58fc29de582c26e381248944dd33ebb52c4656c5c65e9c9779a?w=800&ssl=1&quality=75"></div><p align="center"><em>加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元</em></p>
 
-民进党立委王定宇上星期天（12月13日）透露，第三批六架战机预计将于12月25日前飞抵台湾。
+Gold Reserve也指IRH要求它支付12亿美元，换取项目20%的股权。
 
-根据原规划，上述66架F16V战机应于今年底全数交运，但受到生产及测试进度影响，交机时程大幅延后。首批两架战机今年10月3日抵台；第二批三架战机11月8日从夏威夷美军基地飞抵台东志航空军基地，目前五架战机均部署于志航基地。
+IRH否认诉讼中的指控，并在给路透社的声明中说，公司已就金矿项目达成协议，正等待美国财政部发放许可证，但没有说明与哪一方达成协议。
 
-標籤：台湾、F-16V战机
+知情人士说，若没有鲁比奥首肯，美国财政部外国资产控制办公室不太可能发放许可证。
+
+鲁比奥关注的另一个问题是，Gold Reserve曾寻求特朗普的女婿布洛斯（Michael Boulos）协助，游说美国政府帮助公司取回2022年被委内瑞拉前总统马杜罗撤销的45%项目股权。
+
+IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安全顾问。《华尔街日报》早前报道，塔赫农支持的一家投资机构去年斥资5亿美元，购入特朗普父子创办的加密货币公司世界自由金融49%的股权。
+
+彭博社和《纽约时报》也曾报道，塔赫农支持的企业投资了特朗普另一名女婿库什纳创办的投资公司。路透社未能独立核实这些报道。
+
+美军今年1月抓获马杜罗后，特朗普政府实际上掌控了委内瑞拉。美国官员从3月起协助Gold Reserve与委内瑞拉政府接洽，争取取回项目权益。
+
+標籤：委内瑞拉、白宫、鲁比奥、特朗普政府
 
 
 ---
@@ -654,9 +744,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 特朗普星期一在佛罗里达州海湖庄园出席圆桌会议时，呼吁家长尽快认领孩子的账户，并感谢马斯克慷慨捐赠。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b77c1dadd4d6cc4e2e29f39277e9d3153a9b939849314c2e343c93f60f30e72?w=800&ssl=1&quality=75"></div><p align="center"><em>SpaceX与马斯克各捐一股 特朗普账户儿童可获两股</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b77c1dadd4d6cc4e2e29f39277e9d3153a9b939849314c2e343c93f60f30e72&q=75"></div><p align="center"><em>SpaceX与马斯克各捐一股 特朗普账户儿童可获两股</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4&q=75"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
 
 若所有符合资格的账户均获认领，马斯克与SpaceX捐赠的股票总值可能超过200亿美元。马斯克此前表明，随着更多家长激活孩子的账户，他们将每月发放额外股票。
 
@@ -874,7 +964,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=800&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15?w=800&ssl=1&quality=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
 以色列军方说，正在调查有关通报，并称此前在加沙城造成三名男子死亡的空袭，目标是一名武装分子。
 
@@ -921,90 +1011,6 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 据报道，东京最深的地铁线路大江户线很可能被改造为避难隧道。它的其中一个地铁站“麻布十番”已公开计划，要把面积1400平方米的空间打造为防空壕，平时作为仓库使用，紧急时则会转变为供市民安全避难的设施。
 
 標籤：日本、军事、台海局势、冲绳、自民党
-
-
----
-### 中东船只接连遇袭推高油价　伊朗再下令停工节能
-
-*2026-12-21 21:26｜李秈霓*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
-
-（迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
-
-布伦特原油期货价格上周上涨超过6%，星期一（12月21日）早盘升破每桶90美元（约117新元），西得克萨斯中质原油（WTI）明年2月交割的期货价格也逼近每桶81美元（约105新元）。
-
-根据彭博社星期一早盘的报道，布伦特原油价格今年以来已累计上涨约49％，有望创下2021年以来最大年度涨幅。
-
-随着伊朗加大力度阻挠中东地区的石油出口， 霍尔木兹海峡及伊拉克附近海域有更多船只遇袭 。英国海上贸易行动办公室星期一通报，一艘散货船和一艘油轮在霍尔木兹海峡分别遭不明投射物击中，两船均发生火患。伊拉克附近海域星期天（20日）也发生无人机袭击事件，导致两艘油轮受损。
-
-沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
-
-彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
-
-不过，尽管上周船只遇袭事件频发，波斯湾产油国的石油出口量仍大致维持在战前水平。
-
-辉立Nova市场洞察部主管萨赫德瓦（Priyanka Sachdeva）指出，近期局势升级提醒市场，地缘政治风险溢价既能迅速消退，也能迅速回升。年底市场流动性偏低，可能进一步推高油价，但除非有明确迹象显示原油供应将出现长期且大规模的中断，否则油价难以持续上涨。
-
-美军目前仍对伊朗港口实施海上封锁。面对日益严重的能源短缺，伊朗政府正加紧采取节能措施。
-
-伊朗媒体报道，伊朗内阁已批准全国政府机构及国营中心于星期二（22日）关闭一天，以减少能源消耗。期间，部分指定银行网点、公共服务中心和执法机构仍照常运作。大学改为线上授课，其他学校则全面停课。
-
-伊朗本月9日和12日已两度宣布全国政府机构暂停办公一天，以节约能源和遏制流感传播。
-
-伊朗内政部副部长泽尼万德星期六（19日）说，战争导致能源基础设施受损，伊朗今年冬季的天然气供应形势更加严峻，短缺情况可能持续至明年3月上旬，当局有必要继续采取节能措施。
-
-伊朗拥有全球最丰富的天然气储量之一，但受多年制裁和投资不足影响，能源基础设施长期面临压力，冬季能源供应短缺已成为常态。
-
-美国和以色列在战争初期对伊朗能源基础设施发动的空袭，进一步加剧供应短缺。入冬后，取暖和用电需求增加，也使能源供应更加吃紧。
-
-为应对美国的海上封锁，伊朗也正积极寻找替代贸易通道。伊朗总统佩泽希齐扬本月16日说，伊朗过去超过75％的对外贸易通过海运完成，如今正致力于开辟新的贸易通道。
-
-伊朗最高国家安全委员会秘书雷扎伊早前接受国营电视台访问时也说，伊朗将成立经济安全委员会，以应对美国封锁，并加快落实各项经济措施。
-
-他还在社交媒体发文称，伊朗武装部队已接到旨在打破美国海上封锁的指令，但未透露更多细节。
-
-標籤：美伊冲突、中东冲突、油价、伊朗、节能减碳、波斯湾、石油、胡塞武装
-
-
----
-### 冰岛当局为保护公众安全射杀两头北极熊
-
-*2026-12-21 21:16｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
-
-冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
-
-法新社报道，冰岛没有原生北极熊种群。这两头北极熊据信是一对母子，很有可能是随浮冰漂流至冰岛的。
-
-星期天（12月20日）上午，有人在冰岛北部斯卡加半岛（Skagi）的一座农场附近发现两头北极熊。当局认为它们对当地居民的安全构成威胁，警方和海岸警卫队人员在内的约100人随后展开搜寻行动，并且出动直升机、无人机和热成像仪搜寻它们。
-
-冰岛西北部警察局长约纳松告诉冰岛公共广播电台：“这些动物是凶猛且行为难以预测的捕食者，我们对它们知之甚少，因此决定将两头北极熊射杀。”
-
-他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
-
-体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
-
-冰岛自然科学研究所说，冰岛没有常年栖息的北极熊种群，但偶尔会有北极熊随海冰漂流至冰岛北部。
-
-由于它们对公众安全构成威胁，当局一般会将它们射杀。
-
-警方发言人斯图尔卢多蒂尔告诉法新社：“目前尚不清楚这两头北极熊是如何登上斯卡加半岛的。雷达图像并未显示附近有海冰。”
-
-她补充说，没有迹象显示当地还有其他北极熊。
-
-两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
-
-標籤：冰岛、动物
 
 
 ---
@@ -1490,7 +1496,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 阿末扎希也说，巫统无意“戳穿屋顶”来更换首相，因安华在民调中拥有56%的受欢迎度。戳穿屋顶（tebuk atap）是马国政坛惯用语，意指不经过选举而以其他有争议的方式推翻政府。
 
@@ -1766,11 +1772,39 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 
 ---
+### 九人毕尔巴鄂逆转胜皇家贝蒂斯 升上西甲第六
+
+*2026-12-22 08:23｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6dee66ab67519539a544d76dad54077236a6aacb711789608411313c7d3f2cd1?w=800&ssl=1&quality=75"></div><p align="center"><em>纳瓦罗下半场为毕尔巴鄂扳平比分后，兴奋跃起庆祝。 （法新社）</em></p>
+
+（巴塞罗那法新电）九人应战的毕尔巴鄂（Bilbao）于新加坡时间星期二（12月22日）凌晨在先落后一球的情况下，以2比1逆转战胜近期表现出色的皇家贝蒂斯（Real Betis），升上西甲联赛积分榜第六位。
+
+鲁伊巴尔（Ruibal）在开场第10分钟助攻德奥萨（Deossa）首开纪录，为客场作战的皇家贝蒂斯取得领先优势；他们正积极缩小与第三名体育马德里（Atletico Madrid）的差距。
+
+尽管毕尔巴鄂的伊尼亚基·威廉斯（Inaki Williams）在半场结束前，因一次鞋钉朝上踢中德奥萨小腿的凶狠犯规被罚下场，他们仍在下半场强势反击，全取三分。
+
+下半场开赛后仅四分钟，纳瓦罗（Navarro）长驱直入破门扳平比分；随后尼科·威廉斯（Nico Williams）在第66分钟攻入制胜球，弥补兄长的红卡过错。
+
+比赛最后几分钟令主场球迷提心吊胆，因为在第87分钟球队已经用完所有换人名额的情况下，普拉多斯（Prados）被迫离场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81323f8ad83367474e29342afd908d0a8165e28cf5886d46113eb8afd0904cd6&q=75"></div><p align="center"><em>拉菲尼亚梅开二度 10人巴塞罗那豪取12连胜结束2026年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff357f86875271abf728ecbce7a23e8cc225b7fa616f58955e28daf1394f34133&q=75"></div><p align="center"><em>皇马因姆巴佩“辱华”遭中国封杀 特巴斯：有信心年底前解除</em></p>
+
+陷入九人应战的毕尔巴鄂随后凭借门将西蒙（Simon）扑出里克尔梅（Riquelme）完场前的最后一脚射门，锁定三分。
+
+经此一役，皇家贝蒂斯继续排名第四，落后体育马德里七分；毕尔巴鄂落后皇家贝蒂斯四分，位列第六。
+
+標籤：西甲、足球
+
+
+---
 ### 比利时和葡萄牙前主帅马丁内斯 出任美国男足新帅
 
 *2026-12-21 22:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1a60608cf68250dd12eaade0d30b77322a4e2db7fea3452b9a49a8c541dc7ad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马丁内斯执教经验丰富，曾指导比利时和葡萄牙国家队。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1a60608cf68250dd12eaade0d30b77322a4e2db7fea3452b9a49a8c541dc7ad?w=800&ssl=1&quality=75"></div><p align="center"><em>马丁内斯执教经验丰富，曾指导比利时和葡萄牙国家队。 （路透社）</em></p>
 
 （纽约路透电）美国足球总会星期一（12月21日）宣布，曾执教葡萄牙和比利时男足国家队的罗伯托·马丁内斯（Roberto Martinez）将出任美国男足主帅，接替11月离任的波切蒂诺（Pochettino）。
 
@@ -1784,7 +1818,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67605dd1d40686b9067f85c26b8f2be887b0251fdb497de111f6312cf9eb36fc&q=75"></div><p align="center"><em>美媒：前葡萄牙主帅马丁内斯将接掌美国男足</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67605dd1d40686b9067f85c26b8f2be887b0251fdb497de111f6312cf9eb36fc?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：前葡萄牙主帅马丁内斯将接掌美国男足</em></p>
 
 在今年由美国、加拿大和墨西哥联合主办的世界杯上，美国在波切蒂诺带领下止步16强。波切蒂诺今年8月曾签约留任至2030年，但在上个月中离任， 转而执教曼联 （Manchester United）。
 
@@ -1798,7 +1832,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 *2026-12-21 22:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e884d8dd0c3f470edf4f9eaf32a68df34c55f065dc9fe6cf98cda6f2e68c858%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>阿申纳前锋阿莱西娅·鲁索（面对镜头者）是上赛季上阵时间最多的女球员，她的球会队友凯特琳·福德（9号）则是短间隔出场次数最多的球员。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e884d8dd0c3f470edf4f9eaf32a68df34c55f065dc9fe6cf98cda6f2e68c858?w=800&ssl=1&quality=75"></div><p align="center"><em>阿申纳前锋阿莱西娅·鲁索（面对镜头者）是上赛季上阵时间最多的女球员，她的球会队友凯特琳·福德（9号）则是短间隔出场次数最多的球员。 （路透社）</em></p>
 
 （路透电）国际职业足球运动员联合会（FIFPRO）警告，女足赛事不断增多，球员的负担日益加重，恢复和身心健康面临越来越大的压力，因此呼吁加强国内赛事与国际赛事之间的协调。
 
@@ -1810,13 +1844,13 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 FIFPRO与Football Benchmark联合编制了《2026年女足球员负荷监测报告》，以来自30多个国内联赛、100家俱乐部的300名职业球员为样本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb30f4abbea926cdd23c1c8f3c4bf57c6b08a4ca4566b57be18127647944b9f8&q=75"></div><p align="center"><em>欧洲足坛达成球员保护协议 保障每年三周休赛期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb30f4abbea926cdd23c1c8f3c4bf57c6b08a4ca4566b57be18127647944b9f8?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲足坛达成球员保护协议 保障每年三周休赛期</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F795ecbc755f6b27ab29499f560bd0707205ae907f5d55ff19fe34767c14b6b30&q=75"></div><p align="center"><em>穆西亚拉据报癫痫复发 FIFPRO批评拜仁施压重谈合约</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/795ecbc755f6b27ab29499f560bd0707205ae907f5d55ff19fe34767c14b6b30?w=800&ssl=1&quality=75"></div><p align="center"><em>穆西亚拉据报癫痫复发 FIFPRO批评拜仁施压重谈合约</em></p>
 
 报告结论与FIFPRO本月早些时候发布的一份男足报告相呼应。那份报告指出，密集的赛程、长途旅行、夜间比赛，以及日益增大的商业压力，正在影响球员的身心健康，并缩短他们的职业生涯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d1e4413286111d55d3660d9da807b9448c0a439eb7013a6881a27b4d34b605f&q=75"></div><p align="center"><em>巴塞罗那前锋和西班牙国脚克劳迪娅·皮娜是上赛季上阵场次最多的球员。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d1e4413286111d55d3660d9da807b9448c0a439eb7013a6881a27b4d34b605f?w=800&ssl=1&quality=75"></div><p align="center"><em>巴塞罗那前锋和西班牙国脚克劳迪娅·皮娜是上赛季上阵场次最多的球员。（法新社）</em></p>
 
 星期一（12月21日）发布的女足报告显示，巴塞罗那（Barcelona）前锋克劳迪娅·皮娜（Claudia Pina）以54场位居2025-26赛季出场次数榜首，其中45场代表俱乐部，九场代表西班牙国家队。
 
@@ -1846,7 +1880,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9153831d617c152fd2f5f10ecbc17b05f75701fd3d706578b1059a19271b7163%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡台球好手叶浚惟至今还未能在东运会个人赛赢得金牌，将争取在明年实现突破。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9153831d617c152fd2f5f10ecbc17b05f75701fd3d706578b1059a19271b7163?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡台球好手叶浚惟至今还未能在东运会个人赛赢得金牌，将争取在明年实现突破。 （档案照片）</em></p>
 
 随着2027年马来西亚 东南亚运动会 敲定最终竞赛项目方案，新加坡健儿将迎来更多争夺奖牌的机会。其中，现世界第二的我国 台球 好手叶浚惟和长距离 游泳 女将颜欣慧，都有望从中受惠。
 
@@ -1858,9 +1892,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 他在2015年新加坡东运会与队友卓连汉夺得九球双人赛铜牌，两人随后在2017年吉隆坡东运会携手摘下九球双人赛金牌。2019年菲律宾东运会，他一共收获三枚奖牌，但在九球和10球两项个人赛中都只获得铜牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ba1305f751b0d741188792dc795cc19d1ecbdd6da55828b280c74cfc0441f3&q=75"></div><p align="center"><em>新加坡明年1月首办全国板式网球锦标赛 为马国东运会选拔铺路</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ba1305f751b0d741188792dc795cc19d1ecbdd6da55828b280c74cfc0441f3?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡明年1月首办全国板式网球锦标赛 为马国东运会选拔铺路</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc69377b0603d94095bfbd29f386293ee17b3ae5b6bf3c9ba7216177f16e21d53&q=75"></div><p align="center"><em>马国东运会删减百项 新加坡夺牌点击剑减半柔术等取消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c69377b0603d94095bfbd29f386293ee17b3ae5b6bf3c9ba7216177f16e21d53?w=800&ssl=1&quality=75"></div><p align="center"><em>马国东运会删减百项 新加坡夺牌点击剑减半柔术等取消</em></p>
 
 2021年河内东运会，他再次在九球和10球个人项目中摘铜；2023年柬埔寨东运会则在九球个人赛收获银牌。由于2025年泰国东运会没有台球项目，叶浚惟也无缘参赛，但他全年夺得10项本地及国际赛事冠军，韬光养晦。
 
@@ -1872,7 +1906,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 尽管女子1500米自由泳在随后两届东运会被剔除，颜欣慧仍在2023年和2025年的赛事中，连续三届赢得200米、400米和800米自由泳金牌，成为首名在这三个项目实现东运会三连冠的新加坡泳手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2726d509e073207e1e50f055a2291816239da9a92060afb278de60ef314292a1&q=75"></div><p align="center"><em>颜欣慧在亚运会女子1500米自由泳夺得银牌，有望在东运称霸这项赛事。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2726d509e073207e1e50f055a2291816239da9a92060afb278de60ef314292a1?w=800&ssl=1&quality=75"></div><p align="center"><em>颜欣慧在亚运会女子1500米自由泳夺得银牌，有望在东运称霸这项赛事。（档案照片）</em></p>
 
 除了女子1500米自由泳，原本都不在初步方案中的男子800米自由泳和女子水球，也获准加入明年东运会赛程。男子800米自由泳上一次出现在东运会游泳赛程中，同样是在2022年河内东运会。
 
@@ -1886,7 +1920,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 在2025年泰国东运会上，运动攀岩还设有抱石（Boulder）项目。我国选手当时赢得两枚抱石奖牌，陈思颖获得女子组银牌，吴文斌则摘下男子组铜牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78ecf41c209e7cfd7df55bbe8f63eae071256cd094e896cbf3127f9f75a1301b&q=75"></div><p align="center"><em>陈思颖在亚运会女子抱石半决赛表现出色，成功闯入决赛。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/78ecf41c209e7cfd7df55bbe8f63eae071256cd094e896cbf3127f9f75a1301b?w=800&ssl=1&quality=75"></div><p align="center"><em>陈思颖在亚运会女子抱石半决赛表现出色，成功闯入决赛。（档案照片）</em></p>
 
 不过 和10月公布的一样 ，新加坡的强项击剑确定项目从上届的12个减半到六个，上届为我国贡献金牌的皮划艇和柔术依旧没能入榜，乒乓球也不设团体赛，都影响我国的奖牌机会。
 
@@ -2123,40 +2157,6 @@ Una bella partita! Il Napoli ha disputato una buona gara: abbiamo giocato in 9 c
 此外，莱切（Lecce）在上星期五（18日）以1比5惨败给 国际米兰 （Inter Milan）后，仅领先降级区一分，球会于上星期天宣布解雇主帅迪弗朗切斯科（Di Francesco）。
 
 標籤：意甲、足球
-
-
----
-### 客场0比4惨败布赖顿 伊普斯维奇解雇主帅奥尼尔
-
-*2026-12-21 09:24｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84b21b11f3dee445745d62aee18f4fd7a6442f1a0e11b87bfa1136e99a08d450%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>虽然赛季开头良好，但奥尼尔近期率队吞下10场不胜的尴尬战绩，丢掉帅位。 （法新社）</em></p>
-
-（伦敦综合电）在客场以0比4惨败给布赖顿（Brighton），导致球队在圣诞节前跌至英超联赛积分榜倒数第二后，伊普斯维奇（Ipswich）在当地时间星期天（12月20日）宣布解雇主帅加里奥尼尔（Gary O’Neil）。
-
-输球后，伊普斯维奇管理层甚至等不到星期一（21日）便果断采取行动。球会在官网发表声明说：“球会确认与主帅加里奥尼尔即日起分道扬镳。球会感谢加里所付出的努力。”
-
-在奥尼尔执教的18场比赛中，伊普斯维奇在各项赛事仅取得四场胜利。尽管球队本赛季开局亮眼，在首六场联赛赢下三场，但随后却急转直下，在过去七场联赛仅积一分。星期天不敌布赖顿，更是他们近期10场不胜纪录中的第七场败仗，并吞下四连败。
-
-伊普斯维奇也因此创下一项尴尬的英超纪录，在顶级联赛连续35场比赛未能零封对手；他们同时也是本赛季欧洲五大联赛中，唯一在各项赛事尚未实现零封的球队。
-
-事实上，伊普斯维奇球迷的不满早已爆发。上周末在主场0比3不敌纽卡斯尔（Newcastle）的比赛中，所有三个失球都在开赛首九分钟内出现，当时主场球迷便已开始倒戈。星期天在客场面对火力全开的布赖顿，失望的球迷更是高唱“你明早就会被解雇”的口号。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe719e43fc6d1cb741a913ca584fbfaed64e0faa3d30f514846d8c1b624acdda1&q=75"></div><p align="center"><em>曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机</em></p>
-
-曾执教伯恩茅斯（Bournemouth）、狼队（Wolverhampton）和斯特拉斯堡（Strasbourg）的奥尼尔，在赛后记者会上还曾充满信心。
-
-这名43岁的主帅当时说：“这是一个面临英超降级威胁的赛季，我以前也经历过这样的局面。我接受外界的杂音，我接受球迷的沮丧情绪，我也接受球迷对我的批评。”
-
-他补充说：“要将这个赛季扭转为一个成功的赛季，对我们来说还完全没有失去机会。”
-
-奥尼尔是在今年6月的休赛期接掌波特曼路球场帅印。此前，原主帅基兰麦肯纳（McKenna）在四个赛季内第三次带领球会升级（包括第二次从英冠升上英超）后，意外决定结束他四年半的执教生涯。
-
-伊普斯维奇目前在16场比赛后积12分，在积分榜上仅以一分优势领先垫底的曼联（Manchester United），距离安全区也只有一分之差。在接下来的英超繁忙圣诞赛程中，他们有四场比赛中的三场将在主场作战，本周末会先迎战排名第六的布伦特福德（Brentford）。
-
-標籤：英超、英超联赛
 
 
 ---
@@ -2738,6 +2738,62 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 
 ---
+### 台南杀警案嫌犯改判无期 检方提上诉
+
+*2026-12-21 18:11｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60747db33f0bd78526107e41d348b7e1843e3e3c55069d693bb0ab43af0c189f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。图为林信吾落网画面。 （自由时报档案照）</em></p>
+
+一名越狱犯林信吾2022年8月杀害台南市两名警员后落网，2023年一审被判处死刑。台湾高等法院台南分院上星期五（12月18日）二审改判无期，检方星期一（12月21日）提起第三审上诉。
+
+这起杀警案发生在2022年8月22日，两名警员在台南追查机车失窃案时，被林信吾攻击，导致两人分别身中17刀、38刀，失血严重死亡。
+
+警方隔天在新竹逮捕林信吾，他在落网前一周从台南的明德外役监越狱。林信吾早前因强盗、窃盗等案，被判有期徒刑七年10月，2028年才能出狱。
+
+综合公视新闻网、台湾《联合报》《自由时报》等报道，台湾高等法院台南分院上星期五二审时，以林信吾案发前大量饮酒，对冲动控制能力具影响，因此审酌疾病与本案有高度关联性，纵然犯最严重情节犯罪，仍不得对他处死，因此改判无期徒刑。
+
+台南高分检星期一在声明中说，坚持应判死刑，已在当天上午上诉三审。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc1863aff9b4add6dce1ae7d732b26aa84f599f8fb99c893f2c30fc5edb314d7&q=75"></div><p align="center"><em>台南杀警案嫌凶落网 一周前越狱</em></p>
+
+二审结果出炉后，内政部长刘世芳星期一在立法院受访时说，强烈支持检方上诉，并期盼此案能获得更公平的审判。
+
+事发时担任内政部长的民主进步党秘书长徐国勇则说，对判决理由深感遗憾、不满及疑虑，认为判决不为社会多数民意所认同，呼吁检察官尽速提起上诉，要求法院撤销原判决发回更审。
+
+总统府秘书长潘孟安也说，无法接受判决结果，并公开承诺将建议总统赖清德执行死刑。
+
+標籤：台南、警察
+
+
+---
+### 台湾新购首架F16V双座战机飞抵台东基地
+
+*2026-12-21 17:28｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62841388f8f3a627a301588d9e728bd2f6e158a2d72eae8d45ab57acbeacd91c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。 （民进党立委王定宇脸书视频截屏）</em></p>
+
+台湾新购的首架F16V双座战机星期一（12月21日）中午飞抵台东志航基地。迄今为止，美国已向台湾空军交付11架战机。
+
+综合台湾《联合报》《自由时报》报道，台湾空军向美国采购的66架F16V战机，第三批六架战机星期一全数交付。
+
+这一批首三架战机上星期五（12月18日）顺利飞抵台东志航基地，包括首架双座战机在内的剩余战机，原定上星期六（12月19日）抵台，但因气候不佳折返关岛，星期一中午顺利抵达台东志航基地。
+
+两架单座战机星期一上午先飞抵台东基地，然后双座战机才降落，令人在场守候等待见证这些战机抵台的军事迷兴奋不已。
+
+双座战机不只载教官，后座可由武器系统官（WSO）协助处理感测器、资料链、标定荚舱与对地／反舰武器参数，减轻前座在复杂战场上的负荷。在新航电架构下，前后座可同步操作相关系统。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F949e66cdb645fe2b4262a68d3a3d10c4568e62f58dc9fb03b83ed6adb2f47817&q=75"></div><p align="center"><em>第三批首三架F16V战机抵台</em></p>
+
+另据台湾民视新闻网报道，台湾空军透过凤翔专案斥资逾2472亿元新台币（97亿新元）向美国采购66架F16V战机，其中前两批五架战机已抵台。
+
+民进党立委王定宇上星期天（12月13日）透露，第三批六架战机预计将于12月25日前飞抵台湾。
+
+根据原规划，上述66架F16V战机应于今年底全数交运，但受到生产及测试进度影响，交机时程大幅延后。首批两架战机今年10月3日抵台；第二批三架战机11月8日从夏威夷美军基地飞抵台东志航空军基地，目前五架战机均部署于志航基地。
+
+標籤：台湾、F-16V战机
+
+
+---
 ### 中国外交部指达赖喇嘛从事反华分裂活动
 
 *2026-12-21 17:18｜联合早报*
@@ -2754,11 +2810,11 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 中使馆强调西藏自古是中国领土 批达赖从事反华分裂活动
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5a08cd1b1afb515e0a34f1b0bc6d56d97d414b9ab20f9c939e3e2c0da355c5d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5a08cd1b1afb515e0a34f1b0bc6d56d97d414b9ab20f9c939e3e2c0da355c5d?w=800&ssl=1&quality=75"></div>
 
 英媒：《沙丘3》发行商致歉信 真实性有待确认
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d?w=800&ssl=1&quality=75"></div>
 
 不过，据法新社报道，截至星期一，民众仍可在网上购买《沙丘3》12月31日在中国正式上映后的场次电影票。
 
@@ -3074,59 +3130,87 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 
 ---
-### 广东省委金融办安抚市场担忧 华发离岸债券大涨
+### 中东船只接连遇袭推高油价　伊朗再下令停工节能
 
-*2026-12-21 14:21｜联合早报*
+*2026-12-21 21:26｜李秈霓*
 
-在中共广东省金融委员会办公室表明，珠海华发集团偿债计划体现其致力履行债务义务后，这家陷入偿债困境的中国国企发行的点心债星期一（12月21日）触及10天来的高点。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
 
-据彭博社报道，交易员称，华发集团2028年到期的离岸人民币票据早盘从上星期五（12月18日）的58元（人民币，下同，11.26新元）升至约62元。另三只票据也处于12月11日以来的最高水平，交易价格介于55元至70元。
+（迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 
-广东省金融办上星期六（12月19日）在官网发声明称，华发集团及其上市房地产子公司已为12月到期的四只债券安排了总计34.8亿元的兑付资金。
+布伦特原油期货价格上周上涨超过6%，星期一（12月21日）早盘升破每桶90美元（约117新元），西得克萨斯中质原油（WTI）明年2月交割的期货价格也逼近每桶81美元（约105新元）。
 
-作为广东省最大的国有企业之一，华发集团此前因两款信托产品违约并要求对部分银行贷款展期，引发了近期信贷市场的抛售潮。此举加剧了市场对其4130亿元有息负债的担忧，并质疑与政府关系是否足以使国有企业免受财务危机影响。
+根据彭博社星期一早盘的报道，布伦特原油价格今年以来已累计上涨约49％，有望创下2021年以来最大年度涨幅。
 
-华创证券分析师周冠南在一份研究报告中写道，广东省有关部门的声明缓解了市场对最坏情况的担忧，避免了地方国企公开发行债券的信誉受损。
+随着伊朗加大力度阻挠中东地区的石油出口， 霍尔木兹海峡及伊拉克附近海域有更多船只遇袭 。英国海上贸易行动办公室星期一通报，一艘散货船和一艘油轮在霍尔木兹海峡分别遭不明投射物击中，两船均发生火患。伊拉克附近海域星期天（20日）也发生无人机袭击事件，导致两艘油轮受损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa98724a1e02fdf4b28ff5de4bb279a77025d210f8bc0f226f252fb6f6d5c5c4d&q=75"></div><p align="center"><em>珠海华发陷偿债困境 中国上百笔债券发行计划取消</em></p>
+沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4237742cea20613ec52497cb62d1b72919dd7f617858bf6a092a04ca7ecb30b1&q=75"></div><p align="center"><em>惠誉下调珠海华发评级 称其获地方政府支持预期降低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-她补充道：“恐慌性定价最极端的阶段可能已经过去。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
 
-不过，彭博汇总的数据显示，即使履行了12月的债务义务，华发集团下个月仍有三只本金总额达30亿元的境内债券面临到期或投资者回售选择权，且明年较晚时候还将面临更多到期债务。
+彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
 
-华发集团去年约一半的收入来自房地产开发和城市运营，公司将其盈利波动归咎于中国房地产市场的低迷。华发集团陷入困境的迹象也引发了投资者对广东省其他国有企业的高度关注。
+不过，尽管上周船只遇袭事件频发，波斯湾产油国的石油出口量仍大致维持在战前水平。
 
-本月较早时，1000名投资者参加了科学城（广州）投资集团有限公司举行的视频会议，华发集团在会上尝试打消市场关于其正与银行洽谈贷款展期的揣测。
+辉立Nova市场洞察部主管萨赫德瓦（Priyanka Sachdeva）指出，近期局势升级提醒市场，地缘政治风险溢价既能迅速消退，也能迅速回升。年底市场流动性偏低，可能进一步推高油价，但除非有明确迹象显示原油供应将出现长期且大规模的中断，否则油价难以持续上涨。
 
-彭博汇总的数据显示，截至12月14日，广东省政府旗下企业未偿还的境内债券规模约为1.5万亿元。
+美军目前仍对伊朗港口实施海上封锁。面对日益严重的能源短缺，伊朗政府正加紧采取节能措施。
 
-標籤：广东、金融、珠海、财经看点
+伊朗媒体报道，伊朗内阁已批准全国政府机构及国营中心于星期二（22日）关闭一天，以减少能源消耗。期间，部分指定银行网点、公共服务中心和执法机构仍照常运作。大学改为线上授课，其他学校则全面停课。
+
+伊朗本月9日和12日已两度宣布全国政府机构暂停办公一天，以节约能源和遏制流感传播。
+
+伊朗内政部副部长泽尼万德星期六（19日）说，战争导致能源基础设施受损，伊朗今年冬季的天然气供应形势更加严峻，短缺情况可能持续至明年3月上旬，当局有必要继续采取节能措施。
+
+伊朗拥有全球最丰富的天然气储量之一，但受多年制裁和投资不足影响，能源基础设施长期面临压力，冬季能源供应短缺已成为常态。
+
+美国和以色列在战争初期对伊朗能源基础设施发动的空袭，进一步加剧供应短缺。入冬后，取暖和用电需求增加，也使能源供应更加吃紧。
+
+为应对美国的海上封锁，伊朗也正积极寻找替代贸易通道。伊朗总统佩泽希齐扬本月16日说，伊朗过去超过75％的对外贸易通过海运完成，如今正致力于开辟新的贸易通道。
+
+伊朗最高国家安全委员会秘书雷扎伊早前接受国营电视台访问时也说，伊朗将成立经济安全委员会，以应对美国封锁，并加快落实各项经济措施。
+
+他还在社交媒体发文称，伊朗武装部队已接到旨在打破美国海上封锁的指令，但未透露更多细节。
+
+標籤：美伊冲突、中东冲突、油价、伊朗、节能减碳、波斯湾、石油、胡塞武装
 
 
 ---
-### 尊界汽车召回决定公布后 江汽集团股价一度大跌逾7%
+### 冰岛当局为保护公众安全射杀两头北极熊
 
-*2026-12-21 13:43｜联合早报*
+*2026-12-21 21:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb87ac78df9f4a55d26ad75eae0f48b9482f3ef2c27f72c1426ba097e537ff3a6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国高端汽车品牌尊界早前陷入刹车踏板支架断裂争议。图为今年9月在2026世界制造业大会上展出的尊界V800。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
 
-中国高端汽车品牌尊界陷入刹车踏板支架断裂争议，制造商江淮汽车决定召回超过2万5300辆尊界汽车后，公司股价一度大跌超过7%。
+冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 
-综合彭博社和新浪网报道，在上海挂牌的江汽集团股价在星期一（12月21日）一度下跌7.1%，跌幅在下午1时30分收窄至2.23%。
+法新社报道，冰岛没有原生北极熊种群。这两头北极熊据信是一对母子，很有可能是随浮冰漂流至冰岛的。
 
-中国工信部、中央网信办、国家市场监管总局联合调查组上星期六（19日）通报认定，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，导致尊界V800制动踏板支架结构强度设计存在问题。
+星期天（12月20日）上午，有人在冰岛北部斯卡加半岛（Skagi）的一座农场附近发现两头北极熊。当局认为它们对当地居民的安全构成威胁，警方和海岸警卫队人员在内的约100人随后展开搜寻行动，并且出动直升机、无人机和热成像仪搜寻它们。
 
-中国国家市监总局也说，本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。公司将对召回范围内的车辆免费更换优化后的制动踏板总成。
+冰岛西北部警察局长约纳松告诉冰岛公共广播电台：“这些动物是凶猛且行为难以预测的捕食者，我们对它们知之甚少，因此决定将两头北极熊射杀。”
 
-江淮汽车则发布致歉声明，称诚恳接受调查结论，将认真抓好整改落实，立即启动三款车型共计2万5321辆的召回工作。
+他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3707e6be1bfa0efdc4a013dc0f1a904bc759c685d82e4f2bb54cf4edde3716a&q=75"></div><p align="center"><em>江淮召回逾2万5000辆尊界汽车 舆论质疑华为尚未回应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
 
-今年10月初，汽车资讯平台“懂车帝”发布测试视频显示，由华为与安徽江淮汽车联合打造的百万元级（人民币，19万新元）豪车尊界，出现刹车踏板支架断裂的情况，两家企业陷入舆论风波。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
 
-標籤：财经看点、召回
+体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
+
+冰岛自然科学研究所说，冰岛没有常年栖息的北极熊种群，但偶尔会有北极熊随海冰漂流至冰岛北部。
+
+由于它们对公众安全构成威胁，当局一般会将它们射杀。
+
+警方发言人斯图尔卢多蒂尔告诉法新社：“目前尚不清楚这两头北极熊是如何登上斯卡加半岛的。雷达图像并未显示附近有海冰。”
+
+她补充说，没有迹象显示当地还有其他北极熊。
+
+两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
+
+標籤：冰岛、动物
 
 
 ---
@@ -3134,7 +3218,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 20:05｜海珂娴*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
 
 （新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
 
@@ -3146,9 +3230,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=800&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314&q=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
 
 超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
 
@@ -3176,7 +3260,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 19:53｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707?w=800&ssl=1&quality=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
 
 塞尔维亚 警方星期一（12月21日）逮捕前总理武切维奇及另外八名嫌疑人，他们涉嫌滥用职权、利用职务影响力谋利和洗钱等贪腐行为。
 
@@ -3188,9 +3272,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 武切维奇于2012年至2022年担任诺维萨德市长，2024年5月出任总理。同年11月， 诺维萨德一座火车站的雨棚坍塌 ，造成多人死亡，引发大规模反政府示威。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873?w=800&ssl=1&quality=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45&q=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
 
 武切维奇于去年1月辞职 。抗议运动最终导致执政阵营在今年10月的选举中落败。
 
@@ -3206,7 +3290,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 19:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
 
 （伊斯坦布尔讯）《纽约时报》获取并分析的 伊朗 海关记录显示，在 美以对伊朗开战 前夕及战事最初六个月，伊朗政府、企业与政商权贵将黄金当作经济命脉，借此绕开制裁与封锁。
 
@@ -3218,7 +3302,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 记录中并未说明伊朗企业究竟用什么商品换取了黄金，但在伊朗货币里亚尔已一文不值的情况下，黄金成了伊朗贸易的首选结算方式。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d?w=800&ssl=1&quality=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d&q=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
@@ -3244,7 +3328,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
 
 （华盛顿综合电） 美国 参议院星期天（12月20日） 拒绝推进总额达1.15万亿美元（约1.49万亿新元）的《国防授权法案》 ，打破国会连续65年通过年度国防法案的传统。共和党领袖虽力争在明年1月初民主党掌控国会前通过法案，但遭到民主党人的反对，理由是法案未限制 特朗普 政府对伊朗采取军事行动的权力。
 
@@ -3256,9 +3340,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 里德将在新一届国会出任参议院军事委员会主席。他和候任众议院军事委员会主席史密斯已着手协调于明年提出精简版《国防授权法案》。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6?w=800&ssl=1&quality=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de&q=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
 
 对于美国官员据报正为针对古巴的潜在军事行动制定计划，里德星期天说，古巴并未对美国构成迫在眉睫的威胁，特朗普若想对古巴动武须获得国会批准，否则将违反宪法。
 
@@ -3280,7 +3364,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em></p>
 
 乌克兰 军方高级指挥官星期一（12月21日）说，乌军在旨在击退 俄罗斯 军队的“维瓦尔第”（Vivaldi）军事行动最后阶段，在东部顿涅茨克州和卢甘斯克州再收复100平方公里领土。
 
@@ -3290,9 +3374,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 俄罗斯在和平谈判中提出的要求主要围绕顿巴斯地区，施压乌克兰从俄军仍未攻占的地区撤军。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611&q=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46?w=800&ssl=1&quality=75"></div><p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46&q=75"></div><p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em></p>
 
 比列茨基说，乌军在最新阶段行动中，收复了包括比洛霍里夫卡在内的多个村庄，并摧毁了俄军原计划用于进一步推进的据点，造成俄军重大人员损失。
 
@@ -3310,7 +3394,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d174846cbfc8392e0add1777929dea90f51bf17680bcd259718c66e853b96a7?w=800&ssl=1&quality=75"></div><p align="center"><em>55岁的鲁比奥目前似乎是共和党内呼声最高的总统候选人。支持者相信他因为未卷入党内纷争，较有能耐在初选中团结党内各派，与主张民粹主义的现任副总统万斯抗衡。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d174846cbfc8392e0add1777929dea90f51bf17680bcd259718c66e853b96a7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>55岁的鲁比奥目前似乎是共和党内呼声最高的总统候选人。支持者相信他因为未卷入党内纷争，较有能耐在初选中团结党内各派，与主张民粹主义的现任副总统万斯抗衡。 （路透社档案照片）</em></p>
 
 （华盛顿综合电） 美国 国务卿 鲁比奥 私下向友人透露，对共和党在2028年总统选举中胜出心存疑虑。虽对胜选没把握，他至今仍是共和党呼声最高的候选人，党内大多数人似乎都寄望由他出马。
 
@@ -3322,9 +3406,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 现年55岁的鲁比奥，曾在2015年投入共和党总统候选人党内初选，一年后因声势不及特朗普宣布退选，支持特朗普成为党内总统候选人。如今若再次投入党内初选，就得放弃他热爱的国务卿职务，去应付一场艰难的党内初选，以及最终吃力不讨好的总统选战。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0&q=75"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a2259bcc2ac452a6ffb753fc7a92d53f452f4293b67d345025dbfb0470d61b6?w=800&ssl=1&quality=75"></div><p align="center"><em>被拍到与俄外长交谈 鲁比奥捍卫美俄接触</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a2259bcc2ac452a6ffb753fc7a92d53f452f4293b67d345025dbfb0470d61b6&q=75"></div><p align="center"><em>被拍到与俄外长交谈 鲁比奥捍卫美俄接触</em></p>
 
 另一方面，美国《华尔街日报》星期天报道，卫生部长小肯尼迪已告诉特朗普政府同僚，他无意在2028年竞选总统。种种迹象显示，他有意动员自己发起的、与特朗普的“让美国再次伟大”相呼应的“让美国再次健康”运动，支持万斯。
 
@@ -3338,7 +3422,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:12｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9e703af0d1e942d2b077a1dd1845c068f6ab7babbaea44e1d56c167bedd3ab5?w=800&ssl=1&quality=75"></div><p align="center"><em>1微软首席执行官纳德拉建议，建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e703af0d1e942d2b077a1dd1845c068f6ab7babbaea44e1d56c167bedd3ab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1微软首席执行官纳德拉建议，建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。 （路透社）</em></p>
 
 （华盛顿综合电）微软首席执行官纳德拉警告， 人工智能 （AI）发现软件漏洞的速度已超过企业修补漏洞的速度。他呼吁业界让网络安全人员以更低的成本，优先使用最先进的AI工具。
 
@@ -3350,9 +3434,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 法新社报道，黑客已挪用原本供网安人员测试和保护系统的AI工具，筛查更多目标，加快网络攻击速度。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e93eb2c0dbab7c39008959cb26d56c44ca2221c2468e41db77fb41ad0b50ef1?w=800&ssl=1&quality=75"></div><p align="center"><em>微软首席执行长吁向网络安全人员优先开放先进AI工具</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e93eb2c0dbab7c39008959cb26d56c44ca2221c2468e41db77fb41ad0b50ef1&q=75"></div><p align="center"><em>微软首席执行长吁向网络安全人员优先开放先进AI工具</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2?w=800&ssl=1&quality=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
 多国政府和企业指出， 英国养老金部门 、 澳大利亚连锁超市伍尔沃斯 （Woolworths）和美国一家大学入学考试机构近期遭遇的重大网络攻击，都与这类工具有关。
 
@@ -3370,7 +3454,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 17:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5e31240146e5321071db4bf2e931c8f536e5dd12d0125f45357acf01ff931e8?w=800&ssl=1&quality=75"></div><p align="center"><em>12月11日，韩国主要反对党国民力量党的支持者在首尔宪法法院外举行集会，反对弹劾韩国大法院院长曹喜大。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5e31240146e5321071db4bf2e931c8f536e5dd12d0125f45357acf01ff931e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月11日，韩国主要反对党国民力量党的支持者在首尔宪法法院外举行集会，反对弹劾韩国大法院院长曹喜大。 （路透社）</em></p>
 
 遭弹劾的 韩国 大法院（最高法院）院长曹喜大的代表律师星期一（12月21日）敦促宪法法院驳回弹劾案，恢复曹喜大的职务，指弹劾之举违反宪法。
 
@@ -3382,9 +3466,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 律师团说：“弹劾动议破坏三权分立和司法独立，违反宪法。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60f46a33019eeb8c39931d0a781045c17ca3ac102d6412a4f781cc9ccb010a5e?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国执政阵营凭国会多数 首度通过大法院院长弹劾案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60f46a33019eeb8c39931d0a781045c17ca3ac102d6412a4f781cc9ccb010a5e&q=75"></div><p align="center"><em>韩国执政阵营凭国会多数 首度通过大法院院长弹劾案</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ebc811cdf60a3a752dd5175283c9c1d82c0e7d0aff3f43808efafcf9662dc662?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明支持率跌破三成关键门槛 执政一年半恐沦“跛脚鸭”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Febc811cdf60a3a752dd5175283c9c1d82c0e7d0aff3f43808efafcf9662dc662&q=75"></div><p align="center"><em>李在明支持率跌破三成关键门槛 执政一年半恐沦“跛脚鸭”</em></p>
 
 律师团指出，没有证据证实曹喜大有任何不当行为，弹劾动议的“主要目的并非维护宪法”。
 
@@ -3410,7 +3494,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 17:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e5635c5f1377734ba4533ddaae62fdcd2b657a4a67f64f530f09aa40bfe5e0b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月20日，加沙地带中部努塞拉特多座楼房遭到以色列空袭摧毁。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e5635c5f1377734ba4533ddaae62fdcd2b657a4a67f64f530f09aa40bfe5e0b?w=800&ssl=1&quality=75"></div><p align="center"><em>12月20日，加沙地带中部努塞拉特多座楼房遭到以色列空袭摧毁。 （路透社）</em></p>
 
 随着立场较为温和的 以色列 新政府上台，法国外交部长巴罗星期一（12月21日）短暂进入加沙地带运送援助物资，成为加沙战争爆发以来首名到访当地的外国外长。
 
@@ -3422,9 +3506,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 以色列仍严格限制经各口岸进入加沙的人员和物资，并禁止国际媒体记者进入加沙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F946e7c21ee136a2cabcdde942f048327ebc4012c9c0045d1522567cbcf067ada&q=75"></div><p align="center"><em>哈马斯高官批艾森科特公然无视加沙停火协议</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/946e7c21ee136a2cabcdde942f048327ebc4012c9c0045d1522567cbcf067ada?w=800&ssl=1&quality=75"></div><p align="center"><em>哈马斯高官批艾森科特公然无视加沙停火协议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15?w=800&ssl=1&quality=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
 巴罗随七辆卡车进入加沙，送来了法国提供的帐篷，供巴勒斯坦家庭使用。
 
@@ -3444,7 +3528,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 15:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c084bc967c764dc870087ef9f365bdc83a8d29d871cd7c05910d5a80f530a87%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>儿童发展研究指出，父母在理解孩子情绪的同时设立明确的行为界限，并给予孩子面对困难的空间，有助于培养他们的独立性和抗挫能力。 （示意图/Pixabay）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c084bc967c764dc870087ef9f365bdc83a8d29d871cd7c05910d5a80f530a87?w=800&ssl=1&quality=75"></div><p align="center"><em>儿童发展研究指出，父母在理解孩子情绪的同时设立明确的行为界限，并给予孩子面对困难的空间，有助于培养他们的独立性和抗挫能力。 （示意图/Pixabay）</em></p>
 
 过去10年，强调同理心和尊重儿童情绪的温和育儿法（gentle parenting）在美国广受欢迎。不过，越来越多家长开始反思，过度保护孩子、竭力消除成长过程中的不愉快经历，是否反而削弱了孩子应对挫折及独立解决问题的能力。
 
@@ -3456,9 +3540,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 这些研究并不能证明温和育儿法直接导致青少年心理问题，但促使家长重新审视过度保护可能带来的负面影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81d37a0ebddefd29b71327df675b80c56ef90a3c6fda0fb9d886911cc34d0d3b&q=75"></div><p align="center"><em>千禧妈妈遇上阿尔法小孩 育儿愈己双向成长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81d37a0ebddefd29b71327df675b80c56ef90a3c6fda0fb9d886911cc34d0d3b?w=800&ssl=1&quality=75"></div><p align="center"><em>千禧妈妈遇上阿尔法小孩 育儿愈己双向成长</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a097f083f595cd6867e7537310909794d9898dad3fc07216d99358fdfb0bb00&q=75"></div><p align="center"><em>【视频】高龄妈妈求子路 用母爱跨越重重障碍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a097f083f595cd6867e7537310909794d9898dad3fc07216d99358fdfb0bb00?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】高龄妈妈求子路 用母爱跨越重重障碍</em></p>
 
 近年来，一种强调让孩子承担行为后果的育儿方式在美国兴起。部分家长也开始要求学校恢复传统家庭作业，以培养孩子的自律能力。
 
@@ -3473,67 +3557,3 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 育儿观念的转变并不意味着否定同理心的重要性，而是重新在情绪理解、行为约束和培养独立性之间寻找平衡。
 
 標籤：儿童、教育、家长、亲子教育
-
-
----
-### 465人伸手做实验 蚊子最“偏爱”谁？
-
-*2026-12-21 15:13｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec0a327bea47ed7506d1c8befdeb6acf1a66e6b47bc464fbf2cb7c21439662db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为何有些人总是蚊子的“心头好”？研究人员在音乐节招募465人，试图从饮食与生活习惯中找出线索。 （档案照片）</em></p>
-
-喝啤酒的人更招蚊子？荷兰研究人员在音乐节进行的一项实验发现，喝过啤酒的参与者对蚊子更有吸引力，经常涂防晒霜的人则较少吸引蚊子。不过，专家提醒，这些关联尚不足以证明因果关系。
-
-澳大利亚广播公司（ABC）报道，研究团队2023年在荷兰Lowlands音乐节设立临时实验室，招募465名参与者，调查他们的饮食、卫生及生活习惯。
-
-参与者将手臂贴近特制蚊笼，让可传播疟疾的斯氏按蚊闻到气味，但无法叮咬。研究人员通过自动摄像机，记录蚊子选择靠近手臂，还是附近的糖水喂食器。因此，实验测量的是吸引力，并非实际被叮咬的次数。
-
-结果显示，喝啤酒与较高吸引力有关，使用防晒霜则与较低吸引力有关。与他人同床的人也较吸引蚊子，但关联较弱。
-
-墨尔本大学医学昆虫学家帕里斯（Véronique Paris）指出，研究没有测量参与者喝酒前的吸引力，因此无法排除这些人原本就比较招蚊子的可能性，也不能直接认定这一差异由啤酒所致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5eaab5096cd6d4170c814d71c11507db40597d9fa84a7d212266dd660c80b775&q=75"></div><p align="center"><em>骨痛热症病例在欧洲10年增三倍 欧盟访新取经防蚊</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63054cbcd3488ea892cd645931687fd354aff9d04a57ff04358f415efb019ff9&q=75"></div><p align="center"><em>厄尔尼诺热出健康风险 防暑防蚊还要护心肺</em></p>
-
-她说，2022年的另一项研究发现，较吸引蚊子的人，在多年观察期间持续较受蚊子“青睐”，这与皮肤分泌的羧酸含量有关。相关差异可能更多受遗传因素影响，并非改变饮食或生活习惯就能轻易调整。
-
-研究团队与专家均提醒，不宜依赖这次结果防蚊。帕里斯建议，穿宽松长袖衣物，并选择含避蚊胺（DEET）、派卡瑞丁（picaridin）等有效成分的驱蚊剂；过于贴身的衣服，蚊子仍可能叮穿。
-
-研究成果刊登于《公共科学图书馆：被忽视的热带病》期刊。
-
-標籤：荷兰、研究、蚊子、啤酒
-
-
----
-### 日本试酿首款太空啤酒 宇航员摇瓶助发酵
-
-*2026-12-21 14:42｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34c08e8c8abc4a436a05d8a2eb6044dabfb7eced8de3d3c27d846b62271947ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本三重县伊势市Isekado酒厂的员工清洗啤酒桶，酒厂计划从明年送返地球的约100毫升太空酿酒样本中提取酵母，用于商业酿造。 （路透社）</em></p>
-
-日本两家企业把酿酒实验搬上国际空间站，计划待样本返回地球后，提取太空培养的酵母，酿成可销售的啤酒。
-
-路透社报道，总部位于名古屋的高砂电气（Takasago Electric）与精酿酒厂Isekado合作，11月将酿酒所需的麦汁和酵母送上空间站。麦汁是从发芽谷物提取的液体，酵母则负责发酵。
-
-宇航员上周旋动特制塑料瓶的瓶盖并摇晃瓶身，让储存在瓶盖内的酵母与麦汁混合，启动发酵。地面技术人员则在筑波的日本航天机构，通过专线观看这个关键步骤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46632cd43620a1a9934d4f7c066c6d2e1d9bd62e188111b404c87339aae50ab3&q=75"></div><p align="center"><em>Isekado酒厂陈列的淡色艾尔啤酒，酒厂计划推出以太空培养酵母酿制的新产品，售价和产量尚未确定。（路透社）</em></p>
-
-太空酿酒的难题在于，微重力环境难以形成自然对流，无法像地面酿造时让酵母和养分自然混合，因此须靠宇航员定时摇瓶。团队也特意选用配方简单的麦汁，以及能经受火箭运输的耐受性较强的酵母。
-
-发酵约两周后，样本将放入冰箱冷藏，预计明年5月左右返回地球。五个塑料瓶内的发酵液合计仅约100毫升，几乎不够品尝，但实验的商业目标在于酵母。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff17551b8bb91d559cdb98e2e2a9d35eb4fbf949433ee42609fd809b5eca79efe&q=75"></div><p align="center"><em>日本火星卫星探测器发射成功 将首次采集样本带回地球</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14f443c01d4c4c83e8670fe29d16dad7bd75c36edefd81cabfb0d5ea42ec56f9&q=75"></div><p align="center"><em>报告：美中位列全球太空基础设施评估前二</em></p>
-
-样本返抵地球后，团队将提取在太空繁殖的酵母，酿成拟命名为“太空培养酵母艾尔啤酒”（Space-grown Yeast Ale）的产品。两家企业希望将这款啤酒推向市场，但售价和产量尚未确定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63302f27b45c09dd35ce665de5fc73902f770bdd40a09568506affbabd3a38ff&q=75"></div><p align="center"><em>Isekado酒厂的太空啤酒项目负责人展示酿酒用的酵母样本。（路透社）</em></p>
-
-这并非全球首次太空发酵实验。美国得州酒厂Starbase Brewing于2025年已有相关尝试，但两家日本企业称，由宇航员亲手摇瓶的酿造方法属首次。
-
-高砂电气还希望，未来若太空酒店成为现实，能在轨道上规模化酿酒，为太空游客供应精酿啤酒。
-
-標籤：日本、太空、酒精、研究

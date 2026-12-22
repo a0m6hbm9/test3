@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T21:39:00+00:00</updated>
+  <updated>2026-12-21T23:49:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
+    <title>US: House approves restrictions on chip exports</title>
+    <updated>2026-12-21T23:49:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.</summary>
+    <category term="News"/>
+    <published>2026-12-21T23:49:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf</id>
     <title>Iraq: Kataib Hezbollah commander killed in drone strike — reports</title>
@@ -218,17 +229,6 @@
     <summary>Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.</summary>
     <category term="News"/>
     <published>2026-12-21T00:21:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf</id>
-    <title>Serbia to seek international help over arms factory blast</title>
-    <updated>2026-12-20T21:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Serbia's national security council agreed to "internationalize" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.
-</p>]]></content>
-    <link href="https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Serbia's national security council agreed to "internationalize" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.</summary>
-    <category term="News"/>
-    <published>2026-12-20T21:28:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>

@@ -14,19 +14,11 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 
 ---
-### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+### Routine baby checks carried out by less qualified staff in parts of England, analysis finds
 
-*2026-12-21 21:13*
+*2026-12-22 00:08*
 
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
-
-
----
-### Listen: Andrew heard in background of 'hostile threat' 999 call
-
-*2026-12-21 17:55*
-
-A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
+Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 
 
 ---
@@ -35,6 +27,14 @@ A 999 call from the Andrew Mountbatten-Windsor's security captures the moment th
 *2026-12-21 22:52*
 
 Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+
+
+---
+### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+
+*2026-12-21 21:13*
+
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
@@ -182,19 +182,19 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 
 
 ---
+### Listen: Andrew heard in background of 'hostile threat' 999 call
+
+*2026-12-21 17:55*
+
+A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
+
+
+---
 ### Hormuz ship attacks reach new weekly record
 
 *2026-12-21 14:02*
 
 Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
-
-
----
-### Tina Daheley named as new BBC Breakfast host
-
-*2026-12-21 11:00*
-
-The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
 
 
 ---
@@ -246,6 +246,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### One rushed and one overturned - Aston Villa's red card chaos
+
+*2026-12-22 00:06*
+
+They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
+
+
+---
 ### Self, 17, wins thriller but Aspinall out of Worlds
 
 *2026-12-21 23:15*
@@ -262,19 +270,19 @@ Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premi
 
 
 ---
-### Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan
-
-*2026-12-21 14:14*
-
-Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy
-
-
----
 ### 'People expected us to get smashed' - Atkinson on 'huge' win
 
 *2026-12-21 12:00*
 
 Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
+
+
+---
+### Who has made Troy's Premier League team of the week?
+
+*2026-12-21 23:59*
+
+After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
 
 
 ---
