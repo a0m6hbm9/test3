@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T05:04:43+00:00</updated>
+  <updated>2026-12-22T06:31:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,84 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772</id>
+    <title>Three capital cities peak near 40C but heat expected to ease by Christmas</title>
+    <updated>2026-12-22T06:31:20+00:00</updated>
+    <content type="html"><![CDATA[<p>An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772"/>
+    <summary>An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.</summary>
+    <category term="Weather"/>
+    <published>2026-12-22T06:31:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722</id>
+    <title>Cool change won't hit Melbourne until after midnight</title>
+    <updated>2026-12-22T06:13:28+00:00</updated>
+    <author>
+      <name>Alex Sinnott, Erin Somerville, Jean Bell, Tyrone Dalton, and Lua Ikenasio</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722"/>
+    <summary>Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.</summary>
+    <category term="Weather"/>
+    <published>2026-12-22T06:13:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056</id>
+    <title>Search underway for missing light plane west of Brisbane</title>
+    <updated>2026-12-22T05:57:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056"/>
+    <summary>The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.</summary>
+    <category term="Air Incidents"/>
+    <published>2026-12-22T05:57:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654</id>
+    <title>Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct</title>
+    <updated>2026-12-22T05:54:28+00:00</updated>
+    <author>
+      <name>Emma Field</name>
+    </author>
+    <content type="html"><![CDATA[<p>One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654"/>
+    <summary>One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.</summary>
+    <category term="Agriculture"/>
+    <category term="Vegetable Growing"/>
+    <category term="Supermarkets"/>
+    <published>2026-12-22T05:54:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980</id>
+    <title>Teens sentenced over fatal ambush of intellectually disabled man</title>
+    <updated>2026-12-22T05:44:41+00:00</updated>
+    <author>
+      <name>Grace Crivellaro and Brooke Chandler</name>
+    </author>
+    <content type="html"><![CDATA[<p>Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980"/>
+    <summary>Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.</summary>
+    <category term="Youth Crime"/>
+    <category term="Crime"/>
+    <category term="Sentencing"/>
+    <published>2026-12-22T05:44:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
-    <title>Driver metres away from flames in Riverland fire</title>
+    <title>Driver has brush with bushfire, cool change arrives in SA</title>
     <updated>2026-12-22T05:04:43+00:00</updated>
     <author>
       <name>Matthew Ward Agius</name>
     </author>
-    <content type="html"><![CDATA[<p>Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.
+    <content type="html"><![CDATA[<p>Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038"/>
-    <summary>Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.</summary>
+    <summary>Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.</summary>
     <category term="Bushfires"/>
     <category term="Extreme Weather Events"/>
     <category term="Heatwaves"/>
@@ -136,7 +204,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466</id>
-    <title>Angus Taylor unveils shadow cabinet shake-up with new AI portfolio</title>
+    <title>'Protecting Australians from threats': Shadow cabinet shake-up under Taylor</title>
     <updated>2026-12-22T03:14:06+00:00</updated>
     <author>
       <name>Courtney Gould</name>
@@ -187,27 +255,27 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124</id>
-    <title>Bushfire flares again on Flinders Island as threatened residents told to evacuate</title>
+    <title>Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track</title>
     <updated>2026-12-22T03:10:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".
+    <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire, while at the other end of the state, people have been airlifted off the Three Capes Track because of a different fire threat.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124"/>
-    <summary>Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".</summary>
+    <summary>Residents in some areas of Flinders Island are told to evacuate because of a bushfire, while at the other end of the state, people have been airlifted off the Three Capes Track because of a different fire threat.</summary>
     <category term="Bushfires"/>
     <category term="Heatwaves"/>
     <published>2026-12-22T03:10:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310</id>
-    <title>Communities urged to leave immediately as fires near Ballarat close in</title>
+    <title>Authorities fear property losses likely as fires near Ballarat spread</title>
     <updated>2026-12-22T03:00:37+00:00</updated>
     <author>
       <name>Anna McGuinness and Jean Bell</name>
     </author>
-    <content type="html"><![CDATA[<p>People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.
+    <content type="html"><![CDATA[<p>People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"/>
-    <summary>People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.</summary>
+    <summary>People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.</summary>
     <category term="Bushfires"/>
     <category term="Heatwaves"/>
     <category term="Public Emergencies"/>
@@ -220,10 +288,10 @@
     <author>
       <name>James Elton</name>
     </author>
-    <content type="html"><![CDATA[<p>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.
+    <content type="html"><![CDATA[<p>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958"/>
-    <summary>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.</summary>
+    <summary>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.</summary>
     <category term="People With Disability"/>
     <category term="Federal Government"/>
     <category term="Scams and Fraud"/>
@@ -306,89 +374,11 @@
     <id>https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890</id>
     <title>Four arrested after police chase through Canberra's north ends in flames</title>
     <updated>2026-12-22T01:15:35+00:00</updated>
-    <author>
-      <name>Madeleine Rojahn</name>
-    </author>
     <content type="html"><![CDATA[<p>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890"/>
     <summary>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.</summary>
     <category term="Police"/>
     <published>2026-12-22T01:15:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/western-health-blunder-leaves-patients-without-follow-ups/107524464</id>
-    <title>Tech bungle at major Melbourne health service leaves patients without follow-ups</title>
-    <updated>2026-12-22T01:13:43+00:00</updated>
-    <author>
-      <name>Antonia O'Flaherty</name>
-    </author>
-    <content type="html"><![CDATA[<p>Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/western-health-blunder-leaves-patients-without-follow-ups/107524464"/>
-    <summary>Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.</summary>
-    <category term="Public Health"/>
-    <published>2026-12-22T01:13:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/christmas-whales-take-over-narooma/107441730</id>
-    <title>Handpainted Christmas whales take over coastal town for summer</title>
-    <updated>2026-12-22T00:58:24+00:00</updated>
-    <author>
-      <name>Toby Hemmings</name>
-    </author>
-    <content type="html"><![CDATA[<p>Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/christmas-whales-take-over-narooma/107441730"/>
-    <summary>Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.</summary>
-    <category term="Christmas"/>
-    <category term="Community Organisations"/>
-    <category term="Woodworking"/>
-    <category term="Charities"/>
-    <published>2026-12-22T00:58:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212</id>
-    <title>India and Afghanistan linked to mine attack in Pakistan that killed Australian</title>
-    <updated>2026-12-22T00:51:01+00:00</updated>
-    <content type="html"><![CDATA[<p>A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212"/>
-    <summary>A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.</summary>
-    <category term="Terrorism"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-22T00:51:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452</id>
-    <title>Choppers tackling bushfire blazes return to Canberra</title>
-    <updated>2026-12-22T00:43:44+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse</name>
-    </author>
-    <content type="html"><![CDATA[<p>A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT,  ready to battle blazes this bushfire season.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452"/>
-    <summary>A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT,  ready to battle blazes this bushfire season.</summary>
-    <category term="Bushfires"/>
-    <category term="Fires"/>
-    <category term="Air Transport Industry"/>
-    <category term="Disaster and Emergency Response"/>
-    <published>2026-12-22T00:43:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020</id>
-    <title>Murphy and Konstas called into Aussie Test squad after injuries</title>
-    <updated>2026-12-21T23:36:35+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020"/>
-    <summary>Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-21T23:36:35+00:00</published>
   </entry>
 </feed>

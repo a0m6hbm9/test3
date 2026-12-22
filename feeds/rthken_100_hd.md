@@ -1,3 +1,21 @@
+### Winter solstice warms up business at wet market
+
+*2026-12-22 15:01*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+Winter solstice warms up business at wet market
+
+2026-12-22 HKT 15:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
+
+Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
+
+Edited by Altis Wong
+
+
+---
 ### Moonshot AI chips in with home run as US curbs deepen
 
 *2026-12-22 12:31｜Robert Yeap*
@@ -8,7 +26,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -26,7 +44,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -46,7 +64,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -66,7 +84,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -86,7 +104,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -106,7 +124,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -126,7 +144,7 @@ Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
 
 Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
 
@@ -148,11 +166,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -172,7 +190,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -194,7 +212,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -216,7 +234,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -236,7 +254,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -256,7 +274,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -276,7 +294,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -296,7 +314,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -318,7 +336,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -338,7 +356,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -358,7 +376,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -378,7 +396,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -398,7 +416,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -1967,27 +1985,5 @@ Inquiry finds police outgunned in Bondi Beach attack
 Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
 
 An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### AI fear as Tsinghua postdoc beats encryption puzzle
-
-*2026-12-18 13:01｜Robert Yeap*
-
-A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption...
-
-added by RTHK
-
-AI fear as Tsinghua postdoc beats encryption puzzle
-
-2026-12-18 HKT 13:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75"></div>
-
-GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
-
-A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas," he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
 
 Edited by Tony Sabine

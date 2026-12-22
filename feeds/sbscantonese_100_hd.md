@@ -1,8 +1,16 @@
-### 【醫家等你Call】為何不吃肉血脂仍偏高？
+### 村上隆史上最大型展覽登陸雪梨 帶你看懂花花世界背後深意
+
+*2026-12-22 16:49*
+
+一朵朵色彩鮮艷、帶著笑臉的花朵，是日本當代藝術家村上隆 (Takashi Murakami) 為人熟悉的標誌。看起來可愛、充滿童趣的圖案，不但出現在美術館，也經常走進時尚品牌和流行文化。不過村上隆的作品價值遠超「可愛」和「適合打卡」。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【醫家等你Call】素食也會高血脂？飲食清淡不代表血脂一定正常
 
 *2026-12-22 16:08*
 
-不吃肉，是否就代表血脂一定健康？一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，甘油三酯高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese
+不少人以為飲食清淡、不吃肉，可以保持身體健康，但原來素食者同樣有可能患上高血脂。一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，三酸甘油脂高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -14,11 +22,11 @@
 
 
 ---
-### 2025年新州HSC學校排名 昔日霸主重奪榜首
+### 2026年新州HSC學校排名 昔日霸主重奪榜首
 
 *2026-12-22 14:43*
 
-新州 HSC 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
+新州 HSC 考試成績已放榜，今年哪些學校取得優異成績？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -34,7 +42,7 @@
 
 *2026-12-22 12:17*
 
-澳洲最新嬰兒名字研究報告顯示，隨著澳洲文化日趨多元，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字則逐漸退出流行榜。 #sbsaudiopodcast #sbscantonese #cantonese
+隨著澳洲文化日趨多元，本地最新嬰兒名字研究報告顯示，具有伊斯蘭文化背景及阿拉伯語來源的名字日益受歡迎，部份傳統英文名字逐漸退出流行榜。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 18:12*
 
 新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【維州選舉】三位華人當選州議員 悉數代表自由黨
-
-*2026-12-10 17:24*
-
-今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese

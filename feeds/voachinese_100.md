@@ -1,8 +1,32 @@
+### 美国植物园节日展览致敬美国国家公园与历史遗迹
+
+*2026-12-22 07:00｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>美国植物园节日展览致敬美国国家公园与历史遗迹</em></p>
+
+美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+
+標籤：每日视频新闻
+
+
+---
 ### 华盛顿冬季文化节汇聚世界各国文化
 
 *2026-12-22 04:00｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 一年一度的“冬季国际使馆文化展”，是华盛顿特区一系列的节日活动之一，有70多家驻美使馆共襄盛举，并有数千名参观者来到现场，体验世界各国的文化，了解不同国家的价值观和传统。
 
@@ -13,6 +37,10 @@
 从非洲、亚洲到欧洲、拉丁美洲和中东，各种丰富多彩、形式多样的互动展览，让参观者领略不同国家的文化风貌。
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -32,10 +60,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会落幕 美中能源竞争，谁掌握未来？
-
 標籤：每日视频新闻
 
 
@@ -44,7 +68,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-21 22:50｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦(2026年12月21日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx10_cy7_cw82_w250_r1_s.jpeg&q=75"></div><p align="center"><em>美国国会大厦(2026年12月21日)</em></p>
 
 美国众议院星期一(12月21日)傍晚以331票对0票通过了《出口管制现代化法案》(Export Controls Modernization Act)，这部跨党派法案旨在加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。在此之前，参议院星期日凌晨无异议通过了这部法案。该法案接下来被送交唐纳德·特朗普(Donald Trump)总统签署。
 
@@ -82,7 +106,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 本届国会任期将在明年1月3日中午结束，新一届国会随即开始两年任期。
 
-穆勒纳尔众议员在星期一的声明中说，“参众两院通过这项立法，表明我们国会对中国问题上存在强有力的跨党共识，在下一届国会，我们必须在此基础上继续努力。”
+穆勒纳尔众议员在星期一的声明中说，“参众两院通过这项立法，表明我们国会对中国存在强有力的跨党共识，在下一届国会，我们必须在此基础上继续努力。”
 
 標籤：国会报道、科技、美中关系、编辑推荐、美中经贸、每日要闻
 
@@ -92,7 +116,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-21 21:22｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png&q=75"></div><p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em></p>
 
 美国司法部路易斯安那东区联邦检察官办公室星期一(12月21日)宣布，一名中国籍研究生因接收涉及对未成年人进行性剥削的材料而被判处10余年监禁。
 
@@ -100,7 +124,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 当局没有公布他就读的学校，只提到他是居住在路易斯安那州新奥尔良市的中国籍研究生，自2021年起持有学术类签证。根据校报《杜兰喧嚣报》(The Tulane Hullabaloo)等当地媒体报道，田佳鑫是杜兰大学(Tulane University)的研究生。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg&q=75"></div><p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em></p>
 
 此案始于密西西比州珍珠河县治安官办公室(PRCSO)启动的卧底网络调查。当时他们正在追查在互联网上分享对儿童进行性虐待材料的人员，调查引向一名位于新奥尔良的嫌疑人，该办公室把调查结果通知给路易斯安那调查局(LBI)。
 
@@ -120,7 +144,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 *2026-12-21 21:08｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em></p>
 
 黎巴嫩当局星期一(12月21日)拘留了九名前军方及安全官员，这是2020年贝鲁特港口爆炸事件调查工作的一部分，那起爆炸造成220多人死亡，几千人受伤。
 
@@ -800,7 +824,11 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 华人厨师梁杰财的葬礼周五(12月18日)在纽约布鲁克林举行。现场聚集大批亲友与社区民众送他最后一程。纽约州长霍楚尔与市长马姆达尼双双出席悼念，而针对这起案件涉案青少年的最新裁决，也再度引发社区对司法正义的强烈关注。请看美国之音记者王愉贺从现场发回的报导。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
@@ -815,10 +843,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会落幕 美中能源竞争，谁掌握未来？
 
 標籤：每日视频新闻
 
@@ -893,48 +917,6 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 一周前的11月25日，美国总统唐纳德·特朗普(Donald Trump)与北约秘书长马克·吕特(Mark Rutte)在佛罗里达州会晤后发表的一份联合声明中敦促俄罗斯避免采取“任何可能有意或无意导致战争升级的行动”。次日，特朗普在“真相社交”(Truth Social)平台上表示，他已敦促普京“撤回针对欧洲各地领土的一切军事侵略行为”。
 
 標籤：欧洲、军事、每日要闻
-
-
----
-### 富士康配合调查英伟达芯片遭窃并走私至香港和中国大陆案，涉案人员已遭开除
-
-*2026-12-18 17:58｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F90130dbf-13dd-4670-93e2-ba063f5799cc_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
-
-台湾科技巨头富士康(Foxconn)星期四(12月17日)表示，公司目前正在配合有关部门针对一起英伟达(Nvidia)先进芯片遭内部员工盗窃并非法转运至香港和中国大陆的案子进行调查，而且涉案员工已经全部被公司开除。
-
-富士康是苹果(Apple)等大型科技公司的主要代工制造商，在中国大陆和印度等国大量代工生产苹果手机等电子产品。根据台湾TVBS电视台及其他媒体报道，富士康旗下子公司、总部位于新竹的鸿佰科技公司(Ingrasys Technology)有近百枚先进的英伟达芯片被盗，并且被非法走私到了香港和中国大陆。
-
-台湾是全球最先进半导体芯片的代工制造基地，生产供应了全球绝大部分先进制程的半导体芯片。著名从事代工的科技巨头除了富士康外，还有被称为“护国神山”的台积电(TSMC)。英伟达最先进的超级智能(通常被称为“人工智能”，AI)芯片大多在台湾生产，然后组装成伺服器销往全球各地的数据中心。
-
-最近由于英伟达首席执行官黄仁勋(Jensen Huang)因与一名被怀疑与中国情报部门有关联的中国籍女子黄乐(Alice Huang)的婚外情曝光而引发了美国朝野对国家安全和先进超级智能芯片走私进入中国一事的高度关注和关切。
-
-美国国会因此出台新的法案，而行政部门也采取新的措施，进一步收紧先进超级智能芯片对中国的出口。与此同时，美国行政和立法部门也在严查向中国走私先进芯片的漏洞和不法行为，并对以身试法者实施重击。
-
-根据台湾TVBS电视台的报道，过去几个月内，鸿佰科技的工厂有近100枚英伟达芯片被盗。报道称，这些被盗芯片的价值超过2000万新台币(约合60万美元)。
-
-TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普通员工。台湾当局于上个月获知了此事，并对此展开调查。
-
-根据美联社报道，台湾新竹地方检察署证实，目前已有十余人被拘留，相关调查正在进行中。
-
-富士康星期四发表声明称，公司在发现异常后，立即报警处理，并正全力配合调查。富士康还补充说，涉嫌参与此案的人员已全部被解雇。
-
-富士康在声明中还表示，公司“始终坚持合规经营原则”，并对任何违法行为持“零容忍”态度。
-
-声明称，公司已加强了内部管理和安全管控措施。
-
-英伟达上星期曾发布公告称，正在审查台湾受管制产品的交付情况，以确保符合美国的出口规范。公告称，一旦发现在交付方面违反相关出口管制规定，英伟达将会主动通报，并可能对责任方进行处罚。
-
-台湾媒体报道说，目前并不清楚富士康芯片被盗案的曝光是否与英伟达上周的公告有关。
-
-美国商务部长霍华德·卢特尼克(Howard Lutnick)星期四在国会出席听证会时，在如何执行针对中国芯片出口的限制措施的问题上遭到了美国参议员们的严厉质询。
-
-卢特尼克表示，曾与黄仁勋发生婚外情的中国女商人黄乐将因涉嫌参与芯片走私活动而“很快”受到起诉。
-
-美联社提及的其中一起案件中，9名涉案人于8月被检方起诉，罪名是涉嫌非法向中国大陆出口高端人工智能服务器。涉案产品与英伟达和美国科技公司超微电脑(Super Micro)有关。
-
-標籤：中国、法律、科技、每日要闻
 
 
 ---
@@ -1076,11 +1058,11 @@ VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国�
 
 美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w250_r1.jpg&q=75"></div>
 
 今天的重点新闻内容包括：1) 特朗普总统将于星期二会晤以色列新总理艾森科特，预计议题将包括伊朗问题以及美国主导的加沙停火计划2 )参议院民主党领袖舒默说，民主党明年一月掌控参议院以后，将迅速推进相关立法，重点解决生活成本、人工智能等问题 3) 乌克兰发动的袭击损坏了连接俄罗斯与被占领的克里米亚的刻赤大桥，导致这条路线的铁路交通中断 4)美国国会参议院通过了针对先进人工智能芯片及相关设备的新的出口管制立法，旨在限制中国获取此类技术。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg&q=75"></div>
 
 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 
@@ -1258,7 +1240,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -1275,10 +1261,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会落幕 美中能源竞争，谁掌握未来？
 
 標籤：每日视频新闻
 
@@ -2248,7 +2230,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -2263,10 +2249,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 
@@ -2636,7 +2618,11 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -2651,10 +2637,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
 
 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 

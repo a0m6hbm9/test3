@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T04:51:00+00:00</updated>
+  <updated>2026-12-22T07:08:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,26 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf</id>
-    <title>Australia says 'offshore', 'opportunistic' criminals behind hacks</title>
-    <updated>2026-12-22T04:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
+    <id>https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: New orders bar foreigners from joining protests</title>
+    <updated>2026-12-22T07:08:00+00:00</updated>
+    <content type="html"><![CDATA[<p>New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</summary>
+    <link href="https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf"/>
+    <summary>New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more.</summary>
     <category term="News"/>
-    <published>2026-12-22T04:51:00+00:00</published>
+    <published>2026-12-22T07:08:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
-    <title>US: House approves restrictions on chip exports</title>
-    <updated>2026-12-21T23:49:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.
+    <id>https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
+    <title>US Congress approves restrictions on chip exports</title>
+    <updated>2026-12-22T06:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
 </p>]]></content>
-    <link href="https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.</summary>
+    <link href="https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.</summary>
     <category term="News"/>
-    <published>2026-12-21T23:49:00+00:00</published>
+    <published>2026-12-22T06:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf</id>
+    <title>Australia says 'offshore' cybercriminals are behind series of hacks</title>
+    <updated>2026-12-22T04:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
+</p>]]></content>
+    <link href="https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</summary>
+    <category term="News"/>
+    <published>2026-12-22T04:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf</id>
@@ -218,17 +229,6 @@
     <summary>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.</summary>
     <category term="News"/>
     <published>2026-12-21T06:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf</id>
-    <title>AI wedding bells set off alarm bells at OpenAI</title>
-    <updated>2026-12-21T05:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"/>
-    <summary>OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.</summary>
-    <category term="News"/>
-    <published>2026-12-21T05:40:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>

@@ -1,3 +1,147 @@
+### 台中茲卡疫情暫無新增病例　捕獲「12隻白線斑蚊」均為陰性 - 生活
+
+*2026-12-22 15:05｜華視新聞網*
+
+台中茲卡疫情暫無新增病例 捕獲「12隻白線斑蚊」均為陰性
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/55/e1/cc/c1/55e1ccc17a54374693b66aa4f67af4ea.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+疾病管制署今(22)日表示，台中市本土茲卡病毒感染症疫情暫無新增病例，疾管署針對個案潛伏期間密切接觸者共12名進行採檢，檢驗結果均為陰性；另於個案居住地及活動地進行社區擴大採檢，總計檢驗199人，其中160人為陰性，9人因檢驗結果未能確定安排於一週後進行第二次採檢，餘30人檢驗中。另捕獲的12隻白線斑蚊成蚊，經檢測，茲卡病毒檢驗結果均為陰性。
+
+疾管署指出，機動防疫隊持續針對疫情風險地區，偕同地方政府進行環境風險及防治後成效評估，至12月21日共派遣11組29人次，查獲244個積水容器，20個陽性容器，已開立10張稽查督察紀錄單，提供台中市政府進行進一步防治工作。
+
+另國家衛生研究院國家蚊媒傳染病防治研究中心(下稱蚊媒中心)亦積極於風險地區進行病媒監測工作，近日陸續捕獲成蚊共12隻，經檢驗茲卡病毒均為陰性，蚊媒中心將持續透過佈設之誘卵桶監測病媒蚊密度及評估防治成效，以科學實證數據支援防疫工作。
+
+疾管署呼籲個案居住地及活動地附近民眾持續配合地方政府防治工作，同時請近期有疫情風險地區活動史之民眾提高警覺，如出現發燒、紅疹、關節炎及關節痛等疑似茲卡病毒感染症症狀請儘速就醫，並主動告知活動史。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/a7/5f/fe/26/a75ffe2683d28afe6c54326c02abf38c.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9d/61/a1/7f/9d61a17fc90854df0ca9731d57ce99b0.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113093.jpg"></div>
+
+標籤：蚊子、台中、陰性、接觸者、茲卡病毒
+
+
+---
+### 規律運動有好康！　「麟洋配」抽5萬人獲500元運動幣 - 運動
+
+*2026-12-22 15:00｜華視新聞網*
+
+規律運動有好康！ 「麟洋配」抽5萬人獲500元運動幣
+
+還記得今年九月，運動部推出「揮汗有禮」的活動嗎？2026年來到尾聲，今(22)日運動部長李洋跟昔日搭檔王齊麟久違同台，一起抽出5萬多位，規律運動的幸運兒，獲得500元的運動幣。而大家也很關心，明年這個好康活動還會不會繼續。李洋就公布了116年活動方案，每週運動就能拿到50元運動幣，而且獎勵延續一年四季。
+
+一顆顆的號碼球，在開獎機裡飛呀飛。年末尾牙抽獎季來臨，而今天這項好禮，屬於有規律運動的你。主持人說：「首先，第一個號碼。」主持人，首先第一個號碼，運動部長李洋、跟昔日搭檔王齊麟，羽球黃金男雙「麟洋配」再度同台。為今年度推出的揮汗有禮活動，圓滿收尾。
+
+從56萬多位，累積完成9週以上運動任務，取得金級證書的民眾裡，抽出5萬1千多人，得到500元運動幣。運動部長李洋說：「我們很關注民眾對這件事情的看法，所以我們其實包含剛剛講的，中籤的部分，其實他是有超過5萬(人)的，大家這麼踴躍地來參與，我們也希望說可以讓更多人一起體驗運動幣的樂趣。」
+
+記者陳威樺說：「透過簡單的運動建立健康習慣，而這個揮汗有禮的活動，明年還要繼續，達標的規則其實沒有太大改變，不過獎勵的方式要延續到一年四季。」
+
+累積8000步、跑步5公里、騎單車15公里，或是任何運動30分鐘，達標運動任務的門檻不變。從116年起，每週完成任務後，就能兌換50元運動幣，一年分成4季，每季都有200萬份。而運動幣可以到健身房消費、租借場地，或是看體育賽事、添購裝備，在運動的世界裡不斷循環。
+
+運動部長李洋說：「像我們明年分成四季，我們希望說每一季都持續運動，所以我們最重要的是推動規律運動這件事情，了解到用戶的一些數據分析，年齡層的部分，所以我們才希望說，藉由一個更加(具體)目標族群的部分，希望讓他(長者)可以走出家門。」
+
+結合大數據分析，新的一年，針對65歲以上銀髮族長者，也增設相對應的達標門檻。另外再加碼推出不限額的數位榮譽證書，放送更多優惠。循循善誘，建立運動DNA，打造人人動起來的健康社會。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114585.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/29/48/65/b9/294865b9653292a379c3aae7dbd2165b.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114622.jpg"></div>
+
+標籤：王齊麟、李洋、麟洋配、運動部、運動幣
+
+
+---
+### 稱報復美侵犯領空　伊朗飛彈攻擊科威特美軍基地 - 國際
+
+*2026-12-22 15:00｜華視新聞網*
+
+稱報復美侵犯領空 伊朗飛彈攻擊科威特美軍基地
+
+伊朗伊斯蘭革命衛隊今(22)日表示，對科威特一處軍事基地內的美製愛國者飛彈防禦系統，發動攻擊，並且公布影片。
+
+伊朗官媒「伊朗伊斯蘭共和國廣播電視台」，公布一段在黑夜中發射飛彈的影片。伊朗伊斯蘭革命衛隊聲稱，為回應美國侵犯伊朗領空，以及在伊朗南部賈斯克地區的一次未遂入侵行動，動用地對地飛彈，鎖定科威特「阿里賽勒姆空軍基地」內，部署的愛國者飛彈防禦陣地。科威特表示，軍方稍早因應「無人機與飛彈敵對威脅」，全國各地也響起空襲警報。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+伊朗反對派人士遭槍擊未受傷 瑞典警方朝殺人未遂偵辦
+
+英國基地疑成恐攻目標 美空軍撤離所有轟炸機
+
+美軍首度海外常態性部署F-15EX 首批2架抵沖繩
+
+美軍在古巴關達那摩灣附近軍演 緊張情勢升溫
+
+美國會通過AI晶片出口管制法案 中國商務部：將採取反制措施
+
+美對古巴採取軍事行動？ 墨總統籲勿進行軍事干預
+
+美進口無煙煤100%關稅明年1月生效 台灣等國上限15%
+
+防先進AI晶片流中國 美國會通過最嚴出口管制法
+
+英國基地疑遭恐攻威脅 美軍撤走所有B-1轟炸機
+
+日回台飛機延誤掀民怨 航空：2客遭拒絕入境
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610053086310.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610053086208.jpg"></div>
+
+標籤：基地、伊朗、美軍、科威特、美伊
+
+
+---
+### 美對古巴採取軍事行動？　墨總統籲勿進行軍事干預 - 國際
+
+*2026-12-22 14:50｜華視新聞網*
+
+美對古巴採取軍事行動？ 墨總統籲勿進行軍事干預
+
+近期，關於美國可能對古巴採取軍事行動的消息持續發酵，引發國際社會高度關注。墨西哥總統薛恩鮑姆，21日也在國內例行記者會中指出，古巴的未來應由古巴人民決定，呼籲美國不要進行任何軍事干預。
+
+薛恩鮑姆指出，任何國際衝突，都必須經由聯合國、透過對話來解決。她同時也公開呼籲解除對古巴的經濟封鎖與能源限制，認為相關措施加重了當地民生危機。
+
+墨西哥總統薛恩鮑姆說：「干預絕不會帶來任何好結果絕不會，古巴人民應決定古巴的未來，沒有人能代替人民決定國家的未來。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+韓國推自主AI 李在明：勿依賴海外服務放棄數位主權
+
+澳洲連遭駭客攻擊 情報官員稱境外犯罪分子所為
+
+傳美要韓國撤換公平交易委員會主席換雙邊會談 首爾斥不實
+
+防先進AI晶片流中國 美國會通過最嚴出口管制法
+
+路透：國際精品在中國市場面臨本土品牌挑戰壓力
+
+紐西蘭地方代表倡大規模屠殺天鵝 動保政黨要求調查
+
+日回台飛機延誤掀民怨 航空：2客遭拒絕入境
+
+美進口無煙煤100%關稅明年1月生效 台灣等國上限15%
+
+SpaceX發射星艦 挑戰完整回收上下兩節火箭
+
+伊朗反對派人士遭槍擊未受傷 瑞典警方朝殺人未遂偵辦
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114598.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114596.jpg"></div>
+
+殺2警逃死檢方上訴 高分院院長發聲挺依法審判
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114592.jpg"></div>
+
+訪談錄新書發表 游錫堃：台灣民主是大家共同打拚成果
+
+標籤：美國、古巴、墨西哥、軍事行動
+
+
+---
 ### 運動部明年續推「揮汗有禮」活動！　分4季發放「50元運動幣」每季限量200萬份 - 生活
 
 *2026-12-22 13:00｜華視新聞網*
@@ -258,33 +402,35 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-藍營首長剩11席！疑不滿鄭麗文未負責 2議員退黨
-
-都更擬設全案管理機構恐生弊端 國土署：子法補漏洞
-
-逆轉！台南殺警案二審改判無期 殉職警大姊當場氣昏
-
-何欣純公布第二波小內閣！ 27歲「政策島島主」張擷程掌數發局長
-
-林信吾殺警案改判無期 潘孟安：沒辦法接受
-
-綠爭台南議長後續？ 地方黨部發函要何博文道歉
-
-殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
-
 殺警案改判無期家屬泣 台南高分檢今正式上訴
 
 殺警案改判無期引公憤 網號召「全台鳴笛15秒」抗議
 
-不滿鄭麗文？基隆2名資深藍議員退黨 謝國樑：跟正副議長選舉有關
+朝野聚焦殺警案判決 行政院長卓榮泰挺檢方上訴
 
-傳接任李四川副手？ 張麗善：明朗化再向大家報告
+訪談錄新書發表 游錫堃：台灣民主是大家共同打拚成果
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114135.jpg"></div>
+赴日出席亞總活動 江啟臣：支持台商是跨黨派最大共識
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
+殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113978.jpg"></div>
+外交部盼立陶宛通過避免雙重課稅 營造企業投資有利環境
+
+殺警案凶嫌逆轉逃死 家屬泣訴：兩公約未禁死刑
+
+逆轉！台南殺警案二審改判無期 殉職警大姊當場氣昏
+
+警政署長會晤台南殉職雙警家屬 張榮興：全力協助上訴、訴訟費用全額支應
+
+視察新北三重安芯中心 卓揆：智慧科技強化公安
+
+小內閣出爐！ 陳素月：已滿編.僅剩4職缺能任命
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114349.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/81/c8/16/ed/81c816ed91449b648a6a53aca7e7d2c5.webp"></div>
 
 標籤：投降、殺警案、投共、翁曉玲
 
@@ -334,67 +480,143 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-詐團假冒「禮品卡扣款」騙加LINE 打詐中心籲守三不、促Apple強化防詐
-
-資深出版人發聲提建言 文策院：虛心學習、主動對話
-
-桃機行李綁帶等異物造成系統異常 115年已逾900件
-
-國土署提增一般營造移工2.5萬名 勞動部分階段放行
-
-合歡山凍成銀白雪國 台14甲線21日夜間預警封閉
-
-台灣與新加坡因應少子化 學校空間轉型長照托育等多元用途
-
-出版人呼籲提AI時代出版政策 文化部：持續精進
-
-台北車站機捷連通道通風差、移工大廳聚餐 引發關注
-
 冬至湯圓傳統紅白PK彩虹色 冰與火結合搶商機
+
+準議員王妃倒數3天就任 搶先公布「免費選民服務」！全網驚嘆
+
+限定冬至包！ 餅鋪趕1.8萬顆 特殊造型寓意好彩頭
+
+運動部明年續推「揮汗有禮」活動！ 分4季發放「50元運動幣」每季限量200萬份
+
+陳水扁冬至吃湯圓 曬「獵奇梗圖」嚇壞全網！ 笑喊：來芝圓大家
+
+傳剖腹產自費無上限 健保署：調整指標未開放任意收費
+
+病人自主權利法修正三讀 推動預立醫療決定電子化
 
 明天冬至！買應景湯圓傷荷包 業者：原物料漲近2成
 
-防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
+冬至應景吃湯圓！市場買氣旺 創意煮法掀話題
+
+特教需求成長 工會籲補足專職人力、提高鑑評支給
+
+學測倒數 心理師建議家長少問功課、多理解陪伴
+
+2批日本草莓農藥超標 176公斤退運銷毀未流入市場
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114544.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/bf/32/3b/b9/bf323bb91c6244a8e6fc5a8cca457c4c.webp"></div>
-
-台南市開放大型重型機車停放路邊機車格 盼提升停車效率
 
 標籤：湯圓、冬至、麥香紅茶
 
 
 ---
-### 航勤公司爆性騷案！　女員工淚控遭私密影像威脅 - 社會
+### 港媒稱黎智英因病住院　港府拒透露病況 - 國際
 
-*2026-12-22 12:20｜華視新聞網*
+*2026-12-22 14:45｜華視新聞網*
+
+香港媒體今(22)日報導，壹傳媒集團創辦人黎智英目前正在獄中服刑，他近日因病住院，但病況不明。
+
+「明報」報導，社群媒體上流傳，黎智英昨天(21日)在港島瑪麗醫院接受治療，引來大批記者駐守在醫院外採訪。「明報」引述消息來源報導，確認黎智英日前住院。
+
+報導指出，香港政府發言人回應黎智英是否住院，以及他的病況時，只表示個別在囚人士隱私資料，懲教署都會依法保障，不予透露。黎智英現年79歲，被裁定觸犯香港國安法，今年2月遭判刑20年。律師曾透露他患有高血壓和糖尿病以及眼疾，在獄中期間還曾出現牙痛及心悸，另有聽力問題。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+防先進AI晶片流中國 美國會通過最嚴出口管制法
+
+香港政府申請沒收黎智英逾1.2億港元資產
+
+美日英等13國發共同聲明 關切中國跨國鎮壓惡化
+
+歐盟報告指香港自治及自由受侵蝕 港府聲稱偏頗
+
+黃之鋒被判刑 王丹：凸顯中共政權與自由理念為敵
+
+前「壹傳媒」高層張劍虹獲釋 稱懊悔煽動抗爭
+
+伊朗反對派人士遭槍擊未受傷 瑞典警方朝殺人未遂偵辦
+
+美進口無煙煤100%關稅明年1月生效 台灣等國上限15%
+
+標籤：香港、黎智英、壹傳媒
+
+
+---
+### 殺2警逃死檢方上訴　高分院院長發聲挺依法審判 - 社會
+
+*2026-12-22 14:25｜華視新聞網*
+
+殺2警逃死檢方上訴 高分院院長發聲挺依法審判
+
+台南雙警命案凶手林信吾二審逆轉逃死，改判無期徒刑，各界撻伐聲不斷，台南高分檢堅持應判處死刑，昨(21)日上午已經提起第三審上訴，面對排山倒海的批評，台南高分院院長李文賢21日首度發聲，他說，法律是維繫民主體制的重要制度，依法審判是法官的天職，判決難免有人認同、有人不認同，他理解被害家屬的反應，也尊重社會大眾對判決的公評。
+
+李文賢院長強調，如果因為不滿個案判決，就做出逾越法制的過激反應，不是成熟民主法治社會應有的表現，接下來應交由最高法院接續審判，透過審級救濟一錘定音，他對檢方上訴樂觀其成。
+
+高分院院長李文賢說：「我作為一個二審法院的院長，我有責任來維護法官依法的審判不受任何干擾，也不樂見有任何非理性的攻擊，嘲諷或者是謾罵，因為如果法官因為這樣退縮了，我想這個整個社會就可能會失去了，可以就個案客觀，中立審判的一個機制。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+基隆議員施偉政遭假不雅照恐嚇 警查深偽換臉合成
+
+殺警案改判無期家屬泣 台南高分檢今正式上訴
+
+台南安南區廢棄物爆炸案偵結移審 5人羈押、7人交保
+
+台南殺警案二審改判無期 檢方提第三審上訴
+
+臉書涉辱罵翁曉玲挨告公然侮辱 2男子獲不起訴
 
 航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
 
-國籍航空所屬的航勤公司，爆出職場性騷擾爭議！一名女員工出面控訴，長期遭到同部門男同事言語辱罵，甚至拿私密影像威脅，還曾提出以性行為抵銷欠款。儘管公司今年8月調查認定涉及持續性職場性騷擾，女員工質疑，公司遲遲未明確告知懲處結果，男同事照常上班，自己卻被迫離職。桃園市勞動局已介入調查，釐清公司是否善盡雇主責任。
+林信吾殺2警改判無期 受害家屬難接受當場昏倒
 
-記者會被害人說：「那段時間我每天上班都很害怕，我很害怕手機會想，很害怕走進辦公室的時候，同事看我的眼神是用異樣的眼光。」聲淚俱下控訴，自己遭到職場性擾，當事人站上記者會，親自揭露遭遇，控訴長期遭到同部門男同事性騷擾，不僅言語辱罵，甚至拿私密影像威脅，讓她長期活在恐懼之中。
+殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
 
-對話紀錄中可以看到，男同事不但以垃圾等字眼出言辱罵，甚至還威脅散布影片，讓她不堪其擾，被害女子指控，對方提出退還欠款換取一年性行為，直到2026年3月，仍持續傳訊息騷擾，讓她長期活在恐懼之中，而她也曾向公司反映。
+北市萬華區消防車路口轉彎翻覆 幸無人傷亡
 
-經過調查，今年8月作出決議，認定涉及持續性職場性騷擾，但當事人質疑，公司始終沒有清楚告知懲處結果，對方仍然照常上班，自己卻得承受持續騷擾帶來的壓力，最後只能選擇離職，長榮航空企業工會顧問周聖凱說：「(公司)要保護受害者，制止加害者後續進行報復，也應該要對加害者做出正確的，合理的懲處。」
+屏東竹田宮廟凌晨火警 8旬翁全身45%燒燙傷送醫
 
-桃園市議員黃瓊慧說：「受害人卻在最後，在所有種種輿論的壓力之下離開了公司，那這樣子的調查結果到底算什麼。」黃瓊慧痛批，公司如果繼續沉默，就是告訴所有員工，性騷擾同事不用付出代價。
+殺警案嫌犯二審死刑改判無期 卓榮泰：制度有重新檢討必要
 
-對此桃園市勞動局表示，已分別訪談當事人及公司，案件仍在調查審議中，若認定雇主懲戒不當，將要求公司限期處置，若違反主管機關命令，可依法裁處2萬元到100萬元罰鍰，後續將持續追蹤，釐清公司是否善盡雇主責任。
+侯友宜：殺死警察要從重量刑 反廢死立場不變
 
-※尊重身體自主權！請撥打113、110※
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114135.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108183.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114566.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+標籤：台南、死刑、上訴、無期徒刑、殺警
 
-標籤：航勤、威脅、控訴、性騷
+
+---
+### 古董商變身陶藝家　周明中用「虎尾燒」推廣在地文化 - 綜合
+
+*2026-12-22 13:55｜華視新聞網*
+
+古董商變身陶藝家 周明中用「虎尾燒」推廣在地文化
+
+雲林虎尾在地一名陶藝家周明中，過去從事古董行業30餘年，2010年因緣際會接觸陶藝技法，開啟人生新篇章，他拜師學藝，從手拉坯開始，一步一步累積經驗與技術，不斷研究技法與釉色變化，作品靈感多來自日常與生活記憶，還利用虎尾「田土」燒製出特色作品「虎尾燒」，把對鄉土的情懷融入在作品中。
+
+雙手沾滿濕潤陶土，隨著拉坯機緩緩轉動，靠著掌心與指腹邊拉邊塑形，逐漸勾勒出陶壺身形，他是虎尾在地的陶藝家周明中，早年從事古董行業，培養出深厚的美學基礎，2010年因緣際會下開始接觸陶藝，拜入郭右衛門的門下，從拉坯、調釉和上釉開始學習。
+
+陶藝家周明中說：「我在那邊學，老師也不吝指導，所以說對著個田土非常情有獨鍾，這種作品來把它提升，想說用茶道來去展現。」、「我的老師田土製作比較特別幾乎失傳，我自己也對田土情有獨鍾，回到虎尾想說把它跟茶道融合。」
+
+周明中以虎尾在地的田土，作為創作主題燒製出「虎尾燒」，從茶器、薰香爐、到花器都有，作品靈感都來自，雲林的生活記憶與農作物，陶藝家周明中說：「小時候很調皮然後會去焢窯，泥土拿來和水，那個情懷，像我們在做這個虎尾燒，會特別有一種感覺，，有童玩的心態。」
+
+周明中細膩的作品，也曾榮獲第五屆台灣國際金壺獎肯定，不僅在個人創作上不斷鑽研，周明中也積極推廣陶藝文化，開設工作坊讓民眾體驗陶藝之美，讓更多人感受，虎尾田土的特色與溫度。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099661.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096476.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114570.jpg"></div>
+
+標籤：陶藝家、推廣、在地文化、古董
 
 
 ---
@@ -514,11 +736,11 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -536,35 +758,35 @@ MLB官方還有球員工會，進行的第二次勞資談判，雙方只討論�
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
-
-中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
-
-美職藍鳥隊簽9國際球員含3台將 雷皓博簽約金居首
-
 MLB持續支持驕傲之夜 惟場上禁穿特殊主題球衣
-
-MLB封館後首次談判 「薪資上限」未達成共識
-
-悍將證實曾峻岳加盟大都會 中職入札旅美第1人
-
-松井秀喜親自出馬招手後 織田翔希擬選日職巨人
 
 破冰會談！ MLB.球員工會封館後「首次談判」
 
 封館風波蔓延 老大哥Scherzer嗆資方只想賺錢
 
+悍將證實曾峻岳加盟大都會 中職入札旅美第1人
+
+美職藍鳥隊簽9國際球員含3台將 雷皓博簽約金居首
+
 3屆救援王Clase涉打假球 4罪成立最重可判65年
+
+松井秀喜親自出馬招手後 織田翔希擬選日職巨人
+
+中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
 
 再創傳奇！ Messi奪美足聯MVP 三連霸史上首見
 
+MLB封館後首次談判 「薪資上限」未達成共識
+
+大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
+
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -576,23 +798,23 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114336.jpg&q=75"></div>
 
@@ -676,13 +898,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -702,45 +924,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 強冷空氣週五來襲「挑戰寒流」！　氣象署曝「最冷時段」：低溫探9度 - 氣象
-
-*2026-12-22 11:25｜華視新聞網*
-
-連假恐有「寒流」來襲 全台急凍「低溫探9度」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
-
-今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
-
-中央氣象署技正謝佩芸表示，今適逢冬至，全台清晨最低溫在連江南竿以及新竹關西8.6度，苗栗西湖也測到9.8度低溫。白天起全台氣溫回升，北部及東半部高溫約20到23度，中南部則可以來到23至25度，整體感受較舒適。
-
-謝佩芸指出，明(23)、後(24)兩日白天高溫達舒適程度，但夜間清晨偏涼，早出晚歸要注意保暖。而到了週五下一波強冷空氣南下，從週五開始北部氣溫下降非常明顯，冷空氣強度可能更強，不排除達到寒流等級，因此週六、週日全台明顯感受寒冷，氣象署預估，中部以北、宜花地區低溫可能只有9-11度，南部及花東約13-14度。
-
-降雨部分，今明兩天迎風面基隆北海岸、東半部地區及恆春半島有局部短暫雨，今晚起大台北、南部地區及中部山區亦有零星短暫雨。週五、週六北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。週日起轉為乾冷天氣，僅東半部地區及恆春半島有零星短暫雨。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e2/96/a5/38/e296a538bdbae4c135a47305b4d9498e.webp"></div>
-
-氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
-
-標籤：寒流、天氣、冷氣團、降溫、氣象
 
 
 ---
@@ -780,15 +970,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -810,10 +1000,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/55/e1/cc/c1/55e1ccc17a54374693b66aa4f67af4ea.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114156.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114622.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

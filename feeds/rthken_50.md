@@ -1,3 +1,21 @@
+### Winter solstice warms up business at wet market
+
+*2026-12-22 15:01*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+Winter solstice warms up business at wet market
+
+2026-12-22 HKT 15:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
+
+Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
+
+Edited by Altis Wong
+
+
+---
 ### Moonshot AI chips in with home run as US curbs deepen
 
 *2026-12-22 12:31｜Robert Yeap*
@@ -8,7 +26,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -26,7 +44,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -46,7 +64,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -66,7 +84,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -86,7 +104,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -106,7 +124,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -126,7 +144,7 @@ Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
 
 Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
 
@@ -148,11 +166,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -172,7 +190,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -194,7 +212,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -216,7 +234,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -236,7 +254,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -256,7 +274,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -276,7 +294,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -296,7 +314,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -318,7 +336,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -338,7 +356,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -358,7 +376,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -378,7 +396,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -398,7 +416,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -989,23 +1007,3 @@ The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graph
 Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping. The Hong Kong Observatory warned the intense winter monsoon could even bring frost over inland areas of the New Territories, as well as icy conditions on high ground. Clear skies over Hong Kong also meant more efficient cooling, it added, with temperatures falling to 7 degrees or below over parts of the New Territories. At the Observatory, the mercury fell to 9.5 degrees early on Monday morning – the lowest so far this winter. It urged members of the public to keep warm and take care of the elderly and people with chronic medical conditions. The weather will remain cool in the morning for the Winter Solstice on Tuesday, though temperatures are forecast to rise during the day on Wednesday and Christmas Eve, before falling again on Christmas Day.
 
 Edited by Cecil Wong
-
-
----
-### Hezbollah holds major rally in Beirut
-
-*2026-12-20 22:41*
-
-Hezbollah's protest against the Lebanese authorities has "no limits", the group's chief warned on Su...
-
-added by RTHK
-
-Hezbollah holds major rally in Beirut
-
-2026-12-20 HKT 22:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882243_1_20261220224109.jpg&q=75"></div>
-
-A sea of Hezbollah flags fluttered in downtown Beirut. Photo: Reuters
-
-Hezbollah's protest against the Lebanese authorities has "no limits", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut. Hezbollah supporters were gathering since the morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group under intense pressure, particularly from the United States. The movement will continue with "no limits... until our goals are achieved", secretary general Naim Qassem declared in a speech broadcast on giant screens in the packed squares of downtown Beirut. Qassem, whose group emerged weakened from two wars with Israel, also called for the expulsion of the US ambassador to Lebanon, Michel Issa, accusing him of "interfering in the internal affairs of the country". A sea of yellow Hezbollah flags fluttered downtown, where protesters burned a US flag and trampled an enormous Israeli flag, AFP news agency reported. A large banner showed President Joseph Aoun and Prime Minister Nawaf Salam in orange prisoners' clothing behind bars. The showdown between the two sides has seen Hezbollah supporters blocking roads in and around the capital since December 1 when the government decided to refer the seizure of a half-tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes. Hezbollah says the explosives were intended for the fight against Israel, which it has battled in two recent wars and whose forces occupy swathes of southern Lebanon. The government has refused to back down and Hezbollah has threatened to escalate the protests, the first such mobilisation since the government last year committed to disarming the group and this March banned its military and security activities after it drew Lebanon into the Middle East conflict. (AFP)

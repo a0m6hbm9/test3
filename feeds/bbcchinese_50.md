@@ -1,14 +1,14 @@
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
-*2026-12-22 02:27｜常思穎*
+*2026-12-22 02:27｜更新：2026-12-22 05:56｜常思穎*
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
-中國外交部發言人郭嘉昆週一表示，中方「堅決反對美方泛化國家安全，濫用出口管制，濫行非法制裁」，並稱中國將採取「堅決措施，維護自身主權、安全及發展利益。」
+中國商務部新聞發言人22日 在答記者問時表示 ，美方此舉泛化國家安全，嚴重破壞國際經貿秩序。他並稱，該法案違背市場規律，嚴重衝擊全球產供鏈穩定；嚴重阻礙科技普惠發展與良性競爭。
+
+「如美方一意孤行，中方必將堅決採取措施予以反制。」中方發言人說。
 
 而就在幾天前（18日），美國商務部將47個實體列入出口管制「實體清單」，涉及包括中國在內的12個國家和地區，被認為是華府加強監管第三國企業在半導體供應鏈中的角色。
 
@@ -16,15 +16,17 @@
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
-《匹配法案》（MATCH Act）將管制範圍延伸至半導體製造設備，包括荷蘭艾司摩爾（ASML）及日本東京威力科創（Tokyo Electron）等企業的相關產品，還要求美國盟友在晶片製造設備限制方面與美國政策保持一致。
+《MATCH法案》（MATCH Act）將管制範圍延伸至半導體製造設備，包括荷蘭艾司摩爾（ASML）及日本東京威力科創（Tokyo Electron）等企業的相關產品，還要求美國盟友在晶片製造設備限制方面與美國政策保持一致。
 
 第三項《晶片安全法案》（Chip Security Act）要求建立一套機制，在出口至中國等受關注國家的晶片上設置追蹤機制，以便識別晶片的流向及使用情況。
 
@@ -38,7 +40,7 @@
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -72,7 +74,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -84,7 +86,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -92,7 +94,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -102,7 +104,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -118,7 +120,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -140,7 +142,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
@@ -196,107 +198,93 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 
 ---
-### 朝鮮領導人金正恩新裝修住宅意味了什麼？
+### 「我在派對上感到恐慌」：如何應對聖誕節社交焦慮
 
-*2026-12-21 06:58｜更新：2026-12-21 10:19｜理查德・金（Richard Kim）*
+*2026-12-22 06:24｜埃莉諾·勞里（Eleanor Lawrie）*
 
-專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
+雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
 
-根據BBC分析，這名行事神秘的朝鮮（北韓）領導人擁有約24處豪宅建築群，其中至少七處在5月至6月期間進行翻新。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe0d9%2Flive%2F94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp&q=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
 
-BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這些高度限制進入設施的內部人士所提供的資訊，發現該批設施同時展開一系列翻新工程。
+圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
 
-脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
+「如果要參加聖誕派對，我會發現自己去了之後，感到非常恐慌。」羅·米切爾（Ro Mitchell）說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+這名24歲女子表示，社交焦慮令她無法在節日期間按照自己期望的方式與人來往。
 
-維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
+社交焦慮是一種精神健康問題，患者會對可能受到他人評價、注視、令自己尷尬或遭到拒絕的社交場合，產生強烈而持續的恐懼。
 
-曾於2020年至2022年擔任韓國（南韓）國家情報院院長的國會議員朴智元（Park Jie-won）表示：「哈梅內伊遇襲身亡後，朝鮮很可能加強金正恩的保安措施，並更加重視住宅的安全。」
+社交焦慮是最常見的焦慮症之一， 據估計影響多達12%的人口，而且在女性當中更為常見。
 
-今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
+雖然許多人喜歡聖誕節，但這也可能是一年中令人備感壓力的時期。 每四人就有一人像米切爾一樣，表示節日期間令他們感到壓力。
 
-雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
+聖誕節可能意味着要頻繁參與社交活動，與不太熟悉或已有一段時間沒見面的人相聚。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+住在溫徹斯特（Winchester）附近的米切爾補充說：「有太多聚會是別人期望你出席的，而這些場合可能真的令人卻步。」
 
-龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
+與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
-據朴智元表示，金正恩從祖父和父親手中繼承了遍布全國的20至30處住宅，而他似乎經常使用其中約10處。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
-一名前朝鮮外交官在匿名受訪時表示，基本保安安排似乎「大致維持不變」，包括繼續由第974部隊負責守衛這些住處。
+患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
 
-姜進表示，他曾駐守的元山、昌城、松岩（Songam）及正方山（Jongbangsan）四處建築群，布局並未出現重大變化。過去十年間，這名前警衛一直定期追蹤這些建築群的衛星影像。
+她表示，「Sane」的求助熱線在聖誕節當天會接到數百通電話，但在聖誕節前幾天，求助甚至更多。
 
-位於首都平壤的龍城住所建築群是金正恩的主要住所，距離安放其祖父和父親遺體的錦繡山太陽宮（Kumsusan Palace of the Sun）僅6公里。
+華萊士說：「人們會擔心自己該如何面對聖誕節，不論是獨自度過、與家人一起，還是與一群人共度。」
 
-註：高解像度衛星照片只在特定日期可供取得。BBC的分析採用了Planet Labs及Vantor提供的多組衛星影像。建築群的布局則根據姜進和鄭聖鶴提供的資料整理。
+為了應對焦慮，她發現提醒自己這些感受與實際情況並不相稱，會有所幫助。
 
-6月8日至11日期間，金正恩主要住所的屋頂似乎重新髹漆，包括住宅別墅和康樂設施在內的多座建築物，屋頂顏色由紅棕色變成藍色。
+「關鍵是要明白這只是一段短暫的時間。你必須調動內在的力量，把注意力放在別人身上，而不是自己身上，才能度過這段時間。」
 
-鄭聖鶴表示，龍城宅邸是朝鮮戒備最森嚴的建築物之一，分為三個設有圍欄的保安區域。
+米切爾也學會以同樣方式處理不堪負荷的情緒。她說會提醒自己，只要有需要，隨時可以離開或停下來喘口氣。如果實在難以承受，她也有信心取消出席活動。
 
-根據鄭聖鶴的分析，住宅建築群透過地下通道與金正恩的私人火車站相連。
+「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
 
-鄭聖鶴指出，據悉龍城住所亦設有地下戰時指揮中心，以及連接朝鮮勞動黨領導層辦公大樓的隧道。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5dc8%2Flive%2Fa3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp&q=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
 
-在平壤以外，金正恩據知主要居住於元山建築群。他早年曾與母親在當地生活。
+圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
 
-金正恩的住所連同其他別墅、一座康樂中心及船舶設施，位於建築群東南部；其他別墅及警衛營舍則位於西北部。
+圖像來源， Olivia Drewery
 
-6月1日至2日期間，部分建築物的屋頂顏色出現變化。
+對於神經多樣性人士來說，聖誕節也可能是一段充滿挑戰的時期，例如住在赫爾（Hull）的奧利維亞·德魯里（Olivia Drewery）。
 
-曾在元山服役的姜進表示，當地駐有約2,500名保安人員，領導人到訪期間，每隔25米便會部署一名警衛。警衛毋須獲得上級批准，即可向任何闖入者開槍。
+德魯里在23歲時確診自閉症，一年後再確診注意力不足過動症（ADHD；注意缺陷多動障礙／多動症）。這兩種情況都會影響她的工作記憶，以及與朋友安排活動的能力。
 
-元山住宅亦曾接待貴賓，包括2013年到訪的前美國職業籃球聯賽（NBA）球星丹尼斯•羅德曼（Dennis Rodman；丹尼士·洛文）。
+「我一直假裝一切都沒問題，同時又不明白為甚麼自己覺得社交這麼困難，這讓我感到筋疲力盡。」
 
-姜進表示，住宅內的宴會廳由「歡樂小隊」（Pleasure Squad）提供服務，成員是一批從全國各地挑選的年輕女性。
+從感官感受的方面，德魯里也發現難以應付派對和餐廳等嘈雜場所。
 
-這套制度在金正日時期建立。姜進曾親眼目睹女性表演者進出該場所。專家相信，這種做法在金正恩執政後仍然延續。
+「我很容易在短時間內感到不堪負荷，因為周圍有太多不同層次的噪音，這確實妨礙了我的社交生活。」
 
-金正恩部分豪華船隻亦停泊在元山住宅，包括一艘長60米的船隻。已知最大的一艘遊艇則停泊在附近設施，其甲板上設有一個長50米的泳池。
+支持神經多樣性人士的慈善機構唐納森信託（Donaldson Trust）的路易絲·斯托里（Louise Storie）表示，我們可以做很多事情，讓朋友、家人和同事在這段時間過得更輕鬆、更愉快。
 
-專家指出，在金正恩的多處別墅中，昌城建築群因鄰近中國而具有戰略價值。
+她說：「對神經多樣性人士而言，一致性和可預測性非常重要。」因此最有用的做法之一，就是提前告知節日活動的安排，包括開始和結束時間。
 
-這處住宅俯瞰水豐湖（Lake Supung），該湖由鴨綠江築壩形成。韓戰期間，中國軍隊渡過鴨綠江，與朝鮮軍隊並肩作戰，成為戰爭的轉捩點，亦有助確保朝鮮政權延續至今。
+她補充，如果在家中舉辦社交活動，可以考慮設置較安靜的空間，讓參加者有機會休息，並考慮調暗低燈光亮度和音量。
 
-淑明女子大學（Sookmyung Women's University）朝鮮問題專家南成煜（Nam Sung-wook）表示，朝鮮歷來將北部邊境地區視為安全危機期間的後備基地。金日成在戰時亦曾撤退至與中國隔江相望的滿浦（Manpo）地區。
+斯托里補充說，我們所有人都需要確保在得來不易的假期中，預留時間讓自己充分恢復精力。
 
-姜進表示，朝鮮半島局勢緊張加劇期間，金正日亦曾入住昌城建築群。
+「這應該成為人們在假期期間安排日常活動的一部分，預留休息和重新調整的時間，並考慮做一些能為自己帶來快樂的事情。」
 
-5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
+精神健康慈善機構「Mind」的羅茜·韋瑟利（Rosie Weatherley）表示，設定界線非常有幫助。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=20"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+「想一想在聖誕節期間，甚麼對你的身心健康最有益，並優先照顧自己的需要。這段時間，人們會面對很大壓力，覺得必須答應參加各種不同的活動，但你要容許自己說不。」
 
-曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
+她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
 
-他補充說，這些建築物的牆壁至少有70厘米厚。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fd1%2Flive%2F3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp&q=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
 
-昌城住所另一個顯著特徵，是一條長500米的跑道。鄭聖鶴表示，這條跑道建於2015年，而元山的私人跑道則已被拆除。
+圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
 
-姜進亦曾獲告知，地下設施有一條通道通往河邊，在緊急情況下可作為逃往中國的路線。不過，他本人並未親眼見過這條隧道。
+如今28歲的德魯里說，她已經接納自己看待世界的方式。
 
-同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
+她說：「神經多樣性確實帶來很多挑戰，但同時也有許多美好的地方，因為我會對某些事情充滿熱情，甚至非常着迷，為我的生活帶來很多快樂。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+「我真的很喜歡聖誕節，但我必須控制每次參與的程度，短暫出席社交活動、適時離開，並事先想好如何抽身。我會透過很多小方法調整自己的行為，讓自己盡可能享受聖誕節。」
 
-南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-朝鮮因核武計劃而受到嚴厲制裁，至今仍是全球最貧窮的國家之一，儘管近年與俄羅斯加強往來後，已出現一些改善跡象。
-
-然而，在朝鮮被奉若神明的金氏家族，卻以生活奢華聞名。
-
-姜進說：「我頂着『忠誠士兵』這個空洞的稱號生活了13年。」
-
-在多年保護最高領導人後，姜進回歸艱苦的生活，他和家人有時連續數天沒有食物可吃。後來他結了婚，但營養不良的妻子患上肺結核，最終病逝。
-
-「這究竟是甚麼樣的世界？人民受了這麼多苦，黨這些年來到底在做甚麼？」
-
-封面圖片及圖表製作：阿爾文·蘇普里亞迪（Arvin Supriyadi）
-
-我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
-
-標籤：金正恩、Kim Jong-il、朝鮮、東亞、亞洲
+標籤：Christmas、Anxiety、心理健康、Neurodiversity、ADHD、健康衛生、神經功能障礙、科學天地
 
 
 ---
@@ -351,6 +339,110 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：電子商務、Christmas、Shopping、金融財經
+
+
+---
+### 朝鮮領導人金正恩新裝修住宅意味了什麼？
+
+*2026-12-21 06:58｜更新：2026-12-21 10:19｜理查德・金（Richard Kim）*
+
+專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+
+根據BBC分析，這名行事神秘的朝鮮（北韓）領導人擁有約24處豪宅建築群，其中至少七處在5月至6月期間進行翻新。
+
+BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這些高度限制進入設施的內部人士所提供的資訊，發現該批設施同時展開一系列翻新工程。
+
+脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+
+維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
+
+曾於2020年至2022年擔任韓國（南韓）國家情報院院長的國會議員朴智元（Park Jie-won）表示：「哈梅內伊遇襲身亡後，朝鮮很可能加強金正恩的保安措施，並更加重視住宅的安全。」
+
+今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
+
+雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
+
+龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
+
+據朴智元表示，金正恩從祖父和父親手中繼承了遍布全國的20至30處住宅，而他似乎經常使用其中約10處。
+
+一名前朝鮮外交官在匿名受訪時表示，基本保安安排似乎「大致維持不變」，包括繼續由第974部隊負責守衛這些住處。
+
+姜進表示，他曾駐守的元山、昌城、松岩（Songam）及正方山（Jongbangsan）四處建築群，布局並未出現重大變化。過去十年間，這名前警衛一直定期追蹤這些建築群的衛星影像。
+
+位於首都平壤的龍城住所建築群是金正恩的主要住所，距離安放其祖父和父親遺體的錦繡山太陽宮（Kumsusan Palace of the Sun）僅6公里。
+
+註：高解像度衛星照片只在特定日期可供取得。BBC的分析採用了Planet Labs及Vantor提供的多組衛星影像。建築群的布局則根據姜進和鄭聖鶴提供的資料整理。
+
+6月8日至11日期間，金正恩主要住所的屋頂似乎重新髹漆，包括住宅別墅和康樂設施在內的多座建築物，屋頂顏色由紅棕色變成藍色。
+
+鄭聖鶴表示，龍城宅邸是朝鮮戒備最森嚴的建築物之一，分為三個設有圍欄的保安區域。
+
+根據鄭聖鶴的分析，住宅建築群透過地下通道與金正恩的私人火車站相連。
+
+鄭聖鶴指出，據悉龍城住所亦設有地下戰時指揮中心，以及連接朝鮮勞動黨領導層辦公大樓的隧道。
+
+在平壤以外，金正恩據知主要居住於元山建築群。他早年曾與母親在當地生活。
+
+金正恩的住所連同其他別墅、一座康樂中心及船舶設施，位於建築群東南部；其他別墅及警衛營舍則位於西北部。
+
+6月1日至2日期間，部分建築物的屋頂顏色出現變化。
+
+曾在元山服役的姜進表示，當地駐有約2,500名保安人員，領導人到訪期間，每隔25米便會部署一名警衛。警衛毋須獲得上級批准，即可向任何闖入者開槍。
+
+元山住宅亦曾接待貴賓，包括2013年到訪的前美國職業籃球聯賽（NBA）球星丹尼斯•羅德曼（Dennis Rodman；丹尼士·洛文）。
+
+姜進表示，住宅內的宴會廳由「歡樂小隊」（Pleasure Squad）提供服務，成員是一批從全國各地挑選的年輕女性。
+
+這套制度在金正日時期建立。姜進曾親眼目睹女性表演者進出該場所。專家相信，這種做法在金正恩執政後仍然延續。
+
+金正恩部分豪華船隻亦停泊在元山住宅，包括一艘長60米的船隻。已知最大的一艘遊艇則停泊在附近設施，其甲板上設有一個長50米的泳池。
+
+專家指出，在金正恩的多處別墅中，昌城建築群因鄰近中國而具有戰略價值。
+
+這處住宅俯瞰水豐湖（Lake Supung），該湖由鴨綠江築壩形成。韓戰期間，中國軍隊渡過鴨綠江，與朝鮮軍隊並肩作戰，成為戰爭的轉捩點，亦有助確保朝鮮政權延續至今。
+
+淑明女子大學（Sookmyung Women's University）朝鮮問題專家南成煜（Nam Sung-wook）表示，朝鮮歷來將北部邊境地區視為安全危機期間的後備基地。金日成在戰時亦曾撤退至與中國隔江相望的滿浦（Manpo）地區。
+
+姜進表示，朝鮮半島局勢緊張加劇期間，金正日亦曾入住昌城建築群。
+
+5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=25"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+
+曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
+
+他補充說，這些建築物的牆壁至少有70厘米厚。
+
+昌城住所另一個顯著特徵，是一條長500米的跑道。鄭聖鶴表示，這條跑道建於2015年，而元山的私人跑道則已被拆除。
+
+姜進亦曾獲告知，地下設施有一條通道通往河邊，在緊急情況下可作為逃往中國的路線。不過，他本人並未親眼見過這條隧道。
+
+同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+
+南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
+
+朝鮮因核武計劃而受到嚴厲制裁，至今仍是全球最貧窮的國家之一，儘管近年與俄羅斯加強往來後，已出現一些改善跡象。
+
+然而，在朝鮮被奉若神明的金氏家族，卻以生活奢華聞名。
+
+姜進說：「我頂着『忠誠士兵』這個空洞的稱號生活了13年。」
+
+在多年保護最高領導人後，姜進回歸艱苦的生活，他和家人有時連續數天沒有食物可吃。後來他結了婚，但營養不良的妻子患上肺結核，最終病逝。
+
+「這究竟是甚麼樣的世界？人民受了這麼多苦，黨這些年來到底在做甚麼？」
+
+封面圖片及圖表製作：阿爾文·蘇普里亞迪（Arvin Supriyadi）
+
+我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
+
+標籤：金正恩、Kim Jong-il、朝鮮、東亞、亞洲
 
 
 ---
@@ -624,7 +716,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
@@ -652,7 +744,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -674,7 +766,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
@@ -686,7 +778,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -700,7 +792,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -842,71 +934,13 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 
 ---
-### 電影《沙丘3》中國首映禮取消
-
-*2026-12-19 09:01｜更新：2026-12-20 04:22｜海倫·戴維森（Helen Davidson）*
-
-首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
-圖像來源， AFP via Getty Images
-
-電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
-
-劇組在中國社交媒體平台微博發佈公告稱，原定於週一和週二在北京舉行的首映禮及相關觀影活動「因活動安排調整」而取消，但未進一步解釋原因。
-
-中國多個城市的電影院也證實，該片的提前點映場次已取消，但目前仍可購買正式上映後的電影票。
-
-此前有報道指，這一決定與該片服裝設計師近日的言論有關。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服裝，靈感來自流亡藏人領袖達賴喇嘛。
-
-中國政府對任何承認達賴喇嘛地位的行為都高度敏感。1959年，西藏爆發反抗中國以軍事手段吞併當地的起義，失敗後，達賴喇嘛逃離西藏，此後一直被北京斥為分裂主義者。西藏是受到中國政府最嚴密監控和管制的地區之一。
-
-美國娛樂媒體《好萊塢報導》（The Hollywood Reporter）稱，由於有人觸碰了「紅線」，中國監管部門下令電影院取消放映。該媒體引述匿名消息人士稱，事件與服裝設計師賈桂琳·韋斯特（Jacqueline West）在12月11日刊登於時尚雜誌《W》的訪問中發表的言論有關。
-
-該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
-
-圖像來源， Press Association
-
-北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-
-北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
-
-北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
-
-據報，一個有關取消點映的話題週五一度登上微博熱搜榜首，其後消失，顯示該話題可能遭到屏蔽。BBC在微博上仍可見的留言中看到，不少《沙丘》系列的影迷對此感到震驚。
-
-一名北京網民在微博上寫道：「什麼叫《沙丘3》沒了？？」
-
-另一名浙江網民說：「不要啊，非要撤一部的話，就撤《復仇者聯盟5》吧，別撤《沙丘3》。」他指的是漫威最新推出的電影，該片雖然廣受批評，但仍於本週末在中國上映。
-
-BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責《沙丘3》在中國的發行，尋求回應。
-
-中國電影監管部門每年批准在國內上映的外國電影數量寥寥可數，近年尤其如此。為了進入這個擁有龐大觀眾群、利潤豐厚的市場，電影公司似乎不惜千方百計避免觸怒中國政府。
-
-2019年，當時尚未上映的電影《壯志凌雲：獨行俠》（Top Gun: Maverick，台譯《捍衛戰士：獨行俠》）發佈預告片。片中由湯姆·克魯斯（Tom Cruise）飾演的主角所穿的飛行夾克，與原版電影中的有所不同， 原本繡有日本和台灣旗幟的布章被移除 。該片因此被指迎合中國，但最終仍未能在中國上映。電影於2022年正式上映時，夾克上的兩面旗幟已經恢復。
-
-2021年，《速度與激情》（Fast and Furious，港譯《狂野時速》、台譯《玩命關頭》）系列電影的演員之一約翰·塞納（John Cena，中文暱稱趙喜娜），因在接受訪問時將台灣稱為一個國家，其後在社交媒體上發佈一段以普通話錄製的影片，向中國民眾作出長篇道歉。
-
-中國政府聲稱台灣是中國的一個省，並經常反對任何將台灣視為主權國家的做法。
-
-本文早前曾報道，《沙丘3》的中國發行商就電影服裝設計師發表的言論致歉。由於編輯過程中出現錯誤，我們根據一封據稱來自發行商、並分享給我們的道歉信作出更新，但該信件未經核實。該信件的真實性仍有待確認，因此報道已恢復至原始版本。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：中國、審查、達賴喇嘛、電影、娛樂、亞洲
-
-
----
 ### 以色列反政府示威演變成暴力衝突 數十人受傷
 
 *2026-12-20 06:01｜哈夫莎·哈利勒（Hafsa Khalil）*
 
 前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv6rtp.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv6rtp.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
 
 數以千計右翼示威者周六（12月19日）走上特拉維夫（Tel Aviv）街頭，投擲石塊、縱火及燃放煙花，抗議以色列新任總理加迪·艾森科特（Gadi Eisenkot）。
 
@@ -926,7 +960,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 他在集會上表示：「一個由左派人士和恐怖主義支持者組成的政府已在以色列掌權，他們正試圖摧毀以色列。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 圖像加註文字， 示威者在特拉維夫一條遭封鎖的道路上圍着營火聚集，抗議右翼活動人士反對以色列新組成的政府。
 
@@ -950,7 +984,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 他又補充，示威是民主制度下的「基本權利」，而他支持這項權利。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d48c/live/25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd48c%2Flive%2F25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp&q=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
 
 圖像加註文字， 以色列反對派領袖本雅明·內塔尼亞胡的支持者聚集在以色列特拉維夫的卡普蘭街。
 
@@ -963,26 +997,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 內塔尼亞胡亦譴責針對阿拉伯裔人口的襲擊事件。這些人通常自稱為以色列的巴勒斯坦公民。
 
 標籤：加迪·艾森科特、Benjamin Netanyahu、以色列
-
-
----
-### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
-
-*2026-12-10 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
-
-「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
-
-在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
-
-BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
-
-在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
-
-當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
-
-標籤：中國、就業、年輕人、經濟、失業
 
 
 ---
@@ -1008,6 +1022,26 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 
 
 ---
+### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
+
+*2026-12-10 15:02*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
+
+「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
+
+在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
+
+BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
+
+在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
+
+當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
+
+標籤：中國、就業、年輕人、經濟、失業
+
+
+---
 ### G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
 
 *2026-12-15 15:02*
@@ -1023,24 +1057,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 普京聲稱，俄羅斯對烏克蘭發動的戰爭「並非入侵」，他抨擊歐洲國家對俄實施制裁。他的言論隨即遭到歐洲及其他G20領袖的駁斥。英國首相貝安德稱，俄羅斯對烏克蘭進行了「非法入侵」，並強調：「現在只有一個人能終結這場殺戮並實現永久停火，那個人就是普京總統。」
 
 標籤：俄烏戰爭、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、唐納德·川普（唐納德·特朗普）、習近平、俄羅斯、中國
-
-
----
-### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-*2026-12-08 05:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
-
-紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
-
-數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
-
-部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
-
-標籤：中國、犯罪、法律、美國
 
 
 ---
@@ -1063,6 +1079,24 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 在中國出生，十歲時隨父母定居澳洲的成蕾，直言從前的自己「不光是做新聞天真，對中國整個體制（的了解）都很天真」。採訪時適逢台灣「九合一」地方選戰前夕，她也走訪造勢晚會現場，觀察兩岸政治文化與公共參與的差異。
 
 標籤：中國、澳洲（澳大利亞）、人權、防衛事務、新聞工作者、媒體、監獄
+
+
+---
+### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+*2026-12-08 05:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
+
+紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
+
+數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
+
+部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
+
+標籤：中國、犯罪、法律、美國
 
 
 ---
@@ -1340,7 +1374,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 

@@ -1,8 +1,58 @@
-### Driver metres away from flames in Riverland fire
+### Three capital cities peak near 40C but heat expected to ease by Christmas
+
+*2026-12-22 06:31*
+
+An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.
+
+標籤：Weather
+
+
+---
+### Cool change won't hit Melbourne until after midnight
+
+*2026-12-22 06:13｜Alex Sinnott, Erin Somerville, Jean Bell, Tyrone Dalton, and Lua Ikenasio*
+
+Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.
+
+標籤：Weather
+
+
+---
+### Search underway for missing light plane west of Brisbane
+
+*2026-12-22 05:57*
+
+The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.
+
+標籤：Air Incidents
+
+
+---
+### Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct
+
+*2026-12-22 05:54｜Emma Field*
+
+One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.
+
+標籤：Agriculture、Vegetable Growing、Supermarkets
+
+
+---
+### Teens sentenced over fatal ambush of intellectually disabled man
+
+*2026-12-22 05:44｜Grace Crivellaro and Brooke Chandler*
+
+Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.
+
+標籤：Youth Crime、Crime、Sentencing
+
+
+---
+### Driver has brush with bushfire, cool change arrives in SA
 
 *2026-12-22 05:04｜Matthew Ward Agius*
 
-Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.
+Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
 
 標籤：Bushfires、Extreme Weather Events、Heatwaves、Emergency Services
 
@@ -78,7 +128,7 @@ Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they
 
 
 ---
-### Angus Taylor unveils shadow cabinet shake-up with new AI portfolio
+### 'Protecting Australians from threats': Shadow cabinet shake-up under Taylor
 
 *2026-12-22 03:14｜Courtney Gould*
 
@@ -108,21 +158,21 @@ There is a dire need for more homes in Perth, but residents fighting to save a r
 
 
 ---
-### Bushfire flares again on Flinders Island as threatened residents told to evacuate
+### Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track
 
 *2026-12-22 03:10*
 
-Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".
+Residents in some areas of Flinders Island are told to evacuate because of a bushfire, while at the other end of the state, people have been airlifted off the Three Capes Track because of a different fire threat.
 
 標籤：Bushfires、Heatwaves
 
 
 ---
-### Communities urged to leave immediately as fires near Ballarat close in
+### Authorities fear property losses likely as fires near Ballarat spread
 
 *2026-12-22 03:00｜Anna McGuinness and Jean Bell*
 
-People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.
+People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.
 
 標籤：Bushfires、Heatwaves、Public Emergencies
 
@@ -132,7 +182,7 @@ People near Dereel, 30 kilometres south of Ballarat, are being told to leave imm
 
 *2026-12-22 02:57｜James Elton*
 
-The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.
+The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.
 
 標籤：People With Disability、Federal Government、Scams and Fraud、NT CLP、Corporate Crimes、Public Sector
 
@@ -190,58 +240,8 @@ Emergency services were called to the site on East Terrace on this morning follo
 ---
 ### Four arrested after police chase through Canberra's north ends in flames
 
-*2026-12-22 01:15｜Madeleine Rojahn*
+*2026-12-22 01:15*
 
 Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
 
 標籤：Police
-
-
----
-### Tech bungle at major Melbourne health service leaves patients without follow-ups
-
-*2026-12-22 01:13｜Antonia O'Flaherty*
-
-Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.
-
-標籤：Public Health
-
-
----
-### Handpainted Christmas whales take over coastal town for summer
-
-*2026-12-22 00:58｜Toby Hemmings*
-
-Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.
-
-標籤：Christmas、Community Organisations、Woodworking、Charities
-
-
----
-### India and Afghanistan linked to mine attack in Pakistan that killed Australian
-
-*2026-12-22 00:51*
-
-A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.
-
-標籤：Terrorism、Unrest, Conflict and War
-
-
----
-### Choppers tackling bushfire blazes return to Canberra
-
-*2026-12-22 00:43｜Annabel Whitehouse*
-
-A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT, ready to battle blazes this bushfire season.
-
-標籤：Bushfires、Fires、Air Transport Industry、Disaster and Emergency Response
-
-
----
-### Murphy and Konstas called into Aussie Test squad after injuries
-
-*2026-12-21 23:36｜Michael Doyle*
-
-Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
-
-標籤：Cricket、Sport

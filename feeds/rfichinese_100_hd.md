@@ -1,3 +1,55 @@
+### 高龄黎智英 传由狱中转往医院照护
+
+*2026-12-22 07:33｜香港特约记者 麦燕庭*
+
+因《港区国安法》正在服刑的壹传媒创办人黎智英，网传已由监狱转往玛丽医院，据本台了解，黎智英身体有变化，须特别照顾，但并非如网传般病危。然而，究竟现年79岁的黎智英具体情况如何，外界未能知晓，亦不知是否与天气转冷有关。
+
+发表时间： 22/12/2026 - 08:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76f9cd18-d992-11f0-a9a4-005056a90284/w:1024/p:16x9/15-12-%E9%BB%8E%E6%99%BA%E8%8B%B1-%E5%9B%BE%E5%B7%A6-%E5%AF%B9%E8%A2%AB%E8%A3%81%E5%AE%9A%E7%85%BD%E5%8A%A8%E5%92%8C%E5%8B%BE%E5%A4%96%E6%89%80%E6%9C%89%E7%BD%AA%E5%90%8D%E6%88%90%E7%AB%8B%E8%A1%A8%E7%8E%B0%E5%9D%A6%E7%84%B6-%E4%BD%86%E5%9C%A8%E6%B3%95%E9%99%A2%E7%AD%89%E5%80%99%E6%97%81%E5%90%AC%E7%9A%84%E5%B8%82%E6%B0%91%E5%92%8C%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%88%99%E5%A4%A7%E8%A1%A8%E4%B8%8D%E6%BB%A1-%E4%BA%88%E4%BB%A5%E8%B0%B4%E8%B4%A3-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。</em></p>
+
+黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。 © 麦燕庭提供
+
+本台曾向惩教署和医院管理局查问，未获回覆。而《明报》则引述港府发言人回覆称，凡有关个别在囚人士私隐的资料，惩教署均会依法保障，不予透露。发言人补充，派驻惩教院所内的医生，如认为有医疗需要，会转介个别在囚人士到公立医院作进一步检查及适当跟进。
+
+而在据传黎智英留医的玛丽医院外，警方布防明显加强，除警车增加外，还有战术巴士。
+
+香港近日天气有如过山车，气温可以骤降9度摄氏度，周一(21日)天文台总部录得最低气温摄氏 9.5 度，再度刷新入冬以来最低纪录。至於今天的冬至日，天文台预计，气温会介乎14至18度之间，新界地区普遍寒冷，圣诞节期间会再次转寒，呼吁市民注意健康。而在寒冷天气下，长者求助的次数均会上升，以长者安居协会数字显示，冬至前夕有 1411 人次按动「平安钟」，当中 103 人需要送院治疗，较之前一天上升 4.4%。
+
+现年79岁的黎智英，狱中健康情况一直备受关注，其子女亦一直在海外呼吁让他们的父亲可以尽早获得保外就医。不过，惩教署表明，香港法律没有「保外就医」的安排，在囚者除非按法律规定获得减刑或提早释放，否则必须服刑至刑期完结；港府则强调，黎智英在药物治疗和密切观察下健康状况稳定，其获得的医疗服务与其他在囚人士一视同仁，并无分别。
+
+黎智英因串谋勾结外国势力及串谋发布煽动刊物罪成，今年2月被判囚20年，预料 96岁才能出狱。美国总统特朗普与中国国家主席习近平会晤时，曾提出释放黎智英，但特朗普其後向传媒表示，成功争取的机会甚微，更指习对黎有怨气。
+
+標籤：香港、人权、司法、港台
+
+
+---
+### 香港新股集资至少4103亿港元 微趺一位至全球亚军
+
+*2026-12-22 07:30｜香港特约记者 麦燕庭*
+
+去年全球集资额冠军的香港，今年首十一个月有 130宗新股(IPO)上市，集资额达到 4103亿港元(下同，折合约490.2亿欧元)，较去年全年的集资额大升44%，即使市场预期全年新股集资额可进一步增至4200亿至4300亿元之间，但美国纳斯特克(Nasdaq)因有Anthropic 等三宗超大型交易，令集资额创下2640亿美元的历史新高，香港只能位居全球第二。至於全球季军，则由印度和上海证券交易所竞逐。
+
+发表时间： 22/12/2026 - 08:30
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54e03318-fdd9-11f1-91e3-216aed18483f/w:1024/p:16x9/22-12-%E4%BB%8A%E5%B9%B4%E8%87%B3%E5%B0%91%E6%9C%89130%E5%AE%B6%E6%96%B0%E5%85%AC%E5%8F%B8%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82-%E9%9B%86%E8%B5%84523-8%E4%BA%BF%E7%BE%8E%E5%85%83-%E4%BB%A4%E9%A6%99%E6%B8%AF%E6%88%90%E4%B8%BA%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E9%A2%9D%E5%85%A8%E7%90%83%E7%AC%AC%E4%BA%8C%E4%BD%8D-%E6%9C%89%E5%85%B3%E6%88%90%E7%BB%A9-%E5%B0%9A%E6%9C%AA%E5%8C%85%E6%8B%AC%E6%9C%80%E6%96%B0%E6%96%BC%E6%9C%AC%E6%9C%8818%E6%97%A5%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82%E7%9A%84%E6%B7%B1%E5%9C%B3%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BC%81%E4%B8%9A-%E6%99%B6%E5%AD%98%E7%A7%91%E6%8A%80-%E4%B8%AD%E4%BC%A6%E5%BE%8B%E5%B8%88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。</em></p>
+
+今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。 © 麦燕庭提供
+
+作为国际金融交易中心的香港，今年股市成绩虽然不算亮丽，截至 12月中，恒生指数年内累计已下跌 12.87%，但香港交易所(港交所)今(22日)早回顾市场发展时报喜，指香港上市公司透过配股及股权挂鈎交易等集资活动，集资额逾 6070亿元。现货市场平均每日成交金额按年升 2%至 2603亿元，衍生产品市场平均每日成交量按年升1%至172万张合约。
+
+产品方面，港交所年内推出三项跨市场指数，四只相关 ETF 已於9月上市，加上中国内地保险资金获准通过港股通投资合资格的香港上市 ETF，截至11月底，香港上市 ETF 按年增 20%至279只，ETF 与杠杆及反向产品资产管理规模合计6110亿港元。
+
+定息及货币方面，今年首十一个月在港上市离岸人民币债券发行额达人民币3970亿元，较去年全年高 37%。
+
+拓展大宗商品市场方面，港交所全资附属公司伦敦金属交易所(LME)交投保持畅旺，11月平均每日成交102万张合约，创单月新高；年初至11月底平均每日成交82.89万张合约，按年升16.6%。
+
+行政总裁陈翊庭表示，2026年进展彰显构建连系更紧密丶更多元化市场的价值，未来将拓宽产品及资产类别选择，深化互联互通。
+
+標籤：香港、经济、股市、港台
+
+
+---
 ### 人工智能监管将列民主党新国会首要议程
 
 *2026-12-21 18:22｜华盛顿特约记者 陈米亚*
@@ -6,7 +58,7 @@
 
 发表时间： 21/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
 
 2026年12月18日美国参议院民主党领袖舒默Chuck Schumer REUTERS - Evelyn Hockstein
 
@@ -42,7 +94,7 @@
 
 发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffadd4d2c-55fc-11f0-b9cc-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP24314066261813-1.jpg&q=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
 
 新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
 
@@ -70,7 +122,7 @@
 
 在美国总统特朗普斡旋下，俄乌将实施3次停火，各为期48小时，预定于12月24日至1月8日期间进行，分别配合西方圣诞节、新年及东正教的圣诞节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcea5a7ca-fa0d-11f1-9e57-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26351314832669.jpg&q=75"></div><p align="center"><em>European Commission President Ursula von der Leyen, left, and European Council President Antonio Costa, right, shake hands with Ukraine's President Volodymyr Zelenskyy as they arrive for a meeting at</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cea5a7ca-fa0d-11f1-9e57-93f4f5b28d02/w:1024/p:16x9/AP26351314832669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>European Commission President Ursula von der Leyen, left, and European Council President Antonio Costa, right, shake hands with Ukraine's President Volodymyr Zelenskyy as they arrive for a meeting at</em></p>
 
 اورسولا فون در لاین، رئیس کمیسیون اروپا و آنتونیو کوستا، رئیس شورای اروپا، در ساختمان شورای اروپا در بروکسل، با ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، دست می‌دهند، ۱۷ دسامبر ۲۰۲۶. AP Photo/Virginia Mayo - Virginia Mayo
 
@@ -120,7 +172,7 @@
 
 发表时间： 21/12/2026 - 20:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99faf73c-fd78-11f1-bad7-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Falgeria-chinese-hostages-mali.jpg&q=75"></div><p align="center"><em>Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99faf73c-fd78-11f1-bad7-dda51d11c6f2/w:1024/p:16x9/algeria-chinese-hostages-mali.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026</em></p>
 
 Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026 © dailynewsegypt
 
@@ -146,7 +198,7 @@ Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2
 
 发表时间： 21/12/2026 - 20:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc76c5d8c-fd73-11f1-94ca-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-337.jpg&q=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c76c5d8c-fd73-11f1-94ca-b345180e84f4/w:1024/p:16x9/images-337.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
 
 amérique centrale et caraïbes © wku
 
@@ -162,6 +214,162 @@ amérique centrale et caraïbes © wku
 
 
 ---
+### 传美要韩国撤换公平交易委员会主席换美韩峰会　首尔驳斥
+
+*2026-12-22 07:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社首尔22日电） 韩国总统府今天驳斥有报导称美国要求韩国撤换公平交易委员会（Korea Fair Trade Commission，FTC）主席，作为在上周二十国集团（G20）峰会后举行双边会谈的条件。
+
+发表时间： 22/12/2026 - 08:34
+
+韩美这两个安全盟友关系近期变得紧张，原因是韩国当局对在美国上市的电商巨擘酷澎（Coupang）祭出重罚。
+
+今年4月，约50名美国共和党籍国会议员共同致函，指控韩国官员对酷澎采取「歧视性监管措施」，并表示首尔当局「持续让美国企业处于不利地位」。
+
+韩国公平交易委员会以酷澎滥用其在餐饮外送市场的主导地位为由，对这家电商巨头处以3009亿韩元（约2亿2059万美元）罚款。
+
+在此之前，韩国当局也因酷澎发生大规模个资外泄和其他侵犯隐私事件，对其处以创纪录的4.68亿美元罚款。
+
+韩国总统府在法新社取得的声明中表示，将双边峰会与韩国政府官员去留挂钩的报导完全不实，政府始终维持一贯立场，依照相关法律以无歧视原则执行相关企业措施。
+
+这项声明是对「韩国日报」（Hankook Ilbo）的报导做出回应。报导指出，美国在迈阿密G20峰会结束后，曾向首尔传达讯息，要求解决与酷澎有关的争议，其中包括可能撤换公平交易委员会主席朱炳起（Biung-Ghi Ju），否则双方恐难展开实质会谈。
+
+美国国会议员先前在信函中指控韩国歧视酷澎，引发近百名韩国议员发声，谴责美国政界人士施加「不当压力」。
+
+
+---
+### 英男下药妻子邀网友性侵 判刑至少24年
+
+*2026-12-22 07:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
+
+发表时间： 22/12/2026 - 08:34
+
+曾任保守党地方议员的杨恩承认曾在10多年期间对当时的妻子乔安（Joanne Young）下药性侵，还在网路刊登广告邀请陌生男子性侵妻子。
+
+乔安现年49岁，育有3名子女。她在法庭陈述中表示，杨恩的行为彻底摧毁了她，让她至今深陷焦虑，在自己家中也感到恐惧，无法信任他人，但她仍努力为孩子保持坚强。
+
+乔安曾因杨恩的行为怀孕，后来流产。检方表示，杨恩对外塑造完美丈夫、父亲及商人的形象，实际上却过着双重生活。
+
+警方2024年发现与杨恩有关的网路帐号发布兽交影像，才循线揭发此案。警方搜索他的装置后，发现乔安遭捆绑、蒙眼的私密照片及影片，确认她是在不知情且未同意的情况下遭其他男子性侵。
+
+除杨恩外，另有5名男子因涉及性侵或性虐待乔安遭定罪，其中4人判处9年至14年徒刑，另1人预定明天接受宣判。
+
+这起案件与法国毕立可案相似。法国女子吉赛尔．毕立可（Gisele Pelicot）的丈夫多明尼克．毕立可（Dominique Pelicot）也是下药后邀请其他男子性侵她，相关被告后来遭判有罪。
+
+
+---
+### 澳洲连遭骇客攻击 情报官员称境外犯罪分子犯案
+
+*2026-12-22 07:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社雪梨22日电） 澳洲情报官员今天向政府高层简报后表示，近来袭击澳洲企业与机构的一连串网路攻击，幕后黑手是境外犯罪分子，而非国家级行为者。
+
+发表时间： 22/12/2026 - 08:34
+
+澳洲总理艾班尼斯（Anthony Albanese）召开联邦与各州及领地领袖会议后警告，随着人工智慧（AI）「每周、每小时」不断演进，网路攻击手法也变得日益复杂。
+
+澳洲通讯局（Australian Signals Directorate）局长布莱德夏（Abigail Bradshaw）在雪梨告诉记者，这些网路攻击是「资源充裕且能力强大、散布在海外各地的网路犯罪分子」所为。
+
+她说：「我们不认为攻击增加是针对澳洲的蓄意战略…网路犯罪分子只是见机行事。」
+
+澳洲最大连锁超市伍尔沃斯（Woolworths）受创最重，自动化配送系统严重瘫痪，连带波及农民与其他供应商，导致耶诞节前夕货架空荡荡。
+
+伍尔沃斯已表示，线上购物服务要到明年某个时间才会恢复。
+
+布莱德夏表示，欧洲超市冷藏设备遭骇被归咎于国家级行为者，但澳洲的情况并非如此。
+
+她说：「我们掌握的资讯证实，澳洲这波大规模攻击的幕后黑手，动机是窃取可用来牟利的敏感资讯；而且有资讯显示，他们与犯罪集团有关，而非国家级行为者。」
+
+站在她身旁的艾班尼斯表示，网路安全事件激增是全球共通的现象。他说：「这类事件并不新奇，但发生速度、复杂程度与持续时间都在增加。」
+
+根据澳洲资安公司IronSights汇整的名单，12月已有超过90家澳洲机构遭遇资安事件。
+
+澳洲资安机构并未像欧洲及纽西兰政府一样，建议民众囤积粮食或开立第二个银行帐户。
+
+随着伍尔沃斯超市持续面临营运中断，当局目前正与各大超市合作确保杂货与生鲜食品供应，同时呼吁澳洲民众克制恐慌性抢购的冲动。
+
+布莱德夏说：「银行并未被骇。」她并补充，先前导致澳洲国民银行（National Australia Bank）网路服务停摆数小时的阻断服务攻击，并未造成资料外泄。
+
+
+---
+### 北韩劳动党年终会议落幕 金正恩矢言强化核武力量
+
+*2026-12-22 07:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社首尔22日电） 北韩「中央通信社」（KCNA）今天报导，为期4天的执政劳动党第九届中央委员会第三次扩大会议昨天在平壤落幕，领导人金正恩在会中表示，北韩将强化其核武库。
+
+发表时间： 22/12/2026 - 08:34
+
+金正恩通常会在这场年终重要会议为这个拥核国家制定政策方向。
+
+金正恩在会中强调：「我们的党和政府将维护并彻底落实无条件加强核武力量的发展路线。」
+
+金正恩说：「我们绝不容许敌对势力单方面采取行动，试图改变朝鲜民主主义人民共和国（DPRK）的宪法和战略地位，并将彻底予以遏制。」
+
+金正恩在会中表示，对北韩核武应对准备状态感到非常满意，同时宣布劳动党「已采取额外果断措施，强化国家核武态势」，但未多做说明。
+
+首尔庆南大学（Kyungnam University）教授林乙哲（Lim Eul-chul）指出，这番言论显示平壤不仅不打算放弃核武，也无意停止扩充核武库。
+
+他表示，金正恩提及「宪法与战略地位」，等于宣告拥有及发展核武力量已不再只是政策选择或谈判筹码，而是国家认同不可或缺的一部分。
+
+林乙哲说，这显示平壤不仅会拒绝外界要求无核化，也会拒绝冻结核武发展。
+
+自2019年与美国总统川普在河内的谈判破局后，金正恩加速扩充北韩核武库；2023年，平壤将核武国家地位纳入宪法。
+
+金正恩还说，北韩「武装部队编制已有所调整」，军方也「已准备好凭藉新型武器系统来应对最新威胁」，但未透露具体细节。
+
+川普多次表达有意与金正恩再次会面，但相关核谈判仍陷入停滞。
+
+经济方面，金正恩呼吁尽可能提高产量并降低成本。北韩因发展核武及弹道飞弹计画，多年来一直受到国际制裁。
+
+金正恩胞妹金与正本月初驳斥美国和南韩再次提出的「无核化」主张，称其「不切实际且片面」，并坚称北韩拥核国地位是永久的。
+
+国际原子能总署（IAEA）署长葛罗西（Rafael Grossi）本月表示，北韩核弹头数量估计已接近100枚。平壤先前曾对此提出异议，称这项评估并不准确，但未透露其核武库的实际规模。
+
+
+---
+### 格陵兰总理一度忧遭美军逮捕 曾拟应变计画保政府运作
+
+*2026-12-22 07:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社哥本哈根21日电） 美国先前扬言要接管北极岛屿格陵兰，格陵兰总理尼尔森（Jens-Frederik Nielsen）今天在丹麦媒体刊出的专访中表示，领导阶层当时曾拟定应变计画，以防他遭到美方逮捕。
+
+发表时间： 22/12/2026 - 08:34
+
+尼尔森接受丹麦公共广播公司（DR）访问时说，当时确实做好准备，以防自己被美方抓走。
+
+美国总统川普重返白宫后，一再强调华府基于战略考量需要这座丹麦自治领地，不仅引发与北大西洋公约组织（NATO）盟友丹麦长达数月的紧张关系，也引发欧洲各国忧虑。
+
+在危机最严峻时，川普一度不排除动用武力夺取这座人口仅5万7000人的岛屿。
+
+美军今年1月逮捕委内瑞拉前总统马杜洛（Nicolas Maduro）后，外界开始担忧类似行动可能锁定尼尔森。
+
+尼尔森告诉DR，由于委内瑞拉的行动显示美方已准备付诸实行、不再只是口头说说，因此他们「当然」要针对这种可能性预作规划。
+
+他补充说，被迫陷入这些讨论让他感到「极度不寒而栗」。
+
+尼尔森表示：「有时我会想，如果他们真的打算做些什么、采取激烈手段走到最后一步，那他们直接来抓我，放过其他所有人就好。」
+
+川普1月21日收回威胁，宣布已就格陵兰达成「架构」协议。
+
+在美国、丹麦与格陵兰展开会谈后，三方于9月宣布并签署协议。
+
+根据协议，美国获准在格陵兰兴建两座军事基地，同时禁止欧盟与北约以外的国家涉足当地战略领域，藉此阻止中国或俄罗斯透过投资在格陵兰建立经济据点。
+
+
+---
 ### 伊拉克济加尔省发生汽车炸弹袭击 三名伊朗公民死亡
 
 *2026-12-21 20:49*
@@ -170,7 +378,7 @@ amérique centrale et caraïbes © wku
 
 发表时间： 21/12/2026 - 21:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0168fe9e-fd80-11f1-be92-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fafp2025062363h88cpv2jpegstockshotslabasemilitaireaerienneamericainedalasad.jpg&q=75"></div><p align="center"><em>Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0168fe9e-fd80-11f1-be92-dda51d11c6f2/w:1024/p:16x9/afp2025062363h88cpv2jpegstockshotslabasemilitaireaerienneamericainedalasad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe</em></p>
 
 Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AFP
 
@@ -200,7 +408,7 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 发表时间： 21/12/2026 - 22:21 更改时间： 21/12/2026 - 22:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fad737ea8-b7da-11f1-baa8-55848da96185%2Fw%3A1024%2Fp%3A16x9%2FAP26261109184870.jpg&q=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ad737ea8-b7da-11f1-baa8-55848da96185/w:1024/p:16x9/AP26261109184870.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
 
 Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026. AP Photo/Ng Han Guan - Ng Han Guan
 
@@ -232,144 +440,6 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 
 ---
-### 辉达风波后　美国国会通过晶片出口管制法案
-
-*2026-12-22 02:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿21日电） 美国联邦众议院今天一致通过重大法案，目的在加强对AI技术至关重要的半导体晶片出口管制。中国表示，若这项法案正式成为法律，中方将采取「坚决措施」。
-
-发表时间： 22/12/2026 - 03:02
-
-人工智慧（AI）晶片巨擘辉达（NVIDIA）执行长黄仁勋近期爆发婚外情风波，其中一名对象是疑似与中国情报单位有关联的中国女商人黄乐（Alice Huang）。辉达丑闻让高阶晶片可能转运到中国的问题再受关注。黄仁勋长期主张开放对中国出口晶片，美国总统川普也一直力挺辉达和黄仁勋。
-
-联邦参议院昨天通过这项出口管制法案，众议院今天以331票赞成、0票反对的表决结果通过。众议员表示，这次整合3项法案的新措施对维持美国在科技竞赛中的领先地位至关重要。
-
-众议院外交事务委员会主席马斯特（Brian Mast）说：「我个人认为这个10年乃至整个世纪都将以美国与中国的对抗为主轴。这就是当前局势的利害关系。」
-
-这项立法可能再度引发全球两大经济体美中之间的贸易紧张，也引发美国盟邦忧心，因为他们可能受到拟议限制措施波及。
-
-其中「晶片安全法案」（CHIP Security Act）将建立机制，查核出口晶片的所在位置，并要求获授权的晶片出口商通报任何疑似转运情事。共和党籍联邦参议员柯顿（Tom Cotton）昨天表示，中国企图购买、走私、窃取及仿制美国尖端科技，对美国国家安全与长期科技优势构成直接威胁。
-
-第2项「人工智慧看守法案」（AI Overwatch Act）将扩大国会对美国商务部晶片出口决策的监督权。第3项「硬体技术管制多边协调法案」（MATCH Act）则寻求对美国盟邦实施类似出口限制，尤其针对输往中国的产品；若盟邦不配合，可能面临进口美国晶片的困难。
-
-欧洲联盟（EU）强烈反对这项措施，尤其荷兰。荷兰科技大厂艾司摩尔（ASML）是全球晶片生产设备的重要供应商，将受到这项立法重大影响。
-
-中国外交部发言人郭嘉昆在众议院表决前表示，反对美方「泛化国家安全概念、滥用出口管制及滥行非法制裁」。他并警告，若法案签署成法，中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。
-
-这项法案接下来将送交川普签署，但川普过去曾反对这类限制措施，可能动用否决权。
-
-
----
-### 澳洲骇客窃资恐掀新攻势　内政部长吁防AI语音诈骗
-
-*2026-12-22 01:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
-
-发表时间： 22/12/2026 - 02:02
-
-网路犯罪分子近来的攻击行动，造成银行服务中断、机密资料遭窃，政府机关遭入侵。
-
-澳洲最大连锁超市伍尔沃斯（Woolworths）也遭遇一场影响数百万名顾客的重大网路攻击，线上服务不得不关闭，迄今已造成超过1亿美元损失。
-
-柏克主管的内政部也曾于20日表示，正在调查一起「网路事件」，但这起事件造成的服务中断情况有限。
-
-总理艾班尼斯（Anthony Albanese）今天将主持紧急会议，与澳洲各州及领地首长讨论这波网路犯罪攻势。
-
-柏克在会前告诉澳洲广播公司（ABC）：「犯罪集团目前在世界各地窃取资料，随之而来的后果之一，就是他们可能利用这些资料行骗。」
-
-他说：「过去发动下一阶段网路攻击时，通常需要真人出面，如今则可利用几可乱真的人工智慧（AI）语音。」
-
-他说：「他们会在（澳洲）夏季期间假冒技术支援人员，在几周内陆续打几通电话，建立信任，接着传送某些内容，让对方以为必须立即上传。最严重的资料外泄，就在那一刻发生。」
-
-他警告，澳洲民众可能会接到电话，以为正在与真人交谈，实际上对方却是由企图发动新一波网路攻击的犯罪集团操控的AI机器人。
-
-根据澳洲网路安全公司IronSights汇整的名单，12月已有超过90个澳洲组织遭遇网路事件。1151222
-
-
----
-### AI市场情绪波动后回升　美国股市多收涨
-
-*2026-12-21 23:01｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社纽约21日电） 人工智慧（AI）市场情绪近来经历波动后有所回升，市场对于美国国会计划限制晶片出口也不以为意，在部分AI类股领涨下，华尔街股市主要指数今天收盘大多收涨。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-道琼工业指数上涨225.20点或0.45%，收49799.83点。
-
-标准普尔500指数上扬47.83点或0.66%，收7349.16点。
-
-那斯达克指数攀升129.10点或0.52%，收25017.28点。
-
-费城半导体指数下跌68.80点或0.67%，收10125.62点。
-
-
----
-### 开发本土电池路遥遥 英欧同意再延电动车税
-
-*2026-12-21 19:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社布鲁塞尔21日电） 欧盟与英国今天谈妥延后课徵双方的电动车关税，最长可达3年。欧洲车厂乐见此事，并认为对于陷入困境的汽车业相当重要。
-
-发表时间： 21/12/2026 - 20:32
-
-英国贸易大臣雷诺兹（Jonathan Reynolds）表示，「这项协议为制造商及其供应链提供亟需的稳定性。」
-
-欧盟与英国今天宣布谈妥此事。这项协议能避开原定明年1月生效、脱欧后实施的10%关税。原定下月生效的这项关税，令英国及欧盟27个会员国的车厂深感不满。
-
-这项关税是脱欧（Brexit）谈判期间达成的协议之一，原定锁定电池未达英国或欧盟当地制造门槛的车辆课税，目的是鼓励车厂在当地生产。
-
-尽管双方已在2023年同意延后实施3年，车厂仍抱怨当地制造的车用电池至今尚未达成标准，因此一旦开徵关税，将衍生庞大成本。
-
-根据欧洲联盟执行委员会（简称欧盟执委会）提出的替代方案，供应商声明的有效期限将延长2年，实际上等同提供2年的关税豁免。
-
-此外，在2029年底前，车厂可把符合当地原产标准、但最终销往其他市场的电池，则能抵销英国与欧盟之间贸易车辆未达标准的电池。
-
-欧洲汽车制造商协会（ACEA）乐见达成这项协议，认为这是「令人欣慰的纾困措施」；英国的汽车制造商和贸易商协会（SMMT）也表示，「双方业界长期寻求的这项协议得来不易，让英国与欧盟两地的制造商能暂时喘息，免于承担总额18亿欧元的关税」。
-
-彭博报导，这是欧盟与英国第2度延后课徵这项关税。
-
-英国与欧盟在发展本土电池产业均举步维艰。瑞典车用电池制造公司Northvolt与英国车用电池新创公司Britishvolt等企业的相关努力均以失败告终。全球电池制造和精炼加工仍由中国主导。
-
-
----
-### 德国央行报告：中国全球竞争成阻力　拖累德出口成长
-
-*2026-12-21 15:34｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社法兰克福21日电） 德国央行联邦银行（Bundesbank）今天表示，中国在全球市场的竞争阻碍德国经济成长，显示德国传统出口导向产业面临的困境。
-
-发表时间： 21/12/2026 - 16:34
-
-法新社报导，德国央行发表报告指出，若没有中国抢占市占率，德国2012年至2023年在海外市场（不包括中国本身）的出口成长幅度原本可高出约1/5。
-
-这份报告是以企业资料及国际贸易数据分析为依据。根据德国央行，这相当于2012年至2023年间，德国出口成长因此损失约9.3%。
-
-德国央行指出：「中国供应商带来的竞争压力，自2020年以来格外加剧，德国出口因此面临更沉重的负担。」
-
-中国竞争对德国产业的影响不仅是销售成长放缓，企业也更可能放弃某些市场，或不愿尝试进入及拓展新市场。
-
-德国之所以特别容易受到冲击，是因为德国许多产业专攻机械、汽车及电子产品，而中国制造商在这些领域已取得长足进展。
-
-在中国本土市场，德国企业同样面临中国竞争对手带来的压力。
-
-德国央行表示，2022年至2025年间，德国汽车销往中国的出口「彻底崩跌」，降幅超过一半。
-
-
----
 ### 中国向世卫通报中东呼吸综合征病例
 
 *2026-12-21 21:15*
@@ -378,7 +448,7 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -406,7 +476,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 21/12/2026 - 22:11 更改时间： 21/12/2026 - 22:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c15f204-fd83-11f1-afb6-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-338.jpg&q=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c15f204-fd83-11f1-afb6-216aed18483f/w:1024/p:16x9/images-338.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
 
 Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a © Facebook
 
@@ -430,7 +500,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 22:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e843ea2-fd82-11f1-a59d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F934564096-2374379770062154-2663062834267494251-n.jpg&q=75"></div><p align="center"><em>Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e843ea2-fd82-11f1-a59d-216aed18483f/w:1024/p:16x9/934564096-2374379770062154-2663062834267494251-n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires.</em></p>
 
 Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires. © facebook
 
@@ -452,7 +522,7 @@ Le ministre mauritanien des Affaires économiques et du Développement, Mohamedo
 
 发表时间： 21/12/2026 - 22:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef53cb7e-fd81-11f1-b0ef-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26308516738797.jpg&q=75"></div><p align="center"><em>Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef53cb7e-fd81-11f1-b0ef-c96e65c7c051/w:1024/p:16x9/AP26308516738797.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste.</em></p>
 
 Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste. © Jordan Pettitt/PA via AP
 
@@ -480,7 +550,7 @@ Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 
 
 发表时间： 21/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c8246c6-fd81-11f1-919b-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Favengers-doomsday-critique-de-la-fin-de-marvel-ou-presque.jpg&q=75"></div><p align="center"><em>Affiche Avengers: Doomsday</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c8246c6-fd81-11f1-919b-dda51d11c6f2/w:1024/p:16x9/avengers-doomsday-critique-de-la-fin-de-marvel-ou-presque.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Affiche Avengers: Doomsday</em></p>
 
 Affiche Avengers: Doomsday © DS
 
@@ -520,7 +590,7 @@ Affiche Avengers: Doomsday © DS
 
 发表时间： 21/12/2026 - 21:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa0e11e34-fd80-11f1-a18e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fturkey-lobbies-hard-join-made-europe-1797871993-6121.jpg&q=75"></div><p align="center"><em>Turkey lobbies hard to join 'Made in Europe'</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a0e11e34-fd80-11f1-a18e-b345180e84f4/w:1024/p:16x9/turkey-lobbies-hard-join-made-europe-1797871993-6121.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Turkey lobbies hard to join 'Made in Europe'</em></p>
 
 Turkey lobbies hard to join 'Made in Europe' © AFP
 
@@ -566,7 +636,7 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 发表时间： 21/12/2026 - 16:42 更改时间： 21/12/2026 - 16:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F098795c0-fd46-11f1-beae-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg&q=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/098795c0-fd46-11f1-beae-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。</em></p>
 
 2026年12月21日，英国温彻斯特，乔安妮·杨抵达温彻斯特刑事法院，出席其前夫、前保守党议员菲利普·杨的量刑听证会。 © Hannah McKay, Reuters
 
@@ -592,7 +662,7 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -628,7 +698,7 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 发表时间： 21/12/2026 - 15:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ccf597a-fd47-11f1-b59a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26144602350693.jpg&q=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4ccf597a-fd47-11f1-b59a-dda51d11c6f2/w:1024/p:16x9/AP26144602350693.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
 
 2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。 © AP Photo/Mohnd Blal
 
@@ -641,56 +711,6 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 这次矿难再次引发外界对苏丹矿业安全，以及战乱环境下监管缺失的关注。
 
 標籤：苏丹、非洲
-
-
----
-### 马克龙访黎巴嫩慰问法军 联黎部队前景再添变数
-
-*2026-12-21 13:43｜娜塔莎*
-
-据法新社报道，法国总统马克龙星期一抵达黎巴嫩，慰问驻当地的法国维和部队，并在圣诞节前与官兵共度节日。这也是联黎部队即将启动撤离计划前，马克龙最后一次以总统身份探访驻海外法军。
-
-发表时间： 21/12/2026 - 14:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d897c34-fd44-11f1-8b2c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
-
-2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。 © via REUTERS - YOAN VALAT
-
-马克龙抵达贝鲁特后，随即前往黎巴嫩南部的联合国驻黎巴嫩临时部队营地。他表示，此行象征法国对联黎部队及黎巴嫩安全的持续支持。
-
-不过，就在马克龙到访当天，以色列国防部长利伯曼批评联黎部队是“真主党的共犯”，主张未来国际部队应改为部署在黎巴嫩与叙利亚边境，而不是黎巴嫩南部。他指责联黎部队未能解除真主党武装。
-
-根据联合国安排，联黎部队现有约7500名维和人员，授权将于本月底届满，并随后展开逐步撤离。不过，联合国上星期通过决议，同意保留部分任务至2027年底，以避免出现安全真空，这也是法国积极推动的方案。
-
-与此同时，亲伊朗的真主党仍拒绝根据停火协议解除武装，令黎以边境局势持续紧张。分析认为，联黎部队未来角色，以及谁来填补撤离后的安全空缺，将成为地区局势发展的关键。
-
-標籤：黎巴嫩、马克龙、法国、以色列、中东
-
-
----
-### 以色列首次任命驻摩洛哥大使 双方关系进一步升级
-
-*2026-12-21 13:33｜更新：2026-12-21 14:04｜娜塔莎*
-
-据法新社报道，以色列星期一首次任命驻摩洛哥大使，进一步推动两国关系正常化。就在一周前，摩洛哥也首次任命驻以色列大使，双方外交关系迈入新阶段。
-
-发表时间： 21/12/2026 - 14:33 更改时间： 21/12/2026 - 15:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
-
-资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
-
-以色列外交部长拉皮德宣布，现年71岁的梅厄·科恩将于2027年中赴拉巴特履新。科恩出生于摩洛哥，童年随家人移居以色列，曾担任地方首长及社会事务部长。
-
-摩洛哥国王穆罕默德六世本月14日任命外交官宰娜布·本塔希拉出任首位驻以色列大使。此前，两国一直仅设有联络处。
-
-摩洛哥于2020年加入美国推动的《亚伯拉罕协议》，与以色列实现关系正常化，换取美国承认摩洛哥对西撒哈拉地区的主权主张。此后，两国在外交、经贸及安全领域合作不断加强。
-
-不过，法新社指出，受加沙战争影响，摩洛哥国内支持巴勒斯坦的声音依然强烈，两国关系正常化仍面临部分民众反对。
-
-分析认为，双方互设大使，显示以色列新政府希望改善国际形象，也反映摩洛哥持续推动与以色列深化外交合作。
-
-標籤：以色列、摩洛哥、中东
 
 
 ---
@@ -880,6 +900,56 @@ RFI Pierre RENE-WORMS/FMM
 
 
 ---
+### 马克龙访黎巴嫩慰问法军 联黎部队前景再添变数
+
+*2026-12-21 13:43｜娜塔莎*
+
+据法新社报道，法国总统马克龙星期一抵达黎巴嫩，慰问驻当地的法国维和部队，并在圣诞节前与官兵共度节日。这也是联黎部队即将启动撤离计划前，马克龙最后一次以总统身份探访驻海外法军。
+
+发表时间： 21/12/2026 - 14:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6d897c34-fd44-11f1-8b2c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084759Z-1736320504-RC2KBPACU2I1-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75"></div><p align="center"><em>2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。</em></p>
+
+2026年12月20日，联合国驻黎巴嫩临时部队（UNIFIL）的一支巡逻队在以色列军队占领的黎巴嫩南部地区执行巡逻任务。 © via REUTERS - YOAN VALAT
+
+马克龙抵达贝鲁特后，随即前往黎巴嫩南部的联合国驻黎巴嫩临时部队营地。他表示，此行象征法国对联黎部队及黎巴嫩安全的持续支持。
+
+不过，就在马克龙到访当天，以色列国防部长利伯曼批评联黎部队是“真主党的共犯”，主张未来国际部队应改为部署在黎巴嫩与叙利亚边境，而不是黎巴嫩南部。他指责联黎部队未能解除真主党武装。
+
+根据联合国安排，联黎部队现有约7500名维和人员，授权将于本月底届满，并随后展开逐步撤离。不过，联合国上星期通过决议，同意保留部分任务至2027年底，以避免出现安全真空，这也是法国积极推动的方案。
+
+与此同时，亲伊朗的真主党仍拒绝根据停火协议解除武装，令黎以边境局势持续紧张。分析认为，联黎部队未来角色，以及谁来填补撤离后的安全空缺，将成为地区局势发展的关键。
+
+標籤：黎巴嫩、马克龙、法国、以色列、中东
+
+
+---
+### 以色列首次任命驻摩洛哥大使 双方关系进一步升级
+
+*2026-12-21 13:33｜更新：2026-12-21 14:04｜娜塔莎*
+
+据法新社报道，以色列星期一首次任命驻摩洛哥大使，进一步推动两国关系正常化。就在一周前，摩洛哥也首次任命驻以色列大使，双方外交关系迈入新阶段。
+
+发表时间： 21/12/2026 - 14:33 更改时间： 21/12/2026 - 15:04
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+
+资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
+
+以色列外交部长拉皮德宣布，现年71岁的梅厄·科恩将于2027年中赴拉巴特履新。科恩出生于摩洛哥，童年随家人移居以色列，曾担任地方首长及社会事务部长。
+
+摩洛哥国王穆罕默德六世本月14日任命外交官宰娜布·本塔希拉出任首位驻以色列大使。此前，两国一直仅设有联络处。
+
+摩洛哥于2020年加入美国推动的《亚伯拉罕协议》，与以色列实现关系正常化，换取美国承认摩洛哥对西撒哈拉地区的主权主张。此后，两国在外交、经贸及安全领域合作不断加强。
+
+不过，法新社指出，受加沙战争影响，摩洛哥国内支持巴勒斯坦的声音依然强烈，两国关系正常化仍面临部分民众反对。
+
+分析认为，双方互设大使，显示以色列新政府希望改善国际形象，也反映摩洛哥持续推动与以色列深化外交合作。
+
+標籤：以色列、摩洛哥、中东
+
+
+---
 ### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
 
 *2026-12-21 10:48｜艾米*
@@ -1003,54 +1073,6 @@ OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能�
 报道说，这项实验最终于星期六被公司内部叫停，OpenAI表示将进一步调查事件原因，并检讨相关安全措施。
 
 標籤：美国、人工智能、美洲
-
-
----
-### 日本没有财源硬撑大幅增加军费 美国喊大大不足要求继续增加
-
-*2026-12-21 10:29｜东京特约记者 楚良一*
-
-美国国防部官员19日作为针对日本修改三份安保相关文件的“补充声明”，强调特朗普政府一直明确表示，“盟国和伙伴国必须增加国防开支，以履行自身义务”。要求日本进一步增加防卫费。
-
-发表时间： 21/12/2026 - 11:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
-
-2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
-
-日本政府18日决定了安全保障相关三份文件的修订， 2027至2031财年防卫费总金额为66.3万亿日元。争取此前要求大幅增加防卫费的日本执政党和美国的理解，达原计划的1.5倍,但是财政债务总额与GDP之比世界最高的日本,付出如此高昂的防卫财政支出,财源究竟来源于何处依旧不透明，而美国国防部官员19日就日本修订安全保障相关三份文件发表的“补充声明”强调，特朗普政府一直明确表示，“盟国和伙伴国必须增加防卫费，以履行自身义务”。美国政府要求盟国将包括相关费用在内的防卫费提高至国内生产总值（GDP）的5%，再次向日本强调了进一步增加防卫费的必要性。
-
-美国国防部18日发表的声明称，此次修订是“朝着正确方向迈出的一步”，但没有提及增加防卫费的问题。日本此次修订决定，在今后5年内将包括防卫费在内的安全保障相关经费提高至约90万亿日元，但预计2031财年的相关经费占GDP的比例仍将停留在3%。
-
-美国要求盟国将国防开支提高到“GDP的5%”，这一标准是以特朗普总统在2025年6月北约峰会上提出的目标为基础的。具体分为两部分：核心国防开支占GDP的3.5%，与安全保障相关的支出占1.5%。
-
-日本2031财年的计划（按目前预计的GDP计算约为3%）与这一目标简单计算相差2个百分点。
-
-標籤：日本、美国、国际
-
-
----
-### 泰国破获疑似人口贩运网络 救出240名移民
-
-*2026-12-21 09:43｜娜塔莎*
-
-据路透社报道，两名孟加拉国男子游泳逃离囚禁地点并报警后，泰国警方展开搜查行动，救出240名疑似人口贩运受害者，并调查一个涉嫌跨境贩运移民的犯罪网络。
-
-发表时间： 21/12/2026 - 10:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fedbde560-fd22-11f1-af1e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg&q=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
-
-2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。 © via REUTERS - KRABI PROVINCIAL ADMINISTRATIVE
-
-泰国警方表示，两名男子上星期在甲米府一处村庄上岸，称自己被关押约75天。警方随后在当地岛屿发现一处隐藏在橡胶林和油棕种植园之间的临时营地，并陆续在附近岛屿找到多批移民，包括孟加拉国人和缅甸罗兴亚人。
-
-警方说，获救人员目前正接受身份甄别，以确认是否属于人口贩运受害者，并已对三名泰国籍嫌疑人发出逮捕令。
-
-路透社查阅的一份警方内部报告显示，贩运团伙以介绍赴马来西亚工作为诱饵，将移民骗运至泰国，每天只提供一顿饭。能够支付费用的人被继续运往马来西亚；无力支付者则被勒索每人30万孟加拉塔卡，约合2400美元，并遭非法拘禁。据报告称，试图逃跑者会遭到殴打，部分死亡者遗体甚至被抛入海中。
-
-路透社指出，泰国长期是孟加拉国和缅甸移民前往马来西亚的人口贩运中转地。近年来，缅甸持续冲突以及孟加拉国罗兴亚难民营生活条件恶化，迫使越来越多人冒险经孟加拉湾和安达曼海偷渡。联合国难民署统计显示，今年前十个月，已有超过1.7万人逃离缅甸，其中至少820人死亡或失踪。
-
-標籤：泰国、移民、亚洲
 
 
 ---
@@ -1446,6 +1468,54 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 日本没有财源硬撑大幅增加军费 美国喊大大不足要求继续增加
+
+*2026-12-21 10:29｜东京特约记者 楚良一*
+
+美国国防部官员19日作为针对日本修改三份安保相关文件的“补充声明”，强调特朗普政府一直明确表示，“盟国和伙伴国必须增加国防开支，以履行自身义务”。要求日本进一步增加防卫费。
+
+发表时间： 21/12/2026 - 11:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
+
+2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
+
+日本政府18日决定了安全保障相关三份文件的修订， 2027至2031财年防卫费总金额为66.3万亿日元。争取此前要求大幅增加防卫费的日本执政党和美国的理解，达原计划的1.5倍,但是财政债务总额与GDP之比世界最高的日本,付出如此高昂的防卫财政支出,财源究竟来源于何处依旧不透明，而美国国防部官员19日就日本修订安全保障相关三份文件发表的“补充声明”强调，特朗普政府一直明确表示，“盟国和伙伴国必须增加防卫费，以履行自身义务”。美国政府要求盟国将包括相关费用在内的防卫费提高至国内生产总值（GDP）的5%，再次向日本强调了进一步增加防卫费的必要性。
+
+美国国防部18日发表的声明称，此次修订是“朝着正确方向迈出的一步”，但没有提及增加防卫费的问题。日本此次修订决定，在今后5年内将包括防卫费在内的安全保障相关经费提高至约90万亿日元，但预计2031财年的相关经费占GDP的比例仍将停留在3%。
+
+美国要求盟国将国防开支提高到“GDP的5%”，这一标准是以特朗普总统在2025年6月北约峰会上提出的目标为基础的。具体分为两部分：核心国防开支占GDP的3.5%，与安全保障相关的支出占1.5%。
+
+日本2031财年的计划（按目前预计的GDP计算约为3%）与这一目标简单计算相差2个百分点。
+
+標籤：日本、美国、国际
+
+
+---
+### 泰国破获疑似人口贩运网络 救出240名移民
+
+*2026-12-21 09:43｜娜塔莎*
+
+据路透社报道，两名孟加拉国男子游泳逃离囚禁地点并报警后，泰国警方展开搜查行动，救出240名疑似人口贩运受害者，并调查一个涉嫌跨境贩运移民的犯罪网络。
+
+发表时间： 21/12/2026 - 10:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fedbde560-fd22-11f1-af1e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg&q=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
+
+2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。 © via REUTERS - KRABI PROVINCIAL ADMINISTRATIVE
+
+泰国警方表示，两名男子上星期在甲米府一处村庄上岸，称自己被关押约75天。警方随后在当地岛屿发现一处隐藏在橡胶林和油棕种植园之间的临时营地，并陆续在附近岛屿找到多批移民，包括孟加拉国人和缅甸罗兴亚人。
+
+警方说，获救人员目前正接受身份甄别，以确认是否属于人口贩运受害者，并已对三名泰国籍嫌疑人发出逮捕令。
+
+路透社查阅的一份警方内部报告显示，贩运团伙以介绍赴马来西亚工作为诱饵，将移民骗运至泰国，每天只提供一顿饭。能够支付费用的人被继续运往马来西亚；无力支付者则被勒索每人30万孟加拉塔卡，约合2400美元，并遭非法拘禁。据报告称，试图逃跑者会遭到殴打，部分死亡者遗体甚至被抛入海中。
+
+路透社指出，泰国长期是孟加拉国和缅甸移民前往马来西亚的人口贩运中转地。近年来，缅甸持续冲突以及孟加拉国罗兴亚难民营生活条件恶化，迫使越来越多人冒险经孟加拉湾和安达曼海偷渡。联合国难民署统计显示，今年前十个月，已有超过1.7万人逃离缅甸，其中至少820人死亡或失踪。
+
+標籤：泰国、移民、亚洲
+
+
+---
 ### 乌军袭击后 克里米亚大桥铁路恢复运行
 
 *2026-12-21 09:36｜更新：2026-12-21 09:56｜娜塔莎*
@@ -1574,72 +1644,6 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
-### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
-
-*2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
-
-在预期出口保持强劲的情况下，中国社会科学院副院长李雪松表示，在基准情况下，中国经济明年可望增长4.5%至4.6%。有关估计，达到甚至超过市场预估的上限。另外，世界银行虽然上调今年中国经济增长(GDP)预期至 4.5%，但维持明年和後年的GDP将分别放缓至 4.3% 和 4.2%的预期。
-
-发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ccf2a8e-fd18-11f1-875c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
-
-2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
-
-及至今(21日)早，世界银行发表最新一期中国经济简报，指在高科技投资和出口拉动下，今年第三季度中国经济增速有所回升，因此上调全年增速预测，较 7月时上调 0.1个百分点。但报告预期，受到全球能源供应持续受扰以及贸易政策不确定性加剧，中国出口增长将会趋缓，加上房地产行业持续调整影响，中国2027年和28年的经济增速将分别放缓至 4.3%和 4.2%，与7月时的预期相同。
-
-另外，世银预期，在社会保障体系进一步完善的支持下，预计未来两年居民消费增速将基本保持稳定。该行中国局局长罗熙丹解释，中国增加於人的投资，有助於改善居民福祉丶提高生产率并提振内需；而将更多资源用於公共服务和社会保障，能够增强居民收入保障；加上通过改革提升地方政府财政能力，亦可以使这些投资具有长期可持续性。
-
-李雪松：新动能料占中国GDP 40%以上
-
-面对人工智能(AI)泡沫风险，李雪松仍然相信，以高阶装备丶数位与智慧经济丶新材料丶新能源为代表的新动能，对中国经济成长的贡献率有望继续保持在40%以上。AI产业亦将会由算力基础设施和硬体制造，向工业软体丶智慧制造丶研发设计及资讯技术服务等应用领域延伸。而全球AI投资仍将扩张，但增速较今年放缓；投资重心将由算力晶片向电力丶连接等配套设施转移。
-
-此外，他预计，明年居民消费将延续温和改善态势，服务消费增速继续快於商品消费，消费对经济增长的贡献度较今年有所回升。
-
-第18届中国经济年会由中国社科院主办丶中国国际经济交流中心承办，李雪松身兼该中心的副理事长。此外，中央财办分管日常工作的副主任丶中央农办主任韩文秀及中国宏观经济研究院院长黄汉权等人亦有发表主旨演讲。
-
-標籤：香港、中国
-
-
----
-### 12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识
-
-*2026-12-21 01:36｜更新：2026-12-21 17:01｜安东尼*
-
-巴黎 – 12月20日下午，巴黎街头。从巴士底到共和国广场， 出现了一大群冒雨声援、纪念在美国遇害的中国厨师梁杰财的游行示威。示威者们多数是亚洲面孔，他们打着用被子、床单、布条做成的标语，上面写道： “停止仇恨亚洲人”，“我们都是梁杰财”。参加游行的团体之一 Agir les Asiatiques (亚洲人行动起来) 估计，游行人数总数在100到150人左右。
-
-发表时间： 21/12/2026 - 02:36 更改时间： 21/12/2026 - 18:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F36c8a8b2-fcdd-11f1-bd01-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-8659.jpg&q=75"></div>
-
-12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识 © Zuqiang Lin, Radio France Internationale 法国国际广播电台林祖强
-
-法国巴黎市议亚裔会议员陈家辉（Daniel Tran）表示： 这次集会也是为了表达法国华人社群对纽约华人社群的声援与支持，体现两地华人社群之间的团结。
-
-在这位法国政治家的视角里， 12月20日的游行实际上存在两个相互交织的议题。他说， 一方面是安全问题， 另一方面是移民问题。在移民议题上，我们不可避免地会谈到种族主义和反种族主义。有一个特别值得警惕的风险：梁杰财去世之后，可能会出现反黑人的种族主义情绪抬头。因此，我们必须避免不同族裔社群之间发生对立和冲突。我们所有人都应该团结起来，共同反对一切形式的种族主义。
-
-中国厨师在纽约遇害，在法国这边也唤醒了亚裔年轻人和中国青年的参政意识。Agir les Asiatiques 组织了一个讨论群体，取名“鲤鱼“。 他们为了避开安全风险，把自己的观点记录成文字后利用人工智能的声音告诉法国国际广播电台的听众： 这次活动给了那些在生活中遇到亚洲歧视，但是没有地方倾诉的一群人一个平台来倾诉。虽然不知道这次活动会产生什么影响，会不会改变亚洲人不被看到的处境。但是在这个集会上认识一些朋友也很开心，有种抱团取暖的感觉。
-
-“鲤鱼“的一位成员说：“因为游行路线是从巴士底到共和广场，我今天提前在巴士底买了一点菜，跟着游行的队伍一路走到共和广场，然后回家做饭。今天的游行只是我生活的一部分，今天对我来说也只是平凡的一天。我希望政治表达也只是亚裔生活中寻常的一部分。”
-
-从比利时到巴黎来的交换生 Mallory 张的期待比安全议题更宏大一些。她表示：示威的主题是 Stop Asian Hate。 我们举行这个集会，不希望它仅仅是被政治， 或者说有被些政治家， 或是被政治声音理解为：我们要用亚裔的团结去反对其他族裔 。 我们更不希望仅仅只是局限在亚裔的安全问题的考量。 我们其实需要理解的是如何让亚裔团结起来参与公民政治。
-
-呼吁维护包括亚裔人群的所有人的安全，反对种族主义；陈家辉是在法国政治的大语境里看亚裔人群的定向诉求。 Agir les Asiatiques 希望以平常心参与政治生活，注重亚洲人群的安全；他们有一种朴素的精准聚焦的力量。中国学生 Mallory 张，把眼光放到超出安全议题，走向更宏大的公民政治参与；谁参与？ 当然是亚裔人群，这是以 Stop Asian Hate 作为出发点发展过来的前提。三个视角，你一言我一语，各说各话；当这些观点与亚洲人在斗争 （ Asian en Lutte）, 法国华裔青年协会 ( ACJF ) 等共同参加示威的团体碰撞在一起，当观点与组织整合在一起，解释了这些亚洲面孔的青年们从巴士底到共和国广场这一段路上小试锋芒的兴𡘊：以公民身份更多地参与法国的政治生活。
-
------------------------------------------------
-
-12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识
-
-X 法广简体中文 : https://x.com/RFI_Cn/status/2134767428412359047?s=20
-
-X 法廣繁體中文 : https://x.com/RFI_TradCn/status/2134769634368995482?s=20
-
-Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp=1&sender_device=pc
-
-標籤：法国、政治
-
-
----
 ### 世卫组织：中国发现3例中东呼吸综合征病例 1人死亡
 
 *2026-12-20 21:14｜安娜*
@@ -1746,6 +1750,34 @@ Chine © 网络
 
 
 ---
+### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
+
+*2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
+
+在预期出口保持强劲的情况下，中国社会科学院副院长李雪松表示，在基准情况下，中国经济明年可望增长4.5%至4.6%。有关估计，达到甚至超过市场预估的上限。另外，世界银行虽然上调今年中国经济增长(GDP)预期至 4.5%，但维持明年和後年的GDP将分别放缓至 4.3% 和 4.2%的预期。
+
+发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ccf2a8e-fd18-11f1-875c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
+
+2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
+
+及至今(21日)早，世界银行发表最新一期中国经济简报，指在高科技投资和出口拉动下，今年第三季度中国经济增速有所回升，因此上调全年增速预测，较 7月时上调 0.1个百分点。但报告预期，受到全球能源供应持续受扰以及贸易政策不确定性加剧，中国出口增长将会趋缓，加上房地产行业持续调整影响，中国2027年和28年的经济增速将分别放缓至 4.3%和 4.2%，与7月时的预期相同。
+
+另外，世银预期，在社会保障体系进一步完善的支持下，预计未来两年居民消费增速将基本保持稳定。该行中国局局长罗熙丹解释，中国增加於人的投资，有助於改善居民福祉丶提高生产率并提振内需；而将更多资源用於公共服务和社会保障，能够增强居民收入保障；加上通过改革提升地方政府财政能力，亦可以使这些投资具有长期可持续性。
+
+李雪松：新动能料占中国GDP 40%以上
+
+面对人工智能(AI)泡沫风险，李雪松仍然相信，以高阶装备丶数位与智慧经济丶新材料丶新能源为代表的新动能，对中国经济成长的贡献率有望继续保持在40%以上。AI产业亦将会由算力基础设施和硬体制造，向工业软体丶智慧制造丶研发设计及资讯技术服务等应用领域延伸。而全球AI投资仍将扩张，但增速较今年放缓；投资重心将由算力晶片向电力丶连接等配套设施转移。
+
+此外，他预计，明年居民消费将延续温和改善态势，服务消费增速继续快於商品消费，消费对经济增长的贡献度较今年有所回升。
+
+第18届中国经济年会由中国社科院主办丶中国国际经济交流中心承办，李雪松身兼该中心的副理事长。此外，中央财办分管日常工作的副主任丶中央农办主任韩文秀及中国宏观经济研究院院长黄汉权等人亦有发表主旨演讲。
+
+標籤：香港、中国
+
+
+---
 ### 美国国会能否堵死中国获取尖端芯片之路
 
 *2026-12-20 22:27｜更新：2026-12-20 22:30｜安德烈*
@@ -1796,7 +1828,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F116c9e52-a39f-11ed-bffe-005056a90321%2Fw%3A1024%2Fp%3A16x9%2F2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG&q=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/116c9e52-a39f-11ed-bffe-005056a90321/w:1024/p:16x9/2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
 
 资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。 REUTERS - DADO RUVIC
 
@@ -1820,7 +1852,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1856,7 +1888,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -1890,7 +1922,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -1940,7 +1972,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 10:10 更改时间： 20/12/2026 - 12:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc5b4a106-c1ce-11f1-815e-ff8cff4603f0%2Fw%3A1024%2Fp%3A16x9%2F2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg&q=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c5b4a106-c1ce-11f1-815e-ff8cff4603f0/w:1024/p:16x9/2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
 
 一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。 via REUTERS - Vantor
 
@@ -1994,7 +2026,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 23:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3c47490-fbfe-11f1-abea-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg&q=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e3c47490-fbfe-11f1-abea-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
 
 在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。 via REUTERS - ARSVOM Romanian Agency for Savin
 
@@ -2070,7 +2102,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -2100,7 +2132,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7860050e-0cd9-11f0-934e-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FFMM%2520RFI%2520archive%2520-%2520US%2520-Citizenship%2520and%2520Immigration%2520Services%2520-%2520%2520-%2520archive%2520RFI.JPG&q=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
 
 存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
 
@@ -2156,7 +2188,7 @@ Chine © 网络
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -2198,7 +2230,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -2230,7 +2262,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -2264,7 +2296,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -2296,7 +2328,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -2364,7 +2396,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2408,7 +2440,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2444,7 +2476,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2476,7 +2508,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2508,7 +2540,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2554,7 +2586,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2584,7 +2616,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3364,6 +3396,10 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
@@ -3455,29 +3491,3 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 阿比不顾来自非洲联盟（African Union）、美国、联合国（UN）等呼吁和平的声音。非洲联盟计划几天内派出3名非洲国家前总统作为特使；联合国也警告一场人道灾难即将降临。
 
 阿比把泰格瑞人民解放阵线视为罪犯，且似乎有意赢得军事战斗而非协商。
-
-
----
-### 沙国高官：沙乌地相信能与拜登维系友好关系 – 法国国际广播电台 - RFI
-
-*2020-11-22 15:50｜RFI - 法国国际广播电台*
-
-沙国高官：沙乌地相信能与拜登维系友好关系
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-发表时间： 22/11/2020 - 16:50
-
-（法新社利雅德22日电） 尽管美国总统大选胜选人拜登竞选时扬言，上任后要让沙乌地阿拉伯在国际上陷于孤立；但一名沙乌地高官表示，他们仍预期拜登上台后，沙国与美国关系不会有重大改变。
-
-身为石油输出国家组织（OPEC）最大成员国的沙乌地阿拉伯，是现任美国总统川普的紧密盟友。反观拜登（Joe Biden）曾针对沙乌地的人权缺失，承诺会对沙国采取严格立场，使得利雅德似乎对拜登抱持戒慎态度。
-
-不过，沙乌地阿拉伯外交国务大臣朱贝尔（Adel al-Jubeir）在周末播出的一段访问中，试图消除外界这番揣测。他告诉美国有线电视新闻网（CNN）：「我们对待美国总统的方式像是对待一位朋友，无论他是共和党人或民主党人。」
-
-他还表示：「总统当选人拜登在（美国）联邦参议院待过35年，他有十分丰富的经验。…我预期美国外交政策部分将不会有重大改变。」
-
-沙乌地阿拉伯本周末成为首个主办20国集团（G20）领袖峰会的阿拉伯国家。全球运动人士试图藉这个场合让外界关注沙国的人权纪录。
-
-川普和女婿库许纳（Jared Kushner）都与沙乌地实际领导人王储穆罕默德．沙尔曼（Mohammed bin Salman）有私交。川普任内，沙国也大致未受美国制裁。但川普连任失败，可能导致沙国最亲密西方盟国美国对穆罕默德．沙尔曼加以重新检视。
-
-由于沙乌地正遭遇经济挑战，使得穆罕默德．沙尔曼的改革计画岌岌可危；加上沙国还卷入邻国叶门的战事，国内也有好几个反对他统治的势力，因此他若与美国关系不睦，可能因此陷入孤立。（译者：张正芊/核稿：林治平）

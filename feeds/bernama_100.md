@@ -1,8 +1,36 @@
+### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+
+*2026-12-22 15:16｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
+
+据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
+
+这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
+
+据悉，警方今日将针对这项逮捕行动发表文告。
+
+媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+
+12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+
+警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
+
+
+---
 ### 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
-*2026-12-22 11:44｜BERNAMA*
+*2026-12-22 14:02｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fde44c766b615cbac4dd9799f6d1a0426b2a12866d929?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁与丹斯里佐汉马末上议员，今早在国家王宫宣誓入阁。
 
@@ -23,8 +51,6 @@
 尽管安华在昨天的内阁小改组中，宣布国防部长拿督斯里卡立诺丁接替国阵兼巫统主席拿督斯里阿末扎希出任副首相职，但巫统最高理事会昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
 
 昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
 
@@ -56,9 +82,11 @@
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
 
@@ -100,39 +128,67 @@ RelatedNews Recommended
 
 
 ---
-### 厄尔尼诺恐引发热浪烟霾水荒 · 多州明年2月降雨量料减六成
+### 彭公正党表明续留州政府 · 行动党议员照常履职应变
 
-*2026-12-21 13:10｜BERNAMA*
+*2026-12-22 14:56｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008?w=800&ssl=1&quality=75"></div>
 
-（吉隆坡21日马新社讯）受厄尔尼诺现象带来的炎热和干燥气候影响，我国数个州属在2027年2月的降雨量预计将比平均水平减少四至六成。
+（关丹22日马新社讯）彭亨州人民公正党强调，尽管当前政治局势出现变化，但该党将继续留在彭亨州团结政府，无意改变现有的合作关系。
 
-天然资源及环境永续部副部长赛依布拉欣赛诺指出，预计受影响的州属包括玻璃市、吉打、槟城、霹雳大部分地区和沙巴，进而增加热浪、本地烟霾和水资源短缺的风险。
+彭亨公正党署理主席沈春祥指出，该党与巫统在州内的合作依然良好，不存在任何可能影响州政府行政稳定的问题。
 
-“根据气象局的长期天气预测，上述州属、砂拉越北部和纳闽联邦直辖区，预计在2027年1月的降雨量将减少2至4成。
+“作为团结政府的一员，我们会继续留在政府内。我们与巫统没有问题。
 
-“干燥天气将在2027年2月进一步加剧，到时降雨量预计将低于平均水平，减幅介于四至六成。”
+“我们确实仍在政府内，也不想解散政府……没有解散的意愿。”
 
-他今日在国会上议院会议，回答莫哈末纳因上议员的附加提问，即该部如何做好准备，应对厄尔尼诺现象所引发的供水短缺风险。
+沈春祥也是掌管消费人及人力资源事务的彭亨州行政议员，他今日出席彭亨首届技职教育与培训（TVET）人才发展计划闭幕仪式后，针对彭亨公正党的政治立场及该党可能扮演造王者角色一事，这么回应。
 
-谈及水坝蓄水情况，他指出，截至12月15日，受监测的58座水坝中，47座处于正常水平、8座处于戒戒水平，另有3座处于警报水平，没有任何水坝处于危急水平。
+他提到，国内的政治发展难以预测，因为各政党可能根据当前局势改变立场。
 
-赛依布拉欣指出，为预防厄尔尼诺现象来袭，政府将在2027年拨款5648万令吉，通过第13大马计划（RMK13）推行6项强化天气预警系统的计划。
+“彭亨州的局势稳定。与巫统没有问题，大家都能够合作。”
 
-他说，上述工程涵盖提升气象雷达、气象观测站和天气预报系统，涉及沙巴斗亚兰、砂拉越古晋、雪兰莪梳邦和吉打居林等。
+此外，民主行动党彭亨州主席李政贤指出，该党州议员将继续照常履行职责，以民为本，同时也为各种可能做好准备。
 
-环境部将通过气象局，加强与相关机构和州政府在水务管理、水坝水位监测和制定应急措施方面的合作，以确保供水持续稳定。
+也是彭州议会副议长的他说：“为了国家和人民的利益，所有彭亨行动党州议员将继续照常履行各自的职责。”
 
-“气象局也已做好准备，在有需要且大气层条件适宜的情况下，与国家灾难管理机构（NADMA）和马来西亚皇家空军合作进行布云造雨。”
+2022年彭亨州选举中，国阵与国盟各赢得17席，希盟获8席。国阵随后与希盟组成州团结政府，由旺罗斯迪续任州务大臣。
 
-他说，今年全年共执行72次布云造雨任务。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=800&ssl=1&quality=75"></div>
 
-在防范森林和泥炭地火灾方面，赛依布拉欣指出，气象局、环境局、森林局和州政府的协调工作也已加强，以强化对高风险地区的监督，并防止露天焚烧活动。
+標籤：彭公正党表明续留州政府 · 行动党议员照常履职应变、news malaysia
 
-他说，政府也聚焦国家适应计划（MyNAP），提升我国应对气候变化的韧性，并与已进入最终敲定阶段的国家气候变化法案，进一步巩固相关法律基础。
 
-標籤：厄尔尼诺恐引发热浪烟霾水荒 · 多州明年2月降雨量料减六成、news malaysia
+---
+### 佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+
+*2026-12-22 14:00｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）新任财长丹斯里佐汉马末上议员说，他将确保经济增长惠及人民，创造更多就业机会。
+
+他也说，他将确保人民获得更高的收入和更有保障的生活水平，同时继续以透明及负责任的方式，管理国家财政。
+
+他今日在国会上议院宣誓为上议员后，在一篇文告这么说。
+
+首相拿督斯里安华昨午宣布内阁小改组，雪兰莪州务大臣拿督斯里阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
+
+两人今早在国家元首苏丹依布拉欣陛下面前，宣誓就职。
+
+佐汉说，首相委任他出任财长，体现首相对公务员能力的信任，以及对公务员能够承担国家领导重任的信心。
+
+他也承诺，将继续推动首相安华所倡导的改革议程，并以昌明经济框架为指引，带领国家迈向2027年。
+
+“我祈求并恳请全体马来西亚人民予以支持，让我能够履行这项重任。”
+
+现年54岁的佐汉于2023年2月受委为财政部秘书长，他毕业于剑桥大学，拥有一等荣誉学位，同时具备英格兰及威尔士特许会计师公会（ICAEW）的特许会计师资格。
+
+他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入、news malaysia
 
 
 ---
@@ -157,8 +213,6 @@ RelatedNews Recommended
 目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
 
 此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
@@ -226,9 +280,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
 
@@ -256,77 +312,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定、news malaysia
-
-
----
-### 尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
-
-*2026-12-22 09:05｜BERNAMA*
-
-尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e648c38bd36f05c4843b0d6f01a4c775610e6496c4212?w=800&ssl=1&quality=75"></div>
-
-（古晋21日马新社讯）砂拉越政党联盟（GPS）宣传主任拿督斯里阿都卡林说，他尊重国阵总辞的决定，并指国阵有权决定在团结政府中的去留。
-
-他对马新社说，国阵撤回对团结政府的支持可能引发不确定性，尤其是在国家行政方面。
-
-“该情况可能导致外国投资者对大马的经济管理能力失去信心，人民也将受到影响。”
-
-不过，他说，鉴于国阵撤回支持并未导致政府失去国会多数支持，因此，首相拿督斯里安华应继续掌政，直至本届国会任期届满为止。
-
-阿都卡林说，国人希望国家政治稳定及和平，而非继续受困于政治乱局。
-
-他提到，人民已对政党及领袖之间持续不断的纷争，以及仿佛永无止境的选举感到厌倦。
-
-副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-扎希以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-RelatedNews Recommended
-
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
-
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
-
-
----
-### 国家网安威胁升至“警戒”：NACSA下令落实12项防范措施
-
-*2026-12-21 15:14｜BERNAMA*
-
-国家网安威胁升至“警戒”：NACSA下令
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/467ecfb04c58db3fa11519239d3db3916af18f5629902?w=800&ssl=1&quality=75"></div>
-
-（布城21日马新社讯）随着国家网络安全威胁级别（NCTL）从“中等”调升至“警戒”，并将于本月24日起生效，国家网安机构（NACSA）已指示所有关键资讯基础设施（NCII）领域及实体负责人，落实12项网安威胁应对及防范措施。
-
-国家安全理事会指出，NACSA总执行长拿督拿督梅格祖海里与NCII领域及实体负责人举行特别汇报会，以加强国家应对当前网安威胁发展的准备工作，并在会议后发出上述指示。
-
-国安理事会今日发文告指出，优先落实的措施包括检查系统安全水平，以及针对已被鉴定的漏洞，采取适当的纠正行动和缓解措施。
-
-“所有NCII实体必须进行漏洞评估，并暂时关闭存在风险的系统，确保定期评估所有系统的安全漏洞，鉴定可能被不法分子利用的弱点。
-
-“所有NCII实体也受促通过电邮cert@nc4.gov.my，立即向国家网安机构通报任何网安事故。”
-
-约有500名NCII领域及实体负责人代表，以及各州国安理事会代表出席上述汇报会。
-
-文告指出，汇报会也聚焦国内外网安威胁的发展，尤其是人工智能（AI）技术遭滥用的情况，导致网络攻击的速度、规模及复杂程度不断提高。
-
-NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用的情况日益增加，并对2027年的网安威胁作出预测。
-
-此外，国安理事会指出，NCII实体的防范准备工作，必须以四大方面为基础，即科技、人力、流程及管理层支持。
-
-“各实体的最高管理层也必须确保资源充足，以及技术团队和应急响应团队做好准备，尤其是在年终假期期间。”
-
-標籤：国家网安威胁升至“警戒”：NACSA下令落实12项防范措施、news malaysia
 
 
 ---
@@ -350,13 +342,11 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -380,9 +370,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
 
@@ -636,11 +628,47 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
+### 尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
+
+*2026-12-22 09:05｜BERNAMA*
+
+尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e648c38bd36f05c4843b0d6f01a4c775610e6496c4212?w=800&ssl=1&quality=75"></div>
+
+（古晋21日马新社讯）砂拉越政党联盟（GPS）宣传主任拿督斯里阿都卡林说，他尊重国阵总辞的决定，并指国阵有权决定在团结政府中的去留。
+
+他对马新社说，国阵撤回对团结政府的支持可能引发不确定性，尤其是在国家行政方面。
+
+“该情况可能导致外国投资者对大马的经济管理能力失去信心，人民也将受到影响。”
+
+不过，他说，鉴于国阵撤回支持并未导致政府失去国会多数支持，因此，首相拿督斯里安华应继续掌政，直至本届国会任期届满为止。
+
+阿都卡林说，国人希望国家政治稳定及和平，而非继续受困于政治乱局。
+
+他提到，人民已对政党及领袖之间持续不断的纷争，以及仿佛永无止境的选举感到厌倦。
+
+副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
+
+扎希以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
+
+RelatedNews Recommended
+
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+
+標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
+
+
+---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -694,7 +722,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -728,7 +756,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -758,7 +786,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -802,7 +830,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -834,7 +862,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -868,7 +896,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -882,9 +910,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -896,7 +926,7 @@ RelatedNews Recommended
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -906,9 +936,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -918,7 +950,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -948,7 +980,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -988,7 +1020,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1014,7 +1046,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1140,9 +1172,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+彭公正党表明续留州政府 · 行动党议员照常履职应变
+
+佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

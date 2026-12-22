@@ -462,33 +462,11 @@
 
 
 ---
-### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
-
-*2026-12-14 15:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
-
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
-
-（比什凯克，12月14日，卡巴尔通讯社）
-
-据他介绍，为弥补电力缺口，国家不得不从邻国购电。
-
-扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
-
-然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
-
-国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
-
-
----
 ### 吉总统签署关于在马纳斯市建立金融经济中心的命令
 
 *2026-12-17 15:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__0aTpBDD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__0aTpBDD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，总统萨德尔·扎帕罗夫签署了《关于在马纳斯市建立“马纳斯经济中心”金融经济中心的命令》。
 
@@ -511,6 +489,28 @@
 3）在2027年12月31日前制定并批准马纳斯市至2050年社会经济发展构想，规定城市发展优先方向、实施阶段、目标指标以及将马纳斯市打造为吉尔吉斯共和国经济中心之一的措施；
 
 4）在现区域机场“贾拉拉巴德”机场业务终止后，确保按吉尔吉斯共和国立法规定程序解决相关地块和不动产对象移交及进一步用于建立中心的问题。
+
+
+---
+### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+
+*2026-12-14 15:33*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+
+吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
+
+（比什凯克，12月14日，卡巴尔通讯社）
+
+据他介绍，为弥补电力缺口，国家不得不从邻国购电。
+
+扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
+
+然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
+
+国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
 
 
 ---
@@ -618,11 +618,35 @@
 
 
 ---
+### 总统：吉尔吉斯斯坦偏远地区将建设现代化医院和医疗中心
+
+*2026-12-18 15:17*
+
+总统：吉尔吉斯斯坦偏远地区将建设现代化医院和医疗中心
+
+据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上表示，偏远地区居民应享有与大城市居民同等的优质医疗服务。为此，计划在全国各地区建设现代化医院和医疗中心，并配备必要设备。
+
+（比什凯克，12月18日，卡巴尔通讯社）
+
+国家元首指出，卫生系统仍存在一系列问题，包括医生短缺和就诊等待时间长。
+
+总统说：“问题确实存在，如今仍存在医生短缺、排队等待时间长以及许多其他困难。这一切都需要解决。”
+
+据总统介绍，未来几年必须将卫生系统提升到新水平。为此还计划创造条件培养高水平医生，并吸引在国外工作的吉尔吉斯斯坦籍医务人员回国。
+
+将特别关注医疗服务数字化，计划将医疗服务全面转为数字格式并引入电子排队系统，使患者能够在预约时间就诊。
+
+此外，萨德尔·扎帕罗夫强调疾病预防的重要性，指出预防疾病对国家而言比治疗更经济。
+
+2025年吉尔吉斯斯坦医院和医生数量统计结果
+
+
+---
 ### 马尔伦·马马塔利耶夫建议发展琼阿莱山区旅游
 
 *2026-12-18 08:30*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__tvzRzNG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tvzRzNG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，最高议会议长马尔伦·马马塔利耶夫建议对琼阿莱区的历史和文化遗产进行全面研究，并更有效地利用其经济和旅游潜力。
 
@@ -637,56 +661,6 @@
 他表示相信，会议期间形成的科学建议将被相关国家机关采纳，并成为地区发展实际决策的基础。
 
 会议期间还听取了关于琼阿莱区历史、档案材料、当前社会经济状况、投资潜力和前景发展方向的科学报告。
-
-
----
-### 吉尔吉斯斯坦将引入企业行政成本统一评估程序
-
-*2026-12-15 13:59*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__eAwffGN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
-
-（比什凯克，12月15日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了监测总统《关于进一步落实旨在提高吉尔吉斯共和国国家治理体系效率和去官僚化改革》命令执行情况跨部门委员会例行会议。
-
-与会者讨论了提高国家治理效率、减少行政壁垒和发展数字解决方案的进一步措施。
-
-关键倡议之一是引入企业行政成本统一评估程序，规定采用统一方法识别和估算企业家因执行国家监管强制性要求而产生的成本。
-
-该倡议规定，对企业的每项新强制性要求都应伴随取消或简化现有要求，同时应规定可比或更大程度的行政成本削减。
-
-落实这些机制将防止企业监管负担进一步增加，并成为“监管断头台”改革框架内的最后阶段。
-
-此外，会议展示了 debur.gov.kg 平台，用于收集公民、企业代表、社会团体和其他利益相关方关于去官僚化的建议、倡议和诉求。
-
-会议成果是作出一系列指示，包括启动跨部门协作和数据交换试点项目以加强反垄断监管局能力；研究建立“Data Ashar”国家平台以系统化和存储社会学及分析研究的匿名数据。
-
-落实所通过的决定旨在减少企业行政负担、改善国家机关与公民和企业家的互动并提高国家服务质量。
-
-
----
-### 吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
-
-*2026-12-03 12:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
-
-双方讨论了双边和多边关系发展，包括扩大集安组织框架内合作。
-
-弗拉基米尔·普京指出，吉尔吉斯斯坦总统萨德尔·扎帕罗夫特别重视数字化问题以及国家在该方向开展的工作。
-
-马尔伦·马马塔利耶夫则强调，最高层和高层接触为双边合作发展提供重要动力。
-
-他说：“按照两国元首设定的节奏，议会间关系已达到全新水平。我想强调，我作为议长的首次正式访问正是对俄罗斯联邦进行的。”
-
-对此，议长指出俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金为发展和加强两国议会间联系作出重大贡献。
-
-此外，马尔伦·马马塔利耶夫强调集安组织议会大会理事会会议框架内的工作富有成效，指出就现实问题和大会进一步发展前景交换意见十分重要。
-
-他表示相信，讨论中提出的方法和建议将为加强组织成员国之间的伙伴关系和同盟关系提供动力。
-
-会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
 
 
 ---
@@ -924,7 +898,7 @@
 
 *2026-12-15 13:47*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 吉尔吉斯斯坦的通胀水平仍是经济和社会政策的现实问题。这是因为日用品和服务价格上涨对居民收入来源、购买力、家庭预算和企业支出产生负面影响。尽管收入增长，但其中相当一部分被通胀“吞噬”，这在当前引发积极讨论。因此，当局正采取相应措施抑制价格并保护居民免受通胀后果影响。具体采取了哪些措施？
 
@@ -972,7 +946,7 @@
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”
 
@@ -992,7 +966,7 @@
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排
 
@@ -1024,7 +998,7 @@
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -1046,7 +1020,7 @@
 
 *2026-12-04 15:34*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -1090,7 +1064,7 @@
 
 *2026-11-18 13:19*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1262,7 +1236,7 @@
 
 *2026-12-18 14:52｜更新：2026-12-18 14:53*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__TAvrXpB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TAvrXpB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦与西班牙将联合培养旅游业人才
 
@@ -1389,3 +1363,21 @@
 广场吸引着市民和游客，成为散步和拍照留念的场所。
 
 比什凯克如何点亮全国主新年枞树——卡巴尔通讯社图片报道
+
+
+---
+### 中国飞行汽车在巴厘岛完成首次公开飞行
+
+*2026-12-09 14:01*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__2ja48ba.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，12月9日，卡巴尔通讯社） 据俄罗斯报援引《巴厘时报》报道，中国ARIDGE公司在巴厘岛首次公开展示飞行汽车。在2026年新亚洲论坛上，Land Aircraft Carrier（陆地航空母舰）进行了展示和首次飞行。
+
+该研发成果是一种地面汽车与双座电动飞行模块的混合体，飞行模块置于车辆后部。该装置的飞行部分可垂直起降，续航里程约30公里。汽车续航里程可达1000公里。
+
+印度尼西亚交通部长杜迪·普尔瓦甘迪参加了活动。同日，ARIDGE公司与印尼国家航空公司鹰航签署了谅解备忘录。双方打算研究飞行汽车用于客运、旅游、应急服务和货物运输的认证和使用可能性。
+
+同时，该协议并未授予该装置在印尼商业运营的许可。为此还需通过认证并获得监管机构批准。据《商业时报》报道，该技术在该国的商业应用可能不早于2028年。
+
+此外，该公司正在研发更大的A868机型，可搭载六人——一名飞行员和五名乘客。预计该装置可用于最远500公里的城际飞行。

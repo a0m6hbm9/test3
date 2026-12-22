@@ -1,24 +1,16 @@
 ### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
-*2026-12-22 01:35*
+*2026-12-22 06:54*
 
-The European Commission criticised the bill saying it runs counter to shared goals of "ensuring economic security".
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 
 
 ---
-### Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+### Ex-husband jailed for life for Joanne Young rape and abuse
 
 *2026-12-21 19:25*
 
-Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
-
-
----
-### 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-
-*2026-12-21 17:07*
-
-Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
+Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
 
 
 ---
@@ -38,19 +30,19 @@ More than 100 scientists write to the home secretary urging her to reconsider ch
 
 
 ---
-### Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'
+### Inside the benefits hotspot where young people are fighting to escape joblessness
 
-*2026-12-22 01:42*
+*2026-12-22 06:00*
 
-Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
 
 
 ---
-### Large mosaic unearthed at school where Aristotle taught Alexander the Great
+### 'They want to traumatise a generation': Iranians tell of escalating torture and executions
 
-*2026-12-21 17:59*
+*2026-12-22 06:00*
 
-Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 
 
 ---
@@ -70,11 +62,19 @@ More rain, snow, and powerful winds are on the horizon for the US this week as m
 
 
 ---
-### Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
+### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
 
-*2026-12-21 22:44*
+*2026-12-22 06:15*
 
-Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
+The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+
+
+---
+### Large mosaic unearthed at school where Aristotle taught Alexander the Great
+
+*2026-12-21 17:59*
+
+Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 
 
 ---
@@ -83,14 +83,6 @@ Israel's military says it was targeting Hamas fighters in the strikes, one of wh
 *2026-12-21 21:09*
 
 Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
-
-
----
-### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
-
-*2026-12-21 21:13*
-
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
@@ -128,7 +120,7 @@ From hosting the whole family to a day by themselves, here's why people are choo
 ---
 ### The Papers: 'He has broken me' and 'Silence isn't an option'
 
-*2026-12-22 03:04*
+*2026-12-22 06:10*
 
 The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.
 
@@ -158,19 +150,11 @@ The weather will continue to be very changeable with wettest and windiest condit
 
 
 ---
-### New York City parents get a free night off just before the holidays
+### When are roads busiest and have I missed the last post - your essential guide to Christmas
 
-*2026-12-22 00:48*
+*2026-12-19 15:32*
 
-New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.
-
-
----
-### Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
-
-*2026-12-21 00:43*
-
-From keeping labels intact to avoiding online scammers, experts share their tips.
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
@@ -182,19 +166,27 @@ There are friendship bracelets, pets and Scandi noir vibes among this year's col
 
 
 ---
-### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+### 'How can I be happy?' Finding hope amid grief at Christmas
 
-*2026-12-19 15:32*
+*2026-12-22 06:03*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+For families experiencing grief, Christmas can be a poignant reminder of those they have lost.
 
 
 ---
-### How much damage can a Christmas break actually do to your diet and fitness?
+### Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'
 
-*2026-12-21 00:36*
+*2026-12-22 01:42*
 
-Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.
+Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+
+
+---
+### Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
+
+*2026-12-21 22:44*
+
+Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 
 
 ---
@@ -203,14 +195,6 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 *2026-12-21 16:47*
 
 Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-
-
----
-### Cambridge chancellor asked to step back after misconduct allegations
-
-*2026-12-21 18:53*
-
-The University Council says furthers concerns have been raised regarding Lord Chris Smith.
 
 
 ---
@@ -246,14 +230,6 @@ With the gift from CEO Elon Musk and his rocket company, some $13 billion has no
 
 
 ---
-### Boy, 16, dies and two teens arrested after e-motorbike crash
-
-*2026-12-21 16:30*
-
-Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
@@ -262,7 +238,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### One rushed and one overturned - Aston Villa's red card chaos
+### One rushed and one overturned - Aston Villa's red-card chaos
 
 *2026-12-22 00:06*
 
@@ -278,6 +254,14 @@ Archie Self got the better of Joe Hunt as the 17-year-old marched on to round th
 
 
 ---
+### 'I used to dread Christmas' - an athlete's experience of festive challenges
+
+*2026-12-22 06:31*
+
+Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
+
+
+---
 ### Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run
 
 *2026-12-21 22:52*
@@ -286,19 +270,11 @@ Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premi
 
 
 ---
-### 'She's world-class' - Greaves' stock continues to rise
+### 'She's world class' - Greaves' stock continues to rise
 
 *2026-12-21 15:59*
 
 Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-
-
----
-### Who has made Troy's Premier League team of the week?
-
-*2026-12-21 23:59*
-
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
 
 
 ---

@@ -6,25 +6,31 @@
 
 據了解數日前入院 非網傳「危急」
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0367-1024x701.jpeg"></div><p align="center"><em>Image 1</em></p>
+
 據了解，黎智英近日身體情況有變，要特別照顧，已入院數日，情況不是網上所傳的「危急」。瑪麗醫院羈留病房所在的樓層，有警員駐守，有人員身穿防彈背心。記者今早（22日）於瑪麗醫院觀察，K 座大樓外停車場停泊了衝鋒車、警方流動指揮車，大樓外亦有便衣警員戒備。
 
 《星島》引述消息指肝發炎情況穩定
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0378-1024x695.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 黎智英患病送院消息，最早於昨日在網上流傳，指其情況「危急」。《明報》昨日下午拍攝到瑪麗醫院，有大批警員駐守戒備，阻止記者拍攝外，亦登記在場記者資料。《星島日報》引述消息指，「近日有在囚人士因懷疑肝臟發炎，送往外間醫院接受診治，情況穩定」。
 
 政府發言人：在囚人私隱不予透露
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0383-1024x649.jpeg"></div><p align="center"><em>Image 3</em></p>
+
 政府發言人回覆該傳媒查詢指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。發言人又指，懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康，包括合適和適時的醫療支援等。
 
 如有需要會轉介公立醫院跟進
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_9758-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0385-1024x672.jpeg"></div><p align="center"><em>Image 4</em></p>
 
 發言人續稱，所有懲教院所都設有醫院或診療室，由衞生署派駐的醫生和擁有護理資格的懲教人員提供 24小時醫療服務。如醫生認為有醫療需要，會轉介個別在囚人士到公立醫院作進一步檢查及適當跟進。
 
 有眼疾、血壓高、脾臟腫大等
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 現年 79 歲的黎智英因「串謀勾結外國勢力」罪成，今年二月被判囚 20 年。法官在判詞曾透露其健康狀況，包括患有右眼眼疾、血壓高、體重下降、心悸、脾臟腫大等，亦曾表示牙痛、背痛、腰痛。黎在自 2025 年 9 月起，再出現聽力減退、甲溝炎和甲床剝離等情況。法官在量刑時亦表明，已考慮黎特健康因素，以及預料黎在獄中死亡的預期（prospect of dying in prison)。
 
@@ -32,7 +38,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -72,7 +78,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
 
 
 ---
@@ -152,7 +158,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
@@ -180,7 +186,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -222,7 +228,7 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/LLALALLA-e1738759361239-500x263.jpg?v=1738759369"></div><p align="center"><em>Image 16: 黎智英</em></p>
 
@@ -240,7 +246,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -308,7 +314,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -338,7 +344,7 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/LLALALLA-e1738759361239-500x263.jpg?v=1738759369"></div><p align="center"><em>Image 13: 黎智英</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 14</em></p>
 
@@ -352,7 +358,7 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -410,4 +416,4 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>

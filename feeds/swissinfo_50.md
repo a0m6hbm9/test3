@@ -1,3 +1,73 @@
+### 伊朗异议人士 斯德哥尔摩郊区遇枪击未受伤
+
+*2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581795.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社斯德哥尔摩21日电） 据称是伊朗反对派团体「伊朗人民圣战者组织」（MEK）的一名支持者，周末在斯德哥尔摩成为枪击目标，所幸没有受伤。
+
+MEK政治侧翼「伊朗全国抵抗委员会」（NCRI）的代表在声明中强调，这起攻击针对的是MEK「一名长期且活跃的支持者」。
+
+瑞典警方今天表示，不会对受害者身分置评。
+
+警方指出，昨天「有不明人士或多人朝斯德哥尔摩以北郊区布鲁（Bro）一栋房屋的窗户开枪」。这起案件无人受伤，已列为杀人未遂与加重枪械犯罪调查。
+
+NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗户开枪，子弹击碎玻璃射入屋内，贴近支持者的头部飞过，但安然无恙。
+
+瑞典国内情报机构「瑞典安全局」（Swedish Security Service）新闻发言人史文森（Jonathan Svensson）表示获悉此事，但案件正由警方侦办。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美指控中共代理人扩大影响力　对拉美及加勒比海9人祭签证限制
+
+*2026-12-22 06:05｜更新：2026-12-22 06:36｜SWI swissinfo.ch*
+
+美指控中共代理人扩大影响力 对拉美及加勒比海9人祭签证限制
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581720.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿22日电） 美国今天宣布，对9名在加勒比海及拉丁美洲活动的人士祭出签证限制，指控他们代表中国共产党行事。
+
+美国国务卿卢比欧（Marco Rubio）透过声明表示，这项措施针对贝里斯、牙买加、巴拿马及千里达及托巴哥人士，这些国家都是美国坚定的合作伙伴。他说，美方此举再次表明，反对北京企图胁迫及收买美国在区域内的伙伴。
+
+遭撤销签证者包括多名政治人物及商界人士，其中包括千里达及托巴哥前国安部长海因兹（Fitzgerald Ethelbert Hinds）。
+
+海因兹今天在记者会上否认相关指控，称这些说法是「诽谤」，并要求美方提出证据。他表示，自己从政以来从未收受任何贿赂，并要求卢比欧及其他官员公开指出他涉嫌的不法行为。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 纽西兰城市官员提议大规模屠杀天鹅　引发众怒
+
+*2026-12-22 05:35｜更新：2026-12-22 06:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581536.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社威灵顿22日电） 纽西兰最大城市奥克兰（Auckland）的地方代表提议「大规模天鹅屠杀」，以控制日益增加的天鹅数量，消息曝光后引发众怒，动保政党要求政府调查。
+
+天鹅在纽西兰受法律保护，必须经保育部（Department of Conservation）许可才能扑杀。不过，依据资讯自由法公开的电子邮件显示，奥拉基地方委员会（Orakei Local Board）成员主张大规模扑杀天鹅。
+
+其中一名民选代表邱顿（Troy Churton）要求进行「专业规划的大规模天鹅屠杀」，在2年内彻底清除当地的天鹅族群。
+
+另一名官员说：「我不支持零星扑杀天鹅蛋或小规模、渐进式的作法。」
+
+这些言论激怒了小党「动物正义党」（Animal Justice Party），党方已要求地方政府部长调查这项计画。
+
+动物正义党共同党魁韦雷塔（Danette Wereta）说：「我们现在看到的，早已远远超出对于海滩上鸟粪的意见分歧…我们看到的是民选代表公开讨论如何影响舆论、选择性呈现科学证据，并建立支持扑杀野生动物的声浪，尽管专家的建议恰恰相反。」
+
+韦雷塔表示：「这些天鹅是有知觉的个体，拥有自己的生命、家庭与社会连结。」
+
+邱顿今天告诉纽西兰国家广播电台（RNZ），电子邮件中引述的内容「听起来很耳熟」，不过他仍认为「天鹅有它们的容身之处，但目前那个地方不是塔玛基大道（Tamaki Drive），过去也从来不是」。他也驳斥动保人士的「觉醒主义」，并称当地海滨的天鹅粪便「多得过分」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 辉达风波后　美国国会通过晶片出口管制法案
 
 *2026-12-22 01:50｜更新：2026-12-22 02:05｜SWI swissinfo.ch*
@@ -32,7 +102,7 @@
 
 *2026-12-22 00:50｜更新：2026-12-22 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581331.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581331.jpg%3Fver%3D4abde78a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
 
@@ -64,7 +134,7 @@
 
 秘书长人选出炉 波拉德有望暂时带领联合国
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581208.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
 
@@ -82,7 +152,7 @@
 
 *2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581194.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
 
@@ -989,107 +1059,3 @@ Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流
 报告还指出，亵渎宗教法被当作控制社会、压制偏离主流观点的工具。在印尼，亵渎宗教罪最高可判处5年徒刑。印尼主要伊斯兰教士组织「印尼伊斯兰学者理事会」（Indonesian Ulema Council，MUI）对政府也有相当大的影响力。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 跨国艺术品造假集团遭查　毕卡索展几乎全是赝品
-
-*2026-12-20 06:20｜更新：2026-12-20 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573363.jpg%3Fver%3D6d362e14&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社布鲁塞尔19日电） 比利时检方表示，当局正追查一个跨国艺术品造假网络，已查扣数千件艺术品。这个集团涉嫌以赝品蒙骗多家知名展览主办单位，其中包括法国一场毕卡索展。
-
-列日（Liege）检察署昨天表示，专家鉴定法国西部不列塔尼（Brittany）地区一座城堡近期举办的毕卡索展览后，认为受检作品「几乎全是」赝品。
-
-多场展出国际知名艺术家作品的展览被认为可能受害，涉及的艺术家包括毕卡索、米罗（Joan Miro）、达利（Salvador Dali）、莫内（Claude Monet）、夏卡尔（Marc Chagall）及马蒂斯（Henri Matisse）。
-
-检方表示，当局本月搜索比利时多处住宅与仓储设施，共查扣5500至6500件艺术品。
-
-列日检察署在声明中表示：「部分作品制作手法相当精巧，上面加盖的印记尤其逼真。」
-
-这项调查由一名比利时法官主导，今年初在义大利当局提供当地可疑展览的情资后展开。
-
-列日检察署表示，当局循线锁定一名主要嫌疑人，但此人已自杀身亡。
-
-比利时检方表示，嫌疑人的活动「遍及数个国家，主要是比利时、法国、义大利和土耳其」。
-
-调查人员指出，比利时搜索行动除了查扣艺术品，也起出可用于伪造作品来源证明的印章与戳记。此外，调查人员未透露地点，但表示另一起行动中发现仿制国际知名艺术家作品的陶瓷。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法国警察与法院严打耶诞前示威 至少逮捕370人
-
-*2026-12-20 06:05｜更新：2026-12-20 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573377.jpg%3Fver%3D435727b6&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎19日电） 法国警方今天动用催泪瓦斯与示威者爆发冲突，当局出动大批维安人力并祭出法院禁令，以防范耶诞节前关键购物假期出现动荡。
-
-内政部表示，警方加强查验人员与随身包款（尤其在主要火车站），全国共逮捕370人。内政部公布的资料也显示，全国参与游行人数为7万3000人，低于先前几个周末的示威规模。
-
-法国秋冬以来接连数周爆发抗议生活成本上升的大型示威，这波行动源自9月开始的高中生抗议。
-
-10月17日有数百间商店遭洗劫、街头爆发激烈对峙，成为法国多年来最严重的街头暴力事件之一，至今仍令政府心有余悸。
-
-内政部今天在全国部署7万名警力，此前曾有警告指出，这个被视为高风险的日子，市中心恐爆发暴力冲突。
-
-法院禁令实际上禁止在巴黎、西南部波尔多（Bordeaux）及其他城市的市中心举行抗议。
-
-巴黎一张标语写着：「亲爱的耶诞老人，我希望能够抗议。」
-
-法院禁止示威者按原计画游行穿越巴黎，改为核准在巴黎东部的凡仙（Vincennes）一带举行定点集会。
-
-内政部指出，巴黎约有5500人参与抗议。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 澳洲内政部遇网攻　部分线上服务暂停
-
-*2026-12-20 05:35｜更新：2026-12-20 06:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573306.jpg%3Fver%3D0ff4ee8b&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社雪梨20日电） 澳洲内政部今天表示，正在调查一起「网路事件」。近几周来，网路犯罪分子接连发动攻击，导致银行服务中断、机密资料遭窃，政府机关网站也受到入侵。
-
-澳洲内政部表示，这起事件造成的服务中断范围有限。
-
-内政部在声明中说：「内政部正处理一起网路事件，部分非核心线上服务受到影响。为求谨慎，调查期间已暂时关闭部分线上表单与入口网站。在可行情况下，我们已安排替代措施，让民众能继续使用受影响的服务。」
-
-澳洲内政部业务范围广泛，从边境安全到签证及公民身分申请都由其负责。
-
-澳洲内政部长柏克（Tony Burke）先前曾警告，澳洲应做好准备，迎接人工智慧（AI）助长的网路攻击新时代，这类攻击将持续不断。
-
-澳洲超市巨头伍尔沃斯（Woolworths）表示，骇客攻击导致其线上服务中断，已造成超过1亿美元损失。
-
-澳洲平价连锁超市奥乐齐（Aldi）近几天也遭遇网路安全事件，但未公布具体情况。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 北韩官媒：金正恩出席劳动党委员会会议　勾勒2027施政方向
-
-*2026-12-20 05:35｜更新：2026-12-20 06:06｜SWI swissinfo.ch*
-
-北韩官媒：金正恩出席劳动党委员会会议 勾勒2027施政方向
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573320.jpg%3Fver%3D5b54c55b&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔20日电） 北韩官媒「中央通信社」（KCNA）报导，北韩领导人金正恩（Kim Jong Un）在劳动党第九届中央委员会第三次扩大会议「重要谈话」，阐述明年国家政策方向，但尚未触及外界高度关注的核武议题。
-
-这场劳动党会议18日于平壤召开，由金正恩主持，预计将持续数天。
-
-北韩此前表示，会中将讨论国家核武能力，并由一个小组提出进一步措施，以「强化国家核武态势」。
-
-金正恩在会中谈及党与国家2027年工作方向，强调提升执行能力与潜力，为国家更快速、更扎实的发展奠定基础，并提出持续强化全党建设、推动国家全面发展的各项任务。
-
-金正恩发表的谈话似乎尚未触及核武议题，但外界预期他未来几天可能谈及此事。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

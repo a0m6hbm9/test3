@@ -1,14 +1,14 @@
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
-*2026-12-22 02:27｜常思穎*
+*2026-12-22 02:27｜更新：2026-12-22 05:56｜常思穎*
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
-中國外交部發言人郭嘉昆週一表示，中方「堅決反對美方泛化國家安全，濫用出口管制，濫行非法制裁」，並稱中國將採取「堅決措施，維護自身主權、安全及發展利益。」
+中國商務部新聞發言人22日 在答記者問時表示 ，美方此舉泛化國家安全，嚴重破壞國際經貿秩序。他並稱，該法案違背市場規律，嚴重衝擊全球產供鏈穩定；嚴重阻礙科技普惠發展與良性競爭。
+
+「如美方一意孤行，中方必將堅決採取措施予以反制。」中方發言人說。
 
 而就在幾天前（18日），美國商務部將47個實體列入出口管制「實體清單」，涉及包括中國在內的12個國家和地區，被認為是華府加強監管第三國企業在半導體供應鏈中的角色。
 
@@ -16,15 +16,17 @@
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
-《匹配法案》（MATCH Act）將管制範圍延伸至半導體製造設備，包括荷蘭艾司摩爾（ASML）及日本東京威力科創（Tokyo Electron）等企業的相關產品，還要求美國盟友在晶片製造設備限制方面與美國政策保持一致。
+《MATCH法案》（MATCH Act）將管制範圍延伸至半導體製造設備，包括荷蘭艾司摩爾（ASML）及日本東京威力科創（Tokyo Electron）等企業的相關產品，還要求美國盟友在晶片製造設備限制方面與美國政策保持一致。
 
 第三項《晶片安全法案》（Chip Security Act）要求建立一套機制，在出口至中國等受關注國家的晶片上設置追蹤機制，以便識別晶片的流向及使用情況。
 
@@ -84,7 +86,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -196,11 +198,157 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 
 ---
+### 「我在派對上感到恐慌」：如何應對聖誕節社交焦慮
+
+*2026-12-22 06:24｜埃莉諾·勞里（Eleanor Lawrie）*
+
+雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+
+圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
+
+「如果要參加聖誕派對，我會發現自己去了之後，感到非常恐慌。」羅·米切爾（Ro Mitchell）說。
+
+這名24歲女子表示，社交焦慮令她無法在節日期間按照自己期望的方式與人來往。
+
+社交焦慮是一種精神健康問題，患者會對可能受到他人評價、注視、令自己尷尬或遭到拒絕的社交場合，產生強烈而持續的恐懼。
+
+社交焦慮是最常見的焦慮症之一， 據估計影響多達12%的人口，而且在女性當中更為常見。
+
+雖然許多人喜歡聖誕節，但這也可能是一年中令人備感壓力的時期。 每四人就有一人像米切爾一樣，表示節日期間令他們感到壓力。
+
+聖誕節可能意味着要頻繁參與社交活動，與不太熟悉或已有一段時間沒見面的人相聚。
+
+住在溫徹斯特（Winchester）附近的米切爾補充說：「有太多聚會是別人期望你出席的，而這些場合可能真的令人卻步。」
+
+與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptk56q.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+
+患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
+
+她表示，「Sane」的求助熱線在聖誕節當天會接到數百通電話，但在聖誕節前幾天，求助甚至更多。
+
+華萊士說：「人們會擔心自己該如何面對聖誕節，不論是獨自度過、與家人一起，還是與一群人共度。」
+
+為了應對焦慮，她發現提醒自己這些感受與實際情況並不相稱，會有所幫助。
+
+「關鍵是要明白這只是一段短暫的時間。你必須調動內在的力量，把注意力放在別人身上，而不是自己身上，才能度過這段時間。」
+
+米切爾也學會以同樣方式處理不堪負荷的情緒。她說會提醒自己，只要有需要，隨時可以離開或停下來喘口氣。如果實在難以承受，她也有信心取消出席活動。
+
+「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5dc8/live/a3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+
+圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
+
+圖像來源， Olivia Drewery
+
+對於神經多樣性人士來說，聖誕節也可能是一段充滿挑戰的時期，例如住在赫爾（Hull）的奧利維亞·德魯里（Olivia Drewery）。
+
+德魯里在23歲時確診自閉症，一年後再確診注意力不足過動症（ADHD；注意缺陷多動障礙／多動症）。這兩種情況都會影響她的工作記憶，以及與朋友安排活動的能力。
+
+「我一直假裝一切都沒問題，同時又不明白為甚麼自己覺得社交這麼困難，這讓我感到筋疲力盡。」
+
+從感官感受的方面，德魯里也發現難以應付派對和餐廳等嘈雜場所。
+
+「我很容易在短時間內感到不堪負荷，因為周圍有太多不同層次的噪音，這確實妨礙了我的社交生活。」
+
+支持神經多樣性人士的慈善機構唐納森信託（Donaldson Trust）的路易絲·斯托里（Louise Storie）表示，我們可以做很多事情，讓朋友、家人和同事在這段時間過得更輕鬆、更愉快。
+
+她說：「對神經多樣性人士而言，一致性和可預測性非常重要。」因此最有用的做法之一，就是提前告知節日活動的安排，包括開始和結束時間。
+
+她補充，如果在家中舉辦社交活動，可以考慮設置較安靜的空間，讓參加者有機會休息，並考慮調暗低燈光亮度和音量。
+
+斯托里補充說，我們所有人都需要確保在得來不易的假期中，預留時間讓自己充分恢復精力。
+
+「這應該成為人們在假期期間安排日常活動的一部分，預留休息和重新調整的時間，並考慮做一些能為自己帶來快樂的事情。」
+
+精神健康慈善機構「Mind」的羅茜·韋瑟利（Rosie Weatherley）表示，設定界線非常有幫助。
+
+「想一想在聖誕節期間，甚麼對你的身心健康最有益，並優先照顧自己的需要。這段時間，人們會面對很大壓力，覺得必須答應參加各種不同的活動，但你要容許自己說不。」
+
+她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fd1/live/3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+
+圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
+
+如今28歲的德魯里說，她已經接納自己看待世界的方式。
+
+她說：「神經多樣性確實帶來很多挑戰，但同時也有許多美好的地方，因為我會對某些事情充滿熱情，甚至非常着迷，為我的生活帶來很多快樂。」
+
+「我真的很喜歡聖誕節，但我必須控制每次參與的程度，短暫出席社交活動、適時離開，並事先想好如何抽身。我會透過很多小方法調整自己的行為，讓自己盡可能享受聖誕節。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：Christmas、Anxiety、心理健康、Neurodiversity、ADHD、健康衛生、神經功能障礙、科學天地
+
+
+---
+### 聖誕禮物：如何將不想要的東西變現？
+
+*2026-12-22 00:25｜丹尼爾·托馬斯（Daniel Thomas）*
+
+從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+
+圖像來源， PRImageFactory / iStock / Getty Images Plus
+
+我們大多數人都曾收到自己不喜歡的聖誕禮物，卻又因為不好意思索取收據，而無法將禮物換成其他東西。
+
+我們可以將禮物轉送他人或捐贈出去，但還有另一個選擇：在二手或轉售平台上出售。
+
+以下是專家分享的建議，教你如何靠不想要的節日禮物賺錢，同時避開潛在陷阱。
+
+個人理財網站 MoneyMagpie 創辦人賈斯敏·伯特爾斯（Jasmine Birtles）表示，聖誕節過後的幾天，仍有許多人在尋找便宜貨，另一些人則忙着花掉收到的禮金或禮券。
+
+因此，如果你打算出售某件物品，就應該「立即」在eBay、Vinted、Facebook Marketplace 或 Gumtree 等平台上架。
+
+設計師品牌和其他品牌商品對尋找便宜貨的買家尤其有吸引力，但務必保留所有包裝、標籤和吊牌，並確保它們完好無損，因為這可能對售價產生很大影響。
+
+不過，要小心別在送禮者可能看到的平台上出售禮物。例如，如果你們是Facebook好友，或者你知道對方經常使用 Vinted，就可能需要考慮在其他平台上架。
+
+與 eBay 等綜合平台相比，使用專門的轉售網站可能讓你賣得更高價錢。
+
+伯特爾斯表示，CeX 是轉售電子產品、遊戲和娛樂產品的熱門選擇，而 Depop 則適合出售時裝、復古服飾和配飾。
+
+她補充說，Vestiaire Collective 適合轉售設計師品牌時裝和奢侈品配飾。
+
+務必仔細閱讀平台有關刊登廣告、照片及標示商品瑕疵的條款與細則。
+
+個人理財專家馬丁·詹姆斯（Martyn James）表示：「了解商品如何分級非常重要。即使某件商品是全新的，但如果已拆除包裝，你也可能不獲准將它標示為『全新』。」
+
+他建議從各個角度拍攝待售商品，並確保商品描述準確無誤。寄送時應「嚴格遵照」郵寄指示，並使用可追蹤的配送服務，以防買家聲稱沒有收到商品而引發爭議。
+
+不幸的是，電子商務網站上的詐騙行為十分普遍。例如，有些買家可能在收到商品後，聲稱商品損壞或是假貨，希望賣家不會要求他們退貨。
+
+詹姆斯建議，在寄出商品前拍攝所有物品，並保留任何能證明商品是真品的證據。
+
+「如果他們聲稱商品是假貨或已損壞，就要求他們透過通話或影片向你展示，並向平台通報存在爭議。」
+
+伯特爾斯表示，網絡釣魚詐騙是另一項風險，因此你絕對不應該：
+
+同樣地，所有溝通都應在平台內進行。如果有人想轉用電郵或 WhatsApp 聯絡，就應提高警覺。
+
+對於本地當面交收，也要小心。她說：「應選擇安全的地方見面，並在確認款項到帳前，不要交出商品。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：電子商務、Christmas、Shopping、金融財經
+
+
+---
 ### 朝鮮領導人金正恩新裝修住宅意味了什麼？
 
 *2026-12-21 06:58｜更新：2026-12-21 10:19｜理查德・金（Richard Kim）*
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 根據BBC分析，這名行事神秘的朝鮮（北韓）領導人擁有約24處豪宅建築群，其中至少七處在5月至6月期間進行翻新。
 
@@ -217,8 +365,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -300,60 +446,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 
 ---
-### 聖誕禮物：如何將不想要的東西變現？
-
-*2026-12-22 00:25｜丹尼爾·托馬斯（Daniel Thomas）*
-
-從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
-
-圖像來源， PRImageFactory / iStock / Getty Images Plus
-
-我們大多數人都曾收到自己不喜歡的聖誕禮物，卻又因為不好意思索取收據，而無法將禮物換成其他東西。
-
-我們可以將禮物轉送他人或捐贈出去，但還有另一個選擇：在二手或轉售平台上出售。
-
-以下是專家分享的建議，教你如何靠不想要的節日禮物賺錢，同時避開潛在陷阱。
-
-個人理財網站 MoneyMagpie 創辦人賈斯敏·伯特爾斯（Jasmine Birtles）表示，聖誕節過後的幾天，仍有許多人在尋找便宜貨，另一些人則忙着花掉收到的禮金或禮券。
-
-因此，如果你打算出售某件物品，就應該「立即」在eBay、Vinted、Facebook Marketplace 或 Gumtree 等平台上架。
-
-設計師品牌和其他品牌商品對尋找便宜貨的買家尤其有吸引力，但務必保留所有包裝、標籤和吊牌，並確保它們完好無損，因為這可能對售價產生很大影響。
-
-不過，要小心別在送禮者可能看到的平台上出售禮物。例如，如果你們是Facebook好友，或者你知道對方經常使用 Vinted，就可能需要考慮在其他平台上架。
-
-與 eBay 等綜合平台相比，使用專門的轉售網站可能讓你賣得更高價錢。
-
-伯特爾斯表示，CeX 是轉售電子產品、遊戲和娛樂產品的熱門選擇，而 Depop 則適合出售時裝、復古服飾和配飾。
-
-她補充說，Vestiaire Collective 適合轉售設計師品牌時裝和奢侈品配飾。
-
-務必仔細閱讀平台有關刊登廣告、照片及標示商品瑕疵的條款與細則。
-
-個人理財專家馬丁·詹姆斯（Martyn James）表示：「了解商品如何分級非常重要。即使某件商品是全新的，但如果已拆除包裝，你也可能不獲准將它標示為『全新』。」
-
-他建議從各個角度拍攝待售商品，並確保商品描述準確無誤。寄送時應「嚴格遵照」郵寄指示，並使用可追蹤的配送服務，以防買家聲稱沒有收到商品而引發爭議。
-
-不幸的是，電子商務網站上的詐騙行為十分普遍。例如，有些買家可能在收到商品後，聲稱商品損壞或是假貨，希望賣家不會要求他們退貨。
-
-詹姆斯建議，在寄出商品前拍攝所有物品，並保留任何能證明商品是真品的證據。
-
-「如果他們聲稱商品是假貨或已損壞，就要求他們透過通話或影片向你展示，並向平台通報存在爭議。」
-
-伯特爾斯表示，網絡釣魚詐騙是另一項風險，因此你絕對不應該：
-
-同樣地，所有溝通都應在平台內進行。如果有人想轉用電郵或 WhatsApp 聯絡，就應提高警覺。
-
-對於本地當面交收，也要小心。她說：「應選擇安全的地方見面，並在確認款項到帳前，不要交出商品。」
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：電子商務、Christmas、Shopping、金融財經
-
-
----
 ### 在人工智能時代，還能公平地評核學生嗎？
 
 *2026-12-21 04:49｜曾雁凌（Ellen Tsang）*
@@ -378,7 +470,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
@@ -396,7 +488,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -416,7 +508,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -436,7 +528,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -458,7 +550,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 
@@ -524,7 +616,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 背景傳來餐廳嘈雜的聲音，忙碌的酒保說：「我聽得出那是人工智能，而且表現不錯，我其實不介意。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7dd8%2Flive%2F4d548af0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7dd8/live/4d548af0-faef-11f1-a992-c729a2a68608.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
 
 圖像加註文字， 這個以「Lucy」為名、配有人​​工智能生成圖片的聊天機械人，即時提供了通話摘要。
 
@@ -556,7 +648,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 英國保險業協會提醒消費者，不要把重要的行政事務交由聊天機械人透過電話代辦，並表示：「請確保自己了解這項新技術的優點與風險，並始終親自閱讀保單文件。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F66b1%2Flive%2F2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/66b1/live/2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
 
 圖像加註文字， Meta的Muse聊天機械人可代用戶撥打電話。
 
@@ -588,7 +680,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d52b/live/7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
 
 圖像來源， Kensington Palace
 
@@ -600,19 +692,19 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abb/live/8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f75/live/982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/83f7/live/15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db5a/live/34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
 
 圖像來源， Kensington Palace
 
@@ -624,11 +716,11 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6095/live/9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
 
 圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
 
@@ -652,7 +744,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -674,7 +766,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
@@ -686,7 +778,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -700,7 +792,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -842,64 +934,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 
 ---
-### 電影《沙丘3》中國首映禮取消
-
-*2026-12-19 09:01｜更新：2026-12-20 04:22｜海倫·戴維森（Helen Davidson）*
-
-首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
-圖像來源， AFP via Getty Images
-
-電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
-
-劇組在中國社交媒體平台微博發佈公告稱，原定於週一和週二在北京舉行的首映禮及相關觀影活動「因活動安排調整」而取消，但未進一步解釋原因。
-
-中國多個城市的電影院也證實，該片的提前點映場次已取消，但目前仍可購買正式上映後的電影票。
-
-此前有報道指，這一決定與該片服裝設計師近日的言論有關。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服裝，靈感來自流亡藏人領袖達賴喇嘛。
-
-中國政府對任何承認達賴喇嘛地位的行為都高度敏感。1959年，西藏爆發反抗中國以軍事手段吞併當地的起義，失敗後，達賴喇嘛逃離西藏，此後一直被北京斥為分裂主義者。西藏是受到中國政府最嚴密監控和管制的地區之一。
-
-美國娛樂媒體《好萊塢報導》（The Hollywood Reporter）稱，由於有人觸碰了「紅線」，中國監管部門下令電影院取消放映。該媒體引述匿名消息人士稱，事件與服裝設計師賈桂琳·韋斯特（Jacqueline West）在12月11日刊登於時尚雜誌《W》的訪問中發表的言論有關。
-
-該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
-
-圖像來源， Press Association
-
-北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
-
-北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
-
-北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
-
-據報，一個有關取消點映的話題週五一度登上微博熱搜榜首，其後消失，顯示該話題可能遭到屏蔽。BBC在微博上仍可見的留言中看到，不少《沙丘》系列的影迷對此感到震驚。
-
-一名北京網民在微博上寫道：「什麼叫《沙丘3》沒了？？」
-
-另一名浙江網民說：「不要啊，非要撤一部的話，就撤《復仇者聯盟5》吧，別撤《沙丘3》。」他指的是漫威最新推出的電影，該片雖然廣受批評，但仍於本週末在中國上映。
-
-BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責《沙丘3》在中國的發行，尋求回應。
-
-中國電影監管部門每年批准在國內上映的外國電影數量寥寥可數，近年尤其如此。為了進入這個擁有龐大觀眾群、利潤豐厚的市場，電影公司似乎不惜千方百計避免觸怒中國政府。
-
-2019年，當時尚未上映的電影《壯志凌雲：獨行俠》（Top Gun: Maverick，台譯《捍衛戰士：獨行俠》）發佈預告片。片中由湯姆·克魯斯（Tom Cruise）飾演的主角所穿的飛行夾克，與原版電影中的有所不同， 原本繡有日本和台灣旗幟的布章被移除 。該片因此被指迎合中國，但最終仍未能在中國上映。電影於2022年正式上映時，夾克上的兩面旗幟已經恢復。
-
-2021年，《速度與激情》（Fast and Furious，港譯《狂野時速》、台譯《玩命關頭》）系列電影的演員之一約翰·塞納（John Cena，中文暱稱趙喜娜），因在接受訪問時將台灣稱為一個國家，其後在社交媒體上發佈一段以普通話錄製的影片，向中國民眾作出長篇道歉。
-
-中國政府聲稱台灣是中國的一個省，並經常反對任何將台灣視為主權國家的做法。
-
-本文早前曾報道，《沙丘3》的中國發行商就電影服裝設計師發表的言論致歉。由於編輯過程中出現錯誤，我們根據一封據稱來自發行商、並分享給我們的道歉信作出更新，但該信件未經核實。該信件的真實性仍有待確認，因此報道已恢復至原始版本。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：中國、審查、達賴喇嘛、電影、娛樂、亞洲
-
-
----
 ### 以色列反政府示威演變成暴力衝突 數十人受傷
 
 *2026-12-20 06:01｜哈夫莎·哈利勒（Hafsa Khalil）*
@@ -966,33 +1000,13 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 
 ---
-### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
-
-*2026-12-10 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
-
-「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
-
-在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
-
-BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
-
-在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
-
-當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
-
-標籤：中國、就業、年輕人、經濟、失業
-
-
----
 ### 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
 
 *2026-12-20 04:02｜何沛芸*
 
 一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ptx6my.jpg?w=800&ssl=1&quality=75"></div>
 
 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
 
@@ -1005,6 +1019,26 @@ BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的�
 身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
 標籤：中國、年輕人、亞洲文化、農民工、文化
+
+
+---
+### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
+
+*2026-12-10 15:02*
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=800&ssl=1&quality=75"></div>
+
+「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
+
+在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
+
+BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
+
+在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
+
+當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
+
+標籤：中國、就業、年輕人、經濟、失業
 
 
 ---
@@ -1026,31 +1060,13 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 
 ---
-### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-*2026-12-08 05:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
-
-紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
-
-數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
-
-部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
-
-標籤：中國、犯罪、法律、美國
-
-
----
 ### 「以為安全，直到不安全了」成蕾專訪：三年中國牢獄如何改變前官媒主播
 
 *2026-12-09 11:44｜高珊珊*
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg?w=800&ssl=1&quality=75"></div>
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1063,6 +1079,24 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 在中國出生，十歲時隨父母定居澳洲的成蕾，直言從前的自己「不光是做新聞天真，對中國整個體制（的了解）都很天真」。採訪時適逢台灣「九合一」地方選戰前夕，她也走訪造勢晚會現場，觀察兩岸政治文化與公共參與的差異。
 
 標籤：中國、澳洲（澳大利亞）、人權、防衛事務、新聞工作者、媒體、監獄
+
+
+---
+### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+*2026-12-08 05:08*
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg?w=800&ssl=1&quality=75"></div>
+
+紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
+
+數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
+
+部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
+
+標籤：中國、犯罪、法律、美國
 
 
 ---

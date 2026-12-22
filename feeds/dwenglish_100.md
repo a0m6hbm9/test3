@@ -1,18 +1,28 @@
-### Australia says 'offshore', 'opportunistic' criminals behind hacks
+### India news: New orders bar foreigners from joining protests
 
-*2026-12-22 04:51*
+*2026-12-22 07:08*
 
-Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
+New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more.
 
 標籤：News
 
 
 ---
-### US: House approves restrictions on chip exports
+### US Congress approves restrictions on chip exports
 
-*2026-12-21 23:49*
+*2026-12-22 06:45*
 
-The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.
+The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
+
+標籤：News
+
+
+---
+### Australia says 'offshore' cybercriminals are behind series of hacks
+
+*2026-12-22 04:51*
+
+Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
 
 標籤：News
 
@@ -183,16 +193,6 @@ The winter session is scheduled to have just seven sittings, making it among the
 *2026-12-21 06:02*
 
 Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.
-
-標籤：News
-
-
----
-### AI wedding bells set off alarm bells at OpenAI
-
-*2026-12-21 05:40*
-
-OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.
 
 標籤：News
 

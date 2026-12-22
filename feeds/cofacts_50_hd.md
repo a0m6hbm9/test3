@@ -1,3 +1,155 @@
+### 【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學 | MyGoPen https://share.google/m…
+
+*2026-12-22 07:15｜Cofacts 真的假的（社群查核資料）*
+
+【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學 | MyGoPen https://share.google/mV8UsqihJzpg8jvt7
+
+
+---
+### 人到晚年一定要懂
+
+*2026-12-22 07:05｜Cofacts 真的假的（社群查核資料）*
+
+人到晚年一定要懂
+
+拉開壽命差距的
+
+從來不是
+
+鮑魚燕窩保健食品
+
+而是身上的『四根』
+
+1-腿腳是『命根』
+
+走得動
+
+世界在腳下
+
+走不動
+
+世界在床上
+
+2-胃口是『福根』
+
+吃得下，
+
+營養吸收
+
+體力滋養
+
+吃不下，
+
+補藥多餘
+
+補品浪費
+
+3-睡眠是『養根』
+
+睡得著，
+
+身體能夠
+
+自我修復
+
+睡不著，
+
+精神散換
+
+百病叢生
+
+4-心態是『慧根』
+
+想得開
+
+快樂自在
+
+身強體健
+
+想不開
+
+鳩葛疲憊
+
+內耗傷身
+
+守住『四根』
+
+守住晚年的『尊嚴』！
+
+
+---
+### 12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。
+
+*2026-12-22 06:58｜Cofacts 真的假的（社群查核資料）*
+
+12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。
+
+有政治人物在社群平台發文表示，外籍移工來台灣的目的是工作，因此即使參加經過合法申請的集會遊行，仍然與原本取得工作簽證的目的不符，涉嫌違反移民法。
+
+該貼文也宣稱，民眾可以向警方及移民署檢舉參加抗議活動的外籍移工，要求相關主管機關依法處理，並將參與集會的移工驅逐出境。
+
+
+---
+### 林內
+
+*2026-12-22 06:53｜Cofacts 真的假的（社群查核資料）*
+
+林內
+
+【林內 Rinnai】限量100份！為感謝您一路相伴，提供年末老朋友專屬驚喜，立即透過專屬連結加入林內LINE OA，即可獲得「會員專屬加碼遊戲券」乙張，有機會獲得LINE POINTS 50點！
+
+https://s.rinnai.com.tw (分享無效)
+
+
+---
+### https://www.facebook.com/share/r/18myXEJDww/?mibextid=wwXIfr
+
+*2026-12-22 06:40｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/18myXEJDww/?mibextid=wwXIfr
+
+
+---
+### https://www.facebook.com/share/v/1JX7yV4KTg/
+
+*2026-12-22 06:10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JX7yV4KTg/
+
+
+---
+### https://www.facebook.com/share/v/1CvGDbix3b/
+
+*2026-12-22 06:08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CvGDbix3b/
+
+
+---
+### https://www.facebook.com/share/r/1FoS9D9xDE/
+
+*2026-12-22 05:48｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1FoS9D9xDE/
+
+
+---
+### https://www.threads.com/share/GP12LJE28
+
+*2026-12-22 05:36｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/GP12LJE28
+
+
+---
+### https://youtu.be/ZZbCyV_gbZo?si=8CLIaWl1a-sK0W4k
+
+*2026-12-22 05:29｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/ZZbCyV_gbZo?si=8CLIaWl1a-sK0W4k
+
+
+---
 ### https://www.facebook.com/share/v/1FJ817hByc/
 
 *2026-12-22 05:03｜Cofacts 真的假的（社群查核資料）*
@@ -871,173 +1023,3 @@ https://www.reddit.com/r/Taiwanese/s/dr7Zyg2tn5
 每天量血壓、看健康影片、挑戰腦力，一起健康生活！
 
 點我加入：https://hl-hpa.vercel.app/r/share?ref=bnBQnXGOLa
-
-
----
-### 請問這是詐騙嗎？
-
-*2026-12-21 13:11｜Cofacts 真的假的（社群查核資料）*
-
-請問這是詐騙嗎？
-
-這張截圖來自台灣事實查核網站 MyGoPen 麥擱騙，內容所提到的 LINE 帳號清理政策也已獲得官方證實。
-
-政策重點說明
-
-• 受影響對象。 只有「僅連結 Facebook（臉書）」且「完全沒有設定電話號碼」的 LINE 帳號會被刪除；一般用手機門號註冊的用戶完全不受影響。
-
-• 刪除期限。 符合上述條件的帳號若未在 2026 年 12 月 31 日 23:59 前補綁電話號碼，帳號內的貼圖、代幣、購買項目及聊天紀錄都會被系統永久刪除且無法復原（詳見 LINE 台灣官方 BLOG 公告）。
-
-30 秒檢查與防詐提醒
-
-• 直接在 App 內檢查。 打開手機版 LINE，依序點選「主頁」＞右上角齒輪「設定」＞「我的帳號」，查看「電話號碼」欄位是否有顯示門號。
-
-• 切勿點擊外部連結。 補綁手機號碼一律直接在 LINE App 內操作即可；若收到任何簡訊或訊息附帶網址要求「網頁認證」，請直接忽略，那才是詐騙集團趁機發送的釣魚連結。
-
-• 注意門號不可重複。 一支手機門號只能綁定一個 LINE 帳號，若輸入已經綁定在其他帳號的門號，原本的舊帳號將會被覆蓋並消失。
-
-
----
-### 不菸不酒還吃素！父子先後得大腸癌　營養師揭「3大地雷」 | 三立新聞網 | LINE TODAY
-
-*2026-12-21 12:37｜Cofacts 真的假的（社群查核資料）*
-
-不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」 | 三立新聞網 | LINE TODAY
-
-
----
-### https://youtu.be/XYPEjfiAagY?si=35kHTff_4_EJhlXP
-
-*2026-12-21 12:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/XYPEjfiAagY?si=35kHTff_4_EJhlXP
-
-
----
-### https://youtube.com/shorts/1BZhYqxDizw?si=0CwXFmwVgzq_YBVP
-
-*2026-12-21 12:08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/1BZhYqxDizw?si=0CwXFmwVgzq_YBVP
-
-
----
-### 總統馬英九
-
-*2026-12-21 11:58｜Cofacts 真的假的（社群查核資料）*
-
-總統馬英九
-
-第一就是把絕對死刑廢除
-
-､權報告 馬:朝廢死努力-民視新
-
-ews 9 人喜歡 觀看次數:5097次1.顯
-
-2010年總統府發言人羅智強:
-
-「透過修法減少死刑的使用
-
-應是未來的方向。
-
-廢死第一戰將
-
-年3月的羅智強:「廢除死刑是世界多數馬英九任内
-
-、透過修法減少死刑的使用」
-
-黨立委羅智強支持廢除死刑
-
-廢死刑撇峰波
-
-這些惡魔因兩公約護身逃死
-
-2011年1月
-
-吳啟豪酒後
-
-持鐵鎚弒父
-
-2011年3月
-
-林國政姦殺
-
-少女棄屍
-
-非兩公約「最嚴重罪行」
-
-2012年5月
-
-蔡京京偕夫絞
-
-殺母親棄屍
-
-無期徒刑定識
-
-台北
-
-總統府發言人智強
-
-市
-
-一延燒近八小時 二十公園林地
-
-【死刑存廢?總統府:透過修法減少
-
-2012年12月
-
-曾文欽割喉男童
-
-引用兩公約及「身心障礙者權利公約
-
-」,不得對精神或智能障礙者判死
-
-無期徒刑定闔
-
-Photosho
-
-Ps
-
-Express
-
-
----
-### https://youtube.com/shorts/_PrM0aaY3ZI?si=6F_SIgu07xZ_Oxuq
-
-*2026-12-21 11:57｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/_PrM0aaY3ZI?si=6F_SIgu07xZ_Oxuq
-
-
----
-### https://www.facebook.com/share/1Fe6w3XxYb/?mibextid=wwXIfr
-
-*2026-12-21 11:49｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1Fe6w3XxYb/?mibextid=wwXIfr
-
-
----
-### 求確認，這是否為釣魚網站要求連結？
-
-*2026-12-21 11:37｜Cofacts 真的假的（社群查核資料）*
-
-求確認，這是否為釣魚網站要求連結？
-
-我並沒有做這件事情。
-
-
----
-### https://youtube.com/shorts/9oa8NItb2bA?si=dgZpvbLU1tcJRFge
-
-*2026-12-21 11:37｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/9oa8NItb2bA?si=dgZpvbLU1tcJRFge
-
-
----
-### https://youtube.com/shorts/XuPW9QtQypI?si=iOIUn5b2QQrvI8nx
-
-*2026-12-21 11:32｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/XuPW9QtQypI?si=iOIUn5b2QQrvI8nx
